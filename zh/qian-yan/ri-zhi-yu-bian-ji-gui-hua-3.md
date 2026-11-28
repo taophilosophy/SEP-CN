@@ -309,3 +309,11 @@
 * 门禁：t174 模板 release sha256 随 sg-02 留痕重算；check_all 24/24 全绿。提交 ab548baf3 推送。
 * 环境：Mimosa 扫描在 commit／push 钩子两处 scanner_enobufs（未出完整结论）——按兼容策略放行，不宣称项目安全；待重跑完整审计。网络：Wikipedia 直连超时，改用 Exa 通道取凭证。
 * 状态：P3 双轮完成；P4 计分（人工评分）、P5 编校、P6 发布预演未执行，G5 仍未通过、不得扩量；两轮中文侧 Minor 修正清单待用户授权后按 rv-01 处置。
+
+## 2026-11-28 064 pilot 两轮审校修正落地（rv-01）
+
+* 用户“授权”后落地 sg-01／sg-02 确认的中文侧 Minor：8 件 45 处定向替换（探针 45/45 唯一命中；明细 `specs/064-flow-spec-audit/results/pilot/fixes-2026-11-28.md`）。要点：Muir《近观高山》、Rugen 指派、discourse principle 统一“商谈原则”、addressees 统一“承受者”、《神祇式》、logic-dynamic 句法断裂合并、habermas 语体 8 处等。
+* 保留 9 项并登记理由（善性度量／选取函数／《螺旋堤》／弹珠／泼墨双名／沙罗〔登记册已裁〕／汉心汉意／mono no aware 跨件／$U\\varphi,$。）；术语表发现 sōla 疑拼写（应 sāla）留术语线。
+* note-anchor 硬门判例：新增译注须按正文出现序连续编号——初稿③插前致 3 红，重排为①切／②待庵／③晚春后清零。
+* 验证：`check_pairs --gate --all` exit 0（count-vs-source 3526 条为置空存根 out_of_scope 告警，不计退出）；`check_all` 24/24 全绿。提交 a8c10e712 推送。
+* 并行会话：同树另有 066（logic scope audit）改动（tools/logic_audit.py 未提交 M、specs/066 未跟踪）——未触碰；期间远端出现 e0bae04cb（他人提交），push 正常叠加。Mimosa 扫描 enobufs 提示仍在，待完整审计。
