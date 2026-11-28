@@ -300,3 +300,12 @@
 * 门禁收口：task-style-attest 10 硬错（11 件 sg-01 evidence 补“语体：”留痕）；t174 归档模板 release sha256 随 habermas.json 演进重算两次；layout 登记运行态目录 .mimosa／.screenshots／CLAUDE-SECURITY-SMOKE 并同步 rules/01 职责表（065 条目所记 L1 红就此收口）。check_all 24/24 全绿。
 * sg-02 按 ADR-0093 须第三 actor（异于 trae-main 与 glm-main），待用户指定；P4 计分／P5 编校／P6 发布预演未执行，G5 仍未通过、不得扩量。
 * 提交 2c309ca89..7dad2f6f6 推送；落盘工具 state/pilot_sg01_apply.py 为本地运行态（.gitignore），未入库。
+
+## 2026-11-28 064 pilot sg-02 全量复审（deepseek-sg02 接任）
+
+* 用户模型切换（DeepSeek-V4.1-Flash）后指定执行 sg-02；actor `deepseek-sg02`，名义上异于 trae-main／glm-main（ADR-0093 机检满足），与初译同底层模型之同源风险在逐件记录披露。
+* 11/11 sg-02 全量复审通过（无 Critical／Major）：逻辑链／指代／跨节呼应／段落衔接四维＋sg-01 移交项逐条复判；详录 `results/pilot/sg02-<slug>.md`；competences 双 actor 齐；steps／journal 同步。
+* 复核价值判例：① sg-01 的 Haugeland “Analog and Analog” 笔误猜疑经联网证伪（PDC DOI 页、德语重印版作者自述 “daher der eigentümliche Titel meines Aufsatzes”、Katz 2008 三源）——标题系作者故意，zh 照录正确；② “神祇式”经 ja.wikipedia＋デジタル延喜式凡例＋國學院大學 Encyclopedia of Shinto 三源坐实（zh《神祇志》用字错误确认）；③ sg-02 新发现 6 处（habermas addressees 异译与节号格式、environmental-aesthetics 语义微偏、imprecise-probabilities “之所以……之所以”与“对 H 信念”脱字、logic-dynamic 句法断裂与叠字、japanese-aesthetics 漏译英文功能词）。
+* 门禁：t174 模板 release sha256 随 sg-02 留痕重算；check_all 24/24 全绿。提交 ab548baf3 推送。
+* 环境：Mimosa 扫描在 commit／push 钩子两处 scanner_enobufs（未出完整结论）——按兼容策略放行，不宣称项目安全；待重跑完整审计。网络：Wikipedia 直连超时，改用 Exa 通道取凭证。
+* 状态：P3 双轮完成；P4 计分（人工评分）、P5 编校、P6 发布预演未执行，G5 仍未通过、不得扩量；两轮中文侧 Minor 修正清单待用户授权后按 rv-01 处置。
