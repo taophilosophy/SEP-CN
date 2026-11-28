@@ -2,7 +2,7 @@
 
 > *首次发表于 2007 年 2 月 1 日；实质修订于 2023 年 2 月 16 日。*
 
-程序逻辑是模态逻辑，源于这样一个想法：为程序设计语言中的每个计算机程序 *α* 配以一个模态词 $[\alpha]$。公式 $[\alpha]A$ 于是读作：$A$ 在程序 *α* 执行之后为真。这一想法源自 Engeler [1967]、托尼·霍尔 [1969]、Yanov [1959] 等人的一系列工作，他们构建并研究了能够表达程序联结词性质的逻辑语言。Salwicki [1970] 首创的算法逻辑（AL），以及 Pratt [1976] 阐发的动态逻辑（DL），正是这些工作的真正延续。我们在此将集中于 DL。大量论文致力于 DL 及其变体，也致力于它在程序验证与数据结构中的诸多应用，这些论文表明，DL 构成了研究程序性质的一种有用工具。Pratt 选择在人们或可称为一阶的层面上刻画 DL，正是他的工作促使 Fischer 与 Ladner [1979] 在几年之后定义了 DL 的命题变体。本文是对 PDL——DL 的命题变体——的导论。
+程序逻辑是模态逻辑，源于这样一个想法：为程序设计语言中的每个计算机程序 *α* 配以一个模态词 $[\alpha]$。公式 $[\alpha]A$ 于是读作：$A$ 在程序 *α* 执行之后为真。这一想法源自 Engeler [1967]、霍尔 [1969]、Yanov [1959] 等人的一系列工作，他们构建并研究了能够表达程序联结词性质的逻辑语言。Salwicki [1970] 首创的算法逻辑（AL），以及 Pratt [1976] 阐发的动态逻辑（DL），正是这些工作的真正延续。我们在此将集中于 DL。大量论文致力于 DL 及其变体，也致力于它在程序验证与数据结构中的诸多应用，这些论文表明，DL 构成了研究程序性质的一种有用工具。Pratt 选择在人们或可称为一阶的层面上刻画 DL，正是他的工作促使 Fischer 与 Ladner [1979] 在几年之后定义了 DL 的命题变体。本文是对 PDL——DL 的命题变体——的导论。
 
 ## 1. 引言
 
@@ -40,7 +40,7 @@ Pratt 最初关于程序的动态逻辑是一种 **一阶** 模态逻辑。**命
 - 每个原子程序都是程序。
 - 若 *α* 与 *β* 是程序，则 $(\alpha;\beta)$（“先做 *α*，再做 *β*”）是程序。
 - 若 *α* 与 *β* 是程序，则 $(\alpha\cup\beta)$（“非确定地做 *α* 或 *β*”）是程序。
-- 若 *α* 是程序，则 $\alpha^*$（“重复 *α* 有限但非确定地确定的次数”）是程序。
+- 若 *α* 是程序，则 $\alpha^*$（“重复 *α* 有限但非确定的次数”）是程序。
 - 若 $A$ 是公式，则 $A?$（“若 $A$ 为真则继续，否则失败”）是程序。
 
 其余布尔联结词 $1$、$\land$、$\to$ 与 $\leftrightarrow$ 按标准方式用作缩写。此外，如同模态逻辑，我们把 $\lnot[\alpha]\lnot A$ 缩写为 $\langle\alpha\rangle A$（“从当前状态出发执行 *α*，某一次会到达 $A$ 为真的状态”）。我们写 $\alpha^n$ 表示 $\alpha;\ldots ;\alpha$，其中 *α* 出现 $n$ 次。更形式地说：
@@ -425,9 +425,7 @@ $xR(\alpha \cap \beta )y$ 当且仅当 $xR(\alpha)y$ 且 $xR(\beta)y$。
 
 $\models \langle \alpha \cap \beta \rangle A \rightarrow \langle \alpha \rangle A \land \langle \beta \rangle A$,
 
-但一般而言，我们有
-
-而 $\models \langle \alpha \rangle A \land \langle \beta \rangle A \rightarrow \langle \alpha \cap \beta \rangle A$ 并不成立。
+但一般而言，$\models \langle \alpha \rangle A \land \langle \beta \rangle A \rightarrow \langle \alpha \cap \beta \rangle A$ 并不成立。
 
 尽管程序交在 PDL 应用于人工智能与计算机科学时（例如在并发语境中）十分重要，带交 PDL 的证明论与复杂性理论在若干年间一直未获研究。就 IPDL 的复杂性理论而言，一旦考察有穷模型性质，困难便出现了。事实上，构造 $\mathsf{sloop}(\alpha)$ 可以在 IPDL 中表述。在带交的命题动态逻辑中，它等价于 $\langle \alpha \cap 1?\rangle 1$。于是我们可以改造 4.3 节中 SLPDL 的公式，从而有
 
