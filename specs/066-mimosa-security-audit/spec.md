@@ -134,7 +134,7 @@ Mimosa 深扫以仓库根为 project 运行。扫描器原生支持
 | `seal.json` 三件摘要复算 | 全部一致 |
 | `python tools/check_all.py` | 24 项全绿 |
 | `python -m unittest tools.tests.test_security_hardening` | 12/12 OK |
-| 受影响模块测试（fetch_entry/fetch_audit/common/compare/divergence/cnki_query/fetch_all） | 64 项 OK（skip 2） |
+| 受影响模块测试（fetch_entry/fetch_audit/common/compare/divergence/cnki_query/fetch_all/en_source_audit） | 78 项 OK（skip 2） |
 | `mimosa delivery-check`（本分支） | 0 项 |
 | `semgrep` 补扫 `.vitepress` | 21 文件；2 条 INFO/WARNING，均复核为可接受 |
 | `pii-check` | 422 条全在 `.vitepress/dist-*`（gitignore 派生物），逐类复核为时间戳/ISBN/Wayback 编号，误报 |

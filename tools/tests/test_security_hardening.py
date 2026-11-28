@@ -12,6 +12,7 @@ sys.path.insert(0, REPO)
 
 from tools.common import contained_path  # noqa: E402
 from tools.cnki_query import redact_secrets  # noqa: E402
+from tools import en_source_audit  # noqa: E402
 from tools.fetch import FetchError, _validate_url  # noqa: E402
 from tools.net_guard import validate_public_url  # noqa: E402
 
@@ -94,6 +95,22 @@ class TestPublicUrlGuard(unittest.TestCase):
     def test_rejects_non_http(self):
         with self.assertRaises(ValueError):
             validate_public_url("file:///etc/passwd")
+
+
+class TestLinkCheckerGuard(unittest.TestCase):
+    def test_blocked_url_is_not_dead_link(self):
+        with tempfile.TemporaryDirectory() as d:
+            old = en_source_audit.CACHE_PATH
+            en_source_audit.CACHE_PATH = os.path.join(d, "cache.json")
+            out = {"counts": {}, "warn": []}
+            try:
+                with patch.object(en_source_audit, "validate_public_url",
+                                  side_effect=ValueError("blocked")):
+                    en_source_audit._net_check({"http://127.0.0.1/x"}, out)
+            finally:
+                en_source_audit.CACHE_PATH = old
+        self.assertEqual(out["warn"][0]["cls"], "blocked_url")
+        self.assertEqual(out["counts"]["net_checked"], 0)
 
 
 if __name__ == "__main__":

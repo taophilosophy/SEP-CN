@@ -226,6 +226,7 @@ def _net_check(external, out, refresh=False):
         CACHE_PATH = repo_path("state", "link_cache.json")
     cache = load_json(CACHE_PATH) if os.path.exists(CACHE_PATH) else {}
     dead = []
+    blocked = []
     checked = 0
     for url in sorted(set(external)):
         if not url.lower().startswith(("http://", "https://")):
@@ -233,7 +234,7 @@ def _net_check(external, out, refresh=False):
         try:
             validate_public_url(url)
         except ValueError as exc:
-            dead.append({"url": url, "status": "blocked", "error": str(exc)})
+            blocked.append({"url": url, "status": "blocked", "error": str(exc)})
             continue
         rec = cache.get(url)
         if rec and not refresh:
@@ -271,6 +272,9 @@ def _net_check(external, out, refresh=False):
     out["counts"]["net_checked"] = checked
     for d in dead:
         d.update(cls="dead_link", note="登记不修（上游时效，不属缺陷面；ADR-0062）")
+        out["warn"].append(d)
+    for d in blocked:
+        d.update(cls="blocked_url", note="安全护栏拒绝：非公网或非 http(s) 目标，不发起请求")
         out["warn"].append(d)
 
 
