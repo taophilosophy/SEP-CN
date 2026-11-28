@@ -14,6 +14,9 @@
 与中文对应词逐一配对；英文侧计数显著高于中文侧即出候选（漏译或弱化）。
 段配对按正文行号一一对应（结构对齐前提），错位产生噪声，只作候选。
 
+辖域初筛（L-3/L-4，初筛，不作裁判）: 否定词与量词同现、且相对先后在英中不一致
+即出候选；只比位置顺序，不判定辖域对错。
+
 依据: specs/060-six-axis-quality-gates/checklists/q2-logic.md（L-1…L-12）；
       ISO 24617-8 DR-core、ISO 24617-12 QuantML；CY/T 266-2023 表 1 第 1-11 类。
 退出码: 0 通过/仅报告；1 --gate 未通过；2 用法错误。
@@ -65,6 +68,56 @@ STRONG_OPS = [
 ]
 
 
+# 辖域顺序模式（L-3/L-4 机检初筛）：只比否定词与量词的相对先后，不作判定。
+EN_NEG = r"\b(not|no|never|none)\b"
+EN_QUANT = r"\b(all|every|each|any|some)\b"
+ZH_NEG = r"(?:并非|不是|没有|不(?!同|仅|但|断|久|妨|得|管|论|如)|没|非(?!常|但|仅)|未(?!来|必))"
+ZH_QUANT = r"(所有|每个|每一|任何|有些|某些|都|全部|无一)"
+
+
+def scope_pattern(text, neg_re, quant_re):
+    """否定词与量词同现时返回 (neg_first, quant_first)；不同现返回 None。"""
+    mn = re.search(neg_re, text, re.I)
+    mq = re.search(quant_re, text, re.I)
+    if not mn or not mq:
+        return None
+    return mn.start() < mq.start(), mq.start() < mn.start()
+
+
+def _scope_seq(text, neg_re, quant_re):
+    """块内逐句取“否定+量词同句共现”的模式序列（neg_first / quant_first）。"""
+    seq = []
+    for sent in re.split(r"(?<=[。！？；])\s*|(?<=[.!?])\s+", text):
+        if len(sent) < 4:
+            continue
+        p = scope_pattern(sent, neg_re, quant_re)
+        if p:
+            seq.append("neg_first" if p[0] else "quant_first")
+    return seq
+
+
+def scope_candidates(sec, eloc, en, zloc, zh):
+    """英中块内“否定+量词”同句模式集合不一致 → 辖域待裁定候选（L-3/L-4）。
+
+    strong = 两侧模式集合不相交（明确的顺序不一致）；
+    partial = 相交但不相等（可能夹带句对齐噪声，弱信号）。
+    """
+    es = set(_scope_seq(en, EN_NEG, EN_QUANT))
+    zs = set(_scope_seq(zh, ZH_NEG, ZH_QUANT))
+    if not es or not zs or es == zs:
+        return []
+    signal = "strong" if es.isdisjoint(zs) else "partial"
+    return [{
+        "rule": "L-3/4 scope",
+        "signal": signal,
+        "en_pattern": ",".join(sorted(es)),
+        "zh_pattern": ",".join(sorted(zs)),
+        "sec": sec, "en_block": eloc, "zh_block": zloc,
+        "en": ax.snippet(en, 90), "zh": ax.snippet(zh, 90),
+        "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）",
+    }]
+
+
 def is_logic_bearing(sent):
     """句子是否含需人审的逻辑算子；trivial 句不占人审预算（仍计入覆盖率）。"""
     if any(op in sent for op in STRONG_OPS):
@@ -108,6 +161,7 @@ def candidates(slug, zh_text):
             skipped += 1
             continue
         for (eloc, e), (zloc, z) in zip(eb, zb):
+            out.extend(scope_candidates(eh, eloc, e, zloc, z))
             for op, ere in OPERATORS.items():
                 ec = len(re.findall(ere, e, re.I))
                 if not ec:

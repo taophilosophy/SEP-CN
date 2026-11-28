@@ -71,5 +71,6 @@
 | [064-flow-spec-audit](064-flow-spec-audit/spec.md) | 064 — 翻译全流程全要素审计、公理化、标准化与规范化任务书 | — | — | ✓ | — |
 | [065-lean-formalization](065-lean-formalization/spec.md) | 065 — Lean 引入处置与机械化编目任务书 | rev 4 归档（2026-11-28 用户裁定：不做 SEP 条目论文正确性；W1–W3 全部停止，证据留档） | — | ✓ | — |
 | [066-mimosa-security-audit](066-mimosa-security-audit/spec.md) | 066 — Mimosa 全库深度安全审计（2026-11-28） | 执行完成（分析 PR 待评审，不自动合并） | — | ✓ | — |
+| [067-logic-scope-audit](067-logic-scope-audit/spec.md) | 067 — q2 辖域初筛与 Lean 离线仲裁 | 执行中 | — | ✓ | — |
 
-共 65 个规格目录。
+共 66 个规格目录。

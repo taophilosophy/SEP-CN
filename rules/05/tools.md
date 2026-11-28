@@ -22,7 +22,8 @@
 | `check_prose.py` | 语言质量预检（ADR-0020，**告警级**，不进 CI）：长句、被动、弱动词、“的”链、类名“们”、作为一个、存在着、当…的时候 八则＋时态词冗余、并列连词接动词、“成功地” 三则（2026-11-14 扩项，specs/027）反欧化模式；输出 JSON，默认退出码 0，`--strict` 升硬 |
 | `axis_lib.py` | 六轴工序共享库（ADR-0079，非 CLI）：保护域掩码（代码/公式/URL/参考文献）、散句与段落块、直引抽取、语种判定（BCP 47 映射）、目标枚举 |
 | `cite_audit.py` | rv-03 引文锁定（ADR-0079）：直引清单与 `state/axis/<slug>.cite.json`；`--init` 生清单、`--gate` 校 C-1/C-2/C-6/C-7、`--check-hash` 守恒核对 |
-| `logic_audit.py` | rv-04 逻辑一致性（ADR-0079）：逐句骨架 `state/axis/<slug>.logic.jsonl`＋算子配对初筛（all/some/no/not/if/unless/must/should/may）；只产候选，人审为判 |
+| `logic_audit.py` | rv-04 逻辑一致性（ADR-0079）：逐句骨架 `state/axis/<slug>.logic.jsonl`＋算子配对初筛（all/some/no/not/if/unless/must/should/may）＋辖域初筛（否定×量词同句模式集合，`L-3/4 scope`，strong／partial 两级）；只产候选，人审为判（specs/067） |
+| `lean_arbitration`（按需，不计入管线） | rv-04 `unformalized` 出口的离线仲裁（specs/067 D-3）：两方读法各自形式化为命题骨架，Lean 判等价并输出分岔点；只定位分歧、不裁决，二进制不入库；`logic-skeleton.jsonl` 追加 `lean_arbitration` 字段（trigger／readings／verdict／divergence_point／evidence）；不进门禁与 CI |
 | `grammar_audit.py` | rv-05 语法（ADR-0079）：句法三型启发式＋复用 `check_prose` 十一条（映射 G-9…G-16）＋和制汉语词表（G-17…G-19）；`--init` 写 `state/axis/<slug>.grammar.json` |
 | `register_audit.py` | rv-06 语域（ADR-0079）：逐节档位骨架＋文言/口语/称谓候选（R-d/R-e/R-f）；语义判断归人审 |
 | `measure_audit.py` | rv-07 计量（ADR-0079）：单位白名单与量纲（`tools/data/units.json`）、数值-单位空格、同量单位集合、数值范围连接号；`--init` 写 `state/axis/<slug>.measure.json` |
