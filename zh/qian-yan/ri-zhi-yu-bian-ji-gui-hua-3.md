@@ -317,3 +317,11 @@
 * note-anchor 硬门判例：新增译注须按正文出现序连续编号——初稿③插前致 3 红，重排为①切／②待庵／③晚春后清零。
 * 验证：`check_pairs --gate --all` exit 0（count-vs-source 3526 条为置空存根 out_of_scope 告警，不计退出）；`check_all` 24/24 全绿。提交 a8c10e712 推送。
 * 并行会话：同树另有 066（logic scope audit）改动（tools/logic_audit.py 未提交 M、specs/066 未跟踪）——未触碰；期间远端出现 e0bae04cb（他人提交），push 正常叠加。Mimosa 扫描 enobufs 提示仍在，待完整审计。
+
+## 2026-11-29 064 pilot 已完成部分全量复核
+
+* 用户指令“继续 064 任务，先对已经完成的部分全量复核”；按 ADR-0039 回事实源复算（tasks steps／journal／逐件 pilot JSON／run-summary 四源对照），不以自报材料互证。详录 `specs/064-flow-spec-audit/results/pilot/recheck-2026-11-29.md`。
+* 发现并修复：① 10 件逐件 JSON 与 run-summary 仍留 preflight 旧 `actors`（sg-01／sg-02＝trae-main）与“未四分离”reason，与 glm-main／deepseek-sg02 双轮记录矛盾——按 tasks 最新 ok 步重建 P3，`status` 保持 partial 并精确记“sg-03 系 45 项修正前签字、user 无 competence、待重签”；② `task_ops._review_independence_gate` 的 `actor_of` 取首个步，重做场景会拿被取代的旧 actor——改为取最新 ok 步并加回归测试（旧 sg-01＝rev1、新 sg-01＝rev2 时 r2 由 rev2 执行须拒）。
+* 验证：四源复算 0 疑点；22 份审校记录全量声明齐；45/45 修正在位（两处探针夹具误报已释明：fair 括注 new 内含 old、待庵锚点按 note-anchor 重排②）；t174 八项 sha256 全符；单测 38/38；`check_all` 24/24。
+* en 源候选核对 41 行：action 三条（Mele／Harman／Santos）已在勘误表第十七节须去重；6 条首针 html=0 换针后 3 条确认、1 条字串确认、2 条假阳性（mixedenvironments／nature"s）；入表与豁免处置留下一步。en／html 未动。
+* 边界：P3 仍 partial；P4／P5／P6 未执行；G5 未通过、不得扩量。

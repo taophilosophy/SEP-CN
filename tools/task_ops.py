@@ -596,7 +596,9 @@ def _review_independence_gate(task, step, actor):
     steps = task.get("steps", [])
 
     def actor_of(node):
-        return next((s.get("actor") or "" for s in steps
+        # 以最新 ok 步为准：重做（如抽样审校作废后全量重审）会追加同类步，
+        # 取首个会把已被取代的旧 actor 当成当前环节（2026-11-29 pilot 复核发现）。
+        return next((s.get("actor") or "" for s in reversed(steps)
                      if NODE_MAP.get(s.get("step"), s.get("step")) == node), None)
 
     translator = actor_of("tr-02")

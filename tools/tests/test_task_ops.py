@@ -403,6 +403,20 @@ class TestTaskOps(unittest.TestCase):
                              mandate="用户指定终审")
         self.assertEqual(t["state"], "sg-03_checked")
 
+    def test_review_independence_uses_latest_redo_actor(self):
+        # 重做场景：旧 sg-01 步已被新 sg-01 步取代，复审独立性须按最新 actor 判
+        self._ready_s3("test-i4", "i4.md")
+        self._competence("test-i4", "rev1", "rev2", "rev3")
+        task_ops.advance("test-i4", "r1", actor="rev1", evidence="旧初审")
+        t = task_ops.load_task("test-i4")
+        t["steps"].append({"step": "sg-01", "status": "ok", "actor": "rev2",
+                           "at": "2026-11-29T00:00:00Z", "evidence": "全量重审（取代旧步）"})
+        task_ops.save_task(t)
+        with self.assertRaises(task_ops.PreconditionError):
+            task_ops.advance("test-i4", "r2", actor="rev2", evidence="e")
+        t = task_ops.advance("test-i4", "r2", actor="rev3", evidence="e")
+        self.assertEqual(t["state"], "sg-02_checked")
+
     def test_competence_cli_passthrough(self):
         task_ops.create("test-c3", "retranslate", zh_doc=self._md("c3.md"))
         rc = task_ops.main(["competence", "test-c3", "--actor", "revX",

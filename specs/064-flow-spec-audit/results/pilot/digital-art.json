@@ -28,15 +28,15 @@
   "status": "partial",
   "actors": {
    "tr-02": "trae-main",
-   "sg-01": "trae-main",
-   "sg-02": "trae-main",
+   "sg-01": "glm-main",
+   "sg-02": "deepseek-sg02",
    "sg-03": "user"
   },
   "competences": [
-   "glm-main",
-   "deepseek-sg02"
+   "deepseek-sg02",
+   "glm-main"
   ],
-  "reason": "审校 actor 未四分离或缺 competence；单代理不能伪造独立审校",
+  "reason": "sg-03 签字系 2026-11-27／28 E2E 轮（45 项修正前文本），修正后待重签；actor user 无 competence 记录（ADR-0093 现行门）。sg-01／sg-02 双轮全量已完成，tr-02≠sg-01≠sg-02≠sg-03 名义分离。",
   "sg-01": {
    "status": "pass",
    "actor": "glm-main",
