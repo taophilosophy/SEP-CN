@@ -39,11 +39,17 @@
      "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-habermas.md"
     },
     "sg-02": {
-     "status": "blocked",
-     "reason": "四审分离要求初审≠复审；本轮 sg-01 已由 glm-main 执行，复审须另一独立 actor（用户或另一模型会话）"
+     "status": "pass",
+     "actor": "deepseek-sg02",
+     "model": "DeepSeek-V4.1-Flash",
+     "date": "2026-11-28",
+     "scope": "full",
+     "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+     "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-habermas.md"
     },
     "competences": [
-     "glm-main"
+     "glm-main",
+     "deepseek-sg02"
     ]
    },
    "P4": {
@@ -95,7 +101,8 @@
      "sg-03": "user"
     },
     "competences": [
-     "glm-main"
+     "glm-main",
+     "deepseek-sg02"
     ],
     "reason": "审校 actor 未四分离或缺 competence；单代理不能伪造独立审校",
     "sg-01": {
@@ -105,6 +112,15 @@
      "date": "2026-11-28",
      "scope": "full",
      "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-logic-preference.md"
+    },
+    "sg-02": {
+     "status": "pass",
+     "actor": "deepseek-sg02",
+     "model": "DeepSeek-V4.1-Flash",
+     "date": "2026-11-28",
+     "scope": "full",
+     "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+     "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-logic-preference.md"
     }
    },
    "P4": {
@@ -156,7 +172,8 @@
      "sg-03": "user"
     },
     "competences": [
-     "glm-main"
+     "glm-main",
+     "deepseek-sg02"
     ],
     "reason": "审校 actor 未四分离或缺 competence；单代理不能伪造独立审校",
     "sg-01": {
@@ -166,6 +183,15 @@
      "date": "2026-11-28",
      "scope": "full",
      "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-environmental-aesthetics.md"
+    },
+    "sg-02": {
+     "status": "pass",
+     "actor": "deepseek-sg02",
+     "model": "DeepSeek-V4.1-Flash",
+     "date": "2026-11-28",
+     "scope": "full",
+     "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+     "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-environmental-aesthetics.md"
     }
    },
    "P4": {
@@ -217,7 +243,8 @@
      "sg-03": "user"
     },
     "competences": [
-     "glm-main"
+     "glm-main",
+     "deepseek-sg02"
     ],
     "reason": "审校 actor 未四分离或缺 competence；单代理不能伪造独立审校",
     "sg-01": {
@@ -227,6 +254,15 @@
      "date": "2026-11-28",
      "scope": "full",
      "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-imprecise-probabilities.md"
+    },
+    "sg-02": {
+     "status": "pass",
+     "actor": "deepseek-sg02",
+     "model": "DeepSeek-V4.1-Flash",
+     "date": "2026-11-28",
+     "scope": "full",
+     "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+     "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-imprecise-probabilities.md"
     }
    },
    "P4": {
@@ -278,7 +314,8 @@
      "sg-03": "user"
     },
     "competences": [
-     "glm-main"
+     "glm-main",
+     "deepseek-sg02"
     ],
     "reason": "审校 actor 未四分离或缺 competence；单代理不能伪造独立审校",
     "sg-01": {
@@ -288,6 +325,15 @@
      "date": "2026-11-28",
      "scope": "full",
      "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-action.md"
+    },
+    "sg-02": {
+     "status": "pass",
+     "actor": "deepseek-sg02",
+     "model": "DeepSeek-V4.1-Flash",
+     "date": "2026-11-28",
+     "scope": "full",
+     "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+     "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-action.md"
     }
    },
    "P4": {
@@ -339,7 +385,8 @@
      "sg-03": "user"
     },
     "competences": [
-     "glm-main"
+     "glm-main",
+     "deepseek-sg02"
     ],
     "reason": "审校 actor 未四分离或缺 competence；单代理不能伪造独立审校",
     "sg-01": {
@@ -349,6 +396,15 @@
      "date": "2026-11-28",
      "scope": "full",
      "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-axiom-choice.md"
+    },
+    "sg-02": {
+     "status": "pass",
+     "actor": "deepseek-sg02",
+     "model": "DeepSeek-V4.1-Flash",
+     "date": "2026-11-28",
+     "scope": "full",
+     "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+     "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-axiom-choice.md"
     }
    },
    "P4": {
@@ -400,7 +456,8 @@
      "sg-03": "user"
     },
     "competences": [
-     "glm-main"
+     "glm-main",
+     "deepseek-sg02"
     ],
     "reason": "审校 actor 未四分离或缺 competence；单代理不能伪造独立审校",
     "sg-01": {
@@ -410,6 +467,15 @@
      "date": "2026-11-28",
      "scope": "full",
      "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-newton-principia.md"
+    },
+    "sg-02": {
+     "status": "pass",
+     "actor": "deepseek-sg02",
+     "model": "DeepSeek-V4.1-Flash",
+     "date": "2026-11-28",
+     "scope": "full",
+     "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+     "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-newton-principia.md"
     }
    },
    "P4": {
@@ -461,7 +527,8 @@
      "sg-03": "user"
     },
     "competences": [
-     "glm-main"
+     "glm-main",
+     "deepseek-sg02"
     ],
     "reason": "审校 actor 未四分离或缺 competence；单代理不能伪造独立审校",
     "sg-01": {
@@ -471,6 +538,15 @@
      "date": "2026-11-28",
      "scope": "full",
      "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-logic-dynamic.md"
+    },
+    "sg-02": {
+     "status": "pass",
+     "actor": "deepseek-sg02",
+     "model": "DeepSeek-V4.1-Flash",
+     "date": "2026-11-28",
+     "scope": "full",
+     "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+     "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-logic-dynamic.md"
     }
    },
    "P4": {
@@ -522,7 +598,8 @@
      "sg-03": "user"
     },
     "competences": [
-     "glm-main"
+     "glm-main",
+     "deepseek-sg02"
     ],
     "reason": "审校 actor 未四分离或缺 competence；单代理不能伪造独立审校",
     "sg-01": {
@@ -532,6 +609,15 @@
      "date": "2026-11-28",
      "scope": "full",
      "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-japanese-aesthetics.md"
+    },
+    "sg-02": {
+     "status": "pass",
+     "actor": "deepseek-sg02",
+     "model": "DeepSeek-V4.1-Flash",
+     "date": "2026-11-28",
+     "scope": "full",
+     "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+     "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-japanese-aesthetics.md"
     }
    },
    "P4": {
@@ -583,7 +669,8 @@
      "sg-03": "user"
     },
     "competences": [
-     "glm-main"
+     "glm-main",
+     "deepseek-sg02"
     ],
     "reason": "审校 actor 未四分离或缺 competence；单代理不能伪造独立审校",
     "sg-01": {
@@ -593,6 +680,15 @@
      "date": "2026-11-28",
      "scope": "full",
      "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-kokugaku-school.md"
+    },
+    "sg-02": {
+     "status": "pass",
+     "actor": "deepseek-sg02",
+     "model": "DeepSeek-V4.1-Flash",
+     "date": "2026-11-28",
+     "scope": "full",
+     "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+     "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-kokugaku-school.md"
     }
    },
    "P4": {
@@ -644,7 +740,8 @@
      "sg-03": "user"
     },
     "competences": [
-     "glm-main"
+     "glm-main",
+     "deepseek-sg02"
     ],
     "reason": "审校 actor 未四分离或缺 competence；单代理不能伪造独立审校",
     "sg-01": {
@@ -654,6 +751,15 @@
      "date": "2026-11-28",
      "scope": "full",
      "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-digital-art.md"
+    },
+    "sg-02": {
+     "status": "pass",
+     "actor": "deepseek-sg02",
+     "model": "DeepSeek-V4.1-Flash",
+     "date": "2026-11-28",
+     "scope": "full",
+     "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+     "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-digital-art.md"
     }
    },
    "P4": {

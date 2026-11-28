@@ -35,11 +35,17 @@
    "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-habermas.md"
   },
   "sg-02": {
-   "status": "blocked",
-   "reason": "四审分离要求初审≠复审；本轮 sg-01 已由 glm-main 执行，复审须另一独立 actor（用户或另一模型会话）"
+   "status": "pass",
+   "actor": "deepseek-sg02",
+   "model": "DeepSeek-V4.1-Flash",
+   "date": "2026-11-28",
+   "scope": "full",
+   "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+   "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-habermas.md"
   },
   "competences": [
-   "glm-main"
+   "glm-main",
+   "deepseek-sg02"
   ]
  },
  "P4": {

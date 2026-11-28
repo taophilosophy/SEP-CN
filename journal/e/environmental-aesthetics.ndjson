@@ -15,3 +15,4 @@
 {"type": "pass", "node": "sg-02", "gate": [], "at": "2026-11-27T10:35:36Z", "actor": "trae-main", "attempt": "main", "seq": 15}
 {"type": "pass", "node": "sg-03", "gate": [], "at": "2026-11-27T10:40:20Z", "actor": "user", "attempt": "main", "seq": 16}
 {"type": "pass", "node": "sg-01", "gate": [], "at": "2026-11-28T10:45:05Z", "actor": "glm-main", "attempt": "main", "seq": 17}
+{"type": "pass", "node": "sg-02", "gate": [], "at": "2026-11-28T16:06:18Z", "actor": "deepseek-sg02", "attempt": "main", "seq": 18}

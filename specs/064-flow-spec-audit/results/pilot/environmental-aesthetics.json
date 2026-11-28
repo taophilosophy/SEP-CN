@@ -33,7 +33,8 @@
    "sg-03": "user"
   },
   "competences": [
-   "glm-main"
+   "glm-main",
+   "deepseek-sg02"
   ],
   "reason": "审校 actor 未四分离或缺 competence；单代理不能伪造独立审校",
   "sg-01": {
@@ -43,6 +44,15 @@
    "date": "2026-11-28",
    "scope": "full",
    "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-environmental-aesthetics.md"
+  },
+  "sg-02": {
+   "status": "pass",
+   "actor": "deepseek-sg02",
+   "model": "DeepSeek-V4.1-Flash",
+   "date": "2026-11-28",
+   "scope": "full",
+   "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+   "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-environmental-aesthetics.md"
   }
  },
  "P4": {
