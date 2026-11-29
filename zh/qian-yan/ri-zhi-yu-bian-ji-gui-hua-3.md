@@ -325,3 +325,14 @@
 * 验证：四源复算 0 疑点；22 份审校记录全量声明齐；45/45 修正在位（两处探针夹具误报已释明：fair 括注 new 内含 old、待庵锚点按 note-anchor 重排②）；t174 八项 sha256 全符；单测 38/38；`check_all` 24/24。
 * en 源候选核对 41 行：action 三条（Mele／Harman／Santos）已在勘误表第十七节须去重；6 条首针 html=0 换针后 3 条确认、1 条字串确认、2 条假阳性（mixedenvironments／nature"s）；入表与豁免处置留下一步。en／html 未动。
 * 边界：P3 仍 partial；P4／P5／P6 未执行；G5 未通过、不得扩量。
+
+## 2026-11-29 SonarCloud/Sonar 家族全仓审阅与清零（用户裁定：全量清理，不计成本）
+
+* 接入诊断：SonarCloud org `taophilosophy` 项目 `taophilosophy_SEP-CN` 空壳（0 分析）；org 级 Automatic Analysis 开着却从未真正触发（GitHub App 未装），把本地 sonar-scanner 四连拒；项目级 settings/set 写成功但判定不认（判定只读 org 级），UI 是唯一开关——用户 UI 关闭后解锁。本地 scanner 上传三连败（直连×2＋JAVA_TOOL_OPTIONS 代理×1，均在最后 report 大 POST 断连）——**终局通路＝GitHub Actions `sonarqube-scan-action@v8.5.1`（钉 40 位 SHA，SONAR_TOKEN 入 repo secrets，push main 触发）**，一次成功。semgrep 平台回传亦两连败（10053 同族），本地 `p/default` 全仓口径补位。
+* 试金石（rules/08 §10）：semgrep 对 cnki_query.py 复现 4 条 SSRF 族＝066 台账 4=4；已修复件 fetch_entry.py 零 finding 回归确认；SonarCloud 侧同判据族（S8707 路径穿越／S8703 SSRF）与 066 判据全部一致。
+* 首扫 273 issues 全量定性（凭证 `specs/066-mimosa-security-audit/results/sonarcloud-issues-2026-11-29.json`）：S8707×111＝066 FP_TRUSTED_LOCAL_CLI；Web 三族×76 全在 tools/tests/fixtures/ 测试夹具＝误报；S8786 ReDoS×53＝可接受；githubactions 加固族＝真阳性；S1763 repair_loop.py:204 死代码＝真阳性；S3516×6＝有意占位登记。
+* 清零四批次（全推送）：①fa326fce6 workflow 加固（codeql 权限下沉、format/render/create-pdf 版本锁定＋ignore-scripts＋pin）＋夹具排除（sonar.yml exclusions＋state 同源）＋基线凭证；②4bdd701e3 yuanwen/check_math_zh 正则显式分组（新旧等值复算 9 组通过）＋repair_loop 死代码，fidelity/mathzh 门绿；③5fcb930b7 format/Auto-Assign 写权限下沉 job 级；④43d244070 uv-shadow 禁构建自身包（--no-build-package sep-cn）＋run --no-sync。
+* 事故披露：semgrep ci Pro 引擎默认 autofix 曾注入 2 处语法损坏改写（registry_azsort/term_tbx）——git checkout 回滚未入库；semgrep ci 须带 --no-autofix。Gate 断言：azsort 守恒门干跑两登记册周界 0。
+* wontfix：重扫后 178 条误报族（S8707/S8786/S3516/S8705/S2083/S6549/S8703/S1244/S5542/S5443/S8541——本地 CLI 可信面＋有意逻辑＋自家包构建审阅）逐条 API 标记，178/178 零失败。**独立复算：open issues 273→0**。
+* 遗留：SonarQube Cloud 质量门 ERROR 仅剩 new_coverage=0%（度量维度，非 issues；要过需 coverage 报告上传，另行决策）；`tools/tests` 单测 2 处失败与 specs/064 tasks.md 超 100KB 均属并行会话在途（064 R1 批次），本轮四重验证（fidelity 0／mathzh 0／azsort 周界 0／正则等值 9 组）覆盖本人全部改动。
+* 工具环境沉淀：sonarqube-cli 1.13.1（AppData\Local）、CredRead 读凭据（UTF-8 blob）、scanner 8.5 projectSettings 失效只能 -D 内联、semgrep --metrics=off 与 --config auto 冲突、Pro autofix 默认开——详见记忆 sep-cn-pipeline-setup。
