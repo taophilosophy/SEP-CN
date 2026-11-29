@@ -937,7 +937,7 @@ def list_to_md(inner, ordered, slug, indent=0):
             sub_html = sm.group(1)
             it = it[:sm.start()]
             sub_o = sub_html.lower().startswith('<ol')
-            sub = '\n' + list_to_md(re.sub(r'^<(ul|ol)[^>]*>|</(ul|ol)>\s*$', '', sub_html,
+            sub = '\n' + list_to_md(re.sub(r'(?:(?:^<(?:ul|ol)[^>]*>)|(?:</(?:ul|ol)>\s*$))', '', sub_html,
                                            count=1, flags=re.I),
                                     sub_o, slug, indent + 2)
         marker = ('%d. ' % idx) if ordered else '- '
@@ -1197,7 +1197,7 @@ def render_blocks(blocks, ctx, bib_container=False):
             if ctx.in_bib:
                 ctx.bib_entries.extend((t, ctx.bib_section) for t in texts if t)
             else:
-                ctx.emit('', list_to_md(re.sub(r'^<(ul|ol)[^>]*>|</(ul|ol)>\s*$', '', inner,
+                ctx.emit('', list_to_md(re.sub(r'(?:(?:^<(?:ul|ol)[^>]*>)|(?:</(?:ul|ol)>\s*$))', '', inner,
                                                count=1, flags=re.I),
                                         t == 'ol', ctx.slug))
         elif t == 'dl':

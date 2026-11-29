@@ -43,7 +43,7 @@ MACRO_NAMES = json.load(open(os.path.join(DATA, "sep-macro-names.json"),
 V3 = json.load(open(os.path.join(DATA, "mathjax3-macros.json"), encoding="utf-8"))
 NEEDS_EXPANSION = set(V3["needs_expansion"])
 
-FENCE_RE = re.compile(r'(```|~~~)[^\n]*\n(?:[\s\S]*?\n\1[^\n]*|[\s\S]*$)')
+FENCE_RE = re.compile(r'(```|~~~)[^\n]*\n(?:(?:[\s\S]*?\n\1[^\n]*)|(?:[\s\S]*$))')
 TEXTCMD_RE = re.compile(
     r'\\(?:text|textrm|mbox|textnormal|textbf|textit|textsf|texttt|textup|'
     r'hbox|operatorname\*?)\s*\{')

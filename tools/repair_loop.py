@@ -201,7 +201,6 @@ def repair_once(pending_used):
                 stats['lost'] += 1
                 out.append(line)
             continue
-            out.append(line)
         if changed:
             write_text_verified(repo_path(rel), '\n'.join(out))
 
