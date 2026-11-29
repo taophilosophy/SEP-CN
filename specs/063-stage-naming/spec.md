@@ -1,10 +1,10 @@
 # 063 — 阶段轨命名与线级标记登记（rev 3：四段纯流程＋独立战役块）
 
-- 编号：specs/063-stage-naming；立项日期：2026-11-26；状态：**待执行（rev 7；未实施，naming 仍 v1）**
+- 编号：specs/063-stage-naming；立项日期：2026-11-26；状态：**已实施（rev 8；naming v2＋ST1–ST14＋stage_of；2026-11-29，ADR-0097）**
 - 承办：主会话（[ADR-0034](../../rules/adr/0034-主代理单干禁调子代理.md) 主代理单干）
 - 上位：宪法、`rules/` 与 ADR；标识事实源为 `rules/naming.json`，判据与次序为 `rules/pipeline.json`，流程公理为 `rules/axioms.json`（P1–P33）。ADR-0080、specs/061/062 是关联依据，不是高于规则的权威
 - 类型：结构登记候选＋机检扩展＋派生视图（不翻译、不改历史正文）
-- 版本史：rev 1 六段制 → rev 2 五段制 → rev 3 四段制＋战役独立 → rev 4 编号族清理 → rev 5/6 公理化与覆盖审计 → **rev 7（2026-11-26，064 rev 10 审订：修公理引用、计数与现状／目标口径）**
+- 版本史：rev 1 六段制 → rev 2 五段制 → rev 3 四段制＋战役独立 → rev 4 编号族清理 → rev 5/6 公理化与覆盖审计 → rev 7（2026-11-26，064 rev 10 审订） → **rev 8（2026-11-29，064 T100–T104 实施）**
 
 ## 0. 方向声明（rules/08 §1）
 
@@ -224,7 +224,7 @@ D1／D2 修正要点：ex-05 是**语法格式层检查**而非补丁应用；�
 | sg-03_checked | 4.3 | 终审完成 |
 | done | `4.3`（`released: true`） | 交付完成 |
 
-**注（D10）**：无状态位节点（ex-01／ex-02／ex-03／ex-05／tr-01／tr-05）的完成不上报状态；`stage_of` 以其**最近前驱有状态节点的阶段号**表示当前所在站，并输出 `derived_from` 字段说明派生依据，不伪造状态。
+**注（D10，2026-11-29 联调补）**：无状态位节点（ex-01／ex-02／ex-03／ex-05／tr-01／tr-05）的完成不上报状态。任务视图（`stage_of <slug>`）严格按 CT3：`pending→null`，不取前驱；节点视图（`stage_of --node <id>`）才以**最近前驱有状态节点的阶段号**表示当前所在站，并输出 `derived_from`／`current_stage`，不伪造状态。两视图不混用（T164 联调，`specs/064…/results/t164-joint-check.md`）。
 
 ### 1.8 线级标记层（marks 8 项，原名全保留）
 
@@ -385,3 +385,4 @@ D1／D2 修正要点：ex-05 是**语法格式层检查**而非补丁应用；�
 - **rev 5（2026-11-26）**：首次形式化审查（`results/axiomatic-completeness.md`）——当时称 AX1–AX13／CT1–CT7 成立；证明过程查出 C1（映射计数 18→19）、C2（编号序≠执行序）、C3（done 复合值违单值）、C4（谓词 ⑤ 覆盖缺口）。**rev 7 已撤销“成立”口径**，见下。
 - **rev 6（2026-11-26）**：全流程覆盖审计（`results/flow-audit.md`）——12 族实体比对，查出 8 项脱漏 G1–G8（D17–D24），补 `criteria` 派生字段、§1.11 跃迁表（CT8）、§1.12 非阶段对象、check_stages 第 ⑨ 谓词；公理化证明补 CT8／CT9。
 - **rev 7（2026-11-26）**：064 rev 10 审订。状态改为未实施；阶段计数改“34 实项＋26 预留”（target 32＋26＋2）；规则/工具/规格计数校正；`ST1–ST9` 替代易混的圈号；ADR 不再预占；撤销“CT1–CT9 全成立”，点名 CT3 前提误指、CT7 族数、AX1/AX2 冗余与案 B 的 P12 冲突；062 路径更正。代码与数据零改动。
+- **rev 8（2026-11-29）**：064 h 组实施。`rules/naming.json` 升 `sep-naming/v2`（stages 60＝34 实项＋26 预留、campaigns 6、marks 8、state_stage_map 19）；`check_stages` 增 ST1–ST9（063）＋ST10–ST14（064 AX15–AX19），48 项全绿；新增 `tools/stage_of.py`（只读派生）；ADR-0097 accepted；062 spec／sop 各加指针。反例 a／b／c 见 `results/s7-probe.json`；T164 联调见 `specs/064-flow-spec-audit/results/t164-joint-check.md`。§1.7 D10 注按 CT3 区分任务视图／节点视图后回写。

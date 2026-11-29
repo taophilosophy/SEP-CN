@@ -149,7 +149,7 @@
 ### 汇总与回填（全部条目完成后）
 
 - [x] T162 [S-1] 汇总 `results/e2e-findings.md`（G26+；G13–G14 为既有，标阻断／非阻断）——**已完成**（2026-11-28：11 件全部 `done` 逐件表；G13–G14 保持；新增 G26–G33（引块承载、非英语原文、语域基准、渲染层、审计独立性、误报词表、术语生命周期、书目勘误承载），G34 为已闭合工具缺陷记录；均非阻断，G26／G28／G30 须扩量前处置；证据 `results/e2e-findings.md`）——验收：与各件记录逐条对应；不得把工作包当完成
-- [ ] T164 [S-1] **stage_of 联调**：逐站核对阶段派生（063 CT3／CT8 候选）——**前置：T102；排程 W6**；验收：差异有解释并回写 063，不改实现迁就模型
+- [x] T164 [S-1] **stage_of 联调**：逐站核对阶段派生（063 CT3／CT8 候选）——**已完成**（2026-11-29：1873 件逐件复算，未映射 0，null 仅 pending；`by_stage` 与 `by_state` 映射逐项一致；CT3 任务视图 `pending→null` 与 §1.7 D10 节点视图已分写并回写 063；无实现迁就模型；证据 `results/t164-joint-check.md`、`tools/stage_of.py`）——验收：差异有解释并回写 063，不改实现迁就模型
 - [x] T165 [S-1] 回填 spec：findings → G 清单 → 后续工作包顺序——**已完成**（2026-11-28：spec 升 rev 22；§2.7 增 G26–G34（8 项非阻断＋G34 已关闭）并复算 34 项；§2.9 补承载映射；§18 状态改 11 件 `done`，§18.4 增本轮结果表与 E2E-1／2 判据结论；证据 `spec.md`、`results/e2e-findings.md`）——验收：spec §2.7／§18.4 更新，状态与证据一致
 
 ## 阶段 S0 契约测试框架（迁移的必要证据之一，非充分）
@@ -227,11 +227,11 @@
 
 ## 阶段 S10 063 阶段轨实施（独立支线；**2026-11-26 批准：搁置至 E2E 完成**）
 
-- [ ] T100 [S10] `rules/naming.json` 升 `sep-naming/v2`（stages 60／campaigns 6／marks 8／state_stage_map 19）——验收：schema 校验通过。
-- [ ] T101 [S10] `check_stages` 新增 `ST1–ST9`（063 设计；ST9 判据归属）；064 另拟 `ST10–ST14`（AX15–AX19；AX20 复用既有 S2）——验收：命名不与既有 S1–S7 冲突；反例试金石至少三例必红。
-- [ ] T102 [S10] 新增 `tools/stage_of.py`（派生视图，只读）——验收：1873 件均有输出；`--all` 分布与 tasks.state 聚合一致；对无状态节点输出 `derived_from`，不伪造状态。
-- [ ] T103 [S10] 阶段轨 ADR（号实施时取，不预占）——验收：ADR 索引更新；`check_stages` S7 命名词表自洽。
-- [ ] T104 [S10] specs/062 头注＋sop 映射行——验收：仅两行，不改正文；若 063 设计未批准则不加“已实施”措辞。
+- [x] T100 [S10] `rules/naming.json` 升 `sep-naming/v2`（stages 60／campaigns 6／marks 8／state_stage_map 19）——**已完成**（2026-11-29：60＝34 实项＋26 预留；criteria 由 pipeline `criteria_owner` 派生；`naming_lib.validate` v2 块校验＋ST1 双检；证据 `rules/naming.json`、`tools/naming_lib.py`）——验收：schema 校验通过。
+- [x] T101 [S10] `check_stages` 新增 `ST1–ST9`（063 设计；ST9 判据归属）；064 另拟 `ST10–ST14`（AX15–AX19；AX20 复用既有 S2）——**已完成**（2026-11-29：S1–S7 编号不变；ST1–ST14 共 48 项全绿；反例 a（ex-04 改 1.2.4→ST4 红）、b（tr-03 改 2.4→ST3 红）、c（tasks 植入 1.2.3→ST8 红）证据 `specs/063-stage-naming/results/s7-probe.json`；单测 `tools/tests/test_check_stages.py` 13 项 OK）——验收：命名不与既有 S1–S7 冲突；反例试金石至少三例必红。
+- [x] T102 [S10] 新增 `tools/stage_of.py`（派生视图，只读）——**已完成**（2026-11-29：`--all` 1873 件＝1.3.2 1862／4.2 1／4.3 10，与 tasks.state 聚合逐项一致；`--node` 无状态位取最近前驱并输出 `derived_from`／`current_stage`，不伪造状态；不写盘）——验收：1873 件均有输出；`--all` 分布与 tasks.state 聚合一致；对无状态节点输出 `derived_from`，不伪造状态。
+- [x] T103 [S10] 阶段轨 ADR（号实施时取，不预占）——**已完成**（2026-11-29：ADR-0097 accepted；`rules/adr/README.md` 索引补登；决策含四层标识、阶段派生、ST1–ST14、stage_of 唯一入口、回退）——验收：ADR 索引更新；`check_stages` S7 命名词表自洽。
+- [x] T104 [S10] specs/062 头注＋sop 映射行——**已完成**（2026-11-29：spec.md 增阶段注并更新审订注；sop.md 增 §1.6 映射指针；正文未动）——验收：仅两行，不改正文；若 063 设计未批准则不加“已实施”措辞。
 
 ## 阶段 S12 测试补齐（G4，2026-11-26 立项）
 

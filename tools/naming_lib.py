@@ -183,4 +183,50 @@ def validate(path=None):
     for c in reg.get("revert_checkpoints", []):
         if c not in used:
             errs.append("revert_checkpoints 含未知节点: %s" % c)
+    # v2 阶段轨块（063 §1.3–§1.8）：结构自洽；跨文件核对在 check_stages ST1–ST14
+    if reg.get("schema") == "sep-naming/v2":
+        stages = reg.get("stages")
+        campaigns = reg.get("campaigns")
+        marks = reg.get("marks")
+        smap = reg.get("state_stage_map")
+        if not (isinstance(stages, list) and isinstance(campaigns, list)
+                and isinstance(marks, list) and isinstance(smap, dict)):
+            errs.append("v2 阶段轨块缺失或类型不符")
+            return errs
+        pat_stage = re.compile(reg.get("patterns", {}).get("stage", r"^$"))
+        sids = []
+        for s in stages:
+            sid = str(s.get("id", ""))
+            if not pat_stage.match(sid):
+                errs.append("stage id 不合规: %r" % sid)
+            if sid in sids:
+                errs.append("stage id 重复: %s" % sid)
+            if s.get("status") not in {"accepted", "registered", "active",
+                                       "reserved", "retired"}:
+                errs.append("stage status 越界: %s" % sid)
+            sids.append(sid)
+        cids = []
+        for c in campaigns:
+            cid = str(c.get("identifier", ""))
+            if not re.match(r"^specs/[0-9]{3}$", cid):
+                errs.append("campaign identifier 不合规: %r" % cid)
+            if cid in cids:
+                errs.append("campaign identifier 重复: %s" % cid)
+            if c.get("status") not in {"registered", "active", "retired"}:
+                errs.append("campaign status 越界: %s" % cid)
+            cids.append(cid)
+        prefixes = []
+        for m in marks:
+            p = m.get("prefix")
+            if p in prefixes:
+                errs.append("mark prefix 重复: %s" % p)
+            if m.get("status") not in {"live", "retired"}:
+                errs.append("mark status 越界: %s" % p)
+            prefixes.append(p)
+        known_states = set(states) | set(reg.get("non_node_states") or [])
+        for k, v in smap.items():
+            if k not in known_states:
+                errs.append("state_stage_map 键未知: %s" % k)
+            if v is not None and v not in sids:
+                errs.append("state_stage_map 值不存在: %s->%s" % (k, v))
     return errs

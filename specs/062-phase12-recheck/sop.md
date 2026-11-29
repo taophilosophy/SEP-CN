@@ -2,6 +2,8 @@
 
 两类阶段的固定作业。命令可照抄复跑；退出码 0 为全绿。
 
+> 九步与 stages 子节的映射见 specs/063 §1.6。
+
 ## 阶段 1.1 — 目录抓取与四方互转
 
 **对象**：上游 `contents.html`（钉存）、`baseline/catalog.json`、`yuanwen/SUMMARY-en.md`、`SUMMARY.md`、`mu-lu-s.md` 及支撑账（`catalog-skeleton.json`、`catalog-residual.json`、`mulu-map.json`）。

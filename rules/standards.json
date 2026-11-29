@@ -855,6 +855,45 @@
    "owner": "rules/09",
    "source": "iso.org",
    "checked": "2026-11-28"
+  },
+  {
+   "id": "C65",
+   "std": "CY/T 119-2015",
+   "std_key": [
+    "CY/T 119"
+   ],
+   "title": "学术出版规范 科学技术名词",
+   "status": "现行（2014-07-16 发布／实施）",
+   "domain": "术语",
+   "owner": "rules/03",
+   "source": "nppa.gov.cn/xxgk/fdzdgknr/hybz/202210/t20221004_445118.html",
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "C66",
+   "std": "GB/T 22466-2023",
+   "std_key": [
+    "GB/T 22466"
+   ],
+   "title": "索引编制规则（总则）",
+   "status": "现行（2023-12-01 实施；代替 GB/T 22466-2008）",
+   "domain": "索引",
+   "owner": "rules/04",
+   "source": "openstd.samr.gov.cn（GB/T 22466-2023）",
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "C67",
+   "std": "ISO 999:1996",
+   "std_key": [
+    "ISO 999"
+   ],
+   "title": "信息和文献——索引的内容、组织与呈现指南",
+   "status": "现行（ISO/FDIS 999 在研，发布后重评）",
+   "domain": "索引",
+   "owner": "rules/04",
+   "source": "iso.org/standard/5446.html",
+   "checked": "2026-11-29"
   }
  ],
  "adopted": [
