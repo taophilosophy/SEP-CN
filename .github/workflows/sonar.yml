@@ -24,4 +24,4 @@ jobs:
             -Dsonar.organization=taophilosophy
             -Dsonar.projectName=SEP-CN
             -Dsonar.sourceEncoding=UTF-8
-            -Dsonar.exclusions=html/**,zh/**,en/**,baseline/**,tasks/**,state/**,script/**,specs/*/results/**,specs/*/bin/**,.vitepress/cache/**,.vitepress/dist/**,node_modules/**,**/*.pdf,**/*.zip,**/*.woff,**/*.woff2,**/*.png,**/*.jpg,**/*.gif,**/*.ico
+            -Dsonar.exclusions=html/**,zh/**,en/**,baseline/**,tasks/**,state/**,script/**,specs/*/results/**,specs/*/bin/**,.vitepress/cache/**,.vitepress/dist/**,node_modules/**,tools/tests/fixtures/**,**/*.pdf,**/*.zip,**/*.woff,**/*.woff2,**/*.png,**/*.jpg,**/*.gif,**/*.ico

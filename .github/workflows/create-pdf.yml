@@ -58,7 +58,7 @@ jobs:
             libpango-1.0-0 \
             libpangoft2-1.0-0 \
             libpangocairo-1.0-0
-          pip install weasyprint mistune pygments EbookLib beautifulsoup4
+          pip install --only-binary :all: weasyprint==70.0 mistune==3.4.0 pygments==2.21.0 ebooklib==0.21 beautifulsoup4==4.15.0
 
       # ================= 导出范围过滤（可选） =================
       # 全量约 2500+ 词条页，weasyprint 内存压力大；可按首字母分批导出。

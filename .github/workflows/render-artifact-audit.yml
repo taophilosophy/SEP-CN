@@ -38,15 +38,16 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/taophilosophy/taophilosophy.github.io "$RUNNER_TEMP/site"
           cp "$RUNNER_TEMP/site/package.json" .
+          cp "$RUNNER_TEMP/site/bun.lock" .
 
-      - name: 安装依赖（锁文件不入库、不用缓存：每次现装）
-        run: bun install
+      - name: 安装依赖（锁文件不入库、不用缓存：每次现装；冻结锁定＋禁生命周期脚本）
+        run: bun install --frozen-lockfile --ignore-scripts
 
       - name: 构建 ${{ matrix.shard }} 片（与壳同款前置步骤 + VitePress）
         run: |
           bun .vitepress/prepare-assets.mjs
           bun .vitepress/prepare-gitstamps.mjs
-          SEP_SHARD=${{ matrix.shard }} bun --bun x vitepress build .
+          SEP_SHARD=${{ matrix.shard }} bun --bun x vitepress@2.0.0-alpha.21 build .
 
       - name: 扫描本片渲染残留物（裸 **、字面 [^、链接残留、数学哨兵）
         run: |

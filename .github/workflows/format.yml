@@ -99,13 +99,13 @@ jobs:
       # ---- markdownlint：按根配置的 globs/ignores 定范围（与本地命令同源） ----
       - name: markdownlint --fix
         if: matrix.tool == 'markdownlint'
-        run: bunx markdownlint-cli2 --config .markdownlint-cli2.jsonc --fix
+        run: bunx markdownlint-cli2@0.24.2 --config .markdownlint-cli2.jsonc --fix
 
       # ---- autocorrect：先 lint 看命中，再 fix；配置用根 .autocorrectrc ----
       - name: autocorrect（--no-save 不写 package.json/bun.lock）
         if: matrix.tool == 'autocorrect'
         run: |
-          bun install --no-save autocorrect-node
+          bun install --no-save --ignore-scripts autocorrect-node@2.14.0
           bun run autocorrect --config .autocorrectrc --lint --no-diff-bg-color $(cat "$RUNNER_TEMP/files.txt") || true
           bun run autocorrect --config .autocorrectrc --fix $(cat "$RUNNER_TEMP/files.txt")
 
@@ -114,7 +114,7 @@ jobs:
         if: matrix.tool == 'md-padding'
         run: |
           if [ ! -s "$RUNNER_TEMP/files.txt" ]; then echo "限定范围内无 Markdown，跳过"; exit 0; fi
-          cat "$RUNNER_TEMP/files.txt" | bunx md-padding@latest --ignore-words='-' ':' '>' '=' '<' -f --read-files -i
+          cat "$RUNNER_TEMP/files.txt" | bunx md-padding@1.10.0 --ignore-words='-' ':' '>' '=' '<' -f --read-files -i
 
       - name: 开 PR（只含 Markdown，人工核 diff 再合并）
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1  # v8
