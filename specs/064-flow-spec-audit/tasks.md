@@ -14,10 +14,10 @@
 - **门禁编号**：不预写“第 N 项”；以 `check_all.py --list-gates` 实际输出为准
 - **ADR 编号**：不预占；实施前重读 `rules/adr/` 尾部取实际最大号
 
-## 阶段 S-1 端到端试金石（2026-11-26 批准；**11 件全跑，已解冻待执行**；按件按段拆任务）
+## 阶段 S-1 端到端试金石（2026-11-26 批准；11 件全跑）
 
 > 名单引用 `specs/060` §5.4；按 22 节点跑（案 B 已裁定不实施），用现有 Python 链。一件一段一任务、各自收口；上表未勾满不进入下一段。产出 findings 回填 spec §18.4。
-> 优先级：先 habermas 走完，再 logic-preference，再 environmental-aesthetics；第二／三梯队每件单列一个任务，按轴启用。
+> 顺序：habermas → logic-preference → environmental-aesthetics；第二／三梯队按件单列。
 
 ### habermas（第一梯队 1/3）
 
