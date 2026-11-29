@@ -23,8 +23,8 @@ jobs:
       - name: Setup uv
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
 
-      - name: 按锁文件安装
-        run: uv sync --frozen
+      - name: 按锁文件安装（不构建项目自身包：依赖锁内全有 wheel，防 sdist 构建脚本执行）
+        run: uv sync --frozen --no-build-package sep-cn
 
-      - name: 门禁全跑（影子）
-        run: uv run python tools/check_all.py --quiet
+      - name: 门禁全跑（影子；不触发环境解析）
+        run: uv run --no-sync python tools/check_all.py --quiet
