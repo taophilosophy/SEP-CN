@@ -6,7 +6,7 @@
 
 ## 1 范围澄清
 
-GitHub PR 列表核对：2026-11-28 至 2026-11-29 期间**没有其他已合并 PR**，唯一 PR 是 #59（本会话建立、SonarCloud 通过后合并，合并提交 `46b4f09e`）。其余变更均为主干直接提交，共 93 个提交、346 个文件。因此“已合并 PR 全量复审”按“该时间窗内全部主干合并变更”执行。
+GitHub PR 列表核对：2026-11-28 至 2026-11-29 期间**没有其他已合并 PR**，唯一 PR 是 #59（本会话建立、SonarCloud 通过后合并，合并提交 `46b4f09e`）。其余变更均为主干直接提交，共 96 个提交、360 个文件。因此“已合并 PR 全量复审”按“该时间窗内全部主干合并变更”执行。
 
 ## 2 CI 实际运行证据
 
@@ -33,11 +33,10 @@ HEAD 的 check runs 共 29 项，全部 `success`。
 
 ### 2.3 逐提交覆盖
 
-对 93 个提交逐一查询 GitHub check runs：
+对 96 个提交逐一查询 GitHub check runs：
 
-* 80 个提交自身全部检查 success；
-* 10 个提交含 cancelled／failure／无 run，逐条核因见下表；
-* 1 个提交（`1f7feead2`）无自身 check run，随下一提交 `e5d8fa226` 的 push 检查覆盖，后者 success。
+* 85 个提交自身全部检查 success；
+* 11 个提交含 cancelled／failure／无 run：4 个 failure（下表前四行）、6 个仅 CodeQL cancelled、1 个无自身 run（`1f7feead2`，随下一提交 `e5d8fa226` 的 push 检查覆盖，后者 success）。
 
 | 提交 | 现象 | 根因 | 后续处置 | 末态 |
 | ---- | ---- | ---- | ---- | ---- |
@@ -70,11 +69,11 @@ HEAD 的 check runs 共 29 项，全部 `success`。
 * `results/pilot/recheck-2026-11-29.md` 声称“四源 0 不一致”，但未比较 `task.state`，该结论不成立。
 * 判断：45 项修正后 sg-03 签字失效、需要重签是已知事实；但“sg-02 已 pass 而 state 仍是 sg-01_checked”不是合法中间态。需任务线裁定正确状态（很可能应为 `sg-02_checked` 或显式 reopen 到复审前节点），并补 journal 事件、同步 064 spec 与 pilot JSON。复审不擅自改任务状态。
 
-### 4.2 高：已提交 JWT／PII 与 SECURITY.md 声明冲突
+### 4.2 高：已提交 JWT 与 SECURITY.md 声明冲突
 
-* `specs/008-terminology-campaign/results/queries/termonline-all/belief.json` 的 401 `raw` 含一枚 JWT（`exp=2026-12-25`，服务端已判无效）与形似手机号的 username。
+* `specs/008-terminology-campaign/results/queries/termonline-all/belief.json` 的 401 `raw` 含一枚 JWT（`exp=2026-12-25`，服务端已判无效）与账号标识 username；用户 2026-11-29 确认 username 不是手机号。
 * `.github/SECURITY.md:23` 原称“仓库不存储令牌、密码或私钥”，与事实不符。
-* 本复审分支已：将该文件 HEAD 版本脱敏（保留 `note` 说明）、修正 SECURITY.md；git 历史仍含旧值，**仍须轮换/失效该会话**，历史清理需单独裁定。
+* 本复审分支已：将该文件 HEAD 版本脱敏（保留 `note` 说明）、修正 SECURITY.md；按用户 2026-11-29 裁定**不重写 git 历史**，只需在术语在线使该会话失效。
 
 ### 4.3 中：065／067 缺 `plan.md`，违反 ADR-0092
 
