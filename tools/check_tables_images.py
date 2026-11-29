@@ -152,7 +152,6 @@ def check_file(path, yuanwen=False):
                         issues.append((i, "img-resolve", f"解析不到：{src}"))
                 continue
             if not CJK.search(alt):
-            if not CJK.search(alt):
                 issues.append((i, "alt-lang", f"alt 非中文：{alt[:40]!r}"))
             if not src.startswith(("../assets/", "../../assets/")):
                 issues.append((i, "img-base", f"基座违规：{src}"))
