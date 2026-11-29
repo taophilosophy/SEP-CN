@@ -20,7 +20,8 @@
 
 ## 凭据与数据
 
-- 仓库不存储令牌、密码或私钥；Actions 使用 `GITHUB_TOKEN` 与仓库 secrets。
+- 仓库不主动存储令牌、密码或私钥；Actions 使用 `GITHUB_TOKEN` 与仓库 secrets。
+- 历史证据例外：`specs/008-terminology-campaign/results/queries/termonline-all/belief.json` 的 401 响应曾含一枚服务端已判无效的会话 JWT 与形似手机号的 username；2026-11-28 审计发现后已在 HEAD 脱敏，git 历史仍保留旧值，相关会话须轮换/失效。
 - 脚本的中间产物写入本地运行态目录（`state/`），不入库。
 - 翻译流程不收集终端用户数据。
 

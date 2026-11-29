@@ -92,5 +92,12 @@ class TermAuditTests(unittest.TestCase):
         self.assertEqual(open(self.reg, encoding="utf-8").read(), before)
 
 
+class TestDefaultRegistries(unittest.TestCase):
+    def test_default_paths_exist(self):
+        # ADR-0009 后两登记册在 zh/；旧根路径会让审计静默读 0 行
+        self.assertTrue(os.path.isfile(term_audit.REGISTRY), term_audit.REGISTRY)
+        self.assertTrue(os.path.isfile(term_audit.REGISTRY2), term_audit.REGISTRY2)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -5,7 +5,7 @@
 - 上位：项目宪法（`.specify/memory/constitution.md`）、`rules/` 与其 ADR；机读事实源仍以 `rules/pipeline.json`（节点与判据）、`rules/naming.json`（标识）、`rules/axioms.json`（P1–P33）、`rules/standards.json`（标准登记）为准
 - 兄弟卡：`specs/064-flow-spec-audit`（翻译全流程全要素审计、公理化、标准化与规范化）。**本卡不复制其任何范围**；边界见 §3。064 §0.3.6 的“不另立 065”只约束 064 自身的建议线（2026-11-26 裁定），本卡为 2026-11-28 用户新指令所立的独立论域，不构成对该裁定的违背
 - 版本：**rev 4**（2026-11-28；用户裁定归档：评估处置线关闭，编目证据留档）
-- 施工图：`tasks.md`（W0／W1 共 8 个编号；W2／W3 待裁定，不预写编号）
+- 施工图：`plan.md`（实施与回退）／`tasks.md`（W0／W1 8 个编号已完成；W2／W3 8 个编号随归档撤销）
 - 事实口径：`current`＝事实源现状；`target`＝拟议目标；`approved`＝用户批准范围；`verified`＝已有验收证据；四者不得互代
 
 ## 0 方向声明（rules/08 §1）

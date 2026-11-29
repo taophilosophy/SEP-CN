@@ -32,8 +32,8 @@ if ROOT not in sys.path:
     sys.path.insert(0, ROOT)  # 脚本直跑时保证 from tools import 可用
 QUERIES = os.path.join(ROOT, "specs", "008-terminology-campaign", "results", "queries")
 OUT = os.path.join(ROOT, "specs", "008-terminology-campaign", "results")
-REGISTRY = os.path.join(ROOT, "shu-yu-biao.md")
-REGISTRY2 = os.path.join(ROOT, "ren-ming-biao.md")
+REGISTRY = os.path.join(ROOT, "zh", "shu-yu-biao.md")
+REGISTRY2 = os.path.join(ROOT, "zh", "ren-ming-biao.md")
 
 
 def _relevant(hit_en, term):
