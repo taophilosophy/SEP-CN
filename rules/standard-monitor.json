@@ -1,0 +1,73 @@
+{
+ "schema": "sep-cn-standard-monitor/1",
+ "date": "2026-11-29",
+ "note": "064 T176（EP-01）标准状态监测表。只登记“在研／将变”的标准与触发动作；身份、版本与采纳状态仍以 rules/standards.json 为准。触发条件命中即建 A064/EP 记录并重评，不在本表直接改判据。",
+ "items": [
+  {
+   "id": "M01",
+   "std": "ISO 17100",
+   "current": "ISO 17100:2015＋Amd 1:2017（现行）",
+   "watch": "Ed.2（ISO/AWI 17100，20.00 立项早期；行业预计约 2029）",
+   "trigger": "Ed.2 进入 40.60／50.00／60.60 或正式发布",
+   "action": "重评 rules/04 笔译工序与角色判据；更新 rules/standards.json 与 rules/10 条款锚点；不得在发布前按草案改写",
+   "owner": "标准线（rules/10 维护人）",
+   "evidence": "https://www.iso.org/standard/89761.html",
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "M02",
+   "std": "ISO 18587",
+   "current": "ISO 18587:2017（90.92 修订中；full PE 为核心）",
+   "watch": "ISO/DIS 18587（Post-editing of non-human translation output；范围扩至 AI／LLM 输出与混合场景）",
+   "trigger": "DIS 进入 40.60／50.00／60.60 或正式发布（DIS 投票 2026-11-27 已截止）",
+   "action": "重评 §21.4“出版件 full PE”判据与混合场景边界；更新 standards.json／rules/10；发布前仍以 2017 版为锚",
+   "owner": "标准线（rules/10 维护人）",
+   "evidence": "https://www.iso.org/standard/62970.html；https://www.iso.org/standard/88184.html",
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "M03",
+   "std": "ISO/IEC 25058",
+   "current": "ISO/IEC TS 25058:2024（90.92 修订中）",
+   "watch": "ISO/IEC AWI 25058（Measurement and guidance for quality evaluation of AI systems）",
+   "trigger": "AWI 进入 40.60／50.00／60.60 或正式发布",
+   "action": "重评 T174 AI 质量度量来源与 rules/metrics-baseline.json 的度量口径；仍须先测基线再定阈值",
+   "owner": "AI 治理线（rules/09 维护人）",
+   "evidence": "https://www.iso.org/standard/91881.html；https://www.iso.org/standard/82570.html",
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "M04",
+   "std": "ISO 999",
+   "current": "ISO 999:1996（现行；ISO/FDIS 999 在研）",
+   "watch": "ISO/FDIS 999（第 3 版；50.00）",
+   "trigger": "FDIS 进入 60.60 或正式发布",
+   "action": "重评索引／译名对照判据（当前低优先，词条无索引）；更新 standards.json",
+   "owner": "出版线（rules/04 维护人）",
+   "evidence": "https://www.iso.org/standard/87175.html；https://www.iso.org/standard/5446.html",
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "M05",
+   "std": "ISO 8000-2",
+   "current": "ISO 8000-2:2022（现行）",
+   "watch": "ISO/PRF 8000-2（第 6 版；50.00 FDIS registered）",
+   "trigger": "进入 60.60 或正式发布",
+   "action": "重评术语库数据质量维度（完整性／一致性／来源）；更新 TBX 校验与 standards.json",
+   "owner": "术语线（rules/03 维护人）",
+   "evidence": "https://www.iso.org/standard/92091.html",
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "M06",
+   "std": "ISO 15489-1",
+   "current": "ISO 15489-1:2016（90.92 修订中）",
+   "watch": "ISO 15489-1 修订版",
+   "trigger": "修订版进入 60.60 或正式发布",
+   "action": "重评 journal／tasks 留存与归档判据（rules/09、rules/retention.json）；仍不追溯改写历史",
+   "owner": "记录线（rules/06 维护人）",
+   "evidence": "https://www.iso.org/standard/62542.html",
+   "checked": "2026-11-29"
+  }
+ ]
+}

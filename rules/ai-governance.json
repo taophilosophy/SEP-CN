@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-28",
+  "version": "2026-11-29",
   "risk_register": [
     {"id": "AI-01", "risk": "模型生成或补全引文", "likelihood": "medium", "impact": "high", "mitigation": "q1 引文 hash 锁定＋逐条回源", "owner": "ai-steward", "status": "open"},
     {"id": "AI-02", "risk": "模型静默升级导致行为漂移", "likelihood": "medium", "impact": "high", "mitigation": "模型／提示登记＋固定样本回归＋评分卡", "owner": "ai-steward", "status": "open"},
@@ -24,5 +24,26 @@
     "owner": "ai-steward",
     "record": "journal/incident",
     "steps": ["停用模型", "隔离产物", "复盘", "回归"]
+  },
+  "framework_2025": {
+    "impact_assessment_42005": {
+      "stages": ["规划", "部署前", "部署后"],
+      "record": "results/ai-impact/<date>.md",
+      "owner": "ai-steward",
+      "note": "ISO/IEC 42005:2025；与 impact_assessment 合并使用，不另立第二本账"
+    },
+    "lifecycle_5338": {
+      "positions": ["数据", "模型开发", "部署", "持续学习", "更新", "退役"],
+      "record": "baseline/model-registry.json#lifecycle",
+      "note": "ISO/IEC 5338:2023／5339:2024；模型登记按生命周期位补记"
+    },
+    "metrics_25058": {
+      "source": "ISO/IEC TS 25058:2024；AWI 25058 修订在研（监测 M03）",
+      "use": "AI 质量度量来源候选；阈值先测后定，不预设 KPI"
+    },
+    "ecosystem_42006": {
+      "fact": "ISO/IEC 42006:2025 为 AIMS 审核／认证机构要求",
+      "boundary": "本项目不申请认证、不承诺认证；只登记生态事实"
+    }
   }
 }
