@@ -32,8 +32,14 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import en_patch_lib, parser  # noqa: E402
 from tools.common import (  # noqa: E402
-    find_zh_doc, load_json, read_text, repo_path, sha256_file, utcnow_iso,
-    write_json_verified, write_text_verified)
+    load_json,
+    read_text,
+    repo_path,
+    sha256_file,
+    utcnow_iso,
+    write_json_verified,
+    write_text_verified,
+)
 
 BLOCK_OPEN_RE = re.compile(
     r'<(?P<tag>h1|h2|h3|h4|h5|h6|p|blockquote|table|ul|ol|dl|pre|div)\b(?P<attrs>[^>]*)>', re.I)

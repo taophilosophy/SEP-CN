@@ -38,7 +38,7 @@ import unicodedata
 from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from tools.common import repo_path, read_text  # noqa: E402
+from tools.common import read_text, repo_path  # noqa: E402
 from tools.parser import HEAD_RE, TAIL_RE  # noqa: E402  区域标记与转换器同源
 
 TOKEN_RE = re.compile(r"[0-9A-Za-z\u00C0-\u024F\u0370-\u03FF\u0400-\u04FF\u4e00-\u9fff]+")

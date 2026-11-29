@@ -41,7 +41,6 @@
 """
 
 import glob
-import io
 import json
 import os
 import re
@@ -60,18 +59,18 @@ if ROOT not in sys.path:
     sys.path.insert(0, ROOT)  # 脚本直跑时保证 from tools import 可用
 # 解析/折叠原语唯一实现（specs/033）：norm_key 仍是 A 引号折叠键口径
 # （= register_lib.norm_key_quote），比对语义不变；B/C 口径见 register_lib。
+from tools import term_pairing  # noqa: E402  ADR-0088 配对判据共享实现
 from tools.register_lib import (
-    HEADER_WORDS,
+    HEADER_WORDS,  # noqa: F401  对外再导出（term_audit 等消费）
     is_data_row,  # noqa: E402,F401
     norm_key_quote as norm_key,
-    parse_registry,
+    parse_registry,  # noqa: F401  对外再导出（term_audit／tests 消费）
     parse_registry2_full,  # noqa: E401,F401
     parse_registry_full,  # noqa: E401,F401
     person_path,
-    split_row,
+    split_row,  # noqa: F401  对外再导出
     term_path,
 )  # noqa: E401,F401
-from tools import term_pairing  # noqa: E402  ADR-0088 配对判据共享实现
 
 REGISTRY = term_path()
 REGISTRY2 = person_path()

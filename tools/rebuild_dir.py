@@ -13,11 +13,9 @@ en/<letter>/<slug>.md（英文）镜像。本工具各子命令现状：
 """
 
 import difflib
-import io
 import json
 import os
 import re
-import shutil
 import subprocess
 import sys
 

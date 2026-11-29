@@ -13,11 +13,10 @@ stale（钉过期）由 tools/drift_scan.py 派生，本视图不实现（避免
 """
 
 import argparse
-import io
 import json
 import os
 import sys
-from collections import Counter, defaultdict
+from collections import Counter
 
 # 就地重配置编码：不替换 sys.stdout 对象，避免被 unittest 等宿主导入时缓冲区已关闭
 try:

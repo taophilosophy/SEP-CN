@@ -26,7 +26,6 @@ X-Access-Token 头。明文 token 经 --token <jwt> 或环境变量 TERMONLINE_T
 退出码: 0 完成（含 error 计数）；2 参数错误。
 """
 
-import io
 import json
 import os
 import re

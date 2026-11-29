@@ -23,7 +23,6 @@ fetch_audit.py 只校验「目录内裸文件名」引用；本工具做全量�
 
 import argparse
 import html
-import io
 import json
 import os
 import re

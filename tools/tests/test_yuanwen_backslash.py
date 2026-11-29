@@ -2,7 +2,7 @@
 """yuanwen 转换器单测（023 战役）：透传 HTML 内「反斜杠紧邻 <」的转义防线。
 
 specs/023 Phase 1 构建阻塞实证：typelogical-grammar / nonwellfounded-set-theory
-的 en 源有语言学 \ 算子紧贴 <em>（嵌套表透传段），md 渲染层把 \< 当转义——
+的 en 源有语言学 \\ 算子紧贴 <em>（嵌套表透传段），md 渲染层把 \\< 当转义——
 反斜杠被吃且 </em> 变孤儿，Vue 模板编译报 Invalid end tag。修法：透传消毒时
 翻倍为 \\<（渲染回字面反斜杠），已翻倍不动（幂等）。
 """

@@ -9,7 +9,8 @@ import unittest
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
 
-from tools import axis_lib as ax, cite_audit, grammar_audit, logic_audit, measure_audit, punct_audit, register_audit  # noqa: E402
+from tools import axis_lib as ax  # noqa: E402
+from tools import cite_audit, grammar_audit, logic_audit, measure_audit, punct_audit, register_audit
 
 
 def write(text, name="sample.md"):

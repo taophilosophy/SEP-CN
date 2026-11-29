@@ -9,7 +9,6 @@
 输出 rollup 报告，不改任何数据。
 """
 
-import io
 import json
 import os
 import re

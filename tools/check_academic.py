@@ -38,7 +38,6 @@
 """
 
 import argparse
-import io
 import json
 import os
 import re
@@ -49,8 +48,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from tools.biblio_audit import probe_text  # noqa: E402  文献探针（疑似中国文献定位）
 from tools import naming_lib  # noqa: E402  节点名归一（ADR-0080）
+from tools.biblio_audit import probe_text  # noqa: E402  文献探针（疑似中国文献定位）
 
 # 西方出版标志：英文文献条目即便主题涉中国典籍也照录（ADR-0011 判据=条目语言本身）
 WESTERN_PUB_RE = re.compile(

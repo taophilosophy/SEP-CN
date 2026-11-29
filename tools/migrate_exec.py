@@ -18,7 +18,6 @@
 用法: python tools/migrate_exec.py [--apply]   （默认 dry-run 输出计划统计）
 """
 
-import io
 import json
 import os
 import re

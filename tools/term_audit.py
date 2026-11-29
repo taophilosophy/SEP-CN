@@ -16,7 +16,6 @@
 退出码: 0 完成（无论四态分布）；2 参数错误。
 """
 
-import io
 import json
 import os
 import re

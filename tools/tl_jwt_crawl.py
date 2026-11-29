@@ -19,7 +19,6 @@
 """
 
 import argparse
-import io
 import json
 import os
 import ssl
@@ -38,8 +37,8 @@ except (AttributeError, ValueError, OSError):
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
-from tools.register_lib import norm_key_quote  # noqa: E402
 from tools.cnki_query import safe_key  # noqa: E402
+from tools.register_lib import norm_key_quote  # noqa: E402
 
 API = (
     "https://api.termonline.cn/main-serve/business/tm/tmWord/allSearch"

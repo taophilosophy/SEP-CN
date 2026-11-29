@@ -8,15 +8,13 @@
 
 import argparse
 import json
-import sys
-
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import parser
-from tools.common import load_json, read_text, repo_path, utcnow_iso, write_json_verified, write_text, sha256_file
+from tools.common import read_text, repo_path, sha256_file, utcnow_iso, write_text
 
 
 def render_blocks(entry):

@@ -11,7 +11,6 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, REPO)
 
 from tools.check_doc_size import (  # noqa: E402
-    EXEMPT,
     LIMIT_BYTES,
     LIMIT_LINES,
     RULE_LIMIT_BYTES,

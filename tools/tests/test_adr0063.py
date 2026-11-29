@@ -8,7 +8,6 @@ import io
 import json
 import os
 import sys
-import tempfile
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -17,12 +16,12 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from check_en_patches import admission  # noqa: E402
 from check_pairs import (
-    check_tail_order,
-    check_heading_number,
-    check_h1_form,  # noqa: E402
     HARD_RULES,
+    check_h1_form,  # noqa: E402
+    check_heading_number,
+    check_tail_order,
 )
-from check_yuanwen_fidelity import multiset_diff, chars, digit_count  # noqa: E402
+from check_yuanwen_fidelity import chars, digit_count, multiset_diff  # noqa: E402
 
 
 class TestPatchAdmission(unittest.TestCase):

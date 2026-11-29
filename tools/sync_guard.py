@@ -20,7 +20,6 @@ status 语义:
 退出码: 0 正常；2 非判弃性丢失（事故）；3 rebase 冲突待人工；4 git 异常/前置不满足。
 """
 
-import io
 import os
 import subprocess
 import sys

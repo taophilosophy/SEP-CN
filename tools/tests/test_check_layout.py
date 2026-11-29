@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 """check_layout 四谓词单测（ADR-0067）。"""
 
-import json
 import os
 import sys
 import tempfile

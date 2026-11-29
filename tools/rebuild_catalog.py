@@ -21,9 +21,10 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+from html.entities import codepoint2name  # noqa: E402
+
 from tools import parser  # noqa: E402
 from tools.common import load_json, repo_path, write_json_verified  # noqa: E402
-from html.entities import codepoint2name  # noqa: E402
 
 SKELETON_PATH = ("baseline", "catalog-skeleton.json")
 RESIDUAL_PATH = ("baseline", "catalog-residual.json")

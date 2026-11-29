@@ -17,12 +17,11 @@ claimed_by/at/note），计数从仓库实时推导——账本与事实零漂�
 """
 
 import argparse
-import io
 import json
 import os
 import re
 import sys
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 

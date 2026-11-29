@@ -6,7 +6,6 @@
 不包含任何状态机逻辑（ORDER 推导在 task_ops）。
 """
 
-import io
 import json
 import os
 import sys
@@ -17,8 +16,8 @@ try:
 except (AttributeError, ValueError, OSError):
     pass
 
-from tools.common import read_text, repo_path, write_text_verified  # noqa: E402
 from tools import naming_lib  # noqa: E402
+from tools.common import read_text, repo_path, write_text_verified  # noqa: E402
 
 # step 拼写（identifier／name／历史别名／CLI 短名）→ 节点 identifier（ADR-0080）。
 # 新事件一律写 identifier；旧事件里的历史名经同一张表反查。

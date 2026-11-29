@@ -24,7 +24,6 @@
 """
 
 import hashlib
-import io
 import os
 import re
 import subprocess
@@ -42,15 +41,15 @@ if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
 from tools.register_lib import (
+    HEADER_WORDS,  # noqa: E402,F401
     PERSON_FILE,
     TERM_FILE,
-    HEADER_WORDS,  # noqa: E402,F401
     bucket_of,
-    fold_nfd as norm_key,
     is_data_row,
-    person_path,
     split_row,
-    term_path,
+)
+from tools.register_lib import (
+    fold_nfd as norm_key,
 )
 
 MARKER = "<!-- az-sort:v1 -->"

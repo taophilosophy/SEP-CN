@@ -17,7 +17,6 @@
 退出码: 0 无垃圾；1 命中。
 """
 
-import io
 import json
 import os
 import re

@@ -8,17 +8,14 @@
 
 import argparse
 import json
-import re
-import sys
-
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import fetch, parser
-from tools.common import ensure_dirs, load_json, repo_path, utcnow_iso, write_json_verified
-from tools.fetch_entry import ENTRY_URL
+from tools.common import ensure_dirs, repo_path, utcnow_iso, write_json_verified
 
 CATALOG_URL = fetch.BASE + "/contents.html"
 

@@ -19,7 +19,6 @@ specs/008-terminology-campaign/results/harvest-cache/，重跑只增量解析新
 退出码: 0 成功；2 参数/路径错误。
 """
 
-import io
 import json
 import os
 import re

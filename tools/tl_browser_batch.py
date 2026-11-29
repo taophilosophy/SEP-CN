@@ -23,7 +23,6 @@ cookie 会话只在真实浏览器内成立，故查询经 ZCode 浏览器页面
 退出码：0 完成；2 参数/输入错误。
 """
 
-import io
 import json
 import os
 import re

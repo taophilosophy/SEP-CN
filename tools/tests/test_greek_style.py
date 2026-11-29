@@ -41,6 +41,7 @@ class LoneGreekC10(unittest.TestCase):
     def test_c10_is_warn_level(self):
         import io
         from contextlib import redirect_stdout
+
         from tools.check_math_zh import main
 
         fd, path = tempfile.mkstemp(suffix=".md")

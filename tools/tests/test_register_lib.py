@@ -2,7 +2,6 @@
 """register_lib 单元测试（specs/033 FR-4）：三口径差异类、分节桶、双 schema 解析、
 库出口与消费工具旧名一致性。"""
 
-import io
 import os
 import sys
 import tempfile
@@ -10,14 +9,13 @@ import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from tools import check_terms, cnki_query, registry_azsort, register_lib  # noqa: E402
+from tools import check_terms, cnki_query, register_lib, registry_azsort  # noqa: E402
 from tools.register_lib import (
     bucket_of,
     fold_nfd,
     norm_key,  # noqa: E402
     norm_key_quote,
     parse_registry2_full,
-    split_row,
 )
 
 

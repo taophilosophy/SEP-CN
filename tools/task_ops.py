@@ -31,13 +31,10 @@ ADR-0063 扩 rv-01；steps append-only 留史）。
 退出码: 0 成功；1 任务不存在；2 用法错误；3 前置条件不满足。
 """
 
-import argparse
 import json
+import os
 import os as _os
 import subprocess
-import sys
-
-import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))

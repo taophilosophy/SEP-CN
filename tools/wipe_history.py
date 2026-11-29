@@ -31,7 +31,7 @@ except (AttributeError, ValueError, OSError):
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from tools.common import write_text_verified, write_json_verified  # noqa: E402
+from tools.common import write_json_verified, write_text_verified  # noqa: E402
 
 REPORT = os.path.join(ROOT, "specs", "060-six-axis-quality-gates", "results", "wipe-history-2026-11-25.json")
 

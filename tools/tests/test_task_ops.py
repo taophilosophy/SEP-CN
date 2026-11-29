@@ -9,8 +9,10 @@ import unittest
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
 
-from tools import task_ops  # noqa: E402
-from tools import journal_lib  # noqa: E402
+from tools import (
+    journal_lib,  # noqa: E402
+    task_ops,  # noqa: E402
+)
 from tools.common import read_text, write_text  # noqa: E402
 
 

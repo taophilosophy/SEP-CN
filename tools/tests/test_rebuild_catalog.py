@@ -10,12 +10,11 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from tools import parser  # noqa: E402
 from tools.rebuild_catalog import (  # noqa: E402
     align_events,
+    events_from_account,
     rebuild,
     render_event,
     strip_variants,
-    events_from_account,
 )
-
 
 FIXTURE = """<!DOCTYPE html>
 <head><title>T</title></head>

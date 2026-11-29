@@ -11,9 +11,9 @@ from unittest.mock import patch
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
 
-from tools.common import contained_path  # noqa: E402
-from tools.cnki_query import redact_secrets  # noqa: E402
 from tools import en_source_audit  # noqa: E402
+from tools.cnki_query import redact_secrets  # noqa: E402
+from tools.common import contained_path  # noqa: E402
 from tools.fetch import FetchError, _validate_url  # noqa: E402
 from tools.net_guard import validate_public_url  # noqa: E402
 

@@ -21,7 +21,6 @@
 输出：人读进度走 stderr，结果 JSON 走 stdout；退出码 0 成功 / 1 失败 / 2 用法 / 3 前置不满足。
 """
 
-import io
 import json
 import os
 import re
@@ -36,7 +35,6 @@ from tools.common import (  # noqa: E402
     load_json,
     read_text,
     repo_path,
-    sha256_file,
     utcnow_iso,
     write_json_verified,
     write_text_verified,
@@ -48,6 +46,7 @@ SLUG_SAFE = re.compile(r"[^a-z0-9_-]")
 def _upstream_doc_order():
     """上游 contents.html 最新快照中真条目（alias_of=None）的文档顺序。"""
     import glob
+
     from tools import parser as _parser
 
     snaps = sorted(glob.glob(repo_path("html", "_catalog", "*-contents.html")))

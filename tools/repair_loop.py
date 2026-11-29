@@ -10,18 +10,15 @@
   5. baseline.zh_doc 全量重同步；
   6. 验证：断链=0 且孤儿增量=0 → 终止。
 """
-import io
 import json
 import os
 import re
 import subprocess
 import sys
-from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from tools.common import (  # noqa: E402
-    read_text, repo_path, write_json_verified, write_text_verified)
+from tools.common import read_text, repo_path, write_json_verified, write_text_verified  # noqa: E402
 
 SKIP_DIRS = {'.git', '.gitbook', '.github', '.vitepress', 'node_modules', 'baseline',
              'en', 'specs', 'tasks', 'html', 'script', '__pycache__', 'public',

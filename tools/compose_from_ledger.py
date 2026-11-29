@@ -21,7 +21,10 @@ translating Chinese-literature references per ADR-0011 (best-effort: leaves them
 --write: write to h/<slug>.md. Without --write: print to stdout (dry run).
 """
 
-import json, re, sys, os
+import json
+import os
+import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)

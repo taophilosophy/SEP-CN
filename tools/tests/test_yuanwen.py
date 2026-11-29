@@ -10,6 +10,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, REPO)
 
 from tools.yuanwen import (  # noqa: E402
+    Ctx,
     _drop_duplicate_h1,
     _escape_leading_hash,
     build_cite_keys,
@@ -20,7 +21,6 @@ from tools.yuanwen import (  # noqa: E402
     render_blocks,
     restore_cross_block_math,
     strip_closed_comments,
-    Ctx,
 )
 
 
@@ -596,7 +596,7 @@ class TestAdr0049ConverterRules(unittest.TestCase):
 class TestNakedEnvGuard(unittest.TestCase):
     """R2 裸排环境包裹守卫（ADR-0049 决策 6）：只包数学之外的裸环境。
 
-    回归背景（2026-11-16）：SEP 输出 `$$ \begin{align}…\end{align} $$`（相隔空格）
+    回归背景（2026-11-16）：SEP 输出 `$$ \begin{align}…\\end{align} $$`（相隔空格）
     曾被紧邻 lookaround 漏判 → 双重包裹；数学**内部**的环境也被再包一层 →
     页面 MathJax 报 “Extra close brace or missing open brace”（真页面实测）。
     """

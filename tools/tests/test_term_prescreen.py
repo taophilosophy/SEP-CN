@@ -9,7 +9,7 @@ import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from tools import term_prescreen, check_term_pool
+from tools import check_term_pool, term_prescreen
 
 
 class PrescreenClassifyTests(unittest.TestCase):

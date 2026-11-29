@@ -12,7 +12,6 @@ EN 出现而中文零变体 → 「未落实」缺口（只报告不修改）。
 退出码: 0 无缺口或仅报告；2 参数错误。
 """
 
-import io
 import glob
 import os
 import re
@@ -27,7 +26,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 from tools import check_terms  # noqa: E402
-from tools.register_lib import norm_key as fold, person_path, term_path  # noqa: E402
+from tools.register_lib import norm_key as fold  # noqa: E402
+from tools.register_lib import person_path, term_path
 
 
 def en_pattern(en_key):

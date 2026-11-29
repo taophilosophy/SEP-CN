@@ -16,9 +16,9 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime, timezone
 
 from tools.common import http_log_path, sha256_bytes
-from datetime import datetime, timezone
 
 
 def _now_ms():

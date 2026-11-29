@@ -18,7 +18,6 @@ localStorage 密文还原成明文 JWT，供 cnki_query.py --provider termonline
 
 import base64
 import binascii
-import io
 import json
 import sys
 

@@ -15,13 +15,12 @@
 退出码: 0 完成。
 """
 
-import io
 import glob
+import io
 import json
 import os
 import re
 import sys
-import unicodedata
 
 # 就地重配置编码：不替换 sys.stdout 对象，避免被 unittest 等宿主导入时缓冲区已关闭
 try:
@@ -31,7 +30,8 @@ except (AttributeError, ValueError, OSError):
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
-from tools.register_lib import norm_key as fold, person_path, term_path  # noqa: E402
+from tools.register_lib import norm_key as fold  # noqa: E402
+from tools.register_lib import person_path, term_path
 
 REG = term_path()
 REN = person_path()

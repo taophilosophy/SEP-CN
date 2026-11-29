@@ -26,7 +26,6 @@ files[].sha256 一致直接用；有批准分歧（baseline/en-errata/divergence
 
 import argparse
 import difflib
-import io
 import json
 import os
 import re

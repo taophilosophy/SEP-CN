@@ -81,6 +81,7 @@ class TestMdSideSymmetry(unittest.TestCase):
 
     def _text(self, body):
         import tempfile
+
         from tools.check_yuanwen_fidelity import md_text
 
         fd, path = tempfile.mkstemp(suffix=".md")

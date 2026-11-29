@@ -135,9 +135,10 @@ def drift_report(upstream_full, baseline, summary_slugs, mulu_slugs, suspended=N
 
 def assembly_check(snap_path):
     """用本次快照产临时骨架/残差池并做 sha256 装配核验（B3.2）；残差超准入即漂移。"""
-    from contextlib import redirect_stdout
-    from tools import rebuild_catalog as R
     import tempfile
+    from contextlib import redirect_stdout
+
+    from tools import rebuild_catalog as R
 
     tmp = tempfile.mkdtemp(prefix="catalog-assembly-")
     skel = os.path.join(tmp, "skeleton.json")

@@ -11,7 +11,6 @@ sys.path.insert(0, REPO)
 
 from tools.check_term_concepts import check, rows  # noqa: E402
 
-
 REG = """| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |
 | --- | --- | --- | --- | --- | --- |
 | 此在 | Dasein | 此在 | a/x | ADR | 2026-12-02 |

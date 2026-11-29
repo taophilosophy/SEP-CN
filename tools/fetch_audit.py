@@ -17,7 +17,6 @@
 
 import argparse
 import html
-import io
 import json
 import os
 import re
@@ -26,7 +25,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import fetch
-from tools.common import ROOT as REPO_ROOT, contained_path, load_json, repo_path, utcnow_iso
+from tools.common import ROOT as REPO_ROOT
+from tools.common import contained_path, load_json, repo_path, utcnow_iso
 
 if (sys.stdout.encoding or "").lower().replace("-", "") != "utf8":
     sys.stdout.reconfigure(encoding="utf-8")

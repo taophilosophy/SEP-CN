@@ -15,7 +15,6 @@
 退出码: 0 完成；2 参数/路径错误。
 """
 
-import io
 import json
 import os
 import re

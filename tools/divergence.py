@@ -33,7 +33,6 @@ verify 门禁：任何 en/ 文件 sha ≠ 原始钉而未登记分歧 → 红灯
 
 import argparse
 import difflib
-import io
 import json
 import os
 import shutil

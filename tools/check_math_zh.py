@@ -22,7 +22,6 @@ tex-svg。以下十类问题中 C1–C9 会造成红字、吞正文或体例不�
   python tools/check_math_zh.py --strict       # C9/C7 也算失败
 输出: 逐条问题 + 汇总；退出码 0 通过 / 1 有失败。
 """
-import io
 import json
 import os
 import re

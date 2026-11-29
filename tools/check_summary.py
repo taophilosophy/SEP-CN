@@ -1,4 +1,7 @@
-import os, re, sys, io, json
+import json
+import os
+import re
+import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

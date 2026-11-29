@@ -235,6 +235,7 @@ class LibHonestyGateTests(unittest.TestCase):
 
     def setUp(self):
         import tempfile
+
         from tools import term_pairing as tp
 
         self.tmp = tempfile.mkdtemp(prefix="libgate-")
@@ -385,6 +386,7 @@ class PairingGateTests(unittest.TestCase):
 
     def setUp(self):
         import tempfile
+
         from tools import term_pairing as tp
 
         self.tmp = tempfile.mkdtemp(prefix="pairgate-")
@@ -442,6 +444,7 @@ class StdPairingGateTests(unittest.TestCase):
 
     def setUp(self):
         import tempfile
+
         from tools import term_pairing as tp
 
         self.tmp = tempfile.mkdtemp(prefix="stdgate-")

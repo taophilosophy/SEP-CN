@@ -15,8 +15,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from tools import en_patch_lib  # noqa: E402
 from check_en_patches import admission  # noqa: E402
+
+from tools import en_patch_lib  # noqa: E402
 
 PATCH_BODY = """# id: {pid}
 # slug: demo

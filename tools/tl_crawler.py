@@ -27,7 +27,6 @@
 """
 
 import argparse
-import io
 import json
 import os
 import sys
@@ -61,8 +60,9 @@ IV = b"@11111000001001_"
 
 def _decrypt_token(cipher):
     """AES-128-CBC/PKCS7 → JWT（.value）。只用内置库，避免额外依赖。"""
-    from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
     import base64
+
+    from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
 
     raw = base64.b64decode(cipher)
     d = Cipher(algorithms.AES(KEY), modes.CBC(IV)).decryptor()

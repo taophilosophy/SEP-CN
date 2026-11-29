@@ -1,0 +1,205 @@
+tools\baseline_audit.py:13:1: I001 [*] Import block is un-sorted or un-formatted
+tools\baseline_audit.py:17:8: F811 [*] Redefinition of unused `os` from line 14: `os` redefined here
+tools\baseline_audit.py:18:8: F811 [*] Redefinition of unused `sys` from line 15: `sys` redefined here
+tools\biblio_audit.py:17:8: F401 [*] `io` imported but unused
+tools\build_term_pair_index.py:13:8: F401 [*] `io` imported but unused
+tools\build_term_pair_index.py:20:1: E402 Module level import not at top of file
+tools\campaign.py:19:1: I001 [*] Import block is un-sorted or un-formatted
+tools\campaign.py:20:8: F401 [*] `io` imported but unused
+tools\catalog_drift.py:138:5: I001 [*] Import block is un-sorted or un-formatted
+tools\check_academic.py:41:8: F401 [*] `io` imported but unused
+tools\check_academic.py:52:1: I001 [*] Import block is un-sorted or un-formatted
+tools\check_academic.py:318:37: E741 Ambiguous variable name: `l`
+tools\check_academic.py:524:25: E741 Ambiguous variable name: `l`
+tools\check_all.py:27:8: F401 [*] `io` imported but unused
+tools\check_catalog_network.py:52:9: E741 Ambiguous variable name: `l`
+tools\check_catalog_network.py:101:9: E741 Ambiguous variable name: `l`
+tools\check_catalog_network.py:187:9: E741 Ambiguous variable name: `l`
+tools\check_doc_size.py:138:104: E501 Line too long (129 > 120)
+tools\check_images.py:23:8: F401 [*] `io` imported but unused
+tools\check_junk.py:20:8: F401 [*] `io` imported but unused
+tools\check_math_zh.py:25:8: F401 [*] `io` imported but unused
+tools\check_math_zh.py:201:5: F841 Local variable `pos` is assigned to but never used
+tools\check_mulu_s.py:1:1: E401 [*] Multiple imports on one line
+tools\check_mulu_s.py:1:1: I001 [*] Import block is un-sorted or un-formatted
+tools\check_mulu_s.py:1:21: F401 [*] `io` imported but unused
+tools\check_mulu_s.py:120:1: E402 Module level import not at top of file
+tools\check_pairs.py:384:41: E741 Ambiguous variable name: `l`
+tools\check_pairs.py:602:9: E731 Do not assign a `lambda` expression, use a `def`
+tools\check_pairs.py:603:9: E731 Do not assign a `lambda` expression, use a `def`
+tools\check_stages.py:19:8: F401 [*] `io` imported but unused
+tools\check_summary.py:1:1: E401 [*] Multiple imports on one line
+tools\check_summary.py:1:1: I001 [*] Import block is un-sorted or un-formatted
+tools\check_summary.py:1:21: F401 [*] `io` imported but unused
+tools\check_summary.py:249:1: E402 Module level import not at top of file
+tools\check_summary.py:268:19: E741 Ambiguous variable name: `l`
+tools\check_tables_images.py:28:8: F401 [*] `io` imported but unused
+tools\check_taskfile_invariant.py:35:8: F401 [*] `io` imported but unused
+tools\check_term_pool.py:18:8: F401 [*] `io` imported but unused
+tools\check_terms.py:44:8: F401 [*] `io` imported but unused
+tools\check_terms.py:63:1: E402 Module level import not at top of file
+tools\check_terms.py:63:1: I001 [*] Import block is un-sorted or un-formatted
+tools\check_terms.py:64:5: F401 [*] `tools.register_lib.HEADER_WORDS` imported but unused
+tools\check_terms.py:67:5: F401 [*] `tools.register_lib.parse_registry` imported but unused
+tools\check_terms.py:71:5: F401 [*] `tools.register_lib.split_row` imported but unused
+tools\check_yuanwen_fidelity.py:41:1: I001 [*] Import block is un-sorted or un-formatted
+tools\check_yuanwen_fidelity.py:379:5: E731 Do not assign a `lambda` expression, use a `def`
+tools\check_yuanwen_fidelity.py:397:5: E731 Do not assign a `lambda` expression, use a `def`
+tools\cnki_query.py:29:8: F401 [*] `io` imported but unused
+tools\compare.py:29:8: F401 [*] `io` imported but unused
+tools\compare.py:138:27: E741 Ambiguous variable name: `l`
+tools\compose_from_ledger.py:24:1: E401 [*] Multiple imports on one line
+tools\compose_from_ledger.py:24:1: I001 [*] Import block is un-sorted or un-formatted
+tools\compose_from_ledger.py:62:45: E741 Ambiguous variable name: `l`
+tools\compose_from_ledger.py:66:56: E741 Ambiguous variable name: `l`
+tools\detect_updates.py:27:8: F401 [*] `time` imported but unused
+tools\divergence.py:36:8: F401 [*] `io` imported but unused
+tools\divergence.py:399:9: E731 Do not assign a `lambda` expression, use a `def`
+tools\divergence.py:544:5: E741 Ambiguous variable name: `l`
+tools\drift_scan.py:19:8: F401 [*] `io` imported but unused
+tools\en_integrity.py:26:8: F401 [*] `io` imported but unused
+tools\en_source_audit.py:412:22: F821 Undefined name `_resolve`
+tools\extract_text.py:9:1: I001 [*] Import block is un-sorted or un-formatted
+tools\extract_text.py:14:8: F811 [*] Redefinition of unused `sys` from line 11: `sys` redefined here
+tools\extract_text.py:18:1: I001 [*] Import block is un-sorted or un-formatted
+tools\extract_text.py:19:26: F401 [*] `tools.common.load_json` imported but unused
+tools\extract_text.py:19:71: F401 [*] `tools.common.write_json_verified` imported but unused
+tools\fetch.py:13:1: I001 [*] Import block is un-sorted or un-formatted
+tools\fetch_audit.py:20:8: F401 [*] `io` imported but unused
+tools\fetch_audit.py:28:1: I001 [*] Import block is un-sorted or un-formatted
+tools\fetch_catalog.py:9:1: I001 [*] Import block is un-sorted or un-formatted
+tools\fetch_catalog.py:15:8: F811 [*] Redefinition of unused `sys` from line 12: `sys` redefined here
+tools\fetch_catalog.py:20:39: F401 [*] `tools.common.load_json` imported but unused
+tools\fetch_catalog.py:21:31: F401 [*] `tools.fetch_entry.ENTRY_URL` imported but unused
+tools\fetch_entry.py:13:1: I001 [*] Import block is un-sorted or un-formatted
+tools\fetch_entry.py:19:8: F811 [*] Redefinition of unused `os` from line 15: `os` redefined here
+tools\fetch_entry.py:20:8: F811 [*] Redefinition of unused `sys` from line 17: `sys` redefined here
+tools\fetch_entry.py:24:1: I001 [*] Import block is un-sorted or un-formatted
+tools\gen_en_summary.py:29:8: F401 [*] `io` imported but unused
+tools\journal_lib.py:9:8: F401 [*] `io` imported but unused
+tools\journal_lib.py:20:1: I001 [*] Import block is un-sorted or un-formatted
+tools\journal_migrate.py:21:8: F401 [*] `io` imported but unused
+tools\journal_view.py:16:8: F401 [*] `io` imported but unused
+tools\journal_view.py:20:34: F401 [*] `collections.defaultdict` imported but unused
+tools\mandatory_backfill.py:119:11: F841 Local variable `detail` is assigned to but never used
+tools\mech_audit.py:101:25: E741 Ambiguous variable name: `l`
+tools\migrate_exec.py:21:8: F401 [*] `io` imported but unused
+tools\migrate_exec.py:167:14: F841 Local variable `nf` is assigned to but never used
+tools\progress.py:12:8: F401 [*] `io` imported but unused
+tools\progress.py:310:14: F841 Local variable `inv_by` is assigned to but never used
+tools\progress.py:316:98: E501 Line too long (179 > 120)
+tools\qa_sample.py:16:8: F401 [*] `re` imported but unused
+tools\rebuild_catalog.py:24:1: I001 [*] Import block is un-sorted or un-formatted
+tools\rebuild_dir.py:16:8: F401 [*] `io` imported but unused
+tools\rebuild_dir.py:20:8: F401 [*] `shutil` imported but unused
+tools\rebuild_dir.py:358:13: E741 Ambiguous variable name: `l`
+tools\rebuild_dir.py:435:30: E741 Ambiguous variable name: `l`
+tools\rebuild_dir.py:442:13: E741 Ambiguous variable name: `l`
+tools\rebuild_dir.py:477:13: F841 Local variable `src` is assigned to but never used
+tools\registry_azsort.py:27:8: F401 [*] `io` imported but unused
+tools\registry_azsort.py:44:1: E402 Module level import not at top of file
+tools\registry_azsort.py:44:1: I001 [*] Import block is un-sorted or un-formatted
+tools\registry_azsort.py:51:5: F401 [*] `tools.register_lib.person_path` imported but unused
+tools\registry_azsort.py:53:5: F401 [*] `tools.register_lib.term_path` imported but unused
+tools\registry_azsort.py:224:66: E741 Ambiguous variable name: `l`
+tools\registry_azsort.py:226:32: E741 Ambiguous variable name: `l`
+tools\registry_azsort.py:232:67: E741 Ambiguous variable name: `l`
+tools\repair_loop.py:13:8: F401 [*] `io` imported but unused
+tools\repair_loop.py:19:25: F401 [*] `collections.Counter` imported but unused
+tools\repair_loop.py:23:1: I001 [*] Import block is un-sorted or un-formatted
+tools\repair_loop.py:134:20: F821 Undefined name `load_json`
+tools\repair_loop.py:215:27: E741 Ambiguous variable name: `l`
+tools\repair_loop.py:224:112: E501 Line too long (122 > 120)
+tools\repair_loop.py:244:21: E741 Ambiguous variable name: `l`
+tools\spec_index.py:14:8: F401 [*] `io` imported but unused
+tools\stage_of.py:129:5: F841 Local variable `node` is assigned to but never used
+tools\summary_sync.py:24:8: F401 [*] `io` imported but unused
+tools\summary_sync.py:39:5: F401 [*] `tools.common.sha256_file` imported but unused
+tools\summary_sync.py:50:5: I001 [*] Import block is un-sorted or un-formatted
+tools\summary_sync.py:70:12: E741 Ambiguous variable name: `l`
+tools\summary_sync.py:242:16: E741 Ambiguous variable name: `l`
+tools\summary_sync.py:246:16: E741 Ambiguous variable name: `l`
+tools\summary_sync.py:312:20: E741 Ambiguous variable name: `l`
+tools\summary_sync.py:334:5: F841 Local variable `old_full` is assigned to but never used
+tools\summary_sync.py:334:15: F841 Local variable `new_full` is assigned to but never used
+tools\summary_sync.py:380:9: E741 Ambiguous variable name: `l`
+tools\sync_guard.py:23:8: F401 [*] `io` imported but unused
+tools\task_ops.py:34:1: I001 [*] Import block is un-sorted or un-formatted
+tools\task_ops.py:34:8: F401 [*] `argparse` imported but unused
+tools\task_ops.py:41:8: F811 [*] Redefinition of unused `sys` from line 38: `sys` redefined here
+tools\term_audit.py:19:8: F401 [*] `io` imported but unused
+tools\term_coverage.py:15:1: I001 [*] Import block is un-sorted or un-formatted
+tools\term_coverage.py:15:8: F401 [*] `io` imported but unused
+tools\term_coverage.py:29:1: I001 [*] Import block is un-sorted or un-formatted
+tools\term_coverage.py:42:23: E741 Ambiguous variable name: `l`
+tools\term_coverage.py:58:28: E741 Ambiguous variable name: `l`
+tools\term_flow.py:27:8: F401 [*] `re` imported but unused
+tools\term_flow.py:103:12: E741 Ambiguous variable name: `l`
+tools\term_flow.py:111:26: E741 Ambiguous variable name: `l`
+tools\term_flow.py:125:31: E741 Ambiguous variable name: `l`
+tools\term_flow.py:126:31: E741 Ambiguous variable name: `l`
+tools\term_flow.py:132:9: E741 Ambiguous variable name: `l`
+tools\term_flow.py:169:34: E741 Ambiguous variable name: `l`
+tools\term_grade.py:27:8: F401 [*] `io` imported but unused
+tools\term_harvest.py:22:8: F401 [*] `io` imported but unused
+tools\term_harvest.py:648:28: E741 Ambiguous variable name: `l`
+tools\term_harvest.py:888:100: E501 Line too long (125 > 120)
+tools\term_prescreen.py:18:8: F401 [*] `io` imported but unused
+tools\term_relations.py:18:1: I001 [*] Import block is un-sorted or un-formatted
+tools\term_relations.py:24:8: F401 [*] `unicodedata` imported but unused
+tools\term_relations.py:34:1: I001 [*] Import block is un-sorted or un-formatted
+tools\term_relations.py:52:16: E741 Ambiguous variable name: `l`
+tools\term_relations.py:79:23: E741 Ambiguous variable name: `l`
+tools\term_relations.py:92:28: E741 Ambiguous variable name: `l`
+tools\term_tbx.py:235:114: E501 Line too long (138 > 120)
+tools\term_tbx.py:343:95: E501 Line too long (127 > 120)
+tools\termonline_token.py:21:8: F401 [*] `io` imported but unused
+tools\tests\test_adr0063.py:11:8: F401 [*] `tempfile` imported but unused
+tools\tests\test_adr0063.py:18:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_adr0063.py:19:1: E402 Module level import not at top of file
+tools\tests\test_axis_gap_cases.py:12:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_check_academic.py:68:55: E741 Ambiguous variable name: `l`
+tools\tests\test_check_academic.py:121:24: E741 Ambiguous variable name: `l`
+tools\tests\test_check_doc_size.py:14:5: F401 [*] `tools.check_doc_size.EXEMPT` imported but unused
+tools\tests\test_check_layout.py:4:8: F401 [*] `json` imported but unused
+tools\tests\test_check_terms.py:237:9: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_check_terms.py:387:9: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_check_terms.py:438:101: E501 Line too long (132 > 120)
+tools\tests\test_check_terms.py:439:104: E501 Line too long (124 > 120)
+tools\tests\test_check_terms.py:444:9: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_common.py:14:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_common.py:14:26: F401 [*] `tools.common.read_text` imported but unused
+tools\tests\test_common.py:229:17: E741 Ambiguous variable name: `l`
+tools\tests\test_common.py:235:32: E741 Ambiguous variable name: `l`
+tools\tests\test_en_patch_pool.py:18:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_en_patches_dir.py:23:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_fetch_entry.py:51:9: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_gen_en_summary.py:56:115: E501 Line too long (139 > 120)
+tools\tests\test_gen_en_summary.py:57:115: E501 Line too long (124 > 120)
+tools\tests\test_greek_style.py:42:9: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_rebuild_catalog.py:10:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_register_lib.py:5:8: F401 [*] `io` imported but unused
+tools\tests\test_register_lib.py:13:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_register_lib.py:20:5: F401 [*] `tools.register_lib.split_row` imported but unused
+tools\tests\test_registry_azsort.py:53:17: E741 Ambiguous variable name: `l`
+tools\tests\test_security_hardening.py:14:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_six_axis.py:12:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_task_ops.py:12:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_term_concepts.py:12:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_term_prescreen.py:12:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_yuanwen.py:12:1: I001 [*] Import block is un-sorted or un-formatted
+tools\tests\test_yuanwen.py:599:47: W605 [*] Invalid escape sequence: `\e`
+tools\tests\test_yuanwen_backslash.py:5:12: W605 [*] Invalid escape sequence: `\ `
+tools\tests\test_yuanwen_backslash.py:5:40: W605 [*] Invalid escape sequence: `\<`
+tools\tests\test_yuanwen_fidelity.py:83:9: I001 [*] Import block is un-sorted or un-formatted
+tools\tl_browser_batch.py:26:8: F401 [*] `io` imported but unused
+tools\tl_browser_batch.py:176:5: F841 Local variable `vmap` is assigned to but never used
+tools\tl_crawler.py:30:8: F401 [*] `io` imported but unused
+tools\tl_crawler.py:64:5: I001 [*] Import block is un-sorted or un-formatted
+tools\tl_jwt_crawl.py:22:8: F401 [*] `io` imported but unused
+tools\tl_jwt_crawl.py:41:1: I001 [*] Import block is un-sorted or un-formatted
+tools\wipe_history.py:34:1: I001 [*] Import block is un-sorted or un-formatted
+tools\yuanwen.py:33:1: I001 [*] Import block is un-sorted or un-formatted
+tools\yuanwen.py:35:5: F401 [*] `tools.common.find_zh_doc` imported but unused
+Found 203 errors.
+[*] 129 fixable with `--fix` (14 unsafe fixes available with `--fix --unsafe-fixes`).

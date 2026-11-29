@@ -49,6 +49,7 @@ class TestJournalLock(unittest.TestCase):
 
     def test_lock_event_written_and_idempotent(self):
         import tempfile
+
         from tools import journal_lib
         from tools.fetch_entry import _journal_lock
 

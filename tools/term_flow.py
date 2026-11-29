@@ -24,7 +24,6 @@ rowspec JSON 格式:
 import io
 import json
 import os
-import re
 import sys
 
 # 就地重配置编码：不替换 sys.stdout 对象，避免被 unittest 等宿主导入时缓冲区已关闭

@@ -11,8 +11,8 @@ import unittest
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
 
-from tools.common import read_text, sha256_file, write_json_verified, write_text  # noqa: E402
 from tools import parser  # noqa: E402
+from tools.common import sha256_file, write_json_verified, write_text  # noqa: E402
 
 FIX = os.path.join(REPO, "tools", "tests", "fixtures")
 
