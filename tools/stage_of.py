@@ -9,6 +9,7 @@
   python tools/stage_of.py --node ex-04    # 节点：归属阶段；无状态节点取最近前驱
 退出码: 0 正常；2 输入缺失／未知 slug。
 """
+
 import argparse
 import json
 import os
@@ -161,8 +162,7 @@ def show_all(reg, tasks, as_json=False):
             continue
         key = sid if sid is not None else "—"
         by_stage[key] = by_stage.get(key, 0) + 1
-    out = {"total": len(tasks), "by_stage": by_stage, "by_state": by_state,
-           "unmapped": unmapped}
+    out = {"total": len(tasks), "by_stage": by_stage, "by_state": by_state, "unmapped": unmapped}
     if as_json:
         print(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True))
     else:

@@ -11,6 +11,7 @@
 
 输出：人读进度 stderr，结果 JSON stdout；退出码 0 全等/成功 / 1 失败 / 2 用法。
 """
+
 import argparse
 import hashlib
 import json
@@ -51,15 +52,19 @@ def enc(t):
 
 def render_event(ev):
     """事件 → 规则渲染行（池外的唯一行来源）。"""
-    if "slug" not in ev and "label" in ev:                       # 簇母行
+    if "slug" not in ev and "label" in ev:  # 簇母行
         return ("   " if ev.get("level") == 2 else "") + "<li> " + enc(ev["label"])
-    if "href_text" in ev:                                        # 别名行
+    if "href_text" in ev:  # 别名行
         indent = "   " if ev.get("level") == 2 else ""
-        return "%s<li> %s &mdash; see <a href=\"entries/%s/\">%s</a> </li>" % (
-            indent, enc(ev["label"]), ev["slug"], enc(ev.get("href_text") or ""))
-    it = ev                                                      # 正典条目行
+        return '%s<li> %s &mdash; see <a href="entries/%s/">%s</a> </li>' % (
+            indent,
+            enc(ev["label"]),
+            ev["slug"],
+            enc(ev.get("href_text") or ""),
+        )
+    it = ev  # 正典条目行
     indent = "   " if it.get("level") == 2 else ""
-    core = "<li> <a href=\"entries/%s/\"><strong>%s</strong></a>" % (it["slug"], enc(it["title"]))
+    core = '<li> <a href="entries/%s/"><strong>%s</strong></a>' % (it["slug"], enc(it["title"]))
     if it.get("authors"):
         core += " (%s)" % enc(it["authors"])
     return indent + core + " </li>"
@@ -98,8 +103,7 @@ def strip_variants(got, want):
 
 
 def events_from_account(account):
-    evs = (list(account["items"]) + list(account["alias_rows"])
-           + list(account["cluster_mothers"]))
+    evs = list(account["items"]) + list(account["alias_rows"]) + list(account["cluster_mothers"])
     evs.sort(key=lambda x: x["doc_order"])
     return evs
 
@@ -125,8 +129,7 @@ def align_events(lines, events):
                     break
             j += 1
         if found is None:
-            unmatched.append({"doc_order": ev["doc_order"],
-                              "slug": ev.get("slug", ev.get("label")), "want": want})
+            unmatched.append({"doc_order": ev["doc_order"], "slug": ev.get("slug", ev.get("label")), "want": want})
             k += 1
             continue
         j, kinds = found
@@ -134,8 +137,9 @@ def align_events(lines, events):
             skeleton.append([ev["doc_order"], lines[kk]])
         k = j + 1
         if kinds:
-            resid.append({"doc_order": ev["doc_order"], "slug": ev.get("slug"),
-                          "kind": sorted(kinds), "line": lines[j]})
+            resid.append(
+                {"doc_order": ev["doc_order"], "slug": ev.get("slug"), "kind": sorted(kinds), "line": lines[j]}
+            )
         else:
             pass
     tail = lines[k:]
@@ -151,22 +155,34 @@ def build(snap_path, skeleton_out=None, residual_out=None):
     events = events_from_account(full)
     resid, skeleton, tail, unmatched = align_events(lines, events)
     if unmatched:
-        print(json.dumps({"error": "UNMATCHED/谓词外残差", "items": unmatched[:20],
-                          "count": len(unmatched)}, ensure_ascii=False, indent=1))
+        print(
+            json.dumps(
+                {"error": "UNMATCHED/谓词外残差", "items": unmatched[:20], "count": len(unmatched)},
+                ensure_ascii=False,
+                indent=1,
+            )
+        )
         return 1
-    skel_doc = {"source_snapshot": os.path.basename(snap_path),
-                "fixed_rows": skeleton, "tail": tail}
-    resid_doc = {"source_snapshot": os.path.basename(snap_path),
-                 "count": len(resid), "entries": resid}
+    skel_doc = {"source_snapshot": os.path.basename(snap_path), "fixed_rows": skeleton, "tail": tail}
+    resid_doc = {"source_snapshot": os.path.basename(snap_path), "count": len(resid), "entries": resid}
     skel_path = _resolve(skeleton_out or "/".join(SKELETON_PATH))
     resid_path = _resolve(residual_out or "/".join(RESIDUAL_PATH))
     write_json_verified(skel_path, skel_doc)
     write_json_verified(resid_path, resid_doc)
     exact = len(events) - len(resid)
-    print(json.dumps({"exact": exact, "residual_count": len(resid),
-                      "fixed_rows": len(skeleton), "tail_lines": len(tail),
-                      "skeleton": skel_path, "residual": resid_path},
-                     ensure_ascii=False))
+    print(
+        json.dumps(
+            {
+                "exact": exact,
+                "residual_count": len(resid),
+                "fixed_rows": len(skeleton),
+                "tail_lines": len(tail),
+                "skeleton": skel_path,
+                "residual": resid_path,
+            },
+            ensure_ascii=False,
+        )
+    )
     return 0
 
 
@@ -174,14 +190,25 @@ def build_account(snap_path, out_path):
     """从快照产临时账（A3 跨时点装配用；不写 baseline/）。"""
     text = open(snap_path, "rb").read().decode("utf-8")
     full = parser.parse_catalog_full(text)
-    doc = {"fetched_at": None, "source": "html/_catalog/" + os.path.basename(snap_path),
-           "items": sorted(full["items"], key=lambda x: x["slug"]),
-           "alias_rows": sorted(full["alias_rows"], key=lambda x: x["doc_order"]),
-           "cluster_mothers": sorted(full["cluster_mothers"], key=lambda x: x["doc_order"])}
+    doc = {
+        "fetched_at": None,
+        "source": "html/_catalog/" + os.path.basename(snap_path),
+        "items": sorted(full["items"], key=lambda x: x["slug"]),
+        "alias_rows": sorted(full["alias_rows"], key=lambda x: x["doc_order"]),
+        "cluster_mothers": sorted(full["cluster_mothers"], key=lambda x: x["doc_order"]),
+    }
     write_json_verified(out_path, doc)
-    print(json.dumps({"account": out_path, "items": len(doc["items"]),
-                      "alias_rows": len(doc["alias_rows"]),
-                      "cluster_mothers": len(doc["cluster_mothers"])}, ensure_ascii=False))
+    print(
+        json.dumps(
+            {
+                "account": out_path,
+                "items": len(doc["items"]),
+                "alias_rows": len(doc["alias_rows"]),
+                "cluster_mothers": len(doc["cluster_mothers"]),
+            },
+            ensure_ascii=False,
+        )
+    )
     return 0
 
 
@@ -223,23 +250,26 @@ def _basename_any(text):
 def compute(snap_path, account_path=None, skeleton_path=None, residual_path=None):
     """纯判定层：返回结果 dict（不打印、不写文件）；供 --check 与四向门 G1 复用。"""
     text = open(snap_path, "rb").read().decode("utf-8")
-    account = load_json(_resolve(account_path)) if account_path else \
-        load_json(repo_path("baseline", "catalog.json"))
-    if account.get("source") and \
-            _basename_any(account["source"]) != os.path.basename(snap_path):
-        return {"equal": False, "error": "账与快照不同时点",
-                "account_source": _basename_any(account["source"]),
-                "snapshot": os.path.basename(snap_path)}
-    skel_doc = load_json(_resolve(skeleton_path)) if skeleton_path else \
-        load_json(repo_path(*SKELETON_PATH))
-    resid_doc = load_json(_resolve(residual_path)) if residual_path else \
-        load_json(repo_path(*RESIDUAL_PATH))
+    account = load_json(_resolve(account_path)) if account_path else load_json(repo_path("baseline", "catalog.json"))
+    if account.get("source") and _basename_any(account["source"]) != os.path.basename(snap_path):
+        return {
+            "equal": False,
+            "error": "账与快照不同时点",
+            "account_source": _basename_any(account["source"]),
+            "snapshot": os.path.basename(snap_path),
+        }
+    skel_doc = load_json(_resolve(skeleton_path)) if skeleton_path else load_json(repo_path(*SKELETON_PATH))
+    resid_doc = load_json(_resolve(residual_path)) if residual_path else load_json(repo_path(*RESIDUAL_PATH))
     rebuilt = rebuild(account, skel_doc, resid_doc)
     h_rb = hashlib.sha256(rebuilt.encode("utf-8")).hexdigest()
     h_snap = hashlib.sha256(text.encode("utf-8")).hexdigest()
-    return {"equal": h_rb == h_snap, "sha_rebuilt": h_rb, "sha_snapshot": h_snap,
-            "snapshot": os.path.basename(snap_path),
-            "residual_used": resid_doc.get("count")}
+    return {
+        "equal": h_rb == h_snap,
+        "sha_rebuilt": h_rb,
+        "sha_snapshot": h_snap,
+        "snapshot": os.path.basename(snap_path),
+        "residual_used": resid_doc.get("count"),
+    }
 
 
 def check(snap_path, account_path, skeleton_path=None, residual_path=None):
@@ -250,24 +280,23 @@ def check(snap_path, account_path, skeleton_path=None, residual_path=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--build", action="store_true",
-                    help="从钉存快照生成骨架账＋残差池（冻结）")
+    ap.add_argument("--build", action="store_true", help="从钉存快照生成骨架账＋残差池（冻结）")
     ap.add_argument("--snap", default=None, help="指定快照文件名（en/_catalog 下）")
-    ap.add_argument("--build-account", action="store_true",
-                    help="从快照产临时账（--out 指定输出，A3 跨时点）")
+    ap.add_argument("--build-account", action="store_true", help="从快照产临时账（--out 指定输出，A3 跨时点）")
     ap.add_argument("--out", default=None, help="--build-account 输出路径")
     ap.add_argument("--check", action="store_true", help="重放并 sha256 对比快照")
     ap.add_argument("--account", default=None, help="--check 用账（默认 baseline/catalog.json）")
-    ap.add_argument("--skeleton-out", default=None,
-                    help="--build 骨架账输出相对路径（默认 baseline/catalog-skeleton.json）")
-    ap.add_argument("--residual-out", default=None,
-                    help="--build 残差池输出相对路径（默认 baseline/catalog-residual.json）")
+    ap.add_argument(
+        "--skeleton-out", default=None, help="--build 骨架账输出相对路径（默认 baseline/catalog-skeleton.json）"
+    )
+    ap.add_argument(
+        "--residual-out", default=None, help="--build 残差池输出相对路径（默认 baseline/catalog-residual.json）"
+    )
     ap.add_argument("--skeleton", default=None, help="--check 骨架账相对路径（跨时点）")
     ap.add_argument("--residual", default=None, help="--check 残差池相对路径（跨时点）")
     args = ap.parse_args(argv)
 
-    snaps = sorted(n for n in os.listdir(repo_path("html", "_catalog"))
-                   if n.endswith("-contents.html"))
+    snaps = sorted(n for n in os.listdir(repo_path("html", "_catalog")) if n.endswith("-contents.html"))
     if not snaps:
         print(json.dumps({"error": "html/_catalog 无快照"}, ensure_ascii=False))
         return 1

@@ -17,6 +17,7 @@ queue 合并两源：NEW → retranslate；REVISED → update。只报告，不�
   python tools/detect_updates.py --no-write --out state/queue.json
 退出码: 0 成功（无论有无变更）；1 抓取/解析失败。
 """
+
 import argparse
 import io
 import json
@@ -38,9 +39,11 @@ ARCHINFO_URL = fetch.BASE + "/cgi-bin/encyclopedia/archinfo.cgi?entry=%s"
 
 ITEM_RE = re.compile(
     r'<li>\s*<a href="entries/([^"/]+)/"><strong>(.*?)</strong></a>'
-    r'\s*(?:\(([^()]*(?:\([^()]*\)[^()]*)*)\))?\s*'
-    r'\[(NEW|REVISED):\s*<em>(.*?)</em>\]'
-    r'(?:\s*<div class="small">(.*?)</div>)?', re.S)
+    r"\s*(?:\(([^()]*(?:\([^()]*\)[^()]*)*)\))?\s*"
+    r"\[(NEW|REVISED):\s*<em>(.*?)</em>\]"
+    r'(?:\s*<div class="small">(.*?)</div>)?',
+    re.S,
+)
 TAG_RE = re.compile(r"<[^>]+>")
 
 
@@ -52,14 +55,16 @@ def parse_new_html(text):
     """new.html → [{slug,title,authors,event,date,changes}]（文档序）。"""
     out = []
     for m in ITEM_RE.finditer(text):
-        out.append({
-            "slug": m.group(1),
-            "title": _strip(m.group(2)),
-            "authors": _strip(m.group(3)),
-            "event": m.group(4).lower(),
-            "date": _strip(m.group(5)),
-            "changes": _strip(m.group(6)),
-        })
+        out.append(
+            {
+                "slug": m.group(1),
+                "title": _strip(m.group(2)),
+                "authors": _strip(m.group(3)),
+                "event": m.group(4).lower(),
+                "date": _strip(m.group(5)),
+                "changes": _strip(m.group(6)),
+            }
+        )
     return out
 
 
@@ -131,6 +136,7 @@ def verify_web_items(web_items, baseline, limit=120):
     """逐条核内容钉：抓 index.html 与 baseline 的 main sha 比对，剔除「列表说改了、
     实际与本地钉逐字节一致」的假阳性（2026-11-19 emotion-Christian-tradition 实证）。"""
     import hashlib
+
     idx = {e.get("slug"): e for e in baseline.get("entries", [])}
     out, same = [], []
     for it in web_items[:limit]:
@@ -171,22 +177,40 @@ def archinfo_drift(slugs, baseline, limit):
         b = base.get(slug)
         pending = ai.get("pending_change_type")
         if not b:
-            out.append({"slug": slug, "baseline_edition": None,
-                        "latest_edition": ai.get("latest_edition"),
-                        "change_type": ai.get("latest_change_type") or pending,
-                        "pending": bool(pending),
-                        "note": "不在 baseline"})
+            out.append(
+                {
+                    "slug": slug,
+                    "baseline_edition": None,
+                    "latest_edition": ai.get("latest_edition"),
+                    "change_type": ai.get("latest_change_type") or pending,
+                    "pending": bool(pending),
+                    "note": "不在 baseline",
+                }
+            )
             continue
         b_ed = (b.get("archinfo") or {}).get("latest_edition")
         cur = ai.get("latest_edition")
         if cur and b_ed != cur:
-            out.append({"slug": slug, "baseline_edition": b_ed, "latest_edition": cur,
-                        "change_type": ai.get("latest_change_type"), "pending": False})
+            out.append(
+                {
+                    "slug": slug,
+                    "baseline_edition": b_ed,
+                    "latest_edition": cur,
+                    "change_type": ai.get("latest_change_type"),
+                    "pending": False,
+                }
+            )
         elif b_ed and pending:
             # 基线有存档版、线上是冻结后修订（尚未归档）：版次前移的「进行中」信号
-            out.append({"slug": slug, "baseline_edition": b_ed,
-                        "latest_edition": "pending-archive",
-                        "change_type": pending, "pending": True})
+            out.append(
+                {
+                    "slug": slug,
+                    "baseline_edition": b_ed,
+                    "latest_edition": "pending-archive",
+                    "change_type": pending,
+                    "pending": True,
+                }
+            )
         elif b_ed is None and cur is None:
             # 基线也是「未归档」态：无可比的版次，交由 new.html 时点覆盖（不重复报）
             continue
@@ -202,25 +226,36 @@ def build_queue(web_items, arch_items):
         if key in seen:
             seen[key]["sources"].append(reason)
             return
-        rec = {"slug": slug, "action": action, "reason": reason,
-               "sources": [reason]}
+        rec = {"slug": slug, "action": action, "reason": reason, "sources": [reason]}
         rec.update(extra)
         seen[key] = rec
         q.append(rec)
 
     for it in web_items:
         if it["event"] == "new":
-            push(it["slug"], "retranslate", "web:new:%s" % it.get("when", it["date"]),
-                 title=it["title"], changes=it.get("changes", ""))
+            push(
+                it["slug"],
+                "retranslate",
+                "web:new:%s" % it.get("when", it["date"]),
+                title=it["title"],
+                changes=it.get("changes", ""),
+            )
         else:
-            push(it["slug"], "update", "web:revised:%s" % it.get("when", it["date"]),
-                 title=it["title"], changes=it.get("changes", ""))
+            push(
+                it["slug"],
+                "update",
+                "web:revised:%s" % it.get("when", it["date"]),
+                title=it["title"],
+                changes=it.get("changes", ""),
+            )
     for a in arch_items:
         if a.get("error"):
             continue
-        push(a["slug"], "update",
-             "archinfo:%s->%s" % (a.get("baseline_edition") or "—",
-                                  a.get("latest_edition") or "未归档"))
+        push(
+            a["slug"],
+            "update",
+            "archinfo:%s->%s" % (a.get("baseline_edition") or "—", a.get("latest_edition") or "未归档"),
+        )
     return q
 
 
@@ -240,8 +275,7 @@ def _human_source(key, val):
 def render_queue_md(doc):
     """队列 → Markdown 摘要（CI issue 正文用）。"""
     L = ["## 上游变更待办（new.html ＋ 版次核对）", ""]
-    L.append("- 数据源：%s" % "；".join(_human_source(k, v)
-                                      for k, v in doc.get("sources", {}).items()))
+    L.append("- 数据源：%s" % "；".join(_human_source(k, v) for k, v in doc.get("sources", {}).items()))
     q = doc.get("queue", [])
     L.append("- 窗口：近 %s 个月；队列 %d 条" % (doc.get("window_months"), len(q)))
     L.append("")
@@ -265,8 +299,9 @@ def main(argv=None):
     ap.add_argument("--only", nargs="*", default=None, help="限定 slug（archinfo 用）")
     ap.add_argument("--out", default="baseline/queue.json")
     ap.add_argument("--md", default=None, help="另写 Markdown 摘要（CI issue 正文用）")
-    ap.add_argument("--verify-web", action="store_true",
-                    help="抓 index.html 核内容钉，剔除 new.html 假阳性（列表标改、实际未变）")
+    ap.add_argument(
+        "--verify-web", action="store_true", help="抓 index.html 核内容钉，剔除 new.html 假阳性（列表标改、实际未变）"
+    )
     ap.add_argument("--no-write", action="store_true")
     ap.add_argument("--quiet", action="store_true")
     args = ap.parse_args(argv)
@@ -295,8 +330,7 @@ def main(argv=None):
     else:
         st, data = fetch.get(FEED_URL)
         feed_items = parse_feed(data.decode("utf-8", "replace")) if st == 200 else None
-        sources["feed"] = ("ok" if feed_items else
-                           "unavailable:%s" % (st if st != 200 else "not-a-feed"))
+        sources["feed"] = "ok" if feed_items else "unavailable:%s" % (st if st != 200 else "not-a-feed")
 
     baseline = load_json(repo_path("baseline", "entries.json"))
     web_items, synced_skipped = filter_synced(web_items, baseline)
@@ -310,13 +344,18 @@ def main(argv=None):
         arch_items = archinfo_drift(slugs, baseline, args.archinfo_max)
 
     queue = build_queue(web_items, arch_items)
-    doc = {"generated_at": utcnow_iso(), "window_months": args.months,
-           "sources": sources,
-           "from_web": web_items, "from_web_undated": len(undated),
-           "synced_skipped": synced_skipped, "verified_same": verified_same,
-           "from_rss": feed_items or [],
-           "from_archinfo": arch_items,
-           "queue": queue}
+    doc = {
+        "generated_at": utcnow_iso(),
+        "window_months": args.months,
+        "sources": sources,
+        "from_web": web_items,
+        "from_web_undated": len(undated),
+        "synced_skipped": synced_skipped,
+        "verified_same": verified_same,
+        "from_rss": feed_items or [],
+        "from_archinfo": arch_items,
+        "queue": queue,
+    }
     # --no-write 只抑制默认落盘（baseline/queue.json）；显式 --out 一律写（CI 写 runner 临时区）
     explicit_out = any(a == "--out" or a.startswith("--out=") for a in (argv or sys.argv[1:]))
     if not args.no_write or explicit_out:

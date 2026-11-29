@@ -5,13 +5,23 @@
 每条模型记录须有 provider、model、version、date、params、system_prompt、
 terminology_version、data_terms；id 唯一；date 为 YYYY-MM-DD。
 """
+
 import argparse
 import json
 import re
 import sys
 
-REQUIRED = ("id", "provider", "model", "version", "date", "params",
-            "system_prompt", "terminology_version", "data_terms")
+REQUIRED = (
+    "id",
+    "provider",
+    "model",
+    "version",
+    "date",
+    "params",
+    "system_prompt",
+    "terminology_version",
+    "data_terms",
+)
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 

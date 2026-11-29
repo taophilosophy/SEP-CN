@@ -4,16 +4,26 @@
 
 用法：python tools/check_t175.py [--dir specs/064-flow-spec-audit/results]
 """
+
 import argparse
 import json
 import os
 import sys
 
 SOURCES = ("rules/04", "rules/05", "specs/060", "specs/061", "specs/063", "standards.json")
-SLUGS = ("h/habermas", "l/logic-preference", "e/environmental-aesthetics",
-         "i/imprecise-probabilities", "a/action", "a/axiom-choice",
-         "n/newton-principia", "l/logic-dynamic", "j/japanese-aesthetics",
-         "k/kokugaku-school", "d/digital-art")
+SLUGS = (
+    "h/habermas",
+    "l/logic-preference",
+    "e/environmental-aesthetics",
+    "i/imprecise-probabilities",
+    "a/action",
+    "a/axiom-choice",
+    "n/newton-principia",
+    "l/logic-dynamic",
+    "j/japanese-aesthetics",
+    "k/kokugaku-school",
+    "d/digital-art",
+)
 G5_ITEMS = ("T170–T175", "11 件", "差异表")
 CLOSURE_ITEMS = ("不执行翻译", "不改任务状态", "不新增 T 号", "不整体勾选")
 
@@ -79,6 +89,7 @@ def run(directory):
     def read(name):
         with open(os.path.join(directory, name), encoding="utf-8") as f:
             return f.read()
+
     checks = {
         "rule_sync": validate_rule_sync(read("t175-rule-sync.md")),
         "pilot_plan": validate_pilot_plan(read("t175-pilot-plan.md")),

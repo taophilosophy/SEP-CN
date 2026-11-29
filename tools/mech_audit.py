@@ -21,6 +21,7 @@
 
 退出码: 0 完成；2 未给 slug 或路径参数错误。
 """
+
 import json
 import re
 import subprocess
@@ -35,8 +36,9 @@ PUNCT = re.compile(r"[\s—–\-−:：,，、。;；!！?？\u201c\u201d\u2018\
 
 
 def git(*args):
-    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True,
-                          encoding="utf-8", errors="replace").stdout
+    return subprocess.run(
+        ["git", *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace"
+    ).stdout
 
 
 def strip_punct(s):
@@ -110,11 +112,20 @@ def audit(slug, since="", marker=""):
             if not cat:
                 continue
             hits = [i + 1 for i, ln in enumerate(cur_lines) if new.strip() and new in ln]
-            spots.append({
-                "slug": slug, "commit": sha[:9], "date": date, "cat": cat, "why": why,
-                "old": old, "new": new, "path": path,
-                "cur_lineno": hits, "cur_line": cur_lines[hits[0] - 1] if hits else None,
-            })
+            spots.append(
+                {
+                    "slug": slug,
+                    "commit": sha[:9],
+                    "date": date,
+                    "cat": cat,
+                    "why": why,
+                    "old": old,
+                    "new": new,
+                    "path": path,
+                    "cur_lineno": hits,
+                    "cur_line": cur_lines[hits[0] - 1] if hits else None,
+                }
+            )
     return spots
 
 
@@ -156,8 +167,10 @@ def main(argv=None):
         row = {cat: c.get((slug, cat), 0) for cat in ("pure", "conn", "susp")}
         unlocated = sum(1 for s in spots if s["slug"] == slug and not s["cur_lineno"])
         print(f"{slug:28s} pure={row['pure']:3d} conn={row['conn']:3d} susp={row['susp']:3d} 未定位={unlocated}")
-    print(f"\n合计 pure={sum(1 for s in spots if s['cat'] == 'pure')} "
-          f"conn={sum(1 for s in spots if s['cat'] == 'conn')} susp={sum(1 for s in spots if s['cat'] == 'susp')}")
+    print(
+        f"\n合计 pure={sum(1 for s in spots if s['cat'] == 'pure')} "
+        f"conn={sum(1 for s in spots if s['cat'] == 'conn')} susp={sum(1 for s in spots if s['cat'] == 'susp')}"
+    )
     print(f"清单 → {out}")
     return 0
 

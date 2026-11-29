@@ -5,6 +5,7 @@
 输出: stdout JSON {slug, source, sha256_in, sha256_out, blocks}
 产物: en/<slug>.txt
 """
+
 import argparse
 import json
 import sys
@@ -24,18 +25,23 @@ def render_blocks(entry):
         t = b["type"]
         if t == "pubinfo":
             line = "[PUBINFO] First published %s; substantive revision %s" % (
-                b["first_published"], b["substantive_revision"] or "(same)")
+                b["first_published"],
+                b["substantive_revision"] or "(same)",
+            )
         elif t in ("h2", "h3", "h4"):
             text = b["text"]
             sec = b.get("section")
             if sec and text.startswith(sec + "."):
-                text = text[len(sec) + 1:].strip()
+                text = text[len(sec) + 1 :].strip()
             line = "[%s] %s%s" % (t.upper(), (sec + " ") if sec else "", text)
             if b.get("anchor"):
                 line += " <#%s>" % b["anchor"]
         elif t == "img":
             line = "[FIGURE] %s | src=%s | alt=%s" % (
-                b.get("figlabel", "(unlabelled)"), b.get("src", ""), b.get("alt", ""))
+                b.get("figlabel", "(unlabelled)"),
+                b.get("src", ""),
+                b.get("alt", ""),
+            )
         elif t in ("li", "dt", "dd"):
             line = "[%s] %s" % (t.upper(), b["text"])
         else:
@@ -64,9 +70,17 @@ def main(argv=None):
         out = args.to or repo_path("html", "%s.txt" % slug)
         write_text(out, text)
         sha_out = sha256_file(out)
-        results.append({"slug": slug, "source": "html/%s/index.html" % slug,
-                        "sha256_in": sha_in, "sha256_out": sha_out,
-                        "blocks": len(entry["blocks"]), "out": out, "at": utcnow_iso()})
+        results.append(
+            {
+                "slug": slug,
+                "source": "html/%s/index.html" % slug,
+                "sha256_in": sha_in,
+                "sha256_out": sha_out,
+                "blocks": len(entry["blocks"]),
+                "out": out,
+                "at": utcnow_iso(),
+            }
+        )
     print(json.dumps({"results": results}, ensure_ascii=False, indent=2))
     return 1 if any("error" in r for r in results) else 0
 

@@ -8,6 +8,7 @@
   C 低／内部：LLM＋light PE，只内部，不得出版；
   出版件只允许 full PE，禁 raw／light PE，Critical＝0。
 """
+
 import argparse
 import json
 import sys

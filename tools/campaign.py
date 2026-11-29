@@ -15,6 +15,7 @@ claimed_by/at/note），计数从仓库实时推导——账本与事实零漂�
   campaign.py next [--phase P]            # 建议下一批次（未完成且未认领）
 退出码: 0 成功；2 用法错误。
 """
+
 import argparse
 import io
 import json
@@ -95,8 +96,7 @@ def cmd_init():
     added = 0
     for b in BATCHES:
         if b not in d["batches"]:
-            d["batches"][b] = {"phase": "pending", "claimed_by": None,
-                               "claimed_at": None, "note": ""}
+            d["batches"][b] = {"phase": "pending", "claimed_by": None, "claimed_at": None, "note": ""}
             added += 1
     save_ledger(d)
     print(json.dumps({"batches": len(d["batches"]), "added": added}, ensure_ascii=False))
@@ -108,16 +108,29 @@ def cmd_status(args):
     keys = [args.batch] if args.batch else [b for b in BATCHES if b in d["batches"]] or BATCHES
     total = sum(batch_counts(b)["total"] for b in keys)
     done = sum(batch_counts(b)["done"] for b in keys)
-    print("%-4s %-9s %-7s %-6s %-6s %-8s %-14s %s" %
-          ("批次", "phase", "总词条", "基线", "镜像", "done", "认领者", "认领时间"))
+    print(
+        "%-4s %-9s %-7s %-6s %-6s %-8s %-14s %s"
+        % ("批次", "phase", "总词条", "基线", "镜像", "done", "认领者", "认领时间")
+    )
     for b in keys:
         meta = d["batches"].get(b, {})
         c = batch_counts(b)
-        print("%-4s %-9s %-7d %-6d %-6d %-8d %-14s %s" %
-              (b, meta.get("phase", "pending"), c["total"], c["baseline"],
-               c["yuanwen"], c["done"], meta.get("claimed_by") or "-", meta.get("claimed_at") or "-"))
-    print("\n全局：批次 %d | 词条 %d | done %d（%.1f%%）" %
-          (len(keys), total, done, 100.0 * done / total if total else 0))
+        print(
+            "%-4s %-9s %-7d %-6d %-6d %-8d %-14s %s"
+            % (
+                b,
+                meta.get("phase", "pending"),
+                c["total"],
+                c["baseline"],
+                c["yuanwen"],
+                c["done"],
+                meta.get("claimed_by") or "-",
+                meta.get("claimed_at") or "-",
+            )
+        )
+    print(
+        "\n全局：批次 %d | 词条 %d | done %d（%.1f%%）" % (len(keys), total, done, 100.0 * done / total if total else 0)
+    )
     return 0
 
 
@@ -126,24 +139,29 @@ def cmd_claim(args):
         print(json.dumps({"error": "批次必须是 1 或 a–z"}))
         return 2
     d = load_ledger()
-    meta = d["batches"].setdefault(args.batch, {"phase": "pending", "claimed_by": None,
-                                                "claimed_at": None, "note": ""})
+    meta = d["batches"].setdefault(args.batch, {"phase": "pending", "claimed_by": None, "claimed_at": None, "note": ""})
     if meta.get("claimed_by") and not args.force:
         age = None
         try:
-            age = datetime.now(timezone.utc) - datetime.fromisoformat(
-                meta["claimed_at"].replace("Z", "+00:00"))
+            age = datetime.now(timezone.utc) - datetime.fromisoformat(meta["claimed_at"].replace("Z", "+00:00"))
         except ValueError:
             pass
         if age is None or age < timedelta(days=STALE_DAYS):
-            print(json.dumps({"error": "批次已认领 by %s（%s）；抢占用 --force" %
-                                       (meta["claimed_by"], meta.get("claimed_at"))}))
+            print(
+                json.dumps(
+                    {"error": "批次已认领 by %s（%s）；抢占用 --force" % (meta["claimed_by"], meta.get("claimed_at"))}
+                )
+            )
             return 1
     meta["claimed_by"] = args.session or "anonymous"
     meta["claimed_at"] = now_iso()
     save_ledger(d)
-    print(json.dumps({"claimed": args.batch, "session": meta["claimed_by"],
-                      "next_phase": meta.get("phase", "pending")}, ensure_ascii=False))
+    print(
+        json.dumps(
+            {"claimed": args.batch, "session": meta["claimed_by"], "next_phase": meta.get("phase", "pending")},
+            ensure_ascii=False,
+        )
+    )
     return 0
 
 
@@ -165,8 +183,7 @@ def cmd_advance(args):
         print(json.dumps({"error": "phase 必须是 %s" % "/".join(PHASES)}))
         return 2
     d = load_ledger()
-    meta = d["batches"].setdefault(args.batch, {"phase": "pending", "claimed_by": None,
-                                                "claimed_at": None, "note": ""})
+    meta = d["batches"].setdefault(args.batch, {"phase": "pending", "claimed_by": None, "claimed_at": None, "note": ""})
     cur = PHASES.index(meta.get("phase", "pending"))
     if PHASES.index(args.phase) < cur:
         print(json.dumps({"error": "阶段只能前进：当前 %s" % meta["phase"]}))
@@ -175,8 +192,7 @@ def cmd_advance(args):
     meta["note"] = args.note or meta.get("note", "")
     meta["advanced_at"] = now_iso()
     save_ledger(d)
-    print(json.dumps({"batch": args.batch, "phase": args.phase, "note": meta["note"]},
-                     ensure_ascii=False))
+    print(json.dumps({"batch": args.batch, "phase": args.phase, "note": meta["note"]}, ensure_ascii=False))
     return 0
 
 
@@ -194,9 +210,17 @@ def cmd_next(args):
             continue  # 已完成
         if want and PHASES.index(meta.get("phase", "pending")) != PHASES.index(want):
             continue
-        print(json.dumps({"batch": b, "phase": meta.get("phase", "pending"),
-                          "counts": c, "tool": "见 specs/005/parallel-design.md 阶段-工具表"},
-                         ensure_ascii=False))
+        print(
+            json.dumps(
+                {
+                    "batch": b,
+                    "phase": meta.get("phase", "pending"),
+                    "counts": c,
+                    "tool": "见 specs/005/parallel-design.md 阶段-工具表",
+                },
+                ensure_ascii=False,
+            )
+        )
         return 0
     print(json.dumps({"note": "无可建议批次（全部完成或已认领）"}))
     return 0
@@ -248,8 +272,7 @@ def main(argv=None):
         if not args.batch:
             print(json.dumps({"error": "用法: claim <batch> [--session ID]"}))
             return 2
-        return cmd_claim(type("A", (), {"batch": args.batch, "session": args.session,
-                                        "force": args.force})())
+        return cmd_claim(type("A", (), {"batch": args.batch, "session": args.session, "force": args.force})())
     if cmd == "release":
         if not args.batch:
             print(json.dumps({"error": "用法: release <batch>"}))
@@ -259,8 +282,7 @@ def main(argv=None):
         if not args.batch or not args.phase:
             print(json.dumps({"error": "用法: advance <batch> <phase> [--note N]"}))
             return 2
-        return cmd_advance(type("A", (), {"batch": args.batch, "phase": args.phase,
-                                          "note": args.note})())
+        return cmd_advance(type("A", (), {"batch": args.batch, "phase": args.phase, "note": args.note})())
     if cmd == "slugs":
         if not args.batch:
             print(json.dumps({"error": "用法: slugs <batch>"}))

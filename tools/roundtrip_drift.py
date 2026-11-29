@@ -22,6 +22,7 @@ r"""EN 互转漂移对比（en-roundtrip.yml 调用；specs/053 B3 系列运营�
                      [--page P --page-baseline PB]
                      [--json OUT] [--md OUT] [--quiet]
 """
+
 import argparse
 import io
 import json
@@ -69,8 +70,7 @@ def main(argv=None):
     ap.add_argument("--divergence", help="divergence.py verify 的 JSON 输出")
     ap.add_argument("--fidelity", default="", help="check_yuanwen_fidelity 退出码")
     ap.add_argument("--page", help="本轮 B3.2 page-scan JSON（judge 模式输出）")
-    ap.add_argument("--page-baseline", dest="page_baseline",
-                    help="B3.2 page-scan 基线 JSON")
+    ap.add_argument("--page-baseline", dest="page_baseline", help="B3.2 page-scan 基线 JSON")
     ap.add_argument("--json", help="报告 JSON 输出路径")
     ap.add_argument("--md", help="报告 Markdown 输出路径")
     ap.add_argument("--quiet", action="store_true")
@@ -83,10 +83,8 @@ def main(argv=None):
     fresh = scan_map(_load(args.fresh))
     base = scan_map(_load(args.baseline))
 
-    newly_failing = sorted(s for s, v in fresh.items()
-                           if v is False and base.get(s) is True)
-    newly_passing = sorted(s for s, v in fresh.items()
-                           if v is True and base.get(s) is False)
+    newly_failing = sorted(s for s, v in fresh.items() if v is False and base.get(s) is True)
+    newly_passing = sorted(s for s, v in fresh.items() if v is True and base.get(s) is False)
     added = sorted(set(fresh) - set(base))
     removed = sorted(set(base) - set(fresh))
 
@@ -108,19 +106,23 @@ def main(argv=None):
     page_regressed, page_improved = [], []
     page_added, page_removed = [], []
     if page_fresh is not None and page_base is not None:
-        page_regressed = sorted(
-            s for s, v in page_base.items()
-            if v not in PAGE_BAD and page_fresh.get(s) in PAGE_BAD)
-        page_improved = sorted(
-            s for s, v in page_fresh.items()
-            if v not in PAGE_BAD and page_base.get(s) in PAGE_BAD)
+        page_regressed = sorted(s for s, v in page_base.items() if v not in PAGE_BAD and page_fresh.get(s) in PAGE_BAD)
+        page_improved = sorted(s for s, v in page_fresh.items() if v not in PAGE_BAD and page_base.get(s) in PAGE_BAD)
         page_added = sorted(set(page_fresh) - set(page_base))
         page_removed = sorted(set(page_base) - set(page_fresh))
 
-    changed = bool(div_failures or i2_failed or newly_failing
-                   or newly_passing or added or removed
-                   or page_regressed or page_improved
-                   or page_added or page_removed)
+    changed = bool(
+        div_failures
+        or i2_failed
+        or newly_failing
+        or newly_passing
+        or added
+        or removed
+        or page_regressed
+        or page_improved
+        or page_added
+        or page_removed
+    )
 
     n_ok = sum(1 for v in fresh.values() if v is True)
     n_fail = sum(1 for v in fresh.values() if v is False)
@@ -134,8 +136,7 @@ def main(argv=None):
         "en_pin_drift": len(div_failures),
         "i2_failed": i2_failed,
         "assembly": {"ok": n_ok, "fail": n_fail, "skipped": n_skip},
-        "page": {"rule_pool": p_good, "bad": p_bad}
-        if page_fresh is not None else None,
+        "page": {"rule_pool": p_good, "bad": p_bad} if page_fresh is not None else None,
         "newly_failing": newly_failing,
         "newly_passing": newly_passing,
         "added_slugs": added,
@@ -168,29 +169,30 @@ def main(argv=None):
     md.append("| ---- | ---- |")
     md.append("| 变动 | **%s** |" % ("有" if changed else "无"))
     md.append("| ① en 钉漂移 | %d 件 |" % len(div_failures))
-    md.append("| ② I2 重放（md≡convert(en)） | %s |"
-              % ("红灯" if i2_failed else "全绿"))
+    md.append("| ② I2 重放（md≡convert(en)） | %s |" % ("红灯" if i2_failed else "全绿"))
     md.append("| ③ 装配转差（基线 ok→今 fail） | %d 件 |" % len(newly_failing))
     md.append("| ④ 装配转好（基线 fail→今 ok） | %d 件 |" % len(newly_passing))
     md.append("| ⑤ 词条增删 | +%d / −%d |" % (len(added), len(removed)))
     md.append("| 装配面 | ok %d／fail %d／skip %d |" % (n_ok, n_fail, n_skip))
     if page_fresh is not None:
-        md.append("| ⑥⑦ B3.2 页面判定 | rule+pool %d／gap+stale %d；转差 %d／转好 %d |"
-                  % (p_good, p_bad, len(page_regressed), len(page_improved)))
-        md.append("| ⑧ B3.2 词条增删 | +%d / −%d |"
-                  % (len(page_added), len(page_removed)))
+        md.append(
+            "| ⑥⑦ B3.2 页面判定 | rule+pool %d／gap+stale %d；转差 %d／转好 %d |"
+            % (p_good, p_bad, len(page_regressed), len(page_improved))
+        )
+        md.append("| ⑧ B3.2 词条增删 | +%d / −%d |" % (len(page_added), len(page_removed)))
     md.append("")
     if div_failures:
         md.append("### ① en 钉漂移")
         md.append("")
-        md.append(_lst(div_failures,
-                       lambda x: x.get("path") or x.get("reason") or str(x)))
+        md.append(_lst(div_failures, lambda x: x.get("path") or x.get("reason") or str(x)))
         md.append("")
     if i2_failed:
         md.append("### ② I2 红灯")
         md.append("")
-        md.append("`check_yuanwen_fidelity --gate` 非 0——md 与 convert(en) 不一致；"
-                  "先跑 `python tools/check_yuanwen_fidelity.py` 看逐件明细。")
+        md.append(
+            "`check_yuanwen_fidelity --gate` 非 0——md 与 convert(en) 不一致；"
+            "先跑 `python tools/check_yuanwen_fidelity.py` 看逐件明细。"
+        )
         md.append("")
     if newly_failing:
         md.append("### ③ 新残差（装配转差）")
@@ -211,8 +213,7 @@ def main(argv=None):
         if removed:
             md.append("缺失：\n\n" + _lst(removed))
             md.append("")
-    if page_fresh is not None and (page_regressed or page_improved
-                                   or page_added or page_removed):
+    if page_fresh is not None and (page_regressed or page_improved or page_added or page_removed):
         md.append("### ⑥⑦⑧ B3.2 页面判定变动")
         md.append("")
         if page_regressed:
@@ -227,12 +228,14 @@ def main(argv=None):
             if page_removed:
                 md.append("缺失：" + ", ".join("`%s`" % s for s in page_removed))
             md.append("")
-    md.append("**落地方向**：③ 新残差 → 人审定四出口（勘误／补丁／转换器／例外登记）；"
-              "④ 转好 → 重跑 `python specs/053-en-template-audit/bin/reassemble.py --all "
-              "--out specs/053-en-template-audit/results/assembly-scan-all.json` 并提交基线；"
-              "⑥ 转差 → 重跑 `page_assemble.py --all --build` 复核池面，人审缺口族；"
-              "⑦ 转好 → 重跑 B3.2 判定并提交 page-scan-all 基线；"
-              "① → 走 update 任务（specs/001）；② → 查 yuanwen 是否被手改。")
+    md.append(
+        "**落地方向**：③ 新残差 → 人审定四出口（勘误／补丁／转换器／例外登记）；"
+        "④ 转好 → 重跑 `python specs/053-en-template-audit/bin/reassemble.py --all "
+        "--out specs/053-en-template-audit/results/assembly-scan-all.json` 并提交基线；"
+        "⑥ 转差 → 重跑 `page_assemble.py --all --build` 复核池面，人审缺口族；"
+        "⑦ 转好 → 重跑 B3.2 判定并提交 page-scan-all 基线；"
+        "① → 走 update 任务（specs/001）；② → 查 yuanwen 是否被手改。"
+    )
 
     md_text = "\n".join(md) + "\n"
     if args.md:

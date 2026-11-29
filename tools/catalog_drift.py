@@ -14,6 +14,7 @@
   python tools/catalog_drift.py --latest --assembly            # 取 en/_catalog 最新快照
 退出码: 0 无漂移；1 有漂移（结果仍写盘）；2 用法/输入错误。
 """
+
 import argparse
 import io
 import json
@@ -80,8 +81,7 @@ def drift_report(upstream_full, baseline, summary_slugs, mulu_slugs, suspended=N
         if (a.get("title") or "") != (b.get("title") or ""):
             renamed.append({"slug": slug, "old": a.get("title"), "new": b.get("title")})
         if (a.get("authors") or "") != (b.get("authors") or ""):
-            authors_changed.append({"slug": slug,
-                                    "old": a.get("authors"), "new": b.get("authors")})
+            authors_changed.append({"slug": slug, "old": a.get("authors"), "new": b.get("authors")})
 
     up_alias = [r["slug"] for r in upstream_full["alias_rows"]]
     base_alias = [r["slug"] for r in baseline.get("alias_rows", [])]
@@ -96,9 +96,11 @@ def drift_report(upstream_full, baseline, summary_slugs, mulu_slugs, suspended=N
 
     rep = {
         "generated_at": utcnow_iso(),
-        "upstream": {"items": len(up_items),
-                     "alias_rows": len(upstream_full["alias_rows"]),
-                     "cluster_mothers": len(upstream_full["cluster_mothers"])},
+        "upstream": {
+            "items": len(up_items),
+            "alias_rows": len(upstream_full["alias_rows"]),
+            "cluster_mothers": len(upstream_full["cluster_mothers"]),
+        },
         "catalog": {
             "added": added,
             "removed": removed,
@@ -116,10 +118,18 @@ def drift_report(upstream_full, baseline, summary_slugs, mulu_slugs, suspended=N
         "suspended": sorted(suspended),
         "assembly": None,
     }
-    rep["changed"] = bool(added or removed or renamed or authors_changed
-                          or alias_added or alias_removed
-                          or up_missing_summary or summary_only
-                          or up_missing_mulu or mulu_only)
+    rep["changed"] = bool(
+        added
+        or removed
+        or renamed
+        or authors_changed
+        or alias_added
+        or alias_removed
+        or up_missing_summary
+        or summary_only
+        or up_missing_mulu
+        or mulu_only
+    )
     return rep
 
 
@@ -128,6 +138,7 @@ def assembly_check(snap_path):
     from contextlib import redirect_stdout
     from tools import rebuild_catalog as R
     import tempfile
+
     tmp = tempfile.mkdtemp(prefix="catalog-assembly-")
     skel = os.path.join(tmp, "skeleton.json")
     resid = os.path.join(tmp, "residual.json")
@@ -147,11 +158,13 @@ def assembly_check(snap_path):
             count = load_json(resid).get("count")
         except (OSError, ValueError):
             pass
-        return {"ok": bool(res.get("equal")),
-                "residual_count": count,
-                "sha_rebuilt": res.get("sha_rebuilt"),
-                "sha_snapshot": res.get("sha_snapshot"),
-                "error": res.get("error")}
+        return {
+            "ok": bool(res.get("equal")),
+            "residual_count": count,
+            "sha_rebuilt": res.get("sha_rebuilt"),
+            "sha_snapshot": res.get("sha_snapshot"),
+            "error": res.get("error"),
+        }
     finally:
         for p in (skel, resid, acc):
             if os.path.exists(p):
@@ -168,8 +181,7 @@ def render_md(rep):
     L.append("")
     L.append("- 生成时间：%s" % rep["generated_at"])
     L.append("- 上游快照：%s" % rep.get("snapshot", "—"))
-    L.append("- 上游统计：主条目 %(items)d／别名行 %(alias_rows)d／簇母行 %(cluster_mothers)d"
-             % rep["upstream"])
+    L.append("- 上游统计：主条目 %(items)d／别名行 %(alias_rows)d／簇母行 %(cluster_mothers)d" % rep["upstream"])
     L.append("")
     c = rep["catalog"]
     loc = rep["local"]
@@ -244,8 +256,7 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     if args.latest and not args.fetched:
-        snaps = sorted(n for n in os.listdir(repo_path("html", "_catalog"))
-                       if n.endswith("-contents.html"))
+        snaps = sorted(n for n in os.listdir(repo_path("html", "_catalog")) if n.endswith("-contents.html"))
         if not snaps:
             print(json.dumps({"error": "html/_catalog 无快照"}, ensure_ascii=False))
             return 2

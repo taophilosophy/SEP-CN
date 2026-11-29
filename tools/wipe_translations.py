@@ -22,6 +22,7 @@
   python tools/wipe_translations.py --limit 3 --apply   # 小样本试金石
 退出码: 0 完成；1 有不可置空项（无 H1 等），见报告。
 """
+
 import argparse
 import json
 import os
@@ -40,8 +41,10 @@ from tools import task_ops  # noqa: E402
 from tools.common import read_text, write_text  # noqa: E402
 
 ACTOR = "wipe-2026-11-25"
-REASON = ("全库置空重译（用户 2026-11-25 裁定）：既有中文译文全部置空仅留 H1、"
-          "全部进度归零；逐字依据见本会话指令与 qian-yan 日志同日条目")
+REASON = (
+    "全库置空重译（用户 2026-11-25 裁定）：既有中文译文全部置空仅留 H1、"
+    "全部进度归零；逐字依据见本会话指令与 qian-yan 日志同日条目"
+)
 REPORT = os.path.join(ROOT, "specs", "060-six-axis-quality-gates", "results", "wipe-2026-11-25.json")
 
 ENTRY_RE = re.compile(r"\]\((?:\./)?([a-z0-9]+/[a-z0-9-]+)\.md\)")
@@ -69,8 +72,7 @@ def iter_tasks():
                     t = json.load(f)
             except (OSError, ValueError):
                 continue
-            if isinstance(t, dict) and t.get("slug") \
-                    and str(t.get("kind") or "") == "retranslate":
+            if isinstance(t, dict) and t.get("slug") and str(t.get("kind") or "") == "retranslate":
                 yield t["slug"]
 
 
@@ -122,10 +124,15 @@ def reset_task(slug, dry=False):
         zh = t.get("zh_doc")
         st = truncate_h1(zh)[0] if zh else "missing"
         t["state"] = "cleared"
-        t["steps"].append({"step": "clear", "status": "ok", "actor": ACTOR,
-                           "at": task_ops.utcnow_iso(),
-                           "evidence": "全库置空（强制）：clear gate 未过——%s；%s"
-                                       % (str(exc)[:300], REASON)})
+        t["steps"].append(
+            {
+                "step": "clear",
+                "status": "ok",
+                "actor": ACTOR,
+                "at": task_ops.utcnow_iso(),
+                "evidence": "全库置空（强制）：clear gate 未过——%s；%s" % (str(exc)[:300], REASON),
+            }
+        )
         task_ops.save_task(t)
         return "forced-clear（gate 未过，%s）%s" % (st, "+" + note if note else "")
 
@@ -139,7 +146,7 @@ def main(argv=None):
     docs = summary_docs()
     slugs = sorted(iter_tasks())
     if args.limit:
-        docs, slugs = docs[:args.limit], slugs[:args.limit]
+        docs, slugs = docs[: args.limit], slugs[: args.limit]
 
     doc_stats, task_stats = {}, {}
     detail = []
@@ -166,9 +173,19 @@ def main(argv=None):
     if args.apply:
         os.makedirs(os.path.dirname(REPORT), exist_ok=True)
         with open(REPORT, "w", encoding="utf-8", newline="\n") as f:
-            json.dump({"schema": "wipe/v1", "actor": ACTOR, "reason": REASON,
-                       "docs": doc_stats, "tasks": task_stats, "detail": detail},
-                      f, ensure_ascii=False, indent=1)
+            json.dump(
+                {
+                    "schema": "wipe/v1",
+                    "actor": ACTOR,
+                    "reason": REASON,
+                    "docs": doc_stats,
+                    "tasks": task_stats,
+                    "detail": detail,
+                },
+                f,
+                ensure_ascii=False,
+                indent=1,
+            )
         print("报告：%s" % os.path.relpath(REPORT, ROOT))
     else:
         print("干跑：未写任何文件（--apply 执行）")

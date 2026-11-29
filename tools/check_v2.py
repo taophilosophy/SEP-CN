@@ -4,6 +4,7 @@
 
 依次运行 T172–T175 的六个校验器；任一失败即退出 1。
 """
+
 import os
 import subprocess
 import sys
@@ -23,8 +24,7 @@ def run(commands=COMMANDS):
     failures = []
     for cmd in commands:
         path = os.path.join(ROOT, cmd[0])
-        r = subprocess.run([sys.executable, path] + list(cmd[1:]), cwd=ROOT,
-                           capture_output=True, text=True)
+        r = subprocess.run([sys.executable, path] + list(cmd[1:]), cwd=ROOT, capture_output=True, text=True)
         if r.returncode != 0:
             out = (r.stdout or "") + (r.stderr or "")
             failures.append("%s -> %s" % (" ".join(cmd), out.strip()[-600:]))

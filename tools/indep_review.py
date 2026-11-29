@@ -19,6 +19,7 @@
 
 退出码: 0 扫描完成（告警级，不作门禁）；2 用法错误。
 """
+
 import io
 import json
 import os
@@ -30,22 +31,29 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from tools import check_pairs, check_style  # noqa: E402
 from tools.common import read_text  # noqa: E402
 
-BIB_CANON = re.compile(r'^##\s*参考文献\s*$', re.M)
-BIB_OLD = re.compile(r'^#{2,3}\s*(?:References（引用注释）|References|Bibliography)\s*$', re.M)
-PUBINFO_LINE = re.compile(r'^>?\s*\*[^*\n]+\*\s*$')
-PUBINFO_CANON = re.compile(r'^>?\s*\*首次发表于\s*\d{4}\s*年.*\*\s*$')
-CJK = re.compile(r'[\u4e00-\u9fff]')
-BIBSUB_ZH = re.compile(r'^#{3,4}\s*(?:主要文献|次要文献|主要来源|次要来源|一手文献|二手文献)',
-                       re.M)
-BIBSUB_EN = re.compile(r'<h3[^>]*>\s*(?:Primary|Secondary)\s+Sources?', re.I)
+BIB_CANON = re.compile(r"^##\s*参考文献\s*$", re.M)
+BIB_OLD = re.compile(r"^#{2,3}\s*(?:References（引用注释）|References|Bibliography)\s*$", re.M)
+PUBINFO_LINE = re.compile(r"^>?\s*\*[^*\n]+\*\s*$")
+PUBINFO_CANON = re.compile(r"^>?\s*\*首次发表于\s*\d{4}\s*年.*\*\s*$")
+CJK = re.compile(r"[\u4e00-\u9fff]")
+BIBSUB_ZH = re.compile(r"^#{3,4}\s*(?:主要文献|次要文献|主要来源|次要来源|一手文献|二手文献)", re.M)
+BIBSUB_EN = re.compile(r"<h3[^>]*>\s*(?:Primary|Secondary)\s+Sources?", re.I)
 
-CLASSES = ("bib-heading-form", "pubinfo-form", "bib-subsection",
-           "style", "quote-adjacent", "pairs")
+CLASSES = ("bib-heading-form", "pubinfo-form", "bib-subsection", "style", "quote-adjacent", "pairs")
 
 # 已完整翻译的状态（存根与未动工件不属独立审校范围，ADR-0047）；旧名经 naming.json 归一
-TRANSLATED = {"tr-02_checked", "tr-03_checked", "tr-04_checked", "rv-01_checked",
-              "rv-02_checked", "rv-09_checked", "sg-01_checked", "sg-02_checked",
-              "sg-03_checked", "done"}
+TRANSLATED = {
+    "tr-02_checked",
+    "tr-03_checked",
+    "tr-04_checked",
+    "rv-01_checked",
+    "rv-02_checked",
+    "rv-09_checked",
+    "sg-01_checked",
+    "sg-02_checked",
+    "sg-03_checked",
+    "done",
+}
 
 
 def task_state(path):
@@ -93,8 +101,13 @@ def _en(path):
 def scan_bib_heading(path, text, en):
     hits = []
     for m in BIB_OLD.finditer(text):
-        hits.append({"path": path, "line": text[:m.start()].count("\n") + 1,
-                     "detail": "旧形态节名 %r（应为 `## 参考文献`）" % m.group(0).strip()})
+        hits.append(
+            {
+                "path": path,
+                "line": text[: m.start()].count("\n") + 1,
+                "detail": "旧形态节名 %r（应为 `## 参考文献`）" % m.group(0).strip(),
+            }
+        )
     if not BIB_CANON.search(text) and not BIB_OLD.search(text) and en and "References" in en:
         hits.append({"path": path, "line": 0, "detail": "缺 `## 参考文献` 节"})
     return hits
@@ -108,19 +121,22 @@ def scan_pubinfo(path, text, en):
         if "首次发表于" not in ln or not PUBINFO_CANON.match(ln.rstrip()):
             if "首次发表于" in ln and (PUBINFO_LINE.match(ln) or ln.lstrip()[:1] in "*>"):
                 if not PUBINFO_CANON.match(ln.rstrip()):
-                    hits.append({"path": path, "line": i,
-                                 "detail": "出版信息行非正典形（应 `*首次发表于 YYYY 年 M 月 D 日…*`）：%s"
-                                           % ln.strip()[:50]})
+                    hits.append(
+                        {
+                            "path": path,
+                            "line": i,
+                            "detail": "出版信息行非正典形（应 `*首次发表于 YYYY 年 M 月 D 日…*`）：%s"
+                            % ln.strip()[:50],
+                        }
+                    )
             continue
         found = True
     if en:
         en_has = re.search(r"First published", en) is not None
         if en_has and not found:
-            hits.append({"path": path, "line": 0,
-                         "detail": "en 源有 First published 而 zh 缺出版信息行"})
+            hits.append({"path": path, "line": 0, "detail": "en 源有 First published 而 zh 缺出版信息行"})
         if not en_has and found:
-            hits.append({"path": path, "line": 0,
-                         "detail": "en 源无 First published 而 zh 有出版信息行"})
+            hits.append({"path": path, "line": 0, "detail": "en 源无 First published 而 zh 有出版信息行"})
     return hits
 
 
@@ -129,8 +145,7 @@ def scan_bib_subsection(path, text, en):
         return []
     if BIBSUB_ZH.search(text):
         return []
-    return [{"path": path, "line": 0,
-             "detail": "en 源书目含 Primary/Secondary Sources 分类，zh 未保留分类子标题"}]
+    return [{"path": path, "line": 0, "detail": "en 源书目含 Primary/Secondary Sources 分类，zh 未保留分类子标题"}]
 
 
 def scan_style(path, text, en):
@@ -151,8 +166,7 @@ SCANNERS = {
     "bib-heading-form": scan_bib_heading,
     "pubinfo-form": scan_pubinfo,
     "bib-subsection": scan_bib_subsection,
-    "style": lambda p, t, e: [i for i in scan_style(p, t, e)
-                              if i.get("rule") != "quote-spacing"],
+    "style": lambda p, t, e: [i for i in scan_style(p, t, e) if i.get("rule") != "quote-spacing"],
     "quote-adjacent": scan_quote,
     "pairs": scan_pairs,
 }
@@ -165,8 +179,7 @@ def main(argv):
     while i < len(argv):
         a = argv[i]
         if a == "--classes":
-            print(json.dumps({k: (SCANNERS[k].__doc__ or "").strip() for k in CLASSES},
-                             ensure_ascii=False, indent=1))
+            print(json.dumps({k: (SCANNERS[k].__doc__ or "").strip() for k in CLASSES}, ensure_ascii=False, indent=1))
             return 0
         if a == "--letter":
             letters.add(argv[i + 1].upper())
@@ -182,8 +195,7 @@ def main(argv):
     classes = want or list(CLASSES)
     bad = [c for c in classes if c not in CLASSES]
     if bad:
-        print(json.dumps({"error": "未知类别 %s；可用 %s" % (bad, list(CLASSES))},
-                         ensure_ascii=False))
+        print(json.dumps({"error": "未知类别 %s；可用 %s" % (bad, list(CLASSES))}, ensure_ascii=False))
         return 2
     result = {c: [] for c in classes}
     nfiles = 0
@@ -204,11 +216,20 @@ def main(argv):
                 result[c].append({"path": p, "line": 0, "detail": "扫描异常：%r" % (exc,)})
     counts = {c: len(v) for c, v in result.items()}
     counts["_files"] = nfiles
-    print(json.dumps({"scope": sorted(letters) or "全库",
-                      "state_filter": "all" if all_files else sorted(TRANSLATED),
-                      "files": nfiles, "skipped_not_translated": skipped,
-                      "counts": counts, "classes": result},
-                     ensure_ascii=False, indent=1))
+    print(
+        json.dumps(
+            {
+                "scope": sorted(letters) or "全库",
+                "state_filter": "all" if all_files else sorted(TRANSLATED),
+                "files": nfiles,
+                "skipped_not_translated": skipped,
+                "counts": counts,
+                "classes": result,
+            },
+            ensure_ascii=False,
+            indent=1,
+        )
+    )
     return 0
 
 

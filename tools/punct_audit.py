@@ -15,6 +15,7 @@
 --gate：P-8/P-9/P-11/P-13/P-15/P-18/P-20 命中未处置即失败。
 退出码: 0 通过/仅报告；1 --gate 未通过；2 用法错误。
 """
+
 import argparse
 import json
 import os
@@ -44,9 +45,15 @@ def _load_rules():
 _load_rules()
 HAN = r"\u4e00-\u9fff"
 
-PAIRS = [("（", "）", "P-9"), ("【", "】", "P-9"), ("《", "》", "P-15"),
-         ("〈", "〉", "P-15"), ("〔", "〕", "P-9"), ("“", "”", "P-8"),
-         ("‘", "’", "P-8")]
+PAIRS = [
+    ("（", "）", "P-9"),
+    ("【", "】", "P-9"),
+    ("《", "》", "P-15"),
+    ("〈", "〉", "P-15"),
+    ("〔", "〕", "P-9"),
+    ("“", "”", "P-8"),
+    ("‘", "’", "P-8"),
+]
 DATE = re.compile(r"\b\d{4}-\d{2}-\d{2}\b")
 RANGE_ASCII = re.compile(r"(?<![\w-])(\d+(?:[.,]\d+)?)-(\d+(?:[.,]\d+)?)(?![\w-])")
 RANGE_ENDASH = re.compile(r"(?<![\w–])(\d+(?:[.,]\d+)?)–(\d+(?:[.,]\d+)?)")
@@ -66,9 +73,15 @@ def scan_text(text, slug):
     issues = []
 
     def add(rule, pos, detail):
-        issues.append({"rule": rule, "clause": CLAUSES.get(rule, ""),
-                       "line": line_of(text, pos),
-                       "detail": detail, "verdict": "pending"})
+        issues.append(
+            {
+                "rule": rule,
+                "clause": CLAUSES.get(rule, ""),
+                "line": line_of(text, pos),
+                "detail": detail,
+                "verdict": "pending",
+            }
+        )
 
     for i, ch in enumerate(masked):
         if ch in "\u300c\u300d\u300e\u300f":
@@ -87,9 +100,12 @@ def scan_text(text, slug):
                 stack.append(i)
             elif ch == right:
                 # 拉丁词内撇号（d’appui）不是单引号对
-                if ch == "’" and 0 < i < len(masked) - 1 \
-                        and re.match(r"[A-Za-z]", masked[i - 1]) \
-                        and re.match(r"[A-Za-z]", masked[i + 1]):
+                if (
+                    ch == "’"
+                    and 0 < i < len(masked) - 1
+                    and re.match(r"[A-Za-z]", masked[i - 1])
+                    and re.match(r"[A-Za-z]", masked[i + 1])
+                ):
                     continue
                 if stack:
                     stack.pop()
@@ -119,10 +135,14 @@ def scan_text(text, slug):
     # 冒号套用（按句）
     for line_no, base, sent in ax.sentences(text):
         if sent.count("：") >= 2:
-            issues.append({"rule": "P-7", "line": line_no,
-                           "detail": "单句冒号套用 %d 处：%s" % (sent.count("："),
-                                                        ax.snippet(sent, 60)),
-                           "verdict": "pending"})
+            issues.append(
+                {
+                    "rule": "P-7",
+                    "line": line_no,
+                    "detail": "单句冒号套用 %d 处：%s" % (sent.count("："), ax.snippet(sent, 60)),
+                    "verdict": "pending",
+                }
+            )
     # 书名号套用
     for m in re.finditer(r"《[^》]{0,80}《", masked):
         add("P-15", m.start(), "书名号套用内层应改用单书名号〈〉")
@@ -145,8 +165,7 @@ def merge(slug, fresh):
     if os.path.exists(report_path(slug)):
         with open(report_path(slug), "rb") as f:
             data = json.loads(f.read().decode("utf-8"))
-        old = {(x.get("rule"), x.get("line"), x.get("detail")): x
-               for x in data.get("issues", [])}
+        old = {(x.get("rule"), x.get("line"), x.get("detail")): x for x in data.get("issues", [])}
     for it in fresh["issues"]:
         k = (it["rule"], it["line"], it["detail"])
         if k in old and old[k].get("verdict") not in (None, "", "pending"):
@@ -163,8 +182,7 @@ def gate(slug):
     probs = []
     for it in data.get("issues", []):
         if it.get("rule") in HARD and it.get("verdict") in (None, "", "pending"):
-            probs.append("%s@%s 未处置：%s" % (it["rule"], it["line"],
-                                              (it.get("detail") or "")[:60]))
+            probs.append("%s@%s 未处置：%s" % (it["rule"], it["line"], (it.get("detail") or "")[:60]))
     return probs[:80]
 
 
@@ -196,19 +214,22 @@ def main():
         by = {}
         for it in data["issues"]:
             by[it["rule"]] = by.get(it["rule"], 0) + 1
-        report["files"].append({
-            "path": os.path.relpath(p, ax.ROOT).replace("\\", "/"),
-            "slug": slug, "issues": len(data["issues"]), "by_rule": by,
-            "samples": data["issues"][:6]})
+        report["files"].append(
+            {
+                "path": os.path.relpath(p, ax.ROOT).replace("\\", "/"),
+                "slug": slug,
+                "issues": len(data["issues"]),
+                "by_rule": by,
+                "samples": data["issues"][:6],
+            }
+        )
 
     if args.out:
         ax.emit(report, args.out)
     if args.json:
         print(json.dumps(report, ensure_ascii=False, indent=1))
     else:
-        print("文件 %d；问题 %d"
-              % (len(report["files"]),
-                 sum(f["issues"] for f in report["files"])))
+        print("文件 %d；问题 %d" % (len(report["files"]), sum(f["issues"] for f in report["files"])))
         for x in report["problems"][:30]:
             print("  -", x)
     return 1 if (args.gate and report["problems"]) else 0

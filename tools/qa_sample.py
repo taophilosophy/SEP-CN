@@ -7,6 +7,7 @@
   任一样本出现 Critical 即转全量复核（本工具只产计划，不判定）。
 用法：python tools/qa_sample.py <zh-doc> [--json]
 """
+
 import argparse
 import hashlib
 import json
@@ -26,8 +27,7 @@ def segments(text):
 
     def flush():
         if buf:
-            out.append({"section": section, "index": len(out),
-                        "text": " ".join(buf).strip()})
+            out.append({"section": section, "index": len(out), "text": " ".join(buf).strip()})
             buf.clear()
 
     for line in text.split("\n"):
@@ -56,8 +56,7 @@ def plan(path, text=None, min_ratio=0.1, min_segments=20):
     target = max(min_segments, int(math.ceil(len(segs) * min_ratio)))
     sections = {}
     for seg in segs:
-        seg["hash"] = hashlib.sha256(
-            ("%s:%d" % (slug, seg["index"])).encode("utf-8")).hexdigest()
+        seg["hash"] = hashlib.sha256(("%s:%d" % (slug, seg["index"])).encode("utf-8")).hexdigest()
         sections.setdefault(seg["section"], []).append(seg)
     selected = []
     for name in sections:
@@ -75,8 +74,10 @@ def plan(path, text=None, min_ratio=0.1, min_segments=20):
         "total": len(segs),
         "target": target,
         "sections": len(sections),
-        "selected": [{"section": s["section"], "index": s["index"],
-                      "hash": s["hash"], "preview": s["text"][:40]} for s in selected],
+        "selected": [
+            {"section": s["section"], "index": s["index"], "hash": s["hash"], "preview": s["text"][:40]}
+            for s in selected
+        ],
     }
 
 

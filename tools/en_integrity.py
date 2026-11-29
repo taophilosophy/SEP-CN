@@ -20,6 +20,7 @@ fetch_audit.py 只校验「目录内裸文件名」引用；本工具做全量�
 输出: stdout JSON 摘要（含全部问题明细）；--out 落盘完整凭证。
 退出码: 0 干净（仅信息级）；1 有硬问题；2 错误。
 """
+
 import argparse
 import html
 import io
@@ -62,24 +63,33 @@ def patched_view(slug, fname, txt):
     """
     mismatches = []
     for p in _patches().get(slug, []):
-        target = (p.get("file") or "").replace("\\", "/").rsplit("/", 1)[-1] \
-            or "index.html"
+        target = (p.get("file") or "").replace("\\", "/").rsplit("/", 1)[-1] or "index.html"
         if target != fname:
             continue
         n = txt.count(p["find"])
         if n != p["expect"]:
-            mismatches.append({"id": p.get("id"), "file": fname,
-                               "hits": n, "expect": p["expect"]})
+            mismatches.append({"id": p.get("id"), "file": fname, "hits": n, "expect": p["expect"]})
             continue
         txt = txt.replace(p["find"], p["replace"])
     return txt, mismatches
+
+
 MATH_ASSET_RE = re.compile(r"(eqn|equat|formula|math)", re.I)
 INLINE_MATH_RE = re.compile(r"<math[\s>]|\\\(|\\\[")
 MARKERS = [
-    "attention required", "just a moment", "access denied",
-    "request unsuccessful", "incapsula", "error 403", "error 404",
-    "page not found", "too many requests", "cf-browser-verification",
-    "challenge-platform", "checking your browser", "rate limit",
+    "attention required",
+    "just a moment",
+    "access denied",
+    "request unsuccessful",
+    "incapsula",
+    "error 403",
+    "error 404",
+    "page not found",
+    "too many requests",
+    "cf-browser-verification",
+    "challenge-platform",
+    "checking your browser",
+    "rate limit",
     "429 too many",
 ]
 
@@ -100,7 +110,7 @@ def resolve_ref(src, slug):
         return ("external", p.netloc, p.path)
     path = re.sub(r"/{2,}", "/", p.path)  # 上游 HTML 存在双斜杠（如 /entries//x/）
     if path.startswith("/entries/"):
-        rest = path[len("/entries/"):]
+        rest = path[len("/entries/") :]
         slug2, _, fname = rest.partition("/")
         return ("entry", slug2, fname)
     seg = path.lstrip("/").split("/")[0]
@@ -157,8 +167,8 @@ def audit_dir(root, slug, registered, inbound=frozenset(), default_absent=frozen
         hard += 1
 
     pages = [f for f in files if f.lower().endswith(".html")]
-    entry_targets = set()          # (slug2, fname) 需本地存在的 /entries/ 资产
-    dir_targets = set()            # 相关词条导航（链接到词条目录根）
+    entry_targets = set()  # (slug2, fname) 需本地存在的 /entries/ 资产
+    dir_targets = set()  # 相关词条导航（链接到词条目录根）
     referenced_self = {"index.html"}
     site_seg = Counter()
     external = Counter()
@@ -173,16 +183,14 @@ def audit_dir(root, slug, registered, inbound=frozenset(), default_absent=frozen
         patch_mismatch.extend(mm)
         body = COMMENT_RE.sub("", txt)  # 注释掉的引用不构成浏览器加载义务
         low = body.lower()
-        if pf == "index.html" and \
-                "stanford encyclopedia of philosophy" not in low:
+        if pf == "index.html" and "stanford encyclopedia of philosophy" not in low:
             not_sep.append(pf)  # 非 SEP 签名页：错误页/风控页替换的强信号
         elif pf == "index.html":
             # 错误/风控标记只出现在 title 与 h1（错误页版式）；
             # 全文匹配会把哲学正文误当标记（如 "just a moment ago"）
             head = re.search(r"<title[^>]*>(.*?)</title>", body, re.S | re.I)
             h1 = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S | re.I)
-            head_txt = ((head.group(1) if head else "") + " " +
-                        (h1.group(1) if h1 else "")).lower()
+            head_txt = ((head.group(1) if head else "") + " " + (h1.group(1) if h1 else "")).lower()
             for mk in MARKERS:
                 if mk in head_txt:
                     suspects.append({"file": pf, "marker": mk})
@@ -206,7 +214,7 @@ def audit_dir(root, slug, registered, inbound=frozenset(), default_absent=frozen
             else:  # entry
                 if not b:
                     if a != slug:
-                        dir_targets.add(a)   # 相关词条导航（链接到词条目录根）
+                        dir_targets.add(a)  # 相关词条导航（链接到词条目录根）
                 elif a == slug:
                     entry_targets.add((slug, b))
                     referenced_self.add(b)
@@ -252,7 +260,7 @@ def audit_dir(root, slug, registered, inbound=frozenset(), default_absent=frozen
         else:
             d2 = os.path.join(root, slug2)
             if not os.path.isdir(d2):
-                unmirrored.add(slug2)   # 上游有而镜像未含（intake 队列），非缺件
+                unmirrored.add(slug2)  # 上游有而镜像未含（intake 队列），非缺件
                 continue
             names2 = os.listdir(d2)
             if "/" in fname:
@@ -264,8 +272,7 @@ def audit_dir(root, slug, registered, inbound=frozenset(), default_absent=frozen
                 continue
             low_hits = [f for f in names2 if f.lower() == fname.lower()]
             if low_hits:
-                case_mismatch.append({"ref": "%s/%s" % (slug2, fname),
-                                      "on_disk": "%s/%s" % (slug2, low_hits[0])})
+                case_mismatch.append({"ref": "%s/%s" % (slug2, fname), "on_disk": "%s/%s" % (slug2, low_hits[0])})
             else:
                 cross_missing.append({"entry": slug2, "asset": fname})
     for slug2 in sorted(dir_targets):
@@ -275,7 +282,7 @@ def audit_dir(root, slug, registered, inbound=frozenset(), default_absent=frozen
         res["missing_assets"] = missing
         hard += 1
     if patch_mismatch:
-        res["patch_mismatch"] = patch_mismatch   # 补丁命中数与 expect 不符（上游漂移）
+        res["patch_mismatch"] = patch_mismatch  # 补丁命中数与 expect 不符（上游漂移）
         hard += 1
     if defaults:
         res["default_absent"] = defaults  # fetch_audit 已探明 404，显式缺省件
@@ -291,17 +298,16 @@ def audit_dir(root, slug, registered, inbound=frozenset(), default_absent=frozen
     ref_lower = {x.lower() for x in referenced_self}
     inb_lower = {x.lower() for x in inbound}
     for f in files:
-        refd = (f in referenced_self or f.lower() in ref_lower
-                or f in inbound or f.lower() in inb_lower)
+        refd = f in referenced_self or f.lower() in ref_lower or f in inbound or f.lower() in inb_lower
         regd = f in registered
         if refd and regd:
             continue
         if refd and not regd:
-            unreg_ref.append(f)      # fetch_audit 补抓件（契约：不写 baseline）
+            unreg_ref.append(f)  # fetch_audit 补抓件（契约：不写 baseline）
         elif not refd and regd:
-            orphan_reg.append(f)     # 上游已不再引用（版本更替残件）
+            orphan_reg.append(f)  # 上游已不再引用（版本更替残件）
         else:
-            unreg_orphan.append(f)   # 游离件：既无引用证据也无抓取登记
+            unreg_orphan.append(f)  # 游离件：既无引用证据也无抓取登记
     if unreg_orphan:
         res["unregistered_orphans"] = unreg_orphan
         hard += 1
@@ -322,8 +328,10 @@ def audit_dir(root, slug, registered, inbound=frozenset(), default_absent=frozen
         res["math_asset_refs"] = sorted(set(math_assets))
 
     info = {
-        "files": len(files), "pages": len(pages),
-        "site_refs": dict(site_seg), "external_refs": dict(external),
+        "files": len(files),
+        "pages": len(pages),
+        "site_refs": dict(site_seg),
+        "external_refs": dict(external),
         "cross_links_unmirrored": len(unmirrored),
         "mathjax": 1 if mathjax else 0,
         "math_inline": len(math_inline_pages),
@@ -344,8 +352,7 @@ def main(argv=None):
     base = load_json(repo_path("baseline", "entries.json"))
     reg = {}
     for r in base["entries"]:
-        names = {f["path"].split("/", 2)[2] for f in r.get("files", [])
-                 if f["path"].startswith("html/%s/" % r["slug"])}
+        names = {f["path"].split("/", 2)[2] for f in r.get("files", []) if f["path"].startswith("html/%s/" % r["slug"])}
         reg[r["slug"]] = names
     if args.slugs:
         slugs = args.slugs
@@ -374,9 +381,9 @@ def main(argv=None):
         if i % 250 == 0:
             sys.stderr.write("[en_integrity] %d/%d ...\n" % (i, len(slugs)))
         try:
-            res, hard = audit_dir(root, slug, reg.get(slug, set()),
-                                  inbound.get(slug, set()),
-                                  default_reg.get(slug, set()))
+            res, hard = audit_dir(
+                root, slug, reg.get(slug, set()), inbound.get(slug, set()), default_reg.get(slug, set())
+            )
         except Exception as e:  # noqa: BLE001 — 单词条异常不中断全量
             errors.append({"slug": slug, "error": str(e)})
             continue
@@ -398,11 +405,14 @@ def main(argv=None):
         r.pop("info", None)
 
     summary = {
-        "audited": len(slugs), "ran_at": utcnow_iso(),
+        "audited": len(slugs),
+        "ran_at": utcnow_iso(),
         "clean": len(slugs) - len(results) - len(errors),
-        "with_hard_issues": len(results), "hard_findings": hard_total,
+        "with_hard_issues": len(results),
+        "hard_findings": hard_total,
         "errors": errors,
-        "mathjax_entries": mathjax_n, "math_inline_entries": math_inline_n,
+        "mathjax_entries": mathjax_n,
+        "math_inline_entries": math_inline_n,
         "math_asset_entries": math_assets_n,
         "default_absent_total": defaults_n,
         "site_ref_segments": dict(site_all.most_common(20)),

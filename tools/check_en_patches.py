@@ -24,6 +24,7 @@ C2 准入谓词（唯一实现在 tools/en_patch_lib.py）：一条 find→repla
 
 退出码: 0 全通过；1 有失配、谓词不符（--strict）或索引不一致；2 池目录缺失。
 """
+
 import hashlib
 import json
 import os
@@ -39,27 +40,28 @@ from tools.en_patch_lib import admission  # noqa: E402,F401 （兼容旧导入�
 def _index_issues(base):
     """INDEX.json 与正本一致性：条数、id 集合、sha256。返回问题列表。"""
     issues = []
-    idx_path = os.path.join(base, 'INDEX.json')
+    idx_path = os.path.join(base, "INDEX.json")
     if not os.path.exists(idx_path):
-        return ['INDEX.json 缺失（生成物：跑 specs/039 bin/migrate_en_patches.py --refresh）']
+        return ["INDEX.json 缺失（生成物：跑 specs/039 bin/migrate_en_patches.py --refresh）"]
     try:
-        idx = json.load(open(idx_path, encoding='utf-8'))
+        idx = json.load(open(idx_path, encoding="utf-8"))
     except Exception as ex:
-        return ['INDEX.json 不可解析: %s' % ex]
-    listed = {p.get('id'): p for p in idx.get('patches', [])}
-    files = sorted(f for f in os.listdir(base) if f.endswith('.patch'))
-    ids = {f[:-len('.patch')] for f in files}
+        return ["INDEX.json 不可解析: %s" % ex]
+    listed = {p.get("id"): p for p in idx.get("patches", [])}
+    files = sorted(f for f in os.listdir(base) if f.endswith(".patch"))
+    ids = {f[: -len(".patch")] for f in files}
     if set(listed) != ids:
-        issues.append('INDEX 与正本 id 集合不一致：index=%s files=%s'
-                      % (sorted(set(listed) - ids), sorted(ids - set(listed))))
+        issues.append(
+            "INDEX 与正本 id 集合不一致：index=%s files=%s" % (sorted(set(listed) - ids), sorted(ids - set(listed)))
+        )
     for fn in files:
-        pid = fn[:-len('.patch')]
+        pid = fn[: -len(".patch")]
         path = os.path.join(base, fn)
-        raw = open(path, encoding='utf-8', newline='').read()
-        got = hashlib.sha256(raw.encode('utf-8')).hexdigest()
-        want = (listed.get(pid) or {}).get('sha256')
+        raw = open(path, encoding="utf-8", newline="").read()
+        got = hashlib.sha256(raw.encode("utf-8")).hexdigest()
+        want = (listed.get(pid) or {}).get("sha256")
         if want != got:
-            issues.append('INDEX sha256 与正本不符：%s（跑 --refresh 再生）' % fn)
+            issues.append("INDEX sha256 与正本不符：%s（跑 --refresh 再生）" % fn)
     return issues
 
 
@@ -68,10 +70,12 @@ def probe_key(find, replace):
 
     公共性探针只对空白差有意义（如 `Einstein1949b`→`Einstein 1949b`）；标记差返回 None。
     """
+
     def toks(s):
         return [t.strip('.,;:()[]"\u201c\u201d\u2018\u2019') for t in s.split()]
+
     if admission(find, replace) != "blank":
-        return None   # 标记差的补丁核心是标签本身，跨件同形不代表同一缺陷
+        return None  # 标记差的补丁核心是标签本身，跨件同形不代表同一缺陷
     ft = [t for t in toks(find) if t]
     rt = set(toks(replace))
     gone = [t for t in ft if t not in rt and len(t) >= 4]
@@ -80,15 +84,15 @@ def probe_key(find, replace):
 
 def public_hits(keys, en_root=None):
     """跨件公共性：{key: {slug,...}}，只统计含该 key 的 en/<slug>/index.html。"""
-    root = en_root or repo_path('html')
+    root = en_root or repo_path("html")
     out = {k: set() for k in keys if k}
     if not out:
         return out
     for slug in sorted(os.listdir(root)):
-        p = os.path.join(root, slug, 'index.html')
+        p = os.path.join(root, slug, "index.html")
         if not os.path.exists(p):
             continue
-        txt = open(p, encoding='utf-8', errors='replace').read()
+        txt = open(p, encoding="utf-8", errors="replace").read()
         for k in out:
             if k in txt:
                 out[k].add(slug)
@@ -96,7 +100,7 @@ def public_hits(keys, en_root=None):
 
 
 def _git_check(path):
-    r = subprocess.run(['git', 'apply', '--check', path], capture_output=True, text=True)
+    r = subprocess.run(["git", "apply", "--check", path], capture_output=True, text=True)
     return r.returncode == 0, (r.stderr or r.stdout).strip()
 
 
@@ -104,28 +108,28 @@ def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
     only = None
     base = en_patch_lib.patch_dir()
-    strict = '--strict' in argv
-    git_check = '--no-git-check' not in argv
+    strict = "--strict" in argv
+    git_check = "--no-git-check" not in argv
     i = 0
     while i < len(argv):
-        if argv[i] == '--slug' and i + 1 < len(argv):
+        if argv[i] == "--slug" and i + 1 < len(argv):
             only = argv[i + 1]
             i += 2
-        elif argv[i] == '--dir' and i + 1 < len(argv):
+        elif argv[i] == "--dir" and i + 1 < len(argv):
             base = argv[i + 1]
             i += 2
-        elif argv[i] in ('--strict', '--no-git-check', '--no-public'):
+        elif argv[i] in ("--strict", "--no-git-check", "--no-public"):
             i += 1
         else:
             sys.stderr.write(__doc__)
             return 2
     if not os.path.isdir(base):
-        sys.stderr.write('[en-patches] 补丁目录缺失: %s（禁静默降级）\n' % base)
+        sys.stderr.write("[en-patches] 补丁目录缺失: %s（禁静默降级）\n" % base)
         return 2
     try:
         loaded = en_patch_lib.load_patches(base)
     except en_patch_lib.PatchPoolMissing as ex:
-        sys.stderr.write('[en-patches] %s\n' % ex)
+        sys.stderr.write("[en-patches] %s\n" % ex)
         return 2
     patches = []
     for slug, items in sorted(loaded.items()):
@@ -138,57 +142,65 @@ def main(argv=None):
     index_bad = 0
     git_bad = 0
     public_candidates = 0
-    probes = ({}
-              if '--no-public' in argv
-              else public_hits([probe_key(p['find'], p['replace']) for p in patches]))
+    probes = {} if "--no-public" in argv else public_hits([probe_key(p["find"], p["replace"]) for p in patches])
     for p in patches:
-        kind = en_patch_lib.admission(p['find'], p['replace'])
+        kind = en_patch_lib.admission(p["find"], p["replace"])
         if kind is None:
-            print('TEXT-LAYER %s 补丁 %s 改动词符或词序，禁入池（转全局勘误表＋译注）'
-                  % (p['slug'], p['id']))
+            print("TEXT-LAYER %s 补丁 %s 改动词符或词序，禁入池（转全局勘误表＋译注）" % (p["slug"], p["id"]))
             admission_bad += 1
             if strict:
                 bad += 1
-        full = repo_path(p['file'])
+        full = repo_path(p["file"])
         if not os.path.exists(full):
-            print('MISSING FILE %s（补丁 %s）' % (p['file'], p['id']))
+            print("MISSING FILE %s（补丁 %s）" % (p["file"], p["id"]))
             bad += 1
             continue
-        html = open(full, encoding='utf-8', newline='').read()
-        n = html.count(p['find'])
+        html = open(full, encoding="utf-8", newline="").read()
+        n = html.count(p["find"])
         checked += 1
-        if n != p['expect']:
-            print('MISMATCH %s 补丁 %s 命中 %d 次 expect %d（上游漂移？）'
-                  % (p['slug'], p['id'], n, p['expect']))
+        if n != p["expect"]:
+            print("MISMATCH %s 补丁 %s 命中 %d 次 expect %d（上游漂移？）" % (p["slug"], p["id"], n, p["expect"]))
             bad += 1
         if git_check:
-            ok, err = _git_check(p['patch_file'])
+            ok, err = _git_check(p["patch_file"])
             if not ok:
-                print('GIT-CHECK %s 补丁 %s 上下文不适用：%s'
-                      % (p['slug'], p['id'], err.splitlines()[0] if err else ''))
+                print(
+                    "GIT-CHECK %s 补丁 %s 上下文不适用：%s" % (p["slug"], p["id"], err.splitlines()[0] if err else "")
+                )
                 git_bad += 1
                 bad += 1
-        key = probe_key(p['find'], p['replace'])
+        key = probe_key(p["find"], p["replace"])
         if key and probes.get(key):
-            others = sorted(s for s in probes[key] if s != p['slug'])
+            others = sorted(s for s in probes[key] if s != p["slug"])
             if others:
                 public_candidates += 1
-                print('PUBLIC %s 补丁 %s 变更核心 %r 另见于 %d 件（%s）；'
-                      '若可结构规则化则升档转换器并退役补丁（ADR-0085）'
-                      % (p['slug'], p['id'], key, len(others),
-                         ','.join(others[:5]) + ('…' if len(others) > 5 else '')))
+                print(
+                    "PUBLIC %s 补丁 %s 变更核心 %r 另见于 %d 件（%s）；"
+                    "若可结构规则化则升档转换器并退役补丁（ADR-0085）"
+                    % (p["slug"], p["id"], key, len(others), ",".join(others[:5]) + ("…" if len(others) > 5 else ""))
+                )
     if not only:
         for msg in _index_issues(base):
-            print('INDEX %s' % msg)
+            print("INDEX %s" % msg)
             index_bad += 1
             bad += 1
-    print(json.dumps({'schema': 'sep-cn-en-patches-dir/1', 'patches': len(patches),
-                      'checked': checked, 'mismatch': bad,
-                      'admission_bad': admission_bad, 'index_bad': index_bad,
-                      'git_check_bad': git_bad, 'public_candidates': public_candidates},
-                     ensure_ascii=False))
+    print(
+        json.dumps(
+            {
+                "schema": "sep-cn-en-patches-dir/1",
+                "patches": len(patches),
+                "checked": checked,
+                "mismatch": bad,
+                "admission_bad": admission_bad,
+                "index_bad": index_bad,
+                "git_check_bad": git_bad,
+                "public_candidates": public_candidates,
+            },
+            ensure_ascii=False,
+        )
+    )
     return 0 if bad == 0 else 1
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     sys.exit(main())

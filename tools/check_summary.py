@@ -1,44 +1,46 @@
 import os, re, sys, io, json
-sys.stdout.reconfigure(encoding='utf-8')
+
+sys.stdout.reconfigure(encoding="utf-8")
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SUMMARY = os.path.join(root, 'zh', 'SUMMARY.md')
-ZH_ROOT = os.path.join(root, 'zh')
+SUMMARY = os.path.join(root, "zh", "SUMMARY.md")
+ZH_ROOT = os.path.join(root, "zh")
 
 
 def resolve(p):
     """SUMMARY 条目路径（相对 zh/）→ 磁盘绝对路径；../ 开头指向仓库根。"""
-    if p.startswith('../'):
+    if p.startswith("../"):
         return os.path.join(root, p[3:])
     return os.path.join(ZH_ROOT, p)
+
 
 # 2026-11-07 裁定（ADR-0024）：H1 与 SUMMARY 条目文字必须一致；CI 只校验不写回，
 # 本地用 --sync-headers 同步。默认全量结构审计；--headers 只查标题一致性（CI 用）。
 ARGS = set(sys.argv[1:])
-HEADERS_ONLY = '--headers' in ARGS
-SYNC = '--sync-headers' in ARGS
+HEADERS_ONLY = "--headers" in ARGS
+SYNC = "--sync-headers" in ARGS
 
 entries = []  # (title, path, raw_line)
-navs = []     # (line_no, indent, title)：无链接分组行（集群占位母行，ADR-0057）
+navs = []  # (line_no, indent, title)：无链接分组行（集群占位母行，ADR-0057）
 rows_meta = []  # (line_no, indent) 全部列表行，供「空标签」判定
 unparsed = 0
-with open(SUMMARY, encoding='utf-8') as f:
+with open(SUMMARY, encoding="utf-8") as f:
     for i, line in enumerate(f, 1):
-        s = line.rstrip('\n')
-        m = re.match(r'^\s*\*\s+(.*)$', s)
+        s = line.rstrip("\n")
+        m = re.match(r"^\s*\*\s+(.*)$", s)
         if not m:
             continue
         content = m.group(1)
         indent = len(s) - len(s.lstrip())
         # replicate sync-headers.yml sed extraction
-        mt = re.search(r'\[([^]]*)\]', content)
-        mp = re.search(r'\]\(([^)]*)\)', content)
+        mt = re.search(r"\[([^]]*)\]", content)
+        mp = re.search(r"\]\(([^)]*)\)", content)
         if not mt or not mp:
             # ADR-0057：集群占位母行写作无链接分组行 `* \*分类名`，不指向文件，
             # 只承担 SUMMARY 内的层级分组（GitBook 一文件一页，占位行不得重指
             # README.md）。判定从严：残留链接语法碎片（`[` 或 `](`）仍按 UNPARSED
             # 硬错误抓出，避免把坏链静默降级成分组行。
-            if '](' in content or content.startswith('['):
-                print('UNPARSED LINE %d: %s' % (i, s))
+            if "](" in content or content.startswith("["):
+                print("UNPARSED LINE %d: %s" % (i, s))
                 unparsed += 1
                 continue
             navs.append((i, indent, content.strip()))
@@ -54,7 +56,7 @@ nav_empty = []
 _meta = dict(rows_meta)
 _marks = sorted(_meta)
 for _line_no, _indent, _title in navs:
-    if '— see' in _title or '——见' in _title:
+    if "— see" in _title or "——见" in _title:
         continue
     _pos = _marks.index(_line_no)
     _next = _marks[_pos + 1] if _pos + 1 < len(_marks) else None
@@ -63,11 +65,11 @@ for _line_no, _indent, _title in navs:
 
 
 def unescape_title(t):
-    return re.sub(r'\\([\[\]*])', r'\1', t).strip()
+    return re.sub(r"\\([\[\]*])", r"\1", t).strip()
 
 
 def is_alias(t):
-    return '— see' in t or '——见' in t or t.lstrip().startswith('*')
+    return "— see" in t or "——见" in t or t.lstrip().startswith("*")
 
 
 def header_lines():
@@ -78,9 +80,9 @@ def header_lines():
     （2026-11-07 实例：误用后 31 个 H1 被截断，已回退）。
     """
     out = []
-    with open(SUMMARY, encoding='utf-8') as f:
+    with open(SUMMARY, encoding="utf-8") as f:
         for line in f:
-            m = re.match(r'^\s*\* \[(.*)\]\(([^)]*)\)\s*$', line.rstrip('\n'))
+            m = re.match(r"^\s*\* \[(.*)\]\(([^)]*)\)\s*$", line.rstrip("\n"))
             if not m:
                 continue
             out.append((m.group(1), m.group(2)))
@@ -89,25 +91,25 @@ def header_lines():
 
 def load_baseline_titles():
     """slug → SEP 完整标题（baseline/entries.json，入库件；缺失时返回空表并跳过别名门）。"""
-    path = os.path.join(root, 'baseline', 'entries.json')
+    path = os.path.join(root, "baseline", "entries.json")
     if not os.path.isfile(path):
         return {}
-    with open(path, encoding='utf-8') as f:
+    with open(path, encoding="utf-8") as f:
         d = json.load(f)
-    ents = d['entries'] if isinstance(d, dict) and 'entries' in d else d
+    ents = d["entries"] if isinstance(d, dict) and "entries" in d else d
     if isinstance(ents, dict):
         ents = list(ents.values())
-    return {e['slug']: (e.get('title') or '') for e in ents}
+    return {e["slug"]: (e.get("title") or "") for e in ents}
 
 
-CJK = re.compile(r'[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]')
-SLUGPATH = re.compile(r'[a-z0-9]/[A-Za-z0-9][A-Za-z0-9.\-]*\.md')
-FUNC_START = re.compile(r'^(and|of|in|on|to|for|with|is|are)\b', re.I)
-FUNC_END = re.compile(r'\b(and|or|of|in|on|to|for|with)$', re.I)
+CJK = re.compile(r"[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]")
+SLUGPATH = re.compile(r"[a-z0-9]/[A-Za-z0-9][A-Za-z0-9.\-]*\.md")
+FUNC_START = re.compile(r"^(and|of|in|on|to|for|with|is|are)\b", re.I)
+FUNC_END = re.compile(r"\b(and|or|of|in|on|to|for|with)$", re.I)
 
 
 def norm_title(s):
-    return re.sub(r'[^a-z0-9]+', ' ', s).strip().lower()
+    return re.sub(r"[^a-z0-9]+", " ", s).strip().lower()
 
 
 def alias_fragments():
@@ -124,11 +126,11 @@ def alias_fragments():
     full_set = {norm_title(v) for v in titles.values() if v}
     rows = []
     for line_no, _indent, t in navs:
-        if ' — see' not in t:
+        if " — see" not in t:
             continue
-        left, right = t.split(' — see', 1)
+        left, right = t.split(" — see", 1)
         idx = max((k for k, ch in enumerate(left) if CJK.match(ch)), default=-1)
-        frag = left[idx + 1:].strip().replace('\\*', '').strip()
+        frag = left[idx + 1 :].strip().replace("\\*", "").strip()
         nf, nr = norm_title(frag), norm_title(right)
         if not frag or nf == nr or nf in full_set:
             continue
@@ -145,19 +147,19 @@ def header_mismatches():
     """
     rows = []
     for t, p in header_lines():
-        if p == '../README.md' or is_alias(t):
+        if p == "../README.md" or is_alias(t):
             continue
         full = resolve(p)
         if not os.path.isfile(full):
             continue
-        with open(full, encoding='utf-8-sig') as f:
-            first = f.read().split('\n')[0]
-        if first.strip() == '---':
+        with open(full, encoding="utf-8-sig") as f:
+            first = f.read().split("\n")[0]
+        if first.strip() == "---":
             continue
         want = unescape_title(t)
-        have = re.sub(r'^#*\s*', '', first).strip()
+        have = re.sub(r"^#*\s*", "", first).strip()
         if not want:
-            raise SystemExit('SUMMARY 条目文字为空，拒绝比对：%s' % p)
+            raise SystemExit("SUMMARY 条目文字为空，拒绝比对：%s" % p)
         if want != have:
             rows.append((p, want, have))
     return rows
@@ -165,92 +167,92 @@ def header_mismatches():
 
 def rewrite_h1(path, want):
     full = resolve(path)
-    with open(full, 'rb') as f:
+    with open(full, "rb") as f:
         raw = f.read()
-    bom = raw.startswith(b'\xef\xbb\xbf')
-    text = raw.decode('utf-8-sig')
-    nl = '\r\n' if '\r\n' in text else '\n'
+    bom = raw.startswith(b"\xef\xbb\xbf")
+    text = raw.decode("utf-8-sig")
+    nl = "\r\n" if "\r\n" in text else "\n"
     parts = text.split(nl)
-    parts[0] = '# ' + want
-    out = (b'\xef\xbb\xbf' if bom else b'') + nl.join(parts).encode('utf-8')
-    with open(full, 'wb') as f:
+    parts[0] = "# " + want
+    out = (b"\xef\xbb\xbf" if bom else b"") + nl.join(parts).encode("utf-8")
+    with open(full, "wb") as f:
         f.write(out)
 
 
 mismatch = header_mismatches()
 if SYNC:
     for p, want, have in mismatch:
-        print('SYNC %s: %r -> %r' % (p, have, want))
+        print("SYNC %s: %r -> %r" % (p, have, want))
         rewrite_h1(p, want)
     # 写回后置门：残差必须归零（rules/05「生成器与批量改写脚本」）
     resid = header_mismatches()
-    print('H1 同步 %d 处，残差 %d' % (len(mismatch), len(resid)))
+    print("H1 同步 %d 处，残差 %d" % (len(mismatch), len(resid)))
     for p, want, have in resid:
-        print('  RESIDUAL %s\n    SUMMARY: %s\n    H1     : %s' % (p, want, have))
+        print("  RESIDUAL %s\n    SUMMARY: %s\n    H1     : %s" % (p, want, have))
     sys.exit(1 if resid else 0)
 
-print('total entries: %d' % len(entries))
-print('nav groups (linkless, ADR-0057): %d' % len(navs))
+print("total entries: %d" % len(entries))
+print("nav groups (linkless, ADR-0057): %d" % len(navs))
 
 if HEADERS_ONLY:
-    print('H1 mismatch: %d' % len(mismatch))
+    print("H1 mismatch: %d" % len(mismatch))
     for p, want, have in mismatch:
-        print('  MISMATCH %s\n    SUMMARY: %s\n    H1     : %s' % (p, want, have))
+        print("  MISMATCH %s\n    SUMMARY: %s\n    H1     : %s" % (p, want, have))
     sys.exit(1 if mismatch else 0)
 
 alias_bad = alias_fragments()
 
 top_dirs = {}
 for t, p, _ in entries:
-    d = p.split('/')[0]
+    d = p.split("/")[0]
     top_dirs[d] = top_dirs.get(d, 0) + 1
-print('paths by top dir:', json.dumps(top_dirs, ensure_ascii=False))
+print("paths by top dir:", json.dumps(top_dirs, ensure_ascii=False))
 
 # indent levels
 lv = {}
 for t, p, s in entries:
     ind = len(s) - len(s.lstrip())
     lv[ind] = lv.get(ind, 0) + 1
-print('indent levels:', lv)
+print("indent levels:", lv)
 
 missing = [(t, p) for t, p, _ in entries if not os.path.isfile(resolve(p))]
-print('missing files: %d' % len(missing))
+print("missing files: %d" % len(missing))
 for t, p in missing[:30]:
-    print('  MISSING: %s -> %s' % (t, p))
+    print("  MISSING: %s -> %s" % (t, p))
 
 # orphan md files (on disk, not referenced by SUMMARY.md)
 ref = set(p for _, p, _ in entries)
 orphans = []
 for dirpath, dirnames, filenames in os.walk(ZH_ROOT):
-    dirnames[:] = [d for d in dirnames if d not in ('.git', 'node_modules', 'script')]
+    dirnames[:] = [d for d in dirnames if d not in (".git", "node_modules", "script")]
     for fn in filenames:
-        if fn.endswith('.md'):
+        if fn.endswith(".md"):
             full = os.path.join(dirpath, fn)
-            rel = os.path.relpath(full, ZH_ROOT).replace(os.sep, '/')
+            rel = os.path.relpath(full, ZH_ROOT).replace(os.sep, "/")
             if rel not in ref:
                 orphans.append(rel)
-print('orphan md files: %d' % len(orphans))
+print("orphan md files: %d" % len(orphans))
 for o in sorted(orphans)[:40]:
-    print('  ORPHAN: %s' % o)
+    print("  ORPHAN: %s" % o)
 
 # filename violations: whitespace, CJK, colon, other windows-illegal chars
 bad = []
 for _, p, _ in entries:
-    name = p.split('/')[-1]
+    name = p.split("/")[-1]
     if re.search(r'[\s:]|[\u4e00-\u9fff]|[<>|?*"]', name):
         bad.append(p)
-print('filename violations: %d' % len(bad))
+print("filename violations: %d" % len(bad))
 for b in bad[:20]:
-    print('  BADNAME: %s' % b)
+    print("  BADNAME: %s" % b)
 
 # duplicate paths（ADR-0007：别名行链目标词条路径、导航节点链 README 属预期共享，不计入硬错误）
 from collections import Counter
-c = Counter(p for t, p, _ in entries
-            if '— see' not in t and '——见' not in t and p != '../README.md')
+
+c = Counter(p for t, p, _ in entries if "— see" not in t and "——见" not in t and p != "../README.md")
 dups = [(p, n) for p, n in c.items() if n > 1]
-print('duplicate path entries: %d' % len(dups))
+print("duplicate path entries: %d" % len(dups))
 for p, n in dups[:20]:
-    print('  DUP: %s x%d' % (p, n))
+    print("  DUP: %s x%d" % (p, n))
 
 # frontmatter / near-empty stats
 fm = []
@@ -259,32 +261,31 @@ for t, p, _ in entries:
     full = resolve(p)
     if not os.path.isfile(full):
         continue
-    with open(full, encoding='utf-8-sig') as f:
-        lines = f.read().split('\n')
-    if lines and lines[0].strip() == '---':
+    with open(full, encoding="utf-8-sig") as f:
+        lines = f.read().split("\n")
+    if lines and lines[0].strip() == "---":
         fm.append(p)
     if len([l for l in lines if l.strip()]) <= 1:
         near_empty += 1
-print('files with frontmatter: %d' % len(fm))
+print("files with frontmatter: %d" % len(fm))
 for p in fm[:10]:
-    print('  FM: %s' % p)
-print('files with <=1 nonempty lines: %d' % near_empty)
+    print("  FM: %s" % p)
+print("files with <=1 nonempty lines: %d" % near_empty)
 
-print('H1 mismatch: %d' % len(mismatch))
+print("H1 mismatch: %d" % len(mismatch))
 for p, want, have in mismatch:
-    print('  MISMATCH %s\n    SUMMARY: %s\n    H1     : %s' % (p, want, have))
+    print("  MISMATCH %s\n    SUMMARY: %s\n    H1     : %s" % (p, want, have))
 
-print('alias fragment (需完整标题): %d' % len(alias_bad))
+print("alias fragment (需完整标题): %d" % len(alias_bad))
 for line_no, frag in alias_bad[:30]:
-    print('  ALIAS L%d: %r' % (line_no, frag))
+    print("  ALIAS L%d: %r" % (line_no, frag))
 
-print('empty nav groups (无子条目的分组行): %d' % len(nav_empty))
+print("empty nav groups (无子条目的分组行): %d" % len(nav_empty))
 for line_no, title in nav_empty[:30]:
-    print('  EMPTY NAV L%d: %s' % (line_no, title))
+    print("  EMPTY NAV L%d: %s" % (line_no, title))
 
 # 门禁：硬错误非零退出（孤儿文件/近空文件为统计信息，不计入；H1 不一致、别名残缺
 # 为硬错误，ADR-0024；空分组行为硬错误，ADR-0057）
-hard = (unparsed + len(missing) + len(bad) + len(dups) + len(mismatch) + len(alias_bad)
-        + len(nav_empty))
-print('HARD ERRORS: %d' % hard)
+hard = unparsed + len(missing) + len(bad) + len(dups) + len(mismatch) + len(alias_bad) + len(nav_empty)
+print("HARD ERRORS: %d" % hard)
 sys.exit(1 if hard else 0)

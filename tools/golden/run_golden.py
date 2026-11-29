@@ -14,6 +14,7 @@
   python tools/golden/run_golden.py --all
 退出码: 0 通过；1 失败；2 输入缺失。
 """
+
 import argparse
 import base64
 import datetime
@@ -65,8 +66,7 @@ def _write_json(path, obj):
         p.relative_to(CASES.resolve())
     except ValueError:
         raise SystemExit("写入越界：%s" % p)
-    p.write_text(json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
-                 encoding="utf-8", newline="\n")
+    p.write_text(json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
 
 
 def _command(cmd):
@@ -79,8 +79,9 @@ def _command(cmd):
 def _run(meta):
     env = dict(os.environ)
     env.update(meta.get("env") or {})
-    proc = subprocess.run(_command(meta["command"]), cwd=str(ROOT), env=env,
-                          capture_output=True, timeout=meta.get("timeout", 600))
+    proc = subprocess.run(
+        _command(meta["command"]), cwd=str(ROOT), env=env, capture_output=True, timeout=meta.get("timeout", 600)
+    )
     return proc.returncode, proc.stdout, proc.stderr
 
 
@@ -161,8 +162,7 @@ def _num_eq(a, b, tol):
 
 def diff(exp, act, tol=0.0, path="$"):
     out = []
-    if type(exp) is not type(act) and not (_num_eq(exp, act, tol) and
-                                           isinstance(exp, (int, float))):
+    if type(exp) is not type(act) and not (_num_eq(exp, act, tol) and isinstance(exp, (int, float))):
         return ["%s 类型不同：%r vs %r" % (path, type(exp).__name__, type(act).__name__)]
     if isinstance(exp, dict):
         for k in sorted(set(exp) | set(act)):
@@ -235,17 +235,16 @@ def record(name):
         expected["stdout_json"] = _parse_json(out_raw, "stdout")
         expected["stderr_text"] = err_raw.decode("utf-8", errors="replace")
     elif mode == "artifacts":
-        expected["artifacts"] = {
-            rel: _artifact_hash(_repo_file(rel))
-            for rel in meta.get("artifacts") or []
-        }
+        expected["artifacts"] = {rel: _artifact_hash(_repo_file(rel)) for rel in meta.get("artifacts") or []}
     _write_json(cdir / "expected.json", expected)
-    meta.update({
-        "recorded_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
-        "commit": _git_head(),
-        "tool_version": platform.python_version(),
-        "platform": platform.platform(),
-    })
+    meta.update(
+        {
+            "recorded_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
+            "commit": _git_head(),
+            "tool_version": platform.python_version(),
+            "platform": platform.platform(),
+        }
+    )
     _write_json(meta_path, meta)
     print("已录制 %s：exit=%d mode=%s" % (name, rc, mode))
     return 0
@@ -253,8 +252,7 @@ def record(name):
 
 def _git_head():
     try:
-        r = subprocess.run(["git", "rev-parse", "HEAD"], cwd=str(ROOT),
-                           capture_output=True, text=True)
+        r = subprocess.run(["git", "rev-parse", "HEAD"], cwd=str(ROOT), capture_output=True, text=True)
         return r.stdout.strip() if r.returncode == 0 else ""
     except OSError:
         return ""
@@ -282,8 +280,7 @@ def replay(name):
 def list_cases():
     if not CASES.is_dir():
         return []
-    return sorted(x.name for x in CASES.iterdir()
-                  if x.is_dir() and (x / "meta.json").is_file())
+    return sorted(x.name for x in CASES.iterdir() if x.is_dir() and (x / "meta.json").is_file())
 
 
 def main(argv=None):

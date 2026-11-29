@@ -9,6 +9,7 @@
       不作 hash_fail；未登记或账目不符仍为 hash_fail。
       task_ops.py clear 的 gate 直接调用本模块。
 """
+
 import json
 import os
 import sys
@@ -25,8 +26,13 @@ from tools.divergence import load_divergences
 def audit_slugs(slugs=None):
     path = repo_path("baseline", "entries.json")
     if not os.path.exists(path):
-        return {"audited": 0, "hash_ok": 0, "hash_fail": [], "missing_files": [],
-                "error": "baseline/entries.json 不存在（先运行 fetch_entry.py）"}
+        return {
+            "audited": 0,
+            "hash_ok": 0,
+            "hash_fail": [],
+            "missing_files": [],
+            "error": "baseline/entries.json 不存在（先运行 fetch_entry.py）",
+        }
     base = load_json(path)
     recs = base["entries"]
     if slugs:
@@ -45,22 +51,39 @@ def audit_slugs(slugs=None):
                 missing.append({"slug": r["slug"], "path": rel})
                 continue
             import hashlib
+
             h = hashlib.sha256()
             with open(full, "rb") as fh:
                 for chunk in iter(lambda: fh.read(1 << 16), b""):
                     h.update(chunk)
             if h.hexdigest() == f["sha256"]:
                 ok += 1
-            elif rel in div_map and div_map[rel].get("local_sha256") == h.hexdigest() \
-                    and div_map[rel].get("upstream_sha256") == f["sha256"]:
+            elif (
+                rel in div_map
+                and div_map[rel].get("local_sha256") == h.hexdigest()
+                and div_map[rel].get("upstream_sha256") == f["sha256"]
+            ):
                 divergent += 1  # 批准勘误已登记且账目相符（ADR-0045）
             else:
-                fail.append({"slug": r["slug"], "path": rel,
-                             "recorded": f["sha256"], "actual": h.hexdigest(),
-                             "note": "已登记分歧但账目不符（须修账/搬运）" if rel in div_map
-                                     else "与原始钉不符且未登记分歧（ADR-0045）"})
-    out = {"audited": len(recs), "hash_ok": ok, "divergent_registered": divergent,
-           "hash_fail": fail, "missing_files": missing, "at": utcnow_iso()}
+                fail.append(
+                    {
+                        "slug": r["slug"],
+                        "path": rel,
+                        "recorded": f["sha256"],
+                        "actual": h.hexdigest(),
+                        "note": "已登记分歧但账目不符（须修账/搬运）"
+                        if rel in div_map
+                        else "与原始钉不符且未登记分歧（ADR-0045）",
+                    }
+                )
+    out = {
+        "audited": len(recs),
+        "hash_ok": ok,
+        "divergent_registered": divergent,
+        "hash_fail": fail,
+        "missing_files": missing,
+        "at": utcnow_iso(),
+    }
     if absent:
         out["not_in_baseline"] = sorted(absent)
     return out

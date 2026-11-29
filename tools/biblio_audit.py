@@ -12,6 +12,7 @@
   python tools/biblio_audit.py --all
 输出: stdout JSON。退出码: 0（分析工具，不做门禁）。
 """
+
 import argparse
 import io
 import json
@@ -43,7 +44,8 @@ CLASSIC_RE = re.compile(
     r"Daodejing|Tao\s?Te\s?Ching|Xunzi|Han\s?Feizi|Yijing|I\s?Ching|"
     r"Huainanzi|Shiji|Liezi|Guanzi|Chunqiu|Gongsun\s?Long|Wang\s?Yangming|"
     r"Zhu\s?Xi|Xiong\s?Shili|Feng\s?Youlan|Hu\s?Shih|Liang\s?Shuming|"
-    r"Zhang\s?Dongsun|Nishida|Dogen)\b")
+    r"Zhang\s?Dongsun|Nishida|Dogen)\b"
+)
 
 # 作者位罗马化姓氏：条目 “Surname, F.,” 形态（仅文献节内使用，噪声可控）
 SURNAME = (
@@ -55,7 +57,8 @@ SURNAME = (
     "Si|Song|Su|Sui|Sun|Tai|Tan|Tang|Tao|Teng|Tian|Ting|Tong|Tu|Wan|Wang|"
     "Wei|Wen|Wong|Wu|Xi|Xia|Xiang|Xiao|Xie|Xin|Xing|Xiong|Xu|Xue|Yan|Yang|"
     "Yao|Ye|Yi|Yin|Ying|Yong|You|Yu|Yuan|Yue|Yun|Zeng|Zha|Zhai|Zhang|Zhao|"
-    "Zhen|Zheng|Zhong|Zhou|Zhu|Zhuang|Zou")
+    "Zhen|Zheng|Zhong|Zhou|Zhu|Zhuang|Zou"
+)
 AUTHORPOS_RE = re.compile(r"\b(?:%s),\s*[A-Z]\." % SURNAME)
 
 HEADING_CANON = {
@@ -82,8 +85,7 @@ def probe_text(text):
 
 def likely_chinese(probe):
     """三探针 → 疑似含中国文献（汉字/典籍专名任一，或作者位姓氏 ≥2）。"""
-    return (probe["cjk"] or bool(probe["classic_hits"])
-            or probe["authorpos_hits"] >= 2)
+    return probe["cjk"] or bool(probe["classic_hits"]) or probe["authorpos_hits"] >= 2
 
 
 def analyze_slug(slug):
@@ -93,8 +95,7 @@ def analyze_slug(slug):
         return None
     with open(p, encoding="utf-8", errors="replace") as fh:
         html = unescape(fh.read())  # 实体解码：上游汉字以 &#…; 形式出现
-    heads = [(m.start(), TAG_RE.sub("", m.group(1)).strip())
-             for m in H2_RE.finditer(html)]
+    heads = [(m.start(), TAG_RE.sub("", m.group(1)).strip()) for m in H2_RE.finditer(html)]
     out = {"slug": slug, "sections": []}
     for i, (pos, text) in enumerate(heads):
         canon = None
@@ -110,10 +111,14 @@ def analyze_slug(slug):
         plain = TAG_RE.sub("", seg)
         probe = probe_text(plain)
         domains = Counter(urlparse(m.group(1)).netloc for m in A_RE.finditer(seg))
-        sec = {"heading": canon, "items": len(LI_RE.findall(seg)),
-               "links": sum(domains.values()),
-               "top_domains": dict(domains.most_common(4)),
-               "probe": probe, "likely_chinese": likely_chinese(probe)}
+        sec = {
+            "heading": canon,
+            "items": len(LI_RE.findall(seg)),
+            "links": sum(domains.values()),
+            "top_domains": dict(domains.most_common(4)),
+            "probe": probe,
+            "likely_chinese": likely_chinese(probe),
+        }
         out["sections"].append(sec)
     return out if out["sections"] else None
 
@@ -126,8 +131,7 @@ def main(argv=None):
     base = load_json(repo_path("baseline", "entries.json"))
     slugs = args.slugs or ([r["slug"] for r in base["entries"]] if args.all else [])
     if not slugs:
-        print(json.dumps({"error": "用法: biblio_audit.py <slug>... | --all"},
-                         ensure_ascii=False))
+        print(json.dumps({"error": "用法: biblio_audit.py <slug>... | --all"}, ensure_ascii=False))
         return 2
     flagged, errors = [], []
     total_items = 0
@@ -148,13 +152,21 @@ def main(argv=None):
                 domain_all[dom] += n
         if any(sec["likely_chinese"] for sec in r["sections"]):
             flagged.append(r)
-    print(json.dumps({
-        "ran_at": utcnow_iso(), "audited": len(slugs),
-        "total_items": total_items,
-        "flagged_entries": len(flagged),
-        "top_link_domains": dict(domain_all.most_common(12)),
-        "flagged": flagged, "errors": errors,
-    }, ensure_ascii=False, indent=2))
+    print(
+        json.dumps(
+            {
+                "ran_at": utcnow_iso(),
+                "audited": len(slugs),
+                "total_items": total_items,
+                "flagged_entries": len(flagged),
+                "top_link_domains": dict(domain_all.most_common(12)),
+                "flagged": flagged,
+                "errors": errors,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+    )
     return 0
 
 

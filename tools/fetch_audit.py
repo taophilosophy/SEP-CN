@@ -14,6 +14,7 @@
                    fixed:[], errors:[]}
 退出码: 0 完整/成功；1 有可补抓缺件；2 错误。
 """
+
 import argparse
 import html
 import io
@@ -25,8 +26,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import fetch
-from tools.common import (ROOT as REPO_ROOT, contained_path, load_json,
-                          repo_path, utcnow_iso)
+from tools.common import ROOT as REPO_ROOT, contained_path, load_json, repo_path, utcnow_iso
 
 if (sys.stdout.encoding or "").lower().replace("-", "") != "utf8":
     sys.stdout.reconfigure(encoding="utf-8")
@@ -81,8 +81,7 @@ def audit_slug(slug, fix=False):
     for rel in missing:
         # 缺省件判定：抓一次，404 = 上游本就没有（显式缺省）
         os.makedirs(d, exist_ok=True)
-        status, _data = fetch.get(url_base + rel,
-                                  dest=contained_path(d, rel, root=REPO_ROOT))
+        status, _data = fetch.get(url_base + rel, dest=contained_path(d, rel, root=REPO_ROOT))
         if status == 200:
             fixed.append(rel)
         elif status == 404:
@@ -91,9 +90,13 @@ def audit_slug(slug, fix=False):
                 os.remove(os.path.join(d, rel))  # 404 不落空文件
         else:
             fetchable.append({"asset": rel, "http": status})
-    return {"slug": slug, "assets": len(refs), "fixed": fixed,
-            "missing_default": default, "missing_fetchable": fetchable}, (
-        1 if fetchable else 0)
+    return {
+        "slug": slug,
+        "assets": len(refs),
+        "fixed": fixed,
+        "missing_default": default,
+        "missing_fetchable": fetchable,
+    }, (1 if fetchable else 0)
 
 
 def main(argv=None):
@@ -117,9 +120,11 @@ def main(argv=None):
         results.append(res)
         code = max(code, rc)
     summary = {
-        "audited": len(results), "ran_at": utcnow_iso(),
-        "complete": sum(1 for r in results if "error" not in r
-                        and not r.get("fixed") and not r.get("missing_fetchable")),
+        "audited": len(results),
+        "ran_at": utcnow_iso(),
+        "complete": sum(
+            1 for r in results if "error" not in r and not r.get("fixed") and not r.get("missing_fetchable")
+        ),
         "missing_default_total": sum(len(r.get("missing_default", [])) for r in results),
         "missing_fetchable_total": sum(len(r.get("missing_fetchable", [])) for r in results),
         "fixed_total": sum(len(r.get("fixed", [])) for r in results),

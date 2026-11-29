@@ -25,6 +25,7 @@
   python tools/mandatory_backfill.py --all --apply         # 全量（写主账）
 退出码: 0 全过；1 有 fail（记账完成后）；2 用法错误。
 """
+
 import argparse
 import json
 import os
@@ -57,18 +58,15 @@ TARGET_NODE = "sg-03"
 GATE_NAMES = {
     "ex-04": ["en_integrity", "en_source_audit"],
     "rv-01": ["check_terms", "errata_check", "check_style"],
-    "rv-02": ["check_math_zh", "check_quotes", "check_tables_images",
-              "check_academic", "check_style"],
+    "rv-02": ["check_math_zh", "check_quotes", "check_tables_images", "check_academic", "check_style"],
 }
 
 # 节点 → 实跑命令（与 task_ops 的 _source_gate/_term_gate/_style_gate/_audit_gate 同源）；
 # check_quotes 与 check_tables_images 是全库判官，按件归属见 _repo_wide_hits。
 NODE_COMMANDS = {
     "ex-04": [("en_integrity.py", "{slug}"), ("en_source_audit.py", "{slug}")],
-    "rv-01": [("check_terms.py", "--docs {zh}"), ("check_pairs.py", "--gate {zh}"),
-              ("check_style.py", "{zh}")],
-    "rv-02": [("check_math_zh.py", "{zh}"), ("check_academic.py", "--docs {zh}"),
-               ("check_style.py", "{zh}")],
+    "rv-01": [("check_terms.py", "--docs {zh}"), ("check_pairs.py", "--gate {zh}"), ("check_style.py", "{zh}")],
+    "rv-02": [("check_math_zh.py", "{zh}"), ("check_academic.py", "--docs {zh}"), ("check_style.py", "{zh}")],
 }
 
 
@@ -83,9 +81,14 @@ def _ledger_name(full):
 
 
 def _run(script, args):
-    r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", script)] + args,
-                       cwd=ROOT, capture_output=True, text=True,
-                       encoding="utf-8", errors="replace")
+    r = subprocess.run(
+        [sys.executable, os.path.join(ROOT, "tools", script)] + args,
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+    )
     return r.returncode, ((r.stdout or "") + (r.stderr or "")).strip()
 
 
@@ -99,14 +102,15 @@ def _repo_wide_hits(zh, node):
         return []
     hits = []
     from tools.check_quotes import scan
+
     q_hits, _allowed = scan(ROOT, [zh])
     if q_hits:
         hits.append(("check_quotes", "%d 处（首处 %s:%d）" % (len(q_hits), q_hits[0][0], q_hits[0][1])))
     from tools.check_tables_images import HARD_RULES, check_file
+
     t_hits = [i for i in check_file(os.path.join(ROOT, zh)) if i[1] in HARD_RULES]
     if t_hits:
-        hits.append(("check_tables_images", "%d 处（首处 %s:%d %s）"
-                     % (len(t_hits), zh, t_hits[0][0], t_hits[0][1])))
+        hits.append(("check_tables_images", "%d 处（首处 %s:%d %s）" % (len(t_hits), zh, t_hits[0][0], t_hits[0][1])))
     return hits
 
 
@@ -139,8 +143,10 @@ def _has_pass(events, node):
 
 def _has_batch_fail(events, node):
     """本批次已判 fail 的节点不重判（重跑幂等；修判官后重判须显式 --recheck）。"""
-    return any(e.get("type") == "fail" and _node_of(e) == node
-               and str(e.get("note") or "").startswith("backfill:" + DATE) for e in events)
+    return any(
+        e.get("type") == "fail" and _node_of(e) == node and str(e.get("note") or "").startswith("backfill:" + DATE)
+        for e in events
+    )
 
 
 def process(slug, apply=False, gate_version="", ledger_name="", recheck=False):
@@ -151,12 +157,10 @@ def process(slug, apply=False, gate_version="", ledger_name="", recheck=False):
     stopped = False
     for node in NODES:
         if _has_pass(events, node):
-            rec["nodes"][node] = {"status": "already-pass",
-                                  "detail": "journal 已有该节点 pass（含本批次先行记账）"}
+            rec["nodes"][node] = {"status": "already-pass", "detail": "journal 已有该节点 pass（含本批次先行记账）"}
             continue
         if _has_batch_fail(events, node) and not recheck:
-            rec["nodes"][node] = {"status": "already-fail",
-                                  "detail": "本批次已判 fail（修判官后重判须 --recheck）"}
+            rec["nodes"][node] = {"status": "already-fail", "detail": "本批次已判 fail（修判官后重判须 --recheck）"}
             stopped = True
             continue
         if stopped:
@@ -167,17 +171,21 @@ def process(slug, apply=False, gate_version="", ledger_name="", recheck=False):
             stopped = True
             continue
         ok, gate, detail = eval_node(slug, zh, node)
-        rec["nodes"][node] = {"status": "pass" if ok else "fail",
-                              "gate": gate, "detail": detail}
+        rec["nodes"][node] = {"status": "pass" if ok else "fail", "gate": gate, "detail": detail}
         if not ok:
             stopped = True
         if apply:
-            ev = {"type": "pass" if ok else "fail", "node": node, "gate": gate,
-                  "attempt": "main", "at": utcnow_iso(), "actor": ACTOR,
-                  "gate_version": gate_version,
-                  "witness": "specs/052-mandatory-backfill/results/%s#%s:%s"
-                             % (ledger_name, slug, node),
-                  "note": "backfill:%s（现行判据重算，状态不迁移；ADR-0075）" % DATE}
+            ev = {
+                "type": "pass" if ok else "fail",
+                "node": node,
+                "gate": gate,
+                "attempt": "main",
+                "at": utcnow_iso(),
+                "actor": ACTOR,
+                "gate_version": gate_version,
+                "witness": "specs/052-mandatory-backfill/results/%s#%s:%s" % (ledger_name, slug, node),
+                "note": "backfill:%s（现行判据重算，状态不迁移；ADR-0075）" % DATE,
+            }
             if not ok:
                 ev["reason"] = detail
             append_event(slug, ev)
@@ -210,8 +218,7 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--apply", action="store_true", help="写 journal（缺省只读试算）")
-    ap.add_argument("--recheck", action="store_true",
-                    help="重判本批次已 fail 的节点（默认跳过，保证重跑幂等）")
+    ap.add_argument("--recheck", action="store_true", help="重判本批次已 fail 的节点（默认跳过，保证重跑幂等）")
     args = ap.parse_args(argv)
 
     if not (args.all or args.slugs or args.limit):
@@ -234,8 +241,9 @@ def main(argv=None):
             done += 1
             bad = [n for n, v in rec["nodes"].items() if v["status"] == "fail"]
             if bad or done % 25 == 0:
-                print("  [%d/%d] %s %s" % (done, len(targets), rec["slug"],
-                                           ("fail: " + ",".join(bad)) if bad else "ok"))
+                print(
+                    "  [%d/%d] %s %s" % (done, len(targets), rec["slug"], ("fail: " + ",".join(bad)) if bad else "ok")
+                )
 
     # 批次效果按 journal 里的 backfill 标记事件汇总——不按本轮动作汇总。
     # 否则第二遍（全部 already-pass）会把"本批次实际判过多少节点"记成 0，
@@ -244,20 +252,28 @@ def main(argv=None):
         n = 0
         for s in targets:
             evs = read_events(s)
-            hit = any(e.get("type") == ev_type and e.get("node") == node
-                      and str(e.get("note") or "").startswith("backfill:" + DATE) for e in evs)
+            hit = any(
+                e.get("type") == ev_type
+                and e.get("node") == node
+                and str(e.get("note") or "").startswith("backfill:" + DATE)
+                for e in evs
+            )
             if not hit:
                 continue
-            if ev_type == "fail" and any(e.get("type") == "pass" and e.get("node") == node
-                                         for e in evs):
-                continue          # 判官修复后重判为 pass：fail 留史但不计入存续失败
+            if ev_type == "fail" and any(e.get("type") == "pass" and e.get("node") == node for e in evs):
+                continue  # 判官修复后重判为 pass：fail 留史但不计入存续失败
             n += 1
         return n
 
-    summary = {"date": DATE, "apply": args.apply, "scope": "full" if full else "partial",
-               "gate_version": gv, "targets": len(targets),
-               "nodes": {n: _batch(n, "pass") for n in NODES},
-               "fails": {n: _batch(n, "fail") for n in NODES}}
+    summary = {
+        "date": DATE,
+        "apply": args.apply,
+        "scope": "full" if full else "partial",
+        "gate_version": gv,
+        "targets": len(targets),
+        "nodes": {n: _batch(n, "pass") for n in NODES},
+        "fails": {n: _batch(n, "fail") for n in NODES},
+    }
     out = {"schema": "sep-backfill/v1", "summary": summary, "entries": sorted(records, key=lambda r: r["slug"])}
     os.makedirs(RESULTS, exist_ok=True)
     path = os.path.join(RESULTS, name)

@@ -5,6 +5,7 @@
 输出: stdout JSON {fetched_at, entries, aliases, new_vs_baseline:{added,removed,renamed,alias_changed}}
 落盘: en/_catalog/<时间戳>-contents.html（不可变）、baseline/catalog.json（最新解析，入库）
 """
+
 import argparse
 import json
 import re
@@ -25,20 +26,27 @@ CATALOG_URL = fetch.BASE + "/contents.html"
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true")
-    ap.add_argument("--reparse", action="store_true",
-                    help="离线重建：用 en/_catalog 最新快照重新解析并写 baseline/catalog.json，"
-                         "不联网（解析器修复后使快照与解析结果重新一致）")
-    ap.add_argument("--reparse-snap", default=None,
-                    help="specs/054：--reparse 指定快照文件名（默认取最新），供跨时点账重建")
-    ap.add_argument("--snapshot-only", action="store_true",
-                    help="只抓快照落 en/_catalog，不写 baseline/catalog.json（CI 巡检用；"
-                         "避免在只读检出的工作区写跟踪文件）")
+    ap.add_argument(
+        "--reparse",
+        action="store_true",
+        help="离线重建：用 en/_catalog 最新快照重新解析并写 baseline/catalog.json，"
+        "不联网（解析器修复后使快照与解析结果重新一致）",
+    )
+    ap.add_argument(
+        "--reparse-snap", default=None, help="specs/054：--reparse 指定快照文件名（默认取最新），供跨时点账重建"
+    )
+    ap.add_argument(
+        "--snapshot-only",
+        action="store_true",
+        help="只抓快照落 en/_catalog，不写 baseline/catalog.json（CI 巡检用；避免在只读检出的工作区写跟踪文件）",
+    )
     args = ap.parse_args(argv)
     ensure_dirs()
 
     if args.reparse:
-        snaps = sorted(n for n in __import__("os").listdir(repo_path("html", "_catalog"))
-                       if n.endswith("-contents.html"))
+        snaps = sorted(
+            n for n in __import__("os").listdir(repo_path("html", "_catalog")) if n.endswith("-contents.html")
+        )
         if not snaps:
             print(json.dumps({"error": "html/_catalog 无快照"}, ensure_ascii=False))
             return 1
@@ -63,18 +71,27 @@ def main(argv=None):
     # items 保持旧账的 slug 排序（页序由 doc_order 字段承载，specs/054 A1）
     items = sorted(full["items"], key=lambda x: x["slug"])
     if args.snapshot_only:
-        print(json.dumps({"fetched_at": fetched_at,
-                          "snapshot": "html/_catalog/" + __import__("os").path.basename(raw_path),
-                          "entries": len(items),
-                          "alias_rows": len(full["alias_rows"]),
-                          "cluster_mothers": len(full["cluster_mothers"]),
-                          "snapshot_only": True}, ensure_ascii=False))
+        print(
+            json.dumps(
+                {
+                    "fetched_at": fetched_at,
+                    "snapshot": "html/_catalog/" + __import__("os").path.basename(raw_path),
+                    "entries": len(items),
+                    "alias_rows": len(full["alias_rows"]),
+                    "cluster_mothers": len(full["cluster_mothers"]),
+                    "snapshot_only": True,
+                },
+                ensure_ascii=False,
+            )
+        )
         return 0
-    catalog = {"fetched_at": fetched_at,
-               "source": "html/_catalog/" + __import__("os").path.basename(raw_path),
-               "items": items,
-               "alias_rows": sorted(full["alias_rows"], key=lambda x: x["doc_order"]),
-               "cluster_mothers": sorted(full["cluster_mothers"], key=lambda x: x["doc_order"])}
+    catalog = {
+        "fetched_at": fetched_at,
+        "source": "html/_catalog/" + __import__("os").path.basename(raw_path),
+        "items": items,
+        "alias_rows": sorted(full["alias_rows"], key=lambda x: x["doc_order"]),
+        "cluster_mothers": sorted(full["cluster_mothers"], key=lambda x: x["doc_order"]),
+    }
     write_json_verified(repo_path("baseline", "catalog.json"), catalog)
 
     # 与上次目录对比（无上次则全部视为 added 之外保持空 diff）
@@ -91,16 +108,18 @@ def main(argv=None):
         diff["removed"] = sorted(set(prev_map) - set(cur_map))
         for slug in set(prev_map) & set(cur_map):
             if prev_map[slug]["title"] != cur_map[slug]["title"]:
-                diff["renamed"].append({"slug": slug, "old": prev_map[slug]["title"],
-                                        "new": cur_map[slug]["title"]})
+                diff["renamed"].append({"slug": slug, "old": prev_map[slug]["title"], "new": cur_map[slug]["title"]})
             if bool(prev_map[slug]["alias_of"]) != bool(cur_map[slug]["alias_of"]):
                 diff["alias_changed"].append(slug)
 
-    summary = {"fetched_at": catalog["fetched_at"], "entries": len(items),
-               "aliases": len(catalog["alias_rows"]),
-               "raw": raw_path,
-               "reparse": bool(args.reparse),
-               "new_vs_baseline": diff}
+    summary = {
+        "fetched_at": catalog["fetched_at"],
+        "entries": len(items),
+        "aliases": len(catalog["alias_rows"]),
+        "raw": raw_path,
+        "reparse": bool(args.reparse),
+        "new_vs_baseline": diff,
+    }
     print(json.dumps(summary, ensure_ascii=False, indent=2))
     return 0
 

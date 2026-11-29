@@ -16,6 +16,7 @@
 豁免: 无——命中即硬错误，由人工迁移/删除，必要时补忽略规则。
 退出码: 0 无垃圾；1 命中。
 """
+
 import io
 import json
 import os
@@ -23,36 +24,36 @@ import re
 import subprocess
 import sys
 
-sys.stdout.reconfigure(encoding='utf-8')
+sys.stdout.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 PATTERNS = [
-    (r'(^|/)__pycache__/', 'Python 字节码缓存'),
-    (r'\.(pyc|pyo)$', 'Python 字节码'),
-    (r'\.log$', '日志'),
-    (r'\.tmp$', '临时文件'),
-    (r'\.bak$', '备份文件'),
-    (r'\.swp$', '编辑器交换文件'),
-    (r'~$', '编辑器备份'),
-    (r'(^|/)\.DS_Store$', 'macOS 桌面杂物'),
-    (r'(^|/)Thumbs\.db$', 'Windows 缩略图缓存'),
-    (r'(^|/)desktop\.ini$', 'Windows 桌面配置'),
-    (r'^node_modules/', 'Node 依赖（构建产物）'),
-    (r'^\.vitepress/(cache|dist)/', 'VitePress 构建产物'),
-    (r'^\.astro/', 'Astro 构建产物'),
-    (r'^\.turbo/', 'Turbo 缓存'),
-    (r'^dist/', '构建输出'),
-    (r'^coverage/', '测试覆盖率输出'),
-    (r'^\.(pytest_cache|mypy_cache|ruff_cache)/', '工具缓存'),
-    (r'^\.github/sep-sync-report/', '同步检查运行时报告'),
-    (r'^[^/]+\.html$', '根级 HTML 残留（站点页面误抓，仓库无合法根级 html；2026-10-27 audit 教训）'),
-    (r'^_[^/]', '根级 `_` 前缀散件（会话脚手架不入库，批次工件归 specs/005/bin；2026-11-05 D24，add -A 扫入教训）'),
-    (r'^tasks/[a-z]/_', '任务目录内 `_` 前缀散件（非 <slug>.json 命名约定；2026-11-05 D24）'),
+    (r"(^|/)__pycache__/", "Python 字节码缓存"),
+    (r"\.(pyc|pyo)$", "Python 字节码"),
+    (r"\.log$", "日志"),
+    (r"\.tmp$", "临时文件"),
+    (r"\.bak$", "备份文件"),
+    (r"\.swp$", "编辑器交换文件"),
+    (r"~$", "编辑器备份"),
+    (r"(^|/)\.DS_Store$", "macOS 桌面杂物"),
+    (r"(^|/)Thumbs\.db$", "Windows 缩略图缓存"),
+    (r"(^|/)desktop\.ini$", "Windows 桌面配置"),
+    (r"^node_modules/", "Node 依赖（构建产物）"),
+    (r"^\.vitepress/(cache|dist)/", "VitePress 构建产物"),
+    (r"^\.astro/", "Astro 构建产物"),
+    (r"^\.turbo/", "Turbo 缓存"),
+    (r"^dist/", "构建输出"),
+    (r"^coverage/", "测试覆盖率输出"),
+    (r"^\.(pytest_cache|mypy_cache|ruff_cache)/", "工具缓存"),
+    (r"^\.github/sep-sync-report/", "同步检查运行时报告"),
+    (r"^[^/]+\.html$", "根级 HTML 残留（站点页面误抓，仓库无合法根级 html；2026-10-27 audit 教训）"),
+    (r"^_[^/]", "根级 `_` 前缀散件（会话脚手架不入库，批次工件归 specs/005/bin；2026-11-05 D24，add -A 扫入教训）"),
+    (r"^tasks/[a-z]/_", "任务目录内 `_` 前缀散件（非 <slug>.json 命名约定；2026-11-05 D24）"),
 ]
 
 # 根目录白名单（ADR-0023）：唯一事实源是 rules/layout.json（ADR-0067）。
 # 本文件不再维护条目副本；新增根级条目须先登记 layout.json 并走 ADR。
-LAYOUT = os.path.join(ROOT, 'rules', 'layout.json')
+LAYOUT = os.path.join(ROOT, "rules", "layout.json")
 
 
 def root_allow():
@@ -61,25 +62,25 @@ def root_allow():
     源缺失即硬失败（A12 禁静默兜底）——没有白名单就不该放行任何根级条目。
     """
     if not os.path.exists(LAYOUT):
-        sys.stderr.write('rules/layout.json 缺失：根目录白名单无源（ADR-0067），拒绝放行\n')
+        sys.stderr.write("rules/layout.json 缺失：根目录白名单无源（ADR-0067），拒绝放行\n")
         raise SystemExit(3)
-    with open(LAYOUT, encoding='utf-8') as f:
+    with open(LAYOUT, encoding="utf-8") as f:
         layout = json.load(f)
-    allow = {e['path']: e.get('desc', '') for e in layout['entries']}
-    ld = layout.get('letter_dirs') or {}
-    for c in ld.get('match', ''):
-        allow[c] = '词条字母目录（layout.letter_dirs）'
+    allow = {e["path"]: e.get("desc", "") for e in layout["entries"]}
+    ld = layout.get("letter_dirs") or {}
+    for c in ld.get("match", ""):
+        allow[c] = "词条字母目录（layout.letter_dirs）"
     return allow
 
 
-ROOT_FIX_HINT = ('根目录只放 layout.json 登记的条目；散件迁 script/（本地）或 specs/<NNN>-*/results/（入库），'
-                 '临时文件写 state/')
+ROOT_FIX_HINT = (
+    "根目录只放 layout.json 登记的条目；散件迁 script/（本地）或 specs/<NNN>-*/results/（入库），临时文件写 state/"
+)
 
 
 def tracked_files():
-    out = subprocess.run(['git', 'ls-files', '-z'], cwd=ROOT,
-                         capture_output=True, check=True).stdout
-    return [p.decode('utf-8') for p in out.split(b'\0') if p]
+    out = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, check=True).stdout
+    return [p.decode("utf-8") for p in out.split(b"\0") if p]
 
 
 def root_hits(tracked, root_dir=None):
@@ -87,15 +88,14 @@ def root_hits(tracked, root_dir=None):
     root_dir = root_dir or ROOT
     allow = root_allow()
     hits = []
-    tracked_tops = {p.split('/')[0] for p in tracked}
+    tracked_tops = {p.split("/")[0] for p in tracked}
     for top in sorted(tracked_tops - set(allow)):
         is_dir = os.path.isdir(os.path.join(root_dir, top))
-        hits.append((top + ('/' if is_dir else ''),
-                     '根目录未登记目录（已入库）' if is_dir else '根目录散件（已入库）'))
+        hits.append((top + ("/" if is_dir else ""), "根目录未登记目录（已入库）" if is_dir else "根目录散件（已入库）"))
     for name in sorted(os.listdir(root_dir)):
         if name in allow:
             continue
-        kind = '根目录未登记目录（工作区）' if os.path.isdir(os.path.join(root_dir, name)) else '根目录散件（工作区）'
+        kind = "根目录未登记目录（工作区）" if os.path.isdir(os.path.join(root_dir, name)) else "根目录散件（工作区）"
         hits.append((name, kind))
     return hits
 
@@ -106,21 +106,20 @@ def main():
     root = root_hits(tracked)
     if hits or root:
         if hits:
-            print('垃圾/产物入库：%d 个文件（退出码 1，需 git rm --cached 并补忽略）' % len(hits))
+            print("垃圾/产物入库：%d 个文件（退出码 1，需 git rm --cached 并补忽略）" % len(hits))
             for path, why in hits[:50]:
-                print('  %s  <-  %s' % (path, why))
+                print("  %s  <-  %s" % (path, why))
             if len(hits) > 50:
-                print('  … 其余 %d 个略' % (len(hits) - 50))
+                print("  … 其余 %d 个略" % (len(hits) - 50))
         if root:
-            print('根目录白名单：%d 项越界（退出码 1）' % len(root))
+            print("根目录白名单：%d 项越界（退出码 1）" % len(root))
             for name, why in root[:50]:
-                print('  %s  <-  %s' % (name, why))
-            print('  ' + ROOT_FIX_HINT)
+                print("  %s  <-  %s" % (name, why))
+            print("  " + ROOT_FIX_HINT)
         return 1
-    print('垃圾/产物入库检查：0 命中（跟踪文件 %d 个；根目录 %d 项全在白名单）'
-          % (len(tracked), len(os.listdir(ROOT))))
+    print("垃圾/产物入库检查：0 命中（跟踪文件 %d 个；根目录 %d 项全在白名单）" % (len(tracked), len(os.listdir(ROOT))))
     return 0
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     sys.exit(main())

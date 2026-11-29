@@ -19,6 +19,7 @@
 用法: python tools/replay_state.py [--json] [--limit N]
 退出码: 0 完成（诊断器恒 0）；2 输入缺失。
 """
+
 import argparse
 import json
 import os
@@ -109,8 +110,7 @@ def iter_tasks():
                     t = json.load(f)
             except (OSError, ValueError):
                 continue
-            if isinstance(t, dict) and t.get("state") \
-                    and str(t.get("kind") or "") == "retranslate":
+            if isinstance(t, dict) and t.get("state") and str(t.get("kind") or "") == "retranslate":
                 yield t
 
 
@@ -130,20 +130,20 @@ def main(argv=None):
         cur, why = replay(t["slug"])
         cls = classify(state, cur)
         classes[cls] += 1
-        rows.append({"slug": t["slug"], "state": state, "replay": cur,
-                     "class": cls, "last": why[-3:]})
+        rows.append({"slug": t["slug"], "state": state, "replay": cur, "class": cls, "last": why[-3:]})
 
     print("重放诊断：%d 条｜%s" % (len(rows), json.dumps(dict(classes), ensure_ascii=False)))
     for cls in classes:
         if cls == "match":
             continue
-        ex = [r for r in rows if r["class"] == cls][:args.limit]
+        ex = [r for r in rows if r["class"] == cls][: args.limit]
         for r in ex:
-            print("  [%s] %-24s state=%-16s replay=%-16s %s"
-                  % (cls, r["slug"], r["state"], r["replay"], ",".join(r["last"])))
+            print(
+                "  [%s] %-24s state=%-16s replay=%-16s %s"
+                % (cls, r["slug"], r["state"], r["replay"], ",".join(r["last"]))
+            )
     if args.json:
-        print(json.dumps({"total": len(rows), "classes": dict(classes), "rows": rows},
-                         ensure_ascii=False, indent=1))
+        print(json.dumps({"total": len(rows), "classes": dict(classes), "rows": rows}, ensure_ascii=False, indent=1))
     return 0
 
 

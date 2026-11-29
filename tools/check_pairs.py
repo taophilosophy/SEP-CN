@@ -37,6 +37,7 @@
 对照文件推导: zh/<letter>/<slug>.md → html/<slug>/index.html、en/<letter>/<slug>.md。
 退出码: 0 无问题（告警级）；1 有 issue（仅 --strict）；1 且仅体例轴四则命中（--gate）。
 """
+
 import json
 import os
 import re
@@ -46,17 +47,27 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools.common import read_text  # noqa: E402
 
-RULES = ("bracket-pair", "cite-authoryear", "bib-duplicate", "count-vs-source",
-         "dangling-link", "pubinfo-form", "ellipsis-form",
-         "tail-order", "heading-number", "h1-form", "errata-apply", "note-anchor")
+RULES = (
+    "bracket-pair",
+    "cite-authoryear",
+    "bib-duplicate",
+    "count-vs-source",
+    "dangling-link",
+    "pubinfo-form",
+    "ellipsis-form",
+    "tail-order",
+    "heading-number",
+    "h1-form",
+    "errata-apply",
+    "note-anchor",
+)
 
 # 体例轴硬档（ADR-0063）：`--gate` 模式只对这几则计退出码，供 s2.4 `_style_gate` 使用
-HARD_RULES = ("tail-order", "heading-number", "h1-form", "errata-apply", "pubinfo-form",
-              "note-anchor")
+HARD_RULES = ("tail-order", "heading-number", "h1-form", "errata-apply", "pubinfo-form", "note-anchor")
 
 ZTAIL = ("参考文献", "学术工具", "其他网络资源", "相关词条")
 ZNOTES = "脚注"
-ZNOTE_SEC = "译者注释"          # ADR-0065：可选末节
+ZNOTE_SEC = "译者注释"  # ADR-0065：可选末节
 # 圈号字符域：①–⑳ = U+2460–2473；㉑–㉟ = U+3251–325F；㊱–㊿ = U+32B1–32BF
 _CIRCLED_RANGES = ((0x2460, 0x2473), (0x3251, 0x325F), (0x32B1, 0x32BF))
 NUM2CH = {}
@@ -68,8 +79,9 @@ for _lo, _hi in _CIRCLED_RANGES:
 CH2NUM = {ch: num for num, ch in NUM2CH.items()}
 CIRCLED_RE = re.compile("[" + re.escape("".join(NUM2CH[ch] for ch in sorted(NUM2CH))) + "]")
 ANCHOR_OK_PREV = tuple("。！？；：…”』〉》）")  # 锚点合法的前一字符（句末标点/右引号/右书名号/右括号）
-ERRATA_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                           "baseline", "en-errata", "en-errata.md")
+ERRATA_PATH = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "baseline", "en-errata", "en-errata.md"
+)
 _ERRATA_CACHE = {}
 
 
@@ -91,8 +103,7 @@ def load_errata():
             cells = [c.strip() for c in line.strip("|").split("|")]
             if len(cells) != 7 or cells[0] in ("slug", "") or set(cells[0]) <= set("- "):
                 continue
-            rows.append({"slug": cells[0], "pos": cells[1], "src": cells[2],
-                         "reading": cells[4], "carrier": cells[5]})
+            rows.append({"slug": cells[0], "pos": cells[1], "src": cells[2], "reading": cells[4], "carrier": cells[5]})
     for r in rows:
         _ERRATA_CACHE.setdefault(r["slug"], []).append(r)
     return _ERRATA_CACHE
@@ -105,27 +116,50 @@ def check_tail_order(path, text, issues):
     present = [t for t in h2 if t in ZTAIL]
     missing = [t for t in ZTAIL if t not in h2]
     if missing:
-        issues.append({"path": path, "line": 0, "rule": "tail-order",
-                       "detail": "尾节缺失：%s" % "、".join(missing)})
+        issues.append({"path": path, "line": 0, "rule": "tail-order", "detail": "尾节缺失：%s" % "、".join(missing)})
         return
     idx = [ZTAIL.index(t) for t in present]
     if idx != sorted(idx):
-        issues.append({"path": path, "line": 0, "rule": "tail-order",
-                       "detail": "尾节顺序非正典（应 %s）：%s" % (" > ".join(ZTAIL), " > ".join(present))})
+        issues.append(
+            {
+                "path": path,
+                "line": 0,
+                "rule": "tail-order",
+                "detail": "尾节顺序非正典（应 %s）：%s" % (" > ".join(ZTAIL), " > ".join(present)),
+            }
+        )
     if ZNOTES in h2:
         last_tail = max(h2.index(t) for t in ZTAIL)
         if h2.index(ZNOTES) < last_tail:
-            issues.append({"path": path, "line": 0, "rule": "tail-order",
-                           "detail": "「脚注」不在末位（应置于「相关词条」之后，ADR-0063）"})
+            issues.append(
+                {
+                    "path": path,
+                    "line": 0,
+                    "rule": "tail-order",
+                    "detail": "「脚注」不在末位（应置于「相关词条」之后，ADR-0063）",
+                }
+            )
     if ZNOTE_SEC in h2:
         # ADR-0065：译者注释为可选末节——必须在全部尾节与脚注之后，且为最后一个二级标题
         anchor = max([h2.index(t) for t in ZTAIL] + ([h2.index(ZNOTES)] if ZNOTES in h2 else []))
         if h2.index(ZNOTE_SEC) < anchor:
-            issues.append({"path": path, "line": 0, "rule": "tail-order",
-                           "detail": "「译者注释」不在末位（应置于「脚注」之后，ADR-0065）"})
+            issues.append(
+                {
+                    "path": path,
+                    "line": 0,
+                    "rule": "tail-order",
+                    "detail": "「译者注释」不在末位（应置于「脚注」之后，ADR-0065）",
+                }
+            )
         elif h2[-1] != ZNOTE_SEC:
-            issues.append({"path": path, "line": 0, "rule": "tail-order",
-                           "detail": "「译者注释」之后仍有其他二级标题：%s" % "、".join(h2[h2.index(ZNOTE_SEC) + 1:][:3])})
+            issues.append(
+                {
+                    "path": path,
+                    "line": 0,
+                    "rule": "tail-order",
+                    "detail": "「译者注释」之后仍有其他二级标题：%s" % "、".join(h2[h2.index(ZNOTE_SEC) + 1 :][:3]),
+                }
+            )
 
 
 def _yuanwen_headings(path):
@@ -138,12 +172,10 @@ def _yuanwen_headings(path):
     name = os.path.basename(path)
     letter = os.path.basename(os.path.dirname(os.path.abspath(path)))
     root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(path))))
-    for cand in (os.path.join(root, "en", letter, name),
-                 os.path.join("en", letter, name)):
+    for cand in (os.path.join(root, "en", letter, name), os.path.join("en", letter, name)):
         if os.path.exists(cand):
             t = read_text(cand)
-            return [(len(m.group(1)), m.group(2).strip())
-                    for m in re.finditer(r"^(#{2,4})\s+(.+)$", t, re.M)]
+            return [(len(m.group(1)), m.group(2).strip()) for m in re.finditer(r"^(#{2,4})\s+(.+)$", t, re.M)]
     return []
 
 
@@ -167,8 +199,14 @@ def check_heading_number(path, text, issues):
                 mm2 = re.match(r"^(\d+\.\d+)\s", title)
                 if mm2 and any(lvl == 2 and t.startswith(mm2.group(1)) for lvl, t in yw):
                     continue  # 原文自身以 H2 承载 N.M（与原文一致）
-                issues.append({"path": path, "line": 0, "rule": "heading-number",
-                               "detail": "二级标题须点号式 `N. 标题`：%s" % title[:36]})
+                issues.append(
+                    {
+                        "path": path,
+                        "line": 0,
+                        "rule": "heading-number",
+                        "detail": "二级标题须点号式 `N. 标题`：%s" % title[:36],
+                    }
+                )
             else:
                 h2_num.append(int(mm.group(1)))
         elif level == 3:
@@ -177,8 +215,9 @@ def check_heading_number(path, text, issues):
         if cur != prev + 1:
             if any(x == prev and y == cur for x, y in zip(yw_h2, yw_h2[1:])):
                 continue  # 原文同序异常（重复/倒序）——只报 zh 侧自发偏离
-            issues.append({"path": path, "line": 0, "rule": "heading-number",
-                           "detail": "小节编号跳号：%d → %d" % (prev, cur)})
+            issues.append(
+                {"path": path, "line": 0, "rule": "heading-number", "detail": "小节编号跳号：%d → %d" % (prev, cur)}
+            )
 
 
 def split_note_section(text):
@@ -189,10 +228,10 @@ def split_note_section(text):
     m = re.search(r"^##\s*%s\s*$" % ZNOTE_SEC, text, re.M)
     if not m:
         return text, []
-    body = text[:m.start()]
-    rest = text[m.end():]
+    body = text[: m.start()]
+    rest = text[m.end() :]
     nxt = re.search(r"^#{1,6}\s", rest, re.M)
-    notes = rest[:nxt.start()] if nxt else rest
+    notes = rest[: nxt.start()] if nxt else rest
     return body, notes.splitlines()
 
 
@@ -213,17 +252,25 @@ def check_note_anchor(path, text, issues):
     if not has_sec:
         # 无节：正文不得出现圈号锚点（出现即缺承载）
         for m in CIRCLED_RE.finditer(_strip_anchors_zone(body)):
-            issues.append({"path": path, "line": 0, "rule": "note-anchor",
-                           "detail": "正文有锚点 %s 但无「译者注释」节（ADR-0065）" % m.group(0)})
+            issues.append(
+                {
+                    "path": path,
+                    "line": 0,
+                    "rule": "note-anchor",
+                    "detail": "正文有锚点 %s 但无「译者注释」节（ADR-0065）" % m.group(0),
+                }
+            )
         return
     if not notes or not sec_nums:
-        issues.append({"path": path, "line": 0, "rule": "note-anchor",
-                       "detail": "「译者注释」节为空（节非强制，存在即须有条目）"})
+        issues.append(
+            {"path": path, "line": 0, "rule": "note-anchor", "detail": "「译者注释」节为空（节非强制，存在即须有条目）"}
+        )
         return
     for a, b in zip(sec_nums, sec_nums[1:]):
         if b != a + 1:
-            issues.append({"path": path, "line": 0, "rule": "note-anchor",
-                           "detail": "节内条目编号不连续：%d → %d" % (a, b)})
+            issues.append(
+                {"path": path, "line": 0, "rule": "note-anchor", "detail": "节内条目编号不连续：%d → %d" % (a, b)}
+            )
     # 正文圈号序列（排除引块、书目/脚注定义行、表格行、代码行）
     body_nums = []
     for ln in _strip_anchors_zone(body).splitlines():
@@ -232,19 +279,30 @@ def check_note_anchor(path, text, issues):
             continue
         for m in CIRCLED_RE.finditer(t):
             body_nums.append(CH2NUM[m.group(0)])
-            prev = t[:m.start()].rstrip()
+            prev = t[: m.start()].rstrip()
             if prev and prev[-1] not in ANCHOR_OK_PREV:
-                issues.append({"path": path, "line": 0, "rule": "note-anchor",
-                               "detail": "锚点 %s 未紧贴句末标点（前一字符 `%s`）：%s"
-                                         % (m.group(0), prev[-1], t[:36])})
+                issues.append(
+                    {
+                        "path": path,
+                        "line": 0,
+                        "rule": "note-anchor",
+                        "detail": "锚点 %s 未紧贴句末标点（前一字符 `%s`）：%s" % (m.group(0), prev[-1], t[:36]),
+                    }
+                )
     for a, b in zip(body_nums, body_nums[1:]):
         if b != a + 1:
-            issues.append({"path": path, "line": 0, "rule": "note-anchor",
-                           "detail": "正文锚点编号不连续：%d → %d" % (a, b)})
+            issues.append(
+                {"path": path, "line": 0, "rule": "note-anchor", "detail": "正文锚点编号不连续：%d → %d" % (a, b)}
+            )
     if body_nums != sec_nums:
-        issues.append({"path": path, "line": 0, "rule": "note-anchor",
-                       "detail": "正文锚点与节内条目不对称：正文 %s vs 节内 %s"
-                                 % (body_nums[:8], sec_nums[:8])})
+        issues.append(
+            {
+                "path": path,
+                "line": 0,
+                "rule": "note-anchor",
+                "detail": "正文锚点与节内条目不对称：正文 %s vs 节内 %s" % (body_nums[:8], sec_nums[:8]),
+            }
+        )
 
 
 def _strip_anchors_zone(text):
@@ -272,21 +330,33 @@ def check_errata(path, slug, text, issues):
     prose = mask_notes(prose_raw)
     # 承载存在性（specs/040 F-27 收紧）：节条目（圈号开头）或句内括注 `（译注：…）`
     # 形态锚定——不再用全文「译注」子串（说明文字误命中即漏报承载缺失）。
-    has_carrier = bool(_notes and any(CIRCLED_RE.match(ln.lstrip()) for ln in _notes)) \
+    has_carrier = (
+        bool(_notes and any(CIRCLED_RE.match(ln.lstrip()) for ln in _notes))
         or re.search(r"[（(]译注[：:]", prose_raw) is not None
+    )
     for r in rows:
         carrier = r["carrier"]
         if "译注" not in carrier or "无需译注" in carrier:
             continue
         src = r["src"].strip("`")
         if len(src) >= 6 and src in prose:
-            issues.append({"path": path, "line": 0, "rule": "errata-apply",
-                           "detail": "正文仍含上游错字形 `%s`（ADR-0062 决策 4：译文不复制错字）"
-                                     % src[:40]})
+            issues.append(
+                {
+                    "path": path,
+                    "line": 0,
+                    "rule": "errata-apply",
+                    "detail": "正文仍含上游错字形 `%s`（ADR-0062 决策 4：译文不复制错字）" % src[:40],
+                }
+            )
         if not has_carrier:
-            issues.append({"path": path, "line": 0, "rule": "errata-apply",
-                           "detail": "勘误表命中但无译注承载（句内或「译者注释」节，上游 `%s`）"
-                                     % src[:40]})
+            issues.append(
+                {
+                    "path": path,
+                    "line": 0,
+                    "rule": "errata-apply",
+                    "detail": "勘误表命中但无译注承载（句内或「译者注释」节，上游 `%s`）" % src[:40],
+                }
+            )
 
 
 def norm_title(s):
@@ -302,13 +372,18 @@ def check_h1_form(path, text, issues, yw_text=None):
     h1 = first[2:].strip()
     # 作者括号容嵌套（如 Jan van Eijck、Rineke (L.C.) Verbrugge）
     if not re.search(r"[（(].*[)）]\s*$", h1):
-        issues.append({"path": path, "line": 1, "rule": "h1-form",
-                       "detail": "H1 缺作者括号（应 `# 中文题 英文题 (作者)`）：%s" % h1[:40]})
+        issues.append(
+            {
+                "path": path,
+                "line": 1,
+                "rule": "h1-form",
+                "detail": "H1 缺作者括号（应 `# 中文题 英文题 (作者)`）：%s" % h1[:40],
+            }
+        )
     if yw_text:
         yw_h1 = next((l[2:].strip() for l in yw_text.splitlines() if l.startswith("# ")), "")
         if yw_h1 and norm_title(yw_h1) not in norm_title(h1):
-            issues.append({"path": path, "line": 1, "rule": "h1-form",
-                           "detail": "H1 缺原文英文题 `%s`" % yw_h1[:40]})
+            issues.append({"path": path, "line": 1, "rule": "h1-form", "detail": "H1 缺原文英文题 `%s`" % yw_h1[:40]})
 
 
 NOTE_OPEN_RE = re.compile(r"[（(]译注")
@@ -354,7 +429,8 @@ AY_RE = re.compile(r"（([A-Z][A-Za-zāáǎàééěèīíǐìóóǒòūúǔùü\
 GREEK_LONE_RE = re.compile(
     r"\$\\(?:alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|iota|kappa|lambda|mu|nu|xi|"
     r"pi|rho|sigma|tau|upsilon|phi|varphi|chi|psi|omega|varpi|varrho|varsigma|vartheta|"
-    r"Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega)\$")
+    r"Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega)\$"
+)
 
 
 def _mask(line):
@@ -376,21 +452,39 @@ def check_brackets(path, lineno, line, issues):
                     prev = t[i - 1] if i else ""
                     if re.match(r"[\d一二三四五六七八九十]", prev):
                         continue  # 序次语 N）——零深度右括号前邻数字，GB/T 15834 序次语形态，放行
-                    issues.append({"path": path, "line": lineno, "rule": "bracket-pair",
-                                   "detail": "%s%s 右先于左：%s" % (lo, hi, t.strip()[:44])})
+                    issues.append(
+                        {
+                            "path": path,
+                            "line": lineno,
+                            "rule": "bracket-pair",
+                            "detail": "%s%s 右先于左：%s" % (lo, hi, t.strip()[:44]),
+                        }
+                    )
                     continue
                 depth -= 1
         if depth != 0:
-            issues.append({"path": path, "line": lineno, "rule": "bracket-pair",
-                           "detail": "%s%s 不配对（深度 %d）：%s" % (lo, hi, depth, t.strip()[:44])})
+            issues.append(
+                {
+                    "path": path,
+                    "line": lineno,
+                    "rule": "bracket-pair",
+                    "detail": "%s%s 不配对（深度 %d）：%s" % (lo, hi, depth, t.strip()[:44]),
+                }
+            )
 
 
 def check_pubinfo(path, lineno, line, issues):
     s = line.strip()
     if "首次发表于" in s or "First published" in s:
         if not re.match(r"^>?\s*\*[^*]+\*\s*$", s):
-            issues.append({"path": path, "line": lineno, "rule": "pubinfo-form",
-                           "detail": "出版信息行非斜体正典形（应 `*…*` 或 `> *…*`）：%s" % s[:44]})
+            issues.append(
+                {
+                    "path": path,
+                    "line": lineno,
+                    "rule": "pubinfo-form",
+                    "detail": "出版信息行非斜体正典形（应 `*…*` 或 `> *…*`）：%s" % s[:44],
+                }
+            )
 
 
 def check_ellipsis(path, lineno, line, issues):
@@ -398,8 +492,14 @@ def check_ellipsis(path, lineno, line, issues):
     if not re.search(r"[%s]" % HAN, t):
         return
     for m in re.finditer(r"(?<!\.)\.{3}(?!\.)", t):
-        issues.append({"path": path, "line": lineno, "rule": "ellipsis-form",
-                       "detail": "中文语境三点省略号（应六连点 ……）：%s" % t.strip()[:44]})
+        issues.append(
+            {
+                "path": path,
+                "line": lineno,
+                "rule": "ellipsis-form",
+                "detail": "中文语境三点省略号（应六连点 ……）：%s" % t.strip()[:44],
+            }
+        )
         break
 
 
@@ -413,8 +513,14 @@ def check_links(path, lineno, line, issues, base_dir):
         cand2 = os.path.normpath(os.path.join(os.path.dirname(base_dir), target))
         if os.path.exists(cand1) or os.path.exists(cand2):
             continue
-        issues.append({"path": path, "line": lineno, "rule": "dangling-link",
-                       "detail": "相对链接目标缺失 [%s](%s)" % (m.group(1)[:20], target[:40])})
+        issues.append(
+            {
+                "path": path,
+                "line": lineno,
+                "rule": "dangling-link",
+                "detail": "相对链接目标缺失 [%s](%s)" % (m.group(1)[:20], target[:40]),
+            }
+        )
 
 
 def extract_bib_defs(text):
@@ -448,41 +554,63 @@ def check_authoryear(path, lineno, line, issues, defs, en_text=None):
             mb = re.search(r"<h2[^>]*>\s*(?:Bibliography|References[^<]*)</h2>([\s\S]*?)(?:<h2|$)", en_text)
             en_bib = mb.group(1) if mb else ""
             if en_bib and re.search(re.escape(surname) + r"[\s\S]{0,120}" + year, en_bib):
-                issues.append({"path": path, "line": lineno, "rule": "cite-authoryear",
-                               "detail": "文内引注（%s %s）在 en 书目有对应条目而 zh 书目缺失：%s"
-                                         % (surname, year, t.strip()[:40])})
+                issues.append(
+                    {
+                        "path": path,
+                        "line": lineno,
+                        "rule": "cite-authoryear",
+                        "detail": "文内引注（%s %s）在 en 书目有对应条目而 zh 书目缺失：%s"
+                        % (surname, year, t.strip()[:40]),
+                    }
+                )
             # en 书目亦无＝源风格提及（SEP 正文可提及书目未列之作），不计
 
 
 def check_counts(path, slug, zh_text, issues, tol_head=2, tol_bib=2):
-    en_p = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(path))),
-                        "html", slug, "index.html")
-    yw_p = os.path.join(os.path.dirname(path), "..", "..", "en",
-                        os.path.basename(os.path.dirname(path)), slug + ".md")
+    en_p = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(path))), "html", slug, "index.html")
+    yw_p = os.path.join(os.path.dirname(path), "..", "..", "en", os.path.basename(os.path.dirname(path)), slug + ".md")
     en = read_text(en_p) if os.path.exists(en_p) else None
     yw = read_text(yw_p) if os.path.exists(yw_p) else None
-    zh_h = len([t for t in re.findall(r"^#{2,3}\s+(.+)$", zh_text, re.M)
-                if t.strip() != ZNOTE_SEC])  # ADR-0065：译者注释节为中文独有，不入节标题对账
+    zh_h = len(
+        [t for t in re.findall(r"^#{2,3}\s+(.+)$", zh_text, re.M) if t.strip() != ZNOTE_SEC]
+    )  # ADR-0065：译者注释节为中文独有，不入节标题对账
     if en:
         en_h = len(re.findall(r"<h[23][\s>]", en))
         if abs(zh_h - en_h) > tol_head:
-            issues.append({"path": path, "line": 0, "rule": "count-vs-source",
-                           "detail": "节标题数 zh %d vs en %d（容差 %d）" % (zh_h, en_h, tol_head)})
+            issues.append(
+                {
+                    "path": path,
+                    "line": 0,
+                    "rule": "count-vs-source",
+                    "detail": "节标题数 zh %d vs en %d（容差 %d）" % (zh_h, en_h, tol_head),
+                }
+            )
         mb = re.search(r"<h2[^>]*>\s*(?:Bibliography|References[^<]*)</h2>([\s\S]*?)(?:<h2|$)", en)
         zh_bib = len(re.findall(r"^\[\^[^\]\n]+\]:", zh_text, re.M))
         if mb:
             en_bib = len(re.findall(r"<li", mb.group(1)))
             if en_bib and abs(en_bib - zh_bib) > tol_bib:
-                issues.append({"path": path, "line": 0, "rule": "count-vs-source",
-                               "detail": "书目条数 zh %d vs en %d（容差 %d）" % (zh_bib, en_bib, tol_bib)})
+                issues.append(
+                    {
+                        "path": path,
+                        "line": 0,
+                        "rule": "count-vs-source",
+                        "detail": "书目条数 zh %d vs en %d（容差 %d）" % (zh_bib, en_bib, tol_bib),
+                    }
+                )
     if yw:
         clean = lambda s: re.sub(r"```[\s\S]*?```|`[^`]*`", "", s)
-        strip = lambda s: (len(re.findall(r"\$\$[^$]+\$\$|\$[^$\n]+\$", s))
-                           - len(GREEK_LONE_RE.findall(s)))
+        strip = lambda s: len(re.findall(r"\$\$[^$]+\$\$|\$[^$\n]+\$", s)) - len(GREEK_LONE_RE.findall(s))
         a, b = strip(clean(zh_text)), strip(clean(yw))
         if max(a, b) > 20 and abs(a - b) > max(3, int(0.1 * max(a, b))):
-            issues.append({"path": path, "line": 0, "rule": "count-vs-source",
-                           "detail": "公式数 zh %d vs yuanwen %d（偏差超 10%%）" % (a, b)})
+            issues.append(
+                {
+                    "path": path,
+                    "line": 0,
+                    "rule": "count-vs-source",
+                    "detail": "公式数 zh %d vs yuanwen %d（偏差超 10%%）" % (a, b),
+                }
+            )
 
 
 def check_file(path):
@@ -491,15 +619,19 @@ def check_file(path):
     text = read_text(path)
     slug = os.path.splitext(os.path.basename(path))[0]
     defs, dup = extract_bib_defs(text)
-    en_p = os.path.join(os.path.dirname(os.path.dirname(base_dir)),
-                        "html", slug, "index.html")
+    en_p = os.path.join(os.path.dirname(os.path.dirname(base_dir)), "html", slug, "index.html")
     en_text = read_text(en_p) if os.path.exists(en_p) else None
-    yw_p = os.path.join(os.path.dirname(os.path.dirname(base_dir)), "en",
-                        os.path.basename(base_dir), slug + ".md")
+    yw_p = os.path.join(os.path.dirname(os.path.dirname(base_dir)), "en", os.path.basename(base_dir), slug + ".md")
     yw_text = read_text(yw_p) if os.path.exists(yw_p) else None
     for k in set(dup):
-        issues.append({"path": path, "line": 0, "rule": "bib-duplicate",
-                       "detail": "书目键重复定义 [^%s]（%d 次）" % (k, dup.count(k) + 1)})
+        issues.append(
+            {
+                "path": path,
+                "line": 0,
+                "rule": "bib-duplicate",
+                "detail": "书目键重复定义 [^%s]（%d 次）" % (k, dup.count(k) + 1),
+            }
+        )
     in_fence, in_biblio = False, False
     seen_heading = False
     for lineno, line in enumerate(text.splitlines(), 1):
@@ -533,8 +665,15 @@ def check_file(path):
     return issues
 
 
-GATE_STATES = ("rv-01_checked", "rv-02_checked", "rv-09_checked", "sg-01_checked",
-               "sg-02_checked", "sg-03_checked", "done")
+GATE_STATES = (
+    "rv-01_checked",
+    "rv-02_checked",
+    "rv-09_checked",
+    "sg-01_checked",
+    "sg-02_checked",
+    "sg-03_checked",
+    "done",
+)
 
 
 def _task_state(path):
@@ -570,6 +709,7 @@ def main(argv):
     gate = "--gate" in argv
     if "--all" in argv:
         import glob
+
         args = sorted(glob.glob("zh/[0-9a-z]/*.md"))
     if not args:
         print(__doc__)
@@ -583,9 +723,11 @@ def main(argv):
         in_scope, out_scope = [], []
         for i in hard:
             (in_scope if _task_state(i["path"]) in GATE_STATES else out_scope).append(i)
-        out["gate"] = {"hard_in_scope": len(in_scope),
-                       "out_of_scope_warn": len(out_scope),
-                       "scope_states": list(GATE_STATES)}
+        out["gate"] = {
+            "hard_in_scope": len(in_scope),
+            "out_of_scope_warn": len(out_scope),
+            "scope_states": list(GATE_STATES),
+        }
         print(json.dumps(out, ensure_ascii=False, indent=1))
         return 1 if in_scope else 0
     print(json.dumps(out, ensure_ascii=False, indent=1))

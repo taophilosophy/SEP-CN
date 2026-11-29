@@ -13,6 +13,7 @@ ADR-0069）：A = 16 路；B = 64 路（默认）。
                                 [--resume] [--no-convert] [--status-every N]
 输出: stderr 进度；stdout JSON {total, fetched, converted, failures, elapsed_s}
 """
+
 import argparse
 import json
 import os
@@ -25,7 +26,12 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import fetch, yuanwen  # noqa: E402
 from tools.common import (  # noqa: E402
-    ensure_dirs, load_json, repo_path, utcnow_iso, write_json_verified)
+    ensure_dirs,
+    load_json,
+    repo_path,
+    utcnow_iso,
+    write_json_verified,
+)
 from tools.fetch_entry import fetch_one, upsert_baseline  # noqa: E402
 
 CONFIGS = {"A": 16, "B": 64}
@@ -43,11 +49,17 @@ def _flog(rec):
 def _checkpoint(done, failed, total, cfg):
     # 多 worker 同时到检查点会互撞（Windows 替换窗口），与日志共用一把锁
     with _log_lock:
-        write_json_verified(repo_path("script", "fetch-all-status.json"), {
-            "at": utcnow_iso(), "config": {"channels": cfg},
-            "done": done, "failed": failed, "total": total,
-            "remaining": total - done - failed,
-        })
+        write_json_verified(
+            repo_path("script", "fetch-all-status.json"),
+            {
+                "at": utcnow_iso(),
+                "config": {"channels": cfg},
+                "done": done,
+                "failed": failed,
+                "total": total,
+                "remaining": total - done - failed,
+            },
+        )
 
 
 def load_slugs(args):
@@ -69,7 +81,7 @@ def load_slugs(args):
         sys.stderr.write("[fetch_all] --resume：跳过已齐全 %d，待抓 %d\n" % (skipped, len(keep)))
         slugs = keep
     if args.limit:
-        slugs = slugs[:args.limit]
+        slugs = slugs[: args.limit]
     return slugs
 
 
@@ -116,9 +128,10 @@ def worker(q, channels, flags, stats):
             if n % 25 == 0 or n == stats["total"]:
                 _checkpoint(stats["done"], stats["failed"], stats["total"], channels)
             if n % 10 == 0:
-                sys.stderr.write("[fetch_all] %d/%d fetched=%d conv_fail=%d fail=%d\n"
-                                 % (n, stats["total"], stats["fetched"],
-                                    len(stats["conv_fail"]), stats["failed"]))
+                sys.stderr.write(
+                    "[fetch_all] %d/%d fetched=%d conv_fail=%d fail=%d\n"
+                    % (n, stats["total"], stats["fetched"], len(stats["conv_fail"]), stats["failed"])
+                )
         except fetch.FetchError as e:
             rec.update(ok=False, stage="fetch", error=str(e))
             stats["fail"].append(rec)
@@ -138,12 +151,10 @@ def worker(q, channels, flags, stats):
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
     ap = argparse.ArgumentParser()
-    ap.add_argument("--config", default="B", choices=sorted(CONFIGS),
-                    help="A=16 路；B=64 路（默认）")
+    ap.add_argument("--config", default="B", choices=sorted(CONFIGS), help="A=16 路；B=64 路（默认）")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--only", nargs="*", default=None)
-    ap.add_argument("--resume", action="store_true",
-                    help="跳过原始物已齐全的词条（断点续跑）")
+    ap.add_argument("--resume", action="store_true", help="跳过原始物已齐全的词条（断点续跑）")
     ap.add_argument("--no-convert", action="store_true", help="只抓取不转换")
     args = ap.parse_args(argv)
     ensure_dirs()
@@ -154,28 +165,39 @@ def main(argv=None):
     if not total:
         print(json.dumps({"error": "无待处理词条"}, ensure_ascii=False))
         return 0
-    sys.stderr.write("[fetch_all] 配置 %s：%d 路，共 %d 词条\n"
-                     % (args.config, cfg, total))
+    sys.stderr.write("[fetch_all] 配置 %s：%d 路，共 %d 词条\n" % (args.config, cfg, total))
 
-    stats = {"done": 0, "failed": 0, "fetched": 0, "unchanged": 0, "converted": 0,
-             "fail": [], "conv_fail": [], "total": total}
+    stats = {
+        "done": 0,
+        "failed": 0,
+        "fetched": 0,
+        "unchanged": 0,
+        "converted": 0,
+        "fail": [],
+        "conv_fail": [],
+        "total": total,
+    }
     flags = {"convert": not args.no_convert}
     q = Queue()
     for s in slugs:
         q.put(s)
     t0 = time.time()
-    threads = [threading.Thread(target=worker, args=(q, cfg, flags, stats), daemon=True)
-               for _ in range(cfg)]
+    threads = [threading.Thread(target=worker, args=(q, cfg, flags, stats), daemon=True) for _ in range(cfg)]
     for t in threads:
         t.start()
     q.join()
     _stop.set()
     _checkpoint(stats["done"], stats["failed"], total, cfg)
 
-    out = {"total": total, "fetched": stats["fetched"], "unchanged": stats["unchanged"],
-           "converted": stats["converted"],
-           "fetch_failures": stats["fail"], "convert_failures": stats["conv_fail"],
-           "elapsed_s": round(time.time() - t0, 1)}
+    out = {
+        "total": total,
+        "fetched": stats["fetched"],
+        "unchanged": stats["unchanged"],
+        "converted": stats["converted"],
+        "fetch_failures": stats["fail"],
+        "convert_failures": stats["conv_fail"],
+        "elapsed_s": round(time.time() - t0, 1),
+    }
     print(json.dumps(out, ensure_ascii=False, indent=2))
     return 1 if (stats["fail"] or stats["conv_fail"]) else 0
 

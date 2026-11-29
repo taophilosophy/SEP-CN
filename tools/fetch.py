@@ -9,6 +9,7 @@
 robots 政策：用户已于 2026-10-26 明确授权绕过 robots.txt 目录禁区
 （含 /archives/，见 specs/001-sep-sync-pipeline/spec.md Assumptions）。
 """
+
 import json
 import threading
 import time
@@ -19,8 +20,10 @@ import urllib.request
 from tools.common import http_log_path, sha256_bytes
 from datetime import datetime, timezone
 
+
 def _now_ms():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.%f")[:-3] + "Z"
+
 
 BASE = "https://plato.stanford.edu"
 ALLOWED_SCHEMES = ("http", "https")
@@ -42,8 +45,16 @@ def _log(record):
 def _log_rejected(url, detail):
     """白名单拒绝也留痕；日志目录缺失时不掩盖策略错误。"""
     try:
-        _log({"at": _now_ms(), "url": url, "status": None, "bytes": 0,
-              "attempt": 0, "error": "url_rejected: %s" % detail})
+        _log(
+            {
+                "at": _now_ms(),
+                "url": url,
+                "status": None,
+                "bytes": 0,
+                "attempt": 0,
+                "error": "url_rejected: %s" % detail,
+            }
+        )
     except OSError:
         pass
 
@@ -71,15 +82,22 @@ def get(url, dest=None, retries=3, timeout=60):
                 with open(dest, "wb") as f:
                     f.write(data)
                     f.flush()
-            _log({"at": _now_ms(), "url": url, "status": status,
-                  "bytes": len(data), "sha256": sha256_bytes(data), "attempt": attempt})
+            _log(
+                {
+                    "at": _now_ms(),
+                    "url": url,
+                    "status": status,
+                    "bytes": len(data),
+                    "sha256": sha256_bytes(data),
+                    "attempt": attempt,
+                }
+            )
             return status, data
         except urllib.error.HTTPError as e:
             last_err = e
-            _log({"at": _now_ms(), "url": url, "status": e.code,
-                  "bytes": 0, "attempt": attempt, "error": "HTTPError"})
+            _log({"at": _now_ms(), "url": url, "status": e.code, "bytes": 0, "attempt": attempt, "error": "HTTPError"})
             if e.code in (429, 500, 502, 503, 504) and attempt < retries:
-                time.sleep(BACKOFF_S * (2 ** attempt))
+                time.sleep(BACKOFF_S * (2**attempt))
                 continue
             if 400 <= e.code < 500:
                 # 4xx（含 404 缺省件）不重试，直接返回让调用方登记
@@ -87,10 +105,9 @@ def get(url, dest=None, retries=3, timeout=60):
             raise FetchError(url, e.code, str(e))
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             last_err = e
-            _log({"at": _now_ms(), "url": url, "status": None,
-                  "attempt": attempt, "error": str(e)})
+            _log({"at": _now_ms(), "url": url, "status": None, "attempt": attempt, "error": str(e)})
             if attempt < retries:
-                time.sleep(BACKOFF_S * (2 ** attempt))
+                time.sleep(BACKOFF_S * (2**attempt))
                 continue
             raise FetchError(url, None, str(last_err))
         except FetchError as e:
@@ -112,8 +129,7 @@ def _validate_url(url):
     parts = urllib.parse.urlsplit(url)
     host = (parts.hostname or "").lower()
     if parts.scheme not in ALLOWED_SCHEMES or host not in ALLOWED_HOSTS:
-        raise FetchError(url, None,
-                         "URL 不在抓取白名单（仅 http/https + plato.stanford.edu）")
+        raise FetchError(url, None, "URL 不在抓取白名单（仅 http/https + plato.stanford.edu）")
     try:
         port = parts.port
     except ValueError:

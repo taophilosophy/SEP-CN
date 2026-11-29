@@ -29,6 +29,7 @@ _source_gate）；warn/info 逐条人工定性，处置出口（ADR-0062，en/ �
 输出: stdout JSON 摘要（--out 落盘完整凭证）。
 退出码: 0 干净（仅信息/告警级）；1 有硬问题；2 错误。
 """
+
 import argparse
 import html
 import json
@@ -46,9 +47,17 @@ from tools.common import load_json, repo_path, utcnow_iso  # noqa: E402
 from tools.net_guard import open_public, validate_public_url  # noqa: E402
 
 SITE = "https://plato.stanford.edu"
-MARKERS = ["attention required", "just a moment", "access denied",
-           "request unsuccessful", "incapsula", "error 403", "error 404",
-           "page not found", "too many requests"]
+MARKERS = [
+    "attention required",
+    "just a moment",
+    "access denied",
+    "request unsuccessful",
+    "incapsula",
+    "error 403",
+    "error 404",
+    "page not found",
+    "too many requests",
+]
 SCRIPT_STYLE_RE = re.compile(r"<(script|style)\b.*?</\1>", re.S | re.I)
 COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
 MATH_BLOCK_RE = re.compile(r"<math\b.*?</math>", re.S | re.I)
@@ -103,7 +112,7 @@ def _classify(src, slug):
     if p.netloc != "plato.stanford.edu":
         return ("external", url, frag)
     if p.path.startswith("/entries/"):
-        return ("entry", p.path[len("/entries/"):], frag)
+        return ("entry", p.path[len("/entries/") :], frag)
     return ("site", None, frag)
 
 
@@ -138,31 +147,45 @@ def _check_typo(text, out):
             continue  # 纯字母词不属本类
         if tok not in seen:
             seen.add(tok)
-            cands.append({"kind": "word_digit_eq", "token": tok,
-                          "ctx": text[max(0, m.start() - 40):m.end() + 40].strip()})
+            cands.append(
+                {"kind": "word_digit_eq", "token": tok, "ctx": text[max(0, m.start() - 40) : m.end() + 40].strip()}
+            )
     # 重复词（the the / had had 型；英语偶有合法重叠，人工判读）
     for m in re.finditer(r"\b([A-Za-z]{3,})\s+\1\b", text, re.I):
         if m.group(1).lower() not in ("that", "had", "very"):  # 常见合法重叠降噪
-            cands.append({"kind": "doubled_word", "token": m.group(0),
-                          "ctx": text[max(0, m.start() - 40):m.end() + 40].strip()})
+            cands.append(
+                {
+                    "kind": "doubled_word",
+                    "token": m.group(0),
+                    "ctx": text[max(0, m.start() - 40) : m.end() + 40].strip(),
+                }
+            )
     # 数字替换字母（exists 3s 型）与 pp.缺空格 体例（en-errata #2/#12 先例）
     for m in re.finditer(r"\b\d{1,3}[sz]\b", text):
-        cands.append({"kind": "digit_for_letter", "token": m.group(0),
-                      "ctx": text[max(0, m.start() - 40):m.end() + 40].strip()})
+        cands.append(
+            {
+                "kind": "digit_for_letter",
+                "token": m.group(0),
+                "ctx": text[max(0, m.start() - 40) : m.end() + 40].strip(),
+            }
+        )
     for m in re.finditer(r"\bpp\.\d", text):
-        cands.append({"kind": "pp_no_space", "token": m.group(0),
-                      "ctx": text[max(0, m.start() - 40):m.end() + 40].strip()})
+        cands.append(
+            {"kind": "pp_no_space", "token": m.group(0), "ctx": text[max(0, m.start() - 40) : m.end() + 40].strip()}
+        )
     # 异常标点串
     for pat, label in ((r"[a-z],[a-z]", "comma_no_space"), (r",{2,}|;;|\.\.(?!\.)", "punct_run")):
         for m in re.finditer(pat, text):
-            cands.append({"kind": label, "token": m.group(0),
-                          "ctx": text[max(0, m.start() - 40):m.end() + 40].strip()})
+            cands.append(
+                {"kind": label, "token": m.group(0), "ctx": text[max(0, m.start() - 40) : m.end() + 40].strip()}
+            )
     for c in cands[:80]:
         c.update(cls="typo_candidate")
         out["warn"].append(c)
     if len(cands) > 80:
-        out["warn"].append({"cls": "typo_candidate", "kind": "truncated",
-                            "msg": "候选 %d 条仅记 80 条，全量见原文扫描" % len(cands)})
+        out["warn"].append(
+            {"cls": "typo_candidate", "kind": "truncated", "msg": "候选 %d 条仅记 80 条，全量见原文扫描" % len(cands)}
+        )
 
 
 def _check_links(raw, slug, ids, out, catalog):
@@ -181,7 +204,7 @@ def _check_links(raw, slug, ids, out, catalog):
         if not first:
             return slug, None
         if first == slug:  # 自包引用：剥离 slug 前缀得包内相对路径
-            sub = rest[len(first):].lstrip("/")
+            sub = rest[len(first) :].lstrip("/")
             return slug, (sub or None)
         if (catalog and first in catalog) or rest.endswith("/"):
             return first, None  # 目录形链接（../slug/）按词条链接；不在目录者由调用方报
@@ -195,21 +218,21 @@ def _check_links(raw, slug, ids, out, catalog):
         if scope == "fragment":
             # 纯页内锚点：目标必须在本文档（他页 fragment 无法离线核对，不查）
             if frag and frag not in ids:
-                out["hard"].append({"class": "anchor_missing", "msg": "页内锚点无目标",
-                                    "href": href})
+                out["hard"].append({"class": "anchor_missing", "msg": "页内锚点无目标", "href": href})
             continue
         if scope == "entry":
             slug2, sub = _entry_target(target or "")
             if sub:
                 if not os.path.exists(repo_path("html", slug, sub)):
-                    out["hard"].append({"class": "asset_missing",
-                                        "msg": "包内链接目标缺失: %s" % href})
+                    out["hard"].append({"class": "asset_missing", "msg": "包内链接目标缺失: %s" % href})
                 continue
-            if catalog is not None and slug2 != slug \
-                    and slug2.lower() not in catalog_lower:
-                out["hard"].append({"class": "entry_link_bad",
-                                    "msg": "站内词条链接不在目录: %s（catalog 可能过期，"
-                                           "先 fetch_catalog）" % href})
+            if catalog is not None and slug2 != slug and slug2.lower() not in catalog_lower:
+                out["hard"].append(
+                    {
+                        "class": "entry_link_bad",
+                        "msg": "站内词条链接不在目录: %s（catalog 可能过期，先 fetch_catalog）" % href,
+                    }
+                )
             entry_counts[slug2] += 1
         elif scope == "external":
             external.append(target)
@@ -243,8 +266,7 @@ def _net_check(external, out, refresh=False):
             status = None
             for attempt in range(3):
                 try:
-                    req = Request(url, method="HEAD",
-                                  headers={"User-Agent": "SEP-CN-audit/1.0"})
+                    req = Request(url, method="HEAD", headers={"User-Agent": "SEP-CN-audit/1.0"})
                     with open_public(req, timeout=30) as r:
                         status = r.status
                     break
@@ -252,8 +274,7 @@ def _net_check(external, out, refresh=False):
                     code = getattr(e, "code", None)
                     if code == 405:  # 不支持 HEAD，降级 GET
                         try:
-                            with open_public(Request(url, headers={
-                                    "User-Agent": "SEP-CN-audit/1.0"}), timeout=30) as r:
+                            with open_public(Request(url, headers={"User-Agent": "SEP-CN-audit/1.0"}), timeout=30) as r:
                                 status = r.status
                             break
                         except Exception as e2:
@@ -288,11 +309,9 @@ def _check_images(raw, slug, out):
         scope, target, _ = _classify(m.group(1), slug)
         if scope == "entry" and target and "/" not in target.rstrip("/"):
             if not os.path.exists(repo_path("html", slug, target)):
-                out["hard"].append({"class": "asset_missing",
-                                    "msg": "图片不在包内: %s" % m.group(1)})
+                out["hard"].append({"class": "asset_missing", "msg": "图片不在包内: %s" % m.group(1)})
         if "alt=" not in tag_s:
-            out["warn"].append({"cls": "img_no_alt", "msg": "img 缺 alt",
-                                "src": m.group(1)})
+            out["warn"].append({"cls": "img_no_alt", "msg": "img 缺 alt", "src": m.group(1)})
 
 
 def _check_math(raw, out):
@@ -303,11 +322,9 @@ def _check_math(raw, out):
     out["counts"]["math_inline"] = n_open_i
     out["counts"]["math_display"] = n_open_d
     if n_open_i != n_close_i:
-        out["hard"].append({"class": "math_delim", "msg":
-                            "\\( %d 处与 \\) %d 处不配对" % (n_open_i, n_close_i)})
+        out["hard"].append({"class": "math_delim", "msg": "\\( %d 处与 \\) %d 处不配对" % (n_open_i, n_close_i)})
     if n_open_d != n_close_d:
-        out["hard"].append({"class": "math_delim", "msg":
-                            "\\[ %d 处与 \\] %d 处不配对" % (n_open_d, n_close_d)})
+        out["hard"].append({"class": "math_delim", "msg": "\\[ %d 处与 \\] %d 处不配对" % (n_open_d, n_close_d)})
     for m in re.finditer(r"\\\(.*?\\\)|(?<!\\)\\\[.*?(?<!\\)\\\]", raw, re.S):
         tex = m.group(0)
         depth, i, bad = 0, 0, False
@@ -325,12 +342,12 @@ def _check_math(raw, out):
                     break
             i += 1
         if bad or depth != 0:
-            out["hard"].append({"class": "math_brace",
-                                "msg": "TeX 花括号不平衡: %s" % tex[:100]})
+            out["hard"].append({"class": "math_brace", "msg": "TeX 花括号不平衡: %s" % tex[:100]})
     n_uni = len(re.findall(r"\\unicode\b|\\char\b", raw))
     if n_uni:
-        out["warn"].append({"cls": "math_unicode", "msg":
-                            "\\unicode/\\char 共 %d 处（ADR-0049 渲染问题族，逐处核对）" % n_uni})
+        out["warn"].append(
+            {"cls": "math_unicode", "msg": "\\unicode/\\char 共 %d 处（ADR-0049 渲染问题族，逐处核对）" % n_uni}
+        )
 
 
 def _check_tables(raw, out):
@@ -338,8 +355,7 @@ def _check_tables(raw, out):
     out["counts"]["tables"] = len(tables)
     for t in tables:
         if not re.search(r"<tr[\s>]", t, re.I):
-            out["hard"].append({"class": "table_no_row",
-                                "msg": "table 无 <tr>: %s" % t[:100]})
+            out["hard"].append({"class": "table_no_row", "msg": "table 无 <tr>: %s" % t[:100]})
         if TABLE_RE.search(t[7:]):  # 嵌套表（018 已知转换器透传类，信息级）
             out["info"].append({"cls": "nested_table", "msg": "嵌套 table（核对转换透传）"})
 
@@ -349,11 +365,11 @@ def _check_structure(raw, out, ids):
     out["counts"]["headings"] = len(heads)
     for a, b in zip(heads, heads[1:]):
         if b > a + 1:
-            out["warn"].append({"cls": "heading_skip",
-                                "msg": "标题层级跳档 h%d→h%d" % (a, b)})
+            out["warn"].append({"cls": "heading_skip", "msg": "标题层级跳档 h%d→h%d" % (a, b)})
     if EMPTY_P_RE.search(raw):
-        out["warn"].append({"cls": "empty_paragraph",
-                            "msg": "存在空段落 <p></p>（共 %d 处）" % len(EMPTY_P_RE.findall(raw))})
+        out["warn"].append(
+            {"cls": "empty_paragraph", "msg": "存在空段落 <p></p>（共 %d 处）" % len(EMPTY_P_RE.findall(raw))}
+        )
     # note/fn 孤儿定义：id 存在但从未被 href 引用
     refs = set()
     for m in HREF_RE.finditer(raw):
@@ -362,14 +378,12 @@ def _check_structure(raw, out, ids):
             refs.add(h[1:])
     orphans = sorted(i for i in ids if re.match(r"(note|fn)[-_]", i) and i not in refs)
     if orphans:
-        out["warn"].append({"cls": "orphan_note", "msg": "无引用的 note/fn 定义",
-                            "ids": orphans[:40]})
+        out["warn"].append({"cls": "orphan_note", "msg": "无引用的 note/fn 定义", "ids": orphans[:40]})
 
 
 def audit_slug(slug, net=False, net_refresh=False):
     raw = _load_html(slug)
-    out = {"slug": slug, "hard": [], "warn": [], "info": [], "counts": {},
-           "checked_at": utcnow_iso()}
+    out = {"slug": slug, "hard": [], "warn": [], "info": [], "counts": {}, "checked_at": utcnow_iso()}
     _check_page(raw, out)
     catalog = None
     cat_path = repo_path("baseline", "entries.json")
@@ -411,8 +425,7 @@ def main(argv=None):
     args = ap.parse_args(argv if argv is not None else sys.argv[1:])
     if args.all:
         endir = repo_path("html")
-        slugs = sorted(d for d in os.listdir(endir)
-                       if os.path.exists(os.path.join(endir, d, "index.html")))
+        slugs = sorted(d for d in os.listdir(endir) if os.path.exists(os.path.join(endir, d, "index.html")))
     elif args.slugs:
         slugs = args.slugs
     else:
@@ -432,10 +445,9 @@ def main(argv=None):
         print(json.dumps(slim, ensure_ascii=False))
     if args.out:
         from tools.common import write_json_verified
-        write_json_verified(args.out, {"checked_at": utcnow_iso(),
-                                       "reports": reports})
-    print(json.dumps({"slugs": len(reports), "hard_total": hard,
-                      "errors": errors}, ensure_ascii=False))
+
+        write_json_verified(args.out, {"checked_at": utcnow_iso(), "reports": reports})
+    print(json.dumps({"slugs": len(reports), "hard_total": hard, "errors": errors}, ensure_ascii=False))
     return 1 if hard else (2 if errors else 0)
 
 

@@ -7,6 +7,7 @@
   python tools/check_qa_scorecard.py --score FILE    # 按 findings JSON 计分
 findings JSON: {"words": 10000, "items": [{"category": "accuracy", "severity": "Critical", "count": 1}]}
 """
+
 import argparse
 import json
 import sys

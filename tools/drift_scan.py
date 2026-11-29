@@ -14,6 +14,7 @@
 退出码: 0 完成（有漂移也是 0——漂移是发现不是错误）；1 全部失败；2 用法。
 留痕: 全部请求经 tools/fetch.py 写 script/http-log.jsonl；429/5xx 退避重试不变。
 """
+
 import argparse
 import io
 import json
@@ -55,8 +56,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, help="只扫前 N 条（试金石）")
     ap.add_argument("--only", nargs="+", help="只扫指定 slug")
-    ap.add_argument("--channels", type=int, default=64,
-                    help="并发通道数（默认 64）")
+    ap.add_argument("--channels", type=int, default=64, help="并发通道数（默认 64）")
     ap.add_argument("--report", action="store_true", help="报告落盘 results/drift-scan-<ts>.json")
     args = ap.parse_args(argv)
 
@@ -73,18 +73,15 @@ def main(argv=None):
             continue  # 撤稿/归档版词条：上游冻结，单列跳过
         items.append((r["slug"], main_f["sha256"]))
     if args.limit:
-        items = items[:args.limit]
+        items = items[: args.limit]
 
     total = len(items)
-    sys.stderr.write("[drift_scan] %d 词条，%d 路并发\n"
-                     % (total, args.channels))
-    counts = {"unchanged": 0, "changed": 0, "soft404": 0, "http_404": 0,
-              "http_error": 0, "failure": 0}
+    sys.stderr.write("[drift_scan] %d 词条，%d 路并发\n" % (total, args.channels))
+    counts = {"unchanged": 0, "changed": 0, "soft404": 0, "http_404": 0, "http_error": 0, "failure": 0}
     changed, soft404, http_404, http_error, failures = [], [], [], [], []
     done = 0
     with ThreadPoolExecutor(max_workers=args.channels) as pool:
-        futs = [pool.submit(scan_one, slug, pin)
-                for i, (slug, pin) in enumerate(items)]
+        futs = [pool.submit(scan_one, slug, pin) for i, (slug, pin) in enumerate(items)]
         for fut in futs:
             slug, kind, detail = fut.result()
             counts[kind] += 1
@@ -100,26 +97,35 @@ def main(argv=None):
                 failures.append(detail)
             done += 1
             if done % 100 == 0:
-                sys.stderr.write("[drift_scan] %d/%d（changed=%d failure=%d）\n"
-                                 % (done, total, counts["changed"], counts["failure"]))
+                sys.stderr.write(
+                    "[drift_scan] %d/%d（changed=%d failure=%d）\n"
+                    % (done, total, counts["changed"], counts["failure"])
+                )
 
-    out = {"at": utcnow_iso(), "scope": "main index.html vs files[].sha256 原始钉",
-           "channels": args.channels, "total": total,
-           **counts,
-           "changed": sorted(changed, key=lambda x: x["slug"]),
-           "soft404": sorted(soft404, key=lambda x: x["slug"]),
-           "http_404": sorted(http_404, key=lambda x: x["slug"]),
-           "http_error": sorted(http_error, key=lambda x: x["slug"]),
-           "failures": sorted(failures, key=lambda x: x["slug"])}
+    out = {
+        "at": utcnow_iso(),
+        "scope": "main index.html vs files[].sha256 原始钉",
+        "channels": args.channels,
+        "total": total,
+        **counts,
+        "changed": sorted(changed, key=lambda x: x["slug"]),
+        "soft404": sorted(soft404, key=lambda x: x["slug"]),
+        "http_404": sorted(http_404, key=lambda x: x["slug"]),
+        "http_error": sorted(http_error, key=lambda x: x["slug"]),
+        "failures": sorted(failures, key=lambda x: x["slug"]),
+    }
     if args.report:
         ts = out["at"].replace(":", "").replace("-", "")
-        rp = repo_path("specs", "001-sep-sync-pipeline", "results",
-                       "drift-scan-%s.json" % ts)
+        rp = repo_path("specs", "001-sep-sync-pipeline", "results", "drift-scan-%s.json" % ts)
         write_json_verified(rp, out)
         out["report"] = os.path.relpath(rp, repo_path(".")).replace(os.sep, "/")
     print(json.dumps(out, ensure_ascii=False, indent=1))
-    return 0 if total == 0 or counts["unchanged"] + counts["changed"] + \
-        counts["soft404"] + counts["http_404"] + counts["http_error"] > 0 else 1
+    return (
+        0
+        if total == 0
+        or counts["unchanged"] + counts["changed"] + counts["soft404"] + counts["http_404"] + counts["http_error"] > 0
+        else 1
+    )
 
 
 if __name__ == "__main__":

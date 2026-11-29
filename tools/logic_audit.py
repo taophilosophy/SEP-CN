@@ -21,6 +21,7 @@
       ISO 24617-8 DR-core、ISO 24617-12 QuantML；CY/T 266-2023 表 1 第 1-11 类。
 退出码: 0 通过/仅报告；1 --gate 未通过；2 用法错误。
 """
+
 import argparse
 import json
 import os
@@ -46,8 +47,7 @@ OPERATORS = {
 }
 ZH = {
     "all": [r"所有", r"每个", r"每一", r"一切", r"都", r"全部", r"凡", r"均", r"皆"],
-    "some": [r"有些", r"某些", r"有的", r"一些", r"部分", r"某个", r"某种",
-             r"若干", r"一部分"],
+    "some": [r"有些", r"某些", r"有的", r"一些", r"部分", r"某个", r"某种", r"若干", r"一部分"],
     "no": [r"没有", r"无", r"都不", r"没有任何", r"没有一个", r"并不", r"毫无"],
     "not": [r"不", r"没", r"非", r"未", r"别", r"无"],
     "if": [r"如果", r"若", r"假如", r"倘若", r"要是", r"一旦"],
@@ -61,10 +61,41 @@ ZH = {
 # 强逻辑算子（含量词、条件、模态、否定辖域、并列对比）；弱否定“不”不计，
 # 以免把绝大多数单命题句拖进人审。命中其一即入骨架待裁定，否则标 trivial。
 STRONG_OPS = [
-    "所有", "每个", "每一", "任何", "有些", "某些", "有的", "没有", "并非",
-    "除非", "只有", "必须", "应当", "应该", "必然", "必定", "可能", "如果",
-    "若", "假如", "一旦", "无论", "不管", "不仅", "而是", "或者", "要么",
-    "全部", "无一", "至少", "至多", "至多", "充分", "必要", "当且仅当",
+    "所有",
+    "每个",
+    "每一",
+    "任何",
+    "有些",
+    "某些",
+    "有的",
+    "没有",
+    "并非",
+    "除非",
+    "只有",
+    "必须",
+    "应当",
+    "应该",
+    "必然",
+    "必定",
+    "可能",
+    "如果",
+    "若",
+    "假如",
+    "一旦",
+    "无论",
+    "不管",
+    "不仅",
+    "而是",
+    "或者",
+    "要么",
+    "全部",
+    "无一",
+    "至少",
+    "至多",
+    "至多",
+    "充分",
+    "必要",
+    "当且仅当",
 ]
 
 
@@ -107,15 +138,20 @@ def scope_candidates(sec, eloc, en, zloc, zh):
     if not es or not zs or es == zs:
         return []
     signal = "strong" if es.isdisjoint(zs) else "partial"
-    return [{
-        "rule": "L-3/4 scope",
-        "signal": signal,
-        "en_pattern": ",".join(sorted(es)),
-        "zh_pattern": ",".join(sorted(zs)),
-        "sec": sec, "en_block": eloc, "zh_block": zloc,
-        "en": ax.snippet(en, 90), "zh": ax.snippet(zh, 90),
-        "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）",
-    }]
+    return [
+        {
+            "rule": "L-3/4 scope",
+            "signal": signal,
+            "en_pattern": ",".join(sorted(es)),
+            "zh_pattern": ",".join(sorted(zs)),
+            "sec": sec,
+            "en_block": eloc,
+            "zh_block": zloc,
+            "en": ax.snippet(en, 90),
+            "zh": ax.snippet(zh, 90),
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）",
+        }
+    ]
 
 
 def is_logic_bearing(sent):
@@ -151,8 +187,7 @@ def candidates(slug, zh_text):
     es = en_sections(slug)
     zs = ax.h2_sections(zh_text)
     if not es or len(es) != len(zs):
-        return [{"rule": "align", "detail": "节数不对齐（en %d / zh %d），跳过配对"
-                 % (len(es), len(zs))}]
+        return [{"rule": "align", "detail": "节数不对齐（en %d / zh %d），跳过配对" % (len(es), len(zs))}]
     skipped = 0
     for (eh, ebody), (zh, zbody) in zip(es, zs):
         eb = ax.prose_blocks(ebody)
@@ -168,10 +203,19 @@ def candidates(slug, zh_text):
                     continue
                 zc = sum(len(re.findall(pat, z)) for pat in ZH[op])
                 if ec > zc:
-                    out.append({"rule": "L-3/4/5/6", "op": op, "sec": eh,
-                                "en_block": eloc, "zh_block": zloc,
-                                "en_count": ec, "zh_count": zc,
-                                "en": ax.snippet(e, 70), "zh": ax.snippet(z, 70)})
+                    out.append(
+                        {
+                            "rule": "L-3/4/5/6",
+                            "op": op,
+                            "sec": eh,
+                            "en_block": eloc,
+                            "zh_block": zloc,
+                            "en_count": ec,
+                            "zh_count": zc,
+                            "en": ax.snippet(e, 70),
+                            "zh": ax.snippet(z, 70),
+                        }
+                    )
     if skipped:
         out.append({"rule": "align", "detail": "%d 节块数不一致，已跳过" % skipped})
     return out
@@ -181,11 +225,18 @@ def skeleton(slug, text):
     rows = []
     for i, (line_no, start, sent) in enumerate(ax.sentences(text), 1):
         bearing = is_logic_bearing(sent)
-        rows.append({"id": "p-%s-%04d" % (slug, i), "loc": "L%d" % line_no,
-                     "zh": sent, "props": [], "mapping": "1:1",
-                     "logic_bearing": bearing,
-                     "verdict": "pending" if bearing else "trivial",
-                     "reviewer": ""})
+        rows.append(
+            {
+                "id": "p-%s-%04d" % (slug, i),
+                "loc": "L%d" % line_no,
+                "zh": sent,
+                "props": [],
+                "mapping": "1:1",
+                "logic_bearing": bearing,
+                "verdict": "pending" if bearing else "trivial",
+                "reviewer": "",
+            }
+        )
     return rows
 
 
@@ -215,8 +266,7 @@ def gate(slug, rows):
             if r.get("logic_bearing", True):
                 probs.append("%s 未裁定" % r.get("id"))
             continue
-        if v not in ("equivalent", "weakened", "strengthened", "drifted",
-                     "unformalized", "trivial"):
+        if v not in ("equivalent", "weakened", "strengthened", "drifted", "unformalized", "trivial"):
             probs.append("%s verdict 取值非法：%r" % (r.get("id"), v))
     return probs[:80]
 
@@ -244,28 +294,36 @@ def main():
         cand = candidates(slug, text)
         if args.init:
             os.makedirs(STATE_DIR, exist_ok=True)
-            with open(os.path.join(STATE_DIR, slug + ".logic.jsonl"),
-                      "w", encoding="utf-8", newline="\n") as f:
+            with open(os.path.join(STATE_DIR, slug + ".logic.jsonl"), "w", encoding="utf-8", newline="\n") as f:
                 for r in rows:
                     f.write(json.dumps(r, ensure_ascii=False) + "\n")
         probs = gate(slug, rows) if args.gate else []
         for x in probs:
             report["problems"].append("%s: %s" % (slug, x))
-        report["files"].append({
-            "path": os.path.relpath(p, ax.ROOT).replace("\\", "/"),
-            "slug": slug, "sentences": len(rows), "candidates": len(cand),
-            "samples": cand[:args.limit]})
+        report["files"].append(
+            {
+                "path": os.path.relpath(p, ax.ROOT).replace("\\", "/"),
+                "slug": slug,
+                "sentences": len(rows),
+                "candidates": len(cand),
+                "samples": cand[: args.limit],
+            }
+        )
 
     if args.out:
         ax.emit(report, args.out)
     if args.json:
         print(json.dumps(report, ensure_ascii=False, indent=1))
     else:
-        print("文件 %d；散句 %d；算子候选 %d；问题 %d"
-              % (len(report["files"]),
-                 sum(f["sentences"] for f in report["files"]),
-                 sum(f["candidates"] for f in report["files"]),
-                 len(report["problems"])))
+        print(
+            "文件 %d；散句 %d；算子候选 %d；问题 %d"
+            % (
+                len(report["files"]),
+                sum(f["sentences"] for f in report["files"]),
+                sum(f["candidates"] for f in report["files"]),
+                len(report["problems"]),
+            )
+        )
         for f in report["files"][:5]:
             for s in f["samples"][:3]:
                 print("  ~", f["slug"], s)

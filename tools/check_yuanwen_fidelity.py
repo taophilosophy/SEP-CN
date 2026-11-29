@@ -26,6 +26,7 @@
 
 退出码: 0 通过；1 有不符（--gate 时默认档亦拦）；2 用法/输入错误。
 """
+
 import argparse
 import hashlib
 import html as html_lib
@@ -61,11 +62,13 @@ def _fence_body_repl(match):
 CODE_RE = re.compile(r"`[^`]*`")
 MATH_RE = re.compile(r"\$\$.*?\$\$|\$[^$\n]+\$", re.S)
 # I3 标定（specs/039 P9 前置）：数学跨度哨兵与失配上限
-SENTINEL = "\uE000"      # 私有区哨兵：字母流判据下与空格等价，为序列比对预留标记
-MAX_SPAN = 6000          # 超限视为失配 opener（货币 $、缺 closer），按字面保留计 runaway
+SENTINEL = "\ue000"  # 私有区哨兵：字母流判据下与空格等价，为序列比对预留标记
+MAX_SPAN = 6000  # 超限视为失配 opener（货币 $、缺 closer），按字面保留计 runaway
 BLOCK_RE = re.compile(
     r"</?(?:p|div|br|li|ul|ol|dl|dt|dd|h[1-6]|table|thead|tbody|tr|td|th|"
-    r"blockquote|pre|section|figure|figcaption|hr)\b[^>]*>", re.I)
+    r"blockquote|pre|section|figure|figcaption|hr)\b[^>]*>",
+    re.I,
+)
 # 侧向对称（specs/039 I3 三修，2026-11-17）：md 产物里逐字搬运的 HTML 片段
 # （复杂表格、实体）与 html 侧同法剥离／解码；链接与图目标是机器标识符
 # （html 在属性、md 在圆括号），两侧一律不计——簿记面由 check_pairs
@@ -73,7 +76,8 @@ BLOCK_RE = re.compile(
 _MD_TAGS = (
     r"table|thead|tbody|tfoot|tr|td|th|div|span|img|a|p|br|em|i|b|strong|"
     r"ul|ol|li|dl|dt|dd|h[1-6]|sup|sub|math|semantics|annotation|caption|figure|"
-    r"blockquote|pre|code|font|center|hr|col|colgroup|small|big|u|s")
+    r"blockquote|pre|code|font|center|hr|col|colgroup|small|big|u|s"
+)
 # 裸标签与属性标签分两口：带空格却无 `=` 的“尖括号散文”（`<I will go to the
 # store…>`，action 判例）不是标签，**不得**整句吃掉——只认裸标签、自闭合、
 # 或含属性的形态
@@ -82,8 +86,10 @@ MD_TAG_ATTR_RE = re.compile(r"</?(?:%s)\b(?=[^<>]*=)[^<>]*?>" % _MD_TAGS, re.I)
 # 目标内允许一层成对圆括号（维基类 URL `…/wiki/Foo_(bar)` 判例，philosophy-religion）
 MD_TARGET_RE = re.compile(
     r"\((?:https?://(?:[^()]|\([^()]*\))*|mailto:[^()]*|[^()\s]*\.(?:md|html?|png|jpe?g|gif|svg|pdf|js|css)"
-    r"(?:#[^()]*)?|#[^()]*|\.\.?/[^()]*)\)", re.I)
-ALT_MIN = 40             # 长 alt 说明文入流阈值：html_text 与 md_text 两侧同阈
+    r"(?:#[^()]*)?|#[^()]*|\.\.?/[^()]*)\)",
+    re.I,
+)
+ALT_MIN = 40  # 长 alt 说明文入流阈值：html_text 与 md_text 两侧同阈
 SUPP_LINE_RE = re.compile(r"^#\s+.*（supplement）\s*$|^>\s*（《.*》词条补充材料.*）\s*$", re.M)
 CONV_NOTE_RE = re.compile(r"^>\s*原文参考文献已转为脚注引用.*$", re.M)
 TITLE_ANNOT = ("（引用注释）", "（原文脚注，引自主文）", "（原文脚注）")
@@ -137,16 +143,25 @@ def check_pins(slug, relpath, baseline):
     if os.path.exists(md_path) and yw.get("sha256"):
         got = sha256_file(md_path)
         if got != yw["sha256"]:
-            issues.append({"slug": slug, "rule": "md-hand-edited",
-                           "detail": "md sha256 %s ≠ 登记 %s（产物被手改或未重转即改字）"
-                                     % (got[:12], yw["sha256"][:12])})
+            issues.append(
+                {
+                    "slug": slug,
+                    "rule": "md-hand-edited",
+                    "detail": "md sha256 %s ≠ 登记 %s（产物被手改或未重转即改字）" % (got[:12], yw["sha256"][:12]),
+                }
+            )
     src_path = repo_path("html", slug, "index.html")
     if os.path.exists(src_path) and yw.get("source_sha256"):
         got = sha256_file(src_path)
         if got != yw["source_sha256"]:
-            issues.append({"slug": slug, "rule": "source-drift",
-                           "detail": "html index.html sha256 %s ≠ 登记 %s（源变未重转）"
-                                     % (got[:12], yw["source_sha256"][:12])})
+            issues.append(
+                {
+                    "slug": slug,
+                    "rule": "source-drift",
+                    "detail": "html index.html sha256 %s ≠ 登记 %s（源变未重转）"
+                    % (got[:12], yw["source_sha256"][:12]),
+                }
+            )
     return issues
 
 
@@ -160,7 +175,7 @@ def strip_container(html, marker):
     for m in re.finditer(r"<div\b|</div\s*>", html[j:], re.I):
         depth += -1 if m.group(0).lower().startswith("</") else 1
         if depth == 0:
-            return html[:i] + " " + html[j + m.end():]
+            return html[:i] + " " + html[j + m.end() :]
     return html[:i]
 
 
@@ -173,19 +188,18 @@ def tokens(text):
 def _stream_from_text(t):
     m, e = HEAD_RE.search(t), TAIL_RE.search(t)
     if m and e:
-        t = t[m.end():e.start()]
+        t = t[m.end() : e.start()]
     t = strip_container(t, '<div id="toc"')
     t = re.sub(r"<!--.*?-->", " ", t, flags=re.S)
     t = re.sub(r"<(script|style)\b.*?</\1>", " ", t, flags=re.S | re.I)
     t = BLOCK_RE.sub("\n", t)
     # 注释编号簿记（页内注号锚、回链、<sup>[N]</sup> marker）两侧同剔，注号配对另有检查器
-    t = re.sub(r"<sup[^>]*>\s*\[?\s*<a\b[^>]*>\s*[0-9]+[a-z]?[.]?\s*</a>\s*\]?\s*</sup>",
-               " ", t, flags=re.I)
+    t = re.sub(r"<sup[^>]*>\s*\[?\s*<a\b[^>]*>\s*[0-9]+[a-z]?[.]?\s*</a>\s*\]?\s*</sup>", " ", t, flags=re.I)
     t = re.sub(r"<a\b[^>]*>\s*[0-9]+[a-z]?\.\s*</a>", " ", t, flags=re.I)
     t = re.sub(r"<a\b[^>]*>\s*[0-9]+[a-z]?\s*</a>", " ", t, flags=re.I)
-    t = re.sub(r"<[^>]+>", "", t)      # 行内标签不断词（<em>A</em>s → As）
+    t = re.sub(r"<[^>]+>", "", t)  # 行内标签不断词（<em>A</em>s → As）
     t = html_lib.unescape(t)
-    t, stats = strip_math_ex(t, dollars=False)   # 数学归 check_math 面（转义感知，免 \left( 截断）
+    t, stats = strip_math_ex(t, dollars=False)  # 数学归 check_math 面（转义感知，免 \left( 截断）
     return t, stats
 
 
@@ -213,15 +227,15 @@ def html_text(slug, apply_patches=False):
     raw = read_text(idx)
     if apply_patches:
         from tools.yuanwen import apply_en_patches
+
         raw = apply_en_patches(slug, raw)
     m, e = HEAD_RE.search(raw), TAIL_RE.search(raw)
-    region = raw[m.end():e.start()] if (m and e) else raw
+    region = raw[m.end() : e.start()] if (m and e) else raw
     # 注释区不入流（与 _stream_from_text 同口径）：SEP 图常有旧的 <!-- <img alt…> -->
     # 版本留在注释里，连同 alt 一并收会把图注文本算两遍（large-cardinals 判例）
     region = re.sub(r"<!--.*?-->", " ", region, flags=re.S)
     # 图 alt 说明文（长文本）是 md 侧可见图注；短 alt 属装饰性图标，不入源流
-    alts = [html_lib.unescape(a) for a in re.findall(r'alt="([^"]*)"', region)
-            if len(a) >= ALT_MIN]
+    alts = [html_lib.unescape(a) for a in re.findall(r'alt="([^"]*)"', region) if len(a) >= ALT_MIN]
     text, stats = _stream_from_text(raw)
     notes_path = os.path.join(base, "notes.html")
     if os.path.exists(notes_path):
@@ -230,8 +244,7 @@ def html_text(slug, apply_patches=False):
         raw = re.sub(r"<h2[^>]*>\s*Notes to[\s\S]{0,300}?</h2>", " Notes ", raw, flags=re.I)
         # 注页里的图 alt 同样入流（time-travel 判例：长 alt 只存在于 notes.html）
         nregion = re.sub(r"<!--.*?-->", " ", raw, flags=re.S)
-        alts += [html_lib.unescape(a)
-                 for a in re.findall(r'alt="([^"]*)"', nregion) if len(a) >= ALT_MIN]
+        alts += [html_lib.unescape(a) for a in re.findall(r'alt="([^"]*)"', nregion) if len(a) >= ALT_MIN]
         t2, s2 = _stream_from_text(raw)
         text += "\n" + t2
         stats = {k: stats[k] + s2[k] for k in stats}
@@ -253,21 +266,20 @@ def md_text(path):
     t = head + sep + body
     t = FENCE_BODY_RE.sub(_fence_body_repl, t)
     t = CODE_RE.sub(" ", t)
-    t = MD_TAG_RE.sub(" ", t)          # 原样搬运的 HTML 片段：标签名不入流
-    t = MD_TAG_ATTR_RE.sub(" ", t)     # 带属性的标签（`<td colspan="2">` 等）
-    t = html_lib.unescape(t)           # 实体解码（&nbsp; 等），与 html 侧对称
+    t = MD_TAG_RE.sub(" ", t)  # 原样搬运的 HTML 片段：标签名不入流
+    t = MD_TAG_ATTR_RE.sub(" ", t)  # 带属性的标签（`<td colspan="2">` 等）
+    t = html_lib.unescape(t)  # 实体解码（&nbsp; 等），与 html 侧对称
     t, stats = strip_math_ex(t)
     # 注号 marker 必须先剔：`[^key](括注原文)` 这种“标记紧随括注”的产物会被
     # 链接规则误当成 `[文字](目标)` 把括注原文整段当目标删掉（gadamer/action/
     # secession 判例，2026-11-17 复核）
-    t = re.sub(r"\[\^[^\]]+\]:", " ", t)                        # 引用注释定义前缀
-    t = re.sub(r"\[\^[^\]]+\]", " ", t)                         # marker（注号与键均属簿记）
+    t = re.sub(r"\[\^[^\]]+\]:", " ", t)  # 引用注释定义前缀
+    t = re.sub(r"\[\^[^\]]+\]", " ", t)  # marker（注号与键均属簿记）
     # 图：alt 与 html 侧同阈（短 alt 属装饰性图标不入流，长 alt 是可见图注）；
     # 旧式 `(.*)` 贪婪在同行多图时把路径并进 alt——一并改为逐图匹配
-    t = re.sub(r"!\[([^\[\]]*)\]\([^()]*\)",
-               lambda m: " %s " % m.group(1) if len(m.group(1)) >= ALT_MIN else " ", t)
-    t = MD_TARGET_RE.sub(" ", t)                                # 链接目标（URL/路径/锚）两侧不计
-    t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)              # 链接保留文字
+    t = re.sub(r"!\[([^\[\]]*)\]\([^()]*\)", lambda m: " %s " % m.group(1) if len(m.group(1)) >= ALT_MIN else " ", t)
+    t = MD_TARGET_RE.sub(" ", t)  # 链接目标（URL/路径/锚）两侧不计
+    t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)  # 链接保留文字
     for a in TITLE_ANNOT:
         t = t.replace(a, " ")
     t = re.sub(r"^#+\s*", " ", t, flags=re.M)
@@ -306,9 +318,10 @@ def strip_math_ex(text, dollars=True):
     while i < n:
         opener = next((o for o in openers if text.startswith(o, i)), None)
         if opener is not None and i > 0 and text[i - 1] == "\\":
-            opener = None          # 转义 opener（`\$` 字面美元号）：连同前导反斜杠按字面走
+            opener = None  # 转义 opener（`\$` 字面美元号）：连同前导反斜杠按字面走
         if opener is None:
-            out.append(text[i]); i += 1
+            out.append(text[i])
+            i += 1
             continue
         closer, j, found = pairs[opener], i + len(opener), -1
         while j < n:
@@ -317,7 +330,8 @@ def strip_math_ex(text, dollars=True):
                 break
             j += 1
         if found < 0:
-            out.append(text[i]); i += 1
+            out.append(text[i])
+            i += 1
             unclosed += 1
             continue
         # 数学跨度一律按哨兵处理。2026-11-17 试过“无命令跨度保留字母”
@@ -362,11 +376,16 @@ def multiset_diff(a, b):
     miss, extra = ca - cb, cb - ca
     if not miss and not extra:
         return None
-    render = lambda c: "".join("%s×%d" % (k, v) if v > 1 else k
-                               for k, v in sorted(c.items(), key=lambda kv: -kv[1])[:12])
-    return {"n_missing": sum(miss.values()), "n_extra": sum(extra.values()),
-            "missing": render(miss), "extra": render(extra),
-            "words": word_diff(a, b)}
+    render = lambda c: "".join(
+        "%s×%d" % (k, v) if v > 1 else k for k, v in sorted(c.items(), key=lambda kv: -kv[1])[:12]
+    )
+    return {
+        "n_missing": sum(miss.values()),
+        "n_extra": sum(extra.values()),
+        "missing": render(miss),
+        "extra": render(extra),
+        "words": word_diff(a, b),
+    }
 
 
 def word_diff(a, b):
@@ -375,8 +394,7 @@ def word_diff(a, b):
     miss, extra = (ca - cb), (cb - ca)
     if not miss and not extra:
         return ""
-    fmt = lambda c: "、".join("%s×%d" % (w, n) if n > 1 else w
-                             for w, n in c.most_common(5))
+    fmt = lambda c: "、".join("%s×%d" % (w, n) if n > 1 else w for w, n in c.most_common(5))
     return "词元 缺[%s] 多[%s]" % (fmt(miss), fmt(extra))
 
 
@@ -405,32 +423,62 @@ def main(argv=None):
             # 跨度对称性（specs/039 I3 标定）：两侧 spans 不等或任一侧 oversize/
             # unclosed ＝ 边界解析不对称，字母判据对该件不适用 → math-asymmetric
             # 软信号单列（不混入 text-stream-diff，防工具噪声冒充内容缺陷）。
-            asym = (st_a["spans"] != st_b["spans"] or st_a["oversize"] or st_b["oversize"]
-                    or st_a["unclosed"] or st_b["unclosed"])
+            asym = (
+                st_a["spans"] != st_b["spans"]
+                or st_a["oversize"]
+                or st_b["oversize"]
+                or st_a["unclosed"]
+                or st_b["unclosed"]
+            )
             d = multiset_diff(a, b)
             if d and not asym:
                 dd = digit_count(a) - digit_count(b)
-                issues.append({"slug": slug, "rule": "text-stream-diff",
-                               "detail": "缺 %d 字母「%s」；多 %d「%s」；数字差 %+d（软信号）"
-                                         % (d["n_missing"], d["missing"],
-                                            d["n_extra"], d["extra"], dd)})
+                issues.append(
+                    {
+                        "slug": slug,
+                        "rule": "text-stream-diff",
+                        "detail": "缺 %d 字母「%s」；多 %d「%s」；数字差 %+d（软信号）"
+                        % (d["n_missing"], d["missing"], d["n_extra"], d["extra"], dd),
+                    }
+                )
             elif d and asym:
-                issues.append({"slug": slug, "rule": "math-asymmetric-diff",
-                               "detail": "跨度 html %d(超%d/缺%d) / md %d(超%d/缺%d) 不对称；"
-                                         "字母差 缺%d 多%d（判据不适用，审计档）"
-                                         % (st_a["spans"], st_a["oversize"], st_a["unclosed"],
-                                            st_b["spans"], st_b["oversize"], st_b["unclosed"],
-                                            d["n_missing"], d["n_extra"])})
+                issues.append(
+                    {
+                        "slug": slug,
+                        "rule": "math-asymmetric-diff",
+                        "detail": "跨度 html %d(超%d/缺%d) / md %d(超%d/缺%d) 不对称；"
+                        "字母差 缺%d 多%d（判据不适用，审计档）"
+                        % (
+                            st_a["spans"],
+                            st_a["oversize"],
+                            st_a["unclosed"],
+                            st_b["spans"],
+                            st_b["oversize"],
+                            st_b["unclosed"],
+                            d["n_missing"],
+                            d["n_extra"],
+                        ),
+                    }
+                )
             if asym:
                 n_asym += 1
-    print(json.dumps({"schema": "sep-cn-yuanwen-fidelity/1",
-                      "checked": len(entries), "deep_checked": deep_checked,
-                      "math_asymmetric": n_asym,
-                      "issues": issues[:400], "issue_total": len(issues)},
-                     ensure_ascii=False, indent=1))
+    print(
+        json.dumps(
+            {
+                "schema": "sep-cn-yuanwen-fidelity/1",
+                "checked": len(entries),
+                "deep_checked": deep_checked,
+                "math_asymmetric": n_asym,
+                "issues": issues[:400],
+                "issue_total": len(issues),
+            },
+            ensure_ascii=False,
+            indent=1,
+        )
+    )
     # --gate 拦 md-hand-edited / source-drift（真脱钩）；no-baseline 为覆盖缺口，
     # 告警不拦（2 件历史孤儿待登记，specs/039 P9）
-    blocking = [i for i in issues if i.get('rule') != 'no-baseline']
+    blocking = [i for i in issues if i.get("rule") != "no-baseline"]
     return 1 if (args.gate and blocking) else 0
 
 

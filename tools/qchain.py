@@ -10,6 +10,7 @@
 纪律：本器不产出合格判定，不替代任何单器，不写任务状态（推进仍走 task_ops）。
 退出码: 0 全通过/仅报告；1 --gate 有失败；2 用法错误。
 """
+
 import argparse
 import json
 import os
@@ -21,9 +22,14 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from tools import axis_lib as ax  # noqa: E402
 
 TOOLS = os.path.join(ax.ROOT, "tools")
-ORDER = [("rv-03", "cite_audit.py"), ("rv-04", "logic_audit.py"),
-         ("rv-05", "grammar_audit.py"), ("rv-06", "register_audit.py"),
-         ("rv-07", "measure_audit.py"), ("rv-08", "punct_audit.py")]
+ORDER = [
+    ("rv-03", "cite_audit.py"),
+    ("rv-04", "logic_audit.py"),
+    ("rv-05", "grammar_audit.py"),
+    ("rv-06", "register_audit.py"),
+    ("rv-07", "measure_audit.py"),
+    ("rv-08", "punct_audit.py"),
+]
 
 
 def run(script, paths, gate=False):
@@ -31,8 +37,7 @@ def run(script, paths, gate=False):
     if gate:
         cmd.append("--gate")
     cmd.append("--json")
-    r = subprocess.run(cmd, capture_output=True, text=True,
-                       encoding="utf-8", errors="replace")
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     try:
         data = json.loads(r.stdout)
     except Exception:
@@ -50,8 +55,7 @@ def summarize(name, data):
         n = sum(f.get("issues", 0) for f in files)
     else:
         n = len(files)
-    return {"files": len(files), "items": n,
-            "problems": len(data.get("problems", []))}
+    return {"files": len(files), "items": n, "problems": len(data.get("problems", []))}
 
 
 def main():
@@ -71,9 +75,12 @@ def main():
     fails = 0
     for node, script in ORDER:
         rc, data = run(script, args.paths, args.gate)
-        out["nodes"][node] = {"tool": script, "rc": rc,
-                              "summary": summarize(node, data),
-                              "problems": data.get("problems", [])[:20]}
+        out["nodes"][node] = {
+            "tool": script,
+            "rc": rc,
+            "summary": summarize(node, data),
+            "problems": data.get("problems", [])[:20],
+        }
         if rc == 1:
             fails += 1
     out["failed_nodes"] = fails
@@ -83,12 +90,10 @@ def main():
     if args.json:
         print(json.dumps(out, ensure_ascii=False, indent=1))
     else:
-        print("%-6s %-18s %6s %8s %8s %4s"
-              % ("节点", "工具", "文件", "条目", "问题", "rc"))
+        print("%-6s %-18s %6s %8s %8s %4s" % ("节点", "工具", "文件", "条目", "问题", "rc"))
         for node, v in out["nodes"].items():
             s = v["summary"]
-            print("%-6s %-18s %6d %8d %8d %4d"
-                  % (node, v["tool"], s["files"], s["items"], s["problems"], v["rc"]))
+            print("%-6s %-18s %6d %8d %8d %4d" % (node, v["tool"], s["files"], s["items"], s["problems"], v["rc"]))
         print("\n结果：%s" % ("全通过" if fails == 0 else "%d 个节点未通过" % fails))
         print("工单：%s" % os.path.relpath(default, ax.ROOT))
     return 1 if (args.gate and fails) else 0

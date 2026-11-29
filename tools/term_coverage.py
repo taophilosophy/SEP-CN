@@ -11,6 +11,7 @@ EN 出现而中文零变体 → 「未落实」缺口（只报告不修改）。
   python tools/term_coverage.py a/abduction.md ... # 指定词条
 退出码: 0 无缺口或仅报告；2 参数错误。
 """
+
 import io
 import glob
 import os
@@ -19,7 +20,7 @@ import sys
 
 # 就地重配置编码：不替换 sys.stdout 对象，避免被 unittest 等宿主导入时缓冲区已关闭
 try:
-    sys.stdout.reconfigure(encoding='utf-8')
+    sys.stdout.reconfigure(encoding="utf-8")
 except (AttributeError, ValueError, OSError):
     pass
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -31,34 +32,35 @@ from tools.register_lib import norm_key as fold, person_path, term_path  # noqa:
 
 def en_pattern(en_key):
     """英文源匹配模式：词边界 + 多词内空白弹性 + 可选尾 s 复数。"""
-    body = re.escape(en_key).replace(r'\ ', r'\s+')
-    return re.compile(r'(?<![A-Za-z\u00C0-\u024F])' + body + r's?(?![A-Za-z])')
+    body = re.escape(en_key).replace(r"\ ", r"\s+")
+    return re.compile(r"(?<![A-Za-z\u00C0-\u024F])" + body + r"s?(?![A-Za-z])")
 
 
 def nonstub_docs():
     docs = []
-    for p in sorted(glob.glob(os.path.join(ROOT, '[a-z1]', '*.md'))):
-        body = [l for l in open(p, encoding='utf-8') if l.strip()]
+    for p in sorted(glob.glob(os.path.join(ROOT, "[a-z1]", "*.md"))):
+        body = [l for l in open(p, encoding="utf-8") if l.strip()]
         if len(body) > 10:
-            docs.append(os.path.relpath(p, ROOT).replace(os.sep, '/'))
+            docs.append(os.path.relpath(p, ROOT).replace(os.sep, "/"))
     return docs
 
 
 def load_en(doc):
     """英文源：中文词条路径 → yuanwen 镜像；References 尾部裁剪。"""
     slug = os.path.basename(doc)[:-3]
-    letter = doc.split('/')[0]
-    en_path = os.path.join(ROOT, 'en', letter, slug + '.md')
+    letter = doc.split("/")[0]
+    en_path = os.path.join(ROOT, "en", letter, slug + ".md")
     if not os.path.exists(en_path):
-        return ''
-    text = open(en_path, encoding='utf-8', errors='replace').read()
-    text = re.sub(r'```.*?```', ' ', text, flags=re.S)
+        return ""
+    text = open(en_path, encoding="utf-8", errors="replace").read()
+    text = re.sub(r"```.*?```", " ", text, flags=re.S)
     # 补充材料源头行（plato.stanford.edu URL）与站点框架行剔除
-    text = '\n'.join(l for l in text.split('\n')
-                     if 'plato.stanford.edu' not in l)
-    return re.split(r'\n## (?:References|Bibliography|Academic Tools|'
-                    r'Other Internet Resources|Related Entries)[^\n]*\n',
-                    text)[0]
+    text = "\n".join(l for l in text.split("\n") if "plato.stanford.edu" not in l)
+    return re.split(
+        r"\n## (?:References|Bibliography|Academic Tools|"
+        r"Other Internet Resources|Related Entries)[^\n]*\n",
+        text,
+    )[0]
 
 
 def main(argv=None):
@@ -66,7 +68,7 @@ def main(argv=None):
     docs = argv or nonstub_docs()
     # 登记册两表 → [(fold(原文), 变体集, 原文, 表)]
     entries = []
-    for path, label in ((term_path(), '术语'), (person_path(), '人名')):
+    for path, label in ((term_path(), "术语"), (person_path(), "人名")):
         rows, _ = check_terms.parse_registry(path)
         for term, trans, first_seen, basis, row_date, lineno in rows:
             variants = check_terms.translations(trans)
@@ -82,7 +84,7 @@ def main(argv=None):
         zh_path = os.path.join(ROOT, doc)
         if not os.path.exists(zh_path):
             continue
-        zh_text = open(zh_path, encoding='utf-8').read()
+        zh_text = open(zh_path, encoding="utf-8").read()
         en_text = fold(load_en(doc))
         en_raw = load_en(doc).casefold()  # 保留变音符的原形态（仅 casefold）
         if not en_text:
@@ -102,17 +104,16 @@ def main(argv=None):
                 found = [v for v in variants if v and v in zh_text]
                 if not found:
                     s = max(0, m.start() - 50)
-                    ctx = re.sub(r'\s+', ' ', en_text[s:m.end() + 50]).strip()
-                    flags.setdefault(doc, []).append(
-                        (label, term, '／'.join(sorted(variants))[:60], first_seen, ctx))
+                    ctx = re.sub(r"\s+", " ", en_text[s : m.end() + 50]).strip()
+                    flags.setdefault(doc, []).append((label, term, "／".join(sorted(variants))[:60], first_seen, ctx))
     total = sum(len(v) for v in flags.values())
-    print('词条 %d 个 | 登记行 %d | 未落实缺口 %d 处' % (checked, len(entries), total))
+    print("词条 %d 个 | 登记行 %d | 未落实缺口 %d 处" % (checked, len(entries), total))
     for doc in sorted(flags):
         for label, term, vs, first_seen, ctx in flags[doc]:
-            print('  [%s] %s 「%s」未见于 %s' % (label, term, vs, doc))
-            print('      EN: …%s…' % ctx)
+            print("  [%s] %s 「%s」未见于 %s" % (label, term, vs, doc))
+            print("      EN: …%s…" % ctx)
     return 0
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     sys.exit(main())

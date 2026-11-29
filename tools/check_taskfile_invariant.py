@@ -30,6 +30,7 @@ journal 无对应记录）。判据若直接升严格档，等于用一条新门
 用法: python tools/check_taskfile_invariant.py [--strict] [--json]
 退出码: 0 完成（告警档恒 0）；1 严格档且存在违例；2 输入缺失。
 """
+
 import argparse
 import io
 import json
@@ -46,7 +47,7 @@ except (AttributeError, ValueError, OSError):
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
-BODY_MIN = 50          # H1 之外汉字数低于此视为无正文（骨架/清空白）
+BODY_MIN = 50  # H1 之外汉字数低于此视为无正文（骨架/清空白）
 
 
 def _strip_comments(text):
@@ -106,47 +107,76 @@ def check(root=ROOT):
         state = t["state"]
         zh_doc = str(t.get("zh_doc") or "").strip()
         if not zh_doc:
-            continue                       # 未绑定文档的任务
+            continue  # 未绑定文档的任务
         if str(t.get("kind") or "") == "glossary-maintenance":
             # 维护任务的 zh_doc 指登记册/报告，不是词条正文：不适用清账与过程记录
             # 两条不变量（其 step 名也是自由形态，不与管线节点同名）。文件缺失单列，
             # 因为那仍是账本指向空处，只是不属于「译文账外」这一类。
             fp = zh_doc if os.path.isabs(zh_doc) else os.path.join(root, zh_doc)
             if not os.path.exists(fp):
-                violations.append({"slug": slug, "rule": "maintenance-doc-missing",
-                                   "state": state, "file": zh_doc, "cjk": None,
-                                   "journal": None})
+                violations.append(
+                    {
+                        "slug": slug,
+                        "rule": "maintenance-doc-missing",
+                        "state": state,
+                        "file": zh_doc,
+                        "cjk": None,
+                        "journal": None,
+                    }
+                )
             continue
         fp = zh_doc if os.path.isabs(zh_doc) else os.path.join(root, zh_doc)
         if not os.path.exists(fp):
-            violations.append({"slug": slug, "rule": "zh-doc-missing", "state": state,
-                               "file": zh_doc, "cjk": None, "journal": None})
+            violations.append(
+                {"slug": slug, "rule": "zh-doc-missing", "state": state, "file": zh_doc, "cjk": None, "journal": None}
+            )
             continue
         try:
             with open(fp, encoding="utf-8") as fh:
                 n = body_cjk(fh.read())
         except OSError as exc:
-            violations.append({"slug": slug, "rule": "unreadable", "state": state,
-                               "file": zh_doc, "cjk": None, "detail": str(exc),
-                               "journal": None})
+            violations.append(
+                {
+                    "slug": slug,
+                    "rule": "unreadable",
+                    "state": state,
+                    "file": zh_doc,
+                    "cjk": None,
+                    "detail": str(exc),
+                    "journal": None,
+                }
+            )
             continue
         passed = journal_passed(slug, root)
         if state == "cleared" and n >= BODY_MIN:
-            violations.append({"slug": slug, "rule": "I1-cleared-but-bodied",
-                               "state": state, "file": zh_doc, "cjk": n,
-                               "journal": sorted(passed) if passed is not None else None})
+            violations.append(
+                {
+                    "slug": slug,
+                    "rule": "I1-cleared-but-bodied",
+                    "state": state,
+                    "file": zh_doc,
+                    "cjk": n,
+                    "journal": sorted(passed) if passed is not None else None,
+                }
+            )
         elif n >= BODY_MIN and not passed:
             # passed 为空集合或 None：有正文却无任何过程记录
-            violations.append({"slug": slug, "rule": "I2-body-without-pass",
-                               "state": state, "file": zh_doc, "cjk": n,
-                               "journal": passed})
+            violations.append(
+                {
+                    "slug": slug,
+                    "rule": "I2-body-without-pass",
+                    "state": state,
+                    "file": zh_doc,
+                    "cjk": n,
+                    "journal": passed,
+                }
+            )
     return violations
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--strict", action="store_true",
-                    help="违例即 exit 1（清零后方可升此档入 check_all GATES）")
+    ap.add_argument("--strict", action="store_true", help="违例即 exit 1（清零后方可升此档入 check_all GATES）")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
 
@@ -157,19 +187,23 @@ def main(argv=None):
 
     v = check(ROOT)
     from collections import Counter
+
     by_rule = Counter(x["rule"] for x in v)
     if args.json:
-        print(json.dumps({"total": len(v), "by_rule": dict(by_rule),
-                          "violations": v}, ensure_ascii=False, indent=1))
+        print(json.dumps({"total": len(v), "by_rule": dict(by_rule), "violations": v}, ensure_ascii=False, indent=1))
     else:
         print("任务账本↔译文一致性（I1 清账／I2 过程记录）")
         print("  违例 %d ｜ 分布 %s" % (len(v), json.dumps(dict(by_rule), ensure_ascii=False)))
         for x in sorted(v, key=lambda y: -(y["cjk"] or 0)):
-            print("  [%-22s] %-26s state=%-14s 汉字=%-6s journal=%s"
-                  % (x["rule"], x["slug"], x["state"], x["cjk"], x["journal"]))
+            print(
+                "  [%-22s] %-26s state=%-14s 汉字=%-6s journal=%s"
+                % (x["rule"], x["slug"], x["state"], x["cjk"], x["journal"])
+            )
         if v:
-            print("  处置：逐件回炉（从 s1 起补记录）或按跨机 WIP 补 journal 凭证"
-                  "（specs/052 先例：import 补溯源 + s0→draft 回炉，截断件停 s0 并 block）。")
+            print(
+                "  处置：逐件回炉（从 s1 起补记录）或按跨机 WIP 补 journal 凭证"
+                "（specs/052 先例：import 补溯源 + s0→draft 回炉，截断件停 s0 并 block）。"
+            )
     return 1 if (args.strict and v) else 0
 
 

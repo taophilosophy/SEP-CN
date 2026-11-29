@@ -30,6 +30,7 @@ verify 门禁：任何 en/ 文件 sha ≠ 原始钉而未登记分歧 → 红灯
 输出: JSON 走 stdout（patch 除外）；人读进度走 stderr。
 退出码: 0 成功/全绿；1 有失败；2 用法/前置不满足；3 搬运冲突待人工。
 """
+
 import argparse
 import difflib
 import io
@@ -42,8 +43,7 @@ import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from tools.common import (BASELINE_LOCK, load_json, repo_path, sha256_bytes,
-                          sha256_file, utcnow_iso, write_json_verified)
+from tools.common import BASELINE_LOCK, load_json, repo_path, sha256_bytes, sha256_file, utcnow_iso, write_json_verified
 
 # stdout 重包守卫：CI/unittest 下可能已是被别的模块重包过的流，重复包会关闭底层 buffer
 if (sys.stdout.encoding or "").lower().replace("-", "") != "utf8":
@@ -77,15 +77,13 @@ def ledger_index():
     idx = {}
     for r in base["entries"]:
         for f in r.get("files", []):
-            idx[f["path"]] = {"slug": r["slug"], "sha256": f["sha256"],
-                              "bytes": f.get("bytes")}
+            idx[f["path"]] = {"slug": r["slug"], "sha256": f["sha256"], "bytes": f.get("bytes")}
     return idx
 
 
 def git_blob_sha(commit, path):
     """git show <commit>:<path> 的 sha256；取不到（浅克隆/坏提交）返回 None。"""
-    r = subprocess.run(["git", "show", "%s:%s" % (commit, path)],
-                       cwd=repo_path("."), capture_output=True)
+    r = subprocess.run(["git", "show", "%s:%s" % (commit, path)], cwd=repo_path("."), capture_output=True)
     if r.returncode != 0:
         return None
     return sha256_bytes(r.stdout)
@@ -93,8 +91,7 @@ def git_blob_sha(commit, path):
 
 def find_base_commit(path, want_sha):
     """沿该路径的提交史从新到旧找原始字节所在提交（blob sha256 == 钉）。"""
-    r = subprocess.run(["git", "log", "--format=%H", "--", path],
-                       cwd=repo_path("."), capture_output=True, text=True)
+    r = subprocess.run(["git", "log", "--format=%H", "--", path], cwd=repo_path("."), capture_output=True, text=True)
     if r.returncode != 0:
         return None
     for c in r.stdout.split():
@@ -103,8 +100,7 @@ def find_base_commit(path, want_sha):
     return None
 
 
-def check_consistency(files_idx, divs, sha_of, deep=False, blob_sha=None,
-                      snapshot_sha=None):
+def check_consistency(files_idx, divs, sha_of, deep=False, blob_sha=None, snapshot_sha=None):
     """纯核验核心（可单测）：files_idx=台账索引，divs=分歧账列表，
     sha_of(path)->当前 sha 或 None（缺件），blob_sha(commit,path)->原始字节 sha 或
     None，snapshot_sha(path)->快照文件 sha 或 None。返回 (summary, failures)。"""
@@ -129,44 +125,59 @@ def check_consistency(files_idx, divs, sha_of, deep=False, blob_sha=None,
         if actual == rec["sha256"]:
             pristine += 1
             if p in div_map:
-                failures.append({"path": p, "slug": rec["slug"],
-                                 "reason": "文件与原始钉一致但分歧账仍有登记（账已过时，须清理）"})
+                failures.append(
+                    {"path": p, "slug": rec["slug"], "reason": "文件与原始钉一致但分歧账仍有登记（账已过时，须清理）"}
+                )
             continue
         d = div_map.get(p)
         if d is None:
-            failures.append({"path": p, "slug": rec["slug"],
-                             "reason": "与原始钉不符且未登记分歧（静默改原文，ADR-0045 红灯）"})
+            failures.append(
+                {"path": p, "slug": rec["slug"], "reason": "与原始钉不符且未登记分歧（静默改原文，ADR-0045 红灯）"}
+            )
             continue
         divergent += 1
         if d.get("upstream_sha256") != rec["sha256"]:
-            failures.append({"path": p, "slug": rec["slug"],
-                             "reason": "分歧账 upstream_sha256 与台账钉不符（钉已移动，搬运/修账未完成）"})
+            failures.append(
+                {
+                    "path": p,
+                    "slug": rec["slug"],
+                    "reason": "分歧账 upstream_sha256 与台账钉不符（钉已移动，搬运/修账未完成）",
+                }
+            )
         if d.get("local_sha256") != actual:
-            failures.append({"path": p, "slug": rec["slug"],
-                             "reason": "分歧账 local_sha256 与现文件不符（登记后又改动）"})
+            failures.append(
+                {"path": p, "slug": rec["slug"], "reason": "分歧账 local_sha256 与现文件不符（登记后又改动）"}
+            )
         if not d.get("base_commit") and not d.get("base_snapshot"):
-            failures.append({"path": p, "slug": rec["slug"],
-                             "reason": "缺 base_commit/base_snapshot 锚点"})
+            failures.append({"path": p, "slug": rec["slug"], "reason": "缺 base_commit/base_snapshot 锚点"})
         elif deep:
             if d.get("base_snapshot"):
                 bs = snapshot_sha(d["base_snapshot"]) if snapshot_sha else None
                 if bs is None:
-                    failures.append({"path": p, "slug": rec["slug"],
-                                     "reason": "base_snapshot 快照缺失，原始字节不可核"})
+                    failures.append(
+                        {"path": p, "slug": rec["slug"], "reason": "base_snapshot 快照缺失，原始字节不可核"}
+                    )
                 elif bs != rec["sha256"]:
-                    failures.append({"path": p, "slug": rec["slug"],
-                                     "reason": "base_snapshot 快照 ≠ 原始钉（锚点有误）"})
+                    failures.append(
+                        {"path": p, "slug": rec["slug"], "reason": "base_snapshot 快照 ≠ 原始钉（锚点有误）"}
+                    )
             else:
                 bs = blob_sha(d["base_commit"], p)
                 if bs is None:
-                    failures.append({"path": p, "slug": rec["slug"],
-                                     "reason": "base_commit 原始字节不可核（浅克隆或历史缺失）"})
+                    failures.append(
+                        {"path": p, "slug": rec["slug"], "reason": "base_commit 原始字节不可核（浅克隆或历史缺失）"}
+                    )
                 elif bs != rec["sha256"]:
-                    failures.append({"path": p, "slug": rec["slug"],
-                                     "reason": "base_commit 的 blob ≠ 原始钉（登记证据有误）"})
-    summary = {"checked": len(files_idx), "pristine": pristine,
-               "divergent": divergent, "registered": len(divs),
-               "failures": failures}
+                    failures.append(
+                        {"path": p, "slug": rec["slug"], "reason": "base_commit 的 blob ≠ 原始钉（登记证据有误）"}
+                    )
+    summary = {
+        "checked": len(files_idx),
+        "pristine": pristine,
+        "divergent": divergent,
+        "registered": len(divs),
+        "failures": failures,
+    }
     return summary, failures
 
 
@@ -177,8 +188,7 @@ def pristine_bytes(d, p):
         if os.path.exists(sp):
             return open(sp, "rb").read()
         return None
-    r = subprocess.run(["git", "show", "%s:%s" % (d["base_commit"], p)],
-                       cwd=repo_path("."), capture_output=True)
+    r = subprocess.run(["git", "show", "%s:%s" % (d["base_commit"], p)], cwd=repo_path("."), capture_output=True)
     return r.stdout if r.returncode == 0 else None
 
 
@@ -186,11 +196,15 @@ def cmd_verify(args):
     files_idx = ledger_index()
     div = load_divergences()
     summary, failures = check_consistency(
-        files_idx, div.get("divergences", []),
+        files_idx,
+        div.get("divergences", []),
         sha_of=lambda p: sha256_file(repo_path(p)) if os.path.exists(repo_path(p)) else None,
-        deep=args.deep, blob_sha=git_blob_sha if args.deep else None,
-        snapshot_sha=(lambda sp: sha256_file(repo_path(sp))
-                      if os.path.exists(repo_path(sp)) else None) if args.deep else None)
+        deep=args.deep,
+        blob_sha=git_blob_sha if args.deep else None,
+        snapshot_sha=(lambda sp: sha256_file(repo_path(sp)) if os.path.exists(repo_path(sp)) else None)
+        if args.deep
+        else None,
+    )
     out = {"schema": SCHEMA, "at": utcnow_iso(), **summary}
     print(json.dumps(out, ensure_ascii=False, indent=1))
     return 1 if failures else 0
@@ -223,33 +237,40 @@ def cmd_register(args):
             return 2
         commit = args.commit
         if commit:
-            r = subprocess.run(["git", "log", "-1", "--format=%H%n%s", commit],
-                               cwd=repo_path("."), capture_output=True, text=True)
+            r = subprocess.run(
+                ["git", "log", "-1", "--format=%H%n%s", commit], cwd=repo_path("."), capture_output=True, text=True
+            )
             if r.returncode != 0:
                 sys.stderr.write("[divergence] 提交 %s 不可解析\n" % commit)
                 return 2
             subject = r.stdout.split("\n", 1)[1].strip()
         else:
-            r = subprocess.run(["git", "log", "-1", "--format=%H%n%s", "--", p],
-                               cwd=repo_path("."), capture_output=True, text=True)
+            r = subprocess.run(
+                ["git", "log", "-1", "--format=%H%n%s", "--", p], cwd=repo_path("."), capture_output=True, text=True
+            )
             if r.returncode != 0 or not r.stdout.strip():
                 sys.stderr.write("[divergence] %s 无提交史\n" % p)
                 return 2
             commit, subject = r.stdout.strip().split("\n", 1)
         base = find_base_commit(p, rec["sha256"])
         if base is None:
-            sys.stderr.write("[divergence] %s 在提交史中找不到原始字节（钉 %s…）\n"
-                             % (p, rec["sha256"][:12]))
+            sys.stderr.write("[divergence] %s 在提交史中找不到原始字节（钉 %s…）\n" % (p, rec["sha256"][:12]))
             return 2
-        entry = {"slug": rec["slug"], "path": p,
-                 "upstream_sha256": rec["sha256"], "local_sha256": actual,
-                 "bytes": {"upstream": rec.get("bytes"), "local": os.path.getsize(full)},
-                 "commit": commit, "subject": subject, "base_commit": base,
-                 "reason": args.reason, "registered_at": utcnow_iso()}
+        entry = {
+            "slug": rec["slug"],
+            "path": p,
+            "upstream_sha256": rec["sha256"],
+            "local_sha256": actual,
+            "bytes": {"upstream": rec.get("bytes"), "local": os.path.getsize(full)},
+            "commit": commit,
+            "subject": subject,
+            "base_commit": base,
+            "reason": args.reason,
+            "registered_at": utcnow_iso(),
+        }
         div["divergences"].append(entry)
         added.append(p)
-        sys.stderr.write("[divergence] 登记 %s（勘误提交 %s，原始字节 %s）\n"
-                         % (p, commit[:10], base[:10]))
+        sys.stderr.write("[divergence] 登记 %s（勘误提交 %s，原始字节 %s）\n" % (p, commit[:10], base[:10]))
     if added:
         save_divergences(div)
     print(json.dumps({"registered": added}, ensure_ascii=False, indent=1))
@@ -272,15 +293,15 @@ def cmd_patch(args):
         return 2
     base = pristine_bytes(d, p)
     if base is None:
-        sys.stderr.write("[divergence] 原始字节不可取（%s）\n"
-                         % d.get("base_commit", d.get("base_snapshot", "?")))
+        sys.stderr.write("[divergence] 原始字节不可取（%s）\n" % d.get("base_commit", d.get("base_snapshot", "?")))
         return 2
     old = base.decode("utf-8", "replace").splitlines()
     new = open(repo_path(p), "rb").read().decode("utf-8", "replace").splitlines()
-    sys.stdout.writelines(difflib.unified_diff(
-        old, new,
-        fromfile="pristine:%s:%s" % (d["base_commit"][:10], p),
-        tofile="local:%s" % p, lineterm=""))
+    sys.stdout.writelines(
+        difflib.unified_diff(
+            old, new, fromfile="pristine:%s:%s" % (d["base_commit"][:10], p), tofile="local:%s" % p, lineterm=""
+        )
+    )
     return 0
 
 
@@ -298,11 +319,23 @@ def _three_way_merge(base_b, ours_b, theirs_b, labels):
                 f.write(data)
             paths[name] = fp
         r = subprocess.run(
-            ["git", "merge-file", "-p",
-             "-L", "local(%s)" % labels[0], "-L", "base(%s)" % labels[1],
-             "-L", "upstream(%s)" % labels[2],
-             paths["ours"], paths["base"], paths["theirs"]],
-            cwd=tmpdir, capture_output=True)
+            [
+                "git",
+                "merge-file",
+                "-p",
+                "-L",
+                "local(%s)" % labels[0],
+                "-L",
+                "base(%s)" % labels[1],
+                "-L",
+                "upstream(%s)" % labels[2],
+                paths["ours"],
+                paths["base"],
+                paths["theirs"],
+            ],
+            cwd=tmpdir,
+            capture_output=True,
+        )
         return r.stdout, r.returncode
     finally:
         shutil.rmtree(tmpdir, ignore_errors=True)
@@ -335,8 +368,9 @@ def cmd_carry(args):
     theirs = open(args.new, "rb").read()
     new_sha = sha256_bytes(theirs)
     if new_sha == d["upstream_sha256"]:
-        print(json.dumps({"carry": p, "result": "unchanged",
-                          "note": "新上游与原始钉一致，无需搬运"}, ensure_ascii=False))
+        print(
+            json.dumps({"carry": p, "result": "unchanged", "note": "新上游与原始钉一致，无需搬运"}, ensure_ascii=False)
+        )
         return 0
     base = pristine_bytes(d, p)
     if base is None:
@@ -348,8 +382,8 @@ def cmd_carry(args):
         conflicts = 0
     else:
         merged, conflicts = _three_way_merge(
-            base, ours, theirs,
-            (d["local_sha256"][:8], d["upstream_sha256"][:8], new_sha[:8]))
+            base, ours, theirs, (d["local_sha256"][:8], d["upstream_sha256"][:8], new_sha[:8])
+        )
         if conflicts < 0:
             sys.stderr.write("[divergence] git merge-file 失败\n")
             return 2
@@ -363,18 +397,27 @@ def cmd_carry(args):
         open(os.path.join(out, stem + "-ours.html"), "wb").write(ours)
         open(os.path.join(out, stem + "-theirs.html"), "wb").write(theirs)
         rel = lambda x: os.path.relpath(x, repo_path(".")).replace(os.sep, "/")
-        print(json.dumps({"carry": p, "result": "conflict", "conflicts": conflicts,
-                          "conflict_file": rel(cf), "ours_file": rel(os.path.join(out, stem + "-ours.html")),
-                          "theirs_file": rel(os.path.join(out, stem + "-theirs.html")),
-                          "note": "人工解决后复跑: divergence.py carry %s --new %s --merged <解决件>"
-                                  % (p, args.new)}, ensure_ascii=False, indent=1))
+        print(
+            json.dumps(
+                {
+                    "carry": p,
+                    "result": "conflict",
+                    "conflicts": conflicts,
+                    "conflict_file": rel(cf),
+                    "ours_file": rel(os.path.join(out, stem + "-ours.html")),
+                    "theirs_file": rel(os.path.join(out, stem + "-theirs.html")),
+                    "note": "人工解决后复跑: divergence.py carry %s --new %s --merged <解决件>" % (p, args.new),
+                },
+                ensure_ascii=False,
+                indent=1,
+            )
+        )
         return 3
     if merged_sha == d["local_sha256"]:
         sys.stderr.write("[divergence] 合并结果与本地一致（上游变更未体现，可疑）\n")
         return 2
     # 落盘三件：归档新上游快照（不可变，拒绝覆盖）→ 写 merged → 移钉 → 更新账目
-    snap_rel = "%s/%s-%s.html" % ("/".join(SNAP_DIR), d["slug"],
-                                  utcnow_iso().replace(":", "").replace("-", ""))
+    snap_rel = "%s/%s-%s.html" % ("/".join(SNAP_DIR), d["slug"], utcnow_iso().replace(":", "").replace("-", ""))
     snap_path = repo_path(*SNAP_DIR, os.path.basename(snap_rel))
     os.makedirs(os.path.dirname(snap_path), exist_ok=True)
     if os.path.exists(snap_path):
@@ -399,22 +442,45 @@ def cmd_carry(args):
     d.pop("base_commit", None)
     d["base_snapshot"] = snap_rel
     d.setdefault("history", []).append(
-        {"event": "carry", "at": utcnow_iso(), "from_upstream_sha256": old_up,
-         "to_upstream_sha256": new_sha, "conflicts": conflicts,
-         "merged": "manual" if args.merged else "auto"})
+        {
+            "event": "carry",
+            "at": utcnow_iso(),
+            "from_upstream_sha256": old_up,
+            "to_upstream_sha256": new_sha,
+            "conflicts": conflicts,
+            "merged": "manual" if args.merged else "auto",
+        }
+    )
     if merged_sha == new_sha:
         # 解决件与新上游一致：勘误失效（上游已修/人工放弃），随迁即注销
         div["divergences"] = [x for x in div["divergences"] if x["path"] != p]
         div.setdefault("tombstones", []).append(
-            {"path": p, "slug": d["slug"], "reason": "carry 后与新上游一致（勘误失效）",
-             "history": d.get("history", []), "at": utcnow_iso()})
+            {
+                "path": p,
+                "slug": d["slug"],
+                "reason": "carry 后与新上游一致（勘误失效）",
+                "history": d.get("history", []),
+                "at": utcnow_iso(),
+            }
+        )
         result = "carried-and-unregistered"
     else:
         result = "carried"
     save_divergences(div)
-    print(json.dumps({"carry": p, "result": result, "conflicts": conflicts,
-                      "new_upstream_sha256": new_sha, "merged_sha256": merged_sha,
-                      "snapshot": snap_rel}, ensure_ascii=False, indent=1))
+    print(
+        json.dumps(
+            {
+                "carry": p,
+                "result": result,
+                "conflicts": conflicts,
+                "new_upstream_sha256": new_sha,
+                "merged_sha256": merged_sha,
+                "snapshot": snap_rel,
+            },
+            ensure_ascii=False,
+            indent=1,
+        )
+    )
     return 0
 
 
@@ -431,17 +497,24 @@ def cmd_unregister(args):
     hit["unregister_reason"] = args.reason
     div.setdefault("tombstones", []).append(hit)
     save_divergences(div)
-    print(json.dumps({"unregistered": p, "reason": args.reason},
-                     ensure_ascii=False, indent=1))
+    print(json.dumps({"unregistered": p, "reason": args.reason}, ensure_ascii=False, indent=1))
     return 0
 
 
 def cmd_list(args):
     div = load_divergences()
-    print(json.dumps({"schema": SCHEMA, "updated_at": div.get("updated_at"),
-                      "count": len(div["divergences"]),
-                      "divergences": div["divergences"]},
-                     ensure_ascii=False, indent=1))
+    print(
+        json.dumps(
+            {
+                "schema": SCHEMA,
+                "updated_at": div.get("updated_at"),
+                "count": len(div["divergences"]),
+                "divergences": div["divergences"],
+            },
+            ensure_ascii=False,
+            indent=1,
+        )
+    )
     return 0
 
 
@@ -449,8 +522,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
     v = sub.add_parser("verify", help="三账一致性核验")
-    v.add_argument("--deep", action="store_true",
-                   help="加核 base_commit 的 git blob == 原始钉（需完整历史）")
+    v.add_argument("--deep", action="store_true", help="加核 base_commit 的 git blob == 原始钉（需完整历史）")
     v.set_defaults(fn=cmd_verify)
     r = sub.add_parser("register", help="登记批准分歧")
     r.add_argument("paths", nargs="+", help="en/<slug>/<file> 路径")

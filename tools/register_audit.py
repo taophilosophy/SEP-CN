@@ -15,6 +15,7 @@
 --gate：每节 register 已填、issues 无 pending。
 退出码: 0 通过/仅报告；1 --gate 未通过；2 用法错误。
 """
+
 import argparse
 import json
 import os
@@ -28,16 +29,21 @@ from tools import axis_lib as ax  # noqa: E402
 STATE_DIR = os.path.join(ax.ROOT, "state", "axis")
 
 CLASSICAL = [
-    (r"矣[。，；]?$", "句末“矣”"), (r"焉[。，；]?$", "句末“焉”"),
-    (r"哉[。，；！？]?$", "句末“哉”"), (r"耳[。，；]?$", "句末“耳”"),
-    (r"乎[。，；？]?$", "句末“乎”"), (r"耶[。，；？]?$", "句末“耶”"),
+    (r"矣[。，；]?$", "句末“矣”"),
+    (r"焉[。，；]?$", "句末“焉”"),
+    (r"哉[。，；！？]?$", "句末“哉”"),
+    (r"耳[。，；]?$", "句末“耳”"),
+    (r"乎[。，；？]?$", "句末“乎”"),
+    (r"耶[。，；？]?$", "句末“耶”"),
     (r"者[，,][^。]{2,20}也[。，；]?", "“……者，……也”"),
-    (r"吾人", "文言代词“吾人”"), (r"厥", "文言代词“厥”"),
-    (r"然则", "文言连词“然则”"), (r"是以", "文言连词“是以”"),
-    (r"若夫", "文言连词“若夫”"), (r"至若", "文言连词“至若”"),
+    (r"吾人", "文言代词“吾人”"),
+    (r"厥", "文言代词“厥”"),
+    (r"然则", "文言连词“然则”"),
+    (r"是以", "文言连词“是以”"),
+    (r"若夫", "文言连词“若夫”"),
+    (r"至若", "文言连词“至若”"),
 ]
-COLLOQUIAL = ["搞", "弄", "咋", "啥", "挺", "蛮", "贼", "忽悠", "点赞",
-              "干货", "走心", "上头", "破防", "内卷", "躺平"]
+COLLOQUIAL = ["搞", "弄", "咋", "啥", "挺", "蛮", "贼", "忽悠", "点赞", "干货", "走心", "上头", "破防", "内卷", "躺平"]
 ADDRESS = [("您", "第二人称敬称“您”（本库用“你”）")]
 DATA = os.path.join(ax.ROOT, "tools", "data")
 
@@ -48,8 +54,7 @@ def _load_lexicon():
         return
     with open(p, "rb") as f:
         d = json.loads(f.read().decode("utf-8"))
-    CLASSICAL[:] = [(x.get("pattern", ""), x.get("label", ""))
-                    for x in d.get("classical", [])] or CLASSICAL
+    CLASSICAL[:] = [(x.get("pattern", ""), x.get("label", "")) for x in d.get("classical", [])] or CLASSICAL
     COLLOQUIAL[:] = d.get("colloquial", []) or COLLOQUIAL
     ADDRESS[:] = [tuple(x) for x in d.get("address", [])] or ADDRESS
 
@@ -69,18 +74,38 @@ def scan_text(text, slug):
             clean = sent
             for pat, label in CLASSICAL:
                 if re.search(pat, clean):
-                    issues.append({"rule": "R-d", "line": abs_line, "label": label,
-                                   "detail": ax.snippet(clean), "verdict": "pending"})
+                    issues.append(
+                        {
+                            "rule": "R-d",
+                            "line": abs_line,
+                            "label": label,
+                            "detail": ax.snippet(clean),
+                            "verdict": "pending",
+                        }
+                    )
             for w in COLLOQUIAL:
                 if w in clean:
-                    issues.append({"rule": "R-e", "line": abs_line, "label": "口语/网络词：%s" % w,
-                                   "detail": ax.snippet(clean, 60), "verdict": "pending"})
+                    issues.append(
+                        {
+                            "rule": "R-e",
+                            "line": abs_line,
+                            "label": "口语/网络词：%s" % w,
+                            "detail": ax.snippet(clean, 60),
+                            "verdict": "pending",
+                        }
+                    )
             for w, label in ADDRESS:
                 if w in clean:
-                    issues.append({"rule": "R-f", "line": abs_line, "label": label,
-                                   "detail": ax.snippet(clean, 60), "verdict": "pending"})
-    return {"schema": "register-report/v1", "slug": slug,
-            "sections": sections, "issues": issues}
+                    issues.append(
+                        {
+                            "rule": "R-f",
+                            "line": abs_line,
+                            "label": label,
+                            "detail": ax.snippet(clean, 60),
+                            "verdict": "pending",
+                        }
+                    )
+    return {"schema": "register-report/v1", "slug": slug, "sections": sections, "issues": issues}
 
 
 def scan(path):
@@ -99,8 +124,7 @@ def merge(slug, fresh):
         with open(report_path(slug), "rb") as f:
             data = json.loads(f.read().decode("utf-8"))
         old = {(x.get("section")): x for x in data.get("sections", [])}
-        oldi = {(x.get("rule"), x.get("line"), x.get("label")): x
-                for x in data.get("issues", [])}
+        oldi = {(x.get("rule"), x.get("line"), x.get("label")): x for x in data.get("issues", [])}
     else:
         oldi = {}
     for s in fresh["sections"]:
@@ -156,21 +180,30 @@ def main():
         probs = gate(slug, data) if args.gate else []
         for x in probs:
             report["problems"].append("%s: %s" % (slug, x))
-        report["files"].append({
-            "path": os.path.relpath(p, ax.ROOT).replace("\\", "/"),
-            "slug": slug, "sections": len(data["sections"]),
-            "issues": len(data["issues"]),
-            "samples": data["issues"][:6]})
+        report["files"].append(
+            {
+                "path": os.path.relpath(p, ax.ROOT).replace("\\", "/"),
+                "slug": slug,
+                "sections": len(data["sections"]),
+                "issues": len(data["issues"]),
+                "samples": data["issues"][:6],
+            }
+        )
 
     if args.out:
         ax.emit(report, args.out)
     if args.json:
         print(json.dumps(report, ensure_ascii=False, indent=1))
     else:
-        print("文件 %d；节 %d；候选 %d；问题 %d"
-              % (len(report["files"]),
-                 sum(f["sections"] for f in report["files"]),
-                 sum(f["issues"] for f in report["files"]), len(report["problems"])))
+        print(
+            "文件 %d；节 %d；候选 %d；问题 %d"
+            % (
+                len(report["files"]),
+                sum(f["sections"] for f in report["files"]),
+                sum(f["issues"] for f in report["files"]),
+                len(report["problems"]),
+            )
+        )
         for x in report["problems"][:30]:
             print("  -", x)
     return 1 if (args.gate and report["problems"]) else 0

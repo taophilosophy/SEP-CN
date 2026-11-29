@@ -11,6 +11,7 @@ stale（钉过期）由 tools/drift_scan.py 派生，本视图不实现（避免
 用法: python tools/journal_view.py [--json]
 退出码: 0 正常；2 输入缺失。
 """
+
 import argparse
 import io
 import json
@@ -106,20 +107,30 @@ def main():
         if done >= full:
             saturate.append(slug)
 
-    print("条目 %d｜核心段完成（%d 节点）%d｜强制集完成 %d｜完整饱和（%d 节点）%d"
-          % (total, len(core), len(core_done), len(mand_ok), len(full), len(saturate)))
+    print(
+        "条目 %d｜核心段完成（%d 节点）%d｜强制集完成 %d｜完整饱和（%d 节点）%d"
+        % (total, len(core), len(core_done), len(mand_ok), len(full), len(saturate))
+    )
 
     print("\n各节点通过数：")
     for n in sorted(full):
         print("  %-8s %d" % (n, node_count.get(n, 0)))
 
     if args.json:
-        print(json.dumps({
-            "total": total, "core_done": len(core_done), "mandatory_ok": len(mand_ok),
-            "saturate": len(saturate),
-            "node_count": dict(sorted(node_count.items())),
-            "core_done_slugs": core_done,
-        }, ensure_ascii=False, indent=1))
+        print(
+            json.dumps(
+                {
+                    "total": total,
+                    "core_done": len(core_done),
+                    "mandatory_ok": len(mand_ok),
+                    "saturate": len(saturate),
+                    "node_count": dict(sorted(node_count.items())),
+                    "core_done_slugs": core_done,
+                },
+                ensure_ascii=False,
+                indent=1,
+            )
+        )
     return 0
 
 

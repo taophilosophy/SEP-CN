@@ -23,6 +23,11 @@ import sys
 import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape, quoteattr
 
+try:  # 安全解析优先；未安装 defusedxml 时回退 stdlib（依赖声明随 pyproject 落地）
+    import defusedxml.ElementTree as _XML
+except ImportError:
+    _XML = ET
+
 try:
     sys.stdout.reconfigure(encoding="utf-8")
 except (AttributeError, ValueError, OSError):
@@ -255,7 +260,7 @@ def render(items):
 
 def parse_tbx(path):
     """解析本项目 TBX-Core 子集；返回与 migrate_items 同形的记录。"""
-    root = ET.parse(path).getroot()
+    root = _XML.parse(path).getroot()
     ns = {"t": NS}
     items = []
     for ce in root.findall(".//t:conceptEntry", ns):

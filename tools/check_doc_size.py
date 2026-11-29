@@ -8,6 +8,7 @@
 目录 rules/0X/，每文件一主题，分别存放具体规则（rules/README 规则地图同步）。
 SEP 词条本体不在管辖范围；数据登记册与工具生成物豁免（见 ADR-0004 豁免表）。
 """
+
 from __future__ import annotations
 
 import argparse
@@ -48,7 +49,7 @@ EXEMPT_RES = (
 
 
 def is_exempt(rel: str) -> bool:
-    return rel.split('/')[-1] in EXEMPT or any(p.match(rel) for p in EXEMPT_RES)
+    return rel.split("/")[-1] in EXEMPT or any(p.match(rel) for p in EXEMPT_RES)
 
 
 def limits_for(rel: str) -> tuple[int, int]:
@@ -94,16 +95,25 @@ def main(argv=None) -> int:
             violations.append((rel, lines, size, (ll, lb)))
 
     if args.json:
-        print(json.dumps({
-            "scanned": len(rows),
-            "limits": {"lines": LIMIT_LINES, "bytes": LIMIT_BYTES,
-                       "rule_lines": RULE_LIMIT_LINES, "rule_bytes": RULE_LIMIT_BYTES},
-            "violations": [
-                {"path": rel, "lines": lines, "bytes": size,
-                 "limit_lines": ll, "limit_bytes": lb}
-                for rel, lines, size, (ll, lb) in violations
-            ],
-        }, ensure_ascii=False, sort_keys=True))
+        print(
+            json.dumps(
+                {
+                    "scanned": len(rows),
+                    "limits": {
+                        "lines": LIMIT_LINES,
+                        "bytes": LIMIT_BYTES,
+                        "rule_lines": RULE_LIMIT_LINES,
+                        "rule_bytes": RULE_LIMIT_BYTES,
+                    },
+                    "violations": [
+                        {"path": rel, "lines": lines, "bytes": size, "limit_lines": ll, "limit_bytes": lb}
+                        for rel, lines, size, (ll, lb) in violations
+                    ],
+                },
+                ensure_ascii=False,
+                sort_keys=True,
+            )
+        )
         return 1 if violations else 0
 
     print(
@@ -124,7 +134,9 @@ def main(argv=None) -> int:
             if size > lb:
                 why.append(f"{size} 字节 > {lb}")
             if (ll, lb) == (RULE_LIMIT_LINES, RULE_LIMIT_BYTES):
-                print(f"  超限：{rel}（{'、'.join(why)}）→ 按主题拆分为目录 rules/{rel.split('/')[1].split('-')[0]}/，规则地图同步")
+                print(
+                    f"  超限：{rel}（{'、'.join(why)}）→ 按主题拆分为目录 rules/{rel.split('/')[1].split('-')[0]}/，规则地图同步"
+                )
             else:
                 print(f"  超限：{rel}（{'、'.join(why)}）→ 按 ADR-0004 拆分为文件夹")
         return 1

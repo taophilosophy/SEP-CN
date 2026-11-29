@@ -8,6 +8,7 @@
 DNS 解析与实际连接之间仍存在理论上的重绑定窗口；本模块面向本机审计工具，
 不承诺对抗拥有 DNS 控制权的攻击者。
 """
+
 from __future__ import annotations
 
 import ipaddress

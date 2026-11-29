@@ -17,6 +17,7 @@
 一行回退：git revert 引入本门禁的提交（GATES 删行即撤，CI 矩阵自动跟随）。
 退出码: 0 全绿；1 有硬错误；2 用法错误。
 """
+
 import argparse
 import json
 import os
@@ -180,16 +181,22 @@ def main(argv=None):
 
     hard = bool(l1 or l2_missing or l2_extra or l3 or l4)
     if args.json:
-        print(json.dumps({
-            "declared": len(declared),
-            "L1_undeclared": l1,
-            "L2_missing_in_table": l2_missing,
-            "L2_extra_in_table": l2_extra,
-            "L3_no_index": l3,
-            "L4_specs_violation": l4,
-            "L4_specs_warning": l4_warn,
-            "ok": not hard,
-        }, ensure_ascii=False, indent=2))
+        print(
+            json.dumps(
+                {
+                    "declared": len(declared),
+                    "L1_undeclared": l1,
+                    "L2_missing_in_table": l2_missing,
+                    "L2_extra_in_table": l2_extra,
+                    "L3_no_index": l3,
+                    "L4_specs_violation": l4,
+                    "L4_specs_warning": l4_warn,
+                    "ok": not hard,
+                },
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
         return 0 if not hard else 1
 
     if hard or not args.quiet:

@@ -9,6 +9,7 @@
 判定依据只读目录与 spec.md 头部，不解析正文语义。
 退出码: 0 成功/一致；1 不一致（--check）；2 用法错误。
 """
+
 import argparse
 import io
 import os
@@ -79,8 +80,9 @@ def build():
             log_mark = "单文件"
         else:
             log_mark = "—"
-        rows.append("| [%s](%s/spec.md) | %s | %s | %s | %s | %s |"
-                    % (name, name, title, state, bin_mark, res_mark, log_mark))
+        rows.append(
+            "| [%s](%s/spec.md) | %s | %s | %s | %s | %s |" % (name, name, title, state, bin_mark, res_mark, log_mark)
+        )
     total = len(rows)
     body = "\n".join(rows)
     return "%s%s\n\n共 %d 个规格目录。\n" % (HEADER, body, total)

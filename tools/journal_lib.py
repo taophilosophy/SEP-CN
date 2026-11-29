@@ -5,6 +5,7 @@
 写路径零信任：复用 common.write_text_verified（读回比对，SMB 假成功防护）。
 不包含任何状态机逻辑（ORDER 推导在 task_ops）。
 """
+
 import io
 import json
 import os
@@ -24,8 +25,7 @@ from tools import naming_lib  # noqa: E402
 NODE_MAP = dict(naming_lib.load()["_by_alias"])
 
 # 节点 identifier → 状态名（identifier＋_checked；旧状态名进 naming.json 的 state_aliases）
-NODE_TO_STATE = {n["identifier"]: n["state"]
-                 for n in naming_lib.load().get("nodes", []) if n.get("state")}
+NODE_TO_STATE = {n["identifier"]: n["state"] for n in naming_lib.load().get("nodes", []) if n.get("state")}
 
 # 回退 checkpoint：从这些节点重走（对应 ADR-0043/0063 的受控回退语义）
 REVERT_CHECKPOINTS = tuple(naming_lib.load().get("revert_checkpoints") or ())
@@ -80,20 +80,30 @@ def step_to_event(step_name, evidence="", at="", actor="migrate", attempt="main"
     done/clear/block/reset 等非节点动作不落 journal（done 是派生量）。
     """
     if step_name in NODE_MAP:
-        return {"type": "pass", "node": NODE_MAP[step_name], "gate": [],
-                "at": at, "actor": actor, "attempt": attempt}
+        return {"type": "pass", "node": NODE_MAP[step_name], "gate": [], "at": at, "actor": actor, "attempt": attempt}
     if step_name == "revert-state":
         import re
+
         to = None
         m = re.search(r"回退到\s*([A-Za-z0-9._\-]+)", evidence or "")
         if m:
             # 证据文本可能是旧状态名或新状态名：统一经 naming.json 归一到 identifier
             to = naming_lib.node_of_state(m.group(1))
-        return {"type": "rework", "from_node": to,
-                "reason": (evidence or "")[:200],
-                "at": at, "actor": actor, "attempt": attempt}
+        return {
+            "type": "rework",
+            "from_node": to,
+            "reason": (evidence or "")[:200],
+            "at": at,
+            "actor": actor,
+            "attempt": attempt,
+        }
     if step_name == "reopen" or (step_name and step_name.startswith("rework")):
-        return {"type": "rework", "from_node": None,
-                "reason": (evidence or "")[:200],
-                "at": at, "actor": actor, "attempt": attempt}
+        return {
+            "type": "rework",
+            "from_node": None,
+            "reason": (evidence or "")[:200],
+            "at": at,
+            "actor": actor,
+            "attempt": attempt,
+        }
     return None

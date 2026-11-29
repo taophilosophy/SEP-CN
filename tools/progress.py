@@ -8,6 +8,7 @@
   tasks/**/*.json（仅调度侧：例行任务判定、blockers——journal 未迁移，见 ADR-0068）
 输出 rollup 报告，不改任何数据。
 """
+
 import io
 import json
 import os
@@ -32,13 +33,13 @@ CORE = {"tr-02", "tr-03", "tr-04", "rv-09", "sg-01", "sg-02", "sg-03"}
 def unescape(t):
     out, i = [], 0
     while i < len(t):
-        if t[i] == '\\' and i + 1 < len(t) and t[i + 1] in '*[]':
+        if t[i] == "\\" and i + 1 < len(t) and t[i + 1] in "*[]":
             out.append(t[i + 1])
             i += 2
         else:
             out.append(t[i])
             i += 1
-    return ''.join(out)
+    return "".join(out)
 
 
 def load_summary():
@@ -51,31 +52,31 @@ def load_summary():
     total_alias = 0
     per_letter = defaultdict(lambda: [0, 0, 0])  # formal, alias, placeholder（按字母分节，ADR-0009）
     section = None
-    with open(os.path.join(ROOT, 'zh', 'SUMMARY.md'), encoding='utf-8') as f:
+    with open(os.path.join(ROOT, "zh", "SUMMARY.md"), encoding="utf-8") as f:
         for line in f:
-            s = line.rstrip('\n')
-            h = re.match(r'^##\s+([A-Za-z0-9])\s*$', s)
+            s = line.rstrip("\n")
+            h = re.match(r"^##\s+([A-Za-z0-9])\s*$", s)
             if h:
                 section = h.group(1).lower()
                 continue
-            m = re.match(r'^\s*\* \[(.*)\]\(([^)]*)\)\s*$', s)
+            m = re.match(r"^\s*\* \[(.*)\]\(([^)]*)\)\s*$", s)
             if m:
                 title, path = unescape(m.group(1)), m.group(2)
-                top = path.split('/')[0]
-                if top not in 'abcdefghijklmnopqrstuvwxyz0123456789':
+                top = path.split("/")[0]
+                if top not in "abcdefghijklmnopqrstuvwxyz0123456789":
                     continue
-                if '— see' in title or '——见' in title:
+                if "— see" in title or "——见" in title:
                     total_alias += 1
                     per_letter[top][1] += 1
-                elif title.lstrip().startswith('*'):
+                elif title.lstrip().startswith("*"):
                     per_letter[top][2] += 1
                 else:
                     per_letter[top][0] += 1
                 continue
-            n = re.match(r'^\s*\* (.*)$', s)
+            n = re.match(r"^\s*\* (.*)$", s)
             if n and section is not None:
                 title = unescape(n.group(1))
-                if '— see' in title or '——见' in title:
+                if "— see" in title or "——见" in title:
                     total_alias += 1
                     per_letter[section][1] += 1
                 else:
@@ -84,39 +85,38 @@ def load_summary():
 
 
 def load_baseline():
-    p = os.path.join(ROOT, 'baseline', 'entries.json')
+    p = os.path.join(ROOT, "baseline", "entries.json")
     if not os.path.exists(p):
         return {}
-    data = json.load(open(p, encoding='utf-8'))
-    return {e['slug']: e for e in data.get('entries', [])}
+    data = json.load(open(p, encoding="utf-8"))
+    return {e["slug"]: e for e in data.get("entries", [])}
 
 
 def load_tasks():
     tasks, bad = [], 0
-    tdir = os.path.join(ROOT, 'tasks')
+    tdir = os.path.join(ROOT, "tasks")
     for dirpath, _, filenames in os.walk(tdir):
-        if os.path.basename(dirpath) == 'manifests':
+        if os.path.basename(dirpath) == "manifests":
             # 战役清单目录（008 术语战役 manifest 等批量 JSON）不是逐词条任务记录，不扫
             continue
         for fn in filenames:
-            if fn.endswith('.json'):
+            if fn.endswith(".json"):
                 try:
-                    data = json.load(open(os.path.join(dirpath, fn), encoding='utf-8'))
+                    data = json.load(open(os.path.join(dirpath, fn), encoding="utf-8"))
                 except (json.JSONDecodeError, OSError) as exc:
-                    print('警告：任务文件解析失败 %s: %s' % (fn, exc))
+                    print("警告：任务文件解析失败 %s: %s" % (fn, exc))
                     bad += 1
                     continue
-                if isinstance(data, dict) and data.get('state') is None \
-                        and not data.get('steps'):
+                if isinstance(data, dict) and data.get("state") is None and not data.get("steps"):
                     # 无状态机的登记册/数据池（如 term-pool 术语候选池、
                     # ci-hui-biao 词汇表）不是任务，不计入
                     continue
-                if isinstance(data, dict) and data.get('slug'):
+                if isinstance(data, dict) and data.get("slug"):
                     tasks.append(data)
                 else:
                     bad += 1
     if bad:
-        print('警告：%d 个任务记录缺少 slug 或解析失败，未计入统计' % bad)
+        print("警告：%d 个任务记录缺少 slug 或解析失败，未计入统计" % bad)
     return tasks
 
 
@@ -218,36 +218,36 @@ def count_skeletons(journal_slugs=None, summary_paths=None, root=ROOT):
     """
     if summary_paths is None:
         summary_paths = []
-        with open(os.path.join(root, 'zh', 'SUMMARY.md'), encoding='utf-8') as f:
+        with open(os.path.join(root, "zh", "SUMMARY.md"), encoding="utf-8") as f:
             for line in f:
-                m = re.match(r'^\s*\* \[(.*)\]\(([^)]*)\)\s*$', line.rstrip('\n'))
+                m = re.match(r"^\s*\* \[(.*)\]\(([^)]*)\)\s*$", line.rstrip("\n"))
                 if not m:
                     continue
                 title, path = unescape(m.group(1)), m.group(2)
-                top = path.split('/')[0]
-                if top not in 'abcdefghijklmnopqrstuvwxyz0123456789':
+                top = path.split("/")[0]
+                if top not in "abcdefghijklmnopqrstuvwxyz0123456789":
                     continue
-                if '— see' in title or '——见' in title or title.lstrip().startswith('*'):
+                if "— see" in title or "——见" in title or title.lstrip().startswith("*"):
                     continue
                 summary_paths.append(path)
     if journal_slugs is None:
         journal_slugs = set()
-        jdir = os.path.join(root, 'journal')
+        jdir = os.path.join(root, "journal")
         for dirpath, _, filenames in os.walk(jdir):
             for fn in filenames:
-                if fn.endswith('.ndjson'):
+                if fn.endswith(".ndjson"):
                     journal_slugs.add(fn[:-7])
     skel = body = skel_off = skel_on = 0
     for path in summary_paths:
-        fp = os.path.join(root, 'zh', path.replace('/', os.sep))
+        fp = os.path.join(root, "zh", path.replace("/", os.sep))
         try:
-            with open(fp, encoding='utf-8') as fh:
+            with open(fp, encoding="utf-8") as fh:
                 text = fh.read()
         except OSError:
             continue
-        text = re.sub(r'(?s)<!--.*?-->', '', text)
-        rest = re.sub(r'^#\s+.*$', '', text, count=1, flags=re.M)
-        is_skel = len(re.findall(r'[\u4e00-\u9fff]', rest)) < 50
+        text = re.sub(r"(?s)<!--.*?-->", "", text)
+        rest = re.sub(r"^#\s+.*$", "", text, count=1, flags=re.M)
+        is_skel = len(re.findall(r"[\u4e00-\u9fff]", rest)) < 50
         slug = os.path.basename(path)[:-3]
         if is_skel:
             skel += 1
@@ -257,8 +257,13 @@ def count_skeletons(journal_slugs=None, summary_paths=None, root=ROOT):
                 skel_off += 1
         else:
             body += 1
-    return {"formal": len(summary_paths), "skeleton": skel, "body": body,
-            "skeleton_offledger": skel_off, "skeleton_onledger": skel_on}
+    return {
+        "formal": len(summary_paths),
+        "skeleton": skel,
+        "body": body,
+        "skeleton_offledger": skel_off,
+        "skeleton_onledger": skel_on,
+    }
 
 
 def main():
@@ -273,8 +278,7 @@ def main():
     # 状态机，单独计数，不计入在途/阻塞（2026-11-04，D9；与 check_academic 豁免同族）
     entry_tasks, routine = [], []
     for t in tasks:
-        if (not str(t.get('zh_doc') or '').strip()
-                or str(t.get('kind') or '') == 'glossary-maintenance'):
+        if not str(t.get("zh_doc") or "").strip() or str(t.get("kind") or "") == "glossary-maintenance":
             routine.append(t)
         else:
             entry_tasks.append(t)
@@ -288,7 +292,7 @@ def main():
     mand_ok = sum(1 for d in passed.values() if mand <= d)
     mand_backfill = sum(1 for s, d in passed.items() if mand <= d and s in backfilled)
     saturate = sum(1 for d in passed.values() if (nodes | mand) <= d)
-    blocked = [t for t in tasks if t.get('blockers')]
+    blocked = [t for t in tasks if t.get("blockers")]
     total_formal = sum(v[0] for v in per_letter.values())
     full = nodes | mand
     skel_stat = count_skeletons(journal_slugs=set(passed))
@@ -299,98 +303,111 @@ def main():
         if ROOT not in sys.path:
             sys.path.insert(0, ROOT)
         from tools.check_taskfile_invariant import check as _chk_invariant
+
         inv = _chk_invariant(ROOT)
         inv_by = Counter(x["rule"] for x in inv)
-    except Exception:            # noqa: BLE001 —— 视图层不承担判据失败
+    except Exception:  # noqa: BLE001 —— 视图层不承担判据失败
         inv, inv_by = None, None
-    untracked = total_formal - len(passed)   # 全库正式词条中无 journal 记录者
+    untracked = total_formal - len(passed)  # 全库正式词条中无 journal 记录者
 
     lines = [
-        '# 项目进度',
-        '',
-        '<!-- 本文件由 `python tools/progress.py` 自动生成，不手改。数据源：SUMMARY.md（结构）、baseline/entries.json（基线）、journal/（进度事实）、tasks/（仅调度侧阻塞）。 -->',
-        '',
-        '生成时间：%s（UTC）' % datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M'),
-        '',
-        '## 总览',
-        '',
-        '|指标|数值|',
-        '|---|---|',
-        '|SUMMARY 正式词条（重译对象）|%d|' % total_formal,
-        '|别名词条（— see，不建任务）|%d|' % total_alias,
-        '|占位母词条（* 前缀，不建任务）|%d|' % sum(v[2] for v in per_letter.values()),
-        '|已建英文基线|%d|' % len(baseline),
-        '|已建任务（journal 词条）|%d|' % len(passed),
-        '|例行/维护任务（不计状态机）|%d|' % len(routine),
-        '|**账外词条（无 journal，未建任务）**|**%d**|' % untracked,
-        '|全库仅标题骨架（H1 之外无正文）|%d|' % skel_stat['skeleton'],
-        '|其中：骨架且在账内（有任务未开工）|%d|' % skel_stat['skeleton_onledger'],
-        '|其中：骨架且在账外（无任务）|%d|' % skel_stat['skeleton_offledger'],
-        '|全库有正文（已译出内容）|%d|' % skel_stat['body'],
-        '|**账实不符（cleared 有正文／有正文零过程记录）**|**%s**|'
-        % (len(inv) if inv is not None else '判据未跑'),
-        '|核心段完成（tr-02..sg-03 七节点）|%d|' % len(core_done),
-        '|强制集完成（ex-04/rv-01/rv-02/rv-03–08/sg-01–03）|%d|' % mand_ok,
-        '|其中：依赖回补重算（specs/052）|%d|' % mand_backfill,
-        '|完整饱和（16 节点全过）|%d|' % saturate,
-        '|在途（已开工未走完核心段）|%d|' % len(wip_slugs),
-        '|未开工（journal 内无 pass 事件）|%d|' % not_started,
-        '|阻塞（调度侧，journal 未迁移）|%d|' % len(blocked),
-        '',
-        '> **分母口径**：完成／强制集／饱和／在途／未开工五项的分母是 **journal 词条 %d 件**，'
-        '不是全库正式词条 %d 件。差额 %d 件无 journal 记录（全部为仅标题骨架，'
-        '`rules/01` 约定未翻译条目为仅含 H1 的骨架）；骨架合计 %d 件（账内 %d ＋ 账外 %d），'
-        '这些页已随 SUMMARY 上站但对读者为空。要把账外件计入进度，须先建任务'
-        '（`task_ops.py create`）。'
-        % (len(passed), total_formal, untracked, skel_stat['skeleton'],
-           skel_stat['skeleton_onledger'], skel_stat['skeleton_offledger']),
-        '',
-        '> **强制集口径**：强制集完成 %d 件中，%d 件的 s0/s2.4/global 是 2026-11-19 按现行判据'
-        '重算所得（`specs/052` 回补批次，journal 事件 note 以 `backfill:` 标记，状态不迁移）。'
+        "# 项目进度",
+        "",
+        "<!-- 本文件由 `python tools/progress.py` 自动生成，不手改。数据源：SUMMARY.md（结构）、baseline/entries.json（基线）、journal/（进度事实）、tasks/（仅调度侧阻塞）。 -->",
+        "",
+        "生成时间：%s（UTC）" % datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"),
+        "",
+        "## 总览",
+        "",
+        "|指标|数值|",
+        "|---|---|",
+        "|SUMMARY 正式词条（重译对象）|%d|" % total_formal,
+        "|别名词条（— see，不建任务）|%d|" % total_alias,
+        "|占位母词条（* 前缀，不建任务）|%d|" % sum(v[2] for v in per_letter.values()),
+        "|已建英文基线|%d|" % len(baseline),
+        "|已建任务（journal 词条）|%d|" % len(passed),
+        "|例行/维护任务（不计状态机）|%d|" % len(routine),
+        "|**账外词条（无 journal，未建任务）**|**%d**|" % untracked,
+        "|全库仅标题骨架（H1 之外无正文）|%d|" % skel_stat["skeleton"],
+        "|其中：骨架且在账内（有任务未开工）|%d|" % skel_stat["skeleton_onledger"],
+        "|其中：骨架且在账外（无任务）|%d|" % skel_stat["skeleton_offledger"],
+        "|全库有正文（已译出内容）|%d|" % skel_stat["body"],
+        "|**账实不符（cleared 有正文／有正文零过程记录）**|**%s**|" % (len(inv) if inv is not None else "判据未跑"),
+        "|核心段完成（tr-02..sg-03 七节点）|%d|" % len(core_done),
+        "|强制集完成（ex-04/rv-01/rv-02/rv-03–08/sg-01–03）|%d|" % mand_ok,
+        "|其中：依赖回补重算（specs/052）|%d|" % mand_backfill,
+        "|完整饱和（16 节点全过）|%d|" % saturate,
+        "|在途（已开工未走完核心段）|%d|" % len(wip_slugs),
+        "|未开工（journal 内无 pass 事件）|%d|" % not_started,
+        "|阻塞（调度侧，journal 未迁移）|%d|" % len(blocked),
+        "",
+        "> **分母口径**：完成／强制集／饱和／在途／未开工五项的分母是 **journal 词条 %d 件**，"
+        "不是全库正式词条 %d 件。差额 %d 件无 journal 记录（全部为仅标题骨架，"
+        "`rules/01` 约定未翻译条目为仅含 H1 的骨架）；骨架合计 %d 件（账内 %d ＋ 账外 %d），"
+        "这些页已随 SUMMARY 上站但对读者为空。要把账外件计入进度，须先建任务"
+        "（`task_ops.py create`）。"
+        % (
+            len(passed),
+            total_formal,
+            untracked,
+            skel_stat["skeleton"],
+            skel_stat["skeleton_onledger"],
+            skel_stat["skeleton_offledger"],
+        ),
+        "",
+        "> **强制集口径**：强制集完成 %d 件中，%d 件的 s0/s2.4/global 是 2026-11-19 按现行判据"
+        "重算所得（`specs/052` 回补批次，journal 事件 note 以 `backfill:` 标记，状态不迁移）。"
         '回补证明"内容过现行判据"，不证明"该件已完成 s2.5 人审"——读强制集完成数时须连同'
-        '此行一起读。' % (mand_ok, mand_backfill),
-        '',
-        '## 节点通过数（journal 口径，共 %d 节点）' % len(full),
-        '',
-        '|节点|通过数|',
-        '|---|---|',
+        "此行一起读。" % (mand_ok, mand_backfill),
+        "",
+        "## 节点通过数（journal 口径，共 %d 节点）" % len(full),
+        "",
+        "|节点|通过数|",
+        "|---|---|",
     ]
     for n in sorted(full):
-        lines.append('|%s|%d|' % (n, node_count.get(n, 0)))
+        lines.append("|%s|%d|" % (n, node_count.get(n, 0)))
 
-    lines += ['', '## 按首字母（正式词条 / 基线 / 任务 / 核心段完成）', '',
-              '|字母|正式词条|已建基线|已建任务|核心段完成|', '|---|---|---|---|---|']
-    for ch in 'abcdefghijklmnopqrstuvwxyz':
+    lines += [
+        "",
+        "## 按首字母（正式词条 / 基线 / 任务 / 核心段完成）",
+        "",
+        "|字母|正式词条|已建基线|已建任务|核心段完成|",
+        "|---|---|---|---|---|",
+    ]
+    for ch in "abcdefghijklmnopqrstuvwxyz":
         formal = per_letter.get(ch, [0, 0, 0])[0]
         if not formal:
             continue
         base_n = sum(1 for s in baseline if s.startswith(ch))
         task_n = sum(1 for s in passed if s.startswith(ch))
         done_n = sum(1 for s in core_done if s.startswith(ch))
-        lines.append('|%s|%d|%d|%d|%d|' % (ch.upper(), formal, base_n, task_n, done_n))
+        lines.append("|%s|%d|%d|%d|%d|" % (ch.upper(), formal, base_n, task_n, done_n))
 
     if wip_slugs:
-        lines += ['', '## 在途词条（已开工未走完核心段）', '',
-                  '|slug|已过节点数|已过节点|', '|---|---|---|']
+        lines += ["", "## 在途词条（已开工未走完核心段）", "", "|slug|已过节点数|已过节点|", "|---|---|---|"]
         for s in wip_slugs:
             d = passed[s]
-            lines.append('|%s|%d|%s|' % (s, len(d), ' '.join(sorted(d))))
+            lines.append("|%s|%d|%s|" % (s, len(d), " ".join(sorted(d))))
 
     if blocked:
-        lines += ['', '## 阻塞任务（调度侧，journal 未迁移 blockers）', '',
-                  '|slug|阻塞原因|', '|---|---|']
+        lines += ["", "## 阻塞任务（调度侧，journal 未迁移 blockers）", "", "|slug|阻塞原因|", "|---|---|"]
         for t in blocked:
-            lines.append('|%s|%s|' % (t.get('slug'), '；'.join(t.get('blockers'))))
+            lines.append("|%s|%s|" % (t.get("slug"), "；".join(t.get("blockers"))))
 
-    lines.append('')
-    out = os.path.join(ROOT, sys.argv[sys.argv.index('--out') + 1]) if '--out' in sys.argv \
-        else os.path.join(ROOT, 'zh', 'PROGRESS.md')
-    with open(out, 'w', encoding='utf-8', newline='\n') as f:
-        f.write('\n'.join(lines))
-    print('生成 %s（正式词条 %d，核心段完成 %d，在途 %d，强制集完成 %d，完整饱和 %d，阻塞 %d）'
-          % (os.path.relpath(out, ROOT), total_formal, len(core_done), len(wip_slugs),
-             mand_ok, saturate, len(blocked)))
+    lines.append("")
+    out = (
+        os.path.join(ROOT, sys.argv[sys.argv.index("--out") + 1])
+        if "--out" in sys.argv
+        else os.path.join(ROOT, "zh", "PROGRESS.md")
+    )
+    with open(out, "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines))
+    print(
+        "生成 %s（正式词条 %d，核心段完成 %d，在途 %d，强制集完成 %d，完整饱和 %d，阻塞 %d）"
+        % (os.path.relpath(out, ROOT), total_formal, len(core_done), len(wip_slugs), mand_ok, saturate, len(blocked))
+    )
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

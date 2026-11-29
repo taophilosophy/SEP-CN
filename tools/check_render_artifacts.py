@@ -9,6 +9,7 @@
 
 输出按残留类别汇总；退出码: 有残留 1（作门禁需先裁定阈值与豁免清单）。
 """
+
 import glob
 import html
 import json

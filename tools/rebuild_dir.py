@@ -11,6 +11,7 @@ en/<letter>/<slug>.md（英文）镜像。本工具各子命令现状：
 
 仅标准库；不访问网络。
 """
+
 import difflib
 import io
 import json
@@ -46,8 +47,7 @@ FRONT = {
     "联系信息": "guan-yu/lian-xi-xin-xi.md",
 }
 JUNK_PREFIXES = (".zcode/", ".specify/", "tools/", "rules/", "fang-fa-lun/", "jian-yi-shu/", "specs/")
-JUNK_FILES = {"AGENTS.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "PROGRESS.md",
-              "SUMMARY.md", "shu-yu-biao.md"}
+JUNK_FILES = {"AGENTS.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "PROGRESS.md", "SUMMARY.md", "shu-yu-biao.md"}
 
 
 def norm(s):
@@ -132,19 +132,26 @@ def entry_slug(english, authors, by_title, tokset=None):
                 return by_title[tail[0]][0][0]
         # 子条目短标题匹配：SUMMARY 全称（"Animals, moral status of"）以快照短标题结尾
         if len(n.split("-")) >= 3:
-            hits = [k for k in by_title if k != n and len(n) - len(k) >= 4
-                    and n.endswith("-" + k) and len(k.split("-")) >= 2]
+            hits = [
+                k
+                for k in by_title
+                if k != n and len(n) - len(k) >= 4 and n.endswith("-" + k) and len(k.split("-")) >= 2
+            ]
             if len(hits) == 1:
                 return by_title[hits[0]][0][0]
             if len(hits) > 1:
-                cands = [s for k in hits for s, aut in by_title[k]
-                         if not authors or author_overlap(authors, aut) >= 0.4]
+                cands = [
+                    s for k in hits for s, aut in by_title[k] if not authors or author_overlap(authors, aut) >= 0.4
+                ]
                 if len(set(cands)) == 1:
                     return cands[0]
     close = difflib.get_close_matches(n, list(by_title), n=2, cutoff=0.85)
-    if len(close) == 1 or (len(close) == 2 and close[0] != close[1]
-                           and difflib.SequenceMatcher(None, n, close[0]).ratio()
-                           > difflib.SequenceMatcher(None, n, close[1]).ratio() + 0.05):
+    if len(close) == 1 or (
+        len(close) == 2
+        and close[0] != close[1]
+        and difflib.SequenceMatcher(None, n, close[0]).ratio()
+        > difflib.SequenceMatcher(None, n, close[1]).ratio() + 0.05
+    ):
         cands = by_title[close[0]]
         # 模糊匹配必须有作者重合佐证（无作者行可能是导航节点，禁走模糊兜底）
         if authors and author_overlap(authors, cands[0][1]) >= 0.4:
@@ -167,10 +174,10 @@ class Mapper:
         self.tokset = {}
         for k in self.by_title:
             self.tokset.setdefault(frozenset(k.split("-")) - {"the"}, []).append(k)
-        self.used = {}       # slug -> line_no（去重）
-        self.review = []     # 无法解析被丢弃/挂起的行
+        self.used = {}  # slug -> line_no（去重）
+        self.review = []  # 无法解析被丢弃/挂起的行
         self.children = set()  # 有更深缩进子行的行号（导航节点判定用）
-        self.deferred = []     # 派生 slug 行：finalize 二次裁决
+        self.deferred = []  # 派生 slug 行：finalize 二次裁决
         self.deferred_drop = set()
         self.stats = {"front": 0, "entry": 0, "alias": 0, "dup": 0, "junk": 0, "nav": 0, "review": 0}
 
@@ -180,8 +187,14 @@ class Mapper:
             if dslug in self.used:
                 self.stats["dup"] += 1
                 self.deferred_drop.add(line_no)
-                self.review.append({"line_no": line_no, "title": title, "path": old_path,
-                                    "reason": "派生 slug %s 与正式条目重复，行已移除" % dslug})
+                self.review.append(
+                    {
+                        "line_no": line_no,
+                        "title": title,
+                        "path": old_path,
+                        "reason": "派生 slug %s 与正式条目重复，行已移除" % dslug,
+                    }
+                )
             else:
                 self.used[dslug] = line_no
 
@@ -193,8 +206,14 @@ class Mapper:
         if old_path.startswith(JUNK_PREFIXES) or old_path in JUNK_FILES:
             if title.strip() not in FRONT:
                 self.stats["junk"] += 1
-                self.review.append({"line_no": line_no, "title": title, "path": old_path,
-                                    "reason": "开发文档/垃圾链接，已从 SUMMARY 移除"})
+                self.review.append(
+                    {
+                        "line_no": line_no,
+                        "title": title,
+                        "path": old_path,
+                        "reason": "开发文档/垃圾链接，已从 SUMMARY 移除",
+                    }
+                )
                 return None
         if "— see" in title or "——见" in title:
             # 别名：取 "— see" 之前、"——见/—见" 之后的英文别名文本，在快照 alias 表映射到目标
@@ -212,8 +231,7 @@ class Mapper:
                 target = entry_slug(reng, raut, self.by_title, self.tokset)
             if not target:
                 self.stats["review"] += 1
-                self.review.append({"line_no": line_no, "title": title, "path": old_path,
-                                    "reason": "别名目标无法解析"})
+                self.review.append({"line_no": line_no, "title": title, "path": old_path, "reason": "别名目标无法解析"})
                 return None
             # 别名指向的目标可与正文条目同 slug（这正是 see-alias 的语义），不占用 used
             self.stats["alias"] += 1
@@ -222,8 +240,7 @@ class Mapper:
         slug = entry_slug(eng, authors, self.by_title, self.tokset)
         if slug and slug in self.used:
             self.stats["dup"] += 1
-            self.review.append({"line_no": line_no, "title": title, "path": old_path,
-                                "reason": "slug 与其他行重复"})
+            self.review.append({"line_no": line_no, "title": title, "path": old_path, "reason": "slug 与其他行重复"})
             return None
         if slug:
             self.used[slug] = line_no
@@ -236,17 +253,30 @@ class Mapper:
                 # 路径暂定，不占用 used；finalize 中正式条目优先
                 self.deferred.append((dslug, line_no, title, old_path))
                 self.stats["entry"] += 1
-                self.review.append({"line_no": line_no, "title": title, "path": old_path,
-                                    "reason": "英文标题与快照不匹配，已用派生 slug %s，待人工核对" % dslug})
+                self.review.append(
+                    {
+                        "line_no": line_no,
+                        "title": title,
+                        "path": old_path,
+                        "reason": "英文标题与快照不匹配，已用派生 slug %s，待人工核对" % dslug,
+                    }
+                )
                 return dslug + "/index.md"
         if line_no in self.children:
             self.stats["nav"] += 1
-            self.review.append({"line_no": line_no, "title": title, "path": old_path,
-                                "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"})
+            self.review.append(
+                {
+                    "line_no": line_no,
+                    "title": title,
+                    "path": old_path,
+                    "reason": "纯导航节点（无作者、快照无对应条目页），链到 README",
+                }
+            )
             return "README.md"
         self.stats["review"] += 1
-        self.review.append({"line_no": line_no, "title": title, "path": old_path,
-                            "reason": "无法解析（无作者且无子词条）"})
+        self.review.append(
+            {"line_no": line_no, "title": title, "path": old_path, "reason": "无法解析（无作者且无子词条）"}
+        )
         return None
 
 
@@ -323,8 +353,11 @@ def cmd_stubs():
 
 def cmd_toletters():
     """ADR-0009 一次性迁移：根级 <slug>.md → <letter>/<slug>.md；yuanwen 同构；SUMMARY/mu-lu-s 链接改写。"""
-    tracked = set(l.strip() for l in subprocess.run(
-        ["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.splitlines() if l.strip())
+    tracked = set(
+        l.strip()
+        for l in subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
+        if l.strip()
+    )
     moved = git_moved = 0
 
     def mv(src, dst, is_tracked):
@@ -345,8 +378,17 @@ def cmd_toletters():
     def letter_of(stem):
         return stem[0].lower() if re.fullmatch(r"[A-Za-z0-9]", stem[:1]) else "1"
 
-    skip_roots = {"README.md", "SUMMARY.md", "mu-lu-s.md", "PROGRESS.md", "shu-yu-biao.md",
-                  "ren-ming-biao.md", "AGENTS.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md"}
+    skip_roots = {
+        "README.md",
+        "SUMMARY.md",
+        "mu-lu-s.md",
+        "PROGRESS.md",
+        "shu-yu-biao.md",
+        "ren-ming-biao.md",
+        "AGENTS.md",
+        "CODE_OF_CONDUCT.md",
+        "CONTRIBUTING.md",
+    }
 
     # 1) 中文侧：根级 <slug>.md → <letter>/<slug>.md
     for fn in sorted(os.listdir(ROOT)):
@@ -395,8 +437,11 @@ def tracked_files():
 
 def cmd_flatten():
     """ADR-0008 一次性迁移：<slug>/index.md → <slug>.md；yuanwen 同构；SUMMARY/mu-lu-s 链接改写。"""
-    tracked = set(l.strip() for l in subprocess.run(
-        ["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.splitlines() if l.strip())
+    tracked = set(
+        l.strip()
+        for l in subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
+        if l.strip()
+    )
     moved = git_moved = 0
 
     def mv(src, dst, is_tracked):
@@ -462,11 +507,13 @@ def cmd_check():
                 print("BROKEN %s:%d %s -> %s" % (name, i, m.group(2)[:40], p))
                 bad += 1
     main, _, _ = load_snapshot()
-    missing = [s for s in main
-               if not os.path.isfile(os.path.join(ROOT, "zh", s[0].lower(), s + ".md"))
-               or not os.path.isfile(os.path.join(ROOT, "en", s[0].lower(), s + ".md"))]
-    print("broken links=%d ; snapshot entries without en mirror=%d / %d"
-          % (bad, len(missing), len(main)))
+    missing = [
+        s
+        for s in main
+        if not os.path.isfile(os.path.join(ROOT, "zh", s[0].lower(), s + ".md"))
+        or not os.path.isfile(os.path.join(ROOT, "en", s[0].lower(), s + ".md"))
+    ]
+    print("broken links=%d ; snapshot entries without en mirror=%d / %d" % (bad, len(missing), len(main)))
     for s in missing[:10]:
         print("  ", s)
 

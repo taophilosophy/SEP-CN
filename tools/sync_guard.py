@@ -19,6 +19,7 @@ status 语义:
 
 退出码: 0 正常；2 非判弃性丢失（事故）；3 rebase 冲突待人工；4 git 异常/前置不满足。
 """
+
 import io
 import os
 import subprocess
@@ -36,6 +37,7 @@ def _setup_stdout():
             sys.stdout.reconfigure(encoding="utf-8")
         except (AttributeError, ValueError):
             pass
+
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -176,8 +178,10 @@ def cmd_pull():
         print("[sync_guard] 事故：非 patch-identical 提交被判弃！")
         for sha, s in lost:
             print(f"  × {s}")
-        print(f"[sync_guard] 恢复：先 git reflog 核对，确认后 git reset --hard {pre_head} "
-              "回到 rebase 前，再按 rules/06 孤儿件处置上报，禁止静默。")
+        print(
+            f"[sync_guard] 恢复：先 git reflog 核对，确认后 git reset --hard {pre_head} "
+            "回到 rebase 前，再按 rules/06 孤儿件处置上报，禁止静默。"
+        )
         return EXIT_LOST
 
     head, _ = git("rev-parse", "--short", "HEAD")
@@ -200,9 +204,11 @@ def cmd_status():
     if not items:
         print("[sync_guard] 收工判据满足：origin/main..main 为空（ADR-0059）。")
     else:
-        print("[sync_guard] 存在未推送提交：提交即推（ADR-0059）下应立即补推；"
-              "推不出时记录失败命令与时间，恢复后第一时间补推，收工核对以 "
-              "`git log origin/main..main` 为空为准。")
+        print(
+            "[sync_guard] 存在未推送提交：提交即推（ADR-0059）下应立即补推；"
+            "推不出时记录失败命令与时间，恢复后第一时间补推，收工核对以 "
+            "`git log origin/main..main` 为空为准。"
+        )
     return EXIT_OK
 
 

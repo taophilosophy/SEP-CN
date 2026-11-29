@@ -17,6 +17,7 @@
 用法: python tools/wipe_history.py [--apply]
 退出码: 0 完成。
 """
+
 import argparse
 import json
 import os
@@ -32,8 +33,7 @@ sys.path.insert(0, ROOT)
 
 from tools.common import write_text_verified, write_json_verified  # noqa: E402
 
-REPORT = os.path.join(ROOT, "specs", "060-six-axis-quality-gates", "results",
-                      "wipe-history-2026-11-25.json")
+REPORT = os.path.join(ROOT, "specs", "060-six-axis-quality-gates", "results", "wipe-history-2026-11-25.json")
 
 
 def main(argv=None):
@@ -69,8 +69,10 @@ def main(argv=None):
     axis = os.path.join(ROOT, "state", "axis")
     axis_files = [os.path.join(axis, x) for x in os.listdir(axis)] if os.path.isdir(axis) else []
 
-    print("journal %d 文件｜tasks %d 条（steps %d）｜state/axis %d 文件｜非 cleared 跳过 %d"
-          % (len(jfiles), len(tasks), step_total, len(axis_files), len(kept)))
+    print(
+        "journal %d 文件｜tasks %d 条（steps %d）｜state/axis %d 文件｜非 cleared 跳过 %d"
+        % (len(jfiles), len(tasks), step_total, len(axis_files), len(kept))
+    )
     if not args.apply:
         print("干跑：未写任何文件（--apply 执行）")
         return 0
@@ -87,15 +89,23 @@ def main(argv=None):
             pass
 
     os.makedirs(os.path.dirname(REPORT), exist_ok=True)
-    write_json_verified(REPORT, {
-        "schema": "wipe-history/v1",
-        "reason": "用户 2026-11-25 追加授权：允许置空翻译历史",
-        "journal_files": len(jfiles), "tasks": len(tasks), "steps_removed": step_total,
-        "axis_files_removed": len(axis_files), "skipped": kept[:20],
-        "adr": "0082",
-    })
-    print("已清空：journal %d、steps %d、axis %d；报告 %s"
-          % (len(jfiles), step_total, len(axis_files), os.path.relpath(REPORT, ROOT)))
+    write_json_verified(
+        REPORT,
+        {
+            "schema": "wipe-history/v1",
+            "reason": "用户 2026-11-25 追加授权：允许置空翻译历史",
+            "journal_files": len(jfiles),
+            "tasks": len(tasks),
+            "steps_removed": step_total,
+            "axis_files_removed": len(axis_files),
+            "skipped": kept[:20],
+            "adr": "0082",
+        },
+    )
+    print(
+        "已清空：journal %d、steps %d、axis %d；报告 %s"
+        % (len(jfiles), step_total, len(axis_files), os.path.relpath(REPORT, ROOT))
+    )
     return 0
 
 

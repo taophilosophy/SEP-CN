@@ -16,6 +16,7 @@ check_catalog_network --gate 覆盖；但 rebuild_dir check 另用
   python tools/sync_official_snapshot.py --write          # 写回基线
   python tools/sync_official_snapshot.py --snap 20261122T021217Z-contents.html --write
 """
+
 import argparse
 import html as htmlmod
 import json
@@ -62,7 +63,7 @@ def parse_contents(raw):
         if not tm:
             continue
         title = re.sub(r"<[^>]+>", "", tm.group(1)).strip()
-        authors = re.sub(r"<[^>]+>", "", inner[tm.end():])
+        authors = re.sub(r"<[^>]+>", "", inner[tm.end() :])
         authors = re.sub(r"\s+", " ", authors).strip().strip("()").strip()
         if slug in main:
             dup.append(slug)
@@ -90,8 +91,9 @@ def main(argv=None):
         raise SystemExit(f"快照不存在：{snap}")
     main_new, alias_new, dup = parse_contents(snap.read_bytes())
     if len(main_new) < MIN_MAIN or len(alias_new) < MIN_ALIAS:
-        raise SystemExit(f"解析结果异常（main {len(main_new)} / alias {len(alias_new)}），"
-                         f"低于护栏 {MIN_MAIN}/{MIN_ALIAS}，不写回")
+        raise SystemExit(
+            f"解析结果异常（main {len(main_new)} / alias {len(alias_new)}），低于护栏 {MIN_MAIN}/{MIN_ALIAS}，不写回"
+        )
 
     base = json.loads(BASELINE.read_text(encoding="utf-8"))
     bm, ba = base.get("main", {}), base.get("alias", [])
@@ -102,30 +104,43 @@ def main(argv=None):
         "snapshot": snap.name,
         "baseline_fetched_at": base.get("fetched_at"),
         "new_fetched_at": snap_time(snap),
-        "main": {"old": len(bm), "new": len(main_new), "duplicates": dup,
-                 "added": sorted(set(main_new) - set(bm)),
-                 "removed": sorted(set(bm) - set(main_new))},
-        "alias": {"old": len(ba), "new": len(alias_new),
-                  "added": sorted(n_alias - b_alias),
-                  "removed": sorted(b_alias - n_alias)},
+        "main": {
+            "old": len(bm),
+            "new": len(main_new),
+            "duplicates": dup,
+            "added": sorted(set(main_new) - set(bm)),
+            "removed": sorted(set(bm) - set(main_new)),
+        },
+        "alias": {
+            "old": len(ba),
+            "new": len(alias_new),
+            "added": sorted(n_alias - b_alias),
+            "removed": sorted(b_alias - n_alias),
+        },
     }
     report["title_changed"] = [
         {"slug": s, "old": bm[s]["title"], "new": main_new[s]["title"]}
         for s in sorted(set(bm) & set(main_new))
-        if bm[s].get("title") != main_new[s].get("title")]
+        if bm[s].get("title") != main_new[s].get("title")
+    ]
     report["authors_changed"] = [
         {"slug": s, "old": bm[s].get("authors"), "new": main_new[s].get("authors")}
         for s in sorted(set(bm) & set(main_new))
-        if bm[s].get("authors") != main_new[s].get("authors")]
-    report["changed"] = bool(report["main"]["added"] or report["main"]["removed"]
-                             or report["alias"]["added"] or report["alias"]["removed"]
-                             or report["title_changed"] or report["authors_changed"]
-                             or dup)
+        if bm[s].get("authors") != main_new[s].get("authors")
+    ]
+    report["changed"] = bool(
+        report["main"]["added"]
+        or report["main"]["removed"]
+        or report["alias"]["added"]
+        or report["alias"]["removed"]
+        or report["title_changed"]
+        or report["authors_changed"]
+        or dup
+    )
 
     if a.write:
         doc = {"fetched_at": report["new_fetched_at"], "main": main_new, "alias": alias_new}
-        BASELINE.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n",
-                            encoding="utf-8", newline="\n")
+        BASELINE.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         report["written"] = True
     else:
         report["written"] = False

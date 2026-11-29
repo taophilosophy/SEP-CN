@@ -11,6 +11,7 @@
 - 引用元数据：``<meta name="citation_title|citation_author" …>``
 - 补充材料：正文内指向同目录 ``*.html`` 的相对链接
 """
+
 import re
 from html import unescape
 from html.parser import HTMLParser
@@ -19,7 +20,9 @@ HEAD_RE = re.compile(r"<!--\s*BEGIN ARTICLE HTML\s*-->", re.I)
 TAIL_RE = re.compile(r"<!--\s*END ARTICLE HTML\s*-->", re.I)
 PUBINFO_RE = re.compile(
     r"First published\s+(?:\w{3},?\s+)?(\w{3} \d{1,2}, \d{4})"
-    r"(?:;\s*substantive revision\s+(?:\w{3},?\s+)?(\w{3} \d{1,2}, \d{4}))?", re.I)
+    r"(?:;\s*substantive revision\s+(?:\w{3},?\s+)?(\w{3} \d{1,2}, \d{4}))?",
+    re.I,
+)
 SECNO_RE = re.compile(r"^(\d+(?:\.\d+)*)\.?\s+")
 META_RE = re.compile(r'<meta name="(citation_title|citation_author)" content="([^"]*)"')
 FIG_RE = re.compile(r'<span class="figlabel">(Figure [^<]*)</span>', re.I)
@@ -39,34 +42,33 @@ class _BlockParser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.blocks = []
-        self.cur = None          # dict(type, attrs, parts, div_depth, anchor)
+        self.cur = None  # dict(type, attrs, parts, div_depth, anchor)
         self.in_figure = False
         self.in_figlabel = False
         self._figlabel_parts = []
 
     # -- helpers ----------------------------------------------------------
     def _open(self, btype, attrs):
-        self.cur = {"type": btype, "attrs": attrs, "parts": [], "div_depth": 0,
-                    "anchor": attrs.get("id")}
+        self.cur = {"type": btype, "attrs": attrs, "parts": [], "div_depth": 0, "anchor": attrs.get("id")}
 
     def _close(self):
         cur, self.cur = self.cur, None
         text = re.sub(r"\s+", " ", "".join(cur["parts"])).strip()
         if cur["type"] in ("h2", "h3", "h4"):
             m = SECNO_RE.match(text)
-            self.blocks.append({"type": cur["type"],
-                                "section": m.group(1) if m else None,
-                                "anchor": cur["anchor"], "text": text})
+            self.blocks.append(
+                {"type": cur["type"], "section": m.group(1) if m else None, "anchor": cur["anchor"], "text": text}
+            )
         elif cur["type"] == "pubinfo":
             m = PUBINFO_RE.search(text)
             if m:
-                self.blocks.append({"type": "pubinfo", "first_published": m.group(1),
-                                    "substantive_revision": m.group(2)})
+                self.blocks.append(
+                    {"type": "pubinfo", "first_published": m.group(1), "substantive_revision": m.group(2)}
+                )
         elif cur["type"] == "table":
             self.blocks.append({"type": "table", "text": text, "anchor": cur["anchor"]})
         elif text:
-            self.blocks.append({"type": cur["type"], "text": text,
-                                "anchor": cur["anchor"]})
+            self.blocks.append({"type": cur["type"], "text": text, "anchor": cur["anchor"]})
 
     # -- parser hooks ------------------------------------------------------
     def handle_starttag(self, tag, attrs):
@@ -97,8 +99,7 @@ class _BlockParser(HTMLParser):
             if self.cur is not None:
                 self.cur["parts"].append(" ")
             elif self.in_figure:
-                self.blocks.append({"type": "img", "src": a.get("src", ""),
-                                    "alt": a.get("alt", "")})
+                self.blocks.append({"type": "img", "src": a.get("src", ""), "alt": a.get("alt", "")})
 
     def handle_endtag(self, tag):
         if self.cur is not None:
@@ -124,7 +125,7 @@ def parse_entry(html_text):
     """解析词条页 → 结构化字典（不落盘，供 fetch_entry/extract_text 使用）。"""
     m = HEAD_RE.search(html_text)
     end = TAIL_RE.search(html_text)
-    article = html_text[m.end():end.start()] if (m and end) else html_text
+    article = html_text[m.end() : end.start()] if (m and end) else html_text
     in_article = bool(m and end)
 
     bp = _BlockParser()
@@ -142,8 +143,7 @@ def parse_entry(html_text):
                 break
 
     notes_refs = sorted(set(NOTE_REF_RE.findall(article)))
-    supplements = sorted({h for h in SUPP_HREF_RE.findall(article)
-                          if h not in ("index.html", "notes.html")})
+    supplements = sorted({h for h in SUPP_HREF_RE.findall(article) if h not in ("index.html", "notes.html")})
     images = []
     for im in IMG_RE.finditer(article):
         src = im.group(1)
@@ -172,10 +172,12 @@ def parse_archinfo(html_text):
     冻结后的修订在新一季 Archive 前不进存档页（2026-11-19 实证 hamann）。
     """
     text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html_text))
-    out = {"latest_edition": None, "latest_change_type": None,
-           "pending_change_type": None, "history": []}
-    m = re.search(r"following archive edition:\s*((Spring|Summer|Fall|Winter) \d{4})"
-                  r"\s*\(([^)]*)\)", text)
+    out = {"latest_edition": None, "latest_change_type": None, "pending_change_type": None, "history": []}
+    m = re.search(
+        r"following archive edition:\s*((Spring|Summer|Fall|Winter) \d{4})"
+        r"\s*\(([^)]*)\)",
+        text,
+    )
     if m:
         out["latest_edition"] = m.group(1)
         out["latest_change_type"] = m.group(3).strip()
@@ -195,14 +197,15 @@ class _CatalogHTMLParser(HTMLParser):
     匹配跨越嵌套边界，把每个集群的第一个子词条吞进父条目匹配（64 条丢失，
     如 altruism-biological、kant-reason、shared-agency）。
     """
+
     SEE_RE = re.compile(r"(?:\u2014|&mdash;|\u2013)\s*see\b", re.I)
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.items = []
-        self.alias_rows = []        # specs/054：别名行族 {slug,label,href_text,level,doc_order}
-        self.cluster_mothers = []   # specs/054：纯文本簇母行 {label,level,doc_order}
-        self._doc_seq = 0           # specs/054：页序计数（按 <li> 关闭顺序，含母行）
+        self.alias_rows = []  # specs/054：别名行族 {slug,label,href_text,level,doc_order}
+        self.cluster_mothers = []  # specs/054：纯文本簇母行 {label,level,doc_order}
+        self._doc_seq = 0  # specs/054：页序计数（按 <li> 关闭顺序，含母行）
         self.depth = 0
         self.stack = []
 
@@ -213,10 +216,20 @@ class _CatalogHTMLParser(HTMLParser):
                 self.stack[-1]["frozen"] = True
         elif tag == "li":
             self._doc_seq += 1
-            self.stack.append({"frozen": False, "slug": None, "strong": [],
-                               "linktext": [], "post": [], "raw": [], "saw_a": False,
-                               "in_a": False, "in_strong": False,
-                               "doc_order": self._doc_seq - 1})
+            self.stack.append(
+                {
+                    "frozen": False,
+                    "slug": None,
+                    "strong": [],
+                    "linktext": [],
+                    "post": [],
+                    "raw": [],
+                    "saw_a": False,
+                    "in_a": False,
+                    "in_strong": False,
+                    "doc_order": self._doc_seq - 1,
+                }
+            )
         elif tag == "a" and self.stack and not self.stack[-1]["frozen"]:
             fr = self.stack[-1]
             fr["saw_a"] = True
@@ -265,8 +278,7 @@ class _CatalogHTMLParser(HTMLParser):
             if not fr["saw_a"]:
                 label = "".join(fr["raw"]).strip()
                 if label:
-                    self.cluster_mothers.append(
-                        {"label": label, "level": self.depth, "doc_order": doc_order})
+                    self.cluster_mothers.append({"label": label, "level": self.depth, "doc_order": doc_order})
             return
         raw = "".join(fr["raw"])
         title = "".join(fr["strong"]).strip() or "".join(fr["linktext"]).strip()
@@ -274,18 +286,29 @@ class _CatalogHTMLParser(HTMLParser):
             low = raw.lower()
             i = low.find("see")
             # specs/054：只剥「独立破折号」（前接空白），保留标签尾连字符（self- 等）
-            before = re.sub(r"(?:^|\s)[\u2014\u2013]\s*$", "", raw[:i]).strip() \
-                if i >= 0 else title
-            self.alias_rows.append({"slug": fr["slug"], "label": before or title,
-                                    "href_text": "".join(fr["linktext"]).strip(),
-                                    "level": self.depth, "doc_order": doc_order})
+            before = re.sub(r"(?:^|\s)[\u2014\u2013]\s*$", "", raw[:i]).strip() if i >= 0 else title
+            self.alias_rows.append(
+                {
+                    "slug": fr["slug"],
+                    "label": before or title,
+                    "href_text": "".join(fr["linktext"]).strip(),
+                    "level": self.depth,
+                    "doc_order": doc_order,
+                }
+            )
         else:
             authors = "".join(fr["post"]).strip().strip("() ").strip()
-            self.items.append({"slug": fr["slug"], "title": title,
-                               "authors": authors or [], "alias_of": None,
-                               "level": self.depth,
-                               "doc_order": doc_order,
-                               "has_children": fr["frozen"]})
+            self.items.append(
+                {
+                    "slug": fr["slug"],
+                    "title": title,
+                    "authors": authors or [],
+                    "alias_of": None,
+                    "level": self.depth,
+                    "doc_order": doc_order,
+                    "has_children": fr["frozen"],
+                }
+            )
 
 
 def parse_catalog_full(html_text):
@@ -298,8 +321,7 @@ def parse_catalog_full(html_text):
     p = _CatalogHTMLParser()
     p.feed(html_text)
     p.close()
-    return {"items": p.items, "alias_rows": p.alias_rows,
-            "cluster_mothers": p.cluster_mothers}
+    return {"items": p.items, "alias_rows": p.alias_rows, "cluster_mothers": p.cluster_mothers}
 
 
 def parse_catalog(html_text):
@@ -327,8 +349,13 @@ def parse_catalog(html_text):
             rec.setdefault("aliases", []).append(ar["label"])
         else:
             if tgt not in standalone:
-                standalone[tgt] = {"slug": tgt, "title": ar["label"], "authors": [],
-                                   "alias_of": tgt, "level": ar["level"]}
+                standalone[tgt] = {
+                    "slug": tgt,
+                    "title": ar["label"],
+                    "authors": [],
+                    "alias_of": tgt,
+                    "level": ar["level"],
+                }
     out = list(by_slug.values()) + list(standalone.values())
     out.sort(key=lambda x: x["slug"])
     return out

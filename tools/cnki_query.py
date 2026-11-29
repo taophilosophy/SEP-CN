@@ -25,6 +25,7 @@ X-Access-Token 头。明文 token 经 --token <jwt> 或环境变量 TERMONLINE_T
 
 退出码: 0 完成（含 error 计数）；2 参数错误。
 """
+
 import io
 import json
 import os
@@ -38,7 +39,7 @@ from datetime import datetime, timezone
 
 # 就地重配置编码：不替换 sys.stdout 对象，避免被 unittest 等宿主导入时缓冲区已关闭
 try:
-    sys.stdout.reconfigure(encoding='utf-8')
+    sys.stdout.reconfigure(encoding="utf-8")
 except (AttributeError, ValueError, OSError):
     pass
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -46,14 +47,12 @@ if ROOT not in sys.path:
     sys.path.insert(0, ROOT)  # 脚本直跑时保证 from tools import 可用
 from tools.register_lib import norm_key, person_path, term_path  # noqa: E402
 
-OUTDIR = os.path.join(ROOT, 'specs', '008-terminology-campaign', 'results',
-                      'queries')
+OUTDIR = os.path.join(ROOT, "specs", "008-terminology-campaign", "results", "queries")
 REGISTRY = term_path()
 REGISTRY2 = person_path()
-POOL = os.path.join(ROOT, 'tasks', 'term-pool.json')
+POOL = os.path.join(ROOT, "tasks", "term-pool.json")
 
-UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
-      '(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36')
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 
 # 键口径说明（specs/033 §2）：本工具缓存/查证键用 B 基础折叠键（norm_key），
 # 与 check_terms 的 A 引号折叠键（norm_key_quote）是**有意分歧**——引号形键会
@@ -62,11 +61,31 @@ UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
 
 
 _GREEK = {
-    'α': 'alpha', 'β': 'beta', 'γ': 'gamma', 'δ': 'delta', 'ε': 'epsilon',
-    'ζ': 'zeta', 'η': 'eta', 'θ': 'theta', 'ι': 'iota', 'κ': 'kappa',
-    'λ': 'lambda', 'μ': 'mu', 'ν': 'nu', 'ξ': 'xi', 'ο': 'omicron',
-    'π': 'pi', 'ρ': 'rho', 'σ': 'sigma', 'ς': 'sigma', 'τ': 'tau',
-    'υ': 'upsilon', 'φ': 'phi', 'χ': 'chi', 'ψ': 'psi', 'ω': 'omega',
+    "α": "alpha",
+    "β": "beta",
+    "γ": "gamma",
+    "δ": "delta",
+    "ε": "epsilon",
+    "ζ": "zeta",
+    "η": "eta",
+    "θ": "theta",
+    "ι": "iota",
+    "κ": "kappa",
+    "λ": "lambda",
+    "μ": "mu",
+    "ν": "nu",
+    "ξ": "xi",
+    "ο": "omicron",
+    "π": "pi",
+    "ρ": "rho",
+    "σ": "sigma",
+    "ς": "sigma",
+    "τ": "tau",
+    "υ": "upsilon",
+    "φ": "phi",
+    "χ": "chi",
+    "ψ": "psi",
+    "ω": "omega",
 }
 
 
@@ -74,10 +93,10 @@ def safe_key(key):
     """文件名安全键。希腊字母须音译：否则 ω-consistency 被剥成 consistency，
     与真词 consistency 的凭证同名覆盖（2026-11-12 实踩）。"""
     key = key.casefold().translate(str.maketrans(_GREEK))
-    return re.sub(r'[^a-z0-9\u4e00-\u9fff]+', '_', key)[:80].strip('_')
+    return re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "_", key)[:80].strip("_")
 
 
-_JWT_RE = re.compile(r'eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}')
+_JWT_RE = re.compile(r"eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}")
 
 
 def redact_secrets(text):
@@ -88,67 +107,79 @@ def redact_secrets(text):
     """
     if not text:
         return text
-    text = _JWT_RE.sub('[REDACTED-JWT]', text)
-    return re.sub(r'(?i)(token(?:=|%3D)(?:%22)?)[^&\s"\\]+', r'\1[REDACTED]', text)
+    text = _JWT_RE.sub("[REDACTED-JWT]", text)
+    return re.sub(r'(?i)(token(?:=|%3D)(?:%22)?)[^&\s"\\]+', r"\1[REDACTED]", text)
 
 
 # ---------------- providers ----------------
 
+
 def _tl_standard_fetch(term, timeout):
-    url = ('https://api.termonline.cn/main-serve/business/tm/tmWord/standardSearch'
-           '?term=%s&match=2&sources=&pubYears=&pageSize=20&pageNo=1'
-           % urllib.parse.quote(term))
-    req = urllib.request.Request(url, headers={
-        'User-Agent': UA,
-        'Accept': 'application/json, text/plain, */*',
-        'Referer': 'https://www.termonline.cn/',
-        'Origin': 'https://www.termonline.cn',
-    })
+    url = (
+        "https://api.termonline.cn/main-serve/business/tm/tmWord/standardSearch"
+        "?term=%s&match=2&sources=&pubYears=&pageSize=20&pageNo=1" % urllib.parse.quote(term)
+    )
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": UA,
+            "Accept": "application/json, text/plain, */*",
+            "Referer": "https://www.termonline.cn/",
+            "Origin": "https://www.termonline.cn",
+        },
+    )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode('utf-8', 'replace'))
+        return json.loads(resp.read().decode("utf-8", "replace"))
+
 
 def _tl_standard_parse(data):
     """返回 (hits, note)：hits=[{cn,en,code,standard,subject}]。
 
     字段名实测（2026-10-28）：standardVO.tmWordList 用 cnName/enName（非 cn/en）。
     """
-    result = (data or {}).get('result') or {}
-    svo = result.get('standardVO') or {}
+    result = (data or {}).get("result") or {}
+    svo = result.get("standardVO") or {}
     hits = []
-    for w in svo.get('tmWordList') or []:
-        hits.append({'cn': w.get('cnName'), 'en': w.get('enName'),
-                     'code': w.get('standardCode'),
-                     'standard': w.get('standardName'),
-                     'subject': w.get('subjectName')})
-    note = 'standardVO totalRecords=%s' % svo.get('totalRecords')
+    for w in svo.get("tmWordList") or []:
+        hits.append(
+            {
+                "cn": w.get("cnName"),
+                "en": w.get("enName"),
+                "code": w.get("standardCode"),
+                "standard": w.get("standardName"),
+                "subject": w.get("subjectName"),
+            }
+        )
+    note = "standardVO totalRecords=%s" % svo.get("totalRecords")
     return hits, note
 
 
 def _youdao_fetch(term, timeout):
     """有道词典 SSR 页（辅助参考档，P0 换站 2026-10-28 实测可用）。"""
-    url = ('https://dict.youdao.com/result?word=%s&lang=en'
-           % urllib.parse.quote(term))
-    req = urllib.request.Request(url, headers={
-        'User-Agent': UA,
-        'Accept': 'text/html,application/xhtml+xml',
-        'Accept-Language': 'zh-CN,zh;q=0.9',
-        'Referer': 'https://dict.youdao.com/',
-    })
+    url = "https://dict.youdao.com/result?word=%s&lang=en" % urllib.parse.quote(term)
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": UA,
+            "Accept": "text/html,application/xhtml+xml",
+            "Accept-Language": "zh-CN,zh;q=0.9",
+            "Referer": "https://dict.youdao.com/",
+        },
+    )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read().decode('utf-8', 'replace')
+        return resp.read().decode("utf-8", "replace")
 
 
 def _youdao_parse(html):
     """返回 (hits, note)：按学科分组的 <p class="grey">学科</p> + <p><span>译名</span></p>。"""
     hits = []
-    blocks = re.split(r'<li class="mcols-layout">', html or '')[1:]
+    blocks = re.split(r'<li class="mcols-layout">', html or "")[1:]
     for b in blocks:
         sub = re.search(r'<p class="grey">([^<]{1,40})</p>', b)
-        subject = sub.group(1).strip() if sub else ''
-        for cn in re.findall(r'<p><span>([^<]{1,60})</span></p>', b)[:10]:
-            hits.append({'cn': cn.strip(), 'en': None, 'code': None,
-                         'standard': None, 'subject': subject})
-    note = 'youdao mcols=%d' % len(blocks)
+        subject = sub.group(1).strip() if sub else ""
+        for cn in re.findall(r"<p><span>([^<]{1,60})</span></p>", b)[:10]:
+            hits.append({"cn": cn.strip(), "en": None, "code": None, "standard": None, "subject": subject})
+    note = "youdao mcols=%d" % len(blocks)
     return hits, note
 
 
@@ -168,43 +199,45 @@ def _tl_all_fetch(term, timeout):
     上千条）。全零时重查一次，宁可多一次请求，也不把瞬时故障记成“确无收录”。
     """
     if not _ACTIVE_TOKEN:
-        raise ValueError('termonline-all 需明文 JWT：--token <jwt> 或环境变量 TERMONLINE_TOKEN')
-    url = ('https://api.termonline.cn/main-serve/business/tm/tmWord/allSearch'
-           '?term=%s&match=2&sources=&pubYears=&pageSize=20&pageNo=1&baseId=1'
-           % urllib.parse.quote(term))
-    req = urllib.request.Request(url, headers={
-        'User-Agent': UA,
-        'Accept': 'application/json, text/plain, */*',
-        'X-Access-Token': _ACTIVE_TOKEN,
-        'Referer': 'https://www.termonline.cn/',
-        'Origin': 'https://www.termonline.cn',
-    })
+        raise ValueError("termonline-all 需明文 JWT：--token <jwt> 或环境变量 TERMONLINE_TOKEN")
+    url = (
+        "https://api.termonline.cn/main-serve/business/tm/tmWord/allSearch"
+        "?term=%s&match=2&sources=&pubYears=&pageSize=20&pageNo=1&baseId=1" % urllib.parse.quote(term)
+    )
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": UA,
+            "Accept": "application/json, text/plain, */*",
+            "X-Access-Token": _ACTIVE_TOKEN,
+            "Referer": "https://www.termonline.cn/",
+            "Origin": "https://www.termonline.cn",
+        },
+    )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        data = json.loads(resp.read().decode('utf-8', 'replace'))
+        data = json.loads(resp.read().decode("utf-8", "replace"))
     if _tl_all_total(data):
         return data
     time.sleep(2)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode('utf-8', 'replace'))
+        return json.loads(resp.read().decode("utf-8", "replace"))
 
 
 def _tl_all_total(data):
     """四库 totalRecords 之和；用于全零判定与探针。"""
-    result = (data or {}).get('result') or {}
-    return sum(((s or {}).get('result') or {}).get('totalRecords') or 0
-               for s in result.get('searchResult') or [])
+    result = (data or {}).get("result") or {}
+    return sum(((s or {}).get("result") or {}).get("totalRecords") or 0 for s in result.get("searchResult") or [])
 
 
-_DB_NAMES = {0: '审定公布名词库', 1: '海峡两岸名词对照库',
-             2: '其他来源数据库', 6: '预公布名词数据库'}
+_DB_NAMES = {0: "审定公布名词库", 1: "海峡两岸名词对照库", 2: "其他来源数据库", 6: "预公布名词数据库"}
 
 
 def _db_name(raw):
     """分库 id → 库名。id 为 32 位补零数字串，取末位数字归一；未知库记 db-<n>。"""
-    s = str(raw or '').strip().lstrip('0') or '0'
+    s = str(raw or "").strip().lstrip("0") or "0"
     if not s.isdigit():
-        return 'db-' + str(raw)[:8]
-    return _DB_NAMES.get(int(s), 'db-' + s)
+        return "db-" + str(raw)[:8]
+    return _DB_NAMES.get(int(s), "db-" + s)
 
 
 def _tl_all_probe(timeout=30):
@@ -214,7 +247,7 @@ def _tl_all_probe(timeout=30):
     能把通道坏与词条空分开。探针本身不写凭证（2026-11-25 实测：同一 token 在浏览器
     里能查到，脚本连发 20 余次后开始全零，隔数分钟后恢复）。
     """
-    return _tl_all_total(_tl_all_fetch('abduction', timeout))
+    return _tl_all_total(_tl_all_fetch("abduction", timeout))
 
 
 def _tl_all_parse(data):
@@ -229,53 +262,59 @@ def _tl_all_parse(data):
     空包识别交给探针（见 _tl_all_probe）：token 权限不足时接口仍回 success=true 且
     各库 totalRecords=0，与“确无收录”同形，只有正控制探针能区分。
     """
-    result = (data or {}).get('result') or {}
+    result = (data or {}).get("result") or {}
     hits, notes = [], []
-    for seg in result.get('searchResult') or []:
-        res = (seg or {}).get('result') or {}
-        total = res.get('totalRecords') or 0
-        notes.append('%s=%s' % (_db_name((seg or {}).get('id')), total))
-        for w in res.get('tmWordList') or []:
-            hits.append({'cn': w.get('cn'), 'en': w.get('en'),
-                         'code': w.get('wordNumber'), 'standard': w.get('source'),
-                         'subject': w.get('subjectFullName') or w.get('subjectName')})
-    note = '; '.join(notes)
+    for seg in result.get("searchResult") or []:
+        res = (seg or {}).get("result") or {}
+        total = res.get("totalRecords") or 0
+        notes.append("%s=%s" % (_db_name((seg or {}).get("id")), total))
+        for w in res.get("tmWordList") or []:
+            hits.append(
+                {
+                    "cn": w.get("cn"),
+                    "en": w.get("en"),
+                    "code": w.get("wordNumber"),
+                    "standard": w.get("source"),
+                    "subject": w.get("subjectFullName") or w.get("subjectName"),
+                }
+            )
+    note = "; ".join(notes)
     return hits, note
 
 
 PROVIDERS = {
-    'termonline-standard': {
-        'fetch': _tl_standard_fetch,
-        'parse': _tl_standard_parse,
-        'enabled': True,
-        'note': '术语在线标准文件术语库（匿名）',
+    "termonline-standard": {
+        "fetch": _tl_standard_fetch,
+        "parse": _tl_standard_parse,
+        "enabled": True,
+        "note": "术语在线标准文件术语库（匿名）",
     },
-    'youdao-aux': {
-        'fetch': _youdao_fetch,
-        'parse': _youdao_parse,
-        'enabled': True,
-        'note': '有道词典 SSR 页（辅助参考档：不作依据，供裁定辅助，ADR-0012 档位外辅助源）',
+    "youdao-aux": {
+        "fetch": _youdao_fetch,
+        "parse": _youdao_parse,
+        "enabled": True,
+        "note": "有道词典 SSR 页（辅助参考档：不作依据，供裁定辅助，ADR-0012 档位外辅助源）",
     },
-    'termonline-all': {
-        'fetch': _tl_all_fetch,
-        'parse': _tl_all_parse,
-        'enabled': True,
-        'requires_token': True,
-        'probe': _tl_all_probe,
-        'note': '审定名词库 allSearch（需明文 JWT X-Access-Token；限流/抖动时回'
-                'success=true 全零，靠 abduction 正控制探针识别；token 经 --token / '
-                'TERMONLINE_TOKEN，不落盘）',
+    "termonline-all": {
+        "fetch": _tl_all_fetch,
+        "parse": _tl_all_parse,
+        "enabled": True,
+        "requires_token": True,
+        "probe": _tl_all_probe,
+        "note": "审定名词库 allSearch（需明文 JWT X-Access-Token；限流/抖动时回"
+        "success=true 全零，靠 abduction 正控制探针识别；token 经 --token / "
+        "TERMONLINE_TOKEN，不落盘）",
     },
-    'cnki-dict': {
-        'enabled': False,
-        'note': 'CNKI 翻译助手 TLS 指纹反爬（curl/urllib 断连），待浏览器通道',
+    "cnki-dict": {
+        "enabled": False,
+        "note": "CNKI 翻译助手 TLS 指纹反爬（curl/urllib 断连），待浏览器通道",
     },
 }
 
 
 def query_once(provider, term, timeout=30):
-    data = provider['fetch'](term, timeout)
-    hits, note = provider['parse'](data)
+    data = provider["fetch"](term, timeout)
+    hits, note = provider["parse"](data)
     return data, hits, note
 
 
@@ -284,24 +323,25 @@ def query_with_retry(provider, term, retries=(15, 30, 60), timeout=30):
 
     ChannelSuspect（通道结构/权限异常）不重试、不记空命中：status='denied'。
     """
-    note, err = '', None
+    note, err = "", None
     for attempt in range(1 + len(retries)):
         try:
             data, hits, note = query_once(provider, term, timeout)
-            status = 'ok' if hits else 'empty'
+            status = "ok" if hits else "empty"
             return status, hits, note, data, None
         except ChannelSuspect as exc:
-            return 'denied', [], '', None, redact_secrets('%s: %s' % (type(exc).__name__, exc))
+            return "denied", [], "", None, redact_secrets("%s: %s" % (type(exc).__name__, exc))
         except Exception as exc:  # urllib/JSON 各类失败统一退避
-            err = redact_secrets('%s: %s' % (type(exc).__name__, exc))
+            err = redact_secrets("%s: %s" % (type(exc).__name__, exc))
             if attempt < len(retries):
                 time.sleep(retries[attempt])
-    return 'error', [], note, None, err
+    return "error", [], note, None, err
 
 
 def collect_terms(args):
     """--from-registry / --pool / --terms 三来源归并，返回 [(key, display)]。"""
     from tools import check_terms
+
     pairs = {}
     if args.from_registry:
         for path in (REGISTRY, REGISTRY2):
@@ -311,13 +351,13 @@ def collect_terms(args):
                 pairs.setdefault(key, row[0])
     if args.pool:
         if os.path.exists(POOL):
-            data = json.load(open(POOL, encoding='utf-8'))
-            for c in data.get('candidates', []):
-                if c.get('status') != 'new':
+            data = json.load(open(POOL, encoding="utf-8"))
+            for c in data.get("candidates", []):
+                if c.get("status") != "new":
                     continue
-                key = norm_key(c.get('en', ''))
+                key = norm_key(c.get("en", ""))
                 if key:
-                    pairs.setdefault(key, c.get('en', key))
+                    pairs.setdefault(key, c.get("en", key))
     for t in args.terms:
         key = norm_key(t)
         pairs.setdefault(key, t)
@@ -326,92 +366,102 @@ def collect_terms(args):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
-    args = type('Args', (), {'from_registry': False, 'pool': False,
-                             'terms': [], 'provider': 'termonline-standard',
-                             'force': False, 'token': None})()
+    args = type(
+        "Args",
+        (),
+        {
+            "from_registry": False,
+            "pool": False,
+            "terms": [],
+            "provider": "termonline-standard",
+            "force": False,
+            "token": None,
+        },
+    )()
     i = 0
     while i < len(argv):
         a = argv[i]
-        if a == '--from-registry':
+        if a == "--from-registry":
             args.from_registry = True
-        elif a == '--pool':
+        elif a == "--pool":
             args.pool = True
-        elif a == '--terms':
+        elif a == "--terms":
             i += 1
-            while i < len(argv) and not argv[i].startswith('--'):
+            while i < len(argv) and not argv[i].startswith("--"):
                 args.terms.append(argv[i])
                 i += 1
             continue
-        elif a == '--provider':
+        elif a == "--provider":
             args.provider, i = argv[i + 1], i + 1
-        elif a == '--token':
+        elif a == "--token":
             args.token, i = argv[i + 1], i + 1
-        elif a == '--force':
+        elif a == "--force":
             args.force = True
         i += 1
     if not (args.from_registry or args.pool or args.terms):
-        print('用法见 docstring：--from-registry / --pool / --terms 必选其一')
+        print("用法见 docstring：--from-registry / --pool / --terms 必选其一")
         return 2
     prov = PROVIDERS.get(args.provider)
     if prov is None:
-        print('未知 provider: %s（可用：%s）'
-              % (args.provider, ', '.join(PROVIDERS)))
+        print("未知 provider: %s（可用：%s）" % (args.provider, ", ".join(PROVIDERS)))
         return 2
-    if not prov.get('enabled'):
-        print('provider 禁用：%s —— %s' % (args.provider, prov['note']))
+    if not prov.get("enabled"):
+        print("provider 禁用：%s —— %s" % (args.provider, prov["note"]))
         return 2
-    if prov.get('requires_token'):
+    if prov.get("requires_token"):
         global _ACTIVE_TOKEN
-        _ACTIVE_TOKEN = args.token or os.environ.get('TERMONLINE_TOKEN')
+        _ACTIVE_TOKEN = args.token or os.environ.get("TERMONLINE_TOKEN")
         if not _ACTIVE_TOKEN:
-            print('provider %s 需明文 JWT：--token <jwt> 或环境变量 TERMONLINE_TOKEN'
-                  % args.provider)
+            print("provider %s 需明文 JWT：--token <jwt> 或环境变量 TERMONLINE_TOKEN" % args.provider)
             return 2
 
     outdir = os.path.join(OUTDIR, args.provider)
     os.makedirs(outdir, exist_ok=True)
-    if prov.get('probe'):
+    if prov.get("probe"):
         try:
-            total = prov['probe']()
+            total = prov["probe"]()
         except Exception as exc:
-            print('探针异常：%s: %s' % (type(exc).__name__, exc))
+            print("探针异常：%s: %s" % (type(exc).__name__, exc))
             return 1
         if not total:
-            print('通道探针 0 命中（abduction 应有多库收录）：限流、token 失效或通道异常，'
-                  '本批不写任何凭证；稍后重试')
+            print("通道探针 0 命中（abduction 应有多库收录）：限流、token 失效或通道异常，本批不写任何凭证；稍后重试")
             return 1
-        print('探针 belief 命中 %d 条，通道正常' % total)
-    stat = {'ok': 0, 'empty': 0, 'error': 0, 'skip': 0, 'denied': 0}
+        print("探针 belief 命中 %d 条，通道正常" % total)
+    stat = {"ok": 0, "empty": 0, "error": 0, "skip": 0, "denied": 0}
     for key, display in collect_terms(args):
-        path = os.path.join(outdir, safe_key(key) + '.json')
+        path = os.path.join(outdir, safe_key(key) + ".json")
         if os.path.exists(path) and not args.force:
-            stat['skip'] += 1
+            stat["skip"] += 1
             continue
         status, hits, note, raw, err = query_with_retry(prov, display)
-        if status == 'denied':
+        if status == "denied":
             # 通道异常不落凭证：留一条“无收录”凭证会成假证据，且 --resume 会挡住重试
-            stat['denied'] += 1
-            print('[denied] %s → 不写凭证（%s）' % (display, err))
+            stat["denied"] += 1
+            print("[denied] %s → 不写凭证（%s）" % (display, err))
             continue
         record = {
-            'key': key, 'term': display, 'provider': args.provider,
-            'queried_at': datetime.now(timezone.utc).isoformat(timespec='seconds'),
-            'status': status, 'note': redact_secrets(note), 'hits': hits,
-            'error': redact_secrets(err),
-            'raw': None if raw is None else redact_secrets(json.dumps(raw, ensure_ascii=False))[:50000],
+            "key": key,
+            "term": display,
+            "provider": args.provider,
+            "queried_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "status": status,
+            "note": redact_secrets(note),
+            "hits": hits,
+            "error": redact_secrets(err),
+            "raw": None if raw is None else redact_secrets(json.dumps(raw, ensure_ascii=False))[:50000],
         }
-        tmp = path + '.tmp'
-        with open(tmp, 'w', encoding='utf-8', newline='\n') as f:
+        tmp = path + ".tmp"
+        with open(tmp, "w", encoding="utf-8", newline="\n") as f:
             json.dump(record, f, ensure_ascii=False, indent=1)
         os.replace(tmp, path)
         stat[status] += 1
-        print('[%s] %s → %d hits%s' % (status, display, len(hits),
-                                       ('（' + err + '）') if err else ''))
-    print('查证完成：ok=%d empty=%d error=%d denied=%d skip=%d（provider=%s，凭证 %s）'
-          % (stat['ok'], stat['empty'], stat['error'], stat['denied'],
-             stat['skip'], args.provider, outdir))
+        print("[%s] %s → %d hits%s" % (status, display, len(hits), ("（" + err + "）") if err else ""))
+    print(
+        "查证完成：ok=%d empty=%d error=%d denied=%d skip=%d（provider=%s，凭证 %s）"
+        % (stat["ok"], stat["empty"], stat["error"], stat["denied"], stat["skip"], args.provider, outdir)
+    )
     return 0
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     sys.exit(main())

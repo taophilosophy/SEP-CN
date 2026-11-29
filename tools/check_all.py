@@ -22,6 +22,7 @@
 用 `--list-gates` 的 JSON 生成矩阵作业（每项一个作业，红灯即指向具体门禁）。
 新增门禁只改 GATES，CI 自动跟随（ADR-0061）。
 """
+
 import argparse
 import io
 import json
@@ -54,7 +55,11 @@ GATES = [
     ("公式体例总检", "mathzh", "tools/check_math_zh.py --strict"),
     ("原始物分歧账", "divergence", "tools/divergence.py verify"),
     ("转换保真（en≡html 基线）", "fidelity", "tools/check_yuanwen_fidelity.py --gate"),
-    ("英文镜像完整性（引用闭包/游离件/补丁命中）", "en-integrity", "tools/en_integrity.py --all --out state/en-integrity-full.json"),
+    (
+        "英文镜像完整性（引用闭包/游离件/补丁命中）",
+        "en-integrity",
+        "tools/en_integrity.py --all --out state/en-integrity-full.json",
+    ),
     ("补丁池合法性（命中/准入/INDEX/公共性）", "en-patches", "tools/check_en_patches.py --strict"),
     ("中文体例归一（s2.4 三轴结构面）", "style", "tools/check_pairs.py --gate --all"),
     ("账实一致性（清账/过程记录，严格档）", "ledger", "tools/check_taskfile_invariant.py --strict"),
@@ -74,8 +79,7 @@ OPTIONAL = [
 
 def run(cmd):
     """执行仓库根相对的命令串（如 "tools/check_images.py --gate"），返回退出码与合并输出。"""
-    r = subprocess.run([sys.executable] + cmd.split(),
-                       cwd=ROOT, capture_output=True, text=True)
+    r = subprocess.run([sys.executable] + cmd.split(), cwd=ROOT, capture_output=True, text=True)
     return r.returncode, (r.stdout + r.stderr).strip()
 
 
@@ -94,18 +98,22 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--all", action="store_true", help="加本地数据项（baseline_audit）")
     ap.add_argument("--quiet", action="store_true", help="只输出失败项与汇总")
-    ap.add_argument("--list-gates", action="store_true", dest="list_gates",
-                    help="输出 CI 门禁矩阵 JSON（单行，供 GITHUB_OUTPUT）后退出")
+    ap.add_argument(
+        "--list-gates",
+        action="store_true",
+        dest="list_gates",
+        help="输出 CI 门禁矩阵 JSON（单行，供 GITHUB_OUTPUT）后退出",
+    )
     args = ap.parse_args(argv)
 
     if args.list_gates:
         # 单行紧凑 JSON：checks.yml 直接写入 GITHUB_OUTPUT 再 fromJSON 展开矩阵
-        sys.stdout.write(json.dumps({"include": gate_matrix()},
-                                    ensure_ascii=False, separators=(",", ":")))
+        sys.stdout.write(json.dumps({"include": gate_matrix()}, ensure_ascii=False, separators=(",", ":")))
         return 0
 
     # 十项门禁相互独立，并行执行（能并行的并行）
     from concurrent.futures import ThreadPoolExecutor
+
     results = []
     with ThreadPoolExecutor(max_workers=4) as pool:
         futs = {pool.submit(run, cmd): name for name, _key, cmd in GATES}
@@ -114,8 +122,7 @@ def main(argv=None):
             results.append((name, rc, out))
     for name, rc, out in results:
         if not args.quiet or rc:
-            print("[%s] %s%s" % ("OK " if rc == 0 else "FAIL", name,
-                                 "" if rc == 0 else "\n" + out[-1200:]))
+            print("[%s] %s%s" % ("OK " if rc == 0 else "FAIL", name, "" if rc == 0 else "\n" + out[-1200:]))
 
     # 单元测试
     name, _key, cmd = UNIT_TESTS
@@ -131,8 +138,9 @@ def main(argv=None):
             print("[%s] %s" % ("OK " if rc == 0 else "WARN", name))
 
     failed = [n for n, rc, _ in results if rc not in (0,)]
-    print("\n== 汇总：%d 项，失败 %d%s" % (len(results), len(failed),
-                                          ("：" + "、".join(failed)) if failed else "，全绿"))
+    print(
+        "\n== 汇总：%d 项，失败 %d%s" % (len(results), len(failed), ("：" + "、".join(failed)) if failed else "，全绿")
+    )
     return 1 if failed else 0
 
 

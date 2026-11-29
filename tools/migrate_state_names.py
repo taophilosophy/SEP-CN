@@ -18,6 +18,7 @@
   python tools/migrate_state_names.py --apply     # 写入（幂等；逐条读回校验）
 退出码: 0 成功或无需迁移；1 存在无法映射的状态；2 输入缺失。
 """
+
 import argparse
 import json
 import os
@@ -36,8 +37,7 @@ from tools import naming_lib  # noqa: E402
 from tools.common import utcnow_iso, write_json_verified  # noqa: E402
 from tools.replay_state import classify, replay  # noqa: E402
 
-RESULTS = os.path.join(ROOT, "specs", "060-six-axis-quality-gates", "results",
-                       "state-migration.json")
+RESULTS = os.path.join(ROOT, "specs", "060-six-axis-quality-gates", "results", "state-migration.json")
 
 
 def iter_tasks():
@@ -54,8 +54,7 @@ def iter_tasks():
                     t = json.load(f)
             except (OSError, ValueError):
                 continue
-            if isinstance(t, dict) and t.get("state") \
-                    and str(t.get("kind") or "") == "retranslate":
+            if isinstance(t, dict) and t.get("state") and str(t.get("kind") or "") == "retranslate":
                 yield p, t
 
 
@@ -65,8 +64,7 @@ def plan():
     for p, t in iter_tasks():
         old = t["state"]
         new = naming_lib.normalize_state(old)
-        if new == old and old not in naming_lib.all_states() \
-                and old not in ("pending", "cleared", "done"):
+        if new == old and old not in naming_lib.all_states() and old not in ("pending", "cleared", "done"):
             bad.append((t["slug"], old))
             continue
         if new == old:
@@ -91,8 +89,9 @@ def main(argv=None):
     for (old, new), n in sorted(dist.items(), key=lambda x: -x[1]):
         print("  %-18s → %-16s %d" % (old, new, n))
 
-    replay_before = {t["slug"]: classify(naming_lib.normalize_state(t["state"]), replay(t["slug"])[0])
-                     for _, t, _, _ in todo}
+    replay_before = {
+        t["slug"]: classify(naming_lib.normalize_state(t["state"]), replay(t["slug"])[0]) for _, t, _, _ in todo
+    }
     if not args.apply:
         print("干跑：未写任何文件（--apply 执行）")
         return 0
@@ -100,8 +99,7 @@ def main(argv=None):
     for p, t, old, new in todo:
         before = json.load(open(p, encoding="utf-8"))
         before["state"] = new
-        before["state_migrated"] = {"at": utcnow_iso(), "from": old,
-                                    "to": new, "by": "ADR-0080"}
+        before["state_migrated"] = {"at": utcnow_iso(), "from": old, "to": new, "by": "ADR-0080"}
         write_json_verified(p, before)
 
     # 写后逐条复核（映射双档）
@@ -125,16 +123,18 @@ def main(argv=None):
         "at": utcnow_iso(),
         "mapping": naming_lib.load().get("state_aliases", {}),
         "dist": {"%s→%s" % k: v for k, v in dist.items()},
-        "migrated": len(todo), "already": len(done),
-        "changed_paths": [os.path.relpath(p, ROOT).replace(os.sep, "/")
-                          for p, _, _, _ in todo],
+        "migrated": len(todo),
+        "already": len(done),
+        "changed_paths": [os.path.relpath(p, ROOT).replace(os.sep, "/") for p, _, _, _ in todo],
         "replay_drift": drift,
         "replay_classes": dict(Counter(replay_after.values())),
     }
     os.makedirs(os.path.dirname(RESULTS), exist_ok=True)
     write_json_verified(RESULTS, report)
-    print("已迁移 %d 条；复核 0 不符；重放分类漂移 %d 条；报告 %s"
-          % (len(todo), len(drift), os.path.relpath(RESULTS, ROOT)))
+    print(
+        "已迁移 %d 条；复核 0 不符；重放分类漂移 %d 条；报告 %s"
+        % (len(todo), len(drift), os.path.relpath(RESULTS, ROOT))
+    )
     return 0 if not drift else 1
 
 

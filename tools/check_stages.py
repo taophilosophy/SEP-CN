@@ -14,6 +14,7 @@
 用法: python tools/check_stages.py [--json]
 退出码: 0 全绿；1 有违例；2 输入缺失（A12 禁静默兜底）。
 """
+
 import argparse
 import io
 import json
@@ -36,12 +37,13 @@ SEG_PREFIX = {"seg1": ("ex",), "seg2": ("tr",), "seg3": ("rv", "sg")}
 STAGE_STATUS = {"accepted", "registered", "active", "reserved", "retired"}
 CAMPAIGN_STATUS = {"registered", "active", "retired"}
 MARK_STATUS = {"live", "retired"}
-RESERVED_IDS = (["1.%d" % i for i in range(4, 10)]
-                + ["2.%d" % i for i in range(6, 10)]
-                + ["3.%d" % i for i in range(10, 20)]
-                + ["4.%d" % i for i in range(4, 10)])
-EX_LODGING = {"ex-01": "1.2.1", "ex-02": "1.2.2", "ex-03": "1.2.3",
-              "ex-04": "1.3.3", "ex-05": "1.3.4"}
+RESERVED_IDS = (
+    ["1.%d" % i for i in range(4, 10)]
+    + ["2.%d" % i for i in range(6, 10)]
+    + ["3.%d" % i for i in range(10, 20)]
+    + ["4.%d" % i for i in range(4, 10)]
+)
+EX_LODGING = {"ex-01": "1.2.1", "ex-02": "1.2.2", "ex-03": "1.2.3", "ex-04": "1.3.3", "ex-05": "1.3.4"}
 STAGE_RE = re.compile(r"^[1-9]\.[0-9]{1,2}(\.[0-9]{1,2})?$")
 CAMPAIGN_RE = re.compile(r"^specs/[0-9]{3}$")
 STAGE_TOKEN_RE = STAGE_RE
@@ -98,8 +100,7 @@ def _task_state_values():
                     t = json.load(fh)
             except (OSError, ValueError):
                 continue
-            if isinstance(t, dict) and t.get("state") \
-                    and str(t.get("kind") or "") == "retranslate":
+            if isinstance(t, dict) and t.get("state") and str(t.get("kind") or "") == "retranslate":
                 vals.add(t["state"])
     return vals
 
@@ -165,8 +166,7 @@ def check(pipe, naming_path=None, journal_nodes=None, task_states=None, stage_tr
 
     # ---- S3 强制集 ----
     rec("S3", "强制集是节点子集", mand <= ids, "越界=%s" % sorted(mand - ids))
-    rec("S3", "终审三节点在强制集内", SIGNOFF <= mand,
-        "差集=%s" % sorted(SIGNOFF - mand))
+    rec("S3", "终审三节点在强制集内", SIGNOFF <= mand, "差集=%s" % sorted(SIGNOFF - mand))
 
     # ---- S4 类型值域 ----
     badtype = [n["id"] for n in nodes if n.get("type") not in TYPES]
@@ -186,8 +186,7 @@ def check(pipe, naming_path=None, journal_nodes=None, task_states=None, stage_tr
         if c is None:
             # 缺省承载体＝同名本地工具
             path = os.path.join(ROOT, "tools", "%s.py" % name)
-            return (os.path.exists(path),
-                    "tools/%s.py%s" % (name, "" if os.path.exists(path) else "（不存在）"))
+            return (os.path.exists(path), "tools/%s.py%s" % (name, "" if os.path.exists(path) else "（不存在）"))
         kind = c.get("kind")
         if kind == "axis":
             host = c.get("of")
@@ -201,14 +200,12 @@ def check(pipe, naming_path=None, journal_nodes=None, task_states=None, stage_tr
             except OSError:
                 return (False, "轴宿主不可读")
             rule = c.get("rule") or ""
-            return (bool(rule) and rule in src,
-                    "%s#%s%s" % (host, rule, "" if rule in src else "（宿主内无此规则）"))
+            return (bool(rule) and rule in src, "%s#%s%s" % (host, rule, "" if rule in src else "（宿主内无此规则）"))
         if kind == "external":
             cfg = c.get("config")
             wf = c.get("workflow")
             miss = [x for x in (cfg, wf) if x and not os.path.exists(os.path.join(ROOT, x))]
-            return (not miss, "external:%s%s" % (cfg or wf,
-                                                 "" if not miss else "（缺 %s）" % ",".join(miss)))
+            return (not miss, "external:%s%s" % (cfg or wf, "" if not miss else "（缺 %s）" % ",".join(miss)))
         if kind == "manual":
             # 人工审核判据：无工具承载体，凭据为签字（ADR-0079 S6 补登记）
             return True, "manual:%s" % (c.get("note") or "")
@@ -223,8 +220,7 @@ def check(pipe, naming_path=None, journal_nodes=None, task_states=None, stage_tr
         ok, detail = _carrier_ok(g)
         if not ok:
             dangling_carrier.append("%s->%s" % (g, detail))
-    rec("S5", "判据承载体可解析", not dangling_carrier,
-        "悬挂=%s" % (dangling_carrier or "无"))
+    rec("S5", "判据承载体可解析", not dangling_carrier, "悬挂=%s" % (dangling_carrier or "无"))
 
     # 硬拦级判据不得由告警级承载体承担（"声明硬拦、实际不拦"）
     level_bad = []
@@ -237,11 +233,9 @@ def check(pipe, naming_path=None, journal_nodes=None, task_states=None, stage_tr
     rec("S5", "硬拦判据不由告警级承载", not level_bad, "不符=%s" % (level_bad or "无"))
 
     # ---- S6 对象域双登记（ADR-0079 补记，2026-11-25 用户批准）----
-    domains = {k: v for k, v in pipe.get("criteria_domain", {}).items()
-               if k != "note"}
+    domains = {k: v for k, v in pipe.get("criteria_domain", {}).items() if k != "note"}
     undeclared = [g for g in sorted(owner) if g not in domains]
-    rec("S6", "判据对象域已登记", not undeclared,
-        "未登记=%s" % (undeclared or "无"))
+    rec("S6", "判据对象域已登记", not undeclared, "未登记=%s" % (undeclared or "无"))
 
     class_bad, overload = [], []
     for n in nodes:
@@ -255,14 +249,11 @@ def check(pipe, naming_path=None, journal_nodes=None, task_states=None, stage_tr
         ocs = set(oc if isinstance(oc, list) else [oc]) if oc else set()
         miss = [g for g in crit if domains.get(g) not in ocs]
         if miss:
-            class_bad.append("%s：%s 的 domain 不在 object_class %s"
-                             % (n["id"], ",".join(miss), sorted(ocs)))
+            class_bad.append("%s：%s 的 domain 不在 object_class %s" % (n["id"], ",".join(miss), sorted(ocs)))
         if len(ocs) > 3:
             overload.append("%s=%d" % (n["id"], len(ocs)))
-    rec("S6", "节点对象类覆盖判据域", not class_bad,
-        "不符=%s" % (class_bad or "无"))
-    rec("S6", "节点对象类未过载（提示，≤3）", True,
-        "过载=%s" % (overload or "无"))
+    rec("S6", "节点对象类覆盖判据域", not class_bad, "不符=%s" % (class_bad or "无"))
+    rec("S6", "节点对象类未过载（提示，≤3）", True, "过载=%s" % (overload or "无"))
 
     # ---- S7 命名词表（ADR-0080：identifier／name／state 三层分离）----
     # 动机：旧命名把标识与名称压成一个字符串（s2.4、global、S3），于是“改语义名”等于
@@ -286,8 +277,12 @@ def check(pipe, naming_path=None, journal_nodes=None, task_states=None, stage_tr
     reg_ids = [n["identifier"] for n in reg.get("nodes", [])]
     missing = sorted(set(ids) - set(reg_ids))
     extra = sorted(set(reg_ids) - set(ids))
-    rec("S7", "登记表与管线一一对应", not missing and not extra,
-        "未登记=%s；无对应节点=%s" % (missing or "无", extra or "无"))
+    rec(
+        "S7",
+        "登记表与管线一一对应",
+        not missing and not extra,
+        "未登记=%s；无对应节点=%s" % (missing or "无", extra or "无"),
+    )
 
     seg_bad = []
     for n in nodes:
@@ -302,19 +297,24 @@ def check(pipe, naming_path=None, journal_nodes=None, task_states=None, stage_tr
     rec("S7", "号段与管线段一致", not seg_bad, "不符=%s" % (seg_bad or "无"))
 
     dup = [n["id"] for n in nodes if "label" in n or "name" in n]
-    rec("S7", "命名属性不在管线重复", not dup,
-        "重复=%s（label／name 归 rules/naming.json，管线只放判据）" % (dup or "无"))
+    rec(
+        "S7",
+        "命名属性不在管线重复",
+        not dup,
+        "重复=%s（label／name 归 rules/naming.json，管线只放判据）" % (dup or "无"),
+    )
 
-    unresolved = sorted({v for v in (journal_nodes if journal_nodes is not None
-                                     else _journal_node_values())
-                         if naming_lib.try_identifier(v) is None})
-    rec("S7", "历史节点名可归一", not unresolved,
-        "解析失败=%s" % (unresolved or "无"))
+    unresolved = sorted(
+        {
+            v
+            for v in (journal_nodes if journal_nodes is not None else _journal_node_values())
+            if naming_lib.try_identifier(v) is None
+        }
+    )
+    rec("S7", "历史节点名可归一", not unresolved, "解析失败=%s" % (unresolved or "无"))
 
-    known = set(reg.get("non_node_states", [])) | set(naming_lib.all_states()) \
-        | set(reg.get("state_aliases", {}))
-    stray = sorted({s for s in (task_states if task_states is not None
-                                else _task_state_values()) if s not in known})
+    known = set(reg.get("non_node_states", [])) | set(naming_lib.all_states()) | set(reg.get("state_aliases", {}))
+    stray = sorted({s for s in (task_states if task_states is not None else _task_state_values()) if s not in known})
     rec("S7", "任务状态名在词表内", not stray, "游离=%s" % (stray or "无"))
 
     # ---- ST1–ST14 阶段轨（063 ST1–ST9；064 AX15–AX19→ST10–ST14）----
@@ -330,8 +330,7 @@ def _criterion_carrier(pipe, name):
     c = carriers.get(name)
     if c is None:
         path = os.path.join(ROOT, "tools", "%s.py" % name)
-        return (os.path.exists(path),
-                "tools/%s.py%s" % (name, "" if os.path.exists(path) else "（不存在）"))
+        return (os.path.exists(path), "tools/%s.py%s" % (name, "" if os.path.exists(path) else "（不存在）"))
     kind = c.get("kind")
     if kind == "axis":
         host = c.get("of")
@@ -344,14 +343,12 @@ def _criterion_carrier(pipe, name):
         except OSError:
             return (False, "轴宿主不可读")
         rule = c.get("rule") or ""
-        return (bool(rule) and rule in src,
-                "%s#%s%s" % (host, rule, "" if rule in src else "（宿主内无此规则）"))
+        return (bool(rule) and rule in src, "%s#%s%s" % (host, rule, "" if rule in src else "（宿主内无此规则）"))
     if kind == "external":
         cfg = c.get("config")
         wf = c.get("workflow")
         miss = [x for x in (cfg, wf) if x and not os.path.exists(os.path.join(ROOT, x))]
-        return (not miss, "external:%s%s" % (cfg or wf,
-                                             "" if not miss else "（缺 %s）" % ",".join(miss)))
+        return (not miss, "external:%s%s" % (cfg or wf, "" if not miss else "（缺 %s）" % ",".join(miss)))
     if kind == "manual":
         return True, "manual:%s" % (c.get("note") or "")
     if kind == "aggregate":
@@ -370,8 +367,7 @@ def _spec_dir_exists(identifier):
     if m:
         if not os.path.isdir(specs):
             return False
-        return any(x.startswith(m.group(1) + "-") and os.path.isdir(os.path.join(specs, x))
-                   for x in os.listdir(specs))
+        return any(x.startswith(m.group(1) + "-") and os.path.isdir(os.path.join(specs, x)) for x in os.listdir(specs))
     return os.path.isdir(os.path.join(ROOT, identifier))
 
 
@@ -414,8 +410,7 @@ def _scan_stage_write_ban(tasks_dir=None, journal_dir=None):
                 if isinstance(s, dict):
                     vals.extend([s.get("step"), s.get("node"), s.get("state")])
             for v in vals:
-                if isinstance(v, str) and (STAGE_TOKEN_RE.fullmatch(v)
-                                           or CAMPAIGN_TOKEN_RE.fullmatch(v)):
+                if isinstance(v, str) and (STAGE_TOKEN_RE.fullmatch(v) or CAMPAIGN_TOKEN_RE.fullmatch(v)):
                     bad.append("tasks:%s=%s" % (os.path.relpath(p, ROOT), v))
         if len(bad) > 8:
             return bad
@@ -437,10 +432,8 @@ def _scan_stage_write_ban(tasks_dir=None, journal_dir=None):
                             continue
                         for k in ("node", "state", "step"):
                             v = ev.get(k)
-                            if isinstance(v, str) and (STAGE_TOKEN_RE.fullmatch(v)
-                                                       or CAMPAIGN_TOKEN_RE.fullmatch(v)):
-                                bad.append("journal:%s:%s=%s"
-                                           % (os.path.relpath(p, ROOT), k, v))
+                            if isinstance(v, str) and (STAGE_TOKEN_RE.fullmatch(v) or CAMPAIGN_TOKEN_RE.fullmatch(v)):
+                                bad.append("journal:%s:%s=%s" % (os.path.relpath(p, ROOT), k, v))
                         if len(bad) > 8:
                             return bad
             except OSError:
@@ -466,21 +459,21 @@ def _check_stage_track(pipe, reg, check_git=True):
     # ---- ST1 stages 自洽 ----
     schema_ok = reg.get("schema") == "sep-naming/v2"
     rec("ST1", "schema 为 sep-naming/v2", schema_ok, "schema=%s" % reg.get("schema"))
-    counts_ok = (len(stages) == 60 and len(campaigns) == 6 and len(marks) == 8
-                 and len(smap) == 19)
-    rec("ST1", "阶段轨基数 60／6／8／19", counts_ok,
-        "实得 %d／%d／%d／%d" % (len(stages), len(campaigns), len(marks), len(smap)))
+    counts_ok = len(stages) == 60 and len(campaigns) == 6 and len(marks) == 8 and len(smap) == 19
+    rec(
+        "ST1",
+        "阶段轨基数 60／6／8／19",
+        counts_ok,
+        "实得 %d／%d／%d／%d" % (len(stages), len(campaigns), len(marks), len(smap)),
+    )
     dup = sorted({i for i in stage_ids if stage_ids.count(i) > 1})
     bad_id = [s.get("id") for s in stages if not STAGE_RE.match(str(s.get("id", "")))]
-    rec("ST1", "阶段号唯一且合正则", not dup and not bad_id,
-        "重复=%s；非法=%s" % (dup or "无", bad_id or "无"))
+    rec("ST1", "阶段号唯一且合正则", not dup and not bad_id, "重复=%s；非法=%s" % (dup or "无", bad_id or "无"))
     bad_status = [s.get("id") for s in stages if s.get("status") not in STAGE_STATUS]
     rec("ST1", "阶段 status 在值域", not bad_status, "越界=%s" % (bad_status or "无"))
-    bad_specs = [s.get("id") for s in stages
-                 if s.get("specs") and not _spec_dir_exists(s.get("specs"))]
+    bad_specs = [s.get("id") for s in stages if s.get("specs") and not _spec_dir_exists(s.get("specs"))]
     rec("ST1", "specs 落点存在", not bad_specs, "缺=%s" % (bad_specs or "无"))
-    bad_parent = [s.get("id") for s in stages
-                  if s.get("parent") and s["parent"] not in stage_set]
+    bad_parent = [s.get("id") for s in stages if s.get("parent") and s["parent"] not in stage_set]
     rec("ST1", "parent 指向存在", not bad_parent, "悬挂=%s" % (bad_parent or "无"))
 
     # ---- ST2 节点↔阶段双向一致 ----
@@ -493,8 +486,7 @@ def _check_stage_track(pipe, reg, check_git=True):
             seen[nid] = seen.get(nid, 0) + 1
     miss = [n for n in node_by if seen.get(n, 0) == 0]
     multi = {n: c for n, c in seen.items() if c > 1}
-    rec("ST2", "每节点恰属一个阶段", not miss and not multi,
-        "未归属=%s；多归属=%s" % (miss or "无", multi or "无"))
+    rec("ST2", "每节点恰属一个阶段", not miss and not multi, "未归属=%s；多归属=%s" % (miss or "无", multi or "无"))
     rec("ST2", "阶段引用节点存在", not bad_nodes, "悬挂=%s" % (bad_nodes or "无"))
 
     # ---- ST3 大段 2–4 子节号＝节点号 ----
@@ -527,11 +519,15 @@ def _check_stage_track(pipe, reg, check_git=True):
         st = next((s for s in stages if s.get("id") == sid), None)
         if st is None or nid not in (st.get("nodes") or []):
             ex_bad.append("%s 不在 %s" % (nid, sid))
-    ex04_in_12 = [s.get("id") for s in stages
-                  if str(s.get("id", "")).startswith("1.2")
-                  and "ex-04" in (s.get("nodes") or [])]
-    rec("ST4", "ex 寄居表逐条一致", not ex_bad and not ex04_in_12,
-        "不符=%s；ex-04 误入 1.2=%s" % (ex_bad or "无", ex04_in_12 or "无"))
+    ex04_in_12 = [
+        s.get("id") for s in stages if str(s.get("id", "")).startswith("1.2") and "ex-04" in (s.get("nodes") or [])
+    ]
+    rec(
+        "ST4",
+        "ex 寄居表逐条一致",
+        not ex_bad and not ex04_in_12,
+        "不符=%s；ex-04 误入 1.2=%s" % (ex_bad or "无", ex04_in_12 or "无"),
+    )
 
     # ---- ST5 注册表自洽（marks／campaigns／源文件零改写）----
     mk_bad = []
@@ -577,21 +573,20 @@ def _check_stage_track(pipe, reg, check_git=True):
     git_bad = []
     if check_git and os.path.isdir(os.path.join(ROOT, ".git")):
         for m in marks:
-            sources = [sp for sp in (m.get("sources") or [])
-                       if os.path.exists(os.path.join(ROOT, sp))]
+            sources = [sp for sp in (m.get("sources") or []) if os.path.exists(os.path.join(ROOT, sp))]
             if not sources:
                 continue
             try:
-                r = subprocess.run(["git", "status", "--porcelain", "--"] + sources,
-                                   cwd=ROOT, capture_output=True, text=True)
+                r = subprocess.run(
+                    ["git", "status", "--porcelain", "--"] + sources, cwd=ROOT, capture_output=True, text=True
+                )
                 if r.stdout.strip():
                     git_bad.append("%s 源文件有未提交改动" % m.get("prefix"))
             except OSError:
                 pass
     rec("ST5", "marks 注册自洽", not mk_bad, "不符=%s" % (mk_bad or "无"))
     rec("ST5", "campaigns 注册自洽", not camp_bad, "不符=%s" % (camp_bad or "无"))
-    rec("ST5", "marks 源文件零改写", not src_bad and not git_bad,
-        "不符=%s" % ((src_bad + git_bad) or "无"))
+    rec("ST5", "marks 源文件零改写", not src_bad and not git_bad, "不符=%s" % ((src_bad + git_bad) or "无"))
 
     # ---- ST6 非节点子节有落点或母节 ----
     free = []
@@ -606,21 +601,24 @@ def _check_stage_track(pipe, reg, check_git=True):
     reserved = {s.get("id") for s in stages if s.get("status") == "reserved"}
     used = {s.get("id") for s in stages if s.get("status") != "reserved"}
     expected = set(RESERVED_IDS)
-    rec("ST7", "预留 26 项在册", reserved == expected,
-        "缺=%s；多=%s" % (sorted(expected - reserved), sorted(reserved - expected)))
-    rec("ST7", "已用号与预留号不重叠", not (used & reserved),
-        "重叠=%s" % sorted(used & reserved))
+    rec(
+        "ST7",
+        "预留 26 项在册",
+        reserved == expected,
+        "缺=%s；多=%s" % (sorted(expected - reserved), sorted(reserved - expected)),
+    )
+    rec("ST7", "已用号与预留号不重叠", not (used & reserved), "重叠=%s" % sorted(used & reserved))
     retired = [s.get("id") for s in stages if s.get("status") == "retired"]
-    rec("ST7", "retired 号未复用", not (set(retired) & used),
-        "复用=%s" % sorted(set(retired) & used))
+    rec("ST7", "retired 号未复用", not (set(retired) & used), "复用=%s" % sorted(set(retired) & used))
 
     # ---- ST8 映射完整性＋写入禁令 ----
     node_states = {n.get("state") for n in reg.get("nodes", []) if n.get("state")}
     expected_keys = node_states | set(reg.get("non_node_states") or [])
     map_bad = []
     if set(smap) != expected_keys:
-        map_bad.append("键集不符：缺 %s／多 %s"
-                       % (sorted(expected_keys - set(smap)), sorted(set(smap) - expected_keys)))
+        map_bad.append(
+            "键集不符：缺 %s／多 %s" % (sorted(expected_keys - set(smap)), sorted(set(smap) - expected_keys))
+        )
     for k, v in smap.items():
         if v is None:
             if k != "pending":
@@ -645,12 +643,15 @@ def _check_stage_track(pipe, reg, check_git=True):
             st_bad.append("%s 未落在 owner 节点阶段" % c)
         crit_all.add(c)
     extra = {c for s in stages for c in (s.get("criteria") or [])} - set(owner)
-    rec("ST9", "判据恰属一个阶段且与 owner 一致", not st_bad and not extra,
-        "不符=%s；未知判据=%s" % (st_bad or "无", sorted(extra) or "无"))
+    rec(
+        "ST9",
+        "判据恰属一个阶段且与 owner 一致",
+        not st_bad and not extra,
+        "不符=%s；未知判据=%s" % (st_bad or "无", sorted(extra) or "无"),
+    )
 
     # ---- ST10 退役守恒（AX15）----
-    retired_nodes = [n.get("identifier") for n in reg.get("nodes", [])
-                     if n.get("status") == "retired"]
+    retired_nodes = [n.get("identifier") for n in reg.get("nodes", []) if n.get("status") == "retired"]
     ret_bad = []
     for nid in retired_nodes:
         if any(nid in (s.get("nodes") or []) for s in stages):
@@ -680,8 +681,7 @@ def _check_stage_track(pipe, reg, check_git=True):
                 ok, detail = _criterion_carrier(pipe, c)
                 if not ok:
                     car_bad.append("%s->%s" % (c, detail))
-    rec("ST11", "gate_owner 判据有可解析承载体", not car_bad,
-        "不符=%s" % (car_bad or "无"))
+    rec("ST11", "gate_owner 判据有可解析承载体", not car_bad, "不符=%s" % (car_bad or "无"))
 
     # ---- ST12 文档承载（AX17）----
     doc_bad = []
@@ -693,11 +693,10 @@ def _check_stage_track(pipe, reg, check_git=True):
                 doc_bad.append("%s 缺列 %s" % (s.get("id"), f))
         std = str(s.get("standard") or "")
         if std.startswith("不适用"):
-            inner = std[std.find("（") + 1:std.rfind("）")] if "（" in std and "）" in std else ""
+            inner = std[std.find("（") + 1 : std.rfind("）")] if "（" in std and "）" in std else ""
             if not inner.strip():
                 doc_bad.append("%s 不适用缺理由" % s.get("id"))
-    rec("ST12", "阶段六列有值或 N/A 附理由", not doc_bad,
-        "不符=%s" % (doc_bad or "无"))
+    rec("ST12", "阶段六列有值或 N/A 附理由", not doc_bad, "不符=%s" % (doc_bad or "无"))
 
     # ---- ST13 标准单源（AX18）----
     try:
@@ -714,21 +713,29 @@ def _check_stage_track(pipe, reg, check_git=True):
             base = _std_base(tok)
             if base not in std_keys:
                 std_bad.append("%s:%s" % (item.get("id") or item.get("identifier"), base))
-    rec("ST13", "标准身份指向 standards.json", not std_bad,
-        "未登记=%s" % (std_bad or "无"))
+    rec("ST13", "标准身份指向 standards.json", not std_bad, "未登记=%s" % (std_bad or "无"))
     rules10 = os.path.join(ROOT, "rules", "10-standards-clauses.md")
-    rec("ST13", "条款落点 rules/10 在位", os.path.exists(rules10),
-        "rules/10=%s" % ("在位" if os.path.exists(rules10) else "缺失"))
+    rec(
+        "ST13",
+        "条款落点 rules/10 在位",
+        os.path.exists(rules10),
+        "rules/10=%s" % ("在位" if os.path.exists(rules10) else "缺失"),
+    )
 
     # ---- ST14 规则作用域（AX19）----
     try:
         sys.path.insert(0, ROOT)
         from tools import check_doc_shape
+
         scope_issues = check_doc_shape.check_rule_scope(ROOT)
     except (ImportError, OSError, ValueError) as exc:
         scope_issues = [{"rule": "scope-check-error", "detail": str(exc)}]
-    rec("ST14", "作用域由 pipeline.json 派生", not scope_issues,
-        "不符=%s" % ([i.get("detail") for i in scope_issues[:3]] or "无"))
+    rec(
+        "ST14",
+        "作用域由 pipeline.json 派生",
+        not scope_issues,
+        "不符=%s" % ([i.get("detail") for i in scope_issues[:3]] or "无"),
+    )
 
     return hits
 
@@ -750,14 +757,26 @@ def main():
     hits = check(pipe)
     fails = [h for h in hits if not h["ok"]]
     for h in hits:
-        print("[%s] %-18s %s%s" % (h["code"], h["name"], "PASS" if h["ok"] else "FAIL",
-                                    "" if h["ok"] else "  -> " + h["detail"]))
+        print(
+            "[%s] %-18s %s%s"
+            % (h["code"], h["name"], "PASS" if h["ok"] else "FAIL", "" if h["ok"] else "  -> " + h["detail"])
+        )
     print("汇总：%d 项，通过 %d，失败 %d" % (len(hits), len(hits) - len(fails), len(fails)))
 
     if args.json:
-        print(json.dumps({"nodes": len(pipe.get("nodes", [])), "total": len(hits),
-                          "passed": len(hits) - len(fails), "failed": len(fails),
-                          "results": hits}, ensure_ascii=False, indent=1))
+        print(
+            json.dumps(
+                {
+                    "nodes": len(pipe.get("nodes", [])),
+                    "total": len(hits),
+                    "passed": len(hits) - len(fails),
+                    "failed": len(fails),
+                    "results": hits,
+                },
+                ensure_ascii=False,
+                indent=1,
+            )
+        )
     return 0 if not fails else 1
 
 

@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """黄金测试假工具：可切换输出顺序／时间戳／退出码，供正反例使用。"""
+
 import json
 import os
 import sys

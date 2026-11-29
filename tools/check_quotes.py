@@ -17,39 +17,44 @@
   python tools/check_quotes.py --quiet    # 仅汇总
 退出码: 0 无违例；1 有违例；4 git 不可用。
 """
+
 import io
 import os
 import subprocess
 import sys
 
-if getattr(sys.stdout, 'encoding', None) and sys.stdout.encoding.lower() not in ('utf-8', 'utf8'):
+if getattr(sys.stdout, "encoding", None) and sys.stdout.encoding.lower() not in ("utf-8", "utf8"):
     try:
-        sys.stdout.reconfigure(encoding='utf-8')
+        sys.stdout.reconfigure(encoding="utf-8")
     except (AttributeError, ValueError):
         pass
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BAD = {'\u300c': 'U+300C 「', '\u300d': 'U+300D 」',
-       '\u300e': 'U+300E 『', '\u300f': 'U+300F 』'}
+BAD = {"\u300c": "U+300C 「", "\u300d": "U+300D 」", "\u300e": "U+300E 『", "\u300f": "U+300F 』"}
 # 合并/储藏冲突标记：行首七连符号（`=======` 是 setext 标题下划线，不查）
-MARKERS = ('<<<<<<< ', '>>>>>>> ', '||||||| ')
-EXCLUDE_PREFIX = ('en/', 'html/', 'specs/', '.zcode/', 'node_modules/')
+MARKERS = ("<<<<<<< ", ">>>>>>> ", "||||||| ")
+EXCLUDE_PREFIX = ("en/", "html/", "specs/", ".zcode/", "node_modules/")
 ALLOW_FILES = {
     # 日文书名「切れ」の構造：日文正字法，改成弯引号即失真（ADR-0011）
-    'j/japanese-aesthetics.md',
-    'zh/j/japanese-aesthetics.md',
+    "j/japanese-aesthetics.md",
+    "zh/j/japanese-aesthetics.md",
 }
 
 
 def tracked_md():
     try:
-        r = subprocess.run(['git', '-c', 'core.quotepath=false', 'ls-files', '-z', '*.md'],
-                           cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
+        r = subprocess.run(
+            ["git", "-c", "core.quotepath=false", "ls-files", "-z", "*.md"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
     except OSError:
         return None
     if r.returncode != 0:
         return None
-    return [p for p in r.stdout.split('\x00') if p]
+    return [p for p in r.stdout.split("\x00") if p]
 
 
 def scan(root, files, allow=ALLOW_FILES):
@@ -60,14 +65,14 @@ def scan(root, files, allow=ALLOW_FILES):
             continue
         path = os.path.join(root, rel)
         try:
-            with io.open(path, encoding='utf-8') as f:
+            with io.open(path, encoding="utf-8") as f:
                 text = f.read()
         except (OSError, UnicodeDecodeError) as e:
-            print('读取失败：%s（%s）' % (rel, e))
+            print("读取失败：%s（%s）" % (rel, e))
             continue
-        for i, line in enumerate(text.split('\n'), 1):
+        for i, line in enumerate(text.split("\n"), 1):
             if line.startswith(MARKERS):
-                hits.append((rel, i, ['合并冲突标记'], line.strip()[:60]))
+                hits.append((rel, i, ["合并冲突标记"], line.strip()[:60]))
                 continue
             found = [BAD[ch] for ch in line if ch in BAD]
             if not found:
@@ -80,24 +85,24 @@ def scan(root, files, allow=ALLOW_FILES):
 
 
 def main(argv=None):
-    quiet = '--quiet' in (argv or sys.argv[1:])
+    quiet = "--quiet" in (argv or sys.argv[1:])
     files = tracked_md()
     if files is None:
-        print('git ls-files 不可用，无法确定扫描范围（退出码 4）')
+        print("git ls-files 不可用，无法确定扫描范围（退出码 4）")
         return 4
     hits, allowed_hit = scan(ROOT, files)
     files_hit = {h[0] for h in hits}
     for rel, lineno, found, snippet in hits:
-        print('%s:%d  直角引号 %s：%s' % (rel, lineno, '、'.join(found), snippet))
+        print("%s:%d  直角引号 %s：%s" % (rel, lineno, "、".join(found), snippet))
     n = sum(len(h[2]) for h in hits)
     if not quiet or n:
-        print('违例：%d 处 / %d 文件（其中直角引号 %d 处；豁免 %d 处，日文正字法）'
-              % (n, len(files_hit), n - sum(1 for h in hits if h[2] == ['合并冲突标记']),
-                 allowed_hit))
-        print('处置：直角引号改弯引号（“”‘’），见 rules/02-style.md 第 11 条；'
-              '冲突标记须解决后重提交')
+        print(
+            "违例：%d 处 / %d 文件（其中直角引号 %d 处；豁免 %d 处，日文正字法）"
+            % (n, len(files_hit), n - sum(1 for h in hits if h[2] == ["合并冲突标记"]), allowed_hit)
+        )
+        print("处置：直角引号改弯引号（“”‘’），见 rules/02-style.md 第 11 条；冲突标记须解决后重提交")
     return 1 if n else 0
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     sys.exit(main())

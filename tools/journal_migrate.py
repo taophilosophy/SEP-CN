@@ -16,6 +16,7 @@
 用法: python tools/journal_migrate.py [--dry-run] [--json PATH]
 退出码: 0 成功；1 判据未满足；2 输入缺失。
 """
+
 import argparse
 import io
 import json
@@ -35,9 +36,17 @@ TASKS = os.path.join(ROOT, "tasks")
 JOURNAL = os.path.join(ROOT, "journal")
 
 NODE_MAP = {
-    "s0": "s0", "draft": "draft", "s1": "s1", "s2": "s2",
-    "s24": "s2.4", "s25": "global", "audit": "global", "s3": "S3",
-    "r1": "R1", "r2": "R2", "r3": "R3",
+    "s0": "s0",
+    "draft": "draft",
+    "s1": "s1",
+    "s2": "s2",
+    "s24": "s2.4",
+    "s25": "global",
+    "audit": "global",
+    "s3": "S3",
+    "r1": "R1",
+    "r2": "R2",
+    "r3": "R3",
 }
 ENTRY_KINDS = ("retranslate", "update")
 
@@ -69,11 +78,18 @@ def _derive(task):
     pin = task.get("version_pin")
     if pin and pin.get("sha256"):
         seq += 1
-        events.append({"seq": seq, "at": task.get("created_at", ""), "actor": "migrate",
-                       "type": "lock", "attempt": "main",
-                       "sha256": pin["sha256"],
-                       "pubinfo_date": pin.get("pubinfo_date"),
-                       "edition": pin.get("archive_edition")})
+        events.append(
+            {
+                "seq": seq,
+                "at": task.get("created_at", ""),
+                "actor": "migrate",
+                "type": "lock",
+                "attempt": "main",
+                "sha256": pin["sha256"],
+                "pubinfo_date": pin.get("pubinfo_date"),
+                "edition": pin.get("archive_edition"),
+            }
+        )
 
     has_node = False
     for s in task.get("steps", []):
@@ -81,8 +97,7 @@ def _derive(task):
         if m is None:
             continue
         seq += 1
-        ev = {"seq": seq, "at": s.get("at", ""), "actor": s.get("actor", "migrate"),
-              "type": m[0], "attempt": "main"}
+        ev = {"seq": seq, "at": s.get("at", ""), "actor": s.get("actor", "migrate"), "type": m[0], "attempt": "main"}
         ev.update(m[1])
         if m[0] == "pass":
             has_node = True
@@ -93,9 +108,17 @@ def _derive(task):
     if not has_node:
         # 无阶段记录：合成快照，basis 记 state（P6 承认历史不可考，不推断）
         seq += 1
-        events.append({"seq": seq, "at": task.get("created_at", ""), "actor": "migrate",
-                       "type": "import", "synthetic": True,
-                       "basis": "state:%s" % task.get("state", "?"), "attempt": "main"})
+        events.append(
+            {
+                "seq": seq,
+                "at": task.get("created_at", ""),
+                "actor": "migrate",
+                "type": "import",
+                "synthetic": True,
+                "basis": "state:%s" % task.get("state", "?"),
+                "attempt": "main",
+            }
+        )
     return events
 
 
@@ -167,8 +190,10 @@ def main():
         "done_slugs": done_slugs,
         "synthetic_slugs": synthetic_slugs,
     }
-    print("任务 %d｜事件 %d｜done 在位 %d｜synthetic %d"
-          % (report["tasks"], report["events"], report["done"], report["synthetic"]))
+    print(
+        "任务 %d｜事件 %d｜done 在位 %d｜synthetic %d"
+        % (report["tasks"], report["events"], report["done"], report["synthetic"])
+    )
 
     if args.json:
         dst = args.json if os.path.isabs(args.json) else os.path.join(ROOT, args.json)
@@ -179,8 +204,7 @@ def main():
 
     # W1 判据（词条任务口径；journal 不迁 glossary-maintenance/daily-check 等例行任务）：
     # 事件数 ≥ 4993、done 在位 ≥ 385、synthetic ≥ 766（reset_audit 的 768 含 2 非词条任务）
-    ok = (report["events"] >= 4993 and report["done"] >= 385
-          and report["synthetic"] >= 766)
+    ok = report["events"] >= 4993 and report["done"] >= 385 and report["synthetic"] >= 766
     return 0 if ok else 1
 
 

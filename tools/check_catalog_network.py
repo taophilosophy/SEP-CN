@@ -12,6 +12,7 @@
 --build-mulu 从 mu-lu-s.md 现状抽账写 baseline/mulu-map.json（建账动作，非判定）。
 退出码 0 全绿 / 1 红 / 2 用法。结果 JSON 走 stdout。
 """
+
 import argparse
 import json
 import os
@@ -42,6 +43,7 @@ def _split_slashes(p):
 
 # --------------------------------------------------------------- G3 build --
 
+
 def build_mulu():
     """从 mu-lu-s.md 抽归类账＋骨架（数据行=链接行⊕组行；序/缩进/组行文字=编辑判断入账）。"""
     lines = repo_text(MULU).split("\n")
@@ -51,15 +53,15 @@ def build_mulu():
         m = LINK_RE.match(l)
         g = GROUP_RE.match(l)
         if m:
-            rows.append({"kind": "link", "path": m.group(3), "text": m.group(2),
-                         "indent": len(m.group(1)), "order": order})
+            rows.append(
+                {"kind": "link", "path": m.group(3), "text": m.group(2), "indent": len(m.group(1)), "order": order}
+            )
             order += 1
         elif g:
-            rows.append({"kind": "group", "text": g.group(2), "indent": len(g.group(1)),
-                         "order": order})
+            rows.append({"kind": "group", "text": g.group(2), "indent": len(g.group(1)), "order": order})
             order += 1
         else:
-            skeleton.append([order, l])    # 锚=下一数据行 order；≥order 的属尾段
+            skeleton.append([order, l])  # 锚=下一数据行 order；≥order 的属尾段
     # 头段=锚 0 的骨架（首数据行前，frontmatter 等）；尾段=锚 ≥ order；其余按锚插入。
     # head 仅作冗余视图，重放只走 fixed_rows（锚 0 的行天然在首数据行前），避免双插。
     fixed, tail = [], []
@@ -69,13 +71,22 @@ def build_mulu():
         else:
             fixed.append([a, t])
     head = [t for a, t in fixed if a == 0]
-    doc = {"source": MULU, "rows": rows,
-           "skeleton": {"fixed_rows": fixed, "head": head, "tail": tail}}
+    doc = {"source": MULU, "rows": rows, "skeleton": {"fixed_rows": fixed, "head": head, "tail": tail}}
     write_json_verified(repo_path(*MAP_PATH), doc)
-    print(json.dumps({"rows": len(rows), "links": sum(1 for r in rows if r["kind"] == "link"),
-                      "groups": sum(1 for r in rows if r["kind"] == "group"),
-                      "fixed": len(fixed), "head": len(head), "tail": len(tail),
-                      "map": "/".join(MAP_PATH)}, ensure_ascii=False))
+    print(
+        json.dumps(
+            {
+                "rows": len(rows),
+                "links": sum(1 for r in rows if r["kind"] == "link"),
+                "groups": sum(1 for r in rows if r["kind"] == "group"),
+                "fixed": len(fixed),
+                "head": len(head),
+                "tail": len(tail),
+                "map": "/".join(MAP_PATH),
+            },
+            ensure_ascii=False,
+        )
+    )
     return 0
 
 
@@ -92,13 +103,12 @@ def summary_path_text():
         if m:
             p = m.group(3)
             # SUMMARY 条目路径相对 zh/；统一归一为仓库根相对（../ 开头为根级页）
-            if p.startswith('../'):
+            if p.startswith("../"):
                 p = p[3:]
-            elif not p.startswith('zh/'):
-                p = 'zh/' + p
+            elif not p.startswith("zh/"):
+                p = "zh/" + p
             if p in out and out[p] != m.group(2):
-                raise SystemExit(json.dumps({"error": "SUMMARY path 重复且文字不一致",
-                                             "path": p}, ensure_ascii=False))
+                raise SystemExit(json.dumps({"error": "SUMMARY path 重复且文字不一致", "path": p}, ensure_ascii=False))
             out.setdefault(p, m.group(2))
     return out
 
@@ -126,18 +136,19 @@ def replay_mulu():
         ind = " " * r["indent"]
         if r["kind"] == "link":
             key = r["path"]
-            if key.startswith('../'):
+            if key.startswith("../"):
                 key = key[3:]
-            elif not key.startswith('zh/'):
-                key = 'zh/' + key
+            elif not key.startswith("zh/"):
+                key = "zh/" + key
             if key not in spt:
                 return None, {"error": "SUMMARY 缺 mu-lu-s 链接路径", "path": r["path"]}
-            if follow_err is None and \
-                    _unesc_md(r["text"]) != _unesc_md(spt[key]):
-                follow_err = {"error": "mu-lu-s 文字未跟随 SUMMARY",
-                              "path": r["path"],
-                              "map_text": r["text"][:100],
-                              "summary_text": spt[key][:100]}
+            if follow_err is None and _unesc_md(r["text"]) != _unesc_md(spt[key]):
+                follow_err = {
+                    "error": "mu-lu-s 文字未跟随 SUMMARY",
+                    "path": r["path"],
+                    "map_text": r["text"][:100],
+                    "summary_text": spt[key][:100],
+                }
             out.append("%s* [%s](%s)" % (ind, r["text"], r["path"]))
         else:
             out.append("%s* \\*%s" % (ind, r["text"]))
@@ -164,8 +175,10 @@ def g3():
 
 # ------------------------------------------------------------------- G4 ----
 
+
 def g4():
     from tools.common import find_zh_doc
+
     account = load_json(repo_path("baseline", "catalog.json"))
     up = {it["slug"]: it["title"] for it in account["items"]}
     unmapped = [s for s, t in up.items() if not find_zh_doc(s, t)]
@@ -192,10 +205,16 @@ def g4():
         pass
     extra = slugs_in_summary - set(up) - suspended
     ok = not unmapped and not extra
-    return {"gate": "G4", "ok": ok, "upstream": len(up),
-            "unmapped": unmapped[:10], "unmapped_count": len(unmapped),
-            "extra": sorted(extra)[:10], "extra_count": len(extra),
-            "suspended": sorted(suspended)}
+    return {
+        "gate": "G4",
+        "ok": ok,
+        "upstream": len(up),
+        "unmapped": unmapped[:10],
+        "unmapped_count": len(unmapped),
+        "extra": sorted(extra)[:10],
+        "extra_count": len(extra),
+        "suspended": sorted(suspended),
+    }
 
 
 def g5():
@@ -206,6 +225,7 @@ def g5():
     tools/sync_official_snapshot.py --write。
     """
     from tools import sync_official_snapshot as S
+
     snap = S.latest_snap()
     main_new, alias_new, dup = S.parse_contents(snap.read_bytes())
     base = json.loads(S.BASELINE.read_text(encoding="utf-8"))
@@ -214,42 +234,54 @@ def g5():
     am = {it["slug"]: it for it in account["items"] if not it.get("alias_of")}
     b_alias = {(x["alias"], x["slug"]) for x in ba}
     n_alias = {(x["alias"], x["slug"]) for x in alias_new}
-    title_chg = [s for s in sorted(set(bm) & set(main_new))
-                 if bm[s].get("title") != main_new[s].get("title")]
-    auth_chg = [s for s in sorted(set(bm) & set(main_new))
-                if bm[s].get("authors") != main_new[s].get("authors")]
-    acct_chg = [s for s in sorted(set(am) & set(bm))
-                if am[s].get("title") != bm[s].get("title")
-                or am[s].get("authors") != bm[s].get("authors")]
-    ok = (set(bm) == set(main_new) and set(am) == set(bm)
-          and b_alias == n_alias and not title_chg and not auth_chg
-          and not acct_chg and not dup)
-    return {"gate": "G5", "ok": ok, "snapshot": snap.name,
-            "baseline_fetched_at": base.get("fetched_at"),
-            "main_old": len(bm), "main_new": len(main_new),
-            "account": len(am),
-            "main_added": sorted(set(main_new) - set(bm))[:10],
-            "main_removed": sorted(set(bm) - set(main_new))[:10],
-            "alias_added": sorted(n_alias - b_alias)[:10],
-            "alias_removed": sorted(b_alias - n_alias)[:10],
-            "title_changed": title_chg[:10],
-            "authors_changed": auth_chg[:10],
-            "account_mismatch": acct_chg[:10],
-            "duplicates": dup[:10]}
+    title_chg = [s for s in sorted(set(bm) & set(main_new)) if bm[s].get("title") != main_new[s].get("title")]
+    auth_chg = [s for s in sorted(set(bm) & set(main_new)) if bm[s].get("authors") != main_new[s].get("authors")]
+    acct_chg = [
+        s
+        for s in sorted(set(am) & set(bm))
+        if am[s].get("title") != bm[s].get("title") or am[s].get("authors") != bm[s].get("authors")
+    ]
+    ok = (
+        set(bm) == set(main_new)
+        and set(am) == set(bm)
+        and b_alias == n_alias
+        and not title_chg
+        and not auth_chg
+        and not acct_chg
+        and not dup
+    )
+    return {
+        "gate": "G5",
+        "ok": ok,
+        "snapshot": snap.name,
+        "baseline_fetched_at": base.get("fetched_at"),
+        "main_old": len(bm),
+        "main_new": len(main_new),
+        "account": len(am),
+        "main_added": sorted(set(main_new) - set(bm))[:10],
+        "main_removed": sorted(set(bm) - set(main_new))[:10],
+        "alias_added": sorted(n_alias - b_alias)[:10],
+        "alias_removed": sorted(b_alias - n_alias)[:10],
+        "title_changed": title_chg[:10],
+        "authors_changed": auth_chg[:10],
+        "account_mismatch": acct_chg[:10],
+        "duplicates": dup[:10],
+    }
 
 
 # ------------------------------------------------------------------- G1 ----
 
+
 def g1():
     from tools import rebuild_catalog as R
+
     res = []
     ok = True
     for snap, acc, skel, resid, tag in (
-            (None, None, None, None, "latest"),
-            (OLD_SNAP, _split_slashes(OLD_ACCOUNT), _split_slashes(OLD_SKEL),
-             _split_slashes(OLD_RESID), "20261027")):
-        snaps = sorted(n for n in os.listdir(repo_path("html", "_catalog"))
-                       if n.endswith("-contents.html"))
+        (None, None, None, None, "latest"),
+        (OLD_SNAP, _split_slashes(OLD_ACCOUNT), _split_slashes(OLD_SKEL), _split_slashes(OLD_RESID), "20261027"),
+    ):
+        snaps = sorted(n for n in os.listdir(repo_path("html", "_catalog")) if n.endswith("-contents.html"))
         snap_name = snap or snaps[-1]
         if snap and snap not in snaps:
             res.append({"tag": tag, "ok": False, "error": "快照不存在: %s" % snap})
@@ -265,12 +297,15 @@ def g1():
 
 # ------------------------------------------------------------------- G2 ----
 
+
 def g2():
-    r = subprocess.run([sys.executable, "tools/gen_en_summary.py", "--check"],
-                       cwd=os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                       capture_output=True, text=True)
-    return {"gate": "G2", "ok": r.returncode == 0,
-            "detail": (r.stdout + r.stderr).strip()[-300:]}
+    r = subprocess.run(
+        [sys.executable, "tools/gen_en_summary.py", "--check"],
+        cwd=os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+        capture_output=True,
+        text=True,
+    )
+    return {"gate": "G2", "ok": r.returncode == 0, "detail": (r.stdout + r.stderr).strip()[-300:]}
 
 
 def gate():
@@ -282,8 +317,7 @@ def gate():
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--build-mulu", action="store_true",
-                    help="从 mu-lu-s.md 现状抽账写 baseline/mulu-map.json")
+    ap.add_argument("--build-mulu", action="store_true", help="从 mu-lu-s.md 现状抽账写 baseline/mulu-map.json")
     ap.add_argument("--gate", action="store_true", help="五子门判定（判官只读）")
     args = ap.parse_args(argv)
     if args.build_mulu:

@@ -23,6 +23,7 @@ files[].sha256 一致直接用；有批准分歧（baseline/en-errata/divergence
                    changes:[{type, anchor, title, excerpt, zh_doc, zh_section, zh_line}]}
 退出码: 0 无变更/成功；1 有变更（供管线感知）；2 用法/抓取失败。
 """
+
 import argparse
 import difflib
 import io
@@ -46,9 +47,12 @@ SECTION_RE = re.compile(r'<h2[^>]*>\s*<a[^>]*\bid="([^"]*)"[^>]*>(.*?)</a>\s*</h
 TAG_RE = re.compile(r"<[^>]+>")
 HEAD_RE = re.compile(r"<!--\s*BEGIN ARTICLE HTML\s*-->", re.I)
 TAIL_RE = re.compile(r"<!--\s*END ARTICLE HTML\s*-->", re.I)
-SPECIAL = {"References": "References", "Academic Tools": "Academic Tools",
-           "Other Internet Resources": "Other Internet Resources",
-           "Related Entries": "Related Entries"}
+SPECIAL = {
+    "References": "References",
+    "Academic Tools": "Academic Tools",
+    "Other Internet Resources": "Other Internet Resources",
+    "Related Entries": "Related Entries",
+}
 
 
 def strip_tags(html):
@@ -59,13 +63,12 @@ def parse_sections(html):
     """词条 HTML → [(anchor, title, [段落规范化文本])…]；首 h2 前为导言伪节。"""
     m = HEAD_RE.search(html)
     e = TAIL_RE.search(html)
-    article = html[m.end():e.start()] if (m and e) else html
-    marks = [(mm.group(1), strip_tags(mm.group(2)), mm.start(), mm.end())
-             for mm in SECTION_RE.finditer(article)]
+    article = html[m.end() : e.start()] if (m and e) else html
+    marks = [(mm.group(1), strip_tags(mm.group(2)), mm.start(), mm.end()) for mm in SECTION_RE.finditer(article)]
     if not marks:
         return [("(intro)", "导言", [strip_tags(article)] if strip_tags(article) else [])]
     secs = []
-    intro = strip_tags(article[:marks[0][2]])
+    intro = strip_tags(article[: marks[0][2]])
     if intro:
         secs.append(("(intro)", "导言", [intro]))
     for i, (anchor, title, s, ee) in enumerate(marks):
@@ -89,20 +92,17 @@ def diff_sections(old, new):
     changes = []
     for a, t, ps in new:
         if a not in old_by:
-            changes.append({"type": "added", "anchor": a, "title": t,
-                            "excerpt": (ps[0][:120] if ps else "")})
+            changes.append({"type": "added", "anchor": a, "title": t, "excerpt": (ps[0][:120] if ps else "")})
     for a, t, ps in old:
         if a not in new_by:
-            changes.append({"type": "removed", "anchor": a, "title": t,
-                            "excerpt": (ps[0][:120] if ps else "")})
+            changes.append({"type": "removed", "anchor": a, "title": t, "excerpt": (ps[0][:120] if ps else "")})
     # moved：同标题异锚
     old_titles = {t: a for a, t, _ in old}
     for a, t, ps in new:
         if a in old_by or a == "(intro)":
             continue
         if t in old_titles and old_titles[t] not in new_by:
-            changes.append({"type": "moved", "anchor": a, "title": t,
-                            "excerpt": "自锚 %s 移入" % old_titles[t]})
+            changes.append({"type": "moved", "anchor": a, "title": t, "excerpt": "自锚 %s 移入" % old_titles[t]})
     # modified：同锚段落文本变化（含「导言」伪节——2026-11-15 修复：导言修改曾被跳过，
     # academic-freedom 一类长导言词条的上游修订因此静默为零）
     for a, (t, ps_new) in new_by.items():
@@ -114,11 +114,9 @@ def diff_sections(old, new):
             if tag == "equal":
                 continue
             for k in range(i1, i2):
-                changes.append({"type": "removed", "anchor": a, "title": t,
-                                "excerpt": ps_old[k][:160]})
+                changes.append({"type": "removed", "anchor": a, "title": t, "excerpt": ps_old[k][:160]})
             for k in range(j1, j2):
-                changes.append({"type": "added", "anchor": a, "title": t,
-                                "excerpt": ps_new[k][:160]})
+                changes.append({"type": "added", "anchor": a, "title": t, "excerpt": ps_new[k][:160]})
             if tag == "replace" and i1 == i2 and j1 == j2:
                 changes.append({"type": "modified", "anchor": a, "title": t, "excerpt": ""})
     return changes
@@ -192,16 +190,17 @@ def _pristine_html(slug, rec):
         return open(old_path, encoding="utf-8", errors="replace").read(), None
     d = _divergence_for(old_path, pin)
     if d is None:
-        return None, {"slug": slug,
-                      "error": "本地 en/ 副本与原始钉不符且未登记分歧："
-                               "先 tools/divergence.py verify/register（ADR-0045）"}
+        return None, {
+            "slug": slug,
+            "error": "本地 en/ 副本与原始钉不符且未登记分歧：先 tools/divergence.py verify/register（ADR-0045）",
+        }
     rel = os.path.relpath(old_path, repo_path(".")).replace(os.sep, "/")
-    r = subprocess.run(["git", "show", "%s:%s" % (d["base_commit"], rel)],
-                       cwd=repo_path("."), capture_output=True)
+    r = subprocess.run(["git", "show", "%s:%s" % (d["base_commit"], rel)], cwd=repo_path("."), capture_output=True)
     if r.returncode != 0:
-        return None, {"slug": slug,
-                      "error": "原始字节不可取（base_commit %s，需完整 git 历史）"
-                               % d["base_commit"][:10]}
+        return None, {
+            "slug": slug,
+            "error": "原始字节不可取（base_commit %s，需完整 git 历史）" % d["base_commit"][:10],
+        }
     return r.stdout.decode("utf-8", "replace"), None
 
 
@@ -224,8 +223,7 @@ def compare_slug(slug, new_html_path=None):
     # 本地勘误分歧不影响判定；旧 yuanwen.source_sha256 随重转会漂移，弃用）
     main = next((f for f in rec.get("files", []) if f.get("kind") == "main"), None)
     if main and sha256_file(tmp) == main["sha256"]:
-        return {"slug": slug, "changed": False,
-                "note": "英文源与原始网页钉一致（files[].sha256），无变更"}, 0
+        return {"slug": slug, "changed": False, "note": "英文源与原始网页钉一致（files[].sha256），无变更"}, 0
     pristine_text, err = _pristine_html(slug, rec)
     if err:
         return err, 2
@@ -233,10 +231,14 @@ def compare_slug(slug, new_html_path=None):
     new_secs = parse_sections(open(tmp, encoding="utf-8", errors="replace").read())
     changes = map_zh(diff_sections(old_secs, new_secs), zh_doc)
     sys.stderr.write("[compare] %s: %d 处变更\n" % (slug, len(changes)))
-    result = {"slug": slug, "changed": bool(changes), "compared_at": utcnow_iso(),
-              "new_snapshot": os.path.relpath(tmp, repo_path(".")),
-              "sections_changed": len({c["anchor"] for c in changes}),
-              "changes": changes}
+    result = {
+        "slug": slug,
+        "changed": bool(changes),
+        "compared_at": utcnow_iso(),
+        "new_snapshot": os.path.relpath(tmp, repo_path(".")),
+        "sections_changed": len({c["anchor"] for c in changes}),
+        "changes": changes,
+    }
     # 持久变更文件：update 任务 evidence（changes:<路径>）的引用载体（spec 001 US-3→US-4 闭环）
     if changes:
         outdir = repo_path("specs", "001-sep-sync-pipeline", "compare")

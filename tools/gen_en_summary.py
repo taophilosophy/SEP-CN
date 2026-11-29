@@ -24,6 +24,7 @@
   python tools/gen_en_summary.py --verbose   # 附逐条跳过原因
   python tools/gen_en_summary.py --no-groups # 省略分组行（ADR-0057 回退形态）
 """
+
 import argparse
 import io
 import os
@@ -53,12 +54,12 @@ def english_title(title):
     """取英文标题：优先最后一个汉字之后的部分；英文写在前面时（如 `\\*Confucianism 儒学`）取汉字之前的部分。"""
     mark = MARK.match(title)
     prefix = mark.group(1) if mark else ""
-    body = title[len(prefix):]
+    body = title[len(prefix) :]
     last = None
     for m in CJK.finditer(body):
         last = m
     if last is not None:
-        tail = body[last.end():].strip()
+        tail = body[last.end() :].strip()
         while tail and tail[0] in TRIM:
             tail = tail[1:].lstrip()
         if tail:
@@ -141,8 +142,11 @@ def main(argv=None):
     ap.add_argument("--verbose", action="store_true", help="打印逐条跳过原因")
     ap.add_argument("--summary", default=SUMMARY, help="源目录文件（默认仓库根 SUMMARY.md）")
     ap.add_argument("--out", default=TARGET, help="输出文件（默认 en/SUMMARY-en.md）")
-    ap.add_argument("--no-groups", action="store_true",
-                    help="省略母词条分组行（ADR-0057 回退方案：GitBook 若拒收无链接项则用此形态）")
+    ap.add_argument(
+        "--no-groups",
+        action="store_true",
+        help="省略母词条分组行（ADR-0057 回退方案：GitBook 若拒收无链接项则用此形态）",
+    )
     args = ap.parse_args(argv)
 
     text, emitted, group, skipped = build(args.summary, groups=not args.no_groups)

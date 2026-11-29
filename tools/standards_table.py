@@ -6,6 +6,7 @@
   python tools/standards_table.py           # 写入
   python tools/standards_table.py --check   # 只校验是否同步（不同步退出 1）
 """
+
 import argparse
 import json
 import os
@@ -23,8 +24,9 @@ def render():
         d = json.loads(f.read().decode("utf-8"))
     rows = ["| 域 | 标准 | 版本/状态 | 落点 |", "| ---- | ---- | ---- | ---- |"]
     for c in d.get("cited", []):
-        rows.append("| %s | %s | %s | %s |" % (c.get("domain", ""), c.get("std", ""),
-                                               c.get("status", ""), c.get("owner", "")))
+        rows.append(
+            "| %s | %s | %s | %s |" % (c.get("domain", ""), c.get("std", ""), c.get("status", ""), c.get("owner", ""))
+        )
     return "\n".join(rows)
 
 

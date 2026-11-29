@@ -10,6 +10,7 @@
   rules/post-publication.json
 用法：python tools/check_governance.py [--archive MANIFEST]
 """
+
 import argparse
 import hashlib
 import json
@@ -18,8 +19,16 @@ import re
 import sys
 
 TYPES = ("spec", "source", "tbx", "model", "review", "scorecard", "editing", "release")
-METRICS = ("critical", "publication_error_rate", "major_minor_density", "rework_rate",
-           "pe_hours", "reviewer_consistency", "post_publication_errata", "cycle_cost")
+METRICS = (
+    "critical",
+    "publication_error_rate",
+    "major_minor_density",
+    "rework_rate",
+    "pe_hours",
+    "reviewer_consistency",
+    "post_publication_errata",
+    "cycle_cost",
+)
 POST_ENTRIES = ("errata", "feedback", "upstream_update", "spot_audit", "version_record")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SHA_RE = re.compile(r"^[0-9a-f]{64}$")
@@ -111,8 +120,7 @@ def validate_ai(data):
         for field in ("id", "risk", "likelihood", "impact", "mitigation", "owner", "status"):
             if not rec.get(field):
                 errors.append("%s 缺 %s" % (rec.get("id") or "<无 id>", field))
-    for key in ("impact_assessment", "model_change_regression", "vendor_data_terms",
-                "incident_handling"):
+    for key in ("impact_assessment", "model_change_regression", "vendor_data_terms", "incident_handling"):
         if not data.get(key):
             errors.append("缺 %s" % key)
     if "disclosure" in data:

@@ -15,6 +15,7 @@
 判据依据: specs/060-six-axis-quality-gates/checklists/q1-cite.md（C-1…C-8）。
 退出码: 0 通过/仅报告；1 --gate 未通过；2 用法错误。
 """
+
 import argparse
 import hashlib
 import json
@@ -27,14 +28,26 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from tools import axis_lib as ax  # noqa: E402
 
 STATE_DIR = os.path.join(ax.ROOT, "state", "axis")
-FIELDS = ("id", "loc", "form", "quote_lang", "origin_lang", "original",
-          "original_status", "english", "english_source", "register_system",
-          "anchor", "hash", "verdict", "reviewer")
+FIELDS = (
+    "id",
+    "loc",
+    "form",
+    "quote_lang",
+    "origin_lang",
+    "original",
+    "original_status",
+    "english",
+    "english_source",
+    "register_system",
+    "anchor",
+    "hash",
+    "verdict",
+    "reviewer",
+)
 VALID = {
     "form": {"block", "inline", "note"},
     "original_status": {"na", "present", "verifiable", "unavailable"},
-    "english_source": {"self", "sep-inline", "sep-paraphrase", "published",
-                       "editorial", "—"},
+    "english_source": {"self", "sep-inline", "sep-paraphrase", "published", "editorial", "—"},
     "verdict": {"pass", "fail", "waived", "pending"},
 }
 
@@ -127,7 +140,6 @@ def scan(path):
     return slug, build_items(text, slug)
 
 
-
 def manifest_path(slug):
     return os.path.join(STATE_DIR, slug + ".cite.json")
 
@@ -149,9 +161,17 @@ def merge_manifest(slug, fresh):
         prev = by_hash.get(it["hash"])
         if prev:
             it["id"] = prev.get("id", it["id"])
-            for k in ("origin_lang", "original", "original_status", "english",
-                      "english_source", "register_system", "anchor", "verdict",
-                      "reviewer"):
+            for k in (
+                "origin_lang",
+                "original",
+                "original_status",
+                "english",
+                "english_source",
+                "register_system",
+                "anchor",
+                "verdict",
+                "reviewer",
+            ):
                 if prev.get(k) not in (None, ""):
                     it[k] = prev[k]
         else:
@@ -199,8 +219,7 @@ def check_hash(slug, items):
     if m is None:
         return ["清单缺失"]
     cur = {x["hash"] for x in items}
-    return ["C-7 %s 引文已变动" % it.get("id") for it in m.get("items", [])
-            if it.get("hash") and it["hash"] not in cur]
+    return ["C-7 %s 引文已变动" % it.get("id") for it in m.get("items", []) if it.get("hash") and it["hash"] not in cur]
 
 
 def main():
@@ -221,9 +240,13 @@ def main():
     report = {"schema": "cite-audit/v1", "files": [], "problems": []}
     for p in ax.target_paths(args.paths):
         slug, items = scan(p)
-        rep = {"path": os.path.relpath(p, ax.ROOT).replace("\\", "/"),
-               "slug": slug, "quote_level": len(items),
-               "by_lang": {}, "added": 0}
+        rep = {
+            "path": os.path.relpath(p, ax.ROOT).replace("\\", "/"),
+            "slug": slug,
+            "quote_level": len(items),
+            "by_lang": {},
+            "added": 0,
+        }
         for it in items:
             rep["by_lang"][it["quote_lang"]] = rep["by_lang"].get(it["quote_lang"], 0) + 1
         if args.init:
@@ -243,9 +266,10 @@ def main():
     if args.json:
         print(json.dumps(report, ensure_ascii=False, indent=1))
     else:
-        print("文件 %d；直引级候选 %d；问题 %d"
-              % (len(report["files"]), sum(f["quote_level"] for f in report["files"]),
-                 len(report["problems"])))
+        print(
+            "文件 %d；直引级候选 %d；问题 %d"
+            % (len(report["files"]), sum(f["quote_level"] for f in report["files"]), len(report["problems"]))
+        )
         for x in report["problems"][:50]:
             print("  -", x)
     return 1 if (args.gate and report["problems"]) else 0

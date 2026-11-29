@@ -12,6 +12,7 @@
                                       [--since 2026-12-01] [--strict]
 退出码: 0 完成（告警档）；1 --strict 且存在缺概念行；2 输入缺失。
 """
+
 import argparse
 import os
 import re
@@ -47,8 +48,9 @@ def rows(path):
 
 
 def check(reg_rows, con_rows, since):
-    con = {r.get("键", "").strip() for r in con_rows
-           if str(r.get("定义", "")).strip() and str(r.get("学科域", "")).strip()}
+    con = {
+        r.get("键", "").strip() for r in con_rows if str(r.get("定义", "")).strip() and str(r.get("学科域", "")).strip()
+    }
     missing = []
     for r in reg_rows:
         key = str(r.get("键", "")).strip()
@@ -76,8 +78,10 @@ def main(argv=None):
     for key, date in missing[:20]:
         print("  %s（%s）" % (key, date))
     if missing:
-        print("  处置：在 baseline/term-concepts.md 补 定义＋学科域（概念关系可留空），"
-              "或在指称行说明为何不设概念（如纯专名）。")
+        print(
+            "  处置：在 baseline/term-concepts.md 补 定义＋学科域（概念关系可留空），"
+            "或在指称行说明为何不设概念（如纯专名）。"
+        )
     return 1 if (args.strict and missing) else 0
 
 
