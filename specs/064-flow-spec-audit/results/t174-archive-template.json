@@ -6,7 +6,7 @@
   {
    "type": "spec",
    "path": "specs/064-flow-spec-audit/spec.md",
-   "sha256": "c08ca755c230a49556fadc739e7cd086a053f334d516c7dd936d52950fdca372",
+   "sha256": "fd2a0ac215af6c987016feae7f21e1a5d3966df7cb8f3744558379e0494a00b3",
    "date": "2026-11-28",
    "owner": "governance",
    "status": "present"
@@ -22,7 +22,7 @@
   {
    "type": "tbx",
    "path": "baseline/termbase-sample.tbx",
-   "sha256": "c68001d46b6e3feff969b7e143196db4e4cdc4a80f1e8b38c5a0490a241e58a0",
+   "sha256": "a4c2dfbf8c764504912b73c0004910928a60f3a33a0213a938c4a84129ce64c1",
    "date": "2026-11-28",
    "owner": "terminologist",
    "status": "present"
