@@ -1,0 +1,61 @@
+# -*- coding: utf-8 -*-
+"""Rust sep 与 Python 基线的黄金对齐（R3 T050–T053）。
+
+二进制不存在时跳过（CI 的 Python 单测作业不构建 Rust；rust.yml 另跑 cargo test）。
+"""
+import json
+import os
+import subprocess
+import sys
+import unittest
+
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+BIN = os.path.join(REPO, "sep-core", "target", "release",
+                   "sep.exe" if os.name == "nt" else "sep")
+
+
+def _rust(args):
+    proc = subprocess.run([BIN, "--json", "--root", REPO] + args,
+                          cwd=REPO, capture_output=True, text=True)
+    return proc.returncode, json.loads(proc.stdout)
+
+
+def _py_expected(case):
+    with open(os.path.join(REPO, "tools", "golden", "cases", case,
+                           "expected.json"), encoding="utf-8") as f:
+        return json.load(f)["stdout_json"]
+
+
+def _drop(obj, *keys):
+    obj = json.loads(json.dumps(obj))
+    for k in keys:
+        obj.pop(k, None)
+    return obj
+
+
+@unittest.skipUnless(os.path.exists(BIN), "sep 二进制不存在（先 cargo build --release）")
+class RustParityTest(unittest.TestCase):
+
+    def test_doc_size_parity(self):
+        rc, out = _rust(["check", "doc-size"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(_drop(out["data"], "scanned"), _drop(_py_expected("check_doc_size"), "scanned"))
+
+    def test_junk_parity(self):
+        rc, out = _rust(["check", "junk"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(_drop(out["data"], "tracked"), _drop(_py_expected("check_junk"), "tracked"))
+
+    def test_quotes_parity(self):
+        rc, out = _rust(["check", "quotes"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(_drop(out["data"], "files"), _drop(_py_expected("check_quotes"), "files"))
+
+    def test_clean_parity(self):
+        rc, out = _rust(["clean", "--check", "--strict"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(_drop(out["data"], "targets"), _drop(_py_expected("clean_check"), "targets"))
+
+
+if __name__ == "__main__":
+    unittest.main()

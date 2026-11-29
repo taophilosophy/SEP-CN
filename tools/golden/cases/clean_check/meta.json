@@ -1,0 +1,30 @@
+{
+ "artifacts": [],
+ "command": [
+  "python",
+  "tools/clean.py",
+  "--check",
+  "--strict",
+  "--json"
+ ],
+ "commit": "40ae2fa445d13075844cced27a5cc88a7f2a6bfc",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [
+  "targets"
+ ],
+ "exit_code": 0,
+ "float_tolerance": 0,
+ "name": "clean_check",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-11-29T19:27:46+08:00",
+ "result_schema": {
+  "required": [
+   "targets",
+   "issues",
+   "ok"
+  ],
+  "type": "object"
+ },
+ "timeout": 120,
+ "tool_version": "3.15.2"
+}

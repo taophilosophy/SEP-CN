@@ -10,7 +10,10 @@
 use clap::{Parser, Subcommand};
 use serde::Serialize;
 use serde_json::{Value, json};
+use std::path::{Path, PathBuf};
 use std::process::ExitCode as StdExitCode;
+
+mod checks;
 
 pub const EXIT_OK: i32 = 0;
 pub const EXIT_VIOLATION: i32 = 1;
@@ -93,6 +96,9 @@ pub struct Cli {
     /// 结构化输出
     #[arg(long, global = true)]
     pub json: bool,
+    /// 仓库根目录（默认当前目录）
+    #[arg(long, global = true, default_value = ".")]
+    pub root: PathBuf,
     #[command(subcommand)]
     pub command: Command,
 }
@@ -110,6 +116,15 @@ pub enum Command {
         #[arg(long)]
         only: Option<String>,
     },
+    /// 本地垃圾清理（R3 迁移）
+    Clean {
+        #[arg(long)]
+        check: bool,
+        #[arg(long)]
+        strict: bool,
+        #[arg(long)]
+        go: bool,
+    },
     /// 六轴审计（R7 迁移）
     Audit {
         /// 轴名 q1–q6
@@ -125,7 +140,6 @@ pub enum CheckCommand {
     DocSize { paths: Vec<String> },
     Junk,
     Quotes,
-    Clean,
     Stages,
     Catalog,
     Pairs,
@@ -140,14 +154,13 @@ fn unimplemented(command: &str) -> Envelope {
     )])
 }
 
-pub fn run(command: Command) -> Envelope {
+pub fn run(command: Command, root: &Path) -> Envelope {
     match command {
         Command::Selftest => selftest(),
         Command::Check { command } => match command {
-            CheckCommand::DocSize { .. } => unimplemented("check.doc-size"),
-            CheckCommand::Junk => unimplemented("check.junk"),
-            CheckCommand::Quotes => unimplemented("check.quotes"),
-            CheckCommand::Clean => unimplemented("check.clean"),
+            CheckCommand::DocSize { .. } => checks::doc_size::run(root),
+            CheckCommand::Junk => checks::junk::run(root),
+            CheckCommand::Quotes => checks::quotes::run(root),
             CheckCommand::Stages => unimplemented("check.stages"),
             CheckCommand::Catalog => unimplemented("check.catalog"),
             CheckCommand::Pairs => unimplemented("check.pairs"),
@@ -155,6 +168,7 @@ pub fn run(command: Command) -> Envelope {
             CheckCommand::Taskfile => unimplemented("check.taskfile"),
         },
         Command::Fetch { .. } => unimplemented("fetch"),
+        Command::Clean { check, strict, go } => checks::clean::run(root, check, strict, go),
         Command::Audit { .. } => unimplemented("audit"),
     }
 }
@@ -217,7 +231,7 @@ fn print_envelope(envelope: &Envelope, json_mode: bool) {
 
 fn main() -> StdExitCode {
     let cli = Cli::parse();
-    let envelope = run(cli.command);
+    let envelope = run(cli.command, &cli.root);
     print_envelope(&envelope, cli.json);
     StdExitCode::from(envelope.exit_code.clamp(0, 255) as u8)
 }
@@ -249,9 +263,12 @@ mod tests {
 
     #[test]
     fn unfinished_command_is_explicit_data_error() {
-        let env = run(Command::Check {
-            command: CheckCommand::Junk,
-        });
+        let env = run(
+            Command::Check {
+                command: CheckCommand::Junk,
+            },
+            Path::new("."),
+        );
         assert_eq!(env.exit_code, EXIT_DATA_ERROR);
         assert!(!env.is_ok());
     }

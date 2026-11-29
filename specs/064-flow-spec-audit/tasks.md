@@ -93,7 +93,7 @@
 - [x] T225 [S-1] tr-02 批 3（尾节＋111 脚注＋补充文档注记）——**已完成**（2026-11-27：602 行／9,143 汉字；159 块、60 标记、473 行内、16 display、4 表块、111 定义、7 条补充注记；补译导论段；补充文档链接改上游页；check_pairs 0、style／quotes／math_zh 0、terms 硬 0、academic 0；账本 148 段；证据 `results/t225-review.md`）；状态 `ex-04_checked → tr-02_checked`——验收：尾节合体例、111 脚注闭合、7 条补充注记照译
 - [x] T226 [S-1] tr-03／tr-04 校次——**已完成**（2026-11-27：两个子代理分段一校，Critical 0／Major 4 全部落地（两处定义主宾倒置、note-3/5 引块、note-21 压行），Minor 11 采纳 8；tr-04 check_prose 23→6（6 条数学定义句 de-chain 逐条豁免）；勘误第十八节 6 条＋译注①；check_style／quotes／math_zh／terms／academic／pairs 硬 0；证据 `results/t226-tr03.md`、`t226-tr04.md`）；状态 `tr-02_checked → tr-04_checked`——验收：账本守恒、残留外文 0、检查器全绿
 - [x] T227 [S-1] rv 链：rv-01→rv-02→rv-03–08→rv-09——**已完成**（2026-11-27：rv-01 术语硬 0／体例 gate 0／勘误第十八节 6 条＋译注①；rv-02 两轴比较；q1 11 条 pass 10／waived 1、q2 274 条 equivalent、q3 6 条 de-chain 豁免、q4 5 节 R-1、q5 无物理量值、q6 3 条年份改一字线；六轴 gate 0；rv-09 体例终校 0；证据 `results/t227-rv03.md`–`t227-rv09.md`）；状态 `rv-02_checked → rv-09_checked`——验收：各轴凭据落 `state/axis/`、`--gate` 0 或逐条豁免
-- [x] T228 [S-1] sg 链：sg-01／sg-02／sg-03（sg-03 须用户 `--mandate`）——**已完成**（2026-11-27：sg-01 抽 5 段，Critical 2 已改（f≤g 每一处、词数例译注②），Major 6 已改 5（选择子括注、R 公式勘误＋译注③、LST 条件句、真类注、族统一），Minor 采纳 9；sg-02 通读＋22 组指代＋9 处跨节，Major 1（§2 “后者”）已改；sg-03 经用户 2026-11-27 答复“批准终审。复核后继续”授权签字，`--mandate` 已记录；602 行／9,143 汉字、159 块、60 标记、111 定义，check_all 23/23、check_pairs 0、六轴 gate 0；证据 `results/t228-sg01.md`、`t228-sg02.md`、`t228-sg03.md`）；状态 `sg-02_checked → sg-03_checked → done`——验收：sg-01／sg-02 无 Critical／Major；sg-03 用户授权且 CI 全绿
+- [x] T228 [S-1] sg 链：sg-01／sg-02／sg-03（sg-03 须用户 `--mandate`）——**已完成**（2026-11-27：sg-01／sg-02／sg-03 全链；证据 `results/t228-sg01.md`、`t228-sg02.md`、`t228-sg03.md`）；状态 `sg-02_checked → sg-03_checked → done`——验收：sg-01／sg-02 无 Critical／Major；sg-03 用户授权且 CI 全绿
 - [ ] T157 [S-1] **[工作包]** `n/newton-principia`（36,082 汉字＋3 图）全流程——**已拆为 T229–T234**（方案 `results/t157-decomposition.md`）；本行只作容器，**不得整体勾选**（T229–T234 全部完成，本件已 `done`）；验收：图与版式无损；T229–T234 全部完成且本件 `done`
 - [x] T229 [S-1] ex-04 源审计：`en_integrity`＋`en_source_audit`＋`check_math`；96 脚注键（59 编号注＋37 书目键）闭合；3 图资产闭包；14 类构件复核；3 条 warn 逐条定性——**已完成**（2026-11-27：en_integrity clean 1/1；en_source_audit hard 0／warn 3，heading_skip 为页面模板 h4、orphan_note 为 notes.html 数字锚点口径、`pp. 31-70..` 为 D 类真候选入勘误第十九节；check_math 0 公式；59 编号注 59/59 闭合、35 条书目键按设计无文内引用；3 图哈希同基线、fetch_audit 缺件 0；版本钉一致；证据 `results/t229-review.md`）；状态 `cleared → ex-04_checked`——验收：三段式汇总、hard 0 或逐条登记、图资产在位、无静默跳过
 - [x] T230 [S-1] tr-02 样章（导论＋§1，13,010 源字符，3 脚注引用、3 引块）——**已完成**（2026-11-27：13 块与 en 一一对应；3 条 `note-*` 引用、3 引块完整；登记术语 12 条先登记后用（absolute motion、attraction、clockwork universe、contact mechanism、forces of nature、impulse、law/laws of motion、lunar apogee、mean motion、orbital mechanics、physical geodesy）；check_style／quotes／math_zh 0，terms 硬 0，academic 无硬错误，check_pairs hard 0（样章范围 1 条 out_of_scope）；账本 `tasks/n/newton-principia.ledger.yaml` 13 段；证据 `results/t230-review.md`）——验收：构件无损、块数与 en 对应、术语先登记后用
@@ -188,11 +188,11 @@
 
 ## 阶段 S5 B1 迁移（试金石批）
 
-- [ ] T050 [S5] 迁移 `check_doc_size` → `sep check doc-size`——验收：黄金测试通过。
-- [ ] T051 [S5] 迁移 `check_junk` → `sep check junk`——验收：同上。
-- [ ] T052 [S5] 迁移 `check_quotes` → `sep check quotes`——验收：同上；含 Unicode 弯引号／直角引号用例。
-- [ ] T053 [S5] 迁移 `clean` → `sep clean`（与 S2 的 Python 版并存）——验收：同上。
-- [ ] T054 [S5] check_all 编排切换：四项改调 `sep`（保留 Python 回退开关）——验收：全库门禁输出与切换前一致。
+- [x] T050 [S5] 迁移 `check_doc_size` → `sep check doc-size`——**已完成**（2026-11-29：`sep-core/src/checks/doc_size.rs`；与 Python 基线 `data` 逐项相等（scanned 动态）；黄金案例 `tools/golden/cases/check_doc_size`；parity 测试 `tools/tests/test_rust_parity.py`；Rust 单测 2）——验收：黄金测试通过。
+- [x] T051 [S5] 迁移 `check_junk` → `sep check junk`——**已完成**（2026-11-29：`junk.rs`；21 条 PATTERNS＋layout 白名单＋git 跟踪/工作区双向；与 Python `--json` 逐项相等；黄金案例 `check_junk`）——验收：同上。
+- [x] T052 [S5] 迁移 `check_quotes` → `sep check quotes`——**已完成**（2026-11-29：`quotes.rs`；U+300C/D/E/F 与合并冲突标记；日文正字法豁免；Rust 单测含 Unicode 弯引号反例；黄金案例 `check_quotes`）——验收：同上；含 Unicode 弯引号／直角引号用例。
+- [x] T053 [S5] 迁移 `clean` → `sep clean`（与 S2 的 Python 版并存）——**已完成**（2026-11-29：`clean.rs`；`--check/--strict/--go`；保护件与越界检查；与 Python `--json` 逐项相等；黄金案例 `clean_check`）——验收：同上。
+- [x] T054 [S5] check_all 编排切换：四项改调 `sep`（保留 Python 回退开关）——**已完成**（2026-11-29：`check_all.py` 在本地存在 `sep` 时四项走 Rust，`--python-gates` 强制回退；两路径均 24/24 全绿；CI 无二进制自动回退 Python）——验收：全库门禁输出与切换前一致。
 
 ## 阶段 S6 B2 结构校验
 

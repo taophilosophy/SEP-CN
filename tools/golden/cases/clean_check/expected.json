@@ -1,0 +1,98 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "issues": [],
+  "ok": true,
+  "targets": [
+   {
+    "kind": "dir",
+    "path": ".screenshots"
+   },
+   {
+    "kind": "dir",
+    "path": "sep-core/target"
+   },
+   {
+    "kind": "dir",
+    "path": "specs/021-math-formula-audit/bin/__pycache__"
+   },
+   {
+    "kind": "dir",
+    "path": "specs/023-triple-regression-audit/bin/__pycache__"
+   },
+   {
+    "kind": "dir",
+    "path": "specs/053-en-template-audit/bin/__pycache__"
+   },
+   {
+    "kind": "dir",
+    "path": "state/.mypy_cache"
+   },
+   {
+    "kind": "dir",
+    "path": "state/.ruff_cache"
+   },
+   {
+    "kind": "dir",
+    "path": "state/__pycache__"
+   },
+   {
+    "kind": "file",
+    "path": "state/test.log"
+   },
+   {
+    "kind": "dir",
+    "path": "state/tmp/__pycache__"
+   },
+   {
+    "kind": "file",
+    "path": "state/tmp/en-artifact/assembly.log"
+   },
+   {
+    "kind": "file",
+    "path": "state/tmp/en-artifact/page.log"
+   },
+   {
+    "kind": "dir",
+    "path": "state/tmp/head-verify/specs/053-en-template-audit/bin/__pycache__"
+   },
+   {
+    "kind": "dir",
+    "path": "state/tmp/head-verify/tools/__pycache__"
+   },
+   {
+    "kind": "dir",
+    "path": "state/tmp/head-verify/tools/tests/__pycache__"
+   },
+   {
+    "kind": "file",
+    "path": "state/tmp/page-all.log"
+   },
+   {
+    "kind": "file",
+    "path": "state/tmp/t166-unit.log"
+   },
+   {
+    "kind": "file",
+    "path": "state/tmp/unit.log"
+   },
+   {
+    "kind": "file",
+    "path": "state/vp-build.log"
+   },
+   {
+    "kind": "dir",
+    "path": "tools/__pycache__"
+   },
+   {
+    "kind": "dir",
+    "path": "tools/golden/__pycache__"
+   },
+   {
+    "kind": "dir",
+    "path": "tools/tests/__pycache__"
+   }
+  ]
+ }
+}

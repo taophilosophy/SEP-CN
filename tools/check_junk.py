@@ -100,9 +100,19 @@ def root_hits(tracked, root_dir=None):
 
 
 def main():
+    json_out = "--json" in sys.argv[1:]
     tracked = tracked_files()
     hits = [(path, why) for path in tracked for pat, why in PATTERNS if re.search(pat, path)]
     root = root_hits(tracked)
+    ok = not (hits or root)
+    if json_out:
+        print(json.dumps({
+            "tracked": len(tracked),
+            "hits": [{"path": path, "why": why} for path, why in hits],
+            "root_hits": [{"name": name, "why": why} for name, why in root],
+            "ok": ok,
+        }, ensure_ascii=False, sort_keys=True))
+        return 0 if ok else 1
     if hits or root:
         if hits:
             print("垃圾/产物入库：%d 个文件（退出码 1，需 git rm --cached 并补忽略）" % len(hits))

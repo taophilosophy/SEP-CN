@@ -19,6 +19,7 @@
 """
 
 import io
+import json
 import os
 import subprocess
 import sys
@@ -86,15 +87,26 @@ def scan(root, files, allow=ALLOW_FILES):
 
 def main(argv=None):
     quiet = "--quiet" in (argv or sys.argv[1:])
+    json_out = "--json" in (argv or sys.argv[1:])
     files = tracked_md()
     if files is None:
         print("git ls-files 不可用，无法确定扫描范围（退出码 4）")
         return 4
     hits, allowed_hit = scan(ROOT, files)
     files_hit = {h[0] for h in hits}
+    n = sum(len(h[2]) for h in hits)
+    if json_out:
+        print(json.dumps({
+            "files": len(files),
+            "hits": [{"path": rel, "line": lineno, "found": found, "snippet": snippet}
+                     for rel, lineno, found, snippet in hits],
+            "violations": n,
+            "allowed": allowed_hit,
+            "ok": n == 0,
+        }, ensure_ascii=False, sort_keys=True))
+        return 1 if n else 0
     for rel, lineno, found, snippet in hits:
         print("%s:%d  直角引号 %s：%s" % (rel, lineno, "、".join(found), snippet))
-    n = sum(len(h[2]) for h in hits)
     if not quiet or n:
         print(
             "违例：%d 处 / %d 文件（其中直角引号 %d 处；豁免 %d 处，日文正字法）"

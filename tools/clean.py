@@ -18,6 +18,7 @@
 """
 
 import argparse
+import json
 import os
 import shutil
 import subprocess
@@ -130,6 +131,7 @@ def main(argv=None):
     parser.add_argument("--check", action="store_true", help="只读检查，发现垃圾也退 0")
     parser.add_argument("--strict", action="store_true", help="只读检查；保护件缺失或目标越界退 1")
     parser.add_argument("--go", action="store_true", help="实际删除")
+    parser.add_argument("--json", action="store_true", help="结构化输出（黄金测试用）")
     args = parser.parse_args(argv)
 
     if args.go and (args.check or args.strict):
@@ -137,6 +139,16 @@ def main(argv=None):
 
     tracked = tracked_set()
     targets = collect(tracked)
+    issues = protected_issues(targets) if args.strict else []
+    failures = delete(targets) if args.go else []
+    issues += failures
+    if args.json:
+        print(json.dumps({
+            "targets": [{"path": rel, "kind": kind} for _, rel, kind in targets],
+            "issues": issues,
+            "ok": not issues,
+        }, ensure_ascii=False, sort_keys=True))
+        return 1 if issues else 0
     if targets:
         label = "删除" if args.go else "只读检查：发现"
         print(
@@ -147,14 +159,12 @@ def main(argv=None):
         print("未发现本地垃圾。")
 
     if args.strict:
-        issues = protected_issues(targets)
         if issues:
             for issue in issues:
                 print(issue)
             return 1
 
     if args.go:
-        failures = delete(targets)
         if failures:
             for failure in failures:
                 print("删除失败：%s" % failure)
