@@ -227,8 +227,8 @@ def process(path, allow_dirty=False, apply=False):
     # 守恒门：数据行字节多重集相等
     new_lines = content.splitlines(True)
     _h2, new_rows, _d2 = scan(new_lines)
-    h_before = Counter(hashlib.sha1(r['line'].encode()).digest() for r in rows)
-    h_after = Counter(hashlib.sha1(r['line'].encode()).digest() for r in new_rows)
+    h_before = Counter(hashlib.sha256(r['line'].encode()).digest() for r in rows)
+    h_after = Counter(hashlib.sha256(r['line'].encode()).digest() for r in new_rows)
     residual = sum((h_before - h_after).values()) + sum((h_after - h_before).values())
 
     hist = ' '.join('%s:%d' % (b, len(v)) for b, v in
