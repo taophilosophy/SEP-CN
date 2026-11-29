@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import parser  # noqa: E402
 from tools.rebuild_catalog import (  # noqa: E402
+    _same_bytes,
     align_events,
     events_from_account,
     rebuild,
@@ -57,6 +58,11 @@ class TestStripVariants(unittest.TestCase):
         want = "20261114T231750Z-contents.html"
         self.assertEqual(_basename_any(win), want)
         self.assertEqual(_basename_any(posix), want)
+
+    def test_same_content_bytes(self):
+        """旧 source 与新快照文件名不同但内容相同：G1 应按同内容放行（issue #58）。"""
+        self.assertTrue(_same_bytes(b"<html>same</html>", b"<html>same</html>"))
+        self.assertFalse(_same_bytes(b"<html>same</html>", b"<html>changed</html>"))
 
     def test_exact(self):
         self.assertEqual(strip_variants("<li> x </li>", "<li> x </li>"), ())

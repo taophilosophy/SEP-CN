@@ -248,11 +248,34 @@ def _basename_any(text):
     return os.path.basename(str(text).replace("\\", "/"))
 
 
+def _same_bytes(old, new):
+    return hashlib.sha256(old).digest() == hashlib.sha256(new).digest()
+
+
+def _same_snapshot_content(account_source, snap_path, snap_bytes):
+    """账内快照与当前快照是否同内容。
+
+    账只在目录变更时重建，source 常指向上一次钉存快照；只要两份快照字节相同，
+    就仍是同一时点的内容，G1 不应因文件名不同而判红（2026-11-30 issue #58）。
+    """
+    if not account_source:
+        return True
+    if _basename_any(account_source) == os.path.basename(snap_path):
+        return True
+    acc_path = _resolve(account_source)
+    if not acc_path or not os.path.exists(acc_path):
+        return False
+    with open(acc_path, "rb") as f:
+        acc_bytes = f.read()
+    return _same_bytes(acc_bytes, snap_bytes)
+
+
 def compute(snap_path, account_path=None, skeleton_path=None, residual_path=None):
     """纯判定层：返回结果 dict（不打印、不写文件）；供 --check 与四向门 G1 复用。"""
-    text = open(snap_path, "rb").read().decode("utf-8")
+    snap_bytes = open(snap_path, "rb").read()
+    text = snap_bytes.decode("utf-8")
     account = load_json(_resolve(account_path)) if account_path else load_json(repo_path("baseline", "catalog.json"))
-    if account.get("source") and _basename_any(account["source"]) != os.path.basename(snap_path):
+    if not _same_snapshot_content(account.get("source"), snap_path, snap_bytes):
         return {
             "equal": False,
             "error": "账与快照不同时点",

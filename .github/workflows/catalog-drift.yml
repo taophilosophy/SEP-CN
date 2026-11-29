@@ -145,14 +145,14 @@ jobs:
             gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/issue-body.md" --label "$LABEL"
           fi
 
-      - name: 目录无漂移时关闭 Issue
-        if: always() && steps.drift.outputs.changed == 'false'
+      - name: 目录无漂移且五门全绿时关闭 Issue
+        if: always() && steps.drift.outputs.changed == 'false' && steps.net.outputs.ok == '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           TITLE="SEP 上游变化同步报告"
-          NUMS=$(gh issue list --state open --label sep-upstream-sync \
+          NUMS=$(gh issue list --state open \
                    --search "in:title \"$TITLE\"" --json number --jq '.[].number' 2>/dev/null || true)
           if [ -z "$NUMS" ]; then
             echo "目录四方全等：无打开中的同步 issue，无需关闭"

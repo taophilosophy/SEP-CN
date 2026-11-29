@@ -130,6 +130,14 @@ cron `0 1,9,17 * * *`（北京 09:00／17:00／次日 01:00）；抓 contents.ht
 
 结案后复跑：队列 0（synced_skipped 88、verified_same 1）；`check_all` 17 项全绿。
 
+### 2026-11-30 issue #58：G1 同内容旧快照误红
+
+- **现象**：`catalog-drift` 每日巡检在目录四方无漂移（`changed=false`，G5 显示 1873/1873 无增删）时，G1 仍红；`net.json` 报“账与快照不同时点”（account_source `20261128T014744Z` vs 当日新快照）。
+- **根因**：`rebuild_catalog.compute` 只比较 `account.source` 的文件名与当前快照名，文件名不同即早退；但账只在目录变更时重建，source 天然停留在上一次钉存快照。只要两份快照字节相同，就不是“不同时点”。
+- **修法**：新增 `_same_snapshot_content`／`_same_bytes`：文件名不同时读取账内快照，与当前快照做 sha256 比较；相同则继续装配等值判定，不同才报“不同时点”。回归 `test_same_content_bytes`。
+- **验证**：把 `20261128T014744Z` 复制为 `state/snap-newsame.html`（文件名不同、内容相同）后 `compute` 返回 `equal: true`；单测 11 项 OK。
+- **工作流收口**：`catalog-drift.yml` 的关闭步骤改为“目录无漂移且五门全绿”才关闭 issue，并去掉 `sep-upstream-sync` 标签过滤，使 `sep-sync-broken`（#58）在转绿后也能自动关闭；五门红时仍只评论不关闭。
+
 ## 2026-11-22 巡检 issue 口径：只报目录漂移，目录干净即关闭（用户裁定）
 
 - 起因：用户质疑 issue #52 在“目录无漂移”时仍发布。定位：旧触发条件是「目录漂移 或 正文队列非空」；#52 由 `culture-cogsci` 的 `new.html` 修订（2026-11-21）触发，其后 `delusion` 亦入队。16:40 班与 08:07 班队列同容仍追加评论——issue 是常驻追踪器、每班追加运行日志，且无指纹去重；本地未落地则 `baseline/entries.json` 不前移，队列逐班复现。
