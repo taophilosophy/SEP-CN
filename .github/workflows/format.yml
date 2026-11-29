@@ -1,10 +1,9 @@
 name: Markdown 格式（矩阵：检查 / 自动修复开 PR）
 
-# 最小权限（CodeQL actions/missing-workflow-permissions）：格式化作业需写分支开 PR，
-# PR 只读检查作业在 job 级收窄为 contents: read。
+# 最小权限（CodeQL actions/missing-workflow-permissions）：workflow 级仅 contents: read，
+# 写分支开 PR 的权限只授予 fix 作业（job 级），lint-pr 只读检查作业同为 job 级 contents: read。
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 # 三个格式化工具（markdownlint / autocorrect / md-padding）原为四条独立工作流，
 # 行为同类（改 Markdown 后开 PR），合并为本工作流的一条矩阵（ADR-0061）：
@@ -71,6 +70,9 @@ jobs:
   fix:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
     strategy:
       fail-fast: false
       matrix:
