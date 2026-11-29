@@ -352,9 +352,9 @@ def cmd_stubs():
 def cmd_toletters():
     """ADR-0009 一次性迁移：根级 <slug>.md → <letter>/<slug>.md；yuanwen 同构；SUMMARY/mu-lu-s 链接改写。"""
     tracked = set(
-        l.strip()
-        for l in subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
-        if l.strip()
+        ln.strip()
+        for ln in subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
+        if ln.strip()
     )
     moved = git_moved = 0
 
@@ -430,15 +430,15 @@ def cmd_toletters():
 
 def tracked_files():
     st = subprocess.run(["git", "ls-files", "en/"], cwd=ROOT, capture_output=True, text=True)
-    return set(l.strip() for l in st.stdout.splitlines() if l.strip())
+    return set(ln.strip() for ln in st.stdout.splitlines() if ln.strip())
 
 
 def cmd_flatten():
     """ADR-0008 一次性迁移：<slug>/index.md → <slug>.md；yuanwen 同构；SUMMARY/mu-lu-s 链接改写。"""
     tracked = set(
-        l.strip()
-        for l in subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
-        if l.strip()
+        ln.strip()
+        for ln in subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
+        if ln.strip()
     )
     moved = git_moved = 0
 
@@ -472,7 +472,6 @@ def cmd_flatten():
         if not os.path.isdir(dd) or d in ("assets",):
             continue
         for fn in sorted(os.listdir(dd)):
-            src = os.path.join(dd, fn)
             stem, ext = os.path.splitext(fn)
             if ext == ".md":
                 rel = d + ".md" if fn == "index.md" else d + "." + stem + ".md"

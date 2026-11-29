@@ -409,9 +409,9 @@ def _collect_external(raw, slug):
             continue
         if href.lower().startswith(("mailto:", "javascript:", "tel:", "data:")):
             continue
-        path, _, _ = _resolve(href, slug)
-        if path and path.startswith("http") and not path.startswith(SITE + "/"):
-            external.append(path)
+        scope, target, _ = _classify(href, slug)
+        if scope == "external" and target and target.startswith("http") and not target.startswith(SITE + "/"):
+            external.append(target)
     return sorted(set(external))
 
 

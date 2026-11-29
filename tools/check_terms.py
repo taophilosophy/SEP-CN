@@ -60,10 +60,9 @@ if ROOT not in sys.path:
 # 解析/折叠原语唯一实现（specs/033）：norm_key 仍是 A 引号折叠键口径
 # （= register_lib.norm_key_quote），比对语义不变；B/C 口径见 register_lib。
 from tools import term_pairing  # noqa: E402  ADR-0088 配对判据共享实现
-from tools.register_lib import (
+from tools.register_lib import (  # noqa: E402
     HEADER_WORDS,  # noqa: F401  对外再导出（term_audit 等消费）
     is_data_row,  # noqa: E402,F401
-    norm_key_quote as norm_key,
     parse_registry,  # noqa: F401  对外再导出（term_audit／tests 消费）
     parse_registry2_full,  # noqa: E401,F401
     parse_registry_full,  # noqa: E401,F401
@@ -71,6 +70,9 @@ from tools.register_lib import (
     split_row,  # noqa: F401  对外再导出
     term_path,
 )  # noqa: E401,F401
+from tools.register_lib import (  # noqa: E402
+    norm_key_quote as norm_key,
+)
 
 REGISTRY = term_path()
 REGISTRY2 = person_path()

@@ -644,7 +644,7 @@ def extract_slug(path):
         r"Other Internet Resources|Related Entries)[^\n]*\n",
         text,
     )[0]
-    body = "\n".join(l for l in text.split("\n") if not l.startswith(("#", ">", "|", "!")))
+    body = "\n".join(ln for ln in text.split("\n") if not ln.startswith(("#", ">", "|", "!")))
     counter = Counter()
     forms, types = {}, {}
 
@@ -884,7 +884,7 @@ def main(argv=None):
         "按型阈值 phrase=%d ism/italic/foreign/arabic=%d quoted=3 "
         "person=5 topic/greek/hebrew/cyrillic/devanagari/cjk=1；"
         "低频尾部留存单篇缓存（results/harvest-cache/，本地）；" % (PHRASE_MIN_FREQ, OTHER_MIN_FREQ),
-        "usage": "status 状态机（沿袭原 term-candidates.json 先例，已并入本池）：new→published@日期|held:理由|rejected:理由",
+        "usage": "status 状态机（沿袭原 term-candidates.json 先例，已并入本池）：new→published@日期|held:理由|rejected:理由",  # noqa: E501
     }
     tmp = pool_path + ".tmp"
     with open(tmp, "w", encoding="utf-8", newline="\n") as f:

@@ -16,7 +16,7 @@ import sys
 sys.path.insert(0, ".")
 sys.stdout.reconfigure(encoding="utf-8")
 
-from tools import term_pairing as tp
+from tools import term_pairing as tp  # noqa: E402
 
 
 def main():

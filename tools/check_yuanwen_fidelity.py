@@ -376,9 +376,11 @@ def multiset_diff(a, b):
     miss, extra = ca - cb, cb - ca
     if not miss and not extra:
         return None
-    render = lambda c: "".join(
-        "%s×%d" % (k, v) if v > 1 else k for k, v in sorted(c.items(), key=lambda kv: -kv[1])[:12]
-    )
+    def render(c):
+        return "".join(
+            "%s×%d" % (k, v) if v > 1 else k
+            for k, v in sorted(c.items(), key=lambda kv: -kv[1])[:12]
+        )
     return {
         "n_missing": sum(miss.values()),
         "n_extra": sum(extra.values()),
@@ -394,7 +396,8 @@ def word_diff(a, b):
     miss, extra = (ca - cb), (cb - ca)
     if not miss and not extra:
         return ""
-    fmt = lambda c: "、".join("%s×%d" % (w, n) if n > 1 else w for w, n in c.most_common(5))
+    def fmt(c):
+        return "、".join("%s×%d" % (w, n) if n > 1 else w for w, n in c.most_common(5))
     return "词元 缺[%s] 多[%s]" % (fmt(miss), fmt(extra))
 
 

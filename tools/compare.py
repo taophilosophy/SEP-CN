@@ -134,7 +134,7 @@ def map_zh(changes, zh_doc):
     stub = True
     if os.path.isfile(zh_path):
         lines = open(zh_path, encoding="utf-8").read().splitlines()
-        stub = len([l for l in lines if l.strip()]) <= 10  # 存根：仅 H1（specs/003 存根阈值）
+        stub = len([ln for ln in lines if ln.strip()]) <= 10  # 存根：仅 H1（specs/003 存根阈值）
         for i, line in enumerate(lines, 1):
             hm = re.match(r"^##\s+(.*)$", line)
             if hm:

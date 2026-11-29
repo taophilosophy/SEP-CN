@@ -172,7 +172,7 @@ def ingest(in_path, map_path=None):
     if not isinstance(results, list):
         print("输入须为 {results:[...]} 或 [...]（浏览器批次结果）")
         return 2
-    vmap = load_variant_map(map_path)
+    _ = load_variant_map(map_path)
     groups = {}
     order = []
     for r in results:

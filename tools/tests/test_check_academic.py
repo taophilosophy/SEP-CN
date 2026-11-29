@@ -65,7 +65,7 @@ class CheckAcademicTests(unittest.TestCase):
         self.assertIn("[baseline-lookup-miss] argument/gamma-doc.md", self.out)
 
     def test_alpha_clean(self):
-        self.assertNotIn("alpha-zhang-san.md", [l for l in self.out.splitlines() if l.strip().startswith("[")])
+        self.assertNotIn("alpha-zhang-san.md", [ln for ln in self.out.splitlines() if ln.strip().startswith("[")])
 
     def test_stub_skipped(self):
         self.assertIn("存根跳过 1", self.out)
@@ -118,7 +118,7 @@ class CheckAcademicTests(unittest.TestCase):
     def test_style_attest_step_cutoff(self):
         # attest-cutoff：done_at 生效后；生效前 s2/r1 旧步缺留痕豁免，
         # 生效后回炉重走的 r1 缺留痕仍实拦（恰好 1 处）
-        lines = [l for l in self.out.splitlines() if "task-style-attest" in l and "attest-cutoff" in l]
+        lines = [ln for ln in self.out.splitlines() if "task-style-attest" in ln and "attest-cutoff" in ln]
         self.assertEqual(len(lines), 1, lines)
         self.assertIn("步骤 r1", lines[0])
         self.assertNotIn("attest-cutoff.json 步骤 s2", self.out)

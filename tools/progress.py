@@ -304,15 +304,14 @@ def main():
         from tools.check_taskfile_invariant import check as _chk_invariant
 
         inv = _chk_invariant(ROOT)
-        inv_by = Counter(x["rule"] for x in inv)
     except Exception:  # noqa: BLE001 —— 视图层不承担判据失败
-        inv, inv_by = None, None
+        inv = None
     untracked = total_formal - len(passed)  # 全库正式词条中无 journal 记录者
 
     lines = [
         "# 项目进度",
         "",
-        "<!-- 本文件由 `python tools/progress.py` 自动生成，不手改。数据源：SUMMARY.md（结构）、baseline/entries.json（基线）、journal/（进度事实）、tasks/（仅调度侧阻塞）。 -->",
+        "<!-- 本文件由 `python tools/progress.py` 自动生成，不手改。数据源：SUMMARY.md（结构）、baseline/entries.json（基线）、journal/（进度事实）、tasks/（仅调度侧阻塞）。 -->",  # noqa: E501
         "",
         "生成时间：%s（UTC）" % datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"),
         "",

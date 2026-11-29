@@ -119,7 +119,7 @@ with open(os.path.join(root, "zh", "mu-lu-s.md"), encoding="utf-8") as f:
             heads.append((len(m.group(1)), unescape(m.group(2)), i))
         if E_RE.match(line):
             entry_linenos.append(i)
-import bisect
+import bisect  # noqa: E402
 
 empty_secs = []
 for idx, (lv, t, ln) in enumerate(heads):

@@ -232,7 +232,7 @@ def render(items):
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<tbx xmlns="%s" style="dct" type="TBX-Core" xml:lang="en">' % NS,
            "  <tbxHeader>",
-           "    <fileDesc><sourceDesc><p>SEP-CN 术语表（shu-yu-biao.md＋ren-ming-biao.md＋term-concepts.md）</p></sourceDesc></fileDesc>",
+           "    <fileDesc><sourceDesc><p>SEP-CN 术语表（shu-yu-biao.md＋ren-ming-biao.md＋term-concepts.md）</p></sourceDesc></fileDesc>",  # noqa: E501
            "  </tbxHeader>",
            "  <text>",
            "    <body>"]
@@ -340,7 +340,7 @@ def write_sample(out_tbx, views_dir, n=5, reg=REG, con=CON, name=NAME):
     os.makedirs(views_dir, exist_ok=True)
     for view, fn in (("shu-yu", "shu-yu-sample.md"), ("ren-ming", "ren-ming-sample.md")):
         body = render_view(items, view)
-        title = "# TBX 迁移样本视图：%s\n\n> 由 `baseline/termbase-sample.tbx` 生成，仅供往返验收；不替代正式两表。\n\n" % view
+        title = "# TBX 迁移样本视图：%s\n\n> 由 `baseline/termbase-sample.tbx` 生成，仅供往返验收；不替代正式两表。\n\n" % view  # noqa: E501
         with open(os.path.join(views_dir, fn), "w", encoding="utf-8", newline="\n") as f:
             f.write(title + body)
     return items

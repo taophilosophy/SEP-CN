@@ -53,8 +53,8 @@ class GroupRowTest(unittest.TestCase):
     """占位母行两形态必须产出同一无链接分组行。"""
 
     SOURCES = {
-        "linked": "* [\\*美学 aesthetics](README.md)\n  * [审美体验 Aesthetic Experience (Antonia Peacocke)](a/aesthetic-experience.md)\n",
-        "bare": "* \\*美学 aesthetics\n  * [审美体验 Aesthetic Experience (Antonia Peacocke)](a/aesthetic-experience.md)\n",
+        "linked": "* [\\*美学 aesthetics](README.md)\n  * [审美体验 Aesthetic Experience (Antonia Peacocke)](a/aesthetic-experience.md)\n",  # noqa: E501
+        "bare": "* \\*美学 aesthetics\n  * [审美体验 Aesthetic Experience (Antonia Peacocke)](a/aesthetic-experience.md)\n",  # noqa: E501
     }
 
     def setUp(self):

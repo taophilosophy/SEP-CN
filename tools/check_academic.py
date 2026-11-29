@@ -314,7 +314,7 @@ def check_doc(rel, ne, warns, is_supp=False, defer_tail=False):
     if not has_scholar and not is_supp and not defer_tail:
         warns.append("[scholar-tools-missing] %s 非存根词条无“学术工具/如何引用本词条”" % rel)
 
-    pubinfo = next(((ln, l) for ln, l in ne[:PUBINFO_WINDOW] if RE_PUBINFO.search(l)), None)
+    pubinfo = next(((ln, t) for ln, t in ne[:PUBINFO_WINDOW] if RE_PUBINFO.search(t)), None)
     return pubinfo or (None, None)
 
 
@@ -520,7 +520,7 @@ def check_one_doc(fp, root, by_zh_doc, records, hard, warns, stats, task_states=
     except OSError as exc:
         warns.append("[read-failed] %s（%s）" % (rel, exc))
         return
-    ne = [(i, l) for i, l in enumerate(lines, 1) if l.strip()]
+    ne = [(i, t) for i, t in enumerate(lines, 1) if t.strip()]
     if not ne or not ne[0][1].startswith("# "):
         stats["nonentry"] += 1
         return

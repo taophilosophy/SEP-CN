@@ -116,7 +116,7 @@ def _repo_wide_hits(zh, node):
 
 def eval_node(slug, zh, node):
     """跑一个节点的现行判据。返回 (ok, gate_list, detail)。"""
-    gate, detail = list(GATE_NAMES[node]), ""
+    gate = list(GATE_NAMES[node])
     for script, tpl in NODE_COMMANDS[node]:
         args = [a.format(slug=slug, zh=zh) for a in tpl.split()] if tpl else []
         rc, out = _run(script, args)

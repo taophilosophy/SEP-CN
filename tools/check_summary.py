@@ -249,7 +249,7 @@ for b in bad[:20]:
     print("  BADNAME: %s" % b)
 
 # duplicate paths（ADR-0007：别名行链目标词条路径、导航节点链 README 属预期共享，不计入硬错误）
-from collections import Counter
+from collections import Counter  # noqa: E402
 
 c = Counter(p for t, p, _ in entries if "— see" not in t and "——见" not in t and p != "../README.md")
 dups = [(p, n) for p, n in c.items() if n > 1]
@@ -268,7 +268,7 @@ for t, p, _ in entries:
         lines = f.read().split("\n")
     if lines and lines[0].strip() == "---":
         fm.append(p)
-    if len([l for l in lines if l.strip()]) <= 1:
+    if len([ln for ln in lines if ln.strip()]) <= 1:
         near_empty += 1
 print("files with frontmatter: %d" % len(fm))
 for p in fm[:10]:

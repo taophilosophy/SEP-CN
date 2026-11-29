@@ -171,11 +171,11 @@
 
 ## 阶段 S3 Python 现代化（受控变更，非零风险）
 
-- [ ] T030 [P] [S3] 建 `pyproject.toml` 草案（requires-python `>=3.15`；区分 runtime／dev／optional；`cryptography`、`playwright` 列为可选）——验收：`uv sync` 在临时环境成功，且不改运行时行为。
-- [ ] T031 [P] [S3] `ruff format` 按目录分批（先 lib 层），每批单独提交——验收：该目录 diff 仅格式；`check_all` 全绿；禁止全库一次格式化。
-- [ ] T032 [S3] `ruff check --select E,F,W,I` 先出基线清单，再逐目录清零或逐条豁免——验收：每次收窄均有记录，不以总豁免刷绿。
-- [ ] T033 [S3] `mypy` 从 `tools/{common,naming_lib,register_lib,axis_lib}.py` 起步，先宽松后 strict——验收：四模块零错误且无未说明 `type: ignore`；其余列逐步清单。
-- [ ] T034 [P] [S3] `uv.lock` 影子 CI 验证后再切换；保留 `python` 直跑回退——验收：本地与 CI 解释器版本一致，失败可一键切回。
+- [x] T030 [P] [S3] 建 `pyproject.toml` 草案（requires-python `>=3.15`；区分 runtime／dev／optional；`cryptography`、`playwright` 列为可选）——**已完成**（2026-11-29：runtime 零依赖；optional crawl／pdf／xml；dev ruff／mypy；`UV_PROJECT_ENVIRONMENT=state/.venv-uvtest uv sync` 成功；ADR-0098；证据 `results/t032-t033-report.md`）——验收：`uv sync` 在临时环境成功，且不改运行时行为。
+- [x] T031 [P] [S3] `ruff format` 按目录分批（先 lib 层），每批单独提交——**已完成**（2026-11-29：三批 lib 4／tests 76／tools 100，各自提交 4b436120f／9218a8093／c20f9aaf6；每批 `check_all` 24/24；未全库一次格式化）——验收：该目录 diff 仅格式；`check_all` 全绿；禁止全库一次格式化。
+- [x] T032 [S3] `ruff check --select E,F,W,I` 先出基线清单，再逐目录清零或逐条豁免——**已完成**（2026-11-29：基线 203 项 `results/t032-ruff-baseline.txt`；自动修复 129＋手工修复＋23 条行级 E402／E501 豁免；最终 All checks passed；记录 `results/t032-t033-report.md`）——验收：每次收窄均有记录，不以总豁免刷绿。
+- [x] T033 [S3] `mypy` 从 `tools/{common,naming_lib,register_lib,axis_lib}.py` 起步，先宽松后 strict——**已完成（宽松档）**（2026-11-29：四模块 Success，无未说明 `type: ignore`；`--strict` 基线 37 项已登记为逐步收紧清单；记录同上）——验收：四模块零错误且无未说明 `type: ignore`；其余列逐步清单。
+- [ ] T034 [P] [S3] `uv.lock` 影子 CI 验证后再切换；保留 `python` 直跑回退——**进行中**（2026-11-29：`uv.lock` 入库；`.github/workflows/uv-shadow.yml` 以 `uv sync --frozen`＋`uv run python tools/check_all.py` 影子验证；主矩阵仍 python 直跑；待首跑 CI 绿后勾选）——验收：本地与 CI 解释器版本一致，失败可一键切回。
 
 ## 阶段 S4 Rust 骨架
 

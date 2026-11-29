@@ -395,7 +395,8 @@ def cmd_carry(args):
         open(cf, "wb").write(merged)
         open(os.path.join(out, stem + "-ours.html"), "wb").write(ours)
         open(os.path.join(out, stem + "-theirs.html"), "wb").write(theirs)
-        rel = lambda x: os.path.relpath(x, repo_path(".")).replace(os.sep, "/")
+        def rel(x):
+            return os.path.relpath(x, repo_path(".")).replace(os.sep, "/")
         print(
             json.dumps(
                 {
@@ -540,8 +541,8 @@ def main(argv=None):
     u.add_argument("path")
     u.add_argument("--reason", help="注销原因")
     u.set_defaults(fn=cmd_unregister)
-    l = sub.add_parser("list", help="概览")
-    l.set_defaults(fn=cmd_list)
+    lp = sub.add_parser("list", help="概览")
+    lp.set_defaults(fn=cmd_list)
     args = ap.parse_args(argv)
     return args.fn(args)
 

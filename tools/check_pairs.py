@@ -381,7 +381,7 @@ def check_h1_form(path, text, issues, yw_text=None):
             }
         )
     if yw_text:
-        yw_h1 = next((l[2:].strip() for l in yw_text.splitlines() if l.startswith("# ")), "")
+        yw_h1 = next((ln[2:].strip() for ln in yw_text.splitlines() if ln.startswith("# ")), "")
         if yw_h1 and norm_title(yw_h1) not in norm_title(h1):
             issues.append({"path": path, "line": 1, "rule": "h1-form", "detail": "H1 缺原文英文题 `%s`" % yw_h1[:40]})
 
@@ -599,8 +599,12 @@ def check_counts(path, slug, zh_text, issues, tol_head=2, tol_bib=2):
                     }
                 )
     if yw:
-        clean = lambda s: re.sub(r"```[\s\S]*?```|`[^`]*`", "", s)
-        strip = lambda s: len(re.findall(r"\$\$[^$]+\$\$|\$[^$\n]+\$", s)) - len(GREEK_LONE_RE.findall(s))
+        def clean(s):
+            return re.sub(r"```[\s\S]*?```|`[^`]*`", "", s)
+
+        def strip(s):
+            return len(re.findall(r"\$\$[^$]+\$\$|\$[^$\n]+\$", s)) - len(GREEK_LONE_RE.findall(s))
+
         a, b = strip(clean(zh_text)), strip(clean(yw))
         if max(a, b) > 20 and abs(a - b) > max(3, int(0.1 * max(a, b))):
             issues.append(

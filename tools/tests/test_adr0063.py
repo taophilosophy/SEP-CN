@@ -15,7 +15,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from check_en_patches import admission  # noqa: E402
-from check_pairs import (
+from check_pairs import (  # noqa: E402
     HARD_RULES,
     check_h1_form,  # noqa: E402
     check_heading_number,

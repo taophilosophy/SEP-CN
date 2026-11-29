@@ -62,11 +62,11 @@ def dedent_block(txt):
     """Strip the common leading whitespace from a YAML block-scalar content."""
     lines = txt.split("\n")
     # find min indent of non-empty lines
-    inds = [len(l) - len(l.lstrip(" ")) for l in lines if l.strip()]
+    inds = [len(ln) - len(ln.lstrip(" ")) for ln in lines if ln.strip()]
     if not inds:
         return txt
     mi = min(inds)
-    return "\n".join(l[mi:] if len(l) >= mi else l for l in lines)
+    return "\n".join(ln[mi:] if len(ln) >= mi else ln for ln in lines)
 
 
 def h1_from_summary(slug):

@@ -126,7 +126,6 @@ def show_node(reg, node_id):
     if st.get("status") == "reserved":
         print("节点 %s 未分配（预留）" % node_id)
         return 0
-    node = next((n for n in pipe.get("nodes", []) if n["id"] == node_id), {})
     nreg = {n["identifier"]: n for n in reg.get("nodes", [])}
     print("node: %s" % node_id)
     print("stage: %s" % st.get("id"))

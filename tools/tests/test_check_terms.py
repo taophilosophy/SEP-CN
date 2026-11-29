@@ -437,8 +437,8 @@ class StdPairingGateTests(unittest.TestCase):
         "# 测试登记册\n\n"
         "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n"
         "| --- | --- | --- | --- | --- | --- |\n"
-        "| scada system | — | 数据采集系统 | test | 知网系查证在案（termonline-standard GB 标准库凭证 2026-10-28） | 2026-10-28 |\n"
-        "| noise term | — | 噪声项 | test | 知网系查证在案（termonline-standard GB 标准库凭证 2026-10-28） | 2026-10-28 |\n"
+        "| scada system | — | 数据采集系统 | test | 知网系查证在案（termonline-standard GB 标准库凭证 2026-10-28） | 2026-10-28 |\n"  # noqa: E501
+        "| noise term | — | 噪声项 | test | 知网系查证在案（termonline-standard GB 标准库凭证 2026-10-28） | 2026-10-28 |\n"  # noqa: E501
         "| negative std | — | 反证标 | test | 知网系查证无收录（GB 标准库凭证在案 2026-10-28） | 2026-10-28 |\n"
     )
 

@@ -66,8 +66,8 @@ def _upstream_doc_order():
 def _summary_slug_lines(lines):
     """SUMMARY 中各 slug 最后一条正式行 → {slug: (行号, 行)}。"""
     out = {}
-    for i, l in enumerate(lines):
-        m = re.match(r"^(\s*)\* \[(.*)\]\(([^)]*)\)\s*$", l)
+    for i, ln in enumerate(lines):
+        m = re.match(r"^(\s*)\* \[(.*)\]\(([^)]*)\)\s*$", ln)
         if not m:
             continue
         path = m.group(3)
@@ -76,7 +76,7 @@ def _summary_slug_lines(lines):
         title = m.group(2)
         if "— see" in title or title.lstrip().startswith("*"):
             continue
-        out[path.rsplit("/", 1)[-1][:-3]] = (i, l)
+        out[path.rsplit("/", 1)[-1][:-3]] = (i, ln)
     return out
 
 
@@ -238,14 +238,14 @@ def apply_add(slug, title_zh, file_name=None):
         prevs = [s for s in order[:idx][::-1] if s in _summary_slug_lines(lines)]
         nexts = [s for s in order[idx + 1 :] if s in _summary_slug_lines(lines)]
         if prevs:
-            i, l = _summary_slug_lines(lines)[prevs[0]]
+            i, ln = _summary_slug_lines(lines)[prevs[0]]
             ins = i + 1
             where = "after %s" % prevs[0]
         elif nexts:
-            i, l = _summary_slug_lines(lines)[nexts[0]]
+            i, ln = _summary_slug_lines(lines)[nexts[0]]
             ins = i
             where = "before %s" % nexts[0]
-        pr = re.match(r"^(\s*)\* \[", l) if (prevs or nexts) and l else None
+        pr = re.match(r"^(\s*)\* \[", ln) if (prevs or nexts) and ln else None
         ind = len(pr.group(1)) if pr else 0
         new_line = " " * ind + new_line
     if ins is None:
@@ -308,7 +308,7 @@ def apply_remove(slug, yes=False):
         print(json.dumps(plan, ensure_ascii=False, indent=2))
         return 0
     lines = summary_lines()
-    lines = [l for l in lines if not (zh in l and "](%s)" % zh in l)]
+    lines = [ln for ln in lines if not (zh in ln and "](%s)" % zh in ln)]
     write_summary_lines(lines)
     full = repo_path("zh", zh)
     if os.path.exists(full):
@@ -330,7 +330,6 @@ def apply_rename(slug, new_slug, yes=False):
     if not old_zh:
         raise Precondition("SUMMARY 中找不到 %s" % slug)
     new_zh = "%s/%s.md" % (new_slug[0], slug_file(new_slug))
-    old_full, new_full = repo_path("zh", old_zh), repo_path("zh", new_zh)
     plan = {"slug": slug, "new_slug": new_slug, "old": old_zh, "new": new_zh, "policy": "FR-022 文件名同步改"}
     refs = []
     for root, dirs, files in os.walk(repo_path(".")):
@@ -376,14 +375,14 @@ def mu_lu_s_dedupe():
     path = repo_path("zh", "mu-lu-s.md")
     lines = read_text(path).split("\n")
     seen, out, removed = set(), [], []
-    for l in lines:
-        pm = re.search(r"\]\(([^)]+)\)", l)
-        if pm and pm.group(1) in seen and l.lstrip().startswith("*"):
-            removed.append(l.strip()[:80])
+    for ln in lines:
+        pm = re.search(r"\]\(([^)]+)\)", ln)
+        if pm and pm.group(1) in seen and ln.lstrip().startswith("*"):
+            removed.append(ln.strip()[:80])
             continue
         if pm:
             seen.add(pm.group(1))
-        out.append(l)
+        out.append(ln)
     if removed:
         write_text_verified(path, "\n".join(out))
     print(json.dumps({"duplicates_removed": len(removed), "lines": removed}, ensure_ascii=False, indent=2))

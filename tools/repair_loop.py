@@ -18,7 +18,13 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from tools.common import read_text, repo_path, write_json_verified, write_text_verified  # noqa: E402
+from tools.common import (  # noqa: E402
+    load_json,
+    read_text,
+    repo_path,
+    write_json_verified,
+    write_text_verified,
+)
 
 SKIP_DIRS = {'.git', '.gitbook', '.github', '.vitepress', 'node_modules', 'baseline',
              'en', 'specs', 'tasks', 'html', 'script', '__pycache__', 'public',
@@ -209,7 +215,7 @@ def repair_once(pending_used):
         if p in refs or p.startswith('pending/'):
             continue
         body = read_text(repo_path(p))
-        lines_nz = [l for l in body.split('\n') if l.strip()]
+        lines_nz = [ln for ln in body.split('\n') if ln.strip()]
         if len(lines_nz) <= 1:
             stats['orphans'] += 1
             continue  # H1 桩：已在裁决表排队，不自动收编
@@ -218,7 +224,7 @@ def repair_once(pending_used):
     if tail:
         add = '\n'.join('* [%s](%s)' % (os.path.basename(p)[:-3], p) for p in tail)
         write_text_verified(repo_path('SUMMARY.md'),
-                            read_text(repo_path('SUMMARY.md')).rstrip('\n') + '\n\n# 待归类（自动收编）\n\n' + add + '\n')
+                            read_text(repo_path('SUMMARY.md')).rstrip('\n') + '\n\n# 待归类（自动收编）\n\n' + add + '\n')  # noqa: E501
 
     # 4. baseline.zh_doc 重同步
     base_data = load_json_safe()
@@ -238,8 +244,8 @@ def repair_once(pending_used):
     # 5. 验证
     summary = read_text(repo_path('SUMMARY.md'))
     refs = set(LINK_RE.findall(summary)) | set(LINK_RE.findall(read_text(repo_path('mu-lu-s.md'))))
-    broken = [l for l in refs
-              if not l.startswith(('http', 'mu-lu-s', 'README')) and not os.path.exists(repo_path(l))]
+    broken = [ln for ln in refs
+              if not ln.startswith(('http', 'mu-lu-s', 'README')) and not os.path.exists(repo_path(ln))]
     stats['broken_after'] = len(broken)
     return stats, broken[:10]
 
@@ -247,7 +253,7 @@ def repair_once(pending_used):
 def load_json_safe():
     p = repo_path('baseline', 'entries.json')
     if os.path.exists(p):
-        return read_text and __import__('tools.common', fromlist=['load_json']).load_json(p)
+        return load_json(p)
     return {'entries': []}
 
 

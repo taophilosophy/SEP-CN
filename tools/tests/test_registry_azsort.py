@@ -49,9 +49,9 @@ class TestLetterHeader(unittest.TestCase):
         for row in ROWS_A + ROWS_B:
             self.assertIn(row, out)
         data = [
-            l
-            for l in out.splitlines()
-            if l.startswith("|") and l.strip() not in az.TERM_HEADER and l.strip() not in az.PERSON_HEADER
+            ln
+            for ln in out.splitlines()
+            if ln.startswith("|") and ln.strip() not in az.TERM_HEADER and ln.strip() not in az.PERSON_HEADER
         ]
         self.assertEqual(len(data), 3)
         # 每节必带表头与分隔行（020：登记册原为裸管道网格，站点渲染成文字墙）

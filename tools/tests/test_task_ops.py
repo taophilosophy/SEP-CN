@@ -9,7 +9,7 @@ import unittest
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
 
-from tools import (
+from tools import (  # noqa: E402
     journal_lib,  # noqa: E402
     task_ops,  # noqa: E402
 )

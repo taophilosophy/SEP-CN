@@ -98,7 +98,7 @@ def audit(slug, since="", marker=""):
     if since:
         log_args.append(f"--since={since}")
     log = git(*log_args, "--", path)
-    for logln in [l for l in log.strip().splitlines() if l]:
+    for logln in [ln for ln in log.strip().splitlines() if ln]:
         sha, date, _subj = logln.split("|", 2)
         diff = git("show", "-U0", sha, "--", path)
         for old, new in pairs_from_diff(diff):

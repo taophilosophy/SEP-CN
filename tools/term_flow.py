@@ -99,15 +99,15 @@ def build_row(spec, date):
 
 def bisect_insert(lines, row):
     k = key_of(row)
-    for i, l in enumerate(lines):
-        if l.startswith("|") and key_of(l) > k and "----" not in l:
+    for i, ln in enumerate(lines):
+        if ln.startswith("|") and key_of(ln) > k and "----" not in ln:
             lines.insert(i, row)
             return i
     return None
 
 
 def anchor_insert(lines, anchor, row):
-    hit = next((i for i, l in enumerate(lines) if l.startswith(anchor)), None)
+    hit = next((i for i, ln in enumerate(lines) if ln.startswith(anchor)), None)
     if hit is None:
         return None
     lines.insert(hit + 1, row)
@@ -121,17 +121,17 @@ def apply(spec_path, dry):
     reg = io.open(REG, encoding="utf-8", newline="").read().split("\n")
     ren = io.open(REN, encoding="utf-8", newline="").read().split("\n")
 
-    reg_keys = {key_of(l) for l in reg if l.startswith("| ")}
-    ren_keys = {key_of(l) for l in ren if l.startswith("| ")}
+    reg_keys = {key_of(ln) for ln in reg if ln.startswith("| ")}
+    ren_keys = {key_of(ln) for ln in ren if ln.startswith("| ")}
     # 中文主形查重（2026-11-23 加）：同主形不同英文＝疑似同概念异拼写重复登记，
     # 只告警不拦截（同形不同义按 rules/03 分行时需人工判定）。
     # 2026-11-25：告警带出既有行键与译法，并给处置提示——只报“已有”时告警曾被忽略，
     # 同概念二次登记因此造出 air pump（抽气机／空气泵）、《谈谈方法》／《方法谈》等分裂。
     zh_main = {}
-    for l in reg:
-        if not l.startswith("| "):
+    for ln in reg:
+        if not ln.startswith("| "):
             continue
-        cells = [c.strip() for c in l.strip().strip("|").split("|")]
+        cells = [c.strip() for c in ln.strip().strip("|").split("|")]
         if len(cells) != 6 or cells[2] in ("—", ""):
             continue
         m = cells[2].split("（")[0].strip("《》")
@@ -165,7 +165,7 @@ def apply(spec_path, dry):
         anchor = sp.get("anchor")
         hit = None
         if table == "term" and anchor:
-            hit = next((i for i, l in enumerate(target) if l.startswith(anchor)), None)
+            hit = next((i for i, ln in enumerate(target) if ln.startswith(anchor)), None)
             if hit is None:
                 miss.append("%s（锚点 %s）" % (sp["en"], anchor))
                 continue

@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import yuanwen  # noqa: E402
 
-from tools import (
+from tools import (  # noqa: E402
     check_en_patches,  # noqa: E402
     en_patch_lib,  # noqa: E402
 )

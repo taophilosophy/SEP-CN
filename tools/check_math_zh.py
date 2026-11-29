@@ -197,7 +197,6 @@ def check_file(path, rel):
 
     # C6/C7/C9 基于正文（数学段之外）
     covered = [(a, b) for a, b, _ in math_spans(text, ranges)]
-    pos = 0
     for i, ch in enumerate(text):
         if ch == "\\":
             # C9 散文 \(（围栏代码内豁免；必须先于 continue 判定）

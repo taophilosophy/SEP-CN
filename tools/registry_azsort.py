@@ -40,7 +40,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
-from tools.register_lib import (
+from tools.register_lib import (  # noqa: E402
     HEADER_WORDS,  # noqa: E402,F401
     PERSON_FILE,
     TERM_FILE,
@@ -48,7 +48,7 @@ from tools.register_lib import (
     is_data_row,
     split_row,
 )
-from tools.register_lib import (
+from tools.register_lib import (  # noqa: E402
     fold_nfd as norm_key,
 )
 
@@ -220,15 +220,15 @@ def process(path, allow_dirty=False, apply=False):
     header, rows, docs = scan(before)
 
     if os.path.basename(path) == PERSON_FILE:
-        if MARKER not in text_before and not any("排序体例" in l for l in header):
+        if MARKER not in text_before and not any("排序体例" in ln for ln in header):
             # 在说明块引结尾后插入排序体例
-            pos = max(i for i, l in enumerate(header) if l.startswith(">")) + 1
+            pos = max(i for i, ln in enumerate(header) if ln.startswith(">")) + 1
             header[pos:pos] = [">", PERSON_ORDER_NOTE + "\n"]
         if MARKER not in "".join(header):
             header.append(MARKER + "\n")
     else:
         if MARKER not in text_before:
-            header = [l + "\n" if not l.endswith("\n") else l for l in TERM_LEGEND]
+            header = [ln + "\n" if not ln.endswith("\n") else ln for ln in TERM_LEGEND]
 
     content, buckets = render(header, rows, docs, person=os.path.basename(path) == PERSON_FILE)
 

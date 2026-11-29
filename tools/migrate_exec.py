@@ -163,7 +163,7 @@ def apply_renames(file_map, dir_map):
     misses = []
     for old, new in sorted(file_map.items(), key=lambda x: -len(x[0])):
         # 可续跑：文件可能已在旧位、新位，或上次中断时的字母/slug 位置
-        of = nf = None
+        of = None
         for cand in (old, new, "%s/%s.md" % (new.split("/")[0], new.split("/")[1])):
             if os.path.exists(repo_path(cand)):
                 of = cand

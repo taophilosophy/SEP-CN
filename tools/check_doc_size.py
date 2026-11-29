@@ -135,7 +135,7 @@ def main(argv=None) -> int:
                 why.append(f"{size} 字节 > {lb}")
             if (ll, lb) == (RULE_LIMIT_LINES, RULE_LIMIT_BYTES):
                 print(
-                    f"  超限：{rel}（{'、'.join(why)}）→ 按主题拆分为目录 rules/{rel.split('/')[1].split('-')[0]}/，规则地图同步"
+                    f"  超限：{rel}（{'、'.join(why)}）→ 按主题拆分为目录 rules/{rel.split('/')[1].split('-')[0]}/，规则地图同步"  # noqa: E501
                 )
             else:
                 print(f"  超限：{rel}（{'、'.join(why)}）→ 按 ADR-0004 拆分为文件夹")

@@ -27,7 +27,7 @@ if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 from tools import check_terms  # noqa: E402
 from tools.register_lib import norm_key as fold  # noqa: E402
-from tools.register_lib import person_path, term_path
+from tools.register_lib import person_path, term_path  # noqa: E402
 
 
 def en_pattern(en_key):
@@ -39,7 +39,7 @@ def en_pattern(en_key):
 def nonstub_docs():
     docs = []
     for p in sorted(glob.glob(os.path.join(ROOT, "[a-z1]", "*.md"))):
-        body = [l for l in open(p, encoding="utf-8") if l.strip()]
+        body = [ln for ln in open(p, encoding="utf-8") if ln.strip()]
         if len(body) > 10:
             docs.append(os.path.relpath(p, ROOT).replace(os.sep, "/"))
     return docs
@@ -55,7 +55,7 @@ def load_en(doc):
     text = open(en_path, encoding="utf-8", errors="replace").read()
     text = re.sub(r"```.*?```", " ", text, flags=re.S)
     # 补充材料源头行（plato.stanford.edu URL）与站点框架行剔除
-    text = "\n".join(l for l in text.split("\n") if "plato.stanford.edu" not in l)
+    text = "\n".join(ln for ln in text.split("\n") if "plato.stanford.edu" not in ln)
     return re.split(
         r"\n## (?:References|Bibliography|Academic Tools|"
         r"Other Internet Resources|Related Entries)[^\n]*\n",

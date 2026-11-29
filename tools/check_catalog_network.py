@@ -49,9 +49,9 @@ def build_mulu():
     lines = repo_text(MULU).split("\n")
     rows, skeleton = [], []
     order = 0
-    for l in lines:
-        m = LINK_RE.match(l)
-        g = GROUP_RE.match(l)
+    for ln in lines:
+        m = LINK_RE.match(ln)
+        g = GROUP_RE.match(ln)
         if m:
             rows.append(
                 {"kind": "link", "path": m.group(3), "text": m.group(2), "indent": len(m.group(1)), "order": order}
@@ -61,7 +61,7 @@ def build_mulu():
             rows.append({"kind": "group", "text": g.group(2), "indent": len(g.group(1)), "order": order})
             order += 1
         else:
-            skeleton.append([order, l])  # 锚=下一数据行 order；≥order 的属尾段
+            skeleton.append([order, ln])  # 锚=下一数据行 order；≥order 的属尾段
     # 头段=锚 0 的骨架（首数据行前，frontmatter 等）；尾段=锚 ≥ order；其余按锚插入。
     # head 仅作冗余视图，重放只走 fixed_rows（锚 0 的行天然在首数据行前），避免双插。
     fixed, tail = [], []
@@ -98,8 +98,8 @@ def repo_text(rel):
 def summary_path_text():
     """SUMMARY.md → {path: 链接文字}（无链接分组行不收；重复 path 报错语义由调用方处理）。"""
     out = {}
-    for l in repo_text(SUMMARY).split("\n"):
-        m = LINK_RE.match(l)
+    for ln in repo_text(SUMMARY).split("\n"):
+        m = LINK_RE.match(ln)
         if m:
             p = m.group(3)
             # SUMMARY 条目路径相对 zh/；统一归一为仓库根相对（../ 开头为根级页）
@@ -184,8 +184,8 @@ def g4():
     unmapped = [s for s, t in up.items() if not find_zh_doc(s, t)]
     # 反向：SUMMARY slug 行集 − 账 − 别名 stub − 挂起集
     slugs_in_summary = set()
-    for l in repo_text(SUMMARY).split("\n"):
-        m = LINK_RE.match(l)
+    for ln in repo_text(SUMMARY).split("\n"):
+        m = LINK_RE.match(ln)
         if not m:
             continue
         p = m.group(3)

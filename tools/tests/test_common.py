@@ -226,13 +226,13 @@ class TestCatalog(unittest.TestCase):
         full = parser.parse_catalog_full(html)
         page_seq = [
             m.group(1)
-            for l in lines
-            for m in [re.search(r'href="entries/([^"]+)/">', l)]
-            if m and "<strong>" in l and " &mdash; see " not in l
+            for ln in lines
+            for m in [re.search(r'href="entries/([^"]+)/">', ln)]
+            if m and "<strong>" in ln and " &mdash; see " not in ln
         ]
         acc_seq = [i["slug"] for i in sorted(full["items"], key=lambda x: x["doc_order"])]
         self.assertEqual(acc_seq, page_seq)
-        page_alias = sum(1 for l in lines if (" &mdash; see " in l or " &ndash; see " in l) and 'href="entries/' in l)
+        page_alias = sum(1 for ln in lines if (" &mdash; see " in ln or " &ndash; see " in ln) and 'href="entries/' in ln)  # noqa: E501
         self.assertEqual(len(full["alias_rows"]), page_alias)
 
 
