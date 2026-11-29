@@ -21,6 +21,10 @@ def resolve(p):
 ARGS = set(sys.argv[1:])
 HEADERS_ONLY = "--headers" in ARGS
 SYNC = "--sync-headers" in ARGS
+JSON_MODE = "--json" in ARGS
+OUT = sys.stdout
+if JSON_MODE:
+    sys.stdout = sys.stderr  # 人读输出走 stderr，stdout 只留 JSON
 
 entries = []  # (title, path, raw_line)
 navs = []  # (line_no, indent, title)：无链接分组行（集群占位母行，ADR-0057）
@@ -290,5 +294,27 @@ for line_no, title in nav_empty[:30]:
 # 门禁：硬错误非零退出（孤儿文件/近空文件为统计信息，不计入；H1 不一致、别名残缺
 # 为硬错误，ADR-0024；空分组行为硬错误，ADR-0057）
 hard = unparsed + len(missing) + len(bad) + len(dups) + len(mismatch) + len(alias_bad) + len(nav_empty)
+if JSON_MODE:
+    payload = {
+        "entries": len(entries),
+        "nav_groups": len(navs),
+        "paths_by_top_dir": top_dirs,
+        "indent_levels": {str(k): v for k, v in sorted(lv.items())},
+        "missing": [p for _t, p in missing],
+        "orphans": sorted(orphans),
+        "bad_names": bad,
+        "duplicates": [{"path": p, "count": n} for p, n in dups],
+        "frontmatter": fm,
+        "near_empty": near_empty,
+        "h1_mismatch": [{"path": p, "summary": want, "h1": have} for p, want, have in mismatch],
+        "alias_fragments": [{"line": n, "fragment": f} for n, f in alias_bad],
+        "empty_nav_groups": [{"line": n, "title": t} for n, t in nav_empty],
+        "unparsed": unparsed,
+        "hard": hard,
+        "ok": hard == 0,
+    }
+    OUT.write(json.dumps(payload, ensure_ascii=False, sort_keys=True) + "\n")
+    OUT.flush()
+    sys.exit(1 if hard else 0)
 print("HARD ERRORS: %d" % hard)
 sys.exit(1 if hard else 0)

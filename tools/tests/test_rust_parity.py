@@ -61,6 +61,12 @@ class RustParityTest(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertEqual(out["data"], _py_expected("check_taskfile"))
 
+    def test_summary_parity(self):
+        rc, out = _rust(["check", "summary"])
+        self.assertEqual(rc, 0)
+        dyn = ("entries", "nav_groups", "orphans", "frontmatter", "near_empty")
+        self.assertEqual(_drop(out["data"], *dyn), _drop(_py_expected("check_summary"), *dyn))
+
 
 if __name__ == "__main__":
     unittest.main()

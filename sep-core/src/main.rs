@@ -169,7 +169,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             CheckCommand::Stages => unimplemented("check.stages"),
             CheckCommand::Catalog => unimplemented("check.catalog"),
             CheckCommand::Pairs => unimplemented("check.pairs"),
-            CheckCommand::Summary => unimplemented("check.summary"),
+            CheckCommand::Summary => checks::summary::run(root),
             CheckCommand::Taskfile { strict } => checks::taskfile::run(root, strict),
         },
         Command::Fetch { .. } => unimplemented("fetch"),
