@@ -175,7 +175,7 @@
 - [x] T031 [P] [S3] `ruff format` 按目录分批（先 lib 层），每批单独提交——**已完成**（2026-11-29：三批 lib 4／tests 76／tools 100，各自提交；每批 24/24；未全库一次格式化）——验收：该目录 diff 仅格式；`check_all` 全绿；禁止全库一次格式化。
 - [x] T032 [S3] `ruff check --select E,F,W,I` 先出基线清单，再逐目录清零或逐条豁免——**已完成**（2026-11-29：基线 203 项 `results/t032-ruff-baseline.txt`；自动 129＋手工＋23 条行级豁免；最终 All checks passed）——验收：每次收窄均有记录，不以总豁免刷绿。
 - [x] T033 [S3] `mypy` 从 `tools/{common,naming_lib,register_lib,axis_lib}.py` 起步，先宽松后 strict——**已完成（宽松档）**（2026-11-29：四模块 Success；`--strict` 基线 37 项已登记；记录同上）——验收：四模块零错误且无未说明 `type: ignore`；其余列逐步清单。
-- [ ] T034 [P] [S3] `uv.lock` 影子 CI 验证后再切换；保留 `python` 直跑回退——**进行中**（2026-11-29：`uv.lock` 入库；`uv-shadow.yml` 以 `--frozen` 影子验证；主矩阵仍 python；待 CI 绿）——验收：本地与 CI 解释器版本一致，失败可一键切回。
+- [x] T034 [P] [S3] `uv.lock` 影子 CI 验证后再切换；保留 `python` 直跑回退——**已完成**（2026-11-29：`uv.lock`＋`uv-shadow.yml`；CI 46264410898 绿；主矩阵仍 python，`--python-gates` 回退）——验收：本地与 CI 解释器版本一致，失败可一键切回。
 
 ## 阶段 S4 Rust 骨架
 
@@ -183,7 +183,7 @@
 
 - [x] T040 [S4] `sep-core/` Cargo 工程（`rust-toolchain.toml` 钉 1.100、`#![forbid(unsafe_code)]`、clap 子命令骨架、tokio multi-thread＋rayon 线程池骨架）——**已完成**（2026-11-29：`cargo build --release` 出 `sep`；`selftest` 两运行时启动；并发模板见 `sep-core/README.md`；ADR-0099）——验收：`cargo build --release` 出单二进制；两类运行时均可启动；并发设计说明模板入 `sep-core/README.md`（线程模型、并行粒度、上界、背压、失败语义、确定性）。
 - [x] T041 [S4] 统一输出层（`--json` 结构化、0／1／2／3 退出语义、stderr 诊断）——**已完成**（2026-11-29：Envelope 契约＋0／1／2／3 退出码；告警不入失败码；单测 11 全过；映射表见 `sep-core/README.md`）——验收：与 Python 版适配映射表一致（黄金测试可验）；不得把告警并入失败码。
-- [ ] T042 [S4] 在 `.github/workflows/checks.yml` 或经批准的新工作流增 Rust 构建与 `cargo test`；Linux CI、Windows 本地分别验收——**进行中**（2026-11-29：`rust.yml` 两平台矩阵；Windows 本地构建通过；待 CI 绿）——验收：两平台各产 artifact；工作流变更同步 rules/05。
+- [x] T042 [S4] 在 `.github/workflows/checks.yml` 或经批准的新工作流增 Rust 构建与 `cargo test`；Linux CI、Windows 本地分别验收——**已完成**（2026-11-29：`rust.yml` 两平台矩阵；CI 46264410825 绿；artifact 已上传；rules/05 已登记）——验收：两平台各产 artifact；工作流变更同步 rules/05。
 - [x] T043 [P] [S4] `cargo-deny` 配置（许可证白名单、禁 yanked）——**已完成**（2026-11-29：`deny.toml`；`cargo deny check` 四类全 ok）——验收：`cargo deny check` 通过。
 
 ## 阶段 S5 B1 迁移（试金石批）
