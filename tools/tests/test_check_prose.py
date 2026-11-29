@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """check_prose 八则反欧化规则与豁免的正反例。"""
+
 import os
 import sys
 import tempfile
@@ -25,8 +26,7 @@ def rules(issues):
 
 class TestCheckProse(unittest.TestCase):
     def test_clean_chinese(self):
-        self.assertEqual(run(
-            "溯因是扩展的推理，归纳与演绎各有所长，SEP 词条对此有详细讨论。\n"), [])
+        self.assertEqual(run("溯因是扩展的推理，归纳与演绎各有所长，SEP 词条对此有详细讨论。\n"), [])
 
     def test_long_sentence(self):
         s = "在" * 40 + "哲学家们认为这一点至关重要并且值得反复申说" + "在" * 30 + "。"
@@ -64,43 +64,38 @@ class TestCheckProse(unittest.TestCase):
 
     def test_bei_term_not_passive(self):
         # "被动"是术语（主动/被动），不计入被字句（S5 白名单 2026-11-08）
-        self.assertNotIn("passive-bei", rules(run(
-            "主动与被动之间有一个重要区别，木头对火是被动的。\n")))
+        self.assertNotIn("passive-bei", rules(run("主动与被动之间有一个重要区别，木头对火是被动的。\n")))
 
     def test_jinxing_de_not_weak_verb(self):
         # "进行得+补语"是主动词+补语（proceed），非弱动词框架（S5 白名单 2026-11-08）
-        self.assertNotIn("weak-verb", rules(run(
-            "这一联想过程进行得如此迅速，以致我们分不清判断与感觉。\n")))
+        self.assertNotIn("weak-verb", rules(run("这一联想过程进行得如此迅速，以致我们分不清判断与感觉。\n")))
 
     def test_mudi_not_de_chain(self):
         # "目的/目的论"词内的"的"不是结构助词（S5 白名单 2026-11-08）
-        self.assertNotIn("de-chain", rules(run(
-            "这种目的论的进路把目的当作行动的解释项。\n")))
+        self.assertNotIn("de-chain", rules(run("这种目的论的进路把目的当作行动的解释项。\n")))
 
     def test_exempt_refs_and_math(self):
-        md = ("## 参考文献\n\n"
-              "[^a-2001]: Author, A., 2001. *Some Book*, Oxford: Oxford University Press.\n\n"
-              "## 正文\n\n"
-              "给定 $H_{n+1} := \\neg H_1 \\wedge \\cdots \\wedge \\neg H_n$，"
-              "其合取式在逻辑空间中是穷尽的。\n\n"
-              "| 原文 | 译法 |\n| ---- | ---- |\n| abduction | 溯因 |\n")
+        md = (
+            "## 参考文献\n\n"
+            "[^a-2001]: Author, A., 2001. *Some Book*, Oxford: Oxford University Press.\n\n"
+            "## 正文\n\n"
+            "给定 $H_{n+1} := \\neg H_1 \\wedge \\cdots \\wedge \\neg H_n$，"
+            "其合取式在逻辑空间中是穷尽的。\n\n"
+            "| 原文 | 译法 |\n| ---- | ---- |\n| abduction | 溯因 |\n"
+        )
         self.assertEqual(run(md), [])
-
 
     def test_tense_adverb(self):
         # 2026-11-14 扩项（specs/027 FR-002）：曾于/已于+纪年，时态词冗余
-        self.assertIn("tense-adverb", rules(run(
-            "他曾于 1916 年担任校长，并已于 1927 年辞去职务。\n")))
+        self.assertIn("tense-adverb", rules(run("他曾于 1916 年担任校长，并已于 1927 年辞去职务。\n")))
 
     def test_conj_he_verb(self):
         # 2026-11-14 扩项：并列连词“和”连接动词对（余光中判例 8：年老和常病类）
-        self.assertIn("conj-he-verb", rules(run(
-            "委员会讨论和通过了这项提案。\n")))
+        self.assertIn("conj-he-verb", rules(run("委员会讨论和通过了这项提案。\n")))
 
     def test_chenggong_de(self):
         # 2026-11-14 扩项：“成功地”既成即冗余（余光中：凡做到的都要加上成功地岂不累人）
-        self.assertIn("chenggong-de", rules(run(
-            "孙中山成功地推翻了旧制度。\n")))
+        self.assertIn("chenggong-de", rules(run("孙中山成功地推翻了旧制度。\n")))
 
 
 if __name__ == "__main__":

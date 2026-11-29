@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """yuanwen 保真工具单测：strip_math_ex 跨度统计（specs/039 I3 标定，2026-11-17）。"""
+
 import os
 import sys
 import unittest
@@ -12,7 +13,10 @@ import tempfile  # noqa: E402
 
 from tools import check_yuanwen_fidelity as cyf  # noqa: E402
 from tools.check_yuanwen_fidelity import (  # noqa: E402
-    SENTINEL, strip_math, strip_math_ex)
+    SENTINEL,
+    strip_math,
+    strip_math_ex,
+)
 
 
 class TestStripMathEx(unittest.TestCase):
@@ -78,6 +82,7 @@ class TestMdSideSymmetry(unittest.TestCase):
     def _text(self, body):
         import tempfile
         from tools.check_yuanwen_fidelity import md_text
+
         fd, path = tempfile.mkstemp(suffix=".md")
         os.close(fd)
         try:
@@ -167,13 +172,11 @@ class TestIterEntriesDirScope(unittest.TestCase):
         for letter, slug in (("a", "abduction"), ("1", "18thGerman-preKant")):
             d = os.path.join(self._dir, "en", letter)
             os.makedirs(d)
-            with open(os.path.join(d, slug + ".md"), "w",
-                      encoding="utf-8", newline="\n") as fh:
+            with open(os.path.join(d, slug + ".md"), "w", encoding="utf-8", newline="\n") as fh:
                 fh.write("# t\n")
         # 非单字符目录（容器）须跳过；点号命名是补充材料子文档，不入主件面
         os.makedirs(os.path.join(self._dir, "en", "ab"))
-        with open(os.path.join(self._dir, "en", "a", "abduction.notes.md"), "w",
-                  encoding="utf-8", newline="\n") as fh:
+        with open(os.path.join(self._dir, "en", "a", "abduction.notes.md"), "w", encoding="utf-8", newline="\n") as fh:
             fh.write("# s\n")
         self._old = cyf.repo_path
         cyf.repo_path = lambda *parts: os.path.join(self._dir, *parts)

@@ -5,12 +5,12 @@ S 层（结构）是本规则论域：否定与量词相对顺序不一致即出
 T/M/E/F 层是已知盲区，由 check_terms／check_style／审校清单负责，
 此处以负例留档，证明 scope 规则不越界（不设“应检出”断言）。
 """
+
 import os
 import sys
 import unittest
 
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(
-    os.path.abspath(__file__)))))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 
 from tools import logic_audit as la  # noqa: E402
 
@@ -43,8 +43,7 @@ class TestScopePattern(unittest.TestCase):
 
 class TestScopeCandidates(unittest.TestCase):
     def test_order_mismatch_flagged(self):
-        c = la.scope_candidates("## s", "L1", "Not all A are B", "L1",
-                                "所有 A 都不是 B")
+        c = la.scope_candidates("## s", "L1", "Not all A are B", "L1", "所有 A 都不是 B")
         self.assertEqual(len(c), 1)
         self.assertEqual(c[0]["rule"], "L-3/4 scope")
         self.assertEqual(c[0]["signal"], "strong")
@@ -52,23 +51,19 @@ class TestScopeCandidates(unittest.TestCase):
         self.assertEqual(c[0]["zh_pattern"], "quant_first")
 
     def test_order_match_silent(self):
-        c = la.scope_candidates("## s", "L1", "All A are not B", "L1",
-                                "所有 A 都不是 B")
+        c = la.scope_candidates("## s", "L1", "All A are not B", "L1", "所有 A 都不是 B")
         self.assertEqual(c, [])
 
     def test_quantifier_variant_flagged(self):
-        c = la.scope_candidates("## s", "L1", "Not every A is B", "L1",
-                                "每个 A 都不是 B")
+        c = la.scope_candidates("## s", "L1", "Not every A is B", "L1", "每个 A 都不是 B")
         self.assertEqual(len(c), 1)
         self.assertEqual(c[0]["signal"], "strong")
 
     def test_partial_signal(self):
         """两侧模式集合相交但不相等：弱信号，防句对齐噪声。"""
         c = la.scope_candidates(
-            "## s", "L1",
-            "Not all A are B. All C are not D.",
-            "L1",
-            "所有 A 都不是 B。所有 C 都是 D。")
+            "## s", "L1", "Not all A are B. All C are not D.", "L1", "所有 A 都不是 B。所有 C 都是 D。"
+        )
         self.assertEqual(len(c), 1)
         self.assertEqual(c[0]["signal"], "partial")
 
@@ -91,9 +86,7 @@ class TestKnownBlindSpots(unittest.TestCase):
             ("It would seem to follow that P", "由此可以推出 P"),
         ]
         for en, zh in cases:
-            self.assertEqual(
-                la.scope_candidates("## s", "L1", en, "L1", zh), [],
-                (en, zh))
+            self.assertEqual(la.scope_candidates("## s", "L1", en, "L1", zh), [], (en, zh))
 
 
 if __name__ == "__main__":

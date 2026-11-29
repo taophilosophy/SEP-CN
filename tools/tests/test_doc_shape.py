@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """T167：文档形态与规则作用域机检正反例（ADR-0092）。"""
+
 import json
 import os
 import sys
@@ -51,10 +52,8 @@ class SpecShapeTest(unittest.TestCase):
 
 
 class RuleScopeTest(unittest.TestCase):
-    def _root(self, d, hand_scope=False, criteria=("check_a",), owner=None,
-              carrier=None, node_criteria=None):
-        touch(os.path.join(d, "rules", "09-test.md"),
-              "applies_to: x\n" if hand_scope else "# 规则\n")
+    def _root(self, d, hand_scope=False, criteria=("check_a",), owner=None, carrier=None, node_criteria=None):
+        touch(os.path.join(d, "rules", "09-test.md"), "applies_to: x\n" if hand_scope else "# 规则\n")
         touch(os.path.join(d, "tools", "check_a.py"), "# tool\n")
         pipe = {
             "nodes": [{"id": "n1", "criteria": list(node_criteria or criteria)}],
@@ -85,14 +84,12 @@ class RuleScopeTest(unittest.TestCase):
 
     def test_carrier_exception_ok(self):
         with tempfile.TemporaryDirectory() as d:
-            root = self._root(d, criteria=("ext",), owner={"ext": ["n1"]},
-                              carrier={"ext": {"kind": "external"}})
+            root = self._root(d, criteria=("ext",), owner={"ext": ["n1"]}, carrier={"ext": {"kind": "external"}})
             self.assertEqual(cds.check_rule_scope(root), [])
 
     def test_orphan_owner_rejected(self):
         with tempfile.TemporaryDirectory() as d:
-            root = self._root(d, criteria=("check_a",),
-                              owner={"check_a": ["n1"], "check_c": ["n9"]})
+            root = self._root(d, criteria=("check_a",), owner={"check_a": ["n1"], "check_c": ["n9"]})
             self.assertIn("orphan-owner", {i["rule"] for i in cds.check_rule_scope(root)})
 
 

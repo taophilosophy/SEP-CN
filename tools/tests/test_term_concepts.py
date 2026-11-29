@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """术语概念层校验单测（ADR-0084 D5=B）。"""
+
 import os
 import sys
 import tempfile
@@ -51,8 +52,9 @@ class TestTermConcepts(unittest.TestCase):
 | --- | --- | --- | --- | --- | --- |
 | 空定义 |  | 哲学 | — | ADR | 2026-12-03 |
 """
-        self.assertEqual(check(rows(self._write(reg)), rows(self._write(con)), "2026-12-01"),
-                         [("空定义", "2026-12-03")])
+        self.assertEqual(
+            check(rows(self._write(reg)), rows(self._write(con)), "2026-12-01"), [("空定义", "2026-12-03")]
+        )
 
 
 if __name__ == "__main__":

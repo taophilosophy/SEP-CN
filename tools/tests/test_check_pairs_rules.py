@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """T272（G4）：check_pairs 全规则正反例。"""
+
 import os
 import sys
 import tempfile
@@ -19,8 +20,7 @@ def _issues(fn, *args):
 
 class PubinfoFormTest(unittest.TestCase):
     def test_canonical_ok(self):
-        self.assertEqual(_issues(cp.check_pubinfo, "x.md", 3,
-                                 "> *首次发表于 2020 年 1 月 1 日。*"), [])
+        self.assertEqual(_issues(cp.check_pubinfo, "x.md", 3, "> *首次发表于 2020 年 1 月 1 日。*"), [])
 
     def test_plain_text_rejected(self):
         out = _issues(cp.check_pubinfo, "x.md", 3, "首次发表于 2020 年 1 月 1 日。")
@@ -69,7 +69,7 @@ class AuthoryearTest(unittest.TestCase):
 
     def test_miss_rejected(self):
         defs = [("k", "Smith, John, 2000, *Book*.")]
-        en = ("<h2>Bibliography</h2><ul><li>Jones, Ann, 1999, *Book*.</li></ul>")
+        en = "<h2>Bibliography</h2><ul><li>Jones, Ann, 1999, *Book*.</li></ul>"
         out = []
         cp.check_authoryear("x.md", 1, "文本（Jones 1999）。", out, defs, en)
         self.assertTrue(any(i["rule"] == "cite-authoryear" for i in out))
@@ -77,14 +77,12 @@ class AuthoryearTest(unittest.TestCase):
 
 class BibDuplicateTest(unittest.TestCase):
     def test_unique_ok(self):
-        ordered, dups = cp.extract_bib_defs(
-            "[^a]: Smith 2000.\n[^b]: Jones 2001.\n")
+        ordered, dups = cp.extract_bib_defs("[^a]: Smith 2000.\n[^b]: Jones 2001.\n")
         self.assertEqual(len(ordered), 2)
         self.assertEqual(dups, [])
 
     def test_duplicate_detected(self):
-        ordered, dups = cp.extract_bib_defs(
-            "[^a]: Smith 2000.\n[^a]: Smith 2000.\n")
+        ordered, dups = cp.extract_bib_defs("[^a]: Smith 2000.\n[^a]: Smith 2000.\n")
         self.assertEqual(len(ordered), 2)
         self.assertEqual(dups, ["a"])
 

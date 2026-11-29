@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """check_stages 判据登记表核对单测（ADR-0068：pipeline.json 判据唯一事实源）。"""
+
 import copy
 import json
 import os
@@ -12,11 +13,14 @@ sys.path.insert(0, REPO)
 
 from tools import naming_lib  # noqa: E402
 from tools.check_stages import (  # noqa: E402
-    _check_stage_track, _scan_stage_write_ban, check, load_pipeline)
+    _check_stage_track,
+    _scan_stage_write_ban,
+    check,
+    load_pipeline,
+)
 
 
 class CheckStagesTest(unittest.TestCase):
-
     def test_pipeline_valid(self):
         """rules/pipeline.json 应全绿（S1 链闭合／S2 判据唯一／S3 强制集／S4 类型／S5 承载体）。"""
         pipe = load_pipeline()
@@ -69,20 +73,21 @@ class CheckStagesTest(unittest.TestCase):
     def test_negative_warn_carrier_on_hard_gate(self):
         """硬拦位判据若由告警级承载体承担，S5 应失败（声明硬拦、实际不拦）。"""
         pipe = load_pipeline()
-        pipe["criteria_carrier"]["check_style"] = {
-            "kind": "external", "config": ".nonexistent.jsonc", "level": "warn"}
+        pipe["criteria_carrier"]["check_style"] = {"kind": "external", "config": ".nonexistent.jsonc", "level": "warn"}
         hits = check(pipe, stage_track=False)
-        self.assertTrue(any(not h["ok"] and h["name"] == "硬拦判据不由告警级承载"
-                            for h in hits))
+        self.assertTrue(any(not h["ok"] and h["name"] == "硬拦判据不由告警级承载" for h in hits))
 
     def test_negative_axis_rule_missing(self):
         """axis 指向宿主内不存在的规则名，S5 应失败。"""
         pipe = load_pipeline()
         pipe["criteria_carrier"]["errata_check"] = {
-            "kind": "axis", "of": "check_pairs", "rule": "no-such-rule", "level": "hard"}
+            "kind": "axis",
+            "of": "check_pairs",
+            "rule": "no-such-rule",
+            "level": "hard",
+        }
         hits = check(pipe, stage_track=False)
         self.assertTrue(any(not h["ok"] and h["name"] == "判据承载体可解析" for h in hits))
-
 
     def test_object_class_declared_for_multi_criteria(self):
         """S6：多判据节点必须声明 object_class（ADR-0079 补记）。"""

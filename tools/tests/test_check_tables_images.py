@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """T273（G4）：check_tables_images 规则正反例。"""
+
 import os
 import sys
 import tempfile
@@ -61,8 +62,7 @@ class TableStyleTest(unittest.TestCase):
         self.assertNotIn("academic-table", rules(text))
 
     def test_english_cell_candidate(self):
-        text = ("| Term | Definition |\n| --- | --- |\n"
-                "| one two three four | five six seven eight |\n")
+        text = "| Term | Definition |\n| --- | --- |\n| one two three four | five six seven eight |\n"
         self.assertIn("table-en-prose", rules(text))
 
     def test_chinese_cell_ok(self):

@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """check_math 公式内容判定单元测试（CI: unittest discover）。"""
+
 import os
 import sys
 import unittest
@@ -27,8 +28,10 @@ class TestContentPresent(unittest.TestCase):
 
     def test_swallowed_markup_forgiven(self):
         # 贪婪抽取跨块吞入标签：截断到首个 '<' 后仍在产物 → 视为忠实
-        inner = r"\iota x\forall F^n(F^n x \equiv B^n \Rightarrow F^n)." \
-                "</p>  <div id=\"note-33\">  <p>   <a href=\"index.html\">"
+        inner = (
+            r"\iota x\forall F^n(F^n x \equiv B^n \Rightarrow F^n)."
+            '</p>  <div id="note-33">  <p>   <a href="index.html">'
+        )
         self.assertTrue(_content_present(inner, MD))
 
     def test_real_loss_still_flagged(self):
@@ -45,12 +48,10 @@ class TestContentPresent(unittest.TestCase):
 class TestRawFormulas(unittest.TestCase):
     def test_kinds(self):
         got = raw_formulas(r"<p>\(a+b\)</p><p>\[c\]</p><p>$$d$$</p>")
-        self.assertEqual([k for k, _ in got],
-                         ["inline-\\()", "display-\\[]", "display-$$"])
+        self.assertEqual([k for k, _ in got], ["inline-\\()", "display-\\[]", "display-$$"])
 
     def test_comment_stripped(self):
-        self.assertEqual(raw_formulas(r"<!-- \(ghost\) --><p>\(x\)</p>"),
-                         [("inline-\\()", "x")])
+        self.assertEqual(raw_formulas(r"<!-- \(ghost\) --><p>\(x\)</p>"), [("inline-\\()", "x")])
 
 
 class TestClassifyFormula(unittest.TestCase):
@@ -58,8 +59,10 @@ class TestClassifyFormula(unittest.TestCase):
         self.assertEqual(classify_formula(r"\pi r^2", MD), "ok")
 
     def test_ok_when_swallowed_markup_head_present(self):
-        inner = r"\iota x\forall F^n(F^n x \equiv B^n \Rightarrow F^n)." \
-                "</p>  <div id=\"note-33\">"
+        inner = (
+            r"\iota x\forall F^n(F^n x \equiv B^n \Rightarrow F^n)."
+            '</p>  <div id="note-33">'
+        )
         self.assertEqual(classify_formula(inner, MD), "ok")
 
     def test_warning_when_crossblock_and_unverifiable(self):
@@ -69,9 +72,7 @@ class TestClassifyFormula(unittest.TestCase):
 
     def test_missing_on_real_loss(self):
         self.assertEqual(classify_formula(r"E = mc^3", MD), "missing")
-        self.assertEqual(classify_formula(r"a \Rightarrow F^n).</p> <div>",
-                                          r"产物只有 $a \Rightarrow F$。"),
-                         "missing")
+        self.assertEqual(classify_formula(r"a \Rightarrow F^n).</p> <div>", r"产物只有 $a \Rightarrow F$。"), "missing")
 
 
 if __name__ == "__main__":

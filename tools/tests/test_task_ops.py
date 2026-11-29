@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """task_ops 状态机：禁止跳步、update 证据约束、clear gate 拒绝。"""
+
 import os
 import sys
 import tempfile
@@ -26,9 +27,11 @@ class TestTaskOps(unittest.TestCase):
         task_ops.TASKS_DIR = self._dir.name
         journal_lib.JOURNAL_DIR = os.path.join(self._dir.name, "journal")
         # 测试打桩：版本钉与基线 gate 注入，生产 gate 不变
-        task_ops._version_pin = lambda slug: {"pubinfo_date": "Aug 9, 2026",
-                                              "archive_edition": "Fall 2026",
-                                              "sha256": "0" * 64}
+        task_ops._version_pin = lambda slug: {
+            "pubinfo_date": "Aug 9, 2026",
+            "archive_edition": "Fall 2026",
+            "sha256": "0" * 64,
+        }
         task_ops._clear_gate = lambda slug: None
         task_ops._audit_gate = lambda zh_doc: None
         task_ops._term_gate = lambda zh_doc: None
@@ -72,8 +75,7 @@ class TestTaskOps(unittest.TestCase):
         for step in ("s0", "draft", "s1", "s2"):
             task_ops.advance(slug, step, actor=translator, evidence="e")
         task_ops.advance(slug, "s24", actor=translator, evidence="e")
-        task_ops.advance(slug, "audit", actor=translator,
-                         evidence="e；冷置回读＋密度统计")
+        task_ops.advance(slug, "audit", actor=translator, evidence="e；冷置回读＋密度统计")
         self._qchain(slug, actor=translator)
         task_ops.advance(slug, "s3", actor=translator, evidence="e")
 
@@ -107,8 +109,10 @@ class TestTaskOps(unittest.TestCase):
         task_ops.create("test-s0b", "retranslate", zh_doc=self._md("s0b.md"))
         t = task_ops.load_task("test-s0b")
         t["state"] = "rv-02_checked"
-        t["steps"] = [{"step": st, "status": "ok", "actor": "t", "at": "2026-11-01T00:00:00Z",
-                       "evidence": "e"} for st in ("clear", "draft", "s1", "s2", "s24", "s25")]
+        t["steps"] = [
+            {"step": st, "status": "ok", "actor": "t", "at": "2026-11-01T00:00:00Z", "evidence": "e"}
+            for st in ("clear", "draft", "s1", "s2", "s24", "s25")
+        ]
         task_ops.save_task(t)
         with self.assertRaises(task_ops.PreconditionError):
             task_ops.advance("test-s0b", "s3", actor="t", evidence="e")
@@ -151,8 +155,9 @@ class TestTaskOps(unittest.TestCase):
         task_ops.advance("test-r", "audit", actor="t", evidence="e；冷置回读＋密度统计")
         self._qchain("test-r")
         self._review("test-r")
-        task_ops.advance("test-r", "r3", actor="rev3", evidence="冷置重读",
-                         mandate="用户 2026-11-15 指定本会话终审（ADR-0054）")  # 单会话形态留痕
+        task_ops.advance(
+            "test-r", "r3", actor="rev3", evidence="冷置重读", mandate="用户 2026-11-15 指定本会话终审（ADR-0054）"
+        )  # 单会话形态留痕
         task_ops.advance("test-r", "done", actor="t", evidence="e")
         with self.assertRaises(task_ops.UsageError):
             task_ops.reopen("test-r", "", "t")  # 原因必填
@@ -180,10 +185,26 @@ class TestTaskOps(unittest.TestCase):
         self._review("test-jw")
         events = journal_lib.read_events("test-jw")
         pass_nodes = [e["node"] for e in events if e["type"] == "pass"]
-        self.assertEqual(pass_nodes,
-                         ["ex-04", "tr-02", "tr-03", "tr-04", "rv-01", "rv-02",
-                          "rv-03", "rv-04", "rv-05", "rv-06", "rv-07", "rv-08",
-                          "rv-09", "sg-01", "sg-02"])
+        self.assertEqual(
+            pass_nodes,
+            [
+                "ex-04",
+                "tr-02",
+                "tr-03",
+                "tr-04",
+                "rv-01",
+                "rv-02",
+                "rv-03",
+                "rv-04",
+                "rv-05",
+                "rv-06",
+                "rv-07",
+                "rv-08",
+                "rv-09",
+                "sg-01",
+                "sg-02",
+            ],
+        )
         # state 与最后 pass 节点一致（r2 → R2 → r2_reviewed）
         t = task_ops.load_task("test-jw")
         self.assertEqual(t["state"], "sg-02_checked")
@@ -210,8 +231,9 @@ class TestTaskOps(unittest.TestCase):
             task_ops.advance("test-e", "done", actor="t", evidence="跳步收口")
         task_ops.advance("test-e", "r1", actor="rev1", evidence="e")
         task_ops.advance("test-e", "r2", actor="rev2", evidence="e")
-        t = task_ops.advance("test-e", "r3", actor="rev3", evidence="冷置重读",
-                             mandate="用户 2026-11-15 指定本会话终审（ADR-0054）")
+        t = task_ops.advance(
+            "test-e", "r3", actor="rev3", evidence="冷置重读", mandate="用户 2026-11-15 指定本会话终审（ADR-0054）"
+        )
         t = task_ops.advance("test-e", "done", actor="t", evidence="e")
         self.assertEqual(t["state"], "done")
         with self.assertRaises(task_ops.PreconditionError):
@@ -230,11 +252,11 @@ class TestTaskOps(unittest.TestCase):
         with self.assertRaises(task_ops.PreconditionError):
             task_ops.advance("test-m", "r3", actor="rev3", evidence="自作主张终审")
         self.assertEqual(task_ops.load_task("test-m")["state"], "sg-02_checked")
-        t = task_ops.advance("test-m", "r3", actor="rev3", evidence="冷置重读",
-                             mandate="用户 2026-11-15 指定本会话终审（ADR-0054）")
+        t = task_ops.advance(
+            "test-m", "r3", actor="rev3", evidence="冷置重读", mandate="用户 2026-11-15 指定本会话终审（ADR-0054）"
+        )
         self.assertEqual(t["state"], "sg-03_checked")
-        self.assertEqual(t["steps"][-1].get("mandate"),
-                         "用户 2026-11-15 指定本会话终审（ADR-0054）")
+        self.assertEqual(t["steps"][-1].get("mandate"), "用户 2026-11-15 指定本会话终审（ADR-0054）")
 
     def test_r3_independence_same_actor_always_rejected(self):
         # 终审分离硬门（ADR-0084 D1=C）：同一 actor 即使记明冷置也拒绝
@@ -247,10 +269,16 @@ class TestTaskOps(unittest.TestCase):
         self._qchain("test-i1")
         self._review("test-i1")
         with self.assertRaises(task_ops.PreconditionError):
-            task_ops.advance("test-i1", "r3", actor="t", evidence="冷置：先做其他任务后回读",
-                             mandate="用户 2026-11-15 指定本会话终审（ADR-0054）")
-        t = task_ops.advance("test-i1", "r3", actor="rev3", evidence="e",
-                             mandate="用户 2026-11-15 指定本会话终审（ADR-0054）")
+            task_ops.advance(
+                "test-i1",
+                "r3",
+                actor="t",
+                evidence="冷置：先做其他任务后回读",
+                mandate="用户 2026-11-15 指定本会话终审（ADR-0054）",
+            )
+        t = task_ops.advance(
+            "test-i1", "r3", actor="rev3", evidence="e", mandate="用户 2026-11-15 指定本会话终审（ADR-0054）"
+        )
         self.assertEqual(t["state"], "sg-03_checked")
 
     def test_r3_rejects_actor_who_did_first_review(self):
@@ -267,32 +295,44 @@ class TestTaskOps(unittest.TestCase):
         task_ops.advance("test-i3", "r1", actor="rev1", evidence="e")
         task_ops.advance("test-i3", "r2", actor="rev2", evidence="e")
         with self.assertRaises(task_ops.PreconditionError):
-            task_ops.advance("test-i3", "r3", actor="rev1", evidence="e",
-                             mandate="用户 2026-11-15 指定本会话终审（ADR-0054）")
-        t = task_ops.advance("test-i3", "r3", actor="rev3", evidence="e",
-                             mandate="用户 2026-11-15 指定本会话终审（ADR-0054）")
+            task_ops.advance(
+                "test-i3", "r3", actor="rev1", evidence="e", mandate="用户 2026-11-15 指定本会话终审（ADR-0054）"
+            )
+        t = task_ops.advance(
+            "test-i3", "r3", actor="rev3", evidence="e", mandate="用户 2026-11-15 指定本会话终审（ADR-0054）"
+        )
         self.assertEqual(t["state"], "sg-03_checked")
 
     def test_llm_pe_requires_fields_and_evidence(self):
         # 译后编辑定位（ADR-0084 D2=B；ISO 18587／GB/T 40036）
         with self.assertRaises(task_ops.UsageError):
-            task_ops.create("test-pe0", "retranslate", zh_doc=self._md("pe0.md"),
-                            translation_mode="llm-pe")  # 缺 pe_system
-        task_ops.create("test-pe", "retranslate", zh_doc=self._md("pe.md"),
-                        translation_mode="llm-pe", pe_system="test-engine 1.0",
-                        pe_level="full")
+            task_ops.create(
+                "test-pe0", "retranslate", zh_doc=self._md("pe0.md"), translation_mode="llm-pe"
+            )  # 缺 pe_system
+        task_ops.create(
+            "test-pe",
+            "retranslate",
+            zh_doc=self._md("pe.md"),
+            translation_mode="llm-pe",
+            pe_system="test-engine 1.0",
+            pe_level="full",
+        )
         task_ops.clear("test-pe")
         task_ops.advance("test-pe", "s0", actor="t", evidence="e")
         with self.assertRaises(task_ops.PreconditionError):
             task_ops.advance("test-pe", "draft", actor="t", evidence="直接成稿")
-        t = task_ops.advance("test-pe", "draft", actor="t",
-                             evidence="译后编辑：全文 PE 复核；引擎 test-engine 1.0")
+        t = task_ops.advance("test-pe", "draft", actor="t", evidence="译后编辑：全文 PE 复核；引擎 test-engine 1.0")
         self.assertEqual(t["state"], "tr-02_checked")
 
     def test_llm_pe_light_requires_basis(self):
-        task_ops.create("test-pe2", "retranslate", zh_doc=self._md("pe2.md"),
-                        translation_mode="llm-pe", pe_level="light",
-                        pe_system="test-engine 1.0")
+        task_ops.create(
+            "test-pe2",
+            "retranslate",
+            zh_doc=self._md("pe2.md"),
+            translation_mode="llm-pe",
+            pe_level="light",
+            pe_system="test-engine 1.0",
+        )
         task_ops.clear("test-pe2")
         task_ops.advance("test-pe2", "s0", actor="t", evidence="e")
         with self.assertRaises(task_ops.PreconditionError):
@@ -315,24 +355,30 @@ class TestTaskOps(unittest.TestCase):
             task_ops.advance("test-ps2", "draft", actor="t", evidence="e")
 
     def test_project_spec_cli_passthrough(self):
-        rc = task_ops.main(["create", "test-ps6", "--kind", "retranslate",
-                            "--zh-doc", self._md("ps6.md"),
-                            "--spec-purpose", "命令行覆盖用途"])
+        rc = task_ops.main(
+            [
+                "create",
+                "test-ps6",
+                "--kind",
+                "retranslate",
+                "--zh-doc",
+                self._md("ps6.md"),
+                "--spec-purpose",
+                "命令行覆盖用途",
+            ]
+        )
         self.assertEqual(rc, 0)
         t = task_ops.load_task("test-ps6")
         self.assertEqual(t["project_spec"]["purpose"], "命令行覆盖用途")
         self.assertTrue(t["project_spec"]["audience"])
 
     def test_project_spec_override_and_validation(self):
-        t = task_ops.create("test-ps3", "retranslate", zh_doc=self._md("ps3.md"),
-                            project_spec={"audience": "测试受众"})
+        t = task_ops.create("test-ps3", "retranslate", zh_doc=self._md("ps3.md"), project_spec={"audience": "测试受众"})
         self.assertEqual(t["project_spec"]["audience"], "测试受众")
         with self.assertRaises(task_ops.UsageError):
-            task_ops.create("test-ps4", "retranslate", zh_doc=self._md("ps4.md"),
-                            project_spec={"bogus": "x"})
+            task_ops.create("test-ps4", "retranslate", zh_doc=self._md("ps4.md"), project_spec={"bogus": "x"})
         with self.assertRaises(task_ops.UsageError):
-            task_ops.create("test-ps5", "retranslate", zh_doc=self._md("ps5.md"),
-                            project_spec={"purpose": "  "})
+            task_ops.create("test-ps5", "retranslate", zh_doc=self._md("ps5.md"), project_spec={"purpose": "  "})
 
     def test_project_spec_three_categories(self):
         t = task_ops.create("test-ps7", "retranslate", zh_doc=self._md("ps7.md"))
@@ -365,9 +411,15 @@ class TestTaskOps(unittest.TestCase):
         with self.assertRaises(task_ops.PreconditionError):
             task_ops.advance("test-ps8", "draft", actor="t", evidence="e")
         with self.assertRaises(task_ops.UsageError):
-            task_ops.create("test-ps9", "retranslate", zh_doc=self._md("ps9.md"),
-                            translation_mode="llm-pe", pe_system="test 1.0",
-                            pe_level="full", project_spec={"pe_level": "light"})
+            task_ops.create(
+                "test-ps9",
+                "retranslate",
+                zh_doc=self._md("ps9.md"),
+                translation_mode="llm-pe",
+                pe_system="test 1.0",
+                pe_level="full",
+                project_spec={"pe_level": "light"},
+            )
 
     def test_competence_required_for_reviews(self):
         self._ready_s3("test-c1", "c1.md")
@@ -380,11 +432,9 @@ class TestTaskOps(unittest.TestCase):
         task_ops.set_competence("test-c1", "rev2", "q", "e", "d", "t")
         task_ops.advance("test-c1", "r2", actor="rev2", evidence="e")
         with self.assertRaises(task_ops.PreconditionError):
-            task_ops.advance("test-c1", "r3", actor="rev3", evidence="e",
-                             mandate="用户指定终审")
+            task_ops.advance("test-c1", "r3", actor="rev3", evidence="e", mandate="用户指定终审")
         task_ops.set_competence("test-c1", "rev3", "q", "e", "d", "t")
-        t = task_ops.advance("test-c1", "r3", actor="rev3", evidence="e",
-                             mandate="用户指定终审")
+        t = task_ops.advance("test-c1", "r3", actor="rev3", evidence="e", mandate="用户指定终审")
         self.assertEqual(t["state"], "sg-03_checked")
 
     def test_review_independence_same_actor_rejected(self):
@@ -397,10 +447,8 @@ class TestTaskOps(unittest.TestCase):
             task_ops.advance("test-c2", "r2", actor="rev1", evidence="e")
         task_ops.advance("test-c2", "r2", actor="rev2", evidence="e")
         with self.assertRaises(task_ops.PreconditionError):
-            task_ops.advance("test-c2", "r3", actor="rev2", evidence="e",
-                             mandate="用户指定终审")
-        t = task_ops.advance("test-c2", "r3", actor="rev3", evidence="e",
-                             mandate="用户指定终审")
+            task_ops.advance("test-c2", "r3", actor="rev2", evidence="e", mandate="用户指定终审")
+        t = task_ops.advance("test-c2", "r3", actor="rev3", evidence="e", mandate="用户指定终审")
         self.assertEqual(t["state"], "sg-03_checked")
 
     def test_review_independence_uses_latest_redo_actor(self):
@@ -409,8 +457,15 @@ class TestTaskOps(unittest.TestCase):
         self._competence("test-i4", "rev1", "rev2", "rev3")
         task_ops.advance("test-i4", "r1", actor="rev1", evidence="旧初审")
         t = task_ops.load_task("test-i4")
-        t["steps"].append({"step": "sg-01", "status": "ok", "actor": "rev2",
-                           "at": "2026-11-29T00:00:00Z", "evidence": "全量重审（取代旧步）"})
+        t["steps"].append(
+            {
+                "step": "sg-01",
+                "status": "ok",
+                "actor": "rev2",
+                "at": "2026-11-29T00:00:00Z",
+                "evidence": "全量重审（取代旧步）",
+            }
+        )
         task_ops.save_task(t)
         with self.assertRaises(task_ops.PreconditionError):
             task_ops.advance("test-i4", "r2", actor="rev2", evidence="e")
@@ -419,9 +474,22 @@ class TestTaskOps(unittest.TestCase):
 
     def test_competence_cli_passthrough(self):
         task_ops.create("test-c3", "retranslate", zh_doc=self._md("c3.md"))
-        rc = task_ops.main(["competence", "test-c3", "--actor", "revX",
-                            "--qualification", "q", "--experience", "e",
-                            "--domain", "d", "--training", "t"])
+        rc = task_ops.main(
+            [
+                "competence",
+                "test-c3",
+                "--actor",
+                "revX",
+                "--qualification",
+                "q",
+                "--experience",
+                "e",
+                "--domain",
+                "d",
+                "--training",
+                "t",
+            ]
+        )
         self.assertEqual(rc, 0)
         rec = task_ops.load_task("test-c3")["competences"]["revX"]
         self.assertEqual(rec["domain"], "d")
@@ -438,10 +506,10 @@ class TestTaskOps(unittest.TestCase):
         task_ops.advance("test-i2", "audit", actor="w", evidence="e；冷置回读＋密度统计")
         self._qchain("test-i2", actor="w")
         self._review("test-i2", translator="w")
-        t = task_ops.advance("test-i2", "r3", actor="rev3", evidence="e",
-                             mandate="用户 2026-11-15 指定本会话终审（ADR-0054）")
+        t = task_ops.advance(
+            "test-i2", "r3", actor="rev3", evidence="e", mandate="用户 2026-11-15 指定本会话终审（ADR-0054）"
+        )
         self.assertEqual(t["state"], "sg-03_checked")
-
 
     def test_advance_requires_actor_and_evidence(self):
         # actor/evidence 非空机检（FR-017；brouwer draft actor='?' 同类缺口防再犯）
@@ -464,7 +532,6 @@ class TestTaskOps(unittest.TestCase):
         t2 = task_ops.advance("test-d", "draft", actor="t", evidence="e")
         self.assertEqual(t2["state"], "tr-02_checked")
 
-
     def test_audit_step_required_before_s3(self):
         # 审计已译环节（ADR-0040）：s2_checked → s3 跳过 audited 即拒
         task_ops.create("test-a1", "retranslate", zh_doc=self._md("a1.md"))
@@ -474,8 +541,7 @@ class TestTaskOps(unittest.TestCase):
         task_ops.advance("test-a1", "s24", actor="t", evidence="e")
         with self.assertRaises(task_ops.PreconditionError):
             task_ops.advance("test-a1", "s3", actor="t", evidence="跳过审计")
-        t = task_ops.advance("test-a1", "audit", actor="t",
-                             evidence="三向比对记录；单会话冷置回读＋密度统计")
+        t = task_ops.advance("test-a1", "audit", actor="t", evidence="三向比对记录；单会话冷置回读＋密度统计")
         self.assertEqual(t["state"], "rv-02_checked")
         self._qchain("test-a1")
         t = task_ops.advance("test-a1", "s3", actor="t", evidence="e")
@@ -502,10 +568,8 @@ class TestTaskOps(unittest.TestCase):
         for step in ("s0", "draft", "s1", "s2"):
             task_ops.advance("test-g2", step, actor="t", evidence="e")
         task_ops.advance("test-g2", "s24", actor="t", evidence="e")
-        t = task_ops.advance("test-g2", "audit", actor="t",
-                             evidence="三向比对记录；冷置回读＋密度统计")
+        t = task_ops.advance("test-g2", "audit", actor="t", evidence="三向比对记录；冷置回读＋密度统计")
         self.assertEqual(t["state"], "rv-02_checked")
-
 
     def test_audit_independence_same_actor_requires_compensation(self):
         # 审计独立性机检（rules/04 同源盲区对冲、specs/027 FR-001）：
@@ -533,11 +597,9 @@ class TestTaskOps(unittest.TestCase):
         self.assertEqual(t["state"], "rv-02_checked")
         with self.assertRaises(task_ops.PreconditionError):
             task_ops.reopen("test-u2", "上游修订", actor="t")
-        t = task_ops.reopen("test-u2", "上游实质修订，compare/u.json 在案", actor="t",
-                            upstream_sync=True)
+        t = task_ops.reopen("test-u2", "上游实质修订，compare/u.json 在案", actor="t", upstream_sync=True)
         self.assertEqual(t["state"], "pending")
-        self.assertTrue(any(st.get("bypass", "").startswith("upstream-sync")
-                            for st in t["steps"]))
+        self.assertTrue(any(st.get("bypass", "").startswith("upstream-sync") for st in t["steps"]))
 
     def test_reopen_upstream_sync_rejects_done_and_blocked(self):
         # blocked 即使带 flag 也拒（先 --unblock）；done 走默认 R1/R2 语义（flag 不适用）
@@ -559,8 +621,9 @@ class TestTaskOps(unittest.TestCase):
         task_ops.advance("test-u4", "audit", actor="rev", evidence="e")
         self._qchain("test-u4", actor="rev")
         self._review("test-u4")
-        task_ops.advance("test-u4", "r3", actor="rev3", evidence="e",
-                         mandate="用户 2026-11-15 指定本会话终审（ADR-0054）")
+        task_ops.advance(
+            "test-u4", "r3", actor="rev3", evidence="e", mandate="用户 2026-11-15 指定本会话终审（ADR-0054）"
+        )
         task_ops.advance("test-u4", "done", actor="t", evidence="e")
         with self.assertRaises(task_ops.PreconditionError):
             task_ops.reopen("test-u4", "上游修订", actor="t", upstream_sync=True)
@@ -583,12 +646,23 @@ class TestS25ThreeAxes(unittest.TestCase):
         task_ops.TASKS_DIR = self._dir.name
         journal_lib.JOURNAL_DIR = os.path.join(self._dir.name, "journal")
         self.calls = []
-        self._old = {n: getattr(task_ops, n) for n in
-                     ("_version_pin", "_clear_gate", "_audit_gate", "_term_gate",
-                      "_source_gate", "_style_gate", "_audit_independence_gate")}
-        task_ops._version_pin = lambda slug: {"pubinfo_date": "Aug 9, 2026",
-                                              "archive_edition": "Fall 2026",
-                                              "sha256": "0" * 64}
+        self._old = {
+            n: getattr(task_ops, n)
+            for n in (
+                "_version_pin",
+                "_clear_gate",
+                "_audit_gate",
+                "_term_gate",
+                "_source_gate",
+                "_style_gate",
+                "_audit_independence_gate",
+            )
+        }
+        task_ops._version_pin = lambda slug: {
+            "pubinfo_date": "Aug 9, 2026",
+            "archive_edition": "Fall 2026",
+            "sha256": "0" * 64,
+        }
         task_ops._clear_gate = lambda slug: None
         task_ops._source_gate = lambda slug: None
         self.old_axis = task_ops._axis_gate
@@ -627,8 +701,7 @@ class TestS25ThreeAxes(unittest.TestCase):
     def test_revert_then_s25_refires_three_axes(self):
         self._walk_s24("t-s25b")
         task_ops.advance("t-s25b", "s25", actor="t", evidence="e")
-        t = task_ops.revert_state("t-s25b", "s2.4_termchecked",
-                                  "体例归一全量回退（specs/039 P8）", actor="t")
+        t = task_ops.revert_state("t-s25b", "s2.4_termchecked", "体例归一全量回退（specs/039 P8）", actor="t")
         self.assertEqual(t["state"], "rv-01_checked")
         self.calls.clear()
         t = task_ops.advance("t-s25b", "s25", actor="t", evidence="体例轴增项并入 s25")
@@ -640,6 +713,7 @@ class TestS25ThreeAxes(unittest.TestCase):
 
         def boom(zh):
             raise task_ops.PreconditionError("体例轴未通过：tail-order")
+
         task_ops._style_gate = boom
         with self.assertRaises(task_ops.PreconditionError):
             task_ops.advance("t-s25c", "s25", actor="t", evidence="e")

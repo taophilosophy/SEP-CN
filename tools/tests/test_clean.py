@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """clean.py 契约单测（T020/T021）：只读档、strict、垃圾目录识别与删除。"""
+
 import os
 import sys
 import tempfile
@@ -43,21 +44,18 @@ class CollectTest(unittest.TestCase):
         os.makedirs(os.path.join(self.root, "tools", "__pycache__"))
         os.makedirs(os.path.join(self.root, "target"))
         os.makedirs(os.path.join(self.root, ".vitepress", "cache"))
-        for rel in ("en/index.html", "html/x.md", "baseline/pin.json",
-                    "zh/SUMMARY.md", "keep.txt"):
+        for rel in ("en/index.html", "html/x.md", "baseline/pin.json", "zh/SUMMARY.md", "keep.txt"):
             path = os.path.join(self.root, rel)
             os.makedirs(os.path.dirname(path), exist_ok=True)
             open(path, "w", encoding="utf-8").close()
-        for rel in ("state/a.tmp", "tools/__pycache__/x.pyc",
-                    "target/out.o", ".vitepress/cache/data"):
+        for rel in ("state/a.tmp", "tools/__pycache__/x.pyc", "target/out.o", ".vitepress/cache/data"):
             open(os.path.join(self.root, rel), "w", encoding="utf-8").close()
 
     def tearDown(self):
         self.tmp.cleanup()
 
     def test_collect_prunes_junk_dirs_and_keeps_tracked(self):
-        tracked = {"en/index.html", "html/x.md", "baseline/pin.json",
-                   "zh/SUMMARY.md", "keep.txt"}
+        tracked = {"en/index.html", "html/x.md", "baseline/pin.json", "zh/SUMMARY.md", "keep.txt"}
         with mock.patch.object(clean, "ROOT", self.root):
             targets = clean.collect(tracked)
         rels = {rel for _, rel, _ in targets}
@@ -72,8 +70,7 @@ class CollectTest(unittest.TestCase):
         self.assertEqual(kinds["state/a.tmp"], "file")
 
     def test_delete_removes_only_targets(self):
-        tracked = {"en/index.html", "html/x.md", "baseline/pin.json",
-                   "zh/SUMMARY.md", "keep.txt"}
+        tracked = {"en/index.html", "html/x.md", "baseline/pin.json", "zh/SUMMARY.md", "keep.txt"}
         with mock.patch.object(clean, "ROOT", self.root):
             targets = clean.collect(tracked)
             failures = clean.delete(targets)
@@ -88,8 +85,7 @@ class CollectTest(unittest.TestCase):
             self.assertEqual(clean.protected_issues([]), [])
         os.remove(os.path.join(self.root, "zh", "SUMMARY.md"))
         with mock.patch.object(clean, "ROOT", self.root):
-            self.assertEqual(clean.protected_issues([]),
-                             ["保护件缺失：zh/SUMMARY.md"])
+            self.assertEqual(clean.protected_issues([]), ["保护件缺失：zh/SUMMARY.md"])
 
 
 class MainContractTest(unittest.TestCase):
@@ -107,14 +103,12 @@ class MainContractTest(unittest.TestCase):
         self.tmp.cleanup()
 
     def test_check_returns_zero_with_junk(self):
-        with mock.patch.object(clean, "ROOT", self.root), \
-                mock.patch.object(clean, "tracked_set", return_value=set()):
+        with mock.patch.object(clean, "ROOT", self.root), mock.patch.object(clean, "tracked_set", return_value=set()):
             self.assertEqual(clean.main(["--check"]), 0)
 
     def test_strict_missing_protected_returns_one(self):
         os.remove(os.path.join(self.root, "zh", "SUMMARY.md"))
-        with mock.patch.object(clean, "ROOT", self.root), \
-                mock.patch.object(clean, "tracked_set", return_value=set()):
+        with mock.patch.object(clean, "ROOT", self.root), mock.patch.object(clean, "tracked_set", return_value=set()):
             self.assertEqual(clean.main(["--check", "--strict"]), 1)
 
     def test_go_check_usage_error(self):

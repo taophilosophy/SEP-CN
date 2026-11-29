@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """T175 清单校验（CP-S14-32–36）。"""
+
 import os
 import sys
 import unittest

@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """sync_guard 清单解析与判弃分类单测（ADR-0028）。"""
+
 import os
 import sys
 import unittest
@@ -8,7 +9,9 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, REPO)
 
 from tools.sync_guard import (  # noqa: E402
-    classify, parse_cherry, parse_oneline,
+    classify,
+    parse_cherry,
+    parse_oneline,
 )
 
 

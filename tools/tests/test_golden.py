@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """黄金测试框架单测（064 T001–T004）：正反例、键序、动态字段、容差、artifacts。"""
+
 import json
 import os
 import sys
@@ -14,7 +15,6 @@ from tools.golden import run_golden as rg  # noqa: E402
 
 
 class GoldenTest(unittest.TestCase):
-
     def _meta(self, **kw):
         m = {"compare_mode": "canonical-json", "dynamic_fields": [], "float_tolerance": 0}
         m.update(kw)
@@ -61,10 +61,12 @@ class GoldenTest(unittest.TestCase):
             try:
                 case = Path(td) / "fake"
                 case.mkdir()
-                meta = {"name": "fake",
-                        "command": ["python", str(rg.ROOT / "tools" / "golden" / "fixtures" / "fake_tool.py")],
-                        "compare_mode": "canonical-json",
-                        "dynamic_fields": ["ts"]}
+                meta = {
+                    "name": "fake",
+                    "command": ["python", str(rg.ROOT / "tools" / "golden" / "fixtures" / "fake_tool.py")],
+                    "compare_mode": "canonical-json",
+                    "dynamic_fields": ["ts"],
+                }
                 (case / "meta.json").write_text(json.dumps(meta), encoding="utf-8")
                 self.assertEqual(rg.record("fake"), 0)
                 self.assertEqual(rg.replay("fake"), 0)
@@ -83,10 +85,12 @@ class GoldenTest(unittest.TestCase):
             try:
                 case = Path(td) / "art"
                 case.mkdir()
-                meta = {"name": "art",
-                        "command": ["python", str(rg.ROOT / "tools" / "golden" / "fixtures" / "fake_tool.py")],
-                        "compare_mode": "artifacts",
-                        "artifacts": ["tools/golden/README.md"]}
+                meta = {
+                    "name": "art",
+                    "command": ["python", str(rg.ROOT / "tools" / "golden" / "fixtures" / "fake_tool.py")],
+                    "compare_mode": "artifacts",
+                    "artifacts": ["tools/golden/README.md"],
+                }
                 (case / "meta.json").write_text(json.dumps(meta), encoding="utf-8")
                 self.assertEqual(rg.record("art"), 0)
                 self.assertEqual(rg.replay("art"), 0)

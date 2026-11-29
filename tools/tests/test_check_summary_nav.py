@@ -7,6 +7,7 @@ GitBook 要求一文件一页，182 行同指 README.md 会直接拒绝导入。
   2. 无子条目的空分组行是硬错误（GitBook/侧栏会留空组）；
   3. 残留链接语法碎片仍按 UNPARSED 硬错误抓出，不得被静默降级成分组行。
 """
+
 import json
 import os
 import shutil
@@ -117,8 +118,9 @@ class NavRowTest(unittest.TestCase):
 
     def test_alias_fragment_gate_still_catches_truncation(self):
         """别名行去链接后，英文片段残缺门禁仍实拦（放宽为「任一 baseline 标题等价」）。"""
-        self.write("baseline/entries.json", json.dumps(
-            {"entries": [{"slug": "a", "title": "A Thing"}]}, ensure_ascii=False))
+        self.write(
+            "baseline/entries.json", json.dumps({"entries": [{"slug": "a", "title": "A Thing"}]}, ensure_ascii=False)
+        )
         self.summary(
             "* [斯坦福哲学百科全书简体中文版](../README.md)",
             "",
@@ -132,8 +134,9 @@ class NavRowTest(unittest.TestCase):
         self.assertIn("alias fragment (需完整标题): 1", r.stdout)
 
     def test_alias_fragment_gate_passes_complete_title(self):
-        self.write("baseline/entries.json", json.dumps(
-            {"entries": [{"slug": "a", "title": "A Thing"}]}, ensure_ascii=False))
+        self.write(
+            "baseline/entries.json", json.dumps({"entries": [{"slug": "a", "title": "A Thing"}]}, ensure_ascii=False)
+        )
         self.summary(
             "* [斯坦福哲学百科全书简体中文版](../README.md)",
             "",

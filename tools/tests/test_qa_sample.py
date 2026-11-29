@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """ISO 5060 抽样计划（T173／CP-S14-21）。"""
+
 import os
 import sys
 import unittest

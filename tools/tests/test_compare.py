@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """compare.py 段落级 diff 机制单元测试（CI: unittest discover）。"""
+
 import os
 import sys
 import unittest
@@ -21,8 +22,9 @@ HTML_TWO_SECTIONS = """<!-- BEGIN ARTICLE HTML -->
 HTML_MODIFIED = HTML_TWO_SECTIONS.replace("第二段。", "第二段（修订版）。")
 HTML_REMOVED = HTML_TWO_SECTIONS.replace('<h2><a id="sec-2">2. Second Section</a></h2>\n<p>表格与列表内容。</p>\n', "")
 HTML_ADDED = HTML_TWO_SECTIONS.replace(
-    '<!-- END ARTICLE HTML -->',
-    '<h2><a id="sec-3">3. Third Section</a></h2>\n<p>新节内容。</p>\n<!-- END ARTICLE HTML -->')
+    "<!-- END ARTICLE HTML -->",
+    '<h2><a id="sec-3">3. Third Section</a></h2>\n<p>新节内容。</p>\n<!-- END ARTICLE HTML -->',
+)
 
 
 class TestParseSections(unittest.TestCase):
@@ -73,11 +75,13 @@ class TestMapZh(unittest.TestCase):
 
     def test_section_mapping(self):
         import tempfile
+
         tmp = tempfile.NamedTemporaryFile("w", suffix=".md", delete=False, encoding="utf-8")
         tmp.write("# X\n\n## 3. Third Section\n\n正文。\n")
         tmp.close()
         try:
             import tools.compare as CMP
+
             orig = CMP.repo_path
             CMP.repo_path = lambda *p: tmp.name
             try:

@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """T274（G4）：check_math_zh C1–C10 规则正反例。"""
+
 import os
 import sys
 import tempfile

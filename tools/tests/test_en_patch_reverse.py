@@ -7,6 +7,7 @@ patch∘unpatch=id 于同一 fixture。池为合法空池时整测跳过（A2：
 2026-11-25（specs/062 P-004）：补丁按头部 `file` 限定作用文件，本测亦按文件分组，
 并校验“文件不匹配即不应用”（原实现把全部补丁套到 index.html）。
 """
+
 import io
 import os
 import sys
@@ -26,8 +27,7 @@ def _apply(patch_list, html):
     for p in patch_list:
         n = html.count(p["find"])
         if n != p["expect"]:
-            raise AssertionError("命中 %d != expect %d（%s）"
-                                 % (n, p["expect"], p.get("id", "?")))
+            raise AssertionError("命中 %d != expect %d（%s）" % (n, p["expect"], p.get("id", "?")))
         for ctx in p.get("context", []):
             if ctx and ctx not in html:
                 raise AssertionError("上下文失配（%s）" % p.get("id", "?"))
@@ -47,7 +47,6 @@ def _group_by_file(patch_list):
 
 
 class PatchReverseTest(unittest.TestCase):
-
     def setUp(self):
         self.patches = en_patch_lib.load_patches(notice=False)
 
@@ -61,21 +60,18 @@ class PatchReverseTest(unittest.TestCase):
             for fname, group in sorted(_group_by_file(plist).items()):
                 with self.subTest(slug=slug, file=fname):
                     path = repo_path("html", slug, fname)
-                    self.assertTrue(os.path.exists(path), "yuanwen 原件缺失：%s/%s"
-                                    % (slug, fname))
+                    self.assertTrue(os.path.exists(path), "yuanwen 原件缺失：%s/%s" % (slug, fname))
                     html0 = io.open(path, encoding="utf-8").read()
-                    html1 = _apply(group, html0)          # patch
+                    html1 = _apply(group, html0)  # patch
                     inv = []
                     for p in group:
                         q = dict(p)
                         q["find"], q["replace"] = p["replace"], p["find"]
                         inv.append(q)
-                    html2 = _apply(inv, html1)            # unpatch
-                    self.assertEqual(html2, html0, "unpatch∘patch ≠ id（%s/%s）"
-                                     % (slug, fname))
-                    html3 = _apply(group, html2)          # 再 patch
-                    self.assertEqual(html3, html1, "patch∘unpatch ≠ id（%s/%s）"
-                                     % (slug, fname))
+                    html2 = _apply(inv, html1)  # unpatch
+                    self.assertEqual(html2, html0, "unpatch∘patch ≠ id（%s/%s）" % (slug, fname))
+                    html3 = _apply(group, html2)  # 再 patch
+                    self.assertEqual(html3, html1, "patch∘unpatch ≠ id（%s/%s）" % (slug, fname))
 
     def test_forward_matches_converter_view(self):
         # 判官与生产链同源（ADR-0073）：本测的正向应用必须与
@@ -85,8 +81,7 @@ class PatchReverseTest(unittest.TestCase):
                 with self.subTest(slug=slug, file=fname):
                     path = repo_path("html", slug, fname)
                     html0 = io.open(path, encoding="utf-8").read()
-                    self.assertEqual(_apply(group, html0),
-                                     yuanwen.apply_en_patches(slug, html0, fname))
+                    self.assertEqual(_apply(group, html0), yuanwen.apply_en_patches(slug, html0, fname))
 
     def test_file_scope_isolation(self):
         # 文件不匹配即不应用：notes.html 的补丁不得作用于 index.html，反之亦然
@@ -100,12 +95,13 @@ class PatchReverseTest(unittest.TestCase):
                     if not os.path.exists(path):
                         continue
                     html0 = io.open(path, encoding="utf-8").read()
-                    self.assertEqual(yuanwen.apply_en_patches(
-                        slug, html0, fname), _apply(group, html0))
+                    self.assertEqual(yuanwen.apply_en_patches(slug, html0, fname), _apply(group, html0))
                     for other in {_basename(p) for p in others}:
-                        self.assertEqual(yuanwen.apply_en_patches(
-                            slug, html0, other), html0,
-                            "跨文件补丁被误应用（%s/%s）" % (slug, other))
+                        self.assertEqual(
+                            yuanwen.apply_en_patches(slug, html0, other),
+                            html0,
+                            "跨文件补丁被误应用（%s/%s）" % (slug, other),
+                        )
 
 
 if __name__ == "__main__":

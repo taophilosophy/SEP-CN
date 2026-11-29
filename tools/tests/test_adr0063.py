@@ -3,6 +3,7 @@
 
 跑法: python -m unittest tools.tests.test_adr0063 -v
 """
+
 import io
 import json
 import os
@@ -15,8 +16,12 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from check_en_patches import admission  # noqa: E402
-from check_pairs import (check_tail_order, check_heading_number, check_h1_form,  # noqa: E402
-                         HARD_RULES)
+from check_pairs import (
+    check_tail_order,
+    check_heading_number,
+    check_h1_form,  # noqa: E402
+    HARD_RULES,
+)
 from check_yuanwen_fidelity import multiset_diff, chars, digit_count  # noqa: E402
 
 
@@ -37,12 +42,12 @@ class TestPatchAdmission(unittest.TestCase):
         # 池已目录化（baseline/en-patches/*.patch，ADR-0063 2026-11-16 裁定）；
         # 解析唯一实现在 tools/en_patch_lib.py。
         from tools import en_patch_lib
+
         patches = en_patch_lib.load_patches()
         self.assertTrue(patches, "补丁目录应有正本")
         for slug, items in patches.items():
             for p in items:
-                self.assertIsNotNone(admission(p["find"], p["replace"]),
-                                     "池内补丁 %s 应过准入谓词" % p["id"])
+                self.assertIsNotNone(admission(p["find"], p["replace"]), "池内补丁 %s 应过准入谓词" % p["id"])
 
 
 class TestTailOrder(unittest.TestCase):
@@ -54,8 +59,7 @@ class TestTailOrder(unittest.TestCase):
         return issues
 
     def test_canonical_ok(self):
-        text = ("# 题\n\n正文\n\n## 1. 一\n\n## 参考文献\n\n## 学术工具\n\n"
-                "## 其他网络资源\n\n## 相关词条\n")
+        text = "# 题\n\n正文\n\n## 1. 一\n\n## 参考文献\n\n## 学术工具\n\n## 其他网络资源\n\n## 相关词条\n"
         self.assertEqual(self._run(text), [])
 
     def test_missing_section(self):
@@ -65,8 +69,7 @@ class TestTailOrder(unittest.TestCase):
         self.assertIn("相关词条", issues[0]["detail"])
 
     def test_footnote_must_be_last(self):
-        text = ("# 题\n\n## 脚注\n\n## 参考文献\n\n## 学术工具\n\n"
-                "## 其他网络资源\n\n## 相关词条\n")
+        text = "# 题\n\n## 脚注\n\n## 参考文献\n\n## 学术工具\n\n## 其他网络资源\n\n## 相关词条\n"
         issues = self._run(text)
         self.assertTrue(any("末位" in i["detail"] for i in issues))
 
@@ -108,8 +111,7 @@ class TestH1Form(unittest.TestCase):
 
     def test_en_title_must_match_yuanwen(self):
         issues = []
-        check_h1_form("t.md", "# 溯因 (Igor Douven)\n", issues,
-                      yw_text="# Abduction\n")
+        check_h1_form("t.md", "# 溯因 (Igor Douven)\n", issues, yw_text="# Abduction\n")
         self.assertTrue(any("英文题" in i["detail"] for i in issues))
 
 
@@ -129,8 +131,7 @@ class TestFidelity(unittest.TestCase):
 
     def test_duplicate_title_detected(self):
         # 缺陷形态＝md 比源多出一份文字（30 件重复 H1 即此面）
-        d = multiset_diff("Bertrand Russell preamble text",
-                          "Bertrand Russell Bertrand Russell preamble text")
+        d = multiset_diff("Bertrand Russell preamble text", "Bertrand Russell Bertrand Russell preamble text")
         self.assertIsNotNone(d)
         self.assertEqual(d["n_missing"], 0)
         self.assertGreater(d["n_extra"], 0)
@@ -159,12 +160,13 @@ class TestErrataApplyNotes(unittest.TestCase):
 
     def setUp(self):
         import check_pairs
+
         self.cp = check_pairs
         self._saved = dict(check_pairs._ERRATA_CACHE)
         check_pairs._ERRATA_CACHE.clear()
-        check_pairs._ERRATA_CACHE["demo"] = [{
-            "slug": "demo", "pos": "正文", "src": "`Calchi 2020`",
-            "reading": "Calchi 2023", "carrier": "句内译注"}]
+        check_pairs._ERRATA_CACHE["demo"] = [
+            {"slug": "demo", "pos": "正文", "src": "`Calchi 2020`", "reading": "Calchi 2023", "carrier": "句内译注"}
+        ]
 
     def tearDown(self):
         self.cp._ERRATA_CACHE.clear()
@@ -193,13 +195,11 @@ class TestErrataApplyNotes(unittest.TestCase):
 
     def test_section_carrier_satisfies_errata(self):
         # ADR-0065：承载改节级——正文干净、节内条目引用错字形，即合规
-        text = ("见 Calchi 2023。\n\n## 译者注释\n\n"
-                "① 位置：首段。上游正文作 Calchi 2020，系年份笔误，译文从文献表。\n")
+        text = "见 Calchi 2023。\n\n## 译者注释\n\n① 位置：首段。上游正文作 Calchi 2020，系年份笔误，译文从文献表。\n"
         self.assertEqual(self._issues(text), [])
 
     def test_body_wrong_form_with_section_still_reported(self):
-        text = ("正文仍作 Calchi 2020。\n\n## 译者注释\n\n"
-                "① 位置：首段。上游正文作 Calchi 2020，系年份笔误。\n")
+        text = "正文仍作 Calchi 2020。\n\n## 译者注释\n\n① 位置：首段。上游正文作 Calchi 2020，系年份笔误。\n"
         self.assertEqual(len(self._issues(text)), 1)
 
 
@@ -208,22 +208,26 @@ class TestNoteSection(unittest.TestCase):
 
     def _issues(self, text):
         import check_pairs
+
         out = []
         check_pairs.check_note_anchor("x/demo.md", text, out)
         return [i for i in out if i["rule"] == "note-anchor"]
 
     def _full(self, body_anchors, entries):
-        return ("# 测试条 (Author)\n\n%s\n\n## 参考文献\n\n[^k]: Book.\n\n"
-                "## 学术工具\n\n## 其他网络资源\n\n## 相关词条\n\n## 脚注\n\n"
-                "[^note-1]: note.\n\n## 译者注释\n\n%s\n" % (body_anchors, entries))
+        return (
+            "# 测试条 (Author)\n\n%s\n\n## 参考文献\n\n[^k]: Book.\n\n"
+            "## 学术工具\n\n## 其他网络资源\n\n## 相关词条\n\n## 脚注\n\n"
+            "[^note-1]: note.\n\n## 译者注释\n\n%s\n" % (body_anchors, entries)
+        )
 
     def test_no_section_no_anchor_clean(self):
         self.assertEqual(self._issues("# 测试条 (Author)\n\n正文没有锚点。\n"), [])
 
     def test_symmetric_clean(self):
-        text = self._full("第一句。① 第二句。②",
-                          "① 位置：首段。上游作“x”，系排印；译文按“x”处理。\n"
-                          "② 位置：次段。上游作“y”；译文按“y”处理。\n")
+        text = self._full(
+            "第一句。① 第二句。②",
+            "① 位置：首段。上游作“x”，系排印；译文按“x”处理。\n② 位置：次段。上游作“y”；译文按“y”处理。\n",
+        )
         self.assertEqual(self._issues(text), [])
 
     def test_empty_section_rejected(self):
@@ -235,8 +239,7 @@ class TestNoteSection(unittest.TestCase):
         self.assertEqual(len(self._issues(text)), 1)
 
     def test_broken_sequence_rejected(self):
-        text = self._full("第一句。① 第二句。③",
-                          "① 位置：首段。说明。\n③ 位置：次段。说明。\n")
+        text = self._full("第一句。① 第二句。③", "① 位置：首段。说明。\n③ 位置：次段。说明。\n")
         self.assertGreaterEqual(len(self._issues(text)), 1)
 
     def test_anchor_must_hug_sentence_end(self):
@@ -247,15 +250,16 @@ class TestNoteSection(unittest.TestCase):
         self.assertEqual(len(self._issues("# 测试条 (Author)\n\n一句。①\n")), 1)
 
     def test_blockquote_and_footnote_defs_ignored(self):
-        text = self._full("> 引文里不应计锚 ①\n\n[^k]: 定义行 ②\n\n第一句。①",
-                          "① 位置：首段。说明。\n")
+        text = self._full("> 引文里不应计锚 ①\n\n[^k]: 定义行 ②\n\n第一句。①", "① 位置：首段。说明。\n")
         self.assertEqual(self._issues(text), [])
+
 
 class TestGateStateScope(unittest.TestCase):
     """第 13 项状态感知（ADR-0063）：只有 ≥rv-01 的件硬拦，其余告警不拦。"""
 
     def _run(self, state):
         import check_pairs as cp
+
         old_state, old_file, old_out = cp._task_state, cp.check_file, sys.stdout
         cp._task_state = lambda p: state
         cp.check_file = lambda p: [{"path": p, "line": 0, "rule": "tail-order", "detail": "x"}]

@@ -3,6 +3,7 @@
 
 跑法: python -m unittest tools.tests.test_en_patch_pool -v
 """
+
 import json
 import os
 import shutil
@@ -50,8 +51,7 @@ class PoolCase(unittest.TestCase):
         base = os.path.join(self.tmp, "en-patches")
         os.makedirs(base, exist_ok=True)
         for pid in pids:
-            with open(os.path.join(base, pid + ".patch"), "w", encoding="utf-8",
-                      newline="\n") as f:
+            with open(os.path.join(base, pid + ".patch"), "w", encoding="utf-8", newline="\n") as f:
                 f.write(PATCH_BODY.format(pid=pid))
         return base
 
@@ -101,7 +101,7 @@ class TestPoolDirLayout(PoolCase):
     def test_record_written_once_per_process(self):
         base = self.make_pool("P-900", "P-901")
         en_patch_lib.load_patches(base)
-        en_patch_lib.load_patches(base)          # 二次调用不再追加
+        en_patch_lib.load_patches(base)  # 二次调用不再追加
         recs = self.read_record()
         self.assertEqual(len(recs), 1)
         self.assertEqual(recs[0]["layout"], "dir")
@@ -126,8 +126,9 @@ class TestRepoPoolHealth(unittest.TestCase):
         n = 0
         for items in pool.values():
             for p in items:
-                self.assertIsNotNone(admission(p["find"], p["replace"]),
-                                     "池内补丁 %s 应过准入谓词（文字层禁入池）" % p["id"])
+                self.assertIsNotNone(
+                    admission(p["find"], p["replace"]), "池内补丁 %s 应过准入谓词（文字层禁入池）" % p["id"]
+                )
                 n += 1
         self.assertGreaterEqual(n, 3)
 

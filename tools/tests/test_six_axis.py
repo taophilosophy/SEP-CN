@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """六轴质量工序（ADR-0079）：共享库谓词与六器机检子集的单元测试。"""
+
 import os
 import sys
 import tempfile
@@ -16,18 +17,22 @@ from tools import punct_audit, register_audit, qchain, task_ops  # noqa: E402
 class TestAxisLib(unittest.TestCase):
     def test_order_has_q_chain(self):
         order = task_ops.ORDER["retranslate"]
-        axis_states = ["rv-03_checked", "rv-04_checked", "rv-05_checked",
-                       "rv-06_checked", "rv-07_checked", "rv-08_checked"]
+        axis_states = [
+            "rv-03_checked",
+            "rv-04_checked",
+            "rv-05_checked",
+            "rv-06_checked",
+            "rv-07_checked",
+            "rv-08_checked",
+        ]
         qs = [s for s in order if s in axis_states]
         self.assertEqual(qs, axis_states)
         self.assertLess(order.index("rv-02_checked"), order.index("rv-03_checked"))
         self.assertLess(order.index("rv-08_checked"), order.index("rv-09_checked"))
 
     def test_skip_q_node_rejected(self):
-        self.assertEqual(task_ops.expected_prev("retranslate", "rv-05"),
-                         "rv-04_checked")
-        self.assertEqual(task_ops.expected_prev("retranslate", "rv-09"),
-                         "rv-08_checked")
+        self.assertEqual(task_ops.expected_prev("retranslate", "rv-05"), "rv-04_checked")
+        self.assertEqual(task_ops.expected_prev("retranslate", "rv-09"), "rv-08_checked")
 
     def test_protect_masks_code_math_url(self):
         text = "正文$公式$。`code`\n\n```\nblock\n```\n\nhttps://x.y 收尾。"
@@ -47,8 +52,7 @@ class TestAxisLib(unittest.TestCase):
 
     def test_quote_level_threshold(self):
         self.assertFalse(cite_audit.is_quote_level("dharma"))
-        self.assertTrue(cite_audit.is_quote_level(
-            "the unexamined life is not worth living"))
+        self.assertTrue(cite_audit.is_quote_level("the unexamined life is not worth living"))
 
 
 class TestSixInstruments(unittest.TestCase):
@@ -56,18 +60,19 @@ class TestSixInstruments(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.path = os.path.join(self.tmp.name, "sample.md")
         with open(self.path, "w", encoding="utf-8", newline="\n") as f:
-            f.write("# 样本\n\n"
-                    "他说：“凡不可说的，应当沉默。”\n\n"
-                    "速度达到 5km，另一处写 5 km。\n\n"
-                    "省略号写成了...，引号用了\"直引号\"。\n")
+            f.write(
+                "# 样本\n\n"
+                "他说：“凡不可说的，应当沉默。”\n\n"
+                "速度达到 5km，另一处写 5 km。\n\n"
+                '省略号写成了...，引号用了"直引号"。\n'
+            )
 
     def tearDown(self):
         self.tmp.cleanup()
 
     def test_cite_scan_finds_quote(self):
         slug, items = cite_audit.scan(self.path)
-        self.assertTrue(any("凡不可说" in it["english"] or it["quote_lang"] == "zh"
-                            for it in items))
+        self.assertTrue(any("凡不可说" in it["english"] or it["quote_lang"] == "zh" for it in items))
 
     def test_measure_flags_missing_space(self):
         slug, data = measure_audit.scan(self.path)
@@ -98,8 +103,7 @@ class TestSixInstruments(unittest.TestCase):
     def test_logic_skeleton_covers_sentences(self):
         p = os.path.join(self.tmp.name, "logic.md")
         with open(p, "w", encoding="utf-8", newline="\n") as f:
-            f.write("# 样本\n\n所有天鹅都是白的，但有些鸟不是。\n\n"
-                    "如果下雨，那么地面会湿。\n")
+            f.write("# 样本\n\n所有天鹅都是白的，但有些鸟不是。\n\n如果下雨，那么地面会湿。\n")
         rows = logic_audit.skeleton("logic", ax.read_doc(p))
         self.assertGreaterEqual(len(rows), 2)
         self.assertTrue(all(r["verdict"] == "pending" for r in rows))
@@ -113,8 +117,7 @@ class TestSixInstruments(unittest.TestCase):
         self.assertTrue(any(r["verdict"] == "trivial" for r in rows))
 
     def test_qchain_order(self):
-        self.assertEqual([x[0] for x in qchain.ORDER],
-                         ["rv-03", "rv-04", "rv-05", "rv-06", "rv-07", "rv-08"])
+        self.assertEqual([x[0] for x in qchain.ORDER], ["rv-03", "rv-04", "rv-05", "rv-06", "rv-07", "rv-08"])
 
 
 if __name__ == "__main__":

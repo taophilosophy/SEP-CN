@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """check_images 单测：悬空、大小写、外链口径、代码块豁免、镜像缺位跳过、未引用资产。"""
+
 import io
 import os
 import sys
@@ -29,8 +30,7 @@ class ScanTest(unittest.TestCase):
     def scan(self):
         buf = io.StringIO()
         with redirect_stdout(buf):
-            code = check_images.main(["--root", self.root,
-                                      "--out", os.path.join(self.root, "state", "r.md")])
+            code = check_images.main(["--root", self.root, "--out", os.path.join(self.root, "state", "r.md")])
         self.assertEqual(code, 0)
         return check_images.scan(self.root)
 
@@ -49,28 +49,26 @@ class ScanTest(unittest.TestCase):
         self.assertEqual(res["case"][0][2], "assets/x/fig.png")
 
     def test_code_fence_and_inline_code_ignored(self):
-        self.write("a/x.md",
-                   "`<img src=\"imageN.jpg\">` 示例\n\n```\n![](../assets/x/imageN.jpg)\n```\n")
+        self.write("a/x.md", '`<img src="imageN.jpg">` 示例\n\n```\n![](../assets/x/imageN.jpg)\n```\n')
         res = self.scan()
         self.assertEqual(res["dangling"], [])
 
     def test_absolute_site_path_warn_only(self):
         """站点绝对路径（/...）单列告警，不计悬空、不拦门禁（2026-11-19 上游数据假阳性）。"""
-        self.write("specs/x/audit.md",
-                   "| 术语 | 依据 |\n| --- | --- |\n"
-                   "| x | termonline:<img src='/root/syzx/static/spz/a.png'/> |\n")
+        self.write(
+            "specs/x/audit.md",
+            "| 术语 | 依据 |\n| --- | --- |\n| x | termonline:<img src='/root/syzx/static/spz/a.png'/> |\n",
+        )
         buf = io.StringIO()
         with redirect_stdout(buf):
-            code = check_images.main(["--root", self.root, "--gate",
-                                      "--out", os.path.join(self.root, "state", "r.md")])
+            code = check_images.main(["--root", self.root, "--gate", "--out", os.path.join(self.root, "state", "r.md")])
         self.assertEqual(code, 0)
         res = check_images.scan(self.root)
         self.assertEqual(res["dangling"], [])
         self.assertEqual([r for _, r in res["absolute"]], ["/root/syzx/static/spz/a.png"])
 
     def test_external_image_reported_external_link_not(self):
-        self.write("a/x.md",
-                   "![](https://example.org/a.png)\n\n[外部图片](https://example.org/b.jpg)\n")
+        self.write("a/x.md", "![](https://example.org/a.png)\n\n[外部图片](https://example.org/b.jpg)\n")
         res = self.scan()
         self.assertEqual([r for _, r in res["remote"]], ["https://example.org/a.png"])
 

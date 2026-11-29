@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """金样本测试：common 写后自校验、parser 标记契约、extract 确定性。"""
+
 import json
 import os
 import re
@@ -66,8 +67,10 @@ class TestParser(unittest.TestCase):
         srcs = [i["src"] for i in imgs]
         self.assertIn("image1.jpg", srcs)
         labelled = [i for i in imgs if i.get("figlabel")]
-        self.assertTrue(any("Figure 1" in i["figlabel"] for i in labelled),
-                        "figlabel 未归并: %r" % [i.get("figlabel") for i in imgs])
+        self.assertTrue(
+            any("Figure 1" in i["figlabel"] for i in labelled),
+            "figlabel 未归并: %r" % [i.get("figlabel") for i in imgs],
+        )
 
     def test_anaxagoras_pubinfo_dates(self):
         e = parser.parse_entry(fix("arch-anaxagoras-fall2026.html"))
@@ -89,12 +92,14 @@ class TestParser(unittest.TestCase):
 class TestExtract(unittest.TestCase):
     def test_deterministic(self):
         from tools.extract_text import render_blocks
+
         e1 = parser.parse_entry(fix("entry-quine.html"))
         e2 = parser.parse_entry(fix("entry-quine.html"))
         self.assertEqual(render_blocks(e1), render_blocks(e2))
 
     def test_entities_decoded_math_preserved(self):
         from tools.extract_text import render_blocks
+
         e = parser.parse_entry(fix("entry-set-theory.html"))
         out = render_blocks(e)
         self.assertNotIn("&mdash;", out)
@@ -104,11 +109,13 @@ class TestExtract(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 
+
 class TestCatalog(unittest.TestCase):
     def test_catalog_parse(self):
         """目录解析：正常词条/别名/子词条三类都要识别（演示轮 1 教训：
         parse_catalog 曾无测试覆盖，<strong> 包裹导致 547 条全误判）。"""
         import glob
+
         cats = sorted(glob.glob(os.path.join(REPO, "en", "_catalog", "*-contents.html")))
         if not cats:
             self.skipTest("no catalog snapshot")
@@ -117,7 +124,7 @@ class TestCatalog(unittest.TestCase):
         items = parser.parse_catalog(html)
         normal = [i for i in items if not i["alias_of"]]
         # 别名总数 = 独立别名记录 + 并入正常记录的 aliases 词数（演示轮 1 修订后的归并模型）
-        alias = sum(len(i.get("aliases", [])) for i in items)             + len([i for i in items if i["alias_of"]])
+        alias = sum(len(i.get("aliases", [])) for i in items) + len([i for i in items if i["alias_of"]])
         self.assertGreater(len(normal), 1800, "正常词条数异常: %d" % len(normal))  # 实测 1872（嵌套吞没修复后）
         self.assertGreater(alias, 300, "别名词条数异常: %d" % alias)  # 实测 348（85 独立 + 263 并入）
         by = {i["slug"]: i for i in items}
@@ -127,23 +134,31 @@ class TestCatalog(unittest.TestCase):
         self.assertIn("akrasia", by["weakness-will"].get("aliases", []))
         # 嵌套吞没回归（2026-10-27）：旧正则把每个集群的第一个子词条吞进父匹配，
         # 64 条丢失（altruism-biological、kant-reason、shared-agency 等）——全部必须在场且为正常词条
-        for slug in ("altruism-biological", "kant-reason", "shared-agency",
-                     "arabic-islamic-liar", "aristotle-de-motu", "newton-principia"):
+        for slug in (
+            "altruism-biological",
+            "kant-reason",
+            "shared-agency",
+            "arabic-islamic-liar",
+            "aristotle-de-motu",
+            "newton-principia",
+        ):
             self.assertIn(slug, by, "曾被吞没的集群首子词条缺失: %s" % slug)
             self.assertFalse(by[slug]["alias_of"], "%s 应为正常词条" % slug)
 
     def test_catalog_parse_nested_fixture(self):
         """构造夹具验证嵌套/别名/内嵌标签三类边界（配合真实快照回归）。"""
-        html = ('<ul>'
-                '<li> <a href="entries/parent/"><strong>parent</strong></a> (P Author)'
-                ' <ul>'
-                ' <li> <a href="entries/parent-first/"><strong>first</strong></a> (F Author) </li>'
-                ' <li> <a href="entries/parent-second/"><strong><em>Second</em> title </strong></a> (S Author) </li>'
-                ' </ul></li>'
-                '<li> <a href="entries/solo/"><strong>solo</strong></a> (So Author) </li>'
-                '<li> alias-one &mdash; see <a href="entries/parent/"><strong>parent</strong></a> </li>'
-                '<li> ghost &mdash; see <a href="entries/ghost-target/"><strong>ghost target</strong></a> </li>'
-                '</ul>')
+        html = (
+            "<ul>"
+            '<li> <a href="entries/parent/"><strong>parent</strong></a> (P Author)'
+            " <ul>"
+            ' <li> <a href="entries/parent-first/"><strong>first</strong></a> (F Author) </li>'
+            ' <li> <a href="entries/parent-second/"><strong><em>Second</em> title </strong></a> (S Author) </li>'
+            " </ul></li>"
+            '<li> <a href="entries/solo/"><strong>solo</strong></a> (So Author) </li>'
+            '<li> alias-one &mdash; see <a href="entries/parent/"><strong>parent</strong></a> </li>'
+            '<li> ghost &mdash; see <a href="entries/ghost-target/"><strong>ghost target</strong></a> </li>'
+            "</ul>"
+        )
         items = parser.parse_catalog(html)
         by = {i["slug"]: i for i in items}
         # 集群首子词条不再被吞
@@ -164,18 +179,20 @@ class TestCatalog(unittest.TestCase):
     def test_catalog_full_doc_order(self):
         """specs/054：parse_catalog_full 三族账——doc_order=li 开始序（页序）、
         别名/母行独立成族、has_children 对应嵌套 ul。"""
-        html = ('<ul>'
-                '<li> mother-label'
-                ' <ul>'
-                ' <li> <a href="entries/child/"><strong>child</strong></a> (C Author) </li>'
-                ' </ul></li>'
-                '<li> <a href="entries/cluster-head/"><strong>cluster head</strong></a> (H Author)'
-                ' <ul>'
-                ' <li> <a href="entries/sub/"><strong>sub</strong></a> </li>'
-                ' </ul></li>'
-                '<li> old-name &mdash; see <a href="entries/child/"><strong>child</strong></a> </li>'
-                '<li> <a href="entries/tail/"><strong>tail</strong></a> (T Author) </li>'
-                '</ul>')
+        html = (
+            "<ul>"
+            "<li> mother-label"
+            " <ul>"
+            ' <li> <a href="entries/child/"><strong>child</strong></a> (C Author) </li>'
+            " </ul></li>"
+            '<li> <a href="entries/cluster-head/"><strong>cluster head</strong></a> (H Author)'
+            " <ul>"
+            ' <li> <a href="entries/sub/"><strong>sub</strong></a> </li>'
+            " </ul></li>"
+            '<li> old-name &mdash; see <a href="entries/child/"><strong>child</strong></a> </li>'
+            '<li> <a href="entries/tail/"><strong>tail</strong></a> (T Author) </li>'
+            "</ul>"
+        )
         full = parser.parse_catalog_full(html)
         # items 的 list 序＝li 关闭序（嵌套时子条目先收口）；页序以 doc_order（li 开始序）为准
         by_doc = sorted(full["items"], key=lambda x: x["doc_order"])
@@ -184,8 +201,7 @@ class TestCatalog(unittest.TestCase):
         self.assertFalse(by_doc[0]["has_children"])
         self.assertTrue(by_doc[1]["has_children"], "带嵌套 ul 的正典条目应标记 has_children")
         self.assertFalse(by_doc[3]["has_children"])
-        self.assertEqual(full["cluster_mothers"],
-                         [{"label": "mother-label", "level": 1, "doc_order": 0}])
+        self.assertEqual(full["cluster_mothers"], [{"label": "mother-label", "level": 1, "doc_order": 0}])
         self.assertEqual(len(full["alias_rows"]), 1)
         ar = full["alias_rows"][0]
         self.assertEqual(ar["slug"], "child")
@@ -200,6 +216,7 @@ class TestCatalog(unittest.TestCase):
     def test_catalog_full_page_order_real(self):
         """specs/054 A1：真实快照上 doc_order 序 ≡ 页面正典行序；alias_rows 行数 ≡ 页面别名行数。"""
         import glob
+
         cats = sorted(glob.glob(os.path.join(REPO, "en", "_catalog", "*-contents.html")))
         if not cats:
             self.skipTest("no catalog snapshot")
@@ -207,14 +224,15 @@ class TestCatalog(unittest.TestCase):
             html = f.read().decode("utf-8", "replace")
         lines = html.split("\n")
         full = parser.parse_catalog_full(html)
-        page_seq = [m.group(1) for l in lines
-                    for m in [re.search(r'href="entries/([^"]+)/">', l)]
-                    if m and "<strong>" in l and " &mdash; see " not in l]
+        page_seq = [
+            m.group(1)
+            for l in lines
+            for m in [re.search(r'href="entries/([^"]+)/">', l)]
+            if m and "<strong>" in l and " &mdash; see " not in l
+        ]
         acc_seq = [i["slug"] for i in sorted(full["items"], key=lambda x: x["doc_order"])]
         self.assertEqual(acc_seq, page_seq)
-        page_alias = sum(1 for l in lines
-                         if (" &mdash; see " in l or " &ndash; see " in l)
-                         and 'href="entries/' in l)
+        page_alias = sum(1 for l in lines if (" &mdash; see " in l or " &ndash; see " in l) and 'href="entries/' in l)
         self.assertEqual(len(full["alias_rows"]), page_alias)
 
 
@@ -223,6 +241,7 @@ class TestZhDocFromLines(unittest.TestCase):
         """三级匹配收紧回归（2026-10-27）：二级子串曾把 trans 伪映射到
         feminism-trans；三级多命中曾在集群短标题上产生伪映射。"""
         from tools.common import zh_doc_from_lines
+
         lines = [
             "* [先天与语言 and language (Fiona Cowie)](a/and-language.md)",
             "* [跨性别女性主义 trans feminism (T. A)](f/feminism-trans.md)",
@@ -232,15 +251,15 @@ class TestZhDocFromLines(unittest.TestCase):
         ]
         # 一级：精确路径命中
         self.assertEqual(
-            zh_doc_from_lines("abduction", "Abduction",
-                              ["* [统筹 abduction (I. Douven)](a/abduction.md)"]),
-            "a/abduction.md")
+            zh_doc_from_lines("abduction", "Abduction", ["* [统筹 abduction (I. Douven)](a/abduction.md)"]),
+            "a/abduction.md",
+        )
         # 二级仅精确文件名：trans 不得落到 feminism-trans
         self.assertIsNone(zh_doc_from_lines("trans", "trans philosophy", lines))
         # 三级整短语多命中 = 歧义 → None（旧逻辑会择优返回）
         self.assertIsNone(zh_doc_from_lines("music", "philosophy of", lines))
         # 三级唯一整短语命中才返回
         self.assertEqual(
-            zh_doc_from_lines("solo", "quiet unique match",
-                              ["* [独条 quiet unique match (A. B)](q/quiet-match.md)"]),
-            "q/quiet-match.md")
+            zh_doc_from_lines("solo", "quiet unique match", ["* [独条 quiet unique match (A. B)](q/quiet-match.md)"]),
+            "q/quiet-match.md",
+        )

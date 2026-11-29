@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """ISO 5060 评分卡校验与计分（T173／CP-S14-19–22）。"""
+
 import json
 import os
 import sys
@@ -44,22 +45,21 @@ class TestQaScorecard(unittest.TestCase):
 
     def test_critical_fails_publication(self):
         result = check_qa_scorecard.score(
-            self._data(), 10 ** 9,
-            [{"category": "accuracy", "severity": "Critical", "count": 1}])
+            self._data(), 10**9, [{"category": "accuracy", "severity": "Critical", "count": 1}]
+        )
         self.assertEqual(result["critical"], 1)
         self.assertFalse(result["pass_publication"])
 
     def test_penalty_math(self):
         result = check_qa_scorecard.score(
-            self._data(), 1000,
-            [{"category": "accuracy", "severity": "Critical", "count": 1}])
+            self._data(), 1000, [{"category": "accuracy", "severity": "Critical", "count": 1}]
+        )
         self.assertEqual(result["penalty"], 100)
         self.assertEqual(result["score"], 0.0)
 
     def test_unknown_category_rejected(self):
         with self.assertRaises(ValueError):
-            check_qa_scorecard.score(self._data(), 1000,
-                                     [{"category": "bogus", "severity": "Minor", "count": 1}])
+            check_qa_scorecard.score(self._data(), 1000, [{"category": "bogus", "severity": "Minor", "count": 1}])
 
     def test_evaluator_registry_valid(self):
         with open(os.path.join(REPO, "rules", "evaluator-registry.json"), encoding="utf-8") as f:

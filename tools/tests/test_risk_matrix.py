@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """风险分级矩阵校验（T172／CP-S14-16）。"""
+
 import json
 import os
 import sys

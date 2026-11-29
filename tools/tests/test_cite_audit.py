@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """cite_audit 引块抽取单测（064 T185 q1）：引块入清单、pubinfo/照录说明不入、内层引号不重复。"""
+
 import os
 import sys
 import unittest
@@ -32,27 +33,18 @@ class BlockquoteSpansTest(unittest.TestCase):
 
 class BuildItemsTest(unittest.TestCase):
     def test_block_and_inline_without_duplicate(self):
-        text = (
-            "导言段。\n\n"
-            "> 外部引文包含“内层短语”的完整句子。\n\n"
-            "正文又说“这是另一条行内引文候选”。\n"
-        )
+        text = "导言段。\n\n> 外部引文包含“内层短语”的完整句子。\n\n正文又说“这是另一条行内引文候选”。\n"
         items = cite_audit.build_items(text, "demo")
         self.assertEqual(len(items), 2)
         self.assertEqual([it["form"] for it in items], ["block", "inline"])
-        self.assertEqual([it["id"] for it in items],
-                         ["c-demo-001", "c-demo-002"])
+        self.assertEqual([it["id"] for it in items], ["c-demo-001", "c-demo-002"])
         blocks = [it for it in items if it["form"] == "block"]
         self.assertEqual(len(blocks), 1)
         self.assertEqual(blocks[0]["quote_lang"], "zh")
-        self.assertEqual(blocks[0]["hash"],
-                         cite_audit.sha16("外部引文包含“内层短语”的完整句子。"))
+        self.assertEqual(blocks[0]["hash"], cite_audit.sha16("外部引文包含“内层短语”的完整句子。"))
 
     def test_ids_follow_line_order(self):
-        text = (
-            "行内引文“较早出现的一条候选”在前。\n\n"
-            "> 引块在后，但内容也足够长。\n"
-        )
+        text = "行内引文“较早出现的一条候选”在前。\n\n> 引块在后，但内容也足够长。\n"
         items = cite_audit.build_items(text, "demo")
         self.assertEqual([it["loc"] for it in items], ["L1", "L3"])
 

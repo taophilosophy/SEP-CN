@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """T275–T280（G4）：六轴补正反例、边界与 Unicode。"""
+
 import os
 import sys
 import tempfile
@@ -8,8 +9,7 @@ import unittest
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
 
-from tools import (axis_lib as ax, cite_audit, grammar_audit, logic_audit,
-                   measure_audit, punct_audit, register_audit)  # noqa: E402
+from tools import axis_lib as ax, cite_audit, grammar_audit, logic_audit, measure_audit, punct_audit, register_audit  # noqa: E402
 
 
 def write(text, name="sample.md"):
@@ -26,8 +26,7 @@ class CiteGapTest(unittest.TestCase):
         self.assertEqual(items, [])
 
     def test_inline_and_block(self):
-        text = ("# 样本\n\n他说：“凡不可说的，应当沉默。”\n\n"
-                "> 这是一段足够长的英文引文，用于引块候选测试。\n")
+        text = "# 样本\n\n他说：“凡不可说的，应当沉默。”\n\n> 这是一段足够长的英文引文，用于引块候选测试。\n"
         _slug, items = cite_audit.scan(write(text))
         self.assertTrue(any(it["form"] == "inline" for it in items))
         self.assertTrue(any(it["form"] == "block" for it in items))

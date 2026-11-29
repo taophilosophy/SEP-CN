@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """check_style 六规则正反例。"""
+
 import os
 import sys
 import tempfile
@@ -43,8 +44,7 @@ class TestCheckStyle(unittest.TestCase):
         self.assertTrue("curly-quotes" in rules(run("他说“你好。\n")))
 
     def test_apostrophe_allowed(self):
-        self.assertEqual([i for i in run("这是 O'Brien 和 don't 的词内撇号。\n")
-                          if i["rule"] == "curly-quotes"], [])
+        self.assertEqual([i for i in run("这是 O'Brien 和 don't 的词内撇号。\n") if i["rule"] == "curly-quotes"], [])
 
     def test_bold_spacing(self):
         self.assertTrue("bold-spacing" in rules(run("汉字**加粗**紧贴。\n")))
@@ -62,7 +62,7 @@ class TestCheckStyle(unittest.TestCase):
         self.assertTrue("no-asciiart" in rules(run("见 xref:other[链接]。\n")))
 
     def test_code_block_exempt(self):
-        self.assertEqual(run("```sh\nls -l \"路径\"\n```\n\n正文引用 `ls -l \"x\"` 保持原样。\n"), [])
+        self.assertEqual(run('```sh\nls -l "路径"\n```\n\n正文引用 `ls -l "x"` 保持原样。\n'), [])
 
     # ---- 2026-11-17 P8 红件复盘：记号区遮蔽（引号判定不得误报） ----
     def test_footnote_key_apostrophe_not_quote(self):

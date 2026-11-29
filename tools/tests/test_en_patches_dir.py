@@ -6,6 +6,7 @@
 
 跑法: python -m unittest tools.tests.test_en_patches_dir -v
 """
+
 import contextlib
 import hashlib
 import io
@@ -24,9 +25,17 @@ from tools import en_patch_lib  # noqa: E402
 from tools import check_en_patches  # noqa: E402
 
 
-def patch_text(pid="P-900", slug="demo", file_rel="en/demo/index.html", expect=1,
-               old="b Einstein1949b c", new="b Einstein 1949b c",
-               before="a line", after="d line", origin="upstream-typo"):
+def patch_text(
+    pid="P-900",
+    slug="demo",
+    file_rel="en/demo/index.html",
+    expect=1,
+    old="b Einstein1949b c",
+    new="b Einstein 1949b c",
+    before="a line",
+    after="d line",
+    origin="upstream-typo",
+):
     head = [
         "# id: %s" % pid,
         "# slug: %s" % slug,
@@ -63,18 +72,14 @@ class TestPublicProbe(unittest.TestCase):
     """公共性探针：变更核心 token 的跨件命中（候选升档信号）。"""
 
     def test_probe_key_extracts_glued_token(self):
-        self.assertEqual(
-            check_en_patches.probe_key("b Einstein1949b c", "b Einstein 1949b c"),
-            "Einstein1949b")
+        self.assertEqual(check_en_patches.probe_key("b Einstein1949b c", "b Einstein 1949b c"), "Einstein1949b")
 
     def test_probe_key_markup_diff_returns_none(self):
-        self.assertIsNone(
-            check_en_patches.probe_key("x <div>", "x </div>"))
+        self.assertIsNone(check_en_patches.probe_key("x <div>", "x </div>"))
 
     def test_public_hits_counts_files(self):
         with tempfile.TemporaryDirectory() as td:
-            for slug, body in (("a", "x Einstein1949b y"), ("b", "no hit"),
-                               ("c", "x Einstein1949b y")):
+            for slug, body in (("a", "x Einstein1949b y"), ("b", "no hit"), ("c", "x Einstein1949b y")):
                 os.makedirs(os.path.join(td, slug))
                 with open(os.path.join(td, slug, "index.html"), "w", encoding="utf-8") as f:
                     f.write(body)
@@ -149,8 +154,9 @@ class TestRealPool(unittest.TestCase):
                 seen.add(p["id"])
                 self.assertTrue(p["patch_file"].startswith("baseline/en-patches/"))
                 self.assertEqual(p["slug"], slug)
-                self.assertIsNotNone(en_patch_lib.admission(p["find"], p["replace"]),
-                                     "池内补丁 %s 应过准入谓词" % p["id"])
+                self.assertIsNotNone(
+                    en_patch_lib.admission(p["find"], p["replace"]), "池内补丁 %s 应过准入谓词" % p["id"]
+                )
         self.assertIn("P-001", seen)
         self.assertIn("P-003", seen)
 
@@ -169,11 +175,22 @@ class TestIndex(unittest.TestCase):
             path = os.path.join(d, "P-900.patch")
             with open(path, "w", encoding="utf-8", newline="\n") as f:
                 f.write(body)
-            idx = {"schema": "sep-cn-en-patches-dir/1", "count": 1, "patches": [
-                {"id": "P-900", "slug": "demo", "file": "en/demo/index.html",
-                 "expect": 1, "category": "格式层（空格）", "source": "x",
-                 "patch": "baseline/en-patches/P-900.patch",
-                 "sha256": hashlib.sha256(body.encode("utf-8")).hexdigest()}]}
+            idx = {
+                "schema": "sep-cn-en-patches-dir/1",
+                "count": 1,
+                "patches": [
+                    {
+                        "id": "P-900",
+                        "slug": "demo",
+                        "file": "en/demo/index.html",
+                        "expect": 1,
+                        "category": "格式层（空格）",
+                        "source": "x",
+                        "patch": "baseline/en-patches/P-900.patch",
+                        "sha256": hashlib.sha256(body.encode("utf-8")).hexdigest(),
+                    }
+                ],
+            }
             with open(os.path.join(d, "INDEX.json"), "w", encoding="utf-8", newline="\n") as f:
                 f.write(json.dumps(idx, ensure_ascii=False))
             self.assertEqual(check_en_patches._index_issues(d), [])

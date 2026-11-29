@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """模型／提示登记校验（T172／CP-S14-17）。"""
+
 import json
 import os
 import sys

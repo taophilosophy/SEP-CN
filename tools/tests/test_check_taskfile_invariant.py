@@ -4,6 +4,7 @@
 两条不变量都是实测踩到的（2026-11-18 全库核查：18 件 state=cleared 却有正文，
 且 journal 无任何 pass）——测试用临时目录构造同形态，防止判据被"顺手放宽"。
 """
+
 import json
 import os
 import tempfile
@@ -24,8 +25,7 @@ def _mk(root, slug, state, cjk, passes=(), kind="retranslate", zh=True):
             if cjk:
                 f.write("学" * cjk + "\n")
     task = {"slug": slug, "state": state, "kind": kind, "zh_doc": zh_rel, "steps": []}
-    with open(os.path.join(root, "tasks", letter, slug + ".json"), "w",
-              encoding="utf-8", newline="\n") as f:
+    with open(os.path.join(root, "tasks", letter, slug + ".json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(task, f, ensure_ascii=False)
     jp = os.path.join(root, "journal", letter, slug + ".ndjson")
     os.makedirs(os.path.dirname(jp), exist_ok=True)
@@ -35,7 +35,6 @@ def _mk(root, slug, state, cjk, passes=(), kind="retranslate", zh=True):
 
 
 class CheckInvariantTest(unittest.TestCase):
-
     def setUp(self):
         self._dir = tempfile.TemporaryDirectory()
         self.root = self._dir.name

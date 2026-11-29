@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """fetch_entry 软 404 防护与归档版 URL 单元测试（2026-10-28 撤稿词条教训）。"""
+
 import os
 import sys
 import unittest
@@ -11,27 +12,28 @@ from tools.fetch_entry import entry_base, is_soft404
 
 class TestSoft404(unittest.TestCase):
     def test_error_pages_detected(self):
-        self.assertTrue(is_soft404('<html><head><title>Document Not Found</title></head>'))
-        self.assertTrue(is_soft404('<title> Update Your Link (Stanford Encyclopedia of Philosophy)</title>'))
-        self.assertTrue(is_soft404('<TITLE>document not found</TITLE>'))
+        self.assertTrue(is_soft404("<html><head><title>Document Not Found</title></head>"))
+        self.assertTrue(is_soft404("<title> Update Your Link (Stanford Encyclopedia of Philosophy)</title>"))
+        self.assertTrue(is_soft404("<TITLE>document not found</TITLE>"))
 
     def test_real_entry_not_flagged(self):
-        page = ('<!DOCTYPE html><html lang="en"><head>'
-                '<title>Abduction (Stanford Encyclopedia of Philosophy)</title>'
-                '<meta name="citation_title" content="Abduction"/></head>')
+        page = (
+            '<!DOCTYPE html><html lang="en"><head>'
+            "<title>Abduction (Stanford Encyclopedia of Philosophy)</title>"
+            '<meta name="citation_title" content="Abduction"/></head>'
+        )
         self.assertFalse(is_soft404(page))
-        self.assertFalse(is_soft404('<title>Alcmaeon [Internet Encyclopedia]</title>'))
+        self.assertFalse(is_soft404("<title>Alcmaeon [Internet Encyclopedia]</title>"))
 
 
 class TestEntryBase(unittest.TestCase):
     def test_live_url_default(self):
-        self.assertEqual(entry_base("abduction"),
-                         "https://plato.stanford.edu/entries/abduction/")
+        self.assertEqual(entry_base("abduction"), "https://plato.stanford.edu/entries/abduction/")
 
     def test_archive_edition_url(self):
         self.assertEqual(
-            entry_base("pineal-gland", "spr2017"),
-            "https://plato.stanford.edu/archives/spr2017/entries/pineal-gland/")
+            entry_base("pineal-gland", "spr2017"), "https://plato.stanford.edu/archives/spr2017/entries/pineal-gland/"
+        )
 
 
 class TestJournalLock(unittest.TestCase):
@@ -39,20 +41,22 @@ class TestJournalLock(unittest.TestCase):
 
     def test_main_sha_of(self):
         from tools.fetch_entry import _main_sha_of
+
         self.assertIsNone(_main_sha_of([]))
         self.assertIsNone(_main_sha_of(None))
         self.assertIsNone(_main_sha_of([{"sha256": "a", "kind": "notes"}]))
-        self.assertEqual(_main_sha_of([{"sha256": "a", "kind": "notes"},
-                                       {"sha256": "b", "kind": "main"}]), "b")
+        self.assertEqual(_main_sha_of([{"sha256": "a", "kind": "notes"}, {"sha256": "b", "kind": "main"}]), "b")
 
     def test_lock_event_written_and_idempotent(self):
         import tempfile
         from tools import journal_lib
         from tools.fetch_entry import _journal_lock
-        rec = {"fetched_at": "2026-11-21T00:00:00Z",
-               "pubinfo": {"first_published": "Feb 8, 2006",
-                           "substantive_revision": "Nov 20, 2026"},
-               "source_url": "https://plato.stanford.edu/entries/x/"}
+
+        rec = {
+            "fetched_at": "2026-11-21T00:00:00Z",
+            "pubinfo": {"first_published": "Feb 8, 2006", "substantive_revision": "Nov 20, 2026"},
+            "source_url": "https://plato.stanford.edu/entries/x/",
+        }
         with tempfile.TemporaryDirectory() as td:
             journal_lib.JOURNAL_DIR = td
             try:

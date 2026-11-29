@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """check_junk 根目录白名单单测（ADR-0023：根级散件咬不住 add -A 的教训；ADR-0067：白名单由 layout.json 生成）。"""
+
 import json
 import os
 import sys
@@ -29,49 +30,49 @@ class RootAllowlistTest(unittest.TestCase):
         parent = os.path.dirname(path)
         if parent:
             os.makedirs(parent, exist_ok=True)
-        with open(path, 'w', encoding='utf-8') as f:
-            f.write('')
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("")
 
     def test_allowlisted_entries_pass(self):
-        self.touch('zh/SUMMARY.md')
-        self.touch('rules/01-repository-structure.md')
-        os.makedirs(os.path.join(self.root, 'zh'), exist_ok=True)
-        self.assertEqual(hits_of(['zh/SUMMARY.md', 'rules/x.md', 'zh/a/b.md'], self.root), {})
+        self.touch("zh/SUMMARY.md")
+        self.touch("rules/01-repository-structure.md")
+        os.makedirs(os.path.join(self.root, "zh"), exist_ok=True)
+        self.assertEqual(hits_of(["zh/SUMMARY.md", "rules/x.md", "zh/a/b.md"], self.root), {})
 
     def test_stray_root_file_flagged(self):
-        self.touch('dev_null.json')
+        self.touch("dev_null.json")
         hits = hits_of([], self.root)
-        self.assertIn('根目录散件（工作区）', hits.get('dev_null.json', ''))
+        self.assertIn("根目录散件（工作区）", hits.get("dev_null.json", ""))
 
     def test_stray_root_file_flagged_even_when_tracked(self):
         # 已入库但工作区已清理：仍须报“已入库”越界，防 CI 放行
-        hits = hits_of(['trans_p1.json'], self.root)
-        self.assertIn('已入库', hits.get('trans_p1.json', ''))
+        hits = hits_of(["trans_p1.json"], self.root)
+        self.assertIn("已入库", hits.get("trans_p1.json", ""))
 
     def test_ignored_junk_flagged(self):
         # 忽略规则漏没漏都要拦：__pycache__ 在根目录即越界
-        os.makedirs(os.path.join(self.root, '__pycache__'))
-        self.assertIn('__pycache__', hits_of([], self.root))
+        os.makedirs(os.path.join(self.root, "__pycache__"))
+        self.assertIn("__pycache__", hits_of([], self.root))
 
     def test_underscore_scaffolding_flagged(self):
-        os.makedirs(os.path.join(self.root, '_f_pipe'))
-        self.assertIn('_f_pipe', hits_of([], self.root))
+        os.makedirs(os.path.join(self.root, "_f_pipe"))
+        self.assertIn("_f_pipe", hits_of([], self.root))
 
     def test_letter_and_digit_dirs_allowed(self):
         allow = root_allow()
-        for name in list('abcdefghijklmnopqrstuvwxyz') + ['1']:
+        for name in list("abcdefghijklmnopqrstuvwxyz") + ["1"]:
             self.assertIn(name, allow)
             os.makedirs(os.path.join(self.root, name))
         self.assertEqual(hits_of([], self.root), {})
 
     def test_allowlist_equals_layout_declaration(self):
         """白名单必须与 rules/layout.json 声明逐项相等（ADR-0067 单一源）。"""
-        with open(os.path.join(REPO, 'rules', 'layout.json'), encoding='utf-8') as f:
+        with open(os.path.join(REPO, "rules", "layout.json"), encoding="utf-8") as f:
             layout = json.load(f)
-        declared = {e['path'] for e in layout['entries']}
-        declared |= set((layout.get('letter_dirs') or {}).get('match', ''))
+        declared = {e["path"] for e in layout["entries"]}
+        declared |= set((layout.get("letter_dirs") or {}).get("match", ""))
         self.assertEqual(declared, set(root_allow()))
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     unittest.main()

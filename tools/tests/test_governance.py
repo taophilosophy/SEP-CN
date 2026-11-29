@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """记录／归档／度量／AI 治理／发布后校验（T174／CP-S14-26–31）。"""
+
 import json
 import os
 import sys
@@ -18,16 +19,14 @@ def _load(rel):
 
 class TestGovernance(unittest.TestCase):
     def test_repo_template_valid(self):
-        self.assertEqual(cg.validate_archive(
-            _load("specs/064-flow-spec-audit/results/t174-archive-template.json")), [])
+        self.assertEqual(cg.validate_archive(_load("specs/064-flow-spec-audit/results/t174-archive-template.json")), [])
         self.assertEqual(cg.validate_retention(_load("rules/retention.json")), [])
         self.assertEqual(cg.validate_metrics(_load("rules/metrics-baseline.json")), [])
         self.assertEqual(cg.validate_ai(_load("rules/ai-governance.json")), [])
         self.assertEqual(cg.validate_postpub(_load("rules/post-publication.json")), [])
 
     def test_actual_entry_missing_scorecard_editing(self):
-        errors = cg.validate_archive(
-            _load("specs/064-flow-spec-audit/results/t174-archive-habermas.json"))
+        errors = cg.validate_archive(_load("specs/064-flow-spec-audit/results/t174-archive-habermas.json"))
         self.assertTrue(any("scorecard" in e for e in errors))
         self.assertTrue(any("editing" in e for e in errors))
 

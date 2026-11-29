@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """2026-11-28 安全审计回归：抓取白名单、包内路径包含、凭证脱敏。"""
+
 import os
 import socket
 import sys
@@ -17,17 +18,18 @@ from tools.fetch import FetchError, _validate_url  # noqa: E402
 from tools.net_guard import validate_public_url  # noqa: E402
 
 # 完全合成的测试 JWT：用户名与到期时间均与任何真实凭证无关。
-JWT = ("eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9."
-       "eyJzdWIiOiJmaXh0dXJlLXVzZXIiLCJleHAiOjE2MDAwMDAwMDB9."
-       "Zml4dHVyZS1zaWduYXR1cmUtbm90LXNlY3JldA")
+JWT = (
+    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9."
+    "eyJzdWIiOiJmaXh0dXJlLXVzZXIiLCJleHAiOjE2MDAwMDAwMDB9."
+    "Zml4dHVyZS1zaWduYXR1cmUtbm90LXNlY3JldA"
+)
 
 
 class TestContainedPath(unittest.TestCase):
     def test_accepts_relative_inside(self):
         with tempfile.TemporaryDirectory() as d:
             p = contained_path(d, "images", "figure1.jpg")
-            self.assertEqual(os.path.realpath(p),
-                             os.path.realpath(os.path.join(d, "images", "figure1.jpg")))
+            self.assertEqual(os.path.realpath(p), os.path.realpath(os.path.join(d, "images", "figure1.jpg")))
 
     def test_rejects_parent_escape(self):
         with tempfile.TemporaryDirectory() as d:
@@ -50,15 +52,16 @@ class TestFetchAllowlist(unittest.TestCase):
         _validate_url("http://plato.stanford.edu:80/contents.html")
 
     def test_rejects_other_schemes_and_hosts(self):
-        for url in ("file:///etc/passwd", "http://127.0.0.1/x",
-                    "https://evil.example/x", "ftp://plato.stanford.edu/x"):
+        for url in ("file:///etc/passwd", "http://127.0.0.1/x", "https://evil.example/x", "ftp://plato.stanford.edu/x"):
             with self.assertRaises(FetchError):
                 _validate_url(url)
 
     def test_rejects_nonstandard_port_and_userinfo(self):
-        for url in ("https://plato.stanford.edu:8443/x",
-                    "http://plato.stanford.edu:443/x",
-                    "https://user:pass@plato.stanford.edu/x"):
+        for url in (
+            "https://plato.stanford.edu:8443/x",
+            "http://plato.stanford.edu:443/x",
+            "https://user:pass@plato.stanford.edu/x",
+        ):
             with self.assertRaises(FetchError):
                 _validate_url(url)
 
@@ -104,8 +107,7 @@ class TestLinkCheckerGuard(unittest.TestCase):
             en_source_audit.CACHE_PATH = os.path.join(d, "cache.json")
             out = {"counts": {}, "warn": []}
             try:
-                with patch.object(en_source_audit, "validate_public_url",
-                                  side_effect=ValueError("blocked")):
+                with patch.object(en_source_audit, "validate_public_url", side_effect=ValueError("blocked")):
                     en_source_audit._net_check({"http://127.0.0.1/x"}, out)
             finally:
                 en_source_audit.CACHE_PATH = old

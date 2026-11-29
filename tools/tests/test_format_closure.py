@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """T281（G4）：ex-05 格式闭合八项正反例。"""
+
 import os
 import sys
 import unittest

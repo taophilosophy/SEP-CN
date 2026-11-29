@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """ADR-0049 孤立希腊字母文字化：check_math_zh C10 与 check_pairs 归一口径单测。"""
+
 import os
 import sys
 import tempfile
@@ -41,6 +42,7 @@ class LoneGreekC10(unittest.TestCase):
         import io
         from contextlib import redirect_stdout
         from tools.check_math_zh import main
+
         fd, path = tempfile.mkstemp(suffix=".md")
         try:
             with os.fdopen(fd, "w", encoding="utf-8") as f:
@@ -65,14 +67,14 @@ class PairsNormalization(unittest.TestCase):
             zh_p = os.path.join(letter, slug + ".md")
             with open(zh_p, "w", encoding="utf-8") as f:
                 f.write(zh)
-            with open(os.path.join(tmp, "html", "x", slug + ".md"), "w",
-                      encoding="utf-8") as f:
+            with open(os.path.join(tmp, "html", "x", slug + ".md"), "w", encoding="utf-8") as f:
                 f.write(yw)
             issues = []
             check_counts(zh_p, slug, zh, issues)
             return [i for i in issues if i["rule"] == "count-vs-source"]
         finally:
             import shutil
+
             shutil.rmtree(tmp)
 
     SPANS = " ".join("$x_{%d}$" % i for i in range(30))
@@ -88,8 +90,11 @@ class PairsNormalization(unittest.TestCase):
         self.assertEqual(self._run(zh_converted, self.SPANS + " " + self.LONE), [])
 
     def test_lone_regex_scope(self):
-        self.assertEqual(len(GREEK_LONE_RE.findall("$\\omega$ $\\omega'$ $\\omega_1$ $\\le$")),
-                         1, "只剔纯孤立希腊字母，撇号/下标/非希腊不在列")
+        self.assertEqual(
+            len(GREEK_LONE_RE.findall("$\\omega$ $\\omega'$ $\\omega_1$ $\\le$")),
+            1,
+            "只剔纯孤立希腊字母，撇号/下标/非希腊不在列",
+        )
 
 
 if __name__ == "__main__":

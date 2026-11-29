@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """check_layout 四谓词单测（ADR-0067）。"""
+
 import json
 import os
 import sys
@@ -10,7 +11,11 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, REPO)
 
 from tools.check_layout import (  # noqa: E402
-    check_l2, check_l4, declared_paths, load_layout, normalize_table_cell,
+    check_l2,
+    check_l4,
+    declared_paths,
+    load_layout,
+    normalize_table_cell,
 )
 
 LAYOUT = load_layout(os.path.join(REPO, "rules", "layout.json"))

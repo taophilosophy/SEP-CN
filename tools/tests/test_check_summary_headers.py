@@ -5,6 +5,7 @@
 重点回归：标题里的转义方括号 `\\[dge lugs pa\\]` 必须整段解析——结构审计用的
 `\\[([^]]*)\\]` 会在第一个 `]` 处截断，曾把 31 个 H1 写成半截标题（2026-11-07）。
 """
+
 import json
 import os
 import shutil
@@ -110,7 +111,9 @@ class AliasFragmentTest(unittest.TestCase):
         self.assertIn("ALIAS", r.stdout)
 
     def test_full_title_fragment_passes(self):
-        self.write("zh/SUMMARY.md", "* \\*生物学——见生物学：实验生物学 Experiment in Biology — see biology: experiment in\n")
+        self.write(
+            "zh/SUMMARY.md", "* \\*生物学——见生物学：实验生物学 Experiment in Biology — see biology: experiment in\n"
+        )
         self.write("zh/b/biology-experiment.md", "# 生物学中的实验 Experiment in Biology\n")
         r = run(self.root)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
