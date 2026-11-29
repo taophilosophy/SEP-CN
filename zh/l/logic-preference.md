@@ -44,7 +44,7 @@
 
 **$R_3$**
 
-设 *φ* 与 $\tau_1\equiv\tau_2$ 是 A 的定理，*ψ* 是 A-公式，且 *ψ* 除一点外与 *ψ* 完全相同：$\tau_1$ 在 *ψ* 中出现于一处或多处，而相应位置在 *φ* 中出现的是 $\tau_2$。则 *ψ* 是 A 的定理（替换）。
+设 *φ* 与 $\tau_1\equiv\tau_2$ 是 A 的定理，*ψ* 是 A-公式，且 *ψ* 除一点外与 *φ* 完全相同：$\tau_1$ 在 *ψ* 中出现于一处或多处，而相应位置在 *φ* 中出现的是 $\tau_2$。则 *ψ* 是 A 的定理（替换）。①
 
 $$\begin{align*} \tag*{\(A_1\)} p> q\rightarrow\neg (q > p)&& \textrm{(\(>\)-asymmetry)}\\ \tag*{\(A_2\)} p>q \land q >r\rightarrow p>r&& \textrm{(\(>\)-transitivity)}\\ \tag*{\(A_3\)} p\equiv p&& \textrm{(\(\equiv\)-reflexivity)}\\ \tag*{\(A_4\)} p\equiv q \rightarrow q\equiv p&& \textrm{(\(\equiv\)-symmetry)}\\ \tag*{\(A_5\)} p\equiv q \land q\equiv r \rightarrow p\equiv r&& \textrm{(\(\equiv\)-transitivity)}\\ \tag*{\(A_6\)} p>q\land q\equiv r \rightarrow p>r&& \textrm{(\(>\equiv\)-transitivity)}\\ \tag*{\(A_7\)} p>q\leftrightarrow(p\land \neg q)> (q\land \neg p)&& \textrm{(\(>\)-expansion)}\\ \tag*{\(A_8\)} p\equiv q\leftrightarrow(p\land \neg q)\equiv(q\land \neg p)&& \textrm{(\(\equiv\)-expansion)} \end{align*} $$
 
@@ -279,7 +279,7 @@ Halpern（1997）[^halpern-1997] 为“相对似然”逻辑提出了一个完�
 2. $\neg (\varphi> \varphi)$
 3. $((\varphi_1 \lor \varphi_2)> \varphi_3) \land ((\varphi_1\lor \varphi_3)> \varphi_2)\rightarrow(\varphi_1>(\varphi_2\lor \varphi_3))$
 4. $U (\varphi_1\rightarrow\varphi_2) \land U(\varphi_3\rightarrow\varphi_4)\land(\varphi_1>\varphi_4) \rightarrow(\varphi_2>\varphi_3)$
-5. 概括规则：对所有命题重言式 $\varphi$，有 $U\varphi,$。
+5. 概括规则：对所有命题重言式 $\varphi$，有 $U\varphi$。
 6. 肯定前件：由 *φ* 与 $\varphi\rightarrow\psi$ 推出 *ψ*。
 
 *图 7.*
@@ -536,7 +536,7 @@ $$p\mid \neg \varphi\mid \varphi\land \psi \mid\langle \Gamma \rangle^{>}\varphi
 
 - *W* 是状态集，$\succeq$ 是二元偏好关系，*V* 是赋值
 - $\trianglerighteq_{\Gamma}$ 是由 $w\trianglerighteq_{\Gamma}v$ 当且仅当 $w\succeq v$ 且 $w \approx_{\Gamma} v$ 给出的二元关系
-- 严格子关系 $\vartriangleright_{\Gamma}$ 由 $w\succ v$ 且 $w \approx_{\Gamma} v$ 定义。①
+- 严格子关系 $\vartriangleright_{\Gamma}$ 由 $w\succ v$ 且 $w \approx_{\Gamma} v$ 定义。②
 
 关系 $\trianglerighteq_{\Gamma}$ 本质上是两个世界间关系的交集：基本偏好关系，以及相对于 *Γ* 中公式的真值等价。涉及等价类的新公式的真值条件为：
 
@@ -799,4 +799,6 @@ Makinson（1999）[^makinson-1999] 强调规范（无真值的命令）与道义
 
 ## 译者注释
 
-① 上游原文“严格子关系”条作 $\trianglerighteq_{\Gamma}$，但同段下一行真值条件用 $\vartriangleright_{\Gamma}$；按严格子关系的定义（$w\succ v$ 且 $w\approx_{\Gamma} v$），此处应为 $\vartriangleright_{\Gamma}$，译文按正确读法呈现。
+① 上游原文 R3 替换规则作“ψ 除一点外与 ψ 完全相同”，自我指涉；按规则语义（$\tau_1$ 在 *ψ* 中、$\tau_2$ 在 *φ* 中），应为“ψ 除一点外与 φ 完全相同”。译文按正确读法呈现。
+
+② 上游原文“严格子关系”条作 $\trianglerighteq_{\Gamma}$，但同段下一行真值条件用 $\vartriangleright_{\Gamma}$；按严格子关系的定义（$w\succ v$ 且 $w\approx_{\Gamma} v$），此处应为 $\vartriangleright_{\Gamma}$，译文按正确读法呈现。

@@ -48,6 +48,10 @@
   "sg-02": {
    "status": "pass",
    "actor": "deepseek-sg02",
+   "model": "DeepSeek-V4.1-Flash",
+   "date": "2026-11-28",
+   "scope": "full",
+   "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
    "evidence": "specs/064-flow-spec-audit/results/pilot/sg02-habermas.md；state 已对齐 sg-02_checked"
   }
  },

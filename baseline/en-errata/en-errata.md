@@ -626,7 +626,7 @@
 
 | slug | 位置 | 上游原文 | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| logic-preference | §6.1 “严格子关系”条（HTML L1910；en L540） | `\trianglerighteq_{\Gamma}` | ②（同页自相矛盾：弱关系符号用于严格子关系） | `\vartriangleright_{\Gamma}` | 译者注释①（§6.1 条目内锚点） | 同段下一行真值条件 HTML L1930／en L545 用 `\vartriangleright_{\Gamma}`；且定义式 `w\succ v` 为严格关系（2026-11-27 复核） |
+| logic-preference | §6.1 “严格子关系”条（HTML L1910；en L540） | `\trianglerighteq_{\Gamma}` | ②（同页自相矛盾：弱关系符号用于严格子关系） | `\vartriangleright_{\Gamma}` | 译者注释②（§6.1 条目内锚点） | 同段下一行真值条件 HTML L1930／en L545 用 `\vartriangleright_{\Gamma}`；且定义式 `w\succ v` 为严格关系（2026-11-27 复核） |
 
 ## 十五、2026-11-27 T211 imprecise-probabilities 新发现
 
@@ -653,14 +653,14 @@
 
 ## 十七、2026-11-27 T218 action 一校新发现
 
-**来源**：`specs/064-flow-spec-audit/results/t218-tr03.md`；`html/` 冻结不改，`en/a/action.md` 忠实照录。纯排版者只入表；`Harman 198;1997` 影响引用可溯，中文加译者注释①。
+**来源**：`specs/064-flow-spec-audit/results/t218-tr03.md`；`html/` 冻结不改，`en/a/action.md` 忠实照录。纯排版者只入表；`Harman 198;1997` 影响引用可溯，中文加译者注释（2026-11-29 复核后现编号②，§1 另增 action potentials 注①）。
 
 | slug | 位置 | 上游原文 | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | action | §1 第 3 段（en L18） | `Mele. 2010` | ①排印手误 | `Mele 2010` | 纯排版，无需译注 | 同段他处均作 `Mele 2010`（2026-11-27 核对） |
 | action | 脚注 note-2（en L475） | `a primary reason the explains the action` | ①排印手误 | `a primary reason that explains the action` | 纯排版，无需译注 | 关系代词误作定冠词；中文译文不涉此形（2026-11-27 核对） |
 | action | 脚注 davidson-1970b（en L188） | `P*hilosophy of History and Action*` | 格式（斜体标记错位） | `*Philosophy of History and Action*` | 纯排版，无需译注 | 书名首字母落在斜体外（2026-11-27 核对） |
-| action | §4.4（en L162） | `Harman 198;1997` | ①排印手误（年份） | `Harman 1986; 1997` | 译者注释①（§4.4 首句句末锚点） | 同篇 §4.5 作 `Harman 1986; 1997`（2026-11-27 核对） |
+| action | §4.4（en L162） | `Harman 198;1997` | ①排印手误（年份） | `Harman 1986; 1997` | 译者注释②（§4.4 首句句末锚点） | 同篇 §4.5 作 `Harman 1986; 1997`（2026-11-27 核对） |
 | action | §5.3（en L328） | `Prichard 1945:` | ①纯排版标点 | `Prichard 1945;` | 纯排版，无需译注 | 同处引注并列用分号（2026-11-27 核对） |
 | action | §5.3（en L328） | `paralized` | ①排印手误 | `paralyzed` | 纯排版，无需译注 | 中文作“瘫痪”，不涉英文拼写（2026-11-27 核对） |
 | action | §5.3（en L336） | `pursued.The` | ①纯排版空隙 | `pursued. The` | 纯排版，无需译注 | 句号后缺空格（2026-11-27 核对） |
@@ -677,8 +677,8 @@
 | axiom-choice | §3（en L108） | `for all $i\in J$` | ①符号／排印（J 未定义） | `i\in \operatorname{dom}(f)` | 译文照录，不加译注 | 上下文定义域为 $I$ 的子集（2026-11-27 核对） |
 | axiom-choice | §3（en L110） | `for any $x$, $y\in P$` | ①符号（链定义应为 $C$） | `for any $x$, $y\in C$` | 译文照录，不加译注 | 链 $C$ 是 $P$ 的子集（2026-11-27 核对） |
 | axiom-choice | §3（en L122） | `S_{i_1},\ldots, S_{i_k}` | ①符号（末项应为 $i_n$） | `S_{i_1},\ldots, S_{i_n}` | 译文按参考读法改正 | 前文列举 $n$ 项（2026-11-27 核对） |
-| axiom-choice | §4（en L183） | `Sikorski 1949`／书目 `sikorski-1948` | ①年份不一致 | 1949／1948 待考 | 译者注释①（§4 该句句末锚点） | 正文 1949、书目 1948（2026-11-27 核对） |
-| axiom-choice | §5（en L257） | `\{((x,0),(x,1) : x\in A\} \cup \{((x,1),(x,0)\} : x\in A` | ①格式／符号（括号残缺、x∈A 应为 x∈U） | `\{((x,0),(x,1)) : x\in U\} \cup \{((x,1),(x,0)) : x\in U\}` | 译者注释③（§5 该句句末锚点） | 按 U 粘合两份 A 的等价关系；x∈A 会使 R 过度合并（2026-11-27 核对） |
+| axiom-choice | §4（en L183） | `Sikorski 1949`／书目 `sikorski-1948` | ①年份不一致 | 1949／1948 待考 | 译者注释②（§4 该句句末锚点） | 正文 1949、书目 1948（2026-11-27 核对） |
+| axiom-choice | §5（en L257） | `\{((x,0),(x,1) : x\in A\} \cup \{((x,1),(x,0)\} : x\in A` | ①格式／符号（括号残缺、x∈A 应为 x∈U） | `\{((x,0),(x,1)) : x\in U\} \cup \{((x,1),(x,0)) : x\in U\}` | 译者注释④（§5 该句句末锚点） | 按 U 粘合两份 A 的等价关系；x∈A 会使 R 过度合并（2026-11-27 核对） |
 
 ## 十九、2026-11-27 T229 newton-principia 新发现
 
@@ -732,3 +732,64 @@
 | digital-art | 书目 Ackermann 条（en L224） | `pp.7-23` | ①排印（缺空格、连接号） | `pp. 7–23` | 纯排版，无需译注 | 2026-11-28 核对 html 原串 |
 | digital-art | 书目 Ackermann 条（en L224） | `Medien-und Kulturwissenschaften` | ①排印（德语并列复合缺空格） | `Medien- und Kulturwissenschaften` | 纯排版，无需译注 | 2026-11-28 核对 html 原串 |
 | digital-art | §4.3（en L157） | `Paul & Kaufman, eds., 2014)` 后缺句号 | ①排印（句末标点缺失） | `…2014).` | 纯排版，无需译注 | 2026-11-28 T266 核对 html 原串 |
+
+## 二十四、2026-11-29 064 pilot 两轮移交 en 候选处置
+
+**来源**：`specs/064-flow-spec-audit/results/pilot/sg01-*.md` §4／§5（sg-01 全量初审）与 `sg02-*.md`（sg-02 复审确认移交）共 41 条候选；经 2026-11-29 全量复核（html 原串逐条核对＋联网查证）定性：**27 条文字缺陷入本节**，其余见节末“不入表处置／引用年份族（待考）／内容疑误另记”。`html/` 冻结不改，`en/` 忠实照录；中文承载见各行。
+
+| slug | 位置 | 上游原文 | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| habermas | §6（en L432） | `Commentators are dividend on this point` | ①排印手误（dividend→divided） | `Commentators are divided on this point` | 译文作“评论者们在此点上有分歧”，不涉英文原形，无需译注 | 核对 html 原串（2026-11-29）；sg-01／sg-02 双轮移交 |
+| habermas | §1（en L153） | `the basic form or rationality` | ①排印手误（or→of） | `the basic form of rationality` | 译文作“理性的基本形式”，无需译注 | html 原串；同句后半 `the basic form of action` 平行佐证（2026-11-29） |
+| habermas | §2（en L155） | `upon which he instrumental use of language` | ①排印手误（he→the） | `upon which the instrumental use of language` | 译文作“工具性的语言运用”，无需译注 | html 原串（2026-11-29） |
+| habermas | §3（U） 条文（en L296） | `(and these consequences are preferred to those of known alternative possibilities (1983 [1990: 65]).` | ①排印（内层括号缺右括号） | `…known alternative possibilities) (1983 [1990: 65]).` | 译文引块按中文标点闭合，无需译注 | html 括号计数（开 2／闭 1）（2026-11-29） |
+| habermas | §5（en L366） | `not legally or political regulated` | ①排印手误（political→politically） | `not legally or politically regulated` | 译文作“不受法律或政治规制”，无需译注 | html 原串（2026-11-29） |
+| habermas | §5（en L374） | `stems from direction of the Rochester School` | ①排印（缺定冠词） | `stems from the direction of the Rochester School` | 译文作“来自罗切斯特学派的方向”，无需译注 | html 原串（2026-11-29） |
+| habermas | §7（en L442） | `Plotinus, Augustin, Aquinas` | ①拼写（Augustin→Augustine） | `Plotinus, Augustine, Aquinas` | 译文作“奥古斯丁”，无需译注 | html 原串（2026-11-29） |
+| habermas | §1（en L85） | `three basic modes of speech which forms the basis` | ①语法（主谓不一致） | `three basic modes of speech which form the basis` | 译文作“构成……分类的基础”，无需译注 | html 原串；主语复数 modes（2026-11-29） |
+| logic-preference | §2 R3 替换规则（en L48） | `and \(\psi\) is similar to \(\psi\) in all respects except one` | ①排印／公式（自我指涉） | `and \(\psi\) is similar to \(\varphi\) in all respects except one` | 译文按正确读法作“ψ 除一点外与 φ 完全相同”，译者注释①（R3 条目末锚点） | html R3 条原文；同节 R2 作 `ψ is similar to φ`（2026-11-29） |
+| logic-preference | §3 公理表 Gen 条（en L282） | `Gen. \(U\varphi,\) for all propositional tautologies.` | ①纯排版标点（公式内逗号收尾） | `Gen. \(U\varphi\) for all propositional tautologies.` | 译文按参考读法去公式内逗号，无需译注 | html 原串（2026-11-29） |
+| environmental-aesthetics | §1（en L22） | `distinterestedness` | ①拼写 | `disinterestedness` | 译文作“无利害性”，无需译注 | html 原串（2026-11-29） |
+| environmental-aesthetics | §1（en L32） | `Scientific figures such George Perkins Marsh` | ①排印（缺 as） | `Scientific figures such as George Perkins Marsh` | 译文作“诸如乔治·珀金斯·马什”，无需译注 | html 原串（2026-11-29） |
+| environmental-aesthetics | §2（en L64） | `knowledge about art history and art criticism so for works of art` | ①排印（动词缺失） | `knowledge about art history and art criticism does for works of art` | 译文按正确读法作“……之于艺术作品”，无需译注 | html 原串；句法平行 “in the way in which … does for”（2026-11-29） |
+| environmental-aesthetics | §3（en L84） | `What is needed is to properly assess human artifacts … is information about` | ①语法（冗余 is） | `What is needed to properly assess human artifacts … is information about` | 译文按正确读法，无需译注 | html 原串（2026-11-29） |
+| environmental-aesthetics | §3（en L126） | `promotion of wide array of different types of Art` | ①语法（缺冠词） | `promotion of a wide array of different types of Art` | 译文作“促进各种艺术”，无需译注 | html 原串（2026-11-29） |
+| environmental-aesthetics | §3（en L140） | `obviously closed related to the NEM` | ①排印手误（closed→closely） | `obviously closely related to the NEM` | 译文作“明显密切相关”，无需译注 | html 原串（2026-11-29） |
+| environmental-aesthetics | §4（en L156） | `Paden concludes that that suitably understood` | ①排印（重复 that） | `Paden concludes that, suitably understood,` | 译文作“帕登总结说”，无需译注 | html 原串（2026-11-29） |
+| environmental-aesthetics | §4（en L160） | `a la Kant` | ①格式（缺重音） | `à la Kant` | 译文作“依康德的方式”，无需译注 | html 原串（2026-11-29） |
+| environmental-aesthetics | §4（en L176） | `albeit a “a sad beauty, perhaps even a terrible one”` | ①排印（重复冠词 a） | `albeit “a sad beauty, perhaps even a terrible one”` | 译文照录引语，无需译注 | html 原串（2026-11-29） |
+| environmental-aesthetics | §4（en L184） | `for a interesting auditory example` | ①语法（a→an） | `for an interesting auditory example` | 译文作“有趣的听觉例子”，无需译注 | html 原串（2026-11-29） |
+| action | §1（en L28） | `Wittgensteineans` | ①拼写 | `Wittgensteinians` | 译文作“维特根斯坦主义者”，无需译注 | html 原串（2026-11-29） |
+| action | §5.4（en L278） | `bite the bullets` | ①排印（习语单数） | `bite the bullet` | 译文作“硬着头皮接受”，无需译注 | html 原串（2026-11-29） |
+| action | §6（en L348） | `concluding that that the aim of labour` | ①排印（重复 that） | `concluding that the aim of labour` | 译文作“得出结论认为劳动的目的”，无需译注 | html 原串（2026-11-29） |
+| action | §8（en L422） | `voluntary (\emph{hekusion})` | ①转写（hekusion→hekousion） | `voluntary (hekousion)`（ἑκούσιον） | 译文照录括注，无需译注 | html 原串；Aristotle 希腊语 ἑκούσιον 标准转写（2026-11-29） |
+| axiom-choice | §1 年表 1936 条（en L73） | `(Lindenbaum and Tarski 1938)` | ②同页自相矛盾（引注作者名与同条内文及书目不一致） | `(Lindenbaum and Mostowski 1938)` | 译文照录引注；译者注释①（§1 年表该条内锚点） | html 同条内文 `Lindenbaum and Mostowski`；书目 `lindenbaum-1938` 为 Lindenbaum & Mostowski；PhilPapers LINBDU、IEP“Lindenbaum”条、*JSL* 4(1) 1939 书评均作 Lindenbaum–Mostowski（2026-11-29 联网） |
+| axiom-choice | §1 年表 1926 条（en L72） | `as a version of *AC* . (Hilbert 1926).` | ①纯排版（句点错位＋悬空空格） | `as a version of *AC* (Hilbert 1926).` | 译文按中文标点规范化，无需译注 | html 原串（2026-11-29） |
+| kokugaku-school | §3.2（en L168） | `visible world (arahaniyo)` | ①转写（arahaniyo→utsushiyo） | `visible world (utsushiyo)`（顕世／現世） | 译文照录括注，无需译注 | html 原串；國學院大學 Encyclopedia of Shinto“Utsushiyo”（亦作顕世）、デジタル大辞泉“現し世（ウツシヨ）”、ja.wikipedia“現世”（2026-11-29 联网） |
+
+### 不入表处置（同批移交候选）
+
+| 项 | 定性 | 处置 |
+| ---- | ---- | ---- |
+| logic-preference F2（en L607）`preference logics \(p\geq^{\forall\exists}q\) and conditional logics` | 句法可读，公式可为偏好逻辑示例符号；无充分证据判为误粘 | 保留待考（不判缺陷、不改 en、不加注） |
+| environmental-aesthetics E5（en L92）“mixedenvironments 连写” | **假阳性**：html 实为 `mixed\nenvironments`（行内换行），en/ 作 “mixed environments” | 撤销 |
+| environmental-aesthetics E8（en L152）“nature”s 引号错” | **假阳性**：html 作 `nature&rsquo;s`，en/ 作 “nature’s” | 撤销 |
+| newton-principia E1（en L68）标题 `^{[[^note-13]]}` | **转换层**：html 标题无此串；`[[^note-N]]` 系转换标记系统在全库多件（burke、clarke、logical-constants 等）的既有形态 | 不入上游勘误；归转换标记线 |
+| action E2／E4／E8（`Mele. 2010`／`Harman 198;1997`／`Santos 2020;)`） | 已在**第十七节**登记 | 去重，不重复入表 |
+| digital-art E1（Haugeland “Analog and Analog”） | sg-02 联网证伪（PDC DOI 页、德语重印版作者自述、Katz 2008）：系作者故意标题 | 撤销（sg02-digital-art.md） |
+
+### 引用年份族（待考，不入表）
+
+| 项 | 现象 | 处置理由 |
+| ---- | ---- | ---- |
+| logic-dynamic E1（en L436） | 正文 “In 2006, Lange and Lutz [2005]”，叙述年份与引用键年份不一致 | 叙述年（事件／宣布年）与文献年可能各有所指，无法判定为上游缺陷（参照本表“二、待考未改”redistribution 先例）；zh 照录 |
+| japanese-aesthetics E2（en L166） | 正文 “(Nishida 1990, 135)”，书目 nishida-1992 | 同上（可能分属版本／重印年）；zh 照录 |
+| digital-art E2（en L129 vs L332） | 正文 “(TeamLab 2018)”，脚注 teamlab-2008 | 同上；zh 照录 |
+
+### 内容疑误另记（不入文字勘误表；ADR-0076）
+
+| 项 | 疑误 | 承载 |
+| ---- | ---- | ---- |
+| action E1（en L18） | Libet 实验指标应为准备电位 readiness potential（Bereitschaftspotential）；“action potentials”（动作电位）系另一概念（Schurger et al. 2021, *Trends in Cognitive Sciences*；Triggiani et al. 2023） | 译文照录“动作电位”；**译者注释①**（§1 该句句末锚点） |
+| japanese-aesthetics E1（en L88） | “building the golden Tai-an (待庵) tearoom” 史实疑误：待庵为利休所建草庵，非黄金茶室 | **译者注释②**已承载（`fixes-2026-11-28.md` §3） |
+| kokugaku-school E1（en L245） | *Jingishiki* 并入《日本书纪》书名标签，结构不当（神祇式属《延喜式》系统） | zh 已按三书并列呈现（`fixes-2026-11-28.md`）；结构性疑点，不判文字缺陷 |
