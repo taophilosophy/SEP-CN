@@ -1,0 +1,24 @@
+{
+ "slug": "imprecise-probabilities",
+ "basis": "sg-01 全量初审 Minor 0＋sg-02 全量复审新增 Minor 2；按问题单首算，未另做抽样",
+ "evaluator": "deepseek-sg02",
+ "disclosure": "评估者与初译同为 DeepSeek-V4.1-Flash；同源风险披露，仅作首算",
+ "scorecard_version": "2026-11-28",
+ "words": 18406,
+ "items": [
+  {
+   "category": "linguistic",
+   "severity": "Minor",
+   "count": 2
+  }
+ ],
+ "result": {
+  "words": 18406,
+  "penalty": 10,
+  "score": 99.46,
+  "critical": 0,
+  "pass_publication": true,
+  "pass_service": true,
+  "scorecard_version": "2026-11-28"
+ }
+}

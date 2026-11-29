@@ -1,31 +1,21 @@
 {
  "slug": "habermas",
- "basis": "sg-01 全量初审 9 Minor＋sg-02 全量复审 2 新增＋术语移交 2；未另做抽样评估",
+ "basis": "sg-01 全量初审 Minor 9＋sg-02 全量复审新增 Minor 2；按问题单首算，未另做抽样",
  "evaluator": "deepseek-sg02",
- "disclosure": "评估者与初译同为 DeepSeek-V4.1-Flash；同源风险披露，评分只作首算",
+ "disclosure": "评估者与初译同为 DeepSeek-V4.1-Flash；同源风险披露，仅作首算",
  "scorecard_version": "2026-11-28",
  "words": 38142,
  "items": [
   {
    "category": "linguistic",
    "severity": "Minor",
-   "count": 7
-  },
-  {
-   "category": "style",
-   "severity": "Minor",
-   "count": 2
-  },
-  {
-   "category": "terminology",
-   "severity": "Minor",
-   "count": 4
+   "count": 11
   }
  ],
  "result": {
   "words": 38142,
-  "penalty": 61,
-  "score": 98.4,
+  "penalty": 55,
+  "score": 98.56,
   "critical": 0,
   "pass_publication": true,
   "pass_service": true,

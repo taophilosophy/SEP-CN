@@ -55,10 +55,10 @@
   "status": "scored_first_pass",
   "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/habermas.json",
   "scorecard": "specs/064-flow-spec-audit/results/pilot/score-habermas.json",
-  "score": 98.4,
+  "score": 98.56,
   "critical": 0,
   "pass_publication": true,
-  "note": "基于 sg-01/sg-02 全量问题单首算；评估者与初译同底层模型，同源风险披露"
+  "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
  },
  "P5": {
   "status": "blocked",

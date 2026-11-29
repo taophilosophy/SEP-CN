@@ -56,9 +56,13 @@
   }
  },
  "P4": {
-  "status": "planned",
+  "status": "scored_first_pass",
   "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/kokugaku-school.json",
-  "scorecard": "pending_manual_evaluation"
+  "scorecard": "specs/064-flow-spec-audit/results/pilot/score-kokugaku-school.json",
+  "score": 98.39,
+  "critical": 0,
+  "pass_publication": true,
+  "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
  },
  "P5": {
   "status": "blocked",

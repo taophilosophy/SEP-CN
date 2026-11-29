@@ -60,9 +60,13 @@
     }
    },
    "P4": {
-    "status": "planned",
+    "status": "scored_first_pass",
     "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/habermas.json",
-    "scorecard": "pending_manual_evaluation"
+    "scorecard": "specs/064-flow-spec-audit/results/pilot/score-habermas.json",
+    "score": 98.56,
+    "critical": 0,
+    "pass_publication": true,
+    "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
    },
    "P5": {
     "status": "blocked",
@@ -131,9 +135,13 @@
     }
    },
    "P4": {
-    "status": "planned",
+    "status": "scored_first_pass",
     "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/logic-preference.json",
-    "scorecard": "pending_manual_evaluation"
+    "scorecard": "specs/064-flow-spec-audit/results/pilot/score-logic-preference.json",
+    "score": 96.63,
+    "critical": 0,
+    "pass_publication": true,
+    "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
    },
    "P5": {
     "status": "blocked",
@@ -202,9 +210,13 @@
     }
    },
    "P4": {
-    "status": "planned",
+    "status": "scored_first_pass",
     "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/environmental-aesthetics.json",
-    "scorecard": "pending_manual_evaluation"
+    "scorecard": "specs/064-flow-spec-audit/results/pilot/score-environmental-aesthetics.json",
+    "score": 97.0,
+    "critical": 0,
+    "pass_publication": true,
+    "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
    },
    "P5": {
     "status": "blocked",
@@ -273,9 +285,13 @@
     }
    },
    "P4": {
-    "status": "planned",
+    "status": "scored_first_pass",
     "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/imprecise-probabilities.json",
-    "scorecard": "pending_manual_evaluation"
+    "scorecard": "specs/064-flow-spec-audit/results/pilot/score-imprecise-probabilities.json",
+    "score": 99.46,
+    "critical": 0,
+    "pass_publication": true,
+    "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
    },
    "P5": {
     "status": "blocked",
@@ -344,9 +360,13 @@
     }
    },
    "P4": {
-    "status": "planned",
+    "status": "scored_first_pass",
     "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/action.json",
-    "scorecard": "pending_manual_evaluation"
+    "scorecard": "specs/064-flow-spec-audit/results/pilot/score-action.json",
+    "score": 99.83,
+    "critical": 0,
+    "pass_publication": true,
+    "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
    },
    "P5": {
     "status": "blocked",
@@ -415,9 +435,13 @@
     }
    },
    "P4": {
-    "status": "planned",
+    "status": "scored_first_pass",
     "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/axiom-choice.json",
-    "scorecard": "pending_manual_evaluation"
+    "scorecard": "specs/064-flow-spec-audit/results/pilot/score-axiom-choice.json",
+    "score": 100.0,
+    "critical": 0,
+    "pass_publication": true,
+    "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
    },
    "P5": {
     "status": "blocked",
@@ -486,9 +510,13 @@
     }
    },
    "P4": {
-    "status": "planned",
+    "status": "scored_first_pass",
     "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/newton-principia.json",
-    "scorecard": "pending_manual_evaluation"
+    "scorecard": "specs/064-flow-spec-audit/results/pilot/score-newton-principia.json",
+    "score": 100.0,
+    "critical": 0,
+    "pass_publication": true,
+    "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
    },
    "P5": {
     "status": "blocked",
@@ -557,9 +585,13 @@
     }
    },
    "P4": {
-    "status": "planned",
+    "status": "scored_first_pass",
     "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/logic-dynamic.json",
-    "scorecard": "pending_manual_evaluation"
+    "scorecard": "specs/064-flow-spec-audit/results/pilot/score-logic-dynamic.json",
+    "score": 98.45,
+    "critical": 0,
+    "pass_publication": true,
+    "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
    },
    "P5": {
     "status": "blocked",
@@ -628,9 +660,13 @@
     }
    },
    "P4": {
-    "status": "planned",
+    "status": "scored_first_pass",
     "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/japanese-aesthetics.json",
-    "scorecard": "pending_manual_evaluation"
+    "scorecard": "specs/064-flow-spec-audit/results/pilot/score-japanese-aesthetics.json",
+    "score": 97.8,
+    "critical": 0,
+    "pass_publication": true,
+    "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
    },
    "P5": {
     "status": "blocked",
@@ -699,9 +735,13 @@
     }
    },
    "P4": {
-    "status": "planned",
+    "status": "scored_first_pass",
     "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/kokugaku-school.json",
-    "scorecard": "pending_manual_evaluation"
+    "scorecard": "specs/064-flow-spec-audit/results/pilot/score-kokugaku-school.json",
+    "score": 98.39,
+    "critical": 0,
+    "pass_publication": true,
+    "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
    },
    "P5": {
     "status": "blocked",
@@ -770,9 +810,13 @@
     }
    },
    "P4": {
-    "status": "planned",
+    "status": "scored_first_pass",
     "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/digital-art.json",
-    "scorecard": "pending_manual_evaluation"
+    "scorecard": "specs/064-flow-spec-audit/results/pilot/score-digital-art.json",
+    "score": 100.0,
+    "critical": 0,
+    "pass_publication": true,
+    "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
    },
    "P5": {
     "status": "blocked",

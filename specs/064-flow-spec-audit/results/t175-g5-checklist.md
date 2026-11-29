@@ -1,18 +1,18 @@
 # T175 G5 检查单（CP-S14-35）
 
-- 日期：2026-11-28
+- 日期：2026-11-28（2026-11-29 回填 P4 首算 11/11）
 - 判据：T170–T175 完成、11 件 pilot 基线、规则卡差异表；三项齐全才可扩量
 - 当前结论：**G5 未通过；不得扩量**
 
 | 项 | 判据 | 当前状态 | 证据 |
 | ---- | ---- | ---- | ---- |
 | 1. T170–T175 | 六个工作包全部收口 | **是**（T170–T174 已完成；T175＝T313–T317 本批收口） | `tasks.md`、`t170-review.md` … `t175-review.md` |
-| 2. 11 件 pilot 基线 | 11 件均过 P0–P6 并有记录与基线 | **部分**（P0／P1／P2／P4 完成；P3 sg-01 全量初审 11/11 由 glm-main、sg-02 全量复审 11/11 由 deepseek-sg02 完成，留痕逐件可复核；P5／P6 未执行） | `results/pilot/README.md`、`results/pilot/sg01-*.md`、`sg02-*.md`、`t175-pilot-plan.md` |
+| 2. 11 件 pilot 基线 | 11 件均过 P0–P6 并有记录与基线 | **部分**（P0／P1／P2 完成；P3 部分完成：sg-01 全量初审 11/11 由 glm-main、sg-02 全量复审 11/11 由 deepseek-sg02 完成，sg-03 修正后待重签；P4 已 11/11 首算，分数见 `results/pilot/score-*.json`；P5／P6 未执行；基线未测） | `results/pilot/README.md`、`results/pilot/sg01-*.md`、`sg02-*.md`、`score-*.json`、`t175-pilot-plan.md` |
 | 3. 规则卡差异表 | 六源均有差异、落点、优先级，无悬空 | **是**（6 源 18 项；P1 5 项已同步） | `t175-rule-sync.md` |
 
 ## 未过原因与放行条件
 
-1. 11 件 pilot 未全过 P0–P6：P0 规范、P1 源、P2 PE、P4 抽样计划已完成；P3 已完成（sg-01 全量初审 11/11 由 glm-main 完成；sg-02 全量复审 11/11 由 `deepseek-sg02` 完成——2026-11-28 用户模型切换后指定，名义 actor 独立满足 ADR-0093，与初译 `trae-main` 同底层模型之同源风险已在逐件记录中披露；两轮记录见 `results/pilot/sg01-*.md`／`sg02-*.md`）；P4 计分（人工评分）、P5 编校、P6 发布预演未执行。
+1. 11 件 pilot 未全过 P0–P6：P0 规范、P1 源、P2 PE 已完成；P3 **部分完成**（sg-01 全量初审 11/11 由 glm-main 完成；sg-02 全量复审 11/11 由 `deepseek-sg02` 完成——2026-11-28 用户模型切换后指定，名义 actor 独立满足 ADR-0093，与初译 `trae-main` 同底层模型之同源风险已在逐件记录中披露；两轮记录见 `results/pilot/sg01-*.md`／`sg02-*.md`；sg-03 签字仍系 45 项修正前 E2E 轮，修正后待重签，故 P3 记 partial）；P4 已 **11/11 首算**（按 sg-01／sg-02 问题单计分，未另做独立抽样；评估者与初译同底层模型，同源风险已在 `results/pilot/score-*.json` 逐件披露）；P5 编校、P6 发布预演未执行。
 2. **P1 差异已同步（2026-11-28）**：rules/04 评分卡与 P5–P7 指针、rules/05 工具表、`check_v2.py` 入 `check_all`、specs/061 缺口状态均已有落点与证据；P1 待办为 0。
 3. 基线未测：`rules/metrics-baseline.json` 仍 `pending_pilot`；须先测基线，再设阈值。
 
