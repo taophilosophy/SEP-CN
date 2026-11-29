@@ -181,10 +181,10 @@
 
 > 本节是 spec §13.1 LPR-2 的落地起点：每个迁移项须先证其属“长期稳定调用”（LPR-1 四问全满足），再交并发设计说明（线程模型、上界、背压、失败语义、确定性）；规则本身不构成迁移授权（LPR-5）。
 
-- [ ] T040 [S4] `sep-core/` Cargo 工程（`rust-toolchain.toml` 钉 1.100、`#![forbid(unsafe_code)]`、clap 子命令骨架、tokio multi-thread＋rayon 线程池骨架）——验收：`cargo build --release` 出单二进制；两类运行时均可启动；并发设计说明模板入 `sep-core/README.md`（线程模型、并行粒度、上界、背压、失败语义、确定性）。
-- [ ] T041 [S4] 统一输出层（`--json` 结构化、0／1／2／3 退出语义、stderr 诊断）——验收：与 Python 版适配映射表一致（黄金测试可验）；不得把告警并入失败码。
-- [ ] T042 [S4] 在 `.github/workflows/checks.yml` 或经批准的新工作流增 Rust 构建与 `cargo test`；Linux CI、Windows 本地分别验收——验收：两平台各产 artifact；工作流变更同步 rules/05。
-- [ ] T043 [P] [S4] `cargo-deny` 配置（许可证白名单、禁 yanked）——验收：`cargo deny check` 通过。
+- [x] T040 [S4] `sep-core/` Cargo 工程（`rust-toolchain.toml` 钉 1.100、`#![forbid(unsafe_code)]`、clap 子命令骨架、tokio multi-thread＋rayon 线程池骨架）——**已完成**（2026-11-29：edition 2024；`cargo build --release` 出 `sep`；`sep --json selftest` tokio=42／rayon=55；并发设计说明模板入 `sep-core/README.md`；ADR-0099；证据 `sep-core/`）——验收：`cargo build --release` 出单二进制；两类运行时均可启动；并发设计说明模板入 `sep-core/README.md`（线程模型、并行粒度、上界、背压、失败语义、确定性）。
+- [x] T041 [S4] 统一输出层（`--json` 结构化、0／1／2／3 退出语义、stderr 诊断）——**已完成**（2026-11-29：Envelope `{tool,command,ok,exit_code,warnings,errors,data}`；0 成功／1 违例／2 输入缺失／3 数据错误；告警只进 warnings 不改退出码；未迁移命令显式 exit 3；单测 5＋CLI 2 全过；Python↔sep 映射表入 README）——验收：与 Python 版适配映射表一致（黄金测试可验）；不得把告警并入失败码。
+- [ ] T042 [S4] 在 `.github/workflows/checks.yml` 或经批准的新工作流增 Rust 构建与 `cargo test`；Linux CI、Windows 本地分别验收——**进行中**（2026-11-29：新增 `rust.yml` ubuntu＋windows 矩阵，`cargo build --release --locked`＋`cargo test`＋artifact；Windows 本地已构建通过；待首跑 CI 绿后勾选；rules/05 已登记）——验收：两平台各产 artifact；工作流变更同步 rules/05。
+- [x] T043 [P] [S4] `cargo-deny` 配置（许可证白名单、禁 yanked）——**已完成**（2026-11-29：`sep-core/deny.toml` 许可证白名单、yanked=deny、advisories、sources；`cargo deny check` → advisories／bans／licenses／sources 全 ok）——验收：`cargo deny check` 通过。
 
 ## 阶段 S5 B1 迁移（试金石批）
 

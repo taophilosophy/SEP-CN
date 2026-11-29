@@ -1,0 +1,26 @@
+[package]
+name = "sep-core"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+description = "SEP-CN 稳态判据内核与并发抓取（064 迁移轨）"
+license = "BSD-2-Clause"
+
+[[bin]]
+name = "sep"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.6", features = ["derive"] }
+tokio = { version = "1.54", features = ["rt-multi-thread", "macros", "time", "fs", "process", "io-util"] }
+rayon = "1.12"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+
+[lints.rust]
+unsafe_code = "forbid"

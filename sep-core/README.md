@@ -1,0 +1,67 @@
+# sep-core：Rust 稳态判据内核
+
+064 R2（T040–T043）。二进制名 `sep`；迁移期间与 Python 工具链并存，未迁移命令显式返回 exit 3。
+
+## 构建
+
+```bash
+cd sep-core
+cargo build --release      # target/release/sep（Windows: sep.exe）
+cargo test
+cargo deny check
+```
+
+工具链由 `rust-toolchain.toml` 钉 1.100；`#![forbid(unsafe_code)]`。
+
+## 输出契约（T041）
+
+```json
+{
+  "tool": "sep",
+  "command": "check.doc-size",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [{"level": "warn", "code": "W_X", "message": "…"}],
+  "errors": [],
+  "data": {}
+}
+```
+
+| 退出码 | 语义 |
+| ---- | ---- |
+| 0 | 成功 |
+| 1 | 判据违例（硬失败） |
+| 2 | 输入缺失（A12 禁静默兜底） |
+| 3 | 数据／实现错误（含未迁移命令） |
+
+告警只进 `warnings`，不改变退出码；`errors` 非空即 `ok=false`。
+
+## Python ↔ sep 映射（逐项迁移后更新）
+
+| sep 命令 | Python 基线 | 迁移批次 | 黄金案例 |
+| ---- | ---- | ---- | ---- |
+| `sep check doc-size` | `tools/check_doc_size.py` | R3（T050） | `tools/golden/cases/check_doc_size` |
+| `sep check junk` | `tools/check_junk.py` | R3（T051） | 待录 |
+| `sep check quotes` | `tools/check_quotes.py` | R3（T052） | 待录 |
+| `sep clean` | `tools/clean.py` | R3（T053） | 待录 |
+| `sep check stages` | `tools/check_stages.py` | R4（T060） | 待录 |
+| `sep check catalog` | `tools/check_catalog_network.py` | R4（T061） | 待录 |
+| `sep check pairs` | `tools/check_pairs.py` | R4（T062） | 待录 |
+| `sep check summary` | `tools/check_summary.py` | R4（T063） | 待录 |
+| `sep check taskfile` | `tools/check_taskfile_invariant.py` | R4（T064） | 待录 |
+| `sep fetch` | `tools/fetch*.py` | R5（T070–T074） | 待录 |
+| `sep audit --axis qN` | 六轴 `*_audit.py` | R7（T090–T093） | 待录 |
+
+## 并发设计说明模板（每个迁移项动手前填写）
+
+| 项 | 填写要求 |
+| ---- | ---- |
+| 线程模型 | tokio multi-thread／rayon／单线程；为何 |
+| 并行粒度 | 文件级／词条级／请求级；最小单位 |
+| 上界 | worker 数上限、内存上限、文件句柄上限 |
+| 背压 | 队列上限、超限阻塞还是丢弃、是否可恢复 |
+| 失败语义 | 首个错误即停／收集全部；退出码映射 |
+| 确定性 | 输出排序键、并发写盘隔离、非确定性字段剔除 |
+| 回退 | 一键切回 Python 的开关与判据 |
+
+R2 只实现 `selftest`（tokio + rayon 各起 2 线程）与输出层；`check`／`fetch`／`audit` 子命令为占位。

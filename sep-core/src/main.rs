@@ -1,0 +1,275 @@
+#![forbid(unsafe_code)]
+//! `sep`：阶段轨迁移的 Rust 内核入口（064 R2）。
+//!
+//! 本文件只建骨架与统一输出层；具体判据在 R3–R7 逐项迁移，未迁移项显式返回
+//! 数据错误（exit 3），不静默成功。契约：
+//! - 退出码：0 成功／1 违例／2 输入缺失／3 数据错误；
+//! - `--json` 输出 `{tool,command,ok,exit_code,warnings,errors,data}`；
+//! - 告警只进 `warnings`，不改变退出码。
+
+use clap::{Parser, Subcommand};
+use serde::Serialize;
+use serde_json::{Value, json};
+use std::process::ExitCode as StdExitCode;
+
+pub const EXIT_OK: i32 = 0;
+pub const EXIT_VIOLATION: i32 = 1;
+pub const EXIT_INPUT_MISSING: i32 = 2;
+pub const EXIT_DATA_ERROR: i32 = 3;
+
+#[derive(Debug, Clone, Serialize)]
+pub struct Diagnostic {
+    pub level: &'static str,
+    pub code: String,
+    pub message: String,
+}
+
+impl Diagnostic {
+    pub fn warn(code: &str, message: impl Into<String>) -> Self {
+        Self {
+            level: "warn",
+            code: code.to_string(),
+            message: message.into(),
+        }
+    }
+
+    pub fn error(code: &str, message: impl Into<String>) -> Self {
+        Self {
+            level: "error",
+            code: code.to_string(),
+            message: message.into(),
+        }
+    }
+}
+
+#[derive(Debug, Serialize)]
+pub struct Envelope {
+    pub tool: &'static str,
+    pub command: String,
+    pub ok: bool,
+    pub exit_code: i32,
+    pub warnings: Vec<Diagnostic>,
+    pub errors: Vec<Diagnostic>,
+    pub data: Value,
+}
+
+impl Envelope {
+    pub fn new(command: impl Into<String>, exit_code: i32) -> Self {
+        Self {
+            tool: "sep",
+            command: command.into(),
+            ok: exit_code == EXIT_OK,
+            exit_code,
+            warnings: Vec::new(),
+            errors: Vec::new(),
+            data: Value::Null,
+        }
+    }
+
+    pub fn with_warnings(mut self, warnings: Vec<Diagnostic>) -> Self {
+        self.warnings = warnings;
+        self
+    }
+
+    pub fn with_errors(mut self, errors: Vec<Diagnostic>) -> Self {
+        self.errors = errors;
+        self
+    }
+
+    pub fn with_data(mut self, data: Value) -> Self {
+        self.data = data;
+        self
+    }
+
+    /// 告警不得改变退出码；只有 errors 与 exit_code 自身决定成败。
+    pub fn is_ok(&self) -> bool {
+        self.exit_code == EXIT_OK && self.errors.is_empty()
+    }
+}
+
+#[derive(Debug, Parser)]
+#[command(name = "sep", version, about = "SEP-CN 稳态判据内核（064 迁移轨）")]
+pub struct Cli {
+    /// 结构化输出
+    #[arg(long, global = true)]
+    pub json: bool,
+    #[command(subcommand)]
+    pub command: Command,
+}
+
+#[derive(Debug, Subcommand)]
+pub enum Command {
+    /// 判据检查（R3–R4 迁移）
+    Check {
+        #[command(subcommand)]
+        command: CheckCommand,
+    },
+    /// 抓取（R5 迁移）
+    Fetch {
+        /// 只抓单个词条
+        #[arg(long)]
+        only: Option<String>,
+    },
+    /// 六轴审计（R7 迁移）
+    Audit {
+        /// 轴名 q1–q6
+        #[arg(long)]
+        axis: Option<String>,
+    },
+    /// 自检：启动 tokio multi-thread 与 rayon 线程池
+    Selftest,
+}
+
+#[derive(Debug, Subcommand)]
+pub enum CheckCommand {
+    DocSize { paths: Vec<String> },
+    Junk,
+    Quotes,
+    Clean,
+    Stages,
+    Catalog,
+    Pairs,
+    Summary,
+    Taskfile,
+}
+
+fn unimplemented(command: &str) -> Envelope {
+    Envelope::new(command, EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+        "E_NOT_MIGRATED",
+        format!("{command} 尚未迁移（R3–R7）；当前走 Python 回退"),
+    )])
+}
+
+pub fn run(command: Command) -> Envelope {
+    match command {
+        Command::Selftest => selftest(),
+        Command::Check { command } => match command {
+            CheckCommand::DocSize { .. } => unimplemented("check.doc-size"),
+            CheckCommand::Junk => unimplemented("check.junk"),
+            CheckCommand::Quotes => unimplemented("check.quotes"),
+            CheckCommand::Clean => unimplemented("check.clean"),
+            CheckCommand::Stages => unimplemented("check.stages"),
+            CheckCommand::Catalog => unimplemented("check.catalog"),
+            CheckCommand::Pairs => unimplemented("check.pairs"),
+            CheckCommand::Summary => unimplemented("check.summary"),
+            CheckCommand::Taskfile => unimplemented("check.taskfile"),
+        },
+        Command::Fetch { .. } => unimplemented("fetch"),
+        Command::Audit { .. } => unimplemented("audit"),
+    }
+}
+
+fn selftest() -> Envelope {
+    let runtime = match tokio::runtime::Builder::new_multi_thread()
+        .worker_threads(2)
+        .enable_all()
+        .build()
+    {
+        Ok(rt) => rt,
+        Err(err) => {
+            return Envelope::new("selftest", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_TOKIO", err.to_string())]);
+        }
+    };
+    let tokio_value: u64 =
+        runtime.block_on(async { tokio::spawn(async { 42_u64 }).await.unwrap_or(0) });
+
+    let pool = match rayon::ThreadPoolBuilder::new().num_threads(2).build() {
+        Ok(pool) => pool,
+        Err(err) => {
+            return Envelope::new("selftest", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_RAYON", err.to_string())]);
+        }
+    };
+    let rayon_sum: u64 = pool.install(|| (1..=10_u64).sum());
+
+    Envelope::new("selftest", EXIT_OK)
+        .with_data(json!({"tokio": tokio_value, "rayon": rayon_sum}))
+        .with_warnings(vec![Diagnostic::warn(
+            "W_SKELETON",
+            "R2 骨架；判据迁移尚未开始",
+        )])
+}
+
+fn print_envelope(envelope: &Envelope, json_mode: bool) {
+    if json_mode {
+        match serde_json::to_string_pretty(envelope) {
+            Ok(text) => println!("{text}"),
+            Err(err) => {
+                eprintln!("sep: 序列化失败：{err}");
+            }
+        }
+        return;
+    }
+    if !envelope.data.is_null() {
+        println!(
+            "{}",
+            serde_json::to_string_pretty(&envelope.data).unwrap_or_default()
+        );
+    }
+    for warning in &envelope.warnings {
+        eprintln!("warning[{}]: {}", warning.code, warning.message);
+    }
+    for error in &envelope.errors {
+        eprintln!("error[{}]: {}", error.code, error.message);
+    }
+}
+
+fn main() -> StdExitCode {
+    let cli = Cli::parse();
+    let envelope = run(cli.command);
+    print_envelope(&envelope, cli.json);
+    StdExitCode::from(envelope.exit_code.clamp(0, 255) as u8)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn warning_does_not_change_exit_code() {
+        let env = Envelope::new("test", EXIT_OK).with_warnings(vec![Diagnostic::warn("W", "w")]);
+        assert!(env.is_ok());
+        assert_eq!(env.exit_code, EXIT_OK);
+    }
+
+    #[test]
+    fn error_fails_even_with_zero_exit() {
+        let env = Envelope::new("test", EXIT_OK).with_errors(vec![Diagnostic::error("E", "e")]);
+        assert!(!env.is_ok());
+    }
+
+    #[test]
+    fn selftest_starts_both_runtimes() {
+        let env = selftest();
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["tokio"], 42);
+        assert_eq!(env.data["rayon"], 55);
+    }
+
+    #[test]
+    fn unfinished_command_is_explicit_data_error() {
+        let env = run(Command::Check {
+            command: CheckCommand::Junk,
+        });
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert!(!env.is_ok());
+    }
+
+    #[test]
+    fn envelope_serializes_expected_keys() {
+        let env = Envelope::new("selftest", EXIT_OK).with_data(json!({"a": 1}));
+        let value: Value = serde_json::from_str(&serde_json::to_string(&env).unwrap()).unwrap();
+        for key in [
+            "tool",
+            "command",
+            "ok",
+            "exit_code",
+            "warnings",
+            "errors",
+            "data",
+        ] {
+            assert!(value.get(key).is_some(), "缺键 {key}");
+        }
+    }
+}

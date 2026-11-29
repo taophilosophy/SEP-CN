@@ -1,0 +1,53 @@
+name: Rust 内核（sep-core）
+
+# 064 R2 T042：两平台构建与测试；ubuntu 另跑 cargo-deny。迁移未完成前不接主门禁矩阵。
+permissions:
+  contents: read
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+
+      - name: 安装 Rust 1.100
+        run: rustup toolchain install 1.100 --profile minimal --component rustfmt,clippy
+
+      - name: 构建（release）
+        working-directory: sep-core
+        run: cargo build --release --locked
+
+      - name: 测试
+        working-directory: sep-core
+        run: cargo test --locked
+
+      - name: 归档二进制
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7
+        with:
+          name: sep-${{ matrix.os }}-${{ github.run_id }}
+          path: |
+            sep-core/target/release/sep
+            sep-core/target/release/sep.exe
+          if-no-files-found: ignore
+          retention-days: 14
+
+  deny:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+
+      - name: cargo-deny
+        uses: EmbarkStudios/cargo-deny-action@2739ab21c6af9681b483ae4fe5f3d56604407b2b  # v2.1.5
+        with:
+          manifest-path: sep-core/Cargo.toml
+          command: check
