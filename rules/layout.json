@@ -734,7 +734,7 @@
    "index": null,
    "tracked": false,
    "path": ".mimosa",
-   "retention": "工具运行态；可随时重建，不入库（ADR-0099）",
+   "retention": "工具运行态；可随时重建，不入库（ADR-0100）",
    "desc": "Mimosa 安全扫描插件运行态目录"
   }
  ],
