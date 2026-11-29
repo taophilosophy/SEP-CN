@@ -154,10 +154,10 @@
 
 ## 阶段 S0 契约测试框架（迁移的必要证据之一，非充分）
 
-- [x] T001 [P] [S0] 建 `tools/golden/` 与 `run_golden.py` 骨架：按 `meta.json` 的 `compare_mode` 选择 byte／canonical-json／artifacts；仅声明 byte-contract 的输出逐字节——**已完成**（2026-11-29：三种 mode 实现；假工具正反例见 `tools/tests/test_golden.py` 10 项 OK；键序变化不误红）——验收：假 tool 正反例各一，且 JSON 键序变化不应误红。
+- [x] T001 [P] [S0] 建 `tools/golden/` 与 `run_golden.py` 骨架：按 `meta.json` 的 `compare_mode` 选择 byte／canonical-json／artifacts；仅声明 byte-contract 的输出逐字节——**已完成**（2026-11-29：三 mode 实现；假工具正反例 10 项 OK；键序不误红；框架见 `tools/golden/`）——验收：假 tool 正反例各一，且 JSON 键序变化不应误红。
 - [x] T002 [P] [S0] 定 `expected.json`／`meta.json` 格式（compare_mode、exit_code、result schema、artifacts、commit、tool_version、platform、dynamic_fields）——**已完成**（2026-11-29：格式文档写入 `tools/golden/README.md`；录制时写 recorded_at／commit／tool_version／platform）——验收：schema 文档写入 `tools/golden/README.md`。
-- [x] T003 [S0] 录制模式 `run_golden.py --record <tool>`（跑现行 Python 版并落 expected）——**已完成**（2026-11-29：`check_doc_size --json` 录制成功、回放 `[OK]`；案例 `tools/golden/cases/check_doc_size/`；`scanned` 为动态字段）——验收：`check_doc_size` 录制成功且回放通过。
-- [x] T004 [S0] 实现 canonical-json 比对（键序、换行、显式动态字段；浮点容差须由 schema 指定，不擅自容忍）——**已完成**（2026-11-29：`json.loads`＋`sort_keys`；`dynamic_fields` 点路径（含 `a[].b`）；`float_tolerance` 默认 0；单测覆盖同输入两次、注入时间戳、容差正反例）——验收：同输入两次结果相等，注入时间戳不误红。
+- [x] T003 [S0] 录制模式 `run_golden.py --record <tool>`（跑现行 Python 版并落 expected）——**已完成**（2026-11-29：`check_doc_size --json` 录制成功、回放 `[OK]`；案例 `tools/golden/cases/check_doc_size/`）——验收：`check_doc_size` 录制成功且回放通过。
+- [x] T004 [S0] 实现 canonical-json 比对（键序、换行、显式动态字段；浮点容差须由 schema 指定，不擅自容忍）——**已完成**（2026-11-29：`json.loads`＋`sort_keys`；`dynamic_fields` 点路径；容差默认 0；单测覆盖）——验收：同输入两次结果相等，注入时间戳不误红。
 
 ## 阶段 S2 清理检查点（2026-11-26 rev17 解冻；W0b 并行卫生轨，不阻塞 G0）
 
@@ -172,27 +172,27 @@
 ## 阶段 S3 Python 现代化（受控变更，非零风险）
 
 - [x] T030 [P] [S3] 建 `pyproject.toml` 草案（requires-python `>=3.15`；区分 runtime／dev／optional；`cryptography`、`playwright` 列为可选）——**已完成**（2026-11-29：runtime 零依赖；optional crawl／pdf／xml；dev ruff／mypy；`UV_PROJECT_ENVIRONMENT=state/.venv-uvtest uv sync` 成功；ADR-0098；证据 `results/t032-t033-report.md`）——验收：`uv sync` 在临时环境成功，且不改运行时行为。
-- [x] T031 [P] [S3] `ruff format` 按目录分批（先 lib 层），每批单独提交——**已完成**（2026-11-29：三批 lib 4／tests 76／tools 100，各自提交 4b436120f／9218a8093／c20f9aaf6；每批 `check_all` 24/24；未全库一次格式化）——验收：该目录 diff 仅格式；`check_all` 全绿；禁止全库一次格式化。
-- [x] T032 [S3] `ruff check --select E,F,W,I` 先出基线清单，再逐目录清零或逐条豁免——**已完成**（2026-11-29：基线 203 项 `results/t032-ruff-baseline.txt`；自动修复 129＋手工修复＋23 条行级 E402／E501 豁免；最终 All checks passed；记录 `results/t032-t033-report.md`）——验收：每次收窄均有记录，不以总豁免刷绿。
-- [x] T033 [S3] `mypy` 从 `tools/{common,naming_lib,register_lib,axis_lib}.py` 起步，先宽松后 strict——**已完成（宽松档）**（2026-11-29：四模块 Success，无未说明 `type: ignore`；`--strict` 基线 37 项已登记为逐步收紧清单；记录同上）——验收：四模块零错误且无未说明 `type: ignore`；其余列逐步清单。
-- [ ] T034 [P] [S3] `uv.lock` 影子 CI 验证后再切换；保留 `python` 直跑回退——**进行中**（2026-11-29：`uv.lock` 入库；`.github/workflows/uv-shadow.yml` 以 `uv sync --frozen`＋`uv run python tools/check_all.py` 影子验证；主矩阵仍 python 直跑；待首跑 CI 绿后勾选）——验收：本地与 CI 解释器版本一致，失败可一键切回。
+- [x] T031 [P] [S3] `ruff format` 按目录分批（先 lib 层），每批单独提交——**已完成**（2026-11-29：三批 lib 4／tests 76／tools 100，各自提交；每批 24/24；未全库一次格式化）——验收：该目录 diff 仅格式；`check_all` 全绿；禁止全库一次格式化。
+- [x] T032 [S3] `ruff check --select E,F,W,I` 先出基线清单，再逐目录清零或逐条豁免——**已完成**（2026-11-29：基线 203 项 `results/t032-ruff-baseline.txt`；自动 129＋手工＋23 条行级豁免；最终 All checks passed）——验收：每次收窄均有记录，不以总豁免刷绿。
+- [x] T033 [S3] `mypy` 从 `tools/{common,naming_lib,register_lib,axis_lib}.py` 起步，先宽松后 strict——**已完成（宽松档）**（2026-11-29：四模块 Success；`--strict` 基线 37 项已登记；记录同上）——验收：四模块零错误且无未说明 `type: ignore`；其余列逐步清单。
+- [ ] T034 [P] [S3] `uv.lock` 影子 CI 验证后再切换；保留 `python` 直跑回退——**进行中**（2026-11-29：`uv.lock` 入库；`uv-shadow.yml` 以 `--frozen` 影子验证；主矩阵仍 python；待 CI 绿）——验收：本地与 CI 解释器版本一致，失败可一键切回。
 
 ## 阶段 S4 Rust 骨架
 
 > 本节是 spec §13.1 LPR-2 的落地起点：每个迁移项须先证其属“长期稳定调用”（LPR-1 四问全满足），再交并发设计说明（线程模型、上界、背压、失败语义、确定性）；规则本身不构成迁移授权（LPR-5）。
 
-- [x] T040 [S4] `sep-core/` Cargo 工程（`rust-toolchain.toml` 钉 1.100、`#![forbid(unsafe_code)]`、clap 子命令骨架、tokio multi-thread＋rayon 线程池骨架）——**已完成**（2026-11-29：edition 2024；`cargo build --release` 出 `sep`；`sep --json selftest` tokio=42／rayon=55；并发设计说明模板入 `sep-core/README.md`；ADR-0099；证据 `sep-core/`）——验收：`cargo build --release` 出单二进制；两类运行时均可启动；并发设计说明模板入 `sep-core/README.md`（线程模型、并行粒度、上界、背压、失败语义、确定性）。
-- [x] T041 [S4] 统一输出层（`--json` 结构化、0／1／2／3 退出语义、stderr 诊断）——**已完成**（2026-11-29：Envelope `{tool,command,ok,exit_code,warnings,errors,data}`；0 成功／1 违例／2 输入缺失／3 数据错误；告警只进 warnings 不改退出码；未迁移命令显式 exit 3；单测 5＋CLI 2 全过；Python↔sep 映射表入 README）——验收：与 Python 版适配映射表一致（黄金测试可验）；不得把告警并入失败码。
-- [ ] T042 [S4] 在 `.github/workflows/checks.yml` 或经批准的新工作流增 Rust 构建与 `cargo test`；Linux CI、Windows 本地分别验收——**进行中**（2026-11-29：新增 `rust.yml` ubuntu＋windows 矩阵，`cargo build --release --locked`＋`cargo test`＋artifact；Windows 本地已构建通过；待首跑 CI 绿后勾选；rules/05 已登记）——验收：两平台各产 artifact；工作流变更同步 rules/05。
-- [x] T043 [P] [S4] `cargo-deny` 配置（许可证白名单、禁 yanked）——**已完成**（2026-11-29：`sep-core/deny.toml` 许可证白名单、yanked=deny、advisories、sources；`cargo deny check` → advisories／bans／licenses／sources 全 ok）——验收：`cargo deny check` 通过。
+- [x] T040 [S4] `sep-core/` Cargo 工程（`rust-toolchain.toml` 钉 1.100、`#![forbid(unsafe_code)]`、clap 子命令骨架、tokio multi-thread＋rayon 线程池骨架）——**已完成**（2026-11-29：`cargo build --release` 出 `sep`；`selftest` 两运行时启动；并发模板见 `sep-core/README.md`；ADR-0099）——验收：`cargo build --release` 出单二进制；两类运行时均可启动；并发设计说明模板入 `sep-core/README.md`（线程模型、并行粒度、上界、背压、失败语义、确定性）。
+- [x] T041 [S4] 统一输出层（`--json` 结构化、0／1／2／3 退出语义、stderr 诊断）——**已完成**（2026-11-29：Envelope 契约＋0／1／2／3 退出码；告警不入失败码；单测 11 全过；映射表见 `sep-core/README.md`）——验收：与 Python 版适配映射表一致（黄金测试可验）；不得把告警并入失败码。
+- [ ] T042 [S4] 在 `.github/workflows/checks.yml` 或经批准的新工作流增 Rust 构建与 `cargo test`；Linux CI、Windows 本地分别验收——**进行中**（2026-11-29：`rust.yml` 两平台矩阵；Windows 本地构建通过；待 CI 绿）——验收：两平台各产 artifact；工作流变更同步 rules/05。
+- [x] T043 [P] [S4] `cargo-deny` 配置（许可证白名单、禁 yanked）——**已完成**（2026-11-29：`deny.toml`；`cargo deny check` 四类全 ok）——验收：`cargo deny check` 通过。
 
 ## 阶段 S5 B1 迁移（试金石批）
 
-- [x] T050 [S5] 迁移 `check_doc_size` → `sep check doc-size`——**已完成**（2026-11-29：`sep-core/src/checks/doc_size.rs`；与 Python 基线 `data` 逐项相等（scanned 动态）；黄金案例 `tools/golden/cases/check_doc_size`；parity 测试 `tools/tests/test_rust_parity.py`；Rust 单测 2）——验收：黄金测试通过。
-- [x] T051 [S5] 迁移 `check_junk` → `sep check junk`——**已完成**（2026-11-29：`junk.rs`；21 条 PATTERNS＋layout 白名单＋git 跟踪/工作区双向；与 Python `--json` 逐项相等；黄金案例 `check_junk`）——验收：同上。
-- [x] T052 [S5] 迁移 `check_quotes` → `sep check quotes`——**已完成**（2026-11-29：`quotes.rs`；U+300C/D/E/F 与合并冲突标记；日文正字法豁免；Rust 单测含 Unicode 弯引号反例；黄金案例 `check_quotes`）——验收：同上；含 Unicode 弯引号／直角引号用例。
-- [x] T053 [S5] 迁移 `clean` → `sep clean`（与 S2 的 Python 版并存）——**已完成**（2026-11-29：`clean.rs`；`--check/--strict/--go`；保护件与越界检查；与 Python `--json` 逐项相等；黄金案例 `clean_check`）——验收：同上。
-- [x] T054 [S5] check_all 编排切换：四项改调 `sep`（保留 Python 回退开关）——**已完成**（2026-11-29：`check_all.py` 在本地存在 `sep` 时四项走 Rust，`--python-gates` 强制回退；两路径均 24/24 全绿；CI 无二进制自动回退 Python）——验收：全库门禁输出与切换前一致。
+- [x] T050 [S5] 迁移 `check_doc_size` → `sep check doc-size`——**已完成**（2026-11-29：`doc_size.rs`；与 Python `data` 逐项相等；黄金案例＋parity 测试；详见 `results/t050-t054-report.md`）——验收：黄金测试通过。
+- [x] T051 [S5] 迁移 `check_junk` → `sep check junk`——**已完成**（2026-11-29：`junk.rs`；21 条 PATTERNS＋layout 白名单；与 Python `--json` 逐项相等；黄金案例＋parity；详见报告）——验收：同上。
+- [x] T052 [S5] 迁移 `check_quotes` → `sep check quotes`——**已完成**（2026-11-29：`quotes.rs`；U+300C/D/E/F＋冲突标记；Unicode 正反例；黄金案例＋parity；详见报告）——验收：同上；含 Unicode 弯引号／直角引号用例。
+- [x] T053 [S5] 迁移 `clean` → `sep clean`（与 S2 的 Python 版并存）——**已完成**（2026-11-29：`clean.rs`；`--check/--strict/--go`；与 Python `--json` 逐项相等；黄金案例＋parity；详见报告）——验收：同上。
+- [x] T054 [S5] check_all 编排切换：四项改调 `sep`（保留 Python 回退开关）——**已完成**（2026-11-29：本地有 `sep` 时四项走 Rust，`--python-gates` 回退；两路径均 24/24；详见报告）——验收：全库门禁输出与切换前一致。
 
 ## 阶段 S6 B2 结构校验
 
