@@ -1,0 +1,27 @@
+# SonarQube Cloud（SonarCloud）CI-based 分析：审阅整个仓库的可分析代码。
+# 排除 html/ 冻结镜像（ADR-0062）与 zh/en/baseline 等文本目录；exclusions 与
+# state/sonar-project.properties 同源（本地手动 scanner 用），改动须两处同步。
+name: sonar
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions: {}
+jobs:
+  sonar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: SonarQube Cloud scan
+        uses: SonarSource/sonarqube-scan-action@v8.5.1
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+        with:
+          args: >
+            -Dsonar.projectKey=taophilosophy_SEP-CN
+            -Dsonar.organization=taophilosophy
+            -Dsonar.projectName=SEP-CN
+            -Dsonar.sourceEncoding=UTF-8
+            -Dsonar.exclusions=html/**,zh/**,en/**,baseline/**,tasks/**,state/**,script/**,specs/*/results/**,specs/*/bin/**,.vitepress/cache/**,.vitepress/dist/**,node_modules/**,**/*.pdf,**/*.zip,**/*.woff,**/*.woff2,**/*.png,**/*.jpg,**/*.gif,**/*.ico
