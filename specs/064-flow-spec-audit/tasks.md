@@ -154,10 +154,10 @@
 
 ## 阶段 S0 契约测试框架（迁移的必要证据之一，非充分）
 
-- [ ] T001 [P] [S0] 建 `tools/golden/` 与 `run_golden.py` 骨架：按 `meta.json` 的 `compare_mode` 选择 byte／canonical-json／artifacts；仅声明 byte-contract 的输出逐字节——验收：假 tool 正反例各一，且 JSON 键序变化不应误红。
-- [ ] T002 [P] [S0] 定 `expected.json`／`meta.json` 格式（compare_mode、exit_code、result schema、artifacts、commit、tool_version、platform、dynamic_fields）——验收：schema 文档写入 `tools/golden/README.md`。
-- [ ] T003 [S0] 录制模式 `run_golden.py --record <tool>`（跑现行 Python 版并落 expected）——验收：`check_doc_size` 录制成功且回放通过。
-- [ ] T004 [S0] 实现 canonical-json 比对（键序、换行、显式动态字段；浮点容差须由 schema 指定，不擅自容忍）——验收：同输入两次结果相等，注入时间戳不误红。
+- [x] T001 [P] [S0] 建 `tools/golden/` 与 `run_golden.py` 骨架：按 `meta.json` 的 `compare_mode` 选择 byte／canonical-json／artifacts；仅声明 byte-contract 的输出逐字节——**已完成**（2026-11-29：三种 mode 实现；假工具正反例见 `tools/tests/test_golden.py` 10 项 OK；键序变化不误红）——验收：假 tool 正反例各一，且 JSON 键序变化不应误红。
+- [x] T002 [P] [S0] 定 `expected.json`／`meta.json` 格式（compare_mode、exit_code、result schema、artifacts、commit、tool_version、platform、dynamic_fields）——**已完成**（2026-11-29：格式文档写入 `tools/golden/README.md`；录制时写 recorded_at／commit／tool_version／platform）——验收：schema 文档写入 `tools/golden/README.md`。
+- [x] T003 [S0] 录制模式 `run_golden.py --record <tool>`（跑现行 Python 版并落 expected）——**已完成**（2026-11-29：`check_doc_size --json` 录制成功、回放 `[OK]`；案例 `tools/golden/cases/check_doc_size/`；`scanned` 为动态字段）——验收：`check_doc_size` 录制成功且回放通过。
+- [x] T004 [S0] 实现 canonical-json 比对（键序、换行、显式动态字段；浮点容差须由 schema 指定，不擅自容忍）——**已完成**（2026-11-29：`json.loads`＋`sort_keys`；`dynamic_fields` 点路径（含 `a[].b`）；`float_tolerance` 默认 0；单测覆盖同输入两次、注入时间戳、容差正反例）——验收：同输入两次结果相等，注入时间戳不误红。
 
 ## 阶段 S2 清理检查点（2026-11-26 rev17 解冻；W0b 并行卫生轨，不阻塞 G0）
 

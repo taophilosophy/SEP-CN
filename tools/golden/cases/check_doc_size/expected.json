@@ -1,0 +1,14 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "limits": {
+   "bytes": 102400,
+   "lines": 1000,
+   "rule_bytes": 30720,
+   "rule_lines": 300
+  },
+  "scanned": 964,
+  "violations": []
+ }
+}

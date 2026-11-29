@@ -10,6 +10,8 @@ SEP 词条本体不在管辖范围；数据登记册与工具生成物豁免（�
 """
 from __future__ import annotations
 
+import argparse
+import json
 import re
 import sys
 from pathlib import Path
@@ -78,7 +80,10 @@ def scan(root: Path = ROOT):
     return rows
 
 
-def main() -> int:
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--json", action="store_true", help="结构化输出（黄金测试用）")
+    args = ap.parse_args(argv)
     rows = scan()
     violations = []
     for rel, lines, size in rows:
@@ -87,6 +92,19 @@ def main() -> int:
         ll, lb = limits_for(rel)
         if lines > ll or size > lb:
             violations.append((rel, lines, size, (ll, lb)))
+
+    if args.json:
+        print(json.dumps({
+            "scanned": len(rows),
+            "limits": {"lines": LIMIT_LINES, "bytes": LIMIT_BYTES,
+                       "rule_lines": RULE_LIMIT_LINES, "rule_bytes": RULE_LIMIT_BYTES},
+            "violations": [
+                {"path": rel, "lines": lines, "bytes": size,
+                 "limit_lines": ll, "limit_bytes": lb}
+                for rel, lines, size, (ll, lb) in violations
+            ],
+        }, ensure_ascii=False, sort_keys=True))
+        return 1 if violations else 0
 
     print(
         f"单体文件门禁（ADR-0004 + 规则文本阈值）：扫描 {len(rows)} 个 markdown，"
