@@ -47,6 +47,9 @@
 | `rules/` | 全局规则与 ADR（宪法为上位；ADR 只追加） | 是 |
 | `package.json`、`bun.lock` | 历史豁免：依赖与构建入口已迁构建壳（ADR-0055） | 否 |
 | `node_modules/` | 本地依赖（可为指向构建壳的联接） | 否 |
+| `pyproject.toml` | Python 项目元数据与工具配置（ADR-0098） | 是 |
+| `uv.lock` | Python 依赖锁（uv 生成，CI `--frozen`；ADR-0098） | 是 |
+| `.venv/` | 本地 uv 虚拟环境；不入库（ADR-0098） | 否 |
 
 > 上表与 `rules/layout.json` 同源：路径集合由 `tools/check_layout.py` 的 L2 谓词双向核对（缺一或多一即红，ADR-0067）。新增根级条目须先登记 layout.json 并走 ADR。
 

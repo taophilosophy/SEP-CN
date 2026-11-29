@@ -1,0 +1,70 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sep-cn"
+version = "0.1.0"
+description = "Stanford Encyclopedia of Philosophy 简体中文翻译项目工具链"
+readme = "README.md"
+requires-python = ">=3.15"
+license = { text = "Proprietary" }
+authors = [{ name = "SEP-CN" }]
+dependencies = []
+
+[project.optional-dependencies]
+# 抓取线：tl_crawler.py 的 JWT 直连与浏览器回退
+crawl = ["cryptography>=43", "playwright>=1.49"]
+# PDF 线：specs/035-entry-pdf/bin/entry_pdf.py
+pdf = ["pymupdf>=1.25", "typst>=0.13"]
+# XML 安全解析：tools/term_tbx.py（未安装时回退 stdlib）
+xml = ["defusedxml>=0.7"]
+
+[dependency-groups]
+dev = ["ruff>=0.17", "mypy>=2.0"]
+
+[tool.uv]
+package = false
+exclude-newer = "7 days"
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+cache-dir = "state/.ruff_cache"
+extend-exclude = [
+  ".git",
+  ".venv",
+  "state",
+  "html",
+  "en",
+  "zh",
+  "_site",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+
+[tool.mypy]
+python_version = "3.13"
+cache_dir = "state/.mypy_cache"
+warn_unused_configs = true
+ignore_missing_imports = true
+check_untyped_defs = true
+no_implicit_optional = true
+show_error_codes = true
+
+[[tool.mypy.overrides]]
+# T033 起步四模块：先宽松（不要求全量注解），零错误后再逐步收紧
+module = [
+  "tools.common",
+  "tools.naming_lib",
+  "tools.register_lib",
+  "tools.axis_lib",
+]
+disallow_untyped_defs = false
+warn_return_any = false

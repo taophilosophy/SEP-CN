@@ -11,6 +11,7 @@
 
 设计纪律（ADR-0070）：所有函数只产候选或事实，不作裁判。
 """
+
 import glob
 import json
 import os
@@ -44,7 +45,7 @@ def target_paths(paths=None):
     out = []
     for p in sorted(glob.glob(os.path.join(ROOT, "[0-9a-z]", "*.md"))):
         name = os.path.basename(p)
-        if "." in name[:-3]:           # 带点补充材料子文档
+        if "." in name[:-3]:  # 带点补充材料子文档
             continue
         if os.path.getsize(p) < 2048:  # 桩件
             continue
@@ -62,9 +63,11 @@ def read_doc(path):
 
 def protect(text):
     """把非散文区替换为等长空白（换行保留），返回掩码文本。"""
+
     def blank(m):
         s = m.group(0)
         return "".join("\n" if c == "\n" else " " for c in s)
+
     out = _FENCE.sub(blank, text)
     out = _HTML_COMMENT.sub(blank, out)
     out = _INLINE_CODE.sub(blank, out)
@@ -72,7 +75,7 @@ def protect(text):
     out = _URL.sub(blank, out)
     m = _BIB_HEAD.search(out)
     if m:
-        out = out[:m.start()] + blank_from(out, m.start())
+        out = out[: m.start()] + blank_from(out, m.start())
     return out
 
 
@@ -85,11 +88,16 @@ def prose_lines(text):
     masked = protect(text)
     pos = 0
     for i, line in enumerate(masked.splitlines(True), 1):
-        raw = text[pos:pos + len(line)]
+        raw = text[pos : pos + len(line)]
         s = line.rstrip("\n")
-        if (s.strip() and not _HEADING.match(s) and not _TABLE.match(s)
-                and not _LIST.match(s) and not _FOOTDEF.match(s)
-                and not _QUOTEBLOCK.match(s)):
+        if (
+            s.strip()
+            and not _HEADING.match(s)
+            and not _TABLE.match(s)
+            and not _LIST.match(s)
+            and not _FOOTDEF.match(s)
+            and not _QUOTEBLOCK.match(s)
+        ):
             yield i, pos, raw.rstrip("\n")
         pos += len(line)
 
@@ -108,11 +116,14 @@ def h2_sections(text):
 def prose_blocks(text):
     """正文段落块：[(起始行号, 块文本)]。空行或结构行分块（跨行段落合并）。"""
     masked = protect(text)
-    blocks, cur, start = [], [], None
+    blocks: list[tuple[int | None, str]] = []
+    cur: list[str] = []
+    start: int | None = None
     for i, raw in enumerate(masked.splitlines(True), 1):
         s = raw.rstrip("\n")
-        structural = (not s.strip()) or _HEADING.match(s) or _TABLE.match(s) \
-            or _FOOTDEF.match(s) or _QUOTEBLOCK.match(s)
+        structural = (
+            (not s.strip()) or _HEADING.match(s) or _TABLE.match(s) or _FOOTDEF.match(s) or _QUOTEBLOCK.match(s)
+        )
         if structural:
             if cur:
                 blocks.append((start, "\n".join(cur)))
@@ -135,7 +146,7 @@ def sentences(text):
         for j, ch in enumerate(masked):
             buf.append(ch)
             if ch in "。；！？":
-                sent = line[start:j + 1]
+                sent = line[start : j + 1]
                 if re.search("[%s]" % HAN, sent) and len(re.findall("[%s]" % HAN, sent)) >= 6:
                     yield line_no, base + start, sent
                 start = j + 1
@@ -148,16 +159,20 @@ def quotes(text):
     """直引候选：[(line_no, start, inner)]；跳过保护域与参考文献节。"""
     masked = protect(text)
     for m in _QUOTE_PAIR.finditer(masked):
-        inner = text[m.start(1):m.end(1)]
+        inner = text[m.start(1) : m.end(1)]
         line_no = text.count("\n", 0, m.start(1)) + 1
         yield line_no, m.start(1), inner
 
 
 SCRIPT_RANGES = [
-    ("greek", r"\u0370-\u03ff"), ("cyrillic", r"\u0400-\u04ff"),
-    ("hebrew", r"\u0590-\u05ff"), ("arabic", r"\u0600-\u06ff"),
-    ("devanagari", r"\u0900-\u097f"), ("tibetan", r"\u0f00-\u0fff"),
-    ("kana", r"\u3040-\u30ff"), ("cjk", r"\u4e00-\u9fff\u3400-\u4dbf"),
+    ("greek", r"\u0370-\u03ff"),
+    ("cyrillic", r"\u0400-\u04ff"),
+    ("hebrew", r"\u0590-\u05ff"),
+    ("arabic", r"\u0600-\u06ff"),
+    ("devanagari", r"\u0900-\u097f"),
+    ("tibetan", r"\u0f00-\u0fff"),
+    ("kana", r"\u3040-\u30ff"),
+    ("cjk", r"\u4e00-\u9fff\u3400-\u4dbf"),
 ]
 _DIACRITIC = re.compile(r"[àáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿĀāĂăĄąĆćĈĉĊċČčĎđĘęĚěĞğİıŁłŃŅņŌōŐőŘřŚŜśŠšŢţŤůŮŰũŸźŻżž]")
 _EN_STOP = frozenset(
@@ -167,17 +182,68 @@ _EN_STOP = frozenset(
     "so if but no yes all any some each every into over under between through "
     "during before after above below can could may might must shall should "
     "will would do does did also only very just more most other another such "
-    "than one two three first second third new same own s t don now".split())
+    "than one two three first second third new same own s t don now".split()
+)
 _LATIN_HINTS = {
-    "german": ["der", "die", "das", "und", "ist", "nicht", "von", "als", "ein",
-               "eine", "sich", "auch", "werden", "wurde", "dass", "mit"],
-    "french": ["le", "la", "les", "des", "est", "que", "pour", "dans", "ne",
-               "pas", "qui", "sur", "avec", "cela", "être"],
-    "italian": ["il", "lo", "gli", "della", "che", "non", "sono", "questa",
-                "questo", "per", "come", "anche", "del"],
-    "latin": ["est", "non", "et", "in", "ad", "quod", "quae", "esse", "cum",
-              "sed", "per", "sunt", "qui", "quid", "vel", "nec", "anima",
-              "deus", "ens", "ratio", "naturae"],
+    "german": [
+        "der",
+        "die",
+        "das",
+        "und",
+        "ist",
+        "nicht",
+        "von",
+        "als",
+        "ein",
+        "eine",
+        "sich",
+        "auch",
+        "werden",
+        "wurde",
+        "dass",
+        "mit",
+    ],
+    "french": [
+        "le",
+        "la",
+        "les",
+        "des",
+        "est",
+        "que",
+        "pour",
+        "dans",
+        "ne",
+        "pas",
+        "qui",
+        "sur",
+        "avec",
+        "cela",
+        "être",
+    ],
+    "italian": ["il", "lo", "gli", "della", "che", "non", "sono", "questa", "questo", "per", "come", "anche", "del"],
+    "latin": [
+        "est",
+        "non",
+        "et",
+        "in",
+        "ad",
+        "quod",
+        "quae",
+        "esse",
+        "cum",
+        "sed",
+        "per",
+        "sunt",
+        "qui",
+        "quid",
+        "vel",
+        "nec",
+        "anima",
+        "deus",
+        "ens",
+        "ratio",
+        "naturae",
+    ],
 }
 
 
@@ -195,8 +261,7 @@ def lang_of(text):
     if not words:
         return "none"
     ratio = sum(1 for w in words if w in _EN_STOP) / max(len(words), 1)
-    scored = sorted(((sum(words.count(h) for h in hs), k)
-                     for k, hs in _LATIN_HINTS.items()), reverse=True)
+    scored = sorted(((sum(words.count(h) for h in hs), k) for k, hs in _LATIN_HINTS.items()), reverse=True)
     if scored and scored[0][0] >= 2:
         return scored[0][1]
     if ratio >= 0.45:
@@ -204,11 +269,24 @@ def lang_of(text):
     return "diacritic" if _DIACRITIC.search(text) else "unclassified-latin"
 
 
-BCP47 = {"cjk": "zh", "kana": "ja", "japanese": "ja", "greek": "grc",
-         "cyrillic": "ru", "hebrew": "he", "arabic": "ar", "devanagari": "sa",
-         "tibetan": "bo", "german": "de", "french": "fr", "italian": "it",
-         "latin": "la", "none": "en", "unclassified-latin": "en",
-         "diacritic": "unclassified"}
+BCP47 = {
+    "cjk": "zh",
+    "kana": "ja",
+    "japanese": "ja",
+    "greek": "grc",
+    "cyrillic": "ru",
+    "hebrew": "he",
+    "arabic": "ar",
+    "devanagari": "sa",
+    "tibetan": "bo",
+    "german": "de",
+    "french": "fr",
+    "italian": "it",
+    "latin": "la",
+    "none": "en",
+    "unclassified-latin": "en",
+    "diacritic": "unclassified",
+}
 
 
 def bcp47(lang):

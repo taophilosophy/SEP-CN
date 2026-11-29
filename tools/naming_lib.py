@@ -7,6 +7,7 @@
 
 不导入 pipeline.json：避免与 task_ops／check_stages 形成循环依赖；两者的一致性由 S7 交叉核对。
 """
+
 import json
 import os
 
@@ -110,9 +111,9 @@ def step_matches(value, *identifiers_expected):
 def steps_table():
     """全部合法 step 拼写 → 新状态（identifier／name／别名＋done）。"""
     reg = load()
-    out = {alias: reg["_by_id"][nid]["state"]
-           for alias, nid in reg["_by_alias"].items()
-           if reg["_by_id"][nid].get("state")}
+    out = {
+        alias: reg["_by_id"][nid]["state"] for alias, nid in reg["_by_alias"].items() if reg["_by_id"][nid].get("state")
+    }
     out["done"] = "done"
     return out
 
@@ -120,12 +121,16 @@ def steps_table():
 def validate(path=None):
     """登记表自洽校验（S7 的纯函数部分）。返回错误串列表，空即通过。"""
     import re
+
     reg = load(path)
     errs = []
     pat_id = re.compile(reg.get("patterns", {}).get("identifier", r"^$"))
     pat_name = re.compile(reg.get("patterns", {}).get("name", r"^$"))
     pat_state = re.compile(reg.get("patterns", {}).get("state", r"^$"))
-    ids, names, states, aliases = [], [], [], {}
+    ids: list[str] = []
+    names: list[str] = []
+    states: list[str] = []
+    aliases: dict[str, str] = {}
     reserved = set()
     for seg in reg.get("segments", []):
         m = re.match(r"^(ex|tr|rv|sg)-(\d{2}) 至 (ex|tr|rv|sg)-(\d{2})$", seg.get("reserved", ""))
@@ -189,8 +194,12 @@ def validate(path=None):
         campaigns = reg.get("campaigns")
         marks = reg.get("marks")
         smap = reg.get("state_stage_map")
-        if not (isinstance(stages, list) and isinstance(campaigns, list)
-                and isinstance(marks, list) and isinstance(smap, dict)):
+        if not (
+            isinstance(stages, list)
+            and isinstance(campaigns, list)
+            and isinstance(marks, list)
+            and isinstance(smap, dict)
+        ):
             errs.append("v2 阶段轨块缺失或类型不符")
             return errs
         pat_stage = re.compile(reg.get("patterns", {}).get("stage", r"^$"))
@@ -201,8 +210,7 @@ def validate(path=None):
                 errs.append("stage id 不合规: %r" % sid)
             if sid in sids:
                 errs.append("stage id 重复: %s" % sid)
-            if s.get("status") not in {"accepted", "registered", "active",
-                                       "reserved", "retired"}:
+            if s.get("status") not in {"accepted", "registered", "active", "reserved", "retired"}:
                 errs.append("stage status 越界: %s" % sid)
             sids.append(sid)
         cids = []

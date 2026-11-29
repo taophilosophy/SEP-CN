@@ -1,7 +1,7 @@
 {
- "version": 1,
- "updated": "2026-11-27",
- "adr": "ADR-0067",
+ "version": 2,
+ "updated": "2026-11-29",
+ "adr": "ADR-0067；ADR-0098（pyproject.toml／uv.lock／.venv）",
  "note": "根级条目与二级容器的唯一事实源。check_junk 由此生成白名单；check_layout 校验 rules/01 表与本文件同源。新增条目须先在此登记并走 ADR。",
  "fields": [
   "path",
@@ -62,6 +62,49 @@
    "index": null,
    "tracked": true,
    "desc": "拼写与格式自动修复配置（CI 修复侧）"
+  },
+  {
+   "path": "pyproject.toml",
+   "domain": "build",
+   "role": "decision",
+   "naming": "fixed",
+   "lifecycle": "permanent",
+   "retention": "随工具链与依赖策略演进；改动即提交",
+   "writer": "治理会话",
+   "gate": [
+    "unittest"
+   ],
+   "index": null,
+   "tracked": true,
+   "desc": "Python 项目元数据：requires-python、dev 依赖（ruff／mypy）、可选组（crawl／pdf／xml）与工具配置（ADR-0098）"
+  },
+  {
+   "path": "uv.lock",
+   "domain": "build",
+   "role": "decision",
+   "naming": "fixed",
+   "lifecycle": "permanent",
+   "retention": "由 uv lock 生成；随依赖变更提交，不手改",
+   "writer": "uv",
+   "gate": [
+    "unittest"
+   ],
+   "index": null,
+   "tracked": true,
+   "desc": "Python 依赖锁（uv；CI 以 --frozen 回放，ADR-0098）"
+  },
+  {
+   "path": ".venv",
+   "domain": "runtime",
+   "role": "asset",
+   "naming": "fixed",
+   "lifecycle": "transient",
+   "retention": "不入库；可随时删除重装",
+   "writer": "uv",
+   "gate": [],
+   "index": null,
+   "tracked": false,
+   "desc": "本地 uv 虚拟环境（替代 node_modules 的 Python 侧）"
   },
   {
    "path": ".gitattributes",

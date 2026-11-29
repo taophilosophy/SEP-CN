@@ -6,6 +6,7 @@
 所有 JSON 落盘必须经 write_json_verified()：写临时文件→读回比对→原子替换→
 再读回哈希复核，任何一步不符即抛 OSError。
 """
+
 import hashlib
 import io
 import json
@@ -21,6 +22,7 @@ from datetime import datetime, timezone
 BASELINE_LOCK = threading.Lock()
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 
 # Windows 原生 stdout 在管道下默认 gbk：仅在尚未是 UTF-8 时包装一次
 # （重复包装会让旧 TextIOWrapper 被 GC 时关闭底层 buffer——演示轮 2 教训）
@@ -120,6 +122,7 @@ def write_text_verified(path, text):
         except OSError as e:
             last = e
         import time
+
         time.sleep(0.5)
     raise OSError("write_text_verified failed after 3 attempts: %s: %s" % (path, last))
 
@@ -164,7 +167,7 @@ def write_json_verified(path, obj):
 
 
 def load_json(path):
-    last = None
+    last: Exception | None = None
     for attempt in range(5):
         try:
             with open(path, "rb") as f:
@@ -173,12 +176,13 @@ def load_json(path):
             # 并发抓取时 entries.json 处于"替换瞬间"会瞬时不可读，退避重试
             last = e
             time.sleep(0.2)
+    if last is None:
+        raise RuntimeError("load_json: 重试耗尽且无异常记录")
     raise last
 
 
 def ensure_dirs():
-    for d in ("zh", "en", "html", "html/_catalog", "baseline", "baseline/changes",
-              "tasks", "script"):
+    for d in ("zh", "en", "html", "html/_catalog", "baseline", "baseline/changes", "tasks", "script"):
         os.makedirs(repo_path(d), exist_ok=True)
 
 
@@ -208,7 +212,7 @@ def zh_doc_from_lines(slug, title_en, lines):
         pm = re.search(r"\]\(([^)]+)\)", line)
         if not pm:
             continue
-        link_text, path = line[:pm.start()], pm.group(1)
+        link_text, path = line[: pm.start()], pm.group(1)
         if "-see-" in path.lower() or "-see-" in link_text.lower():
             continue
         # 二级：仅精确文件名匹配。ADR-0009 后 SUMMARY 链接必为 <letter>/<slug>.md
@@ -233,7 +237,7 @@ def zh_doc_from_lines(slug, title_en, lines):
                 pm = re.search(r"\]\(([^)]+)\)", line)
                 if not pm:
                     continue
-                link_text, path = line[:pm.start()], pm.group(1)
+                link_text, path = line[: pm.start()], pm.group(1)
                 if "-see-" in path.lower() or "-see-" in link_text.lower():
                     continue
                 hay = (link_text + " " + path.replace("/", " ")).lower()
