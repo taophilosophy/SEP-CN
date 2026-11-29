@@ -336,3 +336,11 @@
 * wontfix：重扫后 178 条误报族（S8707/S8786/S3516/S8705/S2083/S6549/S8703/S1244/S5542/S5443/S8541——本地 CLI 可信面＋有意逻辑＋自家包构建审阅）逐条 API 标记，178/178 零失败。**独立复算：open issues 273→0**。
 * 遗留：SonarQube Cloud 质量门 ERROR 仅剩 new_coverage=0%（度量维度，非 issues；要过需 coverage 报告上传，另行决策）；`tools/tests` 单测 2 处失败与 specs/064 tasks.md 超 100KB 均属并行会话在途（064 R1 批次），本轮四重验证（fidelity 0／mathzh 0／azsort 周界 0／正则等值 9 组）覆盖本人全部改动。
 * 工具环境沉淀：sonarqube-cli 1.13.1（AppData\Local）、CredRead 读凭据（UTF-8 blob）、scanner 8.5 projectSettings 失效只能 -D 内联、semgrep --metrics=off 与 --config auto 冲突、Pro autofix 默认开——详见记忆 sep-cn-pipeline-setup。
+
+## 2026-11-29 CodeQL 修订：纳入 Rust（064 R2 配套）
+
+* 背景：`codeql.yml` 的 detect job 已有“仓库出现 `*.rs` 即追加 rust”矩阵，但 `.github/codeql/codeql-config.yml` 的 paths 白名单只列 .github/workflows／.vitepress／tools／specs，sep-core 在建库前被过滤，rust job 于 b4f1bca5d 一次运行（46254280062）finalize 报 “no source code seen ... not any written in Rust”。
+* 修订：paths 增 `sep-core`；paths-ignore 增 `sep-core/target/**`（构建产物防御性排除）。语言矩阵、`build-mode: none`、`security-extended` 均不动。
+* 联网核实（本日）：CodeQL Rust 自 2025-10-14 GA（CodeQL ≥ 2.23.3、`codeql-action` v4）；Rust 仅支持 `none` 构建模式，runner 需 rustup／cargo 与 Cargo.toml（ubuntu-latest 预装）；`rust-security-extended.qls` 存在，当前套件可用。
+* 验证：run 46256234579 全绿，Analyze (rust) 3m10s，2/2 Rust 文件成功提取、0 提取错误。`check_all` 两项偶发失败均属并行会话（064 tasks.md 瞬时 102480 字节、单测临时文件冲突），复跑为 docsize OK、单测 903 OK（skip 2）。
+* 提交 3f9ad0857 推送。
