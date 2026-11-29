@@ -62,7 +62,7 @@
   {
    "type": "release",
    "path": "tasks/h/habermas.json",
-   "sha256": "397d1811d6d63c954953300cb6c4e23fd16d8538d8ef85a25b181dd43af8229c",
+   "sha256": "04b56352b8d98e906bc924032b2e1152e62ac34a7382cc3ac7d2731d08dca93b",
    "date": "2026-11-28",
    "owner": "editor",
    "status": "present"

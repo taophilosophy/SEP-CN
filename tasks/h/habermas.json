@@ -26,7 +26,7 @@
     "system": "DeepSeek-V4.1-Flash",
     "disclosure": "任务 evidence 与词条译后编辑记录"
   },
-  "state": "sg-01_checked",
+  "state": "sg-02_checked",
   "steps": [
     {
       "step": "ex-04",
@@ -225,6 +225,13 @@
       "actor": "deepseek-sg02",
       "at": "2026-11-28T15:21:33Z",
       "evidence": "sg-02 全量复审通过：zh 正文全量通读，逻辑链／指代／跨节呼应／段落衔接四维复核；sg-01 移交项逐条复判（判定见 specs/064-flow-spec-audit/results/pilot/sg02-habermas.md）；问题单无 Critical／Major；未改文。复审会话为 DeepSeek-V4.1-Flash（与初译 tr-02 同底层模型，名义 actor 独立满足 ADR-0093，同源风险已向用户披露）；语体：现代汉语学术书面语，复审确认。"
+    },
+    {
+      "step": "sg-02",
+      "status": "ok",
+      "actor": "deepseek-sg02",
+      "at": "2026-11-29T02:22:50Z",
+      "evidence": "状态链对齐：sg-02 全量复审已由 deepseek-sg02 于 2026-11-28 完成并记入 steps（记录 specs/064-flow-spec-audit/results/pilot/sg02-habermas.md），但 state 仍停 sg-01_checked；本次仅将 state 对齐到 sg-02_checked，不重做复审、不改文。"
     }
   ],
   "blockers": [],
