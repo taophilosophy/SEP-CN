@@ -1,0 +1,253 @@
+use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use serde::Serialize;
+use serde_json::json;
+use std::collections::BTreeMap;
+use std::fs;
+use std::path::{Path, PathBuf};
+
+const BODY_MIN: usize = 50;
+
+#[derive(Debug, Serialize)]
+struct Violation {
+    slug: String,
+    rule: &'static str,
+    state: String,
+    file: String,
+    cjk: Option<usize>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    journal: Option<Vec<String>>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    detail: Option<String>,
+}
+
+#[derive(Debug, Serialize)]
+struct Report {
+    total: usize,
+    by_rule: BTreeMap<String, usize>,
+    violations: Vec<Violation>,
+}
+
+fn body_cjk(text: &str) -> usize {
+    // 去 HTML 注释（DOTALL 等价）
+    let mut no_comments = String::with_capacity(text.len());
+    let mut rest = text;
+    while let Some(start) = rest.find("<!--") {
+        no_comments.push_str(&rest[..start]);
+        if let Some(end) = rest[start + 4..].find("-->") {
+            rest = &rest[start + 4 + end + 3..];
+        } else {
+            rest = "";
+            break;
+        }
+    }
+    no_comments.push_str(rest);
+    // 去掉第一条 `^#\s+.*$`（H1）
+    let mut out = String::with_capacity(no_comments.len());
+    let mut removed_h1 = false;
+    for line in no_comments.split_inclusive('\n') {
+        if !removed_h1 {
+            let trimmed = line.trim_end_matches(['\n', '\r']);
+            if trimmed.starts_with('#') && trimmed.chars().nth(1).is_some_and(|c| c.is_whitespace())
+            {
+                removed_h1 = true;
+                continue;
+            }
+        }
+        out.push_str(line);
+    }
+    out.chars()
+        .filter(|c| ('\u{4e00}'..='\u{9fff}').contains(c))
+        .count()
+}
+
+fn iter_tasks(root: &Path) -> Vec<serde_json::Value> {
+    let mut out = Vec::new();
+    fn walk(dir: &Path, out: &mut Vec<serde_json::Value>) {
+        let Ok(entries) = fs::read_dir(dir) else {
+            return;
+        };
+        let mut paths: Vec<PathBuf> = entries.flatten().map(|e| e.path()).collect();
+        paths.sort();
+        for path in paths {
+            if path.is_dir() {
+                walk(&path, out);
+            } else if path.extension().is_some_and(|ext| ext == "json")
+                && let Ok(text) = fs::read_to_string(&path)
+                && let Ok(value) = serde_json::from_str::<serde_json::Value>(&text)
+                && value.get("slug").and_then(|v| v.as_str()).is_some()
+                && value.get("state").and_then(|v| v.as_str()).is_some()
+            {
+                out.push(value);
+            }
+        }
+    }
+    walk(&root.join("tasks"), &mut out);
+    out
+}
+
+fn journal_passed(root: &Path, slug: &str) -> Option<Vec<String>> {
+    let letter = slug
+        .chars()
+        .next()
+        .filter(|c| c.is_alphanumeric())
+        .unwrap_or('0');
+    let path = root
+        .join("journal")
+        .join(letter.to_string())
+        .join(format!("{slug}.ndjson"));
+    let text = fs::read_to_string(&path).ok()?;
+    let mut done = Vec::new();
+    for line in text.lines() {
+        let line = line.trim();
+        if line.is_empty() {
+            continue;
+        }
+        let Ok(event) = serde_json::from_str::<serde_json::Value>(line) else {
+            continue;
+        };
+        if event.get("type").and_then(|v| v.as_str()) == Some("pass")
+            && let Some(node) = event.get("node").and_then(|v| v.as_str())
+            && !done.iter().any(|n| n == node)
+        {
+            done.push(node.to_string());
+        }
+    }
+    done.sort();
+    Some(done)
+}
+
+pub fn run(root: &Path, strict: bool) -> Envelope {
+    let tasks_dir = root.join("tasks");
+    if !tasks_dir.is_dir() {
+        return Envelope::new("check.taskfile", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "tasks/ 缺失")]);
+    }
+    let mut violations = Vec::new();
+    for task in iter_tasks(root) {
+        let slug = task["slug"].as_str().unwrap_or_default().to_string();
+        let state = task["state"].as_str().unwrap_or_default().to_string();
+        let zh_doc = task
+            .get("zh_doc")
+            .and_then(|v| v.as_str())
+            .unwrap_or_default()
+            .trim()
+            .to_string();
+        if zh_doc.is_empty() {
+            continue;
+        }
+        let kind = task
+            .get("kind")
+            .and_then(|v| v.as_str())
+            .unwrap_or_default();
+        let fp = if Path::new(&zh_doc).is_absolute() {
+            PathBuf::from(&zh_doc)
+        } else {
+            root.join(&zh_doc)
+        };
+        if kind == "glossary-maintenance" {
+            if !fp.exists() {
+                violations.push(Violation {
+                    slug,
+                    rule: "maintenance-doc-missing",
+                    state,
+                    file: zh_doc,
+                    cjk: None,
+                    journal: None,
+                    detail: None,
+                });
+            }
+            continue;
+        }
+        let text = match fs::read_to_string(&fp) {
+            Ok(t) => t,
+            Err(err) => {
+                if !fp.exists() {
+                    violations.push(Violation {
+                        slug,
+                        rule: "zh-doc-missing",
+                        state,
+                        file: zh_doc,
+                        cjk: None,
+                        journal: None,
+                        detail: None,
+                    });
+                } else {
+                    violations.push(Violation {
+                        slug,
+                        rule: "unreadable",
+                        state,
+                        file: zh_doc,
+                        cjk: None,
+                        journal: None,
+                        detail: Some(err.to_string()),
+                    });
+                }
+                continue;
+            }
+        };
+        let n = body_cjk(&text);
+        let passed = journal_passed(root, &slug);
+        if state == "cleared" && n >= BODY_MIN {
+            violations.push(Violation {
+                slug,
+                rule: "I1-cleared-but-bodied",
+                state,
+                file: zh_doc,
+                cjk: Some(n),
+                journal: passed,
+                detail: None,
+            });
+        } else if n >= BODY_MIN && passed.as_ref().is_none_or(|p| p.is_empty()) {
+            violations.push(Violation {
+                slug,
+                rule: "I2-body-without-pass",
+                state,
+                file: zh_doc,
+                cjk: Some(n),
+                journal: passed,
+                detail: None,
+            });
+        }
+    }
+    violations.sort_by(|a, b| a.slug.cmp(&b.slug).then(a.rule.cmp(b.rule)));
+    let mut by_rule = BTreeMap::new();
+    for v in &violations {
+        *by_rule.entry(v.rule.to_string()).or_insert(0) += 1;
+    }
+    let total = violations.len();
+    let report = Report {
+        total,
+        by_rule,
+        violations,
+    };
+    let exit = if strict && total > 0 {
+        EXIT_VIOLATION
+    } else {
+        EXIT_OK
+    };
+    let mut envelope = Envelope::new("check.taskfile", exit)
+        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    if strict && total > 0 {
+        envelope = envelope.with_errors(vec![Diagnostic::error(
+            "E_TASKFILE",
+            format!("{total} 项账实违例"),
+        )]);
+    }
+    envelope
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn body_cjk_ignores_h1_and_comments() {
+        let text = "# 标题\n\n正文汉字六个。<!-- 注释里的汉字 -->\n";
+        assert_eq!(body_cjk(text), 6);
+    }
+
+    #[test]
+    fn body_cjk_counts_only_cjk() {
+        assert_eq!(body_cjk("abc 汉字 def 两字"), 4);
+    }
+}

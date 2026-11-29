@@ -1,0 +1,27 @@
+{
+ "artifacts": [],
+ "command": [
+  "python",
+  "tools/check_taskfile_invariant.py",
+  "--strict",
+  "--json"
+ ],
+ "commit": "268550a2d1987796964d8ddc864bcd5f4c3ca1c9",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "float_tolerance": 0,
+ "name": "check_taskfile",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-11-30T03:17:30+08:00",
+ "result_schema": {
+  "required": [
+   "total",
+   "by_rule",
+   "violations"
+  ],
+  "type": "object"
+ },
+ "timeout": 120,
+ "tool_version": "3.15.2"
+}

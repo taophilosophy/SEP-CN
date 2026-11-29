@@ -200,7 +200,7 @@
 - [ ] T061 [S6] 迁移 `check_catalog_network`（G1–G5）——验收：黄金测试（用最新快照）。
 - [ ] T062 [S6] 迁移 `check_pairs`——验收：黄金测试。
 - [ ] T063 [S6] 迁移 `check_summary`——验收：黄金测试。
-- [ ] T064 [S6] 迁移 `check_taskfile_invariant`——验收：黄金测试。
+- [x] T064 [S6] 迁移 `check_taskfile_invariant`——**已完成**（2026-11-30：`taskfile.rs`；I1／I2 与 Python `data` 逐项相等；黄金案例 `check_taskfile`；parity 测试；Rust 13 tests）——验收：黄金测试。
 - [ ] T065 [S6] `sep check --all` 并行编排（I/O 型用 tokio，CPU 型再评 rayon）——验收：固定平台与输入，报告 P50／P95／峰值内存及与 Python 基线的比值；**不预设 30 s**。
 
 ## 阶段 S7 B3 并发抓取

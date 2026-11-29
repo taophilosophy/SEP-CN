@@ -137,14 +137,19 @@ pub enum Command {
 
 #[derive(Debug, Subcommand)]
 pub enum CheckCommand {
-    DocSize { paths: Vec<String> },
+    DocSize {
+        paths: Vec<String>,
+    },
     Junk,
     Quotes,
     Stages,
     Catalog,
     Pairs,
     Summary,
-    Taskfile,
+    Taskfile {
+        #[arg(long)]
+        strict: bool,
+    },
 }
 
 fn unimplemented(command: &str) -> Envelope {
@@ -165,7 +170,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             CheckCommand::Catalog => unimplemented("check.catalog"),
             CheckCommand::Pairs => unimplemented("check.pairs"),
             CheckCommand::Summary => unimplemented("check.summary"),
-            CheckCommand::Taskfile => unimplemented("check.taskfile"),
+            CheckCommand::Taskfile { strict } => checks::taskfile::run(root, strict),
         },
         Command::Fetch { .. } => unimplemented("fetch"),
         Command::Clean { check, strict, go } => checks::clean::run(root, check, strict, go),

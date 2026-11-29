@@ -11,7 +11,7 @@ cargo test
 cargo deny check
 ```
 
-工具链由 `rust-toolchain.toml` 钉 1.100；`#![forbid(unsafe_code)]`。
+工具链由 `rust-toolchain.toml` 钉 1.100；**禁止 unsafe**：crate 级 `#![forbid(unsafe_code)]`＋`Cargo.toml [lints.rust] unsafe_code = "forbid"`＋CI `cargo clippy -- -D warnings -D unsafe_code`，任何 unsafe 即编译／CI 失败。
 
 ## 输出契约（T041）
 
