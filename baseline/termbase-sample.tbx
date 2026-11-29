@@ -24,7 +24,7 @@
         <descrip type="section">A</descrip>
         <descrip type="order">1</descrip>
         <descrip type="firstOccurrence">kokugaku-school</descrip>
-        <langSec xml:lang="en"><termSec><term>阿闍梨</term></termSec></langSec>
+        <langSec xml:lang="ja"><termSec><term>阿闍梨</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>阿阇梨</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="Amaterasu">
@@ -36,7 +36,7 @@
         <descrip type="section">A</descrip>
         <descrip type="order">2</descrip>
         <descrip type="firstOccurrence">kokugaku-school</descrip>
-        <langSec xml:lang="en"><termSec><term>天照</term></termSec></langSec>
+        <langSec xml:lang="ja"><termSec><term>天照</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>天照大神</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="Ame-no-Minakanushi">
@@ -48,7 +48,7 @@
         <descrip type="section">A</descrip>
         <descrip type="order">3</descrip>
         <descrip type="firstOccurrence">kokugaku-school</descrip>
-        <langSec xml:lang="en"><termSec><term>天之御中主神</term></termSec></langSec>
+        <langSec xml:lang="ja"><termSec><term>天之御中主神</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>天之御中主神</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="arahaniyo">
@@ -60,7 +60,7 @@
         <descrip type="section">A</descrip>
         <descrip type="order">4</descrip>
         <descrip type="firstOccurrence">kokugaku-school</descrip>
-        <langSec xml:lang="en"><termSec><term>現し世</term></termSec></langSec>
+        <langSec xml:lang="ja"><termSec><term>現し世</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>显世</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="A.J.-Ayer">

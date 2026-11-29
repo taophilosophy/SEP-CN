@@ -131,3 +131,4 @@
 | [0097](0097-阶段轨与线级标记登记.md) | 阶段轨与线级标记登记（naming v2：stages 60／campaigns 6／marks 8／state_stage_map 19；阶段为派生视图、永不写入；ST1–ST9＋ST10–ST14；`stage_of.py` 唯一读取入口；specs/063 实施） | accepted |
 | [0098](0098-Python项目根文件.md) | Python 项目根文件（允许 `pyproject.toml`／`uv.lock`；requires-python `>=3.15`、运行时零依赖、crawl／pdf／xml 可选组；`.venv` 本地态；layout v2 根白名单三条；uv 锁与 7 天冷却） | accepted |
 | [0099](0099-Rust内核工程根目录.md) | Rust 内核工程根目录（`sep-core/`，二进制 `sep`；toolchain 1.100；`forbid(unsafe_code)`；clap／tokio／rayon／serde；退出码 0／1／2／3 与告警不入失败码；cargo-deny；layout v3） | accepted |
+| [0100](0100-本地运行态根目录登记.md) | 本地运行态根目录登记（仅保留 `.mimosa`；撤回 `.screenshots` 与 `CLAUDE-SECURITY-SMOKE`，后者与 ADR-0023／clean.py 冲突或无引用） | accepted |

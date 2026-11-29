@@ -143,6 +143,19 @@ class TestTermTbx(unittest.TestCase):
         self.assertEqual(result["errors"], [])
         self.assertGreaterEqual(result["count"], 10)
 
+    def test_source_lang_detection(self):
+        cases = [
+            ("阿闍梨", "kokugaku-school", "ja"),
+            ("天照", "japanese-aesthetics", "ja"),
+            ("سقراط", "islamic-philosophy", "ar"),
+            ("शब्द", "kumaarila", "sa"),
+            ("Abelard Peter", "abelard", "en"),
+            ("Rāzī", "islamic-philosophy", "und"),
+            ("仁", "confucius", "zh-Hant"),
+        ]
+        for text, first, want in cases:
+            self.assertEqual(term_tbx._source_lang(text, first), want, (text, first))
+
 
 if __name__ == "__main__":
     unittest.main()
