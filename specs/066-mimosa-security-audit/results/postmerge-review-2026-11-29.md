@@ -6,7 +6,7 @@
 
 ## 1 范围澄清
 
-GitHub PR 列表核对：2026-11-28 至 2026-11-29 期间**没有其他已合并 PR**，唯一 PR 是 #59（本会话建立、SonarCloud 通过后合并，合并提交 `46b4f09e`）。其余变更均为主干直接提交，共 96 个提交、360 个文件。因此“已合并 PR 全量复审”按“该时间窗内全部主干合并变更”执行。
+GitHub PR 列表核对：2026-11-28 至 2026-11-29 期间已合并 PR #59（Mimosa 分析）与 #61（dependabot changed-files bump）；其余变更为主干直接提交。复审窗口截至 `40ae2fa44`，共 120 个提交、541 个文件。因此“已合并 PR 全量复审”按“该时间窗内全部主干合并变更”执行。
 
 ## 2 CI 实际运行证据
 
@@ -33,10 +33,11 @@ HEAD 的 check runs 共 29 项，全部 `success`。
 
 ### 2.3 逐提交覆盖
 
-对 96 个提交逐一查询 GitHub check runs：
+对 120 个提交逐一查询 GitHub check runs：
 
-* 85 个提交自身全部检查 success；
-* 11 个提交含 cancelled／failure／无 run：4 个 failure（下表前四行）、6 个仅 CodeQL cancelled、1 个无自身 run（`1f7feead2`，随下一提交 `e5d8fa226` 的 push 检查覆盖，后者 success）。
+* 91 个提交自身全部检查 success；
+* 18 个含 failure：4 个为下表代码门禁（已由后续提交修复）；其余为 Sonar 质量门 failure（`cf33f47ca` 起；security 项已由并行 sonar 清理批次修至 1，coverage 0% 由本 PR 的 `sonar.yml` 补覆盖率后分支达 89.6%）；
+* 6 个仅 CodeQL cancelled、4 个无自身 run（其中 `1f7feead2` 随 `e5d8fa226` 覆盖）、1 个查询 API 失败；均不影响最终树。
 
 | 提交 | 现象 | 根因 | 后续处置 | 末态 |
 | ---- | ---- | ---- | ---- | ---- |
@@ -44,6 +45,7 @@ HEAD 的 check runs 共 29 项，全部 `success`。
 | `0aa618bd0` | CodeQL python failure | CodeQL autobuild 读取不存在的 `script/` | `c1979b0e0` 从 paths 去掉 `script/` | 绿 |
 | `ca950922c` | 图片引用完整性 failure | 33 处悬空引用（当批资产未齐） | 后续图片补齐／路径修复 | 绿 |
 | `5fa55477f` | 目录漂移巡检 failure | 仍按旧根路径读 `SUMMARY.md`，文件不存在 | `71932cb41` 修复 S16 迁移后路径 | 绿 |
+| `cf33f47ca` 起 | SonarCloud Quality Gate failure | 新代码 coverage 0%（无覆盖率报告）、security rating 5 | 并行 sonar 清理修 security；本 PR 补 coverage 与 gate wait | 分支绿 |
 | `fecb08347`、`88807e946`、`53b72a2a2`、`dd1c39f90`、`91ac6d576`、`36f190f23` | CodeQL cancelled | `cancel-in-progress: true`，被后续 push 取代 | 后续提交的 CodeQL 运行 success | 绿 |
 
 结论：窗口内确有真实红灯，但均为“当批未收口、下一提交修复”的正常迭代；最终树与 HEAD 的实际 CI 全绿，无遗留失败。
@@ -57,8 +59,11 @@ HEAD 的 check runs 共 29 项，全部 `success`。
 5. 45 项 pilot 修正抽查（Rugen 指派、近观高山、市川昆、神祇式、商谈原则等）均在位。
 6. CodeQL 开启告警：0；`SECURITY.md` 的“0 告警”声明可复核。
 7. 第三方 Action 均已固定到 commit SHA；9 个工作流 YAML 语法通过。
+8. PR #61（dependabot：`tj-actions/changed-files` 47.0.0→47.0.6）仅改 `format.yml` 一行版本号，合并后 CI 通过；无风险。
 
 ## 4 发现问题
+
+> 本节保留初次复审（2026-11-29 早）的发现原文，作为复核轨迹；全量纠正结果与证据见 §4.11。
 
 ### 4.1 高：habermas 任务状态与三处记录矛盾
 
@@ -123,8 +128,26 @@ HEAD 的 check runs 共 29 项，全部 `success`。
 
 * `specs/064-flow-spec-audit/spec.md`：997 行／100437 字节，阈值 1000 行／102400 字节；下一次增补很可能触红，建议提前拆节或把执行记录迁 `results/`。
 
+### 4.11 全量纠正结果（2026-11-29 复核后）
+
+| 初次发现 | 纠正 | 证据 |
+| ---- | ---- | ---- |
+| 4.1 habermas 状态 | 并行提交 `dd60aeb35` 将 `tasks/h/habermas.json` 推进到 `sg-02_checked` 并补 journal；本 PR 把 `pilot/habermas.json`、`run-summary.json`、`specs/064/spec.md` 同步为 `sg-02_checked`，注明待 sg-03 重签 | 四源复算一致；`check_all` 24/24 |
+| 4.2 JWT 与 SECURITY.md | HEAD 版 `belief.json` 已脱敏；SECURITY.md 增加历史例外与“非手机号”澄清；按用户裁定不重写历史 | 当前文件无 JWT／账号值；`.github/SECURITY.md` |
+| 4.3 065／067 缺 plan | 补 `plan.md`（065 注明归档补建、不新增事实；067 为实施计划） | `check_doc_shape` 0 issue |
+| 4.4 term_audit 旧根路径 | 改读 `zh/` 两登记册；补默认路径测试 | 默认运行 14221 行；`test_term_audit` 5/5 |
+| 4.5 check_tables_images 失效 | 改扫 `zh/<letter>/` 与 `zh/` 登记册；图片基座允许 `../../assets/` 并由存在性硬校验；订正 rules/01 | 实测 1890 文件、硬项 0；17/17 测试 |
+| 4.6 根目录登记无 ADR | 新增 ADR-0100：仅保留 `.mimosa`；从 layout／rules/01 撤回 `.screenshots` 与 `CLAUDE-SECURITY-SMOKE` | `check_layout`／`check_junk` 全绿；ADR README 索引 0100 |
+| 4.7 TBX 语言标签 | `term_tbx` 按书写系统与首现词条推断源语言（ja／ar／sa／el／ru／he／zh-Hant／und，ASCII 为 en）；重生成样本与视图；`parse_tbx` 保留源语言 | 样本 `阿闍梨`／`天照` 等为 `ja`；`test_term_tbx` 11/11 |
+| 4.8 `sōla` | 并行提交 `aa50f936e` 已订正为 `sāla` 并留梵语／巴利语凭证 | `zh/shu-yu-biao.md` 当前行 |
+| 4.9 067 “非”与百分比 | 恢复 `非(?!常|但|仅)` 否定形态并补 `非所有` 回归；候选率统一 0.36% | `test_logic_scope` 14/14 |
+| 4.10 064 文档阈值 | `tasks.md` 由 102480 压到 102386 字节（阈值 102400）；`spec.md` 997 行／100703 字节，未超 | `check_doc_size` OK |
+| Sonar 质量门（新增发现） | `sonar.yml` 生成 Python 覆盖率并上传；固定 coverage 7.17.5、只装 wheel；PR 触发并 `qualitygate.wait=true`；排除 tests 覆盖率 | 分支质量门 `OK`：coverage 89.6%、security 1、duplication 0.0%；Sonar 工作流 success |
+
+残余：JWT 会话仍由操作者在术语在线重新登录失效；历史按用户裁定保留。除此之外，上述发现均已纠正，未留未归类项。
+
 ## 5 结论
 
-* **CI 实际跑通**：PR #59 的 SonarCloud Quality Gate 与全部检查通过后合并；主干 HEAD 的 checks／CodeQL 与两项巡检均实际运行且 success；窗口内红灯均有后续修复，无遗留失败。
-* **复审通过的部分**：16 件改动词条的结构、术语、学术规范、配对、数学与门禁均绿；876 项测试通过；无开启 CodeQL 告警。
-* **需要处置的部分**：4.1（habermas 状态）与 4.2（令牌轮换／历史）为上线级事项；4.3–4.5 已在本复审分支修复；4.6、4.7 需治理／术语线裁定；4.8–4.10 为低优先收尾。
+* **CI 实际跑通**：PR #59 的 SonarCloud Quality Gate 与全部检查通过后合并；PR #61 为 dependabot 更新；主干窗内红灯均已定位：代码门禁由后续提交修复，Sonar 安全项由并行清理批次降至 1，覆盖率 0% 由本 PR 的 `sonar.yml` 补测后分支达到 89.6%。
+* **复审通过的部分**：改动词条的结构、术语、学术规范、配对、数学与门禁均绿；全量单元测试（含新增 stage_of／TBX／表格回归）通过；CodeQL 开启告警 0；Sonar 分支质量门 OK。
+* **纠正结果**：§4.11 所列 10 项发现均已落地；唯一外部待办是术语在线会话失效（用户操作），历史不重写（用户 2026-11-29 裁定）。
