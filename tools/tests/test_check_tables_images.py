@@ -95,6 +95,16 @@ class ImageTest(unittest.TestCase):
         issues = self._scan("![图](x.png)\n")
         self.assertIn("img-base", [r for _l, r, _d in issues])
 
+    def test_img_base_entry_depth_ok(self):
+        # zh/<letter>/ 条目到根 assets/ 是 ../../assets/（ADR-0009 布局）
+        issues = self._scan("![图](../../assets/x.png)\n")
+        self.assertNotIn("img-base", [r for _l, r, _d in issues])
+
+    def test_iter_zh_covers_current_layout(self):
+        files = [p.replace(os.sep, '/') for p in cti.iter_zh()]
+        self.assertGreater(len(files), 1000)
+        self.assertTrue(all('/zh/' in p for p in files), files[:3])
+
     def test_img_resolve_rejected(self):
         issues = self._scan("![图](../assets/missing.png)\n")
         self.assertIn("img-resolve", [r for _l, r, _d in issues])

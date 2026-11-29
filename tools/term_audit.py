@@ -20,6 +20,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 from datetime import date
 
 # 就地重配置编码：不替换 sys.stdout 对象，避免被 unittest 等宿主导入时缓冲区已关闭
@@ -32,8 +33,8 @@ if ROOT not in sys.path:
     sys.path.insert(0, ROOT)  # 脚本直跑时保证 from tools import 可用
 QUERIES = os.path.join(ROOT, "specs", "008-terminology-campaign", "results", "queries")
 OUT = os.path.join(ROOT, "specs", "008-terminology-campaign", "results")
-REGISTRY = os.path.join(ROOT, "shu-yu-biao.md")
-REGISTRY2 = os.path.join(ROOT, "ren-ming-biao.md")
+REGISTRY = os.path.join(ROOT, "zh", "shu-yu-biao.md")
+REGISTRY2 = os.path.join(ROOT, "zh", "ren-ming-biao.md")
 
 
 def _relevant(hit_en, term):
@@ -218,8 +219,9 @@ def write_report(results, providers, out_dir, today):
             ),
         ),
     ):
-        tmp = p + ".tmp"
-        with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+        # 并发审计各用独立临时文件，避免同一 .tmp 被另一进程抢占后 os.replace 失败
+        fd, tmp = tempfile.mkstemp(prefix=".audit-", suffix=".tmp", dir=out_dir)
+        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
             f.write(content)
         os.replace(tmp, p)
     return md_path, js_path, counts

@@ -734,34 +734,8 @@
    "index": null,
    "tracked": false,
    "path": ".mimosa",
-   "retention": "工具运行态；可随时重建，不入库",
+   "retention": "工具运行态；可随时重建，不入库（ADR-0100）",
    "desc": "Mimosa 安全扫描插件运行态目录"
-  },
-  {
-   "domain": "build",
-   "role": "record",
-   "naming": "fixed",
-   "lifecycle": "transient",
-   "writer": "工具运行态",
-   "gate": [],
-   "index": null,
-   "tracked": false,
-   "path": ".screenshots",
-   "retention": "探针截图运行态；不入库",
-   "desc": "CDP 量测探针截图输出目录"
-  },
-  {
-   "path": "CLAUDE-SECURITY-SMOKE",
-   "domain": "build",
-   "role": "record",
-   "naming": "fixed",
-   "lifecycle": "transient",
-   "retention": "安全扫描冒烟运行态；可随时删除，不入库",
-   "writer": "安全扫描工具",
-   "gate": [],
-   "index": null,
-   "tracked": false,
-   "desc": "Claude Security 冒烟检测运行态目录"
   }
  ],
  "specs_container": {

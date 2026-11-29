@@ -32,11 +32,9 @@
 | `.gitattributes` | 换行与二进制属性（UTF-8/LF 契约的机读面） | 是 |
 | `.gitignore` | 忽略规则；只管不入库，不管可堆放 | 是 |
 | `.markdownlint-cli2.jsonc` | markdownlint 唯一配置（ADR-0061） | 是 |
-| `.mimosa` | Mimosa 安全扫描插件运行态；不入库 | 否 |
-| `.screenshots` | CDP 量测探针截图输出；不入库 | 否 |
+| `.mimosa` | Mimosa 安全扫描插件运行态；不入库（ADR-0100） | 否 |
 | `.secrets`、`.workbuddy`、`.workbuddy-ai`、`.zcode` | 本地凭证、会话记忆与代理配置（ADR-0035 登记例外） | 否 |
 | `AGENTS.md` | AI 代理入口指针；不复制数字、不新增义务（S6） | 是 |
-| `CLAUDE-SECURITY-SMOKE` | Claude Security 冒烟检测运行态；不入库 | 否 |
 | `CODE_OF_CONDUCT.md`、`CONTRIBUTING.md` | 行为准则与贡献指南 | 是 |
 | `LICENSE` | 许可（BSD-2-Clause；SEP 文本另受 CC BY-NC-SA 约束） | 是 |
 | `README.md` | 访客说明；不承载规则 | 是 |
@@ -108,7 +106,7 @@ SUMMARY 与 mu-lu-s 的条目行、别名行、分组行与 mu-lu-s 标题层的
 
 ## 图片
 
-* 图片本地化：镜像侧存 `en/assets/<slug>/`（上游同名 `imageN.jpg`，ADR-0008），`en/<letter>/<slug>.md` 内写作 `../assets/<slug>/<文件名>`（相对解析到 `en/assets/`，ADR-0010）；中文词条 `zh/<letter>/<slug>.md` 用同一写法，解析到**根级 `assets/<slug>/`**，即词条图片就地入库（ADR-0023 澄清，2026-11-07 按词条补齐）。抓取原始 HTML 一律存 `html/<slug>/`（原始网页钉，ADR-0027 起入库；**html/ 绝对冻结**——文字缺陷入全局勘误表＋中文译注、格式问题入 `baseline/en-patches/` 补丁池，ADR-0062；分歧账只承载上游真变与审计面，ADR-0045）。
+* 图片本地化：镜像侧存 `en/assets/<slug>/`（上游同名 `imageN.jpg`，ADR-0008），`en/<letter>/<slug>.md` 内写作 `../assets/<slug>/<文件名>`（相对解析到 `en/assets/`，ADR-0010）；中文词条 `zh/<letter>/<slug>.md` 写作 `../../assets/<slug>/<文件名>`（相对解析到**根级 `assets/<slug>/`**，即词条图片就地入库；ADR-0023 澄清，2026-11-07 按词条补齐；2026-11-29 复审订正：旧文“同一写法 ../assets”在 `zh/` 布局下会误解析到 `zh/assets/`）。抓取原始 HTML 一律存 `html/<slug>/`（原始网页钉，ADR-0027 起入库；**html/ 绝对冻结**——文字缺陷入全局勘误表＋中文译注、格式问题入 `baseline/en-patches/` 补丁池，ADR-0062；分歧账只承载上游真变与审计面，ADR-0045）。
 * 三条硬性要求：每个图片文件至少被一处引用（不得悬空）；引用必须能解析（不得指向缺失文件或外链）；必须本地化存放，禁止外部 URL。
 * 门禁：`python tools/check_images.py`（悬空、大小写不符、外部地址、`assets/` 未引用资产；本地报告写 `state/image-report.md`）；CI 侧为 `checks.yml` 的 `images` 矩阵作业（`--gate` 硬拦，报告入运行工件——2026-11-16 起不再单独开 issue，ADR-0061）。
 * “reprinted with permission” 图片必须在图注标明来源。
