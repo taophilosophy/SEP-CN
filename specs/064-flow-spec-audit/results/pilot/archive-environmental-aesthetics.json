@@ -1,0 +1,70 @@
+{
+ "slug": "environmental-aesthetics",
+ "date": "2026-11-30",
+ "items": [
+  {
+   "type": "spec",
+   "path": "specs/064-flow-spec-audit/spec.md",
+   "sha256": "fd2a0ac215af6c987016feae7f21e1a5d3966df7cb8f3744558379e0494a00b3",
+   "date": "2026-11-30",
+   "owner": "governance",
+   "status": "present"
+  },
+  {
+   "type": "source",
+   "path": "html/environmental-aesthetics/index.html",
+   "sha256": "cf76e1762767929905cfd650fbe9ca539b635e7719d062a127243d302be8257e",
+   "date": "2026-11-30",
+   "owner": "source-audit",
+   "status": "present"
+  },
+  {
+   "type": "tbx",
+   "path": "baseline/termbase-sample.tbx",
+   "sha256": "a4c2dfbf8c764504912b73c0004910928a60f3a33a0213a938c4a84129ce64c1",
+   "date": "2026-11-30",
+   "owner": "terminologist",
+   "status": "present"
+  },
+  {
+   "type": "model",
+   "path": "baseline/model-registry.json",
+   "sha256": "6b83ae12d54425958cf8f8deddaa2285077d63d72a3260045827482b67744619",
+   "date": "2026-11-30",
+   "owner": "ai-steward",
+   "status": "present"
+  },
+  {
+   "type": "review",
+   "path": "specs/064-flow-spec-audit/results/pilot/environmental-aesthetics.json",
+   "sha256": "20db8c6405c8dfa1104f850470c9ccfd1fc7c8680a78fc6f0bf54dd16b1d35bc",
+   "date": "2026-11-30",
+   "owner": "review-line",
+   "status": "present"
+  },
+  {
+   "type": "scorecard",
+   "path": "specs/064-flow-spec-audit/results/pilot/score-environmental-aesthetics.json",
+   "sha256": "0767d07cd718b54851123d59d8ade485f26f223ad662341f83d88607217190e9",
+   "date": "2026-11-30",
+   "owner": "qa-lead",
+   "status": "present"
+  },
+  {
+   "type": "editing",
+   "path": "specs/064-flow-spec-audit/results/pilot/editing-environmental-aesthetics.json",
+   "sha256": "439303d86a6cdbf7e753ab8a67f38308cbe73bfe3d3104e6cafb955c3fe77725",
+   "date": "2026-11-30",
+   "owner": "copyeditor",
+   "status": "present"
+  },
+  {
+   "type": "release",
+   "path": "specs/064-flow-spec-audit/results/pilot/release-environmental-aesthetics.json",
+   "sha256": "150a667537ebd2f817d9be42e4b51c260ca64121ed85c39c2543f6e5a851db46",
+   "date": "2026-11-30",
+   "owner": "release-manager",
+   "status": "present"
+  }
+ ]
+}

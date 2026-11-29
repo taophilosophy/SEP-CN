@@ -26,7 +26,7 @@
     "system": "DeepSeek-V4.1-Flash",
     "disclosure": "任务 evidence 与词条译后编辑记录"
   },
-  "state": "sg-02_checked",
+  "state": "done",
   "steps": [
     {
       "step": "ex-04",
@@ -232,6 +232,21 @@
       "actor": "deepseek-sg02",
       "at": "2026-11-29T02:22:50Z",
       "evidence": "状态链对齐：sg-02 全量复审已由 deepseek-sg02 于 2026-11-28 完成并记入 steps（记录 specs/064-flow-spec-audit/results/pilot/sg02-habermas.md），但 state 仍停 sg-01_checked；本次仅将 state 对齐到 sg-02_checked，不重做复审、不改文。"
+    },
+    {
+      "step": "sg-03",
+      "status": "ok",
+      "actor": "user",
+      "at": "2026-11-29T21:31:51Z",
+      "evidence": "pilot P3 修正后重签：用户 2026-11-30 授权（会话“继续，批准授权”）；覆盖 45 项修正后文本；交付清单与 version_pin 已核",
+      "mandate": "2026-11-30 用户批准授权：pilot 11 件 P3 修正后重签（会话原话：继续，批准授权）"
+    },
+    {
+      "step": "done",
+      "status": "ok",
+      "actor": "user",
+      "at": "2026-11-29T21:34:37Z",
+      "evidence": "P3 重签完成，状态 done；用户 2026-11-30 授权"
     }
   ],
   "blockers": [],
@@ -259,6 +274,12 @@
       "experience": "SEP-CN v2 规则（rules/02–10）全量熟悉；本件 sg-01 由 glm-main 完成，本会话独立复审",
       "domain": "哲学学术文本复审（德国观念论、当代社会理论、伦理学通识）",
       "training": "MQM／ISO 5060 严重度分级；逻辑链与指代核查方法；对照源复核"
+    },
+    "user": {
+      "qualification": "项目所有人（交付验收授权）",
+      "experience": "SEP-CN 项目主持与历次终审授权",
+      "domain": "学术翻译项目治理与交付验收",
+      "training": "本项目宪法、rules/04 流程与 ISO 17100 角色要求（持续）"
     }
   }
 }

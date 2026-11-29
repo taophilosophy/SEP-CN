@@ -1,0 +1,70 @@
+{
+ "slug": "action",
+ "date": "2026-11-30",
+ "items": [
+  {
+   "type": "spec",
+   "path": "specs/064-flow-spec-audit/spec.md",
+   "sha256": "fd2a0ac215af6c987016feae7f21e1a5d3966df7cb8f3744558379e0494a00b3",
+   "date": "2026-11-30",
+   "owner": "governance",
+   "status": "present"
+  },
+  {
+   "type": "source",
+   "path": "html/action/index.html",
+   "sha256": "81716c8b58e514fc0eb5597aafb6cde6523474a221695c22d79f64fe5b532189",
+   "date": "2026-11-30",
+   "owner": "source-audit",
+   "status": "present"
+  },
+  {
+   "type": "tbx",
+   "path": "baseline/termbase-sample.tbx",
+   "sha256": "a4c2dfbf8c764504912b73c0004910928a60f3a33a0213a938c4a84129ce64c1",
+   "date": "2026-11-30",
+   "owner": "terminologist",
+   "status": "present"
+  },
+  {
+   "type": "model",
+   "path": "baseline/model-registry.json",
+   "sha256": "6b83ae12d54425958cf8f8deddaa2285077d63d72a3260045827482b67744619",
+   "date": "2026-11-30",
+   "owner": "ai-steward",
+   "status": "present"
+  },
+  {
+   "type": "review",
+   "path": "specs/064-flow-spec-audit/results/pilot/action.json",
+   "sha256": "0ff0eac0a2e30f74a1406dc858ea609fe5f9c00da92fe439d175df742ce28a19",
+   "date": "2026-11-30",
+   "owner": "review-line",
+   "status": "present"
+  },
+  {
+   "type": "scorecard",
+   "path": "specs/064-flow-spec-audit/results/pilot/score-action.json",
+   "sha256": "fad9667fd71385cde75f28e619e267cbf6eba3cd8111e90a48755e5f865ee9d5",
+   "date": "2026-11-30",
+   "owner": "qa-lead",
+   "status": "present"
+  },
+  {
+   "type": "editing",
+   "path": "specs/064-flow-spec-audit/results/pilot/editing-action.json",
+   "sha256": "842a7583361274411e0542663e2bb9bd990f752f7b7563fe28dfb38a5e6252e8",
+   "date": "2026-11-30",
+   "owner": "copyeditor",
+   "status": "present"
+  },
+  {
+   "type": "release",
+   "path": "specs/064-flow-spec-audit/results/pilot/release-action.json",
+   "sha256": "bdfcd86582e073fac5e2ac6ee18b1b7ddb09f52e8701ff7c6c93b1fd3c49fccc",
+   "date": "2026-11-30",
+   "owner": "release-manager",
+   "status": "present"
+  }
+ ]
+}

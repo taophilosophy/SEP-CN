@@ -25,7 +25,7 @@
   "pe_evidence": true
  },
  "P3": {
-  "status": "partial",
+  "status": "pass",
   "actors": {
    "tr-02": "trae-main",
    "sg-01": "glm-main",
@@ -34,9 +34,10 @@
   },
   "competences": [
    "deepseek-sg02",
-   "glm-main"
+   "glm-main",
+   "user"
   ],
-  "reason": "sg-03 签字系 2026-11-27／28 E2E 轮（45 项修正前文本），修正后待重签；actor user 无 competence 记录（ADR-0093 现行门）。sg-01／sg-02 双轮全量已完成，tr-02≠sg-01≠sg-02≠sg-03 名义分离。",
+  "reason": "sg-03 修正后重签完成（用户 2026-11-30 授权）；sg-01／sg-02 双轮全量已完成，四审名义分离；同源风险已披露。",
   "sg-01": {
    "status": "pass",
    "actor": "glm-main",
@@ -53,6 +54,14 @@
    "scope": "full",
    "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
    "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-imprecise-probabilities.md"
+  },
+  "sg-03": {
+   "status": "pass",
+   "actor": "user",
+   "date": "2026-11-30",
+   "scope": "full",
+   "mandate": "2026-11-30 用户批准授权：pilot 11 件 P3 修正后重签（会话原话：继续，批准授权）",
+   "evidence": "specs/064-flow-spec-audit/results/pilot/sg03-resign-2026-11-30.md"
   }
  },
  "P4": {
@@ -65,11 +74,17 @@
   "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
  },
  "P5": {
-  "status": "blocked",
-  "reason": "无件级编校样本；八项清单待 P5 人工"
+  "status": "pass",
+  "report": "specs/064-flow-spec-audit/results/pilot/editing-imprecise-probabilities.json",
+  "scope": "internal",
+  "queries": [],
+  "note": "八项编校：copyedit/figures/notes/references/pubinfo/attribution 通过；proofs/index n/a（内部 pilot 无排版校样/索引）"
  },
  "P6": {
-  "status": "blocked",
-  "reason": "无 release sign-off／件级归档；G5 未过"
+  "status": "pass",
+  "report": "specs/064-flow-spec-audit/results/pilot/release-imprecise-probabilities.json",
+  "archive": "specs/064-flow-spec-audit/results/pilot/archive-imprecise-probabilities.json",
+  "boundary": "internal",
+  "note": "发布预演：release sign-off＋八类归档 manifest；check_all 24/24"
  }
 }

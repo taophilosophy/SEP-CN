@@ -1,0 +1,70 @@
+{
+ "slug": "japanese-aesthetics",
+ "date": "2026-11-30",
+ "items": [
+  {
+   "type": "spec",
+   "path": "specs/064-flow-spec-audit/spec.md",
+   "sha256": "fd2a0ac215af6c987016feae7f21e1a5d3966df7cb8f3744558379e0494a00b3",
+   "date": "2026-11-30",
+   "owner": "governance",
+   "status": "present"
+  },
+  {
+   "type": "source",
+   "path": "html/japanese-aesthetics/index.html",
+   "sha256": "022caca637b16361067e407fa5648e57a6afadd919a7524aa6fc14e2bef0904d",
+   "date": "2026-11-30",
+   "owner": "source-audit",
+   "status": "present"
+  },
+  {
+   "type": "tbx",
+   "path": "baseline/termbase-sample.tbx",
+   "sha256": "a4c2dfbf8c764504912b73c0004910928a60f3a33a0213a938c4a84129ce64c1",
+   "date": "2026-11-30",
+   "owner": "terminologist",
+   "status": "present"
+  },
+  {
+   "type": "model",
+   "path": "baseline/model-registry.json",
+   "sha256": "6b83ae12d54425958cf8f8deddaa2285077d63d72a3260045827482b67744619",
+   "date": "2026-11-30",
+   "owner": "ai-steward",
+   "status": "present"
+  },
+  {
+   "type": "review",
+   "path": "specs/064-flow-spec-audit/results/pilot/japanese-aesthetics.json",
+   "sha256": "66faf92f50450babfb4dbc55c095efdc70ce28bf1f914db795d510a4bff55e59",
+   "date": "2026-11-30",
+   "owner": "review-line",
+   "status": "present"
+  },
+  {
+   "type": "scorecard",
+   "path": "specs/064-flow-spec-audit/results/pilot/score-japanese-aesthetics.json",
+   "sha256": "3b959080bbffa473eaebd582af8601d449265fbd914bf653172383fa09e93c34",
+   "date": "2026-11-30",
+   "owner": "qa-lead",
+   "status": "present"
+  },
+  {
+   "type": "editing",
+   "path": "specs/064-flow-spec-audit/results/pilot/editing-japanese-aesthetics.json",
+   "sha256": "5842a640528bb2bc73b9d714f163087e277a1c3c441c90d8cbd2f3b15860da76",
+   "date": "2026-11-30",
+   "owner": "copyeditor",
+   "status": "present"
+  },
+  {
+   "type": "release",
+   "path": "specs/064-flow-spec-audit/results/pilot/release-japanese-aesthetics.json",
+   "sha256": "a64604930ebf2223c72b96fc185b568bbc2c28ab783b5fa3475a01db91b931fc",
+   "date": "2026-11-30",
+   "owner": "release-manager",
+   "status": "present"
+  }
+ ]
+}

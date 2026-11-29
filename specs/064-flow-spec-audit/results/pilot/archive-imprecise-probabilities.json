@@ -1,0 +1,70 @@
+{
+ "slug": "imprecise-probabilities",
+ "date": "2026-11-30",
+ "items": [
+  {
+   "type": "spec",
+   "path": "specs/064-flow-spec-audit/spec.md",
+   "sha256": "fd2a0ac215af6c987016feae7f21e1a5d3966df7cb8f3744558379e0494a00b3",
+   "date": "2026-11-30",
+   "owner": "governance",
+   "status": "present"
+  },
+  {
+   "type": "source",
+   "path": "html/imprecise-probabilities/index.html",
+   "sha256": "ae9016a1bdc7ec3ef2a2023a75a7e3ceaba3b7c2f08e0c0deab1638eb3cc0767",
+   "date": "2026-11-30",
+   "owner": "source-audit",
+   "status": "present"
+  },
+  {
+   "type": "tbx",
+   "path": "baseline/termbase-sample.tbx",
+   "sha256": "a4c2dfbf8c764504912b73c0004910928a60f3a33a0213a938c4a84129ce64c1",
+   "date": "2026-11-30",
+   "owner": "terminologist",
+   "status": "present"
+  },
+  {
+   "type": "model",
+   "path": "baseline/model-registry.json",
+   "sha256": "6b83ae12d54425958cf8f8deddaa2285077d63d72a3260045827482b67744619",
+   "date": "2026-11-30",
+   "owner": "ai-steward",
+   "status": "present"
+  },
+  {
+   "type": "review",
+   "path": "specs/064-flow-spec-audit/results/pilot/imprecise-probabilities.json",
+   "sha256": "46fc9388b4eabe134aa3f9317f94f451518612b0e37e6dd5a1b24d367b495169",
+   "date": "2026-11-30",
+   "owner": "review-line",
+   "status": "present"
+  },
+  {
+   "type": "scorecard",
+   "path": "specs/064-flow-spec-audit/results/pilot/score-imprecise-probabilities.json",
+   "sha256": "bcd4abf30ca1cba8c4df50f968091fe189c71cb36318b1cbdfad2cbac34ebe51",
+   "date": "2026-11-30",
+   "owner": "qa-lead",
+   "status": "present"
+  },
+  {
+   "type": "editing",
+   "path": "specs/064-flow-spec-audit/results/pilot/editing-imprecise-probabilities.json",
+   "sha256": "370ec0ea2ff127b312b37eae404c3d6a183095623f1918da531f61a622bc3594",
+   "date": "2026-11-30",
+   "owner": "copyeditor",
+   "status": "present"
+  },
+  {
+   "type": "release",
+   "path": "specs/064-flow-spec-audit/results/pilot/release-imprecise-probabilities.json",
+   "sha256": "aca5e212954e4f66a6006b185825538c7e9017280512df07900b9539e9db2974",
+   "date": "2026-11-30",
+   "owner": "release-manager",
+   "status": "present"
+  }
+ ]
+}

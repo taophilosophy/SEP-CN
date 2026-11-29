@@ -1,14 +1,21 @@
 {
-  "version": "2026-11-28",
-  "status": "pending_pilot",
+  "version": "2026-11-30",
+  "status": "pilot_measured",
+  "measured_at": "2026-11-30",
+  "scope": "pilot 11 件（内部边界；214,213 汉字；45 Minor／0 Major／0 Critical）",
+  "limitations": [
+    "pe_hours 与 cycle_cost 无工时记录：P3/P4/P5/P6 未按错误类型×方向计时；留 null，不预设阈值",
+    "reviewer_consistency 仅按 Critical／Major 层一致（0 对 0）；Minor 为串行审校，不是独立双评，不能外推为统计一致性",
+    "post_publication_errata 为发布前基线（0）；发布后需按 rules/post-publication.json 重测"
+  ],
   "metrics": {
-    "critical": {"unit": "count", "baseline": null, "threshold": null, "source": "rules/qa-scorecard.json"},
-    "publication_error_rate": {"unit": "1/10000", "baseline": null, "threshold": null, "source": "CY/T 266-2023"},
-    "major_minor_density": {"unit": "per_10000_chars", "baseline": null, "threshold": null, "source": "rules/qa-scorecard.json"},
-    "rework_rate": {"unit": "ratio", "baseline": null, "threshold": null, "source": "tasks/journal"},
-    "pe_hours": {"unit": "hours_per_1000_chars", "baseline": null, "threshold": null, "source": "ledger/evidence"},
-    "reviewer_consistency": {"unit": "percent_agreement", "baseline": null, "threshold": null, "source": "rules/evaluator-registry.json"},
-    "post_publication_errata": {"unit": "count_per_entry", "baseline": null, "threshold": null, "source": "errata/feedback"},
-    "cycle_cost": {"unit": "hours_per_entry", "baseline": null, "threshold": null, "source": "evidence"}
+    "critical": {"unit": "count", "baseline": 0, "threshold": null, "source": "rules/qa-scorecard.json", "note": "11 件合计"},
+    "publication_error_rate": {"unit": "1/10000", "baseline": 2.10, "threshold": null, "source": "CY/T 266-2023", "note": "45 项 / 214,213 汉字 × 10000；首算，非抽样"},
+    "major_minor_density": {"unit": "per_10000_chars", "baseline": 2.10, "threshold": null, "source": "rules/qa-scorecard.json", "note": "45 Minor / 214,213 汉字 × 10000；Major 0"},
+    "rework_rate": {"unit": "ratio", "baseline": 1.0, "threshold": null, "source": "tasks/journal", "note": "11/11 件在 sg-01/sg-02 后发生修正；定义=有返工件数/总件数"},
+    "pe_hours": {"unit": "hours_per_1000_chars", "baseline": null, "threshold": null, "source": "ledger/evidence", "reason": "无工时记录"},
+    "reviewer_consistency": {"unit": "percent_agreement", "baseline": 100.0, "threshold": null, "source": "rules/evaluator-registry.json", "note": "仅 Critical/Major 层一致；Minor 未独立双评，见 limitations"},
+    "post_publication_errata": {"unit": "count_per_entry", "baseline": 0, "threshold": null, "source": "errata/feedback", "note": "发布前基线"},
+    "cycle_cost": {"unit": "hours_per_entry", "baseline": null, "threshold": null, "source": "evidence", "reason": "无工时记录"}
   }
 }

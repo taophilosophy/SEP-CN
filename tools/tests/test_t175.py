@@ -30,9 +30,11 @@ class TestT175(unittest.TestCase):
         text = _read("t175-pilot-plan.md").replace("| a/action |", "| a/action-x |")
         self.assertTrue(check_t175.validate_pilot_plan(text))
 
-    def test_g5_must_be_open(self):
-        text = _read("t175-g5-checklist.md").replace("未通过", "通过")
-        self.assertTrue(check_t175.validate_g5(text))
+    def test_g5_conclusion_required(self):
+        text = _read("t175-g5-checklist.md")
+        self.assertEqual(check_t175.validate_g5(text), [])
+        bad = text.replace("G5 通过", "G5 结论").replace("G5 未通过", "G5 结论")
+        self.assertTrue(check_t175.validate_g5(bad))
 
     def test_closure_required_phrases(self):
         text = _read("t175-closure.md").replace("不执行翻译", "执行翻译")

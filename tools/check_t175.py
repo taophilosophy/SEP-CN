@@ -76,8 +76,8 @@ def validate_pilot_plan(text):
 
 def validate_g5(text):
     errors = [("G5 缺项 %s" % item) for item in G5_ITEMS if item not in text]
-    if "未通过" not in text:
-        errors.append("G5 当前结论须为未通过")
+    if "G5 通过" not in text and "G5 未通过" not in text:
+        errors.append("G5 当前结论须为“G5 通过”或“G5 未通过”")
     return errors
 
 

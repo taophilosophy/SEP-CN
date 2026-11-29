@@ -1,0 +1,70 @@
+{
+ "slug": "digital-art",
+ "date": "2026-11-30",
+ "items": [
+  {
+   "type": "spec",
+   "path": "specs/064-flow-spec-audit/spec.md",
+   "sha256": "fd2a0ac215af6c987016feae7f21e1a5d3966df7cb8f3744558379e0494a00b3",
+   "date": "2026-11-30",
+   "owner": "governance",
+   "status": "present"
+  },
+  {
+   "type": "source",
+   "path": "html/digital-art/index.html",
+   "sha256": "25414cbbd1cbf9617ad046fdba1be17cd01e9f93edc183f41c1218f9d3edfc01",
+   "date": "2026-11-30",
+   "owner": "source-audit",
+   "status": "present"
+  },
+  {
+   "type": "tbx",
+   "path": "baseline/termbase-sample.tbx",
+   "sha256": "a4c2dfbf8c764504912b73c0004910928a60f3a33a0213a938c4a84129ce64c1",
+   "date": "2026-11-30",
+   "owner": "terminologist",
+   "status": "present"
+  },
+  {
+   "type": "model",
+   "path": "baseline/model-registry.json",
+   "sha256": "6b83ae12d54425958cf8f8deddaa2285077d63d72a3260045827482b67744619",
+   "date": "2026-11-30",
+   "owner": "ai-steward",
+   "status": "present"
+  },
+  {
+   "type": "review",
+   "path": "specs/064-flow-spec-audit/results/pilot/digital-art.json",
+   "sha256": "ed046091f65bf0d3fc3c52c5a01b5f18acab5d00b906df7a55f5b7447747d20e",
+   "date": "2026-11-30",
+   "owner": "review-line",
+   "status": "present"
+  },
+  {
+   "type": "scorecard",
+   "path": "specs/064-flow-spec-audit/results/pilot/score-digital-art.json",
+   "sha256": "976db4094a1a70826b381f630cb017ecef1736d6d4595aeeec68d8ffd8762c80",
+   "date": "2026-11-30",
+   "owner": "qa-lead",
+   "status": "present"
+  },
+  {
+   "type": "editing",
+   "path": "specs/064-flow-spec-audit/results/pilot/editing-digital-art.json",
+   "sha256": "8ef04927ba4197b7b42ff2ff5003147ca9a1268fedc115f941e44d59c3a7ba0d",
+   "date": "2026-11-30",
+   "owner": "copyeditor",
+   "status": "present"
+  },
+  {
+   "type": "release",
+   "path": "specs/064-flow-spec-audit/results/pilot/release-digital-art.json",
+   "sha256": "cdf2295e424fb7861d8a09a27e27bb7a7bfcdfae2218d99cf577efd901f40728",
+   "date": "2026-11-30",
+   "owner": "release-manager",
+   "status": "present"
+  }
+ ]
+}

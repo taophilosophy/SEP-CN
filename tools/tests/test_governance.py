@@ -37,6 +37,7 @@ class TestGovernance(unittest.TestCase):
 
     def test_metrics_no_preset_threshold(self):
         data = _load("rules/metrics-baseline.json")
+        data["status"] = "pending_pilot"
         data["metrics"]["critical"]["threshold"] = 0
         self.assertTrue(cg.validate_metrics(data))
         data = _load("rules/metrics-baseline.json")
