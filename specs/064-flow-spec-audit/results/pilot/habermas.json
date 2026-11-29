@@ -1,7 +1,7 @@
 {
  "slug": "habermas",
  "e2e_task": "tasks\\h\\habermas.json",
- "state": "done",
+ "state": "sg-02_checked",
  "boundary": "internal",
  "P0": {
   "status": "pass",

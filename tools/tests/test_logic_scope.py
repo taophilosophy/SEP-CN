@@ -36,6 +36,11 @@ class TestScopePattern(unittest.TestCase):
         self.assertFalse(p[0])
         self.assertTrue(p[1])
 
+    def test_zh_non_all_is_neg_first(self):
+        p = la.scope_pattern("非所有 A 都是 B", la.ZH_NEG, la.ZH_QUANT)
+        self.assertTrue(p[0])
+        self.assertFalse(p[1])
+
     def test_not_both_present(self):
         self.assertIsNone(la.scope_pattern("A 是 B", la.ZH_NEG, la.ZH_QUANT))
         self.assertIsNone(la.scope_pattern("Some A are B", la.EN_NEG, la.EN_QUANT))
@@ -53,6 +58,12 @@ class TestScopeCandidates(unittest.TestCase):
     def test_order_match_silent(self):
         c = la.scope_candidates("## s", "L1", "All A are not B", "L1", "所有 A 都不是 B")
         self.assertEqual(c, [])
+
+    def test_non_all_order_mismatch_flagged(self):
+        c = la.scope_candidates("## s", "L1", "All A are not B", "L1",
+                                "非所有 A 都是 B")
+        self.assertEqual(len(c), 1)
+        self.assertEqual(c[0]["signal"], "strong")
 
     def test_quantifier_variant_flagged(self):
         c = la.scope_candidates("## s", "L1", "Not every A is B", "L1", "每个 A 都不是 B")

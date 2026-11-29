@@ -156,9 +156,51 @@ def _base(key, source, target, **kw):
            "definition": "", "field": "", "relation": "", "source_ref": "",
            "context": "", "grammar": "", "crossref": "", "status": "current",
            "date": "", "owner": "术语员", "view": "shu-yu", "section": "",
-           "order": 0, "first": "", "alias": "", "nationality": "", "life": ""}
+           "order": 0, "first": "", "alias": "", "nationality": "", "life": "",
+           "source_lang": ""}
     rec.update(kw)
     return rec
+
+
+_KANA_RE = re.compile(r"[\u3040-\u30ff]")
+_CJK_RE = re.compile(r"[\u3400-\u9fff]")
+_ARABIC_RE = re.compile(r"[\u0600-\u06ff]")
+_DEVA_RE = re.compile(r"[\u0900-\u097f]")
+_GREEK_RE = re.compile(r"[\u0370-\u03ff]")
+_CYRILLIC_RE = re.compile(r"[\u0400-\u04ff]")
+_HEBREW_RE = re.compile(r"[\u0590-\u05ff]")
+_JA_SLUGS = ("japanese-aesthetics", "kokugaku-school")
+
+
+def _source_lang(source, first=""):
+    """按源词书写系统与首现词条推断 XML 语言标签。
+
+    两登记册的“原文”列不是全英文：日语、梵语、阿拉伯语、希腊语等都有。不能一律
+    标 en（2026-11-29 复审发现）；无法判定时用 und，避免把非英语源词谎称为英语。
+    """
+    text = str(source or "").strip()
+    if not text or text == "—":
+        return "en"
+    first = str(first or "")
+    if _KANA_RE.search(text):
+        return "ja"
+    if _CJK_RE.search(text):
+        if any(first.startswith(s) for s in _JA_SLUGS):
+            return "ja"
+        return "zh-Hant"
+    if _ARABIC_RE.search(text):
+        return "ar"
+    if _DEVA_RE.search(text):
+        return "sa"
+    if _GREEK_RE.search(text):
+        return "el"
+    if _CYRILLIC_RE.search(text):
+        return "ru"
+    if _HEBREW_RE.search(text):
+        return "he"
+    if all(ord(ch) < 128 for ch in text):
+        return "en"
+    return "und"
 
 
 def concepts(reg_rows, con_rows=None):
@@ -248,8 +290,10 @@ def render(items):
             if val and not (typ == "order" and val == "0"):
                 out.append('        <descrip type="%s">%s</descrip>' % (typ, escape(val)))
         if rec.get("source"):
-            out.append('        <langSec xml:lang="en"><termSec><term>%s</term></termSec></langSec>'
-                       % escape(rec["source"]))
+            lang = str(rec.get("source_lang") or "").strip() or _source_lang(
+                rec.get("source"), rec.get("first"))
+            out.append('        <langSec xml:lang="%s"><termSec><term>%s</term></termSec></langSec>'
+                       % (lang, escape(rec["source"])))
         if rec.get("target"):
             out.append('        <langSec xml:lang="zh-Hans"><termSec><term>%s</term></termSec></langSec>'
                        % escape(rec["target"]))
@@ -276,10 +320,11 @@ def parse_tbx(path):
             if term is None:
                 continue
             lang = ls.get(XML_LANG, "")
-            if lang.startswith("en"):
-                rec["source"] = (term.text or "").strip()
-            elif lang.startswith("zh"):
+            if lang.startswith("zh"):
                 rec["target"] = (term.text or "").strip()
+            else:
+                rec["source"] = (term.text or "").strip()
+                rec["source_lang"] = lang
         items.append(rec)
     return items
 

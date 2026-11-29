@@ -153,7 +153,7 @@ def check_file(path, yuanwen=False):
                 continue
             if not CJK.search(alt):
                 issues.append((i, "alt-lang", f"alt 非中文：{alt[:40]!r}"))
-            if not src.startswith("../assets/"):
+            if not src.startswith(("../assets/", "../../assets/")):
                 issues.append((i, "img-base", f"基座违规：{src}"))
                 resolved = os.path.normpath(os.path.join(base, src))
             else:
@@ -163,12 +163,13 @@ def check_file(path, yuanwen=False):
     return issues
 
 
-ROOT_TABLES = ("ren-ming-biao.md", "shu-yu-biao.md", "yi-zhe-shuo-ming.md")
+ROOT_TABLES = ("zh/ren-ming-biao.md", "zh/shu-yu-biao.md", "zh/yi-zhe-shuo-ming.md")
 
 
 def iter_zh():
-    for name in sorted(os.listdir(ROOT)):
-        d = os.path.join(ROOT, name)
+    base = os.path.join(ROOT, 'zh')
+    for name in sorted(os.listdir(base)):
+        d = os.path.join(base, name)
         if os.path.isdir(d) and len(name) == 1 and name.isalpha():
             for f in sorted(os.listdir(d)):
                 if f.endswith(".md"):
