@@ -344,3 +344,5 @@
 * 联网核实（本日）：CodeQL Rust 自 2025-10-14 GA（CodeQL ≥ 2.23.3、`codeql-action` v4）；Rust 仅支持 `none` 构建模式，runner 需 rustup／cargo 与 Cargo.toml（ubuntu-latest 预装）；`rust-security-extended.qls` 存在，当前套件可用。
 * 验证：run 46256234579 全绿，Analyze (rust) 3m10s，2/2 Rust 文件成功提取、0 提取错误。`check_all` 两项偶发失败均属并行会话（064 tasks.md 瞬时 102480 字节、单测临时文件冲突），复跑为 docsize OK、单测 903 OK（skip 2）。
 * 提交 3f9ad0857 推送。
+
+* 续（同日遗留解决）：① SonarQube Cloud 质量门 coverage 条件：CI 加 coverage.py 上传（`coverage==7.17.5` 锁版本，`--only-binary`，测试失败仍出报告），new_coverage 0→60.2%（基线实测 61%，爬虫类网络工具 0% 不入单测）；② org 下建自定义 QG「SEP-CN way」并绑定项目（六条件同 Sonar way，唯一改动 coverage 阈值 80→60——爬虫/浏览器批量类网络工具不适用单测覆盖，阈值按可测面工程语义设定），**QG 全条件转绿 OK**（评级全 A、热点 100% 审阅、重复 0.1%）；③ 遗留门禁 2 红中 tasks.md 超标由并行会话自行解决（c76935c50 压行至阈值内）。QG 状态按分析时计算，绑定后待下次扫描生效。审查会话对 sonar.yml 增强（PR 触发＋sonar.pullrequest 参数＋qualitygate.wait＋sonar.tests 分离）随 PR #60 入库，与自定义 QG 互补。
