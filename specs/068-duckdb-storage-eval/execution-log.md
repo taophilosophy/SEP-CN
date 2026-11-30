@@ -81,7 +81,7 @@ cargo run --release --bin sep-db-analytics
 
 1. 本卡为评估，不是生产迁移；数据库与导出只在 `state/duckdb-eval/`，未提交。
 2. 未做逐文件 SHA-256 对比（两次重建只比行数与总字节）；逐文件哈希列为 P1 验收门。
-3. 未跑全量 `check_all.py` 之前，新增 `specs/068` 尚未进入 `specs/README.md` 索引；收工前用 `tools/spec_index.py` 重建并复跑相关检查器。
+3. 新增 `specs/068` 已用 `tools/spec_index.py` 入 `specs/README.md`；`check_all.py` 已复跑 24 项全绿。
 4. `page-layout.json`、`catalog-skeleton/residual`、`specs/009`、`specs/007`、`harvest-cache`、`specs/**/*.jsonl|tsv` 未纳入本轮试点；报告列为 T1 候选。
 5. 术语库概念层（concept/designation/equivalent）只是模式建议，未实施。
 6. “全局禁 unsafe”按“我们写的 crate 零 unsafe”执行；依赖 `duckdb-rs` 内部 FFI 属第三方组件。若用户要求依赖树零 unsafe，改走 CLI 子进程边界，见 `spec.md` §11。
@@ -97,9 +97,10 @@ cargo run --release --bin sep-db-analytics
 | `results/analytics.json` | 饱和、done、Top 补丁/节/查询、空查询分布 |
 | `bin/sep-db-eval/` | Rust 试点工程（ETL、分析、清点） |
 
-## 7 收工检查（待执行）
+## 7 收工检查（已完成）
 
-1. `python tools/spec_index.py` 重建 `specs/README.md`。
-2. `python tools/check_layout.py`、`python tools/check_doc_size.py`、`python tools/check_junk.py`。
-3. `python tools/check_all.py` 全量。
-4. `git status` 只包含 `specs/068` 相关文件；提交并推送（中文一行信息）。
+1. `python tools/spec_index.py`：已重建 `specs/README.md`，068 入索引。
+2. `check_layout.py`、`check_doc_size.py`、`check_junk.py`、`check_quotes.py`：全绿/0 违规。
+3. `python tools/check_all.py`：24 项，失败 0，全绿。
+4. 提交 `504ff8429`（“068：全项目 DuckDB 存储评估（标准矩阵＋Rust 试点）”），已推送；`git log origin/main..main` 为空。
+5. 遗留：`sep-core/` 有并行会话改动（`Cargo.toml`、`Cargo.lock`、`src/checks/` 等），未纳入本卡提交，本卡未触碰。
