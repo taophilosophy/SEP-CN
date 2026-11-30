@@ -1,0 +1,12 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "checked": 1873,
+  "deep_checked": 0,
+  "issue_total": 0,
+  "issues": [],
+  "math_asymmetric": 0,
+  "schema": "sep-cn-yuanwen-fidelity/1"
+ }
+}

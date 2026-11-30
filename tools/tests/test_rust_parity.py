@@ -90,6 +90,16 @@ class RustParityTest(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertEqual(out["data"], _py_expected("check_pairs"))
 
+    def test_fidelity_parity(self):
+        rc, out = _rust(["check", "fidelity"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("check_fidelity"))
+
+    def test_fidelity_deep_parity(self):
+        rc, out = _rust(["check", "fidelity", "--deep", "--letter", "a", "--limit", "10"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("check_fidelity_deep"))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -14,6 +14,7 @@ use std::path::{Path, PathBuf};
 use std::process::ExitCode as StdExitCode;
 
 mod checks;
+mod html_entities;
 
 pub const EXIT_OK: i32 = 0;
 pub const EXIT_VIOLATION: i32 = 1;
@@ -162,6 +163,20 @@ pub enum CheckCommand {
         #[arg(long)]
         strict: bool,
     },
+    Fidelity {
+        #[arg(long)]
+        slug: Option<String>,
+        #[arg(long)]
+        letter: Option<String>,
+        #[arg(long)]
+        limit: Option<usize>,
+        #[arg(long)]
+        deep: bool,
+        #[arg(long)]
+        gate: bool,
+        #[arg(long, hide = true)]
+        dump: bool,
+    },
 }
 
 fn unimplemented(command: &str) -> Envelope {
@@ -199,6 +214,22 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 }
                 CheckCommand::Summary => checks::summary::run(root),
                 CheckCommand::Taskfile { strict } => checks::taskfile::run(root, strict),
+                CheckCommand::Fidelity {
+                    slug,
+                    letter,
+                    limit,
+                    deep,
+                    gate,
+                    dump,
+                } => checks::fidelity::run(
+                    root,
+                    slug.as_deref(),
+                    letter.as_deref(),
+                    limit,
+                    deep,
+                    gate,
+                    dump,
+                ),
             },
         },
         Command::Fetch { .. } => unimplemented("fetch"),

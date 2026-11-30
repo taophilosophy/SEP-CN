@@ -1,0 +1,18 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "checked": 10,
+  "deep_checked": 10,
+  "issue_total": 1,
+  "issues": [
+   {
+    "detail": "跨度 html 236(超0/缺0) / md 219(超0/缺0) 不对称；字母差 缺0 多17（判据不适用，审计档）",
+    "rule": "math-asymmetric-diff",
+    "slug": "abstract-objects"
+   }
+  ],
+  "math_asymmetric": 1,
+  "schema": "sep-cn-yuanwen-fidelity/1"
+ }
+}

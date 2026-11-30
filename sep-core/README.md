@@ -52,6 +52,7 @@ cargo deny check
 | `sep check summary` | `tools/check_summary.py` | R4（T063） | `tools/golden/cases/check_summary` |
 | `sep check taskfile` | `tools/check_taskfile_invariant.py` | R4（T064） | `tools/golden/cases/check_taskfile` |
 | `sep check --all` | 上述八门并行编排 | R4（T065） | `specs/064-flow-spec-audit/results/t065-bench.json` |
+| `sep check fidelity` | `tools/check_yuanwen_fidelity.py` | R6（T081） | `tools/golden/cases/check_fidelity` |
 | `sep fetch` | `tools/fetch*.py` | R5（T070–T074） | 待录 |
 | `sep audit --axis qN` | 六轴 `*_audit.py` | R7（T090–T093） | 待录 |
 
