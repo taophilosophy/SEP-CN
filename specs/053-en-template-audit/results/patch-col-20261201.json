@@ -2,6 +2,8 @@
  "schema": "sep-cn-patch-col-verify/1",
  "generated_by": "tools/patch_pack.py",
  "at": "2026-12-01",
+ "landed_in": "f6fb2b533",
+ "landed_note": "本卡变更（1874 个池文件、assembly-dict.json、patch_codec.py、patch_pack.py）在暂存后被执行 064 并行工作流的全量提交并入 f6fb2b533，提交信息归为 064。内容完整、无遗漏；按“不改写历史”原则未 amend，以本字段补记归属。",
  "note": "1.2 装配补丁池列式化：逐字节往返 + 判官对照双证。1.3 未涉及——补丁池不在 change-settle 的输入集内（specs/063 该阶段状态为 registered，无可执行入口）。",
  "codec": {
   "schema": "sep-cn-assembly-patch-col/1",
