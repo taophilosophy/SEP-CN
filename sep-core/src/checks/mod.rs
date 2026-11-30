@@ -7,5 +7,6 @@ pub mod junk;
 pub mod pairs;
 pub mod quotes;
 pub mod stages;
+pub mod style;
 pub mod summary;
 pub mod taskfile;

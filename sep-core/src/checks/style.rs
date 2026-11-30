@@ -1,0 +1,725 @@
+#![allow(clippy::collapsible_if, clippy::too_many_arguments)]
+//! `sep check style`：体例检查（064 T082；宪法 VI / FR-015）。
+//!
+//! 逐行移植 `tools/check_style.py`。17 处 lookaround 按 T080 处置表保留原式，
+//! 由 `fancy-regex` 执行；逐文件 rayon 并行、按输入序收集，issue 顺序与 Python 一致。
+
+use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use fancy_regex::Regex;
+use rayon::prelude::*;
+use serde::Serialize;
+use serde_json::json;
+use std::fs;
+use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
+
+const HAN: &str = r"\u4e00-\u9fff\u3400-\u4dbf";
+const AFTER_PUNCT: &str = "，。、；：？！）】》”’…—（《,.!?)]}";
+
+static HTML_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"</?[a-zA-Z][^>]*>").unwrap());
+static ASCIIART_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\b(?:xref|link):[^\s\[]*\[").unwrap());
+static TEXT_FENCE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?m)^\s*```text\s*$").unwrap());
+static CJK_GAP_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(&format!(r"(?<=[{HAN}])[A-Za-z0-9]|(?<=[A-Za-z0-9])[{HAN}]")).unwrap()
+});
+static EMPH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*\*[^*\n]+\*\*").unwrap());
+static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(#{1,6})\s").unwrap());
+static BIB_HEADING_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?i)^#{1,6}\s*(?:参考文献|Bibliography|References（引用注释）)\s*$").unwrap()
+});
+static CJK_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(&format!(r"[{HAN}]")).unwrap());
+static FN_DEF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\[\^[^\]]+\]:\s").unwrap());
+static START_QUOTE_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?<![\u4e00-\u9fff\w])['‘’](?=[^\W\d_])(?![\u4e00-\u9fff])").unwrap()
+});
+static CONNECTOR_URL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"https?://\S+").unwrap());
+static CONNECTOR_MATH_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\$\$.+?\$\$|\$[^$]+\$").unwrap());
+static CONNECTOR_CITE_PRE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?:\.\s*|第\s*)$").unwrap());
+static CONNECTOR_CITE_POST_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^\s*(?:页码|页|行|卷|期|章|节|条)").unwrap());
+static MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$\$.+?\$\$|\$[^$]+\$").unwrap());
+static MATH_LINE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\$\$.+?\$\$|\$[^$\n]+?\$").unwrap());
+static WORD_APOS_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(
+        r"(?<![\u4e00-\u9fff])[^\W\d_\u4e00-\u9fff]['‘’][^\W\d_\u4e00-\u9fff](?![\u4e00-\u9fff])",
+    )
+    .unwrap()
+});
+static POSSESSIVE_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?<=[^\W\d_\u4e00-\u9fff])['‘’](?=\s+[^\W\d_\u4e00-\u9fff])").unwrap()
+});
+static FOOT_KEY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[^\]]*\]").unwrap());
+static LINK_TARGET_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\]\([^)]*\)").unwrap());
+static NOTATION_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\[\!\[.*?\]\!\]|\\llbracket.*?\\rrbracket").unwrap());
+static AYN_LEFT_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?<=[^\W\d_\u4e00-\u9fff])[’'‘](?=[^\W\d_\u4e00-\u9fff])").unwrap()
+});
+static TAIL_APOS_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?<=[^\W\d_\u4e00-\u9fff])[’'](?=\s*[0-9A-Za-z(（])").unwrap());
+static QS_MASK_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\[\^[^\]]*\]|\]\([^)]*\)|\[[^\]\n]*\]\[[^\]\n]*\]").unwrap());
+static QS_WORD_APOS_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?<=[^\W\d_\u4e00-\u9fff])[’'](?=[^\W\d_\u4e00-\u9fff])").unwrap()
+});
+static QS_SPAN_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"[A-Za-z0-9][‘“]|[’”][A-Za-z0-9]").unwrap());
+static MULTIWORD_ITALIC_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\*[^*\n]+?\*").unwrap());
+static SINGLEWORD_ITALIC_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\*([^* \x00]+)\*").unwrap());
+static CJK_ITALIC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[一-鿿]").unwrap());
+
+static CONNECTOR_PATTERNS: LazyLock<Vec<(Regex, &'static str)>> = LazyLock::new(|| {
+    vec![
+        (
+            Regex::new(r"\d[–―]\d{1,4}\s*年").unwrap(),
+            "年代/年份区间连接号应为一字线「—」（U+2014）（GB/T 15834-2011 §4.13）",
+        ),
+        (
+            Regex::new(r"\d[―]\d").unwrap(),
+            "数字区间使用横杠（―，U+2015）：应改一字线「—」（U+2014）（GB/T 15834-2011 §4.13）",
+        ),
+        (
+            Regex::new(r"\d[~]\d").unwrap(),
+            "数值范围连接号应为浪纹线「～」（U+FF5E）或一字线「—」（GB/T 15834-2011 §4.13）",
+        ),
+        (
+            Regex::new(r"\d{3,4}-\d{3,4}\s*年").unwrap(),
+            "年代起止连接号应为一字线「—」（U+2014）；短横线仅限年月日简写如 2011-02-15（GB/T 15834-2011 §4.13/A.4.2）",
+        ),
+        (
+            Regex::new(r"(?<=[（(])\d{3,4}[–―-]\d{2,4}(?!\d)").unwrap(),
+            "括注生卒年区间连接号应为一字线「—」（U+2014）（GB/T 15834-2011 §4.13）",
+        ),
+    ]
+});
+
+#[derive(Debug, Clone, Serialize)]
+struct Issue {
+    path: String,
+    line: usize,
+    rule: &'static str,
+    detail: String,
+}
+
+#[derive(Debug, Serialize)]
+struct Report {
+    files: usize,
+    issues: Vec<Issue>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    warnings: Option<Vec<Issue>>,
+}
+
+fn read_text(path: &Path) -> Option<String> {
+    let bytes = fs::read(path).ok()?;
+    let bytes = bytes.strip_prefix(&[0xef, 0xbb, 0xbf]).unwrap_or(&bytes);
+    Some(String::from_utf8_lossy(bytes).to_string())
+}
+
+/// Python `str.splitlines()` 的切分面（\n、\r\n、\r、\v、\f、\x1c-\x1e、\x85、\u2028、\u2029）。
+fn splitlines(text: &str) -> Vec<&str> {
+    let mut out = Vec::new();
+    let mut start = 0;
+    let mut iter = text.char_indices().peekable();
+    while let Some((i, c)) = iter.next() {
+        let break_len = match c {
+            '\n' => 1,
+            '\r' => {
+                if matches!(iter.peek(), Some((_, '\n'))) {
+                    iter.next();
+                    2
+                } else {
+                    1
+                }
+            }
+            '\u{000b}' | '\u{000c}' | '\u{001c}' | '\u{001d}' | '\u{001e}' | '\u{0085}'
+            | '\u{2028}' | '\u{2029}' => c.len_utf8(),
+            _ => 0,
+        };
+        if break_len > 0 {
+            out.push(&text[start..i]);
+            start = i + break_len;
+        }
+    }
+    if start < text.len() {
+        out.push(&text[start..]);
+    }
+    out
+}
+
+fn mask_re(re: &Regex, text: &str, fill: char) -> String {
+    let mut out = String::new();
+    let mut last = 0;
+    for m in re.find_iter(text).flatten() {
+        out.push_str(&text[last..m.start()]);
+        let n = text[m.start()..m.end()].chars().count();
+        for _ in 0..n {
+            out.push(fill);
+        }
+        last = m.end();
+    }
+    out.push_str(&text[last..]);
+    out
+}
+
+fn replace_re(re: &Regex, text: &str, repl: &str) -> String {
+    let mut out = String::new();
+    let mut last = 0;
+    for m in re.find_iter(text).flatten() {
+        out.push_str(&text[last..m.start()]);
+        out.push_str(repl);
+        last = m.end();
+    }
+    out.push_str(&text[last..]);
+    out
+}
+
+fn segments(line: &str) -> Vec<(bool, String)> {
+    let parts: Vec<&str> = line.split('`').collect();
+    let mut out = Vec::new();
+    let mut text = Vec::new();
+    for (i, p) in parts.iter().enumerate() {
+        if i % 2 == 0 {
+            text.push(*p);
+        } else {
+            if !text.is_empty() {
+                out.push((false, text.join("")));
+                text.clear();
+            }
+            out.push((true, String::new()));
+        }
+    }
+    if !text.is_empty() {
+        out.push((false, text.join("")));
+    }
+    out
+}
+
+/// 等长遮蔽（`\x00` 填充），供脚注键/链接目标/指称括号使用。
+fn mask_zero(re: &Regex, text: &str) -> String {
+    mask_re(re, text, '\x00')
+}
+
+fn byte_to_char(text: &str, byte: usize) -> usize {
+    text[..byte].chars().count()
+}
+
+/// CPython `repr(char)` 的选择规则（单引号内含 ' 时改用双引号）。
+fn py_char_repr(c: char) -> String {
+    match c {
+        '\'' => "\"'\"".to_string(),
+        '"' => "'\"'".to_string(),
+        _ => format!("'{c}'"),
+    }
+}
+
+/// 命中处前后各取 pad 个字符（避免按字节切在 CJK 中间）。
+fn window(text: &str, start: usize, end: usize, pad: usize) -> String {
+    let pre: String = text[..start]
+        .chars()
+        .rev()
+        .take(pad)
+        .collect::<Vec<_>>()
+        .into_iter()
+        .rev()
+        .collect();
+    let post: String = text[end..].chars().take(pad).collect();
+    format!("{pre}{}{post}", &text[start..end])
+}
+
+fn mask_start_quote(seg: &str) -> String {
+    let mut chars: Vec<char> = seg.chars().collect();
+    let matches: Vec<(usize, usize)> = START_QUOTE_RE
+        .find_iter(seg)
+        .flatten()
+        .map(|m| (byte_to_char(seg, m.start()), byte_to_char(seg, m.end())))
+        .collect();
+    for (i, _) in matches {
+        if chars.get(i) == Some(&'A') {
+            continue;
+        }
+        if chars.get(i) == Some(&'\u{2018}') {
+            if let Some(close) = seg
+                .chars()
+                .enumerate()
+                .skip(i + 1)
+                .find(|(_, c)| *c == '\u{2019}')
+                .map(|(k, _)| k)
+            {
+                if chars.get(close) != Some(&'A') {
+                    chars[i] = 'A';
+                    chars[close] = 'A';
+                    continue;
+                }
+            }
+        }
+        chars[i] = 'A';
+    }
+    chars.into_iter().collect()
+}
+
+fn mask_notation_extra(seg: &str, left_ayn: bool) -> String {
+    let mut s = mask_zero(&FOOT_KEY_RE, seg);
+    s = mask_zero(&LINK_TARGET_RE, &s);
+    s = mask_zero(&NOTATION_RE, &s);
+    if left_ayn {
+        s = mask_zero(&AYN_LEFT_RE, &s);
+        s = mask_zero(&TAIL_APOS_RE, &s);
+        return s;
+    }
+    let chars: Vec<char> = s.chars().collect();
+    let mut out = chars.clone();
+    let starts: Vec<usize> = TAIL_APOS_RE
+        .find_iter(&s)
+        .flatten()
+        .map(|m| byte_to_char(&s, m.start()))
+        .collect();
+    for i in starts {
+        let opens = chars[..i].iter().filter(|c| **c == '\u{2018}').count();
+        let closes = chars[..i].iter().filter(|c| **c == '\u{2019}').count();
+        if opens > closes {
+            continue;
+        }
+        out[i] = '\x00';
+    }
+    out.into_iter().collect()
+}
+
+fn connector_line(path: &str, lineno: usize, line: &str, warnings: &mut Vec<Issue>) {
+    for (is_code, seg) in segments(line) {
+        if is_code || seg.is_empty() {
+            continue;
+        }
+        let seg = replace_re(&CONNECTOR_URL_RE, &seg, "\x00");
+        let seg = replace_re(&CONNECTOR_MATH_RE, &seg, "\x00");
+        for (pat, msg) in CONNECTOR_PATTERNS.iter() {
+            for m in pat.find_iter(&seg).flatten() {
+                let left_raw = &seg[..m.start()];
+                let left = {
+                    static TRAIL_DIGITS: LazyLock<Regex> =
+                        LazyLock::new(|| Regex::new(r"\d+\s*$").unwrap());
+                    TRAIL_DIGITS.replace(left_raw, "").to_string()
+                };
+                let pre: String = left
+                    .chars()
+                    .rev()
+                    .take(16)
+                    .collect::<Vec<_>>()
+                    .into_iter()
+                    .rev()
+                    .collect();
+                let post_raw: String = seg[m.end()..].chars().take(6).collect();
+                static LEAD_DIGITS: LazyLock<Regex> =
+                    LazyLock::new(|| Regex::new(r"^\d+").unwrap());
+                let post = LEAD_DIGITS.replace(&post_raw, "").to_string();
+                if CONNECTOR_CITE_PRE_RE.is_match(&pre).unwrap_or(false)
+                    || CONNECTOR_CITE_POST_RE.is_match(&post).unwrap_or(false)
+                {
+                    continue;
+                }
+                warnings.push(Issue {
+                    path: path.to_string(),
+                    line: lineno,
+                    rule: "connector-form",
+                    detail: format!("{msg}: {}", window(&seg, m.start(), m.end(), 8)),
+                });
+            }
+        }
+    }
+}
+
+fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
+    for (is_code, seg) in segments(line) {
+        if is_code || seg.is_empty() {
+            continue;
+        }
+        let stripped = replace_re(&WORD_APOS_RE, &seg, "AA");
+        let stripped = replace_re(&POSSESSIVE_RE, &stripped, "A");
+        let stripped = mask_start_quote(&stripped);
+        let stripped = mask_notation_extra(&stripped, false);
+        let stripped = mask_re(&MATH_RE, &stripped, '\x00');
+        for ch in stripped.chars() {
+            if "\"''｢｣＂＇「」『』".contains(ch) {
+                issues.push(Issue {
+                    path: path.to_string(),
+                    line: lineno,
+                    rule: "curly-quotes",
+                    detail: format!(
+                        "非法引号字符 {}: {}",
+                        py_char_repr(ch),
+                        seg.trim().chars().take(40).collect::<String>()
+                    ),
+                });
+            }
+        }
+        // quote-spacing
+        let qs = mask_zero(&QS_MASK_RE, &seg);
+        let qs = mask_zero(&QS_WORD_APOS_RE, &qs);
+        let qs = mask_notation_extra(&qs, true);
+        for m in QS_SPAN_RE.find_iter(&qs).flatten() {
+            let matched = &qs[m.start()..m.end()];
+            let second = matched.chars().nth(1).unwrap_or(' ');
+            let close = qs[m.end()..].find('\u{2019}');
+            let open = qs[..m.start()].rfind('\u{2018}');
+            // 与 Python 的字符距离口径对齐
+            let start_char = qs[..m.start()].chars().count();
+            let span = if second == '\u{2018}' {
+                close.is_some_and(|c| qs[m.end()..m.end() + c].chars().count() > 2)
+            } else {
+                // Python `rfind` 无命中返回 -1，`m.start() - (-1) > 2` 等价 start_char > 1。
+                match open {
+                    Some(o) => qs[o..m.start()].chars().count() > 2,
+                    None => start_char > 1,
+                }
+            };
+            if span {
+                issues.push(Issue {
+                    path: path.to_string(),
+                    line: lineno,
+                    rule: "quote-spacing",
+                    detail: format!(
+                        "引号与西文/数字之间缺半角空格: …{}…",
+                        window(&seg, m.start(), m.end(), 8)
+                    ),
+                });
+            }
+        }
+        for (lo, hi) in [('\u{201c}', '\u{201d}'), ('\u{2018}', '\u{2019}')] {
+            let mut depth = 0i32;
+            for ch in stripped.chars() {
+                if ch == lo {
+                    depth += 1;
+                } else if ch == hi {
+                    depth -= 1;
+                    if depth < 0 {
+                        issues.push(Issue {
+                            path: path.to_string(),
+                            line: lineno,
+                            rule: "curly-quotes",
+                            detail: format!(
+                                "右引号先于左引号: {}",
+                                seg.trim().chars().take(40).collect::<String>()
+                            ),
+                        });
+                        depth = 0;
+                    }
+                }
+            }
+            if depth != 0 {
+                issues.push(Issue {
+                    path: path.to_string(),
+                    line: lineno,
+                    rule: "curly-quotes",
+                    detail: format!(
+                        "引号不成对（{lo}…{hi} 差 {depth}）: {}",
+                        seg.trim().chars().take(40).collect::<String>()
+                    ),
+                });
+            }
+        }
+        // italic-cjk
+        let bold_masked = mask_re(&EMPH_RE, &seg, '\x00');
+        let math_masked = mask_re(&MATH_RE, &bold_masked, '\x00');
+        let multi_masked = replace_if_space(&MULTIWORD_ITALIC_RE, &math_masked);
+        for m in SINGLEWORD_ITALIC_RE.find_iter(&multi_masked).flatten() {
+            let t2 = &multi_masked[m.start() + 1..m.end() - 1];
+            if t2.starts_with('）') || t2.ends_with('（') {
+                continue;
+            }
+            if CJK_ITALIC_RE.is_match(t2).unwrap_or(false) {
+                issues.push(Issue {
+                    path: path.to_string(),
+                    line: lineno,
+                    rule: "italic-cjk",
+                    detail: format!(
+                        "中文强调不应使用斜体，应改为加粗: *{}*",
+                        t2.chars().take(30).collect::<String>()
+                    ),
+                });
+            }
+        }
+        // bold-spacing
+        let math_spans: Vec<(usize, usize)> = MATH_LINE_RE
+            .find_iter(&seg)
+            .flatten()
+            .map(|m| (m.start(), m.end()))
+            .collect();
+        for m in EMPH_RE.find_iter(&seg).flatten() {
+            let (start, end) = (m.start(), m.end());
+            if math_spans
+                .iter()
+                .any(|(s, e)| (*s <= start && start < *e) || (*s < end && end - 1 < *e))
+            {
+                continue;
+            }
+            let before = if start > 0 {
+                seg[..start].chars().next_back()
+            } else {
+                None
+            };
+            let after = seg[end..].chars().next();
+            if let Some(b) = before {
+                if !" \t".contains(b) && !"（“‘【《—…，。、；：？！）】》”’".contains(b)
+                {
+                    let s0 = seg[..start]
+                        .chars()
+                        .rev()
+                        .take(8)
+                        .collect::<Vec<_>>()
+                        .into_iter()
+                        .rev()
+                        .collect::<String>();
+                    issues.push(Issue {
+                        path: path.to_string(),
+                        line: lineno,
+                        rule: "bold-spacing",
+                        detail: format!(
+                            "** 前缺空格: …{}",
+                            format!("{s0}{}", &seg[start..end])
+                                .chars()
+                                .take(30)
+                                .collect::<String>()
+                        ),
+                    });
+                }
+            }
+            if let Some(a) = after {
+                if !" \t".contains(a) && !AFTER_PUNCT.contains(a) {
+                    let tail: String = seg[start..]
+                        .chars()
+                        .take(seg[start..end].chars().count() + 8)
+                        .collect();
+                    let last30: String = tail
+                        .chars()
+                        .rev()
+                        .take(30)
+                        .collect::<Vec<_>>()
+                        .into_iter()
+                        .rev()
+                        .collect();
+                    issues.push(Issue {
+                        path: path.to_string(),
+                        line: lineno,
+                        rule: "bold-spacing",
+                        detail: format!("** 后缺空格: {last30}…"),
+                    });
+                }
+            }
+        }
+        // cjk-spacing
+        for m in CJK_GAP_RE.find_iter(&seg).flatten() {
+            let start_char = byte_to_char(&seg, m.start());
+            let end_char = byte_to_char(&seg, m.end());
+            let from = start_char.saturating_sub(6);
+            let to = (end_char + 6).min(seg.chars().count());
+            let snippet: String = seg.chars().skip(from).take(to - from).collect();
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "cjk-spacing",
+                detail: format!("中西文之间缺空格: …{snippet}…"),
+            });
+        }
+        // no-html / no-asciiart
+        for m in HTML_RE.find_iter(&seg).flatten() {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "no-html",
+                detail: seg[m.start()..m.end()].chars().take(40).collect(),
+            });
+        }
+        for m in ASCIIART_RE.find_iter(&seg).flatten() {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "no-asciiart",
+                detail: seg[m.start()..m.end()].chars().take(40).collect(),
+            });
+        }
+    }
+    if TEXT_FENCE_RE.is_match(line).unwrap_or(false) {
+        issues.push(Issue {
+            path: path.to_string(),
+            line: lineno,
+            rule: "no-text-fence",
+            detail: "禁止 text 语言标注".to_string(),
+        });
+    }
+}
+
+fn replace_if_space(re: &Regex, text: &str) -> String {
+    let mut out = String::new();
+    let mut last = 0;
+    for m in re.find_iter(text).flatten() {
+        out.push_str(&text[last..m.start()]);
+        let matched = &text[m.start()..m.end()];
+        if matched.contains(' ') {
+            for _ in 0..matched.chars().count() {
+                out.push('\x00');
+            }
+        } else {
+            out.push_str(matched);
+        }
+        last = m.end();
+    }
+    out.push_str(&text[last..]);
+    out
+}
+
+fn check_file(path: &str, root: &Path, connector: bool) -> (Vec<Issue>, Vec<Issue>) {
+    let mut issues = Vec::new();
+    let mut warnings = Vec::new();
+    let Some(text) = read_text(&root.join(path)) else {
+        return (issues, warnings);
+    };
+    let mut fence_open = false;
+    let mut in_bib = false;
+    let mut bib_lvl = 0usize;
+    for (i, line) in splitlines(&text).into_iter().enumerate() {
+        let lineno = i + 1;
+        if line.trim_start().starts_with("```") {
+            fence_open = !fence_open;
+            if !fence_open {
+                continue;
+            }
+            if TEXT_FENCE_RE.is_match(line).unwrap_or(false) {
+                issues.push(Issue {
+                    path: path.to_string(),
+                    line: lineno,
+                    rule: "no-text-fence",
+                    detail: "禁止 text 语言标注".to_string(),
+                });
+            }
+            continue;
+        }
+        if let Some(c) = HEADING_RE.captures(line).ok().flatten() {
+            let lvl = c.get(1).map(|m| m.as_str().len()).unwrap_or(0);
+            if BIB_HEADING_RE.is_match(line).unwrap_or(false) {
+                in_bib = true;
+                bib_lvl = lvl;
+            } else if !(in_bib && lvl > bib_lvl) {
+                in_bib = false;
+            }
+        }
+        if fence_open {
+            continue;
+        }
+        if line.trim_start().starts_with("![") {
+            continue;
+        }
+        if in_bib && !CJK_LINE_RE.is_match(line).unwrap_or(false) {
+            continue;
+        }
+        if FN_DEF_RE.is_match(line).unwrap_or(false) {
+            continue;
+        }
+        if connector && !in_bib {
+            connector_line(path, lineno, line, &mut warnings);
+        }
+        check_line(path, lineno, line, &mut issues);
+    }
+    (issues, warnings)
+}
+
+fn collect_md(path: &Path, out: &mut Vec<PathBuf>) {
+    if path.is_dir() {
+        let mut entries: Vec<PathBuf> = fs::read_dir(path)
+            .map(|r| r.flatten().map(|e| e.path()).collect())
+            .unwrap_or_default();
+        entries.sort();
+        for p in entries {
+            if p.is_dir() {
+                collect_md(&p, out);
+            } else if p.extension().is_some_and(|e| e == "md") {
+                out.push(p);
+            }
+        }
+    } else if path.exists() {
+        out.push(path.to_path_buf());
+    }
+}
+
+pub fn run(root: &Path, paths: &[String], connector: bool) -> Envelope {
+    if paths.is_empty() {
+        return Envelope::new("check.style", 2).with_errors(vec![Diagnostic::error(
+            "E_INPUT",
+            "用法: sep check style <路径>...",
+        )]);
+    }
+    let mut files: Vec<String> = Vec::new();
+    for raw in paths {
+        let p = if Path::new(raw).is_absolute() {
+            PathBuf::from(raw)
+        } else {
+            root.join(raw)
+        };
+        let before = files.len();
+        let mut collected = Vec::new();
+        collect_md(&p, &mut collected);
+        for f in collected {
+            let rel = f
+                .strip_prefix(root)
+                .map(|x| x.to_string_lossy().replace('\\', "/"))
+                .unwrap_or_else(|_| f.to_string_lossy().replace('\\', "/"));
+            files.push(rel);
+        }
+        if files.len() == before && p.exists() && p.is_file() {
+            files.push(raw.replace('\\', "/"));
+        }
+    }
+    let results: Vec<(Vec<Issue>, Vec<Issue>)> = files
+        .par_iter()
+        .map(|f| check_file(f, root, connector))
+        .collect();
+    let mut issues = Vec::new();
+    let mut warnings = Vec::new();
+    for (file_issues, file_warnings) in &results {
+        issues.extend(file_issues.clone());
+        warnings.extend(file_warnings.clone());
+    }
+    let nfiles = files.len();
+    let exit = if issues.is_empty() {
+        EXIT_OK
+    } else {
+        EXIT_VIOLATION
+    };
+    let report = Report {
+        files: nfiles,
+        issues: issues.clone(),
+        warnings: connector.then_some(warnings),
+    };
+    let mut envelope = Envelope::new("check.style", exit)
+        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    if exit != EXIT_OK {
+        envelope = envelope.with_errors(vec![Diagnostic::error(
+            "E_STYLE",
+            format!("{} 处体例问题", issues.len()),
+        )]);
+    }
+    envelope
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn splitlines_matches_python() {
+        assert_eq!(splitlines("a\r\nb\rc\nd"), vec!["a", "b", "c", "d"]);
+        assert_eq!(splitlines("a\u{2028}b"), vec!["a", "b"]);
+    }
+
+    #[test]
+    fn straight_quote_is_flagged() {
+        let mut issues = Vec::new();
+        check_line("x", 1, "这是\"直引号\"。", &mut issues);
+        assert!(issues.iter().any(|i| i.rule == "curly-quotes"));
+    }
+}

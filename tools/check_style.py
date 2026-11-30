@@ -400,6 +400,9 @@ def main(argv=None):
     out = {"files": nfiles, "issues": all_issues}
     if connector:
         out["warnings"] = all_warnings
+    # 跨平台路径统一为 POSIX 形态（与 Rust 实现及 check_pairs 口径一致）
+    for item in all_issues + all_warnings:
+        item["path"] = item["path"].replace(os.sep, "/")
     print(json.dumps(out, ensure_ascii=False, indent=2))
     return 1 if all_issues else 0
 

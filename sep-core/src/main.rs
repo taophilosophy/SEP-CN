@@ -177,6 +177,11 @@ pub enum CheckCommand {
         #[arg(long, hide = true)]
         dump: bool,
     },
+    Style {
+        #[arg(long)]
+        connector_scan: bool,
+        paths: Vec<String>,
+    },
 }
 
 fn unimplemented(command: &str) -> Envelope {
@@ -230,6 +235,10 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     gate,
                     dump,
                 ),
+                CheckCommand::Style {
+                    connector_scan,
+                    paths,
+                } => checks::style::run(root, &paths, connector_scan),
             },
         },
         Command::Fetch { .. } => unimplemented("fetch"),

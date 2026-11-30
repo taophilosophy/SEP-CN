@@ -100,6 +100,17 @@ class RustParityTest(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertEqual(out["data"], _py_expected("check_fidelity_deep"))
 
+    def test_style_parity(self):
+        files = [
+            "zh/guan-yu/guan-yu-sep.md",
+            "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+            "zh/jian-yi-shu/yi-ci-da-zhong-zhi-jian-yi-shu.md",
+            "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+        ]
+        rc, out = _rust(["check", "style", "--connector-scan", *files])
+        self.assertEqual(rc, 1)
+        self.assertEqual(out["data"], _py_expected("check_style"))
+
 
 if __name__ == "__main__":
     unittest.main()
