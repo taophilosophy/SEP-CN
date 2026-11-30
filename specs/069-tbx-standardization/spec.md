@@ -370,7 +370,7 @@ zh/ren-ming-biao.md ─M1 抽取（Rust）─> baseline/termbase/persons.json
 | `specs/008-terminology-campaign/bin/fill_person_meta.py` | 人名 MD | 归档只读；籍属/生卒改由 JSON→TBX 生成 |
 | `specs/013-person-attribution/bin/apply_person_meta.py` 及 `patch_b*` | 人名 MD | 归档只读 |
 | `specs/058-term-full-reextraction/bin/patch_b*_terms.py`、`reg_*.py` | 术语/人名 MD | 归档只读 |
-| `tools/term_tbx.py` | 读两 MD、写 TBX | **Rust parity 通过后删除**（含 `tools/tests/test_term_tbx.py`；git 历史为凭） |
+| `tools/term_tbx.py` | 读两 MD、写 TBX | **Rust parity 通过后删除**（含 `tools/tests/test_term_tbx.py`；git 历史为凭）；同步改 `rules/03` 第 3 条的 `--check` 调用为 `sep termbase check`，并移除 `pyproject.toml` 仅供其使用的 `xml` 可选依赖（若无人再用 `defusedxml`） |
 | 任何新脚本 | 两 MD | **禁止**；唯一写者为 `sep termbase render` |
 
 ### 5.4 读取器

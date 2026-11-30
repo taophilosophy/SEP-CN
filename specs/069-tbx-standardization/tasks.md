@@ -38,7 +38,7 @@
 - [ ] T025 幂等：同 TBX 两次渲染字节一致。
 - [ ] T026 文件头注入 `<!-- generated from baseline/termbase/*.tbx; do not edit -->` 与缺头检测。
 - [ ] T027 在 `sep-core` 加 `sep termbase check-md`：渲染结果 vs 仓库文件；不符即非零退出（入 `check_all` 须另立 ADR）。
-- [ ] T028 删除 Python 版：G9 parity 通过后删 `tools/term_tbx.py` 与 `tools/tests/test_term_tbx.py`；确认 `check_all`／其它脚本无残留引用（`git grep term_tbx` 为空或仅历史文档）。
+- [ ] T028 删除 Python 版：G9 parity 通过后删 `tools/term_tbx.py` 与 `tools/tests/test_term_tbx.py`；同步改 `rules/03` 第 3 条的 `python tools/term_tbx.py --check` 为 `sep termbase check`；移除 `pyproject.toml` 的 `xml` 可选依赖（若 `defusedxml` 已无消费者）；确认 `check_all`／其它脚本无残留引用（`git grep term_tbx` 仅剩 ADR 历史引用）。
 - [ ] T029 WP-03 验收：两份 MD 与基准全等；parity 报告与删除记录入 `results/m3/`。
 
 ## WP-04 写入器清零与读取器（M4–M5）
