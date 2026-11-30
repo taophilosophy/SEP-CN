@@ -213,7 +213,7 @@
 
 ## 阶段 S8 正则审计与 B4
 
-- [ ] T080 [S8] 正则语义审计脚本：对 A 级工具列不可直译模式（反向引用／lookaround／条件组）——验收：输出清单与逐条处置（改写／留 Python）。
+- [x] T080 [S8] 正则语义审计脚本：对 A 级工具列不可直译模式（反向引用／lookaround／条件组）——**已完成**（2026-11-30：`tools/regex_audit.py`；76 条：后顾 35／前瞻 28／反向引用 10／占有量词 3；逐条 JSON＋处置表 `results/t080-regex-audit.json`、`t080-regex-audit.md`）——验收：输出清单与逐条处置（改写／留 Python）。
 - [ ] T081 [S8] 迁移 `check_yuanwen_fidelity`（I2 字节＋I3 词元流）——验收：黄金测试；全库 1873 件零差异。
 - [ ] T082 [S8] 迁移 `check_style`——验收：黄金测试；告警集合与 Python 版完全一致（不是数量，是集合）。
 - [ ] T083 [S8] 迁移 `check_academic`——验收：同上。
