@@ -1,7 +1,7 @@
 # 069 任务清单（rev 3，全部未勾选）
 
 > 本清单只立项，不执行。任务勾选即代表开始执行，须用户另行批准；执行前先建执行卡、卡钉基准与作废条件（ADR-0039）。
-> 范围：仅术语表、人名表；**不引入任何数据库**；**工具链全链 Rust**（`sep-core`）。数据链固定 `MD → JSON → TBX → MD`，单向。
+> 范围：仅术语表、人名表；**禁止持久化/权威数据库**，唯一例外是阶段 1.1–1.3 的格式验证临时库（WP-06，验证后删除）；**工具链全链 Rust**（`sep-core`）。数据链固定 `MD → JSON → TBX → MD`，单向。
 
 ## WP-01 JSON 契约与抽取器（M1，Rust）
 
@@ -59,8 +59,21 @@
 - [ ] T044 文档同步：`rules/03`、`rules/05/tools.md`（`sep termbase` 子命令条目）、`specs/README.md`（重生成）、《`sep-core/README.md` 子命令表》。
 - [ ] T045 WP-05 验收：ADR 生效、演练通过、文档同步、`cargo test`＋`clippy -D unsafe_code`＋`cargo deny` 全过。
 
+## WP-06 阶段 1.1–1.3 格式验证临时库（§5.6）
+
+- [ ] T061 立 ADR：临时验证库为“禁止持久库”的唯一例外；写明用途（格式验证）、生命周期、清理验收、五条禁令与作废条件。
+- [ ] T062 在 `sep-core` 加 `sep verify roundtrip --stage 1.1|1.2|1.3`；DuckDB 访问按 068 §0.6 口径（`duckdb` crate、`default-features=false`、本地固定版 `libduckdb`、`cargo deny` 硬门）；供应链不过则改 CLI 子进程。
+- [ ] T063 1.1 建表与导入：`catalog_node`／`alias`／`cluster`／`order`／`summary_row`／`mulu_row`／`skeleton`／`residual`；行数与 `baseline/catalog*.json`、`mulu-map.json` 一致。
+- [ ] T064 1.1 四方重建与判据：`contents.html` 逐字节、三份 MD 逐字节／逐行；G1–G5 与 `check_catalog_network --gate` 等价；旧／新两快照各一次。
+- [ ] T065 1.2 建表与导入：`doc`／`section`／`paragraph`／`link`／`footnote`／`bib`／`math`／`table`／`image`／`entity`／`patch`；行数与哈希与 `entries-before.json` 一致。
+- [ ] T066 1.2 反向渲染 HTML：与 `baseline/entries.json` 钉存 SHA-256 全等；`check_en_patches --strict` 三判定计数一致；`check_yuanwen_fidelity --gate` I2 问题 0。
+- [ ] T067 1.3 建表与计划对账：`change_event`／`task_plan`／`wipe_event`／`source_audit`／`format_closure`；与 `compare.py`／`task_ops.py` 决策一致；二次序列化字节一致；验证不写 `tasks/`／`journal/`。
+- [ ] T068 生命周期实现：`state/tmp/db-verify-<stage>-<run>.duckdb` 命名；通过即删（含 WAL、临时导出）；失败留 `state/tmp/dbg/<stage>-<run>/`；清理验收脚本化。
+- [ ] T069 试金石 G10（1.1 最新快照四方）、G11（1.2 `logic-classical`）、G12（1.2 `habermas`）；1.3 空变更＋单变更各一次；连续 3 次双跑一致才扩全量。
+- [ ] T070 WP-06 验收：报告与哈希入 `results/verify-<stage>/`；`state/tmp` 无 `db-verify-*` 与 `*.wal`；`git status` 无 DB；`cargo deny` 通过。
+
 ## 收口
 
 - [ ] T051 执行前复核：用户批准、卡钉基准（两 MD 哈希）、作废条件、回退方案四件齐。
 - [ ] T052 执行后复跑：`python tools/check_all.py` 全绿、`python tools/spec_index.py --check` 一致。
-- [ ] T053 结果归档：`results/` 按 m1/m2/m3/m4/m7 分目录；不把 TBX／JSON 中间副本堆进 `results/`。
+- [ ] T053 结果归档：`results/` 按 m1/m2/m3/m4/m7 与 verify-<stage> 分目录；不把 TBX／JSON 中间副本与任何 DB 文件堆进 `results/`。

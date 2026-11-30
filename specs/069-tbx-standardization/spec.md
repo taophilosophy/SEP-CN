@@ -1,11 +1,12 @@
 # 069 — 登记表 JSON→TBX XML 标准化与 Markdown 装配化任务书
 
 - 编号：`specs/069-tbx-standardization`（rev 2 改名；rev 1 路径 `specs/069-duckdb-migration-tasks`，已废）
-- 立项日期：2026-11-30；**状态**：任务书 rev 3（批准立项，暂不执行）
+- 立项日期：2026-11-30；**状态**：任务书 rev 4（批准立项，暂不执行）
 - 承办：主会话（ADR-0034 主代理单干）
 - 上位：ADR-0086（TBX Core 导出与字段映射）、ADR-0094（TBX 概念库与机器生产治理）、`rules/10-standards-clauses.md` §10.6、`rules/08-intent-first.md`、`sep-core/README.md`（Rust 内核契约）
-- 已废上位：`specs/068-duckdb-storage-eval`。068 保留为历史评估记录（其“分析层可用 DuckDB”的结论不再作为本卡任何实施依据）
+- 已废上位：`specs/068-duckdb-storage-eval` 的**存储结论**（“分析层可用 DuckDB”不再作为实施依据）；其 §0.6 的依赖口径与“入库—反向重建—哈希判定”的往返思路，仅在 §5.6 的临时验证范围内沿用。
 - 工具链语言：**Rust**（`sep-core`，`#![forbid(unsafe_code)]`、`clippy -D unsafe_code`、`cargo deny` 硬门）；**不新增 Python**
+- 数据库口径：**禁止持久化/权威库**；唯一例外为阶段 1.1–1.3 的格式验证临时库（§5.6，验证后删除）
 - 本卡只写任务书与契约；**不建库、不迁移、不写回、不改正文、不新增门禁项**
 
 ## 0 方向声明（rules/08 §1）
@@ -19,7 +20,8 @@
 | 3 | 2026-11-30：**修订 069 任务书，放弃任何固定的数据库。仅对术语表、人名表的 JSON 产物标准化 TBX XML** | rev 2：全部 DB 工作包撤销，范围仅剩两登记表 |
 | 4 | 2026-11-30：**应 TBX XML 化的尽量 TBX XML 化。术语、人名的 Markdown 改为装配产物** | rev 2：TBX 覆盖面最大化；两 MD 降为装配产物 |
 | 5 | 2026-11-30：**能 Rust 的避免使用 Python** | rev 3：工具链改 Rust；Python 只留既有检查器 |
-| 6 | 2026-11-30（裁定答复）：①全链 Rust；②“Markdown 不 TBX，并不冲突。TBX 用于查询存储工具链调用”；③既有 Python 版 `term_tbx.py` **重写后删除** | rev 3 定稿：`sep termbase` 子命令族；TBX 作存储/查询层；删 Python 版 |
+| 6 | 2026-11-30（裁定答复）：①全链 Rust；②“Markdown 不 TBX，并不冲突。TBX 用于查询存储工具链调用”；③既有 Python 版 `term_tbx.py` **重写后删除** | rev 3：`sep termbase` 子命令族；TBX 作存储/查询层；删 Python 版 |
+| 7 | 2026-11-30：**不是放弃全部数据库，要保留 1.1–1.3 阶段中的用于格式验证的临时的 duckdb 数据库** | rev 4：禁令收窄为“禁止持久化权威库”；恢复阶段 1.1–1.3 的格式验证临时库（§5.6／WP-06） |
 
 ### 0.2 目标
 
@@ -27,14 +29,15 @@
 2. 把 JSON 中一切可依 ISO 30042／GB/T 44227 表达的字段**尽量**落入 **TBX XML**；TBX 是本项目工具链的**存储与查询件**（“查询存储工具链调用”），不是人读发布物。
 3. 两个 Markdown 改为**装配产物**：由 TBX 渲染，禁手改，parity 拦手改与漂移。**Markdown 本身不作 TBX**，其版式细节由渲染模板固定，不要求 TBX 承载。
 4. 工具链**全链 Rust**：抽取、TBX 生成、查询、渲染、校验一律落在 `sep-core`；不新增 Python 工具；既有 Python 版 `term_tbx.py` 在 parity 通过后删除。
-5. 给出迁移、切换、回退与验收判据，全部可执行、可复算；本卡不执行。
+5. 保留阶段 1.1（目录抓取与四方互转）、1.2（HTML 重抓·基线·补丁复核）、1.3（上游同步与建账交割）的**格式验证临时库**：以 DuckDB 作一次性验证工具，做往返重建与哈希比对；验证通过即删除，不入库、不作第二事实源（§5.6）。
+6. 给出迁移、切换、回退与验收判据，全部可执行、可复算；本卡不执行。
 
 ### 0.3 非目标
 
-1. **不使用任何固定数据库**：DuckDB／SQLite／PostgreSQL／MySQL／LMDB／任何嵌入式或服务端数据库一律不引入；不建 `.duckdb`／`.db`／`.sqlite`；不写数据库访问层；不设 schema registry、不设事件日志库。
-2. 不重开 068 的数据库线；不把 068 的试点结论移作他用。
-3. 不做词条元数据、任务/日志、机器生成结果、目录四方、勘误账、原始字节的任何迁移与替代（rev 1 的编号 3/4/5/6/7/10 全部退出本卡）。
-4. 不替换翻译流程阶段 1.1/1.2/1.3（rev 1 的 WP-11/12/13 撤销）。
+1. **禁止持久化/权威数据库**：各类数据库（DuckDB 持久库、SQLite、PostgreSQL、MySQL、LMDB 及其它嵌入式或服务端库）一律不作存储、不作事实源；不建被追踪的 `.duckdb`／`.db`／`.sqlite`；不设 schema registry、不设事件日志库。**唯一例外**：§5.6 规定的阶段 1.1–1.3 格式验证临时库——一次性、验证后删除、不入 git、不作缓存、不作第二事实源。
+2. 不重开 068 的**迁移**线（不把任何域改为 DB 权威、不做 M01–M18 裁定、不做阶段编排的 DB 替代）；仅沿用其“把数据与结构入库、反向重建、以哈希判定保真”的验证思路（§5.6）。
+3. 不做词条元数据、任务/日志、机器生成结果、勘误账、原始字节的迁移与替代（rev 1 的编号 4/5/6/7/10 退出本卡）；目录四方与 en↔HTML 只以临时验证库做格式验证（§5.6），不产生持久化产物。
+4. 不替换翻译流程阶段 1.1/1.2/1.3 的现行计算与编排（rev 1 的 WP-11/12/13 作为“替代”撤销）；阶段内只保留格式验证用途（§5.6），oracle 与权威写入不变。
 5. 不改 `zh/` 正文、`en/`、`html/`、`tasks/`、`journal/`、`baseline/` 既有账；执行时只按本卡 WP 新增登记表 JSON／TBX 与 Rust 子命令。
 6. 不新增或修改 `check_all.py` 门禁项；parity 检查器入册须另立 ADR。
 7. 不新增根级条目（ADR-0023）。
@@ -45,32 +48,34 @@
 
 ### 0.4 验收判据（本卡）
 
-1. 全文无“数据库真源”表述；`grep -i "duckdb\|sqlite\|postgres"` 仅出现于“已放弃”沿革与撤销清单。
+1. 全文的数据库口径一致：禁止的是**持久化/权威库**；`grep -i "duckdb"` 仅出现于三类语境——已放弃的持久库、§5.6 的格式验证临时库、rev 1 撤销清单。
 2. 三件产物的职责、方向、权威模式在 §1 单表可读，无双向写入。
 3. JSON schema（§2）、TBX 字段映射（§3）、MD 模板（§4）三份契约齐备；两表全部列在映射表中有落点，未落 TBX 者逐项列明理由。
-4. 工具链设计全部落在 `sep-core` 子命令，零 unsafe，且有 Python→Rust parity 与删除条件（§6 T019／T027）。
-5. 迁移 M1–M7 每段有判据、失败分类与回退；试金石 ≥3 且含整节往返与 Rust/Python parity。
-6. `tasks.md` 全部未勾选，无任何执行产物。
-7. `python tools/check_all.py` 全绿；`python tools/spec_index.py --check` 一致。
+4. 工具链设计全部落在 `sep-core` 子命令，零 unsafe，且有 Python→Rust parity 与删除条件（§6 T020／T028）。
+5. 临时验证库（§5.6）具备：唯一例外边界、库名与 run id 规则、验证后删除、失败保留与清理验收、五条禁令。
+6. 迁移 M1–M7 每段有判据、失败分类与回退；试金石 ≥3 且含整节往返、Rust/Python parity 与阶段往返。
+7. `tasks.md` 全部未勾选，无任何执行产物。
+8. `python tools/check_all.py` 全绿；`python tools/spec_index.py --check` 一致。
 
 ### 0.5 作废条件
 
-1. 用户裁定恢复数据库线 → 本卡废止，重启 068 线。
+1. 用户裁定恢复持久数据库线 → 本卡废止，重启 068 线。
 2. Rust 实现无法在 `#![forbid(unsafe_code)]` 下达成 TBX 字节确定性 → 停线归因，不得退回 Python 实现（须用户改判）。
 3. 治理会话改判 TBX-Core 口径（ADR-0086 §10.6／ADR-0094）→ 本卡按新口径重写映射表后再生效。
 4. `sep-core` 工具链无法承载时（如需网络查询），须单独立卡，不得在本卡内扩域。
+5. 临时验证库两条供应链路径（`duckdb` crate 与 CLI 子进程）均过不了 `cargo deny` → 停 WP-06，其余工作包不受影响。
 
 ### 0.6 rev 1 撤销清单（审计留痕）
 
 | rev 1 编号 | 原内容 | 处置 | 去向 |
 | --- | --- | --- | --- |
-| WP-10 | Rust `sep-db` 基础层、duckdb 供应链、事件日志、备份 | **撤销** | 无（数据库线整体放弃）；Rust 仍用，但只承载登记表工具链 |
+| WP-10 | Rust `sep-db` 基础层、duckdb 供应链、事件日志、备份 | **撤销** | 持久库线放弃；Rust 仍用（`sep-core`），DuckDB 仅留在 WP-06 的临时验证 |
 | WP-01／WP-02 | 术语库／人名表 DB 化 | **撤销**，重写 | 由本卡 WP-01–WP-04 取代 |
 | WP-03 | 词条元数据 DB 化 | **退出** | 无（rev 1 编号 4 不立项） |
 | WP-04 | 任务/日志 DB 视图 | **退出** | 无（rev 1 编号 7 不立项） |
 | WP-05（M01–M18） | 机器生成结果逐项裁定 | **退出** | 无（rev 1 编号 5 不立项） |
-| WP-06／WP-07／WP-08／WP-09 | E1–E4 往返评估（en↔HTML、目录四方、勘误账、原始字节） | **撤销** | 无（rev 1 编号 3/4/6/10 不立项） |
-| WP-11／WP-12／WP-13 | 阶段 1.1/1.2/1.3 的 DB 替代 | **撤销** | 无（阶段计算与编排维持现行工具） |
+| WP-06／WP-07／WP-08／WP-09 | E1–E4 往返评估（en↔HTML、目录四方、勘误账、原始字节） | **撤销独立工作包**；E1／E2 的往返方法并入 §5.6 临时验证库 | 编号 4/6/10 不立项；编号 3 只在验证层使用 |
+| WP-11／WP-12／WP-13 | 阶段 1.1/1.2/1.3 的 DB 替代 | **收窄保留**：仅格式验证（不替代计算与编排） | §5.6／WP-06；oracle、写入路径、报告格式均不变 |
 | WP-14 | 两登记表转 DB 装配产物 | **重写** | 本卡 WP-03／WP-04（改由 TBX 渲染，不经 DB） |
 
 ## 1 架构：一源两产物
@@ -108,13 +113,14 @@ zh/ren-ming-biao.md ─M1 抽取（Rust）─> baseline/termbase/persons.json
 | 术语表 MD | `zh/shu-yu-biao.md` | 人读装配产物 | Markdown 表格 | 否（生成物） | 禁止 |
 | 人名表 MD | `zh/ren-ming-biao.md` | 人读装配产物 | Markdown 表格 | 否（生成物） | 禁止 |
 | 概念层 | `baseline/term-concepts.md` | 定义来源（过渡期人编） | Markdown 表格 | **是**（概念行） | 允许，受 `check_term_concepts` 约束 |
+| 临时验证库 | `state/tmp/db-verify-<stage>-<run>.duckdb` | 格式验证仪器（§5.6） | DuckDB | 否（临时，验证后删除） | 禁止 |
 
 ### 1.3 取舍理由
 
 1. **TBX 作存储与查询层**（用户裁定）：结构稳定、语言标签内建、可被外部工具消费；工具链只读 TBX，避免每个工具各写一套 JSON 解析。TBX 的角色是**机器载体**，不是发布物，也不是人读登记册。
 2. **JSON 作编辑与审计载体**：逐行可 diff、可三方合并、可按行哈希；XML 作编辑面会迫使人手改标签，破坏“先登记后使用”的逐行留痕。
 3. **MD 不作 TBX**：两表的 Markdown 版式（分节、列宽、折叠键、撞形句）是体例产物，不是术语数据；把这些塞进 TBX 会产生非标准 `descrip` 噪声。版式由渲染模板固定。
-4. **不用数据库**：068 §1 已证其不适合本库权威记录——二进制、单写者、不可 diff、不可跨克隆合并、不满足记录四性（ISO 15489-1／GB/T 26162）。本条沿用该结论，但**不再据此推导任何迁移动作**。
+4. **不用持久数据库，但允许一次性的验证库**：068 §1 已证持久库不适合本库权威记录——二进制、单写者、不可 diff、不可跨克隆合并、不满足记录四性（ISO 15489-1／GB/T 26162）。该结论只否定“作记录”，不否定“作仪器”：把数据与结构拆表入库、再反向重建、以哈希判定保真，是有效的格式验证手段；因其一次性、可丢弃、验证后删除，不承担记录职责，故与记录四性不冲突（§5.6）。
 5. **不用 Python 做新工具**（用户裁定）：生成链需要确定性字节输出与严格类型；`sep-core` 已有 clap／serde／sha2／regex 依赖与统一退出码契约，扩子命令优于新建脚本。
 
 ## 2 JSON 契约
@@ -385,6 +391,32 @@ zh/ren-ming-biao.md ─M1 抽取（Rust）─> baseline/termbase/persons.json
 2. JSON／TBX 为新增文件，删除即回退（不影响既有门禁）。
 3. 切换后回退：恢复 MD 手改权＋恢复 Python 工具（`git revert` 删除提交），须在 ADR 中写明回退触发条件。
 
+### 5.6 阶段 1.1–1.3 的格式验证临时库（唯一数据库例外）
+
+**定位**：DuckDB 只作**验证仪器**，不作存储、不作查询服务、不替代阶段计算与编排。验证对象是“格式与结构能否无损往返”，判据是哈希与逐字节／逐行比对，不是“库里有没有数据”。
+
+| 阶段 | 验证对象 | 入库表 | 反向重建 | 判据 |
+| --- | --- | --- | --- | --- |
+| 1.1 目录抓取与四方互转 | `html/_catalog/<snap>-contents.html`、`en/SUMMARY-en.md`、`zh/SUMMARY.md`、`zh/mu-lu-s.md`，及四账 | `catalog_node`／`catalog_alias`／`catalog_cluster`／`catalog_order`／`summary_row`／`mulu_row`／`catalog_skeleton`／`catalog_residual` | 四方逐字节重建 | 四方 SHA-256 全等；G1–G5 与 `check_catalog_network.py --gate` 等价；旧／新两快照各一次 |
+| 1.2 HTML 重抓·基线·补丁复核 | `html/<slug>/index.html` 与 `en/<letter>/<slug>.md` 的格式层；补丁与保真计数 | `doc`／`section`／`paragraph`／`link`／`footnote`／`bib`／`math`／`table`／`image`／`entity`／`patch` | 反向渲染 HTML | 与 `baseline/entries.json` 钉存 SHA-256 全等；`check_en_patches --strict` 三判定计数一致；`check_yuanwen_fidelity --gate` I2 问题 0 |
+| 1.3 上游同步与建账交割 | 变更清单→任务计划→置空事件的序列化 | `change_event`／`task_plan`／`wipe_event`／`source_audit`／`format_closure` | 重建 `task_plan.json` | 与 `compare.py`／`task_ops.py` 决策一致；二次序列化字节一致；**不写** `tasks/`／`journal/` |
+
+**生命周期（硬规则）**：
+
+1. 库路径固定 `state/tmp/db-verify-<stage>-<run>.duckdb`；`<run>`＝UTC 时间戳＋4 位输入哈希。
+2. 通过 → 报告与哈希落 `results/verify-<stage>/` → 立即删除 DB、WAL、临时导出件。
+3. 失败 → 保留于 `state/tmp/dbg/<stage>-<run>/` 排错；修复并通过后清理该阶段**全部**中间库（含失败尝试）。
+4. 清理验收：`state/tmp` 无 `db-verify-*` 与 `*.wal`；`results/` 无 DB；`git status` 无 DB。未过清理验收不得宣称验证通过。
+5. 不触发 `rules/retention.json` 的销毁流程：临时库不是记录，报告、哈希、双跑凭证才是。
+
+**五条禁令**：不入 git；不入 `results/`；不作缓存；不作第二事实源；不供日常查询与阶段编排。
+
+**实现**：`sep verify roundtrip --stage 1.1|1.2|1.3`（Rust）。DuckDB 访问按 068 §0.6 口径：`duckdb` crate 安全 API、`default-features=false`、本地固定版 `libduckdb`、`cargo deny` 硬门；若供应链不过，改 `duckdb` CLI 子进程（仍由 Rust 调用，不写 Python 直连）。
+
+**试金石**（ADR-0039）：G10 为 1.1 最新快照四方往返；G11 为 1.2 `logic-classical`（公式／脚注／书目较全）；G12 为 1.2 `habermas`（长件、补丁多）。三件通过后扩全量；1.3 先做一次空变更与一次单变更。
+
+**边界**：只出验证结论与计划，不动 `html/`／`en/`／`zh/`／`baseline/`／`tasks/`／`journal/`；`clear` 仍由现行工具执行。
+
 ## 6 工作包（全链 Rust）
 
 | WP | 内容 | 产出 | 依赖 |
@@ -394,6 +426,7 @@ zh/ren-ming-biao.md ─M1 抽取（Rust）─> baseline/termbase/persons.json
 | WP-03 | MD 渲染与 parity（M3） | `sep termbase render`／`check-md`；两份 MD；删 Python 版 | WP-02；G9 parity |
 | WP-04 | 清零与读取器（M4–M5） | 归档记录、读取器迁移说明 | WP-03 |
 | WP-05 | 切换、回退与冻结（M6–M7） | ADR、回退演练报告、`results/` | WP-04 |
+| WP-06 | 阶段 1.1–1.3 格式验证临时库（§5.6） | `sep verify roundtrip`；`results/verify-<stage>/`；无持久产物 | 无（可与 WP-01–05 并行；供应链依 068 §0.6） |
 
 Rust 实现约束（全部 WP 适用）：
 
@@ -438,7 +471,12 @@ Rust 实现约束（全部 WP 适用）：
 | 生成不确定 | 固定键序/属性序/缩进；二次字节一致 |
 | 过渡期读取方不一致 | 读取器继续读 MD；切 TBX 查询须 parity 证明 |
 | 把“写了任务书”当实施 | 全任务未勾选；执行须另行批准（ADR-0039） |
-| 以“Rust 更严”为由扩大范围 | 本卡只做两登记表；扩域另立卡（§0.5.4） |
+| 以“Rust 更严”为由扩大范围 | 本卡只做两登记表＋1.1–1.3 验证；扩域另立卡（§0.5.4） |
+| 临时库被当权威或缓存 | 五条禁令；`state/tmp` 与 git 均不得有 DB；清理验收不过不算通过 |
+| 临时库未删／失败库滞留 | 通过即删；失败集中 `state/tmp/dbg/<stage>-<run>/`；修复后清理该阶段全部中间库 |
+| `duckdb` 依赖供应链不过 | `default-features=false`＋本地固定版 `libduckdb`＋`cargo deny` 硬门；不过则改 CLI 子进程（仍由 Rust 调用） |
+| 1.1／1.2 往返字节不等 | 按模板／空白／实体／补丁／转换器／上游不规范／非确定性七类归因；不降判据 |
+| 1.3 验证误触写入 | 只出 `task_plan`；`tasks/`／`journal/` 写入仍走 `task_ops.py`；`clear` 由现行工具执行 |
 
 ## 9 交付物
 
