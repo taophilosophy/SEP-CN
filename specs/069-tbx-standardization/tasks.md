@@ -59,7 +59,7 @@
 - [ ] T044 文档同步：`rules/03`、`rules/05/tools.md`（`sep termbase`／`sep verify` 条目）、`rules/10` §10.6（TBX 为存储与查询层）、`specs/README.md`（重生成）、`sep-core/README.md`（子命令表）。
 - [ ] T045 WP-05 验收：ADR 生效、演练通过、文档同步、`cargo test`＋`clippy -D unsafe_code`＋`cargo deny` 全过。
 - [ ] T046 CI 现状清点与改动清单：`checks.yml`（矩阵来源与无 Rust 的事实）、`rust.yml`（二进制与测试）、`format.yml`（两 MD 排除）、`uv-shadow.yml`、`codeql.yml`、`rules/05/ci-workflows.md`；出清单不改文件。
-- [ ] T047 `rust.yml` 增 `termbase` 作业：`cargo test --locked`（覆盖 termbase 模块）＋`sep termbase check --kind terms|persons`＋`sep termbase check-md`；TBX 未入库时显式 skip 并打印原因，不得静默成功。
+- [ ] T047 `rust.yml` 增 `termbase` 作业：`cargo test --locked`（覆盖 termbase 模块）＋`sep termbase check --kind terms|persons`＋`sep termbase check-md`＋**三件样本往返**（G10／G11／G13，`libduckdb` 缓存键含引擎版本与 OS）；TBX 未入库时显式 skip 并打印原因。
 - [ ] T048 `check_all` 登记 parity 为本地档：以 OPTIONAL 登记，确认 `--list-gates` 不输出、`checks.yml` 矩阵不展开；本地无二进制时给出明确跳过信息；入册进矩阵须另立 ADR。
 - [ ] T049 `format.yml` 与 `uv-shadow.yml` 复核：两 MD 排除保留，注释改为“生成物不参与格式化，手改由 parity 拦”；`uv-shadow.yml` 不因 parity 无二进制而红。
 - [ ] T050 CI 红项演练与文档同步：故意改一行 MD 触发 parity 失败→确认 `rust.yml` 对应作业红；恢复后转绿；更新 `rules/05/ci-workflows.md` 作业表与 `rules/05` 的 CI 节，记录 job 名与日志片段。
@@ -87,6 +87,12 @@
 - [ ] T084 并发一致性测试：`--jobs 1｜4｜max` 三档下解析、渲染、校验输出字节一致；8 核实测墙钟入报告（不设硬阈值）。
 - [ ] T085 零 unsafe 机检：自写源码 `git grep -n "unsafe {"` 为空；`cargo clippy --all-targets -- -D unsafe_code`；`cargo deny check` 通过；依赖内部 unsafe 记入 SBOM 说明。
 - [ ] T086 条款补录（条件任务）：若采购或取得任一标准正文，补“条款—需求”对照并替换范围级引用；未取得则本项标注“不适用”留痕。
+- [ ] T087 DCA 投影：`termbase export --style dca`；DCT↔DCA 字段集合等价与二次导出字节一致（V21）。
+- [ ] T088 profile 版本化：`tbxHeader` 增 `profile`／`profileVersion`／`sortProfile` 三声明；出 `tbx-person-profile.md`；写 bump 与迁移流程（FR-27／28）。
+- [ ] T089 恢复工具：`termbase repair`（git 恢复＋重校验）与 `termbase rebuild`（TBX→MD），均支持 `--dry-run`（FR-31）。
+- [ ] T090 测试强度：`proptest` 覆盖折叠／序列化／往返三类，每类 ≥10k 例；TBX 与 MD 各一套金样本，变更须显式接受（NFR-17／18）。
+- [ ] T091 RELAX NG 非规范性模式：`schema/terms.rng`、`schema/persons.rng`；与 Rust 校验器用同一组正反例对账（V22）。
+- [ ] T092 标准正文采购：按 TBD-07 优先级出采购清单与预算；到货后逐条补条款号并更新 §3.4 缺口表（T086 的采购侧执行）。
 
 ## 收口
 
