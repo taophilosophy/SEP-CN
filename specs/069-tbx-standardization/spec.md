@@ -1,7 +1,7 @@
 # 069 — 登记表 TBX 标准化与 Markdown 装配化任务书
 
 - 编号：`specs/069-tbx-standardization`（rev 2 改名；rev 1 路径 `specs/069-duckdb-migration-tasks`，已废）
-- 立项日期：2026-11-30；**状态**：任务书 rev 5（批准立项，暂不执行）
+- 立项日期：2026-11-30；**状态**：任务书 rev 6（批准立项，暂不执行）
 - 承办：主会话（ADR-0034 主代理单干）
 - 上位：ADR-0086（TBX Core 导出与字段映射）、ADR-0094（TBX 概念库与机器生产治理）、`rules/10-standards-clauses.md` §10.6、`rules/08-intent-first.md`、`sep-core/README.md`（Rust 内核契约）
 - 已废上位：`specs/068-duckdb-storage-eval` 的**存储结论**；其 §0.6 依赖口径与“入库—反向重建—哈希判定”思路仅在 §5.6 的临时验证内沿用
@@ -23,6 +23,7 @@
 | 6 | 2026-11-30（裁定答复）：全链 Rust；“Markdown 不 TBX，并不冲突，TBX 用于查询存储工具链调用”；Python 版 `term_tbx.py` 重写后删除 | rev 3：`sep termbase` 子命令族 |
 | 7 | 2026-11-30：不是放弃全部数据库，要保留 1.1–1.3 阶段中用于格式验证的临时 DuckDB 库 | rev 4：禁令收窄为“禁止持久化权威库” |
 | 8 | 2026-11-30：**打算废弃术语表人名表有关的 JSON；1.1–1.3 用几个库；补丁、勘误表各自成一个库；如何确保数据库确定性、转换后 HTML SHA-256 一致；数据表如何设计** | rev 5：去 JSON，TBX 为唯一机器载体；五库分域；确定性协议（§5.7）；表设计（附录 A） |
+| 9 | 2026-11-30：**新增任务：同步修改有关 CI** | rev 6：§4.6 CI 集成；T046–T050（`rust.yml` 作业、parity 本地档、`format.yml` 排除、红项演练、`ci-workflows.md` 同步） |
 
 ### 0.2 目标
 
@@ -40,7 +41,7 @@
 3. 不重开 068 的**迁移**线：不把任何域改为 DB 权威，不做 M01–M18 裁定，不做阶段编排的 DB 替代。
 4. 不替换阶段 1.1/1.2/1.3 的现行计算与编排；阶段内只做格式验证，oracle 与权威写入不变。
 5. 不改 `zh/` 正文、`en/`、`html/`、`tasks/`、`journal/`、`baseline/` 既有账；执行时只按本卡 WP 新增 TBX 与 Rust 子命令。
-6. 不新增或修改 `check_all.py` 门禁项；parity 检查器入册须另立 ADR。
+6. 不新增或修改 `check_all.py` 的**既有**门禁项；parity 检查器入册须另立 ADR。本卡允许且要求的 CI 改动限于 §4.6（`rust.yml` 增作业、`format.yml` 排除复核、`rules/05/ci-workflows.md` 同步），不含改 `checks.yml` 的矩阵来源。
 7. 不新增根级条目（ADR-0023）。
 8. **不新增 Python**：不新建 `.py` 工具、不扩写既有 Python 工具业务逻辑；Python 侧只保留既有检查器与 `check_all.py` 编排（只读生成的 MD）。
 9. **不保留双实现**：Rust 通过 parity 后删除 `tools/term_tbx.py` 与其测试；不做“长期并存”。
@@ -56,6 +57,7 @@
 5. 确定性协议（§5.7）给出可判定条款：引擎设置、导入序、排序、禁函数、表指纹、幂等三轮、库文件字节不作判据。
 6. 附录 A 五库表设计含主键、序列表、判定列与指纹口径。
 7. `tasks.md` 全部未勾选；`check_all.py` 全绿；`spec_index.py --check` 一致。
+8. §4.6 给出 CI 改动清单与“不进 CI”的边界：parity 在 `rust.yml` 就地跑、五库不在 CI 建库、两 MD 排除保留、`ci-workflows.md` 同步。
 
 ### 0.5 作废条件
 
@@ -266,6 +268,28 @@ ADR-0094 §2 的迁移样本本就“从两表各取 5 行生成 TBX”，`term_
 
 头缺失、parity 不符、行数不符，任一即红；`sep termbase check-md` 检出；入 `check_all` 须另立 ADR。
 
+### 4.6 CI 集成（同步改造）
+
+现状（2026-11-30 核实）：
+
+| 工作流 | 机制 | 与本卡的关系 |
+| --- | --- | --- |
+| `checks.yml` | 矩阵由 `tools/check_all.py --list-gates` 展开；作业只装 Python，无 Rust 二进制 | parity 门禁**不能**进此矩阵（无二进制，且 Python 版已删） |
+| `rust.yml` | push 触发；`cargo build --release`／`cargo test`／`clippy -D warnings -D unsafe_code`／`cargo-deny`；上传 `sep` 产物 | 新子命令的测试与 lint 自动覆盖；parity 在此就地跑 |
+| `format.yml` | 格式化范围显式排除 `shu-yu-biao.md`、`ren-ming-biao.md` | 两表成为生成物后**保留**排除，注释改为“生成物不参与格式化” |
+| `uv-shadow.yml` | uv 锁定环境跑 `check_all --quiet` | 不改；parity 为本地档，不因无二进制而红 |
+| `codeql.yml` | 语言自检遇 `*.rs` 自动追加 rust | 不改 |
+| `rules/05/ci-workflows.md` | 工作流变更须同步该表 | 本卡改动必须同步 |
+
+规则：
+
+1. **parity 不进 `checks.yml` 矩阵**：该作业无 Rust 二进制，无二进制即无法执行，且不得回退 Python（Python 版将删）。改为在 `rust.yml` 内就地跑。
+2. **`rust.yml` 新增 `termbase` 作业**：`cargo test --locked`（覆盖 termbase 模块）；`sep termbase check --kind terms|persons`；`sep termbase check-md`（两表 parity）。TBX 尚未入库时**显式 skip 并输出原因**，不得静默成功。
+3. **`check_all` 侧登记为本地档**：parity 检查器以 OPTIONAL（本地）登记，`--list-gates` 不输出，`checks.yml` 矩阵不展开；本地有二进制才跑，入册（进矩阵）须另立 ADR。
+4. **`format.yml` 保留两 MD 排除**，并在注释写明“生成物不参与格式化，手改由 parity 拦”；删除排除即视为红。
+5. **五库验证不进 CI**：不在 CI 建库、不下载 `libduckdb`、不产生 `state/tmp` 产物；验证在本地/专用会话执行，报告与指纹入 `results/verify-*`。
+6. 改 `checks.yml`／`rust.yml`／`format.yml` 任一，须同步 `rules/05/ci-workflows.md` 的作业表（既有纪律）。
+
 ## 5 迁移、切换与回退
 
 ### 5.1 阶段
@@ -277,7 +301,7 @@ ADR-0094 §2 的迁移样本本就“从两表各取 5 行生成 TBX”，`term_
 | M3 渲染 MD | TBX → MD | §4.3 字节 parity；二次幂等 | 归因模板（列宽／空白／排序） |
 | M4 清零旧写入器 | 归档只读＋删除 Python 版 | 全库无脚本直写两 MD；Python parity 在先 | 未过 parity 不得删 |
 | M5 读取器迁移 | 继续读生成的 MD → 渐进查 TBX | 检查器与站点输出不变 | 保持读 MD，回退成本为零 |
-| M6 切换冻结 | MD 停手改；编辑走子命令 | 连续 3 次 parity 绿；ADR 生效 | 回退到 M5 |
+| M6 切换冻结 | MD 停手改；编辑走子命令；CI 同步（§4.6） | 连续 3 次 parity 绿；`rust.yml` 的 `termbase` 作业绿；ADR 生效 | 回退到 M5 |
 | M7 回退演练 | 删 TBX 由 git 恢复；演练恢复 Python 工具 | 两 MD 回到迁移前字节 | 演练不过不得宣称完成 |
 
 ### 5.2 折叠口径（与既有实现逐例等价）
@@ -397,7 +421,7 @@ ADR-0094 §2 的迁移样本本就“从两表各取 5 行生成 TBX”，`term_
 | WP-02 | 写回、查询与校验（M2） | `add/set/deprecate/rename/query/check` | WP-01 |
 | WP-03 | MD 渲染与 parity（M3）；删 Python 版 | `render`／`check-md`；两份 MD | WP-02；G9 |
 | WP-04 | 写入器清零与读取器（M4–M5） | 归档记录、迁移说明 | WP-03 |
-| WP-05 | 切换、回退与冻结（M6–M7） | ADR、演练报告 | WP-04 |
+| WP-05 | 切换、回退与冻结（M6–M7）＋CI 同步（§4.6） | ADR、演练报告、CI 作业与 `ci-workflows.md` 同步 | WP-04 |
 | WP-06 | 五库格式验证（§5.6／§5.7） | `sep verify roundtrip`；`results/verify-*` | 无（可与前五包并行） |
 
 Rust 约束：落 `sep-core`；零 unsafe；`cargo deny` 硬门；输出确定性（§2.3／§5.7）；退出码 0／1／2／3；测试用 `cargo test`，不新增 Python 测试。
@@ -431,6 +455,10 @@ Rust 约束：落 `sep-core`；零 unsafe；`cargo deny` 硬门；输出确定�
 | 临时库未删／滞留 | 通过即删；失败集中 `dbg/<domain>-<run>/`；清理验收不过不算通过 |
 | `duckdb` 供应链不过 | `default-features=false`＋本地 `libduckdb`＋`cargo deny`；不过改 CLI 子进程 |
 | 无 JSON 导致 diff 噪声 | 序列化确定后 diff 可控；变更看 `key` 与 `descrip` 行 |
+| CI 无 Rust 二进制，parity 无处跑 | 不进 `checks.yml` 矩阵；在 `rust.yml` 就地跑；`check_all` 侧登记为本地档（§4.6） |
+| 未执行阶段 CI 误红 | TBX 不存在时显式 skip 并输出原因；不静默成功、不误判绿 |
+| 格式化器改写生成物 | `format.yml` 保留两 MD 排除；注释写明生成物不参与格式化 |
+| 五库验证被塞进 CI | 明令不进 CI：不建库、不引 `libduckdb`、不产 `state/tmp`（§4.6.5） |
 | 把任务书当实施 | 全任务未勾选；执行另行批准 |
 
 ## 9 交付物

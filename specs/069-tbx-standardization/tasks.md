@@ -58,6 +58,11 @@
 - [ ] T043 回退演练：删除 TBX 后由 git 快照恢复两 MD 字节；并演练 `git revert` 恢复 Python 工具；报告入 `results/m7/`。
 - [ ] T044 文档同步：`rules/03`、`rules/05/tools.md`（`sep termbase`／`sep verify` 条目）、`rules/10` §10.6（TBX 为存储与查询层）、`specs/README.md`（重生成）、`sep-core/README.md`（子命令表）。
 - [ ] T045 WP-05 验收：ADR 生效、演练通过、文档同步、`cargo test`＋`clippy -D unsafe_code`＋`cargo deny` 全过。
+- [ ] T046 CI 现状清点与改动清单：`checks.yml`（矩阵来源与无 Rust 的事实）、`rust.yml`（二进制与测试）、`format.yml`（两 MD 排除）、`uv-shadow.yml`、`codeql.yml`、`rules/05/ci-workflows.md`；出清单不改文件。
+- [ ] T047 `rust.yml` 增 `termbase` 作业：`cargo test --locked`（覆盖 termbase 模块）＋`sep termbase check --kind terms|persons`＋`sep termbase check-md`；TBX 未入库时显式 skip 并打印原因，不得静默成功。
+- [ ] T048 `check_all` 登记 parity 为本地档：以 OPTIONAL 登记，确认 `--list-gates` 不输出、`checks.yml` 矩阵不展开；本地无二进制时给出明确跳过信息；入册进矩阵须另立 ADR。
+- [ ] T049 `format.yml` 与 `uv-shadow.yml` 复核：两 MD 排除保留，注释改为“生成物不参与格式化，手改由 parity 拦”；`uv-shadow.yml` 不因 parity 无二进制而红。
+- [ ] T050 CI 红项演练与文档同步：故意改一行 MD 触发 parity 失败→确认 `rust.yml` 对应作业红；恢复后转绿；更新 `rules/05/ci-workflows.md` 作业表与 `rules/05` 的 CI 节，记录 job 名与日志片段。
 
 ## WP-06 阶段 1.1–1.3 五库格式验证（§5.6／§5.7，Rust）
 
