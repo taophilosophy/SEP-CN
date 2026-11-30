@@ -79,8 +79,17 @@
 - [ ] T071 生命周期与清理：库名 `state/tmp/db-verify-<domain>-<run>.duckdb`；通过即删（含 WAL／临时导出）；失败留 `dbg/<domain>-<run>/`；清理验收脚本化。
 - [ ] T072 WP-06 验收：G10–G13 通过；五份报告与指纹入 `results/verify-<domain>/`；`state/tmp` 无 `db-verify-*`／`*.wal`；`git status` 无 DB；`cargo deny` 通过。
 
+## WP-07 标准基线与需求追踪（rev 7）
+
+- [ ] T081 建 `results/standards/` 基线：本轮 18 条标准的编号、版本状态、发布/实施日、检索日、官方 URL 逐条落盘；正文未取得的逐条标“条款号未取得”。
+- [ ] T082 需求追踪矩阵：`FR-01—FR-25`／`NFR-01—NFR-16` → 验收方法（V1–V20）→ 任务号 → 标准依据，输出 `traceability.md`；任一需求无落点即红。
+- [ ] T083 待定项裁决：TBD-01—TBD-08 逐项请用户裁定（或确认默认假设），结果写回 spec §11 的状态列与 ADR（若涉规则）。
+- [ ] T084 并发一致性测试：`--jobs 1｜4｜max` 三档下解析、渲染、校验输出字节一致；8 核实测墙钟入报告（不设硬阈值）。
+- [ ] T085 零 unsafe 机检：自写源码 `git grep -n "unsafe {"` 为空；`cargo clippy --all-targets -- -D unsafe_code`；`cargo deny check` 通过；依赖内部 unsafe 记入 SBOM 说明。
+- [ ] T086 条款补录（条件任务）：若采购或取得任一标准正文，补“条款—需求”对照并替换范围级引用；未取得则本项标注“不适用”留痕。
+
 ## 收口
 
 - [ ] T051 执行前复核：用户批准、卡钉基准（两 MD 哈希）、作废条件、回退方案四件齐。
-- [ ] T052 执行后复跑：`python tools/check_all.py` 全绿、`python tools/spec_index.py --check` 一致。
+- [ ] T052 执行后复跑：`python tools/check_all.py` 全绿、`python tools/spec_index.py --check` 一致、`results/standards/` 与 `traceability.md` 在位。
 - [ ] T053 结果归档：`results/` 按 m1/m2/m3/m4/m7 与 verify-<domain> 分目录；不把 TBX 中间副本与任何 DB 文件堆进 `results/`。
