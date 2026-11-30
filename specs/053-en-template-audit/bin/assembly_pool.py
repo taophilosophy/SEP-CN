@@ -30,7 +30,10 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(
 from tools.common import repo_path  # noqa: E402
 
 POOL_DIR = ("baseline", "en-template", "assembly-patches")
+DICT_FILE = ("baseline", "en-template", "assembly-dict.json")
 SCHEMA = "sep-cn-assembly-patch/4"
+SCHEMA_COL = "sep-cn-assembly-patch-col/1"
+_DICT_CACHE = [None]
 BLOCK_TAGS = ("h1|h2|h3|h4|h5|h6|p|ul|ol|li|div|blockquote|table|tr|td|th|"
               "caption|pre|figure|dl|dt|dd")
 BLK_RE = re.compile(r"</?(?:%s)\b[^>]*>" % BLOCK_TAGS)
@@ -354,11 +357,23 @@ def pool_path(slug):
     return repo_path(*POOL_DIR, "%s.json" % slug)
 
 
+def _dict():
+    """列式池的全局 mk 字典（按需加载一次）。"""
+    if _DICT_CACHE[0] is None:
+        import patch_codec
+        _DICT_CACHE[0] = patch_codec.load_dict(repo_path(*DICT_FILE))
+    return _DICT_CACHE[0]
+
+
 def load_pool(slug):
     p = pool_path(slug)
     if not os.path.exists(p):
         return []
-    return json.load(io.open(p, encoding="utf-8"))["patches"]
+    payload = json.load(io.open(p, encoding="utf-8"))
+    if payload.get("schema") == SCHEMA_COL:
+        import patch_codec
+        return patch_codec.unpack_pool(payload, _dict())["patches"]
+    return payload["patches"]
 
 
 def write_pool(slug, patches, stats):

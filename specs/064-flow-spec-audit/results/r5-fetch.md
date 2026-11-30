@@ -49,6 +49,7 @@
 
 ## 安全与边界
 
+- 依赖准入：`ureq 3.5.2`（rustls＋ring）＋`webpki-roots 1.0.12`（CDLA-Permissive-2.0，Mozilla CA 根数据）；`deny.toml` 增列该许可并记录于 `rules/adr/0101-R5抓取依赖与CDLA许可准入.md`；`cargo deny check licenses bans sources advisories` 全通过。
 - URL 白名单（http/https、`plato.stanford.edu`／`www`、端口 80/443、禁 userinfo）；重定向逐跳复核；4xx 不重试、429/5xx/网络错误指数退避（1s、2s），重试耗尽显式失败。
 - `--net` 活体外链检查（en_source）与 `fetch_audit --fix` 仍未迁移；调用显式 exit 3。
 - 网络黄金不可复现，故黄金面均取离线模式；活体证据为本文件所列定点/限量实测。

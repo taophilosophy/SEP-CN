@@ -19,6 +19,7 @@
 1. `cargo deny check` 为硬门：许可证白名单、禁 yanked、advisories、sources。
 2. 新增依赖须在 PR 说明用途、许可证、替代方案与体积影响。
 3. 不引入自动升级；升级走独立提交并复跑 `cargo test`＋黄金测试。
+4. 2026-12-01 R5 抓取栈准入：`ureq 3.5.2`（默认 rustls＋ring）＋`webpki-roots 1.0.12`（Mozilla CA 根数据，CDLA-Permissive-2.0）；`deny.toml` 据此增列 CDLA 许可。理由与替代方案见 `rules/adr/0101-R5抓取依赖与CDLA许可准入.md`。
 
 ## 4 事件与回退
 

@@ -1,0 +1,40 @@
+{
+ "schema": "sep-cn-patch-col-verify/1",
+ "generated_by": "tools/patch_pack.py",
+ "at": "2026-12-01",
+ "note": "1.2 装配补丁池列式化：逐字节往返 + 判官对照双证。1.3 未涉及——补丁池不在 change-settle 的输入集内（specs/063 该阶段状态为 registered，无可执行入口）。",
+ "codec": {
+  "schema": "sep-cn-assembly-patch-col/1",
+  "dict_entries": 34208,
+  "dict_bytes": 2333782,
+  "dict_sha256": "94a15348680ddec3ef31ff9661b3f8fabcf8d3f9ced0361dac9442907657bc66",
+  "layout": "u 补丁：mk=字典索引数组，tx=[起点增量,长度] 成对，alt=严格交替标志，seq=base64 类型位图；m/r 保持 v4 原样"
+ },
+ "bytes": {
+  "before": 1266845854,
+  "after": 150718151,
+  "ratio": 0.119,
+  "saved": 1116127703,
+  "files": 1874
+ },
+ "roundtrip": {
+  "cmd": "python tools/patch_pack.py verify --src baseline/en-template/assembly-patches --dst <tmp> --dict <tmp>/assembly-dict.json",
+  "files": 1874,
+  "failed": 0,
+  "criterion": "unpack(pack(x)) 重新序列化后与原文件逐字节相等"
+ },
+ "judge": {
+  "cmd_base": "python state/tmp/run_judge.py --pool baseline/en-template/assembly-patches --out base.json",
+  "cmd_after": "python specs/053-en-template-audit/bin/page_assemble.py --all --out after.json",
+  "counts": {
+   "rule": 0,
+   "pool": 1873,
+   "gap": 0,
+   "stale": 0
+  },
+  "pool_bytes": 123168227,
+  "page_bytes": 236108340,
+  "entries_equal": true,
+  "note": "替换前后两次全量判官的 entries 逐字段相等（含 status／pool_bytes／page_len）"
+ }
+}
