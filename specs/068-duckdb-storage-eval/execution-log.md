@@ -84,7 +84,7 @@ cargo run --release --bin sep-db-analytics
 3. 新增 `specs/068` 已用 `tools/spec_index.py` 入 `specs/README.md`；`check_all.py` 已复跑 24 项全绿。
 4. `page-layout.json`、`catalog-skeleton/residual`、`specs/009`、`specs/007`、`harvest-cache`、`specs/**/*.jsonl|tsv` 未纳入本轮试点；报告列为 T1 候选。
 5. 术语库概念层（concept/designation/equivalent）只是模式建议，未实施。
-6. “全局禁 unsafe”按“我们写的 crate 零 unsafe”执行；依赖 `duckdb-rs` 内部 FFI 属第三方组件。若用户要求依赖树零 unsafe，改走 CLI 子进程边界，见 `spec.md` §11。
+6. 2026-11-30 用户裁定：“全局禁 unsafe”＝我们写的 Rust crate 零 unsafe；`duckdb-rs` 内部 FFI 属第三方组件，按 SBOM/许可证/漏洞审计与版本钉管理，不自写 FFI。若日后改判为依赖树零 unsafe，改走 CLI 子进程边界，见 `spec.md` §0.6、§11。
 7. 迁移路线中的 P0–P5 均未执行；本卡不含实施授权。
 
 ## 6 产物

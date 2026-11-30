@@ -51,6 +51,11 @@
 - **付费标准正文未取得时，只引范围、摘要、官方预览中可见的条款；不臆造条款号**。报告中的“锚点”即该标准在本评估中的可用条款/主题位置；无法取得条款号者明确标注“范围/摘要”。
 - 本报告不改 `rules/standards.json`；新增条目以“建议登记”列出，待治理会话按 ADR-0083 核对代替关系后入册。
 
+### 0.6 裁定记录
+
+- 2026-11-30 用户裁定：“全局禁止 unsafe”指**本仓库所写的 Rust crate 零 unsafe**；`duckdb-rs` 等依赖内部经 FFI 绑定 C++，属第三方组件，按 SBOM、许可证、漏洞审计与版本钉管理；我们不自写 FFI、不在自己的 crate 中写 `unsafe`。
+- 因此本评估采用直接 `duckdb` crate 的安全 API；CLI 子进程方案只在“日后改判为依赖树零 unsafe”时启用。
+
 ## 1 结论摘要
 
 **一句话结论：可以转，而且应当转；但只能转成“可重建的分析/工作层”，不能转成唯一权威记录层。**
@@ -347,7 +352,7 @@
   - 不执行用户提供的 SQL；不把 SQL 当配置/模板开放给外部。
 - 依赖边界：
   - `duckdb-rs` 公开 API 安全；内部经 FFI 绑定 C++，属第三方组件，须进 SBOM、许可证/漏洞审计与版本钉。
-  - 若“全局禁 unsafe”指依赖树也不得含 `unsafe`，则不能用 `duckdb` crate，只能走官方 CLI 子进程边界；Rust 仍负责 ETL/校验/查询编排，但参数化能力与性能下降。
+  - 按 2026-11-30 裁定，“全局禁 unsafe”指本仓库所写 crate 零 unsafe；依赖内部 FFI 属第三方组件。若日后改判为依赖树零 unsafe，则不能用 `duckdb` crate，只能走官方 CLI 子进程边界；Rust 仍负责 ETL/校验/查询编排，但参数化能力与性能下降。
 - 供应链：
   - `duckdb = "=1.20001.0"`、`default-features=false`、本地固定 `DUCKDB_LIB_DIR`；预编译包 SHA-256 入凭证。
   - `cargo deny check` 硬门；SBOM 按 `sep-core/SUPPLY-CHAIN.md`。
@@ -446,7 +451,7 @@
 - 预编译包：`duckdb-shared-libs-windows-amd64.tar.gz`，SHA-256 `d51f23831423b82418ee1d5bae324484f9fbe4a2c2424fa5b6be3392453c62ce`；`duckdb.dll` SHA-256 `b20c708edfa245f313701d2a97be5c04d4c8fa1a12ae685d0db5f354fcff665d`。
 - 默认特性：`cargo deny` 因 `webpki-roots` 的 `CDLA-Permissive-2.0` 拒绝（`ureq` 下载链）。
 - 关闭默认特性＋本地 `DUCKDB_LIB_DIR`：`cargo deny` 的 advisories/bans/licenses/sources **全过**。
-- 本 crate：`#![forbid(unsafe_code)]`；Rust 1.100；edition 2024。依赖内部 FFI 属第三方组件，需 SBOM/许可证/漏洞审计与版本钉；若要求依赖树零 `unsafe`，改用 CLI 子进程边界。
+- 本 crate：`#![forbid(unsafe_code)]`；Rust 1.100；edition 2024。依赖内部 FFI 属第三方组件，按 SBOM/许可证/漏洞审计与版本钉管理（2026-11-30 裁定）。若日后改判为依赖树零 `unsafe`，改用 CLI 子进程边界。
 
 ## 9 迁移路线
 
@@ -506,7 +511,7 @@
 
 | 条件 | 当前结论 | 改判 |
 | ---- | ---- | ---- |
-| “全局禁 unsafe”指依赖树也不得含 `unsafe` | 直接 crate 可用（crate 级 forbid） | 改用官方 `duckdb` CLI 子进程；Rust 仍为访问层，参数化/性能下降 |
+| 日后改判为“依赖树也不得含 unsafe” | 已裁定不采用；当前用直接 `duckdb` crate | 改用官方 `duckdb` CLI 子进程；Rust 仍为访问层，参数化/性能下降 |
 | 要求 DB 作唯一事实源 | 不接受 | 需 DuckLake/Postgres/多写事务＋审计；仍不解决 git 合并与保存格式问题 |
 | 要求多机并发写同一 DB | 不接受 | DuckLake＋PostgreSQL 或 Quack；权威写入仍走 git |
 | 要求 NIST 合规静态加密 | DuckDB 加密不足 | 用 OS/卷加密或外部 KMS；DB 加密只作纵深 |
@@ -518,11 +523,10 @@
 
 ## 12 开放问题
 
-1. “全局禁止 unsafe”的边界：是“我们写的 crate 零 unsafe”，还是“依赖树也不得含 unsafe”？前者可用 `duckdb` crate；后者只能 CLI 子进程。
-2. 术语库是否升级为“TBX canonical＋DuckDB 工作副本”？这会把术语单一事实源从 Markdown 迁到 TBX，需 ADR。
-3. `specs/008` 查询缓存是否属于永久证据？若是，需按 `rules/retention.json` 定留存/访问级别；若否，可只保留规范化 Parquet。
-4. 是否批准把本轮新增标准登记进 `rules/standards.json`（建议编号 C66 起）？
-5. 是否另立卡启动 `sep-db` 生产化（P1 影子库）？本卡不含实施。
+1. 术语库是否升级为“TBX canonical＋DuckDB 工作副本”？这会把术语单一事实源从 Markdown 迁到 TBX，需 ADR。
+2. `specs/008` 查询缓存是否属于永久证据？若是，需按 `rules/retention.json` 定留存/访问级别；若否，可只保留规范化 Parquet。
+3. 是否批准把本轮新增标准登记进 `rules/standards.json`（建议编号 C66 起）？
+4. 是否另立卡启动 `sep-db` 生产化（P1 影子库）？本卡不含实施。
 
 ## 13 建议登记的新标准（未改登记册）
 
@@ -609,5 +613,5 @@ find journal -name '*.ndjson' | wc -l
 2. **先做 P2 大数据集**：`specs/008` 查询缓存＋`assembly-patches`＋`article-ledger` 规范化入库/Parquet；收益最大、风险最低、无需改任何权威格式。
 3. **再做 P1 影子库**：entries/catalog/tasks/journal/registers/rules 只读重建，对账现行工具；为 progress/saturation/term-evidence 视图做准备。
 4. **术语库单独立卡**：按 GB/T 13725、ISO 12620、ISO 30042 建概念层与 TBX 导出；不要把 Markdown 与 DB 做成双主。
-5. **Rust 访问层按现行规范落地**：`sep-db` crate 级 `forbid(unsafe_code)`、预处理语句/Appender、`cargo deny` 硬门、SBOM/版本钉；若用户要求依赖树零 unsafe，改用 CLI 子进程边界。
+5. **Rust 访问层按现行规范落地**：`sep-db` crate 级 `forbid(unsafe_code)`、预处理语句/Appender、`cargo deny` 硬门、SBOM/版本钉；按 2026-11-30 裁定，“全局禁 unsafe”指我们写的 crate 零 unsafe，依赖内部 FFI 按第三方组件审计；若日后改判为依赖树零 unsafe，改用 CLI 子进程边界。
 6. **不把 DB 入库、不把 DB 当底稿、不用 Python 直连**；三件事任何一件被突破，本架构即失去标准依据。
