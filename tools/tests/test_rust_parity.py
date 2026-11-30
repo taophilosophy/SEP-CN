@@ -195,6 +195,40 @@ class RustParityTest(unittest.TestCase):
         self.assertEqual(rc1, rc2)
         self.assertEqual(out1["data"]["axes"], out2["data"]["axes"])
 
+    def test_fetch_catalog_parse_parity(self):
+        rc, out = _rust(
+            [
+                "fetch",
+                "catalog",
+                "--parse-only",
+                "html/_catalog/20261128T014744Z-contents.html",
+            ]
+        )
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("fetch_catalog_parse"))
+
+    def test_fetch_entry_parse_parity(self):
+        rc, out = _rust(["fetch", "entry", "--parse-only", "html/action/index.html"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("fetch_entry_parse"))
+
+    def test_fetch_all_dryrun_parity(self):
+        rc, out = _rust(["fetch", "--dry-run"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("fetch_all_dryrun"))
+
+    def test_fetch_audit_parity(self):
+        rc, out = _rust(["fetch", "audit", "--all", "--no-fix"])
+        self.assertEqual(rc, 1)
+        got = _drop(out["data"], "ran_at")
+        self.assertEqual(got, _drop(_py_expected("fetch_audit"), "ran_at"))
+
+    def test_catalog_drift_parity(self):
+        rc, out = _rust(["fetch", "drift", "--latest"])
+        self.assertEqual(rc, 0)
+        got = _drop(out["data"], "generated_at")
+        self.assertEqual(got, _drop(_py_expected("catalog_drift"), "generated_at"))
+
 
 if __name__ == "__main__":
     unittest.main()

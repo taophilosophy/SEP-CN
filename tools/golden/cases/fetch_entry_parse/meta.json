@@ -1,0 +1,30 @@
+{
+ "artifacts": [],
+ "command": [
+  "python",
+  "tools/fetch_entry.py",
+  "--parse-only",
+  "html/action/index.html"
+ ],
+ "commit": "0c8776b4c3db91e6f5963613bea0e056c780baf8",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "float_tolerance": 0,
+ "name": "fetch_entry_parse",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-12-01T03:05:15+08:00",
+ "result_schema": {
+  "required": [
+   "title",
+   "authors",
+   "blocks",
+   "notes_refs",
+   "supplements",
+   "images"
+  ],
+  "type": "object"
+ },
+ "timeout": 300,
+ "tool_version": "3.15.2"
+}

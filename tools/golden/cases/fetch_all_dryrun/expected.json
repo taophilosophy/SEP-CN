@@ -1,0 +1,11 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "config": "B",
+  "dry_run": true,
+  "resume_skip": 0,
+  "total": 1873,
+  "would_fetch": 1873
+ }
+}

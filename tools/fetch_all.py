@@ -63,8 +63,9 @@ def _checkpoint(done, failed, total, cfg):
 
 
 def load_slugs(args):
+    skipped = 0
     if args.only:
-        return list(args.only)
+        return list(args.only), skipped
     cat = load_json(repo_path("baseline", "catalog.json"))
     slugs = sorted(it["slug"] for it in cat["items"] if not it["alias_of"])
     if args.resume:
@@ -82,7 +83,7 @@ def load_slugs(args):
         slugs = keep
     if args.limit:
         slugs = slugs[: args.limit]
-    return slugs
+    return slugs, skipped
 
 
 def worker(q, channels, flags, stats):
@@ -156,11 +157,27 @@ def main(argv=None):
     ap.add_argument("--only", nargs="*", default=None)
     ap.add_argument("--resume", action="store_true", help="跳过原始物已齐全的词条（断点续跑）")
     ap.add_argument("--no-convert", action="store_true", help="只抓取不转换")
+    ap.add_argument("--dry-run", action="store_true", help="只计数不抓取（T070 验收）")
     args = ap.parse_args(argv)
     ensure_dirs()
 
     cfg = CONFIGS[args.config]
-    slugs = load_slugs(args)
+    slugs, resume_skip = load_slugs(args)
+    if args.dry_run:
+        print(
+            json.dumps(
+                {
+                    "dry_run": True,
+                    "config": args.config,
+                    "total": len(slugs),
+                    "resume_skip": resume_skip,
+                    "would_fetch": len(slugs),
+                },
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
+        return 0
     total = len(slugs)
     if not total:
         print(json.dumps({"error": "无待处理词条"}, ensure_ascii=False))

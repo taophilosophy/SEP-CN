@@ -66,7 +66,9 @@ cargo deny check
 | `sep check math-zh` | `tools/check_math_zh.py` | R7（T091） | `tools/golden/cases/check_math_zh` |
 | `sep check en-source` | `tools/en_source_audit.py` | R7（T092） | `tools/golden/cases/en_source_audit` |
 | `sep check en-integrity` | `tools/en_integrity.py` | R7（T092） | `tools/golden/cases/en_integrity` |
-| `sep fetch` | `tools/fetch*.py` | R5（T070–T074） | 待录 |
+| `sep fetch`（含 `--only`／`--dry-run`） | `tools/fetch_all.py`／`fetch_entry.py` | R5（T070/T074） | `tools/golden/cases/fetch_all_dryrun` |
+| `sep fetch entry`／`fetch catalog` | `tools/fetch_entry.py`／`fetch_catalog.py` | R5（T072） | `fetch_entry_parse`／`fetch_catalog_parse` |
+| `sep fetch audit`／`fetch drift` | `tools/fetch_audit.py`／`catalog_drift.py` | R5（T072/T073） | `fetch_audit`／`catalog_drift` |
 | `sep audit --axis qN` | 六轴 `*_audit.py` | R7（T090–T093） | 待录 |
 
 ## 并发设计说明模板（每个迁移项动手前填写）

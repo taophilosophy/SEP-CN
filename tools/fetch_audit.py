@@ -70,7 +70,7 @@ def referenced_assets(slug):
     return refs
 
 
-def audit_slug(slug, fix=False):
+def audit_slug(slug, fix=False, no_fix=False):
     d = repo_path("html", slug)
     if not os.path.isdir(d):
         return {"slug": slug, "error": "html/%s 不存在" % slug}, 2
@@ -79,6 +79,9 @@ def audit_slug(slug, fix=False):
     default, fetchable, fixed = [], [], []
     url_base = fetch.BASE + "/entries/%s/" % slug
     for rel in missing:
+        if no_fix:
+            fetchable.append({"asset": rel, "http": None})
+            continue
         # 缺省件判定：抓一次，404 = 上游本就没有（显式缺省）
         os.makedirs(d, exist_ok=True)
         status, _data = fetch.get(url_base + rel, dest=contained_path(d, rel, root=REPO_ROOT))
@@ -104,6 +107,7 @@ def main(argv=None):
     ap.add_argument("slugs", nargs="*")
     ap.add_argument("--all", action="store_true", help="全库（baseline 登记的词条）")
     ap.add_argument("--fix", action="store_true", help="缺件自动补抓（当前实现：审计即补抓）")
+    ap.add_argument("--no-fix", action="store_true", dest="no_fix", help="离线：只列缺件，不抓取（T072 黄金面）")
     args = ap.parse_args(argv)
     if args.slugs:
         slugs = args.slugs
@@ -111,12 +115,12 @@ def main(argv=None):
         base = load_json(repo_path("baseline", "entries.json"))
         slugs = [r["slug"] for r in base["entries"]]
     else:
-        print(json.dumps({"error": "用法: fetch_audit.py <slug>... | --all [--fix]"}))
+        print(json.dumps({"error": "用法: fetch_audit.py <slug>... | --all [--fix|--no-fix]"}))
         return 2
     results, code = [], 0
     for i, slug in enumerate(slugs):
         sys.stderr.write("[fetch_audit] %d/%d %s ...\n" % (i + 1, len(slugs), slug))
-        res, rc = audit_slug(slug)
+        res, rc = audit_slug(slug, no_fix=args.no_fix)
         results.append(res)
         code = max(code, rc)
     summary = {

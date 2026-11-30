@@ -1,0 +1,763 @@
+#![allow(clippy::collapsible_if, clippy::too_many_arguments)]
+//! SEP HTML 结构解析（064 R5；`tools/parser.py` 移植）。
+//! 词条块解析（正文/版本元数据/图表/脚注/补充材料/图片）、archinfo、contents.html 目录。
+
+use crate::html_entities::unescape;
+use regex::Regex;
+use serde_json::{Value, json};
+use std::sync::LazyLock;
+
+static HEAD_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)<!--\s*BEGIN ARTICLE HTML\s*-->").unwrap());
+static TAIL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)<!--\s*END ARTICLE HTML\s*-->").unwrap());
+static PUBINFO_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(
+        r"(?i)First published\s+(?:\w{3},?\s+)?(\w{3} \d{1,2}, \d{4})(?:;\s*substantive revision\s+(?:\w{3},?\s+)?(\w{3} \d{1,2}, \d{4}))?",
+    )
+    .unwrap()
+});
+static SECNO_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\d+(?:\.\d+)*)\.?\s+").unwrap());
+static META_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"<meta name="citation_title" content="([^"]*)""#).unwrap());
+static FIG_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)<span class="figlabel">(Figure [^<]*)</span>"#).unwrap());
+static NOTE_REF_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)<a href="notes\.html#([A-Za-z0-9_-]+)""#).unwrap());
+static SUPP_HREF_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)<a href="([a-z0-9][a-z0-9._-]*\.html)""#).unwrap());
+static IMG_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)<img[^>]*\ssrc="([^"]+)"[^>]*>"#).unwrap());
+static ALT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)\salt="([^"]*)""#).unwrap());
+static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
+static SEE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)(?:\u{2014}|&mdash;|\u{2013})\s*see\b").unwrap());
+static BEFORE_DASH_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?:^|\s)[\u{2014}\u{2013}]\s*$").unwrap());
+static ENTRY_HREF_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"entries/([^/"]+)/?$"#).unwrap());
+
+#[derive(Debug, Clone)]
+struct Token {
+    tag: String,
+    attrs: Vec<(String, String)>,
+    end: bool,
+    self_closing: bool,
+    data: Option<String>,
+}
+
+fn parse_attrs(rest: &str) -> (Vec<(String, String)>, bool) {
+    let chars: Vec<char> = rest.chars().collect();
+    let mut i = 0usize;
+    let mut attrs = Vec::new();
+    let mut self_closing = false;
+    while i < chars.len() {
+        while i < chars.len() && chars[i].is_whitespace() {
+            i += 1;
+        }
+        if i >= chars.len() {
+            break;
+        }
+        if chars[i] == '/' {
+            self_closing = true;
+            i += 1;
+            continue;
+        }
+        if chars[i] == '>' {
+            break;
+        }
+        let start = i;
+        while i < chars.len()
+            && !chars[i].is_whitespace()
+            && chars[i] != '='
+            && chars[i] != '>'
+            && chars[i] != '/'
+        {
+            i += 1;
+        }
+        let name: String = chars[start..i].iter().collect::<String>().to_lowercase();
+        while i < chars.len() && chars[i].is_whitespace() {
+            i += 1;
+        }
+        let mut value = String::new();
+        if i < chars.len() && chars[i] == '=' {
+            i += 1;
+            while i < chars.len() && chars[i].is_whitespace() {
+                i += 1;
+            }
+            if i < chars.len() && (chars[i] == '"' || chars[i] == '\'') {
+                let quote = chars[i];
+                i += 1;
+                let vs = i;
+                while i < chars.len() && chars[i] != quote {
+                    i += 1;
+                }
+                value = chars[vs..i].iter().collect();
+                if i < chars.len() {
+                    i += 1;
+                }
+            } else {
+                let vs = i;
+                while i < chars.len() && !chars[i].is_whitespace() && chars[i] != '>' {
+                    i += 1;
+                }
+                value = chars[vs..i].iter().collect();
+            }
+        }
+        if !name.is_empty() {
+            attrs.push((name, unescape(&value)));
+        }
+    }
+    (attrs, self_closing)
+}
+
+fn tokenize(html: &str) -> Vec<Token> {
+    let chars: Vec<char> = html.chars().collect();
+    let n = chars.len();
+    let mut out = Vec::new();
+    let mut i = 0usize;
+    while i < n {
+        if chars[i] != '<' {
+            let start = i;
+            while i < n && chars[i] != '<' {
+                i += 1;
+            }
+            let text: String = chars[start..i].iter().collect();
+            out.push(Token {
+                tag: String::new(),
+                attrs: Vec::new(),
+                end: false,
+                self_closing: false,
+                data: Some(unescape(&text)),
+            });
+            continue;
+        }
+        if i + 3 < n && chars[i + 1] == '!' && chars[i + 2] == '-' && chars[i + 3] == '-' {
+            i += 4;
+            while i + 2 < n && !(chars[i] == '-' && chars[i + 1] == '-' && chars[i + 2] == '>') {
+                i += 1;
+            }
+            i = (i + 3).min(n);
+            continue;
+        }
+        if i + 1 < n && (chars[i + 1] == '!' || chars[i + 1] == '?') {
+            while i < n && chars[i] != '>' {
+                i += 1;
+            }
+            i = (i + 1).min(n);
+            continue;
+        }
+        if i + 1 < n && chars[i + 1] == '/' {
+            let mut j = i + 2;
+            let start = j;
+            while j < n && !chars[j].is_whitespace() && chars[j] != '>' {
+                j += 1;
+            }
+            let tag: String = chars[start..j].iter().collect::<String>().to_lowercase();
+            while j < n && chars[j] != '>' {
+                j += 1;
+            }
+            out.push(Token {
+                tag,
+                attrs: Vec::new(),
+                end: true,
+                self_closing: false,
+                data: None,
+            });
+            i = (j + 1).min(n);
+            continue;
+        }
+        let mut j = i + 1;
+        let start = j;
+        while j < n && !chars[j].is_whitespace() && chars[j] != '>' && chars[j] != '/' {
+            j += 1;
+        }
+        let tag: String = chars[start..j].iter().collect::<String>().to_lowercase();
+        let rest_start = j;
+        while j < n && chars[j] != '>' {
+            j += 1;
+        }
+        let rest: String = chars[rest_start..j.min(n)].iter().collect();
+        let (attrs, self_closing) = parse_attrs(&rest);
+        let tag_l = tag.clone();
+        out.push(Token {
+            tag,
+            attrs,
+            end: false,
+            self_closing,
+            data: None,
+        });
+        i = (j + 1).min(n);
+        if tag_l == "script" || tag_l == "style" {
+            let needle = format!("</{tag_l}");
+            let lower: String = chars[i..].iter().collect::<String>().to_lowercase();
+            if let Some(pos) = lower.find(&needle) {
+                let end_start = i + lower[..pos].chars().count();
+                let text: String = chars[i..end_start].iter().collect();
+                out.push(Token {
+                    tag: String::new(),
+                    attrs: Vec::new(),
+                    end: false,
+                    self_closing: false,
+                    data: Some(unescape(&text)),
+                });
+                // 跳到结束标签之后
+                let mut k = end_start;
+                while k < n && chars[k] != '>' {
+                    k += 1;
+                }
+                out.push(Token {
+                    tag: tag_l.clone(),
+                    attrs: Vec::new(),
+                    end: true,
+                    self_closing: false,
+                    data: None,
+                });
+                i = (k + 1).min(n);
+            }
+        }
+    }
+    out
+}
+
+struct Block {
+    btype: String,
+    attrs_id: Option<String>,
+    parts: Vec<String>,
+    div_depth: i32,
+    anchor: Option<String>,
+}
+
+struct BlockParser {
+    blocks: Vec<Value>,
+    cur: Option<Block>,
+    in_figure: bool,
+    in_figlabel: bool,
+    figlabel_parts: Vec<String>,
+}
+
+impl BlockParser {
+    fn new() -> Self {
+        Self {
+            blocks: Vec::new(),
+            cur: None,
+            in_figure: false,
+            in_figlabel: false,
+            figlabel_parts: Vec::new(),
+        }
+    }
+
+    fn open(&mut self, btype: &str, attrs: &[(String, String)]) {
+        let id = attrs
+            .iter()
+            .find(|(k, _)| k == "id")
+            .map(|(_, v)| v.clone());
+        self.cur = Some(Block {
+            btype: btype.to_string(),
+            attrs_id: id.clone(),
+            parts: Vec::new(),
+            div_depth: 0,
+            anchor: id,
+        });
+    }
+
+    fn close(&mut self) {
+        let Some(cur) = self.cur.take() else { return };
+        let joined = cur.parts.join("");
+        let text = WS_RE.replace_all(&joined, " ").trim().to_string();
+        if ["h2", "h3", "h4"].contains(&cur.btype.as_str()) {
+            let section = SECNO_RE
+                .captures(&text)
+                .map(|c| c[1].to_string())
+                .map(Value::String)
+                .unwrap_or(Value::Null);
+            self.blocks.push(json!({
+                "type": cur.btype,
+                "section": section,
+                "anchor": cur.anchor,
+                "text": text,
+            }));
+        } else if cur.btype == "pubinfo" {
+            if let Some(c) = PUBINFO_RE.captures(&text) {
+                self.blocks.push(json!({
+                    "type": "pubinfo",
+                    "first_published": c.get(1).map(|m| m.as_str()),
+                    "substantive_revision": c.get(2).map(|m| m.as_str()),
+                }));
+            }
+        } else if cur.btype == "table" {
+            self.blocks
+                .push(json!({"type": "table", "text": text, "anchor": cur.anchor}));
+        } else if !text.is_empty() {
+            self.blocks
+                .push(json!({"type": cur.btype, "text": text, "anchor": cur.anchor}));
+        }
+        let _ = cur.attrs_id;
+    }
+
+    fn start(&mut self, tag: &str, attrs: &[(String, String)], self_closing: bool) {
+        let attr = |k: &str| attrs.iter().find(|(x, _)| x == k).map(|(_, v)| v.clone());
+        if let Some(cur) = self.cur.as_mut() {
+            if tag == "div" {
+                cur.div_depth += 1;
+            } else if tag == "a" {
+                if let Some(id) = attr("id") {
+                    if cur.anchor.is_none() {
+                        cur.anchor = Some(id);
+                    }
+                }
+            } else if tag == "img" {
+                cur.parts.push(" ".to_string());
+            }
+            let _ = self_closing;
+            return;
+        }
+        if [
+            "h1",
+            "h2",
+            "h3",
+            "h4",
+            "p",
+            "blockquote",
+            "table",
+            "li",
+            "dt",
+            "dd",
+            "pre",
+        ]
+        .contains(&tag)
+        {
+            self.open(tag, attrs);
+        } else if tag == "div" {
+            let ident = attr("id").unwrap_or_default();
+            let cls = attr("class").unwrap_or_default();
+            if ident == "pubinfo" {
+                self.open("pubinfo", attrs);
+            } else if cls.contains("figure") {
+                self.in_figure = true;
+            }
+        } else if tag == "span" {
+            if attr("class").unwrap_or_default().contains("figlabel") {
+                self.in_figlabel = true;
+                self.figlabel_parts.clear();
+            }
+        }
+        if tag == "img" && self_closing && self.in_figure {
+            self.blocks.push(json!({
+                "type": "img",
+                "src": attr("src").unwrap_or_default(),
+                "alt": attr("alt").unwrap_or_default(),
+            }));
+        }
+    }
+
+    fn end(&mut self, tag: &str) {
+        if let Some(cur) = self.cur.as_mut() {
+            if tag == "div" {
+                cur.div_depth -= 1;
+                if cur.div_depth < 0 {
+                    self.close();
+                }
+            } else if tag == cur.btype && cur.btype != "pubinfo" {
+                self.close();
+            }
+        } else if self.in_figure && tag == "div" {
+            self.in_figure = false;
+        }
+    }
+
+    fn data(&mut self, text: &str) {
+        if let Some(cur) = self.cur.as_mut() {
+            cur.parts.push(text.to_string());
+        } else if self.in_figlabel {
+            self.figlabel_parts.push(text.to_string());
+        }
+    }
+}
+
+pub fn parse_entry(html_text: &str) -> Value {
+    let (article, in_article) = match (HEAD_RE.find(html_text), TAIL_RE.find(html_text)) {
+        (Some(m), Some(e)) if m.end() <= e.start() => (&html_text[m.end()..e.start()], true),
+        _ => (html_text, false),
+    };
+    let mut bp = BlockParser::new();
+    for tok in tokenize(article) {
+        if let Some(data) = &tok.data {
+            bp.data(data);
+        } else if tok.end {
+            bp.end(&tok.tag);
+        } else if tok.self_closing || tok.tag == "img" {
+            bp.start(&tok.tag, &tok.attrs, tok.self_closing);
+        } else {
+            bp.start(&tok.tag, &tok.attrs, false);
+        }
+    }
+    while bp.cur.is_some() {
+        // Python HTMLParser.close() 不合成结束标签；未闭合块保持未产出。
+        bp.cur = None;
+    }
+    let mut blocks = bp.blocks;
+    let figlabels: Vec<String> = FIG_RE
+        .captures_iter(article)
+        .map(|c| c[1].trim().to_string())
+        .collect();
+    let mut it = figlabels.into_iter();
+    for b in blocks.iter_mut() {
+        if b.get("type").and_then(|x| x.as_str()) == Some("img") {
+            if let Some(label) = it.next() {
+                b["figlabel"] = json!(label);
+            } else {
+                break;
+            }
+        }
+    }
+    let mut notes_refs: Vec<String> = NOTE_REF_RE
+        .captures_iter(article)
+        .map(|c| c[1].to_string())
+        .collect::<std::collections::BTreeSet<_>>()
+        .into_iter()
+        .collect();
+    notes_refs.sort();
+    let mut supplements: Vec<String> = SUPP_HREF_RE
+        .captures_iter(article)
+        .map(|c| c[1].to_string())
+        .filter(|h| h != "index.html" && h != "notes.html")
+        .collect::<std::collections::BTreeSet<_>>()
+        .into_iter()
+        .collect();
+    supplements.sort();
+    let mut images = Vec::new();
+    for c in IMG_RE.captures_iter(article) {
+        let src = c[1].to_string();
+        if src.starts_with("../")
+            || src.starts_with("http:")
+            || src.starts_with("https:")
+            || src.starts_with('/')
+        {
+            continue;
+        }
+        let alt = ALT_RE
+            .captures(c.get(0).map(|m| m.as_str()).unwrap_or(""))
+            .map(|a| a[1].to_string())
+            .unwrap_or_default();
+        images.push(json!({"src": src, "alt": alt}));
+    }
+    let title = META_RE.captures(html_text).map(|c| unescape(&c[1]));
+    let authors: Vec<Value> = Regex::new(r#"<meta name="citation_author" content="([^"]*)""#)
+        .unwrap()
+        .captures_iter(html_text)
+        .map(|c| json!(unescape(&c[1])))
+        .collect();
+    json!({
+        "in_article_markers": in_article,
+        "title": title,
+        "authors": authors,
+        "blocks": blocks,
+        "notes_refs": notes_refs,
+        "supplements": supplements,
+        "images": images,
+    })
+}
+
+#[allow(dead_code)]
+pub fn parse_archinfo(html_text: &str) -> Value {
+    let stripped = Regex::new(r"<[^>]+>")
+        .unwrap()
+        .replace_all(html_text, " ")
+        .to_string();
+    let text = WS_RE.replace_all(&stripped, " ").to_string();
+    let mut latest_edition: Option<String> = None;
+    let mut latest_change_type: Option<String> = None;
+    let mut pending: Option<String> = None;
+    let m = Regex::new(
+        r"following archive edition:\s*((Spring|Summer|Fall|Winter) \d{4})\s*\(([^)]*)\)",
+    )
+    .unwrap()
+    .captures(&text);
+    if let Some(c) = &m {
+        latest_edition = Some(c[1].to_string());
+        latest_change_type = Some(c[3].trim().to_string());
+    }
+    let pm = Regex::new(r"latest version of the entry[^()]*\(([^)]*)\)\s*is not yet archived")
+        .unwrap()
+        .captures(&text);
+    if let Some(c) = pm {
+        pending = Some(c[1].trim().to_string());
+    }
+    let mut history = Vec::new();
+    for hm in Regex::new(r"((Spring|Summer|Fall|Winter) \d{4})\s*\(([^)]*)\)")
+        .unwrap()
+        .captures_iter(&text)
+    {
+        if Some(hm[1].to_string()) != latest_edition {
+            history.push(
+                json!({"edition": hm[1].to_string(), "change_type": hm[3].trim().to_string()}),
+            );
+        }
+    }
+    json!({
+        "latest_edition": latest_edition,
+        "latest_change_type": latest_change_type,
+        "pending_change_type": pending,
+        "history": history,
+    })
+}
+
+struct LiFrame {
+    frozen: bool,
+    slug: Option<String>,
+    strong: Vec<String>,
+    linktext: Vec<String>,
+    post: Vec<String>,
+    raw: Vec<String>,
+    saw_a: bool,
+    in_a: bool,
+    in_strong: bool,
+    doc_order: usize,
+}
+
+struct CatalogParser {
+    items: Vec<Value>,
+    alias_rows: Vec<Value>,
+    cluster_mothers: Vec<Value>,
+    doc_seq: usize,
+    depth: usize,
+    stack: Vec<LiFrame>,
+}
+
+impl CatalogParser {
+    fn new() -> Self {
+        Self {
+            items: Vec::new(),
+            alias_rows: Vec::new(),
+            cluster_mothers: Vec::new(),
+            doc_seq: 0,
+            depth: 0,
+            stack: Vec::new(),
+        }
+    }
+
+    fn start(&mut self, tag: &str, attrs: &[(String, String)]) {
+        if tag == "ul" {
+            self.depth += 1;
+            if let Some(top) = self.stack.last_mut() {
+                top.frozen = true;
+            }
+        } else if tag == "li" {
+            self.doc_seq += 1;
+            self.stack.push(LiFrame {
+                frozen: false,
+                slug: None,
+                strong: Vec::new(),
+                linktext: Vec::new(),
+                post: Vec::new(),
+                raw: Vec::new(),
+                saw_a: false,
+                in_a: false,
+                in_strong: false,
+                doc_order: self.doc_seq - 1,
+            });
+        } else if tag == "a" {
+            if let Some(fr) = self.stack.last_mut() {
+                if !fr.frozen {
+                    fr.saw_a = true;
+                    if fr.slug.is_none() {
+                        let href = attrs
+                            .iter()
+                            .find(|(k, _)| k == "href")
+                            .map(|(_, v)| v.clone())
+                            .unwrap_or_default();
+                        if let Some(c) = ENTRY_HREF_RE.captures(&href) {
+                            fr.slug = Some(c[1].to_string());
+                            fr.in_a = true;
+                        }
+                    }
+                }
+            }
+        } else if tag == "strong" {
+            if let Some(fr) = self.stack.last_mut() {
+                if fr.in_a {
+                    fr.in_strong = true;
+                }
+            }
+        }
+    }
+
+    fn end(&mut self, tag: &str) {
+        if tag == "a" {
+            if let Some(fr) = self.stack.last_mut() {
+                if fr.in_a {
+                    fr.in_a = false;
+                    fr.in_strong = false;
+                }
+            }
+        } else if tag == "strong" {
+            if let Some(fr) = self.stack.last_mut() {
+                fr.in_strong = false;
+            }
+        } else if tag == "ul" {
+            self.depth = self.depth.saturating_sub(1);
+        } else if tag == "li" {
+            if let Some(fr) = self.stack.pop() {
+                self.finish(fr);
+            }
+        }
+    }
+
+    fn data(&mut self, text: &str) {
+        for fr in self.stack.iter_mut() {
+            if fr.frozen {
+                continue;
+            }
+            fr.raw.push(text.to_string());
+            if fr.in_a {
+                fr.linktext.push(text.to_string());
+                if fr.in_strong {
+                    fr.strong.push(text.to_string());
+                }
+            } else if fr.slug.is_some() {
+                fr.post.push(text.to_string());
+            }
+        }
+    }
+
+    fn finish(&mut self, fr: LiFrame) {
+        let doc_order = fr.doc_order;
+        let Some(slug) = fr.slug.clone() else {
+            if !fr.saw_a {
+                let label = fr.raw.join("").trim().to_string();
+                if !label.is_empty() {
+                    self.cluster_mothers.push(json!({
+                        "label": label,
+                        "level": self.depth,
+                        "doc_order": doc_order,
+                    }));
+                }
+            }
+            return;
+        };
+        let raw = fr.raw.join("");
+        let linktext = fr.linktext.join("").trim().to_string();
+        let title_raw = fr.strong.join("").trim().to_string();
+        let title = if title_raw.is_empty() {
+            linktext.clone()
+        } else {
+            title_raw
+        };
+        if SEE_RE.is_match(&raw) {
+            let low = raw.to_lowercase();
+            let i = low
+                .find("see")
+                .map(|byte| low[..byte].chars().count())
+                .unwrap_or(usize::MAX);
+            let before = if i != usize::MAX {
+                let prefix: String = raw.chars().take(i).collect();
+                BEFORE_DASH_RE.replace(&prefix, "").trim().to_string()
+            } else {
+                title.clone()
+            };
+            self.alias_rows.push(json!({
+                "slug": slug,
+                "label": if before.is_empty() { title } else { before },
+                "href_text": linktext,
+                "level": self.depth,
+                "doc_order": doc_order,
+            }));
+        } else {
+            let authors = fr
+                .post
+                .join("")
+                .trim()
+                .trim_matches(|c| c == '(' || c == ')' || c == ' ')
+                .trim()
+                .to_string();
+            let authors_v = if authors.is_empty() {
+                json!([])
+            } else {
+                json!(authors)
+            };
+            self.items.push(json!({
+                "slug": slug,
+                "title": title,
+                "authors": authors_v,
+                "alias_of": Value::Null,
+                "level": self.depth,
+                "doc_order": doc_order,
+                "has_children": fr.frozen,
+            }));
+        }
+    }
+}
+
+pub fn parse_catalog(html_text: &str) -> Vec<Value> {
+    let full = parse_catalog_full(html_text);
+    let mut by_slug: std::collections::BTreeMap<String, Value> = std::collections::BTreeMap::new();
+    if let Some(items) = full.get("items").and_then(|x| x.as_array()) {
+        for it in items {
+            if it.get("alias_of").is_some_and(|a| !a.is_null()) {
+                continue;
+            }
+            if let Some(slug) = it.get("slug").and_then(|s| s.as_str()) {
+                by_slug.insert(slug.to_string(), it.clone());
+            }
+        }
+    }
+    let mut standalone: std::collections::BTreeMap<String, Value> =
+        std::collections::BTreeMap::new();
+    if let Some(rows) = full.get("alias_rows").and_then(|x| x.as_array()) {
+        for ar in rows {
+            let Some(tgt) = ar.get("slug").and_then(|s| s.as_str()) else {
+                continue;
+            };
+            if let Some(rec) = by_slug.get_mut(tgt) {
+                let mut aliases = rec
+                    .get("aliases")
+                    .and_then(|a| a.as_array())
+                    .cloned()
+                    .unwrap_or_default();
+                aliases.push(ar.get("label").cloned().unwrap_or(Value::Null));
+                rec["aliases"] = json!(aliases);
+            } else {
+                standalone.entry(tgt.to_string()).or_insert_with(|| {
+                    json!({
+                        "slug": tgt,
+                        "title": ar.get("label"),
+                        "authors": [],
+                        "alias_of": tgt,
+                        "level": ar.get("level"),
+                    })
+                });
+            }
+        }
+    }
+    let mut out: Vec<Value> = by_slug.into_values().collect();
+    out.extend(standalone.into_values());
+    out.sort_by_key(|it| {
+        it.get("slug")
+            .and_then(|s| s.as_str())
+            .unwrap_or("")
+            .to_string()
+    });
+    out
+}
+
+pub fn parse_catalog_full(html_text: &str) -> Value {
+    let mut p = CatalogParser::new();
+    for tok in tokenize(html_text) {
+        if let Some(data) = &tok.data {
+            p.data(data);
+        } else if tok.end {
+            p.end(&tok.tag);
+        } else {
+            p.start(&tok.tag, &tok.attrs);
+        }
+    }
+    while let Some(fr) = p.stack.pop() {
+        p.finish(fr);
+    }
+    json!({
+        "items": p.items,
+        "alias_rows": p.alias_rows,
+        "cluster_mothers": p.cluster_mothers,
+    })
+}

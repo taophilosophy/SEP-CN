@@ -15,7 +15,10 @@ use std::process::ExitCode as StdExitCode;
 
 mod axis;
 mod checks;
+mod fetch;
 mod html_entities;
+mod http;
+mod parser;
 mod patch_pool;
 
 pub const EXIT_OK: i32 = 0;
@@ -124,6 +127,23 @@ pub enum Command {
         /// 只抓单个词条
         #[arg(long)]
         only: Option<String>,
+        /// 并发配置 A=16／B=64
+        #[arg(long)]
+        config: Option<String>,
+        /// 全库
+        #[arg(long)]
+        all: bool,
+        /// 只计数不抓取
+        #[arg(long)]
+        dry_run: bool,
+        #[arg(long)]
+        limit: Option<usize>,
+        #[arg(long)]
+        resume: bool,
+        #[arg(long)]
+        no_convert: bool,
+        #[command(subcommand)]
+        command: Option<FetchCommand>,
     },
     /// 本地垃圾清理（R3 迁移）
     Clean {
@@ -302,11 +322,36 @@ fn audit_paths(all: bool, paths: &[String]) -> Option<Vec<String>> {
     }
 }
 
-fn unimplemented(command: &str) -> Envelope {
-    Envelope::new(command, EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
-        "E_NOT_MIGRATED",
-        format!("{command} 尚未迁移（R3–R7）；当前走 Python 回退"),
-    )])
+#[derive(Debug, Subcommand)]
+pub enum FetchCommand {
+    Entry {
+        slugs: Vec<String>,
+        #[arg(long)]
+        force: bool,
+        #[arg(long)]
+        archive_edition: Option<String>,
+        #[arg(long)]
+        parse_only: Option<String>,
+    },
+    Catalog {
+        #[arg(long)]
+        parse_only: Option<String>,
+        #[arg(long)]
+        snapshot_only: bool,
+    },
+    Audit {
+        slugs: Vec<String>,
+        #[arg(long)]
+        all: bool,
+        #[arg(long)]
+        no_fix: bool,
+    },
+    Drift {
+        #[arg(long)]
+        latest: bool,
+        #[arg(long)]
+        fetched: Option<String>,
+    },
 }
 
 pub fn run(command: Command, root: &Path) -> Envelope {
@@ -373,7 +418,51 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 }
             },
         },
-        Command::Fetch { .. } => unimplemented("fetch"),
+        Command::Fetch {
+            only,
+            config,
+            all,
+            dry_run,
+            limit,
+            resume,
+            no_convert,
+            command,
+        } => match command {
+            Some(FetchCommand::Entry {
+                parse_only: Some(path),
+                ..
+            }) => fetch::parse_entry_file(root, &path),
+            Some(FetchCommand::Entry {
+                slugs,
+                force,
+                archive_edition,
+                parse_only: None,
+            }) => fetch::entry::fetch_slugs(root, &slugs, force, archive_edition.as_deref()),
+            Some(FetchCommand::Catalog {
+                parse_only: Some(path),
+                ..
+            }) => fetch::parse_catalog_file(root, &path),
+            Some(FetchCommand::Catalog {
+                parse_only: None,
+                snapshot_only,
+            }) => fetch::fetch_catalog_live(root, snapshot_only),
+            Some(FetchCommand::Audit { slugs, all, no_fix }) => {
+                fetch::fetch_audit(root, &slugs, all, no_fix)
+            }
+            Some(FetchCommand::Drift { latest, fetched }) => {
+                fetch::catalog_drift(root, latest, fetched.as_deref())
+            }
+            None => fetch::fetch_all(
+                root,
+                only.as_deref(),
+                config.as_deref(),
+                all,
+                dry_run,
+                limit,
+                resume,
+                no_convert,
+            ),
+        },
         Command::Clean { check, strict, go } => checks::clean::run(root, check, strict, go),
         Command::Audit {
             axis,
@@ -586,9 +675,21 @@ mod tests {
     }
 
     #[test]
-    fn unfinished_command_is_explicit_data_error() {
-        let env = run(Command::Fetch { only: None }, Path::new("."));
-        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+    fn fetch_without_catalog_is_input_missing() {
+        let env = run(
+            Command::Fetch {
+                only: None,
+                config: None,
+                all: false,
+                dry_run: false,
+                limit: None,
+                resume: false,
+                no_convert: false,
+                command: None,
+            },
+            Path::new("."),
+        );
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
         assert!(!env.is_ok());
     }
 

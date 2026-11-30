@@ -1,0 +1,31 @@
+{
+ "artifacts": [],
+ "command": [
+  "python",
+  "tools/fetch_audit.py",
+  "--all",
+  "--no-fix"
+ ],
+ "commit": "0c8776b4c3db91e6f5963613bea0e056c780baf8",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [
+  "ran_at"
+ ],
+ "exit_code": 1,
+ "float_tolerance": 0,
+ "name": "fetch_audit",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-12-01T03:18:49+08:00",
+ "result_schema": {
+  "required": [
+   "audited",
+   "ran_at",
+   "complete",
+   "missing_fetchable_total",
+   "results"
+  ],
+  "type": "object"
+ },
+ "timeout": 300,
+ "tool_version": "3.15.2"
+}

@@ -253,6 +253,7 @@ def main(argv=None):
     ap.add_argument("--assembly", action="store_true", help="加做 B3.2 装配核验")
     ap.add_argument("--json", default=None, help="报告 JSON 输出路径")
     ap.add_argument("--md", default=None, help="报告 Markdown 输出路径")
+    ap.add_argument("--json-only", action="store_true", help="只输出完整报告 JSON（黄金／parity）")
     ap.add_argument("--quiet", action="store_true")
     args = ap.parse_args(argv)
 
@@ -278,6 +279,9 @@ def main(argv=None):
             rep["changed"] = True
 
     md = render_md(rep)
+    if args.json_only:
+        print(json.dumps(rep, ensure_ascii=False, indent=1))
+        return 1 if rep["changed"] else 0
     if args.json:
         with io.open(args.json, "w", encoding="utf-8", newline="\n") as f:
             json.dump(rep, f, ensure_ascii=False, indent=1)

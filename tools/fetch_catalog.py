@@ -37,7 +37,17 @@ def main(argv=None):
         action="store_true",
         help="只抓快照落 en/_catalog，不写 baseline/catalog.json（CI 巡检用；避免在只读检出的工作区写跟踪文件）",
     )
+    ap.add_argument(
+        "--parse-only",
+        default=None,
+        metavar="HTML",
+        help="离线：只解析指定 contents.html 并输出 {items,alias_rows,cluster_mothers}，不抓取不写盘",
+    )
     args = ap.parse_args(argv)
+    if args.parse_only:
+        raw = open(args.parse_only, "rb").read().decode("utf-8", "replace")
+        print(json.dumps(parser.parse_catalog_full(raw), ensure_ascii=False, indent=1))
+        return 0
     ensure_dirs()
 
     if args.reparse:

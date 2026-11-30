@@ -400,7 +400,7 @@ fn g3(root: &Path) -> Value {
     detail
 }
 
-fn zh_doc_from_lines(slug: &str, title_en: &str, lines: &[String]) -> Option<String> {
+pub(crate) fn zh_doc_from_lines(slug: &str, title_en: &str, lines: &[String]) -> Option<String> {
     let joined = lines.join("\n");
     if let Ok(re) = Regex::new(&format!(r"\]\(([a-z0-9]/{}[.]md)\)", regex::escape(slug))) {
         if let Some(c) = re.captures(&joined) {

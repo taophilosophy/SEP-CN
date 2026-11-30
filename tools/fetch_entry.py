@@ -270,14 +270,26 @@ def upsert_baseline(rec):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("slugs", nargs="+")
+    ap.add_argument("slugs", nargs="*")
     ap.add_argument("--force", action="store_true", help="重抓覆盖本地原始副本")
     ap.add_argument(
         "--archive-edition",
         dest="archive_edition",
         help="撤稿词条归档版抓取：从 /archives/<ed>/entries/<slug>/ 抓取（如 spr2017；本批所有 slug 共用同一版本）",
     )
+    ap.add_argument(
+        "--parse-only",
+        default=None,
+        metavar="HTML",
+        help="离线：只解析指定词条 HTML 并输出 parse_entry 结构，不抓取不写盘",
+    )
     args = ap.parse_args(argv)
+    if args.parse_only:
+        raw = open(args.parse_only, "rb").read().decode("utf-8", "replace")
+        print(json.dumps(parser.parse_entry(raw), ensure_ascii=False, indent=1))
+        return 0
+    if not args.slugs:
+        ap.error("需要 slug 或 --parse-only")
     ensure_dirs()
 
     fetched, failures = [], []
