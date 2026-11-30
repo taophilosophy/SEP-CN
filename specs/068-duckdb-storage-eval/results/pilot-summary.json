@@ -1,0 +1,215 @@
+{
+  "checks": {
+    "counts": {
+      "archive_event": 13414,
+      "article_entry": 1873,
+      "article_link": 23297,
+      "article_section": 41584,
+      "assembly_patch": 332483,
+      "assembly_summary": 1874,
+      "catalog_alias": 652,
+      "catalog_cluster": 187,
+      "catalog_item": 1873,
+      "divergence": 0,
+      "divergence_tombstone": 113,
+      "entry": 1873,
+      "entry_author": 2671,
+      "entry_file": 4960,
+      "eval_anomaly": 0,
+      "journal_entries_nonempty": 84,
+      "journal_event": 281,
+      "mulu_row": 1883,
+      "person": 4978,
+      "pipeline_node": 22,
+      "rule_doc": 16,
+      "standard_adopted": 23,
+      "standard_cited": 65,
+      "task": 1875,
+      "task_blocker": 0,
+      "task_step": 905,
+      "task_todo": 1,
+      "task_translation": 1873,
+      "term": 9244,
+      "term_hit": 1165664,
+      "term_query": 25750,
+      "yuanwen": 1873
+    },
+    "grouped": {
+      "journal_types": [
+        {
+          "count": 207,
+          "key": "pass"
+        },
+        {
+          "count": 73,
+          "key": "lock"
+        },
+        {
+          "count": 1,
+          "key": "rework"
+        }
+      ],
+      "person_duplicate_sources": [],
+      "task_states": [
+        {
+          "count": 1862,
+          "key": "cleared"
+        },
+        {
+          "count": 12,
+          "key": "done"
+        },
+        {
+          "count": 1,
+          "key": "checked"
+        }
+      ],
+      "term_duplicate_keys": [],
+      "term_query_providers": [
+        {
+          "count": 24104,
+          "key": "termonline-all"
+        },
+        {
+          "count": 1198,
+          "key": "termonline-standard"
+        },
+        {
+          "count": 288,
+          "key": "youdao-aux"
+        },
+        {
+          "count": 160,
+          "key": "web-authority"
+        }
+      ],
+      "term_query_status": [
+        {
+          "count": 23292,
+          "key": "ok"
+        },
+        {
+          "count": 2458,
+          "key": "empty"
+        }
+      ]
+    },
+    "integrity": {
+      "assembly_declared_equals_actual": true,
+      "assembly_patches_actual": 332483,
+      "assembly_patches_declared": 332483,
+      "entry_without_task": 0,
+      "journal_entry_without_entry": 0,
+      "person_missing_basis_or_date": 0,
+      "task_without_entry": 0,
+      "term_missing_basis_or_date": 0
+    },
+    "sample_replay_habermas": [
+      {
+        "first_seq": 1,
+        "node": "ex-04"
+      },
+      {
+        "first_seq": 2,
+        "node": "tr-02"
+      },
+      {
+        "first_seq": 3,
+        "node": "tr-03"
+      },
+      {
+        "first_seq": 4,
+        "node": "tr-04"
+      },
+      {
+        "first_seq": 5,
+        "node": "rv-01"
+      },
+      {
+        "first_seq": 6,
+        "node": "rv-02"
+      },
+      {
+        "first_seq": 7,
+        "node": "rv-03"
+      },
+      {
+        "first_seq": 8,
+        "node": "rv-04"
+      },
+      {
+        "first_seq": 9,
+        "node": "rv-05"
+      },
+      {
+        "first_seq": 10,
+        "node": "rv-06"
+      },
+      {
+        "first_seq": 11,
+        "node": "rv-07"
+      },
+      {
+        "first_seq": 12,
+        "node": "rv-08"
+      },
+      {
+        "first_seq": 13,
+        "node": "rv-09"
+      },
+      {
+        "first_seq": 14,
+        "node": "sg-01"
+      },
+      {
+        "first_seq": 15,
+        "node": "sg-02"
+      },
+      {
+        "first_seq": 16,
+        "node": "sg-03"
+      }
+    ]
+  },
+  "db_bytes": 886059008,
+  "db_human": "845.0 MB",
+  "duckdb_version": "v2.0.1",
+  "export": {
+    "bytes": 234877097,
+    "dir": "C:/Users/ykla/Documents/SEP-CN/state/duckdb-eval/export",
+    "files": 32,
+    "human": "224.0 MB"
+  },
+  "generated_at": "2026-11-30T11:55:15Z",
+  "phase_ms": {
+    "article_ledger_ms": 1245,
+    "assembly_patches_ms": 32766,
+    "catalog_ms": 51,
+    "divergences_ms": 5,
+    "entries_ms": 229,
+    "export_ms": 3623,
+    "journal_ms": 112,
+    "registers_ms": 170,
+    "rules_ms": 19,
+    "schema_ms": 70,
+    "tasks_ms": 815,
+    "term_queries_ms": 36713
+  },
+  "root": "C:/Users/ykla/Documents/SEP-CN",
+  "schema": "sep-cn-duckdb-eval/1",
+  "storage_tags": [
+    {
+      "database": "sep_cn_eval",
+      "tags": "{storage_version=v2.0.0+}"
+    },
+    {
+      "database": "system",
+      "tags": "{}"
+    },
+    {
+      "database": "temp",
+      "tags": "{}"
+    }
+  ],
+  "total_ms": 75953
+}

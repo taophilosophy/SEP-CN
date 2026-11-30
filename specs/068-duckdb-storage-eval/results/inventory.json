@@ -1,0 +1,364 @@
+{
+  "by_ext": [
+    {
+      "bytes": 7819678917,
+      "ext": "source",
+      "files": 900158,
+      "human": "7.3 GB"
+    },
+    {
+      "bytes": 4837795946,
+      "ext": "json",
+      "files": 72225,
+      "human": "4.5 GB"
+    },
+    {
+      "bytes": 1261402538,
+      "ext": "html",
+      "files": 12564,
+      "human": "1.2 GB"
+    },
+    {
+      "bytes": 1241283776,
+      "ext": "rlib",
+      "files": 286,
+      "human": "1.2 GB"
+    },
+    {
+      "bytes": 886059008,
+      "ext": "duckdb",
+      "files": 1,
+      "human": "845.0 MB"
+    },
+    {
+      "bytes": 768710654,
+      "ext": "(none)",
+      "files": 4474,
+      "human": "733.1 MB"
+    },
+    {
+      "bytes": 714621881,
+      "ext": "md",
+      "files": 13706,
+      "human": "681.5 MB"
+    },
+    {
+      "bytes": 464404480,
+      "ext": "pdb",
+      "files": 90,
+      "human": "442.9 MB"
+    },
+    {
+      "bytes": 340246519,
+      "ext": "rmeta",
+      "files": 328,
+      "human": "324.5 MB"
+    },
+    {
+      "bytes": 318960682,
+      "ext": "png",
+      "files": 4434,
+      "human": "304.2 MB"
+    },
+    {
+      "bytes": 309968449,
+      "ext": "js",
+      "files": 8362,
+      "human": "295.6 MB"
+    },
+    {
+      "bytes": 275422880,
+      "ext": "dll",
+      "files": 16,
+      "human": "262.7 MB"
+    },
+    {
+      "bytes": 260327977,
+      "ext": "jpg",
+      "files": 2392,
+      "human": "248.3 MB"
+    },
+    {
+      "bytes": 234867838,
+      "ext": "parquet",
+      "files": 30,
+      "human": "224.0 MB"
+    },
+    {
+      "bytes": 200017558,
+      "ext": "jsonl",
+      "files": 163,
+      "human": "190.8 MB"
+    },
+    {
+      "bytes": 131688928,
+      "ext": "exe",
+      "files": 95,
+      "human": "125.6 MB"
+    },
+    {
+      "bytes": 124973745,
+      "ext": "svg",
+      "files": 3421,
+      "human": "119.2 MB"
+    },
+    {
+      "bytes": 119652363,
+      "ext": "body",
+      "files": 1142,
+      "human": "114.1 MB"
+    },
+    {
+      "bytes": 87067463,
+      "ext": "pdf",
+      "files": 28,
+      "human": "83.0 MB"
+    },
+    {
+      "bytes": 82401220,
+      "ext": "tflite",
+      "files": 18,
+      "human": "78.6 MB"
+    },
+    {
+      "bytes": 76064931,
+      "ext": "o",
+      "files": 791,
+      "human": "72.5 MB"
+    },
+    {
+      "bytes": 61612114,
+      "ext": "gz",
+      "files": 11,
+      "human": "58.8 MB"
+    },
+    {
+      "bytes": 59266549,
+      "ext": "tsv",
+      "files": 472,
+      "human": "56.5 MB"
+    },
+    {
+      "bytes": 51895666,
+      "ext": "ttf",
+      "files": 2,
+      "human": "49.5 MB"
+    },
+    {
+      "bytes": 51823307,
+      "ext": "wasm",
+      "files": 4,
+      "human": "49.4 MB"
+    }
+  ],
+  "by_top": [
+    {
+      "bytes": 7944772380,
+      "files": 900625,
+      "human": "7.4 GB",
+      "top": ".mimosa"
+    },
+    {
+      "bytes": 6250304612,
+      "files": 59997,
+      "human": "5.8 GB",
+      "top": "state"
+    },
+    {
+      "bytes": 2144294892,
+      "files": 15276,
+      "human": "2.0 GB",
+      "top": "script"
+    },
+    {
+      "bytes": 1308522652,
+      "files": 1916,
+      "human": "1.2 GB",
+      "top": "baseline"
+    },
+    {
+      "bytes": 1120965770,
+      "files": 32403,
+      "human": "1.0 GB",
+      "top": "specs"
+    },
+    {
+      "bytes": 834967390,
+      "files": 12393,
+      "human": "796.3 MB",
+      "top": ".vitepress"
+    },
+    {
+      "bytes": 781432588,
+      "files": 2170,
+      "human": "745.2 MB",
+      "top": "sep-core"
+    },
+    {
+      "bytes": 381478775,
+      "files": 5423,
+      "human": "363.8 MB",
+      "top": "html"
+    },
+    {
+      "bytes": 316516968,
+      "files": 4262,
+      "human": "301.9 MB",
+      "top": "en"
+    },
+    {
+      "bytes": 28880479,
+      "files": 2003,
+      "human": "27.5 MB",
+      "top": "tasks"
+    },
+    {
+      "bytes": 18908987,
+      "files": 156,
+      "human": "18.0 MB",
+      "top": "assets"
+    },
+    {
+      "bytes": 5610824,
+      "files": 1918,
+      "human": "5.4 MB",
+      "top": "zh"
+    },
+    {
+      "bytes": 2926149,
+      "files": 253,
+      "human": "2.8 MB",
+      "top": "tools"
+    },
+    {
+      "bytes": 2001594,
+      "files": 3,
+      "human": "1.9 MB",
+      "top": "public"
+    },
+    {
+      "bytes": 1298282,
+      "files": 36,
+      "human": "1.2 MB",
+      "top": ".zcode"
+    },
+    {
+      "bytes": 977067,
+      "files": 162,
+      "human": "954.2 KB",
+      "top": "rules"
+    },
+    {
+      "bytes": 294399,
+      "files": 20,
+      "human": "287.5 KB",
+      "top": ".github"
+    },
+    {
+      "bytes": 97261,
+      "files": 20,
+      "human": "95.0 KB",
+      "top": ".specify"
+    },
+    {
+      "bytes": 77202,
+      "files": 1,
+      "human": "75.4 KB",
+      "top": "uv.lock"
+    },
+    {
+      "bytes": 69883,
+      "files": 4,
+      "human": "68.2 KB",
+      "top": ".workbuddy"
+    },
+    {
+      "bytes": 46828,
+      "files": 1874,
+      "human": "45.7 KB",
+      "top": "journal"
+    },
+    {
+      "bytes": 9482,
+      "files": 1,
+      "human": "9.3 KB",
+      "top": "AGENTS.md"
+    },
+    {
+      "bytes": 4632,
+      "files": 1,
+      "human": "4.5 KB",
+      "top": "CODE_OF_CONDUCT.md"
+    },
+    {
+      "bytes": 4098,
+      "files": 1,
+      "human": "4.0 KB",
+      "top": ".gitignore"
+    },
+    {
+      "bytes": 3076,
+      "files": 1,
+      "human": "3.0 KB",
+      "top": "README.md"
+    },
+    {
+      "bytes": 3067,
+      "files": 1,
+      "human": "3.0 KB",
+      "top": "CONTRIBUTING.md"
+    },
+    {
+      "bytes": 2814,
+      "files": 1,
+      "human": "2.7 KB",
+      "top": ".autocorrectrc"
+    },
+    {
+      "bytes": 1959,
+      "files": 1,
+      "human": "1.9 KB",
+      "top": ".markdownlint-cli2.jsonc"
+    },
+    {
+      "bytes": 1561,
+      "files": 1,
+      "human": "1.5 KB",
+      "top": "pyproject.toml"
+    },
+    {
+      "bytes": 1508,
+      "files": 3,
+      "human": "1.5 KB",
+      "top": ".secrets"
+    },
+    {
+      "bytes": 1298,
+      "files": 1,
+      "human": "1.3 KB",
+      "top": "LICENSE"
+    },
+    {
+      "bytes": 806,
+      "files": 1,
+      "human": "806.0 B",
+      "top": ".gitattributes"
+    },
+    {
+      "bytes": 66,
+      "files": 1,
+      "human": "66.0 B",
+      "top": ".gitbook.yaml"
+    }
+  ],
+  "root": "C:/Users/ykla/Documents/SEP-CN",
+  "schema": "sep-cn-duckdb-inventory/1",
+  "total_bytes": 21144479349,
+  "total_files": 1040929,
+  "total_human": "19.7 GB",
+  "tracked": {
+    "bytes": 2735598214,
+    "files": 48039,
+    "human": "2.5 GB"
+  }
+}

@@ -1,0 +1,26 @@
+[package]
+name = "sep-db-eval"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+description = "SEP-CN DuckDB 2.0.1 存储评估试点（Rust，零 unsafe）"
+license = "BSD-2-Clause"
+
+[[bin]]
+name = "sep-db-eval"
+path = "src/main.rs"
+
+[[bin]]
+name = "sep-db-analytics"
+path = "src/bin/analytics.rs"
+
+[[bin]]
+name = "sep-db-inventory"
+path = "src/bin/inventory.rs"
+
+[dependencies]
+duckdb = { version = "=1.20001.0", default-features = false }
+serde_json = "1.0"
+
+[lints.rust]
+unsafe_code = "forbid"

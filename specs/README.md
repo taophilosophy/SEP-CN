@@ -72,5 +72,6 @@
 | [065-lean-formalization](065-lean-formalization/spec.md) | 065 — Lean 引入处置与机械化编目任务书 | rev 4 归档（2026-11-28 用户裁定：不做 SEP 条目论文正确性；W1–W3 全部停止，证据留档） | — | ✓ | — |
 | [066-mimosa-security-audit](066-mimosa-security-audit/spec.md) | 066 — Mimosa 全库深度安全审计（2026-11-28） | 执行完成（分析 PR 待评审，不自动合并） | — | ✓ | — |
 | [067-logic-scope-audit](067-logic-scope-audit/spec.md) | 067 — q2 辖域初筛与 Lean 离线仲裁 | 执行中 | — | ✓ | — |
+| [068-duckdb-storage-eval](068-duckdb-storage-eval/spec.md) | 068 — 全项目 DuckDB 2.0.1 存储适用性评估 | 评估完成（结论＋证据＋建议＋改判表；不含生产迁移） | ✓ | ✓ | 单文件 |
 
-共 66 个规格目录。
+共 67 个规格目录。
