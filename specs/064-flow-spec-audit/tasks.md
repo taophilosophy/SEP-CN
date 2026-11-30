@@ -198,7 +198,7 @@
 
 - [x] T060 [S6] 迁移 `check_stages` → `sep check stages`（保留 S1–S7；063 新增谓词以 `ST1–ST9` 命名，064 承载谓词以 `ST10–ST14` 命名）——**已完成**（2026-11-30：`stages.rs`；48 项 `code/name/ok` 与 Python 全等；黄金案例 `check_stages`；parity 7 tests；反例见 `s7-probe.json`）——验收：黄金测试＋反例试金石；不得把 `S1–S7` 与阶段号混写。
 - [x] T061 [S6] 迁移 `check_catalog_network`（G1–G5）——**已完成**（2026-11-30：`catalog.rs`；G1 装配哈希／G2 en-SUMMARY／G3 mulu 重放／G4 对账／G5 官方快照全等；黄金案例 `check_catalog`；parity 8 tests）——验收：黄金测试（用最新快照）。
-- [ ] T062 [S6] 迁移 `check_pairs`——验收：黄金测试。
+- [x] T062 [S6] 迁移 `check_pairs`——**已完成**（2026-11-30：`pairs.rs`；`--gate --all` 3526 条 issues 与 Python 逐条相等（12 规则）；黄金案例 `check_pairs`；parity 9 tests；路径统一 POSIX 形态）——验收：黄金测试。
 - [x] T063 [S6] 迁移 `check_summary`——**已完成**（2026-11-30：`summary.rs`；结构／H1／别名／空分组／孤儿全等；黄金案例 `check_summary`；parity 6 tests）——验收：黄金测试。
 - [x] T064 [S6] 迁移 `check_taskfile_invariant`——**已完成**（2026-11-30：`taskfile.rs`；I1／I2 与 Python `data` 逐项相等；黄金案例 `check_taskfile`；parity 测试；Rust 13 tests）——验收：黄金测试。
 - [ ] T065 [S6] `sep check --all` 并行编排（I/O 型用 tokio，CPU 型再评 rayon）——验收：固定平台与输入，报告 P50／P95／峰值内存及与 Python 基线的比值；**不预设 30 s**。

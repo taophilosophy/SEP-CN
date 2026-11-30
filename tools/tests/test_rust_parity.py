@@ -85,6 +85,11 @@ class RustParityTest(unittest.TestCase):
             return {g["gate"]: {k: v for k, v in g.items() if k != "detail"} for g in d["gates"]}
         self.assertEqual(shape(out["data"]), shape(expected))
 
+    def test_pairs_parity(self):
+        rc, out = _rust(["check", "pairs", "--all", "--gate"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("check_pairs"))
+
 
 if __name__ == "__main__":
     unittest.main()

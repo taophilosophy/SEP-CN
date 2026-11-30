@@ -721,6 +721,9 @@ def main(argv):
     issues = []
     for p in args:
         issues.extend(check_file(p))
+    # 路径统一 POSIX 形态（跨平台黄金测试／CI 一致；Windows glob 原生为反斜杠）
+    for i in issues:
+        i["path"] = i["path"].replace(os.sep, "/")
     out = {"files": len(args), "issues": issues}
     if gate:
         hard = [i for i in issues if i["rule"] in HARD_RULES]

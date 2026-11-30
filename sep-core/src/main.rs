@@ -144,7 +144,13 @@ pub enum CheckCommand {
     Quotes,
     Stages,
     Catalog,
-    Pairs,
+    Pairs {
+        #[arg(long)]
+        all: bool,
+        #[arg(long)]
+        gate: bool,
+        paths: Vec<String>,
+    },
     Summary,
     Taskfile {
         #[arg(long)]
@@ -168,7 +174,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             CheckCommand::Quotes => checks::quotes::run(root),
             CheckCommand::Stages => checks::stages::run(root),
             CheckCommand::Catalog => checks::catalog::run(root),
-            CheckCommand::Pairs => unimplemented("check.pairs"),
+            CheckCommand::Pairs { all, gate, paths } => checks::pairs::run(root, all, gate, &paths),
             CheckCommand::Summary => checks::summary::run(root),
             CheckCommand::Taskfile { strict } => checks::taskfile::run(root, strict),
         },
