@@ -1,11 +1,16 @@
 pub mod academic;
 pub mod all;
 pub mod catalog;
+pub mod cite;
 pub mod clean;
 pub mod doc_size;
 pub mod fidelity;
+pub mod grammar;
 pub mod junk;
+pub mod measure;
 pub mod pairs;
+pub mod prose;
+pub mod punct;
 pub mod quotes;
 pub mod stages;
 pub mod style;

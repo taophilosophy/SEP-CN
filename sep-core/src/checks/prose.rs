@@ -1,0 +1,209 @@
+#![allow(clippy::collapsible_if)]
+//! 反欧化语言质量预检（064 T090 依赖；`tools/check_prose.py` 移植）。
+//! 供 q3 语法审计复用；规则与阈值逐条照搬，只读。
+
+use regex::Regex;
+use std::path::Path;
+use std::sync::LazyLock;
+
+const HAN: &str = r"\u4e00-\u9fff\u3400-\u4dbf";
+
+static BIB_HEADING_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?i)^#{1,6}\s*(?:参考文献|Bibliography|References（引用注释）)\s*$").unwrap()
+});
+static MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$\$.+?\$\$|\$[^$]+\$").unwrap());
+static CODE_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`[^`]*`").unwrap());
+static WEAK_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(&format!(
+        r"(?:进行|作出|加以|予以)了?(?:进一步|初步)?[{HAN}]{{2}}"
+    ))
+    .unwrap()
+});
+static MEN_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(
+        r"(?:作者|科学家|哲学家|读者|批评者|辩护者|支持者|反对者|回应者|论者|逻辑学家|认识论者|参与者|使用者|观察者|行动者)们",
+    )
+    .unwrap()
+});
+static AS_ONE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"作为一个").unwrap());
+static EXISTS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"存在着").unwrap());
+static DANG_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"当[^。；！？\n]{1,20}的时候").unwrap());
+static DE_CHAIN_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(&format!(
+        r"[{HAN}]的[^。；！？\n]{{0,12}}的[^。；！？\n]{{0,12}}的"
+    ))
+    .unwrap()
+});
+static HAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(&format!("[{HAN}]")).unwrap());
+static TENSE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"曾于|已于").unwrap());
+static CONJ_HE_VERB_RE: LazyLock<Regex> = LazyLock::new(|| {
+    let verbs = "帮助|支持|讨论|研究|分析|处理|审查|评估|评价|比较|考察|制定|制订|建立|发展|维护|保护|改进|改善|提高|加强|推广|应用|实施|执行|使用|利用|探索|检验|验证|构造|证明|论证|反驳|批判|批评|阐述|描述|刻画|界定|区分|辨析|推翻|放弃|接受|采纳|拒绝|促成|阻止|避免|消除|解决|通过|批准";
+    Regex::new(&format!(r"(?:{verbs})的?(?:和|与|及)(?:{verbs})")).unwrap()
+});
+static CONJ_HE_CLAUSE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"，和").unwrap());
+static CHENGGONG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"成功地").unwrap());
+static SENT_SPLIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[。；！？]").unwrap());
+
+#[derive(Debug, Clone, serde::Serialize)]
+pub struct Issue {
+    pub path: String,
+    pub line: usize,
+    pub rule: &'static str,
+    pub detail: String,
+}
+
+fn splitlines(text: &str) -> Vec<&str> {
+    text.lines().collect()
+}
+
+fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
+    let text = MATH_RE.replace_all(line, "\x00").to_string();
+    let text = CODE_SPAN_RE.replace_all(&text, "\x00").to_string();
+    if text.trim_start().starts_with("[^") {
+        return;
+    }
+    if text.matches('|').count() >= 2 {
+        return;
+    }
+    let han = HAN_RE.find_iter(&text).count();
+    let body: String = text.chars().filter(|c| !c.is_whitespace()).collect();
+    if han < 8 || han * 2 < body.chars().count() {
+        return;
+    }
+    for sent in SENT_SPLIT_RE.split(&text) {
+        let s_han = HAN_RE.find_iter(sent).count();
+        if s_han < 8 {
+            continue;
+        }
+        let excerpt: String = sent.trim().replace('\x00', "").chars().take(40).collect();
+        if s_han >= 70 {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "long-sentence",
+                detail: format!("单句 {s_han} 汉字（阈值 70）：{excerpt}"),
+            });
+        }
+        if sent.matches('被').count() >= 2 {
+            let masked = sent.replace("被动", "\x00\x00").replace("被试", "\x00\x00");
+            if masked.matches('被').count() >= 2 {
+                issues.push(Issue {
+                    path: path.to_string(),
+                    line: lineno,
+                    rule: "passive-bei",
+                    detail: format!("单句 {} 个“被”：{excerpt}", sent.matches('被').count()),
+                });
+            }
+        }
+        let de_text = sent
+            .replace("目的论", "\x00\x00\x00")
+            .replace("目的", "\x00\x00");
+        if DE_CHAIN_RE.is_match(&de_text) || de_text.matches('的').count() >= 6 {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "de-chain",
+                detail: format!("“的”连用或密度过高：{excerpt}"),
+            });
+        }
+        let weak_text = sent
+            .replace("进行中", "\x00\x00\x00")
+            .replace("进行得", "\x00\x00\x00")
+            .replace("创作出", "\x00\x00\x00");
+        if WEAK_RE.is_match(&weak_text) {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "weak-verb",
+                detail: format!("弱动词（进行/作出/加以/予以+名词）：{excerpt}"),
+            });
+        }
+        if MEN_RE.is_match(sent) {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "plural-men",
+                detail: format!("类名词+“们”：{excerpt}"),
+            });
+        }
+        if AS_ONE_RE.is_match(sent) {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "as-one",
+                detail: format!("“作为一个”冠词直译：{excerpt}"),
+            });
+        }
+        if EXISTS_RE.is_match(sent) {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "exists-there",
+                detail: format!("“存在着”存在句直译：{excerpt}"),
+            });
+        }
+        if DANG_RE.is_match(sent) {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "dang-shihou",
+                detail: format!("“当……的时候”直译框架：{excerpt}"),
+            });
+        }
+        if TENSE_RE.is_match(sent) {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "tense-adverb",
+                detail: format!("时态词冗余（曾于/已于，时间靠语境）：{excerpt}"),
+            });
+        }
+        if CONJ_HE_VERB_RE.is_match(sent) || CONJ_HE_CLAUSE_RE.is_match(sent) {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "conj-he-verb",
+                detail: format!("“和/与”连接动词或分句（改并/且或顿号）：{excerpt}"),
+            });
+        }
+        if CHENGGONG_RE.is_match(sent) {
+            issues.push(Issue {
+                path: path.to_string(),
+                line: lineno,
+                rule: "chenggong-de",
+                detail: format!("“成功地”既成即冗余：{excerpt}"),
+            });
+        }
+    }
+}
+
+pub fn check_file(path: &Path, rel: &str) -> Vec<Issue> {
+    let Some(text) = crate::axis::read_doc(path) else {
+        return Vec::new();
+    };
+    let mut issues = Vec::new();
+    let mut in_biblio = false;
+    let mut in_fence = false;
+    for (lineno, line) in splitlines(&text).into_iter().enumerate() {
+        if line.trim_start().starts_with("```") {
+            in_fence = !in_fence;
+            continue;
+        }
+        if in_fence {
+            continue;
+        }
+        if line.starts_with('#') {
+            in_biblio = BIB_HEADING_RE.is_match(line);
+            continue;
+        }
+        if in_biblio {
+            continue;
+        }
+        if line.starts_with('|') {
+            continue;
+        }
+        check_line(rel, lineno + 1, line, &mut issues);
+    }
+    issues
+}

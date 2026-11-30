@@ -1,0 +1,290 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "files": [
+   {
+    "issues": 1,
+    "measures": 1,
+    "path": "zh/a/action.md",
+    "samples": [
+     {
+      "detail": "8d 数值与单位间应恰一个空格",
+      "line": 369,
+      "rule": "M-2",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "action"
+   },
+   {
+    "issues": 8,
+    "measures": 0,
+    "path": "zh/a/axiom-choice.md",
+    "samples": [
+     {
+      "detail": "AC2（应上标）",
+      "line": 27,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "AC2（应上标）",
+      "line": 29,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "AC3（应上标）",
+      "line": 33,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "AC3（应上标）",
+      "line": 39,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "AC2（应上标）",
+      "line": 109,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "AC2（应上标）",
+      "line": 121,
+      "rule": "M-4",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "axiom-choice"
+   },
+   {
+    "issues": 1,
+    "measures": 0,
+    "path": "zh/d/digital-art.md",
+    "samples": [
+     {
+      "detail": "数值范围连接号混用：–／—",
+      "line": 33,
+      "rule": "M-6",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "digital-art"
+   },
+   {
+    "issues": 1,
+    "measures": 0,
+    "path": "zh/e/environmental-aesthetics.md",
+    "samples": [
+     {
+      "detail": "数值范围连接号混用：-／–",
+      "line": 35,
+      "rule": "M-6",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "environmental-aesthetics"
+   },
+   {
+    "issues": 1,
+    "measures": 0,
+    "path": "zh/h/habermas.md",
+    "samples": [
+     {
+      "detail": "数值范围连接号混用：–／—",
+      "line": 5,
+      "rule": "M-6",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "habermas"
+   },
+   {
+    "issues": 1,
+    "measures": 0,
+    "path": "zh/i/imprecise-probabilities.md",
+    "samples": [
+     {
+      "detail": "数值范围连接号混用：-／–",
+      "line": 68,
+      "rule": "M-6",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "imprecise-probabilities"
+   },
+   {
+    "issues": 11,
+    "measures": 0,
+    "path": "zh/j/japanese-aesthetics.md",
+    "samples": [
+     {
+      "detail": "ginkakuji2（应上标）",
+      "line": 61,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "ginkakuji3（应上标）",
+      "line": 61,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "kinkakuji2（应上标）",
+      "line": 123,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "ryoanji2（应上标）",
+      "line": 198,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "ryoanji3（应上标）",
+      "line": 198,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "LSfathers2（应上标）",
+      "line": 212,
+      "rule": "M-4",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "japanese-aesthetics"
+   },
+   {
+    "issues": 1,
+    "measures": 2,
+    "path": "zh/k/kokugaku-school.md",
+    "samples": [
+     {
+      "detail": "数值范围连接号混用：–／—",
+      "line": 5,
+      "rule": "M-6",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "kokugaku-school"
+   },
+   {
+    "issues": 18,
+    "measures": 0,
+    "path": "zh/l/logic-dynamic.md",
+    "samples": [
+     {
+      "detail": "model2（应上标）",
+      "line": 74,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "A2（应上标）",
+      "line": 146,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "A3（应上标）",
+      "line": 150,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "A2（应上标）",
+      "line": 170,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "A3（应上标）",
+      "line": 170,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "A3（应上标）",
+      "line": 181,
+      "rule": "M-4",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "logic-dynamic"
+   },
+   {
+    "issues": 7,
+    "measures": 0,
+    "path": "zh/l/logic-preference.md",
+    "samples": [
+     {
+      "detail": "P2（应上标）",
+      "line": 190,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "P2（应上标）",
+      "line": 194,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "P2（应上标）",
+      "line": 198,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "P3（应上标）",
+      "line": 198,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "P2（应上标）",
+      "line": 202,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "P3（应上标）",
+      "line": 202,
+      "rule": "M-4",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "logic-preference"
+   },
+   {
+    "issues": 2,
+    "measures": 5,
+    "path": "zh/n/newton-principia.md",
+    "samples": [
+     {
+      "detail": "fig2（应上标）",
+      "line": 173,
+      "rule": "M-4",
+      "verdict": "pending"
+     },
+     {
+      "detail": "fig3（应上标）",
+      "line": 253,
+      "rule": "M-4",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "newton-principia"
+   }
+  ],
+  "problems": [],
+  "schema": "measure-audit/v1"
+ }
+}

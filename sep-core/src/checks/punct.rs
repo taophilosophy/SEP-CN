@@ -1,0 +1,546 @@
+#![allow(clippy::collapsible_if)]
+//! q6 标点扫描器（064 T090；`tools/punct_audit.py` 移植）。
+//! 形态可机判，语义类只出告警；`--init` 写 state/axis/<slug>.punct.json。
+
+use crate::axis;
+use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use regex::Regex;
+use serde::Serialize;
+use serde_json::{Value, json};
+use std::collections::{BTreeMap, HashMap, HashSet};
+use std::fs;
+use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
+
+static DATE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b\d{4}-\d{2}-\d{2}\b").unwrap());
+static RANGE_ASCII: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(\d+(?:[.,]\d+)?)-(\d+(?:[.,]\d+)?)").unwrap());
+static RANGE_ENDASH: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(\d+(?:[.,]\d+)?)–(\d+(?:[.,]\d+)?)").unwrap());
+static RANGE_TILDE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(\d+(?:[.,]\d+)?)~(\d+(?:[.,]\d+)?)").unwrap());
+static HALF: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\u4e00-\u9fff][,;:?!]").unwrap());
+static QUOTE_GAP: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"[“”][ \t]+[\u4e00-\u9fff]|[\u4e00-\u9fff][ \t]+[“”]").unwrap());
+static KANJI_GAI: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"[一二三四五六七八九十]\s*、\s*[一二三四五六七八九十]").unwrap());
+static BOOK_NEST: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"《[^》]{0,80}《").unwrap());
+
+const PAIRS: [(&str, &str, &str); 7] = [
+    ("（", "）", "P-9"),
+    ("【", "】", "P-9"),
+    ("《", "》", "P-15"),
+    ("〈", "〉", "P-15"),
+    ("〔", "〕", "P-9"),
+    ("“", "”", "P-8"),
+    ("‘", "’", "P-8"),
+];
+
+#[derive(Debug, Clone, Serialize)]
+struct Issue {
+    rule: &'static str,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    clause: Option<String>,
+    line: usize,
+    detail: String,
+    verdict: String,
+}
+
+#[derive(Debug, Clone, Serialize)]
+struct Manifest {
+    schema: &'static str,
+    slug: String,
+    issues: Vec<Issue>,
+}
+
+#[derive(Debug, Serialize)]
+struct FileReport {
+    path: String,
+    slug: String,
+    issues: usize,
+    by_rule: BTreeMap<String, usize>,
+    samples: Vec<Issue>,
+}
+
+#[derive(Debug, Serialize)]
+struct Report {
+    schema: &'static str,
+    files: Vec<FileReport>,
+    problems: Vec<String>,
+}
+
+struct Rules {
+    clauses: HashMap<String, String>,
+    hard: HashSet<String>,
+}
+
+fn default_hard() -> HashSet<String> {
+    ["P-8", "P-9", "P-11", "P-13", "P-15", "P-18", "P-20"]
+        .iter()
+        .map(|x| x.to_string())
+        .collect()
+}
+
+fn load_rules(root: &Path) -> Rules {
+    let mut clauses = HashMap::new();
+    let mut hard = default_hard();
+    let path = root.join("tools").join("data").join("punct-rules.json");
+    if let Some(text) = axis::read_doc(&path) {
+        if let Ok(v) = serde_json::from_str::<Value>(&text) {
+            if let Some(m) = v.get("clauses").and_then(|x| x.as_object()) {
+                for (k, val) in m {
+                    if let Some(s) = val.as_str() {
+                        clauses.insert(k.clone(), s.to_string());
+                    }
+                }
+            }
+            if let Some(a) = v.get("hard").and_then(|x| x.as_array()) {
+                for x in a {
+                    if let Some(s) = x.as_str() {
+                        hard.insert(s.to_string());
+                    }
+                }
+            }
+        }
+    }
+    Rules { clauses, hard }
+}
+
+fn line_of_chars(masked: &[char], pos: usize) -> usize {
+    masked[..pos].iter().filter(|c| **c == '\n').count() + 1
+}
+
+fn add(
+    rules: &Rules,
+    masked: &[char],
+    issues: &mut Vec<Issue>,
+    rule: &'static str,
+    pos: usize,
+    detail: String,
+) {
+    issues.push(Issue {
+        rule,
+        clause: Some(rules.clauses.get(rule).cloned().unwrap_or_default()),
+        line: line_of_chars(masked, pos),
+        detail,
+        verdict: "pending".to_string(),
+    });
+}
+
+fn is_latin(c: char) -> bool {
+    c.is_ascii_alphabetic()
+}
+
+fn is_word_or_dash(c: char) -> bool {
+    c.is_alphanumeric() || c == '_' || c == '-'
+}
+
+fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
+    let masked = axis::protect(text);
+    let chars: Vec<char> = masked.chars().collect();
+    let mut issues = Vec::new();
+    for (i, ch) in chars.iter().enumerate() {
+        if matches!(ch, '「' | '」' | '『' | '』') {
+            add(
+                rules,
+                &chars,
+                &mut issues,
+                "P-8",
+                i,
+                format!("直角引号 U+{:04X}", *ch as u32),
+            );
+        }
+    }
+    for (i, ch) in chars.iter().enumerate() {
+        if *ch == '"' {
+            add(
+                rules,
+                &chars,
+                &mut issues,
+                "P-8",
+                i,
+                "英文直双引号（应弯引号）".to_string(),
+            );
+        }
+    }
+    for (i, ch) in chars.iter().enumerate() {
+        if *ch == '\''
+            && !(i > 0 && is_latin(chars[i - 1]))
+            && !(i + 1 < chars.len() && is_latin(chars[i + 1]))
+        {
+            add(
+                rules,
+                &chars,
+                &mut issues,
+                "P-8",
+                i,
+                "孤立的英文直单引号（应弯引号）".to_string(),
+            );
+        }
+    }
+    for (i, ch) in chars.iter().enumerate() {
+        if *ch == '\u{2027}' {
+            add(
+                rules,
+                &chars,
+                &mut issues,
+                "P-14",
+                i,
+                "间隔号误用 U+2027（应 U+00B7）".to_string(),
+            );
+        }
+    }
+    for (left, right, rule) in PAIRS {
+        let mut idx = Vec::new();
+        let mut stack = Vec::new();
+        for (i, ch) in chars.iter().enumerate() {
+            if *ch == left.chars().next().unwrap() {
+                stack.push(i);
+            } else if *ch == right.chars().next().unwrap() {
+                if right == "’"
+                    && i > 0
+                    && i + 1 < chars.len()
+                    && is_latin(chars[i - 1])
+                    && is_latin(chars[i + 1])
+                {
+                    continue;
+                }
+                if stack.pop().is_none() {
+                    idx.push(i);
+                }
+            }
+        }
+        for i in idx {
+            add(
+                rules,
+                &chars,
+                &mut issues,
+                rule,
+                i,
+                format!("{left}{right} 右先于左"),
+            );
+        }
+        if let Some(first) = stack.first() {
+            add(
+                rules,
+                &chars,
+                &mut issues,
+                rule,
+                *first,
+                format!("{left}{right} 未闭合 {} 处", stack.len()),
+            );
+        }
+    }
+    // 省略号：`.` 连续 >=3 且两侧非 `.`，或 `。` 连续 >=3
+    let mut i = 0usize;
+    while i < chars.len() {
+        if chars[i] == '.' && (i == 0 || chars[i - 1] != '.') {
+            let mut j = i;
+            while j < chars.len() && chars[j] == '.' {
+                j += 1;
+            }
+            let run = j - i;
+            if run >= 3 && !(j < chars.len() && chars[j] == '.') {
+                let s: String = chars[i..j].iter().collect();
+                add(
+                    rules,
+                    &chars,
+                    &mut issues,
+                    "P-11",
+                    i,
+                    format!("省略号应为六连点“……”：{s}"),
+                );
+            }
+            i = j;
+            continue;
+        }
+        if chars[i] == '。' {
+            let mut j = i;
+            while j < chars.len() && chars[j] == '。' {
+                j += 1;
+            }
+            if j - i >= 3 {
+                let s: String = chars[i..j].iter().collect();
+                add(
+                    rules,
+                    &chars,
+                    &mut issues,
+                    "P-11",
+                    i,
+                    format!("省略号应为六连点“……”：{s}"),
+                );
+            }
+            i = j;
+            continue;
+        }
+        i += 1;
+    }
+    for c in RANGE_ASCII.captures_iter(&masked) {
+        let Some(m) = c.get(0) else { continue };
+        let start = masked[..m.start()].chars().count();
+        let prev = masked[..m.start()].chars().next_back();
+        let next = masked[m.end()..].chars().next();
+        if prev.is_some_and(is_word_or_dash) || next.is_some_and(is_word_or_dash) {
+            continue;
+        }
+        if DATE.is_match(m.as_str()) {
+            continue;
+        }
+        add(
+            rules,
+            &chars,
+            &mut issues,
+            "P-13",
+            start,
+            format!("数值范围用一字线“—”或浪纹线“～”：{}", m.as_str()),
+        );
+    }
+    for c in RANGE_ENDASH.captures_iter(&masked) {
+        let Some(m) = c.get(0) else { continue };
+        let prev = masked[..m.start()].chars().next_back();
+        if prev.is_some_and(|x| x.is_alphanumeric() || x == '_' || x == '–') {
+            continue;
+        }
+        let start = masked[..m.start()].chars().count();
+        add(
+            rules,
+            &chars,
+            &mut issues,
+            "P-13",
+            start,
+            format!("数值范围（en dash）应改一字线或浪纹线：{}", m.as_str()),
+        );
+    }
+    for c in RANGE_TILDE.captures_iter(&masked) {
+        let Some(m) = c.get(0) else { continue };
+        let prev = masked[..m.start()].chars().next_back();
+        if prev.is_some_and(|x| x.is_alphanumeric() || x == '_' || x == '~') {
+            continue;
+        }
+        let start = masked[..m.start()].chars().count();
+        add(
+            rules,
+            &chars,
+            &mut issues,
+            "P-13",
+            start,
+            format!("数值范围“~”应改浪纹线“～”：{}", m.as_str()),
+        );
+    }
+    for m in QUOTE_GAP.find_iter(&masked) {
+        let start = masked[..m.start()].chars().count();
+        add(
+            rules,
+            &chars,
+            &mut issues,
+            "P-18",
+            start,
+            format!("引号与汉字之间不应有空格：'{}'", m.as_str()),
+        );
+    }
+    for m in HALF.find_iter(&masked) {
+        let start = masked[..m.start()].chars().count();
+        add(
+            rules,
+            &chars,
+            &mut issues,
+            "P-20",
+            start,
+            format!("正文中文旁半角标点：{}", m.as_str()),
+        );
+    }
+    for m in KANJI_GAI.find_iter(&masked) {
+        let start = masked[..m.start()].chars().count();
+        add(
+            rules,
+            &chars,
+            &mut issues,
+            "P-5",
+            start,
+            format!("概数不用顿号：{}", m.as_str()),
+        );
+    }
+    for (line_no, _base, sent) in axis::sentences(text) {
+        if sent.matches('：').count() >= 2 {
+            issues.push(Issue {
+                rule: "P-7",
+                clause: None,
+                line: line_no,
+                detail: format!(
+                    "单句冒号套用 {} 处：{}",
+                    sent.matches('：').count(),
+                    axis::snippet(&sent, 60)
+                ),
+                verdict: "pending".to_string(),
+            });
+        }
+    }
+    for m in BOOK_NEST.find_iter(&masked) {
+        let start = masked[..m.start()].chars().count();
+        add(
+            rules,
+            &chars,
+            &mut issues,
+            "P-15",
+            start,
+            "书名号套用内层应改用单书名号〈〉".to_string(),
+        );
+    }
+    Manifest {
+        schema: "punct-report/v1",
+        slug: slug.to_string(),
+        issues,
+    }
+}
+
+fn report_path(root: &Path, slug: &str) -> PathBuf {
+    root.join("state")
+        .join("axis")
+        .join(format!("{slug}.punct.json"))
+}
+
+fn merge(root: &Path, fresh: &mut Manifest) {
+    let Some(text) = axis::read_doc(&report_path(root, &fresh.slug)) else {
+        return;
+    };
+    let Ok(data) = serde_json::from_str::<Value>(&text) else {
+        return;
+    };
+    let mut old: HashMap<(String, u64, String), String> = HashMap::new();
+    for it in data
+        .get("issues")
+        .and_then(|x| x.as_array())
+        .into_iter()
+        .flatten()
+    {
+        let k = (
+            it.get("rule")
+                .and_then(|x| x.as_str())
+                .unwrap_or("")
+                .to_string(),
+            it.get("line").and_then(|x| x.as_u64()).unwrap_or(0),
+            it.get("detail")
+                .and_then(|x| x.as_str())
+                .unwrap_or("")
+                .to_string(),
+        );
+        old.insert(
+            k,
+            it.get("verdict")
+                .and_then(|x| x.as_str())
+                .unwrap_or("")
+                .to_string(),
+        );
+    }
+    for it in &mut fresh.issues {
+        let k = (it.rule.to_string(), it.line as u64, it.detail.clone());
+        if let Some(v) = old.get(&k) {
+            if !v.is_empty() && v != "pending" {
+                it.verdict = v.clone();
+            }
+        }
+    }
+}
+
+fn gate(root: &Path, slug: &str, rules: &Rules) -> Vec<String> {
+    let Some(text) = axis::read_doc(&report_path(root, slug)) else {
+        return vec!["报告缺失：先跑 --init".to_string()];
+    };
+    let Ok(data) = serde_json::from_str::<Value>(&text) else {
+        return vec!["报告缺失：先跑 --init".to_string()];
+    };
+    let mut probs = Vec::new();
+    for it in data
+        .get("issues")
+        .and_then(|x| x.as_array())
+        .into_iter()
+        .flatten()
+    {
+        let rule = it.get("rule").and_then(|x| x.as_str()).unwrap_or("");
+        let verdict = it.get("verdict").and_then(|x| x.as_str()).unwrap_or("");
+        if rules.hard.contains(rule) && (verdict.is_empty() || verdict == "pending") {
+            let detail = it.get("detail").and_then(|x| x.as_str()).unwrap_or("");
+            probs.push(format!(
+                "{rule}@{} 未处置：{}",
+                it.get("line").map(|x| x.to_string()).unwrap_or_default(),
+                detail.chars().take(60).collect::<String>()
+            ));
+        }
+    }
+    probs.truncate(80);
+    probs
+}
+
+pub fn run(
+    root: &Path,
+    paths: Option<&[String]>,
+    init: bool,
+    gate_flag: bool,
+    out: Option<&str>,
+) -> Envelope {
+    let targets = axis::target_paths(root, paths);
+    if targets.is_empty() && paths.is_some() {
+        return Envelope::new("audit.punct", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+    }
+    let rules = load_rules(root);
+    let mut files = Vec::new();
+    let mut problems = Vec::new();
+    for p in targets {
+        let rel = p
+            .strip_prefix(root)
+            .map(|x| x.to_string_lossy().replace('\\', "/"))
+            .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
+        let text = axis::read_doc(&p).unwrap_or_default();
+        let slug = axis::slug_of(&p);
+        let mut data = scan_text(&text, &slug, &rules);
+        if init {
+            merge(root, &mut data);
+            let dir = root.join("state").join("axis");
+            let _ = fs::create_dir_all(&dir);
+            if let Ok(text) = serde_json::to_string_pretty(&data) {
+                let _ = fs::write(report_path(root, &slug), text + "\n");
+            }
+        }
+        if gate_flag {
+            for x in gate(root, &slug, &rules) {
+                problems.push(format!("{slug}: {x}"));
+            }
+        }
+        let mut by_rule = BTreeMap::new();
+        for it in &data.issues {
+            *by_rule.entry(it.rule.to_string()).or_insert(0) += 1;
+        }
+        files.push(FileReport {
+            path: rel,
+            slug,
+            issues: data.issues.len(),
+            by_rule,
+            samples: data.issues.iter().take(6).cloned().collect(),
+        });
+    }
+    let report = Report {
+        schema: "punct-audit/v1",
+        files,
+        problems: problems.clone(),
+    };
+    let exit = if gate_flag && !problems.is_empty() {
+        EXIT_VIOLATION
+    } else {
+        EXIT_OK
+    };
+    if let Some(out) = out {
+        if let Ok(text) = serde_json::to_string_pretty(&report) {
+            let _ = fs::write(root.join(out), text + "\n");
+        }
+    }
+    let mut envelope = Envelope::new("audit.punct", exit)
+        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    if exit != EXIT_OK {
+        envelope = envelope.with_errors(vec![Diagnostic::error(
+            "E_PUNCT",
+            format!("{} 项未处置", problems.len()),
+        )]);
+    }
+    envelope
+}

@@ -1,0 +1,475 @@
+#![allow(clippy::collapsible_if)]
+//! q1 引文锁定扫描器（064 T090；`tools/cite_audit.py` 移植）。
+//! 机检为筛、人审为判；`--init` 写 state/axis/<slug>.cite.json。
+
+use crate::axis;
+use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use regex::Regex;
+use serde::Serialize;
+use serde_json::{Value, json};
+use sha2::{Digest, Sha256};
+use std::collections::BTreeMap;
+use std::fs;
+use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
+
+static QUOTE_MARK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*>\s?").unwrap());
+static CJK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\u4e00-\u9fff]").unwrap());
+
+const FIELDS: [&str; 14] = [
+    "id",
+    "loc",
+    "form",
+    "quote_lang",
+    "origin_lang",
+    "original",
+    "original_status",
+    "english",
+    "english_source",
+    "register_system",
+    "anchor",
+    "hash",
+    "verdict",
+    "reviewer",
+];
+
+#[derive(Debug, Clone, Serialize)]
+struct Item {
+    id: String,
+    loc: String,
+    form: &'static str,
+    quote_lang: String,
+    origin_lang: String,
+    original: String,
+    original_status: String,
+    english: String,
+    english_source: String,
+    register_system: String,
+    anchor: String,
+    hash: String,
+    verdict: String,
+    reviewer: String,
+}
+
+#[derive(Debug, Serialize)]
+struct FileReport {
+    path: String,
+    slug: String,
+    quote_level: usize,
+    by_lang: BTreeMap<String, usize>,
+    added: usize,
+}
+
+#[derive(Debug, Serialize)]
+struct Report {
+    schema: &'static str,
+    files: Vec<FileReport>,
+    problems: Vec<String>,
+}
+
+fn sha16(s: &str) -> String {
+    let mut hasher = Sha256::new();
+    hasher.update(s.as_bytes());
+    let hex = format!("{:x}", hasher.finalize());
+    hex[..16].to_string()
+}
+
+fn is_quote_level(inner: &str) -> bool {
+    if CJK_RE.find_iter(inner).count() >= 6 {
+        return true;
+    }
+    inner.chars().count() >= 12 && inner.split_whitespace().count() >= 3
+}
+
+fn blockquote_spans(text: &str) -> Vec<(usize, usize, String)> {
+    let lines: Vec<&str> = text.lines().collect();
+    let mut spans = Vec::new();
+    let mut cur: Vec<&str> = Vec::new();
+    let mut start: Option<usize> = None;
+    for (i, line) in lines.iter().enumerate() {
+        if line.trim_start().starts_with('>') {
+            if start.is_none() {
+                start = Some(i + 1);
+            }
+            cur.push(line);
+        } else if !cur.is_empty() {
+            spans.push((start.unwrap_or(1), i, cur.join("\n")));
+            cur.clear();
+            start = None;
+        }
+    }
+    if !cur.is_empty() {
+        spans.push((start.unwrap_or(1), lines.len(), cur.join("\n")));
+    }
+    let mut out = Vec::new();
+    for (s, e, raw) in spans {
+        let inner = raw
+            .lines()
+            .map(|x| QUOTE_MARK_RE.replace(x, "").to_string())
+            .collect::<Vec<_>>()
+            .join("\n");
+        let inner = inner.trim().to_string();
+        if inner.is_empty() {
+            continue;
+        }
+        if inner.contains("首次发表于") || inner.contains("First published") {
+            continue;
+        }
+        if inner.starts_with('|') || inner.contains("How to cite this entry") {
+            continue;
+        }
+        if inner.contains("原文参考文献已转为脚注引用") {
+            continue;
+        }
+        out.push((s, e, inner));
+    }
+    out
+}
+
+fn item(_slug: &str, line_no: usize, form: &'static str, inner: &str) -> Item {
+    let qlang = axis::lang_of(inner);
+    let plain = matches!(qlang, "none" | "unclassified-latin");
+    Item {
+        id: String::new(),
+        loc: format!("L{line_no}"),
+        form,
+        quote_lang: axis::bcp47(qlang).to_string(),
+        origin_lang: "unknown".to_string(),
+        original: "—".to_string(),
+        original_status: "unavailable".to_string(),
+        english: if plain {
+            inner.to_string()
+        } else {
+            "—".to_string()
+        },
+        english_source: if plain {
+            "self".to_string()
+        } else {
+            "—".to_string()
+        },
+        register_system: "—".to_string(),
+        anchor: String::new(),
+        hash: sha16(inner),
+        verdict: "pending".to_string(),
+        reviewer: String::new(),
+    }
+}
+
+fn build_items(text: &str, slug: &str) -> Vec<Item> {
+    let mut items: Vec<(usize, Item)> = Vec::new();
+    let mut covered = std::collections::HashSet::new();
+    for (s, e, inner) in blockquote_spans(text) {
+        for ln in s..=e {
+            covered.insert(ln);
+        }
+        if is_quote_level(&inner) {
+            items.push((s, item(slug, s, "block", &inner)));
+        }
+    }
+    for (line_no, _start, inner) in axis::quotes(text) {
+        if covered.contains(&line_no) || !is_quote_level(&inner) {
+            continue;
+        }
+        items.push((line_no, item(slug, line_no, "inline", &inner)));
+    }
+    items.sort_by_key(|x| x.0);
+    items
+        .into_iter()
+        .enumerate()
+        .map(|(i, (_line, mut it))| {
+            it.id = format!("c-{slug}-{:03}", i + 1);
+            it
+        })
+        .collect()
+}
+
+fn manifest_path(root: &Path, slug: &str) -> PathBuf {
+    root.join("state")
+        .join("axis")
+        .join(format!("{slug}.cite.json"))
+}
+
+fn load_manifest(root: &Path, slug: &str) -> Option<Value> {
+    let text = axis::read_doc(&manifest_path(root, slug))?;
+    serde_json::from_str(&text).ok()
+}
+
+fn merge_manifest(root: &Path, slug: &str, fresh: Vec<Item>) -> (Value, usize) {
+    let old = load_manifest(root, slug).unwrap_or_else(|| json!({"slug": slug, "items": []}));
+    let mut by_hash: BTreeMap<String, Value> = BTreeMap::new();
+    for it in old
+        .get("items")
+        .and_then(|v| v.as_array())
+        .into_iter()
+        .flatten()
+    {
+        if let Some(h) = it.get("hash").and_then(|v| v.as_str()) {
+            by_hash.insert(h.to_string(), it.clone());
+        }
+    }
+    let mut merged = Vec::new();
+    let mut added = 0usize;
+    for it in fresh {
+        let mut val = serde_json::to_value(&it).unwrap_or_default();
+        if let Some(prev) = by_hash.get(&it.hash) {
+            if let Some(id) = prev.get("id").and_then(|v| v.as_str()) {
+                val["id"] = json!(id);
+            }
+            for key in [
+                "origin_lang",
+                "original",
+                "original_status",
+                "english",
+                "english_source",
+                "register_system",
+                "anchor",
+                "verdict",
+                "reviewer",
+            ] {
+                if let Some(v) = prev.get(key) {
+                    let keep = match v {
+                        Value::Null => false,
+                        Value::String(s) => !s.is_empty(),
+                        _ => true,
+                    };
+                    if keep {
+                        val[key] = v.clone();
+                    }
+                }
+            }
+        } else {
+            added += 1;
+        }
+        merged.push(val);
+    }
+    (
+        json!({"slug": slug, "schema": "cite-manifest/v1", "items": merged}),
+        added,
+    )
+}
+
+fn py_repr(v: Option<&Value>) -> String {
+    match v {
+        None | Some(Value::Null) => "None".to_string(),
+        Some(Value::String(s)) => format!("'{s}'"),
+        Some(other) => other.to_string(),
+    }
+}
+
+fn gate(root: &Path, slug: &str, items: &[Item]) -> Vec<String> {
+    let Some(m) = load_manifest(root, slug) else {
+        let rel = manifest_path(root, slug)
+            .strip_prefix(root)
+            .map(|x| x.to_string_lossy().to_string())
+            .unwrap_or_else(|_| manifest_path(root, slug).to_string_lossy().to_string());
+        return vec![format!("清单缺失：先跑 --init（{rel}）")];
+    };
+    let mi = m
+        .get("items")
+        .and_then(|v| v.as_array())
+        .cloned()
+        .unwrap_or_default();
+    let mut have: BTreeMap<String, &Value> = BTreeMap::new();
+    for it in &mi {
+        if let Some(h) = it.get("hash").and_then(|v| v.as_str()) {
+            have.insert(h.to_string(), it);
+        }
+    }
+    let mut problems = Vec::new();
+    for it in items {
+        let Some(got) = have.get(&it.hash) else {
+            problems.push(format!("C-1 未登记直引 {}", it.loc));
+            continue;
+        };
+        let missing: Vec<&str> = FIELDS
+            .iter()
+            .copied()
+            .filter(|k| got.get(*k).is_none())
+            .collect();
+        if !missing.is_empty() {
+            problems.push(format!("C-2 {} 缺字段 {}", it.id, missing.join(",")));
+        }
+        let valid = |key: &str, allowed: &[&str]| {
+            got.get(key)
+                .and_then(|v| v.as_str())
+                .is_none_or(|v| !allowed.contains(&v))
+        };
+        if valid("form", &["block", "inline", "note"]) {
+            problems.push(format!(
+                "C-2 {} 字段 form 取值非法：{:?}",
+                it.id,
+                py_repr(got.get("form"))
+            ));
+        }
+        if valid(
+            "original_status",
+            &["na", "present", "verifiable", "unavailable"],
+        ) {
+            problems.push(format!(
+                "C-2 {} 字段 original_status 取值非法：{:?}",
+                it.id,
+                py_repr(got.get("original_status"))
+            ));
+        }
+        if valid(
+            "english_source",
+            &[
+                "self",
+                "sep-inline",
+                "sep-paraphrase",
+                "published",
+                "editorial",
+                "—",
+            ],
+        ) {
+            problems.push(format!(
+                "C-2 {} 字段 english_source 取值非法：{:?}",
+                it.id,
+                py_repr(got.get("english_source"))
+            ));
+        }
+        if valid("verdict", &["pass", "fail", "waived", "pending"]) {
+            problems.push(format!(
+                "C-2 {} 字段 verdict 取值非法：{:?}",
+                it.id,
+                py_repr(got.get("verdict"))
+            ));
+        }
+        if got.get("quote_lang").and_then(|v| v.as_str()) != Some("en")
+            && got
+                .get("anchor")
+                .and_then(|v| v.as_str())
+                .unwrap_or("")
+                .trim()
+                .is_empty()
+        {
+            problems.push(format!("C-6 {} 缺 anchor", it.id));
+        }
+        if got.get("verdict").and_then(|v| v.as_str()) == Some("pending") {
+            problems.push(format!("C-4 {} 未裁定（verdict=pending）", it.id));
+        }
+    }
+    if mi.len() != items.len() {
+        problems.push(format!(
+            "C-1 清单条数 {} ≠ 文中直引 {}",
+            mi.len(),
+            items.len()
+        ));
+    }
+    let current: std::collections::HashSet<String> = items.iter().map(|i| i.hash.clone()).collect();
+    for it in &mi {
+        if let Some(h) = it.get("hash").and_then(|v| v.as_str()) {
+            if !h.is_empty() && !current.contains(h) {
+                problems.push(format!(
+                    "C-7 {} 引文已变动（hash 不在当前文本）",
+                    it.get("id").and_then(|v| v.as_str()).unwrap_or("")
+                ));
+            }
+        }
+    }
+    problems
+}
+
+fn check_hash(root: &Path, slug: &str, items: &[Item]) -> Vec<String> {
+    let Some(m) = load_manifest(root, slug) else {
+        return vec!["清单缺失".to_string()];
+    };
+    let cur: std::collections::HashSet<String> = items.iter().map(|i| i.hash.clone()).collect();
+    m.get("items")
+        .and_then(|v| v.as_array())
+        .into_iter()
+        .flatten()
+        .filter(|it| {
+            it.get("hash")
+                .and_then(|v| v.as_str())
+                .is_some_and(|h| !h.is_empty() && !cur.contains(h))
+        })
+        .map(|it| {
+            format!(
+                "C-7 {} 引文已变动",
+                it.get("id").and_then(|v| v.as_str()).unwrap_or("")
+            )
+        })
+        .collect()
+}
+
+pub fn run(
+    root: &Path,
+    paths: Option<&[String]>,
+    init: bool,
+    gate_flag: bool,
+    check_hash_flag: bool,
+    out: Option<&str>,
+) -> Envelope {
+    let targets = axis::target_paths(root, paths);
+    if targets.is_empty() && paths.is_some() {
+        return Envelope::new("audit.cite", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+    }
+    let mut report = Report {
+        schema: "cite-audit/v1",
+        files: Vec::new(),
+        problems: Vec::new(),
+    };
+    let mut problems = Vec::new();
+    for p in targets {
+        let rel = p
+            .strip_prefix(root)
+            .map(|x| x.to_string_lossy().replace('\\', "/"))
+            .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
+        let text = axis::read_doc(&p).unwrap_or_default();
+        let slug = axis::slug_of(&p);
+        let items = build_items(&text, &slug);
+        let mut by_lang = BTreeMap::new();
+        for it in &items {
+            *by_lang.entry(it.quote_lang.clone()).or_insert(0) += 1;
+        }
+        let mut added = 0usize;
+        if init {
+            let (data, n) = merge_manifest(root, &slug, items.clone());
+            added = n;
+            let dir = root.join("state").join("axis");
+            let _ = fs::create_dir_all(&dir);
+            if let Ok(text) = serde_json::to_string_pretty(&data) {
+                let _ = fs::write(manifest_path(root, &slug), text + "\n");
+            }
+        }
+        if gate_flag || check_hash_flag {
+            let probs = if check_hash_flag {
+                check_hash(root, &slug, &items)
+            } else {
+                gate(root, &slug, &items)
+            };
+            for x in probs {
+                problems.push(format!("{slug}: {x}"));
+            }
+        }
+        report.files.push(FileReport {
+            path: rel,
+            slug,
+            quote_level: items.len(),
+            by_lang,
+            added,
+        });
+    }
+    report.problems = problems.clone();
+    let exit = if gate_flag && !problems.is_empty() {
+        EXIT_VIOLATION
+    } else {
+        EXIT_OK
+    };
+    if let Some(out) = out {
+        if let Ok(text) = serde_json::to_string_pretty(&report) {
+            let _ = fs::write(root.join(out), text + "\n");
+        }
+    }
+    let mut envelope = Envelope::new("audit.cite", exit)
+        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    if exit != EXIT_OK {
+        envelope = envelope.with_errors(vec![Diagnostic::error(
+            "E_CITE",
+            format!("{} 项问题", problems.len()),
+        )]);
+    }
+    envelope
+}

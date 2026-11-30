@@ -1,0 +1,119 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "files": [
+   {
+    "added": 0,
+    "by_lang": {
+     "en": 1,
+     "zh": 63
+    },
+    "path": "zh/a/action.md",
+    "quote_level": 64,
+    "slug": "action"
+   },
+   {
+    "added": 0,
+    "by_lang": {
+     "en": 4,
+     "zh": 7
+    },
+    "path": "zh/a/axiom-choice.md",
+    "quote_level": 11,
+    "slug": "axiom-choice"
+   },
+   {
+    "added": 0,
+    "by_lang": {
+     "en": 3,
+     "zh": 20
+    },
+    "path": "zh/d/digital-art.md",
+    "quote_level": 23,
+    "slug": "digital-art"
+   },
+   {
+    "added": 0,
+    "by_lang": {
+     "zh": 20
+    },
+    "path": "zh/e/environmental-aesthetics.md",
+    "quote_level": 20,
+    "slug": "environmental-aesthetics"
+   },
+   {
+    "added": 0,
+    "by_lang": {
+     "en": 22,
+     "la": 7,
+     "zh": 166
+    },
+    "path": "zh/h/habermas.md",
+    "quote_level": 195,
+    "slug": "habermas"
+   },
+   {
+    "added": 0,
+    "by_lang": {
+     "zh": 40
+    },
+    "path": "zh/i/imprecise-probabilities.md",
+    "quote_level": 40,
+    "slug": "imprecise-probabilities"
+   },
+   {
+    "added": 0,
+    "by_lang": {
+     "zh": 42
+    },
+    "path": "zh/j/japanese-aesthetics.md",
+    "quote_level": 42,
+    "slug": "japanese-aesthetics"
+   },
+   {
+    "added": 0,
+    "by_lang": {
+     "zh": 17
+    },
+    "path": "zh/k/kokugaku-school.md",
+    "quote_level": 17,
+    "slug": "kokugaku-school"
+   },
+   {
+    "added": 0,
+    "by_lang": {
+     "en": 2,
+     "grc": 3,
+     "zh": 5
+    },
+    "path": "zh/l/logic-dynamic.md",
+    "quote_level": 10,
+    "slug": "logic-dynamic"
+   },
+   {
+    "added": 0,
+    "by_lang": {
+     "en": 2,
+     "grc": 7,
+     "zh": 21
+    },
+    "path": "zh/l/logic-preference.md",
+    "quote_level": 30,
+    "slug": "logic-preference"
+   },
+   {
+    "added": 0,
+    "by_lang": {
+     "en": 1,
+     "zh": 88
+    },
+    "path": "zh/n/newton-principia.md",
+    "quote_level": 89,
+    "slug": "newton-principia"
+   }
+  ],
+  "problems": [],
+  "schema": "cite-audit/v1"
+ }
+}

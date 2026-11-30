@@ -39,11 +39,12 @@ _QUOTE_PAIR = re.compile(r"[“]([^”\n]{2,600})[”]")
 
 
 def target_paths(paths=None):
-    """枚举目标文档。显式路径优先；否则全库 <letter>/*.md（排除桩件与补充材料子文档）。"""
+    """枚举目标文档。显式路径优先；否则全库 zh/<letter>/*.md（ADR-0009 布局；
+    排除桩件与补充材料子文档）。"""
     if paths:
         return [p for p in paths if os.path.isfile(p)]
     out = []
-    for p in sorted(glob.glob(os.path.join(ROOT, "[0-9a-z]", "*.md"))):
+    for p in sorted(glob.glob(os.path.join(ROOT, "zh", "[0-9a-z]", "*.md"))):
         name = os.path.basename(p)
         if "." in name[:-3]:  # 带点补充材料子文档
             continue

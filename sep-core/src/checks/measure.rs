@@ -1,0 +1,511 @@
+#![allow(clippy::collapsible_if)]
+//! q5 计量扫描器（064 T090；`tools/measure_audit.py` 移植）。
+//! 机检做形态与白名单，人审判换算与语境；`--init` 写 state/axis/<slug>.measure.json。
+
+use crate::axis;
+use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use regex::Regex;
+use serde::Serialize;
+use serde_json::{Value, json};
+use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
+use std::fs;
+use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
+
+static NUM_UNIT: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(\d+(?:[.,]\d+)?)\s*([A-Za-zµμ°Ω%‰′″][A-Za-z0-9µμ°Ω/·^²³⁻¹′″]*)").unwrap()
+});
+static RANGE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(\d+(?:[.,]\d+)?)\s*([-–—~～])\s*(\d+(?:[.,]\d+)?)\s*([A-Za-zµμ°Ω%‰/²³]*)")
+        .unwrap()
+});
+static BAD_M2: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\b([A-Za-z]+)\s*\^\s*([23])\b|\b([A-Za-z]+)([23])\b").unwrap());
+
+fn default_units() -> HashMap<&'static str, &'static str> {
+    let mut m = HashMap::new();
+    for (k, v) in [
+        ("km", "length"),
+        ("m", "length"),
+        ("cm", "length"),
+        ("mm", "length"),
+        ("µm", "length"),
+        ("nm", "length"),
+        ("mile", "length"),
+        ("mi", "length"),
+        ("ft", "length"),
+        ("in", "length"),
+        ("yd", "length"),
+        ("kg", "mass"),
+        ("g", "mass"),
+        ("mg", "mass"),
+        ("t", "mass"),
+        ("lb", "mass"),
+        ("oz", "mass"),
+        ("s", "time"),
+        ("min", "time"),
+        ("h", "time"),
+        ("d", "time"),
+        ("°C", "temperature"),
+        ("°F", "temperature"),
+        ("K", "temperature"),
+        ("m²", "area"),
+        ("m³", "volume"),
+        ("L", "volume"),
+        ("mL", "volume"),
+        ("ha", "area"),
+        ("acre", "area"),
+        ("m/s", "speed"),
+        ("km/h", "speed"),
+        ("mph", "speed"),
+        ("J", "energy"),
+        ("kJ", "energy"),
+        ("W", "power"),
+        ("kW", "power"),
+        ("kWh", "energy"),
+        ("cal", "energy"),
+        ("kcal", "energy"),
+        ("Pa", "pressure"),
+        ("kPa", "pressure"),
+        ("bar", "pressure"),
+        ("atm", "pressure"),
+        ("Hz", "frequency"),
+        ("kHz", "frequency"),
+        ("MHz", "frequency"),
+        ("GHz", "frequency"),
+        ("V", "voltage"),
+        ("A", "current"),
+        ("Ω", "resistance"),
+        ("mol", "amount"),
+        ("N", "force"),
+        ("%", "ratio"),
+        ("‰", "ratio"),
+        ("°", "angle"),
+        ("′", "angle"),
+        ("″", "angle"),
+    ] {
+        m.insert(k, v);
+    }
+    m
+}
+
+fn default_bad() -> HashMap<&'static str, &'static str> {
+    let mut m = HashMap::new();
+    for (k, v) in [
+        ("KM", "km"),
+        ("KG", "kg"),
+        ("ML", "mL"),
+        ("CM", "cm"),
+        ("MM", "mm"),
+        ("HZ", "Hz"),
+        ("KHZ", "kHz"),
+        ("MHZ", "MHz"),
+        ("GHZ", "GHz"),
+        ("KW", "kW"),
+        ("KWH", "kWh"),
+        ("PA", "Pa"),
+        ("KPA", "kPa"),
+    ] {
+        m.insert(k, v);
+    }
+    m
+}
+
+struct Tables {
+    units: HashMap<String, String>,
+    bad: HashMap<String, String>,
+    no_space: HashSet<String>,
+}
+
+fn load_tables(root: &Path) -> Tables {
+    let mut units: HashMap<String, String> = default_units()
+        .into_iter()
+        .map(|(k, v)| (k.to_string(), v.to_string()))
+        .collect();
+    let mut bad: HashMap<String, String> = default_bad()
+        .into_iter()
+        .map(|(k, v)| (k.to_string(), v.to_string()))
+        .collect();
+    let mut no_space: HashSet<String> = ["%", "‰", "°", "′", "″"]
+        .iter()
+        .map(|x| x.to_string())
+        .collect();
+    let path = root.join("tools").join("data").join("units.json");
+    if let Some(text) = axis::read_doc(&path) {
+        if let Ok(v) = serde_json::from_str::<Value>(&text) {
+            if let Some(m) = v.get("units").and_then(|x| x.as_object()) {
+                for (k, val) in m {
+                    if let Some(s) = val.as_str() {
+                        units.insert(k.clone(), s.to_string());
+                    }
+                }
+            }
+            if let Some(m) = v.get("bad_form").and_then(|x| x.as_object()) {
+                for (k, val) in m {
+                    if let Some(s) = val.as_str() {
+                        bad.insert(k.clone(), s.to_string());
+                    }
+                }
+            }
+            if let Some(a) = v.get("no_space_ok").and_then(|x| x.as_array()) {
+                for x in a {
+                    if let Some(s) = x.as_str() {
+                        no_space.insert(s.to_string());
+                    }
+                }
+            }
+        }
+    }
+    Tables {
+        units,
+        bad,
+        no_space,
+    }
+}
+
+#[derive(Debug, Clone, Serialize)]
+struct Issue {
+    rule: &'static str,
+    line: usize,
+    detail: String,
+    verdict: String,
+}
+
+#[derive(Debug, Clone, Serialize)]
+struct Measure {
+    id: String,
+    loc: String,
+    value: String,
+    unit: String,
+    quantity: String,
+    canonical: String,
+    verdict: String,
+    reviewer: String,
+    note: String,
+}
+
+#[derive(Debug, Clone, Serialize)]
+struct RangeItem {
+    line: usize,
+    dash: String,
+    text: String,
+}
+
+#[derive(Debug, Clone, Serialize)]
+struct Manifest {
+    schema: &'static str,
+    slug: String,
+    items: Vec<Measure>,
+    ranges: Vec<RangeItem>,
+    issues: Vec<Issue>,
+}
+
+#[derive(Debug, Serialize)]
+struct FileReport {
+    path: String,
+    slug: String,
+    measures: usize,
+    issues: usize,
+    samples: Vec<Issue>,
+}
+
+#[derive(Debug, Serialize)]
+struct Report {
+    schema: &'static str,
+    files: Vec<FileReport>,
+    problems: Vec<String>,
+}
+
+fn classify(tables: &Tables, sym: &str) -> (String, Option<&'static str>) {
+    if tables.units.contains_key(sym) {
+        return (sym.to_string(), None);
+    }
+    if let Some(v) = tables.bad.get(sym) {
+        return (v.clone(), Some("M-1"));
+    }
+    if let Some(stripped) = sym.strip_suffix('.') {
+        return (stripped.to_string(), Some("M-4"));
+    }
+    (sym.to_string(), None)
+}
+
+fn line_of(text: &str, byte_pos: usize) -> usize {
+    text[..byte_pos].matches('\n').count() + 1
+}
+
+fn scan_text(text: &str, slug: &str, tables: &Tables) -> Manifest {
+    let masked = axis::protect(text);
+    let mut items = Vec::new();
+    let mut issues = Vec::new();
+    for c in NUM_UNIT.captures_iter(&masked) {
+        let Some(m) = c.get(0) else { continue };
+        let prev = masked[..m.start()].chars().next_back();
+        if prev.is_some_and(|ch| ch.is_alphanumeric() || ch == '_' || ch == '.') {
+            continue;
+        }
+        let val = c.get(1).map(|x| x.as_str().to_string()).unwrap_or_default();
+        let sym = c.get(2).map(|x| x.as_str().to_string()).unwrap_or_default();
+        if val.len() == 4
+            && val.chars().all(|x| x.is_ascii_digit())
+            && sym.len() == 1
+            && sym.chars().all(|x| x.is_ascii_lowercase())
+        {
+            continue;
+        }
+        let plural = sym.ends_with('s') && tables.units.contains_key(&sym[..sym.len() - 1]);
+        let (mut norm, mut prob) = classify(tables, &sym);
+        if plural {
+            norm = sym[..sym.len() - 1].to_string();
+            prob = Some("M-1");
+        }
+        if !tables.units.contains_key(&sym) && !tables.bad.contains_key(&sym) && !plural {
+            continue;
+        }
+        let line_no = line_of(&masked, m.start());
+        if let Some(rule) = prob {
+            issues.push(Issue {
+                rule,
+                line: line_no,
+                detail: format!("{val}{sym} → {norm}"),
+                verdict: "pending".to_string(),
+            });
+        }
+        if !tables.no_space.contains(&sym) {
+            let g1 = c.get(1).map(|x| x.end()).unwrap_or(m.start());
+            let g2 = c.get(2).map(|x| x.start()).unwrap_or(g1);
+            let gap = &masked[g1..g2];
+            if gap != " " {
+                issues.push(Issue {
+                    rule: "M-2",
+                    line: line_no,
+                    detail: format!("{val}{sym} 数值与单位间应恰一个空格"),
+                    verdict: "pending".to_string(),
+                });
+            }
+        }
+        let quantity = tables.units.get(&norm).cloned().unwrap_or_default();
+        let canonical = if tables.no_space.contains(&norm) {
+            val.clone()
+        } else {
+            format!("{val} {norm}")
+        };
+        items.push(Measure {
+            id: format!("m-{slug}-{:03}", items.len() + 1),
+            loc: format!("L{line_no}"),
+            value: val,
+            unit: norm,
+            quantity,
+            canonical,
+            verdict: "pending".to_string(),
+            reviewer: String::new(),
+            note: String::new(),
+        });
+    }
+    for m in BAD_M2.find_iter(&masked) {
+        let line_no = line_of(&masked, m.start());
+        issues.push(Issue {
+            rule: "M-4",
+            line: line_no,
+            detail: format!("{}（应上标）", m.as_str()),
+            verdict: "pending".to_string(),
+        });
+    }
+    let mut ranges = Vec::new();
+    for c in RANGE.captures_iter(&masked) {
+        let Some(m) = c.get(0) else { continue };
+        let line_no = line_of(&masked, m.start());
+        ranges.push(RangeItem {
+            line: line_no,
+            dash: c.get(2).map(|x| x.as_str().to_string()).unwrap_or_default(),
+            text: m.as_str().to_string(),
+        });
+    }
+    let dash_set: BTreeSet<String> = ranges.iter().map(|r| r.dash.clone()).collect();
+    if dash_set.len() > 1 {
+        issues.push(Issue {
+            rule: "M-6",
+            line: ranges.first().map(|r| r.line).unwrap_or(0),
+            detail: format!(
+                "数值范围连接号混用：{}",
+                dash_set.into_iter().collect::<Vec<_>>().join("／")
+            ),
+            verdict: "pending".to_string(),
+        });
+    }
+    let mut by_q: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
+    for it in &items {
+        if !it.quantity.is_empty() {
+            by_q.entry(it.quantity.clone())
+                .or_default()
+                .insert(it.unit.clone());
+        }
+    }
+    for (q, us) in by_q {
+        if us.len() > 1 {
+            issues.push(Issue {
+                rule: "M-5",
+                line: 0,
+                detail: format!(
+                    "同量多单位 {q}：{}",
+                    us.into_iter().collect::<Vec<_>>().join("／")
+                ),
+                verdict: "pending".to_string(),
+            });
+        }
+    }
+    Manifest {
+        schema: "measure-manifest/v1",
+        slug: slug.to_string(),
+        items,
+        ranges,
+        issues,
+    }
+}
+
+fn report_path(root: &Path, slug: &str) -> PathBuf {
+    root.join("state")
+        .join("axis")
+        .join(format!("{slug}.measure.json"))
+}
+
+fn merge(root: &Path, fresh: &mut Manifest) {
+    let Some(text) = axis::read_doc(&report_path(root, &fresh.slug)) else {
+        return;
+    };
+    let Ok(data) = serde_json::from_str::<Value>(&text) else {
+        return;
+    };
+    let mut old: HashMap<(String, u64, String), String> = HashMap::new();
+    for it in data
+        .get("issues")
+        .and_then(|x| x.as_array())
+        .into_iter()
+        .flatten()
+    {
+        let k = (
+            it.get("rule")
+                .and_then(|x| x.as_str())
+                .unwrap_or("")
+                .to_string(),
+            it.get("line").and_then(|x| x.as_u64()).unwrap_or(0),
+            it.get("detail")
+                .and_then(|x| x.as_str())
+                .unwrap_or("")
+                .to_string(),
+        );
+        old.insert(
+            k,
+            it.get("verdict")
+                .and_then(|x| x.as_str())
+                .unwrap_or("")
+                .to_string(),
+        );
+    }
+    for it in &mut fresh.issues {
+        let k = (it.rule.to_string(), it.line as u64, it.detail.clone());
+        if let Some(v) = old.get(&k) {
+            if !v.is_empty() && v != "pending" {
+                it.verdict = v.clone();
+            }
+        }
+    }
+}
+
+fn gate(root: &Path, slug: &str) -> Vec<String> {
+    let Some(text) = axis::read_doc(&report_path(root, slug)) else {
+        return vec!["报告缺失：先跑 --init".to_string()];
+    };
+    let Ok(data) = serde_json::from_str::<Value>(&text) else {
+        return vec!["报告缺失：先跑 --init".to_string()];
+    };
+    let mut probs = Vec::new();
+    for it in data
+        .get("issues")
+        .and_then(|x| x.as_array())
+        .into_iter()
+        .flatten()
+    {
+        let rule = it.get("rule").and_then(|x| x.as_str()).unwrap_or("");
+        let verdict = it.get("verdict").and_then(|x| x.as_str()).unwrap_or("");
+        if ["M-1", "M-2", "M-4", "M-5"].contains(&rule)
+            && (verdict.is_empty() || verdict == "pending")
+        {
+            probs.push(format!(
+                "{rule}@{} 未处置",
+                it.get("line").map(|x| x.to_string()).unwrap_or_default()
+            ));
+        }
+    }
+    probs.truncate(80);
+    probs
+}
+
+pub fn run(
+    root: &Path,
+    paths: Option<&[String]>,
+    init: bool,
+    gate_flag: bool,
+    out: Option<&str>,
+) -> Envelope {
+    let targets = axis::target_paths(root, paths);
+    if targets.is_empty() && paths.is_some() {
+        return Envelope::new("audit.measure", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+    }
+    let tables = load_tables(root);
+    let mut files = Vec::new();
+    let mut problems = Vec::new();
+    for p in targets {
+        let rel = p
+            .strip_prefix(root)
+            .map(|x| x.to_string_lossy().replace('\\', "/"))
+            .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
+        let text = axis::read_doc(&p).unwrap_or_default();
+        let slug = axis::slug_of(&p);
+        let mut data = scan_text(&text, &slug, &tables);
+        if init {
+            merge(root, &mut data);
+            let dir = root.join("state").join("axis");
+            let _ = fs::create_dir_all(&dir);
+            if let Ok(text) = serde_json::to_string_pretty(&data) {
+                let _ = fs::write(report_path(root, &slug), text + "\n");
+            }
+        }
+        if gate_flag {
+            for x in gate(root, &slug) {
+                problems.push(format!("{slug}: {x}"));
+            }
+        }
+        files.push(FileReport {
+            path: rel,
+            slug,
+            measures: data.items.len(),
+            issues: data.issues.len(),
+            samples: data.issues.iter().take(6).cloned().collect(),
+        });
+    }
+    let report = Report {
+        schema: "measure-audit/v1",
+        files,
+        problems: problems.clone(),
+    };
+    let exit = if gate_flag && !problems.is_empty() {
+        EXIT_VIOLATION
+    } else {
+        EXIT_OK
+    };
+    if let Some(out) = out {
+        if let Ok(text) = serde_json::to_string_pretty(&report) {
+            let _ = fs::write(root.join(out), text + "\n");
+        }
+    }
+    let mut envelope = Envelope::new("audit.measure", exit)
+        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    if exit != EXIT_OK {
+        envelope = envelope.with_errors(vec![Diagnostic::error(
+            "E_MEASURE",
+            format!("{} 项未处置", problems.len()),
+        )]);
+    }
+    envelope
+}

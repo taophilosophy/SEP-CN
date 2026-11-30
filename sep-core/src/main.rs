@@ -13,6 +13,7 @@ use serde_json::{Value, json};
 use std::path::{Path, PathBuf};
 use std::process::ExitCode as StdExitCode;
 
+mod axis;
 mod checks;
 mod html_entities;
 
@@ -134,9 +135,11 @@ pub enum Command {
     },
     /// 六轴审计（R7 迁移）
     Audit {
-        /// 轴名 q1–q6
+        /// 轴名 q1–q6（T093 编排）
         #[arg(long)]
         axis: Option<String>,
+        #[command(subcommand)]
+        command: Option<AuditCommand>,
     },
     /// 自检：启动 tokio multi-thread 与 rayon 线程池
     Selftest,
@@ -188,6 +191,66 @@ pub enum CheckCommand {
         #[arg(long)]
         strict: bool,
     },
+}
+
+#[derive(Debug, Subcommand)]
+pub enum AuditCommand {
+    Cite {
+        paths: Vec<String>,
+        #[arg(long)]
+        all: bool,
+        #[arg(long)]
+        init: bool,
+        #[arg(long)]
+        gate: bool,
+        #[arg(long)]
+        check_hash: bool,
+        #[arg(long)]
+        out: Option<String>,
+    },
+    Grammar {
+        paths: Vec<String>,
+        #[arg(long)]
+        all: bool,
+        #[arg(long)]
+        init: bool,
+        #[arg(long)]
+        gate: bool,
+        #[arg(long)]
+        out: Option<String>,
+    },
+    Measure {
+        paths: Vec<String>,
+        #[arg(long)]
+        all: bool,
+        #[arg(long)]
+        init: bool,
+        #[arg(long)]
+        gate: bool,
+        #[arg(long)]
+        out: Option<String>,
+    },
+    Punct {
+        paths: Vec<String>,
+        #[arg(long)]
+        all: bool,
+        #[arg(long)]
+        init: bool,
+        #[arg(long)]
+        gate: bool,
+        #[arg(long)]
+        out: Option<String>,
+    },
+}
+
+fn audit_paths(all: bool, paths: &[String]) -> Option<Vec<String>> {
+    if all {
+        None
+    } else if paths.is_empty() {
+        Some(Vec::new())
+    } else {
+        Some(paths.to_vec())
+    }
 }
 
 fn unimplemented(command: &str) -> Envelope {
@@ -252,7 +315,81 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         },
         Command::Fetch { .. } => unimplemented("fetch"),
         Command::Clean { check, strict, go } => checks::clean::run(root, check, strict, go),
-        Command::Audit { .. } => unimplemented("audit"),
+        Command::Audit { axis, command } => match (axis, command) {
+            (Some(_), _) => unimplemented("audit --axis"),
+            (
+                None,
+                Some(AuditCommand::Grammar {
+                    paths,
+                    all,
+                    init,
+                    gate,
+                    out,
+                }),
+            ) => checks::grammar::run(
+                root,
+                audit_paths(all, &paths).as_deref(),
+                init,
+                gate,
+                out.as_deref(),
+            ),
+            (
+                None,
+                Some(AuditCommand::Cite {
+                    paths,
+                    all,
+                    init,
+                    gate,
+                    check_hash,
+                    out,
+                }),
+            ) => checks::cite::run(
+                root,
+                audit_paths(all, &paths).as_deref(),
+                init,
+                gate,
+                check_hash,
+                out.as_deref(),
+            ),
+            (
+                None,
+                Some(AuditCommand::Measure {
+                    paths,
+                    all,
+                    init,
+                    gate,
+                    out,
+                }),
+            ) => checks::measure::run(
+                root,
+                audit_paths(all, &paths).as_deref(),
+                init,
+                gate,
+                out.as_deref(),
+            ),
+            (
+                None,
+                Some(AuditCommand::Punct {
+                    paths,
+                    all,
+                    init,
+                    gate,
+                    out,
+                }),
+            ) => checks::punct::run(
+                root,
+                audit_paths(all, &paths).as_deref(),
+                init,
+                gate,
+                out.as_deref(),
+            ),
+            (None, None) => {
+                Envelope::new("audit", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                    "E_NO_COMMAND",
+                    "缺少审计子命令或 --axis",
+                )])
+            }
+        },
     }
 }
 

@@ -1,0 +1,573 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "files": [
+   {
+    "by_rule": {
+     "G-10": 4,
+     "G-11": 5
+    },
+    "issues": 9,
+    "path": "zh/a/action.md",
+    "samples": [
+     {
+      "detail": "弱动词（进行/作出/加以/予以+名词）：因此，Melden 说：“给出一个动机［会］对行动作出更充分的刻画",
+      "layer": 2,
+      "line": 27,
+      "rule": "G-10",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 78 汉字（阈值 70）：按戴维森的说法，在意向解释或“合理化”中，“行动者被展示在‘理性动物’这一角色中",
+      "layer": 2,
+      "line": 27,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：当然，起初只关注近乎瞬间、已经完成的行动，并不必然意味着该理论无法容纳需要复杂计",
+      "layer": 2,
+      "line": 69,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 100 汉字（阈值 70）：> 当（a）对某事件的描述属于在形式上可描述为已执行意图之描述的类型，（b）该事",
+      "layer": 2,
+      "line": 87,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：> 当（a）对某事件的描述属于在形式上可描述为已执行意图之描述的类型，（b）该事",
+      "layer": 2,
+      "line": 87,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 94 汉字（阈值 70）：换言之，意图为法尔维（2000）[^falvey-2000] 所谓的“进行体的开",
+      "layer": 2,
+      "line": 121,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "弱动词（进行/作出/加以/予以+名词）：换言之，意图为法尔维（2000）[^falvey-2000] 所谓的“进行体的开",
+      "layer": 2,
+      "line": 121,
+      "rule": "G-10",
+      "verdict": "pending"
+     },
+     {
+      "detail": "弱动词（进行/作出/加以/予以+名词）：理由是：**如果** 他因尽力按压而制作出十份复写副本，那会太像是其施行的偶然结",
+      "layer": 2,
+      "line": 145,
+      "rule": "G-10",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "action"
+   },
+   {
+    "by_rule": {
+     "G-11": 6
+    },
+    "issues": 6,
+    "path": "zh/a/axiom-choice.md",
+    "samples": [
+     {
+      "detail": "“的”连用或密度过高：举一个很简单的例子：令  为  的非空子集构成的族，即 ",
+      "layer": 2,
+      "line": 15,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：现在设  被划分成一个（必然无限的）由彼此不交的对组成的族 ",
+      "layer": 2,
+      "line": 87,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：这里的要点在于：对定义在  上的对称函数 ，存在一个有限的、由  中的对组成的表",
+      "layer": 2,
+      "line": 89,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：这要等到 1963 年，Paul Cohen 才证明：与集合论的标准公理（它们排",
+      "layer": 2,
+      "line": 91,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高： 中的 **链** 指  的子集 ，使得对任意的 、，或者 ，或者 ",
+      "layer": 2,
+      "line": 111,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：该文表明，给定任一非空集构成的索引族 ， 上的选择函数与由  构造出的某个实赋范",
+      "layer": 2,
+      "line": 171,
+      "rule": "G-11",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "axiom-choice"
+   },
+   {
+    "by_rule": {
+     "G-11": 46
+    },
+    "issues": 46,
+    "path": "zh/d/digital-art.md",
+    "samples": [
+     {
+      "detail": "单句 77 汉字（阈值 70）：而一部影片如今是在图像与声音的捕获或合成、图像与声音的剪辑、色彩校正或声音母版制",
+      "layer": 2,
+      "line": 13,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：数字电影工作流程的复杂性，提示了另一项差异：对数字的依赖究竟仅限于作品的制作方式",
+      "layer": 2,
+      "line": 15,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 108 汉字（阈值 70）：相比之下，纯数字作品包括以数字方式制作并放映的影片——例如《沙丘》（*Dune*",
+      "layer": 2,
+      "line": 15,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：对象被归入句法类型与语义类型之下，而不同种类的表征系统之间的有趣差异，追踪的是句",
+      "layer": 2,
+      "line": 33,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：数字系统的特征在于它是 **分立的**，而非 **稠密的**",
+      "layer": 2,
+      "line": 33,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：当殊例表征的各个类别之间的差异受到限制，使得系统的使用者总能判断一个殊例至多属于",
+      "layer": 2,
+      "line": 33,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 81 汉字（阈值 70）：当一个类型的外延——或与一类殊例表征相对应的指称物类别——以有限的方式区别于任何",
+      "layer": 2,
+      "line": 33,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：当一个类型的外延——或与一类殊例表征相对应的指称物类别——以有限的方式区别于任何",
+      "layer": 2,
+      "line": 33,
+      "rule": "G-11",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "digital-art"
+   },
+   {
+    "by_rule": {
+     "G-11": 1,
+     "G-14": 1
+    },
+    "issues": 2,
+    "path": "zh/e/environmental-aesthetics.md",
+    "samples": [
+     {
+      "detail": "“的”连用或密度过高：除美的论述外，康德还精细分析了崇高，把对强大自然对象（他称为“力学的崇高”）的体",
+      "layer": 2,
+      "line": 23,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“和/与”连接动词或分句（改并/且或顿号）：Hepburn 对机动旅游标准化“风景美学”的抨击较为间接，Allen Carl",
+      "layer": 2,
+      "line": 51,
+      "rule": "G-14",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "environmental-aesthetics"
+   },
+   {
+    "by_rule": {
+     "G-10": 32,
+     "G-11": 106,
+     "G-7": 1,
+     "G-9": 2
+    },
+    "issues": 141,
+    "path": "zh/h/habermas.md",
+    "samples": [
+     {
+      "detail": "“的”连用或密度过高：人们常给他贴上第二代法兰克福学派理论家的标签，不过，他与法兰克福学派的关联只是其",
+      "layer": 2,
+      "line": 5,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：哈贝马斯 1929 年 6 月出生于北莱茵-威斯特法伦的乡间，成长于一个保守的、",
+      "layer": 2,
+      "line": 11,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "弱动词（进行/作出/加以/予以+名词）：1971 年，他出任巴伐利亚州施塔恩贝格的马克斯·普朗克科学技术世界生存条件研究",
+      "layer": 2,
+      "line": 21,
+      "rule": "G-10",
+      "verdict": "pending"
+     },
+     {
+      "detail": "弱动词（进行/作出/加以/予以+名词）：1981 年，也就是其代表作出版的那一年，哈贝马斯在不愉快的处境下辞去马克斯·普",
+      "layer": 2,
+      "line": 21,
+      "rule": "G-10",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：哈贝马斯一生都热情地扮演公共知识分子的角色，参与关于社会科学中的实证主义、大屠杀",
+      "layer": 2,
+      "line": 21,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "弱动词（进行/作出/加以/予以+名词）：它是私人个体聚集在一起，就共同关心的事务进行交往的场所",
+      "layer": 2,
+      "line": 25,
+      "rule": "G-10",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：社会并未趋近理想类型，出现的反倒是一个贫乏的伪公共领域：它丧失了原有的理性批判话",
+      "layer": 2,
+      "line": 41,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "弱动词（进行/作出/加以/予以+名词）：它如今的作用，一如封建时代，就是为已经作出的决定喝彩",
+      "layer": 2,
+      "line": 41,
+      "rule": "G-10",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "habermas"
+   },
+   {
+    "by_rule": {
+     "G-10": 1,
+     "G-11": 6,
+     "G-7": 1
+    },
+    "issues": 8,
+    "path": "zh/i/imprecise-probabilities.md",
+    "samples": [
+     {
+      "detail": "单句 103 汉字（阈值 70）：> 有太多值得说的事情，无法在严格行为主义的范围内说出来……基本困难在于：若不诉",
+      "layer": 2,
+      "line": 117,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：> 有太多值得说的事情，无法在严格行为主义的范围内说出来……基本困难在于：若不诉",
+      "layer": 2,
+      "line": 117,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 72 汉字（阈值 70）：因为如果问题仅在于此，那么该要求仍可能作为范导性理想发挥有益作用——人们或许可以",
+      "layer": 2,
+      "line": 123,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 70 汉字（阈值 70）：概率判断中的非确定性以及价值之间未解决的冲突，会导致这样的困境：在选择的时刻，理",
+      "layer": 2,
+      "line": 217,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：概率判断中的非确定性以及价值之间未解决的冲突，会导致这样的困境：在选择的时刻，理",
+      "layer": 2,
+      "line": 217,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 72 汉字（阈值 70）：例如，如果用空洞预现来建模关于某个统计参数的先验信念，它们会产生空洞的后验预现…",
+      "layer": 2,
+      "line": 279,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "弱动词（进行/作出/加以/予以+名词）：例如，如果用空洞预现来建模关于某个统计参数的先验信念，它们会产生空洞的后验预现…",
+      "layer": 2,
+      "line": 279,
+      "rule": "G-10",
+      "verdict": "pending"
+     },
+     {
+      "detail": "既然在这个例子中，无论你学到什么，你对 $H$ 的信度都相同，那么你也应当把它作为先验信度。",
+      "layer": 1,
+      "line": 261,
+      "rule": "G-7",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "imprecise-probabilities"
+   },
+   {
+    "by_rule": {
+     "G-19": 22
+    },
+    "issues": 22,
+    "path": "zh/j/japanese-aesthetics.md",
+    "samples": [
+     {
+      "detail": "待定形日源词：物哀",
+      "layer": 3,
+      "line": 5,
+      "rule": "G-19",
+      "verdict": "pending"
+     },
+     {
+      "detail": "待定形日源词：幽玄",
+      "layer": 3,
+      "line": 5,
+      "rule": "G-19",
+      "verdict": "pending"
+     },
+     {
+      "detail": "待定形日源词：物哀",
+      "layer": 3,
+      "line": 21,
+      "rule": "G-19",
+      "verdict": "pending"
+     },
+     {
+      "detail": "待定形日源词：物哀",
+      "layer": 3,
+      "line": 21,
+      "rule": "G-19",
+      "verdict": "pending"
+     },
+     {
+      "detail": "待定形日源词：物哀",
+      "layer": 3,
+      "line": 21,
+      "rule": "G-19",
+      "verdict": "pending"
+     },
+     {
+      "detail": "待定形日源词：物哀",
+      "layer": 3,
+      "line": 31,
+      "rule": "G-19",
+      "verdict": "pending"
+     },
+     {
+      "detail": "待定形日源词：物哀",
+      "layer": 3,
+      "line": 31,
+      "rule": "G-19",
+      "verdict": "pending"
+     },
+     {
+      "detail": "待定形日源词：物哀",
+      "layer": 3,
+      "line": 31,
+      "rule": "G-19",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "japanese-aesthetics"
+   },
+   {
+    "by_rule": {
+     "G-11": 6,
+     "G-14": 1,
+     "G-19": 2
+    },
+    "issues": 9,
+    "path": "zh/k/kokugaku-school.md",
+    "samples": [
+     {
+      "detail": "“和/与”连接动词或分句（改并/且或顿号）：按传统，和歌被认为是神的发明，因而最终超出人的理解",
+      "layer": 2,
+      "line": 27,
+      "rule": "G-14",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：真心之中，有的聪慧，有的愚钝，有的善，有的恶……",
+      "layer": 2,
+      "line": 85,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：因此，就连神代的神也有的善、有的恶，因为他们都依照各自的真心行事",
+      "layer": 2,
+      "line": 85,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：> 万国之宗国……我们的伟大统治者是万国的伟大统治者……，由此带来的安心，其性质",
+      "layer": 2,
+      "line": 141,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：> 再者，农业上的有知或无知，以及技术的有无，极大地影响一国的盈亏",
+      "layer": 2,
+      "line": 167,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：然而，普遍的趋势是熟练的农业者少，不熟练的农夫多",
+      "layer": 2,
+      "line": 167,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 74 汉字（阈值 70）：> 我写下多年来从各处搜集到的关于鬼神（kishin）之事的全部材料，希望把它展",
+      "layer": 2,
+      "line": 226,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "待定形日源词：物哀",
+      "layer": 3,
+      "line": 71,
+      "rule": "G-19",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "kokugaku-school"
+   },
+   {
+    "by_rule": {},
+    "issues": 0,
+    "path": "zh/l/logic-dynamic.md",
+    "samples": [],
+    "slug": "logic-dynamic"
+   },
+   {
+    "by_rule": {},
+    "issues": 0,
+    "path": "zh/l/logic-preference.md",
+    "samples": [],
+    "slug": "logic-preference"
+   },
+   {
+    "by_rule": {
+     "G-11": 152,
+     "G-7": 1,
+     "G-9": 3
+    },
+    "issues": 156,
+    "path": "zh/n/newton-principia.md",
+    "samples": [
+     {
+      "detail": "单句 89 汉字（阈值 70）：而且，一旦人们清楚引力理论为精确刻画复杂的轨道运动提供了远比观察更有效的手段——",
+      "layer": 2,
+      "line": 9,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 82 汉字（阈值 70）：然而在 19 世纪中叶，当时没有理由认为牛顿理论与观察之间会出现任何足以推翻它的",
+      "layer": 2,
+      "line": 11,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 127 汉字（阈值 70）：也许更引人注目的是，由于牛顿理论与爱因斯坦理论之间的逻辑关系——爱因斯坦表明牛顿",
+      "layer": 2,
+      "line": 11,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：也许更引人注目的是，由于牛顿理论与爱因斯坦理论之间的逻辑关系——爱因斯坦表明牛顿",
+      "layer": 2,
+      "line": 11,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 83 汉字（阈值 70）：尽管在《原理》问世后的岁月里，有人对它作过夸张的断言——“……他似乎已经穷尽了他",
+      "layer": 2,
+      "line": 13,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "“的”连用或密度过高：引力理论有太多未了结的疑难，其中最刺眼的是 **月球远地点** 的 **平均运动",
+      "layer": 2,
+      "line": 13,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 89 汉字（阈值 70）：没有人比牛顿本人更了解这些疑难，但也没有人比他更强烈地意识到引力理论在解决行星天",
+      "layer": 2,
+      "line": 13,
+      "rule": "G-11",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句 74 汉字（阈值 70）：这种新方法的第二个方面涉及数学理论的用途：不是像伽利略与惠更斯那样从假设中推出可",
+      "layer": 2,
+      "line": 21,
+      "rule": "G-11",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "newton-principia"
+   }
+  ],
+  "problems": [],
+  "schema": "grammar-audit/v1"
+ }
+}

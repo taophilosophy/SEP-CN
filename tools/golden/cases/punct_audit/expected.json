@@ -1,0 +1,357 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "files": [
+   {
+    "by_rule": {
+     "P-13": 17,
+     "P-7": 2
+    },
+    "issues": 19,
+    "path": "zh/a/action.md",
+    "samples": [
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：1739–1740",
+      "line": 15,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：413–18",
+      "line": 15,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：690–1",
+      "line": 27,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：153–4",
+      "line": 51,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：152–3",
+      "line": 55,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：9–10",
+      "line": 103,
+      "rule": "P-13",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "action"
+   },
+   {
+    "by_rule": {
+     "P-18": 1,
+     "P-7": 2
+    },
+    "issues": 3,
+    "path": "zh/a/axiom-choice.md",
+    "samples": [
+     {
+      "clause": "CY/T 154-2017（中西文间空格，偏离登记 ADR-0041）",
+      "detail": "引号与汉字之间不应有空格：'”     的'",
+      "line": 89,
+      "rule": "P-18",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句冒号套用 2 处：宽泛地说，这些命题断言：某些条件足以保证一个偏序集至少含有一个 **极大元**，即这样一个元素：相对于给定的偏序，没有元…",
+      "line": 107,
+      "rule": "P-7",
+      "verdict": "pending"
+     },
+     {
+      "detail": "单句冒号套用 3 处：很容易构造出使外延性原理失效的实例：例如考虑谓词 $P$：**有理性的、无羽毛的两足动物** 与 $Q$：**人**，以…",
+      "line": 242,
+      "rule": "P-7",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "axiom-choice"
+   },
+   {
+    "by_rule": {
+     "P-13": 4
+    },
+    "issues": 4,
+    "path": "zh/d/digital-art.md",
+    "samples": [
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：117–8",
+      "line": 60,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：224–43",
+      "line": 114,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：60–97",
+      "line": 114,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：37–38",
+      "line": 134,
+      "rule": "P-13",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "digital-art"
+   },
+   {
+    "by_rule": {
+     "P-13": 1
+    },
+    "issues": 1,
+    "path": "zh/e/environmental-aesthetics.md",
+    "samples": [
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：34–41",
+      "line": 55,
+      "rule": "P-13",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "environmental-aesthetics"
+   },
+   {
+    "by_rule": {
+     "P-13": 170,
+     "P-7": 4
+    },
+    "issues": 174,
+    "path": "zh/h/habermas.md",
+    "samples": [
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：111–115",
+      "line": 17,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：84–86",
+      "line": 19,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：7–10",
+      "line": 25,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：31–6",
+      "line": 25,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：49–50",
+      "line": 25,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：17–8",
+      "line": 25,
+      "rule": "P-13",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "habermas"
+   },
+   {
+    "by_rule": {
+     "P-13": 5,
+     "P-18": 5
+    },
+    "issues": 10,
+    "path": "zh/i/imprecise-probabilities.md",
+    "samples": [
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：240–241",
+      "line": 68,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：102–4",
+      "line": 131,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：138–41",
+      "line": 131,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：49–72",
+      "line": 171,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：68–72",
+      "line": 317,
+      "rule": "P-13",
+      "verdict": "pending"
+     },
+     {
+      "clause": "CY/T 154-2017（中西文间空格，偏离登记 ADR-0041）",
+      "detail": "引号与汉字之间不应有空格：'“    且'",
+      "line": 33,
+      "rule": "P-18",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "imprecise-probabilities"
+   },
+   {
+    "by_rule": {
+     "P-13": 1
+    },
+    "issues": 1,
+    "path": "zh/j/japanese-aesthetics.md",
+    "samples": [
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：11–12",
+      "line": 107,
+      "rule": "P-13",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "japanese-aesthetics"
+   },
+   {
+    "by_rule": {
+     "P-13": 1
+    },
+    "issues": 1,
+    "path": "zh/k/kokugaku-school.md",
+    "samples": [
+     {
+      "clause": "GB/T 15834-2011 4.13 连接号",
+      "detail": "数值范围（en dash）应改一字线或浪纹线：401–402",
+      "line": 45,
+      "rule": "P-13",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "kokugaku-school"
+   },
+   {
+    "by_rule": {
+     "P-18": 2
+    },
+    "issues": 2,
+    "path": "zh/l/logic-dynamic.md",
+    "samples": [
+     {
+      "clause": "CY/T 154-2017（中西文间空格，偏离登记 ADR-0041）",
+      "detail": "引号与汉字之间不应有空格：'非    ”'",
+      "line": 37,
+      "rule": "P-18",
+      "verdict": "pending"
+     },
+     {
+      "clause": "CY/T 154-2017（中西文间空格，偏离登记 ADR-0041）",
+      "detail": "引号与汉字之间不应有空格：'“    或'",
+      "line": 38,
+      "rule": "P-18",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "logic-dynamic"
+   },
+   {
+    "by_rule": {},
+    "issues": 0,
+    "path": "zh/l/logic-preference.md",
+    "samples": [],
+    "slug": "logic-preference"
+   },
+   {
+    "by_rule": {
+     "P-5": 4
+    },
+    "issues": 4,
+    "path": "zh/n/newton-principia.md",
+    "samples": [
+     {
+      "clause": "GB/T 15834-2011 4.5 顿号",
+      "detail": "概数不用顿号：一、二",
+      "line": 19,
+      "rule": "P-5",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.5 顿号",
+      "detail": "概数不用顿号：一、二",
+      "line": 19,
+      "rule": "P-5",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.5 顿号",
+      "detail": "概数不用顿号：二、十",
+      "line": 169,
+      "rule": "P-5",
+      "verdict": "pending"
+     },
+     {
+      "clause": "GB/T 15834-2011 4.5 顿号",
+      "detail": "概数不用顿号：一、二",
+      "line": 219,
+      "rule": "P-5",
+      "verdict": "pending"
+     }
+    ],
+    "slug": "newton-principia"
+   }
+  ],
+  "problems": [],
+  "schema": "punct-audit/v1"
+ }
+}

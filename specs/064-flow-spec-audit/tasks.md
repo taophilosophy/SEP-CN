@@ -1,7 +1,7 @@
 # 任务清单：064 全流程全要素审计与规范化
 
 - 输入：`specs/064-flow-spec-audit/spec.md`（rev 21）、`plan.md`、`results/axioms-v3.md`、`results/axioms-tasks.md`、`results/test-coverage.md`、`results/target-workflow.md`、`results/exploration-2026-11-27.md`
-- 状态：**203 项已勾选；37 项未勾选（28 个工作包容器＋9 个原子任务）；合计 240 个编号（全部有效）**。S-1 11 件全部 `done`；S16 布局迁移完成；R0–R3 完成；R4 完成（T060–T065，含 `check --all` 并行编排）；R6 完成（T080–T083）；R5／R7 待迁；S15 EP-01/02/03/07/08/09 完成，EP-04/05/06 待执行；G5 pilot 通过（内部边界；工时指标待补测）。详见各分区复选框与 `results/` 报告。
+- 状态：**204 项已勾选；36 项未勾选（28 个工作包容器＋8 个原子任务）；合计 240 个编号（全部有效）**。S-1 11 件全部 `done`；S16 布局迁移完成；R0–R3 完成；R4 完成（T060–T065）；R6 完成（T080–T083）；R7 完成 T090（T091–T093 待迁）；R5 待迁；S15 EP-01/02/03/07/08/09 完成，EP-04/05/06 待执行；G5 pilot 通过（内部边界；工时指标待补测）。详见各分区复选框与 `results/` 报告。
 - **删除记录（rev21）**：S1 登记表 7 项、S11 案 B 5 项、S-1 案 B 复核 1 项已从本书**直接删除**，不保留 `[撤销]` 行；精确清单见 spec §11 rev21／§15（本文件不再引用已删 T 号）
 - 新增落点：**T166（G4 测试）、T167（G6＋G8 ADR）、T168（G24／G25 治理）、T169（标准回写）、T170–T175（S14 学术翻译出版流程 v2）、T176–T184（S15 探索批准项 EP-01–09）**；**T168／T169 已于 2026-11-27 完成**，其余均为“已批准、待执行”
 - **执行排程**：`results/schedule.md`（W0–W7、W0b、G0–G5、11 件逐件表；探索批准项 E0–E5）是唯一排程源；本清单只定义工作项，不复制波次。**a／b 组已完成；C 组 T132–T137 完成，habermas 全链完成并 `done`；logic-preference ex-04、T143 样章、T196（§3）、T197（§4）、T198（§5）、T199（§6）、T200（§7–§8）、T201（收口）、T145（tr-03／tr-04）、T146（rv-01／rv-02／rv-09）、T147（rv-03–08 六轴）、T148（sg-01／sg-02）完成并至 `sg-02_checked`；sg-03 待用户 mandate；environmental-aesthetics T149 ex-04、T150 样章、T151 全量、T152 校次与六轴、T153 sg 链完成并 `done`；japanese-aesthetics T244–T251 完成并 `done`；kokugaku-school T252–T260 完成并 `done`（sg-03 经用户 2026-11-28 授权）；S16 临时布局迁移 T202–T208 全部完成并收口**。
@@ -196,12 +196,12 @@
 
 ## 阶段 S6 B2 结构校验
 
-- [x] T060 [S6] 迁移 `check_stages` → `sep check stages`（保留 S1–S7；063 新增谓词以 `ST1–ST9` 命名，064 承载谓词以 `ST10–ST14` 命名）——**已完成**（2026-11-30：`stages.rs`；48 项 `code/name/ok` 与 Python 全等；黄金案例 `check_stages`；parity 7 tests；反例见 `s7-probe.json`）——验收：黄金测试＋反例试金石；不得把 `S1–S7` 与阶段号混写。
-- [x] T061 [S6] 迁移 `check_catalog_network`（G1–G5）——**已完成**（2026-11-30：`catalog.rs`；G1 装配哈希／G2 en-SUMMARY／G3 mulu 重放／G4 对账／G5 官方快照全等；黄金案例 `check_catalog`；parity 8 tests）——验收：黄金测试（用最新快照）。
-- [x] T062 [S6] 迁移 `check_pairs`——**已完成**（2026-11-30：`pairs.rs`；`--gate --all` 3526 条 issues 与 Python 逐条相等（12 规则）；黄金案例 `check_pairs`；parity 9 tests；路径统一 POSIX 形态）——验收：黄金测试。
+- [x] T060 [S6] 迁移 `check_stages` → `sep check stages`（保留 S1–S7；063 新增谓词以 `ST1–ST9` 命名，064 承载谓词以 `ST10–ST14` 命名）——**已完成**（2026-11-30：`stages.rs`；48 项 `code/name/ok` 与 Python 全等；黄金案例 `check_stages`；parity 7 tests）——验收：黄金测试＋反例试金石；不得把 `S1–S7` 与阶段号混写。
+- [x] T061 [S6] 迁移 `check_catalog_network`（G1–G5）——**已完成**（2026-11-30：`catalog.rs`；G1–G5 五门全等；黄金案例 `check_catalog`；parity 8 tests）——验收：黄金测试（用最新快照）。
+- [x] T062 [S6] 迁移 `check_pairs`——**已完成**（2026-11-30：`pairs.rs`；`--gate --all` 3526 条 issues 与 Python 逐条相等（12 规则）；黄金案例 `check_pairs`；parity 9 tests）——验收：黄金测试。
 - [x] T063 [S6] 迁移 `check_summary`——**已完成**（2026-11-30：`summary.rs`；结构／H1／别名／空分组／孤儿全等；黄金案例 `check_summary`；parity 6 tests）——验收：黄金测试。
 - [x] T064 [S6] 迁移 `check_taskfile_invariant`——**已完成**（2026-11-30：`taskfile.rs`；I1／I2 与 Python `data` 逐项相等；黄金案例 `check_taskfile`；parity 测试；Rust 13 tests）——验收：黄金测试。
-- [x] T065 [S6] `sep check --all` 并行编排（I/O 型用 tokio，CPU 型再评 rayon）——**已完成**（2026-11-30：`all.rs`；八门 rayon 并行＋各门内层文件级并行；Rust P50 8111.9 ms／P95 9758.0 ms／峰值 234.24 MB vs Python 16463.6／18910.3 ms／350.30 MB，比值 2.03×／1.94×／1.50×；见 `results/t065-check-all.md`、`t065-bench.json`）——验收：固定平台与输入，报告 P50／P95／峰值内存及与 Python 基线的比值；**不预设 30 s**。
+- [x] T065 [S6] `sep check --all` 并行编排（I/O 型用 tokio，CPU 型再评 rayon）——**已完成**（2026-11-30：`all.rs`；八门 rayon 并行；Rust P50 8111.9 ms／P95 9758.0 ms／峰值 234.24 MB vs Python 16463.6／18910.3 ms／350.30 MB，比值 2.03×／1.94×／1.50×；见 `results/t065-check-all.md`、`t065-bench.json`）——验收：固定平台与输入，报告 P50／P95／峰值内存及与 Python 基线的比值；**不预设 30 s**。
 
 ## 阶段 S7 B3 并发抓取
 
@@ -220,7 +220,7 @@
 
 ## 阶段 S9 B5（正则风险最高，最后）
 
-- [ ] T090 [S9] 迁移 `cite_audit`／`grammar_audit`／`measure_audit`／`punct_audit`——验收：各黄金测试。
+- [x] T090 [S9] 迁移 `cite_audit`／`grammar_audit`／`measure_audit`／`punct_audit`——**已完成**（2026-11-30：`axis.rs`＋`checks/{cite,grammar,measure,punct,prose}.rs`；全库四审计完整 JSON 与 Python 相等（grammar 399／cite 541 引／measure 52／punct 219）；`--init/--gate/--check-hash` 问题集相等；黄金四项；parity 4 tests；顺带修复 axis_lib 旧根布局致 `--all` 0 件）——验收：各黄金测试。
 - [ ] T091 [S9] 迁移 `check_terms`／`check_math_zh`——验收：同上。
 - [ ] T092 [S9] 迁移 `en_source_audit`／`en_integrity`——验收：同上。
 - [ ] T093 [S9] 六轴 q 链编排（`sep audit --axis`）——验收：q1–q6 串行与并行的**告警集合与退出语义**一致；非确定性排序须在 schema 中规范化。

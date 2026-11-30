@@ -55,6 +55,10 @@ cargo deny check
 | `sep check fidelity` | `tools/check_yuanwen_fidelity.py` | R6（T081） | `tools/golden/cases/check_fidelity` |
 | `sep check style` | `tools/check_style.py` | R6（T082） | `tools/golden/cases/check_style` |
 | `sep check academic` | `tools/check_academic.py` | R6（T083） | `tools/golden/cases/check_academic` |
+| `sep audit cite` | `tools/cite_audit.py` | R7（T090） | `tools/golden/cases/cite_audit` |
+| `sep audit grammar` | `tools/grammar_audit.py` | R7（T090） | `tools/golden/cases/grammar_audit` |
+| `sep audit measure` | `tools/measure_audit.py` | R7（T090） | `tools/golden/cases/measure_audit` |
+| `sep audit punct` | `tools/punct_audit.py` | R7（T090） | `tools/golden/cases/punct_audit` |
 | `sep fetch` | `tools/fetch*.py` | R5（T070–T074） | 待录 |
 | `sep audit --axis qN` | 六轴 `*_audit.py` | R7（T090–T093） | 待录 |
 

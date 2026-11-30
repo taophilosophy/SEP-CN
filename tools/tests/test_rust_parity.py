@@ -121,6 +121,26 @@ class RustParityTest(unittest.TestCase):
         self.assertEqual(rc, 1)
         self.assertEqual(out["data"], _py_expected("check_academic_strict"))
 
+    def test_cite_audit_parity(self):
+        rc, out = _rust(["audit", "cite", "--all"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("cite_audit"))
+
+    def test_grammar_audit_parity(self):
+        rc, out = _rust(["audit", "grammar", "--all"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("grammar_audit"))
+
+    def test_measure_audit_parity(self):
+        rc, out = _rust(["audit", "measure", "--all"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("measure_audit"))
+
+    def test_punct_audit_parity(self):
+        rc, out = _rust(["audit", "punct", "--all"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("punct_audit"))
+
 
 if __name__ == "__main__":
     unittest.main()
