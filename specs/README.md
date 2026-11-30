@@ -73,5 +73,6 @@
 | [066-mimosa-security-audit](066-mimosa-security-audit/spec.md) | 066 — Mimosa 全库深度安全审计（2026-11-28） | 执行完成（分析 PR 待评审，不自动合并） | — | ✓ | — |
 | [067-logic-scope-audit](067-logic-scope-audit/spec.md) | 067 — q2 辖域初筛与 Lean 离线仲裁 | 执行中 | — | ✓ | — |
 | [068-duckdb-storage-eval](068-duckdb-storage-eval/spec.md) | 068 — 全项目 DuckDB 2.0.1 存储适用性评估 | 评估完成（结论＋证据＋建议＋改判表；不含生产迁移） | ✓ | ✓ | 单文件 |
+| [069-duckdb-migration-tasks](069-duckdb-migration-tasks/spec.md) | 069 — DuckDB 分域迁移任务书（1/2/4/7 立项；5 逐项；3/4/6/10 往返评估） | 任务书（批准立项，暂不执行） | — | — | — |
 
-共 67 个规格目录。
+共 68 个规格目录。
