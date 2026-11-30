@@ -422,6 +422,7 @@ def main(argv=None):
     ap.add_argument("--out")
     ap.add_argument("--net", action="store_true", help="外链活体检查")
     ap.add_argument("--net-refresh", action="store_true", help="忽略缓存重检")
+    ap.add_argument("--json", action="store_true", help="单文档 JSON 摘要（黄金／Rust parity）")
     args = ap.parse_args(argv if argv is not None else sys.argv[1:])
     if args.all:
         endir = repo_path("html")
@@ -432,6 +433,7 @@ def main(argv=None):
         ap.error("给 <slug> 或 --all")
         return 2
     reports, hard, errors = [], 0, 0
+    slim_reports = []
     for slug in slugs:
         try:
             rep = audit_slug(slug, net=args.net, net_refresh=args.net_refresh)
@@ -442,12 +444,23 @@ def main(argv=None):
         hard += len(rep["hard"])
         reports.append(rep)
         slim = {k: (v if k != "info" else len(v)) for k, v in rep.items()}
-        print(json.dumps(slim, ensure_ascii=False))
+        slim_reports.append(slim)
+        if not args.json:
+            print(json.dumps(slim, ensure_ascii=False))
+    if args.json:
+        print(
+            json.dumps(
+                {"reports": slim_reports, "slugs": len(slim_reports), "hard_total": hard, "errors": errors},
+                ensure_ascii=False,
+                indent=1,
+            )
+        )
     if args.out:
         from tools.common import write_json_verified
 
         write_json_verified(args.out, {"checked_at": utcnow_iso(), "reports": reports})
-    print(json.dumps({"slugs": len(reports), "hard_total": hard, "errors": errors}, ensure_ascii=False))
+    if not args.json:
+        print(json.dumps({"slugs": len(reports), "hard_total": hard, "errors": errors}, ensure_ascii=False))
     return 1 if hard else (2 if errors else 0)
 
 

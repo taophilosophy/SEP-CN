@@ -61,6 +61,8 @@ cargo deny check
 | `sep audit punct` | `tools/punct_audit.py` | R7（T090） | `tools/golden/cases/punct_audit` |
 | `sep check terms` | `tools/check_terms.py` | R7（T091） | `tools/golden/cases/check_terms` |
 | `sep check math-zh` | `tools/check_math_zh.py` | R7（T091） | `tools/golden/cases/check_math_zh` |
+| `sep check en-source` | `tools/en_source_audit.py` | R7（T092） | `tools/golden/cases/en_source_audit` |
+| `sep check en-integrity` | `tools/en_integrity.py` | R7（T092） | `tools/golden/cases/en_integrity` |
 | `sep fetch` | `tools/fetch*.py` | R5（T070–T074） | 待录 |
 | `sep audit --axis qN` | 六轴 `*_audit.py` | R7（T090–T093） | 待录 |
 

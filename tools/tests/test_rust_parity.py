@@ -163,6 +163,22 @@ class RustParityTest(unittest.TestCase):
         self.assertEqual(rc, 1)
         self.assertEqual(out["data"], _py_expected("check_terms_fixture"))
 
+    def test_en_source_parity(self):
+        rc, out = _rust(["check", "en-source", "action", "habermas", "digital-art"])
+        self.assertEqual(rc, 0)
+        got = json.loads(json.dumps(out["data"]))
+        exp = _py_expected("en_source_audit")
+        for rep in got["reports"] + exp["reports"]:
+            rep.pop("checked_at", None)
+        self.assertEqual(got, exp)
+
+    def test_en_integrity_parity(self):
+        rc, out = _rust(["check", "en-integrity", "action", "habermas", "digital-art"])
+        self.assertEqual(rc, 0)
+        got = _drop(out["data"], "ran_at", "evidence")
+        exp = _drop(_py_expected("en_integrity"), "ran_at", "evidence")
+        self.assertEqual(got, exp)
+
 
 if __name__ == "__main__":
     unittest.main()

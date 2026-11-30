@@ -121,12 +121,13 @@ def _parse_json(raw, where):
 def _tokens(path):
     parts = []
     for seg in str(path).split("."):
+        depth = 0
         while seg.endswith("[]"):
-            parts.append(seg[:-2])
-            parts.append("[]")
             seg = seg[:-2]
+            depth += 1
         if seg:
             parts.append(seg)
+        parts.extend(["[]"] * depth)
     return parts
 
 

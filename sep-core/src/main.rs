@@ -16,6 +16,7 @@ use std::process::ExitCode as StdExitCode;
 mod axis;
 mod checks;
 mod html_entities;
+mod patch_pool;
 
 pub const EXIT_OK: i32 = 0;
 pub const EXIT_VIOLATION: i32 = 1;
@@ -202,6 +203,16 @@ pub enum CheckCommand {
         #[arg(long)]
         registry2: Option<String>,
     },
+    EnSource {
+        #[arg(long)]
+        all: bool,
+        slugs: Vec<String>,
+    },
+    EnIntegrity {
+        #[arg(long)]
+        all: bool,
+        slugs: Vec<String>,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -329,6 +340,10 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     registry,
                     registry2,
                 } => checks::terms::run(root, registry.as_deref(), registry2.as_deref()),
+                CheckCommand::EnSource { all, slugs } => checks::en_source::run(root, all, &slugs),
+                CheckCommand::EnIntegrity { all, slugs } => {
+                    checks::en_integrity::run(root, all, &slugs)
+                }
             },
         },
         Command::Fetch { .. } => unimplemented("fetch"),

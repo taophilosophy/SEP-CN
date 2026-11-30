@@ -4,6 +4,8 @@ pub mod catalog;
 pub mod cite;
 pub mod clean;
 pub mod doc_size;
+pub mod en_integrity;
+pub mod en_source;
 pub mod fidelity;
 pub mod grammar;
 pub mod junk;

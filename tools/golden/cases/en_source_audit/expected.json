@@ -1,0 +1,245 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "errors": 0,
+  "hard_total": 0,
+  "reports": [
+   {
+    "checked_at": "2026-11-30T17:47:36Z",
+    "counts": {
+     "entry_links": 15,
+     "external_links": 15,
+     "headings": 32,
+     "math_display": 0,
+     "math_inline": 7,
+     "tables": 1
+    },
+    "hard": [],
+    "info": 0,
+    "slug": "action",
+    "warn": [
+     {
+      "cls": "typo_candidate",
+      "ctx": "h they actualize their representations (KpV9). \n\n \nDespite all this, even Aristotle",
+      "kind": "word_digit_eq",
+      "token": "KpV9"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "< https://plato.stanford.edu/archives/win2017/entries/reasons-just-vs-expl/ >. \n\n Alv",
+      "kind": "word_digit_eq",
+      "token": "win2017"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "the Philosophy of Mind and Action , 20 (sup2): 13–39. \n\n Fleming, Brice Noel, 1964,",
+      "kind": "word_digit_eq",
+      "token": "sup2"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "=\n< https://plato.stanford.edu/archives/spr2020/entries/daoism/ >. \n\n Harman, Gilbert,",
+      "kind": "word_digit_eq",
+      "token": "spr2020"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "=\n< https://plato.stanford.edu/archives/sum2019/entries/japanese-philosophy/ >. \n\n Kats",
+      "kind": "word_digit_eq",
+      "token": "sum2019"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "=\n< https://plato.stanford.edu/archives/win2021/entries/situations-semantics/ >. \n\n Kru",
+      "kind": "word_digit_eq",
+      "token": "win2021"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "=\n< https://plato.stanford.edu/archives/sum2022/entries/freewill/ >. \n\n O’Shaughnessy,",
+      "kind": "word_digit_eq",
+      "token": "sum2022"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "=\n< https://plato.stanford.edu/archives/sum2017/entries/shared-agency/ >. \n\n Russell, D",
+      "kind": "word_digit_eq",
+      "token": "sum2017"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "=\n< https://plato.stanford.edu/archives/fall2022/entries/intention/ >. \n\n Shah, Nishi, 2",
+      "kind": "word_digit_eq",
+      "token": "fall2022"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "=\n< https://plato.stanford.edu/archives/fall2020/entries/comparphil-chiwes/ >. \n\n Wong,",
+      "kind": "word_digit_eq",
+      "token": "fall2020"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "< https://plato.stanford.edu/archives/win2022/entries/action/ >.\n [This was the previ",
+      "kind": "word_digit_eq",
+      "token": "win2022"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "ood at Catching Rats”, in Karyn Lai and Wai\nWai Chiu (eds.),  Skill and Mastery: Philos",
+      "kind": "doubled_word",
+      "token": "Wai\nWai"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "elations: modifying\nDavidson’s example (pp.4–5), the burglar’s entering my\nhouse mig",
+      "kind": "pp_no_space",
+      "token": "pp.4"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "e processes,\nunderstood as particulars (pp.134–7)). After all, it seems essential\nto",
+      "kind": "pp_no_space",
+      "token": "pp.1"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "s to whom one might make herself known (pp.38–49; 95;\n202–7); and it depends, given",
+      "kind": "pp_no_space",
+      "token": "pp.3"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "capture (cf. Hornsby 2016, Wilson 1980, pp.111–117 for\nfurther discussion). Arendt h",
+      "kind": "pp_no_space",
+      "token": "pp.1"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "otle , Oxford: Oxford\nUniversity Press, pp.144–71.  \n\n Sehon, Scott, 2005,  Teleolog",
+      "kind": "pp_no_space",
+      "token": "pp.1"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "idge, MA: Harvard\nUniversity Press, 2000.. \n\n –––, 1969, “Causality and\nExtensiona",
+      "kind": "punct_run",
+      "token": ".."
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": ", Cambridge: Cambridge University Press.. \n\n Sebo, Jeff, 2017, “Agency and Moral",
+      "kind": "punct_run",
+      "token": ".."
+     }
+    ]
+   },
+   {
+    "checked_at": "2026-11-30T17:47:37Z",
+    "counts": {
+     "entry_links": 15,
+     "external_links": 12,
+     "headings": 49,
+     "math_display": 0,
+     "math_inline": 0,
+     "tables": 2
+    },
+    "hard": [],
+    "info": 0,
+    "slug": "habermas",
+    "warn": [
+     {
+      "cls": "typo_candidate",
+      "ctx": "< https://plato.stanford.edu/archives/sum2023/entries/habermas/ >.\n [This was the pre",
+      "kind": "word_digit_eq",
+      "token": "sum2023"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "of morality”\n(1993: 1; 1991: 7). \n\n 3.1 Discourse \n\n \nDiscourse is not a synonym for language or speech",
+      "kind": "doubled_word",
+      "token": "Discourse \n\n \nDiscourse"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "ote and\nresearched the book in the late 80s and early 90s, political theory\nwas in",
+      "kind": "digit_for_letter",
+      "token": "80s"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "ched the book in the late 80s and early 90s, political theory\nwas in the grip of th",
+      "kind": "digit_for_letter",
+      "token": "90s"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "gattungsgeschichtlichen Sinn\ndes Ritus”,, translated as “A Hypothesis concerning",
+      "kind": "punct_run",
+      "token": ",,"
+     }
+    ]
+   },
+   {
+    "checked_at": "2026-11-30T17:47:37Z",
+    "counts": {
+     "entry_links": 5,
+     "external_links": 21,
+     "headings": 17,
+     "math_display": 0,
+     "math_inline": 0,
+     "tables": 1
+    },
+    "hard": [],
+    "info": 0,
+    "slug": "digital-art",
+    "warn": [
+     {
+      "cls": "typo_candidate",
+      "ctx": "le, as are their compliance classes, of 1s and 0s. The\nubiquity of binary code in",
+      "kind": "digit_for_letter",
+      "token": "1s"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "are their compliance classes, of 1s and 0s. The\nubiquity of binary code in compute",
+      "kind": "digit_for_letter",
+      "token": "0s"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "-off switches. A particular sequence of 1s and 0s realized at a\nparticular time in",
+      "kind": "digit_for_letter",
+      "token": "1s"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "itches. A particular sequence of 1s and 0s realized at a\nparticular time in virtue",
+      "kind": "digit_for_letter",
+      "token": "0s"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "ed to the\ndifference in the ordering of 1s and 0s. In other words,\nGoodman’s condi",
+      "kind": "digit_for_letter",
+      "token": "1s"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "he\ndifference in the ordering of 1s and 0s. In other words,\nGoodman’s condition of",
+      "kind": "digit_for_letter",
+      "token": "0s"
+     },
+     {
+      "cls": "typo_candidate",
+      "ctx": "Medien-und Kulturwissenschaften,\n16(1), pp.7-23. \n\n Atencia-Linares, Paloma and Marc",
+      "kind": "pp_no_space",
+      "token": "pp.7"
+     }
+    ]
+   }
+  ],
+  "slugs": 3
+ }
+}
