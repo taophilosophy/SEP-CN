@@ -1,0 +1,434 @@
+#![allow(clippy::collapsible_if)]
+//! q2 逻辑一致性扫描器（064 T093；`tools/logic_audit.py` 移植）。
+//! 机检为筛、人审为判；`--init` 写 state/axis/<slug>.logic.jsonl。
+
+use crate::axis;
+use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use fancy_regex::Regex as FRegex;
+use rayon::prelude::*;
+use regex::Regex;
+use serde::Serialize;
+use serde_json::{Value, json};
+use std::collections::BTreeSet;
+use std::fs;
+use std::path::Path;
+use std::sync::LazyLock;
+
+static OPERATORS: LazyLock<Vec<(&'static str, Regex)>> = LazyLock::new(|| {
+    vec![
+        ("all", Regex::new(r"(?i)\b(all|every|each)\b").unwrap()),
+        ("some", Regex::new(r"(?i)\b(some|several|a few)\b").unwrap()),
+        (
+            "no",
+            Regex::new(r"(?i)\b(no|none|nobody|nothing)\b").unwrap(),
+        ),
+        ("not", Regex::new(r"(?i)\b(not|never)\b").unwrap()),
+        (
+            "if",
+            Regex::new(r"(?i)\b(if|provided that|in case)\b").unwrap(),
+        ),
+        ("unless", Regex::new(r"(?i)\b(unless)\b").unwrap()),
+        (
+            "must",
+            Regex::new(r"(?i)\b(must|has to|have to)\b").unwrap(),
+        ),
+        ("should", Regex::new(r"(?i)\b(should|ought)\b").unwrap()),
+        ("may", Regex::new(r"(?i)\b(may|might|can)\b").unwrap()),
+    ]
+});
+static ZH: LazyLock<Vec<(&'static str, Vec<Regex>)>> = LazyLock::new(|| {
+    let mk =
+        |pats: &[&str]| -> Vec<Regex> { pats.iter().map(|p| Regex::new(p).unwrap()).collect() };
+    vec![
+        (
+            "all",
+            mk(&[
+                "所有", "每个", "每一", "一切", "都", "全部", "凡", "均", "皆",
+            ]),
+        ),
+        (
+            "some",
+            mk(&[
+                "有些",
+                "某些",
+                "有的",
+                "一些",
+                "部分",
+                "某个",
+                "某种",
+                "若干",
+                "一部分",
+            ]),
+        ),
+        (
+            "no",
+            mk(&["没有", "无", "都不", "没有任何", "没有一个", "并不", "毫无"]),
+        ),
+        ("not", mk(&["不", "没", "非", "未", "别", "无"])),
+        ("if", mk(&["如果", "若", "假如", "倘若", "要是", "一旦"])),
+        ("unless", mk(&["除非"])),
+        ("must", mk(&["必须", "务必", "一定要", "不得不", "只能"])),
+        ("should", mk(&["应当", "应该", "理应", "应"])),
+        (
+            "may",
+            mk(&["可以", "可能", "也许", "或许", "能够", "能", "可"]),
+        ),
+    ]
+});
+static STRONG_OPS: [&str; 35] = [
+    "所有",
+    "每个",
+    "每一",
+    "任何",
+    "有些",
+    "某些",
+    "有的",
+    "没有",
+    "并非",
+    "除非",
+    "只有",
+    "必须",
+    "应当",
+    "应该",
+    "必然",
+    "必定",
+    "可能",
+    "如果",
+    "若",
+    "假如",
+    "一旦",
+    "无论",
+    "不管",
+    "不仅",
+    "而是",
+    "或者",
+    "要么",
+    "全部",
+    "无一",
+    "至少",
+    "至多",
+    "至多",
+    "充分",
+    "必要",
+    "当且仅当",
+];
+static EN_NEG: LazyLock<FRegex> =
+    LazyLock::new(|| FRegex::new(r"(?i)\b(not|no|never|none)\b").unwrap());
+static EN_QUANT: LazyLock<FRegex> =
+    LazyLock::new(|| FRegex::new(r"(?i)\b(all|every|each|any|some)\b").unwrap());
+static ZH_NEG: LazyLock<FRegex> = LazyLock::new(|| {
+    FRegex::new(
+        r"(?:并非|不是|没有|不(?!同|仅|但|断|久|妨|得|管|论|如|少|只|光|失|外|禁|觉|免|无|啻|过|由)|没|非(?!常|但|仅)|未(?!来|必))",
+    )
+    .unwrap()
+});
+static ZH_QUANT: LazyLock<FRegex> =
+    LazyLock::new(|| FRegex::new(r"(所有|每个|每一|任何|任一|有些|某些|都|全部|无一)").unwrap());
+static SENT_SPLIT: LazyLock<FRegex> =
+    LazyLock::new(|| FRegex::new(r"(?<=[。！？；])\s*|(?<=[.!?])\s+").unwrap());
+
+#[derive(Debug, Serialize)]
+struct FileReport {
+    path: String,
+    slug: String,
+    sentences: usize,
+    candidates: usize,
+    samples: Vec<Value>,
+}
+
+#[derive(Debug, Serialize)]
+struct Report {
+    schema: &'static str,
+    files: Vec<FileReport>,
+    problems: Vec<String>,
+}
+
+fn split_sentences(text: &str) -> Vec<String> {
+    let mut out = Vec::new();
+    let mut last = 0usize;
+    for m in SENT_SPLIT.find_iter(text).flatten() {
+        out.push(text[last..m.start()].to_string());
+        last = m.end();
+    }
+    out.push(text[last..].to_string());
+    out
+}
+
+fn scope_pattern(text: &str, neg: &FRegex, quant: &FRegex) -> Option<(bool, bool)> {
+    let mn = neg.find(text).ok().flatten()?;
+    let mq = quant.find(text).ok().flatten()?;
+    Some((mn.start() < mq.start(), mq.start() < mn.start()))
+}
+
+fn scope_seq(text: &str, neg: &FRegex, quant: &FRegex) -> Vec<&'static str> {
+    let mut seq = Vec::new();
+    for sent in split_sentences(text) {
+        if sent.chars().count() < 4 {
+            continue;
+        }
+        if let Some((neg_first, _q)) = scope_pattern(&sent, neg, quant) {
+            seq.push(if neg_first {
+                "neg_first"
+            } else {
+                "quant_first"
+            });
+        }
+    }
+    seq
+}
+
+fn scope_candidates(sec: &str, eloc: usize, en: &str, zloc: usize, zh: &str) -> Vec<Value> {
+    let es: BTreeSet<&str> = scope_seq(en, &EN_NEG, &EN_QUANT).into_iter().collect();
+    let zs: BTreeSet<&str> = scope_seq(zh, &ZH_NEG, &ZH_QUANT).into_iter().collect();
+    if es.is_empty() || zs.is_empty() || es == zs {
+        return Vec::new();
+    }
+    let signal = if es.is_disjoint(&zs) {
+        "strong"
+    } else {
+        "partial"
+    };
+    vec![json!({
+        "rule": "L-3/4 scope",
+        "signal": signal,
+        "en_pattern": es.into_iter().collect::<Vec<_>>().join(","),
+        "zh_pattern": zs.into_iter().collect::<Vec<_>>().join(","),
+        "sec": sec,
+        "en_block": eloc,
+        "zh_block": zloc,
+        "en": axis::snippet(en, 90),
+        "zh": axis::snippet(zh, 90),
+        "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）",
+    })]
+}
+
+fn is_logic_bearing(sent: &str) -> bool {
+    if STRONG_OPS.iter().any(|op| sent.contains(op)) {
+        return true;
+    }
+    sent.matches('；').count() + sent.matches('，').count() >= 4
+}
+
+fn en_sections(root: &Path, slug: &str) -> Vec<(String, String)> {
+    let first = slug
+        .chars()
+        .next()
+        .map(|c| c.to_string())
+        .unwrap_or_default();
+    let path = root.join("en").join(first).join(format!("{slug}.md"));
+    match axis::read_doc(&path) {
+        Some(text) => axis::h2_sections(&text),
+        None => Vec::new(),
+    }
+}
+
+fn candidates(root: &Path, slug: &str, zh_text: &str) -> Vec<Value> {
+    let es = en_sections(root, slug);
+    let zs = axis::h2_sections(zh_text);
+    if es.is_empty() || es.len() != zs.len() {
+        return vec![
+            json!({"rule": "align", "detail": format!("节数不对齐（en {} / zh {}），跳过配对", es.len(), zs.len())}),
+        ];
+    }
+    let mut out = Vec::new();
+    let mut skipped = 0usize;
+    for ((eh, ebody), (_zh, zbody)) in es.iter().zip(zs.iter()) {
+        let eb = axis::prose_blocks(ebody);
+        let zb = axis::prose_blocks(zbody);
+        if eb.len() != zb.len() {
+            skipped += 1;
+            continue;
+        }
+        for ((eloc, e), (zloc, z)) in eb.iter().zip(zb.iter()) {
+            out.extend(scope_candidates(eh, *eloc, e, *zloc, z));
+            for (op, ere) in OPERATORS.iter() {
+                let ec = ere.find_iter(e).count();
+                if ec == 0 {
+                    continue;
+                }
+                let zc: usize = ZH
+                    .iter()
+                    .find(|(k, _)| k == op)
+                    .map(|(_, pats)| pats.iter().map(|p| p.find_iter(z).count()).sum())
+                    .unwrap_or(0);
+                if ec > zc {
+                    out.push(json!({
+                        "rule": "L-3/4/5/6",
+                        "op": op,
+                        "sec": eh,
+                        "en_block": eloc,
+                        "zh_block": zloc,
+                        "en_count": ec,
+                        "zh_count": zc,
+                        "en": axis::snippet(e, 70),
+                        "zh": axis::snippet(z, 70),
+                    }));
+                }
+            }
+        }
+    }
+    if skipped > 0 {
+        out.push(json!({"rule": "align", "detail": format!("{skipped} 节块数不一致，已跳过")}));
+    }
+    out
+}
+
+fn skeleton(slug: &str, text: &str) -> Vec<Value> {
+    axis::sentences(text)
+        .into_iter()
+        .enumerate()
+        .map(|(i, (line_no, _start, sent))| {
+            let bearing = is_logic_bearing(&sent);
+            json!({
+                "id": format!("p-{slug}-{:04}", i + 1),
+                "loc": format!("L{line_no}"),
+                "zh": sent,
+                "props": [],
+                "mapping": "1:1",
+                "logic_bearing": bearing,
+                "verdict": if bearing { "pending" } else { "trivial" },
+                "reviewer": "",
+            })
+        })
+        .collect()
+}
+
+fn load_jsonl(path: &Path) -> Option<Vec<Value>> {
+    let text = axis::read_doc(path)?;
+    Some(
+        text.lines()
+            .filter(|l| !l.trim().is_empty())
+            .filter_map(|l| serde_json::from_str::<Value>(l).ok())
+            .collect(),
+    )
+}
+
+fn gate(root: &Path, slug: &str, rows: &[Value]) -> Vec<String> {
+    let path = root
+        .join("state")
+        .join("axis")
+        .join(format!("{slug}.logic.jsonl"));
+    let Some(saved) = load_jsonl(&path) else {
+        return vec!["骨架缺失：先跑 --init".to_string()];
+    };
+    let mut probs = Vec::new();
+    if (saved.len() as f64) < 0.9 * rows.len() as f64 {
+        probs.push(format!(
+            "覆盖率不足：骨架 {} / 散句 {}",
+            saved.len(),
+            rows.len()
+        ));
+    }
+    for r in &saved {
+        let v = r.get("verdict").and_then(|x| x.as_str()).unwrap_or("");
+        if v.is_empty() || v == "pending" {
+            let bearing = r
+                .get("logic_bearing")
+                .and_then(|x| x.as_bool())
+                .unwrap_or(true);
+            if bearing {
+                probs.push(format!(
+                    "{} 未裁定",
+                    r.get("id").and_then(|x| x.as_str()).unwrap_or("")
+                ));
+            }
+            continue;
+        }
+        if ![
+            "equivalent",
+            "weakened",
+            "strengthened",
+            "drifted",
+            "unformalized",
+            "trivial",
+        ]
+        .contains(&v)
+        {
+            probs.push(format!(
+                "{} verdict 取值非法：'{v}'",
+                r.get("id").and_then(|x| x.as_str()).unwrap_or("")
+            ));
+        }
+    }
+    probs.truncate(80);
+    probs
+}
+
+pub fn run(
+    root: &Path,
+    paths: Option<&[String]>,
+    init: bool,
+    gate_flag: bool,
+    limit: usize,
+    out: Option<&str>,
+) -> Envelope {
+    let targets = axis::target_paths(root, paths);
+    if targets.is_empty() && paths.is_some() {
+        return Envelope::new("audit.logic", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+    }
+    let scanned: Vec<(String, Vec<Value>, Vec<Value>, String)> = targets
+        .par_iter()
+        .map(|p| {
+            let rel = p
+                .strip_prefix(root)
+                .map(|x| x.to_string_lossy().replace('\\', "/"))
+                .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
+            let text = axis::read_doc(p).unwrap_or_default();
+            let slug = axis::slug_of(p);
+            let rows = skeleton(&slug, &text);
+            let cand = candidates(root, &slug, &text);
+            (slug, rows, cand, rel)
+        })
+        .collect();
+    let mut files = Vec::new();
+    let mut problems = Vec::new();
+    for (slug, rows, cand, rel) in scanned {
+        if init {
+            let dir = root.join("state").join("axis");
+            let _ = fs::create_dir_all(&dir);
+            if let Ok(mut f) = fs::File::create(dir.join(format!("{slug}.logic.jsonl"))) {
+                use std::io::Write;
+                for r in &rows {
+                    let _ = writeln!(f, "{}", serde_json::to_string(r).unwrap_or_default());
+                }
+            }
+        }
+        if gate_flag {
+            for x in gate(root, &slug, &rows) {
+                problems.push(format!("{slug}: {x}"));
+            }
+        }
+        files.push(FileReport {
+            path: rel,
+            slug,
+            sentences: rows.len(),
+            candidates: cand.len(),
+            samples: cand.iter().take(limit).cloned().collect(),
+        });
+    }
+    let report = Report {
+        schema: "logic-audit/v1",
+        files,
+        problems: problems.clone(),
+    };
+    let exit = if gate_flag && !problems.is_empty() {
+        EXIT_VIOLATION
+    } else {
+        EXIT_OK
+    };
+    if let Some(out) = out {
+        if let Ok(text) = serde_json::to_string_pretty(&report) {
+            let _ = fs::write(root.join(out), text + "\n");
+        }
+    }
+    let mut envelope = Envelope::new("audit.logic", exit)
+        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    if exit != EXIT_OK {
+        envelope = envelope.with_errors(vec![Diagnostic::error(
+            "E_LOGIC",
+            format!("{} 项未处置", problems.len()),
+        )]);
+    }
+    envelope
+}

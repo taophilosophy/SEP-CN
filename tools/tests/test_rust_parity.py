@@ -179,6 +179,22 @@ class RustParityTest(unittest.TestCase):
         exp = _drop(_py_expected("en_integrity"), "ran_at", "evidence")
         self.assertEqual(got, exp)
 
+    def test_logic_audit_parity(self):
+        rc, out = _rust(["audit", "logic", "--all"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("logic_audit"))
+
+    def test_register_audit_parity(self):
+        rc, out = _rust(["audit", "register", "--all"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("register_audit"))
+
+    def test_audit_axis_serial_parallel(self):
+        rc1, out1 = _rust(["audit", "--axis", "all", "--serial"])
+        rc2, out2 = _rust(["audit", "--axis", "all"])
+        self.assertEqual(rc1, rc2)
+        self.assertEqual(out1["data"]["axes"], out2["data"]["axes"])
+
 
 if __name__ == "__main__":
     unittest.main()

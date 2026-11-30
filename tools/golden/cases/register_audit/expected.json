@@ -1,0 +1,271 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "files": [
+   {
+    "issues": 10,
+    "path": "zh/a/action.md",
+    "samples": [
+     {
+      "detail": "用戴维森的例子：如果我扳动开关，我也打开了灯，并惊动了窃贼。",
+      "label": "口语/网络词：贼",
+      "line": 33,
+      "rule": "R-e",
+      "verdict": "pending"
+     },
+     {
+      "detail": "按戴维森的观点，“扳动开关”“打开灯”与“惊动窃贼”都是对同一行动的描述。",
+      "label": "口语/网络词：贼",
+      "line": 33,
+      "rule": "R-e",
+      "verdict": "pending"
+     },
+     {
+      "detail": "如果我扳动开关导致了灯亮并使窃贼警觉，那么我也打开了灯并惊动了窃贼。",
+      "label": "口语/网络词：贼",
+      "line": 33,
+      "rule": "R-e",
+      "verdict": "pending"
+     },
+     {
+      "detail": "惊动窃贼之所以是行动，是因为这些相同的身体运动在另一种描述下属于意向行动（扳动开关）。",
+      "label": "口语/网络词：贼",
+      "line": 33,
+      "rule": "R-e",
+      "verdict": "pending"
+     },
+     {
+      "detail": "或者，如果他意识到绳子上有安全扣系在腰间，他也不会改变行为）。",
+      "label": "“……者，……也”",
+      "line": 57,
+      "rule": "R-d",
+      "verdict": "pending"
+     },
+     {
+      "detail": "按此观点，意图做 φ 就是以 φ 作为自己实践推理的结论。",
+      "label": "文言连词“是以”",
+      "line": 71,
+      "rule": "R-d",
+      "verdict": "pending"
+     }
+    ],
+    "sections": 8,
+    "slug": "action"
+   },
+   {
+    "issues": 3,
+    "path": "zh/a/axiom-choice.md",
+    "samples": [
+     {
+      "detail": "$Sym(V)$ 也是以 $A$ 为原子集的集合论的一个模型，而 *π* 诱导出 $Sym(V)$ 的一个自同构。",
+      "label": "文言连词“是以”",
+      "line": 85,
+      "rule": "R-d",
+      "verdict": "pending"
+     },
+     {
+      "detail": "对任意的双重索引集族 $\\{M_{i,j}: i \\in I,j \\in J\\}$，其中 $J^I$ 是以 $I$ 为定义域、取值于 $J$ 的一切函数所构成的集合：",
+      "label": "文言连词“是以”",
+      "line": 159,
+      "rule": "R-d",
+      "verdict": "pending"
+     },
+     {
+      "detail": "我们表述以下选择原理——这里 $X$ 是任意集合，$\\mathrm{Fun}(X)$ 是以 $X$ 为定义域的函数所构成的类，$\\phi(x,y)$ 是集合论语言中至多以 $x$、…",
+      "label": "文言连词“是以”",
+      "line": 292,
+      "rule": "R-d",
+      "verdict": "pending"
+     }
+    ],
+    "sections": 5,
+    "slug": "axiom-choice"
+   },
+   {
+    "issues": 3,
+    "path": "zh/d/digital-art.md",
+    "samples": [
+     {
+      "detail": "第二件作品涉及的影像最初是以数字方式捕获的。",
+      "label": "文言连词“是以”",
+      "line": 50,
+      "rule": "R-d",
+      "verdict": "pending"
+     },
+     {
+      "detail": "文学的媒介既不是纸和墨，也不是抽象的词汇符号，而是以某些方式使用的字母和词语。",
+      "label": "文言连词“是以”",
+      "line": 104,
+      "rule": "R-d",
+      "verdict": "pending"
+     },
+     {
+      "detail": "再作比较：传统悲剧总是以悲剧收场，而一些高度可变的作品既可以以悲剧收场，也可以以完全不悲剧的方式收场。",
+      "label": "文言连词“是以”",
+      "line": 138,
+      "rule": "R-d",
+      "verdict": "pending"
+     }
+    ],
+    "sections": 5,
+    "slug": "digital-art"
+   },
+   {
+    "issues": 0,
+    "path": "zh/e/environmental-aesthetics.md",
+    "samples": [],
+    "sections": 4,
+    "slug": "environmental-aesthetics"
+   },
+   {
+    "issues": 8,
+    "path": "zh/h/habermas.md",
+    "samples": [
+     {
+      "detail": "这确保了理性论证以普遍的有效性标准为尺度，而不是以对话者的相对地位为尺度，并且能够作为一种合作性地寻求真理与正义的活动发挥作用（1962 [1989: 54]）。",
+      "label": "文言连词“是以”",
+      "line": 35,
+      "rule": "R-d",
+      "verdict": "pending"
+     },
+     {
+      "detail": "最理想的情形，是以体现可普遍化利益的规范为基础，通过商谈加以证成；",
+      "label": "文言连词“是以”",
+      "line": 59,
+      "rule": "R-d",
+      "verdict": "pending"
+     },
+     {
+      "detail": "不过，哈贝马斯关注的重点是以言行事行为。",
+      "label": "文言连词“是以”",
+      "line": 98,
+      "rule": "R-d",
+      "verdict": "pending"
+     },
+     {
+      "detail": "在强交往行为中，决定意义的理由之所以能指导行动，是因为它们是以共享的主体间规范为基础的实践理由（1999a [1998b chapter 7: 326–7]）。",
+      "label": "文言连词“是以”",
+      "line": 128,
+      "rule": "R-d",
+      "verdict": "pending"
+     },
+     {
+      "detail": "在 *Moral Consciousness and Communicative Action* 中，他把商谈伦理呈现为一种认知主义道德说明，用来驳斥道德怀疑论者，其依据是连怀疑论…",
+      "label": "“……者，……也”",
+      "line": 343,
+      "rule": "R-d",
+      "verdict": "pending"
+     },
+     {
+      "detail": "弱的对话性是指关于哪条规范能满足所有相关者利益的独立判断彼此一致，这些判断是以零敲碎打的方式拼合起来的（McMahon 2000: 521）[^mcmahon-2000]。",
+      "label": "文言连词“是以”",
+      "line": 367,
+      "rule": "R-d",
+      "verdict": "pending"
+     }
+    ],
+    "sections": 7,
+    "slug": "habermas"
+   },
+   {
+    "issues": 1,
+    "path": "zh/i/imprecise-probabilities.md",
+    "samples": [
+     {
+      "detail": "非精确概率论者则认为，即便在这种意义上理想的行动者，在不处于理想 **证据** 位置时，也可能（甚至 **应当**）无法持有精确概率信念。",
+      "label": "“……者，……也”",
+      "line": 125,
+      "rule": "R-d",
+      "verdict": "pending"
+     }
+    ],
+    "sections": 4,
+    "slug": "imprecise-probabilities"
+   },
+   {
+    "issues": 1,
+    "path": "zh/j/japanese-aesthetics.md",
+    "samples": [
+     {
+      "detail": "依道而动，就是以自然的自发性而动，作为著名概念“无为”（wuwei 無爲）的体现。",
+      "label": "文言连词“是以”",
+      "line": 165,
+      "rule": "R-d",
+      "verdict": "pending"
+     }
+    ],
+    "sections": 10,
+    "slug": "japanese-aesthetics"
+   },
+   {
+    "issues": 2,
+    "path": "zh/k/kokugaku-school.md",
+    "samples": [
+     {
+      "detail": "贞雄断言，皇国日本将因自身财富的增长而在世界上无敌，并征服蛮夷诸国。",
+      "label": "口语/网络词：蛮",
+      "line": 177,
+      "rule": "R-e",
+      "verdict": "pending"
+     },
+     {
+      "detail": "在另一些和歌中，她哀叹把生丝卖给外国，抱怨自己宁愿拒绝对外贸易的眼前之利，也不愿把生丝卖给“蛮夷”。",
+      "label": "口语/网络词：蛮",
+      "line": 202,
+      "rule": "R-e",
+      "verdict": "pending"
+     }
+    ],
+    "sections": 6,
+    "slug": "kokugaku-school"
+   },
+   {
+    "issues": 1,
+    "path": "zh/l/logic-dynamic.md",
+    "samples": [
+     {
+      "detail": "它关涉形如 $\\{A\\}\\alpha\\{B\\}$ 的陈述的真——意思是：以前提条件 $A$ 开始，程序 *α* 总是以 $B$ 为后条件——并以公理化方式定义。",
+      "label": "文言连词“是以”",
+      "line": 21,
+      "rule": "R-d",
+      "verdict": "pending"
+     }
+    ],
+    "sections": 5,
+    "slug": "logic-dynamic"
+   },
+   {
+    "issues": 0,
+    "path": "zh/l/logic-preference.md",
+    "samples": [],
+    "sections": 8,
+    "slug": "logic-preference"
+   },
+   {
+    "issues": 2,
+    "path": "zh/n/newton-principia.md",
+    "samples": [
+     {
+      "detail": "除了把第二定律的 F=ma 形式归给《原理》之外，关于牛顿三条运动定律最普遍的误解，也许是以为仅凭这三条定律就足以解决经典力学中的一切问题。",
+      "label": "文言连词“是以”",
+      "line": 147,
+      "rule": "R-d",
+      "verdict": "pending"
+     },
+     {
+      "detail": "对这三者，牛顿都从圆轨道出发，因此它们也涉及对理想化的偏离。",
+      "label": "“……者，……也”",
+      "line": 241,
+      "rule": "R-d",
+      "verdict": "pending"
+     }
+    ],
+    "sections": 10,
+    "slug": "newton-principia"
+   }
+  ],
+  "problems": [],
+  "schema": "register-audit/v1"
+ }
+}

@@ -139,6 +139,9 @@ pub enum Command {
         /// 轴名 q1–q6（T093 编排）
         #[arg(long)]
         axis: Option<String>,
+        /// 强制串行（默认并行）
+        #[arg(long)]
+        serial: bool,
         #[command(subcommand)]
         command: Option<AuditCommand>,
     },
@@ -263,6 +266,30 @@ pub enum AuditCommand {
         #[arg(long)]
         out: Option<String>,
     },
+    Logic {
+        paths: Vec<String>,
+        #[arg(long)]
+        all: bool,
+        #[arg(long)]
+        init: bool,
+        #[arg(long)]
+        gate: bool,
+        #[arg(long, default_value_t = 30)]
+        limit: usize,
+        #[arg(long)]
+        out: Option<String>,
+    },
+    Register {
+        paths: Vec<String>,
+        #[arg(long)]
+        all: bool,
+        #[arg(long)]
+        init: bool,
+        #[arg(long)]
+        gate: bool,
+        #[arg(long)]
+        out: Option<String>,
+    },
 }
 
 fn audit_paths(all: bool, paths: &[String]) -> Option<Vec<String>> {
@@ -348,8 +375,18 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         },
         Command::Fetch { .. } => unimplemented("fetch"),
         Command::Clean { check, strict, go } => checks::clean::run(root, check, strict, go),
-        Command::Audit { axis, command } => match (axis, command) {
-            (Some(_), _) => unimplemented("audit --axis"),
+        Command::Audit {
+            axis,
+            serial,
+            command,
+        } => match (axis, command) {
+            (Some(axis), None) => checks::audit_chain::run(root, &axis, serial),
+            (Some(_), Some(_)) => {
+                Envelope::new("audit", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                    "E_CONFLICT",
+                    "--axis 与子命令不可同时使用",
+                )])
+            }
             (
                 None,
                 Some(AuditCommand::Grammar {
@@ -410,6 +447,40 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     out,
                 }),
             ) => checks::punct::run(
+                root,
+                audit_paths(all, &paths).as_deref(),
+                init,
+                gate,
+                out.as_deref(),
+            ),
+            (
+                None,
+                Some(AuditCommand::Logic {
+                    paths,
+                    all,
+                    init,
+                    gate,
+                    limit,
+                    out,
+                }),
+            ) => checks::logic::run(
+                root,
+                audit_paths(all, &paths).as_deref(),
+                init,
+                gate,
+                limit,
+                out.as_deref(),
+            ),
+            (
+                None,
+                Some(AuditCommand::Register {
+                    paths,
+                    all,
+                    init,
+                    gate,
+                    out,
+                }),
+            ) => checks::register::run(
                 root,
                 audit_paths(all, &paths).as_deref(),
                 init,

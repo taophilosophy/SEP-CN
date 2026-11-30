@@ -26,6 +26,7 @@ static TABLE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*\|").unwrap())
 static LIST: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*(?:[*+-]|\d+[.)])\s").unwrap());
 static FOOTDEF: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*\[\^[^\]]+\]:").unwrap());
 static QUOTEBLOCK: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*>").unwrap());
+static H2_LINE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^##\s+.*$").unwrap());
 static QUOTE_PAIR: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"[“]([^”\n]{2,600})[”]").unwrap());
 static HAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(&format!("[{HAN}]")).unwrap());
@@ -314,6 +315,60 @@ pub fn sentences(text: &str) -> Vec<(usize, usize, String)> {
 }
 
 /// 直引候选：[(line_no, 起始字符下标, inner)]。
+/// 按二级标题切节：[(标题, 节正文（含标题行）)]。
+pub fn h2_sections(text: &str) -> Vec<(String, String)> {
+    let masked = protect(text);
+    let orig: Vec<char> = text.chars().collect();
+    let lines = masked_lines(&masked);
+    let marks: Vec<(usize, String)> = lines
+        .iter()
+        .filter_map(|(start, line)| {
+            H2_LINE
+                .find(line)
+                .map(|m| (*start, m.as_str().trim().to_string()))
+        })
+        .collect();
+    let mut out = Vec::new();
+    for (k, (pos, head)) in marks.iter().enumerate() {
+        let end = marks.get(k + 1).map(|x| x.0).unwrap_or(orig.len());
+        let body: String = orig[*pos..end.min(orig.len())].iter().collect();
+        out.push((head.clone(), body));
+    }
+    out
+}
+
+/// 正文段落块：[(起始行号, 块文本)]；空行或结构行分块（跨行段落合并，列表符号剥除）。
+pub fn prose_blocks(text: &str) -> Vec<(usize, String)> {
+    let masked = protect(text);
+    let mut blocks = Vec::new();
+    let mut cur: Vec<String> = Vec::new();
+    let mut start: Option<usize> = None;
+    for (i, (_pos, line)) in masked_lines(&masked).into_iter().enumerate() {
+        let structural = line.trim().is_empty()
+            || HEADING.is_match(&line)
+            || TABLE.is_match(&line)
+            || FOOTDEF.is_match(&line)
+            || QUOTEBLOCK.is_match(&line);
+        if structural {
+            if !cur.is_empty() {
+                blocks.push((start.unwrap_or(i), cur.join("\n")));
+                cur.clear();
+                start = None;
+            }
+            continue;
+        }
+        let body = LIST.replace(&line, "").to_string();
+        if start.is_none() {
+            start = Some(i + 1);
+        }
+        cur.push(body);
+    }
+    if !cur.is_empty() {
+        blocks.push((start.unwrap_or(1), cur.join("\n")));
+    }
+    blocks
+}
+
 pub fn quotes(text: &str) -> Vec<(usize, usize, String)> {
     let masked = protect(text);
     let mut out = Vec::new();

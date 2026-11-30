@@ -1,0 +1,27 @@
+{
+ "artifacts": [],
+ "command": [
+  "python",
+  "tools/register_audit.py",
+  "--all",
+  "--json"
+ ],
+ "commit": "d0066eb190d6949195f7d778f184cfb4abac514e",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "float_tolerance": 0,
+ "name": "register_audit",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-12-01T02:26:43+08:00",
+ "result_schema": {
+  "required": [
+   "schema",
+   "files",
+   "problems"
+  ],
+  "type": "object"
+ },
+ "timeout": 300,
+ "tool_version": "3.15.2"
+}
