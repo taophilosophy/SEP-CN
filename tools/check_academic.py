@@ -576,6 +576,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="学术规范门禁（specs/003）")
     ap.add_argument("--docs", nargs="*", help="定点检查指定文档（不查任务）")
     ap.add_argument("--strict", action="store_true", help="告警升硬错误")
+    ap.add_argument("--json", action="store_true", help="结构化输出（黄金测试／Rust parity）")
     ap.add_argument("--root", default=ROOT, help="仓库根（测试注入）")
     ap.add_argument("--baseline", default=os.path.join(ROOT, "baseline", "entries.json"))
     ap.add_argument("--tasks-dir", default=os.path.join(ROOT, "tasks"))
@@ -605,6 +606,16 @@ def main(argv=None):
     if args.strict and warns:
         hard.extend(warns)
         warns = []
+
+    if args.json:
+        print(
+            json.dumps(
+                {"stats": stats, "tasks": n_tasks, "hard": hard, "warnings": warns},
+                ensure_ascii=False,
+                indent=1,
+            )
+        )
+        return 1 if hard else 0
 
     tag = "（--strict）" if args.strict else ""
     print(

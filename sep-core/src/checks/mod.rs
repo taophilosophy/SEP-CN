@@ -1,3 +1,4 @@
+pub mod academic;
 pub mod all;
 pub mod catalog;
 pub mod clean;

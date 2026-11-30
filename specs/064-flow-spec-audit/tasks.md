@@ -1,7 +1,7 @@
 # 任务清单：064 全流程全要素审计与规范化
 
 - 输入：`specs/064-flow-spec-audit/spec.md`（rev 21）、`plan.md`、`results/axioms-v3.md`、`results/axioms-tasks.md`、`results/test-coverage.md`、`results/target-workflow.md`、`results/exploration-2026-11-27.md`
-- 状态：**202 项已勾选；38 项未勾选（28 个工作包容器＋10 个原子任务）；合计 240 个编号（全部有效）**。S-1 11 件全部 `done`；S16 布局迁移完成；R0–R3 完成；R4 完成（T060–T065，含 `check --all` 并行编排）；R6 已完成 T080–T082（T083 `check_academic` 待迁）；R5／R7 待迁；S15 EP-01/02/03/07/08/09 完成，EP-04/05/06 待执行；G5 pilot 通过（内部边界；工时指标待补测）。详见各分区复选框与 `results/` 报告。
+- 状态：**203 项已勾选；37 项未勾选（28 个工作包容器＋9 个原子任务）；合计 240 个编号（全部有效）**。S-1 11 件全部 `done`；S16 布局迁移完成；R0–R3 完成；R4 完成（T060–T065，含 `check --all` 并行编排）；R6 完成（T080–T083）；R5／R7 待迁；S15 EP-01/02/03/07/08/09 完成，EP-04/05/06 待执行；G5 pilot 通过（内部边界；工时指标待补测）。详见各分区复选框与 `results/` 报告。
 - **删除记录（rev21）**：S1 登记表 7 项、S11 案 B 5 项、S-1 案 B 复核 1 项已从本书**直接删除**，不保留 `[撤销]` 行；精确清单见 spec §11 rev21／§15（本文件不再引用已删 T 号）
 - 新增落点：**T166（G4 测试）、T167（G6＋G8 ADR）、T168（G24／G25 治理）、T169（标准回写）、T170–T175（S14 学术翻译出版流程 v2）、T176–T184（S15 探索批准项 EP-01–09）**；**T168／T169 已于 2026-11-27 完成**，其余均为“已批准、待执行”
 - **执行排程**：`results/schedule.md`（W0–W7、W0b、G0–G5、11 件逐件表；探索批准项 E0–E5）是唯一排程源；本清单只定义工作项，不复制波次。**a／b 组已完成；C 组 T132–T137 完成，habermas 全链完成并 `done`；logic-preference ex-04、T143 样章、T196（§3）、T197（§4）、T198（§5）、T199（§6）、T200（§7–§8）、T201（收口）、T145（tr-03／tr-04）、T146（rv-01／rv-02／rv-09）、T147（rv-03–08 六轴）、T148（sg-01／sg-02）完成并至 `sg-02_checked`；sg-03 待用户 mandate；environmental-aesthetics T149 ex-04、T150 样章、T151 全量、T152 校次与六轴、T153 sg 链完成并 `done`；japanese-aesthetics T244–T251 完成并 `done`；kokugaku-school T252–T260 完成并 `done`（sg-03 经用户 2026-11-28 授权）；S16 临时布局迁移 T202–T208 全部完成并收口**。
@@ -216,7 +216,7 @@
 - [x] T080 [S8] 正则语义审计脚本：对 A 级工具列不可直译模式（反向引用／lookaround／条件组）——**已完成**（2026-11-30：`tools/regex_audit.py`；76 条：后顾 35／前瞻 28／反向引用 10／占有量词 3；逐条 JSON＋处置表 `results/t080-regex-audit.json`、`t080-regex-audit.md`）——验收：输出清单与逐条处置（改写／留 Python）。
 - [x] T081 [S8] 迁移 `check_yuanwen_fidelity`（I2 字节＋I3 词元流）——**已完成**（2026-11-30：`fidelity.rs`＋`html_entities.rs`；全库 1873 件 `--deep` 完整 JSON 与 Python 相等（256 asym／280 issues）；黄金 `check_fidelity`＋`check_fidelity_deep`；parity 2 tests；Rust 10.2 s）——验收：黄金测试；全库 1873 件零差异。
 - [x] T082 [S8] 迁移 `check_style`——**已完成**（2026-11-30：`style.rs`＋`fancy-regex`；全 zh 1917 件 issues 1854／warnings 4341 逐条集合与 Python 相等（差异 0）；黄金 `check_style`；parity 测试；Rust 3.06 s vs Python 7.39 s）——验收：黄金测试；告警集合与 Python 版完全一致（不是数量，是集合）。
-- [ ] T083 [S8] 迁移 `check_academic`——验收：同上。
+- [x] T083 [S8] 迁移 `check_academic`——**已完成**（2026-11-30：`academic.rs`；全库完整 JSON 与 Python 相等（entry 15／stub 1875／tasks 1875／warnings 3），`--strict` hard 3 相等；黄金 `check_academic`＋`check_academic_strict`；parity 2 tests）——验收：同上。
 
 ## 阶段 S9 B5（正则风险最高，最后）
 

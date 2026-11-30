@@ -54,6 +54,7 @@ cargo deny check
 | `sep check --all` | 上述八门并行编排 | R4（T065） | `specs/064-flow-spec-audit/results/t065-bench.json` |
 | `sep check fidelity` | `tools/check_yuanwen_fidelity.py` | R6（T081） | `tools/golden/cases/check_fidelity` |
 | `sep check style` | `tools/check_style.py` | R6（T082） | `tools/golden/cases/check_style` |
+| `sep check academic` | `tools/check_academic.py` | R6（T083） | `tools/golden/cases/check_academic` |
 | `sep fetch` | `tools/fetch*.py` | R5（T070–T074） | 待录 |
 | `sep audit --axis qN` | 六轴 `*_audit.py` | R7（T090–T093） | 待录 |
 

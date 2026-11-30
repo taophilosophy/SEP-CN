@@ -111,6 +111,16 @@ class RustParityTest(unittest.TestCase):
         self.assertEqual(rc, 1)
         self.assertEqual(out["data"], _py_expected("check_style"))
 
+    def test_academic_parity(self):
+        rc, out = _rust(["check", "academic"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("check_academic"))
+
+    def test_academic_strict_parity(self):
+        rc, out = _rust(["check", "academic", "--strict"])
+        self.assertEqual(rc, 1)
+        self.assertEqual(out["data"], _py_expected("check_academic_strict"))
+
 
 if __name__ == "__main__":
     unittest.main()

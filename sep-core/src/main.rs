@@ -182,6 +182,12 @@ pub enum CheckCommand {
         connector_scan: bool,
         paths: Vec<String>,
     },
+    Academic {
+        #[arg(long, num_args = 1..)]
+        docs: Option<Vec<String>>,
+        #[arg(long)]
+        strict: bool,
+    },
 }
 
 fn unimplemented(command: &str) -> Envelope {
@@ -239,6 +245,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     connector_scan,
                     paths,
                 } => checks::style::run(root, &paths, connector_scan),
+                CheckCommand::Academic { docs, strict } => {
+                    checks::academic::run(root, docs.as_deref(), strict)
+                }
             },
         },
         Command::Fetch { .. } => unimplemented("fetch"),
