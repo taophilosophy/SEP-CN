@@ -37,7 +37,7 @@
   {
    "type": "review",
    "path": "specs/064-flow-spec-audit/results/pilot/logic-dynamic.json",
-   "sha256": "0e201056a542cba9fff1b7686aa5b289d4f0db441eb17b9a17572b45c57841f0",
+   "sha256": "bf86fce7b81930a3a0c3615f6ee13eab20adc1b4be5dcbba95f7355ef90446b6",
    "date": "2026-11-30",
    "owner": "review-line",
    "status": "present"
@@ -53,7 +53,7 @@
   {
    "type": "editing",
    "path": "specs/064-flow-spec-audit/results/pilot/editing-logic-dynamic.json",
-   "sha256": "598a0d1a98e927022864d3b09bce4e8c245ebcda2265997476fff550e7975cff",
+   "sha256": "d705a2cbda1f147d69b81bd6e5e89083930e864f74267e84d25f5e76fb52b82c",
    "date": "2026-11-30",
    "owner": "copyeditor",
    "status": "present"
@@ -61,7 +61,7 @@
   {
    "type": "release",
    "path": "specs/064-flow-spec-audit/results/pilot/release-logic-dynamic.json",
-   "sha256": "9d8cfeb36c95855cde94dedfd453df8d288df3875426303c06177bc481695720",
+   "sha256": "38085ba1c1a526749e30feb85180b17633174ea6bf3d5e30e09b6e157e6750fa",
    "date": "2026-11-30",
    "owner": "release-manager",
    "status": "present"

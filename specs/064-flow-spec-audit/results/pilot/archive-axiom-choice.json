@@ -37,7 +37,7 @@
   {
    "type": "review",
    "path": "specs/064-flow-spec-audit/results/pilot/axiom-choice.json",
-   "sha256": "1344e75467af8cdf0628c3948c11de463536961fa88ab3effa7987f177128d91",
+   "sha256": "1b85ed0178cf3288cd80633649a8fdc0fc023835e166399804262640294b1b86",
    "date": "2026-11-30",
    "owner": "review-line",
    "status": "present"
@@ -53,7 +53,7 @@
   {
    "type": "editing",
    "path": "specs/064-flow-spec-audit/results/pilot/editing-axiom-choice.json",
-   "sha256": "373df0fb95290dcf2ef9d455790a8cbec1f1f5b81cbf5b5b3ae42bbd1cf8ab7f",
+   "sha256": "af310485a5215f01e97a59e85cb20f04c5605d58a88b28f33c5b49e27f0fc3bf",
    "date": "2026-11-30",
    "owner": "copyeditor",
    "status": "present"
@@ -61,7 +61,7 @@
   {
    "type": "release",
    "path": "specs/064-flow-spec-audit/results/pilot/release-axiom-choice.json",
-   "sha256": "a098f45f7f9d59c13273f774f5a9d040c27863cf5553ce4c5c02176ab50faaa0",
+   "sha256": "6d815872d3449c805a2064224c92f7c02997efa93942fdf3bff60698a540124e",
    "date": "2026-11-30",
    "owner": "release-manager",
    "status": "present"

@@ -37,7 +37,7 @@
   {
    "type": "review",
    "path": "specs/064-flow-spec-audit/results/pilot/japanese-aesthetics.json",
-   "sha256": "66faf92f50450babfb4dbc55c095efdc70ce28bf1f914db795d510a4bff55e59",
+   "sha256": "5d682392269cdf1e1c7322553f668d0ee966b36db47fafb429cf6c74bc05c1ed",
    "date": "2026-11-30",
    "owner": "review-line",
    "status": "present"
@@ -53,7 +53,7 @@
   {
    "type": "editing",
    "path": "specs/064-flow-spec-audit/results/pilot/editing-japanese-aesthetics.json",
-   "sha256": "5842a640528bb2bc73b9d714f163087e277a1c3c441c90d8cbd2f3b15860da76",
+   "sha256": "fb58bc38d07bcdc3fa0a1749cf4dbce8985362b501d5c9a162949aeca2c90679",
    "date": "2026-11-30",
    "owner": "copyeditor",
    "status": "present"
@@ -61,7 +61,7 @@
   {
    "type": "release",
    "path": "specs/064-flow-spec-audit/results/pilot/release-japanese-aesthetics.json",
-   "sha256": "a64604930ebf2223c72b96fc185b568bbc2c28ab783b5fa3475a01db91b931fc",
+   "sha256": "5621f9fb17f188ee340a57418d6a96a49ee88ea1693540153f23f8c6797daab8",
    "date": "2026-11-30",
    "owner": "release-manager",
    "status": "present"

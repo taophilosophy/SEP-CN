@@ -37,7 +37,7 @@
   {
    "type": "review",
    "path": "specs/064-flow-spec-audit/results/pilot/environmental-aesthetics.json",
-   "sha256": "20db8c6405c8dfa1104f850470c9ccfd1fc7c8680a78fc6f0bf54dd16b1d35bc",
+   "sha256": "6974ad3039b693fa11fe40a7d7be743f6a378da884cebfc34d89756928f77e8e",
    "date": "2026-11-30",
    "owner": "review-line",
    "status": "present"
@@ -53,7 +53,7 @@
   {
    "type": "editing",
    "path": "specs/064-flow-spec-audit/results/pilot/editing-environmental-aesthetics.json",
-   "sha256": "439303d86a6cdbf7e753ab8a67f38308cbe73bfe3d3104e6cafb955c3fe77725",
+   "sha256": "5f2f06504f9fb1fdc01154663a777b3ad60135e29c9597d5f615f1a644d86b6e",
    "date": "2026-11-30",
    "owner": "copyeditor",
    "status": "present"
@@ -61,7 +61,7 @@
   {
    "type": "release",
    "path": "specs/064-flow-spec-audit/results/pilot/release-environmental-aesthetics.json",
-   "sha256": "150a667537ebd2f817d9be42e4b51c260ca64121ed85c39c2543f6e5a851db46",
+   "sha256": "a3f6c8d2c2a3ac12200f8bc29b14579bbe5baa73d89b66d698e45247a84dfd0d",
    "date": "2026-11-30",
    "owner": "release-manager",
    "status": "present"

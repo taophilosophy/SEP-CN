@@ -37,7 +37,7 @@
   {
    "type": "review",
    "path": "specs/064-flow-spec-audit/results/pilot/habermas.json",
-   "sha256": "496a86bfd1c5feed39c7a9896aaf8f1ad35a76f88358524b4537cb972332b6f7",
+   "sha256": "0d08d88f338e88015f4714945badd6cf4b9f2e342f42c593207bf277dd63c7dd",
    "date": "2026-11-30",
    "owner": "review-line",
    "status": "present"
@@ -53,7 +53,7 @@
   {
    "type": "editing",
    "path": "specs/064-flow-spec-audit/results/pilot/editing-habermas.json",
-   "sha256": "b592f1f23ce17df986a1cb9a8974c69b723da9edff148d2dd35dbd330042e107",
+   "sha256": "a1b0905c86fef9f97fe640eea5d56d061a4537f9bc909662af70cf91fa4b5a01",
    "date": "2026-11-30",
    "owner": "copyeditor",
    "status": "present"
@@ -61,7 +61,7 @@
   {
    "type": "release",
    "path": "specs/064-flow-spec-audit/results/pilot/release-habermas.json",
-   "sha256": "1c8bd852732c6e69eca463fd0769da0173ba80a301a8aab5c8fb9f02a609893f",
+   "sha256": "435270e15c408d36ee40945758f0a6a271a16287f7a72efb08e4ac79becb27c1",
    "date": "2026-11-30",
    "owner": "release-manager",
    "status": "present"

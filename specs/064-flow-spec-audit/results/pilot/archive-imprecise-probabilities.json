@@ -37,7 +37,7 @@
   {
    "type": "review",
    "path": "specs/064-flow-spec-audit/results/pilot/imprecise-probabilities.json",
-   "sha256": "46fc9388b4eabe134aa3f9317f94f451518612b0e37e6dd5a1b24d367b495169",
+   "sha256": "bf9b19e925de004e079083d46cc121fa5b682acf0792fa3e3665889c6d6e06e5",
    "date": "2026-11-30",
    "owner": "review-line",
    "status": "present"
@@ -53,7 +53,7 @@
   {
    "type": "editing",
    "path": "specs/064-flow-spec-audit/results/pilot/editing-imprecise-probabilities.json",
-   "sha256": "370ec0ea2ff127b312b37eae404c3d6a183095623f1918da531f61a622bc3594",
+   "sha256": "fc9a460fe0a6e9127576adb24f904b2c3ee9ca4f79fb4700d907debcb16149ab",
    "date": "2026-11-30",
    "owner": "copyeditor",
    "status": "present"
@@ -61,7 +61,7 @@
   {
    "type": "release",
    "path": "specs/064-flow-spec-audit/results/pilot/release-imprecise-probabilities.json",
-   "sha256": "aca5e212954e4f66a6006b185825538c7e9017280512df07900b9539e9db2974",
+   "sha256": "b69d41beea66f6927bd77f7a34e81dd1de21a28b540c3d92ba3f5b0271231af1",
    "date": "2026-11-30",
    "owner": "release-manager",
    "status": "present"

@@ -37,7 +37,7 @@
   {
    "type": "review",
    "path": "specs/064-flow-spec-audit/results/pilot/newton-principia.json",
-   "sha256": "4946911e24f0448aea5443f5a842e14f823668dc12c2ab0c3bc91df7852dc726",
+   "sha256": "0daaa8a52ede23857baa90f881362ccf9c9353a5c8e9e5f0c675bc39400cc908",
    "date": "2026-11-30",
    "owner": "review-line",
    "status": "present"
@@ -53,7 +53,7 @@
   {
    "type": "editing",
    "path": "specs/064-flow-spec-audit/results/pilot/editing-newton-principia.json",
-   "sha256": "6a61d4fbeba9b41377d4e2cafcc8a2f472d271027d5317ff33c7e874dc1343dc",
+   "sha256": "8eeeac1f11780f6ec69e30b9f748d43bbfa48ee808e031c6ce9368b671fc9319",
    "date": "2026-11-30",
    "owner": "copyeditor",
    "status": "present"
@@ -61,7 +61,7 @@
   {
    "type": "release",
    "path": "specs/064-flow-spec-audit/results/pilot/release-newton-principia.json",
-   "sha256": "9b090f2f6e0e8e1fc1fdaed4ef2611d2ad4f6edd9e23678f41cc309ab9a380b9",
+   "sha256": "a9c313348ba6b530f100530320a7848ba3c57dcee8d26e82ad739ab1450d884c",
    "date": "2026-11-30",
    "owner": "release-manager",
    "status": "present"

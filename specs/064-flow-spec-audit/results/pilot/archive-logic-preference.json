@@ -37,7 +37,7 @@
   {
    "type": "review",
    "path": "specs/064-flow-spec-audit/results/pilot/logic-preference.json",
-   "sha256": "27d66fa4cf91ccf4f10d3ea7b7d0136eacfb09f62209117b5fb022ebacf443c7",
+   "sha256": "13858d02dc3ea09b841735e24118975c8997087c6c4e7715992f728d39e74088",
    "date": "2026-11-30",
    "owner": "review-line",
    "status": "present"
@@ -53,7 +53,7 @@
   {
    "type": "editing",
    "path": "specs/064-flow-spec-audit/results/pilot/editing-logic-preference.json",
-   "sha256": "5927faf7b13f28b2e1e9a1b5eb0d7ecc6e4a04719ee2e40f9925b8a43d1cebbf",
+   "sha256": "54f2be72e47d922c53b64298b60315ed56f2c2ed24e08c2b74f8d0c1d25db1d8",
    "date": "2026-11-30",
    "owner": "copyeditor",
    "status": "present"
@@ -61,7 +61,7 @@
   {
    "type": "release",
    "path": "specs/064-flow-spec-audit/results/pilot/release-logic-preference.json",
-   "sha256": "d1338826ee0bc99233e149582b4a9c33225fbf5bb9839470a609a8652a4d0704",
+   "sha256": "1759ddfe1141eb06391301dbdadebd0d32b2f3cc0c35b4c14b4d992ec5667c42",
    "date": "2026-11-30",
    "owner": "release-manager",
    "status": "present"
