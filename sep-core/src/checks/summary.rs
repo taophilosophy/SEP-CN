@@ -1,4 +1,5 @@
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use rayon::prelude::*;
 use regex::Regex;
 use serde::Serialize;
 use serde_json::json;
@@ -284,13 +285,18 @@ pub fn run(root: &Path) -> Envelope {
     let mut ref_set = HashSet::new();
     let mut top_dirs: BTreeMap<String, usize> = BTreeMap::new();
     let mut indent_levels: BTreeMap<String, usize> = BTreeMap::new();
-    for (_t, p, indent) in &entries {
+    // 存在性与后续正文抽检均按条目并行；结果按 entries 原序归并。
+    let existence: Vec<bool> = entries
+        .par_iter()
+        .map(|(_t, p, _i)| resolve(root, p).is_file())
+        .collect();
+    for ((_t, p, indent), exists) in entries.iter().zip(existence) {
         *top_dirs
             .entry(p.split('/').next().unwrap_or_default().to_string())
             .or_insert(0) += 1;
         *indent_levels.entry(indent.to_string()).or_insert(0) += 1;
         ref_set.insert(p.clone());
-        if !resolve(root, p).is_file() {
+        if !exists {
             missing.push(p.clone());
         }
     }
@@ -347,19 +353,30 @@ pub fn run(root: &Path) -> Envelope {
         .collect();
     duplicates.sort_by(|a, b| a.path.cmp(&b.path));
 
+    let inspected: Vec<(Option<String>, bool)> = entries
+        .par_iter()
+        .map(|(_t, p, _i)| {
+            let full = resolve(root, p);
+            let Ok(content) = fs::read_to_string(&full) else {
+                return (None, false);
+            };
+            let content = content.strip_prefix('\u{feff}').unwrap_or(&content);
+            let lines: Vec<&str> = content.split('\n').collect();
+            let fm = lines
+                .first()
+                .is_some_and(|l| l.trim() == "---")
+                .then(|| p.clone());
+            let near = lines.iter().filter(|l| !l.trim().is_empty()).count() <= 1;
+            (fm, near)
+        })
+        .collect();
     let mut frontmatter = Vec::new();
     let mut near_empty = 0usize;
-    for (_t, p, _i) in &entries {
-        let full = resolve(root, p);
-        let Ok(content) = fs::read_to_string(&full) else {
-            continue;
-        };
-        let content = content.strip_prefix('\u{feff}').unwrap_or(&content);
-        let lines: Vec<&str> = content.split('\n').collect();
-        if lines.first().is_some_and(|l| l.trim() == "---") {
-            frontmatter.push(p.clone());
+    for (fm, near) in inspected {
+        if let Some(p) = fm {
+            frontmatter.push(p);
         }
-        if lines.iter().filter(|l| !l.trim().is_empty()).count() <= 1 {
+        if near {
             near_empty += 1;
         }
     }

@@ -1,4 +1,5 @@
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use rayon::prelude::*;
 use serde::Serialize;
 use serde_json::json;
 use std::fs;
@@ -135,19 +136,32 @@ pub fn run(root: &Path) -> Envelope {
             .with_errors(vec![Diagnostic::error("E_INPUT", "根目录不存在")]);
     }
     let docs = collect_docs(root);
+    // 文件间独立：并行读取计数，按原路径序收集；首个读取错误仍按路径序报告。
+    let probed: Vec<Result<(String, usize, usize), String>> = docs
+        .par_iter()
+        .map(|path| {
+            fs::read(path)
+                .map(|data| {
+                    (
+                        rel(root, path),
+                        data.iter().filter(|b| **b == b'\n').count(),
+                        data.len(),
+                    )
+                })
+                .map_err(|_| rel(root, path))
+        })
+        .collect();
     let mut rows: Vec<(String, usize, usize)> = Vec::with_capacity(docs.len());
-    for path in &docs {
-        let Ok(data) = fs::read(path) else {
-            return Envelope::new("check.doc-size", 3).with_errors(vec![Diagnostic::error(
-                "E_READ",
-                format!("读取失败：{}", rel(root, path)),
-            )]);
-        };
-        rows.push((
-            rel(root, path),
-            data.iter().filter(|b| **b == b'\n').count(),
-            data.len(),
-        ));
+    for item in probed {
+        match item {
+            Ok(row) => rows.push(row),
+            Err(rel) => {
+                return Envelope::new("check.doc-size", 3).with_errors(vec![Diagnostic::error(
+                    "E_READ",
+                    format!("读取失败：{rel}"),
+                )]);
+            }
+        }
     }
     rows.sort_by_key(|a| std::cmp::Reverse(a.2));
 

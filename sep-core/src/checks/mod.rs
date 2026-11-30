@@ -1,3 +1,4 @@
+pub mod all;
 pub mod catalog;
 pub mod clean;
 pub mod doc_size;

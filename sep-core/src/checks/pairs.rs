@@ -4,12 +4,78 @@
     clippy::too_many_arguments
 )]
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use rayon::prelude::*;
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Value, json};
 use std::collections::{HashMap, HashSet};
 use std::fs;
 use std::path::Path;
+use std::sync::LazyLock;
+
+/// 全部固定模式预编译（T065 基准：逐行 `Regex::new` 曾致 pairs 比 Python 慢 7 倍）。
+static RE_H2: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^##\s+(.+)$").unwrap());
+static RE_HEADING: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?m)^(#{2,4})\s+(.+)$").unwrap());
+static RE_NUM_TOP: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\d+)\.").unwrap());
+static RE_NUM_DOTTED: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\d+\.\d+)\s").unwrap());
+static RE_NUM_TOP_SPACE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\d+)\.\s+\S").unwrap());
+static RE_NOTE_SEC: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?m)^##\s*译者注释\s*$").unwrap());
+static RE_ANY_HEADING: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^#{1,6}\s").unwrap());
+static RE_FENCE_OR_CODE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"```[\s\S]*?```|`[^`]*`").unwrap());
+static RE_FOOTNOTE_LINE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\[\^[^\]]+\]:").unwrap());
+static RE_WS: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
+static RE_H1_AUTHOR: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[（(].*[)）]\s*$").unwrap());
+static RE_ERRATA_CARRIER: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"[（(]译注[：:]").unwrap());
+static RE_MATH_INLINE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\$\$.+?\$\$|\$[^$\n]+\$").unwrap());
+static RE_CODE_ONLY: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`[^`]*`").unwrap());
+static RE_CJK_BRACKETS: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"[\u4e00-\u9fff（）〔〕【】《》]").unwrap());
+static RE_PUBINFO: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^>?\s*\*[^*]+\*\s*$").unwrap());
+static RE_CJK: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\u4e00-\u9fff]").unwrap());
+static RE_LINK: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[([^\]]+)\]\(([^)]+)\)").unwrap());
+static RE_BIB_DEF: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?m)^\[\^([^\]\n]+)\]:\s*(.+)$").unwrap());
+static RE_AY: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(
+        r"（([A-Z][A-Za-zāáǎàéěèīíǐìóǒòūúǔùü\u{2019}\-]{1,20})\s+(\d{4})[a-z]?(?:,\s*\d{1,4})?）",
+    )
+    .unwrap()
+});
+static RE_DASH: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[—–]{2,}").unwrap());
+static RE_EN_BIB: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"<h2[^>]*>\s*(?:Bibliography|References[^<]*)</h2>([\s\S]*?)(?:<h2|$)").unwrap()
+});
+static RE_ZH_H23: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^#{2,3}\s+(.+)$").unwrap());
+static RE_EN_H23: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<h[23][\s>]").unwrap());
+static RE_ZH_BIB: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^\[\^[^\]\n]+\]:").unwrap());
+static RE_EN_LI: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<li").unwrap());
+static RE_MATH_BLOCK: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\$\$[^$]+\$\$|\$[^$\n]+\$").unwrap());
+static RE_MATH_CMD: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(
+        r"\$\\(?:alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|iota|kappa|lambda|mu|nu|xi|pi|rho|sigma|tau|upsilon|phi|varphi|chi|psi|omega|varpi|varrho|varsigma|vartheta|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega)\$",
+    )
+    .unwrap()
+});
+static RE_BIB_HEAD: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?m)^#{1,6}\s*(?:参考文献|Bibliography|References（引用注释）)\s*$").unwrap()
+});
+static CIRCLED_MAP: LazyLock<HashMap<char, usize>> = LazyLock::new(|| {
+    let mut out = HashMap::new();
+    for (lo, hi) in [(0x2460u32, 0x2473u32), (0x3251, 0x325F), (0x32B1, 0x32BF)] {
+        for cp in lo..=hi {
+            if let Some(c) = char::from_u32(cp) {
+                out.insert(c, out.len() + 1);
+            }
+        }
+    }
+    out
+});
 
 const ZTAIL: [&str; 4] = ["参考文献", "学术工具", "其他网络资源", "相关词条"];
 const ZNOTES: &str = "脚注";
@@ -64,24 +130,12 @@ fn read_text(path: &Path) -> String {
     String::from_utf8_lossy(bytes).to_string()
 }
 
-fn circled() -> Vec<char> {
-    let mut out = Vec::new();
-    for (lo, hi) in [(0x2460u32, 0x2473u32), (0x3251, 0x325F), (0x32B1, 0x32BF)] {
-        for cp in lo..=hi {
-            if let Some(c) = char::from_u32(cp) {
-                out.push(c);
-            }
-        }
-    }
-    out
-}
-
 fn circled_index(c: char) -> Option<usize> {
-    circled().iter().position(|x| *x == c).map(|i| i + 1)
+    CIRCLED_MAP.get(&c).copied()
 }
 
 fn is_circled(c: char) -> bool {
-    circled_index(c).is_some()
+    CIRCLED_MAP.contains_key(&c)
 }
 
 fn errata(root: &Path) -> HashMap<String, Vec<(String, String)>> {
@@ -115,28 +169,15 @@ fn errata(root: &Path) -> HashMap<String, Vec<(String, String)>> {
 }
 
 fn h2_titles(text: &str) -> Vec<String> {
-    let re = Regex::new(r"(?m)^##\s+(.+)$").unwrap();
-    re.captures_iter(text)
+    RE_H2
+        .captures_iter(text)
         .map(|c| c[1].trim().to_string())
         .collect()
 }
 
-fn yuanwen_headings(root: &Path, path: &str) -> Vec<(usize, String)> {
-    let p = Path::new(path);
-    let name = p
-        .file_name()
-        .unwrap_or_default()
-        .to_string_lossy()
-        .to_string();
-    let letter = p
-        .parent()
-        .and_then(|x| x.file_name())
-        .map(|x| x.to_string_lossy().to_string())
-        .unwrap_or_default();
-    let cand = root.join("en").join(&letter).join(&name);
-    let text = read_text(&cand);
-    let re = Regex::new(r"(?m)^(#{2,4})\s+(.+)$").unwrap();
-    re.captures_iter(&text)
+fn headings_in(text: &str) -> Vec<(usize, String)> {
+    RE_HEADING
+        .captures_iter(text)
         .map(|c| (c[1].len(), c[2].trim().to_string()))
         .collect()
 }
@@ -226,19 +267,18 @@ fn check_tail_order(path: &str, text: &str, issues: &mut Vec<Issue>) {
     }
 }
 
-fn check_heading_number(root: &Path, path: &str, text: &str, issues: &mut Vec<Issue>) {
-    let yw = yuanwen_headings(root, path);
+fn check_heading_number(path: &str, text: &str, yw_text: Option<&str>, issues: &mut Vec<Issue>) {
+    let yw = yw_text.map(headings_in).unwrap_or_default();
     let mut yw_h2 = Vec::new();
     for (lvl, title) in &yw {
-        if let Some(c) = Regex::new(r"^(\d+)\.").unwrap().captures(title) {
+        if let Some(c) = RE_NUM_TOP.captures(title) {
             if *lvl == 2 {
                 yw_h2.push(c[1].parse::<usize>().unwrap_or(0));
             }
         }
     }
-    let h_re = Regex::new(r"(?m)^(#{2,4})\s+(.+)$").unwrap();
     let mut h2_num = Vec::new();
-    for c in h_re.captures_iter(text) {
+    for c in RE_HEADING.captures_iter(text) {
         let level = c[1].len();
         let title = c[2].trim().to_string();
         if ZTAIL.contains(&title.as_str()) || title == ZNOTES || title == ZNOTE_SEC {
@@ -248,9 +288,9 @@ fn check_heading_number(root: &Path, path: &str, text: &str, issues: &mut Vec<Is
             continue;
         }
         if level == 2 {
-            if let Some(m) = Regex::new(r"^(\d+)\.\s+\S").unwrap().captures(&title) {
+            if let Some(m) = RE_NUM_TOP_SPACE.captures(&title) {
                 h2_num.push(m[1].parse::<usize>().unwrap_or(0));
-            } else if let Some(m2) = Regex::new(r"^(\d+\.\d+)\s").unwrap().captures(&title) {
+            } else if let Some(m2) = RE_NUM_DOTTED.captures(&title) {
                 if yw.iter().any(|(lvl, t)| *lvl == 2 && t.starts_with(&m2[1])) {
                     continue;
                 }
@@ -283,30 +323,23 @@ fn check_heading_number(root: &Path, path: &str, text: &str, issues: &mut Vec<Is
 }
 
 fn split_note_section(text: &str) -> (String, Vec<String>) {
-    let re = Regex::new(&format!(r"(?m)^##\s*{}\s*$", ZNOTE_SEC)).unwrap();
-    let Some(m) = re.find(text) else {
+    let Some(m) = RE_NOTE_SEC.find(text) else {
         return (text.to_string(), Vec::new());
     };
     let body = text[..m.start()].to_string();
     let rest = &text[m.end()..];
-    let nxt = Regex::new(r"(?m)^#{1,6}\s").unwrap().find(rest);
+    let nxt = RE_ANY_HEADING.find(rest);
     let notes = nxt.map(|x| &rest[..x.start()]).unwrap_or(rest);
     (body, notes.lines().map(|x| x.to_string()).collect())
 }
 
 fn strip_anchors_zone(text: &str) -> String {
-    Regex::new(r"```[\s\S]*?```|`[^`]*`")
-        .unwrap()
-        .replace_all(text, "")
-        .to_string()
+    RE_FENCE_OR_CODE.replace_all(text, "").to_string()
 }
 
 fn check_note_anchor(path: &str, text: &str, issues: &mut Vec<Issue>) {
     let (body, notes) = split_note_section(text);
-    let has_sec = Regex::new(&format!(r"(?m)^##\s*{}\s*$", ZNOTE_SEC))
-        .unwrap()
-        .is_match(text)
-        || text.contains(&format!("## {ZNOTE_SEC}"));
+    let has_sec = RE_NOTE_SEC.is_match(text) || text.contains(&format!("## {ZNOTE_SEC}"));
     let mut sec_nums = Vec::new();
     for ln in &notes {
         if let Some(c) = ln.trim_start().chars().next().filter(|c| is_circled(*c)) {
@@ -346,10 +379,7 @@ fn check_note_anchor(path: &str, text: &str, issues: &mut Vec<Issue>) {
     let mut body_nums = Vec::new();
     for ln in strip_anchors_zone(&body).split('\n') {
         let t = ln.trim();
-        if t.is_empty()
-            || t.starts_with('>')
-            || t.starts_with('|')
-            || Regex::new(r"^\[\^[^\]]+\]:").unwrap().is_match(t)
+        if t.is_empty() || t.starts_with('>') || t.starts_with('|') || RE_FOOTNOTE_LINE.is_match(t)
         {
             continue;
         }
@@ -438,11 +468,7 @@ fn norm_title(s: &str) -> String {
         .replace(['’', '‘'], "'")
         .replace(['“', '”'], "\"")
         .replace(['*', '`'], "");
-    Regex::new(r"\s+")
-        .unwrap()
-        .replace_all(&s, " ")
-        .trim()
-        .to_string()
+    RE_WS.replace_all(&s, " ").trim().to_string()
 }
 
 fn check_h1_form(path: &str, text: &str, issues: &mut Vec<Issue>, yw_text: Option<&str>) {
@@ -451,7 +477,7 @@ fn check_h1_form(path: &str, text: &str, issues: &mut Vec<Issue>, yw_text: Optio
         return;
     }
     let h1 = first[2..].trim().to_string();
-    if !Regex::new(r"[（(].*[)）]\s*$").unwrap().is_match(&h1) {
+    if !RE_H1_AUTHOR.is_match(&h1) {
         issues.push(Issue {
             path: path.into(),
             line: 1,
@@ -509,7 +535,7 @@ fn check_errata(
         && notes
             .iter()
             .any(|ln| ln.trim_start().chars().next().is_some_and(is_circled)))
-        || Regex::new(r"[（(]译注[：:]").unwrap().is_match(&prose_raw);
+        || RE_ERRATA_CARRIER.is_match(&prose_raw);
     for (src, carrier) in list {
         if !carrier.contains("译注") || carrier.contains("无需译注") {
             continue;
@@ -541,21 +567,13 @@ fn check_errata(
 }
 
 fn mask_math_code(line: &str) -> String {
-    let t = Regex::new(r"\$\$.+?\$\$|\$[^$\n]+\$")
-        .unwrap()
-        .replace_all(line, "\u{0}");
-    Regex::new(r"`[^`]*`")
-        .unwrap()
-        .replace_all(&t, "\u{0}")
-        .to_string()
+    let t = RE_MATH_INLINE.replace_all(line, "\u{0}");
+    RE_CODE_ONLY.replace_all(&t, "\u{0}").to_string()
 }
 
 fn check_brackets(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
     let t = mask_math_code(line);
-    if !Regex::new(r"[\u4e00-\u9fff（）〔〕【】《》]")
-        .unwrap()
-        .is_match(&t)
-    {
+    if !RE_CJK_BRACKETS.is_match(&t) {
         return;
     }
     for (lo, hi) in [('（', '）'), ('《', '》'), ('〔', '〕'), ('【', '】')] {
@@ -603,7 +621,7 @@ fn check_brackets(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>
 fn check_pubinfo(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
     let s = line.trim();
     if s.contains("首次发表于") || s.contains("First published") {
-        if !Regex::new(r"^>?\s*\*[^*]+\*\s*$").unwrap().is_match(s) {
+        if !RE_PUBINFO.is_match(s) {
             issues.push(Issue {
                 path: path.into(),
                 line: lineno,
@@ -619,7 +637,7 @@ fn check_pubinfo(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>)
 
 fn check_ellipsis(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
     let t = mask_math_code(line);
-    if !Regex::new(r"[\u4e00-\u9fff]").unwrap().is_match(&t) {
+    if !RE_CJK.is_match(&t) {
         return;
     }
     let chars: Vec<char> = t.chars().collect();
@@ -645,9 +663,8 @@ fn check_ellipsis(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>
 
 fn check_links(root: &Path, path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
     let t = mask_math_code(line);
-    let re = Regex::new(r"\[([^\]]+)\]\(([^)]+)\)").unwrap();
     let base_dir = root.join(Path::new(path).parent().unwrap_or(Path::new("")));
-    for c in re.captures_iter(&t) {
+    for c in RE_LINK.captures_iter(&t) {
         let target = c[2].trim();
         if target.starts_with("http://")
             || target.starts_with("https://")
@@ -675,10 +692,9 @@ fn check_links(root: &Path, path: &str, lineno: usize, line: &str, issues: &mut 
 }
 
 fn extract_bib_defs(text: &str) -> (Vec<(String, String)>, Vec<String>) {
-    let re = Regex::new(r"(?m)^\[\^([^\]\n]+)\]:\s*(.+)$").unwrap();
     let mut ordered = Vec::new();
     let mut dups = Vec::new();
-    for c in re.captures_iter(text) {
+    for c in RE_BIB_DEF.captures_iter(text) {
         let k = c[1].to_string();
         if ordered.iter().any(|(kk, _): &(String, String)| kk == &k) {
             dups.push(k.clone());
@@ -688,26 +704,42 @@ fn extract_bib_defs(text: &str) -> (Vec<(String, String)>, Vec<String>) {
     (ordered, dups)
 }
 
+/// en 书目里 surname 后 0–120 字符内出现 year（等价原动态正则，免逐引注编译）。
+fn bib_mentions(en_bib: &str, surname: &str, year: &str) -> bool {
+    let mut from = 0;
+    while let Some(pos) = en_bib[from..].find(surname) {
+        let start = from + pos + surname.len();
+        let window: String = en_bib[start..]
+            .chars()
+            .take(120 + year.chars().count())
+            .collect();
+        if window.contains(year) {
+            return true;
+        }
+        from = start;
+        if from >= en_bib.len() {
+            break;
+        }
+    }
+    false
+}
+
 fn check_authoryear(
     path: &str,
     lineno: usize,
     line: &str,
     issues: &mut Vec<Issue>,
     defs: &[(String, String)],
-    en_text: Option<&str>,
+    en_bib: Option<&str>,
 ) {
     let t = mask_math_code(line);
-    let re = Regex::new(
-        r"（([A-Z][A-Za-zāáǎàéěèīíǐìóǒòūúǔùü\u{2019}\-]{1,20})\s+(\d{4})[a-z]?(?:,\s*\d{1,4})?）",
-    )
-    .unwrap();
-    for c in re.captures_iter(&t) {
+    for c in RE_AY.captures_iter(&t) {
         let surname = &c[1];
         let year = &c[2];
         let mut prev = false;
         let mut hit = false;
         for (_, v) in defs {
-            let dash = Regex::new(r"^[—–]{2,}").unwrap().is_match(v.trim());
+            let dash = RE_DASH.is_match(v.trim());
             let cur = v.contains(surname);
             if (cur || (dash && prev)) && v.contains(year) {
                 hit = true;
@@ -718,24 +750,8 @@ fn check_authoryear(
         if hit {
             continue;
         }
-        if let Some(en) = en_text {
-            let mb =
-                Regex::new(r"<h2[^>]*>\s*(?:Bibliography|References[^<]*)</h2>([\s\S]*?)(?:<h2|$)")
-                    .unwrap();
-            let en_bib = mb
-                .captures(en)
-                .map(|c| c[1].to_string())
-                .unwrap_or_default();
-            if !en_bib.is_empty()
-                && Regex::new(&format!(
-                    "{}{}{}",
-                    regex::escape(surname),
-                    r"[\s\S]{0,120}",
-                    year
-                ))
-                .unwrap()
-                .is_match(&en_bib)
-            {
+        if let Some(en_bib) = en_bib {
+            if !en_bib.is_empty() && bib_mentions(en_bib, surname, year) {
                 issues.push(Issue {
                     path: path.into(),
                     line: lineno,
@@ -750,32 +766,19 @@ fn check_authoryear(
     }
 }
 
-fn check_counts(root: &Path, path: &str, slug: &str, zh_text: &str, issues: &mut Vec<Issue>) {
-    let p = Path::new(path);
-    let letter = p
-        .parent()
-        .and_then(|x| x.file_name())
-        .map(|x| x.to_string_lossy().to_string())
-        .unwrap_or_default();
-    let en_p = root.join("html").join(slug).join("index.html");
-    let yw_p = root.join("en").join(&letter).join(format!("{slug}.md"));
-    let en = if en_p.exists() {
-        Some(read_text(&en_p))
-    } else {
-        None
-    };
-    let yw = if yw_p.exists() {
-        Some(read_text(&yw_p))
-    } else {
-        None
-    };
-    let zh_h = Regex::new(r"(?m)^#{2,3}\s+(.+)$")
-        .unwrap()
+fn check_counts(
+    path: &str,
+    zh_text: &str,
+    en_text: Option<&str>,
+    yw_text: Option<&str>,
+    issues: &mut Vec<Issue>,
+) {
+    let zh_h = RE_ZH_H23
         .captures_iter(zh_text)
         .filter(|c| c[1].trim() != ZNOTE_SEC)
         .count();
-    if let Some(en) = &en {
-        let en_h = Regex::new(r"<h[23][\s>]").unwrap().find_iter(en).count();
+    if let Some(en) = en_text {
+        let en_h = RE_EN_H23.find_iter(en).count();
         if (zh_h as i64 - en_h as i64).abs() > 2 {
             issues.push(Issue {
                 path: path.into(),
@@ -784,15 +787,9 @@ fn check_counts(root: &Path, path: &str, slug: &str, zh_text: &str, issues: &mut
                 detail: format!("节标题数 zh {zh_h} vs en {en_h}（容差 2）"),
             });
         }
-        let mb =
-            Regex::new(r"<h2[^>]*>\s*(?:Bibliography|References[^<]*)</h2>([\s\S]*?)(?:<h2|$)")
-                .unwrap();
-        let zh_bib = Regex::new(r"(?m)^\[\^[^\]\n]+\]:")
-            .unwrap()
-            .find_iter(zh_text)
-            .count();
-        if let Some(c) = mb.captures(en) {
-            let en_bib = Regex::new(r"<li").unwrap().find_iter(&c[1]).count();
+        let zh_bib = RE_ZH_BIB.find_iter(zh_text).count();
+        if let Some(c) = RE_EN_BIB.captures(en) {
+            let en_bib = RE_EN_LI.find_iter(&c[1]).count();
             if en_bib > 0 && (en_bib as i64 - zh_bib as i64).abs() > 2 {
                 issues.push(Issue {
                     path: path.into(),
@@ -803,17 +800,9 @@ fn check_counts(root: &Path, path: &str, slug: &str, zh_text: &str, issues: &mut
             }
         }
     }
-    if let Some(yw) = &yw {
-        let clean = |s: &str| {
-            Regex::new(r"```[\s\S]*?```|`[^`]*`")
-                .unwrap()
-                .replace_all(s, "")
-                .to_string()
-        };
-        let strip = |s: &str| {
-            Regex::new(r"\$\$[^$]+\$\$|\$[^$\n]+\$").unwrap().find_iter(s).count()
-                - Regex::new(r"\$\\(?:alpha|beta|gamma|delta|epsilon|varepsilon|zeta|eta|theta|iota|kappa|lambda|mu|nu|xi|pi|rho|sigma|tau|upsilon|phi|varphi|chi|psi|omega|varpi|varrho|varsigma|vartheta|Gamma|Delta|Theta|Lambda|Xi|Pi|Sigma|Upsilon|Phi|Psi|Omega)\$").unwrap().find_iter(s).count()
-        };
+    if let Some(yw) = yw_text {
+        let clean = |s: &str| RE_FENCE_OR_CODE.replace_all(s, "").to_string();
+        let strip = |s: &str| RE_MATH_BLOCK.find_iter(s).count() - RE_MATH_CMD.find_iter(s).count();
         let a = strip(&clean(zh_text));
         let b = strip(&clean(yw));
         if a.max(b) > 20 && (a as i64 - b as i64).abs() > (a.max(b) / 10).max(3) as i64 {
@@ -827,7 +816,24 @@ fn check_counts(root: &Path, path: &str, slug: &str, zh_text: &str, issues: &mut
     }
 }
 
-fn task_state(root: &Path, path: &str) -> Option<String> {
+fn state_aliases(root: &Path) -> HashMap<String, String> {
+    let Ok(reg) = fs::read_to_string(root.join("rules").join("naming.json")) else {
+        return HashMap::new();
+    };
+    let Ok(reg) = serde_json::from_str::<Value>(&reg) else {
+        return HashMap::new();
+    };
+    reg.get("state_aliases")
+        .and_then(|x| x.as_object())
+        .map(|m| {
+            m.iter()
+                .filter_map(|(k, v)| v.as_str().map(|v| (k.clone(), v.to_string())))
+                .collect()
+        })
+        .unwrap_or_default()
+}
+
+fn task_state(root: &Path, path: &str, aliases: &HashMap<String, String>) -> Option<String> {
     let p = Path::new(path);
     let slug = p
         .file_stem()
@@ -846,19 +852,7 @@ fn task_state(root: &Path, path: &str) -> Option<String> {
     let text = fs::read_to_string(cand).ok()?;
     let v: Value = serde_json::from_str(&text).ok()?;
     let state = v.get("state").and_then(|x| x.as_str())?.to_string();
-    // 旧状态名归一（ADR-0080）：读 naming.state_aliases
-    if let Ok(reg) = fs::read_to_string(root.join("rules").join("naming.json")) {
-        if let Ok(reg) = serde_json::from_str::<Value>(&reg) {
-            if let Some(alias) = reg
-                .get("state_aliases")
-                .and_then(|x| x.get(&state))
-                .and_then(|x| x.as_str())
-            {
-                return Some(alias.to_string());
-            }
-        }
-    }
-    Some(state)
+    Some(aliases.get(&state).cloned().unwrap_or(state))
 }
 
 fn check_file(
@@ -891,6 +885,10 @@ fn check_file(
     } else {
         None
     };
+    let en_bib = en_text
+        .as_deref()
+        .and_then(|en| RE_EN_BIB.captures(en))
+        .map(|c| c[1].to_string());
     for k in dups.iter().collect::<HashSet<_>>() {
         issues.push(Issue {
             path: path.into(),
@@ -902,8 +900,7 @@ fn check_file(
             ),
         });
     }
-    let bib_head =
-        Regex::new(r"(?m)^#{1,6}\s*(?:参考文献|Bibliography|References（引用注释）)\s*$").unwrap();
+    let bib_head = &*RE_BIB_HEAD;
     let mut in_fence = false;
     let mut in_biblio = false;
     let mut seen_heading = false;
@@ -936,14 +933,20 @@ fn check_file(
                 line,
                 &mut issues,
                 &defs,
-                en_text.as_deref(),
+                en_bib.as_deref(),
             );
         }
     }
-    check_counts(root, path, &slug, &text, &mut issues);
+    check_counts(
+        path,
+        &text,
+        en_text.as_deref(),
+        yw_text.as_deref(),
+        &mut issues,
+    );
     if !slug.contains('.') && text.contains("## ") {
         check_tail_order(path, &text, &mut issues);
-        check_heading_number(root, path, &text, &mut issues);
+        check_heading_number(path, &text, yw_text.as_deref(), &mut issues);
         check_h1_form(path, &text, &mut issues, yw_text.as_deref());
         check_errata(path, &slug, &text, errata_map, &mut issues);
         check_note_anchor(path, &text, &mut issues);
@@ -984,11 +987,14 @@ pub fn run(root: &Path, all: bool, gate: bool, args: &[String]) -> Envelope {
             .with_errors(vec![Diagnostic::error("E_INPUT", "无路径")]);
     }
     let errata_map = errata(root);
-    let mut issues = Vec::new();
-    for p in &paths {
-        issues.extend(check_file(root, p, &errata_map));
-    }
+    // 文件间无依赖：按路径索引并行、按原序收集，输出与 Python 逐条同序。
+    let per_file: Vec<Vec<Issue>> = paths
+        .par_iter()
+        .map(|p| check_file(root, p, &errata_map))
+        .collect();
+    let issues: Vec<Issue> = per_file.into_iter().flatten().collect();
     let gate_info = if gate {
+        let aliases = state_aliases(root);
         let hard: Vec<&Issue> = issues
             .iter()
             .filter(|i| HARD_RULES.contains(&i.rule))
@@ -996,7 +1002,9 @@ pub fn run(root: &Path, all: bool, gate: bool, args: &[String]) -> Envelope {
         let mut in_scope = 0;
         let mut out_scope = 0;
         for i in hard {
-            if task_state(root, &i.path).is_some_and(|s| GATE_STATES.contains(&s.as_str())) {
+            if task_state(root, &i.path, &aliases)
+                .is_some_and(|s| GATE_STATES.contains(&s.as_str()))
+            {
                 in_scope += 1;
             } else {
                 out_scope += 1;

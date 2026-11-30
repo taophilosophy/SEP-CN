@@ -13,6 +13,8 @@ cargo deny check
 
 工具链由 `rust-toolchain.toml` 钉 1.100；**禁止 unsafe**：crate 级 `#![forbid(unsafe_code)]`＋`Cargo.toml [lints.rust] unsafe_code = "forbid"`＋CI `cargo clippy -- -D warnings -D unsafe_code`，任何 unsafe 即编译／CI 失败。
 
+**并发默认（用户 2026-11-30 全局要求）**：能并发的并发、能多线程的多线程。独立工作单元（文件、词条、闸门、检查轴）用 rayon 索引并行并保持原序；网络 I/O 用 tokio multi-thread；固定正则与只读登记表用 `LazyLock` 预编译／预加载，热循环禁止 `Regex::new`。并行化不得改变输出集合与顺序（Python parity 为准）。性能数字见 `specs/064-flow-spec-audit/results/t065-bench.json`。
+
 ## 输出契约（T041）
 
 ```json
@@ -41,14 +43,15 @@ cargo deny check
 | sep 命令 | Python 基线 | 迁移批次 | 黄金案例 |
 | ---- | ---- | ---- | ---- |
 | `sep check doc-size` | `tools/check_doc_size.py` | R3（T050） | `tools/golden/cases/check_doc_size` |
-| `sep check junk` | `tools/check_junk.py` | R3（T051） | 待录 |
-| `sep check quotes` | `tools/check_quotes.py` | R3（T052） | 待录 |
-| `sep clean` | `tools/clean.py` | R3（T053） | 待录 |
-| `sep check stages` | `tools/check_stages.py` | R4（T060） | 待录 |
-| `sep check catalog` | `tools/check_catalog_network.py` | R4（T061） | 待录 |
-| `sep check pairs` | `tools/check_pairs.py` | R4（T062） | 待录 |
-| `sep check summary` | `tools/check_summary.py` | R4（T063） | 待录 |
-| `sep check taskfile` | `tools/check_taskfile_invariant.py` | R4（T064） | 待录 |
+| `sep check junk` | `tools/check_junk.py` | R3（T051） | `tools/golden/cases/check_junk` |
+| `sep check quotes` | `tools/check_quotes.py` | R3（T052） | `tools/golden/cases/check_quotes` |
+| `sep clean` | `tools/clean.py` | R3（T053） | `tools/golden/cases/clean_check` |
+| `sep check stages` | `tools/check_stages.py` | R4（T060） | `tools/golden/cases/check_stages` |
+| `sep check catalog` | `tools/check_catalog_network.py` | R4（T061） | `tools/golden/cases/check_catalog` |
+| `sep check pairs` | `tools/check_pairs.py` | R4（T062） | `tools/golden/cases/check_pairs` |
+| `sep check summary` | `tools/check_summary.py` | R4（T063） | `tools/golden/cases/check_summary` |
+| `sep check taskfile` | `tools/check_taskfile_invariant.py` | R4（T064） | `tools/golden/cases/check_taskfile` |
+| `sep check --all` | 上述八门并行编排 | R4（T065） | `specs/064-flow-spec-audit/results/t065-bench.json` |
 | `sep fetch` | `tools/fetch*.py` | R5（T070–T074） | 待录 |
 | `sep audit --axis qN` | 六轴 `*_audit.py` | R7（T090–T093） | 待录 |
 

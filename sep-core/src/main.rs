@@ -107,8 +107,14 @@ pub struct Cli {
 pub enum Command {
     /// 判据检查（R3–R4 迁移）
     Check {
+        /// 并行运行全部已迁移判据（T065）
+        #[arg(long)]
+        all: bool,
+        /// 与 --all 连用：内嵌各判据完整 data
+        #[arg(long)]
+        full: bool,
         #[command(subcommand)]
-        command: CheckCommand,
+        command: Option<CheckCommand>,
     },
     /// 抓取（R5 迁移）
     Fetch {
@@ -168,15 +174,32 @@ fn unimplemented(command: &str) -> Envelope {
 pub fn run(command: Command, root: &Path) -> Envelope {
     match command {
         Command::Selftest => selftest(),
-        Command::Check { command } => match command {
-            CheckCommand::DocSize { .. } => checks::doc_size::run(root),
-            CheckCommand::Junk => checks::junk::run(root),
-            CheckCommand::Quotes => checks::quotes::run(root),
-            CheckCommand::Stages => checks::stages::run(root),
-            CheckCommand::Catalog => checks::catalog::run(root),
-            CheckCommand::Pairs { all, gate, paths } => checks::pairs::run(root, all, gate, &paths),
-            CheckCommand::Summary => checks::summary::run(root),
-            CheckCommand::Taskfile { strict } => checks::taskfile::run(root, strict),
+        Command::Check { all, full, command } => match (all, command) {
+            (true, None) => checks::all::run(root, full),
+            (true, Some(_)) => {
+                Envelope::new("check", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                    "E_CONFLICT",
+                    "--all 与具体子命令不可同时使用",
+                )])
+            }
+            (false, None) => {
+                Envelope::new("check", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                    "E_NO_COMMAND",
+                    "缺少子命令；全量用 --all",
+                )])
+            }
+            (false, Some(command)) => match command {
+                CheckCommand::DocSize { .. } => checks::doc_size::run(root),
+                CheckCommand::Junk => checks::junk::run(root),
+                CheckCommand::Quotes => checks::quotes::run(root),
+                CheckCommand::Stages => checks::stages::run(root),
+                CheckCommand::Catalog => checks::catalog::run(root),
+                CheckCommand::Pairs { all, gate, paths } => {
+                    checks::pairs::run(root, all, gate, &paths)
+                }
+                CheckCommand::Summary => checks::summary::run(root),
+                CheckCommand::Taskfile { strict } => checks::taskfile::run(root, strict),
+            },
         },
         Command::Fetch { .. } => unimplemented("fetch"),
         Command::Clean { check, strict, go } => checks::clean::run(root, check, strict, go),
@@ -274,14 +297,22 @@ mod tests {
 
     #[test]
     fn unfinished_command_is_explicit_data_error() {
+        let env = run(Command::Fetch { only: None }, Path::new("."));
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert!(!env.is_ok());
+    }
+
+    #[test]
+    fn check_without_subcommand_is_input_missing() {
         let env = run(
             Command::Check {
-                command: CheckCommand::Junk,
+                all: false,
+                full: false,
+                command: None,
             },
             Path::new("."),
         );
-        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
-        assert!(!env.is_ok());
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
     }
 
     #[test]

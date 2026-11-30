@@ -1,11 +1,12 @@
 #![allow(clippy::collapsible_if, clippy::regex_creation_in_loops)]
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use rayon::prelude::*;
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Value, json};
 use std::collections::{HashMap, HashSet};
 use std::fs;
-use std::path::Path;
+use std::path::{Path, PathBuf};
 
 #[derive(Debug, Serialize, Clone)]
 struct Hit {
@@ -742,57 +743,55 @@ fn validate_naming(reg: &Value) -> Vec<String> {
     errs
 }
 
-fn journal_nodes(root: &Path) -> Vec<String> {
-    let mut out = HashSet::new();
-    fn walk(dir: &Path, out: &mut HashSet<String>) {
-        let Ok(entries) = fs::read_dir(dir) else {
-            return;
-        };
-        for e in entries.flatten() {
-            let p = e.path();
-            if p.is_dir() {
-                walk(&p, out);
-            } else if p.extension().is_some_and(|x| x == "ndjson") {
-                if let Ok(text) = fs::read_to_string(&p) {
-                    for line in text.lines() {
-                        if let Ok(v) = serde_json::from_str::<Value>(line) {
-                            if let Some(n) = v.get("node").and_then(|x| x.as_str()) {
-                                out.insert(n.to_string());
-                            }
-                        }
-                    }
-                }
-            }
+fn walk_ext(dir: &Path, ext: &str, out: &mut Vec<PathBuf>) {
+    let Ok(entries) = fs::read_dir(dir) else {
+        return;
+    };
+    for e in entries.flatten() {
+        let p = e.path();
+        if p.is_dir() {
+            walk_ext(&p, ext, out);
+        } else if p.extension().is_some_and(|x| x == ext) {
+            out.push(p);
         }
     }
-    walk(&root.join("journal"), &mut out);
+}
+
+fn journal_nodes(root: &Path) -> Vec<String> {
+    let mut files = Vec::new();
+    walk_ext(&root.join("journal"), "ndjson", &mut files);
+    // 每个事件文件独立解析；集合语义与串行一致。
+    let out: HashSet<String> = files
+        .par_iter()
+        .filter_map(|p| fs::read_to_string(p).ok())
+        .flat_map_iter(|text| {
+            text.lines()
+                .filter_map(|line| serde_json::from_str::<Value>(line).ok())
+                .filter_map(|v| {
+                    v.get("node")
+                        .and_then(|x| x.as_str())
+                        .map(|n| n.to_string())
+                })
+                .collect::<Vec<_>>()
+        })
+        .collect();
     out.into_iter().collect()
 }
 
 fn task_states(root: &Path) -> Vec<String> {
-    let mut out = HashSet::new();
-    fn walk(dir: &Path, out: &mut HashSet<String>) {
-        let Ok(entries) = fs::read_dir(dir) else {
-            return;
-        };
-        for e in entries.flatten() {
-            let p = e.path();
-            if p.is_dir() {
-                walk(&p, out);
-            } else if p.extension().is_some_and(|x| x == "json") {
-                if let Ok(text) = fs::read_to_string(&p) {
-                    if let Ok(v) = serde_json::from_str::<Value>(&text) {
-                        if v.get("kind").and_then(|x| x.as_str()) == Some("retranslate") {
-                            if let Some(st) = v.get("state").and_then(|x| x.as_str()) {
-                                out.insert(st.to_string());
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }
-    walk(&root.join("tasks"), &mut out);
+    let mut files = Vec::new();
+    walk_ext(&root.join("tasks"), "json", &mut files);
+    let out: HashSet<String> = files
+        .par_iter()
+        .filter_map(|p| fs::read_to_string(p).ok())
+        .filter_map(|text| serde_json::from_str::<Value>(&text).ok())
+        .filter(|v| v.get("kind").and_then(|x| x.as_str()) == Some("retranslate"))
+        .filter_map(|v| {
+            v.get("state")
+                .and_then(|x| x.as_str())
+                .map(|s| s.to_string())
+        })
+        .collect();
     out.into_iter().collect()
 }
 
@@ -1383,74 +1382,66 @@ fn standard_keys(root: &Path) -> HashSet<String> {
 fn write_ban(root: &Path) -> Vec<String> {
     let stage_re = Regex::new(r"^[1-9]\.[0-9]{1,2}(\.[0-9]{1,2})?$").unwrap();
     let campaign_re = Regex::new(r"^(campaign\.[a-z][a-z0-9-]*|specs/[0-9]{3})$").unwrap();
-    let mut bad = Vec::new();
-    fn walk(dir: &Path, stage_re: &Regex, campaign_re: &Regex, bad: &mut Vec<String>, kind: &str) {
-        let Ok(entries) = fs::read_dir(dir) else {
-            return;
-        };
-        for e in entries.flatten() {
-            let p = e.path();
-            if p.is_dir() {
-                walk(&p, stage_re, campaign_re, bad, kind);
-            } else if (kind == "tasks" && p.extension().is_some_and(|x| x == "json"))
-                || (kind == "journal" && p.extension().is_some_and(|x| x == "ndjson"))
-            {
-                let Ok(text) = fs::read_to_string(&p) else {
-                    continue;
-                };
-                let values: Vec<String> = if kind == "tasks" {
-                    match serde_json::from_str::<Value>(&text) {
-                        Ok(v) => {
-                            let mut vals = Vec::new();
-                            if let Some(x) = v.get("state").and_then(|x| x.as_str()) {
+    let mut task_files = Vec::new();
+    walk_ext(&root.join("tasks"), "json", &mut task_files);
+    let mut journal_files = Vec::new();
+    walk_ext(&root.join("journal"), "ndjson", &mut journal_files);
+    // 逐文件解析独立；按 walk 原序收集以保证 truncate(9) 与报告文本一致。
+    let task_vals: Vec<Vec<String>> = task_files
+        .par_iter()
+        .map(|p| {
+            let Ok(text) = fs::read_to_string(p) else {
+                return Vec::new();
+            };
+            match serde_json::from_str::<Value>(&text) {
+                Ok(v) => {
+                    let mut vals = Vec::new();
+                    if let Some(x) = v.get("state").and_then(|x| x.as_str()) {
+                        vals.push(x.to_string());
+                    }
+                    for st in arr(&v, "steps") {
+                        for key in ["step", "node", "state"] {
+                            if let Some(x) = st.get(key).and_then(|x| x.as_str()) {
                                 vals.push(x.to_string());
                             }
-                            for st in arr(&v, "steps") {
-                                for key in ["step", "node", "state"] {
-                                    if let Some(x) = st.get(key).and_then(|x| x.as_str()) {
-                                        vals.push(x.to_string());
-                                    }
-                                }
-                            }
-                            vals
                         }
-                        Err(_) => Vec::new(),
                     }
-                } else {
-                    text.lines()
-                        .filter_map(|l| serde_json::from_str::<Value>(l).ok())
-                        .flat_map(|v| {
-                            ["node", "state", "step"]
-                                .iter()
-                                .filter_map(|k| {
-                                    v.get(*k).and_then(|x| x.as_str()).map(|x| x.to_string())
-                                })
-                                .collect::<Vec<_>>()
-                        })
-                        .collect()
-                };
-                for x in values {
-                    if stage_re.is_match(&x) || campaign_re.is_match(&x) {
-                        bad.push(format!("{kind}:{}={x}", p.display()));
-                    }
+                    vals
+                }
+                Err(_) => Vec::new(),
+            }
+        })
+        .collect();
+    let journal_vals: Vec<Vec<String>> = journal_files
+        .par_iter()
+        .map(|p| {
+            let Ok(text) = fs::read_to_string(p) else {
+                return Vec::new();
+            };
+            text.lines()
+                .filter_map(|l| serde_json::from_str::<Value>(l).ok())
+                .flat_map(|v| {
+                    ["node", "state", "step"]
+                        .iter()
+                        .filter_map(|k| v.get(*k).and_then(|x| x.as_str()).map(|x| x.to_string()))
+                        .collect::<Vec<_>>()
+                })
+                .collect()
+        })
+        .collect();
+    let mut bad = Vec::new();
+    for (kind, files, vals) in [
+        ("tasks", &task_files, task_vals),
+        ("journal", &journal_files, journal_vals),
+    ] {
+        for (p, values) in files.iter().zip(vals) {
+            for x in values {
+                if stage_re.is_match(&x) || campaign_re.is_match(&x) {
+                    bad.push(format!("{kind}:{}={x}", p.display()));
                 }
             }
         }
     }
-    walk(
-        &root.join("tasks"),
-        &stage_re,
-        &campaign_re,
-        &mut bad,
-        "tasks",
-    );
-    walk(
-        &root.join("journal"),
-        &stage_re,
-        &campaign_re,
-        &mut bad,
-        "journal",
-    );
     bad.truncate(9);
     bad
 }

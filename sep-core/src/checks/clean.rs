@@ -1,4 +1,5 @@
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use rayon::prelude::*;
 use serde::Serialize;
 use serde_json::json;
 use std::collections::HashSet;
@@ -79,64 +80,91 @@ fn is_junk_file(rel: &str, name: &str) -> bool {
         || under(rel, &JUNK_PREFIXES)
 }
 
-fn has_tracked_under(rel: &str, tracked: &HashSet<String>) -> bool {
-    let prefix = format!("{rel}/");
-    tracked.iter().any(|t| t.starts_with(&prefix))
+fn tracked_dirs(tracked: &HashSet<String>) -> HashSet<String> {
+    let mut dirs = HashSet::new();
+    for item in tracked {
+        let mut p = item.as_str();
+        while let Some(i) = p.rfind('/') {
+            p = &p[..i];
+            dirs.insert(p.to_string());
+        }
+    }
+    dirs
 }
 
-fn walk(root: &Path, dir: &Path, tracked: &HashSet<String>, targets: &mut Vec<Target>) {
+fn handle_dir(
+    root: &Path,
+    path: &Path,
+    tracked: &HashSet<String>,
+    dirs: &HashSet<String>,
+    out: &mut Vec<Target>,
+) {
+    let name = path
+        .file_name()
+        .unwrap_or_default()
+        .to_string_lossy()
+        .to_string();
+    let rel = posix(path.strip_prefix(root).unwrap_or(path));
+    if SKIP_DIRS.contains(&name.as_str()) {
+        return;
+    }
+    if is_junk_dir(&rel, &name) {
+        if !dirs.contains(&rel) {
+            out.push(Target {
+                path: rel,
+                kind: "dir",
+            });
+        }
+        return;
+    }
+    scan_children(root, path, tracked, dirs, out);
+}
+
+fn handle_file(root: &Path, path: &Path, tracked: &HashSet<String>, out: &mut Vec<Target>) {
+    let rel = posix(path.strip_prefix(root).unwrap_or(path));
+    if tracked.contains(&rel) {
+        return;
+    }
+    let name = path
+        .file_name()
+        .unwrap_or_default()
+        .to_string_lossy()
+        .to_string();
+    if is_junk_file(&rel, &name) {
+        out.push(Target {
+            path: rel,
+            kind: "file",
+        });
+    }
+}
+
+fn scan_children(
+    root: &Path,
+    dir: &Path,
+    tracked: &HashSet<String>,
+    dirs: &HashSet<String>,
+    out: &mut Vec<Target>,
+) {
     let Ok(entries) = fs::read_dir(dir) else {
         return;
     };
-    let mut dirs: Vec<PathBuf> = Vec::new();
+    let mut subdirs: Vec<PathBuf> = Vec::new();
     let mut files: Vec<PathBuf> = Vec::new();
     for entry in entries.flatten() {
         let path = entry.path();
         if path.is_dir() {
-            dirs.push(path);
+            subdirs.push(path);
         } else {
             files.push(path);
         }
     }
-    dirs.sort();
+    subdirs.sort();
     files.sort();
-    for path in dirs {
-        let name = path
-            .file_name()
-            .unwrap_or_default()
-            .to_string_lossy()
-            .to_string();
-        let rel = posix(path.strip_prefix(root).unwrap_or(path.as_path()));
-        if SKIP_DIRS.contains(&name.as_str()) {
-            continue;
-        }
-        if is_junk_dir(&rel, &name) {
-            if !has_tracked_under(&rel, tracked) {
-                targets.push(Target {
-                    path: rel,
-                    kind: "dir",
-                });
-            }
-            continue;
-        }
-        walk(root, &path, tracked, targets);
+    for path in subdirs {
+        handle_dir(root, &path, tracked, dirs, out);
     }
     for path in files {
-        let rel = posix(path.strip_prefix(root).unwrap_or(path.as_path()));
-        if tracked.contains(&rel) {
-            continue;
-        }
-        let name = path
-            .file_name()
-            .unwrap_or_default()
-            .to_string_lossy()
-            .to_string();
-        if is_junk_file(&rel, &name) {
-            targets.push(Target {
-                path: rel,
-                kind: "file",
-            });
-        }
+        handle_file(root, &path, tracked, out);
     }
 }
 
@@ -172,8 +200,26 @@ pub fn run(root: &Path, _check: bool, strict: bool, go: bool) -> Envelope {
             return Envelope::new("clean", 3).with_errors(vec![Diagnostic::error("E_GIT", err)]);
         }
     };
-    let mut targets = Vec::new();
-    walk(root, root, &tracked, &mut targets);
+    let known_dirs = tracked_dirs(&tracked);
+    let mut children: Vec<PathBuf> = match fs::read_dir(root) {
+        Ok(entries) => entries.flatten().map(|e| e.path()).collect(),
+        Err(_) => Vec::new(),
+    };
+    children.sort();
+    // 顶层分支互不重叠（每个子项只属一个分支），并行遍历后统一排序。
+    let per_branch: Vec<Vec<Target>> = children
+        .par_iter()
+        .map(|path| {
+            let mut out = Vec::new();
+            if path.is_dir() {
+                handle_dir(root, path, &tracked, &known_dirs, &mut out);
+            } else {
+                handle_file(root, path, &tracked, &mut out);
+            }
+            out
+        })
+        .collect();
+    let mut targets: Vec<Target> = per_branch.into_iter().flatten().collect();
     targets.sort_by(|a, b| a.path.cmp(&b.path));
     let mut issues = if strict {
         protected_issues(root, &targets)

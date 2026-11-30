@@ -1,4 +1,5 @@
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use rayon::prelude::*;
 use serde::Serialize;
 use serde_json::json;
 use std::collections::BTreeMap;
@@ -122,93 +123,99 @@ pub fn run(root: &Path, strict: bool) -> Envelope {
         return Envelope::new("check.taskfile", 2)
             .with_errors(vec![Diagnostic::error("E_INPUT", "tasks/ 缺失")]);
     }
-    let mut violations = Vec::new();
-    for task in iter_tasks(root) {
-        let slug = task["slug"].as_str().unwrap_or_default().to_string();
-        let state = task["state"].as_str().unwrap_or_default().to_string();
-        let zh_doc = task
-            .get("zh_doc")
-            .and_then(|v| v.as_str())
-            .unwrap_or_default()
-            .trim()
-            .to_string();
-        if zh_doc.is_empty() {
-            continue;
-        }
-        let kind = task
-            .get("kind")
-            .and_then(|v| v.as_str())
-            .unwrap_or_default();
-        let fp = if Path::new(&zh_doc).is_absolute() {
-            PathBuf::from(&zh_doc)
-        } else {
-            root.join(&zh_doc)
-        };
-        if kind == "glossary-maintenance" {
-            if !fp.exists() {
-                violations.push(Violation {
-                    slug,
-                    rule: "maintenance-doc-missing",
-                    state,
-                    file: zh_doc,
-                    cjk: None,
-                    journal: None,
-                    detail: None,
-                });
+    // 每份任务账独立核验（只读），并行后按 slug/rule 统一排序。
+    let per_task: Vec<Vec<Violation>> = iter_tasks(root)
+        .par_iter()
+        .map(|task| {
+            let mut violations = Vec::new();
+            let slug = task["slug"].as_str().unwrap_or_default().to_string();
+            let state = task["state"].as_str().unwrap_or_default().to_string();
+            let zh_doc = task
+                .get("zh_doc")
+                .and_then(|v| v.as_str())
+                .unwrap_or_default()
+                .trim()
+                .to_string();
+            if zh_doc.is_empty() {
+                return violations;
             }
-            continue;
-        }
-        let text = match fs::read_to_string(&fp) {
-            Ok(t) => t,
-            Err(err) => {
+            let kind = task
+                .get("kind")
+                .and_then(|v| v.as_str())
+                .unwrap_or_default();
+            let fp = if Path::new(&zh_doc).is_absolute() {
+                PathBuf::from(&zh_doc)
+            } else {
+                root.join(&zh_doc)
+            };
+            if kind == "glossary-maintenance" {
                 if !fp.exists() {
                     violations.push(Violation {
                         slug,
-                        rule: "zh-doc-missing",
+                        rule: "maintenance-doc-missing",
                         state,
                         file: zh_doc,
                         cjk: None,
                         journal: None,
                         detail: None,
                     });
-                } else {
-                    violations.push(Violation {
-                        slug,
-                        rule: "unreadable",
-                        state,
-                        file: zh_doc,
-                        cjk: None,
-                        journal: None,
-                        detail: Some(err.to_string()),
-                    });
                 }
-                continue;
+                return violations;
             }
-        };
-        let n = body_cjk(&text);
-        let passed = journal_passed(root, &slug);
-        if state == "cleared" && n >= BODY_MIN {
-            violations.push(Violation {
-                slug,
-                rule: "I1-cleared-but-bodied",
-                state,
-                file: zh_doc,
-                cjk: Some(n),
-                journal: passed,
-                detail: None,
-            });
-        } else if n >= BODY_MIN && passed.as_ref().is_none_or(|p| p.is_empty()) {
-            violations.push(Violation {
-                slug,
-                rule: "I2-body-without-pass",
-                state,
-                file: zh_doc,
-                cjk: Some(n),
-                journal: passed,
-                detail: None,
-            });
-        }
-    }
+            let text = match fs::read_to_string(&fp) {
+                Ok(t) => t,
+                Err(err) => {
+                    if !fp.exists() {
+                        violations.push(Violation {
+                            slug,
+                            rule: "zh-doc-missing",
+                            state,
+                            file: zh_doc,
+                            cjk: None,
+                            journal: None,
+                            detail: None,
+                        });
+                    } else {
+                        violations.push(Violation {
+                            slug,
+                            rule: "unreadable",
+                            state,
+                            file: zh_doc,
+                            cjk: None,
+                            journal: None,
+                            detail: Some(err.to_string()),
+                        });
+                    }
+                    return violations;
+                }
+            };
+            let n = body_cjk(&text);
+            let passed = journal_passed(root, &slug);
+            if state == "cleared" && n >= BODY_MIN {
+                violations.push(Violation {
+                    slug,
+                    rule: "I1-cleared-but-bodied",
+                    state,
+                    file: zh_doc,
+                    cjk: Some(n),
+                    journal: passed,
+                    detail: None,
+                });
+            } else if n >= BODY_MIN && passed.as_ref().is_none_or(|p| p.is_empty()) {
+                violations.push(Violation {
+                    slug,
+                    rule: "I2-body-without-pass",
+                    state,
+                    file: zh_doc,
+                    cjk: Some(n),
+                    journal: passed,
+                    detail: None,
+                });
+            }
+            violations
+        })
+        .collect();
+    let mut violations: Vec<Violation> = per_task.into_iter().flatten().collect();
     violations.sort_by(|a, b| a.slug.cmp(&b.slug).then(a.rule.cmp(b.rule)));
     let mut by_rule = BTreeMap::new();
     for v in &violations {

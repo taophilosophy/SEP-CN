@@ -1,5 +1,6 @@
 #![allow(clippy::collapsible_if, clippy::regex_creation_in_loops)]
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use rayon::prelude::*;
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Value, json};
@@ -803,7 +804,11 @@ fn build_en_summary(root: &Path) -> Result<String, String> {
 }
 
 pub fn run(root: &Path) -> Envelope {
-    let gates = vec![g1(root), g2(root), g3(root), g4(root), g5(root)];
+    // G1–G5 彼此只读同一快照、无依赖；并行收集仍按 g1..g5 序。
+    let gates: Vec<Value> = [g1, g2, g3, g4, g5]
+        .into_par_iter()
+        .map(|gate| gate(root))
+        .collect();
     let ok = gates
         .iter()
         .all(|g| g.get("ok").and_then(|v| v.as_bool()).unwrap_or(false));

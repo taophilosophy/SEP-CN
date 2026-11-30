@@ -1,4 +1,5 @@
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use rayon::prelude::*;
 use serde::Serialize;
 use serde_json::json;
 use std::fs;
@@ -25,6 +26,8 @@ struct Report {
     allowed: usize,
     ok: bool,
 }
+
+type FileScan = Result<(Vec<Hit>, usize), (String, String)>;
 
 fn tracked_md(root: &Path) -> Result<Vec<String>, String> {
     let out = Command::new("git")
@@ -61,51 +64,66 @@ pub fn run(root: &Path) -> Envelope {
                 .with_errors(vec![Diagnostic::error("E_GIT", err)]);
         }
     };
+    let targets: Vec<&String> = files
+        .iter()
+        .filter(|rel| !EXCLUDE_PREFIX.iter().any(|p| rel.starts_with(p)))
+        .collect();
+    // 文件间独立：并行扫描，按 tracked 原序合并（错误也按原序优先）。
+    let scanned: Vec<FileScan> = targets
+        .par_iter()
+        .map(|rel| {
+            let path = root.join(rel);
+            let text =
+                fs::read_to_string(&path).map_err(|err| ((*rel).clone(), err.to_string()))?;
+            let is_allowed = ALLOW_FILES.contains(&rel.as_str());
+            let mut hits = Vec::new();
+            let mut allowed = 0usize;
+            for (idx, line) in text.split('\n').enumerate() {
+                if MARKERS.iter().any(|m| line.starts_with(m)) {
+                    hits.push(Hit {
+                        path: (*rel).clone(),
+                        line: idx + 1,
+                        found: vec!["合并冲突标记".to_string()],
+                        snippet: line.trim().chars().take(60).collect(),
+                    });
+                    continue;
+                }
+                let found: Vec<String> = line
+                    .chars()
+                    .filter_map(label)
+                    .map(|s| s.to_string())
+                    .collect();
+                if found.is_empty() {
+                    continue;
+                }
+                if is_allowed {
+                    allowed += found.len();
+                    continue;
+                }
+                hits.push(Hit {
+                    path: (*rel).clone(),
+                    line: idx + 1,
+                    found,
+                    snippet: line.trim().chars().take(60).collect(),
+                });
+            }
+            Ok((hits, allowed))
+        })
+        .collect();
     let mut hits = Vec::new();
     let mut allowed = 0usize;
-    for rel in &files {
-        if EXCLUDE_PREFIX.iter().any(|p| rel.starts_with(p)) {
-            continue;
-        }
-        let path = root.join(rel);
-        let text = match fs::read_to_string(&path) {
-            Ok(t) => t,
-            Err(err) => {
+    for item in scanned {
+        match item {
+            Ok((file_hits, file_allowed)) => {
+                hits.extend(file_hits);
+                allowed += file_allowed;
+            }
+            Err((rel, err)) => {
                 return Envelope::new("check.quotes", 3).with_errors(vec![Diagnostic::error(
                     "E_READ",
                     format!("读取失败：{rel}（{err}）"),
                 )]);
             }
-        };
-        let is_allowed = ALLOW_FILES.contains(&rel.as_str());
-        for (idx, line) in text.split('\n').enumerate() {
-            if MARKERS.iter().any(|m| line.starts_with(m)) {
-                hits.push(Hit {
-                    path: rel.clone(),
-                    line: idx + 1,
-                    found: vec!["合并冲突标记".to_string()],
-                    snippet: line.trim().chars().take(60).collect(),
-                });
-                continue;
-            }
-            let found: Vec<String> = line
-                .chars()
-                .filter_map(label)
-                .map(|s| s.to_string())
-                .collect();
-            if found.is_empty() {
-                continue;
-            }
-            if is_allowed {
-                allowed += found.len();
-                continue;
-            }
-            hits.push(Hit {
-                path: rel.clone(),
-                line: idx + 1,
-                found,
-                snippet: line.trim().chars().take(60).collect(),
-            });
         }
     }
     let violations: usize = hits.iter().map(|h| h.found.len()).sum();

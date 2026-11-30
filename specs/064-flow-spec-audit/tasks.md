@@ -201,7 +201,7 @@
 - [x] T062 [S6] 迁移 `check_pairs`——**已完成**（2026-11-30：`pairs.rs`；`--gate --all` 3526 条 issues 与 Python 逐条相等（12 规则）；黄金案例 `check_pairs`；parity 9 tests；路径统一 POSIX 形态）——验收：黄金测试。
 - [x] T063 [S6] 迁移 `check_summary`——**已完成**（2026-11-30：`summary.rs`；结构／H1／别名／空分组／孤儿全等；黄金案例 `check_summary`；parity 6 tests）——验收：黄金测试。
 - [x] T064 [S6] 迁移 `check_taskfile_invariant`——**已完成**（2026-11-30：`taskfile.rs`；I1／I2 与 Python `data` 逐项相等；黄金案例 `check_taskfile`；parity 测试；Rust 13 tests）——验收：黄金测试。
-- [ ] T065 [S6] `sep check --all` 并行编排（I/O 型用 tokio，CPU 型再评 rayon）——验收：固定平台与输入，报告 P50／P95／峰值内存及与 Python 基线的比值；**不预设 30 s**。
+- [x] T065 [S6] `sep check --all` 并行编排（I/O 型用 tokio，CPU 型再评 rayon）——**已完成**（2026-11-30：`all.rs`；八门 rayon 并行＋各门内层文件级并行；Rust P50 8111.9 ms／P95 9758.0 ms／峰值 234.24 MB vs Python 16463.6／18910.3 ms／350.30 MB，比值 2.03×／1.94×／1.50×；见 `results/t065-check-all.md`、`t065-bench.json`）——验收：固定平台与输入，报告 P50／P95／峰值内存及与 Python 基线的比值；**不预设 30 s**。
 
 ## 阶段 S7 B3 并发抓取
 

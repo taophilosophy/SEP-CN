@@ -1,4 +1,5 @@
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use rayon::prelude::*;
 use regex::Regex;
 use serde::Serialize;
 use serde_json::json;
@@ -122,17 +123,21 @@ pub fn run(root: &Path) -> Envelope {
         .iter()
         .filter_map(|(pat, why)| Regex::new(pat).ok().map(|re| (re, *why)))
         .collect();
-    let mut hits = Vec::new();
-    for path in &tracked {
-        for (re, why) in &patterns {
-            if re.is_match(path) {
-                hits.push(Hit {
+    // 每条 tracked 路径独立匹配；按 tracked 原序收集，hit 顺序不变。
+    let per_path: Vec<Vec<Hit>> = tracked
+        .par_iter()
+        .map(|path| {
+            patterns
+                .iter()
+                .filter(|(re, _)| re.is_match(path))
+                .map(|(_, why)| Hit {
                     path: path.clone(),
                     why: (*why).to_string(),
-                });
-            }
-        }
-    }
+                })
+                .collect()
+        })
+        .collect();
+    let hits: Vec<Hit> = per_path.into_iter().flatten().collect();
     let mut root_hits = Vec::new();
     let tracked_tops: HashSet<String> = tracked
         .iter()
