@@ -77,6 +77,14 @@ class RustParityTest(unittest.TestCase):
         self.assertEqual((got["total"], got["passed"], got["failed"]),
                          (expected["total"], expected["passed"], expected["failed"]))
 
+    def test_catalog_parity(self):
+        rc, out = _rust(["check", "catalog"])
+        self.assertEqual(rc, 0)
+        expected = _py_expected("check_catalog")
+        def shape(d):
+            return {g["gate"]: {k: v for k, v in g.items() if k != "detail"} for g in d["gates"]}
+        self.assertEqual(shape(out["data"]), shape(expected))
+
 
 if __name__ == "__main__":
     unittest.main()

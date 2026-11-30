@@ -1,0 +1,69 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "gates": [
+   {
+    "checks": [
+     {
+      "equal": true,
+      "ok": true,
+      "residual_used": 194,
+      "sha_rebuilt": "8ce1263ea583134f7198f8058547cd648b277d8fba68161314b6e247bc7ab28a",
+      "sha_snapshot": "8ce1263ea583134f7198f8058547cd648b277d8fba68161314b6e247bc7ab28a",
+      "snapshot": "20261128T014744Z-contents.html",
+      "tag": "latest"
+     },
+     {
+      "equal": true,
+      "ok": true,
+      "residual_used": 194,
+      "sha_rebuilt": "9a230fc0802d3c33febe295ea4d4432becccf6176693b7e353fbb9f826701631",
+      "sha_snapshot": "9a230fc0802d3c33febe295ea4d4432becccf6176693b7e353fbb9f826701631",
+      "snapshot": "20261027T171130Z-contents.html",
+      "tag": "20261027"
+     }
+    ],
+    "gate": "G1",
+    "ok": true
+   },
+   {
+    "detail": "词条 1873；分组行 820；跳过 16\nenglish summary: 最新（en\\SUMMARY-en.md）",
+    "gate": "G2",
+    "ok": true
+   },
+   {
+    "gate": "G3",
+    "ok": true
+   },
+   {
+    "extra": [],
+    "extra_count": 0,
+    "gate": "G4",
+    "ok": true,
+    "suspended": [],
+    "unmapped": [],
+    "unmapped_count": 0,
+    "upstream": 1873
+   },
+   {
+    "account": 1873,
+    "account_mismatch": [],
+    "alias_added": [],
+    "alias_removed": [],
+    "authors_changed": [],
+    "baseline_fetched_at": "2026-11-28 01:47:44 UTC",
+    "duplicates": [],
+    "gate": "G5",
+    "main_added": [],
+    "main_new": 1873,
+    "main_old": 1873,
+    "main_removed": [],
+    "ok": true,
+    "snapshot": "20261128T014744Z-contents.html",
+    "title_changed": []
+   }
+  ],
+  "ok": true
+ }
+}
