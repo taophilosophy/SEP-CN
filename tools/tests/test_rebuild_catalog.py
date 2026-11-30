@@ -3,14 +3,19 @@
 
 import os
 import sys
+import tempfile
 import unittest
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from tools import parser  # noqa: E402
+from tools.common import repo_path  # noqa: E402
 from tools.rebuild_catalog import (  # noqa: E402
     _same_bytes,
+    _snapshot_file,
     align_events,
+    compute,
     events_from_account,
     rebuild,
     render_event,
@@ -118,6 +123,32 @@ class TestRoundtrip(unittest.TestCase):
         self.assertEqual(render_event(ev_alias), '   <li> old &mdash; see <a href="entries/s/">t</a> </li>')
         ev_mother = {"label": "g", "level": 1, "doc_order": 2}
         self.assertEqual(render_event(ev_mother), "<li> g")
+
+
+class TestSnapshotPathGuard(unittest.TestCase):
+    """S8707：CLI 快照路径须钳制在 html/_catalog 内（2026-11-30 Sonar 质量门）。"""
+
+    def test_accepts_snapshot_inside_catalog(self):
+        snaps = sorted(n for n in os.listdir(repo_path("html", "_catalog")) if n.endswith("-contents.html"))
+        self.assertTrue(snaps)
+        snap = repo_path("html", "_catalog", snaps[-1])
+        self.assertEqual(_snapshot_file(snap), str(Path(snap).resolve()))
+
+    def test_rejects_parent_traversal(self):
+        with self.assertRaises(ValueError):
+            _snapshot_file(repo_path("html", "_catalog", "..", "..", "README.md"))
+
+    def test_rejects_outside_absolute(self):
+        with self.assertRaises(ValueError):
+            _snapshot_file(os.path.join(tempfile.gettempdir(), "x-contents.html"))
+
+    def test_rejects_prefix_sibling(self):
+        with self.assertRaises(ValueError):
+            _snapshot_file(repo_path("html", "_catalog-evil", "x-contents.html"))
+
+    def test_compute_rejects_before_read(self):
+        with self.assertRaises(ValueError):
+            compute(repo_path("..", "README.md"))
 
 
 if __name__ == "__main__":

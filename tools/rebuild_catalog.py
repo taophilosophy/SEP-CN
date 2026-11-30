@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -28,7 +29,23 @@ from tools.common import load_json, repo_path, write_json_verified  # noqa: E402
 
 SKELETON_PATH = ("baseline", "catalog-skeleton.json")
 RESIDUAL_PATH = ("baseline", "catalog-residual.json")
+SNAPSHOT_DIR = ("html", "_catalog")
 ALLOWED_KINDS = ("trailing-space", "inline-markup", "no-close-li", "entity-encoding")
+
+
+def _snapshot_file(snap_path):
+    """快照路径钳制：输入须落在 html/_catalog 内（S8707 path injection）。
+
+    --snap／--fetched 是 CLI 传入的路径，`..` 或外部绝对路径会把读取带出
+    快照目录。resolve 后要求 relative_to 成功，越界即拒绝（fail closed）。
+    """
+    base = Path(repo_path(*SNAPSHOT_DIR)).resolve()
+    target = Path(snap_path).resolve()
+    try:
+        target.relative_to(base)
+    except ValueError:
+        raise ValueError("快照路径越界（须在 html/_catalog 内）：%s" % snap_path)
+    return str(target)
 
 
 def enc(t):
@@ -150,6 +167,7 @@ def align_events(lines, events):
 def build(snap_path, skeleton_out=None, residual_out=None):
     """推进对齐：产骨架账＋残差池（冻结）。skeleton_out/residual_out 为相对路径
     （'/' 分段），默认 baseline 固定路径；跨时点装配产独立时点账到 results/。"""
+    snap_path = _snapshot_file(snap_path)
     text = open(snap_path, "rb").read().decode("utf-8")
     lines = text.split("\n")
     full = parser.parse_catalog_full(text)
@@ -189,6 +207,7 @@ def build(snap_path, skeleton_out=None, residual_out=None):
 
 def build_account(snap_path, out_path):
     """从快照产临时账（A3 跨时点装配用；不写 baseline/）。"""
+    snap_path = _snapshot_file(snap_path)
     text = open(snap_path, "rb").read().decode("utf-8")
     full = parser.parse_catalog_full(text)
     doc = {
@@ -272,6 +291,7 @@ def _same_snapshot_content(account_source, snap_path, snap_bytes):
 
 def compute(snap_path, account_path=None, skeleton_path=None, residual_path=None):
     """纯判定层：返回结果 dict（不打印、不写文件）；供 --check 与四向门 G1 复用。"""
+    snap_path = _snapshot_file(snap_path)
     snap_bytes = open(snap_path, "rb").read()
     text = snap_bytes.decode("utf-8")
     account = load_json(_resolve(account_path)) if account_path else load_json(repo_path("baseline", "catalog.json"))
