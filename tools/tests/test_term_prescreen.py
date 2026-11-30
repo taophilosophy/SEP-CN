@@ -48,6 +48,7 @@ class CheckTermPoolGateTests(unittest.TestCase):
         f = tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8")
         json.dump(data, f, ensure_ascii=False)
         f.close()
+        self.addCleanup(os.unlink, f.name)
         return f.name
 
     def test_green_pool(self):
@@ -58,9 +59,7 @@ class CheckTermPoolGateTests(unittest.TestCase):
             ]
         }
         manifest = {"rejected": {"泛词:单字": ["good"]}}
-        p, m = os.path.join(tempfile.gettempdir(), "tp_pool.json"), os.path.join(tempfile.gettempdir(), "tp_man.json")
-        json.dump(pool, open(p, "w", encoding="utf-8"), ensure_ascii=False)
-        json.dump(manifest, open(m, "w", encoding="utf-8"), ensure_ascii=False)
+        p, m = self._write(pool), self._write(manifest)
         self.assertEqual(check_term_pool.main(["--pool", p, "--manifest", m]), 0)
 
     def test_regression_and_orphan_red(self):
@@ -71,10 +70,7 @@ class CheckTermPoolGateTests(unittest.TestCase):
             ]
         }
         manifest = {"rejected": {"泛词:单字": ["good"]}}
-        p = os.path.join(tempfile.gettempdir(), "tp_pool2.json")
-        m = os.path.join(tempfile.gettempdir(), "tp_man2.json")
-        json.dump(pool, open(p, "w", encoding="utf-8"), ensure_ascii=False)
-        json.dump(manifest, open(m, "w", encoding="utf-8"), ensure_ascii=False)
+        p, m = self._write(pool), self._write(manifest)
         self.assertEqual(check_term_pool.main(["--pool", p, "--manifest", m]), 1)
 
 
