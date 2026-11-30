@@ -1,38 +1,30 @@
 # 069 — 登记表 TBX 标准化与 Markdown 装配化任务书
 
-- 编号：`specs/069-tbx-standardization`（rev 2 改名；rev 1 路径 `specs/069-duckdb-migration-tasks`，已废）
-- 立项日期：2026-11-30；**状态**：任务书 rev 14（阶段定义、TBX 数量控制；批准立项，暂不执行）
+- 编号：`specs/069-tbx-standardization`
+- 立项日期：2026-11-30；**状态**：任务书 rev 16（五库已废弃；已获原则批准；历史沿革见 git）
 - 承办：主会话（ADR-0034 主代理单干）
 - 上位：ADR-0086（TBX Core 导出与字段映射）、ADR-0094（TBX 概念库与机器生产治理）、`rules/10-standards-clauses.md` §10.6、`rules/08-intent-first.md`、`sep-core/README.md`
-- 已废上位：`specs/068-duckdb-storage-eval` 的**存储结论**；其 §0.6 依赖口径与“入库—反向重建—哈希判定”思路仅在 §7.5 的临时验证内沿用
 - 工具链：**Rust**（`sep-core`），自写代码零 `unsafe`；不新增 Python
-- 数据库：**禁止持久化/权威库**；唯一例外为阶段 1.1–1.3 的五个格式验证临时库（§7.5，验证后删除）
+- 数据库：**不使用任何数据库**（含临时库）；判据只由 Rust 直接比对与 Merkle manifest 承担
 - 本卡只写任务书与契约；**不建库、不迁移、不写回、不改正文、不新增门禁项**
 - **批准记录**：2026-11-30 用户批准 rev 10 的三项口径——补丁与勘误不以 TBX 承载（§1.5／FR-33）、标准正文允许转述与第三方来源（§3.4）、ISO 12620-2 名称与状态修正（§3.1）
 
 ## 0 方向声明（rules/08 §1）
 
-### 0.1 指令链
+### 0.1 生效裁定
 
-| 轮次 | 用户指令（原话摘要） | 产出 |
-| ---- | ---- | ---- |
-| 1 | 2026-11-30：批准 1、2、4、7 到任务书；5 逐项列；3、4、6、10 做往返评估；1.1/1.2/1.3 用数据库方法替代 | rev 1（DuckDB 分域迁移） |
-| 2 | 修订任务书，把翻译流程 1.1/1.2/1.3 用数据库方法代替 | rev 1 增补 |
-| 3 | 修订 069，放弃任何固定的数据库；仅对术语表、人名表的 JSON 产物标准化 TBX XML | rev 2 |
-| 4 | 应 TBX XML 化的尽量 TBX XML 化；术语、人名的 Markdown 改为装配产物 | rev 2 |
-| 5 | 能 Rust 的避免使用 Python | rev 3 |
-| 6 | 裁定答复：全链 Rust；“Markdown 不 TBX，并不冲突，TBX 用于查询存储工具链调用”；Python 版 `term_tbx.py` 重写后删除 | rev 3 |
-| 7 | 不是放弃全部数据库，要保留 1.1–1.3 阶段中用于格式验证的临时 DuckDB 库 | rev 4 |
-| 8 | 打算废弃术语表人名表有关的 JSON；1.1–1.3 用几个库；补丁、勘误表各自成一个库；如何确保数据库确定性、转换后 HTML SHA-256 一致；数据表如何设计 | rev 5 |
-| 9 | 新增任务：同步修改有关 CI | rev 6 |
-| 10 | **联网检索并核对现行标准规范，据此把任务书与 specs 细化到可执行粒度，逐项标注标准条款来源，附标准依据对照与待定项；能用 Rust 的尽 Rust，有关 Rust 的应并发多线程，自写代码禁止 unsafe** | rev 7 |
-| 11 | **采用不计成本最佳方案，力求长期收益** | rev 8：TBD-01—08 全部定案为长期最优解；补 DCA 投影、profile 版本化、性质测试与金样本、CI 样本往返、错误码注册表、可复现产物 |
-| 12 | **标准采用最新的** | rev 9：规范性引用一律取最新**已发布**版；在研版列入观察表并设 90 天评估触发；修正 ISO 12620-2 名称与状态 |
-| 13 | 询问“把既有补丁、勘误表也使用 TBX 是否合理”，并指示“标准正文允许接受转述，第三方等是” | rev 10：判定**不合理**，补 §1.5 格式选择原则与 FR-33（文件＋schema＋ID＋manifest）；§3.4 改为允许转述与第三方来源的分级引用规则 |
-| 14 | **批准建议。然后计算该任务书的完备性** | rev 11：记录批准；新增 §12 完备性度量（九指标、严格 75.5／宽松 92.0）与六项缺口（G-1—G-6）及关闭任务 |
-| 15 | 比较“现行 Python/Rust 直接比对”与“数据库方案”优劣；问 LaTeX 可否替代数据库、如何确保数据库唯一、Lean 能否证明、有无其他方案；要求联网查询 | rev 12：新增 §13 方案比较（含外部证据）与三层建议（L0 直接比对＋Merkle／L1 五库降为镜像／L2 LaTeX 仅排版）；数据库唯一性四层保证；TBD-09 待确认 |
-| 16 | 问“计算的时候用 Rust 可行？1.1/1.2/1.3 都用 Merkle manifest 合理吗？” | rev 13：FR-34／35（Rust 计算＋三阶段形态）＋NFR-21（性能目标）＋V26＋§13.5（1.1 扁平／1.2 树／1.3 集合摘要及六条固定规则） |
-| 17 | 问 1.1／1.2／1.3 各是什么、1.3 用什么、是否以“html↔en md 互转且 SHA-256 一致”为目的、TBX 数量如何控制（单体还是等量） | rev 14：§1.3 三阶段定义表（指明该目的属 1.2）＋§1.4 1.3 用集合摘要＋FR-36／V27／§13.7（基线 2 个单体，20 MB／5 万条触发 A–Z 分 27 卷） |
+> 只列当前生效的决定；被取代的指令与方案已删除，追溯见 git 提交历史。
+
+| 项 | 生效裁定 | 落点 |
+| --- | --- | --- |
+| 载体 | 术语、人名两张表以 **TBX 为唯一机器载体**；Markdown 为装配产物；不设 JSON 层 | §1.2、FR-01／02 |
+| 编辑 | 一律走 `sep termbase` 子命令，写回即规范化；禁手改 TBX／MD | §2 |
+| 工具链 | **全链 Rust**（`sep-core`），关键路径并行多线程，自写代码零 `unsafe`；删除 Python 版 | §9 |
+| 验证 | **判据＝Rust 直接比对＋Merkle manifest**；1.1 扁平／1.2 树／1.3 集合摘要；不使用数据库 | §7.5、FR-18—22、FR-34／35 |
+| 格式边界 | 补丁、勘误**不以 TBX 承载**（文件＋schema＋稳定 ID＋manifest）；MD 不作 TBX | §1.5、FR-33 |
+| 数量 | TBX 基线 **2 个单体**；单文件 >20 MB 或 >50,000 条目才按 A–Z 分 27 卷 | §13.6、FR-36 |
+| 标准 | 规范性引用取最新**已发布**版；在研版观察；允许转述与第三方来源（分级） | §3 |
+| 批准 | 2026-11-30 批准 rev 10 三项口径；rev 14 原则批准；rev 15／16 删除废弃决策并废弃五库 | 头部 |
 
 ### 0.2 目标
 
@@ -40,13 +32,13 @@
 2. 两个 Markdown 降为**装配产物**，由 TBX 渲染，禁手改，字节 parity 拦截漂移。
 3. 编辑一律走 `sep termbase` 子命令；写回即按固定序规范化，不手改 XML。
 4. 工具链**全链 Rust**，关键路径**并行多线程**，自写 crate 零 `unsafe`；Python 版 `term_tbx.py` 在字节 parity 后删除。
-5. 阶段 1.1–1.3 用**五个分域临时库**做格式验证，验证后删除；确定性与 HTML 等值按 §7.6 判定。
+5. 阶段 1.1–1.3 的判据为 **Rust 直接比对＋Merkle manifest**；不使用数据库，也不建临时库。
 6. 全书按需求工程体例组织（范围／术语／引用标准／FR／NFR／接口／验收／异常／约束），每条需求可追踪到依据与验收方法。
 7. 长期能力：DCA 投影（双风格互操作）、profile 与排序规则版本化、性质测试与金样本、可复现产物记录、标准正文采购后的条款级追溯。
 
 ### 0.3 非目标
 
-1. **禁止持久化/权威数据库**：各类库不作存储、不作事实源；不建被追踪的 `.duckdb`／`.db`／`.sqlite`。例外仅 §7.5 五库。
+1. **不使用任何数据库**：DuckDB／SQLite／PostgreSQL／MySQL／LMDB 等一律不引入；持久库与临时库都不建，不建 `.duckdb`／`.db`／`.sqlite`，不设 schema registry 与事件日志库。
 2. **不设 JSON 层**：不建 `terms.json`／`persons.json`，不做双载体同步。
 3. 不重开 068 的迁移线；不做 M01–M18 裁定；不做阶段编排的 DB 替代。
 4. 不替换阶段 1.1/1.2/1.3 的现行计算与编排；oracle 与权威写入不变。
@@ -62,8 +54,8 @@
 
 1. §1–§3 齐备：适用范围、术语、引用标准（含版本状态与检索日）可逐条核对。
 2. §4／§5 每条需求有 ID、陈述、输入输出、验收方法、依据；无“仅原则”条目。
-3. §6 接口与数据结构可据以实现：CLI 契约、退出码、TBX 结构约束、五库 DDL、路径命名俱全。
-4. §7 验收层级覆盖 M1–M7、五库、CI；不可达时有“不降判据”的处置。
+3. §6 接口与数据结构可据以实现：CLI 契约、退出码、TBX 结构约束、路径命名俱全。
+4. §7 验收层级覆盖 M1–M7、三阶段与 CI；不可达时有“不降判据”的处置。
 5. §8 异常分类与 fail-closed 可判定；§9 约束含并发模型与零 unsafe 的机检方式。
 6. §10 标准对照表覆盖全部引用标准；条款级缺口显式标注“未取得”；§3.5 版本策略含在研观察表与 90 天评估触发。
 7. §11 八项 TBD 全部有裁定、理由与代价说明；仅剩采购下单等用户动作，无设计待定项。
@@ -73,19 +65,7 @@
 
 1. 恢复持久数据库线 → 本卡废止。
 2. TBX 无法承载某字段且用户拒绝扩展 profile → 该字段退回“仅渲染期计算”并登记。
-3. `duckdb` crate 与 CLI 子进程均过不了 `cargo deny` → 停 WP-06，其余不受影响。
 4. 需网络查询等超出本卡能力 → 另立卡。
-
-### 0.6 rev 1 撤销清单（审计留痕）
-
-| rev 1 编号 | 原内容 | 处置 | 去向 |
-| --- | --- | --- | --- |
-| WP-10 | Rust `sep-db` 基础层、duckdb 供应链、事件日志、备份 | **撤销** | 持久库线放弃；Rust 仍用（`sep-core`）；DuckDB 只留 WP-06 |
-| WP-01／WP-02 | 术语库／人名表 DB 化 | **撤销**，重写 | 本卡 WP-01／WP-02 |
-| WP-03／WP-04／WP-05 | 词条元数据、任务日志、M01–M18 | **退出** | 不立项 |
-| WP-06—WP-09 | E1–E4 独立往返卡 | **撤销独立卡** | 方法并入 §7.5 |
-| WP-11—WP-13 | 阶段 1.1/1.2/1.3 的 DB 替代 | **收窄保留**：仅格式验证 | §7.5／WP-06 |
-| WP-14 | 两登记表转 DB 装配产物 | **重写** | WP-03／WP-04 |
 
 ## 1 适用范围
 
@@ -129,7 +109,6 @@
 | 文本补丁（偏移、长度、期望命中、三态） | 文件（一补丁一文件）＋版本化记录 schema | 属变更操作记录，非术语数据；TBX 无对应语义 |
 | 勘误与分歧（行号、锚点、账目） | Markdown（人读）＋JSON（机读）＋schema | 属记录管理对象（ISO 15489-1），非术语数据 |
 | 跨域关联（补丁↔勘误↔词条） | 稳定 ID ＋ manifest 索引 | 追溯靠 ID，不靠统一格式 |
-| 临时验证 | 五个 DuckDB 临时库 | 仅作仪器，验证后删除 |
 
 **判据**：若某类数据在 ISO 30042 中找不到语义位置，就不得用 `descrip` 硬塞；改用“文件＋schema＋ID”的组合。
 
@@ -154,7 +133,6 @@
 | 概念条目 | 一个概念及其指称、描述、语种的集合 | ISO 1087:2019；ISO 704:2022 |
 | 指称（designation） | 指代概念的词或短语（原文、译法） | ISO 1087:2019 |
 | 装配产物 | 由机器载体确定性渲染、禁手改的人读文件 | 本项目定义（ADR 体系） |
-| 临时验证库 | 为格式验证一次性建立、验证后删除的 DuckDB 库 | 本项目定义（§7.5） |
 | 逻辑指纹 | 表内容的有序摘要：行数＋逐行规范编码的哈希链 | 本项目定义（§7.6.1） |
 | 规范行（canonical row） | 字段序固定、长度前缀编码的行序列化 | 本项目定义 |
 | Merkle manifest | 逐文件记录 SHA-256 并按固定树形结构两两合并上层哈希，得到唯一根哈希的清单；用于判定“这批文件是否被改动”并定位到具体子树／文件 | 本项目定义（§13.3）；算法来源为 Merkle 哈希树 |
@@ -172,7 +150,7 @@
 | ISO 12620-1:2022 | 数据类目 第 1 部分：规范 | 现行（2022-07）；90.92 待修订，DIS 第 2 版 2026-09-23 登记、投票中 | 数据类目定义与登记 | A |
 | ISO 12620-2:2022 | 数据类目 第 2 部分：登记库（Repositories） | 现行（2022）；90.92 待修订（2025-11-17），第 2 版 CD 在研（2026-05-02 意见期结束） | 数据类目登记库的治理与持续质量保证 | A |
 | ISO 16642:2025 | 术语标记框架（TMF） | 现行；2025-12-10 发布，第 3 版 | 元模型与 TML 映射条件 | A |
-| ISO 26162-1:2019 | 术语数据库 第 1 部分：设计 | 现行（2019-11-12） | 库设计原则（含五库分域） | A |
+| ISO 26162-1:2019 | 术语数据库 第 1 部分：设计 | 现行（2019-11-12） | 术语库设计原则（参照，不建库） | A |
 | ISO 26162-2:2019 | 术语数据库 第 2 部分：软件 | 现行；2025-07-22 确认 | 记录/编辑/维护/交换/呈现功能 | A |
 | ISO 26162-3:2023 | 术语数据库 第 3 部分：内容 | 现行（2023-01-09） | 内容与数据质量评估 | A |
 | ISO/TS 24634:2024 | TBX 中概念关系与学科域表示 | 现行；2024-10-31 发布，第 2 版 | `relatedConcept`／`subjectField` 表示 | A |
@@ -181,7 +159,7 @@
 | ISO 1087:2019 | 术语工作词汇 | 现行；2025-07-14 确认 | 术语与概念的定义口径 | A |
 | ISO 10241-1:2011 | 标准中的术语条目 | 现行；2022-03-16 确认 | 条目字段与呈现要求 | A |
 | ISO 860:2007 | 概念与术语协调 | 现行；2021-11-16 确认 | 撞形／并键的处置原则 | A |
-| ISO 15489-1:2016 | 记录管理—概念与原则 | 现行；GB/T 26162-2021 IDT 采标，2022-07-01 实施 | 记录四性（临时库不作记录的依据） | A |
+| ISO 15489-1:2016 | 记录管理—概念与原则 | 现行；GB/T 26162-2021 IDT 采标，2022-07-01 实施 | 记录四性（临时物不作记录的依据） | A |
 | ISO 13008:2022 | 数字记录转换与迁移过程 | 现行（2022-10-05，第 2 版） | 迁移规划、测试与验证证据 | A |
 | ISO/IEC 25010:2023 | 产品质量模型 | 现行（2023-11-15，第 2 版，9 特性） | 非功能需求分类框架 | A |
 | ISO/IEC 25012:2008 | 数据质量模型 | 现行；2025 年确认（15 特性） | 数据质量维度（完整性、一致性等） | A |
@@ -274,11 +252,11 @@
 
 | ID | 需求 | 输入 | 输出 | 验收 | 依据 |
 | --- | --- | --- | --- | --- | --- |
-| FR-18 | 1.1 须以临时库重建目录四方，并逐字节比对钉存 SHA-256、复跑 G1–G5 | 快照＋四账 | 验证报告 | V11 | ISO 13008:2022（验证）；specs/054 oracle |
-| FR-19 | 1.2 须以临时库重建 HTML，并逐件比对 `entries.json` 钉存 SHA-256；失败按 F1–F7 归因 | `en/`＋模板＋补丁 | 验证报告 | V12 | ISO 13008:2022；ADR-0062 |
-| FR-20 | 补丁池须独立成库，判定三态（valid／fixed／mismatch）与命中数硬校验 | `baseline/en-patches/`、`assembly-patches/` | 验证报告 | V13 | ADR-0085；ISO 26162-3:2023（一致性） |
-| FR-21 | 勘误／分歧账须独立成库，行级与 113 tombstone 全等 | `en-errata.md`、`divergences.json` | 验证报告 | V14 | ADR-0076；ISO 15489-1:2016（完整性） |
-| FR-22 | 1.3 须以临时库重建 `task_plan` 并与现行工具决策逐条一致；不得写 `tasks/`／`journal/` | 变更清单 | 计划＋报告 | V15 | ISO 13008:2022（迁移决策与验证） |
+| FR-18 | 1.1 须由 Rust 直接重建目录四方并逐字节比对钉存 SHA-256，复跑 G1–G5；**不依赖数据库**；可选生成扁平清单根 | 快照＋四账 | 验证报告＋根哈希 | V11 | ISO 13008:2022（验证）；specs/054 oracle |
+| FR-19 | 1.2 须由 Rust 直接重建 HTML 并逐件比对 `entries.json` 钉存 SHA-256；失败按 F1–F7 归因；**不依赖数据库**；可选生成完整哈希树用于增量定位 | `en/`＋模板＋补丁 | 验证报告＋manifest | V12＋V26 | ISO 13008:2022；ADR-0062 |
+| FR-20 | 补丁三态（valid／fixed／mismatch）与命中数须由 Rust 直接核验；**不依赖数据库**；需要联查时可选入镜像库 | 补丁文件 | 验证报告 | V13 | ADR-0085；ISO 26162-3:2023（一致性） |
+| FR-21 | 勘误与分歧账须由 Rust 直接核验：行级哈希与 113 tombstone 全等；**不依赖数据库** | `en-errata.md`、`divergences.json` | 验证报告 | V14 | ADR-0076；ISO 15489-1:2016（完整性） |
+| FR-22 | 1.3 须以规范化 JSON 序列化＋集合摘要核验 `task_plan`，并与现行工具决策逐条一致；不得写 `tasks/`／`journal/`；**不建树、不建库** | 变更清单 | 计划＋摘要 | V15 | ISO 13008:2022（迁移决策与验证） |
 
 ### 4.6 CI
 
@@ -286,7 +264,7 @@
 | --- | --- | --- | --- | --- | --- |
 | FR-23 | `rust.yml` 须就地执行 `cargo test`、`termbase check`、`termbase check-md`；TBX 未入库时显式 skip 并说明 | 仓库 | CI 结果 | V16 | ISO/IEC/IEEE 29148:2018（可验证性）；本项目 CI 纪律 |
 | FR-24 | parity 不得进 `checks.yml` 矩阵（该作业无 Rust 二进制）；`check_all` 侧以本地档登记 | 配置 | 门禁清单 | V16 | 同上 |
-| FR-25 | 五库**全量**不进 CI；CI 只跑三件样本往返（FR-29），且不得产 `state/tmp` 之外的产物 | 配置 | 边界证明 | V16 | ISO 15489-1:2016（临时物不构成记录） |
+| FR-25 | CI 只跑三件样本直接比对；全量不进 CI；运行态只允许文本中间件（清单／摘要），不得有任何库文件 | 配置 | 边界证明 | V16 | ISO 15489-1:2016（临时物不构成记录） |
 
 ### 4.7 长期演进与互操作
 
@@ -295,14 +273,14 @@
 | FR-26 | 须提供 DCA 投影：`termbase export --style dca`，确定性输出；DCT→DCA→DCT 字段集合等价，DCA 二次导出字节一致 | TBX（DCT） | DCA 文档 | V21 | ISO 30042:2019（两种风格同属标准）；ISO/TS 24634:2024（DCA 示例） |
 | FR-27 | `tbxHeader` 须含 `profile`、`profileVersion`、`sortProfile` 三项声明；缺失或与实现不符即 `check` 失败 | TBX | 判定 | V2 | ISO 16642:2025（TML 与元模型吻合）；本项目定义 |
 | FR-28 | 人名 profile 须有独立规范文档 `tbx-person-profile.md`，与实现同版本；字段或语义变更须 bump 版本并记迁移 | 实现 | 规范文档 | V20 | ISO 30042:2019 范围（方言方法）；本项目定义 |
-| FR-29 | CI 须跑三件样本往返（G10／G11／G13），`libduckdb` 走缓存；缓存键含引擎版本与 OS | 仓库 | CI 结果 | V16 | ISO 13008:2022（验证）；本项目 CI 纪律 |
-| FR-30 | 全量往返（1,873 件＋五库全量）须有每日定时与手动入口，结果入运行工件不提交 | 仓库 | 定时结果 | V16 | 同上 |
+| FR-29 | CI 须跑三件样本直接比对（G10／G11／G13）；无额外依赖、无缓存层 | 仓库 | CI 结果 | V16 | ISO 13008:2022（验证）；本项目 CI 纪律 |
+| FR-30 | 全量往返（1,873 件与三阶段全量）须有每日定时与手动入口，结果入运行工件不提交 | 仓库 | 定时结果 | V16 | 同上 |
 | FR-31 | 须提供 `termbase repair`（git 恢复＋重校验）与 `termbase rebuild`（由 TBX 重建 MD），二者支持干跑 | 仓库状态 | 修复结果 | V5 | ISO 13008:2022（迁移失败处置） |
 | FR-32 | 须发布 RELAX NG 非规范性模式 `schema/terms.rng`、`schema/persons.rng`，供外部校验；与 Rust 校验器用同一组正反例对账 | 模型 | 模式文件 | V22 | ISO/TR 24633-1:2026（schema 总览） |
 | FR-33 | 补丁与勘误**不得**以 TBX 承载；两者各须有版本化记录 schema、稳定 ID（`patch_id`／`errata_id`）与 manifest 索引，并与词条 slug 双向链接 | 现有文件 | schema＋索引 | V25 | ISO 15489-1:2016（记录）；ISO 13008:2022（迁移记录）；§1.5 判据 |
-| FR-34 | Merkle manifest 须由 Rust 计算：固定路径排序、固定配对与奇节点规则、流式分块哈希；支持 `--verify` 输出首个分歧路径；**不依赖任何数据库** | 文件树 | manifest＋根哈希＋分歧路径 | V26 | 本项目定义（§13.5）；ISO 13008:2022（验证） |
-| FR-35 | Merkle 的分阶段适用性：1.1 用扁平清单根；1.2 用完整哈希树；1.3 用变更集合摘要（不建树） | 各阶段产物 | 三份摘要 | V26 | §13.5 判据 |
-| FR-36 | TBX 数量须受控：基线为 **2 个单体**（`terms.tbx`／`persons.tbx`）；仅当单文件 >20 MB 或 >50,000 条目时，按 A–Z 拆为 27 卷并写 bundle manifest；**禁止**按行／按词条拆分；`check --inventory` 断言目录内 TBX 集合与声明一致 | 登记表 | 2 个 TBX 或 27 卷＋manifest | V27 | §13.7 判据；ISO 26162-1:2019（库设计） |
+| FR-34 | Merkle manifest 须由 Rust 计算：固定路径排序、固定配对与奇节点规则、流式分块哈希；支持 `--verify` 输出首个分歧路径；**不依赖任何数据库** | 文件树 | manifest＋根哈希＋分歧路径 | V26 | 本项目定义（§13.4）；ISO 13008:2022（验证） |
+| FR-35 | Merkle 的分阶段适用性：1.1 用扁平清单根；1.2 用完整哈希树；1.3 用变更集合摘要（不建树） | 各阶段产物 | 三份摘要 | V26 | §13.4 判据 |
+| FR-36 | TBX 数量须受控：基线为 **2 个单体**（`terms.tbx`／`persons.tbx`）；仅当单文件 >20 MB 或 >50,000 条目时，按 A–Z 拆为 27 卷并写 bundle manifest；**禁止**按行／按词条拆分；`check --inventory` 断言目录内 TBX 集合与声明一致 | 登记表 | 2 个 TBX 或 27 卷＋manifest | V27 | §13.6 判据；ISO 26162-1:2019（库设计） |
 
 ## 5 非功能需求
 
@@ -345,7 +323,6 @@
 | `sep termbase check` | `--kind`／`--idempotent` | 只读 | 同上 |
 | `sep termbase check-md` | `--kind`／`--tbx`／`--md` | 只读 | 同上 |
 | `sep termbase query` | `--key`／`--section`／`--status`／`--field`／`--exists` | 只读 | 同上 |
-| `sep verify roundtrip` | `--domain dir\|entry\|patch\|errata\|settle`／`--stage`／`--run-id` | 建临时库并删除 | 同上 |
 
 约定：退出码 0 成功／1 违例／2 输入缺失／3 数据错误；`--json` 输出统一信封；任何子命令不得在仓根写散件（ADR-0023）。
 
@@ -370,23 +347,7 @@
 | 人名 TBX | `baseline/termbase/persons.tbx` | 唯一机器载体（person profile） |
 | 术语 MD | `zh/shu-yu-biao.md` | 装配产物 |
 | 人名 MD | `zh/ren-ming-biao.md` | 装配产物 |
-| 临时库 | `state/tmp/db-verify-<domain>-<run>.duckdb` | `<domain>`∈dir/entry/patch/errata/settle |
 | 验证报告 | `specs/069-tbx-standardization/results/verify-<domain>/` | 报告与指纹 |
-| 临时库失败保留 | `state/tmp/dbg/<domain>-<run>/` | 修复后清理 |
-
-### 6.4 五库数据结构
-
-完整 DDL 见附录 A。分域原则：一域一库、库间不 JOIN、不共享表；联查由 Rust 读两次后内存比对。依据 ISO 26162-1:2019（设计原则）与 ISO 26162-3:2023（内容质量）。
-
-| 库 | 域 | 表数 | 主键形态 |
-| --- | --- | --- | --- |
-| `dir` | 目录四方与四账 | 10 | `(snap_id, ord)` 等业务组合 |
-| `entry` | 条目格式层 | 11 | `slug`＋`ord` |
-| `patch` | 补丁池 | 4 | `patch_id`、`(set_id, ord)` |
-| `errata` | 勘误与分歧 | 4 | `line_no`、`slug` |
-| `settle` | 交割计划 | 5 | `ord` |
-
-通用列：`ord BIGINT`（导入序）、`src TEXT`（来源路径）、`line_no INTEGER`（源行号）。无自增代理键（消除随机源）。
 
 ## 7 验收标准
 
@@ -397,7 +358,7 @@
 | L1 单元 | Rust 模块 | `cargo test` 全绿；关键纯函数有正反例 |
 | L2 契约 | CLI | 参数、退出码、`--json` 信封逐项断言 |
 | L3 迁移 | M1–M7 | 每阶段判据见 §7.3 |
-| L4 阶段验证 | 五库 | 每库判据见 §7.5；试金石先过 |
+| L4 阶段验证 | 1.1／1.2／1.3 | 直接比对＋Merkle；判据见 §7.5；试金石先过 |
 | L5 门禁 | 仓库 | `check_all.py` 全绿；`spec_index --check` 一致 |
 | L6 CI | `rust.yml` | `termbase` 作业绿；红项演练可复现 |
 
@@ -430,7 +391,7 @@
 | V23 | 性质测试：每类 ≥10k 例；失败用例可最小化并回归 |
 | V24 | 金样本比对：输出变化必须显式接受并记理由 |
 | V25 | 补丁／勘误：schema 校验通过；ID 唯一且可双向解析；manifest 行数＝文件数 |
-| V26 | Merkle：同输入二次复算根一致；构造单文件改动用例，`--verify` 报出的首个分歧路径与人工定位一致；1.1／1.2／1.3 三份摘要形态符合 §13.5 |
+| V26 | Merkle：同输入二次复算根一致；构造单文件改动用例，`--verify` 报出的首个分歧路径与人工定位一致；1.1／1.2／1.3 三份摘要形态符合 §13.4 |
 | V27 | 数量控制：`baseline/termbase/` 内 TBX 集合＝声明集合；超阈值时存在批准的 bundle manifest；出现按行／按词条拆分即红 |
 
 ### 7.3 迁移阶段判据
@@ -465,36 +426,33 @@
 
 样本不过即停：先归因，再改协议，不得扩全量。
 
-### 7.5 五库判据与生命周期
+### 7.5 阶段验证（直接比对＋Merkle，无数据库）
 
-| 库 | 判据 | 不可达处置 |
-| --- | --- | --- |
-| `dir` | 四方逐字节重建全等；G1–G5 与 `check_catalog_network --gate` 等价 | 按 F1–F7 归因，不降判据 |
-| `entry` | 逐件 HTML 与钉存 SHA-256 全等；二次渲染字节一致 | 出“最小不可复现层”报告 |
-| `patch` | 三态计数与 `check_en_patches --strict` 一致；命中数＝期望 | 停线归因补丁顺序／准入 |
-| `errata` | 113 tombstone 全等；行级哈希全等 | 归因行级格式差异 |
-| `settle` | 决策逐条一致；`task_plan` 二次序列化字节一致；未写 `tasks/`／`journal/` | 归因决策口径 |
+| 阶段 | 一级判据 | 辅助（定位用） | 失败处置 |
+| --- | --- | --- | --- |
+| 1.1 目录四方 | 四方重建与钉存逐字节全等；G1–G5 与 `check_catalog_network --gate` 等价 | 扁平清单＋根（§13.4） | 按 F1–F7 归因，不降判据 |
+| 1.2 en↔HTML | 逐件 HTML 与 `entries.json` 钉存 SHA-256 全等 | 完整哈希树＋`--verify` 定位 | 出“最小不可复现层”报告 |
+| 1.3 交割 | `task_plan` 决策逐条一致＋二次序列化字节一致 | 集合摘要 | 归因决策口径 |
 
-生命周期：库建 `state/tmp/db-verify-<domain>-<run>.duckdb`；通过→报告与指纹落 `results/verify-<domain>/`→立即删除（含 WAL 与临时导出）；失败→留 `state/tmp/dbg/<domain>-<run>/`，修复后清理该域全部中间件；清理验收＝`state/tmp` 无 `db-verify-*`／`*.wal`、`results/` 与 git 无 DB。五条禁令：不入 git、不入 `results/`、不作缓存、不作第二事实源、不供日常查询与编排。
+三阶段产物与摘要一律落 `results/`；运行态中间件只落 `state/tmp/`，且仅为文本（清单、摘要），不留任何库文件。
 
 ### 7.6 确定性与 HTML 等值
 
 #### 7.6.1 判据
 
-1. **不作判据**：`.duckdb` 文件自身 SHA-256（含存储版本、块布局、统计信息）。
-2. **逻辑指纹**：每表 `row_count` ＋ `sha256(Σ sha256(canonical_row))`，`canonical_row` 用长度前缀（`len:bytes`）串联，字段序固定。
-3. **重建字节**：由库重建的 HTML／MD／JSON 与钉存 SHA-256 全等。
-4. **幂等**：导入三次指纹相同；重建三次字节相同。
+1. **唯一判据**：重建字节与钉存 SHA-256 全等；不引入任何库或中间存储。
+2. **幂等**：同输入两次重建，输出字节一致。
+3. **摘要**：Merkle manifest 只用于“是否变、变在哪”，不作判据（§13.4）。
 
-#### 7.6.2 库内条款
+#### 7.6.2 确定性条款
 
-`SET threads=1`；`SET preserve_insertion_order=true`；导入序＝路径字典序→行号；`COLLATE BINARY`；禁 `now/random/uuid`；空串与 `NULL` 分列、查询显式 `NULLS FIRST/LAST`；标识与日期一律 `TEXT`；导出必带全序 `ORDER BY`；Rust 侧用 `BTreeMap`／有序 `Vec`。
+路径按 UTF-8 字节序；折叠键由版本化代码计算（不入数据）；禁 `now/random/uuid`；标识与日期一律文本；输出固定键序、属性序、两空格缩进、LF、末换行；并行结果按稳定键归并（NFR-07）。
 
 #### 7.6.3 HTML 等值链
 
-1. 三层分离入库：`skeleton`（模板／骨架）、`structure`（节／段／空行）、`literal`（文字／实体／属性值）。
+1. 三层分离：`skeleton`（模板／骨架）、`structure`（节／段／空行）、`literal`（文字／实体／属性值）。
 2. 重建顺序固定：skeleton → structure → literal → 实体还原（HTML4 命名实体优先、十进制兜底）→ 补丁（按 INDEX 序、命中数硬校验）→ 行尾规范化。
-3. 渲染器只读库：不读 `html/`、`en/`、`entries.json`（后者只用于比对）。
+3. 渲染器只读数据源：不读 `html/`、`en/`、`entries.json`（后者只用于比对）。
 4. 失败七类：F1 模板／F2 空白／F3 实体／F4 补丁未命中／F5 转换器缺陷／F6 上游不规范／F7 非确定性；逐件归一类。
 5. 不可达：出“最小不可复现层”报告，不降判据、不改钉存哈希。
 
@@ -502,13 +460,13 @@
 
 | 工作流 | 处置 | 判据 |
 | --- | --- | --- |
-| `rust.yml` | 增 `termbase` 作业：`cargo test`＋`termbase check`＋`check-md`＋**三件样本往返**（G10／G11／G13）；`libduckdb` 走缓存（键含引擎版本与 OS） | 作业绿；TBX 未入库时 skip 有原因输出 |
+| `rust.yml` | 增 `termbase` 作业：`cargo test`＋`termbase check`＋`check-md`＋**三件样本直接比对**（G10／G11／G13）；无额外依赖 | 作业绿；TBX 未入库时 skip 有原因输出 |
 | `checks.yml` | 不展开 parity（无二进制） | `--list-gates` 不含 parity |
 | `format.yml` | 保留两 MD 排除，注释改“生成物不参与格式化” | 排除项在位 |
 | `uv-shadow.yml` | 不改 | 无二进制不误红 |
 | `codeql.yml` | 不改（遇 `*.rs` 自动追加） | — |
 | `rules/05/ci-workflows.md` | 同步作业表 | 表与工作流一致 |
-| 五库全量 | 不进 CI（全量走每日定时与手动入口，FR-30） | 不建全量库、不产 `state/tmp` 之外的产物；CI 只跑三件样本 |
+| 全量验证 | 不进 CI（走每日定时与手动入口，FR-30） | 不建任何库；CI 只跑三件样本 |
 
 ## 8 边界与异常处理
 
@@ -534,7 +492,7 @@
 | E3 | 数据错误 | 重复键、非法日期、`@id` 冲突 | 3 |
 | E4 | 一致性错误 | 计数摘要不符、parity 漂移 | 1 |
 | E5 | 环境错误 | 无写权限、依赖缺失、`cargo deny` 不过 | 3 |
-| E6 | 临时库异常 | 建库失败、清理失败、库残留 | 3 |
+| E6 | 摘要异常 | manifest 不一致、根哈希复算失败 | 3 |
 | E7 | 验证不可达 | 重建字节不等且无法归因 | 1 |
 | E8 | 外部依赖失败 | 上游抓取 4xx/5xx（仅 1.1 验证路径） | 3 |
 
@@ -543,7 +501,7 @@
 1. 判据不可得（无法读取、无法复算、无法比对）一律按失败处理，不静默跳过。
 2. TBX 未入库时 CI 的 `termbase` 作业显式 skip 并打印原因；skip 不得计入绿。
 3. 生成失败不得用旧 MD 顶替；站点与检查器读到 stale 即失败。
-4. 临时库清理未过验收，不得宣称验证通过。
+4. 摘要复算未过或分歧未归因，不得宣称验证通过。
 
 ### 8.4 幂等与并发写
 
@@ -551,12 +509,6 @@
 2. 单写者：同一 TBX 同时只允许一个写回进程（文件锁）；冲突即退出码 3。
 3. 并行只用于只读计算（解析／渲染／校验）；写回与库导入单线程。
 4. 并行结果按稳定键归并；线程数变化不得改变输出字节（NFR-07）。
-
-### 8.5 临时库泄漏
-
-1. 提交前检查：`git status --ignored` 与 `state/tmp` 均无 `db-verify-*`。
-2. 报告中记录库路径、引擎版本、输入输出哈希、删除时间。
-3. 失败库只许留 `state/tmp/dbg/`；修复通过后清理该域全部中间件。
 
 ## 9 约束与依赖
 
@@ -568,7 +520,6 @@
 | crate | 落既有 `sep-core`，不新建 crate、不新建 bin |
 | 已有依赖 | `clap`／`serde`／`serde_json`／`sha2`／`regex`／`rayon`／`tokio` |
 | 新增依赖 | 仅在必要处；XML 写入优先自写确定性 writer（控输出、少依赖）；测试侧可用 `proptest`（性质测试）与金样本工具，均为 dev-dependency |
-| 数据库访问 | 仅在 `sep verify`；`duckdb` crate 安全 API、`default-features=false`、本地固定版 `libduckdb`；不过则 CLI 子进程 |
 | 供应链 | `cargo deny check` 硬门；SBOM 与版本钉入 `SUPPLY-CHAIN.md` |
 
 ### 9.2 并发模型
@@ -618,10 +569,10 @@
 | FR-12／13（查询） | ISO 26162-2:2019 | 检索与呈现功能 |
 | FR-14（渲染） | ISO 10241-1:2011；ISO 704:2022 | 条目字段与呈现；定义与指称关系 |
 | FR-15—17（parity） | ISO/IEC 25012:2008；ISO 13008:2022 | 一致性与可重复验证 |
-| FR-18（目录四方） | specs/054 oracle；ISO 13008:2022 | 以既有 oracle 为准，不另造判据 |
+| FR-18（目录四方） | specs/054 oracle；ISO 13008:2022 | 以既有 oracle 为准；直接比对，不建库 |
 | FR-19（HTML 往返） | ADR-0062；ISO 13008:2022 | 冻结原文；转换验证 |
-| FR-20（补丁） | ADR-0085；ISO 26162-3:2023 | 补丁准入与命中；内容一致性 |
-| FR-21（勘误） | ADR-0076；ISO 15489-1:2016 | 勘误通道；记录完整性 |
+| FR-20（补丁） | ADR-0085；ISO 26162-3:2023 | 补丁准入与命中；直接核验 |
+| FR-21（勘误） | ADR-0076；ISO 15489-1:2016 | 勘误通道；行级直接核验 |
 | FR-22（交割） | ISO 13008:2022 | 迁移决策与验证 |
 | FR-23—25（CI） | ISO/IEC/IEEE 29148:2018；ISO 15489-1:2016 | 可验证性；临时物不构成记录 |
 | FR-26（DCA 投影） | ISO 30042:2019；ISO/TS 24634:2024 | 两种风格同属该标准；关系与学科域示例用 DCA |
@@ -673,9 +624,9 @@
 | TBD-01 | **DCT 为 canonical，DCA 为确定性投影**；新增 `termbase export --style dca`，并做 DCT↔DCA 语义等价往返 | ISO 30042 同时规范 DCA 与 DCT，ISO/TS 24634:2024 的示例用 DCA；双风格可同时服务“人读可审”（DCT）与“属性式交换／后续转 RDF”（DCA），避免被单一风格锁定 | 多一套序列化与校验；用一份“字段—两种风格”对照表＋往返用例控制，不做双真源 |
 | TBD-02 | **人名 TBX 定为正式项目 profile 并版本化**：`tbxHeader` 写 `descrip type="profile">sep-cn/person</descrip>` 与 `profileVersion`；另出 `tbx-person-profile.md` 说明论域扩展与字段语义 | 长期看，隐式扩展会在交接、外部校验、工具升级时反复被质疑；把扩展写成版本化规范，可被第三方实现与校验 | 多一份规范文档与版本迁移责任；以 profile 版本号＋迁移记录承担 |
 | TBD-03 | **`section`／`order` 入 TBX**；折叠键**不入库**，由版本化代码计算；`tbxHeader` 记 `descrip type="sortProfile">v1</descrip>` | 位置是确定性的前提，必须随数据走；折叠键是算法产物，入库会形成第二份真值 | 排序规则变更需改 `sortProfile` 并重跑金样本；不迁移数据 |
-| TBD-04 | **维持五库分域**；另出“跨域对账报告”（非库）承接联查 | 故障隔离与判定粒度是长期可维护性的核心；单库联查便利可用内存比对替代 | 多几次读盘；表规模小，成本可忽略 |
+| TBD-04 | **废弃五库**：改用 Rust 直接比对＋Merkle；联查由内存比对承担 | 少一层依赖与失效点；判据回到纯函数 | 失去 SQL 式跨域问答；需要时另写一次性分析脚本（不入管线） |
 | TBD-05 | **不设手改逃生口**；新增 `termbase repair`（从 git 恢复＋重校验）与 `termbase rebuild`（由 TBX 全量重建 MD） | 逃生口一旦存在，序列化与 parity 纪律必然退化；用工具化恢复替代人改 | 极端故障多一步工具调用；换来长期一致 |
-| TBD-06 | **CI 跑三件样本往返**（G10／G11／G13，带 `libduckdb` 缓存）；全量 1,873 件改为每日定时与手动 | 转换链回归应在合并前暴露；全量放定时，兼顾时长 | CI 体积与分钟数上升；用缓存层与样本上限控制 |
+| TBD-06 | **CI 跑三件样本直接比对**（G10／G11／G13）；全量 1,873 件改为每日定时与手动 | 回归应在合并前暴露；直接比对无额外依赖 | CI 分钟数上升；用样本上限控制 |
 | TBD-07 | **采购标准正文**（优先 GB/T 44227-2024、GB/T 26162-2021，再 ISO 30042／12620-1／12620-2／16642／26162 系列／TS 24634／13008／25010／25012／29148）；购前用 OBP 预览核对条款号，不复制正文 | 条款级可追溯是长期审计与争议处理的基础；范围级引用撑不住十年 | 采购费用与登记工作量；分期采购，先中文后 ISO |
 | TBD-08 | **单独立 ADR 固定指纹算法**：sha256＋长度前缀编码＋字段序；ADR 同时固定 `sortProfile v1` 与 profile 版本策略 | 指纹一旦用于跨年对账，算法变更即历史不可比；写入 ADR 才有约束力 | 一份 ADR 的维护成本；换来可比性 |
 
@@ -694,7 +645,7 @@
 | M5 异常与边界 | §8 的检查点计数：错误类＋输入边界＋幂等并发＋泄漏处置；逐项判有无 |
 | M6 需求→任务显式率 | §4／§5 定义的需求 ID 在 `tasks.md` 中被显式提及的比例 |
 | M7 待定闭合 | §11 中“设计待定”条数（采购等外部动作不计） |
-| M8 试金石覆盖 | G1–G13 是否覆盖两表与五库关键路径 |
+| M8 试金石覆盖 | G1–G13 是否覆盖两表与三阶段关键路径 |
 | M9 质量特性覆盖 | ISO/IEC 25010:2023 九特性逐项对照（N/A 不计入分母） |
 
 ### 12.2 实测
@@ -708,7 +659,7 @@
 | M5 异常与边界 | 21／23 检查点 | 缺 2 项（灾难恢复、跨机多写） | 10% | 9.1 |
 | M6 需求→任务显式率 | 8／53 = 15.1% | **主要短板** | 20% | 3.0 |
 | M7 待定闭合 | 8／8（外部动作 1 项不计） | 设计层全闭合 | 5% | 5.0 |
-| M8 试金石覆盖 | G1–G13 覆盖两表＋五库 | 全覆盖 | 5% | 5.0 |
+| M8 试金石覆盖 | G1–G13 覆盖两表与三阶段 | 全覆盖 | 5% | 5.0 |
 | M9 质量特性 | 7.5／9（交互能力 N/A，safety 部分） | 基本覆盖 | 10% | 8.3 |
 
 ### 12.3 结论
@@ -726,7 +677,6 @@
 | G-3 | 灾难恢复未写（TBX 丢失／损坏的恢复路径与时限） | 极端故障缺预案 | 新增 T097：定 RTO／RPO、恢复演练与责任人 |
 | G-4 | 跨机并发写未定（现仅单机文件锁） | 双机同时编辑可能覆盖 | 新增 T098：定“单写者令牌”或“分支合并”策略 |
 | G-5 | 人名 profile 字段未逐项列全 | 外部实现者需猜 | T088 产出 profile 文档时列全字段与枚举 |
-| G-6 | 五库 DDL 仅主键，无 CHECK 与索引 | 约束靠代码、查询无索引 | T063／T064 建表时补 CHECK 与必要索引 |
 
 ### 12.5 复算命令
 
@@ -740,45 +690,26 @@ grep -oE '(FR|NFR)-[0-9]+' tasks.md | sort -u | wc -l   # 需求→任务显式�
 
 ## 13 验证方案比较（2026-11-30 检索）
 
-### 13.1 三个候选路径
+### 13.1 结论
 
-| 维度 | A 现行直接比对（Python/Rust） | B 五库临时镜像（本卡现行） | C LaTeX 作存储 |
-| --- | --- | --- | --- |
-| 判据本质 | 读文件→重建→逐字节比 | 入库→SQL 重建→逐字节比 | 无法成立：TeX 无查询与事务 |
-| 外部依赖 | 无（仅 std） | DuckDB 引擎＋Rust 绑定 | TeX 引擎与宏包 |
-| 失败定位 | 直接到行／字节 | 到表与行，需回映射 | 宏展开后不可定位 |
-| 跨域问答 | 需另写脚本 | SQL 直接可问 | 不可 |
-| 确定性风险 | 低（纯函数） | 中（排序、行序、文件元数据） | 高（宏、catcode、引擎版本） |
-| 第二真源风险 | 无 | 有（须靠禁令与清理） | 有（且不可校验） |
-| 结论 | **适合作一级判据** | 适合作**二级分析镜像** | **不适合作存储** |
+验证只保留一条路径：**Rust 直接比对（判据）＋ Merkle manifest（定位）**。数据库方案与 LaTeX 作存储均已否决：前者对“字节相等”无增益且引入引擎依赖，后者无查询与事务、宏展开后不可定位。
 
 ### 13.2 关键外部事实
 
-1. **DuckDB 的行序不天然稳定**：`GROUP BY`、`JOIN`、`ORDER BY` 均不保证稳定序；`preserve_insertion_order` 只控制流入 sink 的顺序，默认 true（duckdb.org 文档，检索日 2026-11-30）。故“确定性”必须靠显式全序 `ORDER BY`＋`threads=1`，不能依赖引擎默认。
-2. **LaTeX 不宜作数据存储**：TeX 用户组邮件列表原话——“LaTeX is spectacularly bad for storing in databases, because of the interdependency caused by macros and catcodes”（tug.org，2003）；另有分析指出 LaTeX 面向呈现而非语义、机器处理困难、无可自由获得的 TeX 规范。LaTeX 的合理角色是**排版报告**。
-3. **Lean 能证“模型”，不能证“这批产物”**：MQTT 的 Lean 4 验证解析器论文明确写明，其 round-trip／reconstruction 定理的正确性是**相对于自己的序列化器**，不构成对标准符合性的绝对保证；同类工作（Nickel JSON、NASA JPL L4YAML、leancjson）也都验证自建实现。故 Lean 不能替代对 1,873 件既有 HTML 的字节比对。
-4. **DataFusion 是查询引擎库，不是数据库**：无 ACID、无自有持久层，需宿主提供存储与目录；若只为验证，引入 Arrow 全家桶得不偿失（whichdb／spice.ai，检索日 2026-11-30）。
-5. **DuckDB 与 DataFusion 均单写者**：DuckDB 每库单写进程；这与“临时库、单写者”的定位一致，但不适合作为长期共享存储。
+1. **DuckDB 的行序不天然稳定**：`GROUP BY`、`JOIN`、`ORDER BY` 均不保证稳定序；`preserve_insertion_order` 只控制流入 sink 的顺序（duckdb.org，检索日 2026-11-30）。这是否决“以库为判据”的直接理由之一。
+2. **LaTeX 不宜作数据存储**：TeX 用户组邮件列表原话——“LaTeX is spectacularly bad for storing in databases, because of the interdependency caused by macros and catcodes”（tug.org，2003）。其合理角色只是排版报告。
+3. **Lean 能证“模型”，不能证“这批产物”**：MQTT 的 Lean 4 验证解析器论文明确写明，其 round-trip／reconstruction 定理只相对于自己的序列化器成立；同类工作（Nickel JSON、NASA JPL L4YAML、leancjson）亦验证自建实现。
+4. **DataFusion 是查询引擎库，不是数据库**：无 ACID、无自有持久层；为验证引入 Arrow 全家桶不划算（whichdb／spice.ai，检索日 2026-11-30）。
 
-### 13.3 建议（三层，待批准后改 FR-18—22）
+### 13.3 两层结构
 
 | 层 | 承担者 | 职责 | 是否进 CI |
 | --- | --- | --- | --- |
-| L0 判据层 | **Rust 直接比对 ＋ Merkle manifest**（每文件 sha256、目录树哈希） | 回答“是否与钉存一致”“哪一层变了”；无外部依赖 | 是（样本） |
-| L1 分析层 | 五库临时镜像（保留，降级为可选） | 回答跨域结构问题、生成指纹；验证后删除 | 否（仅样本可选） |
-| L2 报告层 | LaTeX（仅排版） | 把验证报告排成 PDF 供人读 | 否 |
-| 否决项 | LaTeX 作存储、Lean 作验收、DataFusion／SQLite 作第二真源 | — | — |
+| L0 判据层 | **Rust 直接比对 ＋ Merkle manifest** | 回答“是否与钉存一致”“哪一层变了”；无外部依赖 | 是（样本） |
+| L1 报告层 | LaTeX（仅排版） | 把验证报告排成 PDF 供人读 | 否 |
+| 否决 | 数据库（持久与临时）、LaTeX 作存储、Lean 作验收 | — | — |
 
-理由：验证的核心是“重建字节 == 钉存字节”，这是纯函数比对；数据库只在“要问结构化问题”时增值。把五库从“判据”降为“镜像”，可同时保住跨域分析能力与判据的零依赖、可解释、可复算。
-
-### 13.4 数据库唯一性的四层保证
-
-1. **实例唯一**：每次运行一个 `run`（UTC 时间戳＋输入哈希），禁止复用库文件；验证后删除，故不存在“多份库”。
-2. **写入唯一**：路径固定 `state/tmp/db-verify-<domain>-<run>.duckdb`；单写者文件锁；`.duckdb` 不入 git（提交前检查）。
-3. **键唯一**：主键用业务列组合；TBX `@id` 全文唯一、跨文档前缀隔离；重复即错。
-4. **内容唯一**：以逻辑指纹（行数＋逐行规范编码哈希链）判“是否同一内容”；跨机只交换指纹，不交换库文件。**不追求库文件字节唯一**。
-
-### 13.5 Merkle 的分阶段适用性（FR-34／FR-35）
+### 13.4 Merkle 的分阶段适用性（FR-34／FR-35）
 
 **为什么不是三阶段一律用树**：Merkle 树的收益随“文件数与层数”增长；对只有七件产物的阶段，树的复杂度换不到判定力；对事件流，树更是无对象可挂。
 
@@ -807,11 +738,11 @@ grep -oE '(FR|NFR)-[0-9]+' tasks.md | sort -u | wc -l   # 需求→任务显式�
 
 **边界**：Merkle manifest 是**派生件**，可随时重算；它不是判据本身，判据仍是“重建字节与钉存逐字节相等”。manifest 只回答“有没有变、变在哪”。
 
-### 13.6 待确认（TBD-09）
+### 13.5 裁定（2026-11-30 已批准）
 
-上述“L0 直接比对为判据、五库降为镜像”的建议，与 rev 5 起“五库即验证路径”的设定相反。采纳则改 FR-18—22 的措辞与 §7.5 的定位；不采纳则维持现状，但需接受 DuckDB 依赖与确定性协议的全部成本。
+采纳两层：**直接比对＋Merkle 为判据；LaTeX 仅排版报告**。五库方案已整体废弃并删除；FR-18—22 与 §7.5 已按无库路径改写。
 
-### 13.7 TBX 数量控制（FR-36）
+### 13.6 TBX 数量控制（FR-36）
 
 **先看现状（2026-11-30 实测）**：仓库内被 git 跟踪的 `.json` 共 **32,264 个、1,739 MB**，最大者为 `article-ledger.json`（32.4 MB）、`tasks/term-pool.json`（22.5 MB）、`specs/008` 各日审计（4–6 MB）。这些是账、缓存与审计结果，**不是术语数据**，069 一个都不转（§0.3.3）。
 
@@ -841,79 +772,3 @@ grep -oE '(FR|NFR)-[0-9]+' tasks.md | sort -u | wc -l   # 需求→任务显式�
 | `tasks.md` | 可执行任务清单（全部未勾选） |
 | `results/` | 执行时按 M1–M7 与 `verify-<domain>` 建子目录 |
 | `results/standards/` | 执行时补条款—需求对照（若取得正文） |
-
-## 附录 A 五库表设计（草案）
-
-> 通用列：`ord BIGINT`（导入序）、`src TEXT`、`line_no INTEGER`。主键用业务列组合，无自增键。
-
-### A.1 目录库 `dir`
-
-```sql
-snapshot(snap_id TEXT PK, source_url TEXT, fetched_at TEXT, sha256 TEXT, bytes BIGINT, path TEXT)
-node(snap_id TEXT, ord BIGINT, slug TEXT, title TEXT, authors TEXT, alias_of TEXT, level INT,
-     PRIMARY KEY(snap_id, ord))
-alias(snap_id TEXT, ord BIGINT, label TEXT, href_text TEXT, level INT, target_slug TEXT,
-      PRIMARY KEY(snap_id, ord))
-cluster(snap_id TEXT, ord BIGINT, label TEXT, level INT, PRIMARY KEY(snap_id, ord))
-doc_order(snap_id TEXT, ord BIGINT, slug TEXT, page_pos INT, ledger_pos INT, title_sort TEXT, diff_flag TEXT,
-          PRIMARY KEY(snap_id, ord))
-summary_row(snap_id TEXT, side TEXT, ord BIGINT, level INT, path TEXT, title TEXT,
-            PRIMARY KEY(snap_id, side, ord))
-mulu_row(snap_id TEXT, ord BIGINT, kind TEXT, label TEXT, href TEXT, indent INT,
-         PRIMARY KEY(snap_id, ord))
-skeleton(snap_id TEXT, part TEXT, ord BIGINT, text TEXT, PRIMARY KEY(snap_id, part, ord))
-residual(snap_id TEXT, ord BIGINT, class TEXT, text TEXT, PRIMARY KEY(snap_id, ord))
-drift(old_snap TEXT, new_snap TEXT, ord BIGINT, kind TEXT, slug TEXT, detail TEXT,
-      PRIMARY KEY(old_snap, new_snap, ord))
-```
-
-### A.2 条目库 `entry`
-
-```sql
-entry(slug TEXT PK, ord BIGINT, title TEXT, pubinfo_date TEXT, archive_edition TEXT,
-      sha256_pinned TEXT, bytes BIGINT, template_fp TEXT)
-section(slug TEXT, ord BIGINT, level INT, heading TEXT, heading_id TEXT, PRIMARY KEY(slug, ord))
-paragraph(slug TEXT, section_ord BIGINT, ord BIGINT, kind TEXT, text TEXT,
-          PRIMARY KEY(slug, section_ord, ord))
-link(slug TEXT, section_ord BIGINT, para_ord BIGINT, nth INT, text TEXT, href TEXT, is_lead INT,
-     PRIMARY KEY(slug, section_ord, para_ord, nth))
-footnote(slug TEXT, note_id TEXT, def_text TEXT, ref_ord BIGINT, PRIMARY KEY(slug, note_id))
-bib(slug TEXT, group_ord BIGINT, item_ord BIGINT, group_label TEXT, text TEXT,
-    PRIMARY KEY(slug, group_ord, item_ord))
-math(slug TEXT, ord BIGINT, delim TEXT, tex TEXT, PRIMARY KEY(slug, ord))
-tbl(slug TEXT, ord BIGINT, row_no INT, col_no INT, cell TEXT, span TEXT,
-    PRIMARY KEY(slug, ord, row_no, col_no))
-image(slug TEXT, ord BIGINT, src TEXT, alt TEXT, width TEXT, height TEXT, PRIMARY KEY(slug, ord))
-entity(ord BIGINT, html_name TEXT, codepoint TEXT, kind TEXT, PRIMARY KEY(ord))
-skeleton(kind TEXT, ord BIGINT, text TEXT, PRIMARY KEY(kind, ord))
-```
-
-### A.3 补丁库 `patch`
-
-```sql
-patch_set(set_id TEXT PK, kind TEXT, root TEXT, index_sha256 TEXT)
-patch(patch_id TEXT PK, set_id TEXT, ord BIGINT, target_slug TEXT, r TEXT, len INT,
-      sha_before TEXT, after_text TEXT, expect_hits INT, admission TEXT)
-patch_hit(patch_id TEXT, target_slug TEXT, hit_count INT, status TEXT,
-          PRIMARY KEY(patch_id, target_slug))
-patch_index(set_id TEXT, ord BIGINT, patch_id TEXT, path TEXT, PRIMARY KEY(set_id, ord))
-```
-
-### A.4 勘误库 `errata`
-
-```sql
-errata_row(line_no INTEGER PK, ord BIGINT, section TEXT, kind TEXT, text TEXT, anchor TEXT, patch_ref TEXT)
-divergence(slug TEXT PK, kind TEXT, en_sha TEXT, html_sha TEXT, status TEXT, ord BIGINT)
-tombstone(slug TEXT PK, reason TEXT, date TEXT, commit TEXT, ord BIGINT)
-errata_link(line_no INTEGER, slug TEXT, note_id TEXT, PRIMARY KEY(line_no, slug, note_id))
-```
-
-### A.5 交割库 `settle`
-
-```sql
-change_event(ord BIGINT PK, slug TEXT, old_sha TEXT, new_sha TEXT, class TEXT, detected_at TEXT, evidence TEXT)
-task_plan(ord BIGINT PK, slug TEXT, action TEXT, reason TEXT, evidence TEXT, plan_hash TEXT)
-wipe_event(ord BIGINT PK, slug TEXT, at TEXT, actor TEXT, old_sha TEXT, gate_ok INT)
-source_audit(ord BIGINT PK, slug TEXT, tool TEXT, issue_count INT, detail TEXT)
-format_closure(ord BIGINT PK, slug TEXT, check TEXT, issue_count INT, detail TEXT)
-```

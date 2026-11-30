@@ -1,7 +1,7 @@
 # 069 任务清单（rev 5，全部未勾选）
 
 > 本清单只立项，不执行。任务勾选即代表开始执行，须用户另行批准；执行前先建执行卡、卡钉基准与作废条件（ADR-0039）。
-> 范围：术语表、人名表；**TBX 为唯一机器载体（无 JSON 层）**；禁止持久化/权威数据库，唯一例外为阶段 1.1–1.3 的五个格式验证临时库（WP-06）；**工具链全链 Rust**（`sep-core`）。
+> 范围：术语表、人名表；**TBX 为唯一机器载体（无 JSON 层）**；**不使用任何数据库**（含临时库）；**工具链全链 Rust**（`sep-core`）。
 
 ## WP-01 TBX 唯一载体与一次性抽取（M1，Rust）
 
@@ -59,25 +59,10 @@
 - [ ] T044 文档同步：`rules/03`、`rules/05/tools.md`（`sep termbase`／`sep verify` 条目）、`rules/10` §10.6（TBX 为存储与查询层）、`specs/README.md`（重生成）、`sep-core/README.md`（子命令表）。
 - [ ] T045 WP-05 验收：ADR 生效、演练通过、文档同步、`cargo test`＋`clippy -D unsafe_code`＋`cargo deny` 全过。
 - [ ] T046 CI 现状清点与改动清单：`checks.yml`（矩阵来源与无 Rust 的事实）、`rust.yml`（二进制与测试）、`format.yml`（两 MD 排除）、`uv-shadow.yml`、`codeql.yml`、`rules/05/ci-workflows.md`；出清单不改文件。
-- [ ] T047 `rust.yml` 增 `termbase` 作业：`cargo test --locked`（覆盖 termbase 模块）＋`sep termbase check --kind terms|persons`＋`sep termbase check-md`＋**三件样本往返**（G10／G11／G13，`libduckdb` 缓存键含引擎版本与 OS）；TBX 未入库时显式 skip 并打印原因。
+- [ ] T047 `rust.yml` 增 `termbase` 作业：`cargo test --locked`（覆盖 termbase 模块）＋`sep termbase check --kind terms|persons`＋`sep termbase check-md`＋**三件样本直接比对**（G10／G11／G13）；TBX 未入库时显式 skip 并打印原因。
 - [ ] T048 `check_all` 登记 parity 为本地档：以 OPTIONAL 登记，确认 `--list-gates` 不输出、`checks.yml` 矩阵不展开；本地无二进制时给出明确跳过信息；入册进矩阵须另立 ADR。
 - [ ] T049 `format.yml` 与 `uv-shadow.yml` 复核：两 MD 排除保留，注释改为“生成物不参与格式化，手改由 parity 拦”；`uv-shadow.yml` 不因 parity 无二进制而红。
 - [ ] T050 CI 红项演练与文档同步：故意改一行 MD 触发 parity 失败→确认 `rust.yml` 对应作业红；恢复后转绿；更新 `rules/05/ci-workflows.md` 作业表与 `rules/05` 的 CI 节，记录 job 名与日志片段。
-
-## WP-06 阶段 1.1–1.3 五库格式验证（§5.6／§5.7，Rust）
-
-- [ ] T061 立 ADR：五个临时验证库为“禁止持久库”的唯一例外；写明分域、生命周期、清理验收、五条禁令、作废条件。
-- [ ] T062 在 `sep-core` 加 `sep verify roundtrip --domain dir|entry|patch|errata|settle`；DuckDB 访问按 068 §0.6 口径（`default-features=false`、本地 `libduckdb`、`cargo deny` 硬门）；不过改 CLI 子进程。
-- [ ] T063 确定性内核：`SET threads=1`／`preserve_insertion_order=true`；`COLLATE BINARY`；禁 `now/random/uuid`；`canonical_row` 长度前缀编码与表指纹（§5.7.1）。
-- [ ] T064 目录库 `dir`：建表与导入（十表，附录 A.1）；行数与 `baseline/catalog*.json`、`mulu-map.json` 一致。
-- [ ] T065 目录库判据：`contents.html` 逐字节、两份 SUMMARY 与 `mu-lu-s.md` 逐字节／逐行；G1–G5 与 `check_catalog_network --gate` 等价；旧／新两快照各一次。
-- [ ] T066 条目库 `entry`：建表与导入（十一表，附录 A.2）；三层分离（skeleton／structure／literal）；行数与哈希对齐 `entries-before.json`。
-- [ ] T067 条目库判据：反向渲染 HTML 与 `entries.json` 钉存 SHA-256 全等；渲染两次字节一致；失败按 F1–F7 逐件归因。
-- [ ] T068 补丁库 `patch`：建表与导入（附录 A.3）；三判定计数与 `check_en_patches --strict` 一致；命中数硬校验；INDEX 序一致。
-- [ ] T069 勘误库 `errata`：建表与导入（附录 A.4）；113 tombstone 全等；`errata_row` 行级哈希全等；`divergence` 确定性序列化全等。
-- [ ] T070 交割库 `settle`：建表与导入（附录 A.5）；决策与 `compare.py`／`task_ops.py` 逐条一致；`task_plan` 二次序列化字节一致；证明未写 `tasks/`／`journal/`。
-- [ ] T071 生命周期与清理：库名 `state/tmp/db-verify-<domain>-<run>.duckdb`；通过即删（含 WAL／临时导出）；失败留 `dbg/<domain>-<run>/`；清理验收脚本化。
-- [ ] T072 WP-06 验收：G10–G13 通过；五份报告与指纹入 `results/verify-<domain>/`；`state/tmp` 无 `db-verify-*`／`*.wal`；`git status` 无 DB；`cargo deny` 通过。
 
 ## WP-07 标准基线与需求追踪（rev 7）
 
@@ -100,7 +85,7 @@
 - [ ] T097 灾难恢复：定 RTO／RPO 目标、TBX 丢失或损坏的恢复路径（git 快照／clones／离线备份）、演练步骤与责任人；结果写入 §9 并留演练记录（G-3）。
 - [ ] T098 跨机并发写：定“单写者令牌”或“分支合并”策略（二选一并留 ADR）；明确冲突检测与仲裁流程；补入 §8.4（G-4）。
 - [ ] T099 L0 判据层：实现 Rust 直接比对器＋Merkle manifest（每文件 sha256、目录树哈希）；无 DuckDB 依赖；回答“是否与钉存一致、哪一层变了”；样本进 CI（§13.3）。
-- [ ] T100 五库降级评估（TBD-09）：若采纳，改 FR-18—22 措辞为“二级镜像”，并实测“完全不建库也能出全部一级判据”；报告入 `results/`。
+- [ ] T100 无库路径验证：实测“零数据库依赖下可出全部一级判据”，记录依赖清单为零；本项只证明无库可完整验收（五库已废弃）。
 - [ ] T101 报告层与证明评估：LaTeX 仅用于排版验证报告（可选，需 TeX 环境，不入 CI）；Lean 仅作离线规格证明评估，另立卡，不在本卡实施。
 - [ ] T102 Merkle 实现（Rust）：路径 UTF-8 排序、定长拼接配对、奇节点提升并记 `promoted`、64 KiB 流式读取、按目录并行、`--verify` 输出首个分歧路径；三阶段形态按 §13.5（1.1 扁平／1.2 树／1.3 集合摘要）。
 - [ ] T103 Merkle 规则测试：`proptest` 覆盖排序／配对／奇节点三类；构造单文件改动用例验证定位；实测 8 核耗时入报告（NFR-21，不设硬门禁）。
@@ -111,4 +96,4 @@
 
 - [ ] T051 执行前复核：用户批准、卡钉基准（两 MD 哈希）、作废条件、回退方案四件齐。
 - [ ] T052 执行后复跑：`python tools/check_all.py` 全绿、`python tools/spec_index.py --check` 一致、`results/standards/` 与 `traceability.md` 在位。
-- [ ] T053 结果归档：`results/` 按 m1/m2/m3/m4/m7 与 verify-<domain> 分目录；不把 TBX 中间副本与任何 DB 文件堆进 `results/`。
+- [ ] T053 结果归档：`results/` 按 m1/m2/m3/m4/m7 分目录；不留 TBX 中间副本，不留任何库文件。

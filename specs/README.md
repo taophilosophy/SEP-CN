@@ -73,6 +73,6 @@
 | [066-mimosa-security-audit](066-mimosa-security-audit/spec.md) | 066 — Mimosa 全库深度安全审计（2026-11-28） | 执行完成（分析 PR 待评审，不自动合并） | — | ✓ | — |
 | [067-logic-scope-audit](067-logic-scope-audit/spec.md) | 067 — q2 辖域初筛与 Lean 离线仲裁 | 执行中 | — | ✓ | — |
 | [068-duckdb-storage-eval](068-duckdb-storage-eval/spec.md) | 068 — 全项目 DuckDB 2.0.1 存储适用性评估 | 评估完成（结论＋证据＋建议＋改判表；不含生产迁移） | ✓ | ✓ | 单文件 |
-| [069-tbx-standardization](069-tbx-standardization/spec.md) | 069 — 登记表 TBX 标准化与 Markdown 装配化任务书 | 任务书 rev 14（阶段定义、TBX 数量控制；批准立项，暂不执行） | — | — | — |
+| [069-tbx-standardization](069-tbx-standardization/spec.md) | 069 — 登记表 TBX 标准化与 Markdown 装配化任务书 | 任务书 rev 16（五库已废弃；已获原则批准；历史沿革见 git） | — | — | — |
 
 共 68 个规格目录。
