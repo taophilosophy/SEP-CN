@@ -120,6 +120,41 @@
 - [ ] T113 HTML 另走 E1 渲染路径；与 E1 结果互证。
 - [ ] T114 结论：只证明字节保真，不改变“文件权威”建议；报告入 `results/`。
 
+## WP-11 阶段 1.1：目录抓取与四方互转 DB 替代
+
+- [ ] T131 写 1.1 替代协议：现行工具、DB 表、DB 命令、oracle、双跑、切换、回退。
+- [ ] T132 建 `catalog_snapshot`／`catalog_node`／`alias`／`cluster`／`order`／`summary_row`／`mulu_row`／`skeleton`／`residual`／`drift` 表。
+- [ ] T133 导入钉存 contents.html 与四账；校验与 `baseline/catalog*.json`／`mulu-map.json` 行数一致。
+- [ ] T134 DB 计算四方差集（ADD/REMOVE/RENAME/alias）与挂起集；与 `catalog_drift --latest` 比对。
+- [ ] T135 DB 复现 G1–G5（装配/en-SUMMARY/mu-lu/对账/官方快照）；与 `check_catalog_network --gate` 比对。
+- [ ] T136 DB 重建 contents.html，SHA-256 与钉存全等；旧/新两快照各一次。
+- [ ] T137 DB 重建 `en/SUMMARY-en.md`／`zh/SUMMARY.md`／`zh/mu-lu-s.md`，字节/逐行全等。
+- [ ] T138 双跑 3 次：DB 路径与 `phase11.py` 全链结果逐项一致。
+- [ ] T139 切换 ADR＋回退演练：删除 DB 后由 `phase11.py` 重跑；文件未变。
+
+## WP-12 阶段 1.2：HTML 重抓·基线·补丁复核 DB 替代
+
+- [ ] T141 写 1.2 替代协议：现行工具、DB 表、DB 命令、oracle、双跑、切换、回退。
+- [ ] T142 建 `refetch_run`／`entry_before`／`entry_after`／`entry_delta`／`entry_meta_delta`／`patch`／`patch_judgement`／`fidelity`／`page_layout`／`article_*`／`assembly_patch`／`progress_snapshot` 表。
+- [ ] T143 导入抓取前后快照与 en 镜像；行数/哈希与 `entries-before.json` 一致。
+- [ ] T144 DB 复现 `new/layout/tokens/text` 分类；与 `en_delta.py` 逐件一致。
+- [ ] T145 DB 复现补丁三判定（有效/已修复/失配）；与 `check_en_patches --strict` 一致。
+- [ ] T146 DB 复现 I2 与 B3.1/B3.2 计数；与 `check_yuanwen_fidelity`／`reassemble`／`page_assemble` 一致。
+- [ ] T147 DB 生成进度报告；与 `phase12.py` 报告逐项一致。
+- [ ] T148 双跑 3 次：DB 路径与 `phase12.py` 全链结果逐项一致。
+- [ ] T149 切换 ADR＋回退演练：删除 DB 后由 `phase12.py` 重跑；源文件未变。
+
+## WP-13 阶段 1.3：上游同步与建账交割 DB 替代
+
+- [ ] T151 写 1.3 替代协议：现行工具、DB 表、DB 命令、oracle、双跑、切换、回退。
+- [ ] T152 建 `change_event`／`task_plan`／`wipe_event`／`source_audit`／`format_closure`／`journal_event` 表。
+- [ ] T153 DB 计算 create／reopen_clear／reopen_upstream_sync／noop 计划；与 `compare.py`＋`task_ops` 决策比对。
+- [ ] T154 DB 汇总 `en_integrity`／`en_source_audit`／ex-05 结果；只读，不替代检查器。
+- [ ] T155 `task_plan` 确定性序列化；同一输入二次运行字节一致。
+- [ ] T156 双跑 3 次：计划与 `task_ops` 实际决策、journal 事件逐项一致。
+- [ ] T157 验证“只出计划”：DB 不写 `tasks/`、`journal/`、`zh/`；`clear` 仍由现行工具执行。
+- [ ] T158 切换 ADR＋回退演练；Rust 写入器另立 ADR，不在本卡。
+
 ## 收口
 
 - [ ] T121 更新 `specs/README.md` 与 `rules/05` 工具/门禁登记（仅执行后需要）。
