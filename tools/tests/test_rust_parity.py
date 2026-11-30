@@ -141,6 +141,28 @@ class RustParityTest(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertEqual(out["data"], _py_expected("punct_audit"))
 
+    def test_math_zh_parity(self):
+        rc, out = _rust(["check", "math-zh"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("check_math_zh"))
+
+    def test_math_zh_en_parity(self):
+        rc, out = _rust(["check", "math-zh", "en/a"])
+        self.assertEqual(rc, 1)
+        self.assertEqual(out["data"], _py_expected("check_math_zh_en"))
+
+    def test_terms_parity(self):
+        rc, out = _rust(["check", "terms"])
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["data"], _py_expected("check_terms"))
+
+    def test_terms_fixture_parity(self):
+        rc, out = _rust(
+            ["check", "terms", "--registry", "tools/golden/fixtures/registry-errors.md"]
+        )
+        self.assertEqual(rc, 1)
+        self.assertEqual(out["data"], _py_expected("check_terms_fixture"))
+
 
 if __name__ == "__main__":
     unittest.main()

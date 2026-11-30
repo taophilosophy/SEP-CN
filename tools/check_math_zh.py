@@ -227,9 +227,9 @@ def iter_targets(argv):
             elif p.endswith(".md"):
                 yield p
         return
-    for letter in sorted(os.listdir(ROOT)):
-        d = os.path.join(ROOT, letter)
-        if not (len(letter) == 1 and letter.isalpha() and os.path.isdir(d)):
+    for letter in sorted(os.listdir(os.path.join(ROOT, "zh"))):
+        d = os.path.join(ROOT, "zh", letter)
+        if not (len(letter) == 1 and letter.isalnum() and os.path.isdir(d)):
             continue
         for name in sorted(os.listdir(d)):
             if name.endswith(".md"):
@@ -238,13 +238,15 @@ def iter_targets(argv):
 
 def main(argv):
     strict = "--strict" in argv
+    as_json = "--json" in argv
     hard = {"C1", "C2", "C3", "C4", "C5", "C6", "C8"}
     if strict:
         hard |= {"C7", "C9"}
     total = 0
     files = 0
     fails = 0
-    for path in iter_targets(argv):
+    json_issues = []
+    for path in iter_targets([a for a in argv if a != "--json"]):
         # 2026-11-14：临时稿在别的盘符时 os.path.relpath 抛 ValueError
         # （path is on mount 'C:', start on mount 'D:'），task_ops 门禁测试
         # 随之整批报错；跨盘退回绝对路径显示。
@@ -259,12 +261,27 @@ def main(argv):
         total += len(issues)
         bad = [i for i in issues if i[0] in hard]
         fails += len(bad)
-        for code, pos, msg in issues[:8]:
-            line = open(path, encoding="utf-8").read()[:pos].count("\n") + 1
-            print(f"{rel}:{line} [{code}] {msg}")
-        if len(issues) > 8:
-            print(f"{rel}: …另有 {len(issues) - 8} 条")
-    print(f"\n== 公式体例：{files} 文件有问题，共 {total} 条；硬错误 {fails} 条")
+        text = open(path, encoding="utf-8").read()
+        for code, pos, msg in issues:
+            json_issues.append(
+                {"path": rel, "line": text[:pos].count("\n") + 1, "code": code, "message": msg}
+            )
+        if not as_json:
+            for code, pos, msg in issues[:8]:
+                line = text[:pos].count("\n") + 1
+                print(f"{rel}:{line} [{code}] {msg}")
+            if len(issues) > 8:
+                print(f"{rel}: …另有 {len(issues) - 8} 条")
+    if as_json:
+        print(
+            json.dumps(
+                {"files": files, "total": total, "fails": fails, "issues": json_issues},
+                ensure_ascii=False,
+                indent=1,
+            )
+        )
+    else:
+        print(f"\n== 公式体例：{files} 文件有问题，共 {total} 条；硬错误 {fails} 条")
     return 1 if fails else 0
 
 

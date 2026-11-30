@@ -191,6 +191,17 @@ pub enum CheckCommand {
         #[arg(long)]
         strict: bool,
     },
+    MathZh {
+        #[arg(long)]
+        strict: bool,
+        paths: Vec<String>,
+    },
+    Terms {
+        #[arg(long)]
+        registry: Option<String>,
+        #[arg(long)]
+        registry2: Option<String>,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -311,6 +322,13 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 CheckCommand::Academic { docs, strict } => {
                     checks::academic::run(root, docs.as_deref(), strict)
                 }
+                CheckCommand::MathZh { strict, paths } => {
+                    checks::math_zh::run(root, &paths, strict)
+                }
+                CheckCommand::Terms {
+                    registry,
+                    registry2,
+                } => checks::terms::run(root, registry.as_deref(), registry2.as_deref()),
             },
         },
         Command::Fetch { .. } => unimplemented("fetch"),

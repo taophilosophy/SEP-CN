@@ -59,6 +59,8 @@ cargo deny check
 | `sep audit grammar` | `tools/grammar_audit.py` | R7（T090） | `tools/golden/cases/grammar_audit` |
 | `sep audit measure` | `tools/measure_audit.py` | R7（T090） | `tools/golden/cases/measure_audit` |
 | `sep audit punct` | `tools/punct_audit.py` | R7（T090） | `tools/golden/cases/punct_audit` |
+| `sep check terms` | `tools/check_terms.py` | R7（T091） | `tools/golden/cases/check_terms` |
+| `sep check math-zh` | `tools/check_math_zh.py` | R7（T091） | `tools/golden/cases/check_math_zh` |
 | `sep fetch` | `tools/fetch*.py` | R5（T070–T074） | 待录 |
 | `sep audit --axis qN` | 六轴 `*_audit.py` | R7（T090–T093） | 待录 |
 

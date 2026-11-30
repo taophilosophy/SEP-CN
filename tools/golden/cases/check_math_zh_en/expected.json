@@ -1,0 +1,2639 @@
+{
+ "exit_code": 1,
+ "stderr_text": "",
+ "stdout_json": {
+  "fails": 435,
+  "files": 15,
+  "issues": [
+   {
+    "code": "C8",
+    "line": 102,
+    "message": "公式内英文连接语：\\text{ if and only if }",
+    "path": "en/a/abstract-objects.md"
+   },
+   {
+    "code": "C1",
+    "line": 208,
+    "message": "SEP 宏未展开：\\amp",
+    "path": "en/a/action.md"
+   },
+   {
+    "code": "C1",
+    "line": 208,
+    "message": "SEP 宏未展开：\\amp",
+    "path": "en/a/action.md"
+   },
+   {
+    "code": "C1",
+    "line": 208,
+    "message": "SEP 宏未展开：\\amp",
+    "path": "en/a/action.md"
+   },
+   {
+    "code": "C1",
+    "line": 208,
+    "message": "SEP 宏未展开：\\amp",
+    "path": "en/a/action.md"
+   },
+   {
+    "code": "C1",
+    "line": 212,
+    "message": "SEP 宏未展开：\\amp",
+    "path": "en/a/action.md"
+   },
+   {
+    "code": "C1",
+    "line": 212,
+    "message": "SEP 宏未展开：\\amp",
+    "path": "en/a/action.md"
+   },
+   {
+    "code": "C1",
+    "line": 212,
+    "message": "SEP 宏未展开：\\amp",
+    "path": "en/a/action.md"
+   },
+   {
+    "code": "C1",
+    "line": 216,
+    "message": "SEP 宏未展开：\\amp",
+    "path": "en/a/action.md"
+   },
+   {
+    "code": "C1",
+    "line": 216,
+    "message": "SEP 宏未展开：\\amp",
+    "path": "en/a/action.md"
+   },
+   {
+    "code": "C1",
+    "line": 20,
+    "message": "SEP 宏未展开：\\rO",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 20,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 20,
+    "message": "SEP 宏未展开：\\rO",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 20,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 20,
+    "message": "SEP 宏未展开：\\rO",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 30,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 30,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 40,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 42,
+    "message": "SEP 宏未展开：\\at",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 42,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 42,
+    "message": "SEP 宏未展开：\\at",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 42,
+    "message": "SEP 宏未展开：\\at",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 42,
+    "message": "SEP 宏未展开：\\at",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 42,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\at",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\at",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\at",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\at",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\at",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 46,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 50,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 52,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 54,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 152,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 152,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 160,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 164,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 165,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 166,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 187,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 187,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 227,
+    "message": "SEP 宏未展开：\\lamp",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 447,
+    "message": "SEP 宏未展开：\\rO",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C1",
+    "line": 447,
+    "message": "SEP 宏未展开：\\rO",
+    "path": "en/a/actualism-possibilism-ethics.md"
+   },
+   {
+    "code": "C2",
+    "line": 230,
+    "message": "行内定界符内侧空白：$ (A \\to B) \\to \\neg (A \\to \\neg B)$",
+    "path": "en/a/al-khunaji.md"
+   },
+   {
+    "code": "C2",
+    "line": 230,
+    "message": "行内定界符内侧空白：$ (A \\to \\neg B) \\to \\neg (A \\to B) $",
+    "path": "en/a/al-khunaji.md"
+   },
+   {
+    "code": "C1",
+    "line": 331,
+    "message": "SEP 宏未展开：\\amp",
+    "path": "en/a/al-khunaji.md"
+   },
+   {
+    "code": "C1",
+    "line": 91,
+    "message": "SEP 宏未展开：\\ORjev",
+    "path": "en/a/algebra-logic-tradition.md"
+   },
+   {
+    "code": "C1",
+    "line": 95,
+    "message": "SEP 宏未展开：\\ORjev",
+    "path": "en/a/algebra-logic-tradition.md"
+   },
+   {
+    "code": "C1",
+    "line": 95,
+    "message": "SEP 宏未展开：\\ORjev",
+    "path": "en/a/algebra-logic-tradition.md"
+   },
+   {
+    "code": "C1",
+    "line": 95,
+    "message": "SEP 宏未展开：\\ORjev",
+    "path": "en/a/algebra-logic-tradition.md"
+   },
+   {
+    "code": "C1",
+    "line": 95,
+    "message": "SEP 宏未展开：\\ORjev",
+    "path": "en/a/algebra-logic-tradition.md"
+   },
+   {
+    "code": "C1",
+    "line": 95,
+    "message": "SEP 宏未展开：\\ORjev",
+    "path": "en/a/algebra-logic-tradition.md"
+   },
+   {
+    "code": "C1",
+    "line": 99,
+    "message": "SEP 宏未展开：\\ORjev",
+    "path": "en/a/algebra-logic-tradition.md"
+   },
+   {
+    "code": "C2",
+    "line": 112,
+    "message": "行内定界符内侧空白：$x = $",
+    "path": "en/a/algebra.md"
+   },
+   {
+    "code": "C1",
+    "line": 165,
+    "message": "SEP 宏未展开：\\XOR",
+    "path": "en/a/algebra.md"
+   },
+   {
+    "code": "C1",
+    "line": 165,
+    "message": "SEP 宏未展开：\\XOR",
+    "path": "en/a/algebra.md"
+   },
+   {
+    "code": "C1",
+    "line": 165,
+    "message": "SEP 宏未展开：\\XOR",
+    "path": "en/a/algebra.md"
+   },
+   {
+    "code": "C2",
+    "line": 340,
+    "message": "行内定界符内侧空白：$ (\\exists x)(\\mbox{farmer } x \\mathbin{",
+    "path": "en/a/anaphora.md"
+   },
+   {
+    "code": "C2",
+    "line": 360,
+    "message": "行内定界符内侧空白：$ ((Wx \\mathbin{\\&} (\\exists y)(Dy \\math",
+    "path": "en/a/anaphora.md"
+   },
+   {
+    "code": "C1",
+    "line": 166,
+    "message": "SEP 宏未展开：\\amp",
+    "path": "en/a/apriori.md"
+   },
+   {
+    "code": "C8",
+    "line": 450,
+    "message": "公式内英文连接语：\\text{ if and only if }",
+    "path": "en/a/arrows-theorem.md"
+   },
+   {
+    "code": "C1",
+    "line": 9,
+    "message": "SEP 宏未展开：\\bE",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 9,
+    "message": "SEP 宏未展开：\\bE",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 11,
+    "message": "SEP 宏未展开：\\bE",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\hutterresponse",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\gggiven",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 23,
+    "message": "SEP 宏未展开：\\hutterresponse",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 23,
+    "message": "SEP 宏未展开：\\gggiven",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 23,
+    "message": "SEP 宏未展开：\\hutterresponse",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 23,
+    "message": "SEP 宏未展开：\\gggiven",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\hutterresponse",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\gggiven",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 31,
+    "message": "SEP 宏未展开：\\argmax",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 31,
+    "message": "SEP 宏未展开：\\hutterresponse",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 31,
+    "message": "SEP 宏未展开：\\gggiven",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 35,
+    "message": "SEP 宏未展开：\\gggiven",
+    "path": "en/a/artificial-intelligence.aixi.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\Guilty",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\Weapon",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\Intuition",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\PriceTChina",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\PriceTChina",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 21,
+    "message": "SEP 宏未展开：\\P",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 21,
+    "message": "SEP 宏未展开：\\Guilty",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 21,
+    "message": "SEP 宏未展开：\\Weapon",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 21,
+    "message": "SEP 宏未展开：\\Intuition",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 21,
+    "message": "SEP 宏未展开：\\PriceTChina",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 23,
+    "message": "SEP 宏未展开：\\ggiven",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 37,
+    "message": "SEP 宏未展开：\\ggiven",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 41,
+    "message": "SEP 宏未展开：\\ggiven",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 41,
+    "message": "SEP 宏未展开：\\ggiven",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\Guilty",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\Weapon",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\Intuition",
+    "path": "en/a/artificial-intelligence.bayesian-nets.md"
+   },
+   {
+    "code": "C1",
+    "line": 81,
+    "message": "SEP 宏未展开：\\bE",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 81,
+    "message": "SEP 宏未展开：\\bE",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 81,
+    "message": "SEP 宏未展开：\\bE",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 83,
+    "message": "SEP 宏未展开：\\opt",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 83,
+    "message": "SEP 宏未展开：\\argmax",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 83,
+    "message": "SEP 宏未展开：\\bE",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 87,
+    "message": "SEP 宏未展开：\\opt",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 89,
+    "message": "SEP 宏未展开：\\opt",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 89,
+    "message": "SEP 宏未展开：\\argmax",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 89,
+    "message": "SEP 宏未展开：\\bE",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 93,
+    "message": "SEP 宏未展开：\\opt",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 93,
+    "message": "SEP 宏未展开：\\bE",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 93,
+    "message": "SEP 宏未展开：\\bE",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 147,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 149,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 149,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 149,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 271,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 271,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 271,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 271,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 271,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 271,
+    "message": "SEP 宏未展开：\\hh",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 271,
+    "message": "SEP 宏未展开：\\hh",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 271,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 271,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 271,
+    "message": "SEP 宏未展开：\\hh",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\rr",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\rr",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\rr",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\rr",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\rr",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\rr",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\rr",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\rr",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 287,
+    "message": "SEP 宏未展开：\\rr",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 291,
+    "message": "SEP 宏未展开：\\rr",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 291,
+    "message": "SEP 宏未展开：\\rr",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 291,
+    "message": "SEP 宏未展开：\\rr",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 305,
+    "message": "SEP 宏未展开：\\Weapon",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 305,
+    "message": "SEP 宏未展开：\\true",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 305,
+    "message": "SEP 宏未展开：\\Weapon",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 305,
+    "message": "SEP 宏未展开：\\false",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 307,
+    "message": "SEP 宏未展开：\\PriceTChina",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 309,
+    "message": "SEP 宏未展开：\\Guilty",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 309,
+    "message": "SEP 宏未展开：\\Weapon",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 311,
+    "message": "SEP 宏未展开：\\Guilty",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 313,
+    "message": "SEP 宏未展开：\\P",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 313,
+    "message": "SEP 宏未展开：\\P",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 313,
+    "message": "SEP 宏未展开：\\PriceTChina",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 315,
+    "message": "SEP 宏未展开：\\P",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 315,
+    "message": "SEP 宏未展开：\\PriceTChina",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 317,
+    "message": "SEP 宏未展开：\\Guilty",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 317,
+    "message": "SEP 宏未展开：\\Weapon",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 317,
+    "message": "SEP 宏未展开：\\Guilty",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 317,
+    "message": "SEP 宏未展开：\\Weapon",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 317,
+    "message": "SEP 宏未展开：\\Guilty",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 317,
+    "message": "SEP 宏未展开：\\Weapon",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 317,
+    "message": "SEP 宏未展开：\\PriceTChina",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 319,
+    "message": "SEP 宏未展开：\\given",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 319,
+    "message": "SEP 宏未展开：\\ggiven",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 347,
+    "message": "SEP 宏未展开：\\ggiven",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 347,
+    "message": "SEP 宏未展开：\\ggiven",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 349,
+    "message": "SEP 宏未展开：\\given",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 349,
+    "message": "SEP 宏未展开：\\argmax",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 349,
+    "message": "SEP 宏未展开：\\ggiven",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 599,
+    "message": "SEP 宏未展开：\\bE",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C1",
+    "line": 9,
+    "message": "SEP 宏未展开：\\watsonfeatvec",
+    "path": "en/a/artificial-intelligence.watson.md"
+   },
+   {
+    "code": "C1",
+    "line": 15,
+    "message": "SEP 宏未展开：\\watsonfeatvec",
+    "path": "en/a/artificial-intelligence.watson.md"
+   },
+   {
+    "code": "C1",
+    "line": 15,
+    "message": "SEP 宏未展开：\\watsonfeatvec",
+    "path": "en/a/artificial-intelligence.watson.md"
+   },
+   {
+    "code": "C1",
+    "line": 23,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.watson.md"
+   },
+   {
+    "code": "C1",
+    "line": 23,
+    "message": "SEP 宏未展开：\\ff",
+    "path": "en/a/artificial-intelligence.watson.md"
+   },
+   {
+    "code": "C10",
+    "line": 23,
+    "message": "孤立希腊字母公式（ADR-0049：应转文字）",
+    "path": "en/a/artificial-intelligence.watson.md"
+   },
+   {
+    "code": "C10",
+    "line": 23,
+    "message": "孤立希腊字母公式（ADR-0049：应转文字）",
+    "path": "en/a/artificial-intelligence.watson.md"
+   },
+   {
+    "code": "C1",
+    "line": 9,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 9,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 9,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 9,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\brightarrow",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\brightarrow",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 13,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 15,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 15,
+    "message": "SEP 宏未展开：\\brightarrow",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 15,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 15,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 15,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 17,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 19,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 21,
+    "message": "SEP 宏未展开：\\bOne",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 21,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 21,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 21,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 23,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 23,
+    "message": "SEP 宏未展开：\\bOne",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 23,
+    "message": "SEP 宏未展开：\\brightarrow",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 23,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 23,
+    "message": "SEP 宏未展开：\\bOne",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\brightarrow",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 25,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 27,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 36,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 37,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 41,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 41,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 41,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 41,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 41,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 41,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 41,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 43,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 47,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 51,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 51,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 51,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 51,
+    "message": "SEP 宏未展开：\\bB",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 51,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 51,
+    "message": "SEP 宏未展开：\\bA",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 51,
+    "message": "SEP 宏未展开：\\bPhi",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 61,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 61,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 61,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 61,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 69,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 69,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 73,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 73,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 79,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.choice-and-type-theory.md"
+   },
+   {
+    "code": "C1",
+    "line": 14,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 14,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 14,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 16,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 16,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 16,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 20,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 20,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 26,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 26,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 26,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 26,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 26,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 26,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 26,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 36,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 36,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 36,
+    "message": "SEP 宏未展开：\\amp",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 36,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 44,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 48,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 48,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 48,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 48,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 48,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 48,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 48,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 48,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 48,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 69,
+    "message": "SEP 宏未展开：\\bfrac",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 69,
+    "message": "SEP 宏未展开：\\bfrac",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 92,
+    "message": "SEP 宏未展开：\\sP",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 94,
+    "message": "SEP 宏未展开：\\sP",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 96,
+    "message": "SEP 宏未展开：\\Def",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 98,
+    "message": "SEP 宏未展开：\\Def",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 100,
+    "message": "SEP 宏未展开：\\Ord",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 102,
+    "message": "SEP 宏未展开：\\rD",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 102,
+    "message": "SEP 宏未展开：\\Ord",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 108,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 108,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 108,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 108,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 108,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 118,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 118,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 118,
+    "message": "SEP 宏未展开：\\sN",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 118,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 118,
+    "message": "SEP 宏未展开：\\sN",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 118,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 118,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 118,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 118,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 118,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 120,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 120,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 122,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 122,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 122,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 122,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 122,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 122,
+    "message": "SEP 宏未展开：\\sT",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 122,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 122,
+    "message": "SEP 宏未展开：\\sT",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 122,
+    "message": "SEP 宏未展开：\\sT",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 122,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 122,
+    "message": "SEP 宏未展开：\\sT",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 122,
+    "message": "SEP 宏未展开：\\sH",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 164,
+    "message": "SEP 宏未展开：\\range",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 164,
+    "message": "SEP 宏未展开：\\domain",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C10",
+    "line": 169,
+    "message": "孤立希腊字母公式（ADR-0049：应转文字）",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 170,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 170,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 170,
+    "message": "SEP 宏未展开：\\sA",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 211,
+    "message": "SEP 宏未展开：\\uO",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 211,
+    "message": "SEP 宏未展开：\\uI",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 211,
+    "message": "SEP 宏未展开：\\uO",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 211,
+    "message": "SEP 宏未展开：\\uI",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C8",
+    "line": 263,
+    "message": "公式内英文连接语：\\mbox{ and }",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 291,
+    "message": "SEP 宏未展开：\\Fun",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 293,
+    "message": "SEP 宏未展开：\\Fun",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 295,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 295,
+    "message": "SEP 宏未展开：\\Fun",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 295,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 295,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 296,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 296,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 296,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 297,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 297,
+    "message": "SEP 宏未展开：\\Fun",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 297,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 297,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 303,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 303,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 303,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 303,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 303,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 323,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 323,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 323,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 323,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 325,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 325,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 325,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 325,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 329,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 329,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 329,
+    "message": "SEP 宏未展开：\\inn",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 393,
+    "message": "SEP 宏未展开：\\sI",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C1",
+    "line": 393,
+    "message": "SEP 宏未展开：\\sI",
+    "path": "en/a/axiom-choice.md"
+   }
+  ],
+  "total": 438
+ }
+}

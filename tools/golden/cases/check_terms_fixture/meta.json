@@ -1,0 +1,32 @@
+{
+ "artifacts": [],
+ "command": [
+  "python",
+  "tools/check_terms.py",
+  "--json",
+  "--registry",
+  "tools/golden/fixtures/registry-errors.md"
+ ],
+ "commit": "3429cea99235e1676d62684c9a261f3a38224d46",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 1,
+ "float_tolerance": 0,
+ "name": "check_terms_fixture",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-12-01T00:08:50+08:00",
+ "result_schema": {
+  "required": [
+   "registry_rows",
+   "person_rows",
+   "hard",
+   "warnings",
+   "orig_missing",
+   "dangling",
+   "exit"
+  ],
+  "type": "object"
+ },
+ "timeout": 300,
+ "tool_version": "3.15.2"
+}

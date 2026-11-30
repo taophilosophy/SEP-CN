@@ -743,8 +743,66 @@ def check_ledger(path):
     return 1 if errs else 0
 
 
+def gate_json(argv=None):
+    """登记册门禁的结构化视图（T091 黄金／Rust parity）。
+
+    覆盖：两表行数与解析告警、自洽硬错误与告警、非英语术语缺原文提醒、
+    术语首现悬空。配对索引／人名报表等生成侧不在本视图（仍由人读模式产出）。
+    """
+    argv = list(sys.argv[1:] if argv is None else argv)
+    reg, reg2 = REGISTRY, REGISTRY2
+    injected = False
+    i = 0
+    while i < len(argv):
+        if argv[i] == "--registry" and i + 1 < len(argv):
+            reg, injected, i = argv[i + 1], True, i + 2
+            continue
+        if argv[i] == "--registry2" and i + 1 < len(argv):
+            reg2, i = argv[i + 1], i + 2
+            continue
+        i += 1
+    if injected and "--registry2" not in argv:
+        reg2 = ""
+    tables = [("登记册", reg, True)]
+    if reg2:
+        tables.append(("人名表", reg2, False))
+    out = {
+        "registry_rows": 0,
+        "person_rows": 0,
+        "parse_warnings": [],
+        "hard": [],
+        "warnings": [],
+        "orig_missing": [],
+        "dangling": [],
+        "exit": 0,
+    }
+    for label, path, warn_orig in tables:
+        full, parse_w = parse_registry_full(path)
+        rows = [(t, trans, fs, basis, date, ln) for t, _orig, trans, fs, basis, date, ln in full]
+        if warn_orig:
+            out["registry_rows"] = len(rows)
+        else:
+            out["person_rows"] = len(rows)
+        out["parse_warnings"].extend("%s %s" % (label, x) for x in parse_w)
+        errors, warns = check_registry_self(rows)
+        out["hard"].extend("%s %s" % (label, x) for x in errors)
+        out["warnings"].extend("%s %s" % (label, x) for x in warns)
+        if warn_orig:
+            for term, lineno in orig_missing(full):
+                out["orig_missing"].append({"table": label, "term": term, "line": lineno})
+                out["warnings"].append("非英语术语缺原文（提醒）: %s %s（行 %d）" % (label, term, lineno))
+            out["dangling"] = [
+                {"term": t, "ref": r, "line": ln} for t, r, ln in term_dangling_first(rows)
+            ]
+    out["exit"] = 1 if out["hard"] else 0
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+    return out["exit"]
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if "--json" in argv:
+        return gate_json(argv)
     reg_path, docs = REGISTRY, []
     reg2_path = REGISTRY2
     pair_index_path = PAIR_INDEX
