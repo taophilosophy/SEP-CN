@@ -166,7 +166,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             CheckCommand::DocSize { .. } => checks::doc_size::run(root),
             CheckCommand::Junk => checks::junk::run(root),
             CheckCommand::Quotes => checks::quotes::run(root),
-            CheckCommand::Stages => unimplemented("check.stages"),
+            CheckCommand::Stages => checks::stages::run(root),
             CheckCommand::Catalog => unimplemented("check.catalog"),
             CheckCommand::Pairs => unimplemented("check.pairs"),
             CheckCommand::Summary => checks::summary::run(root),

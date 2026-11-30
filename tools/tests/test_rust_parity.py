@@ -67,6 +67,16 @@ class RustParityTest(unittest.TestCase):
         dyn = ("entries", "nav_groups", "orphans", "frontmatter", "near_empty")
         self.assertEqual(_drop(out["data"], *dyn), _drop(_py_expected("check_summary"), *dyn))
 
+    def test_stages_parity(self):
+        rc, out = _rust(["check", "stages"])
+        self.assertEqual(rc, 0)
+        expected = _py_expected("check_stages")
+        shape = lambda d: [(r["code"], r["name"], r["ok"]) for r in d["results"]]
+        self.assertEqual(shape(out["data"]), shape(expected))
+        got = out["data"]
+        self.assertEqual((got["total"], got["passed"], got["failed"]),
+                         (expected["total"], expected["passed"], expected["failed"]))
+
 
 if __name__ == "__main__":
     unittest.main()

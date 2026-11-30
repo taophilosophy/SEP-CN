@@ -1,0 +1,28 @@
+{
+ "artifacts": [],
+ "command": [
+  "python",
+  "tools/check_stages.py",
+  "--json"
+ ],
+ "commit": "00a9a46d38c5b4b90ab37526a759cfad949b4f81",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "float_tolerance": 0,
+ "name": "check_stages",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-11-30T09:19:06+08:00",
+ "result_schema": {
+  "required": [
+   "nodes",
+   "total",
+   "passed",
+   "failed",
+   "results"
+  ],
+  "type": "object"
+ },
+ "timeout": 120,
+ "tool_version": "3.15.2"
+}

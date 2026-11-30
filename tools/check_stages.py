@@ -744,6 +744,9 @@ def main():
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--pipe", default=PIPE, help="被验的 pipeline JSON（负向测试用）")
     args = ap.parse_args()
+    OUT = sys.stdout
+    if args.json:
+        sys.stdout = sys.stderr  # 人读输出走 stderr，stdout 只留 JSON
 
     pipe_path = args.pipe if os.path.isabs(args.pipe) else os.path.join(ROOT, args.pipe)
     if not os.path.exists(pipe_path):
@@ -763,7 +766,7 @@ def main():
     print("汇总：%d 项，通过 %d，失败 %d" % (len(hits), len(hits) - len(fails), len(fails)))
 
     if args.json:
-        print(
+        OUT.write(
             json.dumps(
                 {
                     "nodes": len(pipe.get("nodes", [])),
@@ -775,7 +778,9 @@ def main():
                 ensure_ascii=False,
                 indent=1,
             )
+            + "\n"
         )
+        OUT.flush()
     return 0 if not fails else 1
 
 

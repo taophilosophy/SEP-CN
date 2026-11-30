@@ -1,0 +1,300 @@
+{
+ "exit_code": 0,
+ "stderr_text": "[S1] 链首唯一               PASS\r\n[S1] 链尾唯一               PASS\r\n[S1] 无环                 PASS\r\n[S1] prev 无悬挂           PASS\r\n[S2] 判据硬拦唯一             PASS\r\n[S2] 硬拦判据已登记            PASS\r\n[S2] 登记表反向完备            PASS\r\n[S3] 强制集是节点子集           PASS\r\n[S3] 终审三节点在强制集内         PASS\r\n[S4] type 值域合法          PASS\r\n[S4] review 必属强制        PASS\r\n[S5] 判据承载体可解析           PASS\r\n[S5] 硬拦判据不由告警级承载        PASS\r\n[S6] 判据对象域已登记           PASS\r\n[S6] 节点对象类覆盖判据域         PASS\r\n[S6] 节点对象类未过载（提示，≤3）    PASS\r\n[S7] 登记表自洽              PASS\r\n[S7] 登记表与管线一一对应         PASS\r\n[S7] 号段与管线段一致           PASS\r\n[S7] 命名属性不在管线重复         PASS\r\n[S7] 历史节点名可归一           PASS\r\n[S7] 任务状态名在词表内          PASS\r\n[ST1] schema 为 sep-naming/v2 PASS\r\n[ST1] 阶段轨基数 60／6／8／19    PASS\r\n[ST1] 阶段号唯一且合正则          PASS\r\n[ST1] 阶段 status 在值域      PASS\r\n[ST1] specs 落点存在         PASS\r\n[ST1] parent 指向存在        PASS\r\n[ST2] 每节点恰属一个阶段          PASS\r\n[ST2] 阶段引用节点存在           PASS\r\n[ST3] 大段 2–4 子节号＝节点号     PASS\r\n[ST4] ex 寄居表逐条一致         PASS\r\n[ST5] marks 注册自洽         PASS\r\n[ST5] campaigns 注册自洽     PASS\r\n[ST5] marks 源文件零改写       PASS\r\n[ST6] 非节点子节不游离           PASS\r\n[ST7] 预留 26 项在册          PASS\r\n[ST7] 已用号与预留号不重叠         PASS\r\n[ST7] retired 号未复用       PASS\r\n[ST8] state→stage 映射完整   PASS\r\n[ST8] tasks／journal 无阶段号写入 PASS\r\n[ST9] 判据恰属一个阶段且与 owner 一致 PASS\r\n[ST10] 退役节点与阶段号保留不复用      PASS\r\n[ST11] gate_owner 判据有可解析承载体 PASS\r\n[ST12] 阶段六列有值或 N/A 附理由    PASS\r\n[ST13] 标准身份指向 standards.json PASS\r\n[ST13] 条款落点 rules/10 在位   PASS\r\n[ST14] 作用域由 pipeline.json 派生 PASS\r\n汇总：48 项，通过 48，失败 0\r\n",
+ "stdout_json": {
+  "failed": 0,
+  "nodes": 22,
+  "passed": 48,
+  "results": [
+   {
+    "code": "S1",
+    "detail": "链首=['ex-01']",
+    "name": "链首唯一",
+    "ok": true
+   },
+   {
+    "code": "S1",
+    "detail": "链尾=['sg-03']",
+    "name": "链尾唯一",
+    "ok": true
+   },
+   {
+    "code": "S1",
+    "detail": "环=无",
+    "name": "无环",
+    "ok": true
+   },
+   {
+    "code": "S1",
+    "detail": "悬挂=无",
+    "name": "prev 无悬挂",
+    "ok": true
+   },
+   {
+    "code": "S2",
+    "detail": "多挂=无",
+    "name": "判据硬拦唯一",
+    "ok": true
+   },
+   {
+    "code": "S2",
+    "detail": "未登记=无",
+    "name": "硬拦判据已登记",
+    "ok": true
+   },
+   {
+    "code": "S2",
+    "detail": "悬挂=无",
+    "name": "登记表反向完备",
+    "ok": true
+   },
+   {
+    "code": "S3",
+    "detail": "越界=[]",
+    "name": "强制集是节点子集",
+    "ok": true
+   },
+   {
+    "code": "S3",
+    "detail": "差集=[]",
+    "name": "终审三节点在强制集内",
+    "ok": true
+   },
+   {
+    "code": "S4",
+    "detail": "非法=无",
+    "name": "type 值域合法",
+    "ok": true
+   },
+   {
+    "code": "S4",
+    "detail": "非强制=无",
+    "name": "review 必属强制",
+    "ok": true
+   },
+   {
+    "code": "S5",
+    "detail": "悬挂=无",
+    "name": "判据承载体可解析",
+    "ok": true
+   },
+   {
+    "code": "S5",
+    "detail": "不符=无",
+    "name": "硬拦判据不由告警级承载",
+    "ok": true
+   },
+   {
+    "code": "S6",
+    "detail": "未登记=无",
+    "name": "判据对象域已登记",
+    "ok": true
+   },
+   {
+    "code": "S6",
+    "detail": "不符=无",
+    "name": "节点对象类覆盖判据域",
+    "ok": true
+   },
+   {
+    "code": "S6",
+    "detail": "过载=['rv-02=4']",
+    "name": "节点对象类未过载（提示，≤3）",
+    "ok": true
+   },
+   {
+    "code": "S7",
+    "detail": "违例=无",
+    "name": "登记表自洽",
+    "ok": true
+   },
+   {
+    "code": "S7",
+    "detail": "未登记=无；无对应节点=无",
+    "name": "登记表与管线一一对应",
+    "ok": true
+   },
+   {
+    "code": "S7",
+    "detail": "不符=无",
+    "name": "号段与管线段一致",
+    "ok": true
+   },
+   {
+    "code": "S7",
+    "detail": "重复=无（label／name 归 rules/naming.json，管线只放判据）",
+    "name": "命名属性不在管线重复",
+    "ok": true
+   },
+   {
+    "code": "S7",
+    "detail": "解析失败=无",
+    "name": "历史节点名可归一",
+    "ok": true
+   },
+   {
+    "code": "S7",
+    "detail": "游离=无",
+    "name": "任务状态名在词表内",
+    "ok": true
+   },
+   {
+    "code": "ST1",
+    "detail": "schema=sep-naming/v2",
+    "name": "schema 为 sep-naming/v2",
+    "ok": true
+   },
+   {
+    "code": "ST1",
+    "detail": "实得 60／6／8／19",
+    "name": "阶段轨基数 60／6／8／19",
+    "ok": true
+   },
+   {
+    "code": "ST1",
+    "detail": "重复=无；非法=无",
+    "name": "阶段号唯一且合正则",
+    "ok": true
+   },
+   {
+    "code": "ST1",
+    "detail": "越界=无",
+    "name": "阶段 status 在值域",
+    "ok": true
+   },
+   {
+    "code": "ST1",
+    "detail": "缺=无",
+    "name": "specs 落点存在",
+    "ok": true
+   },
+   {
+    "code": "ST1",
+    "detail": "悬挂=无",
+    "name": "parent 指向存在",
+    "ok": true
+   },
+   {
+    "code": "ST2",
+    "detail": "未归属=无；多归属=无",
+    "name": "每节点恰属一个阶段",
+    "ok": true
+   },
+   {
+    "code": "ST2",
+    "detail": "悬挂=无",
+    "name": "阶段引用节点存在",
+    "ok": true
+   },
+   {
+    "code": "ST3",
+    "detail": "不符=无",
+    "name": "大段 2–4 子节号＝节点号",
+    "ok": true
+   },
+   {
+    "code": "ST4",
+    "detail": "不符=无；ex-04 误入 1.2=无",
+    "name": "ex 寄居表逐条一致",
+    "ok": true
+   },
+   {
+    "code": "ST5",
+    "detail": "不符=无",
+    "name": "marks 注册自洽",
+    "ok": true
+   },
+   {
+    "code": "ST5",
+    "detail": "不符=无",
+    "name": "campaigns 注册自洽",
+    "ok": true
+   },
+   {
+    "code": "ST5",
+    "detail": "不符=无",
+    "name": "marks 源文件零改写",
+    "ok": true
+   },
+   {
+    "code": "ST6",
+    "detail": "游离=无",
+    "name": "非节点子节不游离",
+    "ok": true
+   },
+   {
+    "code": "ST7",
+    "detail": "缺=[]；多=[]",
+    "name": "预留 26 项在册",
+    "ok": true
+   },
+   {
+    "code": "ST7",
+    "detail": "重叠=[]",
+    "name": "已用号与预留号不重叠",
+    "ok": true
+   },
+   {
+    "code": "ST7",
+    "detail": "复用=[]",
+    "name": "retired 号未复用",
+    "ok": true
+   },
+   {
+    "code": "ST8",
+    "detail": "不符=无",
+    "name": "state→stage 映射完整",
+    "ok": true
+   },
+   {
+    "code": "ST8",
+    "detail": "命中=无",
+    "name": "tasks／journal 无阶段号写入",
+    "ok": true
+   },
+   {
+    "code": "ST9",
+    "detail": "不符=无；未知判据=无",
+    "name": "判据恰属一个阶段且与 owner 一致",
+    "ok": true
+   },
+   {
+    "code": "ST10",
+    "detail": "不符=无",
+    "name": "退役节点与阶段号保留不复用",
+    "ok": true
+   },
+   {
+    "code": "ST11",
+    "detail": "不符=无",
+    "name": "gate_owner 判据有可解析承载体",
+    "ok": true
+   },
+   {
+    "code": "ST12",
+    "detail": "不符=无",
+    "name": "阶段六列有值或 N/A 附理由",
+    "ok": true
+   },
+   {
+    "code": "ST13",
+    "detail": "未登记=无",
+    "name": "标准身份指向 standards.json",
+    "ok": true
+   },
+   {
+    "code": "ST13",
+    "detail": "rules/10=在位",
+    "name": "条款落点 rules/10 在位",
+    "ok": true
+   },
+   {
+    "code": "ST14",
+    "detail": "不符=无",
+    "name": "作用域由 pipeline.json 派生",
+    "ok": true
+   }
+  ],
+  "total": 48
+ }
+}
