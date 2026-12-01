@@ -1,0 +1,65 @@
+# 070 任务清单（rev 1）
+
+> 合并来源：`specs/064-flow-spec-audit` 未执行 T179–T181；`specs/069-tbx-standardization` 全部 74 项（T001–T105，其中 74 个编号有效）。069 子任务文本仍以其 tasks.md 为正本；本卡以 WP 粒度跟踪并在完成时两处同步。
+> 用户 2026-12-01 新增：所有 `tools/*.py` 长期程序与 1.1／1.2／1.3 全链 Python 按 Rust 重写（ADR-0102）；全项目双审豁免（ADR-0103）；缓存治理并立刻执行（ADR-0104）。
+
+## W0 合并与治理
+
+- [x] T001 建立 070 卡与合并映射；064／069 头部标注“剩余并入 070，停止单独执行”；保留历史复选框不动。（2026-12-01 完成；`spec.md` §1 映射表；064／069 头注已改）
+- [x] T002 立 ADR-0102（全量 Python→Rust，含转换器；取代 064 LPR-3 的禁迁与 §12 范围限制）。（2026-12-01 完成；`rules/adr/0102-全量Python程序Rust化.md`）
+- [x] T003 立 ADR-0103（全项目双审豁免；取代 ADR-0093 独立性硬门与 ADR-0095 双评强制部分）。（2026-12-01 完成；`rules/adr/0103-全项目双审豁免.md`；ADR-0093 标 superseded、0095 标注部分取代）
+- [x] T004 立 ADR-0104（缓存与构建体积治理；`sep clean --cache` 语义）。（2026-12-01 完成；`rules/adr/0104-缓存与构建体积治理.md`）
+- [x] T005 规则同步：`rules/04` 复核独立性、`rules/10` 评估者/双评、`rules/README` 偏离表、ADR-0093／0095 状态标注。（2026-12-01 完成；`rules/04` §复核独立性、`rules/10` §10.4、`rules/README` 偏离⑥、`rules/standards.json` V06）
+- [ ] T006 069 74 项逐项映射到 T020–T026；建立“069 勾选 ↔ 070 勾选”同步检查清单。（映射表已在 `spec.md` §1.2；同步检查清单待建）
+- [x] T007 064 T179–T181 迁入 T010–T012；064 头注改“R0–R7 完成，剩余并入 070”。（2026-12-01 完成；`specs/064-flow-spec-audit/tasks.md` 头注）
+- [x] T008 登记 TBD-00（用户“另外加1”待明确），不猜内容。（2026-12-01 完成；`spec.md` §6、本文件“开放项”）
+
+## W1 064 质量评估剩余（EP-04／05／06）
+
+- [ ] T010 EP-04 评分卡与校准：MQM 2.0（Linear Calibrated／Multi-Range）二选一并记录理由；ISO 5060 评分卡版本化；抽样方案；按 ADR-0103 做单评校准并记录方法/局限；SQC 候选评估。验收：评分卡版本化＋校准记录＋不称“统计一致性”。
+- [ ] T011 EP-05 QE 分流试点：CometKiwi／XCOMET 环境核验；可用则在试金石件产分流候选并与人工结论对照，出误分流率与成本；不可用则冻结方案与样本并标阻塞。验收：对照报告或明确阻塞记录；LLM-judge 只产候选。
+- [ ] T012 EP-06 PE 工时度量：定义“错误类型×方向”字段与计时台账；有真实工时时出分层基线；无工时时只登记缺口。验收：分层基线表或缺口记录；无“编辑距离＝省力”表述。
+
+## W2 069 TBX（74 项，正本见 069 tasks.md）
+
+- [ ] T020 执行 069 WP-01（T001–T010，10 项）：TBX 唯一载体、profile、extract、折叠等价、id、抽取对账、序列化确定性、封存、验收。
+- [ ] T021 执行 069 WP-02（T011–T021，11 项）：add／set／deprecate／rename／check／query、并发原子、拒绝路径、G1–G9、WP 验收。
+- [ ] T022 执行 069 WP-03（T022–T029，8 项）：MD 模板、render、字节 parity、幂等、头注入、check-md、删 Python、WP 验收。
+- [ ] T023 执行 069 WP-04（T031–T037，7 项）：写入器清零、读取器清点/回归、站点验证、零新增 Python、WP 验收。
+- [ ] T024 执行 069 WP-05（T041–T045，10 项）：切换 ADR、三次 parity、回退演练、文档同步、WP 验收。
+- [ ] T025 执行 069 WP-07（T081–T105，25 项）：标准基线、追溯矩阵、TBD 裁决、并发一致性、零 unsafe、DCA、profile 版本化、repair/rebuild、proptest、RNG、采购、观察表、Merkle、无库验证、报告层、Merkle 实现/测试、数量控制、分卷预案。
+- [ ] T026 执行 069 收口（T051–T053，3 项）：执行前复核、执行后复跑、结果归档。
+
+## W3 全量 Python→Rust（ADR-0102）
+
+- [ ] T030 全量清单：枚举 `tools/*.py`、`tools/tests`、被调用脚本；逐文件登记用途、1.1/1.2/1.3 归属、现有 Rust 覆盖、外部依赖（playwright/cryptography）、迁移批次；产出 `results/tool-inventory.md`＋JSON。
+- [ ] T031 1.1 目录链：`fetch_catalog`／`fetch_entry`／`rebuild_catalog`／`summary_sync`／`sync_official_snapshot`／`catalog_drift`／`check_catalog_network`／`spec_index` 全部 Rust 化；已有部分补齐；验收：最新快照四方重建与钉存全等、G1–G5、删对应 Python。
+- [ ] T032 1.2 转换器链：`yuanwen`／`parser`／`extract_text` Rust 化；I2 字节＋I3 词元流全库重放；含公式、脚注、书目、表格样本；验收：全库 en 与钉全等、转换前后 HTML SHA-256 全等、删 Python。
+- [ ] T033 1.2 辅助链：`en_patch_lib`／`check_en_patches`／`divergence`／`roundtrip_drift`／`rebuild_dir`／`gen_en_summary`／`check_render_artifacts` Rust 化；补丁池、勘误、往返重建全等；验收：逐项黄金＋删 Python。
+- [ ] T034 1.3 交割链：`compare`／`detect_updates`／`task_ops`／`journal_lib`／`journal_migrate`／`journal_view`／`repair_loop`／`replay_state`／`migrate_exec`／`progress`／`stage_of` Rust 化；验收：`task_plan` 决策逐条一致＋二次序列化字节一致、journal 只追加、删 Python。
+- [ ] T035 其余检查/审计：`check_images`／`check_layout`／`check_math`／`check_mulu_s`／`check_tables_images`／`check_format_closure`／`check_governance`／`check_model_registry`／`check_qa_scorecard`／`check_risk_matrix`／`check_standard_monitor`／`check_t175`／`check_term_concepts`／`check_tbx_quality`／`check_term_pool`／`check_v2` 等；验收：逐项黄金／集合 parity＋删 Python。
+- [ ] T036 术语/登记工具：`term_audit`／`term_pairing`／`term_flow`／`term_coverage`／`term_grade`／`term_harvest`／`term_prescreen`／`term_relations`／`term_tbx`／`termonline_token`／`cnki_query` 等；验收：台账与登记册只读对拍＋删 Python。
+- [ ] T037 抓取/浏览器：`tl_crawler`／`tl_browser_batch`／`tl_jwt_crawl`／`net_guard` 等；先做 Rust CDP／HTTP 方案试金石（≥3 件），不可行则显式留项并经 ADR，不静默保留 Python。
+- [ ] T038 生成器/运维：`standards_table`／`registry_azsort`／`mandatory_backfill`／`mech_audit`／`sync_guard`／`drift_scan`／`qa_sample`／`qchain`／`indep_review`／`wipe_history`／`wipe_translations`／`compose_from_ledger` 等；验收：幂等＋产物字节全等＋删 Python。
+- [ ] T039 共享库：`common`／`naming_lib`／`register_lib`／`en_patch_lib`／`term_pairing`／`patch_codec`／`journal_lib` 的 Rust 等价层；验收：调用方全部切换、无 Python import。
+- [ ] T040 测试支撑：`tools/tests` 与 unittest 发现迁 Rust（`cargo test`／黄金 runner）；最终 `python -m unittest` 不再作为门禁。
+- [ ] T041 删除与退役：逐批删除对应 `tools/*.py`；最终删 `tools/__init__.py`、`pyproject.toml`／`uv.lock`／`uv-shadow.yml` Python 工具链（若不再需要），CI Python 作业移除或改 Rust。
+- [ ] T042 零 Python 门禁：`git ls-files 'tools/*.py'` 为空；`sep check`／`sep fetch`／`sep audit`／`sep termbase` 覆盖全部原命令；CI 绿。
+
+## W4 缓存与构建体积（ADR-0104，立即执行）
+
+- [x] T050 实现 `sep clean --cache`：白名单、干跑默认、`--go`、`--include-mimosa`、`--include-target`、符号链接/越界拒绝、失败逐项报告；单元测试。（2026-12-01 完成；`sep-core/src/checks/clean.rs::run_cache`、`main.rs` CLI；3 项缓存单元测试通过）
+- [ ] T051 首轮清理：干跑报告（路径/文件数/字节）→ 清理 Python/VitePress/node 缓存；`.mimosa`／`target` 按确认执行；报告落 `results/cache-2026-12-01.md`。（干跑完成：`.mimosa` 7.95 GB／`target` 2.54 GB／Python 缓存 23.8 MB；实际删除命令被用户中断，待确认后执行）
+- [x] T052 Rust 构建体积：测量 release 二进制与 target 体积；评估 `panic="abort"`、LTO/strip；记录基线与预算，不牺牲测试/CI。（2026-12-01 完成；`panic="abort"` 采纳，二进制 9,267,200 → 6,396,416 B，−31.0%；`results/cache-2026-12-01.md` §3）
+- [ ] T053 CI 缓存策略：只缓存 `~/.cargo/registry` 与必要 target 子目录；禁止整仓 target；文档同步 `rules/05/ci-workflows.md`。（现状 `rust.yml` 无缓存；待落地）
+
+## W5 验证与收口
+
+- [ ] T060 全量验证：`cargo test`／`cargo clippy -D warnings -D unsafe_code`／`cargo deny check`／`python tools/check_all.py`（迁移期）／黄金＋parity 全绿。
+- [ ] T061 文档同步：`specs/README.md`、`sep-core/README.md`、`rules/03`／`04`／`05`／`10`、`zh/PROGRESS.md` 生成；任务头注与计数一致。
+- [ ] T062 收口：064／069 剩余清零或标注阻塞；070 未完成项逐条列明原因；提交推送，工作树干净。
+
+## 开放项
+
+- TBD-00：用户“另外加1”内容待明确。
+- EP-05 模型、EP-06 工时、069 TBD-01—08 与标准采购仍待外部输入。

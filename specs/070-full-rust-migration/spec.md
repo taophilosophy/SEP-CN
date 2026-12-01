@@ -1,0 +1,98 @@
+# 070 — 064／069 剩余工作合并、全量 Rust 化与缓存治理
+
+- 编号：`specs/070-full-rust-migration`；立项日期：2026-12-01
+- **状态**：rev 1（用户 2026-12-01 批准：合并 064 剩余与 069 全部剩余；所有 `tools/*.py` 与 1.1／1.2／1.3 全链按 Rust 重写；全项目双审豁免；新增缓存清理机制并立刻执行）
+- 承办：主会话（ADR-0034 主代理单干）
+- 上位：宪法、`rules/`、ADR-0039、ADR-0102（全量 Rust 化）、ADR-0103（双审豁免）、ADR-0104（缓存治理）
+- 取代范围：`specs/064-flow-spec-audit` 的未执行工作包 T179–T181；`specs/069-tbx-standardization` 全部 74 项未执行任务
+
+## 0 方向声明（rules/08 §1）
+
+### 0.1 目标
+
+1. **合并执行**：064 剩余（EP-04／EP-05／EP-06）与 069 全部剩余（TBX 唯一载体、写回、渲染、切换、标准追踪）并入本卡；064／069 保留为历史正本，不再单独执行。
+2. **全量 Rust**：`tools/*.py` 全部长期程序（含 `yuanwen.py`／`parser.py`／`term_tbx.py`／浏览器抓取器）与 1.1／1.2／1.3 三条链的 Python 全部由 `sep-core` 重写；目标态 `git ls-files 'tools/*.py'` 为空。
+3. **双审豁免**：按 ADR-0103，全项目取消 actor 分离与双评强制；保留机检、CI、用户 sg-03 指定与 Critical 一票否决。
+4. **缓存治理**：新增 `sep clean --cache`，默认干跑、白名单删除、`.mimosa`／`target` 显式开关；统一 Rust 构建体积与 CI 缓存策略；立即执行首轮清理。
+5. **质量评估收口**：EP-04 在双评豁免下产出单评校准与评分卡；EP-05／EP-06 在模型与工时数据到位后执行，不用推算冒充实测。
+
+### 0.2 非目标
+
+- 不改写 `html/`（ADR-0062 冻结）；不删除历史 ADR／任务记录；不伪造 EP-05／EP-06 指标；不引入数据库（069 已废弃五库）；不改变 Bun/VitePress 站点栈。
+- 不追溯修改已完成的 064 R0–R7 结论；只在其上继续。
+
+### 0.3 验收判据
+
+| 目标 | 判据 |
+| ---- | ---- |
+| 合并 | 070 任务表覆盖 064 T179–T181 与 069 全部 74 项；064／069 头部标注“剩余并入 070” |
+| 全量 Rust | 每批：黄金／差分／性质测试通过 → 删除对应 Python → `cargo test`＋`clippy -D unsafe_code`＋`cargo deny` 全绿；最终 `tools/*.py` 计数 0 |
+| 1.1–1.3 | 1.1 四方重建与钉存全等；1.2 逐件 HTML 与 `entries.json` 钉存 SHA-256 全等；1.3 `task_plan` 决策逐条一致＋二次序列化字节一致；三链无 Python |
+| 双审豁免 | `rules/04`／`rules/10` 与 ADR-0093／0095 状态同步；同一 actor 四审不再机检红；evidence 如实记录单审 |
+| 缓存 | `sep clean --cache` 干跑/删除两模式；首轮清理报告落 `results/cache-2026-12-01.md`；不误删保护件 |
+| 质量 | EP-04 评分卡版本化＋单评校准记录；EP-05 对照报告（模型可用时）；EP-06 分层基线（有工时记录时） |
+
+## 1 合并映射
+
+### 1.1 064 剩余（3 项）
+
+| 070 任务 | 原任务 | 调整 |
+| ---- | ---- | ---- |
+| T010 | 064 T179 EP-04 | 双评校准改为单评＋局限记录（ADR-0103）；仍须 MQM 2.0 二选一与评分卡版本化 |
+| T011 | 064 T180 EP-05 | 模型环境未就绪时只做方案与样本冻结，不伪造分流率 |
+| T012 | 064 T181 EP-06 | 先建计时台账与字段；无实际工时时只登记缺口，不填基线 |
+
+### 1.2 069 剩余（74 项）
+
+069 任务文本仍以 `specs/069-tbx-standardization/tasks.md` 为正本（T001–T105，74 项）；070 以 WP 为跟踪粒度，完成时两处同步：
+
+| 070 任务 | 069 范围 | 项数 |
+| ---- | ---- | ---- |
+| T020 | WP-01 T001–T010 | 10 |
+| T021 | WP-02 T011–T021 | 11 |
+| T022 | WP-03 T022–T029 | 8 |
+| T023 | WP-04 T031–T037 | 7 |
+| T024 | WP-05 T041–T045 | 10 |
+| T025 | WP-07 T081–T105 | 25 |
+| T026 | 收口 T051–T053 | 3 |
+
+## 2 全量 Python→Rust 工作分解
+
+### 2.1 阶段链（1.1／1.2／1.3）
+
+- **1.1 `mirror.catalog-recheck`**：`fetch_catalog`／`fetch_entry`／`rebuild_catalog`／`summary_sync`／`sync_official_snapshot`／`catalog_drift`／`check_catalog_network`／`spec_index`（目录侧）。
+- **1.2 `mirror.refetch-recheck`**：`yuanwen`／`parser`／`extract_text`／`en_patch_lib`／`check_en_patches`／`divergence`／`roundtrip_drift`／`rebuild_dir`／`gen_en_summary`／`check_render_artifacts`（`en_integrity`／`fidelity` 已 Rust）。
+- **1.3 `mirror.change-settle`**：`compare`／`detect_updates`／`task_ops`／`journal_lib`／`journal_migrate`／`journal_view`／`repair_loop`／`replay_state`／`migrate_exec`／`progress`／`stage_of`。
+
+**判据**：三链的输入快照/账本可复算；Rust 与 Python 同输入输出字节或规范化 JSON 全等；删 Python 后无运行时调用。
+
+### 2.2 全部 `tools/*.py`
+
+以 T030 产出的逐文件清单为准，按族分批（检查/审计、术语/登记、抓取/浏览器、生成器/运维、库与测试）。任何文件不得因“低频/B 级/D 级”留下；用户裁定覆盖 064 LPR-3 的例外。
+
+### 2.3 语义风险
+
+`yuanwen`／`parser` 受 I2／I3 逐字节锁定；`re` 的回溯/反向引用/lookaround 与 `unicodedata` 行为须逐条重放；浏览器抓取器须另选 Rust CDP 方案并过试金石。样本不过即停（ADR-0039）。
+
+## 3 双审豁免落地
+
+- ADR-0103 已立；`rules/04` 第 125 行、`rules/10` §4 评估者条、`rules/README` 偏离表、ADR-0093／ADR-0095 状态同步。
+- 同一 actor 可完成 tr-02…sg-03；`task_ops` 与 `check_academic` 移除 actor 分离硬拒；evidence 记录“单审/同人”。
+- EP-04 校准改为单评＋方法/局限；不得称“统计一致性”。
+
+## 4 缓存与构建体积
+
+- `sep clean --cache`：白名单、干跑默认、`--go` 删除、`.mimosa`／`target` 显式开关；报告 schema `sep-cn-cache-report/1`。
+- 构建：release 保持 thin LTO＋strip＋单 codegen unit，并采纳 `panic="abort"`（2026-12-01 实测 9,267,200 → 6,396,416 字节，−31.0%；见 `results/cache-2026-12-01.md`）；CI 缓存只保 registry 与必要 target 子目录；禁止整仓 target 缓存。
+- 首轮清理：干跑报告已落 `results/cache-2026-12-01.md`；实际删除待用户确认（`.mimosa` 约 7.95 GB、`target` 约 2.54 GB 需显式开关）。
+
+## 5 执行顺序
+
+W0 治理/合并 → W4 缓存首轮（立即）→ W3 1.1 链 → W3 1.2 转换器 → W3 1.3 交割 → W2 069 TBX → W3 其余 Python → W1 质量评估 → 收口。
+069 TBX 与 1.1–1.3 全量 Rust 在 `sep-core` 同仓，必须串行提交，禁止并行会话共树写同一批文件。
+
+## 6 开放项
+
+- **TBD-00**：用户“另外加1”一句内容未明；待补充后登记，不猜。
+- EP-05 模型环境、EP-06 实际工时、MQM 2.0 版本选择仍待外部输入；缺则标注阻塞，不填假数。
+- 069 T083 的 TBD-01—08 仍需逐项裁定；070 不代裁。
