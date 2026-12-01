@@ -1214,10 +1214,10 @@
      "kind": "doubled_word",
      "token": "one one",
      "ctx": "n belonging to a dialect other than the\none one speaks, or even to no dialect at all (S",
-     "verdict": "true_defect",
-     "exempt_class": null,
-     "reason": "词语重复，疑衍字",
-     "evidence": "html/quotation/index.html"
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "“other than the one one speaks” 系 “the one [that] one speaks” 关系从句，重复为语法结构而非衍字；§5.3 C 回原文多判误报",
+     "evidence": "html/quotation/index.html：a dialect other than the one one speaks"
     },
     {
      "kind": "pp_no_space",
@@ -1261,8 +1261,8 @@
  "totals": {
   "entries": 33,
   "candidates": 114,
-  "true_defect": 26,
-  "false_positive": 88,
+  "true_defect": 25,
+  "false_positive": 89,
   "pending": 0,
   "by_kind": {
    "doubled_word": 34,

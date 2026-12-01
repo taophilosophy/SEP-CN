@@ -440,10 +440,10 @@
      "kind": "doubled_word",
      "token": "one one",
      "ctx": "at, after all,\nthe lips are only parted one one-thousandths of an inch too much: such\nd",
-     "verdict": "true_defect",
-     "exempt_class": null,
-     "reason": "重复词：one one-thousandths（正文排印缺陷）",
-     "evidence": "html/wittgenstein-aesthetics/index.html"
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "“one one-thousandths of an inch” 系分数 “one one-thousandth of an inch”（=1/1000 英寸），one one 为合法复合非重复；维特根斯坦原讲座作 1/1000th（Barrett 1967），§5.3 C 多判误报",
+     "evidence": "html/wittgenstein-aesthetics/index.html：the lips are only parted one one-thousandths of an inch too much；live SEP 同文"
     }
    ]
   },
@@ -669,16 +669,16 @@
  "totals": {
   "entries": 36,
   "candidates": 47,
-  "true_defect": 10,
-  "false_positive": 37,
+  "true_defect": 9,
+  "false_positive": 38,
   "pending": 0,
   "by_kind": {
-   "comma_no_space": 13,
-   "digit_for_letter": 5,
-   "doubled_word": 5,
-   "pp_no_space": 1,
    "punct_run": 7,
-   "word_digit_eq": 16
+   "word_digit_eq": 16,
+   "comma_no_space": 13,
+   "doubled_word": 5,
+   "digit_for_letter": 5,
+   "pp_no_space": 1
   }
  }
 }

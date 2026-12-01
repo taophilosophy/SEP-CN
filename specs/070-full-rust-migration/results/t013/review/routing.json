@@ -1,15 +1,15 @@
 {
  "schema": "sep-cn-t013-routing/1",
  "generated_at": "2026-12-02",
- "note": "T013 true_defect 路由清单（逐条复核后：846 条）。文字层→全局勘误表（ADR-0076），格式层→补丁池（ADR-0085）。批量入表须另起逐条核验批。",
+ "note": "T013 true_defect 路由清单（逐条回原文二次复核后：844 条）。文字层→全局勘误表（ADR-0076）。批量入表须另起逐条核验批。",
  "totals": {
-  "true_defect": 846,
+  "true_defect": 844,
   "by_kind": {
    "comma_no_space": 80,
    "pp_no_space": 177,
    "punct_run": 251,
    "word_digit_eq": 45,
-   "doubled_word": 292,
+   "doubled_word": 290,
    "digit_for_letter": 1
   }
  },
@@ -6727,16 +6727,6 @@
   {
    "group": "Q",
    "slug": "quotation",
-   "kind": "doubled_word",
-   "token": "one one",
-   "ctx": "n belonging to a dialect other than the\none one speaks, or even to no dialect at all (S",
-   "layer": "text",
-   "route": "errata",
-   "errata_slug_present": false
-  },
-  {
-   "group": "Q",
-   "slug": "quotation",
    "kind": "pp_no_space",
    "token": "pp.7",
    "ctx": "tion , Oxford: Oxford\nUniversity Press, pp.79–92. Originally published in  Theory\nan",
@@ -8390,16 +8380,6 @@
    "kind": "word_digit_eq",
    "token": "McGinn1984",
    "ctx": "tations (such as Baker and Hacker 1984, McGinn1984, and Cavell\n1990), while others have pr",
-   "layer": "text",
-   "route": "errata",
-   "errata_slug_present": false
-  },
-  {
-   "group": "W",
-   "slug": "wittgenstein-aesthetics",
-   "kind": "doubled_word",
-   "token": "one one",
-   "ctx": "at, after all,\nthe lips are only parted one one-thousandths of an inch too much: such\nd",
    "layer": "text",
    "route": "errata",
    "errata_slug_present": false

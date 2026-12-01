@@ -4,15 +4,16 @@
  "session": "pc6-fork-uvwxyz-20261201",
  "state": "done",
  "claimed_at": "2026-12-01T12:05:19Z",
- "updated_at": "2026-12-01T12:48:36Z",
+ "updated_at": "2026-12-02T00:00:00Z",
  "report_md": "specs/070-full-rust-migration/results/t013/W.md",
  "report_json": "specs/070-full-rust-migration/results/t013/W.json",
  "raw": "specs/070-full-rust-migration/results/t013/raw/W.json",
  "counts": {
   "entries": 36,
   "candidates": 47,
-  "true_defect": 10,
-  "false_positive": 37,
+  "true_defect": 9,
+  "false_positive": 38,
   "pending": 0
- }
+ },
+ "note": "主会话逐条复核：wittgenstein-aesthetics doubled_word one one（合法复合/关系从句）由 true_defect 改判 false_positive（C 类）"
 }

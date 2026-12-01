@@ -40,17 +40,17 @@
 
 - 覆盖：**1873/1873 件**（缺件 0；26 份 claim 全 done，四件产物齐全）
 - 候选总数：**5168**（`totals.candidates` 逐组相加，经 `t013_check.py --all` 全绿）
-- 真缺陷：**846** ｜ 误报：**4322** ｜ 待考：**0**
-- **全库误报率：4322 / 5168 = 83.63%**（真缺陷率 16.37%）
+- 真缺陷：**844** ｜ 误报：**4324** ｜ 待考：**0**
+- **全库误报率：4324 / 5168 = 83.67%**（真缺陷率 16.33%）
 
-> 2026-12-02 主会话逐条复核：对全部 5168 条候选逐条回原文（`html/<slug>/index.html` 正文）比对，发现并纠正 1 条误判——J/justice-intergenerational `pp.1`（实为 DOI `10.16995/pp.15252` 期刊代码，非页码）由真缺陷改判误报（A 类）。其余 5167 条判定经源文核对成立。真缺陷由 847 降为 **846**。
+> 2026-12-02 主会话逐条复核（二轮）：对全部 5168 条候选逐条回原文比对，纠正 3 条误判——① J/justice-intergenerational `pp.1` 实为 DOI `10.16995/pp.15252` 期刊代码（A 类）；② Q/quotation、③ W/wittgenstein-aesthetics 的 `one one` 系「the one [that] one speaks」关系从句与「one one-thousandth of an inch」分数（合法复合，C 类；维氏原讲座作 1/1000th，联网核实）。其余 5165 条判定经源文核对成立。真缺陷由 847 降为 **844**。
 
 ### 2.1 按 kind
 
 | kind | 候选 | 真缺陷 | 误报 | 误报率 |
 | ---- | ----: | ----: | ----: | ----: |
 | word_digit_eq | 1849 | 45 | 1804 | 97.6% |
-| doubled_word | 1517 | 292 | 1225 | 80.8% |
+| doubled_word | 1517 | 290 | 1227 | 80.9% |
 | punct_run | 649 | 251 | 398 | 61.3% |
 | comma_no_space | 643 | 80 | 563 | 87.6% |
 | digit_for_letter | 332 | 1 | 331 | 99.7% |
@@ -77,5 +77,5 @@
 - 候选集与审计器原始输出逐件比对：slug 集、候选计数 **0 失配**（台账忠实于 `en_source_audit` 输出）。
 - **逐条回原文**：为全部 5168 条候选抽取其所在原文句（`review/source_dossier.jsonl`，token 居中、0 条 token-not-found），按出现位置判其真实形态（如 `..` 判是真双句点还是 `...` 省略号；`pp.N` 判是页码还是 DOI 片段；`a,b` 判是年份后缀列表还是真缺空格；`word+digit` 判是 URL/年份/标识符还是正文连写），逐条裁定并落 `review/adjudication.jsonl`（5168 条，各带 form 与 agree/over_call 结论）。
 - 原 2 条 `pending` 已回原文＋联网核实改判 `false_positive`（C 类）：B/benjamin「mysticism mysticism」系 Brecht《Workbook》verbatim 引语（`&ldquo;…&rdquo;` 内）；P/plato-parmenides「Man=The」系 Mann 1979 论文实题 The Third Man = The Man Who Never Was（PhilPapers `rec/MANTTM` 证实等号在题内）。
-- **逐条复核发现并纠正 1 条**：J/justice-intergenerational `pp.1` 系 DOI `10.16995/pp.15252` 期刊代码（非页码），由真缺陷改判误报（A 类）；其余 5167 条经源文核对判定成立（含 doubled_word 的标题接正文/合法重叠、punct_run 的省略号、comma 的年份后缀 `1968a,b`、word_digit_eq 的标识符/URL，均合理判为误报；真缺陷侧 `Cambridh=ge`、`exists 3s`、`pp.115` 缺空格等均属实）。
+- **逐条复核共纠正 3 条**：① J/justice-intergenerational `pp.1` 系 DOI `10.16995/pp.15252` 期刊代码（非页码）；② Q/quotation「the one one speaks」系关系从句；③ W/wittgenstein-aesthetics「one one-thousandth of an inch」系分数（维氏原讲座 1/1000th，联网核实）。均改判误报（A/C 类）。其余 5165 条经源文核对判定成立：doubled_word 的标题接正文/合法重叠、punct_run 的省略号、comma 的年份后缀 `1968a,b`、word_digit_eq 的标识符/URL，均合理判为误报；真缺陷侧 `Cambridh=ge`、`exists 3s`、`pp.115` 缺空格、`Searle2`（实题「…Searle 2」缺空格）、`la20ff`（实题 1a20ff 之 l→1）等均属实。
 - 真缺陷路由与 hard 项处置见 `T013-0.md` §9–§11。

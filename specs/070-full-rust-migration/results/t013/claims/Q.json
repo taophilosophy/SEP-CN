@@ -4,15 +4,16 @@
  "session": "pc6-t013-pqrst-20261201",
  "state": "done",
  "claimed_at": "2026-12-01T11:45:00Z",
- "updated_at": "2026-12-01T11:55:00Z",
+ "updated_at": "2026-12-02T00:00:00Z",
  "report_md": "specs/070-full-rust-migration/results/t013/Q.md",
  "report_json": "specs/070-full-rust-migration/results/t013/Q.json",
  "raw": "specs/070-full-rust-migration/results/t013/raw/Q.json",
  "counts": {
   "entries": 33,
   "candidates": 114,
-  "true_defect": 26,
-  "false_positive": 88,
+  "true_defect": 25,
+  "false_positive": 89,
   "pending": 0
- }
+ },
+ "note": "主会话逐条复核：quotation doubled_word one one（合法复合/关系从句）由 true_defect 改判 false_positive（C 类）"
 }

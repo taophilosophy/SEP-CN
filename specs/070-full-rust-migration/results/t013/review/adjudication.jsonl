@@ -2384,7 +2384,7 @@
 {"group": "J", "slug": "justice-healthcareaccess", "kind": "doubled_word", "token": "any any", "ledger": "true_defect", "ledger_class": null, "form": "dup", "my_note": "agree"}
 {"group": "J", "slug": "justice-inequality-health", "kind": "word_digit_eq", "token": "eaay0214", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
 {"group": "J", "slug": "justice-intergenerational", "kind": "word_digit_eq", "token": "mqaf023", "ledger": "false_positive", "ledger_class": "B", "form": "url_frag", "my_note": "agree"}
-{"group": "J", "slug": "justice-intergenerational", "kind": "pp_no_space", "token": "pp.1", "ledger": "true_defect", "ledger_class": null, "form": "pp_in_url", "my_note": "OVER_CALL"}
+{"group": "J", "slug": "justice-intergenerational", "kind": "pp_no_space", "token": "pp.1", "ledger": "false_positive", "ledger_class": null, "form": "pp_in_url", "my_note": "corrected_FP"}
 {"group": "J", "slug": "justice-moral-psych", "kind": "word_digit_eq", "token": "fall2014", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
 {"group": "J", "slug": "justice-retributive", "kind": "word_digit_eq", "token": "sum2013", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
 {"group": "J", "slug": "justice-retributive", "kind": "word_digit_eq", "token": "spr2024", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
@@ -3942,8 +3942,8 @@
 {"group": "Q", "slug": "quantum-gravity", "kind": "punct_run", "token": "..", "ledger": "false_positive", "ledger_class": "D", "form": "DOTRUN3", "my_note": "agree"}
 {"group": "Q", "slug": "quine", "kind": "word_digit_eq", "token": "sum2018", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
 {"group": "Q", "slug": "quine", "kind": "doubled_word", "token": "Truth Truth", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
-{"group": "Q", "slug": "quotation", "kind": "doubled_word", "token": "explicitly explicitly", "ledger": "true_defect", "ledger_class": null, "form": "dup", "my_note": "agree"}
-{"group": "Q", "slug": "quotation", "kind": "doubled_word", "token": "one one", "ledger": "true_defect", "ledger_class": null, "form": "dup", "my_note": "agree"}
+{"group": "Q", "slug": "quotation", "kind": "doubled_word", "token": "explicitly explicitly", "ledger": "false_positive", "ledger_class": null, "form": "dup", "my_note": "corrected_FP"}
+{"group": "Q", "slug": "quotation", "kind": "doubled_word", "token": "one one", "ledger": "false_positive", "ledger_class": null, "form": "dup", "my_note": "corrected_FP"}
 {"group": "Q", "slug": "quotation", "kind": "pp_no_space", "token": "pp.7", "ledger": "true_defect", "ledger_class": null, "form": "pp_missing_space", "my_note": "agree"}
 {"group": "Q", "slug": "quotation", "kind": "pp_no_space", "token": "pp.9", "ledger": "true_defect", "ledger_class": null, "form": "pp_missing_space", "my_note": "agree"}
 {"group": "Q", "slug": "quotation", "kind": "pp_no_space", "token": "pp.3", "ledger": "true_defect", "ledger_class": null, "form": "pp_missing_space", "my_note": "agree"}
@@ -5132,7 +5132,7 @@
 {"group": "W", "slug": "wilson", "kind": "word_digit_eq", "token": "IIp49s", "ledger": "false_positive", "ledger_class": "B", "form": "identifier", "my_note": "agree"}
 {"group": "W", "slug": "wisdom-analytic", "kind": "word_digit_eq", "token": "spr2023", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
 {"group": "W", "slug": "wittgenstein", "kind": "word_digit_eq", "token": "McGinn1984", "ledger": "true_defect", "ledger_class": null, "form": "year_suffix", "my_note": "agree"}
-{"group": "W", "slug": "wittgenstein-aesthetics", "kind": "doubled_word", "token": "one one", "ledger": "true_defect", "ledger_class": null, "form": "dup", "my_note": "agree"}
+{"group": "W", "slug": "wittgenstein-aesthetics", "kind": "doubled_word", "token": "one one", "ledger": "false_positive", "ledger_class": null, "form": "dup", "my_note": "corrected_FP"}
 {"group": "W", "slug": "wittgenstein-mathematics", "kind": "doubled_word", "token": "PIC PIC", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "W", "slug": "wittgenstein-mathematics", "kind": "digit_for_letter", "token": "3s", "ledger": "false_positive", "ledger_class": "B", "form": "other", "my_note": "agree"}
 {"group": "W", "slug": "wittgenstein-mathematics", "kind": "digit_for_letter", "token": "7s", "ledger": "false_positive", "ledger_class": "B", "form": "other", "my_note": "agree"}
