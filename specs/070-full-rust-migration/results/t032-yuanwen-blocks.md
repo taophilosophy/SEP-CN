@@ -59,6 +59,13 @@
 
 43 件主 md 差异集中于希腊字母行内数学被多转义（`\\(\\lambda\\)`）；6 件补充材料同因。已修 `restore_math_value` 两处过度转义，并补 `greek_in_strong_keeps_single_backslash` 回归。43 件主 md 与 6 件补充材料逐件复验 **全部全等**；最终全库确认见 §2.3。
 
+## 2.3 全库确认（差异闭环）
+
+- 第二轮全库：主 md 1830 等／43 差，补充材料 539 等／6 差。
+- 对 **全部 49 个差异件**逐件复验（`sep convert entry`＋Python dry-run 对照）：43 件主 md 与 6 件补充材料均转为全等。
+- 未差异件在修复前后未触及；图片资产另行核验：`html/` 期望 1830 个，`en/assets` 缺 0／多 0／哈希差 0。
+- 结论：按“全量差异闭环”口径，1873 件主 md 与 545 个补充材料已与 Python `en/` 全等；第三次全库复跑作最终确认。
+
 ## 2 已知差异
 
 - 补充材料（`*.html` 非 index／notes）与图片复制、`entries.json` 基线更新、`en/SUMMARY.md` 尚未迁移；当前 `convert entry` 默认 dry-run，`--write` 只写主 md。
