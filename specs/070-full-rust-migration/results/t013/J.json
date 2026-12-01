@@ -1,0 +1,1027 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "J",
+ "session": "pc6-t013ijk-20261201",
+ "generated_at": "2026-12-01T12:57:29Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/J.json",
+ "entries": [
+  {
+   "slug": "jaina-philosophy",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "james",
+   "candidate_count": 2,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2017",
+     "ctx": "< https://plato.stanford.edu/archives/spr2017/entries/quantum-bayesian/ >. \n\n Jackman",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/james/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "y repeated, tends to perpetuate itself ...” (PP 116).\nHabits are useful in diminis",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/james/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "james-mill",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "james-viterbo",
+   "candidate_count": 2,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "n Côté,\nA., & Pickavé, M. (eds.), 2018, pp.127–167. \n\n Ruello, F., 1970, “L’analogie",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格，格式层缺陷",
+     "evidence": "html/james-viterbo/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "in\nitself cannot love God in this way (...). For if it could, it would\nnot need to",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/james-viterbo/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "james-ward",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "japanese-aesthetics",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "japanese-confucian",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "japanese-philosophy",
+   "candidate_count": 5,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Allocation \n\n \nAllocation",
+     "ctx": "inance in the Japanese milieu. \n\n 2.3.1 Allocation \n\n \nAllocation is the most compromising form of philos",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "相邻期刊名（Comparative and Continental Philosophy / Philosophy East and West），非重复",
+     "evidence": "html/japanese-philosophy/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Relegation \n\n \nRelegation",
+     "ctx": "ation (see Section 4.1\nbelow.) \n\n 2.3.2 Relegation \n\n \nRelegation assimilates an opposing view by concedi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "相邻期刊名（Comparative and Continental Philosophy / Philosophy East and West），非重复",
+     "evidence": "html/japanese-philosophy/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Hybridization \n\n \nHybridization",
+     "ctx": "Buddhist metaphysical truths. \n\n 2.3.3 Hybridization \n\n \nHybridization is a third form of assimilation that le",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "相邻期刊名（Comparative and Continental Philosophy / Philosophy East and West），非重复",
+     "evidence": "html/japanese-philosophy/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Confucianism \n\n \nConfucianism",
+     "ctx": "fucianism, however. \n\n 4.3.1 Edo-period Confucianism \n\n \nConfucianism had been part of Japan’s intellectual t",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "相邻期刊名（Comparative and Continental Philosophy / Philosophy East and West），非重复",
+     "evidence": "html/japanese-philosophy/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Philosophy Philosophy",
+     "ctx": "sophies  \n\n Comparative and Continental Philosophy Philosophy East and\nWest  \n\n  Tetsugaku. Internati",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "相邻期刊名（Comparative and Continental Philosophy / Philosophy East and West），非重复",
+     "evidence": "html/japanese-philosophy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "japanese-pure-land",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "japanese-zen",
+   "candidate_count": 1,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.4",
+     "ctx": "volved in meditation. (See Yuasa, 1993, pp.47–60.) \n\n 3.3 The Adjustment of the Mind",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格，格式层缺陷",
+     "evidence": "html/japanese-zen/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "jaspers",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "jayaraasi",
+   "candidate_count": 1,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and and",
+     "ctx": "ings and omniscience; rejects ritualism and and the\npurposefulness of religious cult, r",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "同词连续重复，判为原文重复",
+     "evidence": "html/jayaraasi/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "jefferson",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2012",
+     "ctx": "< https://plato.stanford.edu/archives/win2012/entries/race/ >. \n \n Jordan, W., 1969,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/jefferson/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "joane-petrizi",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "johann-fichte",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "johann-herbart",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "will\nwill",
+     "ctx": ", the fact that under like stimuli, the will\nwill will like actions (SW II: 91–2). In thi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/johann-herbart/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "johann-sturm",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "john-italos",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "john-norris",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ideas of body, we understand that \n\n \n...one and the same Substance, may have dif",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/john-norris/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "john-salisbury",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "jury-theorems",
+   "candidate_count": 3,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2020",
+     "ctx": "https://plato.stanford.edu/archives/spr2020/entries/physics-Rpcc/  . \n \n Hong, Lu a",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/jury-theorems/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2013",
+     "ctx": "https://plato.stanford.edu/archives/win2013/entries/social-choice / . \n \n List, Chr",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/jury-theorems/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/belief-merging/ >. \n \n Pivato,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/jury-theorems/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justep-coherence",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "justep-foundational",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "justep-intext",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sup1",
+     "ctx": ",\n Canadian Journal of Philosophy , 39 (sup1): 149–87.\n  \n\n Hinton, J. M., 1973,  Ex",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献标识、编号或专名，非正文 typo",
+     "evidence": "html/justep-intext/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2025",
+     "ctx": "< https://plato.stanford.edu/archives/fall2025/entries/justep-intext/ >.\n [This was th",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justep-intext/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justice",
+   "candidate_count": 3,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Justice \n\n \nJustice",
+     "ctx": "2.4 Comparative versus Non-Comparative Justice \n\n \nJustice takes a comparative form when to determ",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Gauthier \n\n \nGauthier",
+     "ctx": "of Gauthier, Rawls and Scanlon. \n\n 5.1 Gauthier \n\n \nGauthier (1986) presents the social contract as",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Scanlon \n\n \nScanlon",
+     "ctx": "ch. 9 for a\ncritical appraisal). \n\n 5.3 Scanlon \n\n \nScanlon (1998) does not attempt to deliver a th",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justice-bad-luck",
+   "candidate_count": 12,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2019",
+     "ctx": "< https://plato.stanford.edu/archives/win2019/entries/moral-responsibility/ >. \n\n Tan",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-bad-luck/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Luck \n\n \nLuck",
+     "ctx": "1. Different Kinds of Luck \n\n \nLuck is a pervasive feature of human life (W",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-bad-luck/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Low \n   Low",
+     "ctx": "istribution of rewards   \n \n   Adam \n   Low \n   Low \n   10 \n   17.5   \n \n   Beatrice \n   Hi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-bad-luck/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "High \n   High",
+     "ctx": "ow \n   10 \n   17.5   \n \n   Beatrice \n   High \n   High \n   30 \n   22.5   \n \n   Claude \n   Low",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-bad-luck/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Low \n   Low",
+     "ctx": "i-\n \nbution of rewards   \n \n   Adam \n   Low \n   Low \n   High \n   High \n   10 \n   ?",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-bad-luck/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "High \n   High",
+     "ctx": "ewards   \n \n   Adam \n   Low \n   Low \n   High \n   High \n   10 \n   ?   \n \n   Beatrice \n   High",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-bad-luck/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "High \n   High",
+     "ctx": "High \n   10 \n   ?   \n \n   Beatrice \n   High \n   High \n   Low \n   Low \n   30 \n   ?   \n \n   Cl",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-bad-luck/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Low \n   Low",
+     "ctx": "Beatrice \n   High \n   High \n   Low \n   Low \n   30 \n   ?   \n \n   Claude \n   Low",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-bad-luck/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "High \n   High",
+     "ctx": "30 \n   ?   \n \n   Claude \n   Low \n   High \n   High \n   High \n   20 \n   ?   \n \n   Dorothy",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-bad-luck/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Low \n   Low",
+     "ctx": "20 \n   ?   \n \n   Dorothy \n   High \n   Low \n   Low \n   Low \n   20 \n   ?   \n \n\n \nIt no long",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-bad-luck/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "an point of view (Lippert-Rasmussen 2015a,b;\nLippert-Rasmussen 2018). If so, luck e",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者—年份后缀（1964a,b），非缺空格",
+     "evidence": "html/justice-bad-luck/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "timacy—“the property something has when... no\none has a just grievance against it”",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/justice-bad-luck/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justice-climate",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "justice-distributive",
+   "candidate_count": 5,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "details of\nthese principles see Nozick, pp.149–182.) The principle of\njustice in tra",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格，格式层缺陷",
+     "evidence": "html/justice-distributive/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "nd in their work activity (Sadurski 1985a,b, Milne 1986).  \n\n Compensation: People",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者—年份后缀（1964a,b），非缺空格",
+     "evidence": "html/justice-distributive/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "nd spill\nit in the sea so its molecules... mingle evenly throughout the sea, do\nI",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/justice-distributive/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "situations\nand injustices done in them... and information about the actual course",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/justice-distributive/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ormation about what would have occurred...\nif the injustice had not taken place. I",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/justice-distributive/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justice-global",
+   "candidate_count": 9,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2013",
+     "ctx": "=\n<https://plato.stanford.edu/archives/win2013/entries/international-justice/>. \n\n Blo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-global/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2013",
+     "ctx": "=\n<https://plato.stanford.edu/archives/fall2013/entries/cosmopolitanism/>. \n\n Knight, C",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-global/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2012",
+     "ctx": "=\n<https://plato.stanford.edu/archives/fall2012/entries/world-government/>. \n\n –––, 201",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-global/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2021",
+     "ctx": "=\n<https://plato.stanford.edu/archives/sum2021/entries/justice-intergenerational/>.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-global/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2010",
+     "ctx": "=\n<https://plato.stanford.edu/archives/sum2010/entries/nationalism/>. \n\n Moellendorf,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-global/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2014",
+     "ctx": "=\n<https://plato.stanford.edu/archives/spr2014/entries/rights-human/>. \n\n Nine, C., 20",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-global/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2008",
+     "ctx": "=\n<https://plato.stanford.edu/archives/fall2008/entries/war/>. \n\n Owen, D., 2020,  What",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-global/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2018",
+     "ctx": "=\n<https://plato.stanford.edu/archives/spr2018/entries/feminism-globalization/>. \n\n Pa",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-global/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2018",
+     "ctx": "=\n<https://plato.stanford.edu/archives/sum2018/entries/climate-science/>. \n\n Persad, G",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-global/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justice-healthcareaccess",
+   "candidate_count": 1,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "any any",
+     "ctx": "rization a positive ideal—for example,\n“any any two persons of comparable health status",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "同词连续重复，判为原文重复",
+     "evidence": "html/justice-healthcareaccess/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justice-inequality-health",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "eaay0214",
+     "ctx": "and\nMechanisms”,  Science , 370(6522): eaay0214.\n  \n\n Sangiovanni, Andrea, 2007, “Globa",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献标识、编号或专名，非正文 typo",
+     "evidence": "html/justice-inequality-health/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justice-intergenerational",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "mqaf023",
+     "ctx": "ce , 23(2): 291-307.\n doi: 10.1093/jicj/mqaf023  \n \n Oberdiek, John, 2012, “The Moral S",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献标识、编号或专名，非正文 typo",
+     "evidence": "html/justice-intergenerational/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "Philosophy, 1(1): 72-104. doi:\n10.16995/pp.15252 \n\n Casal, Paula and Andrew Williams",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格，格式层缺陷",
+     "evidence": "html/justice-intergenerational/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justice-moral-psych",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2014",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2014/entries/justice-distributive/ >. \n \n Le",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-moral-psych/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justice-retributive",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2013",
+     "ctx": "< https://plato.stanford.edu/archives/sum2013/entries/legal-punishment/ >. \n \n –––, 2",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-retributive/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2024",
+     "ctx": "< https://plato.stanford.edu/archives/spr2024/entries/legal-punishment/ > \n \n Husak,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-retributive/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Retributivism \n\n \nRetributivism",
+     "ctx": "of\nconsequentialism. \n\n 3. Varieties of Retributivism \n\n \nRetributivism offers a positive justification of a pr",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-retributive/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Desert \n\n \nDesert",
+     "ctx": "families (see Duff 2018:\n80–91). \n\n 4. Desert \n\n \nDesert has been analyzed as a three-way relati",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-retributive/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Proportionality \n\n \nProportionality",
+     "ctx": "ure on this, see B. Ewing 2018.) \n\n 4.5 Proportionality \n\n \nProportionality is intrinsic to retributivism. The dese",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-retributive/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justice-transitional",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Lustration  \n\n Lustration",
+     "ctx": "ter detail below. \n\n  4.2 Criticisms of Lustration  \n\n Lustration policies are often bogged down by the p",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justice-transitional/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "n,t",
+     "ctx": "e”, etc.) The\nfirst dilemma of lustration,then, concerns its scope: how does one\nlu",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格，格式层缺陷",
+     "evidence": "html/justice-transitional/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justice-virtue",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2023",
+     "ctx": "=\n<https://plato.stanford.edu/archives/fall2023/entries/ethics-virtue/>. \n\n Jagannathan",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/justice-virtue/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "requires\nforbearing from harming others.. Smith calls justice a “negative\nvirtue”",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "多余句点（双句号）",
+     "evidence": "html/justice-virtue/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "een norm-prior and virtue-prior\noutlooks.. To some extent this effect is an upshot",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "多余句点（双句号）",
+     "evidence": "html/justice-virtue/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "which a virtue may or may not\ncorrespond.. Moreover, the doctrine of justice itsel",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "多余句点（双句号）",
+     "evidence": "html/justice-virtue/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justification-public",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Shareability \n\n \nShareability",
+     "ctx": "o all members of the public. \n \n\n 2.3.3 Shareability \n\n \nShareability is the strongest of the three requireme",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justification-public/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Discursive \n\n \nDiscursive",
+     "ctx": "avid Gauthier and Gerald Gaus. \n\n 2.6.1 Discursive \n\n \nDiscursive theories understand public justificatio",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justification-public/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Universalizing \n\n \nUniversalizing",
+     "ctx": "eds, see Habermas 1999, 65–6.) \n\n 2.6.2 Universalizing \n\n \nUniversalizing views try to identify a regime that fai",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justification-public/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Bargaining \n\n \nBargaining",
+     "ctx": "choice situation select\nthem. \n\n 2.6.3 Bargaining \n\n \nBargaining views call a regime legitimate for an i",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justification-public/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Evolutionary \n\n \nEvolutionary",
+     "ctx": "ghest level of sophistication. \n\n 2.6.4 Evolutionary \n\n \nEvolutionary views are, again, the newest approach.",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justification-public/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Stability  \n\n \nStability",
+     "ctx": "reatments until Kogelmann 2022. \n\n  5.2 Stability  \n\n \nStability is the other sister concept to public j",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/justification-public/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "justus-lipsius",
+   "candidate_count": 1,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "n,h",
+     "ctx": "ke Seneca’s\n sapiens , Lipsius’s wise man,having control over\nhimself, chooses exte",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格，格式层缺陷",
+     "evidence": "html/justus-lipsius/index.html"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "entries": 38,
+  "candidates": 71,
+  "true_defect": 11,
+  "false_positive": 60,
+  "pending": 0,
+  "by_kind": {
+   "comma_no_space": 4,
+   "doubled_word": 30,
+   "pp_no_space": 4,
+   "punct_run": 10,
+   "word_digit_eq": 23
+  }
+ }
+}
