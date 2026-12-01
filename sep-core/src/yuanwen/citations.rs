@@ -44,6 +44,7 @@ static GROUP_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
 static APOS_CLASS: &str = "['’ʼ]";
 const WB_START: &str = r"(?<![\p{Alphabetic}\p{N}_])";
 const WB_END: &str = r"(?![\p{Alphabetic}\p{N}_])";
+const WB_NEXT_WORD: &str = r"(?=[\p{Alphabetic}\p{N}_])";
 
 pub struct CiteKey {
     pub key: String,
@@ -191,8 +192,14 @@ pub fn build_cite_keys(
                     continue;
                 }
                 let np = name_pattern(name);
-                let pat =
-                    format!(r"{WB_START}{np}{WB_END}[^;()\[\]]{{0,60}}?{WB_START}{y}{suffix}{WB_END}");
+                let wb_name_end = if name.chars().last().is_some_and(super::pycompat::is_word) {
+                    WB_END
+                } else {
+                    WB_NEXT_WORD
+                };
+                let pat = format!(
+                    r"{WB_START}{np}{wb_name_end}[^;()\[\]]{{0,60}}?{WB_START}{y}{suffix}{WB_END}"
+                );
                 if let Ok(re) = FancyRegex::new(&pat) {
                     pats.push(re);
                 }
