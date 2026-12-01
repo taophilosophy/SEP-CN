@@ -14,8 +14,10 @@
 | `zh/SUMMARY.md` | **目录结构唯一数据源**，GitBook 侧边栏由它生成 | 是 |
 | `.gitbook.yaml` | GitBook 空间内容配置（ADR-0056）：根层一份对应中文空间（`summary: zh/SUMMARY.md`）；`en/.gitbook.yaml` 对应英文空间，其 `structure.summary` 指向生成物 `en/SUMMARY-en.md`（`tools/gen_en_summary.py` 派生，不手改） | 是 |
 | `zh/mu-lu-s.md` | 手工维护的 **分类目录** （独立于 SUMMARY 的学科分类视图） | 是 |
-| `zh/shu-yu-biao.md` | 术语对照 **登记册** （术语决策的单一事实源；ADR-0036 改名，原 `yi-zhe-shuo-ming.md`） | 是 |
-| `zh/ren-ming-biao.md` | 人名对照 **登记册** （ADR-0012 自术语表拆出） | 是 |
+| `baseline/termbase/terms.tbx` | 术语 **唯一机器载体**（TBX-Core；ADR-0106） | 是 |
+| `baseline/termbase/persons.tbx` | 人名 **唯一机器载体**（TBX person profile；ADR-0106） | 是 |
+| `zh/shu-yu-biao.md` | 术语 **装配产物**（由 TBX 渲染，禁手改；ADR-0106） | 是 |
+| `zh/ren-ming-biao.md` | 人名 **装配产物**（由 TBX 渲染，禁手改；ADR-0106） | 是 |
 | `tasks/` | 文档任务状态记录（JSON，按 SEP slug 组织） | 是 |
 | `journal/` | 条目事件日志（NDJSON，按 `journal/<letter>/<slug>.ndjson` 组织；三存储之一的事实源，`state` 为其派生视图，ADR-0068） | 是 |
 | `baseline/` | 词条版本元数据清单（slug、版本日期、存档版名、SHA-256、抓取时间） | 是 |

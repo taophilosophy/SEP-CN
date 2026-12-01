@@ -1,0 +1,1742 @@
+{
+  "schema": "sep-cn-tbx-extract/1",
+  "profile_version": "1",
+  "sort_profile": "v1",
+  "terms": {
+    "stats": {
+      "path": ".\\zh/shu-yu-biao.md",
+      "rows": 9244,
+      "pipe_lines": 9298,
+      "header_lines": 27,
+      "separator_lines": 27,
+      "column_mismatch": 0,
+      "empty_key": 0,
+      "duplicate_key": 0,
+      "basis_missing": 0,
+      "owner_missing": 0,
+      "und_lang": 100,
+      "definitions": 0,
+      "folded_collisions": 0,
+      "by_lang": {
+        "ar": 121,
+        "el": 100,
+        "en": 8202,
+        "he": 2,
+        "ja": 157,
+        "ru": 4,
+        "sa": 360,
+        "und": 100,
+        "zh-Hant": 198
+      },
+      "by_section": {
+        "#": 1,
+        "A": 759,
+        "B": 248,
+        "C": 831,
+        "D": 504,
+        "E": 533,
+        "F": 286,
+        "G": 232,
+        "H": 272,
+        "I": 488,
+        "J": 72,
+        "K": 143,
+        "L": 300,
+        "M": 647,
+        "N": 306,
+        "O": 214,
+        "P": 867,
+        "Q": 82,
+        "R": 393,
+        "S": 1018,
+        "T": 527,
+        "U": 149,
+        "V": 162,
+        "W": 121,
+        "X": 18,
+        "Y": 37,
+        "Z": 34
+      },
+      "sha256": "88e1138b6cee75b46d0fc6f857864e504312ae3da253284aaa3b507467fef8cf"
+    },
+    "sample_100": [
+      {
+        "key": "AI art",
+        "source": "",
+        "target": "AI 艺术",
+        "first": "digital-art",
+        "basis": "学界惯例（艺术哲学通行（人工智能艺术））；凭证 2026-11-28",
+        "date": "2026-11-28"
+      },
+      {
+        "key": "transition",
+        "source": "",
+        "target": "转移",
+        "first": "logic-dynamic",
+        "basis": "学界惯例（模态逻辑与程序语义通行（与 labeled transition system 标记转移系统一致））；凭证 2026-11-27",
+        "date": "2026-11-27"
+      },
+      {
+        "key": "accountability",
+        "source": "",
+        "target": "问责",
+        "first": "语料回收（specs/050 候选池）",
+        "basis": "审定名词库（termonline-all·新闻学与传播学·媒体与传播法·媒体责任与公共服务，2026-11-18 JWT 直连凭证）",
+        "date": "2026-11-19"
+      },
+      {
+        "key": "aesthetic spectator",
+        "source": "",
+        "target": "审美旁观者",
+        "first": "gadamer-aesthetics",
+        "basis": "学界惯例（美学研究通行）",
+        "date": "2026-11-01"
+      },
+      {
+        "key": "algebraic logic",
+        "source": "",
+        "target": "代数逻辑",
+        "first": "peirce-benjamin",
+        "basis": "学界惯例；逻辑史通行译名（与“数学逻辑”“逻辑主义”分列）；凭证 2026-11-09",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "animal automatism",
+        "source": "",
+        "target": "动物自动论",
+        "first": "gomez-pereira",
+        "basis": "学界通行（动物机器说）；凭证 2026-11-12",
+        "date": "2026-11-12"
+      },
+      {
+        "key": "applied metaphysics",
+        "source": "",
+        "target": "应用形而上学",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23",
+        "date": "2026-11-23"
+      },
+      {
+        "key": "assimilation",
+        "source": "",
+        "target": "同化",
+        "first": "语料回收（specs/050 候选池）",
+        "basis": "条目语境研判（哲学/社会学通行同化（文化同化、思想吸收）；审定“同化混染作用”为地质义）；审定名词库（termonline-all·地质学·火成岩岩石学·总论，2026-11-18 JWT 直连凭证，审定作“同化混染作用”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并",
+        "date": "2026-11-21"
+      },
+      {
+        "key": "awwalīyāt",
+        "source": "اولیات",
+        "target": "第一性命题（自明第一原理命题，无中项）",
+        "first": "arabic-islamic-phil-math",
+        "basis": "学界通行（阿维森纳逻辑文献）",
+        "date": "2026-11-08"
+      },
+      {
+        "key": "being",
+        "source": "",
+        "target": "存在（分析传统通行；亦作“是者”“有”）",
+        "first": "语料回收（标题词）",
+        "basis": "学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并",
+        "date": "2026-11-21"
+      },
+      {
+        "key": "black nationalism",
+        "source": "",
+        "target": "黑人民族主义",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23",
+        "date": "2026-11-23"
+      },
+      {
+        "key": "calibration",
+        "source": "",
+        "target": "校准",
+        "first": "语料回收（specs/050 候选池）",
+        "basis": "审定名词库（termonline-all·农产品质量安全·农产品质量安全监测，2026-11-18 JWT 直连凭证）",
+        "date": "2026-11-19"
+      },
+      {
+        "key": "causal structure",
+        "source": "",
+        "target": "因果结构",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）",
+        "date": "2026-11-22"
+      },
+      {
+        "key": "chymistry",
+        "source": "",
+        "target": "化学论（早期近代“化学”）",
+        "first": "locke-on-medicine",
+        "basis": "化学史 Newman 传统通行（chymical 形容词作“化学论的”，以别于后牛顿化学）",
+        "date": "2026-11-05"
+      },
+      {
+        "key": "cognitive ability / cognitive capacities",
+        "source": "",
+        "target": "认知能力",
+        "first": "语料回收（specs/050 候选池）",
+        "basis": "审定名词库（termonline-all·行为医学·行为的心理学基础·人格与行为，2026-11-18 JWT 直连凭证）；同形异义：cognitive ability 指能力（able），与 cognitive capacities（官能/容量）异概念，按条分立（2026-11-24 复核，凭证 term-dup-triage-2026-11-24.md）；2026-11-25 异形并键（旧键 cognitive capacities；旧首现 语料回收（specs/058 全库提取））",
+        "date": "2026-11-19"
+      },
+      {
+        "key": "comparatio",
+        "source": "",
+        "target": "《比较论》（文类名）",
+        "first": "bessarion",
+        "basis": "本词条首译（文艺复兴“哲学家比较”文类，拉丁 comparatio 直译）；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条）",
+        "date": "2026-11-26"
+      },
+      {
+        "key": "concessive conditional",
+        "source": "",
+        "target": "让步条件句",
+        "first": "necessary-sufficient",
+        "basis": "学界惯例；语言学通行；凭证 2026-11-08",
+        "date": "2026-11-08"
+      },
+      {
+        "key": "consistency proof",
+        "source": "",
+        "target": "一致性证明",
+        "first": "首现（scholz）",
+        "basis": "学界惯例（数理逻辑通行）；凭证 2026-11-07",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "Convention T",
+        "source": "",
+        "target": "约定 T",
+        "first": "lvov-warsaw；tarski-truth",
+        "basis": "学界惯例；塔尔斯基真理理论通行译名（Convention T）；2026-11-09 合并同键变体（来源列并双 slug）",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "counterpart",
+        "source": "",
+        "target": "对应体（模态对应体理论）",
+        "first": "语料回收（形而上学／语言哲学族扫描 2026-11-25）",
+        "basis": "学界惯例；模态形而上学通行（Lewis counterpart theory；语料 9 次）；凭证 2026-11-25",
+        "date": "2026-11-25"
+      },
+      {
+        "key": "daigakkō",
+        "source": "大学校",
+        "target": "大学（大学校）",
+        "first": "kokugaku-school",
+        "basis": "明治初年学制用语；源文括注",
+        "date": "2026-11-28"
+      },
+      {
+        "key": "deceased donor",
+        "source": "",
+        "target": "已故捐献者",
+        "first": "organ-donation",
+        "basis": "学界惯例（与 living donor 对举；凭证 2026-11-06）",
+        "date": "2026-11-06"
+      },
+      {
+        "key": "demythologization",
+        "source": "",
+        "target": "去神话化",
+        "first": "首现（xenophanes）",
+        "basis": "学界通行（自然现象的去神话解释）；凭证 2026-11-07",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "dialogical",
+        "source": "",
+        "target": "对话性的",
+        "first": "gadamer-aesthetics",
+        "basis": "学界惯例（诠释学通行）",
+        "date": "2026-11-01"
+      },
+      {
+        "key": "display type",
+        "source": "",
+        "target": "显示类型",
+        "first": "digital-art 首译",
+        "basis": "数字艺术本体论术语（Preston/Lopes；与 display 显示对举）；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "doxastic states",
+        "source": "",
+        "target": "信念状态",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23",
+        "date": "2026-11-23"
+      },
+      {
+        "key": "Einfühlung",
+        "source": "Einfühlung",
+        "target": "移情",
+        "first": "landmann-kalischer",
+        "basis": "利普斯-兰德曼-卡利舍尔审美传统通行",
+        "date": "2026-11-04"
+      },
+      {
+        "key": "Enlightenment",
+        "source": "",
+        "target": "启蒙（时代名，视语境亦作“启蒙运动”）",
+        "first": "18thGerman-preKant",
+        "basis": "学界通行汉译；审定名词库（世界历史名词 03.0451，2012）作“启蒙运动”，与本行“启蒙”＋括注一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）",
+        "date": "2026-11-05"
+      },
+      {
+        "key": "epistemology of law",
+        "source": "",
+        "target": "法律认识论",
+        "first": "epistemology-latin-america 首译",
+        "basis": "学界通行",
+        "date": "2026-11-11"
+      },
+      {
+        "key": "Ethics and the Limits of Philosophy",
+        "source": "",
+        "target": "《伦理学与哲学的限度》",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "权威译本（B. 威廉斯著，陈嘉映译，商务印书馆 2017-06（ISBN 9787100129855；2018 汉译世界学术名著版 ISBN 9787100164054）；2026-11-24 联网核对，凭证 works-batch17-2026-11-24.md）",
+        "date": "2026-11-24"
+      },
+      {
+        "key": "existential feelings",
+        "source": "",
+        "target": "生存感受",
+        "first": "bodily-awareness 首译",
+        "basis": "学界通行译名（身体意识与认知神经科学文献）；凭证 2026-11-07",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "external / internal sovereignty",
+        "source": "",
+        "target": "对外主权／对内主权",
+        "first": "s/sovereignty 首译",
+        "basis": "学界通行译法（国际法与国际关系研究通行）；凭证 2026-11-07",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "feudalism",
+        "source": "",
+        "target": "封建主义",
+        "first": "语料回收（specs/050 候选池）",
+        "basis": "审定名词库（termonline-all·地理学，2026-11-18 JWT 直连凭证）",
+        "date": "2026-11-19"
+      },
+      {
+        "key": "forces of nature",
+        "source": "",
+        "target": "自然力",
+        "first": "newton-principia",
+        "basis": "学界惯例（物理学史通行（牛顿《原理》序言语境））；凭证 2026-11-27",
+        "date": "2026-11-27"
+      },
+      {
+        "key": "fully abstract",
+        "source": "",
+        "target": "完全抽象",
+        "first": "tarski-truth",
+        "basis": "学界惯例；程序语义学与组合性讨论通行",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "general volition",
+        "source": "",
+        "target": "一般意志",
+        "first": "occasionalism 首译",
+        "basis": "学界惯例（马勒布朗士研究）；凭证 2026-11-07",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "God’s Existence",
+        "source": "God’s Existence",
+        "target": "上帝存在",
+        "first": "语料回收（词汇表并网）",
+        "basis": "学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）",
+        "date": "2026-11-26"
+      },
+      {
+        "key": "Haboku Sansui",
+        "source": "破墨山水",
+        "target": "《破墨山水》",
+        "first": "japanese-aesthetics",
+        "basis": "学界惯例（雪舟画作，通行汉译画名）；凭证 2026-11-28",
+        "date": "2026-11-28"
+      },
+      {
+        "key": "hexagon of opposition",
+        "source": "",
+        "target": "对当六角形",
+        "first": "首现（william-sherwood）",
+        "basis": "学界惯例（舍伍德纳入单称命题后的方阵扩展）；凭证 2026-11-07",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "Huainanzi",
+        "source": "淮南子",
+        "target": "《淮南子》",
+        "first": "术语会话种子（ADR-0011）",
+        "basis": "学界通行学名",
+        "date": "2026-10-28"
+      },
+      {
+        "key": "Ideal Philosophy",
+        "source": "",
+        "target": "观念哲学",
+        "first": "john-norris",
+        "basis": "诺里斯自名其学（Ideal Philosophy）；随文括注原文",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "impossibility theorem",
+        "source": "",
+        "target": "不可能性定理",
+        "first": "repugnant-conclusion",
+        "basis": "学界惯例（社会选择与人口伦理学）；凭证 2026-11-11",
+        "date": "2026-11-11"
+      },
+      {
+        "key": "inductive-statistical (IS) explanation",
+        "source": "",
+        "target": "归纳—统计解释",
+        "first": "首译（scientific-explanation-20th）",
+        "basis": "学界通行（Hempel 1965b）；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "Institute for Social Research",
+        "source": "",
+        "target": "社会研究所",
+        "first": "adorno",
+        "basis": "学界通行汉译（法兰克福学派研究通行）；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "international justice",
+        "source": "",
+        "target": "国际正义",
+        "first": "justice-moral-psych",
+        "basis": "学界通行汉译（与“分配正义”对举）；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "isotropy",
+        "source": "",
+        "target": "各向同性",
+        "first": "f/frame-problem 首译",
+        "basis": "学界惯例；Fodor 术语通行译法（借自物理学术语）；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "kalām",
+        "source": "كلام",
+        "target": "凯拉姆；伊斯兰教义学（直音译与意译并存；勿泛译“神学”）",
+        "first": "umar-khayyam；arabic-islamic-* 集群",
+        "basis": "伊斯兰研究通行音译（辩证神学；亦译教义学）；知网系 GB 标准库查证：无收录（totalRecords=0，凭证 2026-10-28）；学界通行（《中国伊斯兰百科全书》等）；2026-11-15 合并同键行（specs/034）",
+        "date": "2026-11-26"
+      },
+      {
+        "key": "knowledge graph",
+        "source": "",
+        "target": "知识图谱",
+        "first": "ontology-is",
+        "basis": "学界与业界通行；凭证 2026-11-11；审定名词库（termonline-all·计算机科学技术名词 08.0688，2018）作“知识图谱”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）",
+        "date": "2026-11-11"
+      },
+      {
+        "key": "Law of Peoples",
+        "source": "",
+        "target": "《万民法》",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "权威译本（罗尔斯著作通行汉译；审定库命中“全员参与”等他义；审定库无对口条目，2026-11-23）；凭证 2026-11-23",
+        "date": "2026-11-23"
+      },
+      {
+        "key": "Lie group",
+        "source": "",
+        "target": "李群",
+        "first": "geometry-19th",
+        "basis": "数学/几何学界通行译名；凭证 2026-11-11（主会话直译 g/geometry-19th）",
+        "date": "2026-11-11"
+      },
+      {
+        "key": "logical contextualism",
+        "source": "",
+        "target": "逻辑语境论",
+        "first": "logical-consequence",
+        "basis": "学界惯例；逻辑哲学通行译法；凭证 2026-11-09",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Mahāvairocana Sūtra",
+        "source": "",
+        "target": "《大日经》",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "学界惯例；汉译佛典通行经题（善无畏、一行译《大毗卢遮那成佛神变加持经》之简称；非抉择项，语料 16 处一致）（2026-11-24 联网／语料核对，凭证 works-batch21-2026-11-24.md）",
+        "date": "2026-11-24"
+      },
+      {
+        "key": "material monist",
+        "source": "",
+        "target": "物质一元论者",
+        "first": "heraclitus 首译",
+        "basis": "学界通行；凭证 2026-11-09",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "melancholy",
+        "source": "",
+        "target": "忧郁",
+        "first": "existentialism-mexican",
+        "basis": "与“脆弱”“不欲”并列为 Uranga 存在论状况；凭证 2026-11-12",
+        "date": "2026-11-12"
+      },
+      {
+        "key": "methodology",
+        "source": "",
+        "target": "方法论",
+        "first": "语料回收（specs/050 候选池）",
+        "basis": "审定名词库（termonline-all·自然辩证法·科学技术方法论·方法与工具，2026-11-18 JWT 直连凭证）",
+        "date": "2026-11-19"
+      },
+      {
+        "key": "Modality",
+        "source": "",
+        "target": "模态",
+        "first": "语料回收（specs/050 候选池）",
+        "basis": "审定名词库（termonline-all·生物物理学·神经生物物理学·多模态感觉信息加工，2026-11-18 JWT 直连凭证）",
+        "date": "2026-11-19"
+      },
+      {
+        "key": "moral cultivation",
+        "source": "",
+        "target": "道德修养（修身）",
+        "first": "语料回收（specs/050 候选池）",
+        "basis": "条目语境研判（儒家哲学通行道德修养/修身；其他库“风教”为文艺教化义不采）；其他术语库（termonline-all·文艺，2026-11-18 JWT 直连凭证，作“风教”）",
+        "date": "2026-11-26"
+      },
+      {
+        "key": "Mount Meru",
+        "source": "",
+        "target": "须弥山",
+        "first": "early-modern-india",
+        "basis": "佛典古译通行（宇宙中心山，原子论尺寸论证例）；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "Nash equilibrium",
+        "source": "",
+        "target": "纳什均衡",
+        "first": "s/social-procedures 首译",
+        "basis": "审定名词（经济学名词）；凭证 2026-11-07",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "Neoplatonism",
+        "source": "",
+        "target": "新柏拉图主义",
+        "first": "语料回收（全目录）",
+        "basis": "知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库无对口条目（2026-11-25 界面精确匹配复核：未审定；原“审定库复核一致”表述作废）",
+        "date": "2026-11-25"
+      },
+      {
+        "key": "non-deterministic choice",
+        "source": "",
+        "target": "非确定选择",
+        "first": "logic-dynamic",
+        "basis": "学界惯例；程序逻辑通行译法；凭证 2026-11-10",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "nutation",
+        "source": "",
+        "target": "章动",
+        "first": "newton-principia",
+        "basis": "天文学通行；凭证 2026-11-11；审定名词库（termonline-all·物理学名词 02.0505，2019）作“章动”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）",
+        "date": "2026-11-11"
+      },
+      {
+        "key": "oncogene",
+        "source": "",
+        "target": "癌基因",
+        "first": "cancer",
+        "basis": "学界通行（癌症分子生物学）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug）",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "organoid",
+        "source": "",
+        "target": "类器官",
+        "first": "cancer；首译（stem-cells）",
+        "basis": "学界惯例（干细胞生物学通行）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug）",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "paratva",
+        "source": "परत्व",
+        "target": "远性",
+        "first": "early-modern-india",
+        "basis": "胜论方位属性义译（与 aparatva 近性对举）；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "perfect number",
+        "source": "",
+        "target": "完全数（亦作“完满数”）",
+        "first": "peirce-benjamin",
+        "basis": "数论通行译名；凭证 2026-11-09；2026-11-15 补亦作（审定形）",
+        "date": "2026-11-15"
+      },
+      {
+        "key": "Philosophical Grammar",
+        "source": "",
+        "target": "《哲学语法》",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "权威译本（商务印书馆“汉译世界学术名著丛书”1000 种书目（2024-09-24，cp.com.cn）·哲学第 235 号载此书名；2026-11-24 查，凭证 works-batch10-2026-11-24.md）",
+        "date": "2026-11-24"
+      },
+      {
+        "key": "plausibility relations",
+        "source": "",
+        "target": "可信性关系",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23",
+        "date": "2026-11-23"
+      },
+      {
+        "key": "possibilia",
+        "source": "",
+        "target": "可能物",
+        "first": "首现（william-sherwood）",
+        "basis": "学界惯例（可能存在而不存在者）；凭证 2026-11-07",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "pratiyogitāvacchedaka",
+        "source": "",
+        "target": "限定所遮性的属性（所遮限界者）",
+        "first": "early-modern-india",
+        "basis": "新正理否定语义学（delimitor of counterpositiveness）；凭证 2026-11-10；正文随文作“限定该非存在之所遮性的属性”（校 2026-11-11）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "primitive propositions",
+        "source": "",
+        "target": "初始命题",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23",
+        "date": "2026-11-23"
+      },
+      {
+        "key": "productive misunderstanding",
+        "source": "",
+        "target": "生产性误解",
+        "first": "s/scholem 首译",
+        "basis": "构词直译（朔勒姆术语）；凭证 2026-11-08",
+        "date": "2026-11-08"
+      },
+      {
+        "key": "providence",
+        "source": "",
+        "target": "神意（亦作“神意”）",
+        "first": "omniscience",
+        "basis": "学界通行译名（divine providence；亦作“天命”，本册锁定“神意”）；凭证 2026-11-09；旧键“divine providence”并入（2026-11-21 撞形处置；旧键首现：albo-joseph）",
+        "date": "2026-11-21"
+      },
+      {
+        "key": "Quaestiones quodlibetales",
+        "source": "",
+        "target": "《问答集》",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "本库译名（伊塔洛斯 *Quaestiones quodlibetales*；源文自题 Questions and Answers；语料 john-italos 首译）（2026-11-25 语料核对，凭证 john-italos-draft）",
+        "date": "2026-11-25"
+      },
+      {
+        "key": "ramified hierarchy",
+        "source": "",
+        "target": "分支层级",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23",
+        "date": "2026-11-23"
+      },
+      {
+        "key": "recursive definition",
+        "source": "",
+        "target": "递归定义",
+        "first": "语料回收（specs/050 候选池）",
+        "basis": "审定名词库（termonline-all·语言学·计算语言学·形式化方法，2026-11-18 JWT 直连凭证）",
+        "date": "2026-11-19"
+      },
+      {
+        "key": "relevance logic",
+        "source": "",
+        "target": "相干逻辑",
+        "first": "necessary-sufficient",
+        "basis": "同 relevant logic 既有行（哲学逻辑界通行）；凭证 2026-11-08；旧键“relevant logic”并入（2026-11-21 逐行研判；旧键首现：语料回收（mathematics-inconsistent 首译））",
+        "date": "2026-11-21"
+      },
+      {
+        "key": "restricted propositions",
+        "source": "",
+        "target": "限制命题",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23",
+        "date": "2026-11-23"
+      },
+      {
+        "key": "ryōshu",
+        "source": "領主",
+        "target": "领主",
+        "first": "kokugaku-school",
+        "basis": "日本近世社会；学界通行",
+        "date": "2026-11-28"
+      },
+      {
+        "key": "satisfaction statement",
+        "source": "",
+        "target": "满足陈述",
+        "first": "logic-hybrid",
+        "basis": "直译（satisfaction statement）；凭证 2026-11-09",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "secondary substance",
+        "source": "",
+        "target": "第二实体",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23",
+        "date": "2026-11-23"
+      },
+      {
+        "key": "sense and reference",
+        "source": "",
+        "target": "涵义与指称（亦作“意义与意谓”）",
+        "first": "语料回收（形而上学／语言哲学族扫描 2026-11-25）",
+        "basis": "学界惯例；弗雷格研究通行（Sinn und Bedeutung；语料 2 次）；凭证 2026-11-25",
+        "date": "2026-11-25"
+      },
+      {
+        "key": "shimandara",
+        "source": "四種曼荼羅",
+        "target": "四种曼荼罗",
+        "first": "kukai",
+        "basis": "真言宗汉语传统（空海四种曼荼罗判分）",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "situation theory",
+        "source": "",
+        "target": "情境理论",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23",
+        "date": "2026-11-23"
+      },
+      {
+        "key": "social transformation",
+        "source": "",
+        "target": "社会转型",
+        "first": "语料回收（specs/050 候选池）",
+        "basis": "审定名词库（termonline-all·社会学名词·社会学一般概念·社会·社会活动，2026-11-18 JWT 直连凭证）",
+        "date": "2026-11-19"
+      },
+      {
+        "key": "specification objection",
+        "source": "",
+        "target": "指定诘难",
+        "first": "首现（truth-coherence）",
+        "basis": "学界惯例（Russell 1907 提出的经典反驳）；凭证 2026-11-07",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "statistical learning",
+        "source": "",
+        "target": "统计学习",
+        "first": "moral-learning",
+        "basis": "学界通行；凭证 2026-11-09；审定名词库（termonline-all·计算机科学技术名词 08.0233，2018）作“统计学习理论”，本行“统计学习”为其核心词（凭证 termonline-b11-2026-11-24.tsv）",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "subjective consequentialism",
+        "source": "",
+        "target": "主观后果主义",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23",
+        "date": "2026-11-23"
+      },
+      {
+        "key": "superstition",
+        "source": "",
+        "target": "迷信",
+        "first": "gianfrancesco-pico",
+        "basis": "通行；审定名词库（termonline-all·自然辩证法名词 07.315，2024）作“迷信”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv）",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "System of Nature",
+        "source": "",
+        "target": "《自然的体系》",
+        "first": "语料回收（specs/058 全库提取）",
+        "basis": "权威译本（商务印书馆“汉译世界学术名著丛书”1000 种书目·哲学第 241 号（上下卷）；2026-11-24 查，凭证 works-batch10-2026-11-24.md）；英文亦作 The System of Nature（全题 The System of Nature, or Laws of the Moral and Physical World；2026-11-24 查，凭证 works-batch30-2026-11-24.md）",
+        "date": "2026-11-24"
+      },
+      {
+        "key": "teleology",
+        "source": "",
+        "target": "目的论",
+        "first": "首现（xenophanes）",
+        "basis": "学界通行（亚里士多德）；凭证 2026-11-07；旧键“Teleological”并入（2026-11-21 逐行研判；旧键首现：语料回收（词汇表并网））",
+        "date": "2026-11-21"
+      },
+      {
+        "key": "The Nature of the Physical World",
+        "source": "",
+        "target": "《物理世界的本性》",
+        "first": "首译（stebbing）",
+        "basis": "爱丁顿著作（1928/1935 版）；书名体例译；凭证 2026-11-09",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "therapeutic misconception",
+        "source": "",
+        "target": "治疗性误解",
+        "first": "informed-consent",
+        "basis": "学界通行（Appelbaum 等临床试验研究术语）",
+        "date": "2026-11-12"
+      },
+      {
+        "key": "totality",
+        "source": "",
+        "target": "总体性",
+        "first": "语料回收（specs/050 候选池）",
+        "basis": "条目语境研判（批判理论/辩证法通行总体性（阿多诺）；审定“整体性”留亦作）；审定名词库（termonline-all·地理学，2026-11-18 JWT 直连凭证，审定作“整体性”）",
+        "date": "2026-11-19"
+      },
+      {
+        "key": "Trolley Problem",
+        "source": "",
+        "target": "电车难题",
+        "first": "语料回收（标题词）",
+        "basis": "学界惯例（伦理学/行动哲学）；凭证 2026-11-01",
+        "date": "2026-11-01"
+      },
+      {
+        "key": "ulūhiyya / ilāhiyya",
+        "source": "ألوهية / إلهية",
+        "target": "神性",
+        "first": "ibn-taymiyya",
+        "basis": "首译（伊本·泰米叶 tawḥīd 三分术语）；同形异义：伊斯兰神学“神性”（伊本·泰米叶术语），与 divine nature（基督教通用语）分属两传统，按条分立（2026-11-24 复核，凭证 term-dup-triage-2026-11-24.md）；撞形豁免 2026-11-26：同形异义（基督教 divine nature 与伊斯兰 ulūhiyya/ilāhiyya），不合并",
+        "date": "2026-11-26"
+      },
+      {
+        "key": "unknown correlations",
+        "source": "",
+        "target": "未知相关性",
+        "first": "首现（imprecise-probabilities）",
+        "basis": "构词直译；凭证 2026-11-08",
+        "date": "2026-11-08"
+      },
+      {
+        "key": "verification",
+        "source": "",
+        "target": "证实",
+        "first": "语料回收（specs/050 候选池）",
+        "basis": "条目语境研判（科学哲学固定词（证实原则 verification principle）；审定“检定”为农安监测义）；审定名词库（termonline-all·农产品质量安全·农产品质量安全监测，2026-11-18 JWT 直连凭证，审定作“检定”）",
+        "date": "2026-11-19"
+      },
+      {
+        "key": "Vor-Schein",
+        "source": "",
+        "target": "前现（先行照亮）",
+        "first": "bloch 首译",
+        "basis": "学界通行译名（布洛赫研究文献）；凭证 2026-11-07",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "wisdom of crowds",
+        "source": "",
+        "target": "群体的智慧",
+        "first": "jury-theorems",
+        "basis": "学界惯例（Surowiecki《群体的智慧》通行书名）；凭据 2026-11-02",
+        "date": "2026-11-02"
+      }
+    ]
+  },
+  "persons": {
+    "stats": {
+      "path": ".\\zh/ren-ming-biao.md",
+      "rows": 4978,
+      "pipe_lines": 5030,
+      "header_lines": 26,
+      "separator_lines": 26,
+      "column_mismatch": 0,
+      "empty_key": 0,
+      "duplicate_key": 0,
+      "basis_missing": 0,
+      "owner_missing": 0,
+      "und_lang": 562,
+      "definitions": 4978,
+      "folded_collisions": 0,
+      "by_lang": {
+        "en": 4412,
+        "und": 562,
+        "zh-Hant": 4
+      },
+      "by_section": {
+        "A": 311,
+        "B": 380,
+        "C": 336,
+        "D": 217,
+        "E": 120,
+        "F": 173,
+        "G": 253,
+        "H": 316,
+        "I": 53,
+        "J": 191,
+        "K": 198,
+        "L": 251,
+        "M": 398,
+        "N": 103,
+        "O": 64,
+        "P": 286,
+        "Q": 18,
+        "R": 213,
+        "S": 437,
+        "T": 166,
+        "U": 27,
+        "V": 87,
+        "W": 220,
+        "X": 13,
+        "Y": 50,
+        "Z": 54,
+        "登记格式说明": 43
+      },
+      "sha256": "28b3f88f1850c9f30ba8c3435e582b88ece095a0657707fadd4a7735cc4040cd"
+    },
+    "sample_100": [
+      {
+        "key": "A.J. Ayer",
+        "source": "A.J. Ayer",
+        "target": "艾耶尔",
+        "first": "religious-experience",
+        "basis": "学界通行汉译（《语言、真理与逻辑》）；籍属/生卒联网查证：SEP 原文 en/ayer:151（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Aelius Aristides",
+        "source": "Aelius Aristides",
+        "target": "埃利乌斯·阿里斯泰德斯",
+        "first": "olympiodorus",
+        "basis": "2 世纪演说家（与 dialectical-school 之 Aristides 异人）；学界音译；凭证 2026-11-08；籍属/生卒联网查证：GND 规范标目 gnd 118503979（2026-11-13 查，凭证 verify-2026-11-13-gnd-a.tsv）",
+        "date": "2026-11-13"
+      },
+      {
+        "key": "Alan Macdonald",
+        "source": "Alan Macdonald",
+        "target": "Alan Macdonald（无通行汉名，保留英文原名）",
+        "first": "spacetime-convensimul",
+        "basis": "ADR-0022：无通行汉名者保留英文；2026-11-25 译法列归一：原填“保留英文（无通行汉名）”占位，改填英文原名形，与其余 ADR-0022 行口径一致",
+        "date": "2026-11-25"
+      },
+      {
+        "key": "Aloni, Maria",
+        "source": "Aloni, Maria",
+        "target": "Aloni, Maria（无通行汉名，保留英文原名）",
+        "first": "dynamic-semantics",
+        "basis": "无通行汉名，保留英文原名；凭证 2026-11-12；籍属/生卒联网查证：GND 规范标目 gnd 173946917（2026-11-13 查，凭证 verify-2026-11-13-gnd-a.tsv）",
+        "date": "2026-11-13"
+      },
+      {
+        "key": "Anna Stilz",
+        "source": "Anna Stilz",
+        "target": "Anna Stilz（无通行汉名，保留英文原名）",
+        "first": "语料回收（全目录）",
+        "basis": "学界通行音译；籍属/生卒联网查证：Wikidata Q112555472（2026-11-24 查，凭证 people-wikidata-2026-11-24-b9.tsv）；政治哲学（领土权与政治义务）；补记：Princeton/UC Berkeley 官页未载国籍与生年，籍属不猜；生年取 Wikidata Q112555472（2026-11-24 查，见 people-wikidata-2026-11-24-b9-supplement.md）",
+        "date": "2026-11-24"
+      },
+      {
+        "key": "Aristocles",
+        "source": "Aristocles",
+        "target": "阿里斯托克勒斯",
+        "first": "timon-phlius",
+        "basis": "学界通行汉译（Messene 的逍遥派，转述皮浪）；凭证 2026-11-07；籍属/生卒联网查证：SEP 原文 en/pythagoreanism:1776（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Augustus De Morgan",
+        "source": "Augustus De Morgan",
+        "target": "奥古斯都·德摩根",
+        "first": "leibniz-logic-influence",
+        "basis": "学界通行汉译；籍属/生卒联网查证：GND 规范标目 gnd 119057972（2026-11-13 查，凭证 verify-2026-11-13-gnd-b.tsv）；审定库无相关命中（termonline-all 凭证 2026-11-13）",
+        "date": "2026-11-13"
+      },
+      {
+        "key": "Ban Kōkei",
+        "source": "Ban Kōkei",
+        "target": "伴蒿蹊",
+        "first": "kokugaku-school",
+        "basis": "学界通行汉译；凭证 2026-11-04；籍属/生卒联网查证：GND 规范标目 gnd 13801809X（2026-11-13 查，凭证 verify-2026-11-13-gnd-b.tsv）",
+        "date": "2026-11-13"
+      },
+      {
+        "key": "Beall, Jc",
+        "source": "Beall, Jc",
+        "target": "Jc Beall（无通行汉名，保留英文原名）",
+        "first": "logic-relevance",
+        "basis": "无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 132974606（2026-11-14 查，凭证 verify-2026-11-14-gnd-c.tsv）",
+        "date": "2026-11-14"
+      },
+      {
+        "key": "Benussi, Vittorio",
+        "source": "Benussi, Vittorio",
+        "target": "维托里奥·贝努西",
+        "first": "ehrenfels",
+        "basis": "学界通行音译（格拉茨—柏林格式塔心理学家）；凭证 2026-11-13",
+        "date": "2026-11-13"
+      },
+      {
+        "key": "Bimbó, Katalin",
+        "source": "Bimbó, Katalin",
+        "target": "Katalin Bimbó（无通行汉名，保留英文原名）",
+        "first": "logic-linear",
+        "basis": "无通行汉名，保留英文原名；凭证 2026-11-10；籍属/生卒联网查证：GND 规范标目 gnd 136692702（2026-11-14 查，凭证 verify-2026-11-14-gnd-c.tsv）",
+        "date": "2026-11-14"
+      },
+      {
+        "key": "Boethius, Anicius Manlius Severinus",
+        "source": "Boethius, Anicius Manlius Severinus",
+        "target": "亚尼修·玛理乌斯·塞味利诺·波爱修斯",
+        "first": "语料回收（全目录）",
+        "basis": "学界惯例（SUMMARY 定名沿用；学界通行汉译）；凭证 2026-11-04；籍属/生卒联网查证：GND 规范标目 gnd 11851282X（2026-11-14 查，凭证 verify-2026-11-14-gnd-c.tsv）；审定库无相关命中（termonline-all 凭证 2026-11-14）",
+        "date": "2026-11-14"
+      },
+      {
+        "key": "Boxer, Laurence",
+        "source": "Boxer, Laurence",
+        "target": "劳伦斯·博克瑟",
+        "first": "social-procedures",
+        "basis": "构词直译（算法教材作者）；凭证 2026-11-07；籍属/生卒联网查证：Wikidata Q102129044（2026-11-23 查，凭证 backfill-auto-2026-11-23.tsv）",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "Bruce Bridgeman",
+        "source": "Bruce Bridgeman",
+        "target": "布里奇曼（首现括注 Bruce Bridgeman；心理学家，与物理学家珀西·布里奇曼 Percy Bridgman 同姓异人）",
+        "first": "action-perception",
+        "basis": "学界通行汉译；审定库无相关命中（termonline-standard 匿名通道，2026-11-01）；2026-11-09 反向校对加同姓异人注；籍属/生卒联网查证：Wikidata Q88013152（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；籍属/生卒联网佐证：Wikidata 标目 Q88013152（Bruce Bridgeman）（2026-11-22 查，凭证 wd-verdict-2026-11-22.tsv）；籍属/生卒联网查证：Wikidata Q88013152（2026-11-23 查，凭证 backfill-auto-2026-11-23.tsv）",
+        "date": "2026-11-22"
+      },
+      {
+        "key": "Bush, Vannevar",
+        "source": "Bush, Vannevar",
+        "target": "万尼瓦尔·布什",
+        "first": "computing-history",
+        "basis": "学界通行汉译（微分分析机建造者，美国科研体制奠基人）；凭证 2026-11-10",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Carlson, Greg",
+        "source": "Carlson, Greg",
+        "target": "Greg Carlson（无通行汉名，保留英文原名）",
+        "first": "logic-massexpress",
+        "basis": "无通行汉名，保留英文原名；凭证 2026-11-10；籍属/生卒联网查证：GND 规范标目 gnd 1018260374（2026-11-14 查，凭证 verify-2026-11-14-gnd-d.tsv）",
+        "date": "2026-11-14"
+      },
+      {
+        "key": "Chaerestrata",
+        "source": "Chaerestrata",
+        "target": "凯瑞斯特拉塔",
+        "first": "epicurus",
+        "basis": "音译（伊壁鸠鲁之母）",
+        "date": "2026-11-12"
+      },
+      {
+        "key": "Cheng Xuanying",
+        "source": "Cheng Xuanying",
+        "target": "成玄英",
+        "first": "语料回收（全目录）",
+        "basis": "学界通行译名；籍属/生卒联网查证：Wikidata Q1069899（2026-11-24 查，凭证 people-wikidata-2026-11-24-b16.tsv）；重玄学与《庄子疏》；Wikidata 生卒为占位值不取",
+        "date": "2026-11-24"
+      },
+      {
+        "key": "Cintula, Petr",
+        "source": "Cintula, Petr",
+        "target": "Petr Cintula（无通行汉名，保留英文原名）",
+        "first": "logic-fuzzy",
+        "basis": "无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q93373584（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；籍属/生卒联网佐证：Wikidata 标目 Q93373584（Petr Cintula）（2026-11-22 查，凭证 wd-verdict-2026-11-22.tsv）；籍属/生卒联网查证：Wikidata Q93373584（2026-11-23 查，凭证 backfill-auto-2026-11-23.tsv）",
+        "date": "2026-11-22"
+      },
+      {
+        "key": "Collier, Arthur",
+        "source": "Collier, Arthur",
+        "target": "阿瑟·科利尔",
+        "first": "john-norris",
+        "basis": "学界通行汉译（诺里斯后学）；籍属/生卒联网查证：Wikidata Q1960921（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Cotta, Gaius Aurelius",
+        "source": "Cotta, Gaius Aurelius",
+        "target": "盖乌斯·奥雷利乌斯·科塔",
+        "first": "carneades",
+        "basis": "学界通行音译（罗马执政官、祭司，《论神性》对话人物）；凭证 2026-11-10",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Dabringer, Gerhard",
+        "source": "Dabringer, Gerhard",
+        "target": "格哈德·达布林格",
+        "first": "it-moral-values",
+        "basis": "学界通行音译（军事伦理）；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "Davidowicz, Klaus S.",
+        "source": "Davidowicz, Klaus S.",
+        "target": "克劳斯·达维多维奇",
+        "first": "scholem",
+        "basis": "德语名音译；凭证 2026-11-08",
+        "date": "2026-11-08"
+      },
+      {
+        "key": "DePaul, Michael R.",
+        "source": "DePaul, Michael R.",
+        "target": "迈克尔·德保罗",
+        "first": "reflective-equilibrium",
+        "basis": "学界通行音译（《平衡与精炼》作者，激进反思平衡）；凭证 2026-11-11；籍属/生卒联网查证：Wikidata Q112411617（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-21"
+      },
+      {
+        "key": "Dobzhansky, Theodosius",
+        "source": "Dobzhansky, Theodosius",
+        "target": "特奥多西乌斯·杜布赞斯基",
+        "first": "ecological-genetics",
+        "basis": "学界通行汉译；凭证 2026-11-09",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Dunash Ibn Tamim",
+        "source": "Dunash Ibn Tamim",
+        "target": "杜纳什·伊本·塔米姆",
+        "first": "israeli",
+        "basis": "犹太哲学研究通行汉译（伊斯拉埃利门生）；籍属/生卒联网查证：Wikidata Q357940（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Ekert, Artur",
+        "source": "Ekert, Artur",
+        "target": "阿图尔·埃克特",
+        "first": "qt-entangle",
+        "basis": "学界通行汉译（量子密码学 E91 协议）；凭证 2026-11-09",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Ernst Meumann",
+        "source": "Ernst Meumann",
+        "target": "恩斯特·迈曼",
+        "first": "landmann-kalischer",
+        "basis": "学界通行汉译（实验教育学/美学学者）；审定库无相关命中（termonline-all 凭证 2026-11-13）；籍属/生卒联网查证：Wikidata Q77947（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Fanārī, Shams al-Dīn",
+        "source": "Fanārī, Shams al-Dīn",
+        "target": "法纳里",
+        "first": "al-qudat",
+        "basis": "学界惯例（伊本·阿拉比后学，通行音译）；原文 en/al-qudat 作“Shams al-Dīn Fanārī (d. 1430)”（2026-11-22 查，凭证 arabic-batch2-2026-11-22.tsv）；籍属查证：TDV／Mantiqi 传记：生于 1350，生地不详（Fanār 村，一说河中一说安纳托利亚），终身在安纳托利亚，1425 年任穆拉德二世教法权威，卒布尔萨 1431（SEP 作 1430）（2026-11-22 查，凭证 arabic-batch4-2026-11-22.tsv）",
+        "date": "2026-11-22"
+      },
+      {
+        "key": "Finsen, Susan",
+        "source": "Finsen, Susan",
+        "target": "苏珊·芬森",
+        "first": "fitness",
+        "basis": "学界通行音译（倾向解释方差问题，与 Beatty 合著）；凭证 2026-11-13；籍属/生卒联网查证：Wikidata Q7647824（2026-11-23 查，凭证 backfill-auto-2026-11-23.tsv）",
+        "date": "2026-11-13"
+      },
+      {
+        "key": "Francis Mercury Van Helmont",
+        "source": "Francis Mercury Van Helmont",
+        "target": "弗朗西斯·墨丘里·范·赫尔蒙特",
+        "first": "18thGerman-preKant",
+        "basis": "学界通行汉译（Joan Baptista van Helmont 之子；译名对齐既有“范·赫尔蒙特”行）；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-13）；籍属/生卒联网查证：Wikidata Q445918（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Friedrich Waismann",
+        "source": "Friedrich Waismann",
+        "target": "弗里德里希·魏斯曼",
+        "first": "语料回收（全目录）",
+        "basis": "学界通行汉译；审定库无相关命中（termonline-all 浏览器通道，2026-10-31）；籍属/生卒联网查证：GND 规范标目 gnd 12886530X（2026-11-14 查，凭证 verify-2026-11-14-gnd-i.tsv）",
+        "date": "2026-11-14"
+      },
+      {
+        "key": "Gaspardo, Murilo",
+        "source": "Gaspardo, Murilo",
+        "target": "穆里洛·加斯帕多",
+        "first": "global-democracy",
+        "basis": "音译（全球金融治理研究）",
+        "date": "2026-11-12"
+      },
+      {
+        "key": "George of Trebizond",
+        "source": "George of Trebizond",
+        "target": "特拉比松的乔治",
+        "first": "lorenzo-valla",
+        "basis": "学界通行汉译（拜占庭流亡人文主义者、修辞学家）；审定库无相关命中（termonline-all 凭证 2026-11-14）；籍属/生卒联网查证：Wikidata Q533514（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Godfrey of Fontaines",
+        "source": "Godfrey of Fontaines",
+        "target": "方丹的戈弗雷",
+        "first": "basing→SUMMARY 归一",
+        "basis": "SUMMARY 定名（g/godfrey.md“方丹的戈弗雷”）优先于 auriol 语料回收异形（丰泰纳的戈弗雷）；2026-11-08 归一；籍属/生卒联网查证：SEP 原文 en/henry-ghent:246（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；查证：生卒：SEP en/godfrey 自条目“probably shortly before 1250”与“died on October 29…1306 is the last year for which records indicate that Godfrey was still alive”，New Catholic Encyclopedia 作卒 1306（或 1309），Routledge 作 c. 1250–c. 1306/9；籍属：列日公国 Fontaines-les-Hozémont（今比利时）（2026-11-22 查，凭证 dates-batch9-2026-11-22.tsv）",
+        "date": "2026-11-22"
+      },
+      {
+        "key": "Graham, A.C.",
+        "source": "Graham, A.C.",
+        "target": "葛瑞汉",
+        "first": "zhu-xi",
+        "basis": "学界通行汉译（汉学界通行译名（Graham 葛瑞汉））；凭证 2026-11-15",
+        "date": "2026-11-15"
+      },
+      {
+        "key": "Guglielmi, Alessio",
+        "source": "Guglielmi, Alessio",
+        "target": "Alessio Guglielmi（无通行汉名，保留英文原名）",
+        "first": "logic-linear",
+        "basis": "无通行汉名，保留英文原名；凭证 2026-11-10",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Hallywell, Henry",
+        "source": "Hallywell, Henry",
+        "target": "亨利·哈利韦尔",
+        "first": "cambridge-platonists",
+        "basis": "学界通行音译（莫尔门人）；凭证 2026-11-09",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Harrod, Roy / Roy Harrod",
+        "source": "Harrod, Roy / Roy Harrod",
+        "target": "罗伊·哈罗德",
+        "first": "ramsey-economics；reasoning-analogy",
+        "basis": "学界通行音译（哈罗德—多马模型）；凭证 2026-11-11；2026-11-13 重复行合并（旧键 `Roy Harrod`）",
+        "date": "2026-11-13"
+      },
+      {
+        "key": "Helvétius, Claude-Adrien",
+        "source": "Helvétius, Claude-Adrien",
+        "target": "爱尔维修",
+        "first": "godwin",
+        "basis": "学界通行汉译（法国启蒙思想家）；2026-11-20 复核：合并（同键变体，来源列并双 slug）；籍属/生卒联网查证：Wikidata Q190302（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Hilbert, David / David Hilbert",
+        "source": "Hilbert, David / David Hilbert",
+        "target": "大卫·希尔伯特",
+        "first": "scholz；geometry-19th",
+        "basis": "数学基础与几何公理化奠基者，学界通行汉译（ADR-0022 通行汉名判据）；凭证 2026-11-11；2026-11-13 重复行合并（旧键 `David Hilbert`）；籍属/生卒联网查证：Wikidata Q41585（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Hölderlin, Friedrich / Friedrich Hölderlin",
+        "source": "Hölderlin, Friedrich / Friedrich Hölderlin",
+        "target": "弗里德里希·荷尔德林",
+        "first": "schlegel；august-rehberg",
+        "basis": "学界通行汉译；凭证 2026-11-08；2026-11-13 重复行合并（旧键 `Friedrich Hölderlin`）",
+        "date": "2026-11-13"
+      },
+      {
+        "key": "Hudak, Paul",
+        "source": "Hudak, Paul",
+        "target": "Paul Hudak（无通行汉名，保留英文原名）",
+        "first": "logic-linear",
+        "basis": "无通行汉名，保留英文原名；凭证 2026-11-10；籍属/生卒联网查证：GND 规范标目 gnd 134051734（2026-11-14 查，凭证 verify-2026-11-14-gnd-l.tsv）",
+        "date": "2026-11-14"
+      },
+      {
+        "key": "Iamblichus",
+        "source": "Iamblichus",
+        "target": "杨布里科斯",
+        "first": "neoplatonism",
+        "basis": "SUMMARY 定名沿用（i/iamblichus）；学界亦作“扬布利科斯”；籍属/生卒联网查证：Wikidata Q310916（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Ivanhoe, Philip J.",
+        "source": "Ivanhoe, Philip J.",
+        "target": "艾文贺",
+        "first": "confucius",
+        "basis": "学界通行汉名（《儒家反思》作者）；凭证 2026-11-12 confucius r2；籍属/生卒联网查证：GND 规范标目 gnd 143750178（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Jandun, John of",
+        "source": "Jandun, John of",
+        "target": "让丹的约翰",
+        "first": "delmedigo",
+        "basis": "学界通行（中世纪哲人以出生地+教名通称；r2 改定，初译作“让·德·让丹”）；籍属/生卒联网查证：Wikidata Q573807（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Johann Benjamin Erhard",
+        "source": "Johann Benjamin Erhard",
+        "target": "约翰·本雅明·埃尔哈德",
+        "first": "schlegel",
+        "basis": "音译（德国观念论同代人）；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 119024241（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "John Winnie",
+        "source": "John Winnie",
+        "target": "John Winnie（无通行汉名，保留英文原名）",
+        "first": "spacetime-convensimul",
+        "basis": "ADR-0022：无通行汉名者保留英文；2026-11-25 译法列归一：原填“保留英文（无通行汉名）”占位，改填英文原名形，与其余 ADR-0022 行口径一致",
+        "date": "2026-11-25"
+      },
+      {
+        "key": "Kada Arimaro",
+        "source": "Kada Arimaro",
+        "target": "荷田在满",
+        "first": "kokugaku-school",
+        "basis": "日本人名汉字原样；凭证 2026-11-04。生卒/籍属查证 2026-11-22：国学院大学《神道百科》作 1706 生于京都、1751 卒于江户（荷田春满之甥）",
+        "date": "2026-11-22"
+      },
+      {
+        "key": "Keill, John",
+        "source": "Keill, John",
+        "target": "约翰·凯尔",
+        "first": "emilie-du-chatelet",
+        "basis": "学界惯例（牛顿派数学家，通行音译）；籍属/生卒联网查证：GND 规范标目 gnd 124275087（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Kircher, Athanasius",
+        "source": "Kircher, Athanasius",
+        "target": "阿塔纳修斯·基歇尔",
+        "first": "johann-sturm",
+        "basis": "学界通行汉译；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "Kramer, Amit",
+        "source": "Kramer, Amit",
+        "target": "Amit Kramer（现代学者，保留英文）",
+        "first": "justice-moral-psych",
+        "basis": "ADR-0022：无通行汉名者保留英文（独裁者博弈实验）；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "La Forge, Louis de",
+        "source": "La Forge, Louis de",
+        "target": "路易·德·拉弗尔热（亦作“拉福奇”）",
+        "first": "occasionalism、la-forge",
+        "basis": "SUMMARY 定名沿用（l/la-forge“路易·德·拉弗尔热”）；occasionalism 行异形并入；凭证 2026-11-09",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Lavater, Johann Caspar",
+        "source": "Lavater, Johann Caspar",
+        "target": "约翰·卡斯帕·拉瓦特尔",
+        "first": "natphil-ren",
+        "basis": "学界通行音译（相面术著作家）；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "Léopold Sédar Senghor",
+        "source": "Léopold Sédar Senghor",
+        "target": "莱奥波尔德·塞达尔·桑戈尔",
+        "first": "语料回收（全目录）",
+        "basis": "学界通行译名；籍属/生卒联网查证：Wikidata Q154545（2026-11-24 查，凭证 people-wikidata-2026-11-24-b14.tsv）；黑人性（Negritude）与非洲社会主义",
+        "date": "2026-11-24"
+      },
+      {
+        "key": "Ling Tingkan",
+        "source": "Ling Tingkan",
+        "target": "凌廷堪",
+        "first": "xunzi",
+        "basis": "上游自带汉字（清代礼学考据家，本词条注 16 例外）",
+        "date": "2026-11-14"
+      },
+      {
+        "key": "Lorenzen, Paul",
+        "source": "Lorenzen, Paul",
+        "target": "Paul Lorenzen（无通行汉名，保留英文原名）",
+        "first": "logic-linear",
+        "basis": "无通行汉名，保留英文原名（对话博弈）；凭证 2026-11-10；籍属/生卒联网查证：GND 规范标目 gnd 11857437X（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Lyons, David",
+        "source": "Lyons, David",
+        "target": "戴维·莱昂斯",
+        "first": "ethics-deontological",
+        "basis": "学界惯例（规则后果主义批评者，通行音译）；籍属/生卒联网查证：Wikidata Q5236867（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Makkai, Michael",
+        "source": "Makkai, Michael",
+        "target": "Michael Makkai（无通行汉名，保留英文原名）",
+        "first": "logic-infinitary",
+        "basis": "无通行汉名，保留英文原名（加拿大范畴论学家，1936– ）；凭证 2026-11-10；籍属/生卒联网查证：Wikidata Q1163898（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Marilyn Friedman",
+        "source": "Marilyn Friedman",
+        "target": "Marilyn Friedman（无通行汉名，保留英文原名）",
+        "first": "语料回收（全目录）",
+        "basis": "学界通行音译；籍属/生卒联网查证：Wikidata Q14816066（2026-11-24 查，凭证 people-wikidata-2026-11-24-b9.tsv）；关怀伦理与女性主义政治哲学",
+        "date": "2026-11-24"
+      },
+      {
+        "key": "Matisse, Henri",
+        "source": "Matisse, Henri",
+        "target": "亨利·马蒂斯",
+        "first": "aesthetic-testimony",
+        "basis": "学界通行汉译（艺术史标准译名）",
+        "date": "2026-11-11"
+      },
+      {
+        "key": "McDougall, William",
+        "source": "McDougall, William",
+        "target": "威廉·麦克杜格尔",
+        "first": "epiphenomenalism",
+        "basis": "学界通行汉译（正文作“麦克杜格尔”）；凭证 2026-11-12",
+        "date": "2026-11-12"
+      },
+      {
+        "key": "Mesiar, Radko",
+        "source": "Mesiar, Radko",
+        "target": "Mesiar（无通行汉名，保留英文原名）",
+        "first": "logic-fuzzy",
+        "basis": "无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1223987647（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Minkowski, Hermann / Hermann Minkowski",
+        "source": "Minkowski, Hermann / Hermann Minkowski",
+        "target": "赫尔曼·闵可夫斯基",
+        "first": "spacetime-convensimul；geometry-19th",
+        "basis": "相对论时空几何奠基者，数学史通行汉译（ADR-0022 通行汉名判据）；凭证 2026-11-11；2026-11-13 重复行合并（旧键 `Hermann Minkowski`）；籍属/生卒联网查证：Wikidata Q57246（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "More, Henry / Henry More",
+        "source": "More, Henry / Henry More",
+        "target": "亨利·莫尔",
+        "first": "lady-masham；descartes-works",
+        "basis": "学界通行（剑桥柏拉图主义者；与托马斯·莫尔异人）；2026-11-13 重复行合并（旧键 `Henry More`）；籍属/生卒联网查证：Wikidata Q528802（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Murnighan, J. Keith",
+        "source": "Murnighan, J. Keith",
+        "target": "J. Keith Murnighan（现代学者，保留英文）",
+        "first": "justice-moral-psych",
+        "basis": "ADR-0022：无通行汉名者保留英文（讨价还价实验）；凭证 2026-11-10；籍属/生卒联网查证：GND 规范标目 gnd 170275175（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Neugebauer, Otto",
+        "source": "Neugebauer, Otto",
+        "target": "奥托·诺伊格鲍尔",
+        "first": "copernicus",
+        "basis": "数学史与天文学史通行汉译；凭证 2026-11-12 copernicus r2",
+        "date": "2026-11-12"
+      },
+      {
+        "key": "Nolan, Daniel",
+        "source": "Nolan, Daniel",
+        "target": "丹尼尔·诺兰",
+        "first": "imaginative-resistance",
+        "basis": "音译（模态认识论）；凭证 2026-11-12；籍属/生卒联网查证：GND 规范标目 gnd 143980270（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Oosten, Jaap van",
+        "source": "Oosten, Jaap van",
+        "target": "van Oosten（现代学者，保留英文）",
+        "first": "intuitionism",
+        "basis": "ADR-0022：无通行汉名者保留英文；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "Pandit Gulab Singh",
+        "source": "Pandit Gulab Singh",
+        "target": "潘迪特·古拉布·辛格",
+        "first": "sikh-philosophy",
+        "basis": "本库首译（尼尔马拉派学者，《解脱之道》作者）",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Paul Draper",
+        "source": "Paul Draper",
+        "target": "保罗·德雷珀",
+        "first": "语料回收（全目录）",
+        "basis": "学界通行音译；籍属/生卒联网查证：Wikidata Q3898047（2026-11-24 查，凭证 people-wikidata-2026-11-24-b10.tsv）；宗教哲学（恶的论证、自然主义）；与同名英国音乐人异人",
+        "date": "2026-11-24"
+      },
+      {
+        "key": "Peter of Auvergne",
+        "source": "Peter of Auvergne",
+        "target": "奥弗涅的彼得",
+        "first": "condemnation",
+        "basis": "依地名冠称（13 世纪艺学硕士，后继奥弗涅的威廉为巴黎主教）；凭证 2026-11-08；籍属/生卒联网查证：Wikidata Q2081039（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-21"
+      },
+      {
+        "key": "Pierre Coste",
+        "source": "Pierre Coste",
+        "target": "皮埃尔·科斯特",
+        "first": "lady-masham",
+        "basis": "学界通行汉译（洛克著作法译者）；审定库无相关命中（termonline-all 凭证 2026-11-14）；籍属/生卒联网查证：Wikidata Q3384533（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Poiret, Pierre",
+        "source": "Poiret, Pierre",
+        "target": "皮埃尔·普瓦雷",
+        "first": "johann-sturm",
+        "basis": "学界通行音译；凭证 2026-11-10",
+        "date": "2026-11-10"
+      },
+      {
+        "key": "Proast, Jonas",
+        "source": "Proast, Jonas",
+        "target": "乔纳斯·普罗阿斯特",
+        "first": "conscience",
+        "basis": "学界通行音译（17 世纪圣公会牧师，洛克论宽容的论辩对手）；凭证 2026-11-08；籍属/生卒联网查证：GND 规范标目 gnd 119547511（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Raey, Johannes De",
+        "source": "Raey, Johannes De",
+        "target": "约翰内斯·德·拉伊",
+        "first": "johann-sturm",
+        "basis": "学界通行音译（莱顿哲学教师）；生卒据 SEP 原文括注",
+        "date": "2026-11-25"
+      },
+      {
+        "key": "Rehnquist, William",
+        "source": "Rehnquist, William",
+        "target": "威廉·伦奎斯特",
+        "first": "double-effect",
+        "basis": "学界通行汉译（美国最高法院首席大法官，Vacco v. Quill 多数意见）；凭证 2026-11-11",
+        "date": "2026-11-11"
+      },
+      {
+        "key": "Richmond, Marsha",
+        "source": "Richmond, Marsha",
+        "target": "玛莎·里士满",
+        "first": "genetics",
+        "basis": "遗传学史家，学界通行音译（ADR-0022 通行汉名判据）；凭证 2026-11-11",
+        "date": "2026-11-11"
+      },
+      {
+        "key": "Rosa, Salvator",
+        "source": "Rosa, Salvator",
+        "target": "萨尔瓦托·罗萨",
+        "first": "environmental-aesthetics",
+        "basis": "学界惯例音译（十七世纪风景画家）；籍属/生卒联网查证：GND 规范标目 gnd 118791141（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Ruskin, John",
+        "source": "Ruskin, John",
+        "target": "约翰·拉斯金",
+        "first": "collingwood-aesthetics",
+        "basis": "学界通行汉译（艺术评论家，本词条以“非美学家”身份提及）；凭证 2026-11-10",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Sanford, David H.",
+        "source": "Sanford, David H.",
+        "target": "David Sanford（现代学者，保留英文）",
+        "first": "necessary-sufficient",
+        "basis": "ADR-0012 体例：现代学者保留英文（条件句研究）；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q5234558（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Scheutz, Georg",
+        "source": "Scheutz, Georg",
+        "target": "格奥尔格·舒茨",
+        "first": "computing-history",
+        "basis": "学界通行音译（差分机改进版制造者，与子爱德华合造）；凭证 2026-11-10",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Searle, John",
+        "source": "Searle, John",
+        "target": "约翰·塞尔",
+        "first": "reinach",
+        "basis": "学界千年通行汉译（言语行为理论）；凭证 2026-11-09；籍属/生卒联网查证：SEP 原文 en/chinese-room:149（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-21"
+      },
+      {
+        "key": "Sherman",
+        "source": "Sherman",
+        "target": "Sherman（无通行汉名，保留英文原名）",
+        "first": "logic-dynamic",
+        "basis": "源文仅称姓（Harel & Sherman 1982），保留英文；凭证 2026-11-10",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Sircello, Guy",
+        "source": "Sircello, Guy",
+        "target": "盖伊·西尔切洛",
+        "first": "erotic-art",
+        "basis": "学界惯例音译（美学）；籍属/生卒联网查证：Wikidata Q5622598（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-21"
+      },
+      {
+        "key": "Song Xiaozong",
+        "source": "Song Xiaozong",
+        "target": "宋孝宗",
+        "first": "buddhism-chan",
+        "basis": "学界千年通行译名（谥号+庙号体例）；籍属/生卒联网查证：Wikidata Q7492（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-21"
+      },
+      {
+        "key": "Steele, Richard",
+        "source": "Steele, Richard",
+        "target": "理查德·斯梯尔",
+        "first": "mandeville",
+        "basis": "学界通行汉译（《闲谈者》《旁观者》创办人）；凭证 2026-11-08",
+        "date": "2026-11-08"
+      },
+      {
+        "key": "Stotz, Karola",
+        "source": "Stotz, Karola",
+        "target": "卡罗拉·施托茨",
+        "first": "genetics",
+        "basis": "基因概念哲学研究者，学界通行音译（ADR-0022 通行汉名判据）；凭证 2026-11-11；籍属/生卒联网查证：Wikidata Q58449149（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-21"
+      },
+      {
+        "key": "Sylvester, J. J.",
+        "source": "Sylvester, J. J.",
+        "target": "J. J. 西尔维斯特",
+        "first": "peirce-benjamin",
+        "basis": "数学史通行音译（《美国数学杂志》创办人；与费拉拉的弗朗西斯·西尔维斯特异人）；凭证 2026-11-09",
+        "date": "2026-11-09"
+      },
+      {
+        "key": "Tennyson, Alfred",
+        "source": "Tennyson, Alfred",
+        "target": "阿尔弗雷德·丁尼生（丁尼生勋爵）",
+        "first": "origin-descent",
+        "basis": "学界通行汉译（桂冠诗人）；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 118621327（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Thurman, Judith",
+        "source": "Thurman, Judith",
+        "target": "朱迪丝·瑟曼",
+        "first": "fuller-margaret",
+        "basis": "音译（《纽约客》作家）；凭证 2026-11-11；籍属/生卒联网查证：GND 规范标目 gnd 1064637167（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Troeltsch, Ernst",
+        "source": "Troeltsch, Ernst",
+        "target": "恩斯特·特洛尔奇",
+        "first": "scholem",
+        "basis": "学界通行汉译；凭证 2026-11-08",
+        "date": "2026-11-08"
+      },
+      {
+        "key": "Usbek",
+        "source": "Usbek",
+        "target": "于斯贝克",
+        "first": "montesquieu",
+        "basis": "本词条虚构人物首译（《波斯人信札》）；凭证 2026-11-07",
+        "date": "2026-11-07"
+      },
+      {
+        "key": "Vattimo, Gianni",
+        "source": "Vattimo, Gianni",
+        "target": "詹尼·瓦蒂莫",
+        "first": "bloch",
+        "basis": "学界通行汉译；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 119444690（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Wagner, Richard",
+        "source": "Wagner, Richard",
+        "target": "理查德·瓦格纳",
+        "first": "ehrenfels",
+        "basis": "学界千年通行汉译（作曲家；与 Wagener 异人）；凭证 2026-11-13",
+        "date": "2026-11-13"
+      },
+      {
+        "key": "Watsuji Tetsurō",
+        "source": "Watsuji Tetsurō",
+        "target": "和辻哲郎",
+        "first": "语料回收（全目录）",
+        "basis": "学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-19）",
+        "date": "2026-11-13"
+      },
+      {
+        "key": "Wheatley, Thalia",
+        "source": "Wheatley, Thalia",
+        "target": "塔莉娅·惠特利",
+        "first": "epiphenomenalism",
+        "basis": "音译（正文作“惠特利”）；凭证 2026-11-12；籍属/生卒联网查证：GND 规范标目 gnd 1116027267（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "William Wimsatt",
+        "source": "William Wimsatt",
+        "target": "威廉·温萨特",
+        "first": "语料回收（全目录）",
+        "basis": "学界通行汉译；审定库无相关命中（termonline-all 浏览器通道，2026-10-31）；2026-11-20 复核：GND 同名者非本项，撤回该批自动采纳；籍属/生卒联网查证：GND 规范标目 gnd 128695137（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）；籍属/生卒联网查证：SEP 原文 en/levels-org-biology:418（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）",
+        "date": "2026-11-21"
+      },
+      {
+        "key": "Woodger, J. H.",
+        "source": "Woodger, J. H.",
+        "target": "J. H. Woodger（现代学者，保留英文）",
+        "first": "biology-philosophy",
+        "basis": "ADR-0022：无通行汉名者保留英文；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 127086374（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）",
+        "date": "2026-11-20"
+      },
+      {
+        "key": "Yetter, David",
+        "source": "Yetter, David",
+        "target": "David Yetter（无通行汉名，保留英文原名）",
+        "first": "logic-linear",
+        "basis": "无通行汉名，保留英文原名；凭证 2026-11-10",
+        "date": "2026-11-09"
+      }
+    ]
+  },
+  "concepts": {
+    "rows": 0,
+    "keys": 0,
+    "concept_only": [],
+    "definitions": 0
+  },
+  "checks": {
+    "row_counts_match": true,
+    "key_unique": true,
+    "serialization_idempotent": true,
+    "owner_missing_zero": true
+  },
+  "fold": {
+    "cases": 260,
+    "fixture": "sep-core/tests/fixtures/fold-cases.json",
+    "parity": "pass"
+  },
+  "outputs": {
+    "terms": ".\\baseline/termbase\\terms.tbx",
+    "terms_sha256": "88e1138b6cee75b46d0fc6f857864e504312ae3da253284aaa3b507467fef8cf",
+    "persons": ".\\baseline/termbase\\persons.tbx",
+    "persons_sha256": "28b3f88f1850c9f30ba8c3435e582b88ece095a0657707fadd4a7735cc4040cd"
+  }
+}

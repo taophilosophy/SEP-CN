@@ -137,3 +137,4 @@
 | [0103](0103-全项目双审豁免.md) | 全项目双审豁免（取消 actor 分离与双评强制；保留机检、CI、用户 sg-03 与 Critical 一票否决） | accepted |
 | [0104](0104-缓存与构建体积治理.md) | 缓存与构建体积治理（`sep clean --cache` 白名单与干跑；`panic="abort"`；CI 只缓存 registry 与必要 target 子目录） | accepted |
 | [0105](0105-源审计候选定性豁免清单与变更程序.md) | 源审计候选定性豁免清单与变更程序（`rules/11` §5.3 A–E 的规范地位、责任人与变更条件；G13 收口） | accepted |
+| [0106](0106-登记表TBX唯一机器载体与Markdown装配化.md) | 登记表 TBX 唯一机器载体与 Markdown 装配化（terms／persons TBX；sha 前 16 位 id；profile／序列化固定；extract 一次性、render 唯一写者；回退与边界） | accepted |

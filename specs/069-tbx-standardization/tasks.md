@@ -1,4 +1,4 @@
-# 069 任务清单（rev 5，全部未勾选；已冻结）
+# 069 任务清单（rev 6：WP-01 完成；其余冻结）
 
 > **2026-12-01 合并裁定**：本清单全部 74 项剩余任务并入 `specs/070-full-rust-migration`（W2 T020–T026 跟踪）；本文件冻结为子任务正本，不再单独执行。完成状态以 070 为准并回写本文件。
 > 本清单只立项，不执行。任务勾选即代表开始执行，须用户另行批准；执行前先建执行卡、卡钉基准与作废条件（ADR-0039）。
@@ -6,16 +6,16 @@
 
 ## WP-01 TBX 唯一载体与一次性抽取（M1，Rust）
 
-- [ ] T001 立 ADR：登记表机器载体由 Markdown 改为 TBX（`baseline/termbase/terms.tbx`／`persons.tbx`），两 MD 降为装配产物，不设 JSON 中间层；同步修订 `rules/03`／`rules/01` 与宪法 III 的载体表述。
-- [ ] T002 冻结 TBX profile：术语与人名两份，写 `tbx-profile.md`（命名空间、`type`、`descrip` 类型序、属性序、缩进、id 规则、计数摘要）。
-- [ ] T003 在 `sep-core` 加 `sep termbase extract`：一次性把两 MD 解析为 TBX；表格转义、合并行、空单元格逐类处理并计数。
-- [ ] T004 折叠三口径与 Python 逐例等价（`norm_key_quote`／`norm_key`／`fold_nfd`）：≥200 例正反例对账，差异 0 才可替换。
-- [ ] T005 标识规则落地：`@id`＝`t-`／`p-`＋`sha256(key)[:16]`；键原文与 `formerId`（改键时）入 `descrip`。
-- [ ] T006 抽取对账：数据行数与源一致；抽检 100 行逐列；`依据`／原文逐字节；`key` 全表唯一；`owner_missing`／`basis_missing`／`und-lang` 计数。
-- [ ] T007 概念层并入：核 `baseline/term-concepts.md` 概念行现状（当前 0 行）；无定义则省略 `definition`，禁造空壳。
-- [ ] T008 序列化确定性：写回即重排（元素序／属性序／缩进／LF／末换行）；同内容写两次字节一致（`check --idempotent`）。
-- [ ] T009 抽取器封存：跑一次后置为只读入口（子命令保留但标注一次性质），不再参与日常链路。
-- [ ] T010 WP-01 验收：两份 TBX 入库；抽取报告入 `results/m1/`；`cargo test` 与 `python tools/check_all.py` 全绿。
+- [x] T001 立 ADR：登记表机器载体由 Markdown 改为 TBX（`baseline/termbase/terms.tbx`／`persons.tbx`），两 MD 降为装配产物，不设 JSON 中间层；同步修订 `rules/03`／`rules/01` 与宪法 III 的载体表述。（2026-12-01 完成：ADR-0106；`rules/03`、`rules/01`、宪法 III）
+- [x] T002 冻结 TBX profile：术语与人名两份，写 `tbx-profile.md`（命名空间、`type`、`descrip` 类型序、属性序、缩进、id 规则、计数摘要）。（2026-12-01 完成：`baseline/termbase/tbx-profile.md` v1）
+- [x] T003 在 `sep-core` 加 `sep termbase extract`：一次性把两 MD 解析为 TBX；表格转义、合并行、空单元格逐类处理并计数。（2026-12-01 完成：`sep-core/src/termbase/`；9244 术语＋4978 人名）
+- [x] T004 折叠三口径与 Python 逐例等价（`norm_key_quote`／`norm_key`／`fold_nfd`）：≥200 例正反例对账，差异 0 才可替换。（2026-12-01 完成：260 例 fixture `sep-core/tests/fixtures/fold-cases.json`，三口径差异 0）
+- [x] T005 标识规则落地：`@id`＝`t-`／`p-`＋`sha256(key)[:16]`；键原文与 `formerId`（改键时）入 `descrip`。（2026-12-01 完成：`tbx.rs::id_for`；`key` descrip；formerId 字段已支持）
+- [x] T006 抽取对账：数据行数与源一致；抽检 100 行逐列；`依据`／原文逐字节；`key` 全表唯一；`owner_missing`／`basis_missing`／`und-lang` 计数。（2026-12-01 完成：`results/m1/extract-report.md/json`；9244/4978 行守恒，0 空键/重复键/列错位）
+- [x] T007 概念层并入：核 `baseline/term-concepts.md` 概念行现状（当前 0 行）；无定义则省略 `definition`，禁造空壳。（2026-12-01 完成：概念 0 行，未造空壳）
+- [x] T008 序列化确定性：写回即重排（元素序／属性序／缩进／LF／末换行）；同内容写两次字节一致（`check --idempotent`）。（2026-12-01 完成：`termbase check --idempotent` 两文件通过）
+- [x] T009 抽取器封存：跑一次后置为只读入口（子命令保留但标注一次性质），不再参与日常链路。（2026-12-01 完成：CLI help 标注“一次性”；WP-02 起日常编辑走 add/set/render）
+- [x] T010 WP-01 验收：两份 TBX 入库；抽取报告入 `results/m1/`；`cargo test` 与 `python tools/check_all.py` 全绿。（2026-12-01 完成：cargo test 43 passed；clippy `-D warnings -D unsafe_code`、cargo deny、check_all 24/24）
 
 ## WP-02 写回、查询与校验（M2，Rust）
 

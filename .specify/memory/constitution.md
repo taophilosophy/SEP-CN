@@ -12,7 +12,7 @@
 
 ### III. 单一事实源
 
-目录结构以 `SUMMARY.md` 为唯一数据源（H1 由 CI 同步，不手改）；学科分类目录 `mu-lu-s.md` 为手工维护的独立视图，不在 SUMMARY 自动生成范围（ADR-0001 登记、`rules/01` 为准）；术语译法以 `shu-yu-biao.md` 为准（ADR-0036，原名 `yi-zhe-shuo-ming.md`）；人名译法以 `ren-ming-biao.md` 为准（ADR-0012，两登记册同属本条登记源）；任务状态以 `tasks/` 下的任务记录为准。任何地方出现两个说法，以登记在案的单一源为准并修正另一处。
+目录结构以 `SUMMARY.md` 为唯一数据源（H1 由 CI 同步，不手改）；学科分类目录 `mu-lu-s.md` 为手工维护的独立视图，不在 SUMMARY 自动生成范围（ADR-0001 登记、`rules/01` 为准）；术语与人名译法以 `baseline/termbase/terms.tbx`／`persons.tbx` 为唯一机器载体，`zh/shu-yu-biao.md`／`ren-ming-biao.md` 为 TBX 渲染的装配产物、禁手改（ADR-0106）；任务状态以 `tasks/` 下的任务记录为准。任何地方出现两个说法，以登记在案的单一源为准并修正另一处。
 
 ### IV. 流程先行、高频小步提交
 

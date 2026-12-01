@@ -25,6 +25,7 @@ mod parser;
 mod patch_pool;
 mod specs_index;
 mod task;
+mod termbase;
 mod yuanwen;
 
 pub const EXIT_OK: i32 = 0;
@@ -215,6 +216,11 @@ pub enum Command {
         /// 只校验映射覆盖，不执行
         #[arg(long)]
         check_map: bool,
+    },
+    /// 登记表 TBX（069 WP-01 起）
+    Termbase {
+        #[command(subcommand)]
+        command: termbase::TermbaseCommand,
     },
 }
 
@@ -531,6 +537,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::CheckAll => yuanwen::check_all(root),
             ConvertCommand::Summary { write } => yuanwen::write_summary(root, write),
         },
+        Command::Termbase { command } => termbase::run(root, command),
         Command::Check { all, full, command } => match (all, command) {
             (true, None) => checks::all::run(root, full),
             (true, Some(_)) => {
