@@ -4,7 +4,7 @@
 
 ## 任务
 
-执行 070 T013（G14 源审计噪声全量普查）中的一个字母组。先读：
+执行 070 T013（G14 源审计噪声全量普查，组 070-T013-AZ）中的一个字母组。共 26 组 A–Z；数字开头的 `18thGerman-preKant` 并入 A 组（A 共 161 件）。先读：
 
 1. `specs/070-full-rust-migration/results/t013/protocol.md`
 2. `rules/11` §5.3 与 `rules/adr/0105-源审计候选定性豁免清单与变更程序.md`

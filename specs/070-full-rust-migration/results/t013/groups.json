@@ -3,16 +3,10 @@
  "total": 1873,
  "groups": [
   {
-   "group": "1",
-   "count": 1,
-   "slugs": [
-    "18thGerman-preKant"
-   ]
-  },
-  {
    "group": "A",
-   "count": 160,
+   "count": 161,
    "slugs": [
+    "18thGerman-preKant",
     "abduction",
     "abelard",
     "abhidharma",
