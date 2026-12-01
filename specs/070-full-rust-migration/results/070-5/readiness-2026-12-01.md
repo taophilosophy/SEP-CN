@@ -44,6 +44,7 @@ T013 最终汇总：1,873 件、候选 5,168、真缺陷 844／误报 4,324／�
 - [test-inventory.md](test-inventory.md)：81 件 Python 测试＋31 件黄金案例逐件映射（47 待移植／8 部分／25 可退／1 随 Python 退役）。
 - [golden-map.md](golden-map.md)：31 件黄金案例到 `sep` 命令的映射与 envelope／动态字段／退出码比对口径（2026-12-02 改为机器契约 `meta.sep_command`）。
 - [t040-golden-runner.md](t040-golden-runner.md)：`sep golden` 回放器＋集成测试；31/31 全绿。
+- [t040-test-migration.md](t040-test-migration.md)：首批 6 件 Python 测试迁 Rust（35 passed，新增 25）。
 - 本审计与 [closure-checklist.md](closure-checklist.md)。
 
 ## 5 恢复条件（按序）

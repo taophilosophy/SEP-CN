@@ -330,13 +330,8 @@ pub fn run_cache(root: &Path, go: bool, include_target: bool, include_mimosa: bo
     envelope
 }
 
-pub fn run(root: &Path, _check: bool, strict: bool, go: bool) -> Envelope {    let tracked = match tracked_set(root) {
-        Ok(t) => t,
-        Err(err) => {
-            return Envelope::new("clean", 3).with_errors(vec![Diagnostic::error("E_GIT", err)]);
-        }
-    };
-    let known_dirs = tracked_dirs(&tracked);
+fn collect(root: &Path, tracked: &HashSet<String>) -> Vec<Target> {
+    let known_dirs = tracked_dirs(tracked);
     let mut children: Vec<PathBuf> = match fs::read_dir(root) {
         Ok(entries) => entries.flatten().map(|e| e.path()).collect(),
         Err(_) => Vec::new(),
@@ -348,15 +343,26 @@ pub fn run(root: &Path, _check: bool, strict: bool, go: bool) -> Envelope {    l
         .map(|path| {
             let mut out = Vec::new();
             if path.is_dir() {
-                handle_dir(root, path, &tracked, &known_dirs, &mut out);
+                handle_dir(root, path, tracked, &known_dirs, &mut out);
             } else {
-                handle_file(root, path, &tracked, &mut out);
+                handle_file(root, path, tracked, &mut out);
             }
             out
         })
         .collect();
     let mut targets: Vec<Target> = per_branch.into_iter().flatten().collect();
     targets.sort_by(|a, b| a.path.cmp(&b.path));
+    targets
+}
+
+pub fn run(root: &Path, _check: bool, strict: bool, go: bool) -> Envelope {
+    let tracked = match tracked_set(root) {
+        Ok(t) => t,
+        Err(err) => {
+            return Envelope::new("clean", 3).with_errors(vec![Diagnostic::error("E_GIT", err)]);
+        }
+    };
+    let targets = collect(root, &tracked);
     let mut issues = if strict {
         protected_issues(root, &targets)
     } else {
@@ -398,10 +404,19 @@ mod tests {
     #[test]
     fn junk_paths_are_recognised() {
         assert!(is_junk_dir("target", "target"));
+        assert!(is_junk_dir("sep-core/target", "target"));
         assert!(is_junk_dir(".vitepress/cache", "cache"));
-        assert!(is_junk_file("a/.DS_Store", ".DS_Store"));
-        assert!(is_junk_file("a/x.pyc", "x.pyc"));
-        assert!(!is_junk_file("a/x.md", "x.md"));
+        assert!(is_junk_dir(".vitepress/dist", "dist"));
+        assert!(is_junk_dir("tools/__pycache__", "__pycache__"));
+        assert!(is_junk_dir(".pytest_cache", ".pytest_cache"));
+        assert!(is_junk_dir(".mypy_cache", ".mypy_cache"));
+        assert!(is_junk_dir(".ruff_cache", ".ruff_cache"));
+        assert!(is_junk_dir(".screenshots", ".screenshots"));
+        assert!(!is_junk_dir("src/cache", "cache"));
+        assert!(is_junk_file("state/a.tmp", "a.tmp"));
+        assert!(is_junk_file("tools/x.pyc", "x.pyc"));
+        assert!(is_junk_file(".vitepress/cache/x", "x"));
+        assert!(!is_junk_file("state/keep.txt", "keep.txt"));
     }
 
     #[test]
@@ -409,6 +424,109 @@ mod tests {
         assert!(under("zh/a.md", &PROTECTED_PATHS));
         assert!(under("baseline/entries.json", &PROTECTED_PATHS));
         assert!(!under("specs/x.md", &PROTECTED_PATHS));
+    }
+
+    fn clean_fixture(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("system clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!(
+            "sep-clean-test-{}-{tag}-{nanos}",
+            std::process::id()
+        ));
+        let _ = fs::remove_dir_all(&root);
+        for dir in [
+            "en",
+            "html",
+            "baseline",
+            "state",
+            "tools/__pycache__",
+            "target",
+            ".vitepress/cache",
+            "zh",
+        ] {
+            fs::create_dir_all(root.join(dir)).expect("建 fixture 目录失败");
+        }
+        for rel in [
+            "en/index.html",
+            "html/x.md",
+            "baseline/pin.json",
+            "zh/SUMMARY.md",
+            "keep.txt",
+            "state/a.tmp",
+            "tools/__pycache__/x.pyc",
+            "target/out.o",
+            ".vitepress/cache/data",
+        ] {
+            fs::write(root.join(rel), "").expect("写 fixture 文件失败");
+        }
+        root
+    }
+
+    fn fixture_tracked() -> HashSet<String> {
+        [
+            "en/index.html",
+            "html/x.md",
+            "baseline/pin.json",
+            "zh/SUMMARY.md",
+            "keep.txt",
+        ]
+        .iter()
+        .map(|s| (*s).to_string())
+        .collect()
+    }
+
+    #[test]
+    fn collect_prunes_junk_dirs_and_keeps_tracked() {
+        let root = clean_fixture("collect");
+        let targets = collect(&root, &fixture_tracked());
+        let rels: HashSet<&str> = targets.iter().map(|t| t.path.as_str()).collect();
+        assert!(rels.contains("state/a.tmp"));
+        assert!(rels.contains("tools/__pycache__"));
+        assert!(rels.contains("target"));
+        assert!(rels.contains(".vitepress/cache"));
+        assert!(!rels.contains("keep.txt"));
+        assert!(!rels.contains("en/index.html"));
+        let kinds: std::collections::HashMap<&str, &str> = targets
+            .iter()
+            .map(|t| (t.path.as_str(), t.kind))
+            .collect();
+        assert_eq!(kinds["target"], "dir");
+        assert_eq!(kinds["state/a.tmp"], "file");
+        fs::remove_dir_all(&root).expect("清理 fixture 失败");
+    }
+
+    #[test]
+    fn delete_removes_only_targets() {
+        let root = clean_fixture("delete");
+        let targets = collect(&root, &fixture_tracked());
+        let mut failures = Vec::new();
+        for target in &targets {
+            if let Err(err) = delete(&root, target) {
+                failures.push(err);
+            }
+        }
+        assert!(failures.is_empty(), "{failures:?}");
+        assert!(!root.join("target").exists());
+        assert!(!root.join("state/a.tmp").exists());
+        assert!(!root.join("tools/__pycache__").exists());
+        assert!(!root.join(".vitepress/cache").exists());
+        assert!(root.join("keep.txt").exists());
+        assert!(root.join("en/index.html").exists());
+        fs::remove_dir_all(&root).expect("清理 fixture 失败");
+    }
+
+    #[test]
+    fn protected_issues_detect_missing_summary() {
+        let root = clean_fixture("protected");
+        assert!(protected_issues(&root, &[]).is_empty());
+        fs::remove_file(root.join("zh/SUMMARY.md")).expect("删 SUMMARY 失败");
+        assert_eq!(
+            protected_issues(&root, &[]),
+            vec!["保护件缺失：zh/SUMMARY.md"]
+        );
+        fs::remove_dir_all(&root).expect("清理 fixture 失败");
     }
 
     fn cache_fixture(tag: &str) -> PathBuf {

@@ -64,11 +64,43 @@ pub fn run(root: &Path) -> Envelope {
                 .with_errors(vec![Diagnostic::error("E_GIT", err)]);
         }
     };
-    let targets: Vec<&String> = files
+    let (hits, allowed) = match scan_files(root, &files) {
+        Ok(result) => result,
+        Err((rel, err)) => {
+            return Envelope::new("check.quotes", 3).with_errors(vec![Diagnostic::error(
+                "E_READ",
+                format!("读取失败：{rel}（{err}）"),
+            )]);
+        }
+    };
+    let violations: usize = hits.iter().map(|h| h.found.len()).sum();
+    let ok = violations == 0;
+    let report = Report {
+        files: files.len(),
+        hits,
+        violations,
+        allowed,
+        ok,
+    };
+    let exit = if ok { EXIT_OK } else { EXIT_VIOLATION };
+    let mut envelope = Envelope::new("check.quotes", exit)
+        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    if !ok {
+        envelope = envelope.with_errors(vec![Diagnostic::error(
+            "E_QUOTES",
+            format!("{violations} 处直角引号／冲突标记"),
+        )]);
+    }
+    envelope
+}
+
+/// 扫描给定相对路径；排除前缀在此统一过滤，供 `run` 与单测共用。
+fn scan_files(root: &Path, rels: &[String]) -> Result<(Vec<Hit>, usize), (String, String)> {
+    let targets: Vec<&String> = rels
         .iter()
         .filter(|rel| !EXCLUDE_PREFIX.iter().any(|p| rel.starts_with(p)))
         .collect();
-    // 文件间独立：并行扫描，按 tracked 原序合并（错误也按原序优先）。
+    // 文件间独立：并行扫描，按输入原序合并（错误也按原序优先）。
     let scanned: Vec<FileScan> = targets
         .par_iter()
         .map(|rel| {
@@ -118,38 +150,35 @@ pub fn run(root: &Path) -> Envelope {
                 hits.extend(file_hits);
                 allowed += file_allowed;
             }
-            Err((rel, err)) => {
-                return Envelope::new("check.quotes", 3).with_errors(vec![Diagnostic::error(
-                    "E_READ",
-                    format!("读取失败：{rel}（{err}）"),
-                )]);
-            }
+            Err((rel, err)) => return Err((rel, err)),
         }
     }
-    let violations: usize = hits.iter().map(|h| h.found.len()).sum();
-    let ok = violations == 0;
-    let report = Report {
-        files: files.len(),
-        hits,
-        violations,
-        allowed,
-        ok,
-    };
-    let exit = if ok { EXIT_OK } else { EXIT_VIOLATION };
-    let mut envelope = Envelope::new("check.quotes", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
-    if !ok {
-        envelope = envelope.with_errors(vec![Diagnostic::error(
-            "E_QUOTES",
-            format!("{violations} 处直角引号／冲突标记"),
-        )]);
-    }
-    envelope
+    Ok((hits, allowed))
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    const CLEAN: &str = "说“如此”即可，单引号用‘甲’。\n";
+    const DIRTY: &str = "音译连接号用间隔号「·」；ibn 译「伊本」。\n";
+    const JAPANESE: &str =
+        "[^x]: 大橋良介, 1986, 「切れ」の構造, 東京：中央公論社.\n";
+
+    fn tmp_root(tag: &str) -> std::path::PathBuf {
+        let root = std::env::temp_dir().join(format!("sep-quotes-{}-{tag}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).expect("建临时目录失败");
+        root
+    }
+
+    fn write(root: &Path, rel: &str, text: &str) {
+        let path = root.join(rel);
+        if let Some(parent) = path.parent() {
+            fs::create_dir_all(parent).expect("建父目录失败");
+        }
+        fs::write(path, text).expect("写临时文件失败");
+    }
 
     #[test]
     fn corner_quotes_are_flagged_and_curly_are_not() {
@@ -163,5 +192,92 @@ mod tests {
     fn conflict_markers_are_recognised() {
         assert!(MARKERS.iter().any(|m| "<<<<<<< HEAD".starts_with(m)));
         assert!(!MARKERS.iter().any(|m| "=======".starts_with(m)));
+    }
+
+    #[test]
+    fn clean_file_has_no_hit() {
+        let root = tmp_root("clean");
+        write(&root, "a/clean.md", CLEAN);
+        let (hits, allowed) = scan_files(&root, &["a/clean.md".to_string()]).expect("扫描失败");
+        assert!(hits.is_empty());
+        assert_eq!(allowed, 0);
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn corner_quotes_are_counted_per_line() {
+        let root = tmp_root("dirty");
+        write(&root, "rules/x.md", DIRTY);
+        let (hits, _) = scan_files(&root, &["rules/x.md".to_string()]).expect("扫描失败");
+        assert_eq!(hits.len(), 1);
+        assert_eq!(hits[0].path, "rules/x.md");
+        assert_eq!(hits[0].line, 1);
+        assert_eq!(hits[0].found.len(), 4);
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn allowlist_is_counted_not_reported() {
+        let root = tmp_root("allow");
+        write(&root, "j/japanese-aesthetics.md", JAPANESE);
+        let (hits, allowed) =
+            scan_files(&root, &["j/japanese-aesthetics.md".to_string()]).expect("扫描失败");
+        assert!(hits.is_empty());
+        assert_eq!(allowed, 2);
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn excluded_prefix_is_skipped() {
+        let root = tmp_root("exclude");
+        let rels = [
+            "specs/s/exec.md",
+            "en/a/page.md",
+            "html/a/page.md",
+            "a/real.md",
+        ];
+        for rel in rels {
+            write(&root, rel, DIRTY);
+        }
+        let owned: Vec<String> = rels.iter().map(|s| (*s).to_string()).collect();
+        let (hits, allowed) = scan_files(&root, &owned).expect("扫描失败");
+        assert_eq!(
+            hits.iter().map(|h| h.path.as_str()).collect::<Vec<_>>(),
+            vec!["a/real.md"]
+        );
+        assert_eq!(allowed, 0);
+        assert!(EXCLUDE_PREFIX.contains(&"specs/"));
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn merge_markers_are_flagged_by_line() {
+        let root = tmp_root("merge");
+        write(
+            &root,
+            "ren-ming-biao.md",
+            "| 甲 | — | 乙 |\n<<<<<<< Updated upstream\n| 丙 |\n=======\n| 丁 |\n>>>>>>> Stashed changes\n",
+        );
+        let (hits, _) =
+            scan_files(&root, &["ren-ming-biao.md".to_string()]).expect("扫描失败");
+        let labels: Vec<Vec<String>> = hits.iter().map(|h| h.found.clone()).collect();
+        assert_eq!(
+            labels,
+            vec![
+                vec!["合并冲突标记".to_string()],
+                vec!["合并冲突标记".to_string()]
+            ]
+        );
+        assert_eq!(hits.iter().map(|h| h.line).collect::<Vec<_>>(), vec![2, 6]);
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn setext_underline_is_not_flagged() {
+        let root = tmp_root("setext");
+        write(&root, "a/heading.md", "标题\n=======\n");
+        let (hits, _) = scan_files(&root, &["a/heading.md".to_string()]).expect("扫描失败");
+        assert!(hits.is_empty());
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
     }
 }

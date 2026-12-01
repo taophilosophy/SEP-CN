@@ -95,6 +95,10 @@ fn limits_for(rel: &str) -> (usize, usize) {
     (LIMIT_LINES, LIMIT_BYTES)
 }
 
+fn over_limit(lines: usize, bytes: usize, (limit_lines, limit_bytes): (usize, usize)) -> bool {
+    lines > limit_lines || bytes > limit_bytes
+}
+
 fn walk_md(dir: &Path, out: &mut Vec<PathBuf>) {
     let Ok(entries) = fs::read_dir(dir) else {
         return;
@@ -130,11 +134,8 @@ fn collect_docs(root: &Path) -> Vec<PathBuf> {
     docs
 }
 
-pub fn run(root: &Path) -> Envelope {
-    if !root.is_dir() {
-        return Envelope::new("check.doc-size", 2)
-            .with_errors(vec![Diagnostic::error("E_INPUT", "根目录不存在")]);
-    }
+/// 扫描受管 Markdown，返回 (相对路径, 行数, 字节数)，按字节数降序。
+fn scan(root: &Path) -> Result<Vec<(String, usize, usize)>, String> {
     let docs = collect_docs(root);
     // 文件间独立：并行读取计数，按原路径序收集；首个读取错误仍按路径序报告。
     let probed: Vec<Result<(String, usize, usize), String>> = docs
@@ -155,15 +156,25 @@ pub fn run(root: &Path) -> Envelope {
     for item in probed {
         match item {
             Ok(row) => rows.push(row),
-            Err(rel) => {
-                return Envelope::new("check.doc-size", 3).with_errors(vec![Diagnostic::error(
-                    "E_READ",
-                    format!("读取失败：{rel}"),
-                )]);
-            }
+            Err(rel) => return Err(rel),
         }
     }
     rows.sort_by_key(|a| std::cmp::Reverse(a.2));
+    Ok(rows)
+}
+
+pub fn run(root: &Path) -> Envelope {
+    if !root.is_dir() {
+        return Envelope::new("check.doc-size", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "根目录不存在")]);
+    }
+    let rows = match scan(root) {
+        Ok(rows) => rows,
+        Err(rel) => {
+            return Envelope::new("check.doc-size", 3)
+                .with_errors(vec![Diagnostic::error("E_READ", format!("读取失败：{rel}"))]);
+        }
+    };
 
     let mut violations = Vec::new();
     for (path, lines, bytes) in &rows {
@@ -171,7 +182,7 @@ pub fn run(root: &Path) -> Envelope {
             continue;
         }
         let (limit_lines, limit_bytes) = limits_for(path);
-        if *lines > limit_lines || *bytes > limit_bytes {
+        if over_limit(*lines, *bytes, (limit_lines, limit_bytes)) {
             violations.push(Violation {
                 path: path.clone(),
                 lines: *lines,
@@ -213,12 +224,35 @@ mod tests {
     use super::*;
 
     #[test]
+    fn thresholds_are_inclusive() {
+        assert!(!over_limit(LIMIT_LINES, LIMIT_BYTES, (LIMIT_LINES, LIMIT_BYTES)));
+        assert!(over_limit(LIMIT_LINES + 1, 0, (LIMIT_LINES, LIMIT_BYTES)));
+        assert!(over_limit(0, LIMIT_BYTES + 1, (LIMIT_LINES, LIMIT_BYTES)));
+    }
+
+    #[test]
+    fn rule_threshold_is_tighter() {
+        let limits = (RULE_LIMIT_LINES, RULE_LIMIT_BYTES);
+        assert!(over_limit(RULE_LIMIT_LINES + 1, 0, limits));
+        assert!(over_limit(0, RULE_LIMIT_BYTES + 1, limits));
+        assert!(!over_limit(RULE_LIMIT_LINES, RULE_LIMIT_BYTES, limits));
+    }
+
+    #[test]
     fn rule_limits_are_stricter() {
         assert_eq!(
             limits_for("rules/01-repository-structure.md"),
             (300, 30 * 1024)
         );
+        assert_eq!(
+            limits_for("rules/05-ci-and-tools.md"),
+            (300, 30 * 1024)
+        );
         assert_eq!(limits_for("rules/README.md"), (1000, 102400));
+        assert_eq!(
+            limits_for("rules/adr/0005-目录重建.md"),
+            (1000, 102400)
+        );
         assert_eq!(limits_for("specs/064/tasks.md"), (1000, 102400));
     }
 
@@ -233,5 +267,29 @@ mod tests {
             "specs/016-mulu-history-recategorize/results/mu-lu-s.preview.md"
         ));
         assert!(!is_exempt("specs/064-flow-spec-audit/tasks.md"));
+        assert!(!is_exempt(
+            "specs/008-terminology-campaign/results/audit-all.md"
+        ));
+        assert!(!is_exempt(
+            "specs/008-terminology-campaign/results/audit-2026-11-12.json"
+        ));
+        assert!(!is_exempt("mu-lu-s.preview.md"));
+        assert!(!is_exempt(
+            "specs/016-mulu-history-recategorize/results/scheme.md"
+        ));
+        assert!(!is_exempt(
+            "specs/016-mulu-history-recategorize/results/mu-lu-s.preview.md.bak"
+        ));
+    }
+
+    #[test]
+    fn scan_counts_lines_and_bytes() {
+        let root = std::env::temp_dir().join(format!("sep-doc-size-{}", std::process::id()));
+        fs::create_dir_all(root.join("rules")).expect("建临时目录失败");
+        fs::write(root.join("a.md"), "一行\n两行\n").expect("写 a.md 失败");
+        fs::write(root.join("rules/b.md"), "x\n").expect("写 b.md 失败");
+        let rows = scan(&root).expect("扫描失败");
+        assert_eq!(rows, vec![("a.md".to_string(), 2, 14), ("rules/b.md".to_string(), 1, 2)]);
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
     }
 }

@@ -719,4 +719,29 @@ mod tests {
             "{warn:?}"
         );
     }
+
+    #[test]
+    fn line_break_is_not_display_math() {
+        let raw = r"\[x\] \begin{align} a \\[1em] b \end{align}";
+        let mut hard = Vec::new();
+        let mut warn = Vec::new();
+        let mut counts = BTreeMap::new();
+        check_math(raw, &mut hard, &mut warn, &mut counts);
+        assert_eq!(counts.get("math_display"), Some(&1));
+        assert!(hard.is_empty(), "{hard:?}");
+    }
+
+    #[test]
+    fn unbalanced_display_is_hard() {
+        let raw = r"\[x";
+        let mut hard = Vec::new();
+        let mut warn = Vec::new();
+        let mut counts = BTreeMap::new();
+        check_math(raw, &mut hard, &mut warn, &mut counts);
+        assert!(
+            hard.iter()
+                .any(|h| h.get("class").and_then(|c| c.as_str()) == Some("math_delim")),
+            "{hard:?}"
+        );
+    }
 }

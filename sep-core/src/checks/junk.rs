@@ -104,46 +104,13 @@ fn git_tracked(root: &Path) -> Result<Vec<String>, String> {
         .collect())
 }
 
-pub fn run(root: &Path) -> Envelope {
-    let allow = match root_allow(root) {
-        Ok(a) => a,
-        Err(err) => {
-            return Envelope::new("check.junk", 3)
-                .with_errors(vec![Diagnostic::error("E_LAYOUT", err)]);
-        }
-    };
-    let tracked = match git_tracked(root) {
-        Ok(t) => t,
-        Err(err) => {
-            return Envelope::new("check.junk", 3)
-                .with_errors(vec![Diagnostic::error("E_GIT", err)]);
-        }
-    };
-    let patterns: Vec<(Regex, &str)> = PATTERNS
-        .iter()
-        .filter_map(|(pat, why)| Regex::new(pat).ok().map(|re| (re, *why)))
-        .collect();
-    // 每条 tracked 路径独立匹配；按 tracked 原序收集，hit 顺序不变。
-    let per_path: Vec<Vec<Hit>> = tracked
-        .par_iter()
-        .map(|path| {
-            patterns
-                .iter()
-                .filter(|(re, _)| re.is_match(path))
-                .map(|(_, why)| Hit {
-                    path: path.clone(),
-                    why: (*why).to_string(),
-                })
-                .collect()
-        })
-        .collect();
-    let hits: Vec<Hit> = per_path.into_iter().flatten().collect();
+fn root_hits(root: &Path, tracked: &[String], allow: &HashSet<String>) -> Vec<RootHit> {
     let mut root_hits = Vec::new();
     let tracked_tops: HashSet<String> = tracked
         .iter()
         .filter_map(|p| p.split('/').next().map(|s| s.to_string()))
         .collect();
-    let mut tops: Vec<String> = tracked_tops.difference(&allow).cloned().collect();
+    let mut tops: Vec<String> = tracked_tops.difference(allow).cloned().collect();
     tops.sort();
     for top in tops {
         let is_dir = root.join(&top).is_dir();
@@ -179,6 +146,44 @@ pub fn run(root: &Path) -> Envelope {
             });
         }
     }
+    root_hits
+}
+
+pub fn run(root: &Path) -> Envelope {
+    let allow = match root_allow(root) {
+        Ok(a) => a,
+        Err(err) => {
+            return Envelope::new("check.junk", 3)
+                .with_errors(vec![Diagnostic::error("E_LAYOUT", err)]);
+        }
+    };
+    let tracked = match git_tracked(root) {
+        Ok(t) => t,
+        Err(err) => {
+            return Envelope::new("check.junk", 3)
+                .with_errors(vec![Diagnostic::error("E_GIT", err)]);
+        }
+    };
+    let patterns: Vec<(Regex, &str)> = PATTERNS
+        .iter()
+        .filter_map(|(pat, why)| Regex::new(pat).ok().map(|re| (re, *why)))
+        .collect();
+    // 每条 tracked 路径独立匹配；按 tracked 原序收集，hit 顺序不变。
+    let per_path: Vec<Vec<Hit>> = tracked
+        .par_iter()
+        .map(|path| {
+            patterns
+                .iter()
+                .filter(|(re, _)| re.is_match(path))
+                .map(|(_, why)| Hit {
+                    path: path.clone(),
+                    why: (*why).to_string(),
+                })
+                .collect()
+        })
+        .collect();
+    let hits: Vec<Hit> = per_path.into_iter().flatten().collect();
+    let root_hits = root_hits(root, &tracked, &allow);
     let ok = hits.is_empty() && root_hits.is_empty();
     let report = Report {
         tracked: tracked.len(),
@@ -200,4 +205,135 @@ pub fn run(root: &Path) -> Envelope {
         )]);
     }
     envelope
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::collections::HashMap;
+    use std::path::PathBuf;
+
+    fn repo_root() -> PathBuf {
+        Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .expect("sep-core 的父目录是仓库根")
+            .to_path_buf()
+    }
+
+    fn tmp_root(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("system clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!(
+            "sep-junk-test-{}-{tag}-{nanos}",
+            std::process::id()
+        ));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).expect("建临时目录失败");
+        root
+    }
+
+    fn hits_of(root: &Path, tracked: &[String]) -> HashMap<String, String> {
+        let allow = root_allow(&repo_root()).expect("读 layout.json 失败");
+        root_hits(root, tracked, &allow)
+            .into_iter()
+            .map(|h| (h.name, h.why))
+            .collect()
+    }
+
+    fn owned(items: &[&str]) -> Vec<String> {
+        items.iter().map(|s| (*s).to_string()).collect()
+    }
+
+    #[test]
+    fn allowlisted_entries_pass() {
+        let root = tmp_root("allow");
+        fs::create_dir_all(root.join("zh")).expect("建 zh 失败");
+        fs::create_dir_all(root.join("rules")).expect("建 rules 失败");
+        let hits = hits_of(
+            &root,
+            &owned(&["zh/SUMMARY.md", "rules/x.md", "zh/a/b.md"]),
+        );
+        assert!(hits.is_empty(), "{hits:?}");
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn stray_root_file_is_flagged() {
+        let root = tmp_root("stray");
+        fs::write(root.join("dev_null.json"), "").expect("写散件失败");
+        let hits = hits_of(&root, &[]);
+        assert!(
+            hits.get("dev_null.json")
+                .is_some_and(|why| why.contains("根目录散件（工作区）"))
+        );
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn stray_tracked_file_is_flagged_even_when_cleaned() {
+        let root = tmp_root("tracked");
+        let hits = hits_of(&root, &owned(&["trans_p1.json"]));
+        assert!(
+            hits.get("trans_p1.json")
+                .is_some_and(|why| why.contains("已入库"))
+        );
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn ignored_junk_dir_is_flagged() {
+        let root = tmp_root("pycache");
+        fs::create_dir_all(root.join("__pycache__")).expect("建 __pycache__ 失败");
+        let hits = hits_of(&root, &[]);
+        assert!(hits.contains_key("__pycache__"));
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn underscore_scaffolding_is_flagged() {
+        let root = tmp_root("underscore");
+        fs::create_dir_all(root.join("_f_pipe")).expect("建 _f_pipe 失败");
+        let hits = hits_of(&root, &[]);
+        assert!(hits.contains_key("_f_pipe"));
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn letter_and_digit_dirs_are_allowed() {
+        let root = tmp_root("letters");
+        for ch in "abcdefghijklmnopqrstuvwxyz1".chars() {
+            fs::create_dir_all(root.join(ch.to_string())).expect("建字母目录失败");
+        }
+        let hits = hits_of(&root, &[]);
+        assert!(hits.is_empty(), "{hits:?}");
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn allowlist_equals_layout_declaration() {
+        let root = repo_root();
+        let text = fs::read_to_string(root.join("rules/layout.json")).expect("读 layout.json 失败");
+        let layout: serde_json::Value = serde_json::from_str(&text).expect("解析 layout.json 失败");
+        let mut declared: HashSet<String> = layout
+            .get("entries")
+            .and_then(|v| v.as_array())
+            .map(|entries| {
+                entries
+                    .iter()
+                    .filter_map(|e| e.get("path").and_then(|v| v.as_str()))
+                    .map(|s| s.to_string())
+                    .collect()
+            })
+            .unwrap_or_default();
+        if let Some(m) = layout
+            .get("letter_dirs")
+            .and_then(|v| v.get("match"))
+            .and_then(|v| v.as_str())
+        {
+            declared.extend(m.chars().map(|c| c.to_string()));
+        }
+        assert_eq!(declared, root_allow(&root).expect("读 layout.json 失败"));
+    }
 }

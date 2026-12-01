@@ -473,3 +473,54 @@ pub fn run(
     }
     envelope
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn blockquote_skips_pubinfo_and_note() {
+        let text = "> *首次发表于 2023 年 9 月 15 日。*\n\n> 这是一个足够长的中文引块，用来验证引块抽取。\n\n> 原文参考文献已转为脚注引用：文内引用组后附标记。\n";
+        let spans = blockquote_spans(text);
+        assert_eq!(spans.len(), 1);
+        assert!(spans[0].2.contains("这是一个足够长的中文引块"));
+        assert_eq!(spans[0].0, 3);
+    }
+
+    #[test]
+    fn blockquote_multiline_span() {
+        let text = "> 第一行引文内容足够长，\n> 第二行继续同一引块。\n";
+        let spans = blockquote_spans(text);
+        assert_eq!(spans.len(), 1);
+        assert_eq!((spans[0].0, spans[0].1), (1, 2));
+        assert!(spans[0].2.contains("第二行"));
+    }
+
+    #[test]
+    fn build_items_block_and_inline_without_duplicate() {
+        let text = "导言段。\n\n> 外部引文包含“内层短语”的完整句子。\n\n正文又说“这是另一条行内引文候选”。\n";
+        let items = build_items(text, "demo");
+        assert_eq!(items.len(), 2);
+        assert_eq!(
+            items.iter().map(|i| i.form).collect::<Vec<_>>(),
+            vec!["block", "inline"]
+        );
+        assert_eq!(
+            items.iter().map(|i| i.id.as_str()).collect::<Vec<_>>(),
+            vec!["c-demo-001", "c-demo-002"]
+        );
+        let block = &items[0];
+        assert_eq!(block.quote_lang, "zh");
+        assert_eq!(block.hash, sha16("外部引文包含“内层短语”的完整句子。"));
+    }
+
+    #[test]
+    fn ids_follow_line_order() {
+        let text = "行内引文“较早出现的一条候选”在前。\n\n> 引块在后，但内容也足够长。\n";
+        let items = build_items(text, "demo");
+        assert_eq!(
+            items.iter().map(|i| i.loc.as_str()).collect::<Vec<_>>(),
+            vec!["L1", "L3"]
+        );
+    }
+}

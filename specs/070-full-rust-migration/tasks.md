@@ -76,7 +76,7 @@
 - [ ] T037 抓取/浏览器：`tl_crawler`／`tl_browser_batch`／`tl_jwt_crawl`／`net_guard` 等；先做 Rust CDP／HTTP 方案试金石（≥3 件），不可行则显式留项并经 ADR，不静默保留 Python。
 - [ ] T038 生成器/运维：`standards_table`／`registry_azsort`／`mandatory_backfill`／`mech_audit`／`sync_guard`／`drift_scan`／`qa_sample`／`qchain`／`indep_review`／`wipe_history`／`wipe_translations`／`compose_from_ledger` 等；验收：幂等＋产物字节全等＋删 Python。
 - [ ] T039 共享库：`common`／`naming_lib`／`register_lib`／`en_patch_lib`／`term_pairing`／`patch_codec`／`journal_lib` 的 Rust 等价层；验收：调用方全部切换、无 Python import。
-- [ ] T040 测试支撑：`tools/tests` 与 unittest 发现迁 Rust（`cargo test`／黄金 runner）；最终 `python -m unittest` 不再作为门禁。（进展 2026-12-02：Rust 黄金回放器 `sep golden` 落地，31/31 全绿，`cargo test --test golden` 4 件；映射写入各案例 `meta.sep_command`，`--check-map` 强制覆盖；余 `tools/tests` 81 件随 070-3 端口迁移）
+- [ ] T040 测试支撑：`tools/tests` 与 unittest 发现迁 Rust（`cargo test`／黄金 runner）；最终 `python -m unittest` 不再作为门禁。（进展 2026-12-02：Rust 黄金回放器 `sep golden` 落地，31/31 全绿，`cargo test --test golden` 4 件；映射写入各案例 `meta.sep_command`，`--check-map` 强制覆盖；首批 6 件 Python 测试已迁 Rust（doc_size／quotes／clean／junk／cite／en_source，六模块 35 passed，新增 25，黄金 6 例复绿，`results/070-5/t040-test-migration.md`）；余 `tools/tests` 75 件随 070-3 端口迁移）
 - [ ] T041 删除与退役：逐批删除对应 `tools/*.py`；最终删 `tools/__init__.py`、`pyproject.toml`／`uv.lock`／`uv-shadow.yml` Python 工具链（若不再需要），CI Python 作业移除或改 Rust。
 - [ ] T042 零 Python 门禁：`git ls-files 'tools/*.py'` 为空；`sep check`／`sep fetch`／`sep audit`／`sep termbase` 覆盖全部原命令；CI 绿。
 

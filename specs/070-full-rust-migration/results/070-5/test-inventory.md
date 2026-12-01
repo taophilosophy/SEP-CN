@@ -139,3 +139,7 @@
 - 只要仍有 `missing`／`partial` 工具，`python -m unittest` 不能撤出门禁；T040 只能做盘点、Rust 测试骨架与已 ported 工具的测试替换。
 - 黄金案例仍以 Python 命令录制；Rust 黄金 runner 须按案例逐一映射到 `sep` 等价命令，未 ported 的案例不得先行删除。
 - T041 删除 `tools/*.py` 必须等对应 Rust 测试与黄金回放同时存在；否则 unittest 覆盖会净减。
+
+## 5 2026-12-02 首批迁移
+
+`test_check_doc_size.py`、`test_check_quotes.py`、`test_clean.py`、`test_check_junk.py`、`test_cite_audit.py`、`test_en_source_audit.py` 六件已落 Rust 模块内测试，六模块合计 35 passed（新增 25），对应 6 个黄金案例复绿。Python 文件暂留：`check_all` 的 `unittest` 门仍在跑 Python 实现，待 T041 删除对应工具时一并退役。详见 [t040-test-migration.md](t040-test-migration.md)。
