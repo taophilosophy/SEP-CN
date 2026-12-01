@@ -16,10 +16,12 @@ use std::process::ExitCode as StdExitCode;
 mod axis;
 mod checks;
 mod fetch;
+mod catalog_snapshot;
 mod html_entities;
 mod http;
 mod parser;
 mod patch_pool;
+mod specs_index;
 mod task;
 
 pub const EXIT_OK: i32 = 0;
@@ -181,6 +183,39 @@ pub enum Command {
     Task {
         #[command(subcommand)]
         command: TaskCommand,
+    },
+    /// 目录与规格索引（1.1 阶段迁移）
+    Specs {
+        #[command(subcommand)]
+        command: SpecsCommand,
+    },
+    /// 目录域工具（1.1 阶段迁移）
+    Catalog {
+        #[command(subcommand)]
+        command: CatalogCommand,
+    },
+}
+
+#[derive(Debug, Subcommand)]
+pub enum CatalogCommand {
+    /// 官方目录基线同步（默认只比对；--write 写回）
+    Snapshot {
+        /// contents.html 快照文件名（默认最新）
+        #[arg(long)]
+        snap: Option<String>,
+        /// 写回基线
+        #[arg(long)]
+        write: bool,
+    },
+}
+
+#[derive(Debug, Subcommand)]
+pub enum SpecsCommand {
+    /// 生成或校验 specs/README.md 索引
+    Index {
+        /// 只校验，不写盘
+        #[arg(long)]
+        check: bool,
     },
 }
 
@@ -412,6 +447,14 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     .with_errors(vec![Diagnostic::error("E_TASK", e)]),
             }
         }
+        Command::Specs { command } => match command {
+            SpecsCommand::Index { check } => specs_index::index(root, check),
+        },
+        Command::Catalog { command } => match command {
+            CatalogCommand::Snapshot { snap, write } => {
+                catalog_snapshot::snapshot(root, snap.as_deref(), write)
+            }
+        },
         Command::Check { all, full, command } => match (all, command) {
             (true, None) => checks::all::run(root, full),
             (true, Some(_)) => {

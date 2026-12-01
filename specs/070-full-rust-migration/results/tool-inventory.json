@@ -10,8 +10,8 @@
     "rust": {
       "retire": 5,
       "partial": 8,
-      "missing": 73,
-      "ported": 26
+      "missing": 71,
+      "ported": 28
     },
     "batch": {
       "T041": 1,
@@ -863,9 +863,9 @@
       "purpose": "生成 specs/README.md 索引（ADR-0067）。生成物不手改。",
       "chain": "1.1",
       "batch": "T031",
-      "rust": "missing",
+      "rust": "ported",
       "deps": [],
-      "notes": "specs/README 索引"
+      "notes": "sep specs index"
     },
     {
       "path": "tools/stage_of.py",
@@ -908,9 +908,9 @@
       "purpose": "同步上游官方目录基线 .github/sep-baseline/official-snapshot.json（第五方）。",
       "chain": "1.1",
       "batch": "T031",
-      "rust": "missing",
+      "rust": "ported",
       "deps": [],
-      "notes": "官方目录基线同步"
+      "notes": "sep catalog snapshot"
     },
     {
       "path": "tools/task_ops.py",

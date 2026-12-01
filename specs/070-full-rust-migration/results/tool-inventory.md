@@ -13,9 +13,9 @@
 | 合计 | 196 |
 | 非测试 | 112 |
 | 测试／黄金 | 82／2 |
-| 已迁 ported | 26 |
+| 已迁 ported | 28 |
 | 部分 partial | 8 |
-| 未迁 missing | 73 |
+| 未迁 missing | 71 |
 | 退役 retire | 5 |
 
 ## T031 1.1 目录链
@@ -30,9 +30,9 @@
 | `fetch_catalog.py` | 抓取 contents.html 目录快照并与基线 diff（FR-007）。 | ported | sep fetch catalog |
 | `fetch_entry.py` | 抓取词条完整词条包：正文 + 脚注 + 补充材料 + 图片 + 元数据（FR-001…005）。 | ported | sep fetch entry |
 | `rebuild_catalog.py` | 目录域装配器（specs/054）：contents.html ⇄ 账⊕规则⊕池 的双向验证。 | missing | 目录域装配 |
-| `spec_index.py` | 生成 specs/README.md 索引（ADR-0067）。生成物不手改。 | missing | specs/README 索引 |
+| `spec_index.py` | 生成 specs/README.md 索引（ADR-0067）。生成物不手改。 | ported | sep specs index |
 | `summary_sync.py` | SUMMARY / mu-lu-s 目录同步（FR-021/022/023，用户 2026-10-27 三条裁定）。 | missing | SUMMARY/目录同步 |
-| `sync_official_snapshot.py` | 同步上游官方目录基线 .github/sep-baseline/official-snapshot.json（第五方）。 | missing | 官方目录基线同步 |
+| `sync_official_snapshot.py` | 同步上游官方目录基线 .github/sep-baseline/official-snapshot.json（第五方）。 | ported | sep catalog snapshot |
 
 ## T032 1.2 转换器链
 

@@ -74,5 +74,6 @@
 | [067-logic-scope-audit](067-logic-scope-audit/spec.md) | 067 — q2 辖域初筛与 Lean 离线仲裁 | 执行中 | — | ✓ | — |
 | [068-duckdb-storage-eval](068-duckdb-storage-eval/spec.md) | 068 — 全项目 DuckDB 2.0.1 存储适用性评估 | 评估完成（结论＋证据＋建议＋改判表；不含生产迁移） | ✓ | ✓ | 单文件 |
 | [069-tbx-standardization](069-tbx-standardization/spec.md) | 069 — 登记表 TBX 标准化与 Markdown 装配化任务书 | 任务书 rev 16（五库已废弃；已获原则批准；历史沿革见 git） | — | — | — |
+| [070-full-rust-migration](070-full-rust-migration/spec.md) | 070 — 064／069 剩余工作合并、全量 Rust 化与缓存治理 | rev 1（用户 2026-12-01 批准：合并 064 剩余与 069 全部剩余；所有 `tools/*.py` 与 1.1／1.2／1.3 全链按 Rust 重写；全项目双审豁免；新增缓存清理机制并立刻执行） | — | ✓ | — |
 
-共 68 个规格目录。
+共 69 个规格目录。
