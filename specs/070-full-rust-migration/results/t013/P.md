@@ -1,6 +1,6 @@
 # T013 P 组报告
 
-- 会话：pc6-t013-pqrst-20261201 ｜ 时间：2026-12-01T13:53:45Z ｜ 来源：`raw/P.json`
+- 会话：pc6-t013-pqrst-20261201 ｜ 时间：2026-12-01T13:55:47Z ｜ 来源：`raw/P.json`
 - 范围：164 件（P 组）；typo 候选 467 条
 - 判定口径：`rules/11` §5.3 A–E＋ADR-0105；真缺陷只记录，不改勘误表／补丁池
 
@@ -8,20 +8,20 @@
 
 | 件数 | 候选 | 真缺陷 | 误报 | 待考 | 误报率（误报/(真+误)） |
 | ----: | ----: | ----: | ----: | ----: | ----: |
-| 164 | 467 | 71 | 395 | 1 | 84.8% |
+| 164 | 467 | 72 | 394 | 1 | 84.5% |
 
 ## 2 按 kind
 
 | kind | 候选 | 真缺陷 | 误报 | 待考 |
 | ---- | ----: | ----: | ----: | ----: |
 | word_digit_eq | 174 | 4 | 169 | 1 |
-| doubled_word | 136 | 34 | 102 | 0 |
+| doubled_word | 136 | 35 | 101 | 0 |
 | punct_run | 69 | 19 | 50 | 0 |
 | comma_no_space | 42 | 6 | 36 | 0 |
 | digit_for_letter | 38 | 0 | 38 | 0 |
 | pp_no_space | 8 | 8 | 0 | 0 |
 
-## 3 真缺陷（71）
+## 3 真缺陷（72）
 
 | # | slug | kind | token | 理由 |
 | ----: | ---- | ---- | ---- | ---- |
@@ -78,24 +78,25 @@
 | 51 | promises | pp_no_space | `pp.5` | pp. 后缺空格 |
 | 52 | proof-theoretic-semantics | doubled_word | `Springer Springer` | 词语重复，疑衍字 |
 | 53 | proof-theory | doubled_word | `are are` | 词语重复，疑衍字 |
-| 54 | proof-theory | punct_run | `..` | 句点重复（Wiksell..） |
-| 55 | prop-attitude-reports | punct_run | `..` | 句点重复（etc..） |
+| 54 | proof-theory | doubled_word | `and and` | 词语重复，疑衍字 |
+| 55 | proof-theory | punct_run | `..` | 句点重复（Wiksell..） |
 | 56 | prop-attitude-reports | punct_run | `..` | 句点重复（etc..） |
-| 57 | propositional-function | doubled_word | `section section` | 词语重复，疑衍字 |
-| 58 | propositions-singular | punct_run | `..` | 句点重复（etc..） |
+| 57 | prop-attitude-reports | punct_run | `..` | 句点重复（etc..） |
+| 58 | propositional-function | doubled_word | `section section` | 词语重复，疑衍字 |
 | 59 | propositions-singular | punct_run | `..` | 句点重复（etc..） |
-| 60 | propositions-singular | punct_run | `..` | 句点重复（197–231..） |
-| 61 | protagoras | doubled_word | `Protagoras Protagoras` | 词语重复，疑衍字 |
-| 62 | pseudo-science | doubled_word | `can can` | 词语重复，疑衍字 |
-| 63 | psychiatry | doubled_word | `have have` | 词语重复，疑衍字 |
-| 64 | psychiatry | punct_run | `..` | 句点重复（631–639..） |
-| 65 | psychotherapy | doubled_word | `common common` | 词语重复，疑衍字 |
-| 66 | psychotherapy | doubled_word | `the the` | 词语重复，疑衍字 |
-| 67 | publichealth-ethics | pp_no_space | `pp.1` | pp. 后缺空格 |
-| 68 | pufendorf | doubled_word | `the the` | 词语重复，疑衍字 |
-| 69 | pythagoreanism | word_digit_eq | `Sachs1917` | 作者与年份之间缺空格 |
-| 70 | pythagoreanism | doubled_word | `than than` | 词语重复，疑衍字 |
-| 71 | pythagoreanism | comma_no_space | `r,a` | 逗号后缺空格 |
+| 60 | propositions-singular | punct_run | `..` | 句点重复（etc..） |
+| 61 | propositions-singular | punct_run | `..` | 句点重复（197–231..） |
+| 62 | protagoras | doubled_word | `Protagoras Protagoras` | 词语重复，疑衍字 |
+| 63 | pseudo-science | doubled_word | `can can` | 词语重复，疑衍字 |
+| 64 | psychiatry | doubled_word | `have have` | 词语重复，疑衍字 |
+| 65 | psychiatry | punct_run | `..` | 句点重复（631–639..） |
+| 66 | psychotherapy | doubled_word | `common common` | 词语重复，疑衍字 |
+| 67 | psychotherapy | doubled_word | `the the` | 词语重复，疑衍字 |
+| 68 | publichealth-ethics | pp_no_space | `pp.1` | pp. 后缺空格 |
+| 69 | pufendorf | doubled_word | `the the` | 词语重复，疑衍字 |
+| 70 | pythagoreanism | word_digit_eq | `Sachs1917` | 作者与年份之间缺空格 |
+| 71 | pythagoreanism | doubled_word | `than than` | 词语重复，疑衍字 |
+| 72 | pythagoreanism | comma_no_space | `r,a` | 逗号后缺空格 |
 
 ## 4 hard 与其它告警
 
@@ -109,7 +110,7 @@
 
 | 类 | 数量 |
 | ---- | ----: |
-| A | 229 |
+| A | 228 |
 | B | 74 |
 | C | 42 |
 | D | 50 |

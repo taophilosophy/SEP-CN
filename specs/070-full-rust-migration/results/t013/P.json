@@ -2,7 +2,7 @@
  "schema": "sep-cn-t013/1",
  "group": "P",
  "session": "pc6-t013-pqrst-20261201",
- "generated_at": "2026-12-01T13:53:45Z",
+ "generated_at": "2026-12-01T13:55:47Z",
  "source_audit": "specs/070-full-rust-migration/results/t013/raw/P.json",
  "entries": [
   {
@@ -4561,9 +4561,9 @@
      "kind": "doubled_word",
      "token": "and and",
      "ctx": "s   as notations for successor\nordinals and and   for limit\nordinals. \n\n \nThe class   o",
-     "verdict": "false_positive",
-     "exempt_class": "A",
-     "reason": "公式内词语并列，非衍字",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
      "evidence": "html/proof-theory/index.html"
     },
     {
@@ -5313,8 +5313,8 @@
  "totals": {
   "entries": 164,
   "candidates": 467,
-  "true_defect": 71,
-  "false_positive": 395,
+  "true_defect": 72,
+  "false_positive": 394,
   "pending": 1,
   "by_kind": {
    "doubled_word": 136,
