@@ -377,9 +377,9 @@
      "kind": "punct_run",
      "token": "..",
      "ctx": "he overlap\nof the backward light cones ... .(1977, 79; 1985b, 103; 1987b and\n2004,",
-     "verdict": "true_defect",
-     "exempt_class": null,
-     "reason": "省略号后多余句点，标点错位",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "“cones ... .(1977” 中被捕获的 “..” 系三连点省略号的第 2–3 点，属省略号非重复句点；改判误报",
      "evidence": "html/bell-theorem/index.html"
     },
     {
@@ -1853,8 +1853,8 @@
  "totals": {
   "entries": 63,
   "candidates": 158,
-  "true_defect": 42,
-  "false_positive": 116,
+  "true_defect": 41,
+  "false_positive": 117,
   "pending": 0,
   "by_kind": {
    "digit_for_letter": 18,

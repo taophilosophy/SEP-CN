@@ -11,9 +11,9 @@
  "counts": {
   "entries": 63,
   "candidates": 158,
-  "true_defect": 42,
-  "false_positive": 116,
+  "true_defect": 41,
+  "false_positive": 117,
   "pending": 0
  },
- "note": "主会话复核：原 pending 候选（benjamin 引文内重复 / plato-parmenides 标题内等号）经回原文＋联网核实（PhilPapers MANTTM）改判 false_positive（C 类）"
+ "note": "主会话复核：原 pending 候选（benjamin 引文内重复 / plato-parmenides 标题内等号）经回原文＋联网核实（PhilPapers MANTTM）改判 false_positive（C 类）；十轮改判 1 条 punct 省略号 over-call"
 }

@@ -1,13 +1,13 @@
 {
  "schema": "sep-cn-t013-routing/1",
  "generated_at": "2026-12-02",
- "note": "T013 true_defect 路由清单（递归复核后：855 条）。文字层→全局勘误表（ADR-0076）。",
+ "note": "T013 true_defect 路由清单（递归复核：854 条）。文字层→全局勘误表（ADR-0076）。",
  "totals": {
-  "true_defect": 855,
+  "true_defect": 854,
   "by_kind": {
    "comma_no_space": 82,
    "pp_no_space": 177,
-   "punct_run": 251,
+   "punct_run": 250,
    "word_digit_eq": 48,
    "doubled_word": 296,
    "digit_for_letter": 1
@@ -990,16 +990,6 @@
    "kind": "punct_run",
    "token": "..",
    "ctx": "eved in the\nexperiment of Tittel  et al .. The two stations to which the\nphoton pa",
-   "layer": "text",
-   "route": "errata",
-   "errata_slug_present": false
-  },
-  {
-   "group": "B",
-   "slug": "bell-theorem",
-   "kind": "punct_run",
-   "token": "..",
-   "ctx": "he overlap\nof the backward light cones ... .(1977, 79; 1985b, 103; 1987b and\n2004,",
    "layer": "text",
    "route": "errata",
    "errata_slug_present": false
