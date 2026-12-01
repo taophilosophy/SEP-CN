@@ -224,6 +224,16 @@ pub enum ConvertCommand {
     InlineAll { slug: String },
     /// 块渲染为 Markdown（调试／对照，不写盘）
     Render { slug: String },
+    /// notes.html → 脚注定义（调试／对照，不写盘）
+    Notes { slug: String },
+    /// 正文引用建键与链接（调试／对照，不写盘）
+    Citations { slug: String },
+    /// 完整词条转换（默认 dry-run；--write 写 en/<letter>/<slug>.md）
+    Entry {
+        slug: String,
+        #[arg(long)]
+        write: bool,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -493,6 +503,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::Inline { slug, index } => yuanwen::inline_block(root, &slug, index),
             ConvertCommand::InlineAll { slug } => yuanwen::inline_all(root, &slug),
             ConvertCommand::Render { slug } => yuanwen::render_slug(root, &slug),
+            ConvertCommand::Notes { slug } => yuanwen::notes_slug(root, &slug),
+            ConvertCommand::Citations { slug } => yuanwen::citations_slug(root, &slug),
+            ConvertCommand::Entry { slug, write } => yuanwen::entry_slug(root, &slug, write),
         },
         Command::Check { all, full, command } => match (all, command) {
             (true, None) => checks::all::run(root, full),

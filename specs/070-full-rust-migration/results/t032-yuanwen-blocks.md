@@ -19,10 +19,12 @@
 
 块渲染层（`yuanwen/render.rs`＋`list.rs`）已迁：h1–h6、pubinfo、preamble、p、blockquote、table、figure、ul／ol、dl、pre、书目容器；`sep convert render <slug>` 输出整篇 Markdown。上述 4 件与 Python `render_blocks` **逐字节全等**（含表格、列表、引块、书目容器）。
 
+脚注层（`notes.rs`）、引用层（`citations.rs`）、补丁层（`patches.rs`）与完整 `convert_entry` 已迁：`sep convert entry <slug>` 输出标题、作者、正文、脚注、引用定义。上述 4 件与 Python `convert_entry` 的 dry-run 路径 **逐字节全等**（action 177,942 B／habermas 216,862 B／newton 164,810 B／digital-art 88,473 B；markers／defs／notes 计数全等）。
+
 ## 2 已知差异
 
-- `article_of` 暂未应用 `baseline/en-patches/` 补丁；带补丁件需在块渲染接入补丁后重新对照。
-- 引用建键／脚注定义／补充材料／资产复制／写回尚未迁移；当前只对照 `render_blocks` 的正文行。
+- 补充材料（`*.html` 非 index／notes）与图片复制、`entries.json` 基线更新、`en/SUMMARY.md` 尚未迁移；当前 `convert entry` 默认 dry-run，`--write` 只写主 md。
+- 全库 1873 件尚未逐件重放；下一步先扩样，再全量对拍。
 
 ## 3 构建与检查
 

@@ -8,8 +8,11 @@ use regex::Regex;
 use serde_json::{Value, json};
 use std::sync::LazyLock;
 
+pub mod citations;
 pub mod inline;
 pub mod list;
+pub mod notes;
+pub mod patches;
 pub mod render;
 pub mod table;
 
@@ -44,6 +47,11 @@ static ENV_SPAN_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
 static WS_RUN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[ \t\r\n\f\v]+").unwrap());
 static DIV_CLOSE_TAIL_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?s)</div>\s*$").unwrap());
+static TITLE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)<meta name="citation_title" content="([^"]*)""#).unwrap());
+static AUTHOR_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)<meta name="citation_author" content="([^"]*)""#).unwrap());
+static BLANK3_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\n{3,}").unwrap());
 
 #[derive(Debug, Clone, PartialEq)]
 pub struct RawBlock {
@@ -283,10 +291,19 @@ pub fn extract_blocks_raw(html: &str) -> Vec<RawBlock> {
     blocks
 }
 
-fn article_of(root: &std::path::Path, slug: &str) -> Result<String, String> {
+fn patched_index(root: &std::path::Path, slug: &str) -> Result<String, String> {
     let path = root.join("html").join(slug).join("index.html");
     let html =
         std::fs::read_to_string(&path).map_err(|e| format!("读 {} 失败: {e}", path.display()))?;
+    let patches = patches::load(root)?;
+    patches::apply(&patches, slug, html, "index.html")
+}
+
+fn article_and_stash(
+    root: &std::path::Path,
+    slug: &str,
+) -> Result<(String, Vec<(String, String)>), String> {
+    let html = patched_index(root, slug)?;
     let head = Regex::new(r"(?i)<!--\s*BEGIN ARTICLE HTML\s*-->").unwrap();
     let tail = Regex::new(r"(?i)<!--\s*END ARTICLE HTML\s*-->").unwrap();
     let article = match (head.find(&html), tail.find(&html)) {
@@ -294,8 +311,11 @@ fn article_of(root: &std::path::Path, slug: &str) -> Result<String, String> {
         _ => html.clone(),
     };
     let article = strip_closed_comments(&article);
-    let (article, _stash) = protect_cross_block_math(&article);
-    Ok(article)
+    Ok(protect_cross_block_math(&article))
+}
+
+fn article_of(root: &std::path::Path, slug: &str) -> Result<String, String> {
+    article_and_stash(root, slug).map(|(a, _)| a)
 }
 
 /// 调试／对照入口：输出某词条的原始块序列（不写盘）。
@@ -382,6 +402,235 @@ pub fn render_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
     let md = ctx.out.join("\n").trim().to_string();
     crate::Envelope::new("convert.render", crate::EXIT_OK)
         .with_data(json!({"slug": slug, "markdown": md}))
+}
+
+/// 调试／对照入口：notes.html → 脚注定义列表（不写盘）。
+pub fn notes_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
+    let path = root.join("html").join(slug).join("notes.html");
+    let html = match std::fs::read_to_string(&path) {
+        Ok(h) => h,
+        Err(err) => {
+            return crate::Envelope::new("convert.notes", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error(
+                    "E_NOTES",
+                    format!("读 {} 失败: {err}", path.display()),
+                )]);
+        }
+    };
+    let patches = match patches::load(root) {
+        Ok(p) => p,
+        Err(err) => {
+            return crate::Envelope::new("convert.notes", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![crate::Diagnostic::error("E_NOTES", err)]);
+        }
+    };
+    let html = match patches::apply(&patches, slug, html, "notes.html") {
+        Ok(h) => h,
+        Err(err) => {
+            return crate::Envelope::new("convert.notes", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![crate::Diagnostic::error("E_NOTES", err)]);
+        }
+    };
+    let defs = notes::convert_notes(&html, slug);
+    crate::Envelope::new("convert.notes", crate::EXIT_OK)
+        .with_data(json!({"slug": slug, "defs": defs}))
+}
+
+/// 调试／对照入口：正文引用建键与链接（不写盘）。
+pub fn citations_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
+    let article = match article_of(root, slug) {
+        Ok(a) => a,
+        Err(err) => {
+            return crate::Envelope::new("convert.citations", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_CITE", err)]);
+        }
+    };
+    let blocks = extract_blocks_raw(&article);
+    let mut ctx = render::Ctx::new(slug);
+    render::render_blocks(&blocks, &mut ctx, false);
+    let md = ctx.out.join("\n").trim().to_string();
+    let keys = citations::build_cite_keys(&ctx.bib_entries, Some(slug), true);
+    let (linked, markers, _used) = citations::link_citations(&md, &keys);
+    let key_rows: Vec<Value> = keys
+        .iter()
+        .map(|k| json!({"key": k.key, "text": k.text}))
+        .collect();
+    crate::Envelope::new("convert.citations", crate::EXIT_OK).with_data(json!({
+        "slug": slug,
+        "markdown": linked,
+        "cite_markers": markers,
+        "cite_defs": keys.len(),
+        "keys": key_rows,
+    }))
+}
+
+fn drop_duplicate_h1(md: &str) -> String {
+    let lines: Vec<&str> = md.split('\n').collect();
+    let mut fence = false;
+    let mut idx: Vec<usize> = Vec::new();
+    let mut texts: Vec<String> = Vec::new();
+    for (i, ln) in lines.iter().enumerate() {
+        if ln.trim_start().starts_with("```") {
+            fence = !fence;
+            continue;
+        }
+        if !fence && ln.starts_with("# ") {
+            idx.push(i);
+            texts.push(ln[2..].trim().to_string());
+        }
+    }
+    if idx.len() > 1 && texts.iter().collect::<std::collections::HashSet<_>>().len() == 1 {
+        let mut drop: std::collections::HashSet<usize> = idx[1..].iter().copied().collect();
+        for &i in &idx[1..] {
+            if i + 1 < lines.len() && lines[i + 1].is_empty() {
+                drop.insert(i + 1);
+            } else if i > 0 && lines[i - 1].is_empty() && !idx.contains(&(i - 1)) {
+                drop.insert(i - 1);
+            }
+        }
+        return lines
+            .iter()
+            .enumerate()
+            .filter(|(i, _)| !drop.contains(i))
+            .map(|(_, l)| *l)
+            .collect::<Vec<_>>()
+            .join("\n");
+    }
+    md.to_string()
+}
+
+/// 完整词条转换（dry-run 默认；`write=true` 写 `en/<letter>/<slug>.md`）。
+pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Envelope {
+    let (article, stash) = match article_and_stash(root, slug) {
+        Ok(v) => v,
+        Err(err) => {
+            return crate::Envelope::new("convert.entry", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_ENTRY", err)]);
+        }
+    };
+    let html = match patched_index(root, slug) {
+        Ok(h) => h,
+        Err(err) => {
+            return crate::Envelope::new("convert.entry", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_ENTRY", err)]);
+        }
+    };
+    let blocks = extract_blocks_raw(&article);
+    let mut ctx = render::Ctx::new(slug);
+    render::render_blocks(&blocks, &mut ctx, false);
+    let mut md = ctx.out.join("\n").trim().to_string();
+    if !md.starts_with("# ") {
+        let title = TITLE_RE
+            .captures(&html)
+            .and_then(|c| c.get(1).map(|m| crate::html_entities::unescape(m.as_str())))
+            .unwrap_or_else(|| slug.to_string());
+        md = format!("# {title}\n\n{md}");
+    }
+    md = drop_duplicate_h1(&md);
+    let authors: Vec<String> = AUTHOR_RE
+        .captures_iter(&html)
+        .filter_map(|c| c.get(1))
+        .map(|m| crate::html_entities::unescape(m.as_str()))
+        .filter(|a| !a.trim().is_empty())
+        .collect();
+    if !authors.is_empty()
+        && let Some(pos) = md.find("\n\n")
+    {
+        md = format!(
+            "{}\n\n*{}*\n\n{}",
+            &md[..pos],
+            authors.join(", "),
+            &md[pos + 2..]
+        );
+    }
+    let notes_path = root.join("html").join(slug).join("notes.html");
+    let mut note_defs: Vec<String> = Vec::new();
+    if notes_path.exists() {
+        let notes_html = match std::fs::read_to_string(&notes_path) {
+            Ok(h) => h,
+            Err(err) => {
+                return crate::Envelope::new("convert.entry", crate::EXIT_INPUT_MISSING)
+                    .with_errors(vec![crate::Diagnostic::error(
+                        "E_ENTRY",
+                        format!("读 {} 失败: {err}", notes_path.display()),
+                    )]);
+            }
+        };
+        let patches = match patches::load(root) {
+            Ok(p) => p,
+            Err(err) => {
+                return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR)
+                    .with_errors(vec![crate::Diagnostic::error("E_ENTRY", err)]);
+            }
+        };
+        let notes_html = match patches::apply(&patches, slug, notes_html, "notes.html") {
+            Ok(h) => h,
+            Err(err) => {
+                return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR)
+                    .with_errors(vec![crate::Diagnostic::error("E_ENTRY", err)]);
+            }
+        };
+        note_defs = notes::convert_notes(&notes_html, slug);
+        if !note_defs.is_empty() {
+            md.push_str("\n\n## Notes（原文脚注）\n\n");
+            md.push_str(&note_defs.join("\n\n"));
+        }
+    }
+    let keys = citations::build_cite_keys(&ctx.bib_entries, Some(slug), true);
+    let mut cite_markers = 0usize;
+    if !keys.is_empty() {
+        let (linked, markers, _used) = citations::link_citations(&md, &keys);
+        md = linked;
+        cite_markers = markers;
+        md.push_str("\n\n");
+        md.push_str(
+            &keys
+                .iter()
+                .map(|k| format!("[^{}]: {}", k.key, k.text))
+                .collect::<Vec<_>>()
+                .join("\n\n"),
+        );
+    }
+    md = restore_cross_block_math(&md, &stash);
+    md = BLANK3_RE.replace_all(&md, "\n\n").to_string();
+    let leak: Vec<char> = ['\x00', '\x07', '\x14', '\x15', '\x1b']
+        .into_iter()
+        .filter(|c| md.contains(*c))
+        .collect();
+    if !leak.is_empty() {
+        return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR).with_errors(vec![
+            crate::Diagnostic::error(
+                "E_ENTRY",
+                format!("md 哨兵泄漏 {leak:?}（内部占位未还原，禁写盘）"),
+            ),
+        ]);
+    }
+    let mut written = false;
+    if write {
+        let letter = slug.chars().next().map_or("1", |c| if c.is_ascii_alphabetic() { &slug[..1] } else { "1" });
+        let dir = root.join("en").join(letter);
+        if let Err(err) = std::fs::create_dir_all(&dir) {
+            return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR).with_errors(vec![
+                crate::Diagnostic::error("E_ENTRY", format!("建 {} 失败: {err}", dir.display())),
+            ]);
+        }
+        let path = dir.join(format!("{slug}.md"));
+        let body = format!("{md}\n");
+        if let Err(err) = std::fs::write(&path, &body) {
+            return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR).with_errors(vec![
+                crate::Diagnostic::error("E_ENTRY", format!("写 {} 失败: {err}", path.display())),
+            ]);
+        }
+        written = true;
+    }
+    crate::Envelope::new("convert.entry", crate::EXIT_OK).with_data(json!({
+        "slug": slug,
+        "markdown": md,
+        "cite_markers": cite_markers,
+        "cite_defs": keys.len(),
+        "notes": note_defs.len(),
+        "written": written,
+    }))
 }
 
 #[cfg(test)]

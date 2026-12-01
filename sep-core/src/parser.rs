@@ -7,9 +7,9 @@ use regex::Regex;
 use serde_json::{Value, json};
 use std::sync::LazyLock;
 
-static HEAD_RE: LazyLock<Regex> =
+pub(crate) static HEAD_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)<!--\s*BEGIN ARTICLE HTML\s*-->").unwrap());
-static TAIL_RE: LazyLock<Regex> =
+pub(crate) static TAIL_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)<!--\s*END ARTICLE HTML\s*-->").unwrap());
 static PUBINFO_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(

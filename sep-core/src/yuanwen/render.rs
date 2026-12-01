@@ -37,6 +37,11 @@ static LIST_LINE_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^\s*(?:[-*+]|\d+[.)])\s").unwrap());
 static BLANK_RUN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\n{2,}").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
+static LI_SPLIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<li[^>]*>").unwrap());
+static LI_TAIL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)</li>\s*$").unwrap());
+static NESTED_LIST_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?is)<ul[^>]*>.*</ul>|<ol[^>]*>.*</ol>").unwrap());
 static DL_DT_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
     FancyRegex::new(r"(?is)<dt([^>]*)>((?:(?!</?(?:dt|dd)\b).)*?)(?=<dd\b|</dl>|\z)").unwrap()
 });
@@ -376,9 +381,10 @@ pub fn render_blocks(blocks: &[RawBlock], ctx: &mut Ctx, bib_container: bool) {
             }
             "ul" | "ol" => {
                 if ctx.in_bib {
-                    for it in inner.split("<li").skip(1) {
-                        let it = it.split('>').nth(1).unwrap_or("");
-                        let text = inline_to_md(it, Some(&ctx.slug));
+                    for it in LI_SPLIT_RE.split(inner).skip(1) {
+                        let it = LI_TAIL_RE.replace(it.trim(), "");
+                        let it = NESTED_LIST_RE.replace_all(&it, "");
+                        let text = inline_to_md(&it, Some(&ctx.slug));
                         if !text.is_empty() {
                             ctx.bib_entries.push((text, ctx.bib_section.clone()));
                         }
