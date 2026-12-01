@@ -26,6 +26,12 @@
   ],
   "type": "object"
  },
+ "sep_command": [
+  "fetch",
+  "audit",
+  "--all",
+  "--no-fix"
+ ],
  "timeout": 300,
  "tool_version": "3.15.2"
 }

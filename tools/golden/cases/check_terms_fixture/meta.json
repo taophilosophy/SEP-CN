@@ -27,6 +27,12 @@
   ],
   "type": "object"
  },
+ "sep_command": [
+  "check",
+  "terms",
+  "--registry",
+  "tools/golden/fixtures/registry-errors.md"
+ ],
  "timeout": 300,
  "tool_version": "3.15.2"
 }

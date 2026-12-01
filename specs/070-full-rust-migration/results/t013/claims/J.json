@@ -4,15 +4,16 @@
  "session": "pc6-t013ijk-20261201",
  "state": "done",
  "claimed_at": "2026-12-01T12:43:38Z",
- "updated_at": "2026-12-01T12:58:46Z",
+ "updated_at": "2026-12-02T00:00:00Z",
  "report_md": "specs/070-full-rust-migration/results/t013/J.md",
  "report_json": "specs/070-full-rust-migration/results/t013/J.json",
  "raw": "specs/070-full-rust-migration/results/t013/raw/J.json",
  "counts": {
   "entries": 38,
   "candidates": 71,
-  "true_defect": 11,
-  "false_positive": 60,
+  "true_defect": 10,
+  "false_positive": 61,
   "pending": 0
- }
+ },
+ "note": "主会话逐条复核：justice-intergenerational pp.1（doi 10.16995/pp.15252 期刊代码）由 true_defect 改判 false_positive（A 类）"
 }

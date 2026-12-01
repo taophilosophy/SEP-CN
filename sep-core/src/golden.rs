@@ -1,0 +1,498 @@
+//! 黄金案例回放（070-5 T040）。
+//!
+//! 契约来源：每个案例 `meta.json` 的 `sep_command`（argv，不含 `--json`）
+//! 与 `expected.json` 的 `stdout_json`。回放经 `Cli::try_parse_from` 走与 CLI
+//! 相同的调度，把 envelope `data` 按 canonical-json 口径与期望比对；未映射
+//! 或未支持的模式显式失败，不静默跳过（`results/070-5/golden-map.md` §4）。
+//!
+//! 与 Python 回放器的两处显式差异（见 golden-map §2）：
+//! - 进程内调度没有进程退出码，比对 `envelope.exit_code`（`main` 直接以它
+//!   作为进程退出码，clamp 0–255）；
+//! - 不比对 stderr：Python 工具的进度行属展示层，Rust 的结构化告警在
+//!   `warnings`，数据契约由 `data` 承担。`timeout` 只能事后判定，不能中断。
+
+use crate::{Cli, Diagnostic, Envelope, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use clap::Parser;
+use serde::{Deserialize, Serialize};
+use serde_json::{Value, json};
+use std::collections::{BTreeMap, BTreeSet};
+use std::fs;
+use std::path::{Path, PathBuf};
+use std::time::{Duration, Instant};
+
+#[derive(Debug, Deserialize)]
+struct Meta {
+    name: String,
+    #[serde(default)]
+    sep_command: Option<Vec<String>>,
+    #[serde(default)]
+    compare_mode: Option<String>,
+    #[serde(default)]
+    dynamic_fields: Option<Vec<String>>,
+    #[serde(default)]
+    float_tolerance: Option<f64>,
+    #[serde(default)]
+    timeout: Option<u64>,
+    #[serde(default)]
+    env: Option<BTreeMap<String, String>>,
+}
+
+#[derive(Debug, Deserialize)]
+struct Expected {
+    exit_code: i64,
+    #[serde(default)]
+    stdout_json: Option<Value>,
+}
+
+#[derive(Debug, Serialize)]
+struct CaseResult {
+    case: String,
+    ok: bool,
+    mapped: bool,
+    failures: Vec<String>,
+}
+
+#[derive(Debug, Serialize)]
+struct Report {
+    cases: usize,
+    passed: usize,
+    failed: usize,
+    results: Vec<CaseResult>,
+}
+
+#[derive(Debug, Serialize)]
+struct ListEntry {
+    case: String,
+    mapped: bool,
+}
+
+/// `sep golden` 入口：`--list`／`--check-map`／`--all`／单案例四选一。
+pub fn run(root: &Path, case: Option<&str>, all: bool, list: bool, check_map: bool) -> Envelope {
+    let cases = match case_dirs(root) {
+        Ok(cases) => cases,
+        Err(err) => {
+            return Envelope::new("golden", EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_GOLDEN_CASES", err)])
+        }
+    };
+
+    if list {
+        let entries: Vec<ListEntry> = cases
+            .iter()
+            .map(|(name, dir)| ListEntry {
+                case: name.clone(),
+                mapped: read_meta(dir).ok().is_some_and(|m| has_mapping(&m)),
+            })
+            .collect();
+        let data = json!({"count": entries.len(), "cases": entries});
+        return Envelope::new("golden", EXIT_OK).with_data(data);
+    }
+
+    if check_map {
+        let mut unmapped = Vec::new();
+        for (name, dir) in &cases {
+            match read_meta(dir) {
+                Ok(meta) => {
+                    if !has_mapping(&meta) {
+                        unmapped.push(name.clone());
+                    }
+                }
+                Err(err) => unmapped.push(format!("{name}（meta 读取失败：{err}）")),
+            }
+        }
+        let exit = if unmapped.is_empty() {
+            EXIT_OK
+        } else {
+            EXIT_VIOLATION
+        };
+        let data = json!({
+            "cases": cases.len(),
+            "mapped": cases.len() - unmapped.len(),
+            "unmapped": unmapped,
+        });
+        return Envelope::new("golden", exit).with_data(data);
+    }
+
+    let selected: Vec<(String, PathBuf)> = if let Some(name) = case {
+        if !valid_case_name(name) {
+            return Envelope::new("golden", EXIT_INPUT_MISSING).with_errors(vec![
+                Diagnostic::error("E_GOLDEN_NAME", format!("非法案例名：{name}")),
+            ]);
+        }
+        match cases.iter().find(|(n, _)| n == name) {
+            Some((n, dir)) => vec![(n.clone(), dir.clone())],
+            None => {
+                return Envelope::new("golden", EXIT_INPUT_MISSING).with_errors(vec![
+                    Diagnostic::error("E_GOLDEN_CASE", format!("案例不存在：{name}")),
+                ]);
+            }
+        }
+    } else if all {
+        cases.clone()
+    } else {
+        return Envelope::new("golden", EXIT_INPUT_MISSING).with_errors(vec![
+            Diagnostic::error(
+                "E_GOLDEN_ARG",
+                "缺少案例名或 --all；列案例用 --list，校验映射用 --check-map",
+            ),
+        ]);
+    };
+
+    let results: Vec<CaseResult> = selected
+        .iter()
+        .map(|(name, dir)| replay(root, name, dir))
+        .collect();
+    let failed = results.iter().filter(|r| !r.ok).count();
+    let report = Report {
+        cases: results.len(),
+        passed: results.len() - failed,
+        failed,
+        results,
+    };
+    let exit = if failed == 0 {
+        EXIT_OK
+    } else {
+        EXIT_VIOLATION
+    };
+    Envelope::new("golden", exit).with_data(json!(report))
+}
+
+fn case_dirs(root: &Path) -> Result<Vec<(String, PathBuf)>, String> {
+    let dir = root.join("tools/golden/cases");
+    if !dir.is_dir() {
+        return Err(format!("缺案例目录：{}", dir.display()));
+    }
+    let mut out = Vec::new();
+    let entries = fs::read_dir(&dir).map_err(|e| format!("读案例目录失败：{e}"))?;
+    for entry in entries {
+        let entry = entry.map_err(|e| format!("读案例目录失败：{e}"))?;
+        let path = entry.path();
+        if path.is_dir() && path.join("meta.json").is_file() {
+            out.push((entry.file_name().to_string_lossy().into_owned(), path));
+        }
+    }
+    out.sort_by(|a, b| a.0.cmp(&b.0));
+    Ok(out)
+}
+
+fn read_meta(dir: &Path) -> Result<Meta, String> {
+    let raw =
+        fs::read_to_string(dir.join("meta.json")).map_err(|e| format!("读 meta.json 失败：{e}"))?;
+    serde_json::from_str(&raw).map_err(|e| format!("解析 meta.json 失败：{e}"))
+}
+
+fn has_mapping(meta: &Meta) -> bool {
+    meta.sep_command
+        .as_ref()
+        .is_some_and(|argv| !argv.is_empty())
+}
+
+fn valid_case_name(name: &str) -> bool {
+    let bytes = name.as_bytes();
+    !bytes.is_empty()
+        && bytes.len() <= 128
+        && bytes[0].is_ascii_alphanumeric()
+        && bytes
+            .iter()
+            .all(|b| b.is_ascii_alphanumeric() || matches!(b, b'.' | b'_' | b'-'))
+}
+
+fn replay(root: &Path, name: &str, dir: &Path) -> CaseResult {
+    let mut failures = Vec::new();
+    let meta = match read_meta(dir) {
+        Ok(meta) => meta,
+        Err(err) => return fail(name, false, vec![err]),
+    };
+    if meta.name != name {
+        failures.push(format!("meta.name={} 与目录名不一致", meta.name));
+    }
+    if !has_mapping(&meta) {
+        return fail(name, false, vec!["meta.json 缺 sep_command（未映射）".into()]);
+    }
+    let mode = meta.compare_mode.as_deref().unwrap_or("canonical-json");
+    if mode != "canonical-json" {
+        return fail(
+            name,
+            true,
+            vec![format!("compare_mode={mode} 尚未在 Rust 回放器实现")],
+        );
+    }
+    let argv = meta.sep_command.clone().unwrap_or_default();
+    if argv.iter().any(|a| a == "--json") {
+        failures.push("sep_command 不得包含 --json（回放器统一追加）".into());
+    }
+    if argv.iter().any(|a| a == "--root") {
+        failures.push("sep_command 不得包含 --root（回放器以仓库根为准）".into());
+    }
+    if argv.first().is_some_and(|a| a == "golden") {
+        return fail(name, true, vec!["sep_command 不得递归调用 golden".into()]);
+    }
+    if meta.env.as_ref().is_some_and(|env| !env.is_empty()) {
+        return fail(name, true, vec!["sep_command 带 env，进程内回放不支持".into()]);
+    }
+    let expected: Expected = match fs::read_to_string(dir.join("expected.json"))
+        .map_err(|e| format!("读 expected.json 失败：{e}"))
+        .and_then(|raw| {
+            serde_json::from_str(&raw).map_err(|e| format!("解析 expected.json 失败：{e}"))
+        }) {
+        Ok(expected) => expected,
+        Err(err) => return fail(name, true, vec![err]),
+    };
+    let timeout = Duration::from_secs(meta.timeout.unwrap_or(600));
+    let start = Instant::now();
+    let envelope = match parse_and_run(root, &argv) {
+        Ok(envelope) => envelope,
+        Err(err) => return fail(name, true, vec![err]),
+    };
+    if start.elapsed() > timeout {
+        failures.push(format!(
+            "超时（{}s）：实际 {:.1}s（进程内回放只能事后判定）",
+            timeout.as_secs(),
+            start.elapsed().as_secs_f64()
+        ));
+    }
+    if i64::from(envelope.exit_code) != expected.exit_code {
+        failures.push(format!(
+            "退出码不同：期望 {} vs 实际 {}",
+            expected.exit_code, envelope.exit_code
+        ));
+    }
+    let Some(mut want) = expected.stdout_json else {
+        failures.push("expected.json 缺 stdout_json".into());
+        return fail(name, true, failures);
+    };
+    let mut got = envelope.data;
+    for path in meta.dynamic_fields.unwrap_or_default() {
+        drop_dynamic(&mut want, &path);
+        drop_dynamic(&mut got, &path);
+    }
+    diff(
+        &want,
+        &got,
+        meta.float_tolerance.unwrap_or(0.0),
+        "$",
+        &mut failures,
+    );
+    CaseResult {
+        case: name.to_string(),
+        ok: failures.is_empty(),
+        mapped: true,
+        failures,
+    }
+}
+
+/// 以与 CLI 相同的 clap 解析与 `run` 调度执行 `sep_command`。
+fn parse_and_run(root: &Path, argv: &[String]) -> Result<Envelope, String> {
+    let mut args = Vec::with_capacity(argv.len() + 2);
+    args.push("sep".to_string());
+    args.extend(argv.iter().cloned());
+    args.push("--json".to_string());
+    let cli = Cli::try_parse_from(&args).map_err(|e| format!("sep_command 解析失败：{e}"))?;
+    Ok(crate::run(cli.command, root))
+}
+
+fn fail(name: &str, mapped: bool, failures: Vec<String>) -> CaseResult {
+    CaseResult {
+        case: name.to_string(),
+        ok: false,
+        mapped,
+        failures,
+    }
+}
+
+/// Python `_tokens` 等价：`a[].b` → `["a", "[]", "b"]`。
+fn tokens(path: &str) -> Vec<String> {
+    let mut parts = Vec::new();
+    for mut seg in path.split('.') {
+        let mut depth = 0;
+        while let Some(trimmed) = seg.strip_suffix("[]") {
+            seg = trimmed;
+            depth += 1;
+        }
+        if !seg.is_empty() {
+            parts.push(seg.to_string());
+        }
+        for _ in 0..depth {
+            parts.push("[]".to_string());
+        }
+    }
+    parts
+}
+
+fn drop_dynamic(value: &mut Value, path: &str) {
+    drop_parts(value, &tokens(path));
+}
+
+fn drop_parts(node: &mut Value, parts: &[String]) {
+    let Some(head) = parts.first() else {
+        return;
+    };
+    let rest = &parts[1..];
+    if head == "[]" {
+        if let Value::Array(items) = node {
+            for item in items {
+                drop_parts(item, rest);
+            }
+        }
+        return;
+    }
+    if let Value::Object(map) = node {
+        if rest.is_empty() {
+            map.remove(head);
+        } else if let Some(child) = map.get_mut(head) {
+            drop_parts(child, rest);
+        }
+    }
+}
+
+fn diff(expected: &Value, actual: &Value, tolerance: f64, path: &str, out: &mut Vec<String>) {
+    match (expected, actual) {
+        (Value::Object(want), Value::Object(got)) => {
+            let keys: BTreeSet<&String> = want.keys().chain(got.keys()).collect();
+            for key in keys {
+                match (want.get(key), got.get(key)) {
+                    (Some(w), Some(g)) => diff(w, g, tolerance, &format!("{path}.{key}"), out),
+                    (Some(_), None) => out.push(format!("{path}.{key} 缺失")),
+                    (None, Some(_)) => out.push(format!("{path}.{key} 多出")),
+                    (None, None) => {}
+                }
+            }
+        }
+        (Value::Array(want), Value::Array(got)) => {
+            if want.len() != got.len() {
+                out.push(format!("{path} 长度不同：{} vs {}", want.len(), got.len()));
+            }
+            for (index, (w, g)) in want.iter().zip(got).enumerate() {
+                diff(w, g, tolerance, &format!("{path}[{index}]"), out);
+            }
+        }
+        (Value::Number(want), Value::Number(got)) => {
+            if !num_eq(want, got, tolerance) {
+                out.push(format!("{path} 值不同：{want} vs {got}"));
+            }
+        }
+        (Value::String(want), Value::String(got)) => {
+            if want != got {
+                out.push(format!("{path} 值不同：{want:?} vs {got:?}"));
+            }
+        }
+        (Value::Bool(want), Value::Bool(got)) => {
+            if want != got {
+                out.push(format!("{path} 值不同：{want} vs {got}"));
+            }
+        }
+        (Value::Null, Value::Null) => {}
+        _ => out.push(format!(
+            "{path} 类型不同：{} vs {}",
+            type_name(expected),
+            type_name(actual)
+        )),
+    }
+}
+
+fn num_eq(want: &serde_json::Number, got: &serde_json::Number, tolerance: f64) -> bool {
+    if let (Some(w), Some(g)) = (want.as_i64(), got.as_i64()) {
+        return w == g;
+    }
+    if let (Some(w), Some(g)) = (want.as_u64(), got.as_u64()) {
+        return w == g;
+    }
+    match (want.as_f64(), got.as_f64()) {
+        (Some(w), Some(g)) => (w - g).abs() <= tolerance,
+        _ => want == got,
+    }
+}
+
+fn type_name(value: &Value) -> &'static str {
+    match value {
+        Value::Null => "null",
+        Value::Bool(_) => "布尔",
+        Value::Number(_) => "数字",
+        Value::String(_) => "字符串",
+        Value::Array(_) => "数组",
+        Value::Object(_) => "对象",
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn tokens_expand_array_markers() {
+        assert_eq!(
+            tokens("reports.[].checked_at"),
+            vec!["reports", "[]", "checked_at"]
+        );
+        assert_eq!(tokens("a[].b[]"), vec!["a", "[]", "b", "[]"]);
+        assert!(tokens("").is_empty());
+    }
+
+    #[test]
+    fn drop_dynamic_removes_per_item_field() {
+        let mut value = json!({
+            "reports": [
+                {"checked_at": "t1", "slug": "a"},
+                {"checked_at": "t2", "slug": "b"}
+            ]
+        });
+        drop_dynamic(&mut value, "reports.[].checked_at");
+        assert_eq!(value, json!({"reports": [{"slug": "a"}, {"slug": "b"}]}));
+    }
+
+    #[test]
+    fn drop_dynamic_removes_top_level_field() {
+        let mut value = json!({"scanned": 9, "violations": []});
+        drop_dynamic(&mut value, "scanned");
+        assert_eq!(value, json!({"violations": []}));
+    }
+
+    #[test]
+    fn diff_reports_missing_and_extra_keys() {
+        let mut failures = Vec::new();
+        diff(
+            &json!({"a": 1, "b": 2}),
+            &json!({"a": 1, "c": 3}),
+            0.0,
+            "$",
+            &mut failures,
+        );
+        assert_eq!(failures.len(), 2);
+        assert!(failures.iter().any(|f| f.contains("$.b 缺失")));
+        assert!(failures.iter().any(|f| f.contains("$.c 多出")));
+    }
+
+    #[test]
+    fn diff_allows_number_tolerance_only_when_declared() {
+        let mut strict = Vec::new();
+        diff(&json!(1.0), &json!(1.5), 0.0, "$", &mut strict);
+        assert_eq!(strict.len(), 1);
+        let mut loose = Vec::new();
+        diff(&json!(1.0), &json!(1.5), 0.5, "$", &mut loose);
+        assert!(loose.is_empty());
+    }
+
+    #[test]
+    fn diff_keeps_int_and_float_equality() {
+        let mut failures = Vec::new();
+        diff(&json!(1), &json!(1.0), 0.0, "$", &mut failures);
+        assert!(failures.is_empty());
+    }
+
+    #[test]
+    fn diff_rejects_bool_number_confusion() {
+        let mut failures = Vec::new();
+        diff(&json!(true), &json!(1), 0.0, "$", &mut failures);
+        assert_eq!(failures.len(), 1);
+        assert!(failures[0].contains("类型不同"));
+    }
+
+    #[test]
+    fn case_name_whitelist() {
+        assert!(valid_case_name("check_doc_size"));
+        assert!(valid_case_name("fetch_entry_parse"));
+        assert!(!valid_case_name("../etc/passwd"));
+        assert!(!valid_case_name(""));
+        assert!(!valid_case_name("a/b"));
+    }
+}

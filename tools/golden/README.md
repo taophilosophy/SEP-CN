@@ -26,8 +26,9 @@ tools/golden/
 | `artifacts` | 否 | `artifacts` 模式要比对的文件（相对仓库根） |
 | `dynamic_fields` | 否 | `canonical-json` 模式剔除的字段，点路径；`a[].b` 表示数组每项 |
 | `float_tolerance` | 否 | 浮点绝对容差；默认 0，不擅自容忍 |
-| `env` | 否 | 追加环境变量 |
-| `timeout` | 否 | 秒，默认 600 |
+| `sep_command` | 否 | Rust 回放的 `sep` argv（不含 `--json`）；缺此项即“未映射”，`sep golden --check-map` 报红 |
+| `env` | 否 | 追加环境变量；Rust 进程内回放不支持带 `env` 的案例 |
+| `timeout` | 否 | 秒，默认 600；Rust 进程内回放只能事后判定 |
 | `recorded_at`／`commit`／`tool_version`／`platform` | 录制时写 | 证据元数据，不参与比对 |
 
 ## expected.json
@@ -51,7 +52,19 @@ python tools/golden/run_golden.py --list
 python tools/golden/run_golden.py --record check_doc_size
 python tools/golden/run_golden.py check_doc_size
 python tools/golden/run_golden.py --all
+
+# Rust 回放（070-5 T040；比对 envelope data／exit_code，不比对 stderr）
+cd sep-core && cargo build
+./target/debug/sep golden --list --json
+./target/debug/sep golden --check-map --json
+./target/debug/sep golden check_doc_size --json
+./target/debug/sep golden --all --json
 ```
+
+Rust 回放以各案例 `meta.json` 的 `sep_command` 为映射，进程内走与 CLI 相同的
+clap 解析和调度；`dynamic_fields` 双侧剔除后深度比对 `data`，退出码比对
+`envelope.exit_code`。与 Python 回放器的显式差异见
+`specs/070-full-rust-migration/results/070-5/golden-map.md` §2。
 
 ## 已录案例
 

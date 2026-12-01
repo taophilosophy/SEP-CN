@@ -7,7 +7,9 @@
  ],
  "commit": "a31eb5186121a72436b73b95b2d0257e4cd786e5",
  "compare_mode": "canonical-json",
- "dynamic_fields": [],
+ "dynamic_fields": [
+  "gates.[].detail"
+ ],
  "exit_code": 0,
  "float_tolerance": 0,
  "name": "check_catalog",
@@ -20,6 +22,10 @@
   ],
   "type": "object"
  },
+ "sep_command": [
+  "check",
+  "catalog"
+ ],
  "timeout": 300,
  "tool_version": "3.15.2"
 }

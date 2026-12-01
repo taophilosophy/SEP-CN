@@ -25,6 +25,10 @@
   ],
   "type": "object"
  },
+ "sep_command": [
+  "check",
+  "terms"
+ ],
  "timeout": 300,
  "tool_version": "3.15.2"
 }

@@ -7,7 +7,9 @@
  ],
  "commit": "00a9a46d38c5b4b90ab37526a759cfad949b4f81",
  "compare_mode": "canonical-json",
- "dynamic_fields": [],
+ "dynamic_fields": [
+  "results.[].detail"
+ ],
  "exit_code": 0,
  "float_tolerance": 0,
  "name": "check_stages",
@@ -23,6 +25,10 @@
   ],
   "type": "object"
  },
+ "sep_command": [
+  "check",
+  "stages"
+ ],
  "timeout": 120,
  "tool_version": "3.15.2"
 }

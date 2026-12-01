@@ -70,6 +70,22 @@ cargo deny check
 | `sep fetch entry`／`fetch catalog` | `tools/fetch_entry.py`／`fetch_catalog.py` | R5（T072） | `fetch_entry_parse`／`fetch_catalog_parse` |
 | `sep fetch audit`／`fetch drift` | `tools/fetch_audit.py`／`catalog_drift.py` | R5（T072/T073） | `fetch_audit`／`catalog_drift` |
 | `sep audit --axis qN` | 六轴 `*_audit.py` | R7（T090–T093） | 待录 |
+| `sep golden` | `tools/golden/run_golden.py`（Rust 回放半） | 070-5（T040） | 全部 31 例 |
+
+### 黄金回放（070-5 T040）
+
+```bash
+cargo build
+./target/debug/sep golden --list --json        # 案例与映射状态
+./target/debug/sep golden --check-map --json   # 缺 meta.sep_command 即红
+./target/debug/sep golden fetch_entry_parse --json
+./target/debug/sep golden --all --json         # 全量 31 例（T060 显式门）
+```
+
+映射写在每个案例 `meta.json` 的 `sep_command`；回放进程内走同一 clap 解析与
+`run` 调度，比对 `data` 与 `envelope.exit_code`，剔除 `dynamic_fields`。
+stderr 不比对（Python 进度行属展示层）。口径与已知差异见
+`specs/070-full-rust-migration/results/070-5/golden-map.md`。
 
 ## 并发设计说明模板（每个迁移项动手前填写）
 

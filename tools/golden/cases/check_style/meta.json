@@ -25,6 +25,15 @@
   ],
   "type": "object"
  },
+ "sep_command": [
+  "check",
+  "style",
+  "zh/guan-yu/guan-yu-sep.md",
+  "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+  "zh/jian-yi-shu/yi-ci-da-zhong-zhi-jian-yi-shu.md",
+  "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+  "--connector-scan"
+ ],
  "timeout": 300,
  "tool_version": "3.15.2"
 }

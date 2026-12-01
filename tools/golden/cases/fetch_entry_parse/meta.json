@@ -25,6 +25,12 @@
   ],
   "type": "object"
  },
+ "sep_command": [
+  "fetch",
+  "entry",
+  "--parse-only",
+  "html/action/index.html"
+ ],
  "timeout": 300,
  "tool_version": "3.15.2"
 }

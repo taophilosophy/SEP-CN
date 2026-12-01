@@ -16,6 +16,7 @@ use std::process::ExitCode as StdExitCode;
 mod axis;
 mod checks;
 mod fetch;
+mod golden;
 mod catalog_snapshot;
 mod convert_extract;
 mod html_entities;
@@ -200,6 +201,20 @@ pub enum Command {
     Convert {
         #[command(subcommand)]
         command: ConvertCommand,
+    },
+    /// 黄金案例回放（070-5 T040）
+    Golden {
+        /// 单个案例名
+        case: Option<String>,
+        /// 回放全部案例
+        #[arg(long)]
+        all: bool,
+        /// 列出案例与映射状态
+        #[arg(long)]
+        list: bool,
+        /// 只校验映射覆盖，不执行
+        #[arg(long)]
+        check_map: bool,
     },
 }
 
@@ -755,6 +770,12 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 )])
             }
         },
+        Command::Golden {
+            case,
+            all,
+            list,
+            check_map,
+        } => golden::run(root, case.as_deref(), all, list, check_map),
     }
 }
 

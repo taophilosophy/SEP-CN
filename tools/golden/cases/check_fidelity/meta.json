@@ -22,6 +22,10 @@
   ],
   "type": "object"
  },
+ "sep_command": [
+  "check",
+  "fidelity"
+ ],
  "timeout": 300,
  "tool_version": "3.15.2"
 }

@@ -27,6 +27,13 @@
   ],
   "type": "object"
  },
+ "sep_command": [
+  "check",
+  "en-source",
+  "action",
+  "habermas",
+  "digital-art"
+ ],
  "timeout": 300,
  "tool_version": "3.15.2"
 }

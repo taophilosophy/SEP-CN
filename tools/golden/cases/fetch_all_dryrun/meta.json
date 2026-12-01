@@ -23,6 +23,11 @@
   ],
   "type": "object"
  },
+ "sep_command": [
+  "fetch",
+  "--all",
+  "--dry-run"
+ ],
  "timeout": 300,
  "tool_version": "3.15.2"
 }

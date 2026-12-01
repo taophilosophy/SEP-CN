@@ -783,10 +783,10 @@
      "kind": "pp_no_space",
      "token": "pp.1",
      "ctx": "Philosophy, 1(1): 72-104. doi:\n10.16995/pp.15252 \n\n Casal, Paula and Andrew Williams",
-     "verdict": "true_defect",
-     "exempt_class": null,
-     "reason": "pp. 后缺空格，格式层缺陷",
-     "evidence": "html/justice-intergenerational/index.html"
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "系 DOI 片段 10.16995/pp.15252 内的 pp（期刊代码），非页码缩写，非 typo（§5.3 A 存档/URL 片段）",
+     "evidence": "html/justice-intergenerational/index.html：doi: 10.16995/pp.15252"
     }
    ]
   },
@@ -1013,15 +1013,15 @@
  "totals": {
   "entries": 38,
   "candidates": 71,
-  "true_defect": 11,
-  "false_positive": 60,
+  "true_defect": 10,
+  "false_positive": 61,
   "pending": 0,
   "by_kind": {
-   "comma_no_space": 4,
-   "doubled_word": 30,
-   "pp_no_space": 4,
+   "word_digit_eq": 23,
    "punct_run": 10,
-   "word_digit_eq": 23
+   "pp_no_space": 4,
+   "doubled_word": 30,
+   "comma_no_space": 4
   }
  }
 }
