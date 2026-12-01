@@ -11,7 +11,7 @@
 | 070-1 | 064 治理与质量评估 | T006、T010–T012、T014、T019 | 无 | 任务间无依赖 |
 | 070-2 | 069 TBX | T020–T026 | 无 | T020→T021→T022→T023→T024→T025→T026 |
 | 070-3 | Rust 移植（1.1–1.3＋工具族） | T016、T017、T018、T031–T039 | 无 | T039 先行→T031–T038 分族；T032 为主线；T016／T017／T018 可先起 |
-| 070-4 | CI、缓存与形态门 | T028、T051、T053 | 无 | 三项独立；T051 待用户确认 |
+| 070-4 | CI、缓存与形态门 | T028、T051、T053 | 无 | 三项独立；T051 已完成 |
 | 070-5 | 测试、删除与收口 | T040–T042、T060–T062 | 070-1～4、T013 | T040→T041→T042→T060→T061→T062 |
 | 070-T013-AZ | T013 全量普查 | T013、T013-0 | 无 | T013-0 前置→A–Z 26 组认领→T013-0 汇总 |
 
@@ -47,7 +47,7 @@
 ## W1b 064 治理与状态收口
 
 - [x] T027 G13 豁免清单治理：为 `rules/11` §5.3 A–E 补 ADR 或登记为规则条款，记录二选一理由。验收：ADR 索引或规则登记＋064 spec G13 状态同步。（2026-12-01 完成：用户裁定补立 ADR-0105；`rules/11` §5.3 引 0105；ADR README 补 0101–0105；064 spec G13 已闭合）
-- [ ] T028 形态门接线：补 `specs/069-tbx-standardization/plan.md`、`specs/070-full-rust-migration/plan.md`；`check_doc_shape` 入 `check_all`（门禁 24→25）并进 CI 矩阵。验收：`check_doc_shape` 0 issue、`--list-gates` 含 doc-shape、CI 实跑绿。（2026-12-01 进展：两份 plan.md 已补；`GATES` 增 `doc-shape`，`--list-gates` 25 项；`check_doc_shape` 0 issue；`rules/05` 三表同步；待推送后 CI 实跑）
+- [x] T028 形态门接线：补 `specs/069-tbx-standardization/plan.md`、`specs/070-full-rust-migration/plan.md`；`check_doc_shape` 入 `check_all`（门禁 24→25）并进 CI 矩阵。验收：`check_doc_shape` 0 issue、`--list-gates` 含 doc-shape、CI 实跑绿。（2026-12-01 完成：两份 plan.md；`GATES` 增 `doc-shape`，`--list-gates` 25 项；`check_doc_shape` 0 issue；`rules/05` 三表同步；CI `34a6c74b` 门禁矩阵含“文档形态三件套”success 且全绿）
 - [x] T029 064 状态同步：`results/pilot/habermas.json` 与 `run-summary.json` 改 `done`；064 spec §0／§18 改“11-30 P3 重签后 11 件全部 done”；§2.7／§2.9 的 G1／G11／G19／G24／G25 改已闭合，G13／G14／G26–G33 指向 070；§8／§20 标历史；G5／G16 残留归属登记。验收：四源复算一致、全库无“待 sg-03 重签”残留。（2026-12-01 完成；四源复算一致；G5／G16 归 061/063 文档层；证据 `results/064-recheck-2026-12-01.md`）
 
 ## W2 069 TBX（74 项，正本见 069 tasks.md）
