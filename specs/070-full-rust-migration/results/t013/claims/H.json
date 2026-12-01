@@ -2,11 +2,17 @@
  "schema": "sep-cn-t013-claim/1",
  "group": "H",
  "session": "pc6-t013-h-20261201",
- "state": "claimed",
+ "state": "done",
  "claimed_at": "2026-12-01T11:37:52Z",
- "updated_at": "2026-12-01T11:37:52Z",
+ "updated_at": "2026-12-01T12:09:38Z",
  "report_md": "specs/070-full-rust-migration/results/t013/H.md",
  "report_json": "specs/070-full-rust-migration/results/t013/H.json",
  "raw": "specs/070-full-rust-migration/results/t013/raw/H.json",
- "counts": null
+ "counts": {
+  "entries": 61,
+  "candidates": 135,
+  "true_defect": 19,
+  "false_positive": 116,
+  "pending": 0
+ }
 }
