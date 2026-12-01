@@ -13,7 +13,7 @@ q1 §6 B 档（整句级引文）原先只写“英文引文＋中文译文另�
 
 两种形态都能满足 q1 的可回溯要求；统一回炉会把 10 件已过 sg-03 的译文再改一遍，成本高且无质量收益。故选择**登记两形态**，并在 q1 增加 `carrier` 字段与件级登记规则：
 
-- `cite-manifest.json` 新增 `carrier`：`bilingual`／`zh+manifest`／`—`（仅 B 档必填）。
+- `cite-manifest.json` 新增 `carrier`：`bilingual`／`zh+manifest`／`—`（仅 B 档必填）；其值即 §3 所称件级 `form` 字段（同一字段，名 `carrier`、值 `bilingual`|`zh+manifest`），不另设字段。
 - 同一件择一；混用时逐块标 `carrier`，不得无登记混用。
 - 无论 B1／B2，`cite-manifest` 必须覆盖每处直引；B2 不得把英文只留在外部记忆。
 - B1 的中文译文段须与英文块紧邻，不得隔段。
