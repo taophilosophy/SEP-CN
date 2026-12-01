@@ -13,9 +13,9 @@
 | 合计 | 196 |
 | 非测试 | 112 |
 | 测试／黄金 | 82／2 |
-| 已迁 ported | 28 |
-| 部分 partial | 8 |
-| 未迁 missing | 71 |
+| 已迁 ported | 30 |
+| 部分 partial | 7 |
+| 未迁 missing | 70 |
 | 退役 retire | 5 |
 
 ## T031 1.1 目录链
@@ -39,8 +39,8 @@
 | 文件 | 用途 | Rust 现状 | 备注 |
 | ---- | ---- | ---- | ---- |
 | `check_yuanwen_fidelity.py` | html→en 转换保真校验（ADR-0063 不变量 I2/I3；只读判官） | ported | sep check fidelity（I2/I3） |
-| `extract_text.py` | 原始 HTML → 带节号块序列文本（零信任 II：同输入必得同输出，可复算复核）。 | missing | HTML → 块序列 |
-| `parser.py` | 词条 HTML 结构解析器（契约来源：specs/001-sep-sync-pipeline/spec.md | partial | parser.rs 已覆盖 HTML 词法/块解析 |
+| `extract_text.py` | 原始 HTML → 带节号块序列文本（零信任 II：同输入必得同输出，可复算复核）。 | ported | sep convert extract |
+| `parser.py` | 词条 HTML 结构解析器（契约来源：specs/001-sep-sync-pipeline/spec.md | ported | parser.rs 覆盖 parse_entry/archinfo/catalog |
 | `yuanwen.py` | 原文 Markdown 镜像生成器（html/ → en/）——用户 2026-10-27 裁定。 | missing | html → en 镜像生成 |
 
 ## T033 1.2 辅助链

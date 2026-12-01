@@ -9,9 +9,9 @@
     "tests": 82,
     "rust": {
       "retire": 5,
-      "partial": 8,
-      "missing": 71,
-      "ported": 28
+      "partial": 7,
+      "missing": 70,
+      "ported": 30
     },
     "batch": {
       "T041": 1,
@@ -520,9 +520,9 @@
       "purpose": "原始 HTML → 带节号块序列文本（零信任 II：同输入必得同输出，可复算复核）。",
       "chain": "1.2",
       "batch": "T032",
-      "rust": "missing",
+      "rust": "ported",
       "deps": [],
-      "notes": "HTML → 块序列"
+      "notes": "sep convert extract"
     },
     {
       "path": "tools/fetch.py",
@@ -724,9 +724,9 @@
       "purpose": "词条 HTML 结构解析器（契约来源：specs/001-sep-sync-pipeline/spec.md",
       "chain": "1.2",
       "batch": "T032",
-      "rust": "partial",
+      "rust": "ported",
       "deps": [],
-      "notes": "parser.rs 已覆盖 HTML 词法/块解析"
+      "notes": "parser.rs 覆盖 parse_entry/archinfo/catalog"
     },
     {
       "path": "tools/patch_pack.py",

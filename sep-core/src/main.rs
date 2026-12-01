@@ -17,6 +17,7 @@ mod axis;
 mod checks;
 mod fetch;
 mod catalog_snapshot;
+mod convert_extract;
 mod html_entities;
 mod http;
 mod parser;
@@ -193,6 +194,22 @@ pub enum Command {
     Catalog {
         #[command(subcommand)]
         command: CatalogCommand,
+    },
+    /// 转换器（1.2 阶段迁移）
+    Convert {
+        #[command(subcommand)]
+        command: ConvertCommand,
+    },
+}
+
+#[derive(Debug, Subcommand)]
+pub enum ConvertCommand {
+    /// 原始 HTML → 带节号块序列文本
+    Extract {
+        slugs: Vec<String>,
+        /// 单词条输出路径
+        #[arg(long)]
+        to: Option<String>,
     },
 }
 
@@ -453,6 +470,11 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         Command::Catalog { command } => match command {
             CatalogCommand::Snapshot { snap, write } => {
                 catalog_snapshot::snapshot(root, snap.as_deref(), write)
+            }
+        },
+        Command::Convert { command } => match command {
+            ConvertCommand::Extract { slugs, to } => {
+                convert_extract::extract(root, &slugs, to.as_deref())
             }
         },
         Command::Check { all, full, command } => match (all, command) {
