@@ -1,7 +1,7 @@
 {
  "schema": "sep-cn-t013/1",
  "group": "P",
- "session": "pc6-t013-pqrst-20261201",
+ "session": "pc6-t013ijk-20261201",
  "generated_at": "2026-12-01T14:10:33Z",
  "source_audit": "specs/070-full-rust-migration/results/t013/raw/P.json",
  "entries": [
