@@ -90,9 +90,8 @@ fn find_zh_doc(lines: &[String], slug: &str, title_en: Option<&str>) -> Option<S
 }
 
 fn english_of(link_text: &str) -> String {
-    let re = Regex::new(r"\(([^)]*)\)\s*$").unwrap();
-    let t = re.replace(link_text, "").trim().to_string();
-    let t = Regex::new(r"^[^A-Za-z0-9\*\[\]]*").unwrap().replace(&t, "").to_string();
+    let t = PAREN_TAIL_RE.replace(link_text, "").trim().to_string();
+    let t = LEAD_NON_ALNUM_RE.replace(&t, "").to_string();
     t.to_lowercase()
 }
 
@@ -234,6 +233,437 @@ pub fn report(root: &Path) -> crate::Envelope {
         "mapped": doc["mapped"],
         "verdict": "specs/001-sep-sync-pipeline/catalog-verdict.json",
     }))
+}
+
+static SUMMARY_LINE_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"^(\s*)\* \[(.*)\]\(([^)]*)\)\s*$").unwrap()
+});
+static SUMMARY_PATH_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"^[a-z0-9]/[A-Za-z0-9][A-Za-z0-9.\-]*\.md$").unwrap()
+});
+static INDENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*)\* \[").unwrap());
+static PAREN_TAIL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\(([^)]*)\)\s*$").unwrap());
+static LEAD_NON_ALNUM_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^[^A-Za-z0-9\*\[\]]*").unwrap());
+
+fn load_json(root: &Path, rel: &str) -> Option<Value> {
+    std::fs::read_to_string(root.join(rel))
+        .ok()
+        .and_then(|s| serde_json::from_str(&s).ok())
+}
+
+fn baseline(root: &Path) -> Option<Value> {
+    load_json(root, "baseline/entries.json")
+}
+
+fn save_baseline(root: &Path, value: &Value) -> Result<(), String> {
+    write_json_verified(&root.join("baseline").join("entries.json"), value)
+}
+
+fn entry_from_baseline(root: &Path, slug: &str) -> Option<Value> {
+    baseline(root)?
+        .get("entries")?
+        .as_array()?
+        .iter()
+        .find(|r| r.get("slug").and_then(|x| x.as_str()) == Some(slug))
+        .cloned()
+}
+
+fn display_authors(v: Option<&Value>) -> String {
+    let Some(arr) = v.and_then(|x| x.as_array()) else {
+        return String::new();
+    };
+    let mut out = Vec::new();
+    for a in arr {
+        let Some(s) = a.as_str() else { continue };
+        if let Some((last, first)) = s.split_once(',') {
+            out.push(format!("{} {}", first.trim(), last.trim()));
+        } else {
+            out.push(s.to_string());
+        }
+    }
+    out.join("、")
+}
+
+fn upstream_items(root: &Path) -> Vec<Value> {
+    load_json(root, "baseline/catalog.json")
+        .and_then(|v| v.get("items").and_then(|x| x.as_array()).cloned())
+        .unwrap_or_default()
+}
+
+fn latest_snapshot(root: &Path) -> Option<Vec<String>> {
+    let dir = root.join("html").join("_catalog");
+    let mut names: Vec<String> = std::fs::read_dir(dir)
+        .ok()?
+        .filter_map(|e| e.ok())
+        .filter_map(|e| e.file_name().into_string().ok())
+        .filter(|n| n.ends_with("-contents.html"))
+        .collect();
+    names.sort();
+    let name = names.last()?.clone();
+    let text = std::fs::read_to_string(root.join("html").join("_catalog").join(name)).ok()?;
+    let full = crate::parser::parse_catalog_full(&text);
+    let mut seen = HashSet::new();
+    let mut out = Vec::new();
+    for it in full.get("items").and_then(|x| x.as_array()).into_iter().flatten() {
+        let Some(slug) = it.get("slug").and_then(|x| x.as_str()) else { continue };
+        let alias = it.get("alias_of").and_then(|x| x.as_str()).unwrap_or("");
+        if alias.is_empty() && seen.insert(slug.to_string()) {
+            out.push(slug.to_string());
+        }
+    }
+    Some(out)
+}
+
+fn summary_slug_lines(lines: &[String]) -> HashMap<String, (usize, String)> {
+    let mut out = HashMap::new();
+    for (i, ln) in lines.iter().enumerate() {
+        let Some(m) = SUMMARY_LINE_RE.captures(ln) else { continue };
+        let path = m.get(3).map_or("", |x| x.as_str());
+        if !SUMMARY_PATH_RE.is_match(path) {
+            continue;
+        }
+        let title = m.get(2).map_or("", |x| x.as_str());
+        if title.contains("— see") || title.trim_start().starts_with('*') {
+            continue;
+        }
+        let base = path.rsplit('/').next().unwrap_or("");
+        let stem = base.trim_end_matches(".md");
+        out.insert(stem.to_string(), (i, ln.clone()));
+    }
+    out
+}
+
+fn write_summary_lines(root: &Path, lines: &[String]) -> Result<(), String> {
+    let data = lines.join("\n");
+    std::fs::write(root.join("zh").join("SUMMARY.md"), data).map_err(|e| e.to_string())
+}
+
+fn walk_md(root: &Path, out: &mut Vec<std::path::PathBuf>) {
+    let skip = [".git", ".gitbook", "node_modules", "en", "script", "html", "__pycache__"];
+    let mut stack = vec![root.to_path_buf()];
+    while let Some(dir) = stack.pop() {
+        let Ok(rd) = std::fs::read_dir(&dir) else { continue };
+        for e in rd.filter_map(|x| x.ok()) {
+            let p = e.path();
+            let name = e.file_name().to_string_lossy().to_string();
+            if p.is_dir() {
+                if !skip.contains(&name.as_str()) {
+                    stack.push(p);
+                }
+            } else if name.ends_with(".md") {
+                out.push(p);
+            }
+        }
+    }
+}
+
+/// `migrate-plan`：存量文件名 → slug 计划（dry-run JSON）。
+pub fn migrate_plan(root: &Path) -> crate::Envelope {
+    let upstream = upstream_items(root);
+    let lines = summary_lines(root);
+    let mut plan: Vec<Value> = Vec::new();
+    let mut phase2 = 0usize;
+    for it in &upstream {
+        let Some(slug) = it.get("slug").and_then(|x| x.as_str()) else { continue };
+        let alias = it.get("alias_of").and_then(|x| x.as_str()).unwrap_or("");
+        if !alias.is_empty() {
+            continue;
+        }
+        let Some(zh) = find_zh_doc(&lines, slug, it.get("title").and_then(|x| x.as_str())) else {
+            continue;
+        };
+        let parts: Vec<&str> = zh.rsplitn(2, '/').collect();
+        let (dir, file) = if parts.len() == 2 { (parts[1], parts[0]) } else { ("", zh.as_str()) };
+        let new = if file == "README.md" {
+            format!("{}/README.md", slug_file(slug))
+        } else if !dir.is_empty() && *dir != slug[..1] {
+            phase2 += 1;
+            continue;
+        } else {
+            format!("{}/{}.md", &slug[..1], slug_file(slug))
+        };
+        if new != zh {
+            plan.push(json!({"old": zh, "new": new, "slug": slug}));
+        }
+    }
+    let doc = json!({
+        "generated_at": utcnow_iso(),
+        "renames": plan,
+        "phase2_cluster_children": phase2,
+        "note": "dry-run 计划；执行需 git mv + 全库链接改写，且应等并行会话停止写入后进行",
+    });
+    let path = root.join("specs").join("001-sep-sync-pipeline").join("migration-plan.json");
+    if let Err(err) = write_json_verified(&path, &doc) {
+        return crate::Envelope::new("catalog.migrate-plan", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err)]);
+    }
+    crate::Envelope::new("catalog.migrate-plan", crate::EXIT_OK).with_data(json!({
+        "file_renames": doc["renames"].as_array().map_or(0, |x| x.len()),
+        "phase2_cluster_children": phase2,
+    }))
+}
+
+/// `mu-lu-s-dedupe`：保留首次出现，删除重复链接行。
+pub fn mu_lu_s_dedupe(root: &Path) -> crate::Envelope {
+    let path = root.join("zh").join("mu-lu-s.md");
+    let text = match std::fs::read_to_string(&path) {
+        Ok(t) => t,
+        Err(err) => {
+            return crate::Envelope::new("catalog.mu-lu-s-dedupe", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err.to_string())]);
+        }
+    };
+    let mut seen: HashSet<String> = HashSet::new();
+    let mut out: Vec<String> = Vec::new();
+    let mut removed: Vec<String> = Vec::new();
+    for ln in text.lines() {
+        if let Some(pm) = LINK_PATH_RE.captures(ln) {
+            let p = pm.get(1).map_or("", |m| m.as_str()).to_string();
+            if seen.contains(&p) && ln.trim_start().starts_with('*') {
+                removed.push(ln.trim().chars().take(80).collect());
+                continue;
+            }
+            seen.insert(p);
+        }
+        out.push(ln.to_string());
+    }
+    if !removed.is_empty()
+        && let Err(err) = std::fs::write(&path, out.join("\n"))
+    {
+        return crate::Envelope::new("catalog.mu-lu-s-dedupe", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err.to_string())]);
+    }
+    crate::Envelope::new("catalog.mu-lu-s-dedupe", crate::EXIT_OK).with_data(json!({
+        "duplicates_removed": removed.len(),
+        "lines": removed,
+    }))
+}
+
+/// `apply-remove`：SUMMARY 行 + stub + baseline 清理（默认 dry-run）。
+pub fn apply_remove(root: &Path, slug: &str, yes: bool) -> crate::Envelope {
+    let lines = summary_lines(root);
+    let Some(zh) = find_zh_doc(&lines, slug, None) else {
+        return crate::Envelope::new("catalog.summary-remove", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", format!("SUMMARY 中找不到 {slug} 的条目"))]);
+    };
+    let mut refs: Vec<String> = Vec::new();
+    let mut files = Vec::new();
+    walk_md(root, &mut files);
+    for p in files {
+        if let Ok(t) = std::fs::read_to_string(&p)
+            && t.contains(&zh)
+        {
+            refs.push(p.strip_prefix(root).unwrap_or(&p).to_string_lossy().replace('\\', "/"));
+        }
+    }
+    let mut plan = json!({
+        "slug": slug,
+        "summary_line": zh,
+        "delete_file": zh,
+        "policy": "FR-022 上游删除→stub 一并删除",
+        "referenced_by": refs,
+    });
+    if !yes {
+        plan["note"] = json!("dry-run：确认后加 --yes 执行");
+        return crate::Envelope::new("catalog.summary-remove", crate::EXIT_OK).with_data(plan);
+    }
+    let kept: Vec<String> = lines
+        .into_iter()
+        .filter(|ln| !(ln.contains(&zh) && ln.contains(&format!("]({zh})"))))
+        .collect();
+    if let Err(err) = write_summary_lines(root, &kept) {
+        return crate::Envelope::new("catalog.summary-remove", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err)]);
+    }
+    let full = root.join("zh").join(&zh);
+    if full.exists() {
+        let _ = std::fs::remove_file(&full);
+    }
+    if let Some(mut base) = baseline(root) {
+        let entries: Vec<Value> = base["entries"]
+            .as_array()
+            .map(|a| {
+                a.iter()
+                    .filter(|r| r.get("slug").and_then(|x| x.as_str()) != Some(slug))
+                    .cloned()
+                    .collect()
+            })
+            .unwrap_or_default();
+        base["entries"] = Value::Array(entries);
+        base["updated_at"] = json!(utcnow_iso());
+        if let Err(err) = save_baseline(root, &base) {
+            return crate::Envelope::new("catalog.summary-remove", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err)]);
+        }
+    }
+    plan["executed"] = json!(true);
+    crate::Envelope::new("catalog.summary-remove", crate::EXIT_OK).with_data(plan)
+}
+
+/// `apply-add`：SUMMARY 插入 + 建桩 + baseline.zh_doc + 转换。
+pub fn apply_add(root: &Path, slug: &str, title_zh: &str, file_name: Option<&str>) -> crate::Envelope {
+    let Some(rec) = entry_from_baseline(root, slug) else {
+        return crate::Envelope::new("catalog.summary-add", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", format!("词条 {slug} 不在基线，先 fetch_entry"))]);
+    };
+    let title_en = rec.get("title").and_then(|x| x.as_str()).unwrap_or("");
+    if title_en.is_empty() {
+        return crate::Envelope::new("catalog.summary-add", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", "基线记录缺 title")]);
+    }
+    let fname = slug_file(file_name.unwrap_or(slug));
+    let rel = format!("{}/{}.md", &slug[..1], fname);
+    if root.join("zh").join(&rel).exists() {
+        return crate::Envelope::new("catalog.summary-add", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", format!("目标文件已存在: {rel}"))]);
+    }
+    let authors = display_authors(rec.get("authors"));
+    let link_text = if authors.is_empty() {
+        format!("{title_zh} {title_en}")
+    } else {
+        format!("{title_zh} {title_en} ({authors})")
+    };
+    let mut lines = summary_lines(root);
+    let new_line = format!("* [{link_text}]({rel})");
+    let mut ins: Option<usize> = None;
+    let mut where_ = "append（上游顺序无锚点，回退尾部）".to_string();
+    if let Some(order) = latest_snapshot(root)
+        && let Some(idx) = order.iter().position(|s| s == slug)
+    {
+        let slug_lines = summary_slug_lines(&lines);
+        let prevs: Vec<&String> = order[..idx].iter().rev().filter(|s| slug_lines.contains_key(*s)).collect();
+        let nexts: Vec<&String> = order[idx + 1..].iter().filter(|s| slug_lines.contains_key(*s)).collect();
+        let mut anchor_line: Option<&String> = None;
+        if let Some(p) = prevs.first() {
+            let (i, ln) = &slug_lines[*p];
+            ins = Some(i + 1);
+            where_ = format!("after {p}");
+            anchor_line = Some(ln);
+        } else if let Some(n) = nexts.first() {
+            let (i, ln) = &slug_lines[*n];
+            ins = Some(*i);
+            where_ = format!("before {n}");
+            anchor_line = Some(ln);
+        }
+        if let Some(ln) = anchor_line {
+            let ind = INDENT_RE
+                .captures(ln)
+                .and_then(|m| m.get(1).map(|x| x.as_str().to_string()))
+                .unwrap_or_default();
+            let idx = ins.unwrap_or(lines.len());
+            lines.insert(idx, format!("{ind}{new_line}"));
+            ins = Some(idx);
+        }
+    }
+    if ins.is_none() {
+        ins = Some(lines.len());
+        lines.push(new_line);
+    }
+    let inserted_at = ins.unwrap_or(lines.len());
+    if let Err(err) = write_summary_lines(root, &lines) {
+        return crate::Envelope::new("catalog.summary-add", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err)]);
+    }
+    let full = root.join("zh").join(&rel);
+    if let Some(parent) = full.parent() {
+        let _ = std::fs::create_dir_all(parent);
+    }
+    let _ = std::fs::write(&full, format!("# {link_text}\n"));
+    if let Some(mut base) = baseline(root) {
+        if let Some(entries) = base.get_mut("entries").and_then(|x| x.as_array_mut()) {
+            for r in entries {
+                if r.get("slug").and_then(|x| x.as_str()) == Some(slug) {
+                    r["zh_doc"] = json!(format!("zh/{rel}"));
+                    break;
+                }
+            }
+        }
+        base["updated_at"] = json!(utcnow_iso());
+        if let Err(err) = save_baseline(root, &base) {
+            return crate::Envelope::new("catalog.summary-add", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err)]);
+        }
+    }
+    let conv = crate::yuanwen::entry_slug(root, slug, true);
+    crate::Envelope::new("catalog.summary-add", crate::EXIT_OK).with_data(json!({
+        "added": slug,
+        "file": rel,
+        "summary_line": inserted_at + 1,
+        "anchor": where_,
+        "link_text": link_text,
+        "convert_ok": conv.ok,
+        "todo": format!("git add zh/{rel} zh/SUMMARY.md baseline/entries.json 后提交"),
+    }))
+}
+
+/// `apply-rename`：git mv + 全库链接改写 + baseline 更新（默认 dry-run）。
+pub fn apply_rename(root: &Path, slug: &str, new_slug: &str, yes: bool) -> crate::Envelope {
+    let lines = summary_lines(root);
+    let Some(old_zh) = find_zh_doc(&lines, slug, None) else {
+        return crate::Envelope::new("catalog.summary-rename", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", format!("SUMMARY 中找不到 {slug} 的条目"))]);
+    };
+    let new_zh = format!("{}/{}.md", &new_slug[..1], slug_file(new_slug));
+    let mut refs = Vec::new();
+    let mut files = Vec::new();
+    walk_md(root, &mut files);
+    for p in files {
+        if let Ok(t) = std::fs::read_to_string(&p)
+            && t.contains(&old_zh)
+        {
+            refs.push(p.strip_prefix(root).unwrap_or(&p).to_string_lossy().replace('\\', "/"));
+        }
+    }
+    let mut plan = json!({
+        "slug": slug,
+        "new_slug": new_slug,
+        "old": old_zh,
+        "new": new_zh,
+        "policy": "FR-022 文件名同步改",
+        "links_to_rewrite": refs,
+    });
+    if !yes {
+        plan["note"] = json!("dry-run：确认后加 --yes 执行");
+        return crate::Envelope::new("catalog.summary-rename", crate::EXIT_OK).with_data(plan);
+    }
+    let status = std::process::Command::new("git")
+        .args(["mv", &format!("zh/{old_zh}"), &format!("zh/{new_zh}")])
+        .current_dir(root)
+        .status();
+    if !status.map(|s| s.success()).unwrap_or(false) {
+        return crate::Envelope::new("catalog.summary-rename", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", format!("git mv 失败：{old_zh} → {new_zh}"))]);
+    }
+    for rel in &refs {
+        let p = root.join(rel);
+        if let Ok(t) = std::fs::read_to_string(&p) {
+            let mut nt = t.replace(&old_zh, &new_zh);
+            if rel == "zh/SUMMARY.md" {
+                let re = Regex::new(&format!(r"(?<![\w-]){}(?![\w-])", regex::escape(slug))).unwrap();
+                nt = re.replace_all(&nt, new_slug).to_string();
+            }
+            let _ = std::fs::write(&p, nt);
+        }
+    }
+    if let Some(mut base) = baseline(root) {
+        if let Some(entries) = base.get_mut("entries").and_then(|x| x.as_array_mut()) {
+            for r in entries {
+                if r.get("slug").and_then(|x| x.as_str()) == Some(slug) {
+                    r["slug"] = json!(new_slug);
+                    r["zh_doc"] = json!(format!("zh/{new_zh}"));
+                }
+            }
+        }
+        base["updated_at"] = json!(utcnow_iso());
+        if let Err(err) = save_baseline(root, &base) {
+            return crate::Envelope::new("catalog.summary-rename", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err)]);
+        }
+    }
+    plan["executed"] = json!(true);
+    crate::Envelope::new("catalog.summary-rename", crate::EXIT_OK).with_data(plan)
 }
 
 #[cfg(test)]

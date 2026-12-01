@@ -300,6 +300,32 @@ pub enum CatalogCommand {
     },
     /// SUMMARY 全量对比 → catalog-verdict.json
     SummaryReport,
+    /// 新增词条桩：SUMMARY 插入＋建桩＋baseline＋转换
+    SummaryAdd {
+        slug: String,
+        #[arg(long = "title-zh")]
+        title_zh: String,
+        #[arg(long)]
+        file: Option<String>,
+    },
+    /// 删除词条：SUMMARY 行＋stub＋baseline（默认 dry-run）
+    SummaryRemove {
+        slug: String,
+        #[arg(long)]
+        yes: bool,
+    },
+    /// 词条改名：git mv＋全库链接改写（默认 dry-run）
+    SummaryRename {
+        slug: String,
+        #[arg(long = "new-slug")]
+        new_slug: String,
+        #[arg(long)]
+        yes: bool,
+    },
+    /// mu-lu-s 去重
+    MuLuSDedupe,
+    /// 存量文件名 → slug 改名计划（dry-run JSON）
+    MigratePlan,
 }
 
 #[derive(Debug, Subcommand)]
@@ -569,6 +595,21 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 }
             }
             CatalogCommand::SummaryReport => summary_sync::report(root),
+            CatalogCommand::SummaryAdd {
+                slug,
+                title_zh,
+                file,
+            } => summary_sync::apply_add(root, &slug, &title_zh, file.as_deref()),
+            CatalogCommand::SummaryRemove { slug, yes } => {
+                summary_sync::apply_remove(root, &slug, yes)
+            }
+            CatalogCommand::SummaryRename {
+                slug,
+                new_slug,
+                yes,
+            } => summary_sync::apply_rename(root, &slug, &new_slug, yes),
+            CatalogCommand::MuLuSDedupe => summary_sync::mu_lu_s_dedupe(root),
+            CatalogCommand::MigratePlan => summary_sync::migrate_plan(root),
         },
         Command::Convert { command } => match command {
             ConvertCommand::Extract { slugs, to } => {
