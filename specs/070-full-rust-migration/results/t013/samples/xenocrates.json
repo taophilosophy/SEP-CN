@@ -1,0 +1,35 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "X",
+ "session": "main-t013-0-20261201",
+ "generated_at": "2026-12-01T09:15:48Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/samples/raw/xenocrates.json",
+ "entries": [
+  {
+   "slug": "xenocrates",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2021",
+     "ctx": "< https://plato.stanford.edu/archives/sum2021/entries/xenocrates/ >. \n \n De Cesaris,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（/archives/sum2021/），非正文文字；rules/11 §5.3 A",
+     "evidence": "html/xenocrates/index.html"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "entries": 1,
+  "candidates": 1,
+  "true_defect": 0,
+  "false_positive": 1,
+  "pending": 0,
+  "by_kind": {
+   "word_digit_eq": 1
+  }
+ }
+}

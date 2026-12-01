@@ -32,7 +32,7 @@ python -c "import json,os;d=json.load(open('specs/070-full-rust-migration/result
 1. 从 `groups.json` 取本组全部 slug。
 2. 跑 `python tools/en_source_audit.py --out specs/070-full-rust-migration/results/t013/raw/<组>.json <slug...>`；核对件数。
 3. 逐条定性 `warn`：`false_positive`（填 A–E 类）／`true_defect`／`pending`；`hard` 单列并标 `escalate`。
-4. 写 `results/t013/<组>.json`、`results/t013/<组>.md`；更新 claim 为 `done`。
+4. 写 `results/t013/<组>.json`、`results/t013/<组>.md`；跑 `python specs/070-full-rust-migration/bin/t013_check.py specs/070-full-rust-migration/results/t013/<组>.json` 通过后，更新 claim 为 `done`。
 5. 提交本组四个文件并推送；提交信息 `070 T013-<组>：...`。
 
 ## 边界

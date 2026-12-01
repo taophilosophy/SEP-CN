@@ -49,6 +49,7 @@
 1. `rules/11` §5.3（A–E 豁免清单）与 `rules/adr/0105-源审计候选定性豁免清单与变更程序.md`
 2. `rules/04` 的 ex-04 源审计条
 3. 本协议与 `groups.json`
+4. `schema.json` 与 `bin/t013_check.py`（台账机检）
 
 ## 3 单组作业
 
@@ -133,6 +134,7 @@ A–E 口径以 `rules/11` §5.3 为准：A 存档与 URL 片段；B 年代与�
 - `entries` 必须覆盖本组全部 slug；无候选的件写 `candidate_count: 0`、`candidates: []`。
 - `totals.entries`＝组 `count`；`candidates`＝`true_defect＋false_positive＋pending`；`by_kind` 按键计数。
 - 判定字段只允许上述三值；`exempt_class` 只允许 A–E（`true_defect`／`pending` 可为 `null`）。
+- 机器可读 schema：`schema.json`；提交前跑 `python specs/070-full-rust-migration/bin/t013_check.py <组>.json`，通过再推送。
 
 Markdown 报告最低内容：
 
@@ -149,6 +151,12 @@ Markdown 报告最低内容：
 
 ### 3.5 收口
 
+先跑校验器，`[OK]` 后再提交：
+
+```bash
+python specs/070-full-rust-migration/bin/t013_check.py specs/070-full-rust-migration/results/t013/A.json
+```
+
 ```bash
 git add specs/070-full-rust-migration/results/t013/raw/A.json \
         specs/070-full-rust-migration/results/t013/A.json \
@@ -163,7 +171,7 @@ git push origin main
 
 ## 4 主会话收口（T013-0）
 
-1. 按 T013-0 完成前置核验：工具离线可跑、`rules/11` §5.3＋ADR-0105、`groups.json` 1873／26 组／A 161、样本台账 schema。
+1. 前置已于 2026-12-01 通过（工具、规则、分组、样本 schema；见 `T013-0.md` §6）；以下为收口步骤。
 2. 检查 26 份 `claims/*.json` 均为 `done` 且四件产物齐全。
 3. 按组汇总：件数、候选数、真缺陷／误报／待考、按 kind 分布、全库误报率。
 4. 真缺陷统一路由：文字层入全局勘误表（ADR-0076），格式层入补丁池（ADR-0085）；**组会话不得自行改表**。
