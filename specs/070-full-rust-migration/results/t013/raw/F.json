@@ -1,0 +1,2945 @@
+{
+  "checked_at": "2026-12-01T11:41:47Z",
+  "reports": [
+    {
+      "slug": "facts",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Co1",
+          "ctx": "der now the following\nprinciples: \n\n \n\n Co1. \n   is a bijection from the set of all",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Co3",
+          "ctx": "* onto the\nset of all sets of facts; \n\n Co3. \n   is a bijection from the set of all",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Co4",
+          "ctx": "onjunctively complete sets of facts; \n\n Co4. \n   is a bijection from the set of all",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "been been",
+          "ctx": "of fact and state of affairs have also been been the object of\nscepticism (see Betti 201",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and   and",
+          "ctx": "ay advance. Take any two propositions   and   and assume they\nhave a disjunction   (we ma",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and   and",
+          "ctx": "P1, there are facts   and\n  such that   and   and\n . So  , and  \nbehaves like a disjuncti",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Grounding Grounding",
+          "ctx": "and Rabern, Brian, 2016, “Well Founding\nGrounding Grounding”,  Journal of Philosophical Logic ,\n45:",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "sal\nrelation are facts, see Vendler 1967a,b; Menzies 1989; Mellor 1995;\nPersson 199",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 11,
+        "math_inline": 484,
+        "math_display": 1,
+        "tables": 3,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T11:41:18Z"
+    },
+    {
+      "slug": "faith",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "faith  faith",
+          "ctx": "ent as essential to what makes theistic\nfaith  faith , and so rejects the suggestion that fa",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "evidentialist  principle—‘a wise man ...\nproportions his belief to the evidence’",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": ", so to\nspeak, and say the final word. ... [and] the second affirmation of\nreligio",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T11:41:18Z"
+    },
+    {
+      "slug": "falaquera",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T11:41:19Z"
+    },
+    {
+      "slug": "fallacies",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Biases  \n\n \nBiases",
+          "ctx": "f fallacies in those textbooks. \n\n  4.4 Biases  \n\n \nBiases are “inclinations to see things one way",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 2,
+        "external_links": 17,
+        "math_inline": 20,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 39
+      },
+      "checked_at": "2026-12-01T11:41:19Z"
+    },
+    {
+      "slug": "fatalism",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T11:41:19Z"
+    },
+    {
+      "slug": "fechner",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "can can",
+          "ctx": "whether he met those\nstandards; but we can can do so only after a careful examination",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "are are",
+          "ctx": "t visible and tangible\npoints; yet they are are smaller than the smallest we can see an",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "Adolph 1923; Bruchmann 1887; Pastor 1901a,b; Wille 1905; and Wentscher\n1924: 18–72)",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 15
+      },
+      "checked_at": "2026-12-01T11:41:19Z"
+    },
+    {
+      "slug": "federalism",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T11:41:19Z"
+    },
+    {
+      "slug": "feigl",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "July1927",
+          "ctx": "should be mentioned first. Submitted in\nJuly1927, the purpose of this study was to exami",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Feigl1981",
+          "ctx": "s Roy W. Sellars\nand Wilfrid Sellars.” (Feigl1981, p. 39) \n\n \nIt was as early as 1935 tha",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.1",
+          "ctx": "den USA 1933–145 , Wien & Berlin: LIT, pp.100–114.\n   \n\n –––, 2018b,  Der Realismus",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T11:41:20Z"
+    },
+    {
+      "slug": "femapproach-analy-cont",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "sis of the social factors that produced...gendered\nidentities” (2020, 235) she now",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T11:41:20Z"
+    },
+    {
+      "slug": "femapproach-analytic",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2020",
+          "ctx": "< https://plato.stanford.edu/archives/spr2020/entries/feminism-epistemology/ > \n \n An",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2018",
+          "ctx": "< https://plato.stanford.edu/archives/fall2018/entries/feminist-social-epistemology/ .",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 79,
+        "external_links": 20,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T11:41:20Z"
+    },
+    {
+      "slug": "femapproach-continental",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2018",
+          "ctx": "< https://plato.stanford.edu/archives/win2018/entries/feminism-latin-america/ > \n \n B",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2018",
+          "ctx": "< https://plato.stanford.edu/archives/fall2018/entries/femapproach-analytic/ > \n \n Gar",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2019",
+          "ctx": "< https://plato.stanford.edu/archives/fall2019/entries/feminist-body/ > \n \n Lim, Genny",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2011",
+          "ctx": "< https://plato.stanford.edu/archives/sum2011/entries/feminism-psychoanalysis/ >",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2020",
+          "ctx": "< https://plato.stanford.edu/archives/fall2020/entries/femapproach-continental/ >.\n [T",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "90s",
+          "ctx": "heir lived experiences. In\nthe 1970s to 90s, when Black women’s contributions to ac",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "University of Minnesota Press, pp.\n81–98.. \n\n Guy-Sheftall, Beverly (ed.), 1995,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 51,
+        "external_links": 23,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T11:41:20Z"
+    },
+    {
+      "slug": "femapproach-prag-cont",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 15,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T11:41:21Z"
+    },
+    {
+      "slug": "femapproach-pragmatism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "30s",
+          "ctx": "the Children’s Bureau in\nthe 1920s and 30s. Frances Perkins, the first female Secr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T11:41:21Z"
+    },
+    {
+      "slug": "feminism-aesthetics",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "80s",
+          "ctx": "d second-wave feminism of the 1970s and 80s, a\nperiod that also saw the founding of",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "80s",
+          "ctx": "ferences\n(James 2010). In the 1970s and 80s, Cuban-American artist Ana Mendieta\npro",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 3,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T11:41:21Z"
+    },
+    {
+      "slug": "feminism-argumentation",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ohen, Daniel H., 1995, “Argument Is War...and War Is Hell:\nPhilosophy, Education,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 27,
+        "external_links": 28,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T11:41:21Z"
+    },
+    {
+      "slug": "feminism-autonomy",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "preferences insignificant by comparison... She does not\nsimply defer to her husban",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "self-definition and self-direction, and...the\nauthentic self is the evolving collo",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T11:41:22Z"
+    },
+    {
+      "slug": "feminism-class",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "(1974), O’Brien\n(1981), Hartsock (1983 a,b), Haraway (1985) and Harding (1986)\npio",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "system” (Rubin 1975; Hartmann 1978,\n1981a,b), or as “sex/affective production” (Fer",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 22,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T11:41:22Z"
+    },
+    {
+      "slug": "feminism-disability",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Disability  \n\n \n\nDisability",
+          "ctx": "isability Studies and the Philosophy of Disability  \n\n \n\nDisability studies has steadily gained prominence",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Bioethics  \n\n \n\nBioethics",
+          "ctx": "s their dependents are on\nthem. \n\n  7.2 Bioethics  \n\n \n\nBioethics is another area of applied philosophy w",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "her Magee dismisses philosopher\nMilligan.. And people who lack abstract thinking s",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 17,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T11:41:22Z"
+    },
+    {
+      "slug": "feminism-environmental",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T11:41:23Z"
+    },
+    {
+      "slug": "feminism-epistemology",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 15
+      },
+      "checked_at": "2026-12-01T11:41:23Z"
+    },
+    {
+      "slug": "feminism-ethics",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2014",
+          "ctx": "< https://plato.stanford.edu/archives/spr2014/entries/feminism-trans/ >. \n \n Bhandary",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2018",
+          "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/contractarianism/ >. \n \n Cull,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2018",
+          "ctx": "< https://plato.stanford.edu/archives/spr2018/entries/anarchism/ >. \n \n Fine, Michael",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2017",
+          "ctx": "< https://plato.stanford.edu/archives/spr2017/entries/femapproach-analytic/ >\n . \n\n G",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2015",
+          "ctx": "< https://plato.stanford.edu/archives/sum2015/entries/anna-julia-cooper/ > \n \n Goldma",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2016",
+          "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/histfem-condorcet/ >. \n \n Lanoi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2014",
+          "ctx": "< https://plato.stanford.edu/archives/win2014/entries/feminism-moralpsych/ >. \n \n Tay",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2016",
+          "ctx": "< https://plato.stanford.edu/archives/fall2016/entries/wollstonecraft/ >. \n \n Tong, Ro",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2017",
+          "ctx": "< https://plato.stanford.edu/archives/win2017/entries/femapproach-pragmatism/ >.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2019",
+          "ctx": "< https://plato.stanford.edu/archives/spr2019/entries/feminism-ethics/ >.\n [This was",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 34,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T11:41:23Z"
+    },
+    {
+      "slug": "feminism-family",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T11:41:23Z"
+    },
+    {
+      "slug": "feminism-femhist",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "the\n  The",
+          "ctx": "rm entrenched practices.\nResources like the\n  The New Narratives Bibliography of Works by",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 20,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T11:41:24Z"
+    },
+    {
+      "slug": "feminism-gender",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "cording of a sex in official\ndocuments ... The judgment of the doctors (and others",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 34
+      },
+      "checked_at": "2026-12-01T11:41:24Z"
+    },
+    {
+      "slug": "feminism-globalization",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Migration  \n\n \nMigration",
+          "ctx": "rimental to\nwomen (Brock 2014). \n\n  3.2 Migration  \n\n \nMigration has accelerated along with the globaliz",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T11:41:24Z"
+    },
+    {
+      "slug": "feminism-language",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "pqae079",
+          "ctx": "proach”,  The Philosophical\nQuarterly , pqae079. \n\n Koles, Taylor, 2024, “The Semantics",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fzad074",
+          "ctx": "kind , by Louise Antony”,\n Mind , 2024, fzad074. \n\n Sbisà, Marina, 1999, “Ideology and",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ettcher 2017, Laskowski 2020, Zeman 2020a,b, Chen 2020, 2021,\nIchikawa 2020, and Co",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "y in\nfeminist theory (e.g. Bogardus 2020a,b and 2022, and Byrne 2020). See\nBettcher",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "Alexis Burgess and David Plunkett\n(2013a,b) have usefully surveyed these and relat",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "generics, see Saul 2023 and Sterken 2015a,b.) \n\n \nHaslanger (2011) has built on Les",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 34,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T11:41:25Z"
+    },
+    {
+      "slug": "feminism-latin-america",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Autonomy  \n\n \n Autonomy",
+          "ctx": "Debates \n\n 2.1 Latin American Feminist  Autonomy  \n\n \n Autonomy  is a foundational, albeit contested, c",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "60s",
+          "ctx": "an the entry point for humanity. By the 60s\nand 70s, feminism in Latin America had",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "70s",
+          "ctx": "ntry point for humanity. By the 60s\nand 70s, feminism in Latin America had a firmly",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "90s",
+          "ctx": "ment grew in various directions. As the 90s came to a close, what\nstarted out as a",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "80s",
+          "ctx": "esponse to the neoliberal shifts of the 80s and 90s, the early\n21 st  century broug",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "90s",
+          "ctx": "to the neoliberal shifts of the 80s and 90s, the early\n21 st  century brought with",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T11:41:25Z"
+    },
+    {
+      "slug": "feminism-law",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2024",
+          "ctx": "< https://plato.stanford.edu/archives/win2024/entries/feminism-law/ >.\n [This was the",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Rape \n\n \nRape",
+          "ctx": "y prosecution nor abolitionism. \n\n 2.8. Rape \n\n \nRape and sexual assault also areas of substa",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 61,
+        "external_links": 61,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T11:41:25Z"
+    },
+    {
+      "slug": "feminism-liberal",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fn38",
+          "ctx": "dt 2014; Nussbaum 1999b: 108; 2000b: 76 fn38;\nOkin 1994; 1999: 129–130; Watson & Har",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2018",
+          "ctx": "< https://plato.stanford.edu/archives/spr2018/entries/liberalism/ >. \n \n Gheaus, Anca",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sup1",
+          "ctx": "Australasian Journal of Philosophy , 64(sup1):\n26–36.   \n\n –––, 1994, “Freud, Wollst",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": ", and David Schmidts, 2018,\n“Liberalism”,,  The Stanford Encyclopedia of\nPhilosoph",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 25,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 32
+      },
+      "checked_at": "2026-12-01T11:41:26Z"
+    },
+    {
+      "slug": "feminism-metaphysics",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Beauvoir1949",
+          "ctx": "he is the Absolute. She is\nthe Other” (Beauvoir1949/2011, 6), part of Beauvoir’s\npoint is t",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2004",
+          "ctx": "< https://plato.stanford.edu/archives/spr2004/entries/feminism-self/ >. \n \n –––, 2004",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2016",
+          "ctx": "=< https://plato.stanford.edu/archives/spr2016/entries/feminism-gender/ >. \n \n –––, 20",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2016",
+          "ctx": "< https://plato.stanford.edu/archives/win2016/entries/feminism-self/ >. \n \n Wills, Va",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "social social",
+          "ctx": "al Systems \n\n \nHaslanger differentiates social social structures from social systems,\nand exp",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "other other",
+          "ctx": "Kingma 2020b). If one thinks that such other other concepts are worth\ntaking seriously, th",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.5",
+          "ctx": "osites” in\n Superphilosophical Essays , pp.5–7.\n   [Available Online]  \n \n Bright, L",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "olroyd 2011), agent/patient (Meyers 2004a,b). \n\n \nMany feminist metaphysicians, esp",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "acism (white\nsupremacy, white dominance...) and sexism (patriarchy,\ncis-hetero-mas",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "riarchy,\ncis-hetero-masculine dominance...) and to at least take seriously the\nhyp",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "self-proclaimed feminist metaphysicians... suggesting that we are\nsimply confused",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "or this characterisation of\nmetaphysics... metaphysics seems to be a paradigm valu",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 48,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T11:41:26Z"
+    },
+    {
+      "slug": "feminism-moralpsych",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2019",
+          "ctx": "=\n < https:plato.stanford.edu/archives/fall2019/entries/implicit-bias/ >. \n \n Brownstei",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T11:41:26Z"
+    },
+    {
+      "slug": "feminism-objectification",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T11:41:27Z"
+    },
+    {
+      "slug": "feminism-political",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2005",
+          "ctx": "< https://plato.stanford.edu/archives/win2005/entries/feminist-power/ >. \n \n –––, 200",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ction, transformation and\narticulation.... Simply put, associational feminists scr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 56,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T11:41:27Z"
+    },
+    {
+      "slug": "feminism-psychoanalysis",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T11:41:27Z"
+    },
+    {
+      "slug": "feminism-rape",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "rape  \n\n \nRape",
+          "ctx": "h 2006). \n\n  3.4 War rape and genocidal rape  \n\n \nRape is a common, indeed arguably universal,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T11:41:28Z"
+    },
+    {
+      "slug": "feminism-self",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sup1",
+          "ctx": "”,  Canadian Journal of Philosophy , 17(sup1):\n41–56.   \n\n Bartky, Sandra Lee, 1990,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 2,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T11:41:28Z"
+    },
+    {
+      "slug": "feminism-trans",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 21,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T11:41:28Z"
+    },
+    {
+      "slug": "feminist-bioethics",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2023",
+          "ctx": "< https://plato.stanford.edu/archives/sum2023/entries/feminist-bioethics/ >.\n [This w",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 18,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T11:41:28Z"
+    },
+    {
+      "slug": "feminist-body",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "80s",
+          "ctx": "ism (particularly in the\nlate 1970s and 80s) and psychoanalytic feminism, drawing o",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ormativity,\nthereby acknowledging “both...the discursivity of bodies and\nattending",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T11:41:29Z"
+    },
+    {
+      "slug": "feminist-philosophy",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2017",
+          "ctx": "< https://plato.stanford.edu/archives/spr2017/entries/femapproach-analytic/ >. \n \n Ga",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Resources \n\n \nResources",
+          "ctx": "database. \n \n\n \n \n \n\n \n\n Other Internet Resources \n\n \nResources listed below have been chosen to provid",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Society  \n \n   Society",
+          "ctx": "duction)  \n \n   philoSOPHIA: A Feminist Society  \n \n   Society for Analytical Feminism  \n \n   The Soci",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Women  \n  \n\n Women",
+          "ctx": "International Center for Research on Women  \n  \n\n Women and Labor \n\n \n\n   Rights for Working Wo",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 83,
+        "external_links": 50,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 27
+      },
+      "checked_at": "2026-12-01T11:41:29Z"
+    },
+    {
+      "slug": "feminist-philosophy-biology",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "90s",
+          "ctx": "g number\nof studies since the 1980s and 90s showing the biology of the brain\nrespon",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 15,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T11:41:29Z"
+    },
+    {
+      "slug": "feminist-power",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "political life in purely negative terms…..But the\nsubjects regulated by such struc",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "Violence , New York:\nHarcourt Brace & Co.. \n\n Bachrach, P. and Baratz, M.S., 1962.",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T11:41:30Z"
+    },
+    {
+      "slug": "feminist-religion",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "Ntozake Shange’s\n For the Colored Girls... testifies to a tall Black woman\nrising",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ug continues, “Don’t look like nothing....It\nain’t a picture show. It ain’t someth",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "yourself. I believe God is\neverything....Everything that is or ever will be. And",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "Nature ,\nNew York: Routledge. \n\n Pui-lan,, Kwok, 2005,  Postcolonial Imagination a",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T11:41:30Z"
+    },
+    {
+      "slug": "feminist-science",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2018",
+          "ctx": "=\n  https://plato.stanford.edu/archives/spr2018/entries/feminist-science/ . \n \n Crasnow",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2010",
+          "ctx": "=\n  https://plato.stanford.edu/archives/spr2010/entries/feminist-science/ . \n \n Yap, Au",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "90s",
+          "ctx": "cience came of age during the 1980s and\n90s, the period of the “science wars”. The",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 40,
+        "external_links": 21,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T11:41:30Z"
+    },
+    {
+      "slug": "feminist-sex-markets",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2022",
+          "ctx": "< https://plato.stanford.edu/archives/win2022/entries/pornography-censorship/ >.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2026",
+          "ctx": "< https://plato.stanford.edu/archives/sum2026/entries/feminist-sex-markets/ >.\n [This",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 21,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T11:41:31Z"
+    },
+    {
+      "slug": "feminist-social-epistemology",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2012",
+          "ctx": "< https://plato.stanford.edu/archives/sum2012/entries/feminism-epistemology/ >. \n \n –",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2001",
+          "ctx": "< https://plato.stanford.edu/archives/spr2001/entries/epistemology-social/ >. \n \n Gra",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T11:41:31Z"
+    },
+    {
+      "slug": "feyerabend",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2024",
+          "ctx": "< https://plato.stanford.edu/archives/sum2024/entries/incommensurability/ >. \n \n O’Go",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "60s",
+          "ctx": "ions of quantum theory in the 1950s and 60s, as\nFeyerabend repeatedly criticized th",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.4",
+          "ctx": "oph aus Wien , Berlin: Springer Verlag,\npp.465–470. \n\n Foss, J., 2018, “Feyerabendia",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 39,
+        "external_links": 24,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 36
+      },
+      "checked_at": "2026-12-01T11:41:31Z"
+    },
+    {
+      "slug": "ficino",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.3",
+          "ctx": ", Stanford: Stanford University Press,\npp.37–53. \n\n –––, 1987.  Marsilio Ficino and",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T11:41:31Z"
+    },
+    {
+      "slug": "fiction",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2009",
+          "ctx": "=\n < http://plato.stanford.edu/archives/fall2009/entries/impossible-worlds/ > \n \n –––, 2",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "possible possible",
+          "ctx": "e impossible possible worlds as\nwell as possible possible worlds. (1978 [1983: 275])  \n \n\n \n(such",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 20,
+        "external_links": 12,
+        "math_inline": 12,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T11:41:32Z"
+    },
+    {
+      "slug": "fiction-emotion-response",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "April2021",
+          "ctx": "hilosophy of\nScience , first online: 30 April2021.   \n\n Lopes, Dominic McIver, 2015, “Per",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2020",
+          "ctx": "< https://plato.stanford.edu/archives/sum2020/entries/imaginative-resistance/ >.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ers like Alvin Goldman (1989, 1993, 2006a,b), Robert Gordon\n(1986 & 1996), and Jane",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 18,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T11:41:32Z"
+    },
+    {
+      "slug": "fictional-entities",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2013",
+          "ctx": "< https://plato.stanford.edu/archives/fall2013/entries/meinong/ >. \n \n Meinong, Alexiu",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Against Against",
+          "ctx": ", Dordrecht: Springer.\n  \n\n –––, 2010, “Against Against Fictional\nRealism”,  Grazer Philosophis",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "sts (Schiffer\n1996, 2003; Thomasson 2003a,b) say that a fictional object comes into",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ecognition) are in force\n(Thomasson 2003a,b, 2014; Voltolini 2020b). Alternatively,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "w of noncontradiction (cf. Russell\n(1905a,b)). In his (2005) and (2013), Everett re",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ary\nartifacts (chairs, tables, statues ...) amount to the particular\narrangements",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 15,
+        "math_inline": 6,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T11:41:32Z"
+    },
+    {
+      "slug": "fictionalism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 29,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T11:41:33Z"
+    },
+    {
+      "slug": "fictionalism-mathematics",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "nism have been developed by\nPutnam (1967a,b), Horgan (1984), Hellman (1989), Dorr (",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T11:41:33Z"
+    },
+    {
+      "slug": "fictionalism-modal",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "can\ncan",
+          "ctx": "rival theories. This sort of comparison can\ncan be especially relevant in areas where d",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 10,
+        "math_inline": 54,
+        "math_display": 1,
+        "tables": 1,
+        "headings": 27
+      },
+      "checked_at": "2026-12-01T11:41:33Z"
+    },
+    {
+      "slug": "fideism",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T11:41:34Z"
+    },
+    {
+      "slug": "film",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 3,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 13
+      },
+      "checked_at": "2026-12-01T11:41:34Z"
+    },
+    {
+      "slug": "findlay",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "past past",
+          "ctx": "folding schema (e.g., the past becoming past past, and the\npast past becoming the past pa",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "past past",
+          "ctx": "., the past becoming past past, and the\npast past becoming the past past past) proposed b",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "past past",
+          "ctx": "st past, and the\npast past becoming the past past past) proposed by Husserl captured\nwhat",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "not not",
+          "ctx": "tautological”, since , e.g.,\n“ p ” and “not not  p ” differ in\nsense; ( 6) the picture",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T11:41:34Z"
+    },
+    {
+      "slug": "fine-tuning",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "about about",
+          "ctx": "ings. Observations show that  .\nThis is about about 120 orders of magnitude smaller than th",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and and",
+          "ctx": "heology: or, Evidences of the\nExistence and and Attributes of the Deity, Collected from",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.2",
+          "ctx": "issertori, Singapore: World Scientific, pp.267–292.\n  \n\n Glymour, Clark N., 1980,  T",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 18,
+        "math_inline": 153,
+        "math_display": 10,
+        "tables": 1,
+        "headings": 36
+      },
+      "checked_at": "2026-12-01T11:41:35Z"
+    },
+    {
+      "slug": "fitch-paradox",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fzy045",
+          "ctx": ", 130(517): 1–33.\ndoi.org/10.1093/mind/fzy045 \n\n –––, 2009. “Actions that Make us\nKno",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "i,c",
+          "ctx": "hilosophical Basis of\nIntuitionistic Logi,c” in H. Rose and J. Shepherdson (eds.),",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 13,
+        "math_inline": 251,
+        "math_display": 41,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T11:41:35Z"
+    },
+    {
+      "slug": "fitness",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 10,
+        "math_inline": 98,
+        "math_display": 2,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T11:41:35Z"
+    },
+    {
+      "slug": "fitting-attitude-theories",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2011",
+          "ctx": "< https://plato.stanford.edu/archives/spr2011/entries/fitting-attitude-theories/ >.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2022",
+          "ctx": "< https://plato.stanford.edu/archives/win2022/entries/fitting-attitude-theories/ >.",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T11:41:35Z"
+    },
+    {
+      "slug": "fitzralph",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "resourceid=http",
+          "ctx": "ns),\nhttps://scta.lombardpress.org/text?resourceid=http://scta.info/resource/fitzralphcommentar",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T11:41:36Z"
+    },
+    {
+      "slug": "fleck",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T11:41:36Z"
+    },
+    {
+      "slug": "folkpsych-simulation",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Mec1",
+          "ctx": "o distinct decision-making mechanisms:\n Mec1 , which takes beliefs and desires as in",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Mec2",
+          "ctx": "and generates\ndecisions as output; and  Mec2 , which works by following\nexactly the",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T11:41:36Z"
+    },
+    {
+      "slug": "folkpsych-theory",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "theory theory",
+          "ctx": "kind of theory of mind—a view known as theory theory. \n\n \nThe first two sections of this ent",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "theory\ntheory",
+          "ctx": "of this entry seek mainly to explicate theory\ntheory and its possible variations. Section 1",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "theory theory",
+          "ctx": "ion 1 describes the core\ncommitments of theory theory, and the traditional reasons offered fo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "theory theory",
+          "ctx": "s. Section 2 details three varieties of\ntheory theory, looking at where they disagree about s",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "theory theory",
+          "ctx": "hallenges that have been raised\nagainst theory theory. This section sketches eliminativist ar",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "theory\ntheory",
+          "ctx": "e challenge raised by the main rival to theory\ntheory—the simulation theory, which assumes th",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "theory theory",
+          "ctx": "concerns of phenomenological\ncritics of theory theory, who argue that to characterize folk\nps",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": "large language\nmodels. \n  \n\n  \n \n\t  1. Theory Theory  \n\t  2. Varieties of Theory Theory",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": "1. Theory Theory  \n\t  2. Varieties of Theory Theory \n\t \n\t\t  2.1 Modular Theory Theory",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": "es of Theory Theory \n\t \n\t\t  2.1 Modular Theory Theory  \n\t\t  2.2 Scientific Theory Theory",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": "ular Theory Theory  \n\t\t  2.2 Scientific Theory Theory  \n\t\t  2.3 Model Theory Theory",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": "cientific Theory Theory  \n\t\t  2.3 Model Theory Theory  \n\t \n\t \n\t  3. Empirical Findings",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": "4. Philosophical Challenges to Theory Theory \n\t \n\t\t  4.1 Eliminativism  \n\t\t  4.2 Sim",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": "Related Entries  \n \n \n\n  \n\n \n\n 1. Theory Theory \n\n \nA mainstream view in analytic philo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": "contours accurately? \n\n 2. Varieties of Theory Theory \n\n 2.1 Modular Theory Theory \n\n \nA popu",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": "rieties of Theory Theory \n\n 2.1 Modular Theory Theory \n\n \nA popular explanatory proposal in c",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": "be species universal. \n\n 2.2 Scientific Theory Theory \n\n \nScientific TT, henceforth STT, hold",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": "d its mode of\nacquisition. \n\n 2.3 Model Theory Theory \n\n \nThe core TT assumption that FP is a",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": "ence. \n\n 4. Philosophical Challenges to Theory Theory \n\n 4.1 Eliminativism \n\n \nTTists assume",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Mindshaping \n\n \nMindshaping",
+          "ctx": "role in FP than often\nsupposed. \n\n 4.6 Mindshaping \n\n \nMindshaping accounts of FP maintain its primary fun",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": ", 63(4): 485–514.\n  \n\n –––, 2003, “The Theory Theory as an\nAlternative to the Innateness Hyp",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory\nTheory",
+          "ctx": ", Bayesian Learning Mechanisms, and the Theory\nTheory”,  Psychological Bulletin , 138(6):\n108",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory\nTheory",
+          "ctx": "–––, 2009, “In Defence of (Model) Theory\nTheory”,  Journal of Consciousness Studies ,\n1",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T11:41:36Z"
+    },
+    {
+      "slug": "forgiveness",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Forgiveness \n\n \nForgiveness",
+          "ctx": "veness \n\n 6.1 Moral Disagreements about Forgiveness \n\n \nForgiveness is praised by the major world religions",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "University Press. \n\n Murphy, Jeffrie G.,, 1988, “Forgiveness, Mercy, and the\nRetr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 21,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 35
+      },
+      "checked_at": "2026-12-01T11:41:37Z"
+    },
+    {
+      "slug": "form-matter",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 10,
+        "math_inline": 6,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 15
+      },
+      "checked_at": "2026-12-01T11:41:37Z"
+    },
+    {
+      "slug": "formal-belief",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Conditionalization   \n \n\n \nConditionalization",
+          "ctx": "If  , then  . \n   Conditionalization   \n \n\n \nConditionalization says that upon learning new evidence, y",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Section\n  Section",
+          "ctx": "ation on the elements of\n . Recall from Section\n  Section 1.2 \n that   is the set of worlds in wh",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "let   Let",
+          "ctx": "Theorem.  Suppose that  . For all  , let   Let   Then   satisfies the six\nbasic AGM po",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 42,
+        "external_links": 23,
+        "math_inline": 1130,
+        "math_display": 37,
+        "tables": 13,
+        "headings": 37
+      },
+      "checked_at": "2026-12-01T11:41:37Z"
+    },
+    {
+      "slug": "formal-epistemology",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "and\n  and",
+          "ctx": "Hypothesis \n \n , for any propositions   and\n  and probability function   such that",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "it (Fisher 1925; Neyman and Pearson 1928a,b;\nRoyall 1997; Mayo 1996; Mayo and Spano",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "to the truth (Leitgeb and Pettigrew 2010a,b), and\nstill others to the idea that one",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 62,
+        "external_links": 19,
+        "math_inline": 650,
+        "math_display": 30,
+        "tables": 5,
+        "headings": 35
+      },
+      "checked_at": "2026-12-01T11:41:38Z"
+    },
+    {
+      "slug": "formalism-mathematics",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "d,p",
+          "ctx": "he surface of a physical body\n(blackboard,paper)” (Frege 1903/1980,\n §98) [ 1 ] .",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 10,
+        "math_inline": 140,
+        "math_display": 17,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T11:41:38Z"
+    },
+    {
+      "slug": "foucault",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Foucault \n\n \nFoucault",
+          "ctx": "ving and thinking. \n\n 4. Foucault after Foucault \n\n \nFoucault left explicit instructions that there s",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T11:41:39Z"
+    },
+    {
+      "slug": "frame-problem",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "theory theory",
+          "ctx": "isotropy is damaging to the so-called\n  theory theory \n of folk psychology (Heal 1996).\n(For",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 14
+      },
+      "checked_at": "2026-12-01T11:41:39Z"
+    },
+    {
+      "slug": "francis-bacon",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2025",
+          "ctx": "< https://plato.stanford.edu/archives/fall2025/entries/francis-bacon/ >.\n [This was th",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T11:41:39Z"
+    },
+    {
+      "slug": "francis-marchia",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "intellect though its contingent causes... [For] although a\ncontingent effect comp",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "– 2010: “Neither First, nor Second, nor... in His Commentary on the  Sentences : F",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T11:41:39Z"
+    },
+    {
+      "slug": "francisco-sanches",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "tuto Piaget. \n\n Bermúdez Vázquez, Manuel,, 2019, “El problema\nde las fuentes escép",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 29,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T11:41:40Z"
+    },
+    {
+      "slug": "francois-barre",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2019",
+          "ctx": "< https://plato.stanford.edu/archives/fall2019/entries/francois-barre/ >.\n [This was t",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T11:41:40Z"
+    },
+    {
+      "slug": "frantz-fanon",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 13
+      },
+      "checked_at": "2026-12-01T11:41:40Z"
+    },
+    {
+      "slug": "frederick-douglass",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T11:41:41Z"
+    },
+    {
+      "slug": "free-rider",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2025",
+          "ctx": "< https://plato.stanford.edu/archives/sum2025/entries/free-rider/ >.\n [This was the p",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 11,
+        "math_inline": 12,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 27
+      },
+      "checked_at": "2026-12-01T11:41:41Z"
+    },
+    {
+      "slug": "free-will-foreknowledge",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T11:41:41Z"
+    },
+    {
+      "slug": "freedom-ancient",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T11:41:42Z"
+    },
+    {
+      "slug": "freedom-association",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T11:41:42Z"
+    },
+    {
+      "slug": "freedom-speech",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2022",
+          "ctx": "< https://plato.stanford.edu/archives/win2022/entries/pornography-censorship/ >.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2023",
+          "ctx": "< https://plato.stanford.edu/archives/win2023/entries/freedom-speech/ >.\n [This was t",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T11:41:42Z"
+    },
+    {
+      "slug": "freewill",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 26,
+        "external_links": 12,
+        "math_inline": 104,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T11:41:42Z"
+    },
+    {
+      "slug": "frege",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "and   and",
+          "ctx": "is\nfunction takes a pair of arguments   and   and maps them to\nThe True if   loves   and",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "24\nand Gahér 2021. See also Bobzien 2024a,b, and Tappenden\n2024. \n\n \nFinally, it is",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 22,
+        "external_links": 14,
+        "math_inline": 528,
+        "math_display": 0,
+        "tables": 6,
+        "headings": 37
+      },
+      "checked_at": "2026-12-01T11:41:43Z"
+    },
+    {
+      "slug": "frege-hilbert",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "he axioms is by no means\nsecurely fixed... I have reasons for believing that the m",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 23,
+        "external_links": 16,
+        "math_inline": 46,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T11:41:43Z"
+    },
+    {
+      "slug": "frege-logic",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "By72",
+          "ctx": "tification of a Conceptual Notation” in By72:\n83–89.  \n\n 1882b, “Über den Zweck der",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Be97",
+          "ctx": "BD84: 234–248. \n \n\n Translations \n\n \n\n [Be97]  The Frege Reader , Michael Beaney (ed",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and   \n\n \n \n   \n \n\n \nand",
+          "ctx": "lent):  \n\n \n\n \n \n,    \n\n \n \n,   \n\n \n \n, and   \n\n \n \n   \n \n\n \nand Frege also allows the fusing or un-fusi",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 9,
+        "math_inline": 361,
+        "math_display": 13,
+        "tables": 1,
+        "headings": 52
+      },
+      "checked_at": "2026-12-01T11:41:43Z"
+    },
+    {
+      "slug": "frege-theorem",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "concept\n concept",
+          "ctx": "er of the extension of the second-level concept\n concept equinumerous to F  if and only if   is",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and and",
+          "ctx": "inciples, we reduce two\nproblems to one and and isolate the real problem for Fregean\nfo",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 12,
+        "math_inline": 1040,
+        "math_display": 18,
+        "tables": 4,
+        "headings": 50
+      },
+      "checked_at": "2026-12-01T11:41:44Z"
+    },
+    {
+      "slug": "friedrich-hayek",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 27
+      },
+      "checked_at": "2026-12-01T11:41:44Z"
+    },
+    {
+      "slug": "friedrich-jacobi",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "Ich träume lieber Fritz den\nAugenblick...”, der Briefwechsel zwischen Goethe und",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "erliner Aufklärung und Judenemanzipation,,’ in\n Aufklärung: Interdisziplinäres Jah",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T11:41:44Z"
+    },
+    {
+      "slug": "friedrich-lange",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "two\ntwo",
+          "ctx": "in fact a composite generated from the two\ntwo-dimensional stimulations of each of my",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T11:41:45Z"
+    },
+    {
+      "slug": "friendship",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Friendship \n\n \nFriendship",
+          "ctx": "Entries  \n \n \n\n  \n\n \n\n 1. The Nature of Friendship \n\n \nFriendship essentially involves a distinctive kind",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Friendship \n\n \nFriendship",
+          "ctx": "ample. \n\n 2. Value and Justification of Friendship \n\n \nFriendship clearly plays an important role in our",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 25,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T11:41:45Z"
+    },
+    {
+      "slug": "fuller-margaret",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T11:41:45Z"
+    },
+    {
+      "slug": "functionalism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "60s",
+          "ctx": "cause climate\nchange, or remembers the 60s? Or can claims like this be literally\nt",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "art 1959,\nArmstrong 1968, Shoemaker 1984a,b,c, Lewis 1972, and Braddon-Mitchell\nand",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "tified most closely with\nShoemaker (1996a,b,c,d), is that the immediacy of introspe",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "c,d",
+          "ctx": "ed most closely with\nShoemaker (1996a,b,c,d), is that the immediacy of introspectiv",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "s,r",
+          "ctx": "Tooley, M., 2001, “Functional concepts,referentially opaque\ncontexts, causal rel",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 20,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 34
+      },
+      "checked_at": "2026-12-01T11:41:46Z"
+    },
+    {
+      "slug": "fundamentality",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "phc3",
+          "ctx": "mpass , 15(10): e12703. doi.org/10.1111/phc3.12703 \n\n Newlands, Samuel, 2010, “Anoth",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Grounding Grounding",
+          "ctx": "ak & Brian Rabern, 2016, “Well Founding\nGrounding Grounding”,  Journal of Philosophical Logic ,\n45(",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 34,
+        "external_links": 18,
+        "math_inline": 19,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T11:41:46Z"
+    },
+    {
+      "slug": "future-contingents",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "time   time",
+          "ctx": "since even if   is true at\n  and   is a time   time units earlier\nearlier than  , the propo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "earlier\nearlier",
+          "ctx": "true at\n  and   is a time   time units earlier\nearlier than  , the proposition   will be false",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "iff \n       \n \n     \n   iff",
+          "ctx": "ns into consideration: \n\n \n \n \n     \n   iff \n       \n \n     \n   iff \n         \n \n\n \nBelnap and Green have a",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "iff \n       \n \n     \n   iff",
+          "ctx": "-value 1\nat the moment  .   \n \n     \n   iff \n       \n \n     \n   iff \n       \n \n     \n   iff",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "30s",
+          "ctx": "series of articles during the 1920s and 30s the Polish logician\nJan Łukasiewicz (18",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [
+        {
+          "cls": "nested_table",
+          "msg": "嵌套 table（核对转换透传）"
+        }
+      ],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 14,
+        "math_inline": 572,
+        "math_display": 8,
+        "tables": 15,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T11:41:46Z"
+    }
+  ]
+}
