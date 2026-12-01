@@ -32,7 +32,7 @@
 
 ## W3 全量 Python→Rust（ADR-0102）
 
-- [ ] T030 全量清单：枚举 `tools/*.py`、`tools/tests`、被调用脚本；逐文件登记用途、1.1/1.2/1.3 归属、现有 Rust 覆盖、外部依赖（playwright/cryptography）、迁移批次；产出 `results/tool-inventory.md`＋JSON。
+- [x] T030 全量清单：枚举 `tools/*.py`、`tools/tests`、被调用脚本；逐文件登记用途、1.1/1.2/1.3 归属、现有 Rust 覆盖、外部依赖（playwright/cryptography）、迁移批次；产出 `results/tool-inventory.md`＋JSON。（2026-12-01 完成：196 件＝非测试 112＋golden 2＋tests 82；ported 26／partial 8／missing 73／retire 5；无第三方 import；`results/tool-inventory.md`、`tool-inventory.json`）
 - [ ] T031 1.1 目录链：`fetch_catalog`／`fetch_entry`／`rebuild_catalog`／`summary_sync`／`sync_official_snapshot`／`catalog_drift`／`check_catalog_network`／`spec_index` 全部 Rust 化；已有部分补齐；验收：最新快照四方重建与钉存全等、G1–G5、删对应 Python。
 - [ ] T032 1.2 转换器链：`yuanwen`／`parser`／`extract_text` Rust 化；I2 字节＋I3 词元流全库重放；含公式、脚注、书目、表格样本；验收：全库 en 与钉全等、转换前后 HTML SHA-256 全等、删 Python。
 - [ ] T033 1.2 辅助链：`en_patch_lib`／`check_en_patches`／`divergence`／`roundtrip_drift`／`rebuild_dir`／`gen_en_summary`／`check_render_artifacts` Rust 化；补丁池、勘误、往返重建全等；验收：逐项黄金＋删 Python。
