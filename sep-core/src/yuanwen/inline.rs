@@ -11,7 +11,7 @@ use std::sync::LazyLock;
 
 use super::wrap_naked_envs;
 
-const BR_MARK: &str = "\x00BRL\x00";
+pub(crate) const BR_MARK: &str = "\x00BRL\x00";
 const O_EM: char = '\x08';
 const C_EM: char = '\x0e';
 const O_ST: char = '\x0f';

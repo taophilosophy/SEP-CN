@@ -15,12 +15,14 @@
 
 对照方法：Python 侧走 `apply_en_patches → HEAD/TAIL 截取 → strip_closed_comments → protect_cross_block_math → extract_blocks_raw`；Rust 侧 `sep convert blocks`／`inline-all`；逐字段比较 `type`／`attrs`／`inner` 与 `inline_to_md` 文本。
 
-表格层（`yuanwen/table.rs`）已接入行内占位：分表、消毒、`table_to_md`、单元格竖线转义。上述 4 件的引块内嵌“How to cite”表格在 `inline-all` 中已与 Python 全等；独立表格块由下一步 `render_blocks` 分派后统一对照。
+表格层（`yuanwen/table.rs`）已接入行内占位：分表、消毒、`table_to_md`、单元格竖线转义。上述 4 件的引块内嵌“How to cite”表格在 `inline-all` 中已与 Python 全等；独立表格块由 `render_blocks` 分派后统一对照。
+
+块渲染层（`yuanwen/render.rs`＋`list.rs`）已迁：h1–h6、pubinfo、preamble、p、blockquote、table、figure、ul／ol、dl、pre、书目容器；`sep convert render <slug>` 输出整篇 Markdown。上述 4 件与 Python `render_blocks` **逐字节全等**（含表格、列表、引块、书目容器）。
 
 ## 2 已知差异
 
 - `article_of` 暂未应用 `baseline/en-patches/` 补丁；带补丁件需在块渲染接入补丁后重新对照。
-- 独立 `<table>` 块尚未接入渲染分派；当前 `inline-all` 仍对整块走行内，不能作为表格块最终判据。
+- 引用建键／脚注定义／补充材料／资产复制／写回尚未迁移；当前只对照 `render_blocks` 的正文行。
 
 ## 3 构建与检查
 

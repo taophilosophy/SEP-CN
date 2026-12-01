@@ -9,6 +9,8 @@ use serde_json::{Value, json};
 use std::sync::LazyLock;
 
 pub mod inline;
+pub mod list;
+pub mod render;
 pub mod table;
 
 static BLOCK_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| {
@@ -363,6 +365,23 @@ pub fn inline_all(root: &std::path::Path, slug: &str) -> crate::Envelope {
         .collect();
     crate::Envelope::new("convert.inline-all", crate::EXIT_OK)
         .with_data(json!({"slug": slug, "blocks": out}))
+}
+
+/// 调试／对照入口：块渲染为 Markdown（不写盘）。
+pub fn render_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
+    let article = match article_of(root, slug) {
+        Ok(a) => a,
+        Err(err) => {
+            return crate::Envelope::new("convert.render", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_RENDER", err)]);
+        }
+    };
+    let blocks = extract_blocks_raw(&article);
+    let mut ctx = render::Ctx::new(slug);
+    render::render_blocks(&blocks, &mut ctx, false);
+    let md = ctx.out.join("\n").trim().to_string();
+    crate::Envelope::new("convert.render", crate::EXIT_OK)
+        .with_data(json!({"slug": slug, "markdown": md}))
 }
 
 #[cfg(test)]

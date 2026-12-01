@@ -222,6 +222,8 @@ pub enum ConvertCommand {
     },
     /// 对全部块执行行内转换（调试／对照）
     InlineAll { slug: String },
+    /// 块渲染为 Markdown（调试／对照，不写盘）
+    Render { slug: String },
 }
 
 #[derive(Debug, Subcommand)]
@@ -490,6 +492,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::Blocks { slug } => yuanwen::blocks(root, &slug),
             ConvertCommand::Inline { slug, index } => yuanwen::inline_block(root, &slug, index),
             ConvertCommand::InlineAll { slug } => yuanwen::inline_all(root, &slug),
+            ConvertCommand::Render { slug } => yuanwen::render_slug(root, &slug),
         },
         Command::Check { all, full, command } => match (all, command) {
             (true, None) => checks::all::run(root, full),
