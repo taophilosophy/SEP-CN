@@ -132,3 +132,8 @@
 | [0098](0098-Python项目根文件.md) | Python 项目根文件（允许 `pyproject.toml`／`uv.lock`；requires-python `>=3.15`、运行时零依赖、crawl／pdf／xml 可选组；`.venv` 本地态；layout v2 根白名单三条；uv 锁与 7 天冷却） | accepted |
 | [0099](0099-Rust内核工程根目录.md) | Rust 内核工程根目录（`sep-core/`，二进制 `sep`；toolchain 1.100；`forbid(unsafe_code)`；clap／tokio／rayon／serde；退出码 0／1／2／3 与告警不入失败码；cargo-deny；layout v3） | accepted |
 | [0100](0100-本地运行态根目录登记.md) | 本地运行态根目录登记（仅保留 `.mimosa`；撤回 `.screenshots` 与 `CLAUDE-SECURITY-SMOKE`，后者与 ADR-0023／clean.py 冲突或无引用） | accepted |
+| [0101](0101-R5抓取依赖与CDLA许可准入.md) | R5 抓取依赖与 CDLA 许可准入（`ureq` 阻塞＋tokio spawn_blocking；白名单逐跳；双账与 unchanged；CDLA 依赖准入与供应链审计） | accepted |
+| [0102](0102-全量Python程序Rust化.md) | 全量 Python 程序 Rust 化（含 1.1／1.2／1.3 与转换器；取代 064 LPR-3 的禁迁与范围限制） | accepted |
+| [0103](0103-全项目双审豁免.md) | 全项目双审豁免（取消 actor 分离与双评强制；保留机检、CI、用户 sg-03 与 Critical 一票否决） | accepted |
+| [0104](0104-缓存与构建体积治理.md) | 缓存与构建体积治理（`sep clean --cache` 白名单与干跑；`panic="abort"`；CI 只缓存 registry 与必要 target 子目录） | accepted |
+| [0105](0105-源审计候选定性豁免清单与变更程序.md) | 源审计候选定性豁免清单与变更程序（`rules/11` §5.3 A–E 的规范地位、责任人与变更条件；G13 收口） | accepted |

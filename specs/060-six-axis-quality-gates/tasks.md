@@ -35,7 +35,7 @@
 | ---- | ---- | ---- | ---- | ---- |
 | T-15 | T0 全库摸底 | `state/axis/qchain-latest.json` 与各类命中数 | 六类皆有数；误报样本登记 | in_progress |
 | T-16 | 试金石 3 件 | 三件 q1–q6 工单与人工裁定 | 三件走通至 r1/r2；gate 按预期拦未裁定项 | pending |
-| T-17 | 语域样章基准 | `baseline/register-baseline.md` | 用户裁定 3–5 段后入库 | blocked（待裁） |
+| T-17 | 语域样章基准 | `baseline/register-baseline.md` | 用户裁定 3–5 段后入库 | done（2026-12-01：五段扩展集，用户裁定） |
 | T-18 | 逻辑骨架金样本 | `baseline/logic-baseline.jsonl` | 用户定 100 句试标后扩至 500 句 | blocked（待裁） |
 | T-19 | T1 新件硬拦 | `pipeline.json` 六节点 `gate_owner=true` | 新件 q 链 pass；存量不受影响 | pending |
 | T-20 | T2 存量回炉 | A–Z 分批记录 | 每类残余 0 或全部豁免 | pending |

@@ -250,7 +250,7 @@ pending → cleared → s0_source_checked → drafted
 | `rules/standards.json` | 同上登记 | 单一事实源 |
 | `tools/` 新文件 | `cite_audit.py`、`logic_audit.py`、`grammar_audit.py`、`register_audit.py`、`measure_audit.py`、`punct_audit.py`、`qchain.py`（编排，不作裁判） | 全部 Python 3 标准库；每个谓词填四件套（rules/08 §14） |
 | `tools/data/` 新数据 | `units.json`（量纲与单位白名单）、`ja-loanwords.json`（定型／未定型／禁用候选）、`register-lexicon.json`（文言与方言候选词）、`punct-rules.json`（条款-正则映射） | 数据变更须留痕并可回退 |
-| `baseline/` 新基准 | `register-baseline.md`（语域样章）、`logic-baseline.jsonl`（500 句人工骨架金样本） | 基准由用户裁定后才可入库 |
+| `baseline/` 新基准 | `register-baseline.md`（语域样章，2026-12-01 用户裁定五段）、`logic-baseline.jsonl`（500 句人工骨架金样本） | 基准由用户裁定后才可入库 |
 | `.github/workflows/checks.yml` | 不手改，由 `--list-gates` 派生 | — |
 
 ## 7 度量与差错率口径
