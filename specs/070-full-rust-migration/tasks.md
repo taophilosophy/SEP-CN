@@ -79,7 +79,7 @@
 ## W4 缓存与构建体积（ADR-0104，立即执行）
 
 - [x] T050 实现 `sep clean --cache`：白名单、干跑默认、`--go`、`--include-mimosa`、`--include-target`、符号链接/越界拒绝、失败逐项报告；单元测试。（2026-12-01 完成；`sep-core/src/checks/clean.rs::run_cache`、`main.rs` CLI；3 项缓存单元测试通过）
-- [x] T051 首轮清理：干跑报告（路径/文件数/字节）→ 清理 Python/VitePress/node 缓存；`.mimosa`／`target` 按确认执行；报告落 `results/cache-2026-12-01.md`。（2026-12-01 完成：安全缓存删 23.8 MB；用户裁定只删 `.mimosa`，实删 962,995 文件／8.66 GB，failures 0；`target` 3.05 GB 按裁定保留；证据 `results/cache-2026-12-01.md` §2）
+- [x] T051 首轮清理：干跑报告（路径/文件数/字节）→ 清理 Python/VitePress/node 缓存；`.mimosa`／`target` 按确认执行；报告落 `results/cache-2026-12-01.md`。（2026-12-01 完成：安全缓存删 23.8 MB；用户裁定只删 `.mimosa`，实删 962,995 文件／8.66 GB，failures 0；`target` 按裁定保留；复核时 `.mimosa` 已被并行扫描重建至 585 MB，属预期；证据 `results/cache-2026-12-01.md` §2）
 - [x] T052 Rust 构建体积：测量 release 二进制与 target 体积；评估 `panic="abort"`、LTO/strip；记录基线与预算，不牺牲测试/CI。（2026-12-01 完成；`panic="abort"` 采纳，二进制 9,267,200 → 6,396,416 B，−31.0%；`results/cache-2026-12-01.md` §3）
 - [x] T053 CI 缓存策略：只缓存 `~/.cargo/registry` 与必要 target 子目录；禁止整仓 target；文档同步 `rules/05/ci-workflows.md`。（2026-12-01 完成：`rust.yml` 增 `actions/cache@0057852b`，只保 registry＋debug/release 的 `.fingerprint`／`build`；键含 OS＋Cargo.lock 哈希；`rules/05` 与 `results/cache-2026-12-01.md` §4 同步；YAML 校验通过）
 
