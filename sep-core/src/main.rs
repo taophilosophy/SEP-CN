@@ -25,6 +25,7 @@ mod parser;
 mod patch_pool;
 mod rebuild_catalog;
 mod specs_index;
+mod summary_sync;
 mod task;
 mod termbase;
 mod yuanwen;
@@ -297,6 +298,8 @@ pub enum CatalogCommand {
         #[arg(long = "residual-out")]
         residual_out: Option<String>,
     },
+    /// SUMMARY 全量对比 → catalog-verdict.json
+    SummaryReport,
 }
 
 #[derive(Debug, Subcommand)]
@@ -565,6 +568,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     rebuild_catalog::check(root, snap.as_deref())
                 }
             }
+            CatalogCommand::SummaryReport => summary_sync::report(root),
         },
         Command::Convert { command } => match command {
             ConvertCommand::Extract { slugs, to } => {
