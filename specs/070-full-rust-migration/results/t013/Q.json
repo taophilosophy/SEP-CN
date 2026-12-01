@@ -1,0 +1,1276 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "Q",
+ "session": "pc6-t013-pqrst-20261201",
+ "generated_at": "2026-12-01T12:32:43Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/Q.json",
+ "entries": [
+  {
+   "slug": "qing-philosophy",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "zhi\nzhi",
+     "ctx": "merce with the workaday world ( wenjian zhi\nzhi ), as opposed to moral knowledge attain",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/qing-philosophy/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "zhi zhi",
+     "ctx": "knowing of the virtuous nature ( dexing zhi zhi ), claimed\npriority. In an a-metaphysic",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/qing-philosophy/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "tzu tzu",
+     "ctx": "nd Meanings: A translation of the \nMeng-tzu tzu-I shu-cheng, New Haven and London: Yale",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/qing-philosophy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qm",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and \n\n \n\n   and",
+     "ctx": "duct of\n  with itself, i.e., \n \n  \n \n\n \nand \n\n \n\n   and   are mutually perpendicular, or\n ortho",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/qm/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "of a pair of Hilbert spaces   and   ... In the event\nthat   and   are the state",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/qm/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qm-bohm",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "much much",
+     "ctx": "ed, Bohmian mechanics is. But he showed much much more. (For\nmore detail on Bell’s locali",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/qm-bohm/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qm-collapse",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "cterizing the system at the\ngiven time, and   and\n  are the creation and annihilation\nope",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/qm-collapse/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": ", 1979), and subsequently N.\nGisin (1984a,b) and Diosi (1988), had developed models",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/qm-collapse/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "s,t",
+     "ctx": "erning relativistic Bohmian-like theories,the\nconclusions that Tumulka has drawn co",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/qm-collapse/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ich are so broad that\ndifferent parts [...] can be discriminated by the senses, ev",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/qm-collapse/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qm-consistent-histories",
+   "candidate_count": 33,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn2",
+     "ctx": "the ket\n . The square bracket in \\eqref{eqn2} is not standard Dirac\nnotation, but is",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn1",
+     "ctx": "is its angular frequency, as in \\eqref{eqn1}.\nWe denote the corresponding normalize",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn3",
+     "ctx": ". For example,\n  for   given\nby \\eqref{eqn3}. How is one to think about these? That",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn6",
+     "ctx": "pectral representations, such as \\eqref{eqn6}, are\ncompatible, which is equivalent t",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn7",
+     "ctx": "ement are not present\nin the PDI \\eqref{eqn7}. The single framework rule excludes ma",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn4",
+     "ctx": "ple space   is always a PDI, see \\eqref{eqn4}, where\nthe orthogonality of the projec",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn11",
+     "ctx": "ology for the\none represented by \\eqref{eqn11} is that   is a\n pre-probability : it i",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn13",
+     "ctx": "row, which might result in  . In \\eqref{eqn13}\nthe   symbol can be regarded as a time",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn16",
+     "ctx": "with consistency conditions \\eqref{eqn16} replaced by  \n\n \n\n \nand the weight \\eq",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn17",
+     "ctx": "placed by  \n\n \n\n \nand the weight \\eqref{eqn17} by the probability   \n \n\n \nfor history",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn19",
+     "ctx": "ncy conditions, \\eqref{eqn16} or \\eqref{eqn19}, are always\nsatisfied, and the probabi",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn20",
+     "ctx": "s obtained from \\eqref{eqn17} or\n\\eqref{eqn20} agree with the usual Born rule. But fo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn15",
+     "ctx": "e. This symmetry is obvious from \\eqref{eqn15},\n\\eqref{eqn16}, and \\eqref{eqn17}, sin",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn21",
+     "ctx": "ts. If one divides both sides of\n\\eqref{eqn21} by  , the result is   \n \n\n \nFor extrem",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn22",
+     "ctx": "of order  , so the right side of \\eqref{eqn22} is negligible, and\nthe normalized oper",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn25",
+     "ctx": "ment. \n\n \nUnitary time evolution \\eqref{eqn25} leads to   \n \n\n \nWe can use these stat",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn28",
+     "ctx": "total Hilbert\nspace. The family \\eqref{eqn28} should be interpreted as a set of four",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn18",
+     "ctx": "r. The corresponding chain kets,\n\\eqref{eqn18}, are zero except for the single histor",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn24",
+     "ctx": "ssuming at least two of the   in \\eqref{eqn24} are\nnonzero. This is the basic reason",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn33",
+     "ctx": "en by\n  \n \n\n \nWhat we learn from \\eqref{eqn33} is that if at time   the\nparticle is i",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn30",
+     "ctx": "d to\nreveal. \n\n \nThe family   in \\eqref{eqn30} can be generalized in\nvarious ways. In",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn32",
+     "ctx": ", with the result\nthat equations \\eqref{eqn32} and \\eqref{eqn33} are replaced with:",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn36",
+     "ctx": "obabilities in \\eqref{eqn33} and \\eqref{eqn36} serve\nto justify inferences made every",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn34",
+     "ctx": "the more general projectors\n  of \\eqref{eqn34}. There is no fundamental quantum\nprinc",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn23",
+     "ctx": "itial state for the apparatus in\n\\eqref{eqn23} it might be more realistic to use a ma",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn40",
+     "ctx": "readily apparent from looking at \\eqref{eqn40}, is that pairs\nof operators that are",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn41",
+     "ctx": "rs assigned to its\nmembers using \\eqref{eqn41} will constitute a probability distribu",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn42",
+     "ctx": "ie prepares a\nspin singlet state \\eqref{eqn42} at the center of the laboratory and\nse",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn44",
+     "ctx": "a value for   outside the limits\n\\eqref{eqn44}. Thus the experimental violation of th",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn46",
+     "ctx": "results  , etc. It follows from\n\\eqref{eqn46} that   \n \n \n \n\n \nIf one takes the prod",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn48",
+     "ctx": "he product of the three items in \\eqref{eqn48} and uses\n , the result is   \n \n\n \nwhic",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn47",
+     "ctx": "which obviously contradicts \\eqref{eqn47}. This is the paradox. Its\nsource is re",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eqn49",
+     "ctx": "ent, since in order to arrive at \\eqref{eqn49}\none must combine results in \\eqref{eqn",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式标签（\\eqref），非 typo",
+     "evidence": "html/qm-consistent-histories/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qm-copenhagen",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2016",
+     "ctx": "< https://plato.stanford.edu/archives/fall2016/entries/qm-decoherence/ >. \n \n –––, 201",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/qm-copenhagen/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Complementarity \n\n \nComplementarity",
+     "ctx": "se theories. \n\n 7. Misunderstandings of Complementarity \n\n \nComplementarity has been commonly misunderstood in seve",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/qm-copenhagen/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and and",
+     "ctx": ". Faye and H. Folse\n(eds.),  Niels Bohr and and the Philosophy of Physics , London:\nBlo",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/qm-copenhagen/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ut our observations. As Bohr puts it:\n“... even when the phenomena transcend the s",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/qm-copenhagen/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "n with our ordinary conceptions because... the wave equation\nis associated with th",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/qm-copenhagen/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qm-decoherence",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Bohr  \n\n \nBohr",
+     "ctx": "stories\n framework). [ 34 ]  \n \n  3.4.3 Bohr  \n\n \nBohr shared with von Neumann and with Heisen",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/qm-decoherence/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "QBism  \n\n \nQBism",
+     "ctx": "(see also Van Fraassen 2010). \n\n  3.5.4 QBism  \n\n \nQBism (originally short for ‘quantum Bayesian",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/qm-decoherence/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qm-everett",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "finds finds",
+     "ctx": "ical records. But the sense in which he finds finds an\nobserver’s experience in his model o",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/qm-everett/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "with with",
+     "ctx": "branch of the global state and endowed\nwith with a fully determinate physical record. Bu",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/qm-everett/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "this this",
+     "ctx": "verett seems to have clearly understood\nthis this point. Concerning DeWitt’s claim that p",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/qm-everett/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qm-manyworlds",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "s of\nPhysics,  vol 215. Springer, Cham, pp.141–150. \n\n –––, 2025, ‘Probability of Se",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/qm-manyworlds/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qm-modal",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2021",
+     "ctx": "< https://plato.stanford.edu/archives/spr2021/entries/qm-relational/ >. \n \n Lombardi,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/qm-modal/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2018",
+     "ctx": "L=< https://plato.stanford.edu/archives/sum2018/entries/actualism/ >). \n \n Myrvold, W.,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/qm-modal/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2018",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2018/entries/qt-issues/ >). \n \n Nakayama, K.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/qm-modal/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "I. Pitowsky (eds.), New York: Springer, pp.1–28. \n\n Bohm, D., 1952, “A suggested int",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/qm-modal/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qm-relational",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "between between",
+     "ctx": "lative states. The peaceful\ncoexistence between between RQM these theorems has been discussed i",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/qm-relational/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Discreteness \n\n \nDiscreteness",
+     "ctx": "021 [Other Internet Resources]). \n\n 2.2 Discreteness \n\n \nDiscreteness is not an accessory aspect of quantum t",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/qm-relational/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "can be\nposed empirically by measuring   and   and checking if they\nare consistent. On the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/qm-relational/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qm-retrocausality",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "which like Bohmian mechanics\n(Bohm 1952a,b) or GRW-theory (Ghirardi, Rimini, & Web",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/qm-retrocausality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "en portion of the boundary\n(Wharton 2010a,b). Probability is then a manifestation o",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/qm-retrocausality/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "Wharton, Ken B. and Nathan Argaman,, 2020, “Colloquium:\nBell’s theorem and l",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号（,,）",
+     "evidence": "html/qm-retrocausality/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qt-consciousness",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "y,a",
+     "ctx": "v) semantic\nnetworks, (vi) quantum agency,and (vii) super-quantum entanglement\ncorr",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/qt-consciousness/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qt-entangle",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "0s",
+     "ctx": "een 0\nand 9, or an infinite sequence of 0s and 1s in binary notation. The\noutcome",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "二进制位序列，非年代缩写",
+     "evidence": "html/qt-entangle/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "1s",
+     "ctx": "nd 9, or an infinite sequence of 0s and 1s in binary notation. The\noutcome of Alic",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "二进制位序列，非年代缩写",
+     "evidence": "html/qt-entangle/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qt-epr",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "qt-idind",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "axy064",
+     "ctx": "osophy of Science \ndoi.org/10.1093/bjps/axy064. \n\n Cao, T.L., 2003, “Structural Realis",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/qt-idind/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qt-issues",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "are\n  are",
+     "ctx": ", is \n\n \n\n \nIf the environment states   are\n  are distinguishable states, then this\ncompl",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/qt-issues/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "er (1996), Lewis (2004), Ney (2012, 2013a,b, 2021), and North\n(2013). Most of the d",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/qt-issues/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qt-nvd",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "known known",
+     "ctx": "mulation of QFT, which later\ncame to be known known as  axiomatic quantum field theory .\nMa",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/qt-nvd/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "y-worlds, GRW, Copenhagen, Bohmian, etc...\nQFT has two levels that require interpr",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/qt-nvd/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qt-quantcomp",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "qt-quantlog",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ts: in other words, for all  -events\n , and   and   imply that   and  . \n\n \nLet   be the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/qt-quantlog/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "have have",
+     "ctx": "logics lack a reasonable tensor product have have been seen as\nheralding the collapse of",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/qt-quantlog/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "every every",
+     "ctx": "em  .\n\nIt is not difficult to show that every every effect on   arises in\nthis way from a p",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/qt-quantlog/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "for\n  for",
+     "ctx": "but is always an effect.  If we write   for\n  for arbitrary effects  , then the above can",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/qt-quantlog/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "s,y",
+     "ctx": "as \n\n   \n\n \nThus,   represents the “(yes,yes)”-outcome in a\nsequential measurement",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/qt-quantlog/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "y explicit in von\nNeumann’s  Grundlagen .. However, the logical operations\ndiscuss",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（Grundlagen ..）",
+     "evidence": "html/qt-quantlog/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qt-uncertainty",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "measurement=meaning",
+     "ctx": "ured. We will call this assumption the\n“measurement=meaning principle”. In general, there is no\nlac",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "URL 查询串／引文公式，非 typo",
+     "evidence": "html/qt-uncertainty/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "measurement=creation",
+     "ctx": "this\nquantity. This may be called the “measurement=creation”\nprinciple. It is an ontological princi",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "URL 查询串／引文公式，非 typo",
+     "evidence": "html/qt-uncertainty/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "the\nquantum mechanical distributions   and   and to\n  and   in\n ( 31 )\n and\n  (32) ,\n BL",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/qt-uncertainty/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qualia",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "qualia-inverted",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2021",
+     "ctx": "< https://plato.stanford.edu/archives/fall2021/entries/qualia/ >. \n \n Westphal, J., 19",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/qualia-inverted/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Qualia  \n\n \nQualia",
+     "ctx": "Related Entries  \n \n \n\n  \n\n \n\n  1. Qualia  \n\n \nQualia (singular ‘quale’), in a common modern",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/qualia-inverted/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "r the Ineffability of Qualia  \n\t\t  3.9 ...For the Inconsistency of Content-Externa",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/qualia-inverted/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ences of red\n things? [ 48 ]  \n \n  3.9 ...For the Inconsistency of Content-Externa",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/qualia-inverted/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "niversity of Pittsburgh Press, pp. 37–48..\nReprinted as “The Nature of Mental Stat",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（37–48..）",
+     "evidence": "html/qualia-inverted/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qualia-knowledge",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2017",
+     "ctx": "< https://plato.stanford.edu/archives/win2017/entries/physicalism/ >. \n \n –––, 2018,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/qualia-knowledge/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Mary Mary",
+     "ctx": "ress. \n\n Graham, G. & T. Horgan, 2000, “Mary Mary, Quite\nContrary”,  Philosophical Studie",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "术语／标题回环，非衍字",
+     "evidence": "html/qualia-knowledge/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "qualities-prim-sec",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Primary Primary",
+     "ctx": "–––, 2011, “Locke’s Distinction\nbetween Primary Primary Qualities and Secondary Primary\nQualiti",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "术语／标题回环，非衍字",
+     "evidence": "html/qualities-prim-sec/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "s,i",
+     "ctx": "physiological and psychological accounts,in  Optics  and\n Treatise on Man , of the",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/qualities-prim-sec/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "quantification",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2013",
+     "ctx": "< https://plato.stanford.edu/archives/spr2013/entries/plural-quant/ >. \n \n Linsky, B.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/quantification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2010",
+     "ctx": "< https://plato.stanford.edu/archives/sum2010/entries/logic-intuitionistic/ >. \n \n Mo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/quantification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2012",
+     "ctx": "< http://plato. stanford.edu/archives/win2012/entries/existence/ >. \n \n Oliver, A. &",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/quantification/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": "ates the logic of the modal operators   and\n  and is discussed in the entry on\n  modal lo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/quantification/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "has has",
+     "ctx": ",  \n \n\n \nwhich states that everything has has always been, is, and will always\nbe, so",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/quantification/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "quantum-bayesian",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Friederich \n\n \nFriederich",
+     "ctx": "s\nsection covers two such views. \n\n 5.1 Friederich \n\n \nFriederich (2011, 2015) favors what he calls a the",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/quantum-bayesian/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "st  century (Caves, Fuchs, & Schack 2002a,b), although\nCaves no longer considers hi",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/quantum-bayesian/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "es\nof future measurements. Myrvold (2020a,b) has used results of Pusey,\nBarrett and",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/quantum-bayesian/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ress. \n\n 4.2 Bächtold \n\n \nBächtold (2008a,b) takes an approach to quantum theory he",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/quantum-bayesian/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "quantum-field-theory",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Symmetries \n\n \nSymmetries",
+     "ctx": "ied field ontology”. \n\n 5.4 The Role of Symmetries \n\n \nSymmetries play a central role in QFT. In order to",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/quantum-field-theory/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "007), Ruetsche\n(2011) and Ruetsche (2012a,b) are tailored for philosophers of\nphysi",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/quantum-field-theory/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "9: 161–191. \n\n Feintzeig, B., Le Manchak,, J.B., Rosenstock, S., and J.\nWeatherall",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号（,,）",
+     "evidence": "html/quantum-field-theory/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "quantum-gravity",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "such such",
+     "ctx": "ncepts of space, time, and causality\nat such such scales requiring radical revisions that",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/quantum-gravity/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "the nature of\ntime. Julian Barbour (2001a,b), for one, thinks that it tells us that",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/quantum-gravity/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": ", it can also\nbe argued (Weinstein, 1999a,b) that the super-Hamiltonian itself\nshou",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/quantum-gravity/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "omplete\ninterpretation of gravitation. ... In recent years great progress has\nbeen",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/quantum-gravity/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "questions",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "quine",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2018",
+     "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/quine-nf/ >. \n \n Frege, Gottlob",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/quine/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Truth \n\n \nTruth",
+     "ctx": "n\nunclarity that it would bring. \n\n 5.3 Truth \n\n \nTruth, in Quine’s view, is immanent, as oppos",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/quine/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "quine-nf",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "quotation",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "explicitly\nexplicitly",
+     "ctx": "of fashion, and has been argued against explicitly\nexplicitly by Gomez-Torrente (2017), and implicitl",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/quotation/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "one one",
+     "ctx": "n belonging to a dialect other than the\none one speaks, or even to no dialect at all (S",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/quotation/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.7",
+     "ctx": "tion , Oxford: Oxford\nUniversity Press, pp.79–92. Originally published in  Theory\nan",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/quotation/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.9",
+     "ctx": "tion’, in Saka and Johnson (eds.) 2017,\npp.99–134. \n\n Maier, Emar, 2014a. ‘Mixed quo",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/quotation/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.3",
+     "ctx": "tion’, in Saka and Johnson (eds.) 2017,\npp.3–34. \n\n Miller, James, 2019. ‘Natural Na",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/quotation/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "we consider scare quotes\n(Predelli 2003a,b, Saka 2013, Gomez-Torrente 2017) and wh",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/quotation/index.html"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "entries": 33,
+  "candidates": 114,
+  "true_defect": 26,
+  "false_positive": 88,
+  "pending": 0,
+  "by_kind": {
+   "doubled_word": 34,
+   "punct_run": 12,
+   "comma_no_space": 15,
+   "word_digit_eq": 46,
+   "pp_no_space": 5,
+   "digit_for_letter": 2
+  }
+ }
+}

@@ -1,0 +1,1261 @@
+{
+  "checked_at": "2026-12-01T12:00:29Z",
+  "reports": [
+    {
+      "slug": "qing-philosophy",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "zhi\nzhi",
+          "ctx": "merce with the workaday world ( wenjian zhi\nzhi ), as opposed to moral knowledge attain",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "zhi zhi",
+          "ctx": "knowing of the virtuous nature ( dexing zhi zhi ), claimed\npriority. In an a-metaphysic",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "tzu tzu",
+          "ctx": "nd Meanings: A translation of the \nMeng-tzu tzu-I shu-cheng, New Haven and London: Yale",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 2,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T12:00:25Z"
+    },
+    {
+      "slug": "qm",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and \n\n \n\n   and",
+          "ctx": "duct of\n  with itself, i.e., \n \n  \n \n\n \nand \n\n \n\n   and   are mutually perpendicular, or\n ortho",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "of a pair of Hilbert spaces   and   ... In the event\nthat   and   are the state",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 12,
+        "math_inline": 225,
+        "math_display": 21,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:00:25Z"
+    },
+    {
+      "slug": "qm-bohm",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "much much",
+          "ctx": "ed, Bohmian mechanics is. But he showed much much more. (For\nmore detail on Bell’s locali",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 34,
+        "external_links": 56,
+        "math_inline": 111,
+        "math_display": 7,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:00:25Z"
+    },
+    {
+      "slug": "qm-collapse",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and   and",
+          "ctx": "cterizing the system at the\ngiven time, and   and\n  are the creation and annihilation\nope",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": ", 1979), and subsequently N.\nGisin (1984a,b) and Diosi (1988), had developed models",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "s,t",
+          "ctx": "erning relativistic Bohmian-like theories,the\nconclusions that Tumulka has drawn co",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ich are so broad that\ndifferent parts [...] can be discriminated by the senses, ev",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 14,
+        "math_inline": 134,
+        "math_display": 10,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:00:25Z"
+    },
+    {
+      "slug": "qm-consistent-histories",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn2",
+          "ctx": "the ket\n . The square bracket in \\eqref{eqn2} is not standard Dirac\nnotation, but is",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn1",
+          "ctx": "is its angular frequency, as in \\eqref{eqn1}.\nWe denote the corresponding normalize",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn3",
+          "ctx": ". For example,\n  for   given\nby \\eqref{eqn3}. How is one to think about these? That",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn6",
+          "ctx": "pectral representations, such as \\eqref{eqn6}, are\ncompatible, which is equivalent t",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn7",
+          "ctx": "ement are not present\nin the PDI \\eqref{eqn7}. The single framework rule excludes ma",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn4",
+          "ctx": "ple space   is always a PDI, see \\eqref{eqn4}, where\nthe orthogonality of the projec",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn11",
+          "ctx": "ology for the\none represented by \\eqref{eqn11} is that   is a\n pre-probability : it i",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn13",
+          "ctx": "row, which might result in  . In \\eqref{eqn13}\nthe   symbol can be regarded as a time",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn16",
+          "ctx": "with consistency conditions \\eqref{eqn16} replaced by  \n\n \n\n \nand the weight \\eq",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn17",
+          "ctx": "placed by  \n\n \n\n \nand the weight \\eqref{eqn17} by the probability   \n \n\n \nfor history",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn19",
+          "ctx": "ncy conditions, \\eqref{eqn16} or \\eqref{eqn19}, are always\nsatisfied, and the probabi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn20",
+          "ctx": "s obtained from \\eqref{eqn17} or\n\\eqref{eqn20} agree with the usual Born rule. But fo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn15",
+          "ctx": "e. This symmetry is obvious from \\eqref{eqn15},\n\\eqref{eqn16}, and \\eqref{eqn17}, sin",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn21",
+          "ctx": "ts. If one divides both sides of\n\\eqref{eqn21} by  , the result is   \n \n\n \nFor extrem",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn22",
+          "ctx": "of order  , so the right side of \\eqref{eqn22} is negligible, and\nthe normalized oper",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn25",
+          "ctx": "ment. \n\n \nUnitary time evolution \\eqref{eqn25} leads to   \n \n\n \nWe can use these stat",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn28",
+          "ctx": "total Hilbert\nspace. The family \\eqref{eqn28} should be interpreted as a set of four",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn18",
+          "ctx": "r. The corresponding chain kets,\n\\eqref{eqn18}, are zero except for the single histor",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn24",
+          "ctx": "ssuming at least two of the   in \\eqref{eqn24} are\nnonzero. This is the basic reason",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn33",
+          "ctx": "en by\n  \n \n\n \nWhat we learn from \\eqref{eqn33} is that if at time   the\nparticle is i",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn30",
+          "ctx": "d to\nreveal. \n\n \nThe family   in \\eqref{eqn30} can be generalized in\nvarious ways. In",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn32",
+          "ctx": ", with the result\nthat equations \\eqref{eqn32} and \\eqref{eqn33} are replaced with:",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn36",
+          "ctx": "obabilities in \\eqref{eqn33} and \\eqref{eqn36} serve\nto justify inferences made every",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn34",
+          "ctx": "the more general projectors\n  of \\eqref{eqn34}. There is no fundamental quantum\nprinc",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn23",
+          "ctx": "itial state for the apparatus in\n\\eqref{eqn23} it might be more realistic to use a ma",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn40",
+          "ctx": "readily apparent from looking at \\eqref{eqn40}, is that pairs\nof operators that are",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn41",
+          "ctx": "rs assigned to its\nmembers using \\eqref{eqn41} will constitute a probability distribu",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn42",
+          "ctx": "ie prepares a\nspin singlet state \\eqref{eqn42} at the center of the laboratory and\nse",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn44",
+          "ctx": "a value for   outside the limits\n\\eqref{eqn44}. Thus the experimental violation of th",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn46",
+          "ctx": "results  , etc. It follows from\n\\eqref{eqn46} that   \n \n \n \n\n \nIf one takes the prod",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn48",
+          "ctx": "he product of the three items in \\eqref{eqn48} and uses\n , the result is   \n \n\n \nwhic",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn47",
+          "ctx": "which obviously contradicts \\eqref{eqn47}. This is the paradox. Its\nsource is re",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eqn49",
+          "ctx": "ent, since in order to arrive at \\eqref{eqn49}\none must combine results in \\eqref{eqn",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 10,
+        "math_inline": 610,
+        "math_display": 47,
+        "tables": 1,
+        "headings": 46
+      },
+      "checked_at": "2026-12-01T12:00:25Z"
+    },
+    {
+      "slug": "qm-copenhagen",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2016",
+          "ctx": "< https://plato.stanford.edu/archives/fall2016/entries/qm-decoherence/ >. \n \n –––, 201",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Complementarity \n\n \nComplementarity",
+          "ctx": "se theories. \n\n 7. Misunderstandings of Complementarity \n\n \nComplementarity has been commonly misunderstood in seve",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and and",
+          "ctx": ". Faye and H. Folse\n(eds.),  Niels Bohr and and the Philosophy of Physics , London:\nBlo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ut our observations. As Bohr puts it:\n“... even when the phenomena transcend the s",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "n with our ordinary conceptions because... the wave equation\nis associated with th",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T12:00:25Z"
+    },
+    {
+      "slug": "qm-decoherence",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Bohr  \n\n \nBohr",
+          "ctx": "stories\n framework). [ 34 ]  \n \n  3.4.3 Bohr  \n\n \nBohr shared with von Neumann and with Heisen",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "QBism  \n\n \nQBism",
+          "ctx": "(see also Van Fraassen 2010). \n\n  3.5.4 QBism  \n\n \nQBism (originally short for ‘quantum Bayesian",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 45,
+        "external_links": 87,
+        "math_inline": 37,
+        "math_display": 4,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:00:26Z"
+    },
+    {
+      "slug": "qm-everett",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "finds finds",
+          "ctx": "ical records. But the sense in which he finds finds an\nobserver’s experience in his model o",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "with with",
+          "ctx": "branch of the global state and endowed\nwith with a fully determinate physical record. Bu",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "this this",
+          "ctx": "verett seems to have clearly understood\nthis this point. Concerning DeWitt’s claim that p",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 17,
+        "math_inline": 186,
+        "math_display": 18,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:00:26Z"
+    },
+    {
+      "slug": "qm-manyworlds",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "pp_no_space",
+          "token": "pp.1",
+          "ctx": "s of\nPhysics,  vol 215. Springer, Cham, pp.141–150. \n\n –––, 2025, ‘Probability of Se",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 24,
+        "external_links": 16,
+        "math_inline": 14,
+        "math_display": 3,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:00:26Z"
+    },
+    {
+      "slug": "qm-modal",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2021",
+          "ctx": "< https://plato.stanford.edu/archives/spr2021/entries/qm-relational/ >. \n \n Lombardi,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2018",
+          "ctx": "L=< https://plato.stanford.edu/archives/sum2018/entries/actualism/ >). \n \n Myrvold, W.,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2018",
+          "ctx": "L=< https://plato.stanford.edu/archives/fall2018/entries/qt-issues/ >). \n \n Nakayama, K.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.1",
+          "ctx": "I. Pitowsky (eds.), New York: Springer, pp.1–28. \n\n Bohm, D., 1952, “A suggested int",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 10,
+        "math_inline": 225,
+        "math_display": 5,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:00:26Z"
+    },
+    {
+      "slug": "qm-relational",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "between between",
+          "ctx": "lative states. The peaceful\ncoexistence between between RQM these theorems has been discussed i",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Discreteness \n\n \nDiscreteness",
+          "ctx": "021 [Other Internet Resources]). \n\n 2.2 Discreteness \n\n \nDiscreteness is not an accessory aspect of quantum t",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and   and",
+          "ctx": "can be\nposed empirically by measuring   and   and checking if they\nare consistent. On the",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 29,
+        "math_inline": 115,
+        "math_display": 1,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T12:00:26Z"
+    },
+    {
+      "slug": "qm-retrocausality",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "which like Bohmian mechanics\n(Bohm 1952a,b) or GRW-theory (Ghirardi, Rimini, & Web",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "en portion of the boundary\n(Wharton 2010a,b). Probability is then a manifestation o",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "Wharton, Ken B. and Nathan Argaman,, 2020, “Colloquium:\nBell’s theorem and l",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 31,
+        "external_links": 19,
+        "math_inline": 89,
+        "math_display": 6,
+        "tables": 1,
+        "headings": 32
+      },
+      "checked_at": "2026-12-01T12:00:26Z"
+    },
+    {
+      "slug": "qt-consciousness",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "comma_no_space",
+          "token": "y,a",
+          "ctx": "v) semantic\nnetworks, (vi) quantum agency,and (vii) super-quantum entanglement\ncorr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 11,
+        "math_inline": 3,
+        "math_display": 2,
+        "tables": 1,
+        "headings": 36
+      },
+      "checked_at": "2026-12-01T12:00:26Z"
+    },
+    {
+      "slug": "qt-entangle",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "0s",
+          "ctx": "een 0\nand 9, or an infinite sequence of 0s and 1s in binary notation. The\noutcome",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "1s",
+          "ctx": "nd 9, or an infinite sequence of 0s and 1s in binary notation. The\noutcome of Alic",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 19,
+        "external_links": 26,
+        "math_inline": 63,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 15
+      },
+      "checked_at": "2026-12-01T12:00:27Z"
+    },
+    {
+      "slug": "qt-epr",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 31,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 13
+      },
+      "checked_at": "2026-12-01T12:00:27Z"
+    },
+    {
+      "slug": "qt-idind",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "axy064",
+          "ctx": "osophy of Science \ndoi.org/10.1093/bjps/axy064. \n\n Cao, T.L., 2003, “Structural Realis",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 9,
+        "math_inline": 12,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 13
+      },
+      "checked_at": "2026-12-01T12:00:27Z"
+    },
+    {
+      "slug": "qt-issues",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "are\n  are",
+          "ctx": ", is \n\n \n\n \nIf the environment states   are\n  are distinguishable states, then this\ncompl",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "er (1996), Lewis (2004), Ney (2012, 2013a,b, 2021), and North\n(2013). Most of the d",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 50,
+        "external_links": 14,
+        "math_inline": 150,
+        "math_display": 11,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:00:27Z"
+    },
+    {
+      "slug": "qt-nvd",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "known known",
+          "ctx": "mulation of QFT, which later\ncame to be known known as  axiomatic quantum field theory .\nMa",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "y-worlds, GRW, Copenhagen, Bohmian, etc...\nQFT has two levels that require interpr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 8,
+        "math_inline": 381,
+        "math_display": 11,
+        "tables": 1,
+        "headings": 34
+      },
+      "checked_at": "2026-12-01T12:00:27Z"
+    },
+    {
+      "slug": "qt-quantcomp",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 32,
+        "external_links": 16,
+        "math_inline": 132,
+        "math_display": 5,
+        "tables": 2,
+        "headings": 38
+      },
+      "checked_at": "2026-12-01T12:00:27Z"
+    },
+    {
+      "slug": "qt-quantlog",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and   and",
+          "ctx": "ts: in other words, for all  -events\n , and   and   imply that   and  . \n\n \nLet   be the",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "have have",
+          "ctx": "logics lack a reasonable tensor product have have been seen as\nheralding the collapse of",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "every every",
+          "ctx": "em  .\n\nIt is not difficult to show that every every effect on   arises in\nthis way from a p",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "for\n  for",
+          "ctx": "but is always an effect.  If we write   for\n  for arbitrary effects  , then the above can",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "s,y",
+          "ctx": "as \n\n   \n\n \nThus,   represents the “(yes,yes)”-outcome in a\nsequential measurement",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "y explicit in von\nNeumann’s  Grundlagen .. However, the logical operations\ndiscuss",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 13,
+        "math_inline": 635,
+        "math_display": 16,
+        "tables": 1,
+        "headings": 38
+      },
+      "checked_at": "2026-12-01T12:00:27Z"
+    },
+    {
+      "slug": "qt-uncertainty",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "measurement=meaning",
+          "ctx": "ured. We will call this assumption the\n“measurement=meaning principle”. In general, there is no\nlac",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "measurement=creation",
+          "ctx": "this\nquantity. This may be called the “measurement=creation”\nprinciple. It is an ontological princi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and   and",
+          "ctx": "the\nquantum mechanical distributions   and   and to\n  and   in\n ( 31 )\n and\n  (32) ,\n BL",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 15,
+        "math_inline": 179,
+        "math_display": 37,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T12:00:28Z"
+    },
+    {
+      "slug": "qualia",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:00:28Z"
+    },
+    {
+      "slug": "qualia-inverted",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2021",
+          "ctx": "< https://plato.stanford.edu/archives/fall2021/entries/qualia/ >. \n \n Westphal, J., 19",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Qualia  \n\n \nQualia",
+          "ctx": "Related Entries  \n \n \n\n  \n\n \n\n  1. Qualia  \n\n \nQualia (singular ‘quale’), in a common modern",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "r the Ineffability of Qualia  \n\t\t  3.9 ...For the Inconsistency of Content-Externa",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ences of red\n things? [ 48 ]  \n \n  3.9 ...For the Inconsistency of Content-Externa",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "niversity of Pittsburgh Press, pp. 37–48..\nReprinted as “The Nature of Mental Stat",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 21,
+        "external_links": 15,
+        "math_inline": 189,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T12:00:28Z"
+    },
+    {
+      "slug": "qualia-knowledge",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2017",
+          "ctx": "< https://plato.stanford.edu/archives/win2017/entries/physicalism/ >. \n \n –––, 2018,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Mary Mary",
+          "ctx": "ress. \n\n Graham, G. & T. Horgan, 2000, “Mary Mary, Quite\nContrary”,  Philosophical Studie",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:00:28Z"
+    },
+    {
+      "slug": "qualities-prim-sec",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Primary Primary",
+          "ctx": "–––, 2011, “Locke’s Distinction\nbetween Primary Primary Qualities and Secondary Primary\nQualiti",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "s,i",
+          "ctx": "physiological and psychological accounts,in  Optics  and\n Treatise on Man , of the",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 43
+      },
+      "checked_at": "2026-12-01T12:00:28Z"
+    },
+    {
+      "slug": "quantification",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2013",
+          "ctx": "< https://plato.stanford.edu/archives/spr2013/entries/plural-quant/ >. \n \n Linsky, B.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2010",
+          "ctx": "< https://plato.stanford.edu/archives/sum2010/entries/logic-intuitionistic/ >. \n \n Mo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2012",
+          "ctx": "< http://plato. stanford.edu/archives/win2012/entries/existence/ >. \n \n Oliver, A. &",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and\n  and",
+          "ctx": "ates the logic of the modal operators   and\n  and is discussed in the entry on\n  modal lo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "has has",
+          "ctx": ",  \n \n\n \nwhich states that everything has has always been, is, and will always\nbe, so",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 45,
+        "external_links": 10,
+        "math_inline": 936,
+        "math_display": 2,
+        "tables": 1,
+        "headings": 53
+      },
+      "checked_at": "2026-12-01T12:00:28Z"
+    },
+    {
+      "slug": "quantum-bayesian",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Friederich \n\n \nFriederich",
+          "ctx": "s\nsection covers two such views. \n\n 5.1 Friederich \n\n \nFriederich (2011, 2015) favors what he calls a the",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "st  century (Caves, Fuchs, & Schack 2002a,b), although\nCaves no longer considers hi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "es\nof future measurements. Myrvold (2020a,b) has used results of Pusey,\nBarrett and",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ress. \n\n 4.2 Bächtold \n\n \nBächtold (2008a,b) takes an approach to quantum theory he",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 24,
+        "external_links": 25,
+        "math_inline": 41,
+        "math_display": 3,
+        "tables": 1,
+        "headings": 32
+      },
+      "checked_at": "2026-12-01T12:00:28Z"
+    },
+    {
+      "slug": "quantum-field-theory",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Symmetries \n\n \nSymmetries",
+          "ctx": "ied field ontology”. \n\n 5.4 The Role of Symmetries \n\n \nSymmetries play a central role in QFT. In order to",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "007), Ruetsche\n(2011) and Ruetsche (2012a,b) are tailored for philosophers of\nphysi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "9: 161–191. \n\n Feintzeig, B., Le Manchak,, J.B., Rosenstock, S., and J.\nWeatherall",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 12,
+        "math_inline": 162,
+        "math_display": 13,
+        "tables": 1,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T12:00:29Z"
+    },
+    {
+      "slug": "quantum-gravity",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "such such",
+          "ctx": "ncepts of space, time, and causality\nat such such scales requiring radical revisions that",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "the nature of\ntime. Julian Barbour (2001a,b), for one, thinks that it tells us that",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": ", it can also\nbe argued (Weinstein, 1999a,b) that the super-Hamiltonian itself\nshou",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "omplete\ninterpretation of gravitation. ... In recent years great progress has\nbeen",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 22,
+        "external_links": 59,
+        "math_inline": 46,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T12:00:29Z"
+    },
+    {
+      "slug": "questions",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 10,
+        "math_inline": 324,
+        "math_display": 3,
+        "tables": 1,
+        "headings": 40
+      },
+      "checked_at": "2026-12-01T12:00:29Z"
+    },
+    {
+      "slug": "quine",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2018",
+          "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/quine-nf/ >. \n \n Frege, Gottlob",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Truth \n\n \nTruth",
+          "ctx": "n\nunclarity that it would bring. \n\n 5.3 Truth \n\n \nTruth, in Quine’s view, is immanent, as oppos",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 15,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 36
+      },
+      "checked_at": "2026-12-01T12:00:29Z"
+    },
+    {
+      "slug": "quine-nf",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 13,
+        "math_inline": 152,
+        "math_display": 7,
+        "tables": 1,
+        "headings": 13
+      },
+      "checked_at": "2026-12-01T12:00:29Z"
+    },
+    {
+      "slug": "quotation",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "explicitly\nexplicitly",
+          "ctx": "of fashion, and has been argued against explicitly\nexplicitly by Gomez-Torrente (2017), and implicitl",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "one one",
+          "ctx": "n belonging to a dialect other than the\none one speaks, or even to no dialect at all (S",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.7",
+          "ctx": "tion , Oxford: Oxford\nUniversity Press, pp.79–92. Originally published in  Theory\nan",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.9",
+          "ctx": "tion’, in Saka and Johnson (eds.) 2017,\npp.99–134. \n\n Maier, Emar, 2014a. ‘Mixed quo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.3",
+          "ctx": "tion’, in Saka and Johnson (eds.) 2017,\npp.3–34. \n\n Miller, James, 2019. ‘Natural Na",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "we consider scare quotes\n(Predelli 2003a,b, Saka 2013, Gomez-Torrente 2017) and wh",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 9,
+        "math_inline": 40,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 41
+      },
+      "checked_at": "2026-12-01T12:00:29Z"
+    }
+  ]
+}
