@@ -234,6 +234,13 @@ pub enum ConvertCommand {
         #[arg(long)]
         write: bool,
     },
+    /// 全库重放：逐件与 en/ 现有镜像比对
+    CheckAll,
+    /// zh/SUMMARY.md → en/SUMMARY.md 镜像（默认 dry-run）
+    Summary {
+        #[arg(long)]
+        write: bool,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -506,6 +513,8 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::Notes { slug } => yuanwen::notes_slug(root, &slug),
             ConvertCommand::Citations { slug } => yuanwen::citations_slug(root, &slug),
             ConvertCommand::Entry { slug, write } => yuanwen::entry_slug(root, &slug, write),
+            ConvertCommand::CheckAll => yuanwen::check_all(root),
+            ConvertCommand::Summary { write } => yuanwen::write_summary(root, write),
         },
         Command::Check { all, full, command } => match (all, command) {
             (true, None) => checks::all::run(root, full),

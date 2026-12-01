@@ -28,8 +28,6 @@ static P_SPLIT_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)</?p\b[^>]*>").unwrap());
 static DL_STRIP_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)</?(?:dl|dt|dd)\b[^>]*>").unwrap());
-static YEAR_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\b(1[6-9]\d\d|20\d\d)\b").unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 static BOLD_ONLY_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^\*\*[^*]+\*\*$").unwrap());
@@ -42,6 +40,10 @@ static LI_TAIL_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)</li>\s*$").unwrap());
 static NESTED_LIST_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?is)<ul[^>]*>.*</ul>|<ol[^>]*>.*</ol>").unwrap());
+static GAP_DT_DD_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)<(?:dt|dd)\b").unwrap());
+static OUTER_LIST_TAG_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)^<(?:ul|ol)[^>]*>|</(?:ul|ol)>\s*$").unwrap());
 static DL_DT_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
     FancyRegex::new(r"(?is)<dt([^>]*)>((?:(?!</?(?:dt|dd)\b).)*?)(?=<dd\b|</dl>|\z)").unwrap()
 });
@@ -162,8 +164,7 @@ fn close_dl_optional_end(inner: &str) -> String {
 }
 
 fn strip_outer_list_once(inner: &str) -> String {
-    let re = Regex::new(r"(?i)^<(?:ul|ol)[^>]*>|</(?:ul|ol)>\s*$").unwrap();
-    if let Some(m) = re.find(inner) {
+    if let Some(m) = OUTER_LIST_TAG_RE.find(inner) {
         format!("{}{}", &inner[..m.start()], &inner[m.end()..])
     } else {
         inner.to_string()
@@ -171,7 +172,7 @@ fn strip_outer_list_once(inner: &str) -> String {
 }
 
 fn emit_gap(gap: &str, ctx: &mut Ctx) {
-    if gap.trim().is_empty() || Regex::new(r"(?i)<(?:dt|dd)\b").unwrap().is_match(gap) {
+    if gap.trim().is_empty() || GAP_DT_DD_RE.is_match(gap) {
         return;
     }
     for part in P_SPLIT_RE.split(gap) {
@@ -216,7 +217,7 @@ fn render_dl(inner: &str, ctx: &mut Ctx) {
             if txt.is_empty() {
                 continue;
             }
-            if ctx.in_bib && YEAR_RE.is_match(&txt) {
+            if ctx.in_bib && super::pycompat::has_plain_year(&txt) {
                 ctx.bib_entries.push((txt, ctx.bib_section.clone()));
             } else {
                 ctx.out.push(String::new());
@@ -233,7 +234,7 @@ fn render_dl(inner: &str, ctx: &mut Ctx) {
                 if txt.is_empty() {
                     continue;
                 }
-                if ctx.in_bib && YEAR_RE.is_match(&txt) {
+                if ctx.in_bib && super::pycompat::has_plain_year(&txt) {
                     ctx.bib_entries.push((txt, ctx.bib_section.clone()));
                 } else {
                     ctx.out.push(String::new());
@@ -336,7 +337,7 @@ pub fn render_blocks(blocks: &[RawBlock], ctx: &mut Ctx, bib_container: bool) {
                     {
                         ctx.out.push(String::new());
                         ctx.out.push(escape_leading_hash(&text));
-                    } else if YEAR_RE.is_match(&text) {
+                    } else if super::pycompat::has_plain_year(&text) {
                         ctx.bib_entries.push((text, ctx.bib_section.clone()));
                     } else {
                         ctx.out.push(String::new());

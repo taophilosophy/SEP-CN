@@ -249,6 +249,29 @@ static IMG_SRC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"\ssrc="([^"]
 static IMG_ALT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"\salt="([^"]*)""#).unwrap());
 static IMG_LOCAL_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^[A-Za-z0-9._%+-]+$").unwrap());
+static PLAIN_TAG_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)</?(?:font|span)\b[^>]*>").unwrap());
+static SUB_OPEN_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)<sub[^>]*>").unwrap());
+static SUB_CLOSE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)</sub\s*>").unwrap());
+static SUP_OPEN_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)<sup[^>]*>").unwrap());
+static SUP_CLOSE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)</sup\s*>").unwrap());
+static EMPH_CLOSE_WS_RE: LazyLock<Regex> = LazyLock::new(|| {
+    let ws = WS_ENTITY_RE.as_str();
+    Regex::new(&format!(r"({ws}+)([{C_EM}{C_ST}])")).unwrap()
+});
+static EMPH_OPEN_WS_RE: LazyLock<Regex> = LazyLock::new(|| {
+    let ws = WS_ENTITY_RE.as_str();
+    Regex::new(&format!(r"([{O_EM}{O_ST}])({ws}+)")).unwrap()
+});
+static IMG_HTML_HREF_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"^[A-Za-z0-9._%+-]+\.(?:png|jpe?g|gif|svg|webp|pdf)$").unwrap()
+});
+static MATH_NAME_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^\\([A-Za-z]+)$").unwrap());
 
 fn esc_math_dollar(body: &str, display: bool) -> String {
     if display {
@@ -275,10 +298,7 @@ fn esc_math_dollar(body: &str, display: bool) -> String {
 }
 
 fn subsup_md(inner: &str, mapping: &HashMap<char, char>, marker: &str) -> String {
-    let plain = Regex::new(r"(?i)</?(?:font|span)\b[^>]*>")
-        .unwrap()
-        .replace_all(inner, "")
-        .to_string();
+    let plain = PLAIN_TAG_RE.replace_all(inner, "").to_string();
     if !plain.is_empty() && plain.chars().all(|c| mapping.contains_key(&c)) {
         return plain.chars().map(|c| mapping[&c]).collect();
     }
@@ -323,8 +343,11 @@ fn match_span_end(s: &str, start: usize) -> (Option<usize>, Option<usize>) {
 fn balanced_subsup(mut s: String, tag: &str) -> String {
     let mp = if tag == "sub" { &*SUB_MAP } else { &*SUP_MAP };
     let marker = if tag == "sub" { "_{%s}" } else { "^{%s}" };
-    let op_re = Regex::new(&format!(r"(?i)<{}[^>]*>", regex::escape(tag))).unwrap();
-    let cl_re = Regex::new(&format!(r"(?i)</{}\s*>", regex::escape(tag))).unwrap();
+    let (op_re, cl_re): (&Regex, &Regex) = if tag == "sub" {
+        (&*SUB_OPEN_RE, &*SUB_CLOSE_RE)
+    } else {
+        (&*SUP_OPEN_RE, &*SUP_CLOSE_RE)
+    };
     loop {
         let Some(cm) = cl_re.find(&s) else {
             return s;
@@ -445,11 +468,8 @@ fn emph_tags_to_md(s: &str) -> String {
         }
     }
     let mut t = out.concat();
-    let ws = WS_ENTITY_RE.as_str();
-    let re_close = Regex::new(&format!(r"({ws}+)([{C_EM}{C_ST}])")).unwrap();
-    t = re_close.replace_all(&t, "$2$1").to_string();
-    let re_open = Regex::new(&format!(r"([{O_EM}{O_ST}])({ws}+)")).unwrap();
-    t = re_open.replace_all(&t, "$2$1").to_string();
+    t = EMPH_CLOSE_WS_RE.replace_all(&t, "$2$1").to_string();
+    t = EMPH_OPEN_WS_RE.replace_all(&t, "$2$1").to_string();
     t = t.replace(&format!("{C_EM}{O_EM}"), "");
     t = t.replace(&format!("{C_ST}{O_ST}"), "");
     t = drop_multiline_emph(&t);
@@ -515,9 +535,7 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
         return format!("[^note-{ref_}]");
     }
     if let Some(slug) = slug
-        && Regex::new(r"^[A-Za-z0-9._%+-]+\.(?:png|jpe?g|gif|svg|webp|pdf)$")
-            .unwrap()
-            .is_match(&href)
+        && IMG_HTML_HREF_RE.is_match(&href)
     {
         return format!("[{text}](../assets/{slug}/{href})");
     }
@@ -570,7 +588,7 @@ fn restore_math_value(val: &str, idx: usize, s: &str) -> String {
         if body.trim().is_empty() {
             return r"\(\)".to_string();
         }
-        if let Some(caps) = Regex::new(r"^\\([A-Za-z]+)$").unwrap().captures(&body) {
+        if let Some(caps) = MATH_NAME_RE.captures(&body) {
             let name = caps.get(1).unwrap().as_str();
             if let Some(ch) = greek_of(name)
                 && !GREEK_C_DEFER.contains(&name)

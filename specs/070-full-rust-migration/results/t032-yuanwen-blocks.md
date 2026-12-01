@@ -19,7 +19,33 @@
 
 块渲染层（`yuanwen/render.rs`＋`list.rs`）已迁：h1–h6、pubinfo、preamble、p、blockquote、table、figure、ul／ol、dl、pre、书目容器；`sep convert render <slug>` 输出整篇 Markdown。上述 4 件与 Python `render_blocks` **逐字节全等**（含表格、列表、引块、书目容器）。
 
-脚注层（`notes.rs`）、引用层（`citations.rs`）、补丁层（`patches.rs`）与完整 `convert_entry` 已迁：`sep convert entry <slug>` 输出标题、作者、正文、脚注、引用定义。上述 4 件与 Python `convert_entry` 的 dry-run 路径 **逐字节全等**（action 177,942 B／habermas 216,862 B／newton 164,810 B／digital-art 88,473 B；markers／defs／notes 计数全等）。
+脚注层（`notes.rs`）、引用层（`citations.rs`）、补丁层（`patches.rs`）与完整 `convert_entry` 已迁：`sep convert entry <slug>` 输出标题、作者、正文、脚注、引用定义、补充材料。上述 4 件与 Python `convert_entry` 的 dry-run 路径 **逐字节全等**（action 177,942 B／habermas 216,862 B／newton 164,810 B／digital-art 88,473 B；markers／defs／notes 计数全等）。
+
+扩样 7 件（共 11 件）亦全等：
+
+| 件 | 主 md 字节 | 引用标记／定义 | 脚注 |
+| ---- | ----: | ---- | ----: |
+| logic-preference | 90,378 | 64／67 | 0 |
+| axiom-choice | 69,775 | 42／90 | 32 |
+| japanese-aesthetics | 70,130 | 7／44 | 0 |
+| kokugaku-school | 66,723 | 5／51 | 0 |
+| abduction | 77,273 | 77／125 | 0（补充 1） |
+| analysis | 72,702 | 2／39 | 0（补充 12） |
+| ancient-soul | 82,572 | 40／59 | 0（补充 1） |
+
+补充材料 `abduction` 1／`analysis` 12／`ancient-soul` 1 与 Python `convert_supplement` 全等。
+
+## 2.1 全库重放（首轮）
+
+`sep convert check-all`（1873 件，release，4 线程分块）首轮：
+
+| 项 | 结果 |
+| ---- | ---- |
+| 主 md | 1814 等／59 差／0 缺 |
+| 补充材料 | 0 等／545 差（写回多一个换行；已修） |
+| 转换错误 | 0 |
+
+59 件主 md 差异均定位到 Python 与 Rust 的 `\w`／`\b` 语义差：组合重音（`Bermu´dez`）与上标数字（`EI²`、`1995⁶`）导致引用键名不同。已新增 `pycompat.rs`：按 Python `\w = isalnum() + '_'` 实现词边界与年份扫描，替换引用建键与渲染层年份判定；抽样三件已复验全等。全库复跑结果见 §2.2。
 
 ## 2 已知差异
 

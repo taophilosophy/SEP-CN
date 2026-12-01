@@ -21,10 +21,8 @@ static SECTION_AUTHOR_2: LazyLock<Regex> = LazyLock::new(|| {
     .unwrap()
 });
 static ABBR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\[[^\]]{1,16}\]\s*").unwrap());
-static YEAR_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\b(1[6-9]\d\d|20\d\d)([a-eA-E]?)\b").unwrap());
 static NAME_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"[A-ZÀ-ÿ][\wÀ-ÿ'’\-]*\.?").unwrap()
+    Regex::new(r"[A-ZÀ-ÿ][\p{Alphabetic}\p{N}_'’\-]*\.?").unwrap()
 });
 static INITIAL_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^[A-ZÀ-ÿ]\.?$").unwrap());
@@ -49,7 +47,8 @@ pub struct CiteKey {
     pub key: String,
     pub pats: Vec<FancyRegex>,
     pub pre: Vec<FancyRegex>,
-    pub yearre: Option<FancyRegex>,
+    pub year: Option<String>,
+    pub suffix: String,
     pub text: String,
 }
 
@@ -108,11 +107,9 @@ pub fn build_cite_keys(
             prev_section = Some(section.to_string());
         }
         let continued = scan.starts_with("–––") || scan.starts_with("———");
-        let (year, suffix) = match YEAR_RE.captures(scan) {
-            Some(c) => (
-                Some(c.get(1).map_or("", |m| m.as_str()).to_string()),
-                c.get(2).map_or("", |m| m.as_str()).to_lowercase(),
-            ),
+        let ym = super::pycompat::find_year(scan);
+        let (year, suffix) = match &ym {
+            Some(m) => (Some(m.year.clone()), m.suffix.clone()),
             None => (None, String::new()),
         };
         let mut surnames: Vec<String>;
@@ -134,11 +131,8 @@ pub fn build_cite_keys(
             }
         } else {
             let scan_chars: Vec<char> = scan.chars().collect();
-            let scan_to = match YEAR_RE.captures(scan) {
-                Some(c) => {
-                    let b = c.get(0).unwrap().start();
-                    scan[..b].chars().count()
-                }
+            let scan_to = match &ym {
+                Some(m) => scan[..m.start].chars().count(),
                 None => scan_chars.len().min(120),
             };
             let head: String = scan_chars[..scan_to].iter().collect();
@@ -189,7 +183,6 @@ pub fn build_cite_keys(
         let key = if *n == 1 { base.clone() } else { format!("{base}-{n}") };
         let mut pats = Vec::new();
         let mut pre = Vec::new();
-        let mut yearre = None;
         if let Some(y) = year.as_deref() {
             for name in [&joined, &first, &acronym] {
                 if name.is_empty() || name.chars().count() < 3 {
@@ -205,14 +198,13 @@ pub fn build_cite_keys(
                     pre.push(re);
                 }
             }
-            let ypat = format!(r"(?<![\d]){}{}\b", regex::escape(y), regex::escape(&suffix));
-            yearre = FancyRegex::new(&ypat).ok();
         }
         keys.push(CiteKey {
             key,
             pats,
             pre,
-            yearre,
+            year: year.clone(),
+            suffix: suffix.clone(),
             text,
         });
     }
@@ -254,8 +246,8 @@ pub fn link_citations(md_text: &str, keys: &[CiteKey]) -> (String, usize, HashSe
             let pre_txt = &stashed[safe_start(&stashed, m.start(), 90)..m.start()];
             if !pre_txt.is_empty() {
                 for k in keys {
-                    let Some(yr) = k.yearre.as_ref() else { continue };
-                    if !yr.is_match(group).unwrap_or(false) {
+                    let Some(year) = k.year.as_deref() else { continue };
+                    if !super::pycompat::contains_year_boundary(group, year, &k.suffix) {
                         continue;
                     }
                     if k.pre.iter().any(|p| p.is_match(pre_txt).unwrap_or(false)) {
