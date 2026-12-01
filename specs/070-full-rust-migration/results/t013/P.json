@@ -2717,10 +2717,10 @@
      "kind": "word_digit_eq",
      "token": "Man=The",
      "ctx": "Press. \n\n Mann, W. E., 1979, ‘The Third Man=The Man Who Never\nWas’,  American Philosoph",
-     "verdict": "pending",
-     "exempt_class": null,
-     "reason": "标题中等号是否为原文待查",
-     "evidence": "html/plato-parmenides/index.html"
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "系 Mann (1979) 论文实际标题 The Third Man = The Man Who Never Was 内的等号（PhilPapers MANTTM 证实），非 typo；§5.3 C 标题接正文多判误报",
+     "evidence": "html/plato-parmenides/index.html：Mann, W. E., 1979, ‘The Third Man=The Man Who Never Was’；PhilPapers rec/MANTTM"
     },
     {
      "kind": "doubled_word",
@@ -5774,8 +5774,8 @@
   "entries": 164,
   "candidates": 467,
   "true_defect": 72,
-  "false_positive": 394,
-  "pending": 1,
+  "false_positive": 395,
+  "pending": 0,
   "by_kind": {
    "comma_no_space": 42,
    "digit_for_letter": 38,

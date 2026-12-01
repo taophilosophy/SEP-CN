@@ -4,7 +4,7 @@
  "session": "pc6-t013ijk-20261201",
  "state": "done",
  "claimed_at": "2026-12-01T11:45:00Z",
- "updated_at": "2026-12-01T14:13:35Z",
+ "updated_at": "2026-12-02T00:00:00Z",
  "report_md": "specs/070-full-rust-migration/results/t013/P.md",
  "report_json": "specs/070-full-rust-migration/results/t013/P.json",
  "raw": "specs/070-full-rust-migration/results/t013/raw/P.json",
@@ -12,9 +12,9 @@
   "entries": 164,
   "candidates": 467,
   "true_defect": 72,
-  "false_positive": 394,
-  "pending": 1
+  "false_positive": 395,
+  "pending": 0
  },
  "takeover_from": "pc6-t013-pqrst-20261201",
- "note": "2026-12-01 接手；采用原会话已完成判定（72/394/1），补齐 79 条 hard 并复算 totals；报告已重生成"
+ "note": "主会话复核：原 pending 候选（benjamin 引文内重复 / plato-parmenides 标题内等号）经回原文＋联网核实（PhilPapers MANTTM）改判 false_positive（C 类）"
 }

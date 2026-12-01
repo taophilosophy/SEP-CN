@@ -402,10 +402,10 @@
      "kind": "doubled_word",
      "token": "mysticism mysticism",
      "ctx": "response in his\n Workbook : “it is all mysticism mysticism, in a posture\nopposed to mysticism. … i",
-     "verdict": "pending",
-     "exempt_class": null,
-     "reason": "引文内重复，需核 Brecht《Workbook》德文原文/英译底本；暂不判",
-     "evidence": "html/benjamin/index.html"
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "系 Brecht《Workbook》原话直接引语（中引号内 verbatim 引文），非 SEP 正文 typo；§5.3 C 回原文确认多判误报",
+     "evidence": "html/benjamin/index.html：&ldquo;it is all mysticism mysticism, in a posture opposed to mysticism.&rdquo;（ Buck-Morss 1977 所引）"
     },
     {
      "kind": "doubled_word",
@@ -1854,8 +1854,8 @@
   "entries": 63,
   "candidates": 158,
   "true_defect": 42,
-  "false_positive": 115,
-  "pending": 1,
+  "false_positive": 116,
+  "pending": 0,
   "by_kind": {
    "digit_for_letter": 18,
    "word_digit_eq": 30,

@@ -4,7 +4,7 @@
  "session": "pc6-t013-b-20261201",
  "state": "done",
  "claimed_at": "2026-12-01T10:37:36Z",
- "updated_at": "2026-12-01T10:59:32Z",
+ "updated_at": "2026-12-02T00:00:00Z",
  "report_md": "specs/070-full-rust-migration/results/t013/B.md",
  "report_json": "specs/070-full-rust-migration/results/t013/B.json",
  "raw": "specs/070-full-rust-migration/results/t013/raw/B.json",
@@ -12,7 +12,8 @@
   "entries": 63,
   "candidates": 158,
   "true_defect": 42,
-  "false_positive": 115,
-  "pending": 1
- }
+  "false_positive": 116,
+  "pending": 0
+ },
+ "note": "主会话复核：原 pending 候选（benjamin 引文内重复 / plato-parmenides 标题内等号）经回原文＋联网核实（PhilPapers MANTTM）改判 false_positive（C 类）"
 }
