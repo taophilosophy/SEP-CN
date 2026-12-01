@@ -1,0 +1,12 @@
+{
+ "schema": "sep-cn-t013-claim/1",
+ "group": "B",
+ "session": "pc6-t013-b-20261201",
+ "state": "claimed",
+ "claimed_at": "2026-12-01T10:37:36Z",
+ "updated_at": "2026-12-01T10:37:36Z",
+ "report_md": "specs/070-full-rust-migration/results/t013/B.md",
+ "report_json": "specs/070-full-rust-migration/results/t013/B.json",
+ "raw": "specs/070-full-rust-migration/results/t013/raw/B.json",
+ "counts": null
+}
