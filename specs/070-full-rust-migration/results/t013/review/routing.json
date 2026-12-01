@@ -1,15 +1,15 @@
 {
  "schema": "sep-cn-t013-routing/1",
  "generated_at": "2026-12-02",
- "note": "T013 true_defect 路由清单（逐条回原文二次复核后：844 条）。文字层→全局勘误表（ADR-0076）。批量入表须另起逐条核验批。",
+ "note": "T013 true_defect 路由清单（三轮逐条复核后：850 条）。文字层→全局勘误表（ADR-0076）。",
  "totals": {
-  "true_defect": 844,
+  "true_defect": 850,
   "by_kind": {
    "comma_no_space": 80,
    "pp_no_space": 177,
    "punct_run": 251,
    "word_digit_eq": 45,
-   "doubled_word": 290,
+   "doubled_word": 296,
    "digit_for_letter": 1
   }
  },
@@ -4916,6 +4916,16 @@
   },
   {
    "group": "L",
+   "slug": "logic-connexive",
+   "kind": "doubled_word",
+   "token": "general general",
+   "ctx": "ons , 3:\n413–439. \n\n –––, 2017, “A more general general proof\ntheory”,  Journal of Applied Logi",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": false
+  },
+  {
+   "group": "L",
    "slug": "logic-dependence",
    "kind": "pp_no_space",
    "token": "pp.3",
@@ -5176,6 +5186,16 @@
   },
   {
    "group": "L",
+   "slug": "luther-influence",
+   "kind": "doubled_word",
+   "token": "can\ncan",
+   "ctx": "ut it is a mistake to assume that these can\ncan be applied in this\n context. [ 6 ] \n Wh",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": false
+  },
+  {
+   "group": "L",
    "slug": "lying-definition",
    "kind": "doubled_word",
    "token": "you you",
@@ -5260,6 +5280,16 @@
    "kind": "punct_run",
    "token": ",,",
    "ctx": "modification of Academia Derails Debate ,, New York:\nRoutledge. \n\n –––, 2023, “Mar",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": false
+  },
+  {
+   "group": "M",
+   "slug": "marriage",
+   "kind": "doubled_word",
+   "token": "the\nthe",
+   "ctx": "marriage is a social good, contributing the\nthe stability of relationships and performi",
    "layer": "text",
    "route": "errata",
    "errata_slug_present": false
@@ -5396,6 +5426,16 @@
   },
   {
    "group": "M",
+   "slug": "medieval-futcont",
+   "kind": "doubled_word",
+   "token": "and\nand",
+   "ctx": "reated order was based on God’s eternal and\nand free providential choice that involved",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": false
+  },
+  {
+   "group": "M",
    "slug": "memory",
    "kind": "doubled_word",
    "token": "and and",
@@ -5436,6 +5476,16 @@
   },
   {
    "group": "M",
+   "slug": "metaphor",
+   "kind": "doubled_word",
+   "token": "are\nare",
+   "ctx": "f playing them even as we do so. Yet we are\nare remarkably skilled at playing such game",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": false
+  },
+  {
+   "group": "M",
    "slug": "mill-moral-political",
    "kind": "doubled_word",
    "token": "can can",
@@ -5453,6 +5503,16 @@
    "layer": "text",
    "route": "errata",
    "errata_slug_present": false
+  },
+  {
+   "group": "M",
+   "slug": "molyneux-problem",
+   "kind": "doubled_word",
+   "token": "reprinted\nreprinted",
+   "ctx": "Vision”,  Westminster Review , October; reprinted\nreprinted in J.S. Mill,  Dissertations and Discus",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": true
   },
   {
    "group": "M",

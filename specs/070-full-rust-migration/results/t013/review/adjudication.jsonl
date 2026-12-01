@@ -2668,7 +2668,7 @@
 {"group": "L", "slug": "logic-connexive", "kind": "word_digit_eq", "token": "Unsat1", "ledger": "false_positive", "ledger_class": "B", "form": "identifier", "my_note": "agree"}
 {"group": "L", "slug": "logic-connexive", "kind": "word_digit_eq", "token": "Unsat2", "ledger": "false_positive", "ledger_class": "B", "form": "identifier", "my_note": "agree"}
 {"group": "L", "slug": "logic-connexive", "kind": "word_digit_eq", "token": "McCall1966", "ledger": "false_positive", "ledger_class": "A", "form": "year_suffix", "my_note": "agree"}
-{"group": "L", "slug": "logic-connexive", "kind": "doubled_word", "token": "general general", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
+{"group": "L", "slug": "logic-connexive", "kind": "doubled_word", "token": "general general", "ledger": "true_defect", "ledger_class": "C", "form": "dup", "my_note": "corrected_TD_undercall"}
 {"group": "L", "slug": "logic-connexive", "kind": "punct_run", "token": "..", "ledger": "false_positive", "ledger_class": "B", "form": "DOTRUN3", "my_note": "agree"}
 {"group": "L", "slug": "logic-connexive", "kind": "punct_run", "token": "..", "ledger": "false_positive", "ledger_class": "B", "form": "DOTRUN3", "my_note": "agree"}
 {"group": "L", "slug": "logic-deontic", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
@@ -2898,7 +2898,7 @@
 {"group": "L", "slug": "lucrezia-marinella", "kind": "doubled_word", "token": "Marinella Marinella", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "L", "slug": "ludwig-feuerbach", "kind": "word_digit_eq", "token": "fall2011", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
 {"group": "L", "slug": "luther", "kind": "word_digit_eq", "token": "Future1", "ledger": "false_positive", "ledger_class": "B", "form": "identifier", "my_note": "agree"}
-{"group": "L", "slug": "luther-influence", "kind": "doubled_word", "token": "can can", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
+{"group": "L", "slug": "luther-influence", "kind": "doubled_word", "token": "can can", "ledger": "true_defect", "ledger_class": "C", "form": "dup", "my_note": "corrected_TD_undercall"}
 {"group": "L", "slug": "lying-definition", "kind": "doubled_word", "token": "you you", "ledger": "true_defect", "ledger_class": null, "form": "dup", "my_note": "agree"}
 {"group": "L", "slug": "lying-definition", "kind": "doubled_word", "token": "then then", "ledger": "true_defect", "ledger_class": null, "form": "dup", "my_note": "agree"}
 {"group": "L", "slug": "lyotard", "kind": "doubled_word", "token": "and and", "ledger": "true_defect", "ledger_class": null, "form": "dup", "my_note": "agree"}
@@ -2931,7 +2931,7 @@
 {"group": "M", "slug": "markets", "kind": "doubled_word", "token": "one one", "ledger": "true_defect", "ledger_class": null, "form": "dup", "my_note": "agree"}
 {"group": "M", "slug": "markets", "kind": "pp_no_space", "token": "pp.3", "ledger": "true_defect", "ledger_class": null, "form": "pp_missing_space", "my_note": "agree"}
 {"group": "M", "slug": "markets", "kind": "punct_run", "token": ",,", "ledger": "true_defect", "ledger_class": null, "form": ",RUN", "my_note": "agree"}
-{"group": "M", "slug": "marriage", "kind": "doubled_word", "token": "the the", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
+{"group": "M", "slug": "marriage", "kind": "doubled_word", "token": "the the", "ledger": "true_defect", "ledger_class": "C", "form": "dup", "my_note": "corrected_TD_undercall"}
 {"group": "M", "slug": "marriage", "kind": "doubled_word", "token": "Sex Sex", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "M", "slug": "marriage", "kind": "pp_no_space", "token": "pp.2", "ledger": "true_defect", "ledger_class": null, "form": "pp_missing_space", "my_note": "agree"}
 {"group": "M", "slug": "marsilius-padua", "kind": "doubled_word", "token": "Marsilius Marsilius", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
@@ -2981,7 +2981,7 @@
 {"group": "M", "slug": "medieval-emotions", "kind": "word_digit_eq", "token": "Ia2ae22", "ledger": "false_positive", "ledger_class": "B", "form": "identifier", "my_note": "agree"}
 {"group": "M", "slug": "medieval-emotions", "kind": "doubled_word", "token": "pity Pity", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "M", "slug": "medieval-futcont", "kind": "word_digit_eq", "token": "LL3v", "ledger": "false_positive", "ledger_class": "B", "form": "identifier", "my_note": "agree"}
-{"group": "M", "slug": "medieval-futcont", "kind": "doubled_word", "token": "and and", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
+{"group": "M", "slug": "medieval-futcont", "kind": "doubled_word", "token": "and and", "ledger": "true_defect", "ledger_class": "C", "form": "dup", "my_note": "corrected_TD_undercall"}
 {"group": "M", "slug": "medieval-futcont", "kind": "doubled_word", "token": "Aquinas Aquinas", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "M", "slug": "medieval-futcont", "kind": "doubled_word", "token": "Scotus Scotus", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "M", "slug": "medieval-futcont", "kind": "doubled_word", "token": "Ockham Ockham", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
@@ -3035,7 +3035,7 @@
 {"group": "M", "slug": "metaepistemology", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
 {"group": "M", "slug": "metaepistemology", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
 {"group": "M", "slug": "metaphor", "kind": "doubled_word", "token": "her her", "ledger": "true_defect", "ledger_class": null, "form": "dup", "my_note": "agree"}
-{"group": "M", "slug": "metaphor", "kind": "doubled_word", "token": "are are", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
+{"group": "M", "slug": "metaphor", "kind": "doubled_word", "token": "are are", "ledger": "true_defect", "ledger_class": "C", "form": "dup", "my_note": "corrected_TD_undercall"}
 {"group": "M", "slug": "metaphor", "kind": "digit_for_letter", "token": "90s", "ledger": "false_positive", "ledger_class": "B", "form": "decade", "my_note": "agree"}
 {"group": "M", "slug": "metaphysical-explanation", "kind": "punct_run", "token": "..", "ledger": "false_positive", "ledger_class": "B", "form": "DOTRUN3", "my_note": "agree"}
 {"group": "M", "slug": "metaphysics", "kind": "word_digit_eq", "token": "win2021", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
@@ -3109,7 +3109,7 @@
 {"group": "M", "slug": "molecular-biology", "kind": "digit_for_letter", "token": "80s", "ledger": "false_positive", "ledger_class": "B", "form": "decade", "my_note": "agree"}
 {"group": "M", "slug": "molecular-biology", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
 {"group": "M", "slug": "molecular-biology", "kind": "comma_no_space", "token": "b,c", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
-{"group": "M", "slug": "molyneux-problem", "kind": "doubled_word", "token": "reprinted reprinted", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
+{"group": "M", "slug": "molyneux-problem", "kind": "doubled_word", "token": "reprinted reprinted", "ledger": "true_defect", "ledger_class": "C", "form": "dup", "my_note": "corrected_TD_undercall"}
 {"group": "M", "slug": "money-finance", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
 {"group": "M", "slug": "money-finance", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
 {"group": "M", "slug": "money-finance", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}

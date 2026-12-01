@@ -392,10 +392,10 @@
      "kind": "doubled_word",
      "token": "the\nthe",
      "ctx": "marriage is a social good, contributing the\nthe stability of relationships and performi",
-     "verdict": "false_positive",
-     "exempt_class": "C",
-     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
-     "evidence": "html/marriage/index.html"
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "“contributing the the stability” 系重复 the，应为 “contributing to the stability/the stability”；组误判 C 类，实为衍字",
+     "evidence": "html/marriage/index.html（逐条回原文）"
     },
     {
      "kind": "doubled_word",
@@ -1017,10 +1017,10 @@
      "kind": "doubled_word",
      "token": "and\nand",
      "ctx": "reated order was based on God’s eternal and\nand free providential choice that involved",
-     "verdict": "false_positive",
-     "exempt_class": "C",
-     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
-     "evidence": "html/medieval-futcont/index.html"
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "“God’s eternal and and free providential choice” 系重复 and，应为 “eternal and free”；组误判 C 类，实为衍字",
+     "evidence": "html/medieval-futcont/index.html（逐条回原文）"
     },
     {
      "kind": "doubled_word",
@@ -1665,10 +1665,10 @@
      "kind": "doubled_word",
      "token": "are\nare",
      "ctx": "f playing them even as we do so. Yet we are\nare remarkably skilled at playing such game",
-     "verdict": "false_positive",
-     "exempt_class": "C",
-     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
-     "evidence": "html/metaphor/index.html"
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "“we are are remarkably skilled” 系重复 are，应为 “we are remarkably”；组误判 C 类，实为衍字",
+     "evidence": "html/metaphor/index.html（逐条回原文）"
     },
     {
      "kind": "digit_for_letter",
@@ -2499,10 +2499,10 @@
      "kind": "doubled_word",
      "token": "reprinted\nreprinted",
      "ctx": "Vision”,  Westminster Review , October; reprinted\nreprinted in J.S. Mill,  Dissertations and Discus",
-     "verdict": "false_positive",
-     "exempt_class": "C",
-     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
-     "evidence": "html/molyneux-problem/index.html"
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "书目 “October; reprinted reprinted in J.S. Mill” 系重复 reprinted，应为 “reprinted in”；组误判 C 类，实为衍字",
+     "evidence": "html/molyneux-problem/index.html（逐条回原文）"
     }
    ]
   },
@@ -3560,8 +3560,8 @@
  "totals": {
   "entries": 139,
   "candidates": 289,
-  "true_defect": 37,
-  "false_positive": 252,
+  "true_defect": 41,
+  "false_positive": 248,
   "pending": 0,
   "by_kind": {
    "word_digit_eq": 110,

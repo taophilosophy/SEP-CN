@@ -4,15 +4,16 @@
  "session": "pc6-t013-lmno-20261201",
  "state": "done",
  "claimed_at": "2026-12-01T12:00:00Z",
- "updated_at": "2026-12-01T13:08:31Z",
+ "updated_at": "2026-12-02T00:00:00Z",
  "report_md": "specs/070-full-rust-migration/results/t013/L.md",
  "report_json": "specs/070-full-rust-migration/results/t013/L.json",
  "raw": "specs/070-full-rust-migration/results/t013/raw/L.json",
  "counts": {
   "entries": 144,
   "candidates": 438,
-  "true_defect": 56,
-  "false_positive": 382,
+  "true_defect": 58,
+  "false_positive": 380,
   "pending": 0
- }
+ },
+ "note": "三轮逐条复核：补入 2 条 under-call（真衍字误判 C）"
 }

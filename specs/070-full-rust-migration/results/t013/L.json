@@ -2381,10 +2381,10 @@
      "kind": "doubled_word",
      "token": "general general",
      "ctx": "ons , 3:\n413–439. \n\n –––, 2017, “A more general general proof\ntheory”,  Journal of Applied Logi",
-     "verdict": "false_positive",
-     "exempt_class": "C",
-     "reason": "原刊标题即 A more general general proof theory（Crossref 10.1016/j.jal.2017.01.002）",
-     "evidence": "html/logic-connexive/index.html"
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "论文题 “A more general general proof theory” 系重复 general，应为 “A more general proof theory”；组误判 C 类，实为衍字",
+     "evidence": "html/logic-connexive/index.html（逐条回原文）"
     },
     {
      "kind": "punct_run",
@@ -4856,10 +4856,10 @@
      "kind": "doubled_word",
      "token": "can\ncan",
      "ctx": "ut it is a mistake to assume that these can\ncan be applied in this\n context. [ 6 ] \n Wh",
-     "verdict": "false_positive",
-     "exempt_class": "C",
-     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
-     "evidence": "html/luther-influence/index.html"
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "“these can can be applied” 系重复 can，应为 “can be applied”；组误判 C 类，实为衍字",
+     "evidence": "html/luther-influence/index.html（逐条回原文）"
     }
    ]
   },
@@ -4929,8 +4929,8 @@
  "totals": {
   "entries": 144,
   "candidates": 438,
-  "true_defect": 56,
-  "false_positive": 382,
+  "true_defect": 58,
+  "false_positive": 380,
   "pending": 0,
   "by_kind": {
    "punct_run": 43,
