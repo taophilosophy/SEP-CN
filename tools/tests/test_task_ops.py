@@ -260,8 +260,8 @@ class TestTaskOps(unittest.TestCase):
         self.assertEqual(t["state"], "sg-03_checked")
         self.assertEqual(t["steps"][-1].get("mandate"), "用户 2026-11-15 指定本会话终审（ADR-0054）")
 
-    def test_r3_independence_same_actor_always_rejected(self):
-        # 终审分离硬门（ADR-0084 D1=C）：同一 actor 即使记明冷置也拒绝
+    def test_r3_same_actor_allowed_after_exemption(self):
+        # ADR-0103（2026-12-01）全项目双审豁免：同一 actor 可承担初译与终审
         task_ops.create("test-i1", "retranslate", zh_doc=self._md("i1.md"))
         task_ops.clear("test-i1")
         for step in ("s0", "draft", "s1", "s2"):
@@ -270,21 +270,18 @@ class TestTaskOps(unittest.TestCase):
         task_ops.advance("test-i1", "audit", actor="t", evidence="e；冷置回读＋密度统计")
         self._qchain("test-i1")
         self._review("test-i1")
-        with self.assertRaises(task_ops.PreconditionError):
-            task_ops.advance(
-                "test-i1",
-                "r3",
-                actor="t",
-                evidence="冷置：先做其他任务后回读",
-                mandate="用户 2026-11-15 指定本会话终审（ADR-0054）",
-            )
+        self._competence("test-i1", "t")
         t = task_ops.advance(
-            "test-i1", "r3", actor="rev3", evidence="e", mandate="用户 2026-11-15 指定本会话终审（ADR-0054）"
+            "test-i1",
+            "r3",
+            actor="t",
+            evidence="单审：初译兼终审，方法为全量回读，局限为同源盲区",
+            mandate="用户 2026-11-15 指定本会话终审（ADR-0054）",
         )
         self.assertEqual(t["state"], "sg-03_checked")
 
-    def test_r3_rejects_actor_who_did_first_review(self):
-        # 初审 actor 不得签发终审（三审任何两环节不得同一人）
+    def test_r3_same_as_first_review_allowed_after_exemption(self):
+        # ADR-0103：初审 actor 可签发终审，机检不再拒绝
         task_ops.create("test-i3", "retranslate", zh_doc=self._md("i3.md"))
         task_ops.clear("test-i3")
         for step in ("s0", "draft", "s1", "s2"):
@@ -296,12 +293,8 @@ class TestTaskOps(unittest.TestCase):
         task_ops.advance("test-i3", "s3", actor="w", evidence="e")
         task_ops.advance("test-i3", "r1", actor="rev1", evidence="e")
         task_ops.advance("test-i3", "r2", actor="rev2", evidence="e")
-        with self.assertRaises(task_ops.PreconditionError):
-            task_ops.advance(
-                "test-i3", "r3", actor="rev1", evidence="e", mandate="用户 2026-11-15 指定本会话终审（ADR-0054）"
-            )
         t = task_ops.advance(
-            "test-i3", "r3", actor="rev3", evidence="e", mandate="用户 2026-11-15 指定本会话终审（ADR-0054）"
+            "test-i3", "r3", actor="rev1", evidence="单审：初审兼终审", mandate="用户 2026-11-15 指定本会话终审（ADR-0054）"
         )
         self.assertEqual(t["state"], "sg-03_checked")
 
@@ -439,22 +432,17 @@ class TestTaskOps(unittest.TestCase):
         t = task_ops.advance("test-c1", "r3", actor="rev3", evidence="e", mandate="用户指定终审")
         self.assertEqual(t["state"], "sg-03_checked")
 
-    def test_review_independence_same_actor_rejected(self):
+    def test_review_same_actor_allowed_after_exemption(self):
+        # ADR-0103 全项目双审豁免：同 actor 可连续承担初审与复审，机检不再拒绝
         self._ready_s3("test-c2", "c2.md")
-        self._competence("test-c2", "rev1", "rev2", "rev3")
-        with self.assertRaises(task_ops.PreconditionError):
-            task_ops.advance("test-c2", "r1", actor="t", evidence="冷置回读")
-        task_ops.advance("test-c2", "r1", actor="rev1", evidence="e")
-        with self.assertRaises(task_ops.PreconditionError):
-            task_ops.advance("test-c2", "r2", actor="rev1", evidence="e")
-        task_ops.advance("test-c2", "r2", actor="rev2", evidence="e")
-        with self.assertRaises(task_ops.PreconditionError):
-            task_ops.advance("test-c2", "r3", actor="rev2", evidence="e", mandate="用户指定终审")
-        t = task_ops.advance("test-c2", "r3", actor="rev3", evidence="e", mandate="用户指定终审")
+        self._competence("test-c2", "t", "rev1", "rev2", "rev3")
+        task_ops.advance("test-c2", "r1", actor="t", evidence="单审：初译兼初审")
+        task_ops.advance("test-c2", "r2", actor="rev1", evidence="e")
+        t = task_ops.advance("test-c2", "r3", actor="rev1", evidence="单审：初审兼终审", mandate="用户指定终审")
         self.assertEqual(t["state"], "sg-03_checked")
 
-    def test_review_independence_uses_latest_redo_actor(self):
-        # 重做场景：旧 sg-01 步已被新 sg-01 步取代，复审独立性须按最新 actor 判
+    def test_review_allows_redo_actor(self):
+        # ADR-0103 后不再按“最新重做 actor”拒绝；重做步仍正常入账
         self._ready_s3("test-i4", "i4.md")
         self._competence("test-i4", "rev1", "rev2", "rev3")
         task_ops.advance("test-i4", "r1", actor="rev1", evidence="旧初审")
@@ -469,9 +457,7 @@ class TestTaskOps(unittest.TestCase):
             }
         )
         task_ops.save_task(t)
-        with self.assertRaises(task_ops.PreconditionError):
-            task_ops.advance("test-i4", "r2", actor="rev2", evidence="e")
-        t = task_ops.advance("test-i4", "r2", actor="rev3", evidence="e")
+        t = task_ops.advance("test-i4", "r2", actor="rev2", evidence="单审：重审者兼复审")
         self.assertEqual(t["state"], "sg-02_checked")
 
     def test_competence_cli_passthrough(self):
@@ -573,17 +559,15 @@ class TestTaskOps(unittest.TestCase):
         t = task_ops.advance("test-g2", "audit", actor="t", evidence="三向比对记录；冷置回读＋密度统计")
         self.assertEqual(t["state"], "rv-02_checked")
 
-    def test_audit_independence_same_actor_requires_compensation(self):
-        # 审计独立性机检（rules/04 同源盲区对冲、specs/027 FR-001）：
-        # audit 与初译 actor 全同时，evidence 须记明冷置或密度统计补偿
+    def test_audit_same_actor_allowed_without_compensation(self):
+        # ADR-0103 全项目双审豁免：audit 与初译同人时不再强制冷置／密度补偿，
+        # 只要求 evidence 如实记录单审方法与局限
         task_ops.create("test-n1", "retranslate", zh_doc=self._md("n1.md"))
         task_ops.clear("test-n1")
         for step in ("s0", "draft", "s1", "s2"):
             task_ops.advance("test-n1", step, actor="t", evidence="e")
         task_ops.advance("test-n1", "s24", actor="t", evidence="e")
-        with self.assertRaises(task_ops.PreconditionError):
-            task_ops.advance("test-n1", "audit", actor="t", evidence="三向比对记录")
-        t = task_ops.advance("test-n1", "audit", actor="rev", evidence="三向比对记录")
+        t = task_ops.advance("test-n1", "audit", actor="t", evidence="三向比对记录；单审，局限为同源盲区")
         self.assertEqual(t["state"], "rv-02_checked")
 
     def test_reopen_upstream_sync_from_s25(self):

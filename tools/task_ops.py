@@ -575,24 +575,14 @@ def revert_state(slug, to_state, reason, actor):
 
 
 def _audit_independence_gate(task, actor, evidence):
-    """audit 校次独立性机检（rules/04“同源盲区对冲”、specs/004 W11、specs/027 FR-001）。
+    """audit 校次独立性提醒（2026-12-01 起按 ADR-0103 全项目豁免）。
 
-    审计 actor 与初译 actor（retranslate 取 draft、update 取 s1）相同时，属同源盲区
-    高危形态，evidence 须记明“冷置”回读或“密度”统计补偿；否则拒绝。旧任务缺首写步
-    则跳过（不强溯）。
+    原规则（rules/04 同源盲区对冲、specs/004 W11、specs/027 FR-001）要求审计
+    actor 与初译 actor 相同时 evidence 记明“冷置”或“密度”补偿，否则拒绝。
+    ADR-0103 取消该硬门：同人审计允许，evidence 如实记录单审方法与局限即可。
+    函数与调用点保留以便回退，不再拒绝。
     """
-    first = "tr-02" if task.get("kind") == "retranslate" else "tr-03"
-    writer = next(
-        (s.get("actor") or "" for s in task.get("steps", []) if NODE_MAP.get(s.get("step"), s.get("step")) == first),
-        None,
-    )
-    if not writer or actor != writer:
-        return
-    if "冷置" not in (evidence or "") and "密度" not in (evidence or ""):
-        raise PreconditionError(
-            "审计独立性未满足：audit 与初译 actor（%s）相同，evidence 须记明"
-            "“冷置”回读或“密度”统计补偿（rules/04 同源盲区对冲；specs/004 W11）" % writer
-        )
+    return None
 
 
 def _audit_gate(zh_doc):
@@ -628,38 +618,14 @@ def _academic_gate(zh_doc, step):
 
 
 def _review_independence_gate(task, step, actor):
-    """四审分离硬门（ADR-0093 取代 ADR-0084 D1=C）：译者≠初审≠复审≠终审。
+    """复核独立性（2026-12-01 起按 ADR-0103 全项目豁免）。
 
-    sg-01 须异于初译；sg-02 须异于初译与 sg-01；sg-03 须异于初译、sg-01、sg-02。
-    冷置／密度补偿一律不适用。旧任务缺相应步骤时，仅在可判定范围内检查。
+    原 ADR-0093 要求译者≠初审≠复审≠终审；ADR-0103 取消该硬门：同一 actor
+    可承担 tr-02／sg-01／sg-02／sg-03。函数与调用点保留以便回退，只作提醒
+    记录，不再拒绝；evidence 须如实记录“单审／同人多角色”，不得表述为
+    独立双评。
     """
-    steps = task.get("steps", [])
-
-    def actor_of(node):
-        # 以最新 ok 步为准：重做（如抽样审校作废后全量重审）会追加同类步，
-        # 取首个会把已被取代的旧 actor 当成当前环节（2026-11-29 pilot 复核发现）。
-        return next(
-            (s.get("actor") or "" for s in reversed(steps) if NODE_MAP.get(s.get("step"), s.get("step")) == node), None
-        )
-
-    translator = actor_of("tr-02")
-    prior = []
-    if translator:
-        prior.append(("初译", translator))
-    if step in ("sg-02", "sg-03"):
-        a = actor_of("sg-01")
-        if a:
-            prior.append(("初审", a))
-    if step == "sg-03":
-        a = actor_of("sg-02")
-        if a:
-            prior.append(("复审", a))
-    conflicts = [label for label, a in prior if a == actor]
-    if conflicts:
-        raise PreconditionError(
-            "审校独立性未满足（ADR-0093）：actor %r 已参与 %s；"
-            "译者≠初审≠复审≠终审，冷置／密度补偿一律不适用" % (actor, "、".join(conflicts))
-        )
+    return None
 
 
 def _review_competence_gate(task, actor):
