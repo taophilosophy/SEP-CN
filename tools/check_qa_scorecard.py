@@ -84,7 +84,15 @@ def score(data, words, items):
         penalty += cat["weight"] * sev[level] * count
         if level == "Critical":
             critical += count
-    score_value = max(0.0, 100.0 - penalty / words * 1000.0)
+    normed = penalty / words * 1000.0
+    cal = (data.get("calibration") or {}).get("parameters") or {}
+    pt = cal.get("passing_threshold", 90)
+    app = cal.get("acceptable_penalty_points", 10)
+    if isinstance(pt, (int, float)) and isinstance(app, (int, float)) and 0 < pt < 100 and app > 0:
+        score_value = pt + (1.0 - normed / app) * (100.0 - pt)
+    else:
+        score_value = 100.0 - normed
+    score_value = max(0.0, score_value)
     pub = data["thresholds"]["publication"]
     svc = data["thresholds"]["service"]
     return {
@@ -111,18 +119,24 @@ def validate_evaluator(data):
             if not rec.get(field):
                 errors.append("%s 缺 %s" % (key, field))
     cal = data.get("calibration") or {}
-    if cal.get("method") != "double":
-        errors.append("calibration.method 须为 double")
+    method = cal.get("method")
+    if method not in ("single", "double"):
+        errors.append("calibration.method 须为 single 或 double")
     if not cal.get("agreement_metric"):
         errors.append("calibration.agreement_metric 缺失")
     threshold = cal.get("threshold")
     status = cal.get("threshold_status")
-    if threshold is None and status != "pending_pilot":
-        errors.append("阈值未测时 threshold_status 须为 pending_pilot")
+    if threshold is None and status not in ("pending_pilot", "pending_data"):
+        errors.append("阈值未测时 threshold_status 须为 pending_pilot 或 pending_data")
     if threshold is not None and not isinstance(threshold, (int, float)):
         errors.append("threshold 须为数值或 null")
-    if not cal.get("record_fields"):
+    fields = cal.get("record_fields")
+    if not fields:
         errors.append("calibration.record_fields 缺失")
+    elif method == "single":
+        for field in ("method", "sample", "limitations", "disclosure"):
+            if field not in fields:
+                errors.append("单评记录缺字段 %s" % field)
     return errors
 
 

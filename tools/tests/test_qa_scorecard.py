@@ -57,6 +57,15 @@ class TestQaScorecard(unittest.TestCase):
         self.assertEqual(result["penalty"], 100)
         self.assertEqual(result["score"], 0.0)
 
+    def test_calibrated_formula(self):
+        data = self._data()
+        data["calibration"]["parameters"] = {"passing_threshold": 80, "acceptable_penalty_points": 10}
+        result = check_qa_scorecard.score(
+            data, 1000, [{"category": "linguistic", "severity": "Minor", "count": 1}]
+        )
+        self.assertEqual(result["penalty"], 5)
+        self.assertEqual(result["score"], 90.0)
+
     def test_unknown_category_rejected(self):
         with self.assertRaises(ValueError):
             check_qa_scorecard.score(self._data(), 1000, [{"category": "bogus", "severity": "Minor", "count": 1}])
@@ -69,6 +78,14 @@ class TestQaScorecard(unittest.TestCase):
         data["calibration"]["threshold_status"] = "set"
         self.assertTrue(check_qa_scorecard.validate_evaluator(data))
         del data["roles"]["arbiter"]
+        self.assertTrue(check_qa_scorecard.validate_evaluator(data))
+
+    def test_single_evaluator_requires_disclosure_fields(self):
+        with open(os.path.join(REPO, "rules", "evaluator-registry.json"), encoding="utf-8") as f:
+            data = json.load(f)
+        data["calibration"]["method"] = "single"
+        self.assertEqual(check_qa_scorecard.validate_evaluator(data), [])
+        data["calibration"]["record_fields"].remove("disclosure")
         self.assertTrue(check_qa_scorecard.validate_evaluator(data))
 
 

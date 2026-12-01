@@ -78,6 +78,7 @@
 | `id` | string | `c-<slug>-<序号>`，全篇连续 |
 | `loc` | string | `§2.B16` 或 `note-<key>` |
 | `form` | enum | `block`／`inline`／`note` |
+| `carrier` | enum | `bilingual`／`zh+manifest`／`—`（仅 B 档必填；2026-12-01 G26） |
 | `quote_lang` | string | 引文本身语种，BCP 47（多数为 `en`） |
 | `origin_lang` | string | 原著语种：`en`、`grc`、`la`、`de`、`fr`、`ar`、`sa`、`bo`、`ja`、`zh`、`unknown` |
 | `original` | string | 原文；`na`／`unavailable` 时填 `—` |
@@ -88,7 +89,7 @@
 | `anchor` | string | `en/<slug>/index.html#<节>`、`[^key]`、书目键 |
 | `hash` | string | 引文原文的 SHA-256 前 16 位 |
 | `verdict` | enum | `pass`／`fail`／`waived` |
-| `reviewer` | string | 裁判标识；不得等于 draft actor |
+| `reviewer` | string | 裁判标识；同人／同源须披露，不得伪装独立（ADR-0103） |
 
 ## 5 判据
 
@@ -110,10 +111,12 @@
 | 档 | 判据 | 承载 |
 | ---- | ---- | ---- |
 | A 短语级 | 原文 ≤25 字 | 正文中文＋括注引文（原文或英文）＋必要时方括号另一层 |
-| B 整句级 | 1–3 句 | 引块＝引文（英文直引即英文）；英文直引的中文译文另起一段；非英文引文在块末方括号补英文 |
+| B 整句级 | 1–3 句 | **两种合法形态，件内择一**：**B1 双语段**＝英文引文块＋紧接中文译文段（habermas 型）；**B2 中文段＋清单**＝引块为中文译文，英文原文逐条入 `cite-manifest.json` 并可回溯（其余 10 件 pilot 型） |
 | C 长段级 | >3 句 | 引块＝引文；中文译述在正文；原文或英译入紧邻脚注 |
 
 规范形：英译与补入原文统一用方括号 `[…]`；圆括号留给语法插注与中文行文（与 ISO 690:2021 关联信息写法一致）。`verifiable` 的原文入脚注，正文不叠三层。
+
+**B 档两形态的登记规则（2026-12-01，G26）**：以件为单位选定 B1 或 B2，写入该件 cite-manifest 的 `form` 字段；同一件不得无登记混用，混用时逐块标 `form=bilingual|zh+manifest`。无论 B1／B2，`cite-manifest.json` 必须覆盖每处直引；B2 不得把英文原文只留在外部记忆或未登记清单。B1 的中文译文段须与英文块紧邻，不得隔段。
 
 ## 7 语种与转写
 

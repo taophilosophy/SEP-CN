@@ -46,7 +46,7 @@
   {
    "type": "scorecard",
    "path": "rules/qa-scorecard.json",
-   "sha256": "3da84d95f056083cfb9824baf5b81499e7d386d5b9a3ea54c42968459bc993e0",
+   "sha256": "0950e15a59f39293c6285ae60940f5be74c559cccb2b1bc08716e1ddf989619a",
    "date": "2026-11-28",
    "owner": "qa-lead",
    "status": "present"

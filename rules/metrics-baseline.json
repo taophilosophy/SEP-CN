@@ -1,10 +1,10 @@
 {
-  "version": "2026-11-30",
+  "version": "2026-12-01",
   "status": "pilot_measured",
   "measured_at": "2026-11-30",
   "scope": "pilot 11 件（内部边界；214,213 汉字；45 Minor／0 Major／0 Critical）",
   "limitations": [
-    "pe_hours 与 cycle_cost 无工时记录：P3/P4/P5/P6 未按错误类型×方向计时；留 null，不预设阈值",
+    "pe_hours 与 cycle_cost 无工时记录：P3/P4/P5/P6 未按错误类型×方向计时；留 null，不预设阈值；2026-12-01 T012 已定义台账 schema（results/t012-pe-ledger.schema.json），仍无实际记录",
     "reviewer_consistency 仅按 Critical／Major 层一致（0 对 0）；Minor 为串行审校，不是独立双评，不能外推为统计一致性",
     "post_publication_errata 为发布前基线（0）；发布后需按 rules/post-publication.json 重测"
   ],

@@ -1,6 +1,29 @@
 {
-  "version": "2026-11-28",
+  "version": "2026-12-01",
   "standard": "ISO 5060:2024",
+  "model": "MQM 2.0 Linear Calibrated",
+  "model_decision": {
+    "choice": "linear-calibrated",
+    "not_chosen": "multi-range-non-linear",
+    "reason": "评价单位是 H2 抽样段，样本落在 medium 范围；multi-range 需多点容忍度校准数据，当前无",
+    "sqc": "deferred"
+  },
+  "calibration": {
+    "method": "single",
+    "status": "preset_uncalibrated",
+    "parameters": {
+      "passing_threshold": 90,
+      "acceptable_penalty_points": 10,
+      "reference_unit": 1000,
+      "scale_max": 100
+    },
+    "sample": "11 pilot entries; 214,140 字",
+    "limitations": [
+      "单评；无第二评估者，不能计算一致率",
+      "PT=90／APP=10 为沿用出版阈值的预设参数，不是利益相关方校准结果",
+      "不得表述为统计一致性或独立双评"
+    ]
+  },
   "categories": {
     "terminology": {
       "name": "术语",
@@ -51,6 +74,7 @@
     "Minor": 1
   },
   "formula": "score = max(0, 100 - sum(category_weight * severity_weight * count) / words * 1000)",
+  "calibration_formula": "score = PT + (1 - normed_penalty / APP) * (100 - PT); 当 PT=90、APP=10 时与上式等价",
   "thresholds": {
     "publication": {
       "critical": 0,
