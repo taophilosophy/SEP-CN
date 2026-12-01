@@ -1,0 +1,744 @@
+{
+  "checked_at": "2026-12-01T12:13:51Z",
+  "reports": [
+    {
+      "slug": "oakeshott",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2020",
+          "ctx": "=\n< https://plato.stanford.edu/archives/spr2020/entries/practical-reason/ >. \n\n Walzer,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Oakeshott \n\n \n\n Oakeshott",
+          "ctx": "ry. \n \n\n \n\n \n\n Bibliography \n\n Works by Oakeshott \n\n \n\n Oakeshott, M., 1933 [ EM ],  Experience and Its\nM",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "20s",
+          "ctx": "omenology  (which\nOakeshott read in his 20s), according to which what is\nexperience",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:13:45Z"
+    },
+    {
+      "slug": "object",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "thomasson976",
+          "ctx": "p://ejap.louisiana.edu/EJAP/1997.spring/thomasson976.html > \n \n –––, 2008, “Categories”,  Th",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2008",
+          "ctx": "< https://plato.stanford.edu/archives/fall2008/entries/categories/ . \n \n –––, 2006, “M",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2017",
+          "ctx": "< https://plato.stanford.edu/archives/fall2017/entries/object/ >.\n [This was the previ",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 64,
+        "external_links": 12,
+        "math_inline": 2,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 42
+      },
+      "checked_at": "2026-12-01T12:13:46Z"
+    },
+    {
+      "slug": "obligationes",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2021",
+          "ctx": "=\n< https://plato.stanford.edu/archives/win2021/entries/obligationes/ >.\n [This was the",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 15,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 3,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:13:46Z"
+    },
+    {
+      "slug": "occasionalism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2004",
+          "ctx": "< https://plato.stanford.edu/archives/win2004/entries/berkeley/ >. \n \n Duncan S. & Lo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2007",
+          "ctx": "< https://plato.stanford.edu/archives/fall2007/entries/al-ghazali/ >. \n \n Hatfield, Ga",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T12:13:46Z"
+    },
+    {
+      "slug": "ockham",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 36
+      },
+      "checked_at": "2026-12-01T12:13:46Z"
+    },
+    {
+      "slug": "olivi",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 22,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 40
+      },
+      "checked_at": "2026-12-01T12:13:47Z"
+    },
+    {
+      "slug": "olympiodorus",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "30s",
+          "ctx": "tively teaching philosophy till the\nmid-30s (without ever holding the chair of phil",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 15
+      },
+      "checked_at": "2026-12-01T12:13:47Z"
+    },
+    {
+      "slug": "omnipotence",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 8,
+        "math_inline": 95,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 10
+      },
+      "checked_at": "2026-12-01T12:13:47Z"
+    },
+    {
+      "slug": "omnipresence",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 17,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 11
+      },
+      "checked_at": "2026-12-01T12:13:47Z"
+    },
+    {
+      "slug": "omniscience",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "e given parallel replies. (See Sosa 1983a,b on the analogy between\nfirst-person and",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 20,
+        "external_links": 12,
+        "math_inline": 32,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:13:48Z"
+    },
+    {
+      "slug": "ontological-arguments",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2020",
+          "ctx": "RL=<https://plato.stanford.edu/archives/win2020/entries/hegel/>. \n\n Redding, Paul and P",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "CCv1",
+          "ctx": "logical Argument, Dr. Josh Rasmussen // CCv1 Session 5 ”\n (1:03:03), Josh Rasmussen",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Descartes \n\n \nDescartes",
+          "ctx": "rgument, see\n  Section 8 \n below. \n\n 5. Descartes \n\n \nDescartes presents what have come to be called ‘C",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Objections \n\n \nObjections",
+          "ctx": "parodies in such cases. \n\n 12. General Objections \n\n \nObjections to ontological arguments take many form",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "mes, Lindsay Jones (ed.), second edition,, Detroit, MI:\nMacmillan Reference USA, 9",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 33,
+        "external_links": 38,
+        "math_inline": 46,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 27
+      },
+      "checked_at": "2026-12-01T12:13:48Z"
+    },
+    {
+      "slug": "ontological-commitment",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "cls": "orphan_note",
+          "msg": "无引用的 note/fn 定义",
+          "ids": [
+            "note-1",
+            "note-10",
+            "note-11",
+            "note-12",
+            "note-13",
+            "note-14",
+            "note-15",
+            "note-16",
+            "note-17",
+            "note-18",
+            "note-19",
+            "note-2",
+            "note-20",
+            "note-21",
+            "note-22",
+            "note-23",
+            "note-24",
+            "note-25",
+            "note-26",
+            "note-27",
+            "note-28",
+            "note-29",
+            "note-3",
+            "note-30",
+            "note-31",
+            "note-32",
+            "note-33",
+            "note-34",
+            "note-35",
+            "note-36",
+            "note-37",
+            "note-38",
+            "note-39",
+            "note-4",
+            "note-40",
+            "note-41",
+            "note-42",
+            "note-43",
+            "note-44",
+            "note-45"
+          ]
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2013",
+          "ctx": "L=< https://plato.stanford.edu/archives/spr2013/entries/logic-ontology/ > \n\n Hylton, Pe",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2014",
+          "ctx": "=\n< https://plato.stanford.edu/archives/sum2014/entries/possible-worlds/ >. \n\n Michael,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2013",
+          "ctx": "=\n< https://plato.stanford.edu/archives/win2013/entries/logic-classical/ >. \n\n Schiffer",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Carnap  \n\n Carnap",
+          "ctx": "6. Carnap and Neo-Carnapianism  \n  6.1 Carnap  \n\n Carnap was a deflationist about traditional on",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "x,y",
+          "ctx": "x )’ and the binary predicate\n‘Parent( x,y )’; and we suppose the theory\ncontains,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "x,y",
+          "ctx": "Parent( x ) if and only if ∃ y \nParent( x,y ))’ and ‘∀ x \n(Child( x ) if and only i",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "y,x",
+          "ctx": "(Child( x ) if and only if ∃ y \nParent( y,x ))’, then the modal quantifier account",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 19,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 44
+      },
+      "checked_at": "2026-12-01T12:13:48Z"
+    },
+    {
+      "slug": "ontology-is",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Newton1990",
+          "ctx": "meone else’s. A good example of this is Newton1990, which\nshows how difficult it is for pe",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "bbad445",
+          "ctx": "”  Briefings in Bioinformatics ,\n25(1): bbad445.   \n\n Zheng, Xiaochen, Jinzhi Lu, Rebec",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 27,
+        "external_links": 23,
+        "math_inline": 13,
+        "math_display": 3,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:13:48Z"
+    },
+    {
+      "slug": "operationalism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:13:49Z"
+    },
+    {
+      "slug": "ordinary-objects",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "minus1",
+          "ctx": "inus 1  = Woodrow 1 . \n (CD5) \n Woodrow-minus1 ≠ Woodrow 1 . \n (CD6) \n So, DAUP is fal",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "are are",
+          "ctx": "sionary views about which objects there are are those that depart\nin one way or another",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Arguments  \n\n \nArguments",
+          "ctx": "time.\n  [ 33 ]  \n \n  2.5 Arbitrariness Arguments  \n\n \nArguments from arbitrariness turn on the observat",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Many Many",
+          "ctx": "70: 78–82. \n\n Weatherson, Brian, 2003, ‘Many Many Problems’,\n Philosophical Quarterly , 5",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.1",
+          "ctx": "ental Metaphysics , London: Bloomsbury,\npp.187–206. \n\n Koslicki, Kathrin, 2003, ‘The",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:13:49Z"
+    },
+    {
+      "slug": "organ-donation",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "soctheorpract20154116",
+          "ctx": "and Practice , 41:\n131–48. doi: 10.5840/soctheorpract20154116 \n\n Lotz, M., 2018, “Uterus Transplantat",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 26,
+        "external_links": 27,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:13:49Z"
+    },
+    {
+      "slug": "organs-sale",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2010",
+          "ctx": "L=< https://plato.stanford.edu/archives/fall2010/entries/respect/ >. \n \n The Economist,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "g in less than one in 200 (0.5%)\ndonors...”. \n\n \nThe second objection says that, i",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "would prevent one sort of\nexploitation ... as everyone who sold an organ would be",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 27,
+        "external_links": 25,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:13:50Z"
+    },
+    {
+      "slug": "origen",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "f Psalm 82.6, “I have\nsaid you are gods .. but you shall fall as men” are taken to",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 14
+      },
+      "checked_at": "2026-12-01T12:13:50Z"
+    },
+    {
+      "slug": "origin-descent",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Darwin1869",
+          "ctx": "differences”, from ordinary variations (Darwin1869, 105; Peckham\n2006, 178–179). This revi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "70s",
+          "ctx": "statements of the late 1860s and early 70s\nunderlie the tradition of later “mechan",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "Richards and Ruse 2016; Ruse 2013a, 2009a,b,c; Ruse and Richards 2009;\nHodge and Ra",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "f\nnon-Western recptions (Jin 2020, 2019 a,b; Yang 2013; Shen 2016;\nElshakry 2013; P",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "in\nnon-Western contexts (Jin 2020, 2019 a,b; Lightman [ed.] 2015; Pusey\n1983). Such",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 48,
+        "external_links": 46,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T12:13:50Z"
+    },
+    {
+      "slug": "original-position",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2008",
+          "ctx": "< https://plato.stanford.edu/archives/fall2008/entries/original-position/ >.\n [This wa",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.3",
+          "ctx": "d freedom of speech and expression (PL, pp.340–363);\nthe integrity and freedom of th",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "d resources, religious institutions,\netc.. Rawls thinks that since the parties are",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "uism” (TJ 146/127) of persons in society.. Free and equal\npersons have their own p",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": ", Cambridge: Cambridge University Press.. \n\n Daniels, Norman (ed.), 1975,  Readin",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T12:13:50Z"
+    },
+    {
+      "slug": "other-minds",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2017",
+          "ctx": "< https://plato.stanford.edu/archives/sum2017/entries/folkpsych-simulation/ > \n \n Bar",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2016",
+          "ctx": "< https://plato.stanford.edu/archives/win2016/entries/reasoning-analogy/ > \n \n Bennet",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2016",
+          "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/closure-epistemic/ > \n \n Malcol",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2018",
+          "ctx": "< https://plato.stanford.edu/archives/spr2018/entries/empathy/ > \n \n Stout, Rowland,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2019",
+          "ctx": "< https://plato.stanford.edu/archives/spr2019/entries/other-minds/ >.\n [This was the",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "how how",
+          "ctx": "thers?, Cavell\nthinks we should look to how how I respond to the other. He draws\nattent",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Theory \n\n \nTheory",
+          "ctx": "). \n \n 3.1 Theory-Theory and Simulation Theory \n\n \nTheory-theory has its roots in a paper by Prem",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T12:13:51Z"
+    }
+  ]
+}

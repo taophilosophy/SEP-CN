@@ -1,0 +1,1464 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "N",
+ "session": "pc6-t013-lmno-20261201",
+ "generated_at": "2026-12-01T13:07:24Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/N.json",
+ "entries": [
+  {
+   "slug": "nagarjuna",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "names",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "New New",
+     "ctx": "ucturally ambiguous names, such\nas “the New New York Public Library”. \n\n \nTo accommodat",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "示例短语（New New York）",
+     "evidence": "html/names/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "the the",
+     "ctx": "nal theory would predict. We\ndon’t use “the the Bronx”, which might be seen as\nsuch a c",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "元语言示例（the the Bronx），有意重复",
+     "evidence": "html/names/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "nationalism",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2025",
+     "ctx": "< https://plato.stanford.edu/archives/spr2025/entries/nationalism/ >.\n [This was the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/nationalism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "natorp",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "natphil-ren",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "natural-deduction",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2020",
+     "ctx": "< https://plato.stanford.edu/archives/fall2020/entries/epsilon-calculus/ > \n \n Belnap,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/natural-deduction/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2021",
+     "ctx": "< https://plato.stanford.edu/archives/sum2021/entries/logic-modal/  \n \n Gentzen, Gerh",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/natural-deduction/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2021",
+     "ctx": "< https://plato.stanford.edu/archives/spr2021/entries/realism-sem-challenge/ > \n \n Kl",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/natural-deduction/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2020",
+     "ctx": "< https://plato.stanford.edu/archives/win2020/entries/logic-relevance/ > \n \n Mates, B",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/natural-deduction/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2018",
+     "ctx": "< https://plato.stanford.edu/archives/win2018/entries/logic-intuitionistic/ > \n \n Nel",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/natural-deduction/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2018",
+     "ctx": "< https://plato.stanford.edu/archives/spr2018/entries/logic-substructural/ > \n \n Rout",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/natural-deduction/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and and",
+     "ctx": "r a subproof having   as its hypothesis and and   as a\nline. \n\n  -Elimination: an arbit",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/natural-deduction/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "s,\nhowever, been developed by Fine (1985a,b), which allows proof of the\nsoundness o",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/natural-deduction/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "natural-kinds",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Realism \n\n \n Realism",
+     "ctx": "and\nmetaphysically. \n\n 1.2 Natural Kind Realism \n\n \n Realism  about natural kinds is the view that t",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/natural-kinds/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Microstructuralism \n\n \nMicrostructuralism",
+     "ctx": "ly 26 protons in their nuclei. \n\n 2.2.1 Microstructuralism \n\n \nMicrostructuralism in the philosophy of chemistry is the t",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/natural-kinds/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Rattus rattus",
+     "ctx": "regard terms such as ‘water’, ‘gold’,\n‘ Rattus rattus ’, etc. as denoting abstract\nindividual",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "学名，有意重复",
+     "evidence": "html/natural-kinds/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "natural-language-ontology",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "metaphysics  \n\n  metaphysics",
+     "ctx": "s more generally, that is,\n descriptive metaphysics  \n\n  metaphysics whose aim is to uncover what there real",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/natural-language-ontology/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "situations \n\n \nSituations",
+     "ctx": "s). \n\n 2.2.1.4 Other semantic roles for situations \n\n \nSituations have been considered parameters of eval",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/natural-language-ontology/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "NPs \n\n \nNPs",
+     "ctx": "chap.\n2). \n\n 3.1.2 Intensional definite NPs \n\n \nNPs such as  the increasing air in the ball",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/natural-language-ontology/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "touches touches",
+     "ctx": "interlinguistic ontological differences touches touches upon the\nSapir-Whorf hypothesis and the",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/natural-language-ontology/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "natural-law-ethics",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "natural-law-theories",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2018",
+     "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/aquinas-moral-political/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/natural-law-theories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2003",
+     "ctx": "< https://plato.stanford.edu/archives/spr2003/entries/legal-positivism/ >. \n \n Green,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/natural-law-theories/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2019",
+     "ctx": "< https://plato.stanford.edu/archives/win2019/entries/legal-positivism/ >. \n \n Hart,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/natural-law-theories/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "natural-properties",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "naturalness \n\n \nNaturalness",
+     "ctx": "1. Perfect naturalness and degrees of naturalness \n\n \nNaturalness comes in degrees. But an important part",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/natural-properties/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "any any",
+     "ctx": "s of   to the parts of  , such\nthat for any any perfectly natural  -ary property   and",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/natural-properties/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "perfectly natural monadic\nproperties   and   and any perfectly natural binary relation",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/natural-properties/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "to    only if   and   are\nidentical, and   and   are identical. Unfortunately, when\npr",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/natural-properties/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Many Many",
+     "ctx": ": 535–54. \n\n Weatherson, Brian, 2003a, “Many Many\nProblems,”  Philosophical Quarterly , 5",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "书名／篇名中的有意重复",
+     "evidence": "html/natural-properties/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "natural-selection",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2019",
+     "ctx": "< https://plato.stanford.edu/archives/fall2019/entries/natural-selection/ >.\n [This wa",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/natural-selection/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "natural-theology",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Versions  \n\n \nVersions",
+     "ctx": "025–26]) \n \n\n  2.1.5 Contemporary Modal Versions  \n\n \nVersions of the ontological argument discussed b",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/natural-theology/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "naturalism",
+   "candidate_count": 10,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2019",
+     "ctx": "< https://plato.stanford.edu/archives/fall2019/entries/russellian-monism/ >. \n\n Armstr",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2013",
+     "ctx": "< https://plato.stanford.edu/archives/spr2013/entries/multiple-realizability/ >. \n\n B",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2015",
+     "ctx": "< https://plato.stanford.edu/archives/sum2015/entries/moral-anti-realism/ >. \n\n Kalde",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2017",
+     "ctx": "< https://plato.stanford.edu/archives/win2017/entries/experimental-philosophy/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2014",
+     "ctx": "< https://plato.stanford.edu/archives/spr2014/entries/naturalism-moral/ >. \n\n Lewis,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2011",
+     "ctx": "< https://plato.stanford.edu/archives/win2011/entries/fictionalism-modal/ >. \n\n –––,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "supplement3",
+     "ctx": "ives/win2011/entries/fictionalism-modal/supplement3.html >. \n\n Oppenheim, H. and P. Putnam,",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/naturalism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2014",
+     "ctx": "< https://plato.stanford.edu/archives/fall2014/entries/intuition/ >. \n\n Putnam, H., 19",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2015",
+     "ctx": "< https://plato.stanford.edu/archives/spr2015/entries/physicalism/ >. \n\n Sturgeon, N.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2014",
+     "ctx": "< https://plato.stanford.edu/archives/win2014/entries/anomalous-monism/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "naturalism-india",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2007",
+     "ctx": "< https://plato.stanford.edu/archives/spr2007/entries/naturalism/ >. \n \n Perrett, R.,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism-india/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "naturalism-mathematics",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2025",
+     "ctx": "< https://plato.stanford.edu/archives/spr2025/entries/platonism/ >. \n \n Bangu, S., 20",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism-mathematics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2020",
+     "ctx": "< https://plato.stanford.edu/archives/fall2020/entries/nominalism-mathematics/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism-mathematics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2024",
+     "ctx": "< https://plato.stanford.edu/archives/sum2024/entries/mathphil-indis/ >. \n \n Dieterle",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism-mathematics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2023",
+     "ctx": "< https://plato.stanford.edu/archives/fall2023/entries/naturalism/ >. \n \n Paseau, A.,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/naturalism-mathematics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Scientific \n   Scientific",
+     "ctx": "atics    \n \n   Scientific\n \n(Quine) \n   Scientific \n   Scientific   \n \n   Mathematical-Cum-Scientific\n \n(",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/naturalism-mathematics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Mathematical \n   Mathematical",
+     "ctx": "ientific   \n \n   Mathematical\n \n(?) \n   Mathematical \n   Mathematical \n \n \n   Heterogeneous\n \n(Maddy 1997)",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/naturalism-mathematics/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ustified in believing that it is true [...] A philosopher who\nfavors an epistemic",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/naturalism-mathematics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "naturalism-moral",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "like like",
+     "ctx": "(Thompson 2008, Ch 4). These are claims like like\n“Oak trees have deep, sturdy roots” or",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/naturalism-moral/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "necessary-sufficient",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Downing1959",
+     "ctx": "n\nso-called “subjunctive” conditionals (Downing1959) and is\nexplored subsequently as a more",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/necessary-sufficient/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "needs",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "negation",
+   "candidate_count": 10,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2018",
+     "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/connectives-logic/ >. \n \n –––,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/negation/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "not not",
+     "ctx": "such unlikely sequences as  Not-man is not not-just \n( De Int.  19b36), each propositi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "逻辑双重否定，非重复词",
+     "evidence": "html/negation/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "not NOT",
+     "ctx": "not  of Homer Simpson’s\nconcessive  I’m not NOT licking toads \n[http://tinyurl.com/34jw",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "强调性大写重复，非 typo",
+     "evidence": "html/negation/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "if   and\n , then   The\nconditions on   and   and the truth conditions for compound\nformu",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/negation/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "sition\nfails, no assertion is made in (4a,b). \n\n \n (4) \n \n\n \n a. \n Kepler died in m",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/negation/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "b,c",
+     "ctx": "ized irony or sarcasm exemplified in (16b,c); see Wason\n& Reich 1979, Horn 2010b, a",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/negation/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "’s useful four-valued logic (Belnap 1977a,b; Dunn 1976;\nOmori and Wansing 2017). In",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/negation/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "adictory negation (=\n“it is not so that...”) or vice versa. \n\n \nA syntactic correl",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/negation/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "e\nmarking”,  Linguistics and Philosophy ,, 41:\n483–510. \n\n Bartsch, R., 1973, “‘Ne",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号，疑衍字",
+     "evidence": "html/negation/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "lish: A corpus linguistic study of\n all...not  constructions”. In Horn 2010b:\n149–",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/negation/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "negritude",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "neo-daoism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "neo-kantianism",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.3",
+     "ctx": "da Elkana (eds.), Boston: Reidel, 1977,\npp.39–58. \n\n –––, 1878, “Die Thatsachen in d",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/neo-kantianism/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.7",
+     "ctx": "Gary\nGutting (ed.), Oxford: Blackwell, pp.71–83. \n\n Gabriel, Gottfried, 1989, “Einl",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/neo-kantianism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "neoliberalism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "neoplatonism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "neurath",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "ab=ba",
+     "ctx": "case of the property of commutativity\n(‘ab=ba’) and Schröder’s proof. Neurath\nrejecte",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "等式／符号表达式，非 typo",
+     "evidence": "html/neurath/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "20s",
+     "ctx": "the\nArchitecture and Philosophy of the 20s’, in S. Awodey and C.\nKlein, eds., 2004",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/neurath/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "neuroethics",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "nsr005",
+     "ctx": "ive and Affective Neuroscience , March, nsr005.\n  \n\n Kahane, Guy, 2011, “Mastery Witho",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/neuroethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "nwae079",
+     "ctx": "Use,”  National Science Review , 11(5): nwae079.\n  \n\n Warren, Samuel D., and Louis D. B",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/neuroethics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "neuroethics \n\n \nNeuroethics",
+     "ctx": "1. The rise and scope of neuroethics \n\n \nNeuroethics focuses on ethical issues raised by our",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/neuroethics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "will\nwill",
+     "ctx": "about the nature and existence of free will\nwill remain relevant to neuroethics in part",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/neuroethics/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "Klaming and Haselager 2013;\nKraemer 2013a,b). \n\n \nOne poignant example from the lit",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/neuroethics/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "euroscience, Mental Privacy, and the\nLaw,,”  Harvard Journal of Law & Public Polic",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号，疑衍字",
+     "evidence": "html/neuroethics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "neuroscience",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "cipal insight of Clifford Hooker’s (1981a,b,c)\npost-empiricist theory of intertheor",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/neuroscience/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "with the posits in\nquestion (Hooker 1981a,b,c; Churchland 1986; Bickle, 1998). But",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/neuroscience/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "neurophilosophical attention (Akins 1993a,b, 1996; Austen Clark 1993),\nas did self-",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/neuroscience/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "neutral-monism",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2016",
+     "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/monism/ >. \n \n Schlick, Moritz,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/neutral-monism/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "tral monism (see\nespecially Russell 1914a,b), Russell adopted it in 1918 and remain",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/neutral-monism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "newton",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "newton-philosophy",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2008",
+     "ctx": "> https://plato.stanford.edu/archives/win2008/entries/hume-newton/ <. \n \n –––, 2011,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/newton-philosophy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "newton-principia",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "alament, La Salle: Open Court,\npp. 31-70.. \n\n –––, 2005, “Was Wrong Newton Bad\nNew",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/newton-principia/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "newton-stm",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "nicolai-hartmann",
+   "candidate_count": 28,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "NIntro5",
+     "ctx": "e referred to as “Intro”. For example,\n“NIntro5” and “N3c” will respectively refer to\nS",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ME1b",
+     "ctx": "historically in unforeseeable variety (ME1b).\n \n\n \nTranshistorical “problem content",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AIntro1",
+     "ctx": "stinctions have the form of\ncategories (AIntro1), and secondly, “science” in all its\nbr",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "OLF37a",
+     "ctx": "s ontological in all\nits ramifications (OLF37a) and is the most powerful ally of ontol",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ME5a",
+     "ctx": "king cognitive progress regarding them (ME5a-i).\nFrom among these factors, take the",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ME6a",
+     "ctx": "ned in a circle of its\nown “positings” (ME6a). This is a\n“skeptical-subjectivistic”",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ME30a",
+     "ctx": "mental and\neminently critical concept” (ME30a). It is needed to explain the\nphenomeno",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ME9f",
+     "ctx": "d behind\ngnoseological being in itself (ME9f).\n \n\n \nTo rephrase: what problem consci",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ME30b",
+     "ctx": "an infinite regress of representations\n(ME30b-c). The regress has to stop with someth",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ME35d",
+     "ctx": "and of cognition as a whole in being” (ME35d). It\nshould be noted that Heidegger als",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AIntro9",
+     "ctx": "ween\n“science” and “worldviews”) (e.g.,\nAIntro9–11). Put simply, Hartmann embraces a no",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ET1Intro5",
+     "ctx": "able in life and the world\ngenerally?” (ET1Intro5) What is “practical” about\nethics is no",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ET1Intro3",
+     "ctx": "identify the ends of action themselves (ET1Intro3). These\nends are values. In the  Ethics",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ET1Intro2",
+     "ctx": "to be, of what in itself is valuable” (ET1Intro2).\nHe repeatedly asserts that moral life",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ET1Foreword",
+     "ctx": "an analysis of the contents of values”\n(ET1Foreword). Against the formalism and intellectua",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AE27e",
+     "ctx": "out” the\nideal realm of values (ET1 6a; AE27e; Cadwallader 1984). Human beings\nhave a",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AE35b",
+     "ctx": "ditions of\none’s life stand otherwise” (AE35b). \n\n \nAs in the ethics and epistemology",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AE4c",
+     "ctx": "ecific to each object and unique to it (AE4c). In all cases, values\nlike beauty, the",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AE31b",
+     "ctx": "nd a “psychic need of the human heart”\n(AE31b). It is rooted in the “attraction of th",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AE31c",
+     "ctx": "he human heart to\nwhat is magnificent” (AE31c), and our human desire to bring\nmeaning",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AE35a",
+     "ctx": "spite his gifts for bestowing meaning”\n(AE35a). Both the ethics and aesthetics entail",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AIntro12",
+     "ctx": "l with what is universal and necessary (AIntro12).\nCategories articulate in particular t",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AIntro7",
+     "ctx": "s and contents, not forms of existence\n(AIntro7). Categories specify the fundamental de",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AIntro15",
+     "ctx": ", but appear to\nbe organized in groups (AIntro15). Some categories belong to all the\nsph",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "PA16b",
+     "ctx": "n the real world\n(Hartmann 2017 [1937]; PA16b-c). In other words, the real world is\nf",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "OLF19a",
+     "ctx": "of a tree is the\n Sosein  of a forest (OLF19a); i.e., without the existing tree\nthe c",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "OLF20c",
+     "ctx": "y, that\ntheir bearers have no  Sosein  (OLF20c). This is just one of\nthe novel and tra",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nicolai-hartmann/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "the universality of ontology (Poli 2009a,b). \n\n \nNevertheless, an analogous relati",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/nicolai-hartmann/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "nicole-oresme",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "nietzsche",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Nietzsche \n\t\t \n\t\t\t  Nietzsche",
+     "ctx": "hy \n\t \n\t\t  Primary Literature: Works by Nietzsche \n\t\t \n\t\t\t  Nietzsche’s Works in German  \n\t\t\t  Nietzsche’s Wo",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/nietzsche/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Nietzsche \n\n Nietzsche",
+     "ctx": "ography \n\n Primary Literature: Works by Nietzsche \n\n Nietzsche’s Works in German \n\n \nNietzsche’s works",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/nietzsche/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "nietzsche-aesthetics",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "t get at with reasons and refutations. ... One\ndoes not refute a disease of the ey",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/nietzsche-aesthetics/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "does not refute a disease of the eye. ... The concepts\n‘true’ and ‘untrue,’ it se",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/nietzsche-aesthetics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "nietzsche-life-works",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "60s",
+     "ctx": "hical consideration until the\n1950s and 60s, when landmark works such as Walter Kau",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/nietzsche-life-works/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": ", New York: Oxford University Press, Inc.. \n\n Green, Michael, 2002,  Nietzsche and",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/nietzsche-life-works/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "nietzsche-moral-political",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "MPS \n\n \nMPS",
+     "ctx": "ritique of the Descriptive Component of MPS \n\n \nMPS for Nietzsche depends for its intelligi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/nietzsche-moral-political/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "if deliberation, or conscious reasoning,, is\nepiphenomenal, then why should an an",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号，疑衍字",
+     "evidence": "html/nietzsche-moral-political/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "nishida-kitaro",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Christianity1",
+     "ctx": "is A., 2009, “Nishida on God, Barth and\nChristianity1”,  Asian Philosophy , 19(2): 119–157.",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/nishida-kitaro/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "40s",
+     "ctx": "xpansionism in the late 1930s\nand early 40s. His last essays reinterpretted the mea",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/nishida-kitaro/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "nominalism-mathematics",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "mathematics  \n\n Mathematics",
+     "ctx": "2.2 The problem of the application of mathematics  \n\n Mathematics is often successfully used in scientifi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/nominalism-mathematics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "nominalism-metaphysics",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2025",
+     "ctx": "< https://plato.stanford.edu/archives/spr2025/entries/nominalism-metaphysics/ >.\n [Th",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/nominalism-metaphysics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "nonexistent-objects",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2014",
+     "ctx": "= < https://plato.stanford.edu/archives/fall2014/entries/possible-worlds/ >. \n \n Milne,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/nonexistent-objects/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Against against",
+     "ctx": "nstamm: Ontos, 107–118. \n\n –––, 2011b, “Against against\nNonbeing,”  Review of Symbolic Logic ,",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "篇名中的有意重复",
+     "evidence": "html/nonexistent-objects/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Against against",
+     "ctx": "uarterly , 56:\n436– 441. \n\n –––, 2010, “Against against Fictional\nRealism,”  Grazer Philosophis",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "篇名中的有意重复",
+     "evidence": "html/nonexistent-objects/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "nonidentity-problem",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "nonwellfounded-set-theory",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "airing .\nThe Kuratowski ordered pair  \n⟨a,b⟩ \n of two sets  a  and \n  b  is {{ a },",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/nonwellfounded-set-theory/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "of two sets  a  and \n  b  is {{ a }, { a,b }}.\n [ 6 ] \nThe standard presentation o",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/nonwellfounded-set-theory/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "c,f",
+     "ctx": "unique  morphism of coalgebras \n α  : ( c,f ) → ( d,g ).\n \n\n \nHere is another examp",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/nonwellfounded-set-theory/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "d,g",
+     "ctx": "rphism of coalgebras \n α  : ( c,f ) → ( d,g ).\n \n\n \nHere is another example as we w",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/nonwellfounded-set-theory/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "normativity-metaethics",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "nothingness",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "novalis",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "nozick-political",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "the the",
+     "ctx": "it is in the\nprocess of becoming) being the the judge of its own case. Someone with\ntha",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/nozick-political/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "numenius",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  }
+ ],
+ "totals": {
+  "entries": 50,
+  "candidates": 123,
+  "true_defect": 12,
+  "false_positive": 111,
+  "pending": 0,
+  "by_kind": {
+   "doubled_word": 31,
+   "word_digit_eq": 63,
+   "comma_no_space": 14,
+   "punct_run": 10,
+   "pp_no_space": 2,
+   "digit_for_letter": 3
+  }
+ }
+}

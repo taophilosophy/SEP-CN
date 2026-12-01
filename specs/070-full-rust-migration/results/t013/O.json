@@ -1,0 +1,634 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "O",
+ "session": "pc6-t013-lmno-20261201",
+ "generated_at": "2026-12-01T13:07:24Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/O.json",
+ "entries": [
+  {
+   "slug": "oakeshott",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2020",
+     "ctx": "=\n< https://plato.stanford.edu/archives/spr2020/entries/practical-reason/ >. \n\n Walzer,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/oakeshott/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Oakeshott \n\n \n\n Oakeshott",
+     "ctx": "ry. \n \n\n \n\n \n\n Bibliography \n\n Works by Oakeshott \n\n \n\n Oakeshott, M., 1933 [ EM ],  Experience and Its\nM",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/oakeshott/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "20s",
+     "ctx": "omenology  (which\nOakeshott read in his 20s), according to which what is\nexperience",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/oakeshott/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "object",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "thomasson976",
+     "ctx": "p://ejap.louisiana.edu/EJAP/1997.spring/thomasson976.html > \n \n –––, 2008, “Categories”,  Th",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/object/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2008",
+     "ctx": "< https://plato.stanford.edu/archives/fall2008/entries/categories/ . \n \n –––, 2006, “M",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/object/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2017",
+     "ctx": "< https://plato.stanford.edu/archives/fall2017/entries/object/ >.\n [This was the previ",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/object/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "obligationes",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2021",
+     "ctx": "=\n< https://plato.stanford.edu/archives/win2021/entries/obligationes/ >.\n [This was the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/obligationes/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "occasionalism",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2004",
+     "ctx": "< https://plato.stanford.edu/archives/win2004/entries/berkeley/ >. \n \n Duncan S. & Lo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/occasionalism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2007",
+     "ctx": "< https://plato.stanford.edu/archives/fall2007/entries/al-ghazali/ >. \n \n Hatfield, Ga",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/occasionalism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "ockham",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "olivi",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "olympiodorus",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "30s",
+     "ctx": "tively teaching philosophy till the\nmid-30s (without ever holding the chair of phil",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/olympiodorus/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "omnipotence",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "omnipresence",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "omniscience",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "e given parallel replies. (See Sosa 1983a,b on the analogy between\nfirst-person and",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/omniscience/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "ontological-arguments",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2020",
+     "ctx": "RL=<https://plato.stanford.edu/archives/win2020/entries/hegel/>. \n\n Redding, Paul and P",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/ontological-arguments/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "CCv1",
+     "ctx": "logical Argument, Dr. Josh Rasmussen // CCv1 Session 5 ”\n (1:03:03), Josh Rasmussen",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/ontological-arguments/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Descartes \n\n \nDescartes",
+     "ctx": "rgument, see\n  Section 8 \n below. \n\n 5. Descartes \n\n \nDescartes presents what have come to be called ‘C",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/ontological-arguments/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Objections \n\n \nObjections",
+     "ctx": "parodies in such cases. \n\n 12. General Objections \n\n \nObjections to ontological arguments take many form",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/ontological-arguments/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "mes, Lindsay Jones (ed.), second edition,, Detroit, MI:\nMacmillan Reference USA, 9",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号，疑衍字",
+     "evidence": "html/ontological-arguments/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "ontological-commitment",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2013",
+     "ctx": "L=< https://plato.stanford.edu/archives/spr2013/entries/logic-ontology/ > \n\n Hylton, Pe",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/ontological-commitment/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2014",
+     "ctx": "=\n< https://plato.stanford.edu/archives/sum2014/entries/possible-worlds/ >. \n\n Michael,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/ontological-commitment/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2013",
+     "ctx": "=\n< https://plato.stanford.edu/archives/win2013/entries/logic-classical/ >. \n\n Schiffer",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/ontological-commitment/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Carnap  \n\n Carnap",
+     "ctx": "6. Carnap and Neo-Carnapianism  \n  6.1 Carnap  \n\n Carnap was a deflationist about traditional on",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/ontological-commitment/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "x,y",
+     "ctx": "x )’ and the binary predicate\n‘Parent( x,y )’; and we suppose the theory\ncontains,",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/ontological-commitment/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "x,y",
+     "ctx": "Parent( x ) if and only if ∃ y \nParent( x,y ))’ and ‘∀ x \n(Child( x ) if and only i",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/ontological-commitment/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "y,x",
+     "ctx": "(Child( x ) if and only if ∃ y \nParent( y,x ))’, then the modal quantifier account",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/ontological-commitment/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "ontology-is",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Newton1990",
+     "ctx": "meone else’s. A good example of this is Newton1990, which\nshows how difficult it is for pe",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/ontology-is/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "bbad445",
+     "ctx": "”  Briefings in Bioinformatics ,\n25(1): bbad445.   \n\n Zheng, Xiaochen, Jinzhi Lu, Rebec",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/ontology-is/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "operationalism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "ordinary-objects",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "minus1",
+     "ctx": "inus 1  = Woodrow 1 . \n (CD5) \n Woodrow-minus1 ≠ Woodrow 1 . \n (CD6) \n So, DAUP is fal",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/ordinary-objects/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "sionary views about which objects there are are those that depart\nin one way or another",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/ordinary-objects/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Arguments  \n\n \nArguments",
+     "ctx": "time.\n  [ 33 ]  \n \n  2.5 Arbitrariness Arguments  \n\n \nArguments from arbitrariness turn on the observat",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/ordinary-objects/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Many Many",
+     "ctx": "70: 78–82. \n\n Weatherson, Brian, 2003, ‘Many Many Problems’,\n Philosophical Quarterly , 5",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "书名／篇名中的有意重复",
+     "evidence": "html/ordinary-objects/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "ental Metaphysics , London: Bloomsbury,\npp.187–206. \n\n Koslicki, Kathrin, 2003, ‘The",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/ordinary-objects/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "organ-donation",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "soctheorpract20154116",
+     "ctx": "and Practice , 41:\n131–48. doi: 10.5840/soctheorpract20154116 \n\n Lotz, M., 2018, “Uterus Transplantat",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/organ-donation/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "organs-sale",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2010",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2010/entries/respect/ >. \n \n The Economist,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/organs-sale/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "g in less than one in 200 (0.5%)\ndonors...”. \n\n \nThe second objection says that, i",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/organs-sale/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "would prevent one sort of\nexploitation ... as everyone who sold an organ would be",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/organs-sale/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "origen",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "f Psalm 82.6, “I have\nsaid you are gods .. but you shall fall as men” are taken to",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/origen/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "origin-descent",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Darwin1869",
+     "ctx": "differences”, from ordinary variations (Darwin1869, 105; Peckham\n2006, 178–179). This revi",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/origin-descent/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "70s",
+     "ctx": "statements of the late 1860s and early 70s\nunderlie the tradition of later “mechan",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/origin-descent/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "Richards and Ruse 2016; Ruse 2013a, 2009a,b,c; Ruse and Richards 2009;\nHodge and Ra",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/origin-descent/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "f\nnon-Western recptions (Jin 2020, 2019 a,b; Yang 2013; Shen 2016;\nElshakry 2013; P",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/origin-descent/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "in\nnon-Western contexts (Jin 2020, 2019 a,b; Lightman [ed.] 2015; Pusey\n1983). Such",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/origin-descent/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "original-position",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2008",
+     "ctx": "< https://plato.stanford.edu/archives/fall2008/entries/original-position/ >.\n [This wa",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/original-position/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.3",
+     "ctx": "d freedom of speech and expression (PL, pp.340–363);\nthe integrity and freedom of th",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/original-position/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "d resources, religious institutions,\netc.. Rawls thinks that since the parties are",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/original-position/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "uism” (TJ 146/127) of persons in society.. Free and equal\npersons have their own p",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/original-position/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": ", Cambridge: Cambridge University Press.. \n\n Daniels, Norman (ed.), 1975,  Readin",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/original-position/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "other-minds",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2017",
+     "ctx": "< https://plato.stanford.edu/archives/sum2017/entries/folkpsych-simulation/ > \n \n Bar",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/other-minds/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/reasoning-analogy/ > \n \n Bennet",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/other-minds/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2016",
+     "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/closure-epistemic/ > \n \n Malcol",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/other-minds/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2018",
+     "ctx": "< https://plato.stanford.edu/archives/spr2018/entries/empathy/ > \n \n Stout, Rowland,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/other-minds/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2019",
+     "ctx": "< https://plato.stanford.edu/archives/spr2019/entries/other-minds/ >.\n [This was the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/other-minds/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "how how",
+     "ctx": "thers?, Cavell\nthinks we should look to how how I respond to the other. He draws\nattent",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/other-minds/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Theory \n\n \nTheory",
+     "ctx": "). \n \n 3.1 Theory-Theory and Simulation Theory \n\n \nTheory-theory has its roots in a paper by Prem",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/other-minds/index.html"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "entries": 21,
+  "candidates": 52,
+  "true_defect": 9,
+  "false_positive": 43,
+  "pending": 0,
+  "by_kind": {
+   "word_digit_eq": 24,
+   "doubled_word": 9,
+   "digit_for_letter": 3,
+   "comma_no_space": 7,
+   "punct_run": 7,
+   "pp_no_space": 2
+  }
+ }
+}

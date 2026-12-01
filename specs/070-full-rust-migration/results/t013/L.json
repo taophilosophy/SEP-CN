@@ -1,0 +1,4944 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "L",
+ "session": "pc6-t013-lmno-20261201",
+ "generated_at": "2026-12-01T13:07:24Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/L.json",
+ "entries": [
+  {
+   "slug": "la-forge",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "lacan",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "Cambridge:\nPolity, 2025. \n\n  Book XIX: ...or Worse, 1971–1972 , Jacques-Alain\nMill",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/lacan/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lady-masham",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "lakatos",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Lakatos1978a",
+     "ctx": "ss. [Republished as the introduction to Lakatos1978a (PP1), cited\npages from this version.]",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/lakatos/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2014",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2014/entries/duhem/ > \n \n Bandy, A., 2009,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/lakatos/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lambda-calculus",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "Theorem  For every term   made up of\n  and   and the variable  , there exists a term\n  (",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lambda-calculus/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "all all",
+     "ctx": "an find one by exhaustively\ncontracting all all  -redexes of the term, then exhaustivel",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/lambda-calculus/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "other other",
+     "ctx": "e value of   to be  , while leaving all other other\nvalues under   unchanged. \n\n \n\n \n Defin",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/lambda-calculus/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ators \n above, we defined combinators   and   and said that they\nserve as representations",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lambda-calculus/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "then\nthen",
+     "ctx": "assign\nto   a function type  , because then\nthen   would be equal to  , which\nis impossi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lambda-calculus/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": ".\nIn a language where we have terms   and   and a binary\nrelation loves, we can formall",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lambda-calculus/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lambert-auxerre",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Relations \n\n \nRelations",
+     "ctx": ": 44; Logica/Maloney\n¶¶258–274). \n\n 3.4 Relations \n\n \nRelations make up the final topic of the final ch",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lambert-auxerre/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "landmann-kalischer",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Nassar Nassar",
+     "ctx": "osyne, 149–184. \n\n Gjesdal, Kristin and Nassar Nassar (eds.), 2024,\n The Oxford Handbook of N",
+     "verdict": "pending",
+     "exempt_class": null,
+     "reason": "作者名疑误：Nassar Nassar 疑为 Dalia Nassar，需书目核证",
+     "evidence": "html/landmann-kalischer/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "langer",
+   "candidate_count": 12,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "music music",
+     "ctx": "ing\n and  form as central to what makes music music, taking this\nart to express virtual for",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "哲学表述（what makes music music）",
+     "evidence": "html/langer/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "30s",
+     "ctx": "in Vienna in\n1921, during the 1920s and 30s Langer gave pioneering readings of\nFreg",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/langer/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ts of the twentieth\ncentury (Dryden 2003a,b; Isaac 2020; Windle 2024). The book hel",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/langer/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "s (2000) on Cassirer\nand in Dryden (2003a,b). Kösters (1993), the first German book",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/langer/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "talian (Sargeant 1960: 91f.; Dryden 2003a,b;\nDengerink 2020: 15). Poisoned by a poo",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/langer/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "(Dengerink 2020: 266, n. 8; Dryden 2003a,b). She began her study of\nlogic and phil",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/langer/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "r second son (Lachmann 1997; Dryden\n2003a,b); her notes of his lectures have been p",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/langer/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "the importance—derived from Frege\n(1892a,b [1997], 1893/1903 [2013]), Whitehead an",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/langer/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "al” themes (McDaniel\n2017), (Dryden 1997a,b, 2001), and her conviction, later absor",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/langer/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "b,c",
+     "ctx": "ymbols, analysis and logical\ntypes (1926b,c; 1927, 1929a,b). Her dissertation argue",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/langer/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "s and logical\ntypes (1926b,c; 1927, 1929a,b). Her dissertation argued that although",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/langer/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "gical ( Tractatus \n6.1233), Langer (1926a,b) sides with Russell’s proposal in the\ns",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/langer/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "language-india",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "language-thought",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2015",
+     "ctx": "< https://plato.stanford.edu/archives/fall2015/entries/language-thought/ >. \n \n Aydede",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/language-thought/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2019",
+     "ctx": "< https://plato.stanford.edu/archives/spr2019/entries/language-thought/ >.\n [This was",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/language-thought/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "LOTH \n\n \nLOTH",
+     "ctx": "ism cannot. \n\n 6. Regress Objections to LOTH \n\n \nLOTH has elicited too many objections to cov",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/language-thought/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "laozi",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Commentaries \n\n \nCommentaries",
+     "ctx": "ts out some of his main findings. \n\n 4. Commentaries \n\n \nCommentaries to the  Laozi  offer an invaluable guid",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/laozi/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "large-cardinals-determinacy",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "see Koellner (2006, 2009b), Maddy (1988a,b), Martin (1998), Steel\n(2000), and Wood",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/large-cardinals-determinacy/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "n (1998), Steel\n(2000), and Woodin (2001a,b, 2005a,b).  \n\n \n\n  5.  Philosophical Di",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/large-cardinals-determinacy/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "Steel\n(2000), and Woodin (2001a,b, 2005a,b).  \n\n \n\n  5.  Philosophical Discussion",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/large-cardinals-determinacy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "latin-american-analytic",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "latin-american-metaphilosophy",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Bondy168",
+     "ctx": "tructions of recognized value” (Salazar\nBondy168, p. 100, my translation). \n\n Being trad",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/latin-american-metaphilosophy/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "wbiee648",
+     "ctx": ". 2970–2979. doi:\n10.1002/9781444367072.wbiee648 \n\n –––, 2018, “Latino Philosophy,” in",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/latin-american-metaphilosophy/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "method method",
+     "ctx": "t standards about the form, content,\nor method method of a philosophical work. Surely, compli",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/latin-american-metaphilosophy/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "40s",
+     "ctx": "three claims. Between the 1910s and the 40s, a\ngeneration of philosophers known as",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/latin-american-metaphilosophy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "latin-american-philosophy",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "latinx",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2018",
+     "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/latin-american-philosophy/ >",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/latinx/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/liberation/ > \n \n Mendoza, José",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/latinx/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2017",
+     "ctx": "< https://plato.stanford.edu/archives/fall2017/entries/latin-american-metaphilosophy/",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/latinx/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "law-ideology",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "80s",
+     "ctx": "cal was taken up again in the 1970s and\n80s, with the emergence of the Critical Leg",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/law-ideology/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "law-interpretivist",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "law-language",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2021",
+     "ctx": "=\n< https://plato.stanford.edu/archives/fall2021/entries/legal-interpretation/ >. \n\n Gri",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-language/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "der as an\noffence (or slander as a tort...). Moreover, common law systems cannot\nb",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/law-language/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "(or a testator provided in a\nvalid will...). They may do so corruptly, or in the e",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/law-language/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "the purpose\nof protecting road surfaces... And once we ask the dispositions of\nspe",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/law-language/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "contribution to the content of the law.... If, in addressing\nthe preliminary quest",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/law-language/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "e speed limits (or blood alcohol limits...). When the\nlaw uses vague language, it",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/law-language/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "law-limits",
+   "candidate_count": 17,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2021",
+     "ctx": "< https://plato.stanford.edu/archives/spr2021/entries/feminism-liberal/ > \n \n Barrett",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2018",
+     "ctx": "< https://plato.stanford.edu/archives/win2018/entries/mill-moral-political/ > \n \n Bro",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2019",
+     "ctx": "< https://plato.stanford.edu/archives/win2019/entries/liberty-positive-negative/ >",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2017",
+     "ctx": "< https://plato.stanford.edu/archives/spr2017/entries/death-definition/ > \n \n Deigh,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2021",
+     "ctx": "< https://plato.stanford.edu/archives/sum2021/entries/civil-disobedience/ > \n \n De Ma",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2020",
+     "ctx": "< https://plato.stanford.edu/archives/fall2020/entries/paternalism/ > \n \n Dworkin, Ron",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2021",
+     "ctx": "< https://plato.stanford.edu/archives/fall2021/entries/criminal-law/ > \n \n –––, 2019,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2012",
+     "ctx": "< https://plato.stanford.edu/archives/win2012/entries/legal-obligation/  \n \n –––, 200",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2018",
+     "ctx": "< https://plato.stanford.edu/archives/spr2018/entries/public-reason/  \n \n Rawls, John",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2012",
+     "ctx": "< https://plato.stanford.edu/archives/sum2012/entries/william-david-ross/ > \n \n Stant",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2020",
+     "ctx": "< https://plato.stanford.edu/archives/sum2020/entries/rule-of-law/ > \n \n Wall, Steven",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2021",
+     "ctx": "< https://plato.stanford.edu/archives/win2021/entries/law-limits/ >.\n [This was the p",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Yes \n   Yes",
+     "ctx": "No \n   No \n   No   \n \n Feinberg \n   Yes \n   Yes \n   No \n   No   \n \n Hart \n   Yes \n   Ye",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Yes \n   Yes",
+     "ctx": "es \n   Yes \n   No \n   No   \n \n Hart \n   Yes \n   Yes, can be \n   Yes, can be \n   No   \n \n Ra",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "his his",
+     "ctx": "ian Society ,\n75: 215–228; reprinted in his his  Moral Luck: Philosophical\nPapers 1973–",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "60s",
+     "ctx": "ggest that the sexual\nrevolution of the 60s, and the resulting freedom many men fel",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/law-limits/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "rinciple must be rejected\n(Petersen 2020a,b). \n\n 6.2 Perfectionist/Value-Pluralist",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/law-limits/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lawphil-naturalism",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2009",
+     "ctx": "< https://plato.stanford.edu/archives/fall2009/entries/legal-positivism/ > \n \n Greenbe",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/lawphil-naturalism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lawphil-nature",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "ch7",
+     "ctx": "Dworkin makes it out to be (Hart 1961, ch7, Raz 1972). Inclusive\nlegal positivists",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/lawphil-nature/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ch4",
+     "ctx": "out what’s “morally best”\n(Marmor 2011: ch4). But these issues, together with the o",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/lawphil-nature/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lawphil-theory",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "laws-of-nature",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "about about",
+     "ctx": "cal\nconcerns, and sometimes on concerns about about how our language\nworks. One objection t",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/laws-of-nature/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "learning-formal",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "es is also\nverifiable .\n\n \nProof: Let   and   and   be a finite\nconjunction of verifiable",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/learning-formal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "ny\nswans are white” is true is if there are are at most 10 black\nswans; another is if t",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/learning-formal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "every every",
+     "ctx": "o the true value, in the sense that for\nevery every bias value  , and for every threshold",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/learning-formal/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lefevre-etaples",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "legal-econanalysis",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2011",
+     "ctx": "< https://plato.stanford.edu/archives/spr2011/entries/lawphil-nature/ >. \n \n Murphy,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/legal-econanalysis/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Adjudication \n\n \nAdjudication",
+     "ctx": "se different reasons. \n\n 5. Theories of Adjudication \n\n \nAdjudication plays a central role in legal instituti",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/legal-econanalysis/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "d,i",
+     "ctx": "ubjective expected utility theory. Second,it\ndemands that each the collective prefe",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/legal-econanalysis/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "legal-interpretation",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Originalism  \n\n \n Originalism",
+     "ctx": "of, the purpose of the\nprovision. \n\n \n Originalism  \n\n \n Originalism  comprises the family of theories of\n c",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/legal-interpretation/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Pragmatism  \n\n \nPragmatism",
+     "ctx": "94, 1764–65; but see\nBerman 2018). \n\n \n Pragmatism  \n\n \nPragmatism is most prominently associated with Jud",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/legal-interpretation/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "legal-obligation",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "legal-positivism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "legal-probabilism",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "naked naked",
+     "ctx": "evisionist responses \n\n \nThe puzzles of naked naked statistical evidence are some of the mo",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/legal-probabilism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "follows follows",
+     "ctx": "strongly\nsupports  . In fact, it rather follows follows that  \nweakly disfavors  , because",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/legal-probabilism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "other other",
+     "ctx": "trip\neffect could not be developed. On other other hand, Judge Weinstein\nargued that begin",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/legal-probabilism/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "h,\nFreidlin, and Miao 2000; Izenman 2000a,b). \n\n \nBesides Shonubi, many other cases",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/legal-probabilism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "legal-punishment",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Not Not",
+     "ctx": "Hirsch, A., and A. J. Ashworth, 1992, ‘Not Not Just\nDeserts: A Response to Braithwaite",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "篇名中的有意重复",
+     "evidence": "html/legal-punishment/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "hat “all punishment in\nitself is evil. ... [I]f it ought at all to be admitted, it",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/legal-punishment/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "legal-reas-interpret",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2003",
+     "ctx": "< https://plato.stanford.edu/archives/win2003/entries/law-interpretivist/ >. \n\n Stone",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/legal-reas-interpret/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "with with",
+     "ctx": "s at\nleast, this point has strong links with with the issue of linguistic\nindeterminacy i",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/legal-reas-interpret/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "legal-reas-prec",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Law Law",
+     "ctx": "9: 571–605 \n\n –––, 1989, ‘Is the Common Law Law?’,\n California Law Review  77: 455–471",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "篇名中的有意重复",
+     "evidence": "html/legal-reas-prec/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "legal-rights",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2021",
+     "ctx": "< https://plato.stanford.edu/archives/spr2021/entries/rights/ >. \n \n Zipursky, Benjam",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/legal-rights/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2022",
+     "ctx": "< https://plato.stanford.edu/archives/win2022/entries/legal-rights/ >.\n [This was the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/legal-rights/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "legitimacy",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.4",
+     "ctx": "edia of Philosophy , London: Routledge,\npp.455–456. \n\n Benhabib, Seyla, 1994. “Delib",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/legitimacy/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "994; Knight and Johnson 1994;\nCohen 1997a,b; Bohman 1997). In his view, only delibe",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/legitimacy/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "rom concerns with legitimacy (Beitz 1979a,b,\n1998; Pogge 2008). Others have argued—",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/legitimacy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "legrand",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "a most constant and invariable manner ...\nWherefore tho’ I cannot comprehend how",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/legrand/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "leibniz",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "leibniz-causation",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "leibniz-ethics",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "leibniz-evil",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "ad3",
+     "ctx": "d” (Aquinas,  Summa\nTheologiae , I.25.6.ad3 as quoted in Pruss 2020, 206–7; see\nals",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/leibniz-evil/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/leibniz-evil/ >. \n \n Nachtomy,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/leibniz-evil/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2025",
+     "ctx": "< https://plato.stanford.edu/archives/win2025/entries/leibniz-evil/ >.\n [This was the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/leibniz-evil/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "20s",
+     "ctx": "t version of the  Confessio  in his mid-20s, shortly after\nwriting other, shorter w",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/leibniz-evil/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "leibniz-exoteric",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "leibniz-logic-influence",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "leibniz-mind",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ught , Toronto: Toronto University Press.. \n\n Nagel, T., 1974. “What is it Like to",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/leibniz-mind/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "leibniz-modal",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Ip33",
+     "ctx": "ntrast, Spinoza argues in the  Ethics  (Ip33) that\nthere are no unactualized possibl",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/leibniz-modal/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "tells us in  On Freedom  ( De\nlibertate...  1689?) that he  first  came to think o",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/leibniz-modal/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "leibniz-physics",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fn6",
+     "ctx": "ter is divided to infinity (Levey 1998,\nfn6)! \n\n \nThe actual infinite division of a",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/leibniz-physics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "leibowitz-yeshayahu",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "lesniewski",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "objects   \n \n\n \n Objects",
+     "ctx": "Only objects   exist \n All beings are objects   \n \n\n \n Objects   exist \n Some beings are objects",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lesniewski/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "object   \n \n\n \n Object",
+     "ctx": "ect   exists \n One (a certain) being is object   \n \n\n \n Object   does not exist  \nObjects   do not exi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lesniewski/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "not not",
+     "ctx": "s it not black,\nbecause some horses are not not black. Hence the general horse is\nneith",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "逻辑双重否定，非重复词",
+     "evidence": "html/lesniewski/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "leucippus",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "levels-org-biology",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "levinas",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "apers in Jewish History and\nThought, 23),, New York: Hunter College of the City Un",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号，疑衍字",
+     "evidence": "html/levinas/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": ", Paris: Cerf. \n\n Poirié, François, 1992,,  Emmanuel\nLévinas  (Qui êtes-vous? 20),",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号，疑衍字",
+     "evidence": "html/levinas/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lewis-ci",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "creases and approaches certainty when   and   and   are\ntrue, in the degree that   would",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lewis-ci/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "that   would be improbable were   false\nand   and   were true, or, more generally, in so",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lewis-ci/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": ",\nalthough experience of instances of   and   and   can\nconfirm and increase the probabil",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lewis-ci/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ty\nstatement.   not being probable on   and   and   and\n  is perfectly consistent with",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lewis-ci/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": "y consistent with   being probable on   and\n  and   and its truth doesn’t undermine the t",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lewis-ci/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and  \nand",
+     "ctx": "simply claiming that   is probable on   and  \nand  , but, as Lewis (1946, 248–50) himself",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lewis-ci/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ical truth” that leaves\nus with “nothing..but skepticism” \n\n 7. Values and Imperat",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/lewis-ci/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lewis-metaphysics",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "liar-paradox",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ivated. In a similar vein, Picollo (2020a,b) allows only\nsentences with ‘safe refer",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/liar-paradox/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "liberalism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "liberalism-latin-america",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Suanzes1987",
+     "ctx": "ost\nsalient referred to authors (Varela Suanzes1987). The liberal deputies\nembraced the ide",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/liberalism-latin-america/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Suanzes1983",
+     "ctx": ", echoing Locke and Montesquieu (Varela Suanzes1983). \n\n \nHowever, there are two crucial fe",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/liberalism-latin-america/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "liberation",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2013",
+     "ctx": "< https://plato.stanford.edu/archives/fall2013/entries/latin-american-philosophy/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/liberation/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Philosophy  \n \n   Philosophy",
+     "ctx": "t Resources \n\n \n\n  \n \n   Latin American Philosophy  \n \n   Philosophy in Latin America  \n \n   Proyecto Ensayo",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/liberation/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "nd unity of the\nphilosophy of liberation.. First, there is a general agreement tha",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/liberation/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "libertarianism",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2022",
+     "ctx": "< https://plato.stanford.edu/archives/win2022/entries/neoliberalism/ >. \n\n Van der Vo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/libertarianism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2014",
+     "ctx": "< https://plato.stanford.edu/archives/sum2014/entries/libertarianism/ >.\n [This was t",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/libertarianism/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.4",
+     "ctx": "ered any less “full.”\n(Christmas 2021c, pp.48–51) \n\n \nMaking modifications to full s",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/libertarianism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "Philosophy , 48: 850–876. \n\n Hayek, F.A,, 1944,  The Road to Serfdom , London:\nRo",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号，疑衍字",
+     "evidence": "html/libertarianism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "liberty-positive-negative",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "60s",
+     "ctx": "epth by Isaiah Berlin in the 1950s and\n’60s. Discussions about positive and negativ",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/liberty-positive-negative/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "60s",
+     "ctx": "of Felix Oppenheim in the 1950s and\n ’ 60s. Oppenheim saw that\nan important meanin",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/liberty-positive-negative/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "that whatever is\nthe true goal of man ... must be identical with his freedom’\n(Be",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/liberty-positive-negative/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "life",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2017",
+     "ctx": "< https://plato.stanford.edu/archives/spr2017/entries/death-definition/ >. \n \n Dellap",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/life/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2023",
+     "ctx": "< https://plato.stanford.edu/archives/fall2023/entries/definitions/ >. \n \n Haldane, Jo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/life/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2020",
+     "ctx": "< https://plato.stanford.edu/archives/sum2020/entries/materialism-eliminative/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/life/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2021",
+     "ctx": "< https://plato.stanford.edu/archives/fall2021/entries/life/ >.\n [This was the previou",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/life/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Environment     \n \n     \n     \n    Environment",
+     "ctx": "tressors, and transporters   \n \n   \n \n  Environment     \n \n     \n     \n    Environment : relating to terms:  external ,\netc.",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/life/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Evolution     \n \n     \n     \n    Evolution",
+     "ctx": "mmune responses, as in humans   \n \n     Evolution     \n \n     \n     \n    Evolution : relating to terms:  evolve ,\n change",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/life/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.3",
+     "ctx": "Astrobiological Models , London: Wiley,\npp.359–367. \n\n Loeb, Abraham and Dan Maoz, 2",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/life/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ies or inventions may break this impasse..\nConsider the development of atomic theo",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/life/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "life-meaning",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "linguistics",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "LF2a",
+     "ctx": "tence\n(EX2) to have two logical forms, (LF2a) and (LF2b): \n\n \n (EX2) \n Every linguis",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/linguistics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "LF2b",
+     "ctx": "to have two logical forms, (LF2a) and (LF2b): \n\n \n (EX2) \n Every linguist admires a",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/linguistics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Emergentists  \n\n \nEmergentists",
+     "ctx": "chapter\n1, for discussion). \n\n  1.2 The Emergentists  \n\n \nEmergentists aim to explain the capacity for languag",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/linguistics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "the the",
+     "ctx": ",\nmarkup tags, accidental repetitions ( the the ), larger-scale\nduplications (e.g., cop",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "元语言示例（the the），有意重复",
+     "evidence": "html/linguistics/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "wear, bonfires, people, sport\nfishing [...]; intellectual artifacts (college diplo",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/linguistics/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "rivers’ licenses, the Canadian dollar [...]; and institutions\n(MIT’s Department of",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/linguistics/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "nguistics and Philosophy, Disneyworld\n[...] (Stainton, 2014: 6). \n \n\n \nDespite the",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/linguistics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "literal-nonliteral-india",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Buddhism \n\n \nBuddhism",
+     "ctx": "or secondary meaning in a sense. \n\n 4.1 Buddhism \n\n \nBuddhism and Jainism, two philosophical traditio",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/literal-nonliteral-india/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "llull",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "location-mereology",
+   "candidate_count": 9,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "DS2a",
+     "ctx": "t location is defined as follows: \n\n \n (DS2a.1) \n   is exactly located at    \n  is w",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/location-mereology/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2019",
+     "ctx": "< https://plato.stanford.edu/archives/spr2019/entries/mereology/ >. \n \n –––, 2007, “S",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/location-mereology/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "weakly\n \n \n \n  \n    \n \nweakly",
+     "ctx": "weakly\n \nentirely\n \n  \n    \n \nweakly\n \n \n \n  \n    \n \nweakly\n \n \n \npervasively \n    \n \nweakly\n \nenti",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/location-mereology/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "weakly\n \n \n \n  \n    \n \nweakly",
+     "ctx": "weakly\n \nentirely\n \npervasively \n    \n \nweakly\n \n \n \n  \n    \n \nweakly\n \n \n \npervasively \n    \n \nweakly\n \nenti",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/location-mereology/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and  \nand",
+     "ctx": "there is no difference at all between   and  \nand hence that there must be something defe",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/location-mereology/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ore  \n\n \n (7) \n Necessarily, for any  , and   and any  , if  \nis exactly located at   and",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/location-mereology/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "al objects, enduring tropes—Ehring (1997a,b,\n2011), four-dimensional perduring obje",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/location-mereology/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "pic neutrality  of location (Simons 2004a,b; Cowling\n2014b; Gilmore 2014a);",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/location-mereology/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "c  (Balashov 1999, 2000, 2008, 2010,2014a,b;\nGibson & Pooley 2006; Gilmore 2006, 20",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/location-mereology/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "locke",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "locke-freedom",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "locke-moral",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Sanctions  \n\n \nSanctions",
+     "ctx": "into play. \n\n  4.2 The Special Role of Sanctions  \n\n \nSanctions are not necessary to natural law if we",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/locke-moral/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "locke-on-medicine",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "60s",
+     "ctx": "n of Locke manuscripts in the 1950s and 60s, culminating in\nhis monograph  John Loc",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/locke-on-medicine/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "locke-personal-identity",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "locke-philosophy-science",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2023",
+     "ctx": "< https://plato.stanford.edu/archives/sum2023/entries/real-essence/ >. \n \n Kochiras,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/locke-philosophy-science/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2009",
+     "ctx": "< https://plato.stanford.edu/archives/spr2009/entries/aristotle-logic/ >. \n \n Stein,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/locke-philosophy-science/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.5",
+     "ctx": "and being actually in it” (E\nIV.ii.14, pp.537–538)—he recognizes that the demands o",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/locke-philosophy-science/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.5",
+     "ctx": "their degree of\ncertainty (E IV.ii.14, pp.537–538). Intuitive knowledge is the\nmost",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/locke-philosophy-science/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "locke-political",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "logic-action",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2009",
+     "ctx": "< https://plato.stanford.edu/archives/spr2009/entries/logic-epistemic/ >. \n \n Henness",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-action/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "m  \n \n\n \nwhere   is an action variable, and   and   are ‘simple’\nexpressions without acti",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-action/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "60s",
+     "ctx": "d what they were supposed\nto do. In the 60s the development of a true mathematical",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logic-action/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ms of stit logic (Broersen  et al.  2006a,b) and extensions\nof stit (and ATL) to ca",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-action/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-ai",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2022",
+     "ctx": "L   https://plato.stanford.edu/archives/spr2022/entries/causal-models/  . \n \n   Hobbs,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-ai/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2009",
+     "ctx": "L   https://plato.stanford.edu/archives/win2009/entries/frame-problem/  . \n \n   Shoham,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-ai/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2012",
+     "ctx": "L   https://plato.stanford.edu/archives/win2012/entries/logic-nonmonotonic/  . \n \n   Th",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-ai/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "reasoning \n\n Reasoning",
+     "ctx": "y\nabout knowledge and belief \n\n Spatial reasoning \n\n Reasoning about vagueness \n  \n\n Argumentation and",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-ai/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "ility can’t be characterized inductively,, as in the\nmonotonic case. The early the",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号，疑衍字",
+     "evidence": "html/logic-ai/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "ld J. ,\n Levesque, Hector J., and Reiter,, Raymond, 1989,  KR’89:\nPrinciples of Kn",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号，疑衍字",
+     "evidence": "html/logic-ai/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-algebraic-propositional",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "logic-ancient",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2004",
+     "ctx": "=\n< https://plato.stanford.edu/archives/fall2004/entries/aristotle-logic/ >. \n\n Steinkrü",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-ancient/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Arguments  \n\n \n\nArguments",
+     "ctx": "nd mere conceptual possibility. \n\n  5.3 Arguments  \n\n \n\nArguments are—normally—compounds of assertibles.",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-ancient/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-belief-revision",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and  \n \n\n \nand",
+     "ctx": "esent two propositions such that  \n \n\n \nand  \n \n\n \nand let  . Then both   and   are full belie",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-belief-revision/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-classical",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.2",
+     "ctx": "ctives on Quine , Cambridge:\nBlackwell, pp.230–243. \n\n Barrio, Eduardo Alejandro., F",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/logic-classical/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "iews of relevant logic; and Priest\n[2006a,b], for dialetheism. Deep philosophical i",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-classical/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "breros, Egre, Ripley and van Rooij\n[2012a,b]). This allows them to avoid certain cl",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-classical/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "em is usually taken as a sort of defect...\nof the first-order logic... [W]hat is e",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-classical/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "t of defect...\nof the first-order logic... [W]hat is established [by these theorem",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-classical/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ity to\nthe concept of [the] uncountable...\n \n\n \nOther criticisms of classical, fir",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-classical/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-combinatory",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "age. \n\n  , where   are distinct from\n , and   and   are followed by the same sequence of",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combinatory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "between   and\n ,   and  , as well as\n  and   and various combinators with\npermutative ef",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combinatory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "nal fragments of the relevance\nlogics   and   and some combinatory bases that are of inte",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combinatory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "equation  , where   and   are\nnumerals, and   and   are the already defined functions. (T",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combinatory/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "60s",
+     "ctx": "ars\nbefore the graph model, in the late 60s. The following is an outline\nof some of",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logic-combinatory/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-combining",
+   "candidate_count": 15,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "tr0",
+     "ctx": "clauses  ,  ,  ,  \nand   below. \n\n \n\n  (tr0)      \n\n  (tr1)    ;  \n\n  (tr2)    ;",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "tr1",
+     "ctx": ",  \nand   below. \n\n \n\n  (tr0)      \n\n  (tr1)    ;  \n\n  (tr2)    ;  \n\n  (tr3)    ;",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "tr2",
+     "ctx": "(tr0)      \n\n  (tr1)    ;  \n\n  (tr2)    ;  \n\n  (tr3)    ;  \n\n  (tr4)   if",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "tr3",
+     "ctx": "(tr1)    ;  \n\n  (tr2)    ;  \n\n  (tr3)    ;  \n\n  (tr4)   if\n  then\n .",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "tr4",
+     "ctx": ";  \n\n  (tr2)    ;  \n\n  (tr3)    ;  \n\n  (tr4)   if\n  then\n .  \n \n\n \nThe family of ma",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Diff   Diff",
+     "ctx": "S5 , the two-dimensional product logic\n Diff   Diff  is\nnon-finitely axiomatizable, and can",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Diff   Diff",
+     "ctx": "infinitely many\nSahlqvist axioms. Let\n Diff   Diff  be the\n‘square’ version of\n Diff   Dif",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Diff   Diff",
+     "ctx": "iff   Diff  be the\n‘square’ version of\n Diff   Diff , which is\ncharacterized by the family",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Diff   Diff",
+     "ctx": "and   have the same cardinality;\nhence  Diff   Diff \ncontains the logic\n Diff   Diff . The",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Diff   Diff",
+     "ctx": "hence  Diff   Diff \ncontains the logic\n Diff   Diff . The paper\nproves that the former is n",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Diff   Diff",
+     "ctx": "any Sahlqvist\naxioms. The modal logics\n Diff   Diff  and\n Diff   Diff  are the\nfirst exampl",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Diff   Diff",
+     "ctx": "ms. The modal logics\n Diff   Diff  and\n Diff   Diff  are the\nfirst examples of products of",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "iff  \n \niff",
+     "ctx": ", for every  \nsuch that  ;  \n\n \n\n \n \n \niff  \n \niff  , for every\n  such that  .  \n \n\n \nThe",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "iff    \n\n \n\n \niff",
+     "ctx": "such that\n . Then: \n\n \n\n \n\n \n   \n\n \n\n \niff    \n\n \n\n \niff  , for every   such that  .  \n \n\n \nSupp",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combining/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": "o\nnegations   and  , two implications   and\n  and two boxes   and  . The\nunconstrained fi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-combining/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-conditionals",
+   "candidate_count": 9,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2007",
+     "ctx": "< https://plato.stanford.edu/archives/fall2007/entries/logic-conditionals/ >. \n \n Arló",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-conditionals/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2020",
+     "ctx": "< https://plato.stanford.edu/archives/fall2020/entries/conditionals/ > \n \n Ellis, Bria",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-conditionals/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2020",
+     "ctx": "< https://plato.stanford.edu/archives/sum2020/entries/logic-relevance/ > \n \n McDermot",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-conditionals/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2019",
+     "ctx": "< https://plato.stanford.edu/archives/fall2019/entries/counterfactuals/ > \n \n Suzumura",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-conditionals/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2021",
+     "ctx": "< https://plato.stanford.edu/archives/sum2021/entries/logic-conditionals/ >.\n [This w",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-conditionals/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and AND",
+     "ctx": "LE and RCK (the\nlatter entailing LT, RW and AND), and is also called a normal\ncondition",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "逻辑系统名（LT, RW and AND）",
+     "evidence": "html/logic-conditionals/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "here\nare   and   such that   entails  , and   and   are both accepted (or true at  ).",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-conditionals/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "necessarily   Necessarily",
+     "ctx": "ional\nantecedents. \n\n \n (9) \n If   then necessarily   Necessarily if   then\n . \n (10) \n If   then possibl",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-conditionals/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "possibly   Possibly",
+     "ctx": "ssarily if   then\n . \n (10) \n If   then possibly   Possibly if   then\n . \n \n\n \nSuch facts centrally",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-conditionals/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-connexive",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Unsat1",
+     "ctx": "oreover, satisfies the requirements \n\n \nUnsat1: In no model,  A  → ~ A  is satisfiable",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-connexive/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Unsat2",
+     "ctx": "A  is\nsatisfiable (for any  A ), and\n \nUnsat2: In no model,  A  →  B  and  A \n→ ~ B",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-connexive/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "McCall1966",
+     "ctx": "3 , and  4  can be defined as follows\n(McCall1966, p. 421):  1  := ( p  →\n p ),  2  := ~(",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/logic-connexive/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "general general",
+     "ctx": "ons , 3:\n413–439. \n\n –––, 2017, “A more general general proof\ntheory”,  Journal of Applied Logi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "原刊标题即 A more general general proof theory（Crossref 10.1016/j.jal.2017.01.002）",
+     "evidence": "html/logic-connexive/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "B  →  B ) fails to hold, and its\nuse ... is what is responsible for the paradoxe",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-connexive/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "sible for the paradoxes of implication ...\n \n2. Every statement is self-consistent",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-connexive/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-deontic",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ollowing the exposition in\nMcNamara 1996a,b. This is a minor elaboration of element",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-deontic/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "iness and blameworthiness (McNamara 2011a,b), an\neighty-four fold partition results",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-deontic/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "proper in a series of papers (Fine 2018a,b) where\n“actions” play the role usually",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-deontic/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-dependence",
+   "candidate_count": 10,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "exae056",
+     "ctx": "s.”  Journal of Logic and Computation ,\nexae056. \n\n Galliani, Pietro and Lauri Hella, 2",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/logic-dependence/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": "boy   such that   loves   and   loves   and\n  and   are not the same. The identity of the",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-dependence/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "onsists (as in (b) above) of two boys  \nand   and a girl  , and   and   both love   who\nl",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-dependence/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "bove) of two boys  \nand   and a girl  , and   and   both love   who\nloves both of them, t",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-dependence/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.3",
+     "ctx": "e”,  The Journal of Political Economy ,\npp.328–346.   \n\n Aspect, Alain, Philippe Gra",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/logic-dependence/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.2",
+     "ctx": "Amsterdam:\nAmsterdam University Press, pp.237–254. \n\n Virtema, Jonni, 2017, “Comple",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/logic-dependence/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "e,f",
+     "ctx": "hich satisfy it is in NPTIME. Furthermore,for any NPTIME class\n  of finite models,",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-dependence/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ending\nit to  team logic  (Väänänen 2007a,b), which is,\nin a very strong sense, equ",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-dependence/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "tions of dependence atoms (Väänänen 2007a,b).\nThe resulting language is expressivel",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-dependence/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "Team Logic \n\n \nTeam logic (Väänänen 2007a,b; Kontinen & Nurmi\n2009) extends depende",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-dependence/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-dialogical",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "SR1i",
+     "ctx": "nsiders the rule just presented. \n\n \n\n  SR1i: Intuitionistic Game-playing Rule \nAfte",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-dialogical/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "SR1c",
+     "ctx": "games, the following structural rule\n  SR1c \n replaces\n  SR1i \n provided in\n  Secti",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-dialogical/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2019",
+     "ctx": "< https://plato.stanford.edu/archives/fall2019/entries/logic-games/ >. \n \n Johnson, Ra",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-dialogical/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2021",
+     "ctx": "< https://plato.stanford.edu/archives/win2021/entries/logic-dialogical/ >.\n [This was",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-dialogical/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-dynamic",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "sat   \n\n   sat",
+     "ctx": ",  ,  . We have\nfor instance: \n\n \n\n   sat   \n\n   sat   \n\n   sat   \n\n   sat   \n\n   sat",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-dynamic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "sat   \n\n   sat",
+     "ctx": "instance: \n\n \n\n   sat   \n\n   sat   \n\n   sat   \n\n   sat   \n\n   sat   \n\n   sat   \n\n   sat",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-dynamic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "sat   \n\n   sat",
+     "ctx": "sat   \n\n   sat   \n\n   sat   \n\n   sat   \n\n   sat   \n\n   sat   \n\n   sat   \n \n\n \nNow consi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-dynamic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "sat   \n\n   sat",
+     "ctx": "sat   \n\n   sat   \n\n   sat   \n\n   sat   \n\n   sat   \n \n\n \nNow consider a formula  . We sa",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-dynamic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ormula   defined by \n\n \n ,  \n\n \nwhere   and   and proved that for all  , there is no PDL",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-dynamic/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-epistemic",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2022",
+     "ctx": "< https://plato.stanford.edu/archives/fall2022/entries/knowledge-how/ >. \n \n Plaza, Ja",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-epistemic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "cted by the   symbol (read   as\n‘and’); and   and   are\nformulas whenever   is a formula",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-epistemic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "llows her to\ndistinguish   and   from   and   and\n vice versa , cf. symmetry. Hence, no a",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-epistemic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": ", if the relation\n R  holds between   and   and between  \nand  , then the arrow between",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-epistemic/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-firstorder-emergence",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Peirce \n\n \nPeirce",
+     "ctx": "her’s accomplishments. \n\n 2. Charles S. Peirce \n\n \nPeirce worked in the algebraic tradition of Bo",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-firstorder-emergence/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Frege \n\n \nFrege",
+     "ctx": "ectly inspired by Peirce. \n\n 3. Gottlob Frege \n\n \nFrege’s logical contributions grew out of a d",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-firstorder-emergence/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Russell \n\n \nRussell",
+     "ctx": "6. Alfred North Whitehead and Bertrand Russell \n\n \nRussell’s discovery in 1901 of the Russell Para",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-firstorder-emergence/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Skolem \n\n \nSkolem",
+     "ctx": "nological step backwards. \n\n 9. Thoralf Skolem \n\n \nSkolem in the winter of 1915–16 visited Göttin",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-firstorder-emergence/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-free",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "with with",
+     "ctx": "sting theorems\nof free logic, beginning with with positive free logic and\n Hintikka's Law",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/logic-free/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "einongian structure with\n  and   with  \nand   and   Then   and so PFL\n  \n\n \nFinally, that",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-free/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "rules  \n \n\n \nRules",
+     "ctx": "ked with  . \n\n \n\n \nFigure  Neutral free rules  \n \n\n \nRules L  and R  tell us, in parallel to the r",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-free/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Free Free",
+     "ctx": "ifier for Definite\nDescriptions for Cut Free Free Logics.”  Studia Logica \n110: 219–39.",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "篇名中的有意重复（cut-free free logics）",
+     "evidence": "html/logic-free/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-fuzzy",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "exs036",
+     "ctx": "ion , 25(1): 37–55. doi: 10.1093/logcom/exs036 \n\n Cicalese, Ferdinando and Franco Mont",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/logic-fuzzy/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "exv046",
+     "ctx": "n , 27(1): 299–336. doi:\n10.1093/logcom/exv046 \n\n Zadeh, Lotfi A., 1965, “Fuzzy Sets”,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／ISBN／URL 标识片段",
+     "evidence": "html/logic-fuzzy/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2016",
+     "ctx": "< https://plato.stanford.edu/archives/fall2016/entries/logic-fuzzy/ >.\n [This was the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-fuzzy/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": ", the implication\n  as its residuum  , and   and\n  as   and  , respectively. \n\n \nA formu",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-fuzzy/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": ",\nthe implication   as its residuum  , and\n  and   as   and  ,\nrespectively. \n\n \nThe fir",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-fuzzy/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ure that,\ninstead of the interval [0,1] and   and its residuum, uses an\narbitary MTL-chai",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-fuzzy/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "y Logic  (3 volumes,\nCintula et al. 2011a,b, 2015). \n\n 6. Predicate logics \n\n \nThe",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-fuzzy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-games",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Games  \n\t\t  Games",
+     "ctx": "Forth Games  \n\t\t  Other Model-Theoretic Games  \n\t\t  Games of Dialogue, Communication and Proof",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-games/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-higher-order",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "ex6",
+     "ctx": "Let\n  be the second-order formula\n(\\ref{ex6}). Let us consider the conjunction",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-higher-order/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2019",
+     "ctx": "< https://plato.stanford.edu/archives/sum2019/entries/logic-higher-order/ >.\n [This w",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-higher-order/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Mathematics \n\n \nMathematics",
+     "ctx": "type theory ). \n  \n\n 13. Foundations of Mathematics \n\n \nMathematics can be based on set theory. This means",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-higher-order/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-hybrid",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "iff  \n \n  iff",
+     "ctx": "element of  , and   is a\nformula. \n\n \n  iff  \n \n  iff  \n \n  iff   and  \n \n  iff not  \n \n  iff",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-hybrid/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "iff  \n \n  iff",
+     "ctx": "such that  , it is the case that  \n \n  iff  \n \n  iff for any\n -variant   of  , it is the cas",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-hybrid/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-if",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2013",
+     "ctx": "< https://plato.stanford.edu/archives/spr2013/entries/logic-games/ >. \n \n Hyttinen, T",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-if/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ce asserts the\nexistence of functions   and   and an element   such that\n  (implication f",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-if/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "type\ntruth-definition.  \n\n \nHodges (1997a,b) showed, however, that   can be given a",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-if/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "tioned in  Subsection  4.4, Hodges (1997a,b)\nshowed that slash logic admits of an a",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-if/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "agment of dependence logic.\nHodges (1997a,b) and Figueira  et al.  (2009, 2011, 201",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-if/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-india",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "logic-inductive",
+   "candidate_count": 9,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2003",
+     "ctx": "< https://plato.stanford.edu/archives/sum2003/entries/probability-interpret/ > \n \n ––",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-inductive/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2003",
+     "ctx": "< https://plato.stanford.edu/archives/win2003/entries/bayes-theorem/ > \n \n –––, 2004,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-inductive/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2001",
+     "ctx": "< https://plato.stanford.edu/archives/fall2001/entries/epistemology-bayesian/ > \n \n Te",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-inductive/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "the the",
+     "ctx": "proach of   to 1, it need not result in the the\napproach of the non-disjunctively-relat",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/logic-inductive/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "o,t",
+     "ctx": "ive) interval of\ncompeting hypotheses. So,the statement of the following rule close",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-inductive/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "rmation Theory”,\nSarkar and Pfeifer 2006.. \n\n Eells, Ellery and Branden Fitelson,",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/logic-inductive/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "nductive Logic”, Sarkar\nand Pfeifer 2006.. \n\n –––, 2006, “Logical Foundations of\nE",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/logic-inductive/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "on, Problem of”,\nSarkar and Pfeifer 2006.. \n\n –––, 2006,  Tracking Truth: Knowledg",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/logic-inductive/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "Book Argument”, Sarkar\nand Pfeifer 2006.. \n\n Vranas, Peter B.M., 2004, “Hempel’s",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/logic-inductive/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-infinitary",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "logic-informal",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "be used in lifesaving medical research.... Lives\ncould be saved and vastly improve",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-informal/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "uestions (“Can anyone\nseriously believe...?” “Could the defendant have been in\ntwo",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-informal/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "the\nUnited States of America illegally ... is not a lawful combatant....\nThey don’",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-informal/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "llegally ... is not a lawful combatant....\nThey don’t [therefore] deserve to be tr",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-informal/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "the United States of America\nillegally ... is not a lawful combatant.\n \n Implicit",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-informal/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "premise in this argument (“Dr. Oz\nsays...”), this is not a deductively valid argu",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-informal/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "opular (as opposed to\nacademic) culture... philosophy nowadays makes virtually no",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-informal/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "e rapid growth of ‘applied philosophy’\n...[that] is a striking structural feature",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-informal/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-information",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2012",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2012/entries/logic-justification/ > \n \n Auch",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-information/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2012",
+     "ctx": "L=< https://plato.stanford.edu/archives/win2012/entries/dynamic-semantics/ >. \n \n Fagin",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-information/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2013",
+     "ctx": "L=< https://plato.stanford.edu/archives/spr2013/entries/information-semantic/ >. \n \n Ga",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-information/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2011",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2011/entries/situations-semantics/ >. \n \n Kr",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-information/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2012",
+     "ctx": "L=< https://plato.stanford.edu/archives/sum2012/entries/propositions/ >. \n \n Moss, L. S",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-information/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2009",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2009/entries/nonwellfounded-set-theory/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-information/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2009",
+     "ctx": "URL=< http:/plato.stanford.edu/archives/spr2009/entries/common-knowledge/ >. \n \n Velázq",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-information/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "80s",
+     "ctx": "New frameworks (situation theory in the 80s) have also resulted from\nexploring from",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logic-information/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-intensional",
+   "candidate_count": 14,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "cond1",
+     "ctx": "ome  -variant   of  } \\\\\n\n\\tag{1}\\label{cond1}\n\\cM, \\Gamma \\vDash_{v} [\\lambda x\\,X](",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eq2",
+     "ctx": "stinction vanishes. \n\n \n\nSuppose \\eqref{eq2} were not valid. Then there would be a",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eq6",
+     "ctx": "t, such that \n\n \n\n \n\n \n\n  \n\nFrom \\eqref{eq6} we have the following, where   is the",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eq8",
+     "ctx": "ant of   such that  . \n\n \n\n \n\nBy \\eqref{eq8} there is some   with   such that we ha",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eq7",
+     "ctx": "Then, as a consequence of \\eqref{eq7} \n\n \n\n \n\nand hence we have the followin",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eq5",
+     "ctx": "such that  . \n\n \n\n \n\nNow from \\eqref{eq5}, since  , we have \n\n \n\n and so \n\n \n\n a",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eq9",
+     "ctx": "are the same, which means\nthat \\eqref{eq9} and \\eqref{eq11} are contradictory. Si",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eq11",
+     "ctx": "which means\nthat \\eqref{eq9} and \\eqref{eq11} are contradictory. Since both are  -va",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eq14",
+     "ctx": "e\nalso have  . And finally,  \nby \\eqref{eq14}. \n\n \n\nHaving reached a contradiction,",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eq16",
+     "ctx": "alidity of \n\n \n\n \n\nIf we require \\eqref{eq16}, quantification over objects is reduci",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eq15",
+     "ctx": "Recall, we introduced a formula \\eqref{eq15} abbreviated by\n  to say   designates",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "for   for",
+     "ctx": "e get\n . (There\nis a similar definition for   for each\npositive integer  , but we will no",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "place relation symbol interpreted by  , and   and\n  are auxiliary one-place relation symb",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-intensional/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "x,y",
+     "ctx": "formula. We’ll write\n  in place of = ( x,y ). More complex\nformulas are built up u",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-intensional/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-intuitionistic",
+   "candidate_count": 10,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "using the propositional connectives   and   and only the propositional postulates are\nu",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-intuitionistic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and       \n\n \nand",
+     "ctx": "and no   is it the case that both  \n    and       \n\n \nand  monotone : \n\n \nIf   and       then",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-intuitionistic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": ").\nFor example, the Kripke model with  \nand   and with   true only at   shows that both",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-intuitionistic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "realizes     \n \n     realizes",
+     "ctx": "s a pair   such that   realizes  \nand   realizes     \n \n     realizes   \n   if   codes a pair   such that if",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-intuitionistic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "realizes\n    \n \n     realizes",
+     "ctx": "if   then\n  realizes   and if   then   realizes\n    \n \n     realizes   \n   if, whenever   realizes   then th",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-intuitionistic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "realizes\n    \n \n     realizes",
+     "ctx": "function is defined at   and its value realizes\n    \n \n     realizes   \n   if no   realizes     \n \n     real",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-intuitionistic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "realizes     \n \n     realizes",
+     "ctx": "izes\n    \n \n     realizes   \n   if no   realizes     \n \n     realizes   \n   if, for every   the  th partial r",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-intuitionistic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "realizes     \n \n     realizes",
+     "ctx": "function is\ndefined at   and its value realizes     \n \n     realizes   \n   if   codes a pair   and   realize",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-intuitionistic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "“classical” quantifiers of the forms   and   and so   is a kind\nof prenex form of   \n\n 6",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-intuitionistic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "gical connectives   logical constants   and   and\na unary operator   (necessity), and",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-intuitionistic/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-justification",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and  \nand",
+     "ctx": "ation  operation takes justifications   and  \nand produces a justification   such that if",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-justification/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "he operation\n‘+’ takes justifications   and   and produces\n  +  , which is a justificatio",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-justification/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Factivity \n\n \nFactivity",
+     "ctx": "fication, Internalization holds. \n\n 2.5 Factivity \n\n \nFactivity states that justifications are sufficie",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-justification/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "is not a proof of  ’\ndepends on both   and   and cannot be\ncomputed given   only. In thi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-justification/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "e Library: Volume 337),\nBerlin: Springer.. \n\n von Wright, G., 1951.  An Essay in M",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/logic-justification/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-linear",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "logic-many-sorted",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "axiom1",
+     "ctx": "(precedesTo: time time $o)).\n \nthf(axiom1, axiom, (![X:time]: \n   ((?[Y:object]:",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-many-sorted/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "axiom2",
+     "ctx": "=  (?[V:object]: ( @Z))))))).\n \nthf(axiom2, axiom, \n   (?[Y:object]: ( @today))).",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-many-sorted/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "axiom3",
+     "ctx": "m, \n   (?[Y:object]: ( @today))).\n \nthf(axiom3, axiom, \n   (![Y:time]: ( @Y))).\n \nthf(",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-many-sorted/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "conjecture1",
+     "ctx": ", axiom, \n   (![Y:time]: ( @Y))).\n \nthf(conjecture1, conjecture, \n   (?[X:object]: ( @dawn)",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/logic-many-sorted/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "In Euclid’s example, we add axioms   and   and formula  \n \n\n \nnow becomes  \n \n\n \nTo re",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-many-sorted/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "time time",
+     "ctx": "stantPrecedesTo, type, \n   (precedesTo: time time $o)).\n \nthf(axiom1, axiom, (![X:time]:",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "代码中的类型声明，有意重复",
+     "evidence": "html/logic-many-sorted/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Translations \n\n \nTranslations",
+     "ctx": "uage and just do first-order\nlogic?  \n\n Translations \n\n \nTranslations between logics have been formulated as",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-many-sorted/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-manyvalued",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2025",
+     "ctx": "< https://plato.stanford.edu/archives/win2025/entries/logic-manyvalued/ >.\n [This was",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-manyvalued/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": "and\n  are interpreted by the elements   and\n  and the remaining connectives are interpret",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-manyvalued/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "er depicted in the Hasse diagram\nabove, and   and   are, respectively, the\ngreatest lower",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-manyvalued/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": ", no classical connective\n  such that   and   and\n  are pairwise inequivalent, while  \nis",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-manyvalued/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "tailment,\nand championed by Belnap (1977a,b) as a logic well-suited for handling\nin",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-manyvalued/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-massexpress",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2017",
+     "ctx": "< https://plato.stanford.edu/archives/sum2017/entries/plural-quant/ >. \n \n Löbner, S.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-massexpress/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2018",
+     "ctx": "=\n<https://plato.stanford.edu/archives/fall2018/entries/boolalg-math/>. \n\n Montague, R.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-massexpress/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2012",
+     "ctx": "< https://plato.stanford.edu/archives/win2012/entries/metaphysics-massexpress/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-massexpress/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "=\n<https://plato.stanford.edu/archives/win2016/entries/mereology/>. \n\n Ware, R. X., 19",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-massexpress/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-modal",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": "parallels in logical behavior between   and\n  and between   and   noted in\nSection 2 will",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-modal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "there there",
+     "ctx": "s necessary.\nHolding the context fixed, there there are possible worlds where (1)\nis false.",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/logic-modal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "there\nthere",
+     "ctx": "t provable in  . For example, he showed there\nthere is a sentence   that is true just in ca",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-modal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Bisimulation  \n\n \nBisimulation",
+     "ctx": "of research in this\ntradition. \n\n  13. Bisimulation  \n\n \nBisimulation provides a good example of the fruitful",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-modal/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "70s",
+     "ctx": "e equivalence in processing. \n\n \nIn the 70s, bisimulation had already been develope",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logic-modal/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "60s",
+     "ctx": "eteness  \n\n \nWork on modal logic in the 60s was primarily concerned with obtaining",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logic-modal/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "70s",
+     "ctx": "However as research progressed into the 70s,\ndeeper connections were discovered con",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logic-modal/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-modal-origins",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "es the following\nconditions: \n\n \n\n if   and   and  ,\nthen  , \n\n if   and  , then  , \n\n if",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-modal-origins/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "then  , \n\n if   and  , then  , \n\n if   and   and  ,\nthen  . \n \n\n \nThese conditions corre",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-modal-origins/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-nonmonotonic",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2017",
+     "ctx": "< https://plato.stanford.edu/archives/win2017/entries/reasoning-defeasible/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-nonmonotonic/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.2",
+     "ctx": "abbay, M. Giacomin, & L. van der Torre. pp.2887–2926 \n\n   Booth, Richard and Varzinc",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/logic-nonmonotonic/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.4",
+     "ctx": "er Torre. London: College Publications.\npp.43–141 \n\n   Prakken, Henry, & Vreeswijk,",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/logic-nonmonotonic/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-normative",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "that it should induce norms (Field 2009a,b, 2015), we\nchoose a logic by finding ou",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-normative/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "er full beliefs). \n\n \nHartry Field (2009a,b, 2015} proposes a bridge principles of",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-normative/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-ontology",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "blem of the existence of universals, etc.. These are all\nproblems in ontology in t",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复，疑衍字",
+     "evidence": "html/logic-ontology/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-paraconsistent",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Work \n\n \nWork",
+     "ctx": "on\n  relevant logics . \n  \n\n 4. Further Work \n\n \nWork on paraconsistent logic in the 21st cen",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-paraconsistent/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Arnon Arnon",
+     "ctx": "drecht: Springer.   \n\n Arieli, Ofer and Arnon Arnon and Anna Zamansky, 2011, “Ideal\nParacon",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "作者名误植：Arnon Arnon 应为 Arnon Avron（Crossref 作者 A. Avron）",
+     "evidence": "html/logic-paraconsistent/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-power-games",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic/ > \n \n Belnap",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-power-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2016",
+     "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/logic-modal/ >. \n \n Gerbrandy,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-power-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2011",
+     "ctx": "< https://plato.stanford.edu/archives/fall2011/entries/preferences/ > \n \n Harrenstein,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-power-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2006",
+     "ctx": "< https://plato.stanford.edu/archives/spr2006/entries/logic-epistemic/ > \n \n Hodges,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-power-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2013",
+     "ctx": "< https://plato.stanford.edu/archives/spr2013/entries/logic-games/ >. \n \n Hoek, Wiebe",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-power-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2015",
+     "ctx": "< https://plato.stanford.edu/archives/spr2015/entries/epistemic-game/ > \n \n Pauly, Ma",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-power-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2015",
+     "ctx": "< https://plato.stanford.edu/archives/win2015/entries/decision-theory/ > \n \n Tamminga",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-power-games/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-preference",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2022",
+     "ctx": "< https://plato.stanford.edu/archives/win2022/entries/social-choice/ >. First publish",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-preference/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ese preferences.\nDietrich and List (2013a,b) started to address this gap. They prop",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-preference/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "vational states,\nDietrich and List (2013a,b) introduced the  weighing relation \n  o",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-preference/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "The works of Dietrich and List (2013a,b) explore rationality by\ncontrasting  st",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logic-preference/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-probability",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and \n   \n   \n and",
+     "ctx": "functions   and   such that     for  , and \n   \n   \n and \n   \n .\n  \n\n  \nThe functions   and   ar",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-probability/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "me.   and   are\nstrategies for player   and   and   are both\nstrategies for player  . In",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-probability/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "iff    \n\n \n\n \n  iff",
+     "ctx": "h\nassignments and formulas: \n\n \n\n \n\n \n  iff    \n\n \n\n \n  iff    \n\n \n\n \n  iff   and    \n\n \n\n \n  iff",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-probability/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "iff    \n\n \n\n \n  iff",
+     "ctx": "ts and formulas\nas follows: \n\n \n\n \n\n \n  iff    \n\n \n\n \n  iff    \n\n \n\n \n  iff   and\n   \n\n \n\n \n  iff",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-probability/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-propositional",
+   "candidate_count": 2,
+   "hard": [
+    {
+     "class": "math_brace",
+     "msg": "TeX 花括号不平衡: \\(\\begin{prooftree}\n\\AxiomC{\\(\\rA\\supset\\rB\\)"
+    },
+    {
+     "class": "math_brace",
+     "msg": "TeX 花括号不平衡: \\(\\begin{prooftree}\n\\AxiomC{\\(\\rA\\)"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "nt to  .  \n\n \n\n \n substitution :\n \nIf A and   and   are any formulas whatsoever, then the",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-propositional/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ly\npropositional variables   and  . \n\n ... \n \n \n\n \nAt each stage, the vocabulary i",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "省略号（...／….）中的连续点，非 typo",
+     "evidence": "html/logic-propositional/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-provability",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Cambridh=ge",
+     "ctx": "ing Gödel: Critical Essays , Cambridge:\nCambridh=ge University Press, pp.109–130. \n\n Koelln",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "出版地拼写错误：Cambridh=ge 应为 Cambridge",
+     "evidence": "html/logic-provability/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.6",
+     "ctx": "s to Logic: Volume 15),\nCham: Springer, pp.61–70. \n\n –––, 2018b, “Reflection Calculu",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/logic-provability/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "ambridge:\nCambridh=ge University Press, pp.109–130. \n\n Koellner, P., 2016, “Gödel’s",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/logic-provability/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-relevance",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "true true",
+     "ctx": "lds  , if\n  is true at   then   is also true true at\n . At non-normal worlds, the truth v",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/logic-relevance/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "relevant relevant",
+     "ctx": "dal logic, will\ncharacterize quantified relevant relevant logics. On this semantics, a\nuniversall",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/logic-relevance/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-substructural",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "with  . In this rule, the\nmembers of  , and   and the conclusion   are arbitrary, so\nit i",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-substructural/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logic-temporal",
+   "candidate_count": 11,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2008",
+     "ctx": "< https://plato.stanford.edu/archives/fall2008/entries/logic-temporal/ >. \n \n Gargov,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logic-temporal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "notation \n     notation",
+     "ctx": "Interval relations \n   Allen’s notation \n     notation  \n \n   ┣━━┫ \n    equals",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-temporal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "during    \n    \n During",
+     "ctx": "Ends   \n \n   ├╊╉┤ \n    contains    /  during    \n    \n During   \n \n   ┣╉─┤ \n    started-by    /  star",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-temporal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "iff  \n  \n\n     iff",
+     "ctx": "ollows: \n\n \n\n     iff    , for   \n\n     iff  \n  \n\n     iff\n    and   \n\n     iff\n    for some inter",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-temporal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": "out that the Barcan formulae schemata   and\n  and their converses   and\n  define conditio",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-temporal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "iff   iff",
+     "ctx": "olds: \n\n \n\n \n\n \n  has expanding domains iff   iff  ;  \n\n \n\n \n  has shrinking domains iff",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-temporal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "iff   iff",
+     "ctx": "iff  ;  \n\n \n\n \n  has shrinking domains iff   iff  .  \n \n\n \nNote that the Future Barcan s",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-temporal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "logics  \n\n \nLogics",
+     "ctx": "7). \n\n  9. Combining temporal and other logics  \n\n \nLogics are used to model various aspects of th",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logic-temporal/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "70s",
+     "ctx": "s first discussed in\nthe late 1960s and 70s, and it flourished in the 1980s and 90s",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logic-temporal/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "90s",
+     "ctx": "70s, and it flourished in the 1980s and 90s; for\noverviews of historical developmen",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logic-temporal/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "90s",
+     "ctx": "(1972). Seminal work\nfrom the 1980s and 90s include: McDermott’s (1982) temporal\nlo",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logic-temporal/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logical-atomism",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "(1910), in\n PE  pp. 147–59 and  CPBR6  pp.116–24 . \n \n \n    OD  \n   “On Denoting” (",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/logical-atomism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logical-consequence",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "logical-constants",
+   "candidate_count": 12,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": "ata. That would make   syncategorematic and\n  and   categorematic. However, not\nevery sec",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logical-constants/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ce from two sentences (one that takes\n  and   and yields  , one\nthat takes   and   and yi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logical-constants/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "and   and yields  , one\nthat takes   and   and yields  , and so\non), we could recogniz",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logical-constants/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "blah blah",
+     "ctx": "glish badly, and I hear\nsomeone say: \n\n blah blah blah  and not  blah blah blah  because",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "占位示例短语，有意重复",
+     "evidence": "html/logical-constants/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "blah blah",
+     "ctx": "omeone say: \n\n blah blah blah  and not  blah blah blah  because\nit  blah blah blah  to be",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "占位示例短语，有意重复",
+     "evidence": "html/logical-constants/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "blah blah",
+     "ctx": "h  and not  blah blah blah  because\nit  blah blah blah  to be  blah blah blah  and was\nal",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "占位示例短语，有意重复",
+     "evidence": "html/logical-constants/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "blah blah",
+     "ctx": "lah  because\nit  blah blah blah  to be  blah blah blah  and was\nalways  blah blah blah.",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "占位示例短语，有意重复",
+     "evidence": "html/logical-constants/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "blah blah",
+     "ctx": "to be  blah blah blah  and was\nalways  blah blah blah.  But every  blah blah  is \nblah b",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "占位示例短语，有意重复",
+     "evidence": "html/logical-constants/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "blah blah",
+     "ctx": "was\nalways  blah blah blah.  But every  blah blah  is \nblah blah,  although a few  blah b",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "占位示例短语，有意重复",
+     "evidence": "html/logical-constants/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "blah blah",
+     "ctx": "h blah blah.  But every  blah blah  is \nblah blah,  although a few  blah blah  might be",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "占位示例短语，有意重复",
+     "evidence": "html/logical-constants/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "blah blah",
+     "ctx": "h blah  is \nblah blah,  although a few  blah blah  might be \nblah. \n\n \n\nDo I have any clu",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "占位示例短语，有意重复",
+     "evidence": "html/logical-constants/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Logic\nLogic",
+     "ctx": "285–319. \n\n Harman, G., 1972. “Is Modal Logic\nLogic?”  Philosophia , 2: 75–84. \n\n –––, 1984",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logical-constants/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logical-construction",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "when when",
+     "ctx": "constructions that Russell has\nin mind when when he describes them as “incomplete\nsymbol",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/logical-construction/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Society\nSociety",
+     "ctx": "Proceedings of the London Mathematical Society\nSociety , 19: 181–205. \n\n  1976,  Norbert Wiene",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logical-construction/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logical-empiricism",
+   "candidate_count": 9,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "30s",
+     "ctx": "nes, and it flourished in the 1920s and 30s in several centers\nin Europe and in the",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logical-empiricism/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "40s",
+     "ctx": "in several centers\nin Europe and in the 40s and 50s in the United States. It had se",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logical-empiricism/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "50s",
+     "ctx": "al centers\nin Europe and in the 40s and 50s in the United States. It had several\ndi",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logical-empiricism/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "30s",
+     "ctx": "as its\neditors. \n\n \nBut even from late 30s onward the movement was hardly limited",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logical-empiricism/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "30s",
+     "ctx": "of\nEuropean modernism in the 1920s and 30s, such as Neue Sachlichkeit in\nart and t",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logical-empiricism/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "20s",
+     "ctx": "pe, followed by economic turmoil in the 20s and political\nupheavals of the 30s. It",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logical-empiricism/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "30s",
+     "ctx": "the 20s and political\nupheavals of the 30s. It is hard to exaggerate these changes",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logical-empiricism/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "70s",
+     "ctx": "lly active,\nespecially in the 1960s and 70s. \n\n W.V.O. Quine (1908–2000) \n Born in",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logical-empiricism/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "30s",
+     "ctx": "focus of their activities from the late 30s was  The Encyclopedia\nof Unified Scienc",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/logical-empiricism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logical-form",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "logical-pluralism",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2017",
+     "ctx": "< https://plato.stanford.edu/archives/win2017/entries/logical-constants/ >. \n\n Morten",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logical-pluralism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "from from",
+     "ctx": "e how it could be\nexplicable as arising from from divergence of meaning of connectives.\n(",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/logical-pluralism/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "is no correct logic (Russell 2017, 2018a,b; Cotnoir 2018;\nsee also predecessors in",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/logical-pluralism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logical-truth",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "logicism",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "adverts to concepts or predicates   and   and \n\n is logically true upon taking   for",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/logicism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "logics-for-games",
+   "candidate_count": 13,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2009",
+     "ctx": "< https://plato.stanford.edu/archives/fall2009/entries/game-evolutionary/ >.\n  \n\n Alur",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logics-for-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/logic-conditionals/ > \n \n Artem",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logics-for-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2017",
+     "ctx": "< https://plato.stanford.edu/archives/win2017/entries/games-abstraction/ > \n \n Cho, I",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logics-for-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2017",
+     "ctx": "< https://plato.stanford.edu/archives/sum2017/entries/logic-probability/ > \n \n Ditmar",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logics-for-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2017",
+     "ctx": "< https://plato.stanford.edu/archives/spr2017/entries/social-procedures/ > \n \n Elster",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logics-for-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2018",
+     "ctx": "< https://plato.stanford.edu/archives/fall2018/entries/logic-modal/ > \n \n Gasser, Ralp",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logics-for-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2015",
+     "ctx": "< https://plato.stanford.edu/archives/win2015/entries/logic-temporal/ > \n \n Goranko,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logics-for-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2015",
+     "ctx": "< https://plato.stanford.edu/archives/fall2015/entries/logic-epistemic/ > \n \n Herik, H",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logics-for-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2019",
+     "ctx": "< https://plato.stanford.edu/archives/fall2019/entries/logic-games/ > \n \n Hoek, Wiebe",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logics-for-games/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2017",
+     "ctx": "< https://plato.stanford.edu/archives/fall2017/entries/logic-power-games/ > \n \n Väänän",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/logics-for-games/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "there there",
+     "ctx": "is a move in   that leads to a state  ,\nthere there is a move of the same type in   leading",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/logics-for-games/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "between between",
+     "ctx": "rne\n& Rubinstein 1994). For connections between between logic,\ngame design and planning, see (L",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/logics-for-games/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "rlin Heidelberg, 244–257.\n  \n\n –––, 2017,, “Epistemic Foundations of Game\nTheory”,",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号，疑衍字",
+     "evidence": "html/logics-for-games/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lorenzo-valla",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "love",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ion\n(Liddell et al., 1940). Nygren (1953a,b) describes  eros  as\nthe “‘love of desi",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
+     "evidence": "html/love/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "loyalty",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "lucretius",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2023",
+     "ctx": "< https://plato.stanford.edu/archives/fall2023/entries/lucretius/ >.\n [This was the pr",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/lucretius/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "simulacra  \n\n \n Simulacra",
+     "ctx": "6–215: the existence and nature of the  simulacra  \n\n \n Simulacra  (Greek  eidola ) are thin atomic films",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lucretius/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "90s",
+     "ctx": "2023  \n\n \n\n \nTitus Lucretius Carus (mid-90s to mid-50s BCE) was the author of a\nLat",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/lucretius/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "50s",
+     "ctx": "Titus Lucretius Carus (mid-90s to mid-50s BCE) was the author of a\nLatin, six-boo",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/lucretius/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "50s",
+     "ctx": "rd view,\nthat this relates to the early 50s was challenged by Hutchinson\n(2001), wh",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/lucretius/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "90s",
+     "ctx": "at is, a life span ranging from the mid-90s to mid-50s\nBCE. Perhaps one last nugget",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/lucretius/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "50s",
+     "ctx": "fe span ranging from the mid-90s to mid-50s\nBCE. Perhaps one last nugget of plausib",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代复数（60s／70s 等），规范用法",
+     "evidence": "html/lucretius/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lucrezia-marinella",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Temperature \n\n \nTemperature",
+     "ctx": "uty is a sign of another\nsource. \n\n 6.1 Temperature \n\n \nTemperature, on Marinella’s view, is the physical c",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lucrezia-marinella/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "which which",
+     "ctx": "tions, because a political community in\nwhich which those who are more virtuous (women) are",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/lucrezia-marinella/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Marinella \n\n \n\n Marinella",
+     "ctx": "0–55). \n \n\n \n\n Bibliography \n\n Works by Marinella \n\n \n\n Marinella, L., 1595,  La Colomba sacra, Poema ero",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lucrezia-marinella/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "ludwig-feuerbach",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2011",
+     "ctx": "< https://plato.stanford.edu/archives/fall2011/entries/ludwig-feuerbach/ >.\n [This was",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/ludwig-feuerbach/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lukacs",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "lukasiewicz",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "luther",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Future1",
+     "ctx": "Luther\nInterpretation to Our Ecumenical Future1”,  Dialog: A Journal\nof Theology , 45(1",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用键／文献编号／数学标签，非 typo",
+     "evidence": "html/luther/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "luther-influence",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "can\ncan",
+     "ctx": "ut it is a mistake to assume that these can\ncan be applied in this\n context. [ 6 ] \n Wh",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/luther-influence/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "luxemburg",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "lvov-warsaw",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "lying-definition",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "you you",
+     "ctx": "has held that you assert\nsomething when you you make a statement and you believe that y",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/lying-definition/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "then then",
+     "ctx": "hy talk on Friday, and he believes her, then then Steffi has\ndeceived Paul. \n\n \n\nAlthough",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/lying-definition/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "lyotard",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and and",
+     "ctx": "Guattari discuss in terms of\norganisms and and the body without organs in  Anti-Oedipu",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/lyotard/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Lyotard \n\n \nLyotard",
+     "ctx": ", to any use value. \n\n 4. The Future of Lyotard \n\n \nLyotard’s writings have been seen as paradigmat",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/lyotard/index.html"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "entries": 144,
+  "candidates": 438,
+  "true_defect": 55,
+  "false_positive": 382,
+  "pending": 1,
+  "by_kind": {
+   "punct_run": 43,
+   "word_digit_eq": 134,
+   "doubled_word": 171,
+   "digit_for_letter": 31,
+   "comma_no_space": 46,
+   "pp_no_space": 13
+  }
+ }
+}

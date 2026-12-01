@@ -1,0 +1,4283 @@
+{
+  "checked_at": "2026-12-01T12:13:29Z",
+  "reports": [
+    {
+      "slug": "machiavelli",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:12:53Z"
+    },
+    {
+      "slug": "macroevolution",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "kzae016",
+          "ctx": "ary Journal of the Linnean\nSociety , 3: kzae016, 1–10.\n  \n\n Schmalhausen, Ivan I., 1949",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2018",
+          "ctx": "> https://plato.stanford.edu/archives/sum2018/entries/biology-individual/ < \n \n Wimsa",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 23,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 15
+      },
+      "checked_at": "2026-12-01T12:12:53Z"
+    },
+    {
+      "slug": "madeleine-scudery",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:12:53Z"
+    },
+    {
+      "slug": "madhyamaka",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "reality \n\n Reality",
+          "ctx": "ist vows \n\n Striving for a knowledge of reality \n\n Reality as understood by the conservative canon",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:12:54Z"
+    },
+    {
+      "slug": "maimon",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Verlag Verlag",
+          "ctx": "ian Ehrensperger,\nHamburg: Felix Meiner Verlag Verlag, 2004. [An excellent new edition\nof one",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T12:12:54Z"
+    },
+    {
+      "slug": "maimonides",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:12:54Z"
+    },
+    {
+      "slug": "maimonides-islamic",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "orphan_note",
+          "msg": "无引用的 note/fn 定义",
+          "ids": [
+            "note-1",
+            "note-10",
+            "note-11",
+            "note-12",
+            "note-13",
+            "note-14",
+            "note-15",
+            "note-16",
+            "note-17",
+            "note-18",
+            "note-19",
+            "note-2",
+            "note-20",
+            "note-21",
+            "note-22",
+            "note-23",
+            "note-24",
+            "note-25",
+            "note-26",
+            "note-27",
+            "note-28",
+            "note-29",
+            "note-3",
+            "note-30",
+            "note-31",
+            "note-32",
+            "note-4",
+            "note-5",
+            "note-6",
+            "note-7",
+            "note-8",
+            "note-9"
+          ]
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Essence=Existence",
+          "ctx": "God   \n    \n     3.1 Simplicity: Unity, Essence=Existence, Necessity, Attributes, Apophasis, and",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 18,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 41
+      },
+      "checked_at": "2026-12-01T12:12:54Z"
+    },
+    {
+      "slug": "malebranche",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 17,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 15
+      },
+      "checked_at": "2026-12-01T12:12:55Z"
+    },
+    {
+      "slug": "malebranche-ideas",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T12:12:55Z"
+    },
+    {
+      "slug": "mally",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2019",
+          "ctx": "=\n  https://plato.stanford.edu/archives/sum2019/entries/mally-deontic/  \n \n Marek, J.,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2024",
+          "ctx": "=\n  https://plato.stanford.edu/archives/spr2024/entries/meinong/  \n \n Meinong, A., 1915",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "square square",
+          "ctx": "is determined by non- F . \n \n\n \nThe non-square square may be seen as such an object. But, aga",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 17,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:12:55Z"
+    },
+    {
+      "slug": "mally-deontic",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Prover9",
+          "ctx": "45–154. \n\n McCune, William, 2005–2010,  Prover9  and\n Mace4 , version 2009–11a,\n  avail",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Mace4",
+          "ctx": "une, William, 2005–2010,  Prover9  and\n Mace4 , version 2009–11a,\n  available online",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 20,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:12:55Z"
+    },
+    {
+      "slug": "mandeville",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 22,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T12:12:56Z"
+    },
+    {
+      "slug": "marcel",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Marcel1949",
+          "ctx": "altation of\nthe other, both arbitrary” (Marcel1949, p. 170).). (See also\nGamache 2025, for",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T12:12:56Z"
+    },
+    {
+      "slug": "marcus-aurelius",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "digit_for_letter",
+          "token": "20s",
+          "ctx": "t) written when Marcus was still in his 20s, an exchange\nabout the value or disvalu",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:12:56Z"
+    },
+    {
+      "slug": "marcuse",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "negation1",
+          "ctx": "form of negation will be referred\nto as negation1 and the response to it as negation2. Ne",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "negation2",
+          "ctx": "as negation1 and the response to it as negation2. Negation1 is the\nnegation of human ess",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Negation1",
+          "ctx": "n1 and the response to it as negation2. Negation1 is the\nnegation of human essence or fre",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Negation2",
+          "ctx": "Hence, the human individual is\nnegated. Negation2 refers to the development of critical,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "60s",
+          "ctx": "epression. The student\nmovements of the 60s were not based on class struggle, but r",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:12:56Z"
+    },
+    {
+      "slug": "margaret-cavendish",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2009",
+          "ctx": "< https://plato.stanford.edu/archives/fall2009/entries/causation-medieval/ >.",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:12:57Z"
+    },
+    {
+      "slug": "margaret-fell",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:12:57Z"
+    },
+    {
+      "slug": "maritain",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "John, 1997, “Quid Sit Postmodernismus?”,, in\n Postmodernism and Christian Philoso",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ibliography , New York:\nDoubleday and Co.. \n\n Goedert, Georges, 2010, “Die Idee ei",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T12:12:57Z"
+    },
+    {
+      "slug": "markets",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2012",
+          "ctx": "< https://plato.stanford.edu/archives/spr2012/entries/communitarianism/ >. \n \n Berkey",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2008",
+          "ctx": "< https://plato.stanford.edu/archives/win2008/entries/international-justice/ >. \n \n B",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2012",
+          "ctx": "< https://plato.stanford.edu/archives/sum2012/entries/economic-justice/ >. \n \n Fligst",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2008",
+          "ctx": "< https://plato.stanford.edu/archives/fall2008/entries/economics/ >. \n \n Heath, J., 20",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2011",
+          "ctx": "< https://plato.stanford.edu/archives/sum2011/entries/capability-approach/ >. \n \n Roe",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "one one",
+          "ctx": "n one’s normative\nposition, but also on one one’s assumption about which regime in\nfact",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.3",
+          "ctx": "ds.), New York: Oxford Clarendon Press, pp.30–53. \n\n –––, 1997 [1973],  On Economic",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "modification of Academia Derails Debate ,, New York:\nRoutledge. \n\n –––, 2023, “Mar",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:12:57Z"
+    },
+    {
+      "slug": "marriage",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "the\nthe",
+          "ctx": "marriage is a social good, contributing the\nthe stability of relationships and performi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Sex Sex",
+          "ctx": "ankschaen, Kurt, 2020, “Rethinking Same-Sex Sex in Natural\nLaw Theory,”  Journal of App",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.2",
+          "ctx": "ne, Anita Rapone, New York:\nQuadrangle, pp.213 –221. \n\n Crookston, Emily, 2014, “Lov",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 24,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:12:58Z"
+    },
+    {
+      "slug": "marsilius-inghen",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:12:58Z"
+    },
+    {
+      "slug": "marsilius-padua",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Marsilius \n\n \n\n Marsilius",
+          "ctx": "udies. \n \n\n \n\n Bibliography \n\n Works by Marsilius \n\n \n\n Marsilius von Padua, 1932–33,  Defensor pacis ,\nR",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ury\nEngland (Izbiky 2012; Simonetta 2000a,b), in Althusius and Hobbes\n(Koch 2005, 2",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "Hobbes\n(Koch 2005, 2006; Simonetta 2000a,b), in Italian Renaissance and early\nmode",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:12:58Z"
+    },
+    {
+      "slug": "marty",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:12:58Z"
+    },
+    {
+      "slug": "marx",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 43
+      },
+      "checked_at": "2026-12-01T12:12:59Z"
+    },
+    {
+      "slug": "marxism-analytical",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fn4",
+          "ctx": "ong the participants” (Wright 1994: 181 fn4). \n\n \nThe biggest internal disruption i",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Exploitation \n\n \nExploitation",
+          "ctx": "isational and credential assets. \n\n 4.4 Exploitation \n\n \nExploitation is a highly contested concept. This sec",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "s , 25(3): 316–333.\n  \n\n Charlier Joseph,, 1848 [2004], “Solution of the Social\nPr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 34
+      },
+      "checked_at": "2026-12-01T12:12:59Z"
+    },
+    {
+      "slug": "mary-shepherd",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Atherton1996",
+          "ctx": "are ideas\n(e.g. EPEU [2020; 195–213]). (Atherton1996 and Rickless 2018\ndisagree about whethe",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2017",
+          "ctx": "< https://plato.stanford.edu/archives/win2017/entries/mary-shepherd/ >. \n \n Boyle, De",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2012",
+          "ctx": "< https://plato.stanford.edu/archives/win2012/entries/whewell/ >. \n \n Wilson, Jessica",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "(see below in this section and the\nnext)..  The argument for CSP is made in severa",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:12:59Z"
+    },
+    {
+      "slug": "material-constitution",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Puzzles  \n\n \nPuzzles",
+          "ctx": "Related Entries  \n \n \n\n  \n\n \n\n  1. The Puzzles  \n\n \nPuzzles of material constitution played an impo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "more more",
+          "ctx": "ways of thinking about such cases. (For more more on the\nconnection between constitution",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "are are",
+          "ctx": "e may be\nquarks or electrons, but there are are no statues, animals or other\nmacroscopi",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 29,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:13:00Z"
+    },
+    {
+      "slug": "materialism-eliminative",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "with with",
+          "ctx": "t that the history of science is\nfilled with with cases where the conceptual machinery of",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ually having that type of experience: “...when we think we\nare having a greenish e",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 40,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:13:00Z"
+    },
+    {
+      "slug": "mathematical-practice",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "nkaf019",
+          "ctx": "athematics.”  Philosophia\nMathematica,  nkaf019, 1–25. \n\n Dehaene, Stanislas. 1999. “Th",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Rigor \n\n \nRigor",
+          "ctx": "ro and Lehet 2024). \n\n 3.3 Mathematical Rigor \n\n \nRigor is perhaps the most paradigmatic of the",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "30s",
+          "ctx": "breakthroughs in logic in the 1920s and 30s\nthat the semantic conception of logical",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 27
+      },
+      "checked_at": "2026-12-01T12:13:00Z"
+    },
+    {
+      "slug": "mathematical-style",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:13:00Z"
+    },
+    {
+      "slug": "mathematics-constructive",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2015",
+          "ctx": "< https://plato.stanford.edu/archives/win2015/entries/category-theory/ >. \n \n Martin-",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 23,
+        "external_links": 19,
+        "math_inline": 658,
+        "math_display": 42,
+        "tables": 2,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T12:13:01Z"
+    },
+    {
+      "slug": "mathematics-explanation",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2021",
+          "ctx": "< https://plato.stanford.edu/archives/win2021/entries/infinity/ >. \n \n Enoch, D., 201",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 14,
+        "math_inline": 47,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:13:01Z"
+    },
+    {
+      "slug": "mathematics-inconsistent",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 15
+      },
+      "checked_at": "2026-12-01T12:13:01Z"
+    },
+    {
+      "slug": "mathematics-nondeductive",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2008",
+          "ctx": "< https://plato.stanford.edu/archives/win2008/entries/diagrams/ >. \n \n Sorensen, H.K.",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:13:01Z"
+    },
+    {
+      "slug": "mathphil-indis",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "et theory are “mathematical\nrecreation ... without ontological rights” (Quine 1986",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 12
+      },
+      "checked_at": "2026-12-01T12:13:02Z"
+    },
+    {
+      "slug": "max-stirner",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T12:13:02Z"
+    },
+    {
+      "slug": "mctaggart",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2009",
+          "ctx": "=\n< https://plato.stanford.edu/archives/spr2009/entries/bradley/ >. \n\n Dickinson, G. Lo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.3",
+          "ctx": "producing McTaggart. (C.D. Broad,\n1927, pp.312-313, quoted in Keeling 1929.) \n\n \nHe",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:13:02Z"
+    },
+    {
+      "slug": "mead",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 25,
+        "external_links": 24,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:13:02Z"
+    },
+    {
+      "slug": "meaning",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "he second button on the person’s shirt ...). \n\n \nA natural second thought is to ap",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "or sociological fact about Pig‐Latin. ...\nperhaps, because it is a fact about sem",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 75,
+        "external_links": 13,
+        "math_inline": 3,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T12:13:02Z"
+    },
+    {
+      "slug": "meaning-holism",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2010",
+          "ctx": "< https://plato.stanford.edu/archives/spr2010/entries/content-causal/ >. \n \n Antony,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2011",
+          "ctx": "< https://plato.stanford.edu/archives/fall2011/entries/content-narrow/ >. \n \n Burge, T",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2012",
+          "ctx": "< https://plato.stanford.edu/archives/win2012/entries/content-externalism/ >. \n \n Lew",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2012",
+          "ctx": "< https://plato.stanford.edu/archives/sum2012/entries/analytic-synthetic/ >. \n \n Rova",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Instability \n\n \nInstability",
+          "ctx": "differ. [ 16 ]  \n \n 3.2.1 Problems from Instability \n\n \nInstability presents problems for the meaning holis",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.7",
+          "ctx": "ture of Science , Cambridge: MIT Press, pp.77–110. \n\n –––, 1998, “Conceptual Similar",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.1",
+          "ctx": "xt , New York: Oxford University\nPress, pp.137–168. \n\n Pacherie, E., 1994, “Holophob",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.2",
+          "ctx": "(ed.), Oxford: Oxford University Press, pp.217–256. \n\n –––, 2005, “Meaning Before Tr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 12,
+        "math_inline": 1,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:13:03Z"
+    },
+    {
+      "slug": "meaning-normativity",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "Primitive Normativity \n\n \nGinsborg (2011a,b; 2012; 2018a,b; 2020; forthcoming) sugg",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "tivity \n\n \nGinsborg (2011a,b; 2012; 2018a,b; 2020; forthcoming) suggests that the\nn",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 17,
+        "math_inline": 317,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 27
+      },
+      "checked_at": "2026-12-01T12:13:03Z"
+    },
+    {
+      "slug": "measurement-science",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2009",
+          "ctx": "< https://plato.stanford.edu/archives/fall2009/entries/operationalism/ > \n \n Chang, H.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "s see Savage and Ehrlich 1992; Diez 1997a,b).\nSuppes’ work laid the basis for the R",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 15,
+        "math_inline": 3,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:13:03Z"
+    },
+    {
+      "slug": "medicine",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "outcome outcome",
+          "ctx": "variable that is thought to affect the outcome outcome, then the\ngroups are re-randomized or a",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Diagnosis \n\n \nDiagnosis",
+          "ctx": "more\nrigorous forms of evidence. \n\n 8. Diagnosis \n\n \nDiagnosis is the process through which a clinicia",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ut no more than that (Worrall 2002,\n2007a,b). As he uses the term, selection bias o",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "Medicine , 20:\n243–248. \n\n Schaffner, K..F., 1981, “Modeling Medical Diagnosis: L",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 12,
+        "math_inline": 10,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:13:03Z"
+    },
+    {
+      "slug": "medieval-categories",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2003",
+          "ctx": "< https://plato.stanford.edu/archives/fall2003/entries/binarium > \n\n –––,  “ Ockham's",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "other other",
+          "ctx": "genera have nothing in\ncommon with each other other than the fact that they are called\n‘bei",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 3,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:13:04Z"
+    },
+    {
+      "slug": "medieval-emotions",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Ia2ae22",
+          "ctx": "e Passions: A Study\nof Summa Theologiae Ia2ae22–48 , Cambridge: Cambridge\nUniversity Pr",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "pity    \n \n\n \nPity",
+          "ctx": "ve \n   envy    \n \n  evil  \n   hate  \n   pity    \n \n\n \nPity and envy were treated as different form",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 6,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:13:04Z"
+    },
+    {
+      "slug": "medieval-futcont",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "LL3v",
+          "ctx": "–1519),  Summulae totius\nlogicae  II.1 (LL3v–4v);  Veteris\nartis…Perihermeneiasque e",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and\nand",
+          "ctx": "reated order was based on God’s eternal and\nand free providential choice that involved",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Aquinas \n\n \nAquinas",
+          "ctx": "knowledge of\ncontingents. \n\n 4.1 Thomas Aquinas \n\n \nAquinas discusses the truth-values of future co",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Scotus \n\n \nScotus",
+          "ctx": "see\nGrant forthcoming. \n\n 4.2 John Duns Scotus \n\n \nScotus’s views on future contingents are embed",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Ockham \n\n \nOckham",
+          "ctx": "ws such propositions. \n\n 4.3 William of Ockham \n\n \nOckham did not accept Scotus’s denial of the n",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 19,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T12:13:04Z"
+    },
+    {
+      "slug": "medieval-haecceity",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 3,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:13:04Z"
+    },
+    {
+      "slug": "medieval-literary",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ught to be governed and made prosperous...” (Butterworth 2001,\n5–6). This “primer",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 28,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:13:04Z"
+    },
+    {
+      "slug": "medieval-philosophy",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2022",
+          "ctx": "< https://plato.stanford.edu/archives/sum2022/entries/medieval-philosophy/ >.\n [This",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "570s",
+          "ctx": "ernal. \n\n \n\n  John Philoponus \n (c. 490–570s), a Monophysite Christian who studied a",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "70s",
+          "ctx": "), the leading Arts Master in the 1260s–70s, did not\naccept that either these argum",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 218,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 46
+      },
+      "checked_at": "2026-12-01T12:13:05Z"
+    },
+    {
+      "slug": "medieval-political",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2024",
+          "ctx": "< https://plato.stanford.edu/archives/win2024/entries/medieval-political/ >.\n [This w",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Quran\n\n \n\n   Quran",
+          "ctx": "Latin text of the Vulgate Bible. \n   \n\n Quran\n\n \n\n   Quran in different English translations ,\n Tr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 35,
+        "external_links": 45,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:13:05Z"
+    },
+    {
+      "slug": "medieval-syllogism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [
+        {
+          "cls": "nested_table",
+          "msg": "嵌套 table（核对转换透传）"
+        },
+        {
+          "cls": "nested_table",
+          "msg": "嵌套 table（核对转换透传）"
+        }
+      ],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 12,
+        "math_inline": 39,
+        "math_display": 0,
+        "tables": 20,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:13:05Z"
+    },
+    {
+      "slug": "medieval-terms",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Signification \n\n \nSignification",
+          "ctx": "speaker or\nhearer as of the term. \n\n 2. Signification \n\n \nSignification contrasts with the other properties of",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 3,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:13:06Z"
+    },
+    {
+      "slug": "meinong",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2016",
+          "ctx": "< https://plato.stanford.edu/archives/win2016/entries/existence/ >. \n \n Parsons, Tere",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Red  \n    Red",
+          "ctx": "desiderative\n \n[ Desiderativ ]   \n \n    Red  \n    Red is a color  \n    The attractiveness of",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "exists exists",
+          "ctx": "nt). One may even assert “The  B \nwhich exists exists”, but if this sentence is to be underst",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "s paper from 1912 “Für die\nPsychologie ...” and then with  On Emotional\nPresentati",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 33,
+        "external_links": 42,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 5,
+        "headings": 45
+      },
+      "checked_at": "2026-12-01T12:13:06Z"
+    },
+    {
+      "slug": "meister-eckhart",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2021",
+          "ctx": "< https://plato.stanford.edu/archives/win2021/entries/analogy-medieval/ >. \n \n Beccar",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2023",
+          "ctx": "< https://plato.stanford.edu/archives/spr2023/entries/meister-eckhart/ >.\n [This was",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "Schwartz, Yossef, 2002,  לךָ\nדוּמיה...“:\nמייסטר\nאקהרט קורא\nבמורה\nהנבוכים”  [ “",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:13:06Z"
+    },
+    {
+      "slug": "memory",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "ch12",
+          "ctx": "otion”, in\nBernecker & Michaelian 2017: ch12.  \n\n Debus, Dorothea, 2007a, “Being Emo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "pqw074",
+          "ctx": "of Memory”,  Philosophical Quarterly ,\npqw074, advanced publication 18 November 2016.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and and",
+          "ctx": "successful and unsuccessful remembering and and between remembering,\nwhether successful",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "al relationship to the event (2006, 2008a,b). \n\n \nThe self-reflexivity criterion of",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 18,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 60
+      },
+      "checked_at": "2026-12-01T12:13:07Z"
+    },
+    {
+      "slug": "memory-episprob",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2023",
+          "ctx": "< https://plato.stanford.edu/archives/spr2023/entries/memory-episprob/ >.\n [This was",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Memory \n\n \nMemory",
+          "ctx": "g, and skepticism. \n\n 3.1 Testimony and Memory \n\n \nMemory may have a special connection to testim",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Forgetting \n\n \nForgetting",
+          "ctx": "ping the relevant\nknowledge-how. \n\n 3.5 Forgetting \n\n \nForgetting is normatively significant. Not only do",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Memory Memory",
+          "ctx": "170–189.\n  \n\n –––, 2012a, “Is External Memory Memory?\nBiological Memory and Extended Mind”,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 21,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:13:07Z"
+    },
+    {
+      "slug": "mencius",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2013",
+          "ctx": "< https://plato.stanford.edu/archives/spr2013/entries/ethics-chinese/ >. \n \n Yearley,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2014",
+          "ctx": "< https://plato.stanford.edu/archives/spr2014/entries/emotion/ >. \n \n Emerson, John J",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2011",
+          "ctx": "< https://plato.stanford.edu/archives/win2011/entries/reasons-agent/ >. \n \n Schwartz,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2014",
+          "ctx": "< https://plato.stanford.edu/archives/fall2014/entries/wang-yangming/ >. \n \n Wang, Rob",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2010",
+          "ctx": "< https://plato.stanford.edu/archives/win2010/entries/mencius/ >.\n [This was the entr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:13:07Z"
+    },
+    {
+      "slug": "mendelssohn",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:13:08Z"
+    },
+    {
+      "slug": "mental-causation",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 47,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 40
+      },
+      "checked_at": "2026-12-01T12:13:08Z"
+    },
+    {
+      "slug": "mental-disorder",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 21,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 38
+      },
+      "checked_at": "2026-12-01T12:13:08Z"
+    },
+    {
+      "slug": "mental-imagery",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2021",
+          "ctx": "< https://plato.stanford.edu/archives/fall2021/entries/mental-imagery/ >.\n [This was t",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Wei Wei",
+          "ctx": "examples. But there are more. All of Ai Wei Wei’s works, for\nexample, rely heavily on o",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "rd: Oxford\nUniversity Press, pp. 166–178.. \n\n May, J., J. Andrade, H. Batey, L-M.",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 35
+      },
+      "checked_at": "2026-12-01T12:13:08Z"
+    },
+    {
+      "slug": "mental-representation",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Schiffer1972",
+          "ctx": "sed to express (Grice 1957, Fodor 1978,\nSchiffer1972/1988, Searle 1983). On this view, the s",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 39,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T12:13:09Z"
+    },
+    {
+      "slug": "mereology",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ntologically Innocent? Well, It Depends...’,\n Philosophia , 47: 395–424. \n\n Fine,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 42,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 88,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:13:09Z"
+    },
+    {
+      "slug": "mereology-medieval",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Ia75",
+          "ctx": "Philosophical Study of Summa theologiae Ia75–89 , Cambridge:\nCambridge University Pr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 27
+      },
+      "checked_at": "2026-12-01T12:13:10Z"
+    },
+    {
+      "slug": "meritocracy",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2015",
+          "ctx": "< https://plato.stanford.edu/archives/sum2015/entries/equal-opportunity/ > \n \n Arrow,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2017",
+          "ctx": "< https://plato.stanford.edu/archives/fall2017/entries/plato-ethics-politics/ > \n \n Ca",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2018",
+          "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/affirmative-action/ > \n \n Georg",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2021",
+          "ctx": "< https://plato.stanford.edu/archives/sum2021/entries/friedrich-hayek/ > \n \n Segall,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 32
+      },
+      "checked_at": "2026-12-01T12:13:10Z"
+    },
+    {
+      "slug": "merleau-ponty",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2016",
+          "ctx": "< https://plato.stanford.edu/archives/sum2016/entries/merleau-ponty/ >.\n [This was th",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:13:10Z"
+    },
+    {
+      "slug": "mersenne",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Voluntarism \n\n \nVoluntarism",
+          "ctx": "trations over mathematical\nones. \n\n 3.3 Voluntarism \n\n \nVoluntarism was an important feature in Mersenne’s",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T12:13:11Z"
+    },
+    {
+      "slug": "metaepistemology",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2021",
+          "ctx": "< https://plato.stanford.edu/archives/spr2021/entries/relativism/ > \n \n Balcerak Jack",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2021",
+          "ctx": "< https://plato.stanford.edu/archives/sum2021/entries/analysis/ > \n \n Beebe, James R.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2018",
+          "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/knowledge-analysis/ > \n \n Inari",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2017",
+          "ctx": "< https://plato.stanford.edu/archives/win2017/entries/experimental-philosophy/ >",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2021",
+          "ctx": "< https://plato.stanford.edu/archives/win2021/entries/realism/ > \n \n Mizrahi, Moti, 2",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "have have",
+          "ctx": "t knowing—viz.,\nbelief and judgments—to have have aims internal to them (with\ninquiry its",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Informal  \n   Informal",
+          "ctx": "se-Grained  \n  Fine-grained      \n \n \n  Informal  \n   Informal work on belief and its revision (A)",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Formal  \n   Formal",
+          "ctx": "confidence and its revision (B) \n \n \n  Formal  \n   Formal work on rational belief and its revisio",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ebski (1996, 2020), Christoph Kelp\n(2021a,b), and Jane Friedman (2020, forthcoming)",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "an 2018;\nGerken & Beebe 2016; Turri 2016a,b, 2018; Buckwalter 2012;\nColaço et al. 2",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 27,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 15
+      },
+      "checked_at": "2026-12-01T12:13:11Z"
+    },
+    {
+      "slug": "metaethics",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 27,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:13:11Z"
+    },
+    {
+      "slug": "metaphor",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "her her",
+          "ctx": "al,\nunconfused speaker  must . To clear her her of this charge, to\nsquare our interpret",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "are\nare",
+          "ctx": "f playing them even as we do so. Yet we are\nare remarkably skilled at playing such game",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "90s",
+          "ctx": "Wilson themselves in work from the mid-90s on. \n\n \nConfronted with puzzles like Tr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 20,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:13:11Z"
+    },
+    {
+      "slug": "metaphysical-explanation",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": ", the\ntruth of statements of the form “... is backed by __” is\nat least partially",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 46,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:13:12Z"
+    },
+    {
+      "slug": "metaphysics",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2021",
+          "ctx": "=\n<https://plato.stanford.edu/archives/win2021/entries/social-ontology/> \n\n  Fine, Kit",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 63,
+        "external_links": 10,
+        "math_inline": 16,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T12:13:12Z"
+    },
+    {
+      "slug": "metaphysics-massexpress",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2002",
+          "ctx": "< https://plato.stanford.edu/archives/win2002/entries/object/ >. \n \n –––, 2006a,  Wor",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "identity’, see Baxter 1988,\nWallace 2011a,b, and see\n  section 8 of the entry on id",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 26,
+        "external_links": 13,
+        "math_inline": 6,
+        "math_display": 0,
+        "tables": 3,
+        "headings": 32
+      },
+      "checked_at": "2026-12-01T12:13:12Z"
+    },
+    {
+      "slug": "methodological-individualism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 20,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T12:13:12Z"
+    },
+    {
+      "slug": "michel-henry",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:13:12Z"
+    },
+    {
+      "slug": "microbiology",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "eaam5979",
+          "ctx": "replaying\nlife’s tape,”  Science , 362: eaam5979. \n\n Bobay, L. M., and H. Ochman, 2017,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "evac079",
+          "ctx": "r,”\n Genome Biology and Evolution , 14: evac079. \n\n Brenner, S., W. Dove, I. Herskowitz",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "mirageofhealth0000rene",
+          "ctx": "Co. [Available at\nInternet Archive, ID: mirageofhealth0000rene]. \n\n Dupré, J. 2001, “In defence of cla",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "70s",
+          "ctx": "philosophy of\nbiology in the 1960s and 70s happened to be zoologists and\nevolution",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 27,
+        "external_links": 24,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T12:13:13Z"
+    },
+    {
+      "slug": "mill",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2016",
+          "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/mill/ >.\n [This was the previou",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 1,
+        "tables": 1,
+        "headings": 32
+      },
+      "checked_at": "2026-12-01T12:13:13Z"
+    },
+    {
+      "slug": "mill-moral-political",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2022",
+          "ctx": "=\n< https://plato.stanford.edu/archives/fall2022/entries/harriet-mill/ >. \n\n Moore, G.E.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2012",
+          "ctx": "< https://plato.stanford.edu/archives/spr2012/entries/mill/ >. \n  \n  \n\n \n Academic To",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "can can",
+          "ctx": "mastery or self-governance in\nwhich one can can deliberate about the appropriateness of",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "References  \n\n \nReferences",
+          "ctx": "contributions. \n\n  A Note on Texts and References  \n\n \nReferences to Mill’s texts and other historical te",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Utilitarianism  \n   Utilitarianism",
+          "ctx": "t \n (University of Texas at Austin) \n   Utilitarianism  \n   Utilitarianism Resources  \n   Classical Utilitarianism",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ition to a higher stage of\ndevelopment ... Such is the ideal rule of a free people",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 24,
+        "external_links": 20,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 54
+      },
+      "checked_at": "2026-12-01T12:13:13Z"
+    },
+    {
+      "slug": "mind-identity",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "en we describe the after-image as green... we are saying\nthat we are having the so",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "electron’ by ‘the property X such that...’. so that\nwhen this is done for all the",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 2,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:13:13Z"
+    },
+    {
+      "slug": "mind-indian-buddhism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "orphan_note",
+          "msg": "无引用的 note/fn 定义",
+          "ids": [
+            "note-1",
+            "note-2",
+            "note-3"
+          ]
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Nominalism   \n\n \n\nNominalism",
+          "ctx": "as we discussed in \n  §5.1 ).\n  \n\n  6.3 Nominalism   \n\n \n\nNominalism is primarily associated with a specific",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ternal or external; manifest or \nsubtle...as it actually is...: ‘This is not mine.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "manifest or \nsubtle...as it actually is...: ‘This is not mine. This is not \nmy sel",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "or is to be\nconceived, in their absence...would any grasping at the idea of the\nbo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "of the\nbody factor be manifest? No, Sir...By whatever properties the mind\nfactor a",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "factor are designated, in their absence...would\nany grasping at the notion of sens",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ncept of  bhava-aṅga , then, is\nthis: [...] the identity and continuity of one kar",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "etime, and of a single series of them [...] is guaranteed by the\nexistence of mome",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 3,
+        "headings": 41
+      },
+      "checked_at": "2026-12-01T12:13:14Z"
+    },
+    {
+      "slug": "miracles",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2008",
+          "ctx": "< https://plato.stanford.edu/archives/win2008/entries/hume-religion/ >. \n \n Sanders,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2010",
+          "ctx": "< https://plato.stanford.edu/archives/fall2010/entries/miracles/ >.\n [This was the pre",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 14,
+        "math_inline": 47,
+        "math_display": 5,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:13:14Z"
+    },
+    {
+      "slug": "modality-epistemology",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "conceptual=logical=metaphysical",
+          "ctx": "re is only one space of\nworlds or that “conceptual=logical=metaphysical possibility (at\nthe level of worlds)” (",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Distinction1",
+          "ctx": "“Articulating the A\nPriori–A Posteriori Distinction1”, in Casullo and Thurow\n2013: 248–271.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Essentialism \n\n \nEssentialism",
+          "ctx": "ble  to\nthe subject. \n\n 5. Varieties of Essentialism \n\n \nEssentialism has recently become a major area of inv",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "Philosophers such as Bealer (1998, 1999a,b ), BonJour (1997), Pust\n(2000), Huemer",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": ".) \n \n \nGeorge Bealer (1996, 1998, 1999a,b, 2002; Bealer in Bealer &\nStrawson 1992",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "017. For criticism, see Della Rocca\n1996a,b; Gorman 2005; Zalta 2006; Correia 2007;",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "f modal knowledge (e.g., Roca-Royes 2011a,b; Tahko 2012;\nVaidya & Wallner 2021).",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 36,
+        "external_links": 13,
+        "math_inline": 137,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:13:14Z"
+    },
+    {
+      "slug": "modality-medieval",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 15
+      },
+      "checked_at": "2026-12-01T12:13:14Z"
+    },
+    {
+      "slug": "modality-varieties",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "by their role in explanation (Kment 2006a,b, 2014,\n2015a; also see the exchange bet",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "Frank Jackson (Chalmers 1996, 1999, 2002a,b, 2004, 2006a,b; Chalmers\nand Jackson 20",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "Chalmers 1996, 1999, 2002a,b, 2004, 2006a,b; Chalmers\nand Jackson 2001; Jackson 199",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ld on earlier work\nby David Kaplan (1989a,b), Gareth Evans (1979) and Martin Davies",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 10,
+        "math_inline": 111,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 11
+      },
+      "checked_at": "2026-12-01T12:13:15Z"
+    },
+    {
+      "slug": "model-organisms",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Covid19",
+          "ctx": "es (Hoenig\n2012), or pangolins to study Covid19 (Gupta et al. 2022), as these\nmodels fa",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2020",
+          "ctx": "=\n<https://plato.stanford.edu/archives/sum2020/entries/multiple-realizability/>. \n\n Bo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2025",
+          "ctx": "=\n<https://plato.stanford.edu/archives/sum2025/entries/models-science/>. \n\n Frigg, Rom",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2021",
+          "ctx": "=\n<https://plato.stanford.edu/archives/win2021/entries/scientific-representation/>.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2025",
+          "ctx": "=\n<https://plato.stanford.edu/archives/win2025/entries/systems-synthetic-biology/>.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2024",
+          "ctx": "=\n<https://plato.stanford.edu/archives/fall2024/entries/moral-animal/>. \n\n Gupta, S. K.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "jeb218198",
+          "ctx": "Journal of Experimental Biology , 223:\njeb218198.   \n\n Maugeri, P. and A. Blasimme, 2011",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2024",
+          "ctx": "L =\n<https://plao.stanford.edu/archives/sum2024/entries/biology-experiment/>. \n\n Weisbe",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Rattus\nrattus",
+          "ctx": "luded the mouse ( Mus musculus ), rat ( Rattus\nrattus ), fruit fly ( Drosophila melanogaster",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Gallus gallus",
+          "ctx": "t was expanded to include the\nchicken ( Gallus gallus ), a filamentous fungi ( Neurospora\ncra",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "model model",
+          "ctx": "heriot, and P. Sood, et al., 2017,\n“Non-model model organisms”,  BMC Biology , 15:\n55. \n\n R",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.1",
+          "ctx": "k:\nAssociation for Computing Machinery, pp.15–22.\n  \n\n Sommer, Ralf J., 2005, “Edito",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "organism\nresearch \n       \n \n\n \n Table 1a,b,c.  Components of the Model\nOrganisms R",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 24,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 5,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T12:13:15Z"
+    },
+    {
+      "slug": "model-theory",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "cls": "empty_paragraph",
+          "msg": "存在空段落 <p></p>（共 1 处）"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 28,
+        "external_links": 12,
+        "math_inline": 221,
+        "math_display": 10,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:13:15Z"
+    },
+    {
+      "slug": "models-science",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2019",
+          "ctx": "< https://plato.stanford.edu/archives/spr2019/entries/reasoning-analogy/ > \n \n Batter",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2016",
+          "ctx": "< https://plato.stanford.edu/archives/fall2016/entries/physics-interrelate > \n \n –––,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Same Same",
+          "ctx": "entific\nModels and Thought Experiments: Same Same but Different”, in\nKnuuttila, Carrillo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "rgent phenomena, while Butterfield (2011a,b)\nsees them as compatible with reduction",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ct matter of active\ndebate (Massimi 2018a,b; Saatsi 2016; Teller 2018; and the\ncont",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "odel of reduction, and Butterfield\n(2011a,b, 2014) argues that renormalization is c",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 44,
+        "external_links": 24,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:13:15Z"
+    },
+    {
+      "slug": "modeltheory-fo",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "complete complete",
+          "ctx": "nentiation is o-minimal and has a\nmodel-complete complete theory, and thereby gave a positive ans",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ntwise’, i.e. so that for example \n\n \n (a,b)  is in P  C   if and only if  a \nis in",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 26,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T12:13:16Z"
+    },
+    {
+      "slug": "modesty-humility",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Asymmetry \n\n \n\nAsymmetry",
+          "ctx": "n McRae (2013 and 2016, 101ff.). \n\n 3.3 Asymmetry \n\n \n\nAsymmetry accounts explain modesty not in terms o",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Attention \n\n \n\nAttention",
+          "ctx": "uracy\nof one’s self-assessments. \n\n 3.5 Attention \n\n \n\nAttention accounts of modesty see it as rooted in",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T12:13:16Z"
+    },
+    {
+      "slug": "modularity-mind",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T12:13:16Z"
+    },
+    {
+      "slug": "mohism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "ren ren",
+          "ctx": "of the paradigmatic\nbenevolent person ( ren ren ) or filial son ( xiao zi ).\nMany Mohis",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "ren ren",
+          "ctx": "ic individual — the\nbenevolent person ( ren ren ) — is one who devotes\nhimself to “prom",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Wai Wai",
+          "ctx": "East\nand West , 71(4): 831–50. \n\n Chiu, Wai Wai, 2013, “Jian ai and the Mohist attack o",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "n ‘this’ and ‘not’ and benefit and\nharm...can be clearly known” (Book 35, “Condemn",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "or the carpenter’s having a set square.... Above, he\nuses it to measure how the ki",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 15,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:13:16Z"
+    },
+    {
+      "slug": "mohist-canons",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 35,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:13:17Z"
+    },
+    {
+      "slug": "molecular-biology",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "PhiX174",
+          "ctx": "76,\n“Overlapping Genes in Bacteriophage PhiX174”,\n Nature , 264: 34–41. \n\n Barwich, Ann",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Cas9",
+          "ctx": "ntier of Genome Engineering with\nCRISPR-Cas9”,  Science , 346: 6213. \n\n Downes, Step",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Reduction \n\n \nReduction",
+          "ctx": "hanism for\naddressing the topic. \n\n 3.1 Reduction \n\n \nReduction may be understood in multiple ways depe",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "80s",
+          "ctx": "engineering techniques in the 1970s and\n80s, it further became possible to directly",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "structure of DNA (Watson and Crick 1953a,b). Watson and Crick’s\nscientific relatio",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "b,c",
+          "ctx": "t be accurately\ntransmitted (Sarkar 1996b,c; Sterelny and Griffiths 1999; Shannon a",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 64,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:13:17Z"
+    },
+    {
+      "slug": "molecular-genetics",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 24,
+        "external_links": 10,
+        "math_inline": 3,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:13:17Z"
+    },
+    {
+      "slug": "molyneux-problem",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "reprinted\nreprinted",
+          "ctx": "Vision”,  Westminster Review , October; reprinted\nreprinted in J.S. Mill,  Dissertations and Discus",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 10
+      },
+      "checked_at": "2026-12-01T12:13:17Z"
+    },
+    {
+      "slug": "money-finance",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "6; Ryan-Collins et al. 2012; Werner 2014a,b).\nJames Tobin refers to commercial bank",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ity (see Jackson & Dyson 2012; Wolf\n2014a,b; Lainà 2015; Dyson, Hodgson, & van Lerv",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "2015; Dyson, Hodgson, & van Lerven 2016a,b;\nIngham, Coutts, & Konzelmann 2016; Dow",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "chool of\nEconomics and Political Science.. \n\n Smit, J.P., Filip Buekens, and Stan",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 26,
+        "external_links": 29,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T12:13:18Z"
+    },
+    {
+      "slug": "monism",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2013",
+          "ctx": "L=< https://plato.stanford.edu/archives/spr2013/entries/bradley/ >. \n \n Casati, Roberto",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2012",
+          "ctx": "L=< https://plato.stanford.edu/archives/win2012/entries/dualism/ >. \n \n Robinson, John",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2013",
+          "ctx": "L=< https://plato.stanford.edu/archives/fall2013/entries/categories/ >. \n \n Tienson, Joh",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "s\nPriority Monism,” in Goff 2012b: 51–76.. \n\n Hudson, Hud, 2001,  A Materialist Me",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 15,
+        "external_links": 11,
+        "math_inline": 125,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:13:18Z"
+    },
+    {
+      "slug": "monotheism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "God God",
+          "ctx": "t-order properties that suffice to\nmake God God. \n\n \n\nWe needn’t suppose that God’s sec",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 3,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:13:18Z"
+    },
+    {
+      "slug": "montague-semantics",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 22,
+        "external_links": 8,
+        "math_inline": 91,
+        "math_display": 2,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:13:18Z"
+    },
+    {
+      "slug": "montaigne",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:13:19Z"
+    },
+    {
+      "slug": "montesquieu",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Religion  \n\n \n\nReligion",
+          "ctx": "umane and\nvirtuous. (SL 21.20)  \n\n  4.5 Religion  \n\n \n\nReligion plays only a minor part in the  Spirit",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "er: \"leave pity and tenderness behind. ... Make my seraglio what it\nwas when I lef",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "fallible human beings who are \"subject ... to ignorance\nand error, [and] hurried a",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "\"to the people for whom\nthey are framed..., to the nature and principle of each go",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ture and principle of each government,\n... to the climate of each country, to the",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "for the very rule that torments them. ... the more\nit curbs their inclinations, t",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "invested with power is apt to abuse\nit ... it is necessary from the very nature of",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "e, in the event, found\nto be impolitic ... We begin to be cured of Machiavelism, a",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 1,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:13:19Z"
+    },
+    {
+      "slug": "montessori-maria",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Montessori150",
+          "ctx": "rch   \n \n   AMI Resource Library  \n \n   Montessori150’s searchable site for Montessori quotes",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Montessori \n\n \n\n Montessori",
+          "ctx": "fancy. \n \n\n \n\n Bibliography \n\n Works by Montessori \n\n \n\n Montessori, Maria, 1896, “Sul Significato dei Cris",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T12:13:19Z"
+    },
+    {
+      "slug": "moore",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "exists exists",
+          "ctx": "ted Wittgenstein's thesis that whatever exists exists necessarily;\nas with the idealist thesi",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 21,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T12:13:19Z"
+    },
+    {
+      "slug": "moore-moral",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "ven: Yale University Press. \n\n –––, 1942,, “Moore’s Arguments\nAgainst Certain Form",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:13:19Z"
+    },
+    {
+      "slug": "moral-animal",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "volume1",
+          "ctx": "Man  (2 volumes),\nLondon: John Murray, volume1. [Darwin 1871 available online] \n\n DeGr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 20,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:13:20Z"
+    },
+    {
+      "slug": "moral-anti-realism",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 22,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 12
+      },
+      "checked_at": "2026-12-01T12:13:20Z"
+    },
+    {
+      "slug": "moral-arguments-god",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2013",
+          "ctx": "=\n< https://plato.stanford.edu/archives/spr2013/entries/moral-arguments-god/ >. \n \n –––",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 17,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:13:20Z"
+    },
+    {
+      "slug": "moral-character",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 17,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 38
+      },
+      "checked_at": "2026-12-01T12:13:20Z"
+    },
+    {
+      "slug": "moral-character-empirical",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "digit_for_letter",
+          "token": "70s",
+          "ctx": "in Philosophy \n\n \nIn the late 1960s and 70s, what became the situationist movement",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 3,
+        "headings": 32
+      },
+      "checked_at": "2026-12-01T12:13:21Z"
+    },
+    {
+      "slug": "moral-cognitivism",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2007",
+          "ctx": "< https://plato.stanford.edu/archives/sum2007/entries/fictionalism/ > \n \n –––, 2009,“",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Cognitivism \n\n \nCognitivism",
+          "ctx": "onality, and judgments of value. \n\n 1.2 Cognitivism \n\n \nCognitivism is perhaps best defined as the denial o",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Naturalism \n\n \nNaturalism",
+          "ctx": "t seem pragmatically incoherent. \n\n 3.2 Naturalism \n\n \nNaturalism in metaphysics has been on the ascendan",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "they they",
+          "ctx": "rson\nsays, ‘I wonder if lying is wrong’ they they are typically\nnot being used to express",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "London:\nKegan Paul, Trench, Trubner & Co.. \n\n Casey, J., 1971,  Morality and Moral",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 19,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 36
+      },
+      "checked_at": "2026-12-01T12:13:21Z"
+    },
+    {
+      "slug": "moral-conventional",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2020",
+          "ctx": "< https://plato.stanford.edu/archives/sum2020/entries/constructivism-metaethics/ >.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2018",
+          "ctx": "< https://plato.stanford.edu/archives/win2018/entries/moral-sentimentalism/ >. \n \n Ke",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2019",
+          "ctx": "< https://plato.stanford.edu/archives/sum2019/entries/convention/ >. \n \n Rosas, Aleja",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2016",
+          "ctx": "< https://plato.stanford.edu/archives/win2016/entries/moral-motivation/ >. \n \n Roskie",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:13:21Z"
+    },
+    {
+      "slug": "moral-decision-uncertainty",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 22,
+        "external_links": 15,
+        "math_inline": 118,
+        "math_display": 0,
+        "tables": 3,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:13:22Z"
+    },
+    {
+      "slug": "moral-demands-permissions",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:13:22Z"
+    },
+    {
+      "slug": "moral-dilemmas",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 9,
+        "math_inline": 64,
+        "math_display": 4,
+        "tables": 7,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:13:22Z"
+    },
+    {
+      "slug": "moral-epistemology",
+      "hard": [
+        {
+          "class": "anchor_missing",
+          "msg": "页内锚点无目标",
+          "href": "#MorKnoSocEmbEmo"
+        },
+        {
+          "class": "anchor_missing",
+          "msg": "页内锚点无目标",
+          "href": "#EpiExc"
+        },
+        {
+          "class": "anchor_missing",
+          "msg": "页内锚点无目标",
+          "href": "#SixCluProAnyPro"
+        }
+      ],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "and1998",
+          "ctx": "and 1981, Gibbard 1990, Blackburn 1984\nand1998). Others, such as Kant and G. E. Moore,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 18,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 37
+      },
+      "checked_at": "2026-12-01T12:13:22Z"
+    },
+    {
+      "slug": "moral-epistemology-a-priori",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 53,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:13:23Z"
+    },
+    {
+      "slug": "moral-learning",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Theory Theory",
+          "ctx": ", Bayesian Learning Mechanisms, and the\nTheory Theory”,  Psychological Bulletin , 138:\n1085–1",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 40
+      },
+      "checked_at": "2026-12-01T12:13:23Z"
+    },
+    {
+      "slug": "moral-luck",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2023",
+          "ctx": "< https://plato.stanford.edu/archives/spr2023/entries/justice-bad-luck/ >. \n \n Mele,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "rawn between option\nluck (“a matter of ...whether someone gains or loses through\na",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "sks\nfall out that are not in that sense...gambles).” If one’s\nluck is just brute-o",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T12:13:23Z"
+    },
+    {
+      "slug": "moral-motivation",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "orphan_note",
+          "msg": "无引用的 note/fn 定义",
+          "ids": [
+            "note-1",
+            "note-10",
+            "note-11",
+            "note-12",
+            "note-13",
+            "note-14",
+            "note-2",
+            "note-3",
+            "note-4",
+            "note-5",
+            "note-6",
+            "note-7",
+            "note-8",
+            "note-9"
+          ]
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:13:23Z"
+    },
+    {
+      "slug": "moral-non-naturalism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "water=H",
+          "ctx": "identifications of natural kinds like\n‘water=H 2 O’ are necessarily true but not\nanaly",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 3,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:13:24Z"
+    },
+    {
+      "slug": "moral-particularism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:13:24Z"
+    },
+    {
+      "slug": "moral-particularism-generalism",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2013",
+          "ctx": "< https://plato.stanford.edu/archives/fall2013/entries/moral-particularism/ > \n \n –––,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:13:24Z"
+    },
+    {
+      "slug": "moral-phenomenology",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "studphaen20151518",
+          "ctx": "menologica , 15:\n349–374.  doi: 10.5840/studphaen20151518. \n\n –––, 2018a, “Contempt: The Experien",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Metaethics \n\n \nMetaethics",
+          "ctx": "menology. \n\n 2. Moral Phenomenology and Metaethics \n\n \nMetaethics addresses second-order questions about",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "es of articles (2008b, 2010b,\n2017, 2018a,b, 2019), they defend a “neutrality thesi",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 41,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:13:24Z"
+    },
+    {
+      "slug": "moral-psych-emp",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2015",
+          "ctx": "< https://plato.stanford.edu/archives/spr2015/entries/moral-realism/ > \n \n Schnall, S",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "philtopics199624222",
+          "ctx": "cal Topics  24(2): 227–48. doi:\n10.5840/philtopics199624222 \n\n Webber, Jonathan, 2006a, “Character,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "in\nlarge part by the work of Knobe (2003a,b, 2006) and addressed\nquestions surround",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "” response tendencies (e.g., Vargas\n2005a,b). \n\n \nNeither side, so far as we are aw",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "”,\n Internet Encyclopedia of Philosophy .. URL =\n < https://www.iep.utm.edu/psyche",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:13:25Z"
+    },
+    {
+      "slug": "moral-realism",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 11
+      },
+      "checked_at": "2026-12-01T12:13:25Z"
+    },
+    {
+      "slug": "moral-relativism",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "other other",
+          "ctx": "irical work did not immediately inspire other other\nphilosophers to engage in similar resea",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "more more",
+          "ctx": "Wright et al. 2013). \n\n \nFinally, it is more more probable that people give objectivist\nr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 26,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 15
+      },
+      "checked_at": "2026-12-01T12:13:25Z"
+    },
+    {
+      "slug": "moral-responsibility",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2019",
+          "ctx": "< https://plato.stanford.edu/archives/fall2019/entries/moral-responsibility/ >.\n [This",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 23,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:13:25Z"
+    },
+    {
+      "slug": "moral-responsibility-empirical",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Agents \n\n \n Agents",
+          "ctx": "4. Moral Responsibility and Artificial Agents \n\n \n Agents , we have been saying, can be morally r",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "This this",
+          "ctx": "appears to set up an infinite regress.\nThis this way of understanding ultimate control m",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T12:13:26Z"
+    },
+    {
+      "slug": "moral-responsibility-epistemic",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 3,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:13:26Z"
+    },
+    {
+      "slug": "moral-sentimentalism",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Sentimentalism \n\n \nSentimentalism",
+          "ctx": "ther than an adaptation. \n\n 3. Judgment Sentimentalism \n\n \nSentimentalism is commonly understood as a thesis abou",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "something something",
+          "ctx": "hat\nfollows from our standard, which is something something about which we\ncan genuinely disagree.",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 17,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:13:26Z"
+    },
+    {
+      "slug": "moral-theory",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Ethics \n\n \nEthics",
+          "ctx": "Normative Domains \n\n 1.2.1 Morality and Ethics \n\n \nEthics is generally understood to be the study",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T12:13:27Z"
+    },
+    {
+      "slug": "morality-biology",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Debunking Debunking",
+          "ctx": ", 124(4):\n813–859. \n\n Rini, R., 2016, “Debunking Debunking: A Regress Challenge\nfor Psychological",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ought  to act (Joyce 2006, Kitcher 2006a,b, 2011, and\nMachery and Mallon 2010). Is",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "of Normative Guidance  \n\n \nKitcher (2006a,b; 2011) has proposed a three-stage accou",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "(Nagel 1979, 142; McDowell 1995 and 1997a,b). Normative ethical\nconclusions are jus",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "rker 2014, Fraser 2014, FitzPatrick 2014a,b and 2017a,b,\nVavova 2015, Rini 2016, Le",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "raser 2014, FitzPatrick 2014a,b and 2017a,b,\nVavova 2015, Rini 2016, Levi and Levi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "nt will not go through (FitzPatrick 2014a,b;\n2016,\n 2017a,b). [ 11 ]  \n \n \nThe debu",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "hrough (FitzPatrick 2014a,b;\n2016,\n 2017a,b). [ 11 ]  \n \n \nThe debunking argument w",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 19,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:13:27Z"
+    },
+    {
+      "slug": "morality-definition",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2022",
+          "ctx": "=\n< https://plato.stanford.edu/archives/sum2022/entries/moral-conventional/ >. \n\n Macki",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:13:27Z"
+    },
+    {
+      "slug": "mulla-sadra",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "existence \n\n Existence",
+          "ctx": "mbining\ntwo syllogisms): \n\n \n\n There is existence \n\n Existence is a perfection above which no perfecti",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "existence \n\n Existence",
+          "ctx": "God is perfection and perfection in existence \n\n Existence is a singular and simple reality; there",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "huwa huwa",
+          "ctx": "ndividual remains who he is ( al-shakhs huwa huwa ). Do\nyou not see that the human from h",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 3,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 35
+      },
+      "checked_at": "2026-12-01T12:13:28Z"
+    },
+    {
+      "slug": "multiculturalism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "multiculturalism \n\n \nMulticulturalism",
+          "ctx": "ntries  \n \n \n\n \n \n\n \n\n 1. The claims of multiculturalism \n\n \nMulticulturalism is closely associated with “identity\npo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.4",
+          "ctx": ", P. Kelly (ed.), Oxford:\nPolity Press, pp.45–61. \n\n –––, 2006, “Multiculturalism an",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "shared language, that we are exposed\nto... That we learn...from other cultures, or",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "that we are exposed\nto... That we learn...from other cultures, or that we borrow w",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "r things being equal,\nthe more cultural... homogeneity within the population of a",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:13:28Z"
+    },
+    {
+      "slug": "multiple-realizability",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ng) and synthetic biology (Koskinen 2019a,b). After more than\nfifty years of detail",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:13:28Z"
+    },
+    {
+      "slug": "murdoch",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2013",
+          "ctx": "< https://plato.stanford.edu/archives/fall2013/entries/sartre/ > \n \n Forsberg, Niklas,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2019",
+          "ctx": "< https://plato.stanford.edu/archives/sum2019/entries/feminist-ethics/ >. \n \n Nussbau",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2021",
+          "ctx": "< https://plato.stanford.edu/archives/win2021/entries/simone-weil/ >. \n \n Ruddick, Sa",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "30s",
+          "ctx": "d by the Vienna\nCircle in the 1920s and 30s. Logical positivism essentially declare",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "60s",
+          "ctx": "views in her writings of the\n1950s and 60s is partly connected with her take on ex",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 43
+      },
+      "checked_at": "2026-12-01T12:13:28Z"
+    },
+    {
+      "slug": "music",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2004",
+          "ctx": "< https://plato.stanford.edu/archives/spr2004/entries/ingarden/ >. \n \n –––, 2006, “De",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "to1800",
+          "ctx": "f Western philosophy of music:antiquity to1800 |\n  imagination  |\n  Ingarden, Roman  |",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 24,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:13:29Z"
+    },
+    {
+      "slug": "mysticism",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "not not",
+          "ctx": "lly), we\nmust also say that “Reality is not not-reality” to counter\nan affirmation of i",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 26,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 46
+      },
+      "checked_at": "2026-12-01T12:13:29Z"
+    }
+  ]
+}
