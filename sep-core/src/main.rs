@@ -24,6 +24,7 @@ mod parser;
 mod patch_pool;
 mod specs_index;
 mod task;
+mod yuanwen;
 
 pub const EXIT_OK: i32 = 0;
 pub const EXIT_VIOLATION: i32 = 1;
@@ -211,6 +212,16 @@ pub enum ConvertCommand {
         #[arg(long)]
         to: Option<String>,
     },
+    /// 输出词条原始块序列（调试／对照）
+    Blocks { slug: String },
+    /// 对某块执行行内转换（调试／对照）
+    Inline {
+        slug: String,
+        #[arg(long, default_value_t = 0)]
+        index: usize,
+    },
+    /// 对全部块执行行内转换（调试／对照）
+    InlineAll { slug: String },
 }
 
 #[derive(Debug, Subcommand)]
@@ -476,6 +487,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::Extract { slugs, to } => {
                 convert_extract::extract(root, &slugs, to.as_deref())
             }
+            ConvertCommand::Blocks { slug } => yuanwen::blocks(root, &slug),
+            ConvertCommand::Inline { slug, index } => yuanwen::inline_block(root, &slug, index),
+            ConvertCommand::InlineAll { slug } => yuanwen::inline_all(root, &slug),
         },
         Command::Check { all, full, command } => match (all, command) {
             (true, None) => checks::all::run(root, full),

@@ -1,0 +1,734 @@
+//! 行内 HTML → Markdown（自 `tools/yuanwen.py::inline_to_md` 迁移）。
+//!
+//! 与父模块的块切分共用占位符约定：`\x00N\x00` 数学、`\x14N\x14` 显示环境、
+//! `\x07N\x07` 代码、`\x00TN\x00` 嵌套表（本阶段暂不处理嵌套表）。
+
+use crate::html_entities::unescape;
+use fancy_regex::Regex as FancyRegex;
+use regex::Regex;
+use std::collections::HashMap;
+use std::sync::LazyLock;
+
+use super::wrap_naked_envs;
+
+const BR_MARK: &str = "\x00BRL\x00";
+const O_EM: char = '\x08';
+const C_EM: char = '\x0e';
+const O_ST: char = '\x0f';
+const C_ST: char = '\x10';
+
+static LOWER_SPAN_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)<span\s+class="lower"\s*>|</span\s*>"#).unwrap());
+static MATH_SLOT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\x00(\d+)\x00").unwrap());
+static HREF_HTML_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^[a-zA-Z0-9][a-zA-Z0-9._-]*\.html$").unwrap());
+
+static SUP_MAP: LazyLock<HashMap<char, char>> = LazyLock::new(|| {
+    let mut m = HashMap::new();
+    for (k, v) in [
+        ('0', '⁰'),
+        ('1', '¹'),
+        ('2', '²'),
+        ('3', '³'),
+        ('4', '⁴'),
+        ('5', '⁵'),
+        ('6', '⁶'),
+        ('7', '⁷'),
+        ('8', '⁸'),
+        ('9', '⁹'),
+        ('+', '⁺'),
+        ('-', '⁻'),
+        ('−', '⁻'),
+        ('=', '⁼'),
+        ('(', '⁽'),
+        (')', '⁾'),
+        ('n', 'ⁿ'),
+        ('i', 'ⁱ'),
+        ('a', 'ᵃ'),
+        ('b', 'ᵇ'),
+        ('c', 'ᶜ'),
+        ('d', 'ᵈ'),
+        ('e', 'ᵉ'),
+        ('f', 'ᶠ'),
+        ('g', 'ᵍ'),
+        ('h', 'ʰ'),
+        ('j', 'ʲ'),
+        ('k', 'ᵏ'),
+        ('l', 'ˡ'),
+        ('m', 'ᵐ'),
+        ('o', 'ᵒ'),
+        ('p', 'ᵖ'),
+        ('r', 'ʳ'),
+        ('s', 'ˢ'),
+        ('t', 'ᵗ'),
+        ('u', 'ᵘ'),
+        ('v', 'ᵛ'),
+        ('w', 'ʷ'),
+        ('x', 'ˣ'),
+        ('y', 'ʸ'),
+        ('z', 'ᶻ'),
+        ('A', 'ᴬ'),
+        ('B', 'ᴮ'),
+        ('D', 'ᴰ'),
+        ('E', 'ᴱ'),
+        ('G', 'ᴳ'),
+        ('H', 'ᴴ'),
+        ('I', 'ᴵ'),
+        ('J', 'ᴶ'),
+        ('K', 'ᴷ'),
+        ('L', 'ᴸ'),
+        ('M', 'ᴹ'),
+        ('N', 'ᴺ'),
+        ('O', 'ᴼ'),
+        ('P', 'ᴾ'),
+        ('R', 'ᴿ'),
+        ('T', 'ᵀ'),
+        ('U', 'ᵁ'),
+        ('V', 'ⱽ'),
+        ('W', 'ᵂ'),
+        ('α', 'ᵅ'),
+        ('β', 'ᵝ'),
+        ('γ', 'ᵞ'),
+        ('δ', 'ᵟ'),
+        ('ε', 'ᵋ'),
+        ('θ', 'ᶿ'),
+        ('ι', 'ᶥ'),
+        ('φ', 'ᶲ'),
+        ('π', 'ᵠ'),
+    ] {
+        m.insert(k, v);
+    }
+    m
+});
+
+static SUB_MAP: LazyLock<HashMap<char, char>> = LazyLock::new(|| {
+    let mut m = HashMap::new();
+    for (k, v) in [
+        ('0', '₀'),
+        ('1', '₁'),
+        ('2', '₂'),
+        ('3', '₃'),
+        ('4', '₄'),
+        ('5', '₅'),
+        ('6', '₆'),
+        ('7', '₇'),
+        ('8', '₈'),
+        ('9', '₉'),
+        ('+', '₊'),
+        ('-', '₋'),
+        ('−', '₋'),
+        ('=', '₌'),
+        ('(', '₍'),
+        (')', '₎'),
+        ('a', 'ₐ'),
+        ('e', 'ₑ'),
+        ('h', 'ₕ'),
+        ('i', 'ᵢ'),
+        ('j', 'ⱼ'),
+        ('k', 'ₖ'),
+        ('l', 'ₗ'),
+        ('m', 'ₘ'),
+        ('n', 'ₙ'),
+        ('o', 'ₒ'),
+        ('p', 'ₚ'),
+        ('r', 'ᵣ'),
+        ('s', 'ₛ'),
+        ('t', 'ₜ'),
+        ('u', 'ᵤ'),
+        ('v', 'ᵥ'),
+        ('x', 'ₓ'),
+        ('β', 'ᵦ'),
+        ('γ', 'ᵧ'),
+        ('ρ', 'ᵨ'),
+        ('φ', 'ᵩ'),
+        ('χ', 'ᵪ'),
+    ] {
+        m.insert(k, v);
+    }
+    m
+});
+
+static SUPSUB_REV: LazyLock<HashMap<char, char>> = LazyLock::new(|| {
+    let mut m = HashMap::new();
+    for (k, v) in SUP_MAP.iter().chain(SUB_MAP.iter()) {
+        m.insert(*v, *k);
+    }
+    m
+});
+
+static GREEK_UNI: LazyLock<Vec<(&'static str, char)>> = LazyLock::new(|| {
+    vec![
+        ("alpha", 'α'),
+        ("beta", 'β'),
+        ("gamma", 'γ'),
+        ("delta", 'δ'),
+        ("epsilon", 'ε'),
+        ("varepsilon", 'ε'),
+        ("zeta", 'ζ'),
+        ("eta", 'η'),
+        ("theta", 'θ'),
+        ("iota", 'ι'),
+        ("kappa", 'κ'),
+        ("lambda", 'λ'),
+        ("mu", 'μ'),
+        ("nu", 'ν'),
+        ("xi", 'ξ'),
+        ("pi", 'π'),
+        ("rho", 'ρ'),
+        ("sigma", 'σ'),
+        ("tau", 'τ'),
+        ("phi", 'φ'),
+        ("varphi", 'φ'),
+        ("chi", 'χ'),
+        ("psi", 'ψ'),
+        ("omega", 'ω'),
+        ("varpi", 'ϖ'),
+        ("varrho", 'ϱ'),
+        ("varsigma", 'ς'),
+        ("vartheta", 'ϑ'),
+        ("Gamma", 'Γ'),
+        ("Delta", 'Δ'),
+        ("Theta", 'Θ'),
+        ("Lambda", 'Λ'),
+        ("Xi", 'Ξ'),
+        ("Pi", 'Π'),
+        ("Sigma", 'Σ'),
+        ("Upsilon", 'Υ'),
+        ("Phi", 'Φ'),
+        ("Psi", 'Ψ'),
+        ("Omega", 'Ω'),
+    ]
+});
+static GREEK_C_DEFER: [&str; 5] = ["Delta", "mu", "Omega", "Sigma", "Lambda"];
+
+static COMMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
+static MATH_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?s)(\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\))").unwrap());
+static TAGLIKE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"</?[a-zA-Z][a-zA-Z0-9]*(?:[\s/>]|$)").unwrap());
+static ENV_SPAN_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
+    FancyRegex::new(
+        r"\\begin\{(align\*?|aligned|gather\*?|gathered|multline\*?|equation\*?|eqnarray\*?|displaymath)\}[\s\S]*?\\end\{\1\}",
+    )
+    .unwrap()
+});
+static NOTE_REF_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(
+        r#"(?is)<sup>\s*\[?\s*<a\s+href="notes\.html#(?P<ref>[A-Za-z0-9_-]+)"[^>]*>\s*[^<]*\s*</a>\s*\]?\s*</sup>"#,
+    )
+    .unwrap()
+});
+static LINK_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r#"(?is)<a\b[^>]*href="(?P<href>[^"]*)"[^>]*>(?P<t>.*?)</a>"#).unwrap()
+});
+static CODE_SRC_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?s)<code>([^<]*)</code>").unwrap());
+static CODE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`[^`]*`").unwrap());
+static ESC_LIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>|[^<]+").unwrap());
+static BR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<br\s*/?>").unwrap());
+static SPAN_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</?span[^>]*>").unwrap());
+static IMG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<img[^>]*>").unwrap());
+static TAG_STRIP_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
+static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[ \t\r\n\f\v]+").unwrap());
+static WS_ENTITY_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?:[ \t\r\n\f\v\xa0\u2028\u2029]|&nbsp;?|&#160;|&#xa0;|&#8232;|&#8233;)").unwrap()
+});
+static EMPH_TAG_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)<(/?)(em|i|strong|b)(?:\s[^>]*)?>").unwrap());
+static EMPH_BLOCK_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(?is)<(em|i|strong|b)\b[^>]*>.*?</\1>").unwrap());
+static SUPSUB_OPEN_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)<span\s+class="supsub"\s*>"#).unwrap());
+static SPAN_SCAN_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)<span\b[^>]*>|</span\s*>").unwrap());
+static SUP_PREFIX_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)<sup[^>]*>\s*\[?\s*$").unwrap());
+static NUMISH_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?s)^\[?\s*[A-Za-z]?\d+\.?\s*\]?$").unwrap());
+static IMG_SRC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"\ssrc="([^"]*)""#).unwrap());
+static IMG_ALT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"\salt="([^"]*)""#).unwrap());
+static IMG_LOCAL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^[A-Za-z0-9._%+-]+$").unwrap());
+
+fn esc_math_dollar(body: &str, display: bool) -> String {
+    if display {
+        let mut b = body.to_string();
+        if b.starts_with('$') {
+            b.insert(0, '\\');
+        }
+        if b.ends_with('$') && !b.ends_with("\\$") {
+            b.pop();
+            b.push_str("\\$");
+        }
+        return b;
+    }
+    let mut out = String::with_capacity(body.len());
+    let mut prev = '\0';
+    for c in body.chars() {
+        if c == '$' && prev != '\\' {
+            out.push('\\');
+        }
+        out.push(c);
+        prev = c;
+    }
+    out
+}
+
+fn subsup_md(inner: &str, mapping: &HashMap<char, char>, marker: &str) -> String {
+    let plain = Regex::new(r"(?i)</?(?:font|span)\b[^>]*>")
+        .unwrap()
+        .replace_all(inner, "")
+        .to_string();
+    if !plain.is_empty() && plain.chars().all(|c| mapping.contains_key(&c)) {
+        return plain.chars().map(|c| mapping[&c]).collect();
+    }
+    marker.replace("{}", inner).replace("%s", inner)
+}
+
+fn rewrite_supsub(mut s: String) -> String {
+    let mut pos = 0usize;
+    loop {
+        let Some(m) = SUPSUB_OPEN_RE.find(&s[pos..]) else {
+            return s;
+        };
+        let start = pos + m.start();
+        let after = pos + m.end();
+        let (close_start, close_end) = match_span_end(&s, after);
+        let (Some(cs), Some(ce)) = (close_start, close_end) else {
+            return s;
+        };
+        let inner = &s[after..cs];
+        let rep = LOWER_SPAN_RE.replace_all(inner, "").to_string();
+        let mut next = String::with_capacity(s.len());
+        next.push_str(&s[..start]);
+        next.push_str(&rep);
+        next.push_str(&s[ce..]);
+        s = next;
+        pos = start + rep.len();
+    }
+}
+
+fn match_span_end(s: &str, start: usize) -> (Option<usize>, Option<usize>) {
+    let mut depth = 1i32;
+    for m in SPAN_SCAN_RE.find_iter(&s[start..]) {
+        let txt = m.as_str();
+        depth += if txt.starts_with("</") { -1 } else { 1 };
+        if depth == 0 {
+            return (Some(start + m.start()), Some(start + m.end()));
+        }
+    }
+    (None, None)
+}
+
+fn balanced_subsup(mut s: String, tag: &str) -> String {
+    let mp = if tag == "sub" { &*SUB_MAP } else { &*SUP_MAP };
+    let marker = if tag == "sub" { "_{%s}" } else { "^{%s}" };
+    let op_re = Regex::new(&format!(r"(?i)<{}[^>]*>", regex::escape(tag))).unwrap();
+    let cl_re = Regex::new(&format!(r"(?i)</{}\s*>", regex::escape(tag))).unwrap();
+    loop {
+        let Some(cm) = cl_re.find(&s) else {
+            return s;
+        };
+        let Some(om) = op_re.find_iter(&s[..cm.start()]).last() else {
+            return s;
+        };
+        let inner = &s[om.end()..cm.start()];
+        let rep = subsup_md(inner, mp, marker);
+        let mut next = String::with_capacity(s.len());
+        next.push_str(&s[..om.start()]);
+        next.push_str(&rep);
+        next.push_str(&s[cm.end()..]);
+        s = next;
+    }
+}
+
+fn mark_math_in_emph(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    let mut last = 0usize;
+    for cap in EMPH_BLOCK_RE.captures_iter(s).flatten() {
+        let Some(m) = cap.get(0) else { continue };
+        out.push_str(&s[last..m.start()]);
+        let seg = m.as_str();
+        out.push_str(&MATH_SLOT_RE.replace_all(seg, "\x15$1\x15"));
+        last = m.end();
+    }
+    out.push_str(&s[last..]);
+    out
+}
+
+struct EmphFrame {
+    kind: char,
+    slot: Option<usize>,
+}
+
+fn drop_multiline_emph(t: &str) -> String {
+    let chars: Vec<char> = t.chars().collect();
+    let mut res = String::with_capacity(t.len());
+    let mut i = 0usize;
+    while i < chars.len() {
+        let c = chars[i];
+        if c == O_EM || c == O_ST {
+            let close = if c == O_EM { C_EM } else { C_ST };
+            if let Some(rel) = chars[i + 1..].iter().position(|&x| x == close) {
+                let j = i + 1 + rel;
+                let inner: String = chars[i + 1..j].iter().collect();
+                if inner.contains(BR_MARK) {
+                    res.push_str(&inner);
+                    i = j + 1;
+                    continue;
+                }
+            }
+        }
+        res.push(c);
+        i += 1;
+    }
+    res
+}
+
+fn emph_tags_to_md(s: &str) -> String {
+    let mut out: Vec<String> = Vec::new();
+    let mut stack: Vec<EmphFrame> = Vec::new();
+    let mut pos = 0usize;
+    for m in EMPH_TAG_RE.find_iter(s) {
+        if m.start() > pos {
+            out.push(s[pos..m.start()].to_string());
+        }
+        let caps = EMPH_TAG_RE.captures(m.as_str()).unwrap();
+        let name = caps.get(2).map_or("", |x| x.as_str()).to_lowercase();
+        let kind = if name == "strong" || name == "b" {
+            's'
+        } else {
+            'e'
+        };
+        if caps.get(1).is_some_and(|g| !g.as_str().is_empty()) {
+            if let Some(hit) = stack.iter().rposition(|f| f.kind == kind) {
+                while stack.len() > hit + 1 {
+                    let f = stack.pop().unwrap();
+                    if f.slot.is_some() {
+                        out.push(if f.kind == 's' {
+                            C_ST.to_string()
+                        } else {
+                            C_EM.to_string()
+                        });
+                    }
+                }
+                let f = stack.pop().unwrap();
+                if f.slot.is_some() {
+                    out.push(if f.kind == 's' {
+                        C_ST.to_string()
+                    } else {
+                        C_EM.to_string()
+                    });
+                }
+            }
+        } else if stack.last().is_some_and(|f| f.kind == kind) {
+            stack.push(EmphFrame { kind, slot: None });
+        } else {
+            out.push(if kind == 's' {
+                O_ST.to_string()
+            } else {
+                O_EM.to_string()
+            });
+            stack.push(EmphFrame {
+                kind,
+                slot: Some(out.len() - 1),
+            });
+        }
+        pos = m.end();
+    }
+    if pos < s.len() {
+        out.push(s[pos..].to_string());
+    }
+    for f in &stack {
+        if let Some(slot) = f.slot {
+            out[slot] = String::new();
+        }
+    }
+    let mut t = out.concat();
+    let ws = WS_ENTITY_RE.as_str();
+    let re_close = Regex::new(&format!(r"({ws}+)([{C_EM}{C_ST}])")).unwrap();
+    t = re_close.replace_all(&t, "$2$1").to_string();
+    let re_open = Regex::new(&format!(r"([{O_EM}{O_ST}])({ws}+)")).unwrap();
+    t = re_open.replace_all(&t, "$2$1").to_string();
+    t = t.replace(&format!("{C_EM}{O_EM}"), "");
+    t = t.replace(&format!("{C_ST}{O_ST}"), "");
+    t = drop_multiline_emph(&t);
+    t.replace(&format!("{O_EM}{C_EM}"), "")
+        .replace(&format!("{O_ST}{C_ST}"), "")
+}
+
+fn emph_finish(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    for c in s.chars() {
+        match c {
+            O_ST | C_ST => out.push_str("**"),
+            O_EM | C_EM => out.push('*'),
+            _ => out.push(c),
+        }
+    }
+    out
+}
+
+fn esc_lit(seg: &str) -> String {
+    if seg.starts_with('<') {
+        return seg.to_string();
+    }
+    let mut t = seg.replace('\\', "\\\\");
+    t = t.replace('*', "\\*");
+    t.replace('$', "\\$")
+}
+
+fn noteref_ref(ref_: &str) -> String {
+    ref_.strip_prefix("note-").unwrap_or(ref_).to_string()
+}
+
+fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
+    let caps = LINK_RE.captures(m).unwrap();
+    let href = caps
+        .name("href")
+        .map_or("", |x| x.as_str())
+        .trim()
+        .to_string();
+    let text = caps.name("t").map_or("", |x| x.as_str()).to_string();
+    if href.starts_with('#') || href == "index.html" || href.starts_with("index.html#") {
+        return text;
+    }
+    if let Some(rest) = href.strip_prefix("notes.html#") {
+        let ref_ = noteref_ref(rest.split('&').next().unwrap_or(""));
+        if ref_.is_empty() {
+            return text;
+        }
+        let plain = TAG_STRIP_RE.replace_all(&text, "").trim().to_string();
+        let pre_chars: Vec<char> = s_before.chars().collect();
+        let pre: String = pre_chars[pre_chars.len().saturating_sub(24)..]
+            .iter()
+            .collect();
+        let in_sup = SUP_PREFIX_RE.is_match(&pre);
+        let mut numish = plain.replace("^{", "").replace("_{", "").replace('}', "");
+        numish = numish
+            .chars()
+            .map(|c| *SUPSUB_REV.get(&c).unwrap_or(&c))
+            .collect();
+        if !plain.is_empty() && !in_sup && !NUMISH_RE.is_match(&numish) {
+            return format!("[{text}](notes.html#note-{ref_})");
+        }
+        return format!("[^note-{ref_}]");
+    }
+    if let Some(slug) = slug
+        && Regex::new(r"^[A-Za-z0-9._%+-]+\.(?:png|jpe?g|gif|svg|webp|pdf)$")
+            .unwrap()
+            .is_match(&href)
+    {
+        return format!("[{text}](../assets/{slug}/{href})");
+    }
+    if let Some(slug) = slug
+        && HREF_HTML_RE.is_match(&href)
+    {
+        let base = &href[..href.len() - 5];
+        return format!("[{text}]({slug}.{base}.md)");
+    }
+    if href.starts_with("http:") || href.starts_with("https:") {
+        let mut h = href;
+        if h.matches(')').count() != h.matches('(').count() {
+            h = h.replace('(', "%28").replace(')', "%29");
+        }
+        return format!("[{text}]({h})");
+    }
+    text
+}
+
+fn img_replace(tag: &str, slug: Option<&str>) -> String {
+    let Some(sm) = IMG_SRC_RE.captures(tag) else {
+        return String::new();
+    };
+    let src = unescape(sm.get(1).map_or("", |x| x.as_str()))
+        .trim()
+        .to_string();
+    let alt = IMG_ALT_RE
+        .captures(tag)
+        .map(|c| unescape(c.get(1).map_or("", |x| x.as_str())))
+        .unwrap_or_default();
+    if let Some(slug) = slug
+        && IMG_LOCAL_RE.is_match(&src)
+    {
+        return format!("![{alt}](../assets/{slug}/{src})");
+    }
+    if src.starts_with("http://") || src.starts_with("https://") {
+        return format!("![{alt}]({src})");
+    }
+    String::new()
+}
+
+fn greek_of(name: &str) -> Option<char> {
+    GREEK_UNI.iter().find(|(n, _)| *n == name).map(|(_, c)| *c)
+}
+
+fn restore_math_value(val: &str, idx: usize, s: &str) -> String {
+    let v = WS_RE.replace_all(&unescape(val), " ").trim().to_string();
+    if v.starts_with("\\(") && v.ends_with("\\)") {
+        let body = esc_math_dollar(&v[2..v.len() - 2], false);
+        if body.trim().is_empty() {
+            return r"\(\)".to_string();
+        }
+        if let Some(caps) = Regex::new(r"^\\([A-Za-z]+)$").unwrap().captures(&body) {
+            let name = caps.get(1).unwrap().as_str();
+            if let Some(ch) = greek_of(name)
+                && !GREEK_C_DEFER.contains(&name)
+            {
+                let key = format!("\x00{idx}\x00");
+                let p = s.find(&key);
+                let prev_c = p.and_then(|p| s[..p].chars().next_back()).unwrap_or('\0');
+                let after = p
+                    .and_then(|p| s[p + key.len()..].chars().next())
+                    .unwrap_or('\0');
+                if s.contains(&format!("\x15{idx}\x15")) || prev_c == '*' || after == '*' {
+                    return format!("\\\\(\\{name}\\\\)");
+                }
+                return format!("*{ch}*");
+            }
+        }
+        return format!("${body}$");
+    }
+    if v.starts_with("\\[") && v.ends_with("\\]") {
+        return format!("$${}$$", esc_math_dollar(&v[2..v.len() - 2], true));
+    }
+    v
+}
+
+pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
+    if html.is_empty() {
+        return String::new();
+    }
+    let mut s = COMMENT_RE.replace_all(html, "").to_string();
+    s = rewrite_supsub(s);
+    s = NOTE_REF_RE
+        .replace_all(&s, |caps: &regex::Captures| {
+            let r = caps.name("ref").map_or("", |x| x.as_str());
+            format!("[^note-{}]", noteref_ref(r))
+        })
+        .to_string();
+    // 嵌套表占位：本阶段暂不迁移，保留原样（后续 table 阶段补齐）。
+    s = balanced_subsup(s, "sub");
+    s = balanced_subsup(s, "sup");
+
+    let mut store: Vec<String> = Vec::new();
+    s = MATH_RE
+        .replace_all(&s, |caps: &regex::Captures| {
+            let m = caps.get(0).unwrap().as_str();
+            if TAGLIKE_RE.is_match(m) {
+                return m.to_string();
+            }
+            store.push(m.to_string());
+            format!("\x00{}\x00", store.len() - 1)
+        })
+        .to_string();
+    let mut env_store: Vec<String> = Vec::new();
+    s = ENV_SPAN_RE
+        .replace_all(&s, |caps: &fancy_regex::Captures| {
+            env_store.push(caps.get(0).unwrap().as_str().to_string());
+            format!("\x14{}\x14", env_store.len() - 1)
+        })
+        .to_string();
+
+    // 链接：逐条替换，保留 Python 对 `s` 前缀的读取（<sup> 判定）。
+    let mut out = String::with_capacity(s.len());
+    let mut last = 0usize;
+    for cap in LINK_RE.captures_iter(&s) {
+        let m = cap.get(0).unwrap();
+        out.push_str(&s[last..m.start()]);
+        out.push_str(&link_replace(m.as_str(), &s[..m.start()], slug));
+        last = m.end();
+    }
+    out.push_str(&s[last..]);
+    s = out;
+
+    s = CODE_SRC_RE.replace_all(&s, "`$1`").to_string();
+    s = mark_math_in_emph(&s);
+    s = emph_tags_to_md(&s);
+
+    let mut cstore: Vec<String> = Vec::new();
+    s = CODE_RE
+        .replace_all(&s, |caps: &regex::Captures| {
+            cstore.push(caps.get(0).unwrap().as_str().to_string());
+            format!("\x07{}\x07", cstore.len() - 1)
+        })
+        .to_string();
+
+    s = ESC_LIT_RE
+        .replace_all(&s, |caps: &regex::Captures| {
+            esc_lit(caps.get(0).unwrap().as_str())
+        })
+        .to_string();
+    for (i, v) in cstore.iter().enumerate() {
+        s = s.replace(&format!("\x07{i}\x07"), v);
+    }
+    s = emph_finish(&s);
+    s = BR_RE.replace_all(&s, " ").to_string();
+    s = SPAN_TAG_RE.replace_all(&s, "").to_string();
+    s = IMG_RE
+        .replace_all(&s, |caps: &regex::Captures| {
+            img_replace(caps.get(0).unwrap().as_str(), slug)
+        })
+        .to_string();
+    s = TAG_STRIP_RE.replace_all(&s, "").to_string();
+    s = unescape(&s);
+    s = WS_RE.replace_all(&s, " ").trim().to_string();
+
+    for (idx, val) in store.iter().enumerate() {
+        let v = restore_math_value(val, idx, &s);
+        s = s.replace(&format!("\x00{idx}\x00"), &v);
+        s = s.replace(&format!("\x15{idx}\x15"), &v);
+    }
+    for (idx, val) in env_store.iter().enumerate() {
+        let v = WS_RE.replace_all(&unescape(val), " ").trim().to_string();
+        s = s.replace(&format!("\x14{idx}\x14"), &format!("$${v}$$"));
+    }
+    for (idx, val) in store.iter().enumerate() {
+        let key = format!("\x00{idx}\x00");
+        if !s.contains(&key) {
+            continue;
+        }
+        let v = WS_RE.replace_all(&unescape(val), " ").trim().to_string();
+        let v = if v.starts_with("\\(") && v.ends_with("\\)") {
+            let body = esc_math_dollar(&v[2..v.len() - 2], false);
+            if body.trim().is_empty() {
+                r"\(\)".to_string()
+            } else {
+                format!("\\\\({body}\\\\)")
+            }
+        } else if v.starts_with("\\[") && v.ends_with("\\]") {
+            format!("$${}$$", esc_math_dollar(&v[2..v.len() - 2], true))
+        } else {
+            v
+        };
+        s = s.replace(&key, &v);
+    }
+    s = wrap_naked_envs(&s);
+    s
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn plain_text_and_emph() {
+        assert_eq!(inline_to_md("Hello <em>world</em>", None), "Hello *world*");
+    }
+
+    #[test]
+    fn inline_math_and_greek() {
+        assert_eq!(
+            inline_to_md(r"值 \(x+1\) 与 \(\phi\)", None),
+            "值 $x+1$ 与 *φ*"
+        );
+    }
+
+    #[test]
+    fn sup_sub_native_chars() {
+        assert_eq!(
+            inline_to_md("x<sup>2</sup> and H<sub>2</sub>O", None),
+            "x² and H₂O"
+        );
+    }
+}
