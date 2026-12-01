@@ -2418,9 +2418,9 @@
      "kind": "word_digit_eq",
      "token": "Winter2021",
      "ctx": "e Stanford Encyclopedia of Philosophy  (Winter2021), Edward\nN. Zalta (ed.), URL =\n < https",
-     "verdict": "false_positive",
-     "exempt_class": "A",
-     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "“(Winter2021)” 缺空格，应为 “(Winter 2021)”（SEP 版次标记）；实为缺空格",
      "evidence": "html/rule-following/index.html"
     },
     {
@@ -2694,8 +2694,8 @@
  "totals": {
   "entries": 85,
   "candidates": 234,
-  "true_defect": 23,
-  "false_positive": 211,
+  "true_defect": 24,
+  "false_positive": 210,
   "pending": 0,
   "by_kind": {
    "word_digit_eq": 51,

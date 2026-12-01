@@ -4450,8 +4450,8 @@
 {"group": "S", "slug": "skepticism-moral-responsibility", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
 {"group": "S", "slug": "skepticism-moral-responsibility", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
 {"group": "S", "slug": "skepticism-moral-responsibility", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
-{"group": "S", "slug": "skepticism-moral-responsibility", "kind": "comma_no_space", "token": "a,b", "ledger": "true_defect", "ledger_class": null, "form": "letter_comma", "my_note": "agree"}
-{"group": "S", "slug": "skepticism-moral-responsibility", "kind": "comma_no_space", "token": "a,b", "ledger": "true_defect", "ledger_class": null, "form": "letter_comma", "my_note": "agree"}
+{"group": "S", "slug": "skepticism-moral-responsibility", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": null, "form": "letter_comma", "my_note": "corrected_FP_r8"}
+{"group": "S", "slug": "skepticism-moral-responsibility", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": null, "form": "letter_comma", "my_note": "corrected_FP_r8"}
 {"group": "S", "slug": "skepticism-moral-responsibility", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "letter_comma", "my_note": "agree"}
 {"group": "S", "slug": "skepticism-moral-responsibility", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "letter_comma", "my_note": "agree"}
 {"group": "S", "slug": "skepticism-moral-responsibility", "kind": "punct_run", "token": ",,", "ledger": "true_defect", "ledger_class": null, "form": ",RUN", "my_note": "agree"}

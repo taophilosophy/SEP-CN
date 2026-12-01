@@ -4,15 +4,16 @@
  "session": "pc6-t013-pqrst-20261201",
  "state": "done",
  "claimed_at": "2026-12-01T11:45:00Z",
- "updated_at": "2026-12-01T12:25:00Z",
+ "updated_at": "2026-12-02T00:00:00Z",
  "report_md": "specs/070-full-rust-migration/results/t013/R.md",
  "report_json": "specs/070-full-rust-migration/results/t013/R.json",
  "raw": "specs/070-full-rust-migration/results/t013/raw/R.json",
  "counts": {
   "entries": 85,
   "candidates": 234,
-  "true_defect": 23,
-  "false_positive": 211,
+  "true_defect": 24,
+  "false_positive": 210,
   "pending": 0
- }
+ },
+ "note": "六轮增补 1 条 word_digit 缺空格 under-call（Winter2021）"
 }

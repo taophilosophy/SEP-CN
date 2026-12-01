@@ -11,9 +11,9 @@
  "counts": {
   "entries": 160,
   "candidates": 663,
-  "true_defect": 92,
-  "false_positive": 571,
+  "true_defect": 90,
+  "false_positive": 573,
   "pending": 0
  },
- "note": "五轮逐条复核：补入 1 条 comma 缺空格 under-call"
+ "note": "五轮逐条复核：补入 1 条 comma 缺空格 under-call；八轮改判 0 条 comma 年份后缀 over-call；八轮 2 条 comma 年份后缀 over-call 改判"
 }

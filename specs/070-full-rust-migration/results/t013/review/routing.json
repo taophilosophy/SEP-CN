@@ -1,14 +1,14 @@
 {
  "schema": "sep-cn-t013-routing/1",
  "generated_at": "2026-12-02",
- "note": "T013 true_defect 路由清单（递归复核后：856 条）。文字层→全局勘误表（ADR-0076）。",
+ "note": "T013 true_defect 路由清单（递归复核后：855 条）。文字层→全局勘误表（ADR-0076）。",
  "totals": {
-  "true_defect": 856,
+  "true_defect": 855,
   "by_kind": {
-   "comma_no_space": 84,
+   "comma_no_space": 82,
    "pp_no_space": 177,
    "punct_run": 251,
-   "word_digit_eq": 47,
+   "word_digit_eq": 48,
    "doubled_word": 296,
    "digit_for_letter": 1
   }
@@ -7086,6 +7086,16 @@
   },
   {
    "group": "R",
+   "slug": "rule-following",
+   "kind": "word_digit_eq",
+   "token": "Winter2021",
+   "ctx": "e Stanford Encyclopedia of Philosophy  (Winter2021), Edward\nN. Zalta (ed.), URL =\n < https",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": false
+  },
+  {
+   "group": "R",
    "slug": "rule-of-law",
    "kind": "punct_run",
    "token": "..",
@@ -7630,26 +7640,6 @@
    "kind": "pp_no_space",
    "token": "pp.6",
    "ctx": "ndividual Volition and Social Context , pp.61–75, Cambridge, MA: MIT\nPress. \n\n –––,",
-   "layer": "text",
-   "route": "errata",
-   "errata_slug_present": false
-  },
-  {
-   "group": "S",
-   "slug": "skepticism-moral-responsibility",
-   "kind": "comma_no_space",
-   "token": "a,b",
-   "ctx": "do 2001,\n2013, 2014, 2017,, forthcoming-a,b; Vilhauer 2013a,b; Focquaert,\nGlenn, Ra",
-   "layer": "text",
-   "route": "errata",
-   "errata_slug_present": false
-  },
-  {
-   "group": "S",
-   "slug": "skepticism-moral-responsibility",
-   "kind": "comma_no_space",
-   "token": "a,b",
-   "ctx": "4, 2017,, forthcoming-a,b; Vilhauer 2013a,b; Focquaert,\nGlenn, Raine 2013, forthcom",
    "layer": "text",
    "route": "errata",
    "errata_slug_present": false

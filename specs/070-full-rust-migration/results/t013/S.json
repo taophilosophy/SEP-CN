@@ -3015,18 +3015,18 @@
      "kind": "comma_no_space",
      "token": "a,b",
      "ctx": "do 2001,\n2013, 2014, 2017,, forthcoming-a,b; Vilhauer 2013a,b; Focquaert,\nGlenn, Ra",
-     "verdict": "true_defect",
-     "exempt_class": null,
-     "reason": "双逗号",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "“forthcoming-a,b”/“2013a,b” 系年份/forthcoming 后缀列表，规范写法，非缺空格；改判误报",
      "evidence": "html/skepticism-moral-responsibility/index.html"
     },
     {
      "kind": "comma_no_space",
      "token": "a,b",
      "ctx": "4, 2017,, forthcoming-a,b; Vilhauer 2013a,b; Focquaert,\nGlenn, Raine 2013, forthcom",
-     "verdict": "true_defect",
-     "exempt_class": null,
-     "reason": "双逗号",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "“forthcoming-a,b”/“2013a,b” 系年份/forthcoming 后缀列表，规范写法，非缺空格；改判误报",
      "evidence": "html/skepticism-moral-responsibility/index.html"
     },
     {
@@ -7059,8 +7059,8 @@
  "totals": {
   "entries": 160,
   "candidates": 663,
-  "true_defect": 92,
-  "false_positive": 571,
+  "true_defect": 90,
+  "false_positive": 573,
   "pending": 0,
   "by_kind": {
    "word_digit_eq": 306,
