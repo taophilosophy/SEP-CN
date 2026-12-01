@@ -26,6 +26,7 @@ ureq = "=3.5.2"
 lto = "thin"
 codegen-units = 1
 strip = "symbols"
+panic = "abort"
 
 [lints.rust]
 unsafe_code = "forbid"

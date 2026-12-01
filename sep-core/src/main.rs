@@ -20,6 +20,7 @@ mod html_entities;
 mod http;
 mod parser;
 mod patch_pool;
+mod task;
 
 pub const EXIT_OK: i32 = 0;
 pub const EXIT_VIOLATION: i32 = 1;
@@ -153,6 +154,15 @@ pub enum Command {
         strict: bool,
         #[arg(long)]
         go: bool,
+        /// 缓存清理模式（默认干跑）
+        #[arg(long)]
+        cache: bool,
+        /// 允许删除 sep-core/target（丢失增量编译与 release 二进制）
+        #[arg(long)]
+        include_target: bool,
+        /// 允许删除 .mimosa 安全扫描缓存（约 90 万文件）
+        #[arg(long)]
+        include_mimosa: bool,
     },
     /// 六轴审计（R7 迁移）
     Audit {
@@ -167,6 +177,33 @@ pub enum Command {
     },
     /// 自检：启动 tokio multi-thread 与 rayon 线程池
     Selftest,
+    /// 任务状态机与建账交割（1.3 阶段迁移）
+    Task {
+        #[command(subcommand)]
+        command: TaskCommand,
+    },
+}
+
+#[derive(Debug, Subcommand)]
+pub enum TaskCommand {
+    /// 输出任务 JSON
+    Show {
+        slug: String,
+    },
+    /// 置空：仅留 H1，state → cleared（1.3.2）
+    Clear {
+        slug: String,
+    },
+    /// 打回 pending：质量返工或上游同步（1.3.1）
+    Reopen {
+        slug: String,
+        #[arg(long)]
+        reason: String,
+        #[arg(long, default_value = "?")]
+        actor: String,
+        #[arg(long = "upstream-sync")]
+        upstream_sync: bool,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -357,6 +394,24 @@ pub enum FetchCommand {
 pub fn run(command: Command, root: &Path) -> Envelope {
     match command {
         Command::Selftest => selftest(),
+        Command::Task { command } => {
+            let ctx = task::Ctx::new(root);
+            let out = match command {
+                TaskCommand::Show { slug } => task::show(&ctx, &slug),
+                TaskCommand::Clear { slug } => task::clear(&ctx, &slug),
+                TaskCommand::Reopen {
+                    slug,
+                    reason,
+                    actor,
+                    upstream_sync,
+                } => task::reopen(&ctx, &slug, &reason, &actor, upstream_sync),
+            };
+            match out {
+                Ok(v) => Envelope::new("task", EXIT_OK).with_data(v),
+                Err(e) => Envelope::new("task", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_TASK", e)]),
+            }
+        }
         Command::Check { all, full, command } => match (all, command) {
             (true, None) => checks::all::run(root, full),
             (true, Some(_)) => {
@@ -463,7 +518,20 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 no_convert,
             ),
         },
-        Command::Clean { check, strict, go } => checks::clean::run(root, check, strict, go),
+        Command::Clean {
+            check,
+            strict,
+            go,
+            cache,
+            include_target,
+            include_mimosa,
+        } => {
+            if cache {
+                checks::clean::run_cache(root, go, include_target, include_mimosa)
+            } else {
+                checks::clean::run(root, check, strict, go)
+            }
+        }
         Command::Audit {
             axis,
             serial,

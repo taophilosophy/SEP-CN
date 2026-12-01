@@ -193,8 +193,144 @@ fn delete(root: &Path, target: &Target) -> Result<(), String> {
     result.map_err(|e| format!("{}：{e}", target.path))
 }
 
-pub fn run(root: &Path, _check: bool, strict: bool, go: bool) -> Envelope {
-    let tracked = match tracked_set(root) {
+#[derive(Debug, Serialize)]
+struct CacheTarget {
+    path: String,
+    kind: &'static str,
+    files: usize,
+    bytes: u64,
+    eligible: bool,
+    reason: &'static str,
+}
+
+#[derive(Debug, Serialize)]
+struct CacheReport {
+    schema: &'static str,
+    dry_run: bool,
+    targets: Vec<CacheTarget>,
+    total_bytes: u64,
+    deleted: Vec<String>,
+    failures: Vec<String>,
+}
+
+fn dir_usage(path: &Path) -> (usize, u64) {
+    let mut files = 0usize;
+    let mut bytes = 0u64;
+    let mut stack = vec![path.to_path_buf()];
+    while let Some(dir) = stack.pop() {
+        let Ok(entries) = fs::read_dir(&dir) else { continue };
+        for entry in entries.flatten() {
+            let p = entry.path();
+            let Ok(meta) = fs::symlink_metadata(&p) else { continue };
+            if meta.file_type().is_symlink() {
+                continue;
+            }
+            if meta.is_dir() {
+                stack.push(p);
+            } else {
+                files += 1;
+                bytes += meta.len();
+            }
+        }
+    }
+    (files, bytes)
+}
+
+/// 缓存清理：只处理白名单缓存目录；默认干跑，`--go` 才删除。
+/// `include_target` 允许删除 Rust 构建目录（会丢失增量编译与 release 二进制）；
+/// `include_mimosa` 允许删除安全扫描插件缓存（约 90 万文件）。
+pub fn run_cache(root: &Path, go: bool, include_target: bool, include_mimosa: bool) -> Envelope {
+    let candidates: [(&str, &str, bool); 11] = [
+        (".mimosa", "tool-cache", include_mimosa),
+        ("sep-core/target", "rust-build", include_target),
+        (".vitepress/cache", "site-cache", true),
+        (".vitepress/dist", "site-build", true),
+        ("node_modules/.cache", "node-cache", true),
+        (".pytest_cache", "python-cache", true),
+        (".mypy_cache", "python-cache", true),
+        (".ruff_cache", "python-cache", true),
+        ("__pycache__", "python-cache", true),
+        ("tools/__pycache__", "python-cache", true),
+        ("script/__pycache__", "python-cache", true),
+    ];
+    let root_canon = fs::canonicalize(root).unwrap_or_else(|_| root.to_path_buf());
+    let scanned: Vec<Option<CacheTarget>> = candidates
+        .par_iter()
+        .map(|(rel, kind, eligible_by_flag)| {
+            let path = root.join(rel);
+            let Ok(meta) = fs::symlink_metadata(&path) else {
+                return None;
+            };
+            if meta.file_type().is_symlink() {
+                return Some(CacheTarget {
+                    path: (*rel).to_string(),
+                    kind,
+                    files: 0,
+                    bytes: 0,
+                    eligible: false,
+                    reason: "symlink",
+                });
+            }
+            if !meta.is_dir() {
+                return None;
+            }
+            let canon = fs::canonicalize(&path).unwrap_or_else(|_| path.clone());
+            if !canon.starts_with(&root_canon) {
+                return Some(CacheTarget {
+                    path: (*rel).to_string(),
+                    kind,
+                    files: 0,
+                    bytes: 0,
+                    eligible: false,
+                    reason: "outside-root",
+                });
+            }
+            let (files, bytes) = dir_usage(&path);
+            Some(CacheTarget {
+                path: (*rel).to_string(),
+                kind,
+                files,
+                bytes,
+                eligible: *eligible_by_flag,
+                reason: if *eligible_by_flag { "eligible" } else { "flag-required" },
+            })
+        })
+        .collect();
+    let mut targets: Vec<CacheTarget> = scanned.into_iter().flatten().collect();
+    targets.sort_by(|a, b| a.path.cmp(&b.path));
+    let total_bytes: u64 = targets.iter().map(|t| t.bytes).sum();
+    let mut deleted = Vec::new();
+    let mut failures = Vec::new();
+    if go {
+        for target in &targets {
+            if !target.eligible {
+                continue;
+            }
+            let path = root.join(&target.path);
+            match fs::remove_dir_all(&path) {
+                Ok(()) => deleted.push(target.path.clone()),
+                Err(err) => failures.push(format!("{}：{err}", target.path)),
+            }
+        }
+    }
+    let report = CacheReport {
+        schema: "sep-cn-cache-report/1",
+        dry_run: !go,
+        targets,
+        total_bytes,
+        deleted,
+        failures: failures.clone(),
+    };
+    let exit = if failures.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
+    let mut envelope = Envelope::new("clean.cache", exit)
+        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    if !failures.is_empty() {
+        envelope = envelope.with_errors(vec![Diagnostic::error("E_CACHE", "缓存清理失败")]);
+    }
+    envelope
+}
+
+pub fn run(root: &Path, _check: bool, strict: bool, go: bool) -> Envelope {    let tracked = match tracked_set(root) {
         Ok(t) => t,
         Err(err) => {
             return Envelope::new("clean", 3).with_errors(vec![Diagnostic::error("E_GIT", err)]);
@@ -273,5 +409,72 @@ mod tests {
         assert!(under("zh/a.md", &PROTECTED_PATHS));
         assert!(under("baseline/entries.json", &PROTECTED_PATHS));
         assert!(!under("specs/x.md", &PROTECTED_PATHS));
+    }
+
+    fn cache_fixture(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("system clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!(
+            "sep-cache-test-{}-{tag}-{nanos}",
+            std::process::id()
+        ));
+        fs::create_dir_all(root.join("tools/__pycache__")).expect("fixture pycache");
+        fs::write(root.join("tools/__pycache__/a.pyc"), b"abc").expect("fixture pyc");
+        fs::create_dir_all(root.join(".mimosa")).expect("fixture mimosa");
+        fs::write(root.join(".mimosa/cache.bin"), b"12345").expect("fixture cache");
+        root
+    }
+
+    #[test]
+    fn cache_dry_run_reports_without_deleting() {
+        let root = cache_fixture("dry");
+        let env = run_cache(&root, false, false, false);
+        assert_eq!(env.exit_code, EXIT_OK);
+        let targets = env.data["targets"].as_array().expect("targets");
+        assert_eq!(targets.len(), 2);
+        let pyc = targets
+            .iter()
+            .find(|t| t["path"] == "tools/__pycache__")
+            .expect("pycache target");
+        assert_eq!(pyc["files"], 1);
+        assert_eq!(pyc["bytes"], 3);
+        assert_eq!(pyc["eligible"], true);
+        let mimosa = targets
+            .iter()
+            .find(|t| t["path"] == ".mimosa")
+            .expect("mimosa target");
+        assert_eq!(mimosa["eligible"], false);
+        assert_eq!(mimosa["reason"], "flag-required");
+        assert!(root.join("tools/__pycache__/a.pyc").exists());
+        assert!(root.join(".mimosa/cache.bin").exists());
+        assert_eq!(env.data["dry_run"], true);
+        fs::remove_dir_all(root).expect("cleanup");
+    }
+
+    #[test]
+    fn cache_go_deletes_only_eligible_targets() {
+        let root = cache_fixture("go");
+        let env = run_cache(&root, true, false, false);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert!(!root.join("tools/__pycache__").exists());
+        assert!(root.join(".mimosa/cache.bin").exists());
+        let deleted = env.data["deleted"].as_array().expect("deleted");
+        assert_eq!(deleted.len(), 1);
+        assert_eq!(deleted[0], "tools/__pycache__");
+        fs::remove_dir_all(root).expect("cleanup");
+    }
+
+    #[test]
+    fn cache_go_with_flags_deletes_opt_in_targets() {
+        let root = cache_fixture("flags");
+        let env = run_cache(&root, true, true, true);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert!(!root.join("tools/__pycache__").exists());
+        assert!(!root.join(".mimosa").exists());
+        let deleted = env.data["deleted"].as_array().expect("deleted");
+        assert_eq!(deleted.len(), 2);
+        fs::remove_dir_all(root).expect("cleanup");
     }
 }
