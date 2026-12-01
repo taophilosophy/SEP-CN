@@ -1,0 +1,684 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "W",
+ "session": "pc6-fork-uvwxyz-20261201",
+ "generated_at": "2026-12-01T12:45:18Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/W.json",
+ "entries": [
+  {
+   "slug": "walter-chatton",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "e strangeness: \n\n \n\n \n Conclusion #1:  ...I hold three conclusions. First,\nthat no",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/walter-chatton/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "wang-yangming",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "war",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2016",
+     "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/war/ >.\n  [This was the previou",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/war/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "(Energy Information Administration 2015a,b). They\nalso directly and indirectly des",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献年份后缀列表（如 1968a,b），规范写法",
+     "evidence": "html/war/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "watsuji-tetsuro",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "weakness-will",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2022",
+     "ctx": "=\n<https://plato.stanford.edu/archives/fall2022/entries/epistemology-bayesian/>. \n\n Lis",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/weakness-will/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "weber",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2018",
+     "ctx": "< https://plato.stanford.edu/archives/fall2018/entries/dirty-hands/ > \n \n Cozzaglio, I",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/weber/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "weighing-reasons",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Atomism Atomism",
+     "ctx": "or the alternatives. \n\n 5.1. Holism vs. Atomism \n\n \n Atomism  is the claim that a feature that is a",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/weighing-reasons/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "well-being",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "wesley-salmon",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/confirmation/ >. \n \n Damman, Ol",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/wesley-salmon/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2017",
+     "ctx": "< https://plato.stanford.edu/archives/fall2017/entries/hempel/>.  \n \n Galavotti, Maria",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/wesley-salmon/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2012",
+     "ctx": "< https://plato.stanford.edu/archives/win2012/entries/probability-interpret/ >. \n \n H",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/wesley-salmon/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2020",
+     "ctx": "=\n<https://plato.stanford.edu/archives/spr2020/entries/induction-problem/>. \n\n Hitchco",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/wesley-salmon/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2022",
+     "ctx": "=\n<https://plato.stanford.edu/archives/spr2022/entries/spacetime-theories/>. \n\n Humphr",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/wesley-salmon/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2014",
+     "ctx": "< https://plato.stanford.edu/archives/spr2014/entries/scientific-discovery/ >. \n \n Ta",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/wesley-salmon/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2018",
+     "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/causation-process/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/wesley-salmon/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "weyl",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ebras, Sophus Lie, (Lie (1886/1935, 1890a,b)), \nlater developed and improved Helmho",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献年份后缀列表（如 1968a,b），规范写法",
+     "evidence": "html/weyl/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "groundbreaking papers (Weyl (1925, 1926a,b,c)) in which he presented \na general th",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献年份后缀列表（如 1968a,b），规范写法",
+     "evidence": "html/weyl/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "b,c",
+     "ctx": "three groundbreaking papers (Weyl \n(1929b,c,d)). A complete exposition of this form",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献年份后缀列表（如 1968a,b），规范写法",
+     "evidence": "html/weyl/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "c,d",
+     "ctx": "braking paper, as well as in (Weyl (1929c,d)), Weyl \nexplicitly abandons his earlie",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献年份后缀列表（如 1968a,b），规范写法",
+     "evidence": "html/weyl/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "b,c",
+     "ctx": "riticism in all three papers (Weyl (1929b,c,d)) and he\ncontrasted the way in which",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献年份后缀列表（如 1968a,b），规范写法",
+     "evidence": "html/weyl/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "tic theory of the \nelectron (Dirac (1928a,b)). Although this theory correctly accou",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献年份后缀列表（如 1968a,b），规范写法",
+     "evidence": "html/weyl/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "72(1). \n\n O’Raifeartaigh, Lochlainn 1997..  The Dawning of Gauge\nTheory . Princeto",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复句点（句末／条目末多一个句点）",
+     "evidence": "html/weyl/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "in the Physical Sciences , pages\n291–314.. University of Pennsylvania Press. \n\n Re",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复句点（句末／条目末多一个句点）",
+     "evidence": "html/weyl/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "whewell",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "whitehead",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "wilhelm-humboldt",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "/ Vorarbeiten zu “Über die Kawi-Sprache...” , with\nintroduction and commentary, Ul",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/wilhelm-humboldt/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "wilhelm-windelband",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "wilhelm-wundt",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "william-auvergne",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "william-champeaux",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "s,i",
+     "ctx": "sity; on the other hand,\nif future events,including the actions of human beings, co",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格，正文排印缺陷",
+     "evidence": "html/william-champeaux/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "william-david-ross",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Ross Ross",
+     "ctx": "o.] \n  \n \n\n Other Papers (in ethics) by Ross \n\n \n\n Ross, W. D., 1928, “Is There a Moral End?,”",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/william-david-ross/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "william-jevons",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "e counterparts by small italic letters\n a,b,c , etc. The relation of identity or sa",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "数学变量列表，非正文排印缺陷",
+     "evidence": "html/william-jevons/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "william-sherwood",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "williams-bernard",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "williams-dc",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "h the\ncharacteristic under investigation.. \n\n \nMaher also objects that the attribu",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复句点（句末／条目末多一个句点）",
+     "evidence": "html/williams-dc/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "wilson",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "IIp49s",
+     "ctx": "idea harking back to\nSpinoza ( Ethics  IIp49s) that one naturally believes in the\nrea",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "学术缩写或文献标识（DOI／著作编号），非正文 typo",
+     "evidence": "html/wilson/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "wisdom-analytic",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2023",
+     "ctx": "< https://plato.stanford.edu/archives/spr2023/entries/stoicism/ >. \n \n Epictetus,  Ha",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/wisdom-analytic/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "wittgenstein",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "McGinn1984",
+     "ctx": "tations (such as Baker and Hacker 1984, McGinn1984, and Cavell\n1990), while others have pr",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "作者—年份引用缺空格：McGinn1984 应为 McGinn 1984",
+     "evidence": "html/wittgenstein/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "wittgenstein-aesthetics",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "one one",
+     "ctx": "at, after all,\nthe lips are only parted one one-thousandths of an inch too much: such\nd",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复词：one one-thousandths（正文排印缺陷）",
+     "evidence": "html/wittgenstein-aesthetics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "wittgenstein-atomism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "wittgenstein-mathematics",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "PIC PIC",
+     "ctx": "not be swayed by a person who asserts “PIC  PIC” ( RFM  VII, §41; V, §13). \n\n \nWittgens",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式 PIC ∨ ¬PIC 被抽取为相邻 PIC，非重复词",
+     "evidence": "html/wittgenstein-mathematics/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "3s",
+     "ctx": "cial. \n\n \nAs radical as the respective #3s are, Brouwer and Wittgenstein agree\ntha",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代／世纪或数字复数缩写，规范用法",
+     "evidence": "html/wittgenstein-mathematics/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "7s",
+     "ctx": "f the type “There are three\nconsecutive 7s in the decimal expansion of  ” (hereaft",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代／世纪或数字复数缩写，规范用法",
+     "evidence": "html/wittgenstein-mathematics/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "7s",
+     "ctx": "e case that there are three consecutive 7s\nin the decimal expansion of  ”) is  not",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代／世纪或数字复数缩写，规范用法",
+     "evidence": "html/wittgenstein-mathematics/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "7s",
+     "ctx": "such as “There exist three consecutive 7s\nin the first 10,000 places of the expan",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代／世纪或数字复数缩写，规范用法",
+     "evidence": "html/wittgenstein-mathematics/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "n Timothy\nMcCarthy and Sean Stidd (eds.),,  Wittgenstein in America ,\nOxford: Clar",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复逗号",
+     "evidence": "html/wittgenstein-mathematics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "wodeham",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "wolff-christian",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "wollstonecraft",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "word-meaning",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Semantics Semantics",
+     "ctx": "of Language  \n \n   Philpapers: Lexical Semantics  \n \n   Semantics Archive  \n \n   WordNet  \n  \n \n\n \n\n Rela",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/word-meaning/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "e\nTwo-Level Semantics of Bierwisch (1983a,b) and Lang (Bierwisch &\nLang 1989; Lang",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献年份后缀列表（如 1968a,b），规范写法",
+     "evidence": "html/word-meaning/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "al overviews can be found in Talmy (2000a,b), Croft &\nCruse (2004), and Evans & Gre",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献年份后缀列表（如 1968a,b），规范写法",
+     "evidence": "html/word-meaning/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "motor, etc.]”,\nwhile “the multimodal [...] and amodal components of the\nsemantic",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/word-meaning/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "work-labor",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "world-government",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2006",
+     "ctx": "< https://plato.stanford.edu/archives/fall2006/entries/cosmopolitanism/ >. \n \n Koenig-",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/world-government/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2017",
+     "ctx": "=\n  https://plato.stanford.edu/archives/fall2017/entries/colonialism/  \n \n Kokaz, Nancy,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/world-government/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2018",
+     "ctx": "=\n  https://plato.stanford.edu/archives/win2018/entries/globalization/  \n \n –––, 2008,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/world-government/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "wright",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "70s",
+     "ctx": "erican cultural\nlife — in the 1860s and 70s, when religious piety and\nTranscendenta",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代／世纪或数字复数缩写，规范用法",
+     "evidence": "html/wright/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "wyclif",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.7",
+     "ctx": "i Beonio Brocchieri & S.\nSimoneta 2003, pp.71–85. \n\n 4.3 The Eucharist \n\n \nWyclif’s",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺半角空格（纯排版格式层；en-errata 先例）",
+     "evidence": "html/wyclif/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "e,i",
+     "ctx": "nt, but only formally. In the latter\ncase,it is a mere mode of the substance, like",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格，正文排印缺陷",
+     "evidence": "html/wyclif/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "y,u",
+     "ctx": "praedicamentali  Wyclif\nspeaks of quality,using the abstract term, while in the  De",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格，正文排印缺陷",
+     "evidence": "html/wyclif/index.html"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "entries": 36,
+  "candidates": 47,
+  "true_defect": 10,
+  "false_positive": 37,
+  "pending": 0,
+  "by_kind": {
+   "comma_no_space": 13,
+   "digit_for_letter": 5,
+   "doubled_word": 5,
+   "pp_no_space": 1,
+   "punct_run": 7,
+   "word_digit_eq": 16
+  }
+ }
+}

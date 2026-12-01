@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-12-01T12:14:07Z",
+  "reports": [
+    {
+      "slug": "yogacara",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2022",
+          "ctx": "< https://plato.stanford.edu/archives/win2022/entries/vasubandhu/ >. \n \n Griffiths, P",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 20,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:14:07Z"
+    },
+    {
+      "slug": "yorck",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "cls": "orphan_note",
+          "msg": "无引用的 note/fn 定义",
+          "ids": [
+            "note-1",
+            "note-10",
+            "note-11",
+            "note-12",
+            "note-13",
+            "note-14",
+            "note-15",
+            "note-16",
+            "note-17",
+            "note-18",
+            "note-19",
+            "note-2",
+            "note-20",
+            "note-21",
+            "note-22",
+            "note-23",
+            "note-24",
+            "note-3",
+            "note-4",
+            "note-5",
+            "note-6",
+            "note-7",
+            "note-8",
+            "note-9"
+          ]
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.2",
+          "ctx": "vanston: Northwestern University\nPress, pp.23–69. \n\n Fetscher, Iring, 1991 (2nd edit",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:14:07Z"
+    }
+  ]
+}

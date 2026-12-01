@@ -1,0 +1,132 @@
+{
+  "checked_at": "2026-12-01T12:13:49Z",
+  "reports": [
+    {
+      "slug": "umar-khayyam",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Khayyam \n\n \nKhayyam",
+          "ctx": "hilosophical Works and Thoughts of Umar Khayyam \n\n \nKhayyam wrote little, but his works—some fourte",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ion to explain the origin of essences [...] Khayyam replaces essence with existenc",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "y deviates from his teacher Ibn Sīnā. [...] It appears that Khayyam equates existe",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 11,
+        "math_inline": 20,
+        "math_display": 1,
+        "tables": 1,
+        "headings": 35
+      },
+      "checked_at": "2026-12-01T12:13:48Z"
+    },
+    {
+      "slug": "understanding",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "axy058",
+          "ctx": "ience  71(4):1261–86. doi:\n10.1093/bjps/axy058. \n\n de Regt, Henk W., 2004, “Discussion",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2020",
+          "ctx": "< https://plato.stanford.edu/archives/sum2020/entries/episteme-techne/ >. \n \n Pasnau,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Effect Effect",
+          "ctx": "rstanding: Extending the Epistemic\nSide-Effect Effect”,  Synthese , 197(6): 2565–2592.\n  \n\n W",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.1",
+          "ctx": ", New York: Cambridge University Press, pp.184–203. \n\n Baehr, Jason, 2014, “Sophia:",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T12:13:48Z"
+    },
+    {
+      "slug": "universals-medieval",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2014",
+          "ctx": "=\n< https://plato.stanford.edu/archives/sum2014/entries/medieval-haecceity/ >. \n\n Graci",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win1999",
+          "ctx": "=\n< https://plato.stanford.edu/archives/win1999/entries/olivi/ > \n \n –––, 1999b,\n“ Divi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2015",
+          "ctx": "< https://plato.stanford.edu/archives/spr2015/entries/medieval-terms/ > \n \n Schmidt,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 22,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:13:48Z"
+    },
+    {
+      "slug": "utilitarianism-history",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:13:49Z"
+    }
+  ]
+}

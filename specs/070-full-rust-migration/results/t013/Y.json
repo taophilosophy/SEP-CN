@@ -1,0 +1,52 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "Y",
+ "session": "pc6-fork-uvwxyz-20261201",
+ "generated_at": "2026-12-01T12:45:18Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/Y.json",
+ "entries": [
+  {
+   "slug": "yogacara",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2022",
+     "ctx": "< https://plato.stanford.edu/archives/win2022/entries/vasubandhu/ >. \n \n Griffiths, P",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/yogacara/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "yorck",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.2",
+     "ctx": "vanston: Northwestern University\nPress, pp.23–69. \n\n Fetscher, Iring, 1991 (2nd edit",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺半角空格（纯排版格式层；en-errata 先例）",
+     "evidence": "html/yorck/index.html"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "entries": 2,
+  "candidates": 2,
+  "true_defect": 1,
+  "false_positive": 1,
+  "pending": 0,
+  "by_kind": {
+   "pp_no_space": 1,
+   "word_digit_eq": 1
+  }
+ }
+}

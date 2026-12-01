@@ -1,0 +1,925 @@
+{
+  "checked_at": "2026-12-01T12:14:04Z",
+  "reports": [
+    {
+      "slug": "walter-chatton",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "e strangeness: \n\n \n\n \n Conclusion #1:  ...I hold three conclusions. First,\nthat no",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 13,
+        "math_inline": 119,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 38
+      },
+      "checked_at": "2026-12-01T12:13:55Z"
+    },
+    {
+      "slug": "wang-yangming",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:13:55Z"
+    },
+    {
+      "slug": "war",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2016",
+          "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/war/ >.\n  [This was the previou",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "(Energy Information Administration 2015a,b). They\nalso directly and indirectly des",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:13:55Z"
+    },
+    {
+      "slug": "watsuji-tetsuro",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:13:56Z"
+    },
+    {
+      "slug": "weakness-will",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2022",
+          "ctx": "=\n<https://plato.stanford.edu/archives/fall2022/entries/epistemology-bayesian/>. \n\n Lis",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:13:56Z"
+    },
+    {
+      "slug": "weber",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2018",
+          "ctx": "< https://plato.stanford.edu/archives/fall2018/entries/dirty-hands/ > \n \n Cozzaglio, I",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 19,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:13:56Z"
+    },
+    {
+      "slug": "weighing-reasons",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Atomism \n\n \n Atomism",
+          "ctx": "or the alternatives. \n\n 5.1. Holism vs. Atomism \n\n \n Atomism  is the claim that a feature that is a",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:13:56Z"
+    },
+    {
+      "slug": "well-being",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 15,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T12:13:57Z"
+    },
+    {
+      "slug": "wesley-salmon",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2016",
+          "ctx": "< https://plato.stanford.edu/archives/win2016/entries/confirmation/ >. \n \n Damman, Ol",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2017",
+          "ctx": "< https://plato.stanford.edu/archives/fall2017/entries/hempel/>.  \n \n Galavotti, Maria",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2012",
+          "ctx": "< https://plato.stanford.edu/archives/win2012/entries/probability-interpret/ >. \n \n H",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2020",
+          "ctx": "=\n<https://plato.stanford.edu/archives/spr2020/entries/induction-problem/>. \n\n Hitchco",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2022",
+          "ctx": "=\n<https://plato.stanford.edu/archives/spr2022/entries/spacetime-theories/>. \n\n Humphr",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2014",
+          "ctx": "< https://plato.stanford.edu/archives/spr2014/entries/scientific-discovery/ >. \n \n Ta",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2018",
+          "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/causation-process/ >.",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 19,
+        "math_inline": 31,
+        "math_display": 5,
+        "tables": 1,
+        "headings": 36
+      },
+      "checked_at": "2026-12-01T12:13:57Z"
+    },
+    {
+      "slug": "weyl",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ebras, Sophus Lie, (Lie (1886/1935, 1890a,b)), \nlater developed and improved Helmho",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "groundbreaking papers (Weyl (1925, 1926a,b,c)) in which he presented \na general th",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "b,c",
+          "ctx": "three groundbreaking papers (Weyl \n(1929b,c,d)). A complete exposition of this form",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "c,d",
+          "ctx": "braking paper, as well as in (Weyl (1929c,d)), Weyl \nexplicitly abandons his earlie",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "b,c",
+          "ctx": "riticism in all three papers (Weyl (1929b,c,d)) and he\ncontrasted the way in which",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "tic theory of the \nelectron (Dirac (1928a,b)). Although this theory correctly accou",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "72(1). \n\n O’Raifeartaigh, Lochlainn 1997..  The Dawning of Gauge\nTheory . Princeto",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "in the Physical Sciences , pages\n291–314.. University of Pennsylvania Press. \n\n Re",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 33,
+        "external_links": 10,
+        "math_inline": 694,
+        "math_display": 61,
+        "tables": 2,
+        "headings": 42
+      },
+      "checked_at": "2026-12-01T12:13:57Z"
+    },
+    {
+      "slug": "whewell",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:13:58Z"
+    },
+    {
+      "slug": "whitehead",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 28,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:13:58Z"
+    },
+    {
+      "slug": "wilhelm-humboldt",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "/ Vorarbeiten zu “Über die Kawi-Sprache...” , with\nintroduction and commentary, Ul",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T12:13:58Z"
+    },
+    {
+      "slug": "wilhelm-windelband",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T12:13:59Z"
+    },
+    {
+      "slug": "wilhelm-wundt",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 18,
+        "math_inline": 6,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 27
+      },
+      "checked_at": "2026-12-01T12:13:59Z"
+    },
+    {
+      "slug": "william-auvergne",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 36
+      },
+      "checked_at": "2026-12-01T12:13:59Z"
+    },
+    {
+      "slug": "william-champeaux",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "s,i",
+          "ctx": "sity; on the other hand,\nif future events,including the actions of human beings, co",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:13:59Z"
+    },
+    {
+      "slug": "william-david-ross",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Ross \n\n \n\n Ross",
+          "ctx": "o.] \n  \n \n\n Other Papers (in ethics) by Ross \n\n \n\n Ross, W. D., 1928, “Is There a Moral End?,”",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:14:00Z"
+    },
+    {
+      "slug": "william-jevons",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "e counterparts by small italic letters\n a,b,c , etc. The relation of identity or sa",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 1,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:14:00Z"
+    },
+    {
+      "slug": "william-sherwood",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T12:14:00Z"
+    },
+    {
+      "slug": "williams-bernard",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:14:00Z"
+    },
+    {
+      "slug": "williams-dc",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "h the\ncharacteristic under investigation.. \n\n \nMaher also objects that the attribu",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 14
+      },
+      "checked_at": "2026-12-01T12:14:00Z"
+    },
+    {
+      "slug": "wilson",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "IIp49s",
+          "ctx": "idea harking back to\nSpinoza ( Ethics  IIp49s) that one naturally believes in the\nrea",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T12:14:01Z"
+    },
+    {
+      "slug": "wisdom-analytic",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2023",
+          "ctx": "< https://plato.stanford.edu/archives/spr2023/entries/stoicism/ >. \n \n Epictetus,  Ha",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 12
+      },
+      "checked_at": "2026-12-01T12:14:01Z"
+    },
+    {
+      "slug": "wittgenstein",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "McGinn1984",
+          "ctx": "tations (such as Baker and Hacker 1984, McGinn1984, and Cavell\n1990), while others have pr",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 25,
+        "external_links": 16,
+        "math_inline": 5,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:14:01Z"
+    },
+    {
+      "slug": "wittgenstein-aesthetics",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "one one",
+          "ctx": "at, after all,\nthe lips are only parted one one-thousandths of an inch too much: such\nd",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 1,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:14:01Z"
+    },
+    {
+      "slug": "wittgenstein-atomism",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:14:02Z"
+    },
+    {
+      "slug": "wittgenstein-mathematics",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "PIC  PIC",
+          "ctx": "not be swayed by a person who asserts “PIC  PIC” ( RFM  VII, §41; V, §13). \n\n \nWittgens",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "3s",
+          "ctx": "cial. \n\n \nAs radical as the respective #3s are, Brouwer and Wittgenstein agree\ntha",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "7s",
+          "ctx": "f the type “There are three\nconsecutive 7s in the decimal expansion of  ” (hereaft",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "7s",
+          "ctx": "e case that there are three consecutive 7s\nin the decimal expansion of  ”) is  not",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "7s",
+          "ctx": "such as “There exist three consecutive 7s\nin the first 10,000 places of the expan",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "n Timothy\nMcCarthy and Sean Stidd (eds.),,  Wittgenstein in America ,\nOxford: Clar",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 21,
+        "math_inline": 141,
+        "math_display": 4,
+        "tables": 5,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T12:14:02Z"
+    },
+    {
+      "slug": "wodeham",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 3,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T12:14:02Z"
+    },
+    {
+      "slug": "wolff-christian",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 18,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T12:14:03Z"
+    },
+    {
+      "slug": "wollstonecraft",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:14:03Z"
+    },
+    {
+      "slug": "word-meaning",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Semantics  \n \n   Semantics",
+          "ctx": "of Language  \n \n   Philpapers: Lexical Semantics  \n \n   Semantics Archive  \n \n   WordNet  \n  \n \n\n \n\n Rela",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "e\nTwo-Level Semantics of Bierwisch (1983a,b) and Lang (Bierwisch &\nLang 1989; Lang",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "al overviews can be found in Talmy (2000a,b), Croft &\nCruse (2004), and Evans & Gre",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "motor, etc.]”,\nwhile “the multimodal [...] and amodal components of the\nsemantic",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 59,
+        "external_links": 16,
+        "math_inline": 9,
+        "math_display": 3,
+        "tables": 3,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T12:14:03Z"
+    },
+    {
+      "slug": "work-labor",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 19,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:14:03Z"
+    },
+    {
+      "slug": "world-government",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2006",
+          "ctx": "< https://plato.stanford.edu/archives/fall2006/entries/cosmopolitanism/ >. \n \n Koenig-",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2017",
+          "ctx": "=\n  https://plato.stanford.edu/archives/fall2017/entries/colonialism/  \n \n Kokaz, Nancy,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2018",
+          "ctx": "=\n  https://plato.stanford.edu/archives/win2018/entries/globalization/  \n \n –––, 2008,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:14:04Z"
+    },
+    {
+      "slug": "wright",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "digit_for_letter",
+          "token": "70s",
+          "ctx": "erican cultural\nlife — in the 1860s and 70s, when religious piety and\nTranscendenta",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:14:04Z"
+    },
+    {
+      "slug": "wyclif",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.7",
+          "ctx": "i Beonio Brocchieri & S.\nSimoneta 2003, pp.71–85. \n\n 4.3 The Eucharist \n\n \nWyclif’s",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "e,i",
+          "ctx": "nt, but only formally. In the latter\ncase,it is a mere mode of the substance, like",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "y,u",
+          "ctx": "praedicamentali  Wyclif\nspeaks of quality,using the abstract term, while in the  De",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 38
+      },
+      "checked_at": "2026-12-01T12:14:04Z"
+    }
+  ]
+}

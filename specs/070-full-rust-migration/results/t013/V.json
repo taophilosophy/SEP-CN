@@ -1,0 +1,682 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "V",
+ "session": "pc6-fork-uvwxyz-20261201",
+ "generated_at": "2026-12-01T12:45:18Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/V.json",
+ "entries": [
+  {
+   "slug": "vagueness",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "borderline borderline",
+     "ctx": "speakers do\nnot go around talking about borderline borderline cases and borderline\nborderline borderl",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/vagueness/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "borderline borderline",
+     "ctx": "g about borderline borderline cases and borderline\nborderline borderline cases and so forth (Raffman",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/vagueness/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "borderline borderline",
+     "ctx": "s (reasoning that these individuals\nare borderline borderline males) (Sorensen 2010). \n\n \nSecond thou",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/vagueness/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Vagueness Vagueness",
+     "ctx": "3. The Philosophical Challenge Posed by Vagueness  \n\n \nVagueness, in contrast, precipitates a profound p",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/vagueness/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "into into",
+     "ctx": ". But if we round down to zero,\nwe fall into into inconsistency. \n\n \nThis diagnosis is re",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复词：fall into into inconsistency（正文排印缺陷）",
+     "evidence": "html/vagueness/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Resources Resources",
+     "ctx": "atabase. \n \n\n \n \n \n\n \n\n  Other Internet Resources  \n\n \n\n   Resources maintained by the Vagueness Circle",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/vagueness/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "vaihinger",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "value-incommensurable",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "value-intrinsic-extrinsic",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "value-pluralism",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "individuals individuals",
+     "ctx": "inciple. \n\n \nQuestions about what makes individuals individuals and what the\nrelationship is between pa",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "有意重复（what makes individuals individuals），非 typo",
+     "evidence": "html/value-pluralism/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "s,r",
+     "ctx": "not explained by the\nvalue of the objects,rather, her desire explains the ranking a",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格，正文排印缺陷",
+     "evidence": "html/value-pluralism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "value-theory",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "For For",
+     "ctx": ". \n\n 1.1.1 Good  Simpliciter  and  Good For  \n\n \nFor example, consider a simple  point of vi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/value-theory/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "vasubandhu",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "experiences experiences",
+     "ctx": "my name? What perceives\nperceptions, or experiences experiences, or enacts actions, if not the\nself? Wh",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "有意重复（perceives perceptions, experiences experiences），非 typo",
+     "evidence": "html/vasubandhu/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "vegetarianism",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2024",
+     "ctx": "= <https://plato.stanford.edu/archives/sum2024/entries/consciousness-animal/>. \n\n Andr",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/vegetarianism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2021",
+     "ctx": "=\n<https://plato.stanford.edu/archives/spr2021/entries/cognition-animal/>. \n\n Anomaly,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/vegetarianism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "here are\nreadily available alternatives... is wrong. \n\n \nIndustrial animal farming",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vegetarianism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "here are readily available alternatives...\nHence, \n\n \nIndustrial animal farming is",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vegetarianism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "here are readily\navailable alternatives... is wrong. \n\n \nMost forms of animal farm",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vegetarianism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "here are readily available alternatives...\nHence, \n\n \nMost forms of animal farming",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vegetarianism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "oducts of industrial animal\nagriculture...does not release us from entanglements i",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vegetarianism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "vico",
+   "candidate_count": 16,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.6",
+     "ctx": "loped in falsehood” (Element XVI, §150,\npp.64–5). Unveiling this falsehood leads to",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺半角空格（纯排版格式层；en-errata 先例）",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.6",
+     "ctx": "entire human\nrace” (Element XII, §145, pp.63–4). It is also\navailable to the philos",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺半角空格（纯排版格式层；en-errata 先例）",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.4",
+     "ctx": "(“Conclusion of\nthe Work,” §1104–1106, pp.423–4). From this\nbegins a new  corso  wh",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺半角空格（纯排版格式层；en-errata 先例）",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.4",
+     "ctx": "ico in English,” by Molly Black Verene, pp.457–80, which\nexpands the bibliography in",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺半角空格（纯排版格式层；en-errata 先例）",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": ", and pleasure in learning; it\n“benumbs...[the] imagination and stupefies...[the]",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "numbs...[the] imagination and stupefies...[the] memory”\n(DN, 42), both of which ar",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "untur , that “the true and the made\nare...convertible,” or that “the true is preci",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "e\ndiscovered that “an ideal eternal law...should be observed in a\nuniversal city a",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "al eternal history based on\nthe idea of...providence...[and] traversed in time by",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "story based on\nthe idea of...providence...[and] traversed in time by all the\nparti",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "he says, and it is one “great labor\nof...Science to recover...[the] grounds of tr",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ne “great labor\nof...Science to recover...[the] grounds of truth-truth which, with",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "[by men] without power of\nratiocination...This metaphysics was their poetry, a fac",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "their poetry, a faculty born with\nthem...born of their ignorance of causes, for i",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "d\nof gods of the sky, of the underworld...and gods intermediate between\nearth and",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vico/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ho never\nexisted in the world of nature...but was an idea or a heroic character\nof",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/vico/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "vienna-circle",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "50s",
+     "ctx": "ers who were still active in the 1940s, 50s and 60s.\nFinally, there is the so-calle",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代／世纪或数字复数缩写，规范用法",
+     "evidence": "html/vienna-circle/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "60s",
+     "ctx": "were still active in the 1940s, 50s and 60s.\nFinally, there is the so-called periph",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代／世纪或数字复数缩写，规范用法",
+     "evidence": "html/vienna-circle/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "40s",
+     "ctx": "s (not available to Carnap in the\nearly 40s) as “truth in all models” by Carnap’s\nc",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代／世纪或数字复数缩写，规范用法",
+     "evidence": "html/vienna-circle/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "30s",
+     "ctx": "ign. (On various occasions in the early\n30s, Hahn, Frank and Neurath opposed corres",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代／世纪或数字复数缩写，规范用法",
+     "evidence": "html/vienna-circle/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "vives",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "voltaire",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "40s",
+     "ctx": "red during\nthe Newton wars of 1730s and 40s, and with Voltaire fighting his own\npub",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代／世纪或数字复数缩写，规范用法",
+     "evidence": "html/voltaire/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "r,a",
+     "ctx": "with the English aristocrat, freethinker,and Jacobite\nLord Bolingbroke. Bolingbrok",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格，正文排印缺陷",
+     "evidence": "html/voltaire/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "l,t",
+     "ctx": "ainted with Emilie Le Tonnier de Breteuil,the daughter of\none of his earliest patro",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格，正文排印缺陷",
+     "evidence": "html/voltaire/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "voluntarism-theological",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "voting",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2006",
+     "ctx": "< https://plato.stanford.edu/archives/fall2006/entries/democracy/ >. \n \n –––, 2008,  T",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2005",
+     "ctx": "< https://plato.stanford.edu/archives/spr2005/entries/publicity/ >. \n \n Guerrero, A.A",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2013",
+     "ctx": "< https://plato.stanford.edu/archives/win2013/entries/social-choice/ >. \n \n List, C.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2011",
+     "ctx": "< https://plato.stanford.edu/archives/fall2011/entries/voting-methods/>.  \n \n Philipso",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2013",
+     "ctx": "< https://plato.stanford.edu/archives/fall2013/entries/justification-public/ >. \n \n Wa",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Voting Voting",
+     "ctx": "2023.) \n\n 4. The Justice of Compulsory Voting \n\n \nVoting rates in many contemporary democracies",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/voting/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "voting-methods",
+   "candidate_count": 16,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/voting/ >. \n \n \n Brennan, G. an",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2008",
+     "ctx": "< https://plato.stanford.edu/archives/fall2008/entries/democracy/ >. \n \n Christoff, Z.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2014",
+     "ctx": "< https://plato.stanford.edu/archives/win2014/entries/utilitarianism-history/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2017",
+     "ctx": "< https://plato.stanford.edu/archives/sum2017/entries/legitimacy/ >. \n\n\n Faliszewski,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2009",
+     "ctx": "< https://plato.stanford.edu/archives/spr2009/entries/preferences/ >. \n \n Hausman, D.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2013",
+     "ctx": "< https://plato.stanford.edu/archives/win2013/entries/social-choice/ >. \n \n –––, 2006",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2009",
+     "ctx": "< https://plato.stanford.edu/archives/fall2009/entries/paradox-simpson/ >. \n \n Maskin,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2019",
+     "ctx": "< https://plato.stanford.edu/archives/sum2019/entries/consequentialism/ >.\n  \n\n \n  St",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "abstract=2488763",
+     "ctx": "” available at SSRN:\n  https://ssrn.com/abstract=2488763 \n  \n\n Three videos created by Donald Sa",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "SSRN URL 中的摘要编号，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "versus versus",
+     "ctx": "e other candidates:  \n\n \n \n # Voters    versus   \n    versus   \n    versus   \n \n  3",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "versus versus",
+     "ctx": "e-on-one elections.  \n\n \n \n # Voters    versus   \n    versus   \n    versus   \n \n  3",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "above above",
+     "ctx": "oters. This group of two voters ranks   above   above  \nin scenario 1 and swaps   and   in sc",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "yes yes",
+     "ctx": "Issue 1  Issue 2  Issue 3  \n  Voter 1  yes  yes  no  \n  Voter 2  no  no  no  \n  Voter 3",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "yes yes",
+     "ctx": "Voter 2  no  no  no  \n  Voter 3  no  yes  yes  \n  Voter 4  yes  no  yes  \n  Voter 5",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "\"1st place\", \"2nd place\", \"3rd place\", ... , \"last place\") to the\ncandidates. Requ",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/voting-methods/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "69–277.\n \n –––, 2012, “And the loser is...Plurality\nvoting” in  Electoral Systems:",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/voting-methods/index.html"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "entries": 15,
+  "candidates": 62,
+  "true_defect": 8,
+  "false_positive": 54,
+  "pending": 0,
+  "by_kind": {
+   "comma_no_space": 3,
+   "digit_for_letter": 5,
+   "doubled_word": 15,
+   "pp_no_space": 4,
+   "punct_run": 19,
+   "word_digit_eq": 16
+  }
+ }
+}

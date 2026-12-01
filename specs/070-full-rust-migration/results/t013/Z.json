@@ -1,0 +1,150 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "Z",
+ "session": "pc6-fork-uvwxyz-20261201",
+ "generated_at": "2026-12-01T12:45:18Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/Z.json",
+ "entries": [
+  {
+   "slug": "zabarella",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "zeno-elea",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "mean by this, Zeno? ‘If the things that are\nare many, that then they must be both like",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "引文中有意重复（Zeno 原文），非 typo",
+     "evidence": "html/zeno-elea/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "there are many things, the things that are\nare unlimited; for there are always others",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "引文中有意重复（Zeno 原文），非 typo",
+     "evidence": "html/zeno-elea/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "between those. And thus the things that are are\nunlimited” (Zeno fr. 3 DK, i.e., Simp.",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "引文中有意重复（Zeno 原文），非 typo",
+     "evidence": "html/zeno-elea/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "moves moves",
+     "ctx": ", “Zeno abolishes motion, saying, ‘What\nmoves moves neither in the place it is nor in a pla",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "引文中有意重复（Zeno 原文），非 typo",
+     "evidence": "html/zeno-elea/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "zermelo-set-theory",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "d also\nthe papers of Poincaré 1905, 1906a,b) makes it clear that one\nhas to be care",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献年份后缀列表（如 1968a,b），规范写法",
+     "evidence": "html/zermelo-set-theory/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ed in 1917\nand 1921 (see Mirimanoff 1917a,b, 1921), though he doesn't take the\nfina",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献年份后缀列表（如 1968a,b），规范写法",
+     "evidence": "html/zermelo-set-theory/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "zhu-xi",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "the the",
+     "ctx": "one’s nature (7A.1), and the  Mean  of the the nature\nendowed in humans by heaven (ch.",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复词：the the nature（正文排印缺陷）",
+     "evidence": "html/zhu-xi/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "zhuangzi",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Wai Wai",
+     "ctx": "he fish are happy.]   \n\n Lai, Karyn and Wai Wai Chiu (eds), 2019,  Skill and Mastery:\nP",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "作者姓名自身重复（Wai Wai Chiu），非 typo",
+     "evidence": "html/zhuangzi/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Wai Wai",
+     "ctx": "zi\nJinzhushi \n《莊子今註今譯》北京：中華書局. \n\n Chiu, Wai Wai. 2015. “Goblet Words and Indeterminacy:",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "作者姓名自身重复（Wai Wai Chiu），非 typo",
+     "evidence": "html/zhuangzi/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Wai Wai",
+     "ctx": "61–682 (ch. 28).\n  \n\n Lai, Karyn L. and Wai Wai Chiu, 2014, “ Ming  in the\n Zhuangzi Ne",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "作者姓名自身重复（Wai Wai Chiu），非 typo",
+     "evidence": "html/zhuangzi/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "zombies",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  }
+ ],
+ "totals": {
+  "entries": 6,
+  "candidates": 10,
+  "true_defect": 1,
+  "false_positive": 9,
+  "pending": 0,
+  "by_kind": {
+   "comma_no_space": 2,
+   "doubled_word": 8
+  }
+ }
+}
