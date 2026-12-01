@@ -3331,10 +3331,10 @@
      "kind": "comma_no_space",
      "token": "r,a",
      "ctx": "and its constitutive conative notions (or,at\nleast, terminology) of shared intentio",
-     "verdict": "false_positive",
-     "exempt_class": "B",
-     "reason": "引用年份复数（如 2023a,b），非缺空格",
-     "evidence": "html/social-institutions/index.html"
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "“(or,at least” 逗号后缺空格，应为 “or, at”；实为缺空格",
+     "evidence": "html/social-institutions/index.html（逐条回原文）"
     }
    ]
   },
@@ -7059,8 +7059,8 @@
  "totals": {
   "entries": 160,
   "candidates": 663,
-  "true_defect": 91,
-  "false_positive": 572,
+  "true_defect": 92,
+  "false_positive": 571,
   "pending": 0,
   "by_kind": {
    "word_digit_eq": 306,

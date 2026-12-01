@@ -2535,7 +2535,7 @@
 {"group": "L", "slug": "learning-formal", "kind": "doubled_word", "token": "every every", "ledger": "true_defect", "ledger_class": null, "form": "dup", "my_note": "agree"}
 {"group": "L", "slug": "legal-econanalysis", "kind": "word_digit_eq", "token": "spr2011", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
 {"group": "L", "slug": "legal-econanalysis", "kind": "doubled_word", "token": "Adjudication Adjudication", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
-{"group": "L", "slug": "legal-econanalysis", "kind": "comma_no_space", "token": "d,i", "ledger": "false_positive", "ledger_class": "B", "form": "letter_comma", "my_note": "agree"}
+{"group": "L", "slug": "legal-econanalysis", "kind": "comma_no_space", "token": "d,i", "ledger": "true_defect", "ledger_class": "B", "form": "letter_comma", "my_note": "corrected_TD_r5"}
 {"group": "L", "slug": "legal-interpretation", "kind": "doubled_word", "token": "Originalism Originalism", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "L", "slug": "legal-interpretation", "kind": "doubled_word", "token": "Pragmatism Pragmatism", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "L", "slug": "legal-probabilism", "kind": "doubled_word", "token": "naked naked", "ledger": "true_defect", "ledger_class": null, "form": "dup", "my_note": "agree"}
@@ -2680,7 +2680,7 @@
 {"group": "L", "slug": "logic-dependence", "kind": "doubled_word", "token": "and and", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "L", "slug": "logic-dependence", "kind": "pp_no_space", "token": "pp.3", "ledger": "true_defect", "ledger_class": null, "form": "pp_missing_space", "my_note": "agree"}
 {"group": "L", "slug": "logic-dependence", "kind": "pp_no_space", "token": "pp.2", "ledger": "true_defect", "ledger_class": null, "form": "pp_missing_space", "my_note": "agree"}
-{"group": "L", "slug": "logic-dependence", "kind": "comma_no_space", "token": "e,f", "ledger": "false_positive", "ledger_class": "B", "form": "letter_comma", "my_note": "agree"}
+{"group": "L", "slug": "logic-dependence", "kind": "comma_no_space", "token": "e,f", "ledger": "true_defect", "ledger_class": "B", "form": "letter_comma", "my_note": "corrected_TD_r5"}
 {"group": "L", "slug": "logic-dependence", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
 {"group": "L", "slug": "logic-dependence", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
 {"group": "L", "slug": "logic-dependence", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
@@ -2727,7 +2727,7 @@
 {"group": "L", "slug": "logic-inductive", "kind": "word_digit_eq", "token": "win2003", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
 {"group": "L", "slug": "logic-inductive", "kind": "word_digit_eq", "token": "fall2001", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
 {"group": "L", "slug": "logic-inductive", "kind": "doubled_word", "token": "the the", "ledger": "true_defect", "ledger_class": null, "form": "dup", "my_note": "agree"}
-{"group": "L", "slug": "logic-inductive", "kind": "comma_no_space", "token": "o,t", "ledger": "false_positive", "ledger_class": "B", "form": "letter_comma", "my_note": "agree"}
+{"group": "L", "slug": "logic-inductive", "kind": "comma_no_space", "token": "o,t", "ledger": "true_defect", "ledger_class": "B", "form": "letter_comma", "my_note": "corrected_TD_r5"}
 {"group": "L", "slug": "logic-inductive", "kind": "punct_run", "token": "..", "ledger": "true_defect", "ledger_class": null, "form": "DOTRUN2", "my_note": "agree"}
 {"group": "L", "slug": "logic-inductive", "kind": "punct_run", "token": "..", "ledger": "true_defect", "ledger_class": null, "form": "DOTRUN2", "my_note": "agree"}
 {"group": "L", "slug": "logic-inductive", "kind": "punct_run", "token": "..", "ledger": "true_defect", "ledger_class": null, "form": "DOTRUN2", "my_note": "agree"}
@@ -3131,7 +3131,7 @@
 {"group": "M", "slug": "montessori-maria", "kind": "doubled_word", "token": "Montessori Montessori", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "M", "slug": "moore", "kind": "doubled_word", "token": "exists exists", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "M", "slug": "moore-moral", "kind": "punct_run", "token": ",,", "ledger": "true_defect", "ledger_class": null, "form": ",RUN", "my_note": "agree"}
-{"group": "M", "slug": "moral-animal", "kind": "word_digit_eq", "token": "volume1", "ledger": "false_positive", "ledger_class": "B", "form": "identifier", "my_note": "agree"}
+{"group": "M", "slug": "moral-animal", "kind": "word_digit_eq", "token": "volume1", "ledger": "true_defect", "ledger_class": "B", "form": "identifier", "my_note": "corrected_TD_r5"}
 {"group": "M", "slug": "moral-arguments-god", "kind": "word_digit_eq", "token": "spr2013", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
 {"group": "M", "slug": "moral-character-empirical", "kind": "digit_for_letter", "token": "70s", "ledger": "false_positive", "ledger_class": "B", "form": "decade", "my_note": "agree"}
 {"group": "M", "slug": "moral-cognitivism", "kind": "word_digit_eq", "token": "sum2007", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
@@ -3143,7 +3143,7 @@
 {"group": "M", "slug": "moral-conventional", "kind": "word_digit_eq", "token": "win2018", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
 {"group": "M", "slug": "moral-conventional", "kind": "word_digit_eq", "token": "sum2019", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
 {"group": "M", "slug": "moral-conventional", "kind": "word_digit_eq", "token": "win2016", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
-{"group": "M", "slug": "moral-epistemology", "kind": "word_digit_eq", "token": "and1998", "ledger": "false_positive", "ledger_class": "A", "form": "year_suffix", "my_note": "agree"}
+{"group": "M", "slug": "moral-epistemology", "kind": "word_digit_eq", "token": "and1998", "ledger": "true_defect", "ledger_class": "A", "form": "year_suffix", "my_note": "corrected_TD_r5"}
 {"group": "M", "slug": "moral-learning", "kind": "doubled_word", "token": "Theory Theory", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "M", "slug": "moral-luck", "kind": "word_digit_eq", "token": "spr2023", "ledger": "false_positive", "ledger_class": "A", "form": "url_frag", "my_note": "agree"}
 {"group": "M", "slug": "moral-luck", "kind": "punct_run", "token": "..", "ledger": "false_positive", "ledger_class": "B", "form": "DOTRUN3", "my_note": "agree"}
@@ -4482,7 +4482,7 @@
 {"group": "S", "slug": "social-choice", "kind": "doubled_word", "token": "False False", "ledger": "false_positive", "ledger_class": "A", "form": "dup", "my_note": "agree"}
 {"group": "S", "slug": "social-choice", "kind": "doubled_word", "token": "False False", "ledger": "false_positive", "ledger_class": "A", "form": "dup", "my_note": "agree"}
 {"group": "S", "slug": "social-construction-naturalistic", "kind": "word_digit_eq", "token": "water=H", "ledger": "false_positive", "ledger_class": "A", "form": "identifier", "my_note": "agree"}
-{"group": "S", "slug": "social-institutions", "kind": "comma_no_space", "token": "r,a", "ledger": "false_positive", "ledger_class": "B", "form": "letter_comma", "my_note": "agree"}
+{"group": "S", "slug": "social-institutions", "kind": "comma_no_space", "token": "r,a", "ledger": "true_defect", "ledger_class": "B", "form": "letter_comma", "my_note": "corrected_TD_r5"}
 {"group": "S", "slug": "social-minimum", "kind": "doubled_word", "token": "Utilitarianism Utilitarianism", "ledger": "false_positive", "ledger_class": "C", "form": "dup", "my_note": "agree"}
 {"group": "S", "slug": "social-minimum", "kind": "comma_no_space", "token": "a,b", "ledger": "false_positive", "ledger_class": "B", "form": "year_suffix", "my_note": "agree"}
 {"group": "S", "slug": "social-minimum", "kind": "punct_run", "token": "..", "ledger": "true_defect", "ledger_class": null, "form": "DOTRUN2", "my_note": "agree"}

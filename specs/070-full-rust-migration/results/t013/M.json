@@ -2765,10 +2765,10 @@
      "kind": "word_digit_eq",
      "token": "volume1",
      "ctx": "Man  (2 volumes),\nLondon: John Murray, volume1. [Darwin 1871 available online] \n\n DeGr",
-     "verdict": "false_positive",
-     "exempt_class": "B",
-     "reason": "引用键／文献编号／数学标签，非 typo",
-     "evidence": "html/moral-animal/index.html"
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "“volume1” 缺空格，应为 “volume 1”；实为缺空格",
+     "evidence": "html/moral-animal/index.html（逐条回原文）"
     }
    ]
   },
@@ -2954,10 +2954,10 @@
      "kind": "word_digit_eq",
      "token": "and1998",
      "ctx": "and 1981, Gibbard 1990, Blackburn 1984\nand1998). Others, such as Kant and G. E. Moore,",
-     "verdict": "false_positive",
-     "exempt_class": "A",
-     "reason": "DOI／ISBN／URL 标识片段",
-     "evidence": "html/moral-epistemology/index.html"
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "“and1998” 缺空格，应为 “and 1998”；实为缺空格",
+     "evidence": "html/moral-epistemology/index.html（逐条回原文）"
     }
    ]
   },
@@ -3560,8 +3560,8 @@
  "totals": {
   "entries": 139,
   "candidates": 289,
-  "true_defect": 41,
-  "false_positive": 248,
+  "true_defect": 43,
+  "false_positive": 246,
   "pending": 0,
   "by_kind": {
    "word_digit_eq": 110,

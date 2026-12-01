@@ -4,15 +4,16 @@
  "session": "pc6-t013-pqrst-20261201",
  "state": "done",
  "claimed_at": "2026-12-01T11:45:00Z",
- "updated_at": "2026-12-01T13:10:00Z",
+ "updated_at": "2026-12-02T00:00:00Z",
  "report_md": "specs/070-full-rust-migration/results/t013/S.md",
  "report_json": "specs/070-full-rust-migration/results/t013/S.json",
  "raw": "specs/070-full-rust-migration/results/t013/raw/S.json",
  "counts": {
   "entries": 160,
   "candidates": 663,
-  "true_defect": 91,
-  "false_positive": 572,
+  "true_defect": 92,
+  "false_positive": 571,
   "pending": 0
- }
+ },
+ "note": "五轮逐条复核：补入 1 条 comma 缺空格 under-call"
 }

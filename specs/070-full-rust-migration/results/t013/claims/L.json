@@ -11,9 +11,9 @@
  "counts": {
   "entries": 144,
   "candidates": 438,
-  "true_defect": 58,
-  "false_positive": 380,
+  "true_defect": 61,
+  "false_positive": 377,
   "pending": 0
  },
- "note": "三轮逐条复核：补入 2 条 under-call（真衍字误判 C）"
+ "note": "三轮逐条复核：补入 2 条 under-call（真衍字误判 C）；五轮逐条复核：补入 3 条 comma 缺空格 under-call"
 }

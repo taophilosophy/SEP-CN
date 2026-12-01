@@ -40,8 +40,8 @@
 
 - 覆盖：**1873/1873 件**（缺件 0；26 份 claim 全 done，四件产物齐全）
 - 候选总数：**5168**（`totals.candidates` 逐组相加，经 `t013_check.py --all` 全绿）
-- 真缺陷：**850** ｜ 误报：**4318** ｜ 待考：**0**
-- **全库误报率：4318 / 5168 = 83.55%**（真缺陷率 16.45%）
+- 真缺陷：**856** ｜ 误报：**4312** ｜ 待考：**0**
+- **全库误报率：4312 / 5168 = 83.44%**（真缺陷率 16.56%）
 
 > 2026-12-02 主会话逐条复核（二轮）：对全部 5168 条候选逐条回原文比对，纠正 3 条误判——① J/justice-intergenerational `pp.1` 实为 DOI `10.16995/pp.15252` 期刊代码（A 类）；② Q/quotation、③ W/wittgenstein-aesthetics 的 `one one` 系「the one [that] one speaks」关系从句与「one one-thousandth of an inch」分数（合法复合，C 类；维氏原讲座作 1/1000th，联网核实）。其余 5165 条判定经源文核对成立。真缺陷由 847 降为 **844**。
 > 2026-12-02 主会话逐条复核（三轮·联网＋删词测试）：对 5168 条再做独立重推与逐条回原文，纠正 6 条 **under-call**（真衍字被组误判 C 类误报）——M/marriage「the the」、M/metaphor「are are」、M/medieval-futcont「and and」、M/molyneux-problem「reprinted reprinted」、L/luther-influence「can can」、L/logic-connexive「general general」，均经删一词测试证实为真重复，改判真缺陷。真缺陷 844→**850**。（同轮还核实：A/arabic-islamic-metaphysics「the the」、L/logic-modal「there there」原即真缺陷；「theory theory」「defeater-defeater」「zhi zhi」「Pan troglodytes troglodytes」「what makes X X」等为合法构造，维持误报。）
@@ -50,10 +50,10 @@
 
 | kind | 候选 | 真缺陷 | 误报 | 误报率 |
 | ---- | ----: | ----: | ----: | ----: |
-| word_digit_eq | 1849 | 45 | 1804 | 97.6% |
+| word_digit_eq | 1849 | 47 | 1802 | 97.5% |
 | doubled_word | 1517 | 296 | 1221 | 80.5% |
 | punct_run | 649 | 251 | 398 | 61.3% |
-| comma_no_space | 643 | 80 | 563 | 87.6% |
+| comma_no_space | 643 | 84 | 559 | 86.9% |
 | digit_for_letter | 332 | 1 | 331 | 99.7% |
 | pp_no_space | 178 | 177 | 1 | 0.6% |
 

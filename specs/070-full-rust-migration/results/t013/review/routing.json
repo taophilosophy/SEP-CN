@@ -1,14 +1,14 @@
 {
  "schema": "sep-cn-t013-routing/1",
  "generated_at": "2026-12-02",
- "note": "T013 true_defect 路由清单（三轮逐条复核后：850 条）。文字层→全局勘误表（ADR-0076）。",
+ "note": "T013 true_defect 路由清单（递归复核后：856 条）。文字层→全局勘误表（ADR-0076）。",
  "totals": {
-  "true_defect": 850,
+  "true_defect": 856,
   "by_kind": {
-   "comma_no_space": 80,
+   "comma_no_space": 84,
    "pp_no_space": 177,
    "punct_run": 251,
-   "word_digit_eq": 45,
+   "word_digit_eq": 47,
    "doubled_word": 296,
    "digit_for_letter": 1
   }
@@ -4726,6 +4726,16 @@
   },
   {
    "group": "L",
+   "slug": "legal-econanalysis",
+   "kind": "comma_no_space",
+   "token": "d,i",
+   "ctx": "ubjective expected utility theory. Second,it\ndemands that each the collective prefe",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": false
+  },
+  {
+   "group": "L",
    "slug": "legal-probabilism",
    "kind": "doubled_word",
    "token": "naked naked",
@@ -4946,6 +4956,16 @@
   },
   {
    "group": "L",
+   "slug": "logic-dependence",
+   "kind": "comma_no_space",
+   "token": "e,f",
+   "ctx": "hich satisfy it is in NPTIME. Furthermore,for any NPTIME class\n  of finite models,",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": false
+  },
+  {
+   "group": "L",
    "slug": "logic-free",
    "kind": "doubled_word",
    "token": "with with",
@@ -4960,6 +4980,16 @@
    "kind": "doubled_word",
    "token": "the the",
    "ctx": "proach of   to 1, it need not result in the the\napproach of the non-disjunctively-relat",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": false
+  },
+  {
+   "group": "L",
+   "slug": "logic-inductive",
+   "kind": "comma_no_space",
+   "token": "o,t",
+   "ctx": "ive) interval of\ncompeting hypotheses. So,the statement of the following rule close",
    "layer": "text",
    "route": "errata",
    "errata_slug_present": false
@@ -5546,6 +5576,16 @@
   },
   {
    "group": "M",
+   "slug": "moral-animal",
+   "kind": "word_digit_eq",
+   "token": "volume1",
+   "ctx": "Man  (2 volumes),\nLondon: John Murray, volume1. [Darwin 1871 available online] \n\n DeGr",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": false
+  },
+  {
+   "group": "M",
    "slug": "moral-cognitivism",
    "kind": "doubled_word",
    "token": "they they",
@@ -5560,6 +5600,16 @@
    "kind": "punct_run",
    "token": "..",
    "ctx": "London:\nKegan Paul, Trench, Trubner & Co.. \n\n Casey, J., 1971,  Morality and Moral",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": false
+  },
+  {
+   "group": "M",
+   "slug": "moral-epistemology",
+   "kind": "word_digit_eq",
+   "token": "and1998",
+   "ctx": "and 1981, Gibbard 1990, Blackburn 1984\nand1998). Others, such as Kant and G. E. Moore,",
    "layer": "text",
    "route": "errata",
    "errata_slug_present": false
@@ -7610,6 +7660,16 @@
    "kind": "punct_run",
    "token": ",,",
    "ctx": "uso 2016; Corrado 2001,\n2013, 2014, 2017,, forthcoming-a,b; Vilhauer 2013a,b; Focq",
+   "layer": "text",
+   "route": "errata",
+   "errata_slug_present": false
+  },
+  {
+   "group": "S",
+   "slug": "social-institutions",
+   "kind": "comma_no_space",
+   "token": "r,a",
+   "ctx": "and its constitutive conative notions (or,at\nleast, terminology) of shared intentio",
    "layer": "text",
    "route": "errata",
    "errata_slug_present": false

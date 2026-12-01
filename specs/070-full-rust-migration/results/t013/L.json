@@ -818,10 +818,10 @@
      "kind": "comma_no_space",
      "token": "d,i",
      "ctx": "ubjective expected utility theory. Second,it\ndemands that each the collective prefe",
-     "verdict": "false_positive",
-     "exempt_class": "B",
-     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
-     "evidence": "html/legal-econanalysis/index.html"
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "“Second,it” 逗号后缺空格，应为 “Second, it”；组误判费报，实为缺空格",
+     "evidence": "html/legal-econanalysis/index.html（逐条回原文）"
     }
    ]
   },
@@ -2503,10 +2503,10 @@
      "kind": "comma_no_space",
      "token": "e,f",
      "ctx": "hich satisfy it is in NPTIME. Furthermore,for any NPTIME class\n  of finite models,",
-     "verdict": "false_positive",
-     "exempt_class": "B",
-     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
-     "evidence": "html/logic-dependence/index.html"
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "“Furthermore,for” 逗号后缺空格，应为 “Furthermore, for”；实为缺空格",
+     "evidence": "html/logic-dependence/index.html（逐条回原文）"
     },
     {
      "kind": "comma_no_space",
@@ -3009,10 +3009,10 @@
      "kind": "comma_no_space",
      "token": "o,t",
      "ctx": "ive) interval of\ncompeting hypotheses. So,the statement of the following rule close",
-     "verdict": "false_positive",
-     "exempt_class": "B",
-     "reason": "引用年份复数或数学变量列表（a,b），非缺空格",
-     "evidence": "html/logic-inductive/index.html"
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "“So,the” 逗号后缺空格，应为 “So, the”；实为缺空格",
+     "evidence": "html/logic-inductive/index.html（逐条回原文）"
     },
     {
      "kind": "punct_run",
@@ -4929,8 +4929,8 @@
  "totals": {
   "entries": 144,
   "candidates": 438,
-  "true_defect": 58,
-  "false_positive": 380,
+  "true_defect": 61,
+  "false_positive": 377,
   "pending": 0,
   "by_kind": {
    "punct_run": 43,
