@@ -45,6 +45,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GATES = [
     ("SUMMARY 结构审计", "summary", ["tools/check_summary.py"]),
     ("目录布局一致性", "layout", ["tools/check_layout.py"]),
+    # 文档形态三件套（ADR-0092）：机检谓词＝check_doc_shape.py；预期命中 0 issue；
+    # 只读判官（幂等）；一行回退＝删除本行（CI 矩阵自动跟随）。
+    ("文档形态三件套", "doc-shape", ["tools/check_doc_shape.py"]),
     ("判据登记表一致性", "stages", ["tools/check_stages.py"]),
     ("分类目录对应性", "mulu", ["tools/check_mulu_s.py"]),
     ("单体文件大小", "docsize", ["tools/check_doc_size.py"]),

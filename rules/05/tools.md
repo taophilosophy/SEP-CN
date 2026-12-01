@@ -45,6 +45,7 @@
 | `mech_audit.py` | 机械替换回溯审计（specs/031，ADR-0048 决策 4/7）：对指定词条历次修复 commit 逐行 diff 分类 `pure`（仅标点变动）/`conn`（≤4 字小块）/`susp`（相似 0.85–0.95），**只产候选不作定性**；`--since`、`--marker`、`--out`（默认 `state/mech-audit-latest.json`） |
 | `check_math.py` | 数学保真门禁（2026-10-27 裁定）：原始 HTML 每条公式内容必须原样出现在 yuanwen 产物；占位符残留、行内 `$` 失衡为硬错误（退出码 1） |
 | `check_doc_size.py` | 单体文件大小门禁（ADR-0004）：叙事/规则/规格类 md 超 1000 行或 100KB 即退出码 1；约束性规则 `rules/0X.md` 超 300 行或 30KB 须拆 `rules/0X/` 目录（`rules/05` 为本规则 2026-11-19 拆分实例）；登记册与生成物豁免 |
+| `check_doc_shape.py` | 文档形态三件套门禁（ADR-0092）：`specs/<NNN>-*` 必有 `spec.md`；有 `tasks.md` 则须有 `plan.md`；规则头部禁手写 `applies_to`；`pipeline.json` 判据 owner 与承载体完整；只读，`--json` 出机读 |
 | `check_academic.py` | 哲学学术规范门禁（rules/07、specs/003）：非存根词条的参考文献/学术工具/译注/脚注配对、任务版本钉；`--docs <路径>...` 定点、`--strict` 告警升硬；CI 无 `en/` 原始包时注号定义（`note-*`）的补充材料跨文件引用无从核对，降级 `orphan-def-unverified` 告警（本地 `check_all` 有 en/ 时照常硬拦） |
 | `compare.py` | 段落级变更比较（spec 001 US-3）：抓取英文源最新快照（不覆盖 en/ 基线）与基线比较，节级 added/removed/moved + 段落级 diff，映射中文文档与节行号；无 zh_doc 标注待建任务 |
 | `fetch_audit.py` | 抓取完整性主动闭环：校验每词条包内全部被引用资产在包内，缺件自动补抓（404=缺省件登记）；引用闭包迭代至不动点（一切形如文件名的裸引用皆词条资产——页面/图片/词条自有 js/css/媒体；注释剥离＋实体反解后统计，与浏览器语义一致） |

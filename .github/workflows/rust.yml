@@ -22,6 +22,22 @@ jobs:
       - name: 安装 Rust 1.100
         run: rustup toolchain install 1.100 --profile minimal --component rustfmt,clippy
 
+      # T053：只缓存 cargo registry 与指纹/构建脚本子目录；禁止缓存整仓 sep-core/target。
+      - name: 缓存 cargo registry 与必要 target 子目录
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830  # v4
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            ~/.cargo/git/db
+            sep-core/target/debug/.fingerprint
+            sep-core/target/debug/build
+            sep-core/target/release/.fingerprint
+            sep-core/target/release/build
+          key: ${{ runner.os }}-cargo-${{ hashFiles('sep-core/Cargo.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-cargo-
+
       - name: 构建（release）
         working-directory: sep-core
         run: cargo build --release --locked

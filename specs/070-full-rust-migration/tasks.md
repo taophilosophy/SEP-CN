@@ -16,6 +16,7 @@
 | 070-T013-AZ | T013 全量普查 | T013、T013-0 | 无 | T013-0 前置→A–Z 26 组认领→T013-0 汇总 |
 
 - 070-1～070-4 与 070-T013-AZ 是五个可并行的独立组；070-5 等全部组完成后执行。
+- **070-1 于 2026-12-01 完成**：T006／T010–T012／T014／T019；证据 `results/t006-069-sync-checklist.md`、`t010-ep04-scorecard.md`、`t011-ep05-qe-blocked.md`、`t012-ep06-pe-ledger.md`、`t014-g26-citation-forms.md`、`t019-g33-bibliographic-errata.md`。
 - 同树写仍串行提交；组间只经 `origin/main` 同步，不调用子代理（ADR-0034）。
 
 ## W0 合并与治理
@@ -25,28 +26,28 @@
 - [x] T003 立 ADR-0103（全项目双审豁免；取代 ADR-0093 独立性硬门与 ADR-0095 双评强制部分）。（2026-12-01 完成；`rules/adr/0103-全项目双审豁免.md`；ADR-0093 标 superseded、0095 标注部分取代）
 - [x] T004 立 ADR-0104（缓存与构建体积治理；`sep clean --cache` 语义）。（2026-12-01 完成；`rules/adr/0104-缓存与构建体积治理.md`）
 - [x] T005 规则同步：`rules/04` 复核独立性、`rules/10` 评估者/双评、`rules/README` 偏离表、ADR-0093／0095 状态标注。（2026-12-01 完成；`rules/04` §复核独立性、`rules/10` §10.4、`rules/README` 偏离⑥、`rules/standards.json` V06）
-- [ ] T006 069 74 项逐项映射到 T020–T026；建立“069 勾选 ↔ 070 勾选”同步检查清单。（映射表已在 `spec.md` §1.2；同步检查清单待建）
+- [x] T006 069 74 项逐项映射到 T020–T026；建立“069 勾选 ↔ 070 勾选”同步检查清单。（2026-12-01 完成：`results/t006-069-sync-checklist.md`；74 项逐项、WP 汇总与 5 条同步规则）
 - [x] T007 064 T179–T181 迁入 T010–T012；064 头注改“R0–R7 完成，剩余并入 070”。（2026-12-01 完成；`specs/064-flow-spec-audit/tasks.md` 头注）
 - [x] T008 登记 TBD-00（用户“另外加1”待明确），不猜内容。（2026-12-01 完成；`spec.md` §6、本文件“开放项”）
 
 ## W1 064 剩余（EP＋E2E 残留）
 
-- [ ] T010 EP-04 评分卡与校准：MQM 2.0（Linear Calibrated／Multi-Range）二选一并记录理由；ISO 5060 评分卡版本化；抽样方案；按 ADR-0103 做单评校准并记录方法/局限；SQC 候选评估。验收：评分卡版本化＋校准记录＋不称“统计一致性”。
-- [ ] T011 EP-05 QE 分流试点：CometKiwi／XCOMET 环境核验；可用则在试金石件产分流候选并与人工结论对照，出误分流率与成本；不可用则冻结方案与样本并标阻塞。验收：对照报告或明确阻塞记录；LLM-judge 只产候选。
-- [ ] T012 EP-06 PE 工时度量：定义“错误类型×方向”字段与计时台账；有真实工时时出分层基线；无工时时只登记缺口。验收：分层基线表或缺口记录；无“编辑距离＝省力”表述。
+- [x] T010 EP-04 评分卡与校准：MQM 2.0（Linear Calibrated／Multi-Range）二选一并记录理由；ISO 5060 评分卡版本化；抽样方案；按 ADR-0103 做单评校准并记录方法/局限；SQC 候选评估。验收：评分卡版本化＋校准记录＋不称“统计一致性”。（2026-12-01 完成：选 Linear Calibrated；scorecard version 2026-12-01；单评 11 件；SQC 暂不采用；`results/t010-ep04-scorecard.md`）
+- [x] T011 EP-05 QE 分流试点：CometKiwi／XCOMET 环境核验；可用则在试金石件产分流候选并与人工结论对照，出误分流率与成本；不可用则冻结方案与样本并标阻塞。验收：对照报告或明确阻塞记录；LLM-judge 只产候选。（2026-12-01 完成：环境不可用，阻塞记录与样本冻结；`results/t011-ep05-qe-blocked.md`、`t011-qe-sample.json`）
+- [x] T012 EP-06 PE 工时度量：定义“错误类型×方向”字段与计时台账；有真实工时时出分层基线；无工时时只登记缺口。验收：分层基线表或缺口记录；无“编辑距离＝省力”表述。（2026-12-01 完成：字段与 schema；无实际工时，缺口记录；`results/t012-ep06-pe-ledger.md`、`t012-pe-ledger.schema.json`）
 - [ ] T013 G14 检测器噪声全量普查（用户 2026-12-01 裁定：全量，不抽样）：对 1873 件全部 `en_source_audit` typo 候选逐条人工定性（真缺陷／误报／待考），按字头分批，台账登记每件候选数与定性；产出全库误报率、每件平均人工时与调规则建议；不得用单件外推。验收：1873 件全覆盖（缺件列明原因）＋逐条台账＋全库统计；不填估计值。（并行执行：26 组 A–Z，数字开头 1 件并入 A；协议 `results/t013/protocol.md`，组清单 `results/t013/groups.json`，认领 `results/t013/claims/<组>.json`）
 - [ ] T013-0 T013 前置与收口（070-T013-AZ 的 0 组）：核验 `en_source_audit` 离线可跑并记录版本／commit；核验 `rules/11` §5.3＋ADR-0105；核验 `groups.json` 1873 件／26 组／A 161；用一件样本试跑并校验台账 schema；A–Z 收齐后汇总误报率、按 kind 分布与人工时，路由真缺陷，更新 `summary.md` 并勾选 T013。验收：`results/t013/T013-0.md` 前置清单＋收口汇总；26 组 claim 全 done。（前置 2026-12-01 通过：工具／规则／分组／样本 schema；收口待 A–Z；证据 `results/t013/T013-0.md` §6）
-- [ ] T014 G26 引块承载形态：核对 q1 §6 规范形与 11 件实做，二选一——登记“双语段／中文段＋清单英文”两合法形态，或统一回炉；不得两形并存而无登记。验收：q1 判据表或 `rules/04` 有落点＋11 件形态清单。
+- [x] T014 G26 引块承载形态：核对 q1 §6 规范形与 11 件实做，二选一——登记“双语段／中文段＋清单英文”两合法形态，或统一回炉；不得两形并存而无登记。验收：q1 判据表或 `rules/04` 有落点＋11 件形态清单。（2026-12-01 完成：q1 §4 carrier＋§6 B1/B2；11 件清单；`results/t014-g26-citation-forms.md`）
 - [x] T015 G28 语域样章基准：按 060 T-17，请用户裁定 3–5 段（分析哲学／哲学史／逻辑各一），建 `baseline/register-baseline.md`；建前 R-g 记“未比对”。验收：基准文件＋用户裁定记录；未裁定则标阻塞，不以自选段冒充。（2026-12-01 完成：用户裁定“五段扩展集”；五段来源 action §1、newton-principia §2、logic-preference §5 与 §3.2、habermas §3；060 T-17 同步 done）
 - [ ] T016 G29 渲染层标点扫描：壳仓 `deploy.yml` 部署前或主仓构建后自动跑 `check_render_artifacts`；手动 `render-artifact-audit.yml` 保留为补跑。验收：工作流接线＋一次实跑工件＋`rules/05` 同步。
 - [ ] T017 G31 机检误报词表：建版本化误报词表（logic／register／measure／punct 四器），逐件 rv 记录引用同一清单。验收：词表文件＋四器读取＋回归用例；不得只写“已知误报”散记。
 - [ ] T018 G32 术语生命周期：`term_flow` 补“未用撤回”“并键”子命令与审计日志；Rust 术语工具等价层须同步实现，T036 迁移时不得丢失。验收：子命令＋审计日志＋测试。
-- [ ] T019 G33 书目类勘误承载：在 q6／rv-01 判据单列“书目／脚注定义类勘误”承载（句内译注或书目脚注，不强制圈号），消除与 ADR-0063 照录区的边界冲突。验收：判据表落点＋一件样本。
+- [x] T019 G33 书目类勘误承载：在 q6／rv-01 判据单列“书目／脚注定义类勘误”承载（句内译注或书目脚注，不强制圈号），消除与 ADR-0063 照录区的边界冲突。验收：判据表落点＋一件样本。（2026-12-01 完成：q6 P-21＋rules/04；digital-art Ackermann 样本；`results/t019-g33-bibliographic-errata.md`）
 
 ## W1b 064 治理与状态收口
 
 - [x] T027 G13 豁免清单治理：为 `rules/11` §5.3 A–E 补 ADR 或登记为规则条款，记录二选一理由。验收：ADR 索引或规则登记＋064 spec G13 状态同步。（2026-12-01 完成：用户裁定补立 ADR-0105；`rules/11` §5.3 引 0105；ADR README 补 0101–0105；064 spec G13 已闭合）
-- [ ] T028 形态门接线：补 `specs/069-tbx-standardization/plan.md`、`specs/070-full-rust-migration/plan.md`；`check_doc_shape` 入 `check_all`（门禁 24→25）并进 CI 矩阵。验收：`check_doc_shape` 0 issue、`--list-gates` 含 doc-shape、CI 实跑绿。
+- [ ] T028 形态门接线：补 `specs/069-tbx-standardization/plan.md`、`specs/070-full-rust-migration/plan.md`；`check_doc_shape` 入 `check_all`（门禁 24→25）并进 CI 矩阵。验收：`check_doc_shape` 0 issue、`--list-gates` 含 doc-shape、CI 实跑绿。（2026-12-01 进展：两份 plan.md 已补；`GATES` 增 `doc-shape`，`--list-gates` 25 项；`check_doc_shape` 0 issue；`rules/05` 三表同步；待推送后 CI 实跑）
 - [x] T029 064 状态同步：`results/pilot/habermas.json` 与 `run-summary.json` 改 `done`；064 spec §0／§18 改“11-30 P3 重签后 11 件全部 done”；§2.7／§2.9 的 G1／G11／G19／G24／G25 改已闭合，G13／G14／G26–G33 指向 070；§8／§20 标历史；G5／G16 残留归属登记。验收：四源复算一致、全库无“待 sg-03 重签”残留。（2026-12-01 完成；四源复算一致；G5／G16 归 061/063 文档层；证据 `results/064-recheck-2026-12-01.md`）
 
 ## W2 069 TBX（74 项，正本见 069 tasks.md）
@@ -78,9 +79,9 @@
 ## W4 缓存与构建体积（ADR-0104，立即执行）
 
 - [x] T050 实现 `sep clean --cache`：白名单、干跑默认、`--go`、`--include-mimosa`、`--include-target`、符号链接/越界拒绝、失败逐项报告；单元测试。（2026-12-01 完成；`sep-core/src/checks/clean.rs::run_cache`、`main.rs` CLI；3 项缓存单元测试通过）
-- [ ] T051 首轮清理：干跑报告（路径/文件数/字节）→ 清理 Python/VitePress/node 缓存；`.mimosa`／`target` 按确认执行；报告落 `results/cache-2026-12-01.md`。（干跑完成：`.mimosa` 7.95 GB／`target` 2.54 GB／Python 缓存 23.8 MB；实际删除命令被用户中断，待确认后执行）
+- [x] T051 首轮清理：干跑报告（路径/文件数/字节）→ 清理 Python/VitePress/node 缓存；`.mimosa`／`target` 按确认执行；报告落 `results/cache-2026-12-01.md`。（2026-12-01 完成：安全缓存删 23.8 MB；用户裁定只删 `.mimosa`，实删 962,995 文件／8.66 GB，failures 0；`target` 3.05 GB 按裁定保留；证据 `results/cache-2026-12-01.md` §2）
 - [x] T052 Rust 构建体积：测量 release 二进制与 target 体积；评估 `panic="abort"`、LTO/strip；记录基线与预算，不牺牲测试/CI。（2026-12-01 完成；`panic="abort"` 采纳，二进制 9,267,200 → 6,396,416 B，−31.0%；`results/cache-2026-12-01.md` §3）
-- [ ] T053 CI 缓存策略：只缓存 `~/.cargo/registry` 与必要 target 子目录；禁止整仓 target；文档同步 `rules/05/ci-workflows.md`。（现状 `rust.yml` 无缓存；待落地）
+- [x] T053 CI 缓存策略：只缓存 `~/.cargo/registry` 与必要 target 子目录；禁止整仓 target；文档同步 `rules/05/ci-workflows.md`。（2026-12-01 完成：`rust.yml` 增 `actions/cache@0057852b`，只保 registry＋debug/release 的 `.fingerprint`／`build`；键含 OS＋Cargo.lock 哈希；`rules/05` 与 `results/cache-2026-12-01.md` §4 同步；YAML 校验通过）
 
 ## W5 验证与收口
 

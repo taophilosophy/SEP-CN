@@ -12,6 +12,7 @@
 | 中文引号合规 | `check_quotes.py`（全库总检，直角引号＋冲突标记）＋`check_style.py` curly-quotes/quote-spacing（定点） | 判 `en/` 对错 |
 | 术语一致性 | `check_terms.py` | — |
 | 目录布局与容器 schema | `check_layout.py`（ADR-0067） | 手写白名单副本、目录生成器 |
+| 文档形态三件套（spec／plan／tasks） | `check_doc_shape.py`（ADR-0092） | 手写三件套判定、规则头 `applies_to` |
 | 目录↔上游目录账重放（contents.html／SUMMARY／mu-lu-s） | `check_catalog_network.py`（specs/054） | 手改 `en/_catalog/` 快照、手改 mu-lu-s 目录行 |
 | 渲染产物 | `check_render_artifacts.py`＋站点构建 | — |
 
