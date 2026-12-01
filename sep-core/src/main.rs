@@ -23,6 +23,7 @@ mod html_entities;
 mod http;
 mod parser;
 mod patch_pool;
+mod rebuild_catalog;
 mod specs_index;
 mod task;
 mod yuanwen;
@@ -268,6 +269,27 @@ pub enum CatalogCommand {
         /// 写回基线
         #[arg(long)]
         write: bool,
+    },
+    /// 账⊕骨架⊕池重放并与快照 sha256 对比
+    Rebuild {
+        /// contents.html 快照文件名（默认最新）
+        #[arg(long)]
+        snap: Option<String>,
+        /// 从快照生成骨架账＋残差池
+        #[arg(long)]
+        build: bool,
+        /// 从快照产临时账（需 --out）
+        #[arg(long = "build-account")]
+        build_account: bool,
+        /// --build-account 输出路径
+        #[arg(long)]
+        out: Option<String>,
+        /// --build 骨架账输出（默认 baseline/catalog-skeleton.json）
+        #[arg(long = "skeleton-out")]
+        skeleton_out: Option<String>,
+        /// --build 残差池输出（默认 baseline/catalog-residual.json）
+        #[arg(long = "residual-out")]
+        residual_out: Option<String>,
     },
 }
 
@@ -515,6 +537,27 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         Command::Catalog { command } => match command {
             CatalogCommand::Snapshot { snap, write } => {
                 catalog_snapshot::snapshot(root, snap.as_deref(), write)
+            }
+            CatalogCommand::Rebuild {
+                snap,
+                build,
+                build_account,
+                out,
+                skeleton_out,
+                residual_out,
+            } => {
+                if build {
+                    rebuild_catalog::build(
+                        root,
+                        snap.as_deref(),
+                        skeleton_out.as_deref(),
+                        residual_out.as_deref(),
+                    )
+                } else if build_account {
+                    rebuild_catalog::build_account(root, snap.as_deref(), out.as_deref())
+                } else {
+                    rebuild_catalog::check(root, snap.as_deref())
+                }
             }
         },
         Command::Convert { command } => match command {
