@@ -607,7 +607,9 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
             format!("[^note-{}]", noteref_ref(r))
         })
         .to_string();
-    // 嵌套表占位：本阶段暂不迁移，保留原样（后续 table 阶段补齐）。
+    // 嵌套表占位：消毒后原样 HTML 透传（与 Python `_stash_inline_tables` 同序）。
+    let (stashed, tstore) = super::table::stash_inline_tables(&s, slug);
+    s = stashed;
     s = balanced_subsup(s, "sub");
     s = balanced_subsup(s, "sup");
 
@@ -704,6 +706,10 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
         s = s.replace(&key, &v);
     }
     s = wrap_naked_envs(&s);
+    for (i, v) in tstore.iter().enumerate() {
+        // 嵌套表段原样还原：不解码、不归一（HTML 段不参与 markdown 处理）。
+        s = s.replace(&format!("\x00T{i}\x00"), v);
+    }
     s
 }
 

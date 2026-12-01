@@ -9,6 +9,7 @@ use serde_json::{Value, json};
 use std::sync::LazyLock;
 
 pub mod inline;
+pub mod table;
 
 static BLOCK_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(

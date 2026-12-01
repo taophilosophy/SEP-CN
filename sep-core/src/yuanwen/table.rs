@@ -1,0 +1,234 @@
+//! 表格渲染（自 `tools/yuanwen.py::_split_tables`／`_sanitize_table_html`／
+//! `_stash_inline_tables`／`table_to_md`／`_cell` 迁移）。
+//!
+//! 约定：嵌套表先整体替为 `\x00T{n}\x00`，行/列解析完成后再还原；
+//! 单元格内的竖线按数学段/非数学段分别转义。
+
+use fancy_regex::Regex as FancyRegex;
+use regex::Regex;
+use std::sync::LazyLock;
+
+use super::find_close;
+use super::inline::inline_to_md;
+
+static TABLE_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<table[\s>]").unwrap());
+static FONT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</?font\b[^>]*>").unwrap());
+static IMG_SRC_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r#"(?i)(<img\b[^>]*\ssrc=")([A-Za-z0-9._%+-]+)(")"#).unwrap()
+});
+static TABLE_OPEN_ONLY_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)^\s*<table[^>]*>").unwrap());
+static TABLE_CLOSE_TAIL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)</table>\s*$").unwrap());
+static CAPTION_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?is)<caption[^>]*>(.*?)</caption>").unwrap());
+static TR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<tr[^>]*>(.*?)</tr>").unwrap());
+static TD_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<t[dh][^>]*>").unwrap());
+static CELL_CLOSE_TAIL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)</t[dh]>\s*$").unwrap());
+static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[ \t\r\n\f\v]+").unwrap());
+static NEWLINE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"[ \t]*\n\s*").unwrap());
+static ESC_PAREN_OPEN_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\(").unwrap());
+static ESC_PAREN_CLOSE_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\)").unwrap());
+static ESC_BRACKET_OPEN_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\[").unwrap());
+static ESC_BRACKET_CLOSE_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\]").unwrap());
+static ESC_LT_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\<").unwrap());
+static MATH_SPLIT_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
+    FancyRegex::new(r"(?s)(\$\$.*?\$\$|(?<!\\)\$(?:\\.|[^$\\])*\$)").unwrap()
+});
+
+fn fancy_replace_all(re: &FancyRegex, s: &str, repl: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    let mut last = 0usize;
+    for m in re.find_iter(s).flatten() {
+        out.push_str(&s[last..m.start()]);
+        out.push_str(repl);
+        last = m.end();
+    }
+    out.push_str(&s[last..]);
+    out
+}
+
+/// 按配平的 `<table>…</table>` 切分 → [(is_table, chunk)]。
+pub fn split_tables(html: &str) -> Vec<(bool, String)> {
+    let mut segs = Vec::new();
+    let mut pos = 0usize;
+    for m in TABLE_OPEN_RE.find_iter(html) {
+        if m.start() < pos {
+            continue;
+        }
+        let end = find_close(html, "table", m.end());
+        segs.push((false, html[pos..m.start()].to_string()));
+        segs.push((true, html[m.start()..end].to_string()));
+        pos = end;
+    }
+    let tail = &html[pos..];
+    if !tail.is_empty() {
+        segs.push((false, tail.to_string()));
+    }
+    segs
+}
+
+/// 嵌套表消毒：font 剥壳、定界符转 `$`／`$$`、图片基座、竖线/星号实体、
+/// 反斜杠贴标签翻倍、空白压单行。
+pub fn sanitize_table_html(seg: &str, slug: Option<&str>) -> String {
+    let mut seg = FONT_RE.replace_all(seg, "").to_string();
+    seg = fancy_replace_all(&ESC_PAREN_OPEN_RE, &seg, "$");
+    seg = fancy_replace_all(&ESC_PAREN_CLOSE_RE, &seg, "$");
+    seg = fancy_replace_all(&ESC_BRACKET_OPEN_RE, &seg, "$$");
+    seg = fancy_replace_all(&ESC_BRACKET_CLOSE_RE, &seg, "$$");
+    if let Some(slug) = slug {
+        seg = IMG_SRC_RE
+            .replace_all(&seg, |caps: &regex::Captures| {
+                let g1 = caps.get(1).map_or("", |m| m.as_str());
+                let g2 = caps.get(2).map_or("", |m| m.as_str());
+                let g3 = caps.get(3).map_or("", |m| m.as_str());
+                format!("{g1}../assets/{slug}/{g2}{g3}")
+            })
+            .to_string();
+    }
+    seg = seg.replace('|', "&#124;");
+    seg = fancy_replace_all(&ESC_LT_RE, &seg, "\\\\<");
+    seg = seg.replace('*', "&#42;");
+    WS_RE.replace_all(&seg, " ").trim().to_string()
+}
+
+/// 行内语境的嵌套表整体占位 → (新文本, 消毒后 HTML)。
+pub fn stash_inline_tables(s: &str, slug: Option<&str>) -> (String, Vec<String>) {
+    let parts = split_tables(s);
+    if !parts.iter().any(|(is_t, _)| *is_t) {
+        return (s.to_string(), Vec::new());
+    }
+    let mut tstore = Vec::new();
+    let mut chunks = String::with_capacity(s.len());
+    for (is_t, chunk) in parts {
+        if is_t {
+            tstore.push(sanitize_table_html(&chunk, slug));
+            chunks.push_str(&format!("\x00T{}\x00", tstore.len() - 1));
+        } else {
+            chunks.push_str(&chunk);
+        }
+    }
+    (chunks, tstore)
+}
+
+fn cell(cell_html: &str, slug: Option<&str>) -> String {
+    let mut t = inline_to_md(cell_html, slug);
+    t = NEWLINE_RE.replace_all(&t, " ").to_string();
+    let mut out = String::with_capacity(t.len());
+    let mut last = 0usize;
+    for cap in MATH_SPLIT_RE.captures_iter(&t).flatten() {
+        let Some(m) = cap.get(0) else { continue };
+        out.push_str(&t[last..m.start()].replace('|', "\\|"));
+        out.push_str(&m.as_str().replace('|', "&#124;"));
+        last = m.end();
+    }
+    out.push_str(&t[last..].replace('|', "\\|"));
+    if out.is_empty() { " ".to_string() } else { out }
+}
+
+/// 表格 HTML → Markdown 管道表；caption 作斜体题注。
+#[allow(dead_code)] // render_blocks 接入前仅测试使用
+pub fn table_to_md(inner: &str, slug: Option<&str>) -> String {
+    let mut inner = inner.to_string();
+    if let Some(m0) = TABLE_OPEN_ONLY_RE.find(&inner) {
+        let after = m0.end();
+        inner = if let Some(cm0) = TABLE_CLOSE_TAIL_RE.find(&inner) {
+            inner[after..cm0.start()].to_string()
+        } else {
+            inner[after..].to_string()
+        };
+    }
+    let (inner, tstash) = stash_inline_tables(&inner, slug);
+    let mut cap = String::new();
+    let mut body = inner;
+    if let Some(cm) = CAPTION_RE.captures(&body) {
+        let m = cm.get(0).unwrap();
+        if let Some(inner_cap) = cm.get(1) {
+            cap = inline_to_md(inner_cap.as_str(), slug);
+        }
+        body = format!("{}{}", &body[..m.start()], &body[m.end()..]);
+    }
+    let mut rows: Vec<Vec<String>> = Vec::new();
+    for rm in TR_RE.captures_iter(&body) {
+        let Some(row) = rm.get(1) else { continue };
+        let row = row.as_str();
+        let opens: Vec<_> = TD_OPEN_RE.find_iter(row).collect();
+        let mut cells = Vec::new();
+        for (k, om) in opens.iter().enumerate() {
+            let end = opens.get(k + 1).map_or(row.len(), |x| x.start());
+            let chunk = &row[om.end()..end];
+            let cleaned = CELL_CLOSE_TAIL_RE.replace(chunk, "");
+            cells.push(cell(cleaned.as_ref(), slug));
+        }
+        if !cells.is_empty() {
+            rows.push(cells);
+        }
+    }
+    if rows.is_empty() {
+        return cap;
+    }
+    let width = rows.iter().map(|r| r.len()).max().unwrap_or(0);
+    for r in &mut rows {
+        while r.len() < width {
+            r.push(" ".to_string());
+        }
+    }
+    let mut lines: Vec<String> = rows
+        .iter()
+        .map(|r| format!("| {} |", r.join(" | ")))
+        .collect();
+    lines.insert(1, format!("|{}", " --- |".repeat(width)));
+    let mut table = lines.join("\n");
+    for (i, v) in tstash.iter().enumerate() {
+        table = table.replace(
+            &format!("\x00T{i}\x00"),
+            NEWLINE_RE.replace_all(v, " ").as_ref(),
+        );
+    }
+    if cap.is_empty() {
+        table
+    } else {
+        format!("*{cap}*\n\n{table}")
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn simple_table_and_caption() {
+        let html = "<table><caption>Cap</caption><tr><th>A</th><th>B</th></tr><tr><td>1</td><td>2</td></tr></table>";
+        assert_eq!(table_to_md(html, None), "*Cap*\n\n| A | B |\n| --- | --- |\n| 1 | 2 |");
+    }
+
+    #[test]
+    fn cell_pipe_in_math_is_entity() {
+        assert_eq!(
+            table_to_md("<table><tr><td>$a|b$</td></tr></table>", None),
+            "| \\$a\\|b\\$ |\n| --- |"
+        );
+    }
+
+    #[test]
+    fn nested_table_is_stashed_and_single_line() {
+        let html = "<table><tr><td>x<table><tr><td>y</td></tr></table></td></tr></table>";
+        let out = table_to_md(html, None);
+        assert!(out.contains("<table>"), "{out}");
+        assert_eq!(out.matches('\n').count(), 1, "{out}");
+    }
+
+    #[test]
+    fn inline_table_stash_roundtrip() {
+        let (s, store) = stash_inline_tables("a<table><tr><td>b</td></tr></table>c", None);
+        assert_eq!(store.len(), 1);
+        assert!(s.contains("\x00T0\x00"));
+    }
+}
