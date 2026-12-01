@@ -11,8 +11,8 @@
  "counts": {
   "entries": 144,
   "candidates": 438,
-  "true_defect": 55,
+  "true_defect": 56,
   "false_positive": 382,
-  "pending": 1
+  "pending": 0
  }
 }

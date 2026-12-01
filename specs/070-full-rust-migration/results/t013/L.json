@@ -2,7 +2,7 @@
  "schema": "sep-cn-t013/1",
  "group": "L",
  "session": "pc6-t013-lmno-20261201",
- "generated_at": "2026-12-01T13:07:24Z",
+ "generated_at": "2026-12-01T13:32:55Z",
  "source_audit": "specs/070-full-rust-migration/results/t013/raw/L.json",
  "entries": [
   {
@@ -144,9 +144,9 @@
      "kind": "doubled_word",
      "token": "Nassar Nassar",
      "ctx": "osyne, 149–184. \n\n Gjesdal, Kristin and Nassar Nassar (eds.), 2024,\n The Oxford Handbook of N",
-     "verdict": "pending",
+     "verdict": "true_defect",
      "exempt_class": null,
-     "reason": "作者名疑误：Nassar Nassar 疑为 Dalia Nassar，需书目核证",
+     "reason": "作者名误植：Nassar Nassar 应为 Dalia Nassar（Exa：Oxford Academic 编辑页／DOI 10.1093/oxfordhb/9780190066239.002.0006）",
      "evidence": "html/landmann-kalischer/index.html"
     }
    ]
@@ -4929,9 +4929,9 @@
  "totals": {
   "entries": 144,
   "candidates": 438,
-  "true_defect": 55,
+  "true_defect": 56,
   "false_positive": 382,
-  "pending": 1,
+  "pending": 0,
   "by_kind": {
    "punct_run": 43,
    "word_digit_eq": 134,
