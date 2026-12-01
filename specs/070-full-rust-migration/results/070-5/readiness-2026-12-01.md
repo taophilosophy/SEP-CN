@@ -14,7 +14,7 @@
 | `python tools/check_doc_shape.py` | 0 issue | 069／070 `plan.md` 已补 |
 | `git ls-files 'tools/*.py'` | **196** | 零 Python 未到 |
 | 工具清单 | ported 30／partial 7／missing 70／retire 5 | `results/tool-inventory.json` |
-| 黄金案例 | 31 件；Python 回放 29/31（`check_doc_size` 期望过期、`check_stages` 已随提交转绿） | 需重录 `check_doc_size` |
+| 黄金案例 | **31/31 全绿** | `run_golden.py --all` 实跑 |
 
 ## 2 阻塞矩阵
 
