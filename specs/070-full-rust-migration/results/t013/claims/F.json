@@ -1,0 +1,12 @@
+{
+ "schema": "sep-cn-t013-claim/1",
+ "group": "F",
+ "session": "pc6-fork-t013f-20261201",
+ "state": "claimed",
+ "claimed_at": "2026-12-01T11:35:16Z",
+ "updated_at": "2026-12-01T11:35:16Z",
+ "report_md": "specs/070-full-rust-migration/results/t013/F.md",
+ "report_json": "specs/070-full-rust-migration/results/t013/F.json",
+ "raw": "specs/070-full-rust-migration/results/t013/raw/F.json",
+ "counts": null
+}
