@@ -42,6 +42,8 @@ static GROUP_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
     FancyRegex::new(r"\([^()]{0,300}?\)|(?<!\])\[[^()\[\]]{0,300}?\](?!\()").unwrap()
 });
 static APOS_CLASS: &str = "['’ʼ]";
+const WB_START: &str = r"(?<![\p{Alphabetic}\p{N}_])";
+const WB_END: &str = r"(?![\p{Alphabetic}\p{N}_])";
 
 pub struct CiteKey {
     pub key: String,
@@ -189,11 +191,12 @@ pub fn build_cite_keys(
                     continue;
                 }
                 let np = name_pattern(name);
-                let pat = format!(r"\b{np}\b[^;()\[\]]{{0,60}}?\b{y}{suffix}\b");
+                let pat =
+                    format!(r"{WB_START}{np}{WB_END}[^;()\[\]]{{0,60}}?{WB_START}{y}{suffix}{WB_END}");
                 if let Ok(re) = FancyRegex::new(&pat) {
                     pats.push(re);
                 }
-                let prepat = format!(r"\b{np}(?:’s|'s)?\s*$");
+                let prepat = format!(r"{WB_START}{np}(?:’s|'s)?\s*$");
                 if let Ok(re) = FancyRegex::new(&prepat) {
                     pre.push(re);
                 }

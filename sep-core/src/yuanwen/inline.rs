@@ -600,7 +600,7 @@ fn restore_math_value(val: &str, idx: usize, s: &str) -> String {
                     .and_then(|p| s[p + key.len()..].chars().next())
                     .unwrap_or('\0');
                 if s.contains(&format!("\x15{idx}\x15")) || prev_c == '*' || after == '*' {
-                    return format!("\\\\(\\{name}\\\\)");
+                    return format!("\\(\\{name}\\)");
                 }
                 return format!("*{ch}*");
             }
@@ -714,7 +714,7 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
             if body.trim().is_empty() {
                 r"\(\)".to_string()
             } else {
-                format!("\\\\({body}\\\\)")
+                format!("\\({body}\\)")
             }
         } else if v.starts_with("\\[") && v.ends_with("\\]") {
             format!("$${}$$", esc_math_dollar(&v[2..v.len() - 2], true))
@@ -745,6 +745,14 @@ mod tests {
         assert_eq!(
             inline_to_md(r"值 \(x+1\) 与 \(\phi\)", None),
             "值 $x+1$ 与 *φ*"
+        );
+    }
+
+    #[test]
+    fn greek_in_strong_keeps_single_backslash() {
+        assert_eq!(
+            inline_to_md(r"<strong>\(\lambda\)</strong>", None),
+            r"**\(\lambda\)**"
         );
     }
 
