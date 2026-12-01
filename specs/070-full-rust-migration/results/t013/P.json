@@ -1,0 +1,5328 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "P",
+ "session": "pc6-t013-pqrst-20261201",
+ "generated_at": "2026-12-01T13:53:45Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/P.json",
+ "entries": [
+  {
+   "slug": "pacifism",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Pacifism \n\n \nPacifism",
+     "ctx": "ct with one another. \n\n 2. Varieties of Pacifism \n\n \nPacifism includes a wide variety of ideas and co",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/pacifism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "pain",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": ", in recent years, are Michael Tye (2006a,b, Cutter & Tye\n2011) and David Bain (200",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/pain/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "sense. (Bain, 2013:\nS82) \n \n\n \nTye (2006a,b) and Cutter & Tye (2011) take the badne",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/pain/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "d in\nterms of such damage. \n\n \n Note : ... Pain is always subjective. Each individ",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/pain/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "paine",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "panentheism",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2011",
+     "ctx": "< https://plato.stanford.edu/archives/win2011/entries/feminist-religion/ >. \n \n Gasse",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/panentheism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2014",
+     "ctx": "< https://plato.stanford.edu/archives/spr2014/entries/supervenience/ >. \n \n Meister,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/panentheism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "panpsychism",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "ing Cosmos Panpsychism” in\nSeager 2020, pp.131–143. \n\n Maxwell, Grover, 1979, “Rigid",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/panpsychism/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": ". \n\n \nFinally, Hedda Hassel Mørch (2020a,b) has identified and\nreformulated an arg",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/panpsychism/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "philosophy.’ More generally Mørch (2020a,b,c) is a\nleading advocate of the ‘phenom",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/panpsychism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "rise\nto—is—the phenomenon of liquidity....we move in a small\nset of conceptually h",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/panpsychism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "pantheism",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2012",
+     "ctx": "< https://plato.stanford.edu/archives/sum2012/entries/pantheism/ >.\n [This was the pr",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/pantheism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "religion \n\n \nReligion",
+     "ctx": "e\nin this scheme). \n\n 17. Pantheism and religion \n\n \nReligion is a form of life, not a philosophical",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/pantheism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "paradox-of-tragedy",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "anq076",
+     "ctx": ",  70\n(4): 632–638. doi: 10.1093/analys/anq076 \n\n Dadlez, Eva M., 2004, “Pleased and A",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/paradox-of-tragedy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "paradox-simpson",
+   "candidate_count": 10,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Subpopulation   \n   Subpopulation",
+     "ctx": "Population   \n   Subpopulation   \n   Subpopulation   \n \n \n     \n   Success ( ) \n   Failure",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/paradox-simpson/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": "dox\nis avoided for the measures  ,  ,   and\n  and  . It is  not  avoided for the\nlog-odds",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/paradox-simpson/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "yes \n   yes",
+     "ctx": "Row-uniform design \n   yes \n   yes \n   no \n   yes \n   yes \n   yes",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/paradox-simpson/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "yes \n   yes",
+     "ctx": "iform design \n   yes \n   yes \n   no \n   yes \n   yes \n   yes   \n \n   Column-uniform design",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/paradox-simpson/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "yes \n   yes",
+     "ctx": "yes \n   no \n   no   \n \n   Both \n   yes \n   yes \n   yes \n   yes \n   yes \n   yes",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/paradox-simpson/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "yes \n   yes",
+     "ctx": "no   \n \n   Both \n   yes \n   yes \n   yes \n   yes \n   yes \n   yes     \n \n\n \n Table 3:  An",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/paradox-simpson/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "yes \n   yes",
+     "ctx": "oth \n   yes \n   yes \n   yes \n   yes \n   yes \n   yes     \n \n\n \n Table 3:  An overview of how",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/paradox-simpson/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "e relationships between two variables   and   and\ndetermining whether one should partitio",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/paradox-simpson/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and  \n \n\n \nand",
+     "ctx": "ersal means that  \n \n\n \nalthough  \n \n\n \nand  \n \n\n \nand thus preference for a conditional bet o",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/paradox-simpson/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "s,p",
+     "ctx": "pson’s paradox as involving\nprobabilities,presuming that the frequencies in our exa",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/paradox-simpson/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "paradox-skolem",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "come come",
+     "ctx": "scussed version of Skolem's\nParadox has come come in (one version of) Hilary Putnam's so-",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/paradox-skolem/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "paradox-stpetersburg",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "billion billion",
+     "ctx": "ment delivers to the winner a crisp new\nbillion billion dollar bill. Due to the resulting infla",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/paradox-stpetersburg/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "billion billion",
+     "ctx": "rey is probably right that “a crisp new billion billion\ndollar bill” would trigger some inflati",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/paradox-stpetersburg/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "paradox-suspense",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "paradox-zeno",
+   "candidate_count": 18,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "limited. If there are many, things that are are unlimited. For there\nare always others",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "s\nbetween those, and so the things that are are unlimited. (Simplicius\n On Aristotle’s",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "2s",
+     "ctx": "hat can be densely\nordered. Of course 1/2s, 1/4s, 1/8s and so on of apples are not",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "4s",
+     "ctx": "n be densely\nordered. Of course 1/2s, 1/4s, 1/8s and so on of apples are not\ndense",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "8s",
+     "ctx": "ensely\nordered. Of course 1/2s, 1/4s, 1/8s and so on of apples are not\ndense—such",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "2s",
+     "ctx": "him as first dividing the object into 1/2s, then\none of the 1/2s—say the second—in",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "2s",
+     "ctx": "the object into 1/2s, then\none of the 1/2s—say the second—into two 1/4s, then one",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "4s",
+     "ctx": "e of the 1/2s—say the second—into two 1/4s, then one of\nthe 1/4s—say the second ag",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "4s",
+     "ctx": "second—into two 1/4s, then one of\nthe 1/4s—say the second again—into two 1/8s and",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "8s",
+     "ctx": "he 1/4s—say the second again—into two 1/8s and so on. In\nthis case the result of t",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "2s",
+     "ctx": "ect is divided in\nhalf, then both the 1/2s are both divided in half, then the 1/4s",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "4s",
+     "ctx": "2s are both divided in half, then the 1/4s are\nall divided in half and so on. In t",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "2s",
+     "ctx": "ts are obtained by\nthis division into 1/2s, 1/4s, 1/8s, …. Since the division is\nr",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "4s",
+     "ctx": "obtained by\nthis division into 1/2s, 1/4s, 1/8s, …. Since the division is\nrepeate",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "8s",
+     "ctx": "ned by\nthis division into 1/2s, 1/4s, 1/8s, …. Since the division is\nrepeated with",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "1s",
+     "ctx": "chilles should catch the tortoise after 1s, at a\ndistance of 1m from where he star",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "二进制位序列，非年代缩写",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "0s",
+     "ctx": "ly if one\nassumes that an instant lasts 0s: whatever speed the arrow has, it\nwill",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "二进制位序列，非年代缩写",
+     "evidence": "html/paradox-zeno/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "0s",
+     "ctx": "an instant:\nthe arrow travels 0m in the 0s the instant lasts, but 0/0 m/s is not\na",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "二进制位序列，非年代缩写",
+     "evidence": "html/paradox-zeno/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "paradoxes-contemporary-logic",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Zermelo \n\n \nZermelo",
+     "ctx": "ans and the contradictions: Hilbert and Zermelo \n\n \nZermelo independently discovered Russell’s para",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/paradoxes-contemporary-logic/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "s not exist as a\nset. In Mirimanoff 1917a,b, one can also find the idea of von Neum",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/paradoxes-contemporary-logic/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "n (see also the entry on\n  type theory ).. \n \n \nNew difficulties still arise if on",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（type theory )..）",
+     "evidence": "html/paradoxes-contemporary-logic/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "is one greater than the type of  ,\netc.. Clearly, stratification blocks set form",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（etc..）",
+     "evidence": "html/paradoxes-contemporary-logic/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": ",  Journal of Symbolic\nLogic , 1: 92–100.. \n\n –––, 1942, “A basic logic”,\n Journal",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（92–100..）",
+     "evidence": "html/paradoxes-contemporary-logic/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "sity Press, pp.\n116–123. \n\n Standefer, S,, 2015, “Solovay-type theorems for circul",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号（,,）",
+     "evidence": "html/paradoxes-contemporary-logic/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "parenthood",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Cas9",
+     "ctx": "wever, the recent development of CRISPR-Cas9 genome editing\ntechniques has finally m",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/parenthood/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2008",
+     "ctx": "< https://plato.stanford.edu/archives/fall2008/entries/parenthood/ >.\n [This was the p",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/parenthood/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "parmenides",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "not not",
+     "ctx": "the one, that [it] is and that [it] is not not to be,/\nis the path of conviction, for",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/parmenides/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "not not",
+     "ctx": "der are:\n“that [it] is and that [it] is not not to be” (fr.\n2.3)—i.e., “that [it] is an",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/parmenides/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "pascal",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "pascal-wager",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "paternalism",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "what what",
+     "ctx": "y. But being clearer about what is, and what what is not, diminished by paternalistic lie",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/paternalism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "patriotism",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and and",
+     "ctx": "l their\nflaws, countries, like families and and communities, can offer\ncommunal structu",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/patriotism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "patrizi",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "paul-venice",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "peirce",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "peirce-benjamin",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "peirce-logic",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2010",
+     "ctx": "< https://plato.stanford.edu/archives/fall2010/entries/peirce-logic/ >. \n[This was the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/peirce-logic/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "peirce-semiotics",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "penbygull",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "perception-auditory",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2009",
+     "ctx": "< https://plato.stanford.edu/archives/spr2009/entries/sounds/ >. \n \n Casati, R., E. D",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/perception-auditory/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2016",
+     "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/touch/ >. \n \n Fowler, C. A., 19",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/perception-auditory/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "variants can be said to underlie timbre... The cues\nthat determine timbre quality",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/perception-auditory/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "perception-contents",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "red29",
+     "ctx": "oesn’t possess the concept RED29 (where red29 is a\nspecific shade of red), but whose",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-contents/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "contents contents",
+     "ctx": "According to this view, what\nmakes some contents contents of  experience , as opposed to\nbeing co",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/perception-contents/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "perception-disjunctive",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "perception-episprob",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2016",
+     "ctx": "< https://plato.stanford.edu/archives/fall2016/entries/perception-episprob/ >.\n [This",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/perception-episprob/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Foundationalism \n\n \nFoundationalism",
+     "ctx": "epistemic certainty. \n\n 3.1.1 Classical Foundationalism \n\n \nFoundationalism is the view that some beliefs are epist",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/perception-episprob/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "perception-india",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "s,t",
+     "ctx": "yasūtras  as the meaning of general terms,there is\nno explanation in these original",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/perception-india/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "perception-justification",
+   "candidate_count": 13,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Epistemology1",
+     "ctx": "ight then be\nbetter put as follows: \n\n \nEpistemology1\n \nExperiences give non-inferential just",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Link3",
+     "ctx": "ferent response to the trio accepts E-M Link3, but uses\nEpistemology to reject Mind 2",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Link4",
+     "ctx": "turing the issue: \n\n \nEpistemology-Mind Link4\n \nIf your visual experience   gives you",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Link5",
+     "ctx": "uxiliary beliefs. \n\n \nEpistemology-Mind Link5\n \nIf your visual experience   gives you",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Epistemology2",
+     "ctx": "irst pass we can try the following: \n\n \nEpistemology2  Our experiences justify beliefs about",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Link6",
+     "ctx": "varying degrees. \n\n \nEpistemology-Mind Link6  If our experiences justify beliefs abo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Mind3",
+     "ctx": "ces are themselves\ndegreed. \n\n \nSo, \n\n \nMind3  Our experiences are themselves degreed",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Epistemology3",
+     "ctx": "ation). This gives us\nthe following \n\n \nEpistemology3  Our experiences immediately justify be",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Link7",
+     "ctx": "mology-Mind Link: \n\n \nEpistemology-Mind Link7\n \nIf experiences sometimes deceive us,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Link8",
+     "ctx": "e external world. \n\n \nEpistemology-Mind Link8\n \nIf experiences sometimes deceive us,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Link9",
+     "ctx": "tual experiences: \n\n \nEpistemology-Mind Link9\n \nIf experiences sometimes deceive us,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Link10",
+     "ctx": "t for skepticism: \n\n \nEpistemology-Mind Link10\n \nIf our experiences justify beliefs ab",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Mind4",
+     "ctx": "equently deceive us while we dream. \n\n \nMind4\n \nOur experiences frequently deceive us",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/perception-justification/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "perception-problem",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "not in any way dependent upon its being...\nperceived or thought about” (2002: 1).",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/perception-problem/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "s of visual processing of various kinds...\nvery crudely, visually relevant similar",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/perception-problem/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "training during development (2011: 103)... in a case of visual\nillusion in which a",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/perception-problem/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ausally as essential constituents of it... Mere\npresence of a candidate object wil",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/perception-problem/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "perceptual-learning",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/innateness-language/ >. \n \n Cra",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/perceptual-learning/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2009",
+     "ctx": "=\n < http://plato.stanford.edu/archives/fall2009/entries/innate-acquired/ >. \n \n Hageman",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/perceptual-learning/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2015",
+     "ctx": "=\n < http://plato.stanford.edu/archives/sum2015/entries/rationalism-empiricism/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/perceptual-learning/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2008",
+     "ctx": "< https://plato.stanford.edu/archives/fall2008/entries/innateness-history/ >. \n \n Schw",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/perceptual-learning/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2016",
+     "ctx": "=\n < http://plato.stanford.edu/archives/spr2016/entries/perception-contents/ >. \n \n –––",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/perceptual-learning/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Unitization \n\n \nUnitization",
+     "ctx": "re trouble telling apart before. \n\n 2.2 Unitization \n\n \nUnitization is the counterpart to differentiation.",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/perceptual-learning/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "perfect-goodness",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "perfectionism-moral",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "personal-autonomy",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2008",
+     "ctx": "< https://plato.stanford.edu/archives/fall2008/entries/incompatibilism-theories/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/personal-autonomy/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2010",
+     "ctx": "< https://plato.stanford.edu/archives/win2010/entries/freewill/ >. \n\n Oshana, M. (ed.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/personal-autonomy/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "73–97, reprinted\nin Velleman 2000, 32–55.. \n\n –––, 1989b,  Practical Reflection ,",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（32–55..）",
+     "evidence": "html/personal-autonomy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "personal-relationship-goods",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "duties\nduties",
+     "ctx": "to) them? And if so, are some of these duties\nduties of justice? Are they enforceable as in",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/personal-relationship-goods/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "biological biological",
+     "ctx": "eld by each child primarily against her biological biological\nparents, but all of us have secondary d",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/personal-relationship-goods/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Children \n\n \nChildren",
+     "ctx": "childrearing. \n\n 6.2 Measures Aimed at Children \n\n \nChildren have the strongest case for an entitlem",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/personal-relationship-goods/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "personalism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "personhood-india",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "persons-means",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "peter-damian",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "peter-spain",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "petitionary-prayer",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2010",
+     "ctx": "< https://plato.stanford.edu/archives/sum2010/entries/prophecy/ >. \n \n –––, 2011, “On",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/petitionary-prayer/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2010",
+     "ctx": "< https://plato.stanford.edu/archives/spr2010/entries/eternity/ >. \n \n Hill, Scott, 2",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/petitionary-prayer/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2011",
+     "ctx": "< https://plato.stanford.edu/archives/sum2011/entries/immutability/ >. \n \n Leibovici,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/petitionary-prayer/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2020",
+     "ctx": "< https://plato.stanford.edu/archives/sum2020/entries/process-theism/ >. \n \n Wainwrig",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/petitionary-prayer/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2010",
+     "ctx": "< https://plato.stanford.edu/archives/win2010/entries/concepts-god/ >. \n \n White, Hea",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/petitionary-prayer/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2011",
+     "ctx": "< https://plato.stanford.edu/archives/fall2011/entries/free-will-foreknowledge/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/petitionary-prayer/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "phenomenal-intentionality",
+   "candidate_count": 19,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Dogs dogs",
+     "ctx": "l contrast\ncases: \n\n \n \n \n   (Dogs) \n   Dogs dogs dog dog dogs. (Horgan and Tienson 2002)",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "dog dog",
+     "ctx": "cases: \n\n \n \n \n   (Dogs) \n   Dogs dogs dog dog dogs. (Horgan and Tienson 2002)",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "PIT \n\n \nPIT",
+     "ctx": "ing phenomenology. \n\n 6. Challenges for PIT \n\n \nPIT faces both in-principle challenges and",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Thoughts \n\n \nThoughts",
+     "ctx": "our problematic kinds of\nstates. \n\n 6.1 Thoughts \n\n \nThoughts are occurrent conceptual states, the ki",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "al rational interpretation (Kriegel 2011a,b, Pautz 2013, 2021). On\nKriegel’s view,",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "(1983, 1990, 1991, 1992), Goldman\n(1993a,b), Siewert (1998), McGinn (1988), Kriege",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "998), McGinn (1988), Kriegel (2003, 2011a,b),\nHorgan, Tienson and Graham (2003, 200",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "t (2004, 2009, 2011, 2024), Farkas (2008a,b, 2013), Mendola (2008),\nChalmers (2010:",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "s of phenomenal states. \n\n \nFarkas (2008a,b), Pitt (2004) (though not in Pitt 2009)",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "2017a, 2019), while others\n(Farkas 2008a,b, Kriegel 2011a,b, 2013, Mendelovici 201",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ile others\n(Farkas 2008a,b, Kriegel 2011a,b, 2013, Mendelovici 2018, Pitt 2009,\n202",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "in some sense meaningful. (Chudnoff 2015a,b also contain extensive\ncritical discuss",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "gnitive phenomenology. \n\n \nGoldman (1993a,b) also uses considerations from self-kno",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "scuss above. \n\n \nIn contrast, Loar (2003a,b), Bourget (2010, 2017b, 2025), and\nMend",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ht\nwant to attribute to them. Loar (2003a,b) endorses a derived content\nstrategy on",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "1992), Bourget (2010), and Kriegel (2011a,b) favor\nderivativism about standing stat",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "P  (Schiller 2020). \n\n \nKriegel’s (2011a,b) account aims to explain standing state",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "een applied to broad contents (Loar\n2003a,b, Horgan and Tienson 2002, Horgan, Tiens",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "y\nbelong. Kriegel’s interpretivism (2011a,b) is also meant to\napply to unconscious",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phenomenal-intentionality/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "phenomenology",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Phenomenology \n\n \n\nPhenomenology",
+     "ctx": "low. \n\n 4. The History and Varieties of Phenomenology \n\n \n\nPhenomenology came into its own with Husserl, much as",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/phenomenology/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "phenomenology-mg",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2020",
+     "ctx": "< https://plato.stanford.edu/archives/spr2020/entries/psychologism/ >. \n \n León, Feli",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phenomenology-mg/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "phenomenology-religion",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "phil-bio-latin-america",
+   "candidate_count": 8,
+   "hard": [
+    {
+     "class": "math_delim",
+     "msg": "\\( 0 处与 \\) 1 处不配对"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/phil-science-latin-america/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-bio-latin-america/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2018",
+     "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/latin-american-philosophy/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-bio-latin-america/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2018",
+     "ctx": "< https://plato.stanford.edu/archives/spr2018/entries/biology-philosophy/ >. \n \n Hans",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-bio-latin-america/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2022",
+     "ctx": "< https://plato.stanford.edu/archives/spr2022/entries/race/ >. \n \n Kent, Michael and",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-bio-latin-america/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2020",
+     "ctx": "< https://plato.stanford.edu/archives/spr2020/entries/phil-science-latin-america/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-bio-latin-america/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2020",
+     "ctx": "< https://plato.stanford.edu/archives/sum2020/entries/biology-philosophy/ >. \n \n Oren",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-bio-latin-america/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "tory of biology\n(Martínez-Contreras 1985a,b, 1989, 1992). \n\n \nDespite some signific",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phil-bio-latin-america/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "b,c",
+     "ctx": "012; P. Lorenzano\n1995, 2000, 2002, 2013b,c, 2014; and O’Lery 2016); in the field\no",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phil-bio-latin-america/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "phil-multimodallogic",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/dynamic-epistemic/ >\n  \n\n Balta",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-multimodallogic/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2018",
+     "ctx": "< https://plato.stanford.edu/archives/spr2018/entries/questions/ > \n \n Dégremont, Céd",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-multimodallogic/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2018",
+     "ctx": "< https://plato.stanford.edu/archives/fall2018/entries/logic-modal/ > \n \n Gettier, Edm",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-multimodallogic/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2018",
+     "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/knowledge-analysis/ > \n \n Kapla",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-multimodallogic/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2017",
+     "ctx": "< https://plato.stanford.edu/archives/sum2017/entries/epistemic-game/ > \n \n Pacuit, E",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-multimodallogic/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2019",
+     "ctx": "< https://plato.stanford.edu/archives/spr2019/entries/logic-dynamic/ >; \n \n Velázquez",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-multimodallogic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   \n \n \n\n \nand",
+     "ctx": "there are   with   such\nthat   and   \n \n \n\n \nand a ‘dual’ one describing the  infimum  (",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/phil-multimodallogic/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "phil-science-latin-america",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/logic-combining/ > \n \n Carniell",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-science-latin-america/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "arg2017",
+     "ctx": "menta ,\n2(2): 227–239. doi: 10.23811/43.arg2017.gon \n\n –––, 2023, “An Easy Road to\nMult",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/phil-science-latin-america/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "em1982",
+     "ctx": "ence\nand Technology Education , 17(7): #em1982.\n  \n\n García Sienra, Adolfo, 1988, “Axi",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/phil-science-latin-america/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "bf00183068",
+     "ctx": "rkenntnis  29(3):\n299–341. doi: 10.1007/bf00183068 \n\n –––, 1989, “Open Problems in the\nFou",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/phil-science-latin-america/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2019",
+     "ctx": "< https://plato.stanford.edu/archives/spr2019/entries/logical-truth/ > \n \n –––, 2008,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-science-latin-america/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2023",
+     "ctx": "=\n<https://plato.stanford.edu/archives/fall2023/entries/phil-bio-latin-america/> \n\n Lor",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phil-science-latin-america/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "philanthropy",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2023",
+     "ctx": "< https://plato.stanford.edu/archives/fall2023/entries/ethics-virtue/ >. \n \n Illingwor",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/philanthropy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "philip-chancellor",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "philippa-foot",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "philo",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "see see",
+     "ctx": "On the meaning of philosophy for Philo, see see the supplement on\n  The Meanings of Phi",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/philo/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "philo-larissa",
+   "candidate_count": 9,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2020",
+     "ctx": "< https://plato.stanford.edu/archives/fall2020/entries/carneades/ >. \n \n –––, 2024, “P",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/philo-larissa/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2008",
+     "ctx": "< https://plato.stanford.edu/archives/fall2008/entries/arcesilaus/ >. \n \n –––, 2006, “",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/philo-larissa/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "90s",
+     "ctx": "ubled by two\nevents. First, in the late 90s BCE his authority was challenged by the",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philo-larissa/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "90s",
+     "ctx": "ical Pyrrhonist school, probably in the 90s BCE; but the dating\nof this secession t",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philo-larissa/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "130s",
+     "ctx": "hat when Philo arrived in Athens in the\n130s BCE, the Academy was sharply divided ov",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philo-larissa/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "130s",
+     "ctx": "therwise he held the same view from the 130s BCE until\nleaving Athens in 89/8 BCE.",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philo-larissa/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "90s",
+     "ctx": "tigated skepticism at some point in the 90s BCE,\nprior to the Roman Books of 88 BCE",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philo-larissa/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "90s",
+     "ctx": "skepticism is a work by Philo from the 90s\nBCE. \n\n \nThe second question above is m",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philo-larissa/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "80s",
+     "ctx": "e, but if Philo adopted it in the early 80s BCE, it\npresented no less a challenge t",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philo-larissa/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "philodemus",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "70s",
+     "ctx": "5\nBCE), moved to Italy, probably in the 70s BCE. There he may\nhave lived in the Gre",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philodemus/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "90s",
+     "ctx": "n\nthe ‘Garland’ edited, probably in the 90s BCE, by\nhis countryman Meleager, in whi",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philodemus/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "30s",
+     "ctx": "lodemus\ncould have lived into the later 30s. \n\n  1.4 Naples, Herculaneum, and the V",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philodemus/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "philolaus",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "380s",
+     "ctx": "may\nstill have been alive in the early 380s, when Plato first visited\nsouthern Ital",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philolaus/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "400s",
+     "ctx": "450 and his trip to Thebes in the\nlate 400s, he may have settled in Tarentum late i",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philolaus/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "a level of\nabstraction that surpasses ... probably all of his predecessors”\nand t",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/philolaus/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "philoponus",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "530s",
+     "ctx": "abandon his\nphilosophical career in the 530s; Philoponus never succeeded his\nteacher",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philoponus/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "530s",
+     "ctx": "logical Treatises \n\n \nBy the end of the 530s, as noted above (2.1), Philoponus seems",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philoponus/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "530s",
+     "ctx": "Physics ,\nwritten sometime in the late 530s). It was that polemic that resounded\nth",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/philoponus/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.4",
+     "ctx": "chen, Paderborn, Wien: Schöningh, 1967, pp.414–29.\n(A philosophical justification of",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/philoponus/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "philosophy-chile",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Acknowledgments \n\n \nAcknowledgments",
+     "ctx": "Latin American Philosophy \n\n \n \n\n \n\n Acknowledgments \n\n \nAcknowledgments: The author wishes to thank Andrés Este",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/philosophy-chile/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "philosophy-mathematics",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Intuitionism  \n\n \nIntuitionism",
+     "ctx": "rom Basic Law V (Burgess 2005). \n\n  2.2 Intuitionism  \n\n \nIntuitionism originates in the work of the mathemati",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/philosophy-mathematics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "philosophy-mexico",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "philosophy-religion",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "arguments \n\n \nArguments",
+     "ctx": "ine Necessity  .  \n\n 5.2.2 Cosmological arguments \n\n \nArguments in this vein are more firmly planted in",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/philosophy-religion/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "phylogenetic-inference",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2019",
+     "ctx": "< https://plato.stanford.edu/archives/sum2019/entries/scientific-knowledge-social/ >",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/phylogenetic-inference/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "than\nthan",
+     "ctx": "are genuinely different problems rather than\nthan aspects of the same problem is a matter",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/phylogenetic-inference/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Parsimony \n\n \nParsimony",
+     "ctx": "od, parsimony. \n\n 2.3 Justifications of Parsimony \n\n \nParsimony methods were among the very first adopt",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/phylogenetic-inference/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "than than",
+     "ctx": ", their\npoint of coalescence is earlier than than the most recent speciation\nor lineage b",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/phylogenetic-inference/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "PhyloCode  \n\n \n  PhyloCode",
+     "ctx": "University of California/Berkeley. \n\n\n  PhyloCode  \n\n \n  PhyloCode Literature ,\n foundational literature,",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/phylogenetic-inference/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ation and model construction (Sober\n1988a,b; Haber 2005), and for what constitutes",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/phylogenetic-inference/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "physicalism",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "physical1",
+     "ctx": "on bears some relation\nto the notion of physical1 discussed in Feigl 1967; more explicit",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/physicalism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "one one",
+     "ctx": "problem that arises in general whenever one one\ntries to understand or define a concept",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/physicalism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "physics-Rpcc",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2010",
+     "ctx": "< https://plato.stanford.edu/archives/fall2010/entries/physics-Rpcc/ >\n This is an ear",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/physics-Rpcc/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "time time",
+     "ctx": "es\ndeterministically, so that for every time time  t , if the system\nwas in state  s  at",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/physics-Rpcc/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "included in a causally\nsufficient DAG, and   and   are their corresponding error\nvariabl",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/physics-Rpcc/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "common  common",
+     "ctx": "relations—i.e., that common causes are\n common  common causes. It turns out however that, give",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/physics-Rpcc/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Common Common",
+     "ctx": "–––, 2002,\n“Common-Causes Are Not Common Common-Causes”,\n Philosophy of Science , 69(20",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/physics-Rpcc/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "enrose and Percival (1962); Placek (2000a,b); van\nFraassen (1982a, 1991); Wüthrich",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/physics-Rpcc/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "cality conditions require that  \n\n \n\n \n... given a pair of correlated outcomes of",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/physics-Rpcc/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "physics-experiment",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "physics-holism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "physics-interrelate",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2023",
+     "ctx": "< https://plato.stanford.edu/archives/win2023/entries/physics-interrelate/ >.\n [This",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/physics-interrelate/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "physics-structuralism",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "action=reaction",
+     "ctx": "x only some general properties such as\n“action=reaction”.   in turn could be specialized to\nthe",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "URL 查询串／引文公式，非 typo",
+     "evidence": "html/physics-structuralism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "pico-della-mirandola",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "plato",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "420s",
+     "ctx": "ng intellectual\nfigures of the day (the 420s B.C.), but from Plato, Xenophon, and th",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/plato/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "plato-aesthetics",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "plato-cratylus",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2023",
+     "ctx": "< https://plato.stanford.edu/archives/spr2023/entries/plato-cratylus/ >.\n [This was t",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/plato-cratylus/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "plato-ethics",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "genuinely and adequately philosophize\n... cities will have no rest from evils, no",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/plato-ethics/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "b–c:\n synienai kat ’  eidos legomenon, ...eis hen\nlogismôi synairoumenon ), is the",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/plato-ethics/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "survive all refutation as if in battle... you will say that he\ndoes not know the",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/plato-ethics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "plato-ethics-politics",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "just just",
+     "ctx": "s deem to be good. Finally, a person is just just\nin case all three parts of her soul are",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/plato-ethics-politics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "plato-ethics-shorter",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "plato-friendship",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "plato-laws",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2019",
+     "ctx": "< https://plato.stanford.edu/archives/spr2019/entries/value-intrinsic-extrinsic/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/plato-laws/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "plato-metaphysics",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "ll5",
+     "ctx": "mbridge: Cambridge University Press, 85–ll5. \n\n –––, 1992, ‘Inquiry in the  Meno’ ,",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "页码 115 误作 ll5（字母 l 代数字 1）",
+     "evidence": "html/plato-metaphysics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "not\nnot",
+     "ctx": "iculars. That is, Elsie is a cow and is not\nnot-a-cow; she is brown (imagine she is bro",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/plato-metaphysics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "not\nnot",
+     "ctx": "(imagine she is brown all over) and is not\nnot-brown. (In the modern parlance, being a",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/plato-metaphysics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Epistemology  \n\n \n\nEpistemology",
+     "ctx": "[ 21 ]  \n\n  9. Introduction to Plato's Epistemology  \n\n \n\nEpistemology, for Plato, is best thought of as the a",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/plato-metaphysics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "plato-myths",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "plato-parmenides",
+   "candidate_count": 24,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA1C",
+     "ctx": "one\ndoes not partake of being at  T2  (AppA1C), there is a definite\ntime at which the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA2C1",
+     "ctx": "nite\ntime at which the one comes to be (AppA2C1), there is a definite time\nat which the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA2C2",
+     "ctx": "ite time\nat which the one ceases to be (AppA2C2), there is a time at which the\none ceas",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA3C1",
+     "ctx": "ime at which the\none ceases to be many (AppA3C1), there is a time at which the one\nceas",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA3C2",
+     "ctx": "time at which the one\nceases to be one (AppA3C2), there is a time at which the one is\nc",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA3C3",
+     "ctx": "is a time at which the one is\ncombined (AppA3C3), there is a time at which the one is s",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA3C4",
+     "ctx": "s a time at which the one is separated\n(AppA3C4), there is a time at which the one is m",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA3C5",
+     "ctx": "s a time at which the one is made like (AppA3C5),\nthere is a time at which the one is m",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA3C6",
+     "ctx": "a time at which the one is made unlike (AppA3C6), there is a\ntime at which the one is i",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA3C7",
+     "ctx": "s a\ntime at which the one is increased (AppA3C7), there is a time at which\nthe one is d",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA3C8",
+     "ctx": "s a time at which\nthe one is decreased (AppA3C8), there is a time at which the one is\nm",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA3C9",
+     "ctx": "a time at which the one is\nmade equal (AppA3C9), there is something (call it “the\ninst",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA4C",
+     "ctx": "e one is neither at\nrest nor in motion (AppA4C), there is something (call it “the\ninst",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA5C1",
+     "ctx": "at which the one neither is nor is not (AppA5C1), there is\nsomething (call it “the inst",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA5C2",
+     "ctx": "which the one is\nneither one nor many (AppA5C2), there is something (call it “the\ninst",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA5C3",
+     "ctx": "ich the one is neither like nor unlike\n(AppA5C3), and there is something (call it “the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA5C4",
+     "ctx": "ich the one is neither large nor small (AppA5C4). \n\n \nAll of the individual Arguments w",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA5",
+     "ctx": ", 86)\nobjects to one of the premises of AppA5. For a rejoinder, see Rickless\n(2007, 1",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "AppA1",
+     "ctx": "he Arguments of the Appendix other than AppA1 depend\nfor their soundness on the sound",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Man=The",
+     "ctx": "Press. \n\n Mann, W. E., 1979, ‘The Third Man=The Man Who Never\nWas’,  American Philosoph",
+     "verdict": "pending",
+     "exempt_class": null,
+     "reason": "标题中等号是否为原文待查",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "o’s arguments: \n\n \n\n If the things that are are many, then they are both like and\nunlik",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "d unlike. Therefore, \n\n The things that are are not many. \n \n\n \nZeno then explains that",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "are\nare",
+     "ctx": "beings and hence that the things that are\nare many (in the sense that there are many",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/plato-parmenides/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "t rather the claim that the things that are are many (in\nthe sense that they have many",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/plato-parmenides/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "plato-rhetoric",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Ion   \n\n \nIon",
+     "ctx": "between philosophy and poetry). \n\n  2.  Ion   \n\n \nIon is a prize-winning professional reciter",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/plato-rhetoric/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "plato-sophstate",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "s,m",
+     "ctx": "astos], New York, N. Y.:\nHumanities Press,m 285–305. \n\n Klein, J., 1977,  Plato’s T",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/plato-sophstate/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "plato-theaetetus",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "plato-timaeus",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "platonism",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Platonism \n\n \n Platonism",
+     "ctx": "of properties or propositions). \n\n 2.1 Platonism \n\n \n Platonism  is the view described in\n  section 1 .",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/platonism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Conceptualism \n\n \n Conceptualism",
+     "ctx": "onstandard version of\nplatonism. \n\n 2.3 Conceptualism \n\n \n Conceptualism  (also called  psychologism  and\n menta",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/platonism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Nominalism \n\n \n Nominalism",
+     "ctx": "like this of fictional objects. \n\n 2.4 Nominalism \n\n \n Nominalism  (also called  anti-realism ) is the vi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/platonism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "one\none",
+     "ctx": "e been the case that there was at least one\none-place-predicate token that applied to b",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/platonism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "platonism-mathematics",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Truth \n\n \n Truth",
+     "ctx": "significant. [ 11 ]  \n \n 2.3 Defending Truth \n\n \n Truth  can be defended in a variety of differ",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/platonism-mathematics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "pleasure",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2013",
+     "ctx": "< https://plato.stanford.edu/archives/spr2013/entries/pain/ >.\n §§5 and 6.1 contain d",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/pleasure/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2003",
+     "ctx": "< https://plato.stanford.edu/archives/win2003/entries/intentionality-ancient/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/pleasure/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2014",
+     "ctx": "< https://plato.stanford.edu/archives/fall2014/entries/kant-aesthetics/ >.\n §2.31 disc",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/pleasure/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2014",
+     "ctx": "< https://plato.stanford.edu/archives/win2014/entries/intentionality/ > \n \n Johnston,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/pleasure/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2015",
+     "ctx": "< https://plato.stanford.edu/archives/spr2015/entries/consciousness-representational/",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/pleasure/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2011",
+     "ctx": "< https://plato.stanford.edu/archives/fall2011/entries/consciousness-intentionality/ >",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/pleasure/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "from from",
+     "ctx": "f such a\nkind, and its diversity derive from from that of its intentional\ncontents or obj",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/pleasure/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "w Delhi: Munishiram Manoharlal,\npp. 66ff.. \n\n Heller, Wendy; Koven, Nancy S.; and",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（66ff..）",
+     "evidence": "html/pleasure/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "plotinus",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2024",
+     "ctx": "< https://plato.stanford.edu/archives/fall2024/entries/plotinus/ >.\n [This was the pre",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/plotinus/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "plural-quant",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "ex2prime",
+     "ctx": "ider some examples. Applying   to\n(\\ref{ex2prime}), say, yields: \n\n \n (2″) \n There are s",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plural-quant/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "ex3pprime",
+     "ctx": "cence of the plural formalization (\\ref{ex3pprime}) of the\nGeach-Kaplan sentence\n  (3) .",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/plural-quant/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "plutarch",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2014",
+     "ctx": "< https://plato.stanford.edu/archives/spr2014/entries/numenius/ >. \n \n Kechagia, E.,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/plutarch/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "for for",
+     "ctx": "nal aspect in the world soul to account\nfor for such phenomena, then either God must be",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/plutarch/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "ity Press, 133–151. \n\n Meeusen, M., 2016,,  Plutarch’s Science of Natural\nProblems",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "双逗号（,,）",
+     "evidence": "html/plutarch/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "pm-notation",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "than than",
+     "ctx": "ifferently in the theory of types of PM than than in\naxiomatic set theory. \n\n \nThis entry",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/pm-notation/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "relation of earlier and later in\ntime, and   and   are the times when   and  \nrespective",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/pm-notation/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "0s",
+     "ctx": "ce in the order by first digit (all the 0s preceding\nall the 1s etc.), then second",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "二进制位序列，非年代缩写",
+     "evidence": "html/pm-notation/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "1s",
+     "ctx": "rst digit (all the 0s preceding\nall the 1s etc.), then second digit, and so on. Th",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "二进制位序列，非年代缩写",
+     "evidence": "html/pm-notation/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "poincare",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2012",
+     "ctx": "L=< https://plato.stanford.edu/archives/win2012/entries/reichenbach/ > \n \n Goldberg, S.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/poincare/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2009",
+     "ctx": "L=< https://plato.stanford.edu/archives/sum2009/entries/structural-realism/ >. \n \n Le R",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/poincare/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2011",
+     "ctx": "L=< https://plato.stanford.edu/archives/sum2011/entries/platonism-mathematics/ > \n \n Lo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/poincare/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2009",
+     "ctx": "L=< https://plato.stanford.edu/archives/win2009/entries/scientific-underdetermination/",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/poincare/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "two two",
+     "ctx": "he\ndefinition (guided by experience) of two two-place relations: an\nexternal change  a",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/poincare/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "political-obligation",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.2",
+     "ctx": ", PA: University of Pennsylvania\nPress, pp.244–264.  \n\n Tamir, Yael, 1993.  Liberal",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/political-obligation/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "nd A. Ingram (eds.),\nLondon: Routledge, pp.179 –96. \n\n Wolff, Robert Paul, 1998 [197",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/political-obligation/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "political-representation",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2024",
+     "ctx": "< https://plato.stanford.edu/archives/fall2024/entries/common-good/ >. \n \n Landemore,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/political-representation/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Debates \n\n \nDebates",
+     "ctx": "(left) and Absence (right) \n \n\n 3. Key Debates \n\n \nDebates have arisen regarding how best to under",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/political-representation/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "How to Democratize the European Union...and Why Bother? \n(Governance in Europe),",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/political-representation/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "polqar",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "id=23604",
+     "ctx": "ttp://www.h-net.org/reviews/showrev.php?id=23604 > \n \n Kasher, Hannah, 1998, “Why is the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "URL 查询串／引文公式，非 typo",
+     "evidence": "html/polqar/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "pomponazzi",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2017",
+     "ctx": "< https://plato.stanford.edu/archives/fall2017/entries/pomponazzi/ >.\n [This was the p",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/pomponazzi/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "popper",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "population-genetics",
+   "candidate_count": 9,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2021",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2021/entries/evolution-development/ >. \n \n B",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/population-genetics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2009",
+     "ctx": "L=< https://plato.stanford.edu/archives/sum2009/entries/models-science/ >. \n \n Gillespi",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/population-genetics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2022",
+     "ctx": "L=< https://plato.stanford.edu/archives/spr2022/entries/race/ >. \n \n Jenkin, F., 1867,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/population-genetics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2022",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2022/entries/gene/ >. \n \n Millstein, R., 200",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/population-genetics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2019",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2019/entries/macroevolution/ >. \n \n Wade, M.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/population-genetics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2005",
+     "ctx": "L=< https://plato.stanford.edu/archives/spr2005/entries/evolutionary-genetics/ >. \n \n W",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/population-genetics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Migration  \n\n \nMigration",
+     "ctx": "maintaining it in a population. \n\n  3.3 Migration  \n\n \nMigration into or out of a population is a third",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/population-genetics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "loci,   and  , each with\ntwo alleles,   and   and  . Thus there are four\ntypes of haploid",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/population-genetics/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "30s",
+     "ctx": "ion was achieved in the 1920s and early 30s,\nthanks to the mathematical work of Fis",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/population-genetics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "pornography-censorship",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "porphyry",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2026",
+     "ctx": "< https://plato.stanford.edu/archives/fall2026/entries/porphyry/ >.\n [This was the pre",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/porphyry/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "240s",
+     "ctx": "ably at\nCaesarea towards the end of the 240s (Becker 2016, 4–5). (On the\nidentity of",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/porphyry/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "port-royal-logic",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "possibilism-actualism",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Id1",
+     "ctx": ". \n   \n\n  Identity Axiom Schemas \n\n \n  Id1 : \n   \n  Id2 : \n   where   is\nsubstitut",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/possibilism-actualism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Id2",
+     "ctx": "entity Axiom Schemas \n\n \n  Id1 : \n   \n  Id2 : \n   where   is\nsubstitutable for   in",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/possibilism-actualism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2018",
+     "ctx": "< https://plato.stanford.edu/archives/spr2018/entries/descartes-modal >. \n \n Curtis,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/possibilism-actualism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2022",
+     "ctx": "< https://plato.stanford.edu/archives/spr2022/entries/plural-quant/ >. \n \n Linsky, Be",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/possibilism-actualism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2017",
+     "ctx": "< https://plato.stanford.edu/archives/win2017/entries/logic-classical/ >. \n \n Sider,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/possibilism-actualism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "possible-objects",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "und1Psychologie",
+     "ctx": "Untersuchungen zur Gegenstandstheorie und1Psychologie,\nLeipzig : Barth. Translated as “On the",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "书名中混入数字 1",
+     "evidence": "html/possible-objects/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "venly\nbody with such-and-such mass and ...’). But forceful criticisms\nof descripti",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-objects/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "possible-worlds",
+   "candidate_count": 30,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "the  \nthe",
+     "ctx": "(combinatorial) actual world =   def   \nthe  \nthe simple atomic facts and the totality st",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "nd’ (‘∧’), ‘or’\n(‘∨’), ‘not’ (‘¬’),\n‘if...then’ (‘→’), and, in the\nfirst-order cas",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "An atomic sentence\n ⌈ πτ 1 ...τ  n   ⌉ \n(of ℒ) is  true   I   if and o",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "of π; or  \n\n   n  > 1 and ⟨ a  τ 1  ,\n...,  a  τ  n   ⟩ is in the\nextension of π.",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "mbolize:\n‘¬’ means  not ; ‘→’ means\n if...then ; ‘∀’ means  all . It is\neasy to se",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "):  \n\n \n\n  An atomic sentence\n ⌈ πτ 1 ...τ  n   ⌉ \n(of ℒ) is  true   M    at   w",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "n of π; or  \n\n   n  > 1 and\n⟨ a  τ 1  ,...,\n a  τ  n   ⟩ is in the\n w -extension o",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "d we live in is a very inclusive thing....There is nothing so\nfar away from us as",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "future, to be part of this same\nworld....[N]othing is so alien in kind as not to",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "a unicorn side by side, that would be ... a failure of\nplenitude” ( ibid ., 88).",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ite) number of objects\n a  1 ,  a  2 , ..., there is a world\ncontaining any number",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "usly,\nsay that objects  a  1 ,  a  2 , ..., are\n independent of  objects  b  1 ,",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ndependent of  objects  b  1 ,\n b  2 , ..., if no sum of any parts of the former a",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ite number of)\nobjects  a  1 ,  a  2 , ..., in  w \nand any objects  b  1 ,  b  2 ,",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "in  w \nand any objects  b  1 ,  b  2 , ..., in\n w  that are independent of  a  1 ,",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "hat are independent of  a  1 ,\n a  2 , ..., there is a world containing duplicates",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ntaining duplicates of\n a  1 ,  a  2 , ..., and no duplicates of\n b  1 ,  b  2 , .",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": ", and no duplicates of\n b  1 ,  b  2 , ... .    \n \n\n \nWorlds that satisfy the conc",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "AF  \n    \n    Objects  a  1 , ...,  a   n  \nexemplify  n -place relation",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ation  R  iff there is the fact\n a 1 , ..., a  n  's exemplifying R \n([ R , a  1 ,",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "a  n  's exemplifying R \n([ R , a  1 ,..., a   n  ], for\nshort).    \n \n\n \nSay tha",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "he  a   i  \nall  exist in \n[ R , a  1 ,..., a   n  ].  \n\n \nA fact is  monadic  if",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "AS  \n    \n    For any objects  a  1 , ...,\n a   n   and any  n -place relation  R",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ombinatorial) state of affairs\n a  1 , ...,  a   n  's exemplifying\n R  (again,\n[",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "s exemplifying\n R  (again,\n[ R , a  1 ,..., a   n  ], for\nshort).    \n \n\n \nThus, e",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "mple, the state of\naffairs\n[ R , a  1 ,..., a   n  ] can\nsimply be identified with",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "with the ordered  n -tuple\n⟨ R , a  1 ,..., a   n  ⟩.\nSo long as the combinatorial",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "n\nof being”; that “whatever supervenes ... is not something\nontologically addition",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "is the set of\nall  n -tuples, ⟨ a  1 , ...,\n a   n  ⟩ such that the atomic fact\n[",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "such that the atomic fact\n[ R , a  1 ,..., a   n  ] exists\nin  w .  \n\n  2.3.5 Ana",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/possible-worlds/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "postmodernism",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Hyperreality  \n\n  Hyperreality",
+     "ctx": "e history of its interpretation. \n\n  6. Hyperreality  \n\n  Hyperreality is closely related to the concept of th",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/postmodernism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Hermeneutics  \n\n  Hermeneutics",
+     "ctx": "oucault, and Derrida. \n\n  7. Postmodern Hermeneutics  \n\n  Hermeneutics, the science of textual interpretation,",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/postmodernism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "practical-reason",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "practical-reason-action",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "the the",
+     "ctx": "estion of why an item should conform\nto the the constitutive standards for its type ’an",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/practical-reason-action/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "of rationality’ others ‘tend to regard... as\nirrational’ (2009, 92 n. 4). What Ve",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/practical-reason-action/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "t do to rest content with one’s belief ... nor will it do\nto just repeat one of th",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/practical-reason-action/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "practical-reason-med",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2021",
+     "ctx": "=\n<https://plato.stanford.edu/archives/spr2021/entries/conscience-medieval/>. \n\n Farre",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/practical-reason-med/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "pragmatic-belief-god",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "pragmatics",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "pragmatism",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Pragmatism  \n\n \nPragmatism",
+     "ctx": "Europe and China.  \n\n 2. The Meaning of Pragmatism  \n\n \nPragmatism’s key ideas originated in discussions a",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/pragmatism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "y child uses it with perfect confidence...’ Thus it\nreaches Peirce’s first level o",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/pragmatism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "e, C., and Weiss, P., vol 8 ed. Burks, A..\nCambridge, Mass.: Harvard University Pr",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（Burks, A..）",
+     "evidence": "html/pragmatism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "prediction-accommodation",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.5",
+     "ctx": "and: Springer International Publishing,\npp.541–556.   \n\n Bamford, Greg, 1993, “Poppe",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/prediction-accommodation/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "91 (and Maher’s 1993 reply); Barnes\n1996a,b; Lange 2001; Harker 2006; and Worrall",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/prediction-accommodation/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "preferences",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "for   for",
+     "ctx": "she is prepared to pay for exchanging   for   for  , or   for  .  She comes into a stamp",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/preferences/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "Welfare , San Francisco: Holden Day, Inc.. \n\n –––, 1970b, “The Impossibility of a",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（Inc..）",
+     "evidence": "html/preferences/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "presentism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "presocratics",
+   "candidate_count": 12,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "DkA39",
+     "ctx": "ering because of\ntheir kind of motion. (DkA39/LM8D38) \n \n\n \nIn the 1980’s Alexander M",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/presocratics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "DKB49a",
+     "ctx": "B61/LMD78). The famous river fragments (DKB49a/LMR9;\nDKB12/LMD65a, D102; DKB91a not in",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/presocratics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "LMD65a",
+     "ctx": "ous river fragments (DKB49a/LMR9;\nDKB12/LMD65a, D102; DKB91a not in LM) question the i",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/presocratics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "DKB91a",
+     "ctx": "ments (DKB49a/LMR9;\nDKB12/LMD65a, D102; DKB91a not in LM) question the identity of thi",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/presocratics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "LM20D13a",
+     "ctx": "roofs that place is impossible (DK29A24/LM20D13a, R22, R23) and that\nthings cannot have",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/presocratics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "LM20D12a",
+     "ctx": "ot have parts (the Millet Seed, DK29A29/LM20D12a, D12b,\nR16). \n\n \nMelissus, dismissed as",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/presocratics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "LM25DD29b",
+     "ctx": "f Mind ( Nous  – DK59B12/LM25D27,\nDKB13/LM25DD29b, DK59B14/LM25D28; see discussions in La",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/presocratics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "DK59B21a",
+     "ctx": "sight of the unseen” DK59B21/LM25D5 and\nDK59B21a/LM25D6). \n\n \nA younger contemporary of",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/presocratics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "LM44D58a",
+     "ctx": "the\nrefinement of the mixture (DK31B98/LM44D58a and D190).  \n\n \nLike the other Presocra",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/presocratics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "from from",
+     "ctx": "me earth; from earth\nwater comes to be, from from water, soul.” Although Heraclitus\nsays",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/presocratics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "from from",
+     "ctx": "c to claim that the moon gets\nits light from from the sun and that the earth is spherical",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/presocratics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "ogy, claiming that “all the things that are are\nalterations from the same thing and are",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/presocratics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "presupposition",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "limits. Consider the\ntwo examples in (40a,b). If we assume that a cleft \"it is  X",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/presupposition/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "[ Conditional presupposition for (40a,b), accommodated for (40a) ] \n (40d) \n So",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/presupposition/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "e relative clauses (\"Fred, who I like, ...\") produce\nprojection like presuppositio",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/presupposition/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "price",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2015",
+     "ctx": "< https://plato.stanford.edu/archives/sum2015/entries/perception-problem/ >. \n \n –––,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/price/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2017",
+     "ctx": "< https://plato.stanford.edu/archives/win2017/entries/strawson/ >. \n \n –––, 2014, “Au",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/price/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "prichard",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "principia-mathematica",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "what what",
+     "ctx": "r\nthe application of the logic of PM to what what are called\n“epistemological” paradoxes",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/principia-mathematica/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Exponentiation \n\n \nExponentiation",
+     "ctx": "al classes of isomorphic structures. \n\n Exponentiation \n\n \nExponentiation for cardinals is defined in such a way",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/principia-mathematica/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Measurement \n\n \nMeasurement",
+     "ctx": "in. (PM Vol. III, 1927: 350) \n \n\n 6.2.1 Measurement \n\n \nMeasurement in PM is based on the relations between",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/principia-mathematica/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "principle-beneficence",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2017",
+     "ctx": "L \n<https://plato.stanford.edu/archives/win2017/entries/paternalism/>. \n Egonsson, Dan,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/principle-beneficence/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2017",
+     "ctx": "RL\n<https://plato.stanford.edu/archives/fall2017/entries/morality-definition/>. \n Griffi",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/principle-beneficence/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "vol3",
+     "ctx": "ble at\nhttp://scholarship.law.edu/jchlp/vol3/iss1/7 (accessed August 20,\n2018). \n ––",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/principle-beneficence/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "iss1",
+     "ctx": "t\nhttp://scholarship.law.edu/jchlp/vol3/iss1/7 (accessed August 20,\n2018). \n –––, 19",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/principle-beneficence/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Paternalism \n \n\nPaternalism",
+     "ctx": "rld community. \n\n 7.2 Corporate Benefit-Paternalism \n \n\nPaternalism is often found in the practices of busi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/principle-beneficence/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "Philosophy & Public Affairs , 32:\n357–83.. \n –––, 2010,  Globalizing Justice: The",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（357–83..）",
+     "evidence": "html/principle-beneficence/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "prior",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "present   present",
+     "ctx": "ch obvious propositions as\nthat \n \n \n\n  present   present) present; \n\n \n\n  future   future) prese",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prior/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "future   future",
+     "ctx": "present   present) present; \n\n \n\n  future   future) present   present) future; \n \n \n\nalso",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prior/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "present   present",
+     "ctx": "esent) present; \n\n \n\n  future   future) present   present) future; \n \n \n\nalso such comparatively",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prior/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Kripke \n \n\nKripke",
+     "ctx": "nings of\ntheir parts. \n\n\n 2.4 Prior and Kripke \n \n\nKripke first became interested in modal logic",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/prior/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Prior Prior",
+     "ctx": "ford: CSLI. \n\n Grimshaw, M., 2002, ‘The Prior Prior: Neglected Early Writings\nof Arthur N.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prior/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "prioritarianism",
+   "candidate_count": 12,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2023",
+     "ctx": "=\n<https://plato.stanford.edu/archives/win2023/entries/rationality-normative-utility/>",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/prioritarianism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Yes \n   Yes",
+     "ctx": "ty      \n \n \n Utilitarianism \n   No \n   Yes \n   Yes   \n \n Prioritarianism \n   Yes \n   Yes",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prioritarianism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Yes \n   Yes",
+     "ctx": "Yes \n   Yes   \n \n Prioritarianism \n   Yes \n   Yes \n   Yes   \n \n Generalized-Gini \n   Yes",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prioritarianism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Yes \n   Yes",
+     "ctx": "Yes \n   No \n   Yes   \n \n Leximin \n   Yes \n   Yes \n   No   \n \n Sufficientism \n   No †",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prioritarianism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Yes \n   Yes",
+     "ctx": "No †  \n   Yes \n   No   \n \n PLT \n   Yes \n   Yes \n   No     \n \n\n \n Table 1. \n \n  †  Pigo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prioritarianism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Outcome    \n  Outcome",
+     "ctx": "Egyptology\nobjection. \n\n \n\n \n \n \n   \n  Outcome    \n  Outcome    \n  Outcome    \n  Outcome",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prioritarianism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Outcome    \n  Outcome",
+     "ctx": "Outcome    \n  Outcome    \n  Outcome    \n  Outcome        \n \n \n Able \n   50 \n   54 \n   50",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prioritarianism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Yes \n   Yes",
+     "ctx": "spect\n \nSeparability      \n \n \n EPP \n   Yes \n   Yes \n   No \n   Yes   \n \n EAP \n   No \n   No",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prioritarianism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Yes \n   Yes",
+     "ctx": "No \n   Yes   \n \n EAP \n   No \n   No \n   Yes \n   Yes   \n \n EEDEP \n   Yes \n   Yes \n   No †",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prioritarianism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Yes \n   Yes",
+     "ctx": "No \n   Yes \n   Yes   \n \n EEDEP \n   Yes \n   Yes \n   No †  \n   No     \n \n\n \n Table 5.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prioritarianism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Yes \n   Yes",
+     "ctx": "ospect\n \nSeparability      \n \n \n SU \n   Yes \n   Yes \n   Yes \n   Yes     \n \n\n \n Table 7.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prioritarianism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Yes \n   Yes",
+     "ctx": "ility      \n \n \n SU \n   Yes \n   Yes \n   Yes \n   Yes     \n \n\n \n Table 7.  \n \n\n \nThe reader m",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/prioritarianism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "prisoner-dilemma",
+   "candidate_count": 11,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "PD3a",
+     "ctx": "esented by the labeled dots. Conditions PD3a and PD3b (see\n  above )\n ensure that",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/prisoner-dilemma/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "PD3b",
+     "ctx": "y the labeled dots. Conditions PD3a and PD3b (see\n  above )\n ensure that   and   lie",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/prisoner-dilemma/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "PD3c",
+     "ctx": "lie northwest and\nsoutheast of  , and PD3c is reflected in the fact that\n  lies no",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/prisoner-dilemma/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "pp3",
+     "ctx": "Nash. (See Flood p24, and Skyrms 2004, pp3,4.) First\none may suppose that, in a lo",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺句点与空格",
+     "evidence": "html/prisoner-dilemma/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "rather rather",
+     "ctx": "asis of their own tendency to\ncooperate rather rather than any direct discernment of the char",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/prisoner-dilemma/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "lated then\n  and   will be close to\none and   and   will be\nclose to zero. On the suggest",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/prisoner-dilemma/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and  \nand",
+     "ctx": "ing Player One to be choosing between   and  \nand Player Two to be (simultaneously) choos",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/prisoner-dilemma/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "fore, if the\ngame is sufficiently long (and   and   are not integers), the\nfirst move can",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/prisoner-dilemma/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "from from",
+     "ctx": "the evolutionary PD does permit escape\nfrom from the unhappy state of universal defectio",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/prisoner-dilemma/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ation after receiving the sucker payoff and   and\n  give the probability of cooperation a",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/prisoner-dilemma/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Miser Miser",
+     "ctx": "n, and Robyn Dawes, 1991, “A ‘Cognitive\nMiser Miser’ Theory of Cooperative Advantage,”\n Ame",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/prisoner-dilemma/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "privacy",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "privacy-health",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "lsae028",
+     "ctx": "nal of Law and\nthe Biosciences , 11(2): lsae028.   \n\n Bublitz, Jan Christoph, and Marc",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/privacy-health/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "zrad063",
+     "ctx": "British Journal of Surgery Open , 7(3): zrad063.\n  \n\n Warren, Samuel D., and Louis D. B",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/privacy-health/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2026",
+     "ctx": "< https://plato.stanford.edu/archives/fall2026/entries/privacy-medicine/ >.\n [The prev",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/privacy-health/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "for for",
+     "ctx": "Some states also allow patients\nto sue for for damages for negligent violations of the",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/privacy-health/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Solitude \n\n \nSolitude",
+     "ctx": "dentity, and freedom of\nthought. \n\n 4.1 Solitude \n\n \nSolitude – being alone – is a form of physical p",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/privacy-health/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Privacy \n\n \nPrivacy",
+     "ctx": "n-McCabe et al.\n2018). \n\n 6. Decisional Privacy \n\n \nPrivacy has also been applied to decisions abou",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/privacy-health/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "private-language",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "probability-interpret",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "utilities \n\n \nUtilities",
+     "ctx": "ey observed. \n\n 3.3.3 Probabilities and utilities \n\n \nUtilities (desirabilities) of outcomes, their pro",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/probability-interpret/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "skip to \" The\nconditional probability ... \" three paragaphs below.) Now let us\nst",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/probability-interpret/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "s”,\n Noûs  50 (4): 816–853. \n\n Eder A. A.., 2023, “Evidential Probabilities and\nCr",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（A. A..）",
+     "evidence": "html/probability-interpret/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "bility ”,  Oxford Bibliographies Online .. \n\n\n Pettigrew, Richard and Jonathan Wei",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（Online ..）",
+     "evidence": "html/probability-interpret/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "probability-medieval-renaissance",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2012",
+     "ctx": "< https://plato.stanford.edu/archives/win2012/entries/probability-interpret/ > \n \n Ha",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/probability-medieval-renaissance/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2016",
+     "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/formal-belief/ > \n \n Hubert, P.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/probability-medieval-renaissance/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Probabilis   \n\n \n Probabilis",
+     "ctx": "obability in a narrower sense. \n\n  2.1  Probabilis   \n\n \n Probabilis  was the most important probability-rel",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/probability-medieval-renaissance/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "century century",
+     "ctx": "tial, view of probability. In\nsixteenth-century century humanist discourse on probability,\nAgri",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/probability-medieval-renaissance/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "problem-of-many",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2013",
+     "ctx": "< https://plato.stanford.edu/archives/win2013/entries/vagueness/ >. \n \n Sutton, C.S.,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/problem-of-many/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Many Many",
+     "ctx": "–279. [7] \n\n Weatherson, Brian, 2003b, “Many Many Problems,”\n Philosophical Quarterly , 5",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/problem-of-many/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "process-philosophy",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2012",
+     "ctx": "< https://plato.stanford.edu/archives/sum2012/entries/process-philosophy/ >. \n \n Robe",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/process-philosophy/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.4",
+     "ctx": "eness,”  Theology and\nScience , 14 (4): pp.401–429. \n\n De Landa, M., 2012,  Intensiv",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/process-philosophy/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "s,a",
+     "ctx": "n R. Stout (ed.),  Processes, Experiences,and\nActions , Oxford: Oxford University P",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/process-philosophy/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "s,a",
+     "ctx": "d.), forthcoming,  Processes,\nExperiences,and Actions , Oxford; Oxford University P",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/process-philosophy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "process-theism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "proclus",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "progress",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "promises",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "pqw041",
+     "ctx": "6):106–126,  https://doi.org/10.1093/pq/pqw041  \n \n Menetrez, Frank, 1999, “Consequent",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/promises/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Conventionalism \n\n \nConventionalism",
+     "ctx": "9), Melenovsky (2017) and\nothers. \n\n 2. Conventionalism \n\n \nConventionalism about promises refers, in the vaguest s",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/promises/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Assurance \n\n \nAssurance",
+     "ctx": "e assurance, reliance\nand trust. \n\n 3.1 Assurance \n\n \nAssurance views require that the promisee seek an",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/promises/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Consequentialism \n\n \nConsequentialism",
+     "ctx": "n\n  contract law . \n \n 6.3 Promises and Consequentialism \n\n \nConsequentialism has always had a fraught relationship w",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/promises/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Game Game",
+     "ctx": ": 859–885. \n\n Midgley, Mary, 1974, “The Game Game”,\n Philosophy , 49(189): 231–253.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/promises/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.5",
+     "ctx": "eds.),\nOxford: Oxford University Press, pp.58–77 (ch. 4). \n\n Reid, Thomas, 1788 [201",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/promises/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "proof-theoretic-semantics",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Springer Springer",
+     "ctx": "cial Intelligence, Volume\n681), Berlin: Springer Springer. \n\n ––– (2000). “The Idea of a Proof-Th",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/proof-theoretic-semantics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "General General",
+     "ctx": "ll, pp. 415–436. \n\n ––– (2017). “A More General General Proof\nTheoy”,  Journal of Applied Logic",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "非正文重复（公式／列表／转写），非衍字",
+     "evidence": "html/proof-theoretic-semantics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "proof-theory",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Id2",
+     "ctx": "ator   and the\naxioms   \n \n\n \nwhere in (Id2)   is an arbitrary formula of   and\n  a",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/proof-theory/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Id1",
+     "ctx": "ate symbol   and the\npertaining axioms (Id1) and (Id2), where   is the operator\ntha",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/proof-theory/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2007",
+     "ctx": "< https://plato.stanford.edu/archives/fall2007/entries/epsilon-calculus/ > \n \n Awodey,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/proof-theory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "eoretically reducible  to  \n(written  ) and   and   are\n proof-theoretically equivalent",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/proof-theory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "the\nnext number after  m . Such numbers are are called limit numbers\n(with respect to",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/proof-theory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and and",
+     "ctx": "s   as notations for successor\nordinals and and   for limit\nordinals. \n\n \nThe class   o",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/proof-theory/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "al\nStudy , Stockholm: Almqvist & Wiksell.. \n\n –––, 1968, “Hauptsatz for Higher Ord",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（Wiksell..）",
+     "evidence": "html/proof-theory/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "proof-theory-development",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "proof  \n    \n \n\nProof",
+     "ctx": "1. Prehistory of the notion of proof  \n    \n \n\nProof theory can be described as the study of",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/proof-theory-development/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "prop-attitude-reports",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2005",
+     "ctx": "=\n < http://plato.stanford.edu/archives/fall2005/entries/prop-attitude-reports/ >.\n [Thi",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/prop-attitude-reports/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": ", §39; Berg 1983; Braun 1998, 2000, 2001a,b;\nMcKay 1981, 1991; Nelson 2002, 2005; R",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/prop-attitude-reports/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "t she believes. (Saul, in her 1998,\n1999a,b, also doubts that the sort of informati",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/prop-attitude-reports/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "nalizing behavior.\n(See Braun 2000, 2001a,b.)  \n\n  5. Problems for the Naive Russel",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/prop-attitude-reports/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "r developed and\nrefined in Crimmins 1992a,b and 1993.) \n\n \nCrimmins and Perry’s vie",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/prop-attitude-reports/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "nothing, she would ask him to help, etc..\nThis, of course, is the wrong result. L",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（etc..）",
+     "evidence": "html/prop-attitude-reports/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ond to ‘hopes-true’,\n‘desires-true’, etc..) \n\n \nThis proposal obviously won’t do.",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（etc..）",
+     "evidence": "html/prop-attitude-reports/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "pragmatic principle of self-ascription...an utterance of ‘I\nbelieve that … t …’ p",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/prop-attitude-reports/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "properties",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Properties \n\n \nProperties",
+     "ctx": "ing subsections. \n\n 1.1 How We Speak of Properties \n\n \nProperties are  expressed , as meanings, by\n predi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/properties/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Properties \n\n \nProperties",
+     "ctx": "08; Trueman\n2021). \n\n 1.2 Arguments for Properties \n\n \nProperties are typically invoked to explain phenom",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/properties/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and    and",
+     "ctx": "to the point that,\ne.g., even  being   and    and  being   and\n   are kept distinct, but",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/properties/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ifying  H 2 O \nhas as parts two atoms   and   and an atom   that do\nnot exemplify  H 2 O",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "公式内词语并列，非衍字",
+     "evidence": "html/properties/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "pporter of minimalism is Armstrong (1978a,b,\n1984). Another minimalist is Swoyer (1",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/properties/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "properties-emergent",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2020",
+     "ctx": "< https://plato.stanford.edu/archives/sum2020/entries/properties-emergent/ >.\n [This",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/properties-emergent/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "gentism\n(e.g., O’Connor & Churchill 2010a,b). The weak emergentist\ngrants that the",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/properties-emergent/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ribing their evolution. \n\n \nSantos (2015a,b) promotes such a view under the banner",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/properties-emergent/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "property",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "prophecy",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "propositional-function",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "section\n  section",
+     "ctx": "ions. This view is discussed further in\nsection\n  section 9 . \n \n \nTo move away from discussing R",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/propositional-function/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "propositions",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "of Platonism about types.) Soames (2014a,b) also allows for\nuntokened types, but o",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/propositions/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "propositions-singular",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2005",
+     "ctx": "< https://plato.stanford.edu/archives/sum2005/entries/propositions-singular/ > .  (Se",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/propositions-singular/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "rameters like a person, place, time, etc.. She could\nthen claim that the thought e",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（etc..）",
+     "evidence": "html/propositions-singular/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "being president  are coinstantiated, etc.. The pay-off\nis that (7)'s being true in",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（etc..）",
+     "evidence": "html/propositions-singular/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "m”,  Philosophical\nReview , 106: 197–231.. \n\n Sider, Theodore, 2000, “The Stage Vi",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（197–231..）",
+     "evidence": "html/propositions-singular/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "propositions-structured",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "protagoras",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Protagoras  Protagoras",
+     "ctx": "he “Man Measure” Thesis \n\n \nIn Plato’s  Protagoras  Protagoras claims that he teaches\n euboulia , good",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/protagoras/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "490s",
+     "ctx": "the earliest sophists and suggests the 490s BCE as his birth year.\nAccording to an",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/protagoras/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "providence-divine",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "pseudo-dionysius-areopagite",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "pseudo-science",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "can can",
+     "ctx": "atter\nof these defining characteristics can can be operationalized as a set\nof indicato",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/pseudo-science/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "psychiatry",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "have have",
+     "ctx": "works, thinks Boyd, it works because we have have latched onto these\nunderlying causal me",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/psychiatry/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "al of Abnormal Psychology , 119:\n631–639.. \n\n Saville-Smith, R. 2023.  Acute Relig",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "句点重复（631–639..）",
+     "evidence": "html/psychiatry/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "psychologism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "psychology-normative-cognition",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2018",
+     "ctx": "< https://plato.stanford.edu/archives/win2018/entries/experimental-moral/ >. \n \n Alle",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/psychology-normative-cognition/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2023",
+     "ctx": "=\n<https://plato.stanford.edu/archives/win2023/entries/social-norms/>. \n\n Birch, Jonat",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/psychology-normative-cognition/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2020",
+     "ctx": "< https://plato.stanford.edu/archives/spr2020/entries/moral-psych-emp/ >. \n \n D’Souza",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/psychology-normative-cognition/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eabg5902",
+     "ctx": "us\nVictims”,  Science Advances , 7(42): eabg5902. \n\n Josephs, Marina, Tamar Kushnir, Mar",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/psychology-normative-cognition/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2022",
+     "ctx": "< https://plato.stanford.edu/archives/sum2022/entries/moral-conventional/ >. \n \n Mack",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/psychology-normative-cognition/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2024",
+     "ctx": "< https://plato.stanford.edu/archives/sum2024/entries/language-thought/ >. \n \n Richer",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/psychology-normative-cognition/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "eaau5141",
+     "ctx": "gical Variation”,  Science , 366(6466): eaau5141.\n  \n\n Shweder, Richard A., Nancy M. Muc",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "DOI／文章编号／URL 片段，非正文 typo",
+     "evidence": "html/psychology-normative-cognition/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "few decades (see Sinnott-Armstrong 2008a,b,c; Doris\net al.2010, 2020; Alfano, Loeb",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "引用年份复数（如 2023a,b），非缺空格",
+     "evidence": "html/psychology-normative-cognition/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "psychotherapy",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "common common",
+     "ctx": "positive outcomes? Indeed, was the most common common factor mere\n“strength of belief” – i.e.",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/psychotherapy/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "the the",
+     "ctx": "e overall efficacy and effectiveness of the the\npsychotherapies. \n\n \nThere is a specifi",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/psychotherapy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "public-goods",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Externalities \n\n \nExternalities",
+     "ctx": "es of this good. \n\n 2. Public Goods and Externalities \n\n \nExternalities are effects of economic transactions on",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/public-goods/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "public-reason",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2021",
+     "ctx": "=\n< https://plato.stanford.edu/archives/fall2021/entries/perfectionism-moral/ >.  \n\n Wat",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/public-reason/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "publichealth-ethics",
+   "candidate_count": 14,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2016",
+     "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/disability-care-rationing/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2015",
+     "ctx": "< https://plato.stanford.edu/archives/spr2015/entries/international-justice/ > \n \n Bo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2017",
+     "ctx": "lg; https://plato.stanford.edu/archives/spr2017/entries/justice-global/ >. \n\n Broome, J",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2013",
+     "ctx": "< https://plato.stanford.edu/archives/spr2013/entries/authority/ >. \n \n –––, 2018, “D",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2018",
+     "ctx": "=\n< https://plato.stanford.edu/archives/fall2018/entries/democracy/ >. \n \n Cochrane, J.,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2005",
+     "ctx": "< https://plato.stanford.edu/archives/win2005/entries/paternalism/ >. \n \n Emanuel, E.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2018",
+     "ctx": "< https://plato.stanford.edu/archives/spr2018/entries/liberalism/ >. \n \n Geller, G.,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2018",
+     "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/republicanism/ >. \n \n –––, 2018",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2017",
+     "ctx": "< https://plato.stanford.edu/archives/fall2017/entries/justice/ > \n \n –––, 2007,  Nati",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2019",
+     "ctx": "< https://plato.stanford.edu/archives/sum2019/entries/rights-human/ >. \n \n Nielsen, M",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2017",
+     "ctx": "< https://plato.stanford.edu/archives/sum2017/entries/legitimacy/ > \n \n Petrini, C.,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/capability-approach/ > \n \n Robe",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2018",
+     "ctx": "< https://plato.stanford.edu/archives/win2018/entries/feminism-autonomy/ >. \n \n Sugay",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段（archives/<season><year>）",
+     "evidence": "html/publichealth-ethics/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "erely” statistics or statistical lives (pp.1–2;\nEyal et al. 2015; Jenni and Lowenste",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格",
+     "evidence": "html/publichealth-ethics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "publicity",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "pufendorf",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "the the",
+     "ctx": "22a). Here it is important to note that the the\nbasis of this requirement is not a shar",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/pufendorf/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "pyrrho",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "pythagoras",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "he offered a glorious sacrifice of oxen...” The author of\nthese verses is variousl",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号／引文省略，非 typo",
+     "evidence": "html/pythagoras/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "pythagoreanism",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Sachs1917",
+     "ctx": "CE\n(Mueller 1997, 277; Waterhouse 1972; Sachs1917, 82). Nor is it clear\nwhy public presen",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "作者与年份之间缺空格",
+     "evidence": "html/pythagoreanism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Women  \n\n \nWomen",
+     "ctx": "e Zhmud 2012a, 120. \n\n  3.3 Pythagorean Women  \n\n \nWomen were probably more active in Pythagorea",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/pythagoreanism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Neopythagoreanism  \n\n \nNeopythagoreanism",
+     "ctx": "uniquely Pythagorean in\norigin. \n\n  4. Neopythagoreanism  \n\n \nNeopythagoreanism is characterized by the tendency to see",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／图注接正文，非衍字",
+     "evidence": "html/pythagoreanism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "than than",
+     "ctx": "ated in collections even more\nextensive than than those preserved in Greek. In the gnomol",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "词语重复，疑衍字",
+     "evidence": "html/pythagoreanism/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "70s",
+     "ctx": "lla in 80 BCE. He taught in Rome in the 70s. It is an\nintriguing suggestion that Ni",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代数字缩写，规范用法",
+     "evidence": "html/pythagoreanism/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "r,a",
+     "ctx": ".g., Democedes, Alcmaeon, Iccus,\nMenestor,and Hippon. The range of interests of the",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/pythagoreanism/index.html"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "entries": 164,
+  "candidates": 467,
+  "true_defect": 71,
+  "false_positive": 395,
+  "pending": 1,
+  "by_kind": {
+   "doubled_word": 136,
+   "comma_no_space": 42,
+   "punct_run": 69,
+   "word_digit_eq": 174,
+   "pp_no_space": 8,
+   "digit_for_letter": 38
+  }
+ }
+}
