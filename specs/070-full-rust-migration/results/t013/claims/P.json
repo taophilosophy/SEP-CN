@@ -4,7 +4,7 @@
  "session": "pc6-t013ijk-20261201",
  "state": "done",
  "claimed_at": "2026-12-01T11:45:00Z",
- "updated_at": "2026-12-01T12:45:00Z",
+ "updated_at": "2026-12-01T14:13:35Z",
  "report_md": "specs/070-full-rust-migration/results/t013/P.md",
  "report_json": "specs/070-full-rust-migration/results/t013/P.json",
  "raw": "specs/070-full-rust-migration/results/t013/raw/P.json",
@@ -16,5 +16,5 @@
   "pending": 1
  },
  "takeover_from": "pc6-t013-pqrst-20261201",
- "note": "2026-12-01 用户指定由 pc6-t013ijk-20261201 接手；沿用原会话已跑出的 raw/P.json（164 件完整）"
+ "note": "2026-12-01 接手；采用原会话已完成判定（72/394/1），补齐 79 条 hard 并复算 totals；报告已重生成"
 }

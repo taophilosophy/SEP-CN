@@ -2,7 +2,7 @@
  "schema": "sep-cn-t013/1",
  "group": "P",
  "session": "pc6-t013-pqrst-20261201",
- "generated_at": "2026-12-01T13:55:47Z",
+ "generated_at": "2026-12-01T14:10:33Z",
  "source_audit": "specs/070-full-rust-migration/results/t013/raw/P.json",
  "entries": [
   {
@@ -58,7 +58,13 @@
   {
    "slug": "paine",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -132,7 +138,13 @@
   {
    "slug": "pantheism",
    "candidate_count": 2,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -157,7 +169,13 @@
   {
    "slug": "paradox-of-tragedy",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -270,7 +288,18 @@
   {
    "slug": "paradox-skolem",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    },
+    {
+     "cls": "orphan_note",
+     "msg": "无引用的 note/fn 定义",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -286,7 +315,13 @@
   {
    "slug": "paradox-stpetersburg",
    "candidate_count": 2,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -572,7 +607,13 @@
   {
    "slug": "parmenides",
    "candidate_count": 2,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -597,7 +638,13 @@
   {
    "slug": "pascal",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -609,7 +656,13 @@
   {
    "slug": "paternalism",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -641,31 +694,61 @@
   {
    "slug": "patrizi",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "paul-venice",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "peirce",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "peirce-benjamin",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "peirce-logic",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -681,7 +764,13 @@
   {
    "slug": "peirce-semiotics",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -727,7 +816,18 @@
   {
    "slug": "perception-contents",
    "candidate_count": 2,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    },
+    {
+     "cls": "orphan_note",
+     "msg": "无引用的 note/fn 定义",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -783,7 +883,13 @@
   {
    "slug": "perception-india",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "comma_no_space",
@@ -1107,31 +1213,61 @@
   {
    "slug": "personalism",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "personhood-india",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "persons-means",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "peter-damian",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "peter-spain",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -1376,7 +1512,13 @@
   {
    "slug": "phenomenology",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -1392,7 +1534,13 @@
   {
    "slug": "phenomenology-mg",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -1416,8 +1564,14 @@
    "candidate_count": 8,
    "hard": [
     {
-     "class": "math_delim",
-     "msg": "\\( 0 处与 \\) 1 处不配对"
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    },
+    {
+     "cls": "math_delim",
+     "msg": "\\( 0 处与 \\) 1 处不配对",
+     "disposition": "escalate"
     }
    ],
    "candidates": [
@@ -1568,7 +1722,13 @@
   {
    "slug": "phil-science-latin-america",
    "candidate_count": 6,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -1629,7 +1789,13 @@
   {
    "slug": "philanthropy",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -1645,7 +1811,13 @@
   {
    "slug": "philip-chancellor",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -1673,7 +1845,13 @@
   {
    "slug": "philo-larissa",
    "candidate_count": 9,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -1795,7 +1973,13 @@
   {
    "slug": "philolaus",
    "candidate_count": 3,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "digit_for_letter",
@@ -1829,7 +2013,13 @@
   {
    "slug": "philoponus",
    "candidate_count": 4,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "digit_for_letter",
@@ -2094,7 +2284,13 @@
   {
    "slug": "physics-interrelate",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -2126,7 +2322,13 @@
   {
    "slug": "pico-della-mirandola",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -2154,7 +2356,13 @@
   {
    "slug": "plato-cratylus",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -2170,7 +2378,13 @@
   {
    "slug": "plato-ethics",
    "candidate_count": 3,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "punct_run",
@@ -2220,13 +2434,25 @@
   {
    "slug": "plato-ethics-shorter",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "plato-friendship",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -2248,7 +2474,18 @@
   {
    "slug": "plato-metaphysics",
    "candidate_count": 4,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    },
+    {
+     "cls": "orphan_note",
+     "msg": "无引用的 note/fn 定义",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -2297,7 +2534,13 @@
   {
    "slug": "plato-parmenides",
    "candidate_count": 24,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -2558,13 +2801,25 @@
   {
    "slug": "plato-timaeus",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "platonism",
    "candidate_count": 4,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -2702,7 +2957,13 @@
   {
    "slug": "plotinus",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -2743,7 +3004,13 @@
   {
    "slug": "plutarch",
    "candidate_count": 3,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -2872,7 +3139,13 @@
   {
    "slug": "political-obligation",
    "candidate_count": 2,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "pp_no_space",
@@ -2931,7 +3204,13 @@
   {
    "slug": "polqar",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -2947,7 +3226,13 @@
   {
    "slug": "pomponazzi",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -2969,7 +3254,13 @@
   {
    "slug": "population-genetics",
    "candidate_count": 9,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -3057,7 +3348,13 @@
   {
    "slug": "pornography-censorship",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -3088,7 +3385,13 @@
   {
    "slug": "port-royal-logic",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -3146,7 +3449,13 @@
   {
    "slug": "possible-objects",
    "candidate_count": 2,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -3171,7 +3480,13 @@
   {
    "slug": "possible-worlds",
    "candidate_count": 30,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "orphan_note",
+     "msg": "无引用的 note/fn 定义",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -3448,7 +3763,13 @@
   {
    "slug": "postmodernism",
    "candidate_count": 2,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -3529,7 +3850,13 @@
   {
    "slug": "pragmatic-belief-god",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -3575,7 +3902,13 @@
   {
    "slug": "prediction-accommodation",
    "candidate_count": 2,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "pp_no_space",
@@ -3625,13 +3958,25 @@
   {
    "slug": "presentism",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "presocratics",
    "candidate_count": 12,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -3805,13 +4150,50 @@
   {
    "slug": "prichard",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "principia-mathematica",
    "candidate_count": 3,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h3→h5",
+     "disposition": "escalate"
+    },
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h3→h5",
+     "disposition": "escalate"
+    },
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h3→h5",
+     "disposition": "escalate"
+    },
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h3→h5",
+     "disposition": "escalate"
+    },
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h3→h5",
+     "disposition": "escalate"
+    },
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h3→h5",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -3958,7 +4340,13 @@
   {
    "slug": "prioritarianism",
    "candidate_count": 12,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -4246,7 +4634,13 @@
   {
    "slug": "private-language",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -4424,7 +4818,13 @@
   {
    "slug": "promises",
    "candidate_count": 6,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -4580,7 +4980,13 @@
   {
    "slug": "proof-theory-development",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -4767,7 +5173,13 @@
   {
    "slug": "prophecy",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -4854,7 +5266,13 @@
   {
    "slug": "protagoras",
    "candidate_count": 2,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -4879,7 +5297,13 @@
   {
    "slug": "providence-divine",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
@@ -4907,7 +5331,13 @@
   {
    "slug": "psychiatry",
    "candidate_count": 2,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -4938,7 +5368,13 @@
   {
    "slug": "psychology-normative-cognition",
    "candidate_count": 8,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -5042,7 +5478,13 @@
   {
    "slug": "public-goods",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "doubled_word",
@@ -5229,13 +5671,25 @@
   {
    "slug": "pyrrho",
    "candidate_count": 0,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": []
   },
   {
    "slug": "pythagoras",
    "candidate_count": 1,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "punct_run",
@@ -5251,7 +5705,13 @@
   {
    "slug": "pythagoreanism",
    "candidate_count": 6,
-   "hard": [],
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
    "candidates": [
     {
      "kind": "word_digit_eq",
@@ -5317,12 +5777,12 @@
   "false_positive": 394,
   "pending": 1,
   "by_kind": {
-   "doubled_word": 136,
    "comma_no_space": 42,
-   "punct_run": 69,
-   "word_digit_eq": 174,
+   "digit_for_letter": 38,
+   "doubled_word": 136,
    "pp_no_space": 8,
-   "digit_for_letter": 38
+   "punct_run": 69,
+   "word_digit_eq": 174
   }
  }
 }
