@@ -369,6 +369,7 @@ pub enum CheckCommand {
     DocSize {
         paths: Vec<String>,
     },
+    DocShape,
     Junk,
     Layout,
     Quotes,
@@ -437,6 +438,12 @@ pub enum CheckCommand {
         /// 输出（默认 en/SUMMARY-en.md）
         #[arg(long)]
         out: Option<String>,
+    },
+    /// 原始物分歧账核验（ADR-0045/0062）
+    Divergence {
+        /// 加核 base_commit/base_snapshot 的原始字节
+        #[arg(long)]
+        deep: bool,
     },
     /// 补丁池离线校验
     EnPatches {
@@ -718,6 +725,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             }
             (false, Some(command)) => match command {
                 CheckCommand::DocSize { .. } => checks::doc_size::run(root),
+                CheckCommand::DocShape => checks::doc_shape::run(root),
                 CheckCommand::Junk => checks::junk::run(root),
                 CheckCommand::Layout => checks::layout::run(root),
                 CheckCommand::Quotes => checks::quotes::run(root),
@@ -774,6 +782,11 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     verbose,
                     no_groups,
                 ),
+                CheckCommand::Divergence { deep } => {
+                    let (data, failures) = checks::divergence::verify(root, deep);
+                    let code = if failures > 0 { EXIT_VIOLATION } else { EXIT_OK };
+                    Envelope::new("check.divergence", code).with_data(data)
+                }
                 CheckCommand::EnPatches {
                     strict,
                     no_git_check,

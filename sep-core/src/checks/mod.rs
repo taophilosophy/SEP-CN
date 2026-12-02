@@ -5,6 +5,8 @@ pub mod catalog;
 pub mod catalog_network;
 pub mod cite;
 pub mod clean;
+pub mod divergence;
+pub mod doc_shape;
 pub mod doc_size;
 pub mod en_integrity;
 pub mod en_source;

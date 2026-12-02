@@ -46,7 +46,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
     vec![
         ("summary", "SUMMARY 结构审计", "state/sep check summary"),
         ("layout", "目录布局一致性", "state/sep check layout"),
-        ("doc-shape", "文档形态三件套", "python tools/check_doc_shape.py"),
+        ("doc-shape", "文档形态三件套", "state/sep check doc-shape"),
         ("stages", "判据登记表一致性", "state/sep check stages"),
         ("mulu", "分类目录对应性", "state/sep check mulu"),
         ("docsize", "单体文件大小", "state/sep check doc-size"),
@@ -57,7 +57,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
         ("quotes", "直角引号总检", "state/sep check quotes"),
         ("academic", "哲学学术规范", "state/sep check academic"),
         ("mathzh", "公式体例总检", "state/sep check math-zh --strict"),
-        ("divergence", "原始物分歧账", "python tools/divergence.py verify"),
+        ("divergence", "原始物分歧账", "state/sep check divergence"),
         (
             "fidelity",
             "转换保真（en≡html 基线）",
