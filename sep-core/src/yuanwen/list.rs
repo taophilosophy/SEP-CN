@@ -14,8 +14,9 @@ static LI_CLOSE_TAIL_RE: LazyLock<Regex> =
 static SUBLIST_TAIL_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(r"(?is)(<ul[^>]*>.*</ul>|<ol[^>]*>.*</ol>)\s*$").unwrap()
 });
+// 外层括号显式限定 alternation 与 ^／$ 的作用域（Sonar S5850）；语义与原式一致。
 static SUBLIST_STRIP_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?i)^(?:<(?:ul|ol)[^>]*>)|(?:</(?:ul|ol)>\s*$)").unwrap()
+    Regex::new(r"(?i)(?:^(?:<(?:ul|ol)[^>]*>)|(?:</(?:ul|ol)>\s*$))").unwrap()
 });
 
 fn strip_one_sublist_tag(s: &str) -> String {

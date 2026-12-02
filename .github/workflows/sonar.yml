@@ -1,6 +1,9 @@
 # SonarQube Cloud（SonarCloud）CI-based 分析：审阅整个仓库的可分析代码。
 # 排除 html/ 冻结镜像（ADR-0062）与 zh/en/baseline 等文本目录；exclusions 与
 # state/sonar-project.properties 同源（本地手动 scanner 用），改动须两处同步。
+# rust:S5856（正则语法有效性）对 sep-core/src/checks/style.rs 不适用：该文件的正则
+# 由 fancy-regex 执行，lookaround（(?<=…)／(?<!…)）合法且运行时已由测试验证；
+# Sonar 的 Rust 校验器按标准 regex 语法判定，故对 6 处 lookaround 误报。按规则+文件排除。
 name: sonar
 on:
   push:
@@ -41,4 +44,7 @@ jobs:
             -Dsonar.tests=tools/tests
             -Dsonar.test.inclusions=tools/tests/**/*.py
             -Dsonar.coverage.exclusions=**
+            -Dsonar.issue.ignore.multicriteria=e1
+            -Dsonar.issue.ignore.multicriteria.e1.ruleKey=rust:S5856
+            -Dsonar.issue.ignore.multicriteria.e1.resourceKey=sep-core/src/checks/style.rs
             -Dsonar.exclusions=html/**,zh/**,en/**,baseline/**,tasks/**,state/**,script/**,specs/*/results/**,specs/*/bin/**,.vitepress/cache/**,.vitepress/dist/**,node_modules/**,tools/tests/fixtures/**,**/*.pdf,**/*.zip,**/*.woff,**/*.woff2,**/*.png,**/*.jpg,**/*.gif,**/*.ico

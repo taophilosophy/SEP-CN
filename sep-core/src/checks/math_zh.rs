@@ -20,8 +20,10 @@ static TEXTCMD_RE: LazyLock<Regex> = LazyLock::new(|| {
 });
 static CJK_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]").unwrap());
+// 零宽/控制字符用 alternation 表达（Sonar S5868 不接受字符类中的这些码点）；
+// 每条分支均为单码点，与字符类等价。
 static INVIS_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new("[\\u200b\\u200c\\u200d\\u2060\\ufeff\\x01\\x02\\x03\\x00]").unwrap()
+    Regex::new(r"(?:\u200b|\u200c|\u200d|\u2060|\ufeff|\x01|\x02|\x03|\x00)").unwrap()
 });
 static MACRO_USE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\\([A-Za-z]+)").unwrap());
 static ENGLISH_TEXT_RE: LazyLock<Regex> = LazyLock::new(|| {

@@ -111,10 +111,9 @@ fn drift_report(
     for slug in up_map.keys() {
         if let Some(base) = base_map.get(slug) {
             let up = up_map[slug];
-            let a = base.get("title").cloned().unwrap_or(json!(""));
-            let b = up.get("title").cloned().unwrap_or(json!(""));
-            let a = if a.is_null() { json!("") } else { a };
-            let b = if b.is_null() { json!("") } else { b };
+            // title 恒为字符串或 null（parser 产出）：缺失/null 归一为空串后按文本比较
+            let a = base.get("title").and_then(|v| v.as_str()).unwrap_or("");
+            let b = up.get("title").and_then(|v| v.as_str()).unwrap_or("");
             if a != b {
                 renamed
                     .push(json!({"slug": slug, "old": base.get("title"), "new": up.get("title")}));

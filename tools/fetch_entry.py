@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -285,7 +286,14 @@ def main(argv=None):
     )
     args = ap.parse_args(argv)
     if args.parse_only:
-        raw = open(args.parse_only, "rb").read().decode("utf-8", "replace")
+        # S8707：CLI 路径先钳制到仓库根内，越界即拒绝（fail closed）
+        target = Path(args.parse_only).resolve()
+        try:
+            target.relative_to(Path(REPO_ROOT).resolve())
+        except ValueError:
+            print(json.dumps({"error": "路径越界（须在仓库内）: %s" % args.parse_only}, ensure_ascii=False))
+            return 2
+        raw = target.read_bytes().decode("utf-8", "replace")
         print(json.dumps(parser.parse_entry(raw), ensure_ascii=False, indent=1))
         return 0
     if not args.slugs:
