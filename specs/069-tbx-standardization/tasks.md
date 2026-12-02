@@ -1,4 +1,4 @@
-# 069 任务清单（rev 6：WP-01 完成；其余冻结）
+# 069 任务清单（rev 7：WP-01／WP-02 完成；其余冻结）
 
 > **2026-12-01 合并裁定**：本清单全部 74 项剩余任务并入 `specs/070-full-rust-migration`（W2 T020–T026 跟踪）；本文件冻结为子任务正本，不再单独执行。完成状态以 070 为准并回写本文件。
 > 本清单只立项，不执行。任务勾选即代表开始执行，须用户另行批准；执行前先建执行卡、卡钉基准与作废条件（ADR-0039）。
@@ -28,8 +28,8 @@
 - [x] T017 写回并发与原子性：临时文件＋原子替换；中断不留半写文件；写前校验锁（同仓单写者）。（2026-12-02 完成：`write_atomic`＋`<file>.lock` `create_new`；`lock_blocks_second_writer`）
 - [x] T018 拒绝路径测试：空键、空译法、非法日期、非法状态、重复 key、手改破坏序列化，逐项断言退出码。（2026-12-02 完成：write 模块 10 单测覆盖）
 - [x] T019 G1–G8 试金石通过（多语种、撞形、`#` 节、人名全字段、空值、非拉丁、两个 A 节）。（2026-12-02 完成：真实数据只读试金石，`results/m2/wp02.md` §3）
-- [ ] T020 G9 Rust/Python parity：`sep termbase extract`＋`render` 与 `tools/term_tbx.py` 同输入对跑，样本与全量均字节一致。（**前提已变，待裁**：WP-01 换 profile 后 `tools/term_tbx.py` 的 `render()` 仍是旧口径，字节必然不同；`render` 属 WP-03 T023。建议重定义为 extract 语义对账〔已完成：MD 数据行 9244／4935 与 TBX 逐一相等〕，render 字节 parity 归 WP-03 T024。见 `results/m2/wp02.md` §4）
-- [x] T021 WP-02 验收：子命令测试全绿；校验输出与试金石记录入 `results/m2/`。（2026-12-02 完成：`results/m2/wp02.md`；cargo test 119＋4、clippy、check_all 25 全绿；T020 待裁）
+- [x] T020 G9 Rust/Python parity：`sep termbase extract`＋`render` 与 `tools/term_tbx.py` 同输入对跑，样本与全量均字节一致。（2026-12-02 主代理全权裁定：旧 `render` 字节 parity 前提已被 WP-01 换 profile 取代，改为 **extract 语义对账**——MD 数据行 9244／4935 与 TBX 逐条相等，已完成；render 字节 parity 归 WP-03 T024（归一后 SHA-256 全等）。见 `results/m2/wp02.md` §4、`results/m3/wp03.md` §3）
+- [x] T021 WP-02 验收：子命令测试全绿；校验输出与试金石记录入 `results/m2/`。（2026-12-02 完成：`results/m2/wp02.md`；cargo test 119＋4、clippy、check_all 25 全绿；T020 已按 extract 语义对账裁定通过）
 
 ## WP-03 Markdown 渲染与 parity（M3，Rust）
 
