@@ -60,15 +60,15 @@ fn walk(base: &Path, dir: &Path, out: &mut Vec<(String, String)>) {
                 continue;
             }
             walk(base, &p, out);
-        } else if p.extension().is_some_and(|x| x == "md") {
-            if let Ok(text) = std::fs::read_to_string(&p) {
-                let rel = p
-                    .strip_prefix(base)
-                    .unwrap_or(&p)
-                    .to_string_lossy()
-                    .replace('\\', "/");
-                out.push((rel, text));
-            }
+        } else if p.extension().is_some_and(|x| x == "md")
+            && let Ok(text) = std::fs::read_to_string(&p)
+        {
+            let rel = p
+                .strip_prefix(base)
+                .unwrap_or(&p)
+                .to_string_lossy()
+                .replace('\\', "/");
+            out.push((rel, text));
         }
     }
 }
