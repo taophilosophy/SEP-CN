@@ -18,6 +18,7 @@ mod checks;
 mod fetch;
 mod golden;
 mod catalog_snapshot;
+mod compare;
 mod convert_extract;
 mod detect_updates;
 mod html_entities;
@@ -201,6 +202,13 @@ pub enum Command {
         #[command(subcommand)]
         command: TaskCommand,
     },
+    /// 段落级变更比较（1.3 阶段迁移）
+    Compare {
+        slugs: Vec<String>,
+        /// 指定新快照 HTML（跳过抓取，仅单 slug）
+        #[arg(long)]
+        html: Option<String>,
+    },
     /// 阶段派生视图（1.3 阶段迁移）
     Stage {
         slug: Option<String>,
@@ -216,8 +224,7 @@ pub enum Command {
         out: Option<String>,
     },
     /// 上游变更检测（1.3 阶段迁移）
-    DetectUpdates {
-        #[arg(long = "new-html")]
+    DetectUpdates {        #[arg(long = "new-html")]
         new_html: Option<String>,
         #[arg(long)]
         feed: Option<String>,
@@ -735,6 +742,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             stage_of::run(root, slug.as_deref(), all, node.as_deref())
         }
         Command::Progress { out } => progress::run(root, out.as_deref()),
+        Command::Compare { slugs, html } => compare::run(root, &slugs, html.as_deref()),
         Command::DetectUpdates {
             new_html,
             feed,

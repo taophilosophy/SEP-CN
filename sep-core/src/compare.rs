@@ -1,0 +1,620 @@
+//! 段落级变更比较（自 `tools/compare.py` 迁移，spec 001 US-3）。
+//!
+//! 抓取或读取最新 HTML，与**原始网页钉**比较，产出段落级变更清单并映射中文文档。
+//! 快速无变更判定用 `baseline/entries.json` 的 `files[].sha256`；本地勘误经分歧账
+//! `base_commit` 回溯原始字节，不伪装成上游变更（ADR-0045）。
+
+use crate::http::{BASE, get};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
+use regex::Regex;
+use serde_json::{Value, json};
+use sha2::{Digest, Sha256};
+use std::collections::HashMap;
+use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
+
+fn sha256_hex(bytes: &[u8]) -> String {
+    Sha256::digest(bytes)
+        .iter()
+        .map(|b| format!("{b:02x}"))
+        .collect()
+}
+
+static SECTION_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r#"(?is)<h2[^>]*>\s*<a[^>]*\bid="([^"]*)"[^>]*>(.*?)</a>\s*</h2>"#).unwrap()
+});
+static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
+static HEAD_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)<!--\s*BEGIN ARTICLE HTML\s*-->").unwrap());
+static TAIL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)<!--\s*END ARTICLE HTML\s*-->").unwrap());
+static P_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<p[^>]*>(.*?)</p>").unwrap());
+static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
+static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^##\s+(.*)$").unwrap());
+static NORM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\s（）()]+").unwrap());
+
+const SPECIAL: [&str; 4] = [
+    "References",
+    "Academic Tools",
+    "Other Internet Resources",
+    "Related Entries",
+];
+
+fn strip_tags(html: &str) -> String {
+    WS_RE
+        .replace_all(&TAG_RE.replace_all(html, " "), " ")
+        .trim()
+        .to_string()
+}
+
+#[derive(Clone)]
+struct Section {    anchor: String,
+    title: String,
+    paras: Vec<String>,
+}
+
+fn parse_sections(html: &str) -> Vec<Section> {
+    let m = HEAD_RE.find(html);
+    let e = TAIL_RE.find(html);
+    let article = match (m, e) {
+        (Some(h), Some(t)) if h.end() <= t.start() => &html[h.end()..t.start()],
+        _ => html,
+    };
+    let marks: Vec<(String, String, usize, usize)> = SECTION_RE
+        .captures_iter(article)
+        .map(|c| {
+            let whole = c.get(0).unwrap();
+            (
+                c[1].to_string(),
+                strip_tags(&c[2]),
+                whole.start(),
+                whole.end(),
+            )
+        })
+        .collect();
+    if marks.is_empty() {
+        let intro = strip_tags(article);
+        return vec![Section {
+            anchor: "(intro)".into(),
+            title: "导言".into(),
+            paras: if intro.is_empty() { vec![] } else { vec![intro] },
+        }];
+    }
+    let mut secs = Vec::new();
+    let intro = strip_tags(&article[..marks[0].2]);
+    if !intro.is_empty() {
+        secs.push(Section {
+            anchor: "(intro)".into(),
+            title: "导言".into(),
+            paras: vec![intro],
+        });
+    }
+    for (i, (anchor, title, _, end)) in marks.iter().enumerate() {
+        let body_end = marks.get(i + 1).map_or(article.len(), |x| x.2);
+        let body = &article[*end..body_end];
+        let mut paras: Vec<String> = P_RE
+            .captures_iter(body)
+            .map(|c| strip_tags(&c[1]))
+            .collect();
+        let rest = strip_tags(&P_RE.replace_all(body, " "));
+        if !rest.is_empty() {
+            paras.push(rest);
+        }
+        paras.retain(|p| !p.is_empty());
+        secs.push(Section {
+            anchor: anchor.clone(),
+            title: title.clone(),
+            paras,
+        });
+    }
+    secs
+}
+
+fn longest_match(
+    a: &[String],
+    b: &[String],
+    b2j: &HashMap<&str, Vec<usize>>,
+    alo: usize,
+    ahi: usize,
+    blo: usize,
+    bhi: usize,
+) -> (usize, usize, usize) {
+    let mut besti = alo;
+    let mut bestj = blo;
+    let mut bestsize = 0usize;
+    let mut j2len: HashMap<usize, usize> = HashMap::new();
+    for (i, ai) in a.iter().enumerate().take(ahi).skip(alo) {
+        let mut newj2len: HashMap<usize, usize> = HashMap::new();
+        if let Some(js) = b2j.get(ai.as_str()) {
+            for &j in js {
+                if j < blo {
+                    continue;
+                }
+                if j >= bhi {
+                    break;
+                }
+                let prev = if j == 0 { 0 } else { j2len.get(&(j - 1)).copied().unwrap_or(0) };
+                let k = prev + 1;
+                newj2len.insert(j, k);
+                if k > bestsize {
+                    besti = i + 1 - k;
+                    bestj = j + 1 - k;
+                    bestsize = k;
+                }
+            }
+        }
+        j2len = newj2len;
+    }
+    while besti > alo && bestj > blo && a[besti - 1] == b[bestj - 1] {
+        besti -= 1;
+        bestj -= 1;
+        bestsize += 1;
+    }
+    while besti + bestsize < ahi
+        && bestj + bestsize < bhi
+        && a[besti + bestsize] == b[bestj + bestsize]
+    {
+        bestsize += 1;
+    }
+    (besti, bestj, bestsize)
+}
+
+/// Python `difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes()` 的等价实现。
+fn opcodes(a: &[String], b: &[String]) -> Vec<(&'static str, usize, usize, usize, usize)> {
+    let mut b2j: HashMap<&str, Vec<usize>> = HashMap::new();
+    for (j, s) in b.iter().enumerate() {
+        b2j.entry(s.as_str()).or_default().push(j);
+    }
+    let mut queue = vec![(0usize, a.len(), 0usize, b.len())];
+    let mut blocks: Vec<(usize, usize, usize)> = Vec::new();
+    while let Some((alo, ahi, blo, bhi)) = queue.pop() {
+        let (i, j, k) = longest_match(a, b, &b2j, alo, ahi, blo, bhi);
+        if k > 0 {
+            blocks.push((i, j, k));
+            if alo < i && blo < j {
+                queue.push((alo, i, blo, j));
+            }
+            if i + k < ahi && j + k < bhi {
+                queue.push((i + k, ahi, j + k, bhi));
+            }
+        }
+    }
+    blocks.sort();
+    let mut merged: Vec<(usize, usize, usize)> = Vec::new();
+    for (i, j, k) in blocks {
+        if let Some(last) = merged.last_mut()
+            && last.0 + last.2 == i
+            && last.1 + last.2 == j
+        {
+            last.2 += k;
+            continue;
+        }
+        merged.push((i, j, k));
+    }
+    merged.push((a.len(), b.len(), 0));
+
+    let mut out = Vec::new();
+    let (mut i, mut j) = (0usize, 0usize);
+    for (ai, bj, size) in merged {
+        let tag = if i < ai && j < bj {
+            Some("replace")
+        } else if i < ai {
+            Some("delete")
+        } else if j < bj {
+            Some("insert")
+        } else {
+            None
+        };
+        if let Some(tag) = tag {
+            out.push((tag, i, ai, j, bj));
+        }
+        i = ai + size;
+        j = bj + size;
+    }
+    out
+}
+
+fn excerpt(s: &str, n: usize) -> String {
+    s.chars().take(n).collect()
+}
+
+fn diff_sections(old: &[Section], new: &[Section]) -> Vec<Value> {
+    let old_by: HashMap<&str, &Section> =
+        old.iter().map(|s| (s.anchor.as_str(), s)).collect();
+    let new_by: HashMap<&str, &Section> =
+        new.iter().map(|s| (s.anchor.as_str(), s)).collect();
+    let mut changes = Vec::new();
+    for s in new {
+        if !old_by.contains_key(s.anchor.as_str()) {
+            changes.push(json!({
+                "type": "added",
+                "anchor": s.anchor,
+                "title": s.title,
+                "excerpt": s.paras.first().map_or_else(String::new, |p| excerpt(p, 120)),
+            }));
+        }
+    }
+    for s in old {
+        if !new_by.contains_key(s.anchor.as_str()) {
+            changes.push(json!({
+                "type": "removed",
+                "anchor": s.anchor,
+                "title": s.title,
+                "excerpt": s.paras.first().map_or_else(String::new, |p| excerpt(p, 120)),
+            }));
+        }
+    }
+    let old_titles: HashMap<&str, &str> =
+        old.iter().map(|s| (s.title.as_str(), s.anchor.as_str())).collect();
+    for s in new {
+        if old_by.contains_key(s.anchor.as_str()) || s.anchor == "(intro)" {
+            continue;
+        }
+        if let Some(&old_anchor) = old_titles.get(s.title.as_str())
+            && !new_by.contains_key(old_anchor)
+        {
+            changes.push(json!({
+                "type": "moved",
+                "anchor": s.anchor,
+                "title": s.title,
+                "excerpt": format!("自锚 {old_anchor} 移入"),
+            }));
+        }
+    }
+    for s in new {
+        let Some(o) = old_by.get(s.anchor.as_str()) else {
+            continue;
+        };
+        for (tag, i1, i2, j1, j2) in opcodes(&o.paras, &s.paras) {
+            if tag == "equal" {
+                continue;
+            }
+            for p in &o.paras[i1..i2] {
+                changes.push(json!({
+                    "type": "removed",
+                    "anchor": s.anchor,
+                    "title": s.title,
+                    "excerpt": excerpt(p, 160),
+                }));
+            }
+            for p in &s.paras[j1..j2] {
+                changes.push(json!({
+                    "type": "added",
+                    "anchor": s.anchor,
+                    "title": s.title,
+                    "excerpt": excerpt(p, 160),
+                }));
+            }
+            if tag == "replace" && i1 == i2 && j1 == j2 {
+                changes.push(json!({
+                    "type": "modified",
+                    "anchor": s.anchor,
+                    "title": s.title,
+                    "excerpt": "",
+                }));
+            }
+        }
+    }
+    changes
+}
+
+fn normalize_title(t: &str) -> String {
+    NORM_RE.replace_all(t, "").to_lowercase()
+}
+
+fn map_zh(root: &Path, changes: &mut [Value], zh_doc: &str) {
+    if zh_doc.is_empty() {
+        for c in changes {
+            c["zh_doc"] = Value::Null;
+            c["zh_section"] = json!("待建任务/待译名登记（无对应中文文档）");
+            c["zh_line"] = Value::Null;
+        }
+        return;
+    }
+    let fp = root.join(zh_doc);
+    let mut heads: Vec<(usize, String)> = Vec::new();
+    let mut stub = true;
+    if let Ok(text) = std::fs::read_to_string(&fp) {
+        let lines: Vec<&str> = text.lines().collect();
+        stub = lines.iter().filter(|l| !l.trim().is_empty()).count() <= 10;
+        for (i, line) in lines.iter().enumerate() {
+            if let Some(h) = HEADING_RE.captures(line) {
+                heads.push((i + 1, h[1].to_string()));
+            }
+        }
+    }
+    for c in changes {
+        c["zh_doc"] = json!(zh_doc);
+        let title = c["title"].as_str().unwrap_or("");
+        let tn = normalize_title(title);
+        let mut hit: Option<(usize, String)> = None;
+        for (i, h) in &heads {
+            let hn = normalize_title(h);
+            if !tn.is_empty() && (hn.contains(&tn) || tn.contains(&hn)) {
+                hit = Some((*i, h.clone()));
+                break;
+            }
+        }
+        if hit.is_none() {
+            for (i, h) in &heads {
+                if SPECIAL.iter().any(|s| h.starts_with(s))
+                    && SPECIAL.iter().any(|s| title.starts_with(s))
+                {
+                    hit = Some((*i, h.clone()));
+                    break;
+                }
+            }
+        }
+        if let Some((line, heading)) = hit {
+            c["zh_section"] = json!(heading);
+            c["zh_line"] = json!(line);
+        } else if stub {
+            c["zh_section"] = json!("译文存根（未翻译），翻译后按节插入该变更");
+            c["zh_line"] = Value::Null;
+        } else {
+            c["zh_section"] = json!("节未找到（标题待人工对照）");
+            c["zh_line"] = Value::Null;
+        }
+    }
+}
+
+fn load_divergences(root: &Path) -> Vec<Value> {
+    let p = root.join("baseline").join("en-errata").join("divergences.json");
+    std::fs::read_to_string(p)
+        .ok()
+        .and_then(|s| serde_json::from_str::<Value>(&s).ok())
+        .and_then(|v| v["divergences"].as_array().cloned())
+        .unwrap_or_default()
+}
+
+fn divergence_for(root: &Path, path: &Path, pin: Option<&str>) -> Option<Value> {
+    let rel = path
+        .strip_prefix(root)
+        .unwrap_or(path)
+        .to_string_lossy()
+        .replace('\\', "/");
+    load_divergences(root).into_iter().find(|d| {
+        d["path"].as_str() == Some(rel.as_str())
+            && pin.is_none_or(|p| d["upstream_sha256"].as_str() == Some(p))
+    })
+}
+
+fn sha256_file(path: &Path) -> Option<String> {
+    std::fs::read(path).ok().map(|b| sha256_hex(&b))
+}
+
+fn main_pin(rec: &Value) -> Option<String> {
+    rec["files"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .find(|f| f["kind"].as_str() == Some("main"))
+        .and_then(|f| f["sha256"].as_str())
+        .map(str::to_string)
+}
+
+fn pristine_html(root: &Path, slug: &str, rec: &Value) -> Result<String, Value> {
+    let old_path = root.join("html").join(slug).join("index.html");
+    let pin = main_pin(rec);
+    if let Some(pin) = &pin
+        && sha256_file(&old_path).as_deref() == Some(pin.as_str())
+    {
+        return Ok(String::from_utf8_lossy(&std::fs::read(&old_path).unwrap_or_default()).to_string());
+    }
+    let Some(d) = divergence_for(root, &old_path, pin.as_deref()) else {
+        return Err(json!({
+            "slug": slug,
+            "error": "本地 en/ 副本与原始钉不符且未登记分歧：先 tools/divergence.py verify/register（ADR-0045）",
+        }));
+    };
+    let rel = old_path
+        .strip_prefix(root)
+        .unwrap_or(&old_path)
+        .to_string_lossy()
+        .replace('\\', "/");
+    let base = d["base_commit"].as_str().unwrap_or("");
+    let out = std::process::Command::new("git")
+        .args(["show", &format!("{base}:{rel}")])
+        .current_dir(root)
+        .output();
+    match out {
+        Ok(o) if o.status.success() => {
+            Ok(String::from_utf8_lossy(&o.stdout).to_string())
+        }
+        _ => Err(json!({
+            "slug": slug,
+            "error": format!("原始字节不可取（base_commit {}，需完整 git 历史）", &base[..base.len().min(10)]),
+        })),
+    }
+}
+
+fn relpath(root: &Path, p: &Path) -> String {
+    p.strip_prefix(root)
+        .unwrap_or(p)
+        .to_string_lossy()
+        .replace('\\', "/")
+}
+
+fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>) -> (Value, i32) {
+    let Ok(text) = std::fs::read_to_string(root.join("baseline").join("entries.json")) else {
+        return (json!({"slug": slug, "error": "baseline/entries.json 缺失"}), 2);
+    };
+    let Ok(base) = serde_json::from_str::<Value>(&text) else {
+        return (json!({"slug": slug, "error": "baseline/entries.json 不可解析"}), 2);
+    };
+    let Some(rec) = base["entries"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .find(|r| r["slug"].as_str() == Some(slug))
+    else {
+        return (
+            json!({"slug": slug, "error": format!("词条不在 baseline，先 fetch_entry.py {slug}")}),
+            2,
+        );
+    };
+    let zh_doc = rec["zh_doc"].as_str().unwrap_or("");
+    let tmp = if let Some(p) = new_html {
+        PathBuf::from(p)
+    } else {
+        let dir = root.join("script").join("tmp");
+        let _ = std::fs::create_dir_all(&dir);
+        let p = dir.join(format!("compare-{slug}.html"));
+        let url = format!("{BASE}/entries/{slug}/");
+        match get(root, &url, Some(&p), 2) {
+            Ok((200, _)) => p,
+            Ok((st, _)) => {
+                return (json!({"slug": slug, "error": format!("抓取 HTTP {st}")}), 2);
+            }
+            Err(e) => {
+                return (json!({"slug": slug, "error": e.to_string()}), 2);
+            }
+        }
+    };
+    let main = main_pin(rec);
+    if let Some(pin) = &main
+        && sha256_file(&tmp).as_deref() == Some(pin.as_str())
+    {
+        return (
+            json!({"slug": slug, "changed": false, "note": "英文源与原始网页钉一致（files[].sha256），无变更"}),
+            0,
+        );
+    }
+    let pristine = match pristine_html(root, slug, rec) {
+        Ok(t) => t,
+        Err(e) => return (e, 2),
+    };
+    let new_text = String::from_utf8_lossy(&std::fs::read(&tmp).unwrap_or_default()).to_string();
+    let old_secs = parse_sections(&pristine);
+    let new_secs = parse_sections(&new_text);
+    let mut changes = diff_sections(&old_secs, &new_secs);
+    map_zh(root, &mut changes, zh_doc);
+    let changed = !changes.is_empty();
+    let anchors: std::collections::HashSet<&str> = changes
+        .iter()
+        .filter_map(|c| c["anchor"].as_str())
+        .collect();
+    eprintln!("[compare] {slug}: {} 处变更", changes.len());
+    let mut result = json!({
+        "slug": slug,
+        "changed": changed,
+        "compared_at": crate::summary_sync::utcnow_iso(),
+        "new_snapshot": relpath(root, &tmp),
+        "sections_changed": anchors.len(),
+        "changes": changes,
+    });
+    if changed {
+        let outdir = root
+            .join("specs")
+            .join("001-sep-sync-pipeline")
+            .join("compare");
+        let _ = std::fs::create_dir_all(&outdir);
+        let out_path = outdir.join(format!("{slug}.json"));
+        let text = serde_json::to_string_pretty(&result).unwrap_or_default() + "\n";
+        let _ = std::fs::write(&out_path, text);
+        result["changes_file"] = json!(relpath(root, &out_path));
+    }
+    (result, if changed { 1 } else { 0 })
+}
+
+/// CLI 入口：`sep compare <slug>... [--html PATH]`。
+pub fn run(root: &Path, slugs: &[String], html_path: Option<&str>) -> Envelope {
+    if slugs.is_empty() {
+        return Envelope::new("compare", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_NO_SLUG", "至少给一个 slug")]);
+    }
+    let mut results = Vec::new();
+    let mut code = EXIT_OK;
+    for slug in slugs {
+        let new_html = if slugs.len() == 1 { html_path } else { None };
+        let (res, rc) = compare_slug(root, slug, new_html);
+        code = code.max(rc);
+        results.push(res);
+    }
+    let env = Envelope::new("compare", code).with_data(json!({"results": results}));
+    if code == EXIT_DATA_ERROR {
+        env.with_errors(vec![Diagnostic::error("E_COMPARE", "比较失败")])
+    } else {
+        env
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn ss(v: &[&str]) -> Vec<String> {
+        v.iter().map(|s| (*s).to_string()).collect()
+    }
+
+    #[test]
+    fn opcodes_replace_insert_delete() {
+        assert_eq!(
+            opcodes(&ss(&["a", "b", "c"]), &ss(&["a", "x", "c"])),
+            vec![("replace", 1, 2, 1, 2)]
+        );
+        assert_eq!(
+            opcodes(&ss(&["a", "c"]), &ss(&["a", "b", "c"])),
+            vec![("insert", 1, 1, 1, 2)]
+        );
+        assert_eq!(
+            opcodes(&ss(&["a", "b", "c"]), &ss(&["a", "c"])),
+            vec![("delete", 1, 2, 1, 1)]
+        );
+    }
+
+    #[test]
+    fn parse_sections_intro_and_h2() {
+        let html = r#"<!-- BEGIN ARTICLE HTML -->
+<p>intro</p>
+<h2><a id="s1">One</a></h2><p>first</p><ul><li>x</li></ul>
+<h2><a id="s2">Two</a></h2><p>second</p>
+<!-- END ARTICLE HTML -->"#;
+        let secs = parse_sections(html);
+        assert_eq!(secs.len(), 3);
+        assert_eq!(secs[0].anchor, "(intro)");
+        assert_eq!(secs[0].paras, vec!["intro"]);
+        assert_eq!(secs[1].anchor, "s1");
+        assert_eq!(secs[1].paras[0], "first");
+        assert_eq!(secs[2].title, "Two");
+    }
+
+    #[test]
+    fn diff_sections_add_remove_move_modify() {
+        let old = vec![
+            Section { anchor: "s1".into(), title: "A".into(), paras: ss(&["p1"]) },
+            Section { anchor: "s2".into(), title: "B".into(), paras: ss(&["p2"]) },
+        ];
+        let new = vec![
+            Section { anchor: "s1".into(), title: "A".into(), paras: ss(&["p1x"]) },
+            Section { anchor: "s3".into(), title: "B".into(), paras: ss(&["p2"]) },
+        ];
+        let ch = diff_sections(&old, &new);
+        let types: Vec<&str> = ch.iter().filter_map(|c| c["type"].as_str()).collect();
+        assert!(types.contains(&"removed"));
+        assert!(types.contains(&"moved"));
+        assert!(types.contains(&"added"));
+        assert!(ch.iter().any(|c| c["excerpt"] == "p1"));
+        assert!(ch.iter().any(|c| c["excerpt"] == "p1x"));
+    }
+
+    #[test]
+    fn map_zh_finds_heading_and_stub() {
+        let root = std::env::temp_dir().join(format!("sep-compare-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("zh").join("a")).unwrap();
+        std::fs::write(
+            root.join("zh").join("a").join("x.md"),
+            "# X\n\n## 第一节\nbody\n",
+        )
+        .unwrap();
+        let mut changes = vec![json!({"type":"added","anchor":"s1","title":"第一节","excerpt":""})];
+        map_zh(&root, &mut changes, "zh/a/x.md");
+        assert_eq!(changes[0]["zh_line"], 3);
+        assert_eq!(changes[0]["zh_section"], "第一节");
+        let mut none = vec![json!({"type":"added","anchor":"s1","title":"x","excerpt":""})];
+        map_zh(&root, &mut none, "");
+        assert!(none[0]["zh_section"].as_str().unwrap().contains("待建任务"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+}
