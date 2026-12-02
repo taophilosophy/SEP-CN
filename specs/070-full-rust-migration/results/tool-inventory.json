@@ -10,8 +10,8 @@
   "rust": {
    "retire": 9,
    "partial": 7,
-   "missing": 42,
-   "ported": 54
+   "missing": 41,
+   "ported": 55
   },
   "batch": {
    "T041": 1,
@@ -764,7 +764,7 @@
    "purpose": "ISO 5060 人工抽样计划（T173／CP-S14-21；ADR-0095）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
    "notes": "ISO 5060 抽样"
   },
