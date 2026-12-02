@@ -22,6 +22,7 @@ mod convert_extract;
 mod html_entities;
 mod http;
 mod journal;
+mod journal_migrate;
 mod journal_view;
 mod parser;
 mod patch_pool;
@@ -372,6 +373,14 @@ pub enum JournalCommand {
     View,
     /// 从 journal 重放状态，与 tasks.state 逐条对照（诊断）
     Replay,
+    /// 一次性迁移：tasks.steps → journal（默认干跑，--go 才写）
+    Migrate {
+        #[arg(long)]
+        go: bool,
+        /// 报告输出路径
+        #[arg(long)]
+        report: Option<String>,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -703,6 +712,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         Command::Journal { command } => match command {
             JournalCommand::View => journal_view::run(root),
             JournalCommand::Replay => replay_state::run(root),
+            JournalCommand::Migrate { go, report } => {
+                journal_migrate::run(root, go, report.as_deref())
+            }
         },
         Command::Specs { command } => match command {
             SpecsCommand::Index { check } => specs_index::index(root, check),
