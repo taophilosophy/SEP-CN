@@ -19,6 +19,16 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
 
+      - name: 禁止二进制与构建产物入库
+        shell: bash
+        run: |
+          bad=$(git ls-files 'sep-core/target/*' '*.exe' '*.pdb' '*.dll' '*.rlib' '*.rmeta' '*.dSYM/*')
+          if [ -n "$bad" ]; then
+            echo "以下二进制/构建产物已入库（应清理并补 .gitignore）："
+            echo "$bad"
+            exit 1
+          fi
+
       - name: 安装 Rust 1.100
         run: rustup toolchain install 1.100 --profile minimal --component rustfmt,clippy
 

@@ -97,6 +97,7 @@ G27 由 q1 §3／C-3／C-4b 闭合；G30 由 ADR-0103 关闭；G34 早已闭合�
 - `sep clean --cache`：白名单、干跑默认、`--go` 删除、`.mimosa`／`target` 显式开关；报告 schema `sep-cn-cache-report/1`。
 - 构建：release 保持 thin LTO＋strip＋单 codegen unit，并采纳 `panic="abort"`（2026-12-01 实测 9,267,200 → 6,396,416 字节，−31.0%；见 `results/cache-2026-12-01.md`）；CI 缓存只保 registry 与必要 target 子目录；禁止整仓 target 缓存。
 - 首轮清理：干跑报告已落 `results/cache-2026-12-01.md`；实际删除待用户确认（`.mimosa` 约 7.95 GB、`target` 约 2.54 GB 需显式开关）。
+- 二进制入库：`.gitignore` 显式忽略 `/sep-core/target/`、`*.exe`／`*.pdb`／`*.dll`／`*.rlib`／`*.rmeta`／`*.dSYM/`；`check_junk` 与 `rust.yml` 的 `git ls-files` 断言双拦。
 
 ## 5 执行顺序
 

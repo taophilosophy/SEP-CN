@@ -211,3 +211,12 @@ specs/008-terminology-campaign/results/harvest-cache/
 
 # mimosa 本地缓存（不入库）
 *.mimosa*
+
+# Rust 构建产物与二进制（不入库；check_junk + rust.yml 双拦）
+/sep-core/target/
+*.exe
+*.pdb
+*.dll
+*.rlib
+*.rmeta
+*.dSYM/
