@@ -154,10 +154,7 @@ fn scan(root: &Path) -> Result<Vec<(String, usize, usize)>, String> {
         .collect();
     let mut rows: Vec<(String, usize, usize)> = Vec::with_capacity(docs.len());
     for item in probed {
-        match item {
-            Ok(row) => rows.push(row),
-            Err(rel) => return Err(rel),
-        }
+        rows.push(item?);
     }
     rows.sort_by_key(|a| std::cmp::Reverse(a.2));
     Ok(rows)
