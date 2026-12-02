@@ -1,8 +1,8 @@
 # 项目进度
 
-<!-- 本文件由 `python tools/progress.py` 自动生成，不手改。数据源：SUMMARY.md（结构）、baseline/entries.json（基线）、journal/（进度事实）、tasks/（仅调度侧阻塞）。 -->
+<!-- 本文件由 `sep progress` 自动生成，不手改。数据源：SUMMARY.md（结构）、baseline/entries.json（基线）、journal/（进度事实）、tasks/（仅调度侧阻塞）。 -->
 
-生成时间：2026-11-29 02:20（UTC）
+生成时间：2026-12-02 09:55（UTC）
 
 ## 总览
 
