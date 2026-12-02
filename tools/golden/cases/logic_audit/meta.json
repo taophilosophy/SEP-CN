@@ -6,14 +6,14 @@
   "--all",
   "--json"
  ],
- "commit": "d0066eb190d6949195f7d778f184cfb4abac514e",
+ "commit": "a2dba106811beddddf5b1164fae22debbc63c829",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
  "exit_code": 0,
  "float_tolerance": 0,
  "name": "logic_audit",
  "platform": "Windows-11-10.0.26300-SP0",
- "recorded_at": "2026-12-01T02:26:42+08:00",
+ "recorded_at": "2026-12-02T10:03:35+08:00",
  "result_schema": {
   "required": [
    "schema",

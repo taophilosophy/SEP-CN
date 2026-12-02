@@ -2032,7 +2032,7 @@
     "slug": "logic-dynamic"
    },
    {
-    "candidates": 26,
+    "candidates": 23,
     "path": "zh/l/logic-preference.md",
     "samples": [
      {
@@ -2045,51 +2045,6 @@
       "zh": "在必须决策的 AI 系统中，偏好往往需要被简洁地表征。此语境下的一个核心概念是 **其他条件不变** 偏好，它使如下推理成为可能：“*A* …",
       "zh_block": 13,
       "zh_count": 0
-     },
-     {
-      "en": "Suppose *φ* and are theorems of A, *ψ* is an A-formula, and *ψ* is sim…",
-      "en_block": 27,
-      "en_count": 1,
-      "op": "all",
-      "rule": "L-3/4/5/6",
-      "sec": "## 2. Syntactic approaches to preference logic",
-      "zh": "设 *φ* 与 是 A 的定理，*ψ* 是 A-公式，且 *ψ* 除一点外与 *φ* 完全相同： 在 *ψ* 中出现于一处或多处，而相应位置…",
-      "zh_block": 27,
-      "zh_count": 0
-     },
-     {
-      "en": "This formula is a tautology, which can be explained as follows. The fo…",
-      "en_block": 91,
-      "en_count": 2,
-      "op": "if",
-      "rule": "L-3/4/5/6",
-      "sec": "## 2. Syntactic approaches to preference logic",
-      "zh": "该公式是重言式，可以这样解释：该公式为假，当且仅当前四个构成项",
-      "zh_block": 91,
-      "zh_count": 0
-     },
-     {
-      "en": "Another contribution by von Wright is his attempt to understand the me…",
-      "en_block": 105,
-      "en_count": 1,
-      "op": "must",
-      "rule": "L-3/4/5/6",
-      "sec": "## 2. Syntactic approaches to preference logic",
-      "zh": "冯·赖特的另一贡献是尝试用“变化”来理解偏好的意义。他的分析揭示了一种独特的偏好观。人们何时可以说一个事态比另一个事态更可取？为回答这一问题…",
-      "zh_block": 105,
-      "zh_count": 0
-     },
-     {
-      "en": "This principle, also called *amplification*, is applied to every *r* in the complement of …",
-      "en_block": 119,
-      "en_pattern": "quant_first",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）",
-      "rule": "L-3/4 scope",
-      "sec": "## 2. Syntactic approaches to preference logic",
-      "signal": "strong",
-      "zh": "这一原则也称为 **放大**，对 相对于命题字母集合的补集中的每个 *r* 施用。放大确保论域中与偏好子公式评价没有直接关系的每个 *r* 都保持不变。",
-      "zh_block": 119,
-      "zh_pattern": "neg_first"
      },
      {
       "en": ", iff for some *v* with , , .",
@@ -2321,9 +2276,13 @@
       "zh": "若我们用 表示条件句“如果 *φ* 那么 *ψ*”，则在适当条件下，可定义 *φ* 优于 *ψ*，当且仅当 蕴含 *φ* 而非 *ψ*。",
       "zh_block": 11,
       "zh_count": 2
+     },
+     {
+      "detail": "1 节块数不一致，已跳过",
+      "rule": "align"
      }
     ],
-    "sentences": 461,
+    "sentences": 463,
     "slug": "logic-preference"
    },
    {

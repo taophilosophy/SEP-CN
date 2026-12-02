@@ -6,14 +6,14 @@
   "--all",
   "--json"
  ],
- "commit": "2fbd76661ffc6f7770603df1f7cf805f171289eb",
+ "commit": "a2dba106811beddddf5b1164fae22debbc63c829",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
  "exit_code": 0,
  "float_tolerance": 0,
  "name": "measure_audit",
  "platform": "Windows-11-10.0.26300-SP0",
- "recorded_at": "2026-11-30T22:46:48+08:00",
+ "recorded_at": "2026-12-02T10:03:33+08:00",
  "result_schema": {
   "required": [
    "schema",
