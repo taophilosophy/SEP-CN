@@ -533,6 +533,7 @@ pub enum CheckCommand {
         #[arg(long)]
         registry2: Option<String>,
     },
+    V2,
     EnSource {
         #[arg(long)]
         all: bool,
@@ -880,6 +881,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     registry,
                     registry2,
                 } => checks::terms::run(root, registry.as_deref(), registry2.as_deref()),
+                CheckCommand::V2 => checks::v2::run(root),
                 CheckCommand::EnSource { all, slugs } => checks::en_source::run(root, all, &slugs),
                 CheckCommand::EnIntegrity { all, slugs } => {
                     checks::en_integrity::run(root, all, &slugs)

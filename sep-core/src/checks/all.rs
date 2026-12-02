@@ -90,7 +90,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
             "规范标准表同步",
             "state/sep check standards-table --check",
         ),
-        ("v2-checks", "流程 v2 校验", "python tools/check_v2.py"),
+        ("v2-checks", "流程 v2 校验", "state/sep check v2"),
         (
             "term-concepts",
             "术语概念层（ADR-0084 D5=B）",
