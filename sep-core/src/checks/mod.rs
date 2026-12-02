@@ -12,6 +12,7 @@ pub mod fidelity;
 pub mod grammar;
 pub mod junk;
 pub mod logic;
+pub mod gen_en_summary;
 pub mod math_zh;
 pub mod measure;
 pub mod pairs;

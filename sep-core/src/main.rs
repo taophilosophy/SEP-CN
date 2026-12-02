@@ -417,6 +417,21 @@ pub enum CheckCommand {
         #[arg(long)]
         dir: Option<String>,
     },
+    /// 生成／校验 en/SUMMARY-en.md
+    GenEnSummary {
+        #[arg(long)]
+        check: bool,
+        #[arg(long)]
+        verbose: bool,
+        #[arg(long = "no-groups")]
+        no_groups: bool,
+        /// 源 SUMMARY（默认 zh/SUMMARY.md）
+        #[arg(long)]
+        summary: Option<String>,
+        /// 输出（默认 en/SUMMARY-en.md）
+        #[arg(long)]
+        out: Option<String>,
+    },
     Terms {
         #[arg(long)]
         registry: Option<String>,
@@ -694,6 +709,20 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     let code = if has { EXIT_VIOLATION } else { EXIT_OK };
                     Envelope::new("check.render-artifacts", code).with_data(data)
                 }
+                CheckCommand::GenEnSummary {
+                    check,
+                    verbose,
+                    no_groups,
+                    summary,
+                    out,
+                } => checks::gen_en_summary::run(
+                    root,
+                    summary.as_deref(),
+                    out.as_deref(),
+                    check,
+                    verbose,
+                    no_groups,
+                ),
                 CheckCommand::Terms {
                     registry,
                     registry2,

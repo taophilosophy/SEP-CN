@@ -1,0 +1,218 @@
+//! 生成 `en/SUMMARY-en.md`（自 `tools/gen_en_summary.py` 迁移，ADR-0056/0057）。
+//!
+//! 只保留 en/ 内存在的条目；标题取汉字之后的英文部分；母词条占位行输出无链接分组行。
+
+use regex::Regex;
+use serde_json::{Value, json};
+use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
+
+static CJK: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"[\u{3400}-\u{4dbf}\u{4e00}-\u{9fff}]").unwrap());
+static ENTRY: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^(\s*)\* \[(.*?)\]\((.*?)\)\s*$").unwrap());
+static SECTION: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^##\s+(.*)$").unwrap());
+static MARK: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\*|\\\*)").unwrap());
+static BARE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*)\* (.+?)\s*$").unwrap());
+
+const TRIM: &str = " \t\u{3000}（）《》〈〉「」『』【】，．。、：；！？…·‧—–－";
+
+fn english_title(title: &str) -> Option<String> {
+    let prefix = MARK
+        .captures(title)
+        .and_then(|c| c.get(1).map(|m| m.as_str().to_string()))
+        .unwrap_or_default();
+    let body = &title[prefix.len()..];
+    let last = CJK.find_iter(body).last();
+    if let Some(m) = last {
+        let mut tail = body[m.end()..].trim().to_string();
+        while let Some(ch) = tail.chars().next()
+            && TRIM.contains(ch)
+        {
+            tail = tail[ch.len_utf8()..].trim_start().to_string();
+        }
+        if !tail.is_empty() {
+            return Some(format!(
+                "{prefix}{}",
+                tail.replace('、', ", ").replace("  ", " ")
+            ));
+        }
+    }
+    let head = CJK
+        .split(body)
+        .next()
+        .unwrap_or("")
+        .trim()
+        .trim_end_matches(['：', ':', '—', '–', '-', '，', ',', ' '])
+        .to_string();
+    let mut head = head;
+    while let Some(ch) = head.chars().last()
+        && TRIM.contains(ch)
+    {
+        head.pop();
+        head = head.trim_end().to_string();
+    }
+    if head.chars().filter(|c| c.is_ascii_alphabetic()).count() >= 2 {
+        return Some(format!("{prefix}{}", head.replace('、', ", ")));
+    }
+    None
+}
+
+struct Gen {
+    text: String,
+    emitted: usize,
+    group: usize,
+    skipped: Vec<(String, String, String)>,
+}
+
+fn build(summary_path: &Path, base: &Path, groups: bool) -> Result<Gen, String> {
+    let src = std::fs::read_to_string(summary_path).map_err(|e| e.to_string())?;
+    let mut out: Vec<String> = vec!["# Table of contents".to_string(), String::new()];
+    let mut emitted = 0usize;
+    let mut group = 0usize;
+    let mut skipped: Vec<(String, String, String)> = Vec::new();
+    for line in src.split('\n') {
+        if let Some(sec) = SECTION.captures(line) {
+            out.push(format!("## {}", sec.get(1).map_or("", |m| m.as_str()).trim()));
+            out.push(String::new());
+            continue;
+        }
+        if let Some(m) = ENTRY.captures(line) {
+            let indent = m.get(1).map_or("", |x| x.as_str());
+            let title = m.get(2).map_or("", |x| x.as_str());
+            let href = m.get(3).map_or("", |x| x.as_str());
+            if href == "README.md" && MARK.is_match(title) {
+                let en = english_title(title);
+                let label = en.map(|e| MARK.replace(&e, "").to_string());
+                if let Some(l) = label.filter(|l| !l.is_empty()) {
+                    if groups {
+                        out.push(format!("{indent}* {l}"));
+                        group += 1;
+                    }
+                } else {
+                    skipped.push((href.to_string(), title.to_string(), "占位行标题无英文部分".to_string()));
+                }
+                continue;
+            }
+            if href.starts_with("../") || href.starts_with('/') {
+                skipped.push((href.to_string(), title.to_string(), "目标不在 en/ 内".to_string()));
+                continue;
+            }
+            if !base.join(href).exists() {
+                skipped.push((href.to_string(), title.to_string(), "en/ 中无此文件".to_string()));
+                continue;
+            }
+            let Some(en) = english_title(title) else {
+                skipped.push((href.to_string(), title.to_string(), "标题无英文部分".to_string()));
+                continue;
+            };
+            if CJK.is_match(&en) {
+                skipped.push((href.to_string(), title.to_string(), "英文部分仍含汉字".to_string()));
+                continue;
+            }
+            out.push(format!("{indent}* [{en}]({href})"));
+            emitted += 1;
+            continue;
+        }
+        if let Some(m) = BARE.captures(line) {
+            let indent = m.get(1).map_or("", |x| x.as_str());
+            let title = m.get(2).map_or("", |x| x.as_str());
+            if MARK.is_match(title) {
+                let en = english_title(title);
+                let label = en.map(|e| MARK.replace(&e, "").to_string());
+                if let Some(l) = label.filter(|l| !l.is_empty()) {
+                    if groups {
+                        out.push(format!("{indent}* {l}"));
+                        group += 1;
+                    }
+                } else {
+                    skipped.push(("-".to_string(), title.to_string(), "分组行标题无英文部分".to_string()));
+                }
+            } else {
+                skipped.push(("-".to_string(), title.to_string(), "无法解析的列表行".to_string()));
+            }
+        }
+    }
+    while out.last().is_some_and(|s| s.is_empty()) {
+        out.pop();
+    }
+    Ok(Gen {
+        text: format!("{}\n", out.join("\n")),
+        emitted,
+        group,
+        skipped,
+    })
+}
+
+/// `gen-en-summary`：默认写回；`check` 只校验。
+pub fn run(
+    root: &Path,
+    summary: Option<&str>,
+    out_path: Option<&str>,
+    check: bool,
+    verbose: bool,
+    no_groups: bool,
+) -> crate::Envelope {
+    let resolve = |p: &str| {
+        let pb = PathBuf::from(p);
+        if pb.is_absolute() { pb } else { root.join(pb) }
+    };
+    let summary_path = summary.map_or_else(|| root.join("zh").join("SUMMARY.md"), resolve);
+    let target = out_path.map_or_else(|| root.join("en").join("SUMMARY-en.md"), resolve);
+    let built = match build(&summary_path, &root.join("en"), !no_groups) {
+        Ok(g) => g,
+        Err(err) => {
+            return crate::Envelope::new("check.gen-en-summary", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err)]);
+        }
+    };
+    if verbose {
+        for (href, title, why) in &built.skipped {
+            eprintln!("SKIP {href:<40} {why} | {}", title.chars().take(60).collect::<String>());
+        }
+    }
+    if built.emitted == 0 {
+        return crate::Envelope::new("check.gen-en-summary", crate::EXIT_VIOLATION).with_errors(vec![
+            crate::Diagnostic::error("E_SUMMARY", "没有任何可生成条目，拒绝写回"),
+        ]);
+    }
+    let old = std::fs::read_to_string(&target).ok();
+    let same = old.as_deref() == Some(built.text.as_str());
+    if check {
+        let code = if same { crate::EXIT_OK } else { crate::EXIT_VIOLATION };
+        return crate::Envelope::new("check.gen-en-summary", code).with_data(json!({
+            "emitted": built.emitted,
+            "groups": built.group,
+            "skipped": built.skipped.len(),
+            "up_to_date": same,
+        }));
+    }
+    if !same {
+        if let Some(parent) = target.parent() {
+            let _ = std::fs::create_dir_all(parent);
+        }
+        if let Err(err) = std::fs::write(&target, &built.text) {
+            return crate::Envelope::new("check.gen-en-summary", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err.to_string())]);
+        }
+    }
+    let data: Value = json!({
+        "emitted": built.emitted,
+        "groups": built.group,
+        "skipped": built.skipped.len(),
+        "written": !same,
+        "path": target.strip_prefix(root).unwrap_or(&target).to_string_lossy().replace('\\', "/"),
+    });
+    crate::Envelope::new("check.gen-en-summary", crate::EXIT_OK).with_data(data)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn english_title_tail_and_head() {
+        assert_eq!(english_title("\\*Confucianism 儒学").as_deref(), Some("\\*Confucianism"));
+        assert_eq!(english_title("美学 aesthetics").as_deref(), Some("aesthetics"));
+    }
+}
