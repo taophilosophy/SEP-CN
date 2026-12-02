@@ -74,11 +74,12 @@ pub fn run(root: &Path, write: bool) -> Envelope {
         }
     };
     let matches = new_text == text;
-    if write && !matches {
-        if let Err(err) = std::fs::write(&readme, new_text.as_bytes()) {
-            return Envelope::new("check.standards-table", crate::EXIT_DATA_ERROR)
-                .with_errors(vec![crate::Diagnostic::error("E_WRITE", err.to_string())]);
-        }
+    if write
+        && !matches
+        && let Err(err) = std::fs::write(&readme, new_text.as_bytes())
+    {
+        return Envelope::new("check.standards-table", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_WRITE", err.to_string())]);
     }
     let code = if matches || write {
         EXIT_OK
