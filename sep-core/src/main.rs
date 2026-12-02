@@ -129,6 +129,9 @@ pub enum Command {
         /// 与 --all 连用：内嵌各判据完整 data
         #[arg(long)]
         full: bool,
+        /// 输出 CI 门禁矩阵清单（JSON）
+        #[arg(long)]
+        list_gates: bool,
         #[command(subcommand)]
         command: Option<CheckCommand>,
     },
@@ -446,6 +449,27 @@ pub enum CheckCommand {
         #[arg(long)]
         dir: Option<String>,
     },
+    /// EN 互转漂移对比（只读报告）
+    RoundtripDrift {
+        #[arg(long)]
+        fresh: String,
+        #[arg(long)]
+        baseline: String,
+        #[arg(long)]
+        divergence: Option<String>,
+        #[arg(long, default_value = "")]
+        fidelity: String,
+        #[arg(long)]
+        page: Option<String>,
+        #[arg(long = "page-baseline")]
+        page_baseline: Option<String>,
+        #[arg(long)]
+        json: Option<String>,
+        #[arg(long)]
+        md: Option<String>,
+        #[arg(long)]
+        quiet: bool,
+    },
     Terms {
         #[arg(long)]
         registry: Option<String>,
@@ -667,7 +691,16 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::Summary { write } => yuanwen::write_summary(root, write),
         },
         Command::Termbase { command } => termbase::run(root, command),
-        Command::Check { all, full, command } => match (all, command) {
+        Command::Check {
+            all,
+            full,
+            list_gates,
+            command,
+        } => {
+            if list_gates {
+                return checks::all::list_gates();
+            }
+            match (all, command) {
             (true, None) => checks::all::run(root, full),
             (true, Some(_)) => {
                 Envelope::new("check", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
@@ -759,10 +792,36 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 CheckCommand::EnIntegrity { all, slugs } => {
                     checks::en_integrity::run(root, all, &slugs)
                 }
+                CheckCommand::RoundtripDrift {
+                    fresh,
+                    baseline,
+                    divergence,
+                    fidelity,
+                    page,
+                    page_baseline,
+                    json,
+                    md,
+                    quiet,
+                } => match checks::roundtrip_drift::run(
+                    &fresh,
+                    &baseline,
+                    divergence.as_deref(),
+                    &fidelity,
+                    page.as_deref(),
+                    page_baseline.as_deref(),
+                    json.as_deref(),
+                    md.as_deref(),
+                    quiet,
+                ) {
+                    Ok(v) => Envelope::new("check.roundtrip-drift", EXIT_OK).with_data(v),
+                    Err(e) => Envelope::new("check.roundtrip-drift", EXIT_DATA_ERROR)
+                        .with_errors(vec![Diagnostic::error("E_INPUT", e)]),
+                },
                 CheckCommand::CatalogNetwork { gate } => {
                     checks::catalog_network::run(root, gate)
                 }
-            },
+            }
+            }
         },
         Command::Fetch {
             only,
@@ -1066,6 +1125,7 @@ mod tests {
             Command::Check {
                 all: false,
                 full: false,
+                list_gates: false,
                 command: None,
             },
             Path::new("."),

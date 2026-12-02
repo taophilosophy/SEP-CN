@@ -40,6 +40,79 @@ struct Outcome {
     duration_ms: u128,
 }
 
+/// CI 门禁矩阵（与 `tools/check_all.py` 的 `GATES` 同集）。已迁门的 `run` 用
+/// `./sep`（CI 把二进制放在仓库根）；未迁门暂留 Python，逐门迁移时只改本表。
+pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
+    vec![
+        ("summary", "SUMMARY 结构审计", "./sep check summary"),
+        ("layout", "目录布局一致性", "python tools/check_layout.py"),
+        ("doc-shape", "文档形态三件套", "python tools/check_doc_shape.py"),
+        ("stages", "判据登记表一致性", "./sep check stages"),
+        ("mulu", "分类目录对应性", "python tools/check_mulu_s.py"),
+        ("docsize", "单体文件大小", "./sep check doc-size"),
+        ("junk", "垃圾与产物入库", "./sep check junk"),
+        ("clean", "缓存与临时物", "./sep clean --check --strict"),
+        ("images", "图片引用完整性", "python tools/check_images.py --gate"),
+        ("terms", "术语一致性", "./sep check terms"),
+        ("quotes", "直角引号总检", "./sep check quotes"),
+        ("academic", "哲学学术规范", "./sep check academic"),
+        ("mathzh", "公式体例总检", "./sep check math-zh --strict"),
+        ("divergence", "原始物分歧账", "python tools/divergence.py verify"),
+        (
+            "fidelity",
+            "转换保真（en≡html 基线）",
+            "./sep check fidelity --gate",
+        ),
+        (
+            "en-integrity",
+            "英文镜像完整性（引用闭包/游离件/补丁命中）",
+            "./sep check en-integrity --all",
+        ),
+        (
+            "en-patches",
+            "补丁池合法性（命中/准入/INDEX/公共性）",
+            "./sep check en-patches --strict",
+        ),
+        ("style", "中文体例归一", "./sep check pairs --gate --all"),
+        ("ledger", "账实一致性", "./sep check taskfile --strict"),
+        (
+            "catalog-net",
+            "目录四方重放网络",
+            "./sep check catalog-network --gate",
+        ),
+        (
+            "standards",
+            "规范登记册一致性",
+            "python specs/046-standards-compliance/bin/verify_standards.py",
+        ),
+        (
+            "standards-table",
+            "规范标准表同步",
+            "python tools/standards_table.py --check",
+        ),
+        ("v2-checks", "流程 v2 校验", "python tools/check_v2.py"),
+        (
+            "term-concepts",
+            "术语概念层（ADR-0084 D5=B）",
+            "python tools/check_term_concepts.py",
+        ),
+        (
+            "unittest",
+            "管线单元测试",
+            "python -m unittest discover -s tools/tests",
+        ),
+    ]
+}
+
+/// `sep check --list-gates`：CI 矩阵清单（结构与 `check_all.py --list-gates` 兼容）。
+pub fn list_gates() -> Envelope {
+    let include: Vec<serde_json::Value> = gates()
+        .iter()
+        .map(|(key, name, run)| json!({"key": key, "name": name, "run": run}))
+        .collect();
+    Envelope::new("check.list-gates", EXIT_OK).with_data(json!({"include": include}))
+}
+
 pub fn run(root: &Path, full: bool) -> Envelope {
     let started = Instant::now();
     let outcomes: Vec<Outcome> = jobs()

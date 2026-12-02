@@ -4,9 +4,9 @@ name: 仓库一致性门禁（矩阵）
 permissions:
   contents: read
 
-# 门禁清单不抄在本文件里：plan 作业跑 `tools/check_all.py --list-gates`，
-# 把同一份 GATES 列表展开成矩阵作业（ADR-0061）。新增/改名门禁只改 tools/，
-# CI 自动跟随；红灯作业名即具体门禁名，日志按门禁分开，不再一锅端。
+# 门禁清单不抄在本文件里：plan 作业先构建 `sep`，再跑 `sep check --list-gates`
+# 把清单展开成矩阵作业（ADR-0061／ADR-0107）。已迁门的 run 是 `./sep ...`，
+# 未迁门暂留 Python；逐门迁移只改 `sep-core/src/checks/all.rs` 的 gates()。
 on:
   push:
   workflow_dispatch:
@@ -17,19 +17,31 @@ jobs:
     outputs:
       gates: ${{ steps.matrix.outputs.gates }}
     steps:
-      - name: 只取 tools/（矩阵生成无需全文检出）
+      - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
-        with:
-          sparse-checkout: tools
 
-      - name: Setup Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7
-        with:
-          python-version: '3.15'
+      - name: 安装 Rust 1.100
+        run: rustup toolchain install 1.100 --profile minimal
 
-      - name: 生成门禁矩阵
+      - name: 构建 sep（矩阵清单与 Rust 门执行器）
+        working-directory: sep-core
+        run: cargo build --release --locked
+
+      - name: 上传 sep 二进制
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7
+        with:
+          name: sep-bin
+          path: sep-core/target/release/sep
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: 生成门禁矩阵（`sep check --list-gates` 唯一事实源）
         id: matrix
-        run: echo "gates=$(python tools/check_all.py --list-gates)" >> "$GITHUB_OUTPUT"
+        run: |
+          set -o pipefail
+          gates=$(./sep-core/target/release/sep check --list-gates --json \
+            | python3 -c 'import json,sys;print(json.dumps(json.load(sys.stdin)["data"]["include"],ensure_ascii=False,separators=(",",":")))')
+          echo "gates=$gates" >> "$GITHUB_OUTPUT"
 
   gates:
     needs: plan
@@ -41,6 +53,17 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+
+      - name: 下载 sep 二进制
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131  # v7
+        with:
+          name: sep-bin
+          path: .
+
+      - name: 放置 sep
+        run: |
+          chmod +x sep
+          ./sep --version
 
       - name: Setup Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7

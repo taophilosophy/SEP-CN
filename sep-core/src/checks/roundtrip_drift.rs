@@ -1,0 +1,345 @@
+//! EN 互转漂移对比（自 `tools/roundtrip_drift.py` 迁移；specs/053 B3 运营化）。
+//!
+//! 只读报告：装配扫描、I2、页面判定、词条增删相对已提交基线的差集。
+
+use serde_json::{Map, Value, json};
+use std::collections::HashMap;
+use std::path::Path;
+
+const MAX_LIST: usize = 40;
+const PAGE_BAD: [&str; 2] = ["gap", "stale"];
+
+fn load(path: &Path) -> Option<Value> {
+    std::fs::read_to_string(path)
+        .ok()
+        .and_then(|s| serde_json::from_str(&s).ok())
+}
+
+fn scan_map(doc: &Value) -> HashMap<String, Option<bool>> {
+    let mut out = HashMap::new();
+    for e in doc.get("entries").and_then(|x| x.as_array()).into_iter().flatten() {
+        let Some(slug) = e.get("slug").and_then(|x| x.as_str()) else { continue };
+        let v = if e.get("skipped").and_then(|x| x.as_bool()).unwrap_or(false) {
+            None
+        } else {
+            Some(e.get("ok").and_then(|x| x.as_bool()).unwrap_or(false))
+        };
+        out.insert(slug.to_string(), v);
+    }
+    out
+}
+
+fn page_map(doc: &Value) -> HashMap<String, String> {
+    let mut out = HashMap::new();
+    for e in doc.get("entries").and_then(|x| x.as_array()).into_iter().flatten() {
+        let Some(slug) = e.get("slug").and_then(|x| x.as_str()) else { continue };
+        out.insert(
+            slug.to_string(),
+            e.get("status").and_then(|x| x.as_str()).unwrap_or("gap").to_string(),
+        );
+    }
+    out
+}
+
+fn lst(items: &[String]) -> String {
+    if items.is_empty() {
+        return "（无）".to_string();
+    }
+    let mut lines: Vec<String> = items
+        .iter()
+        .take(MAX_LIST)
+        .map(|x| format!("- `{x}`"))
+        .collect();
+    if items.len() > MAX_LIST {
+        lines.push(format!(
+            "- …另 {} 件（完整清单见报告 JSON）",
+            items.len() - MAX_LIST
+        ));
+    }
+    lines.join("\n")
+}
+
+fn sorted_set_diff(a: &HashMap<String, Option<bool>>, b: &HashMap<String, Option<bool>>) -> Vec<String> {
+    let mut v: Vec<String> = a.keys().filter(|k| !b.contains_key(*k)).cloned().collect();
+    v.sort();
+    v
+}
+
+/// 执行对比；`json_out`／`md_out` 可选写盘。
+#[allow(clippy::too_many_arguments)]
+pub fn run(
+    fresh: &str,
+    baseline: &str,
+    divergence: Option<&str>,
+    fidelity: &str,
+    page: Option<&str>,
+    page_baseline: Option<&str>,
+    json_out: Option<&str>,
+    md_out: Option<&str>,
+    quiet: bool,
+) -> Result<Value, String> {
+    let fresh_doc = load(Path::new(fresh)).ok_or_else(|| format!("缺输入：{fresh}"))?;
+    let base_doc = load(Path::new(baseline)).ok_or_else(|| format!("缺输入：{baseline}"))?;
+    let fresh_map = scan_map(&fresh_doc);
+    let base_map = scan_map(&base_doc);
+
+    let mut newly_failing: Vec<String> = fresh_map
+        .iter()
+        .filter(|(s, v)| **v == Some(false) && base_map.get(*s) == Some(&Some(true)))
+        .map(|(s, _)| s.clone())
+        .collect();
+    let mut newly_passing: Vec<String> = fresh_map
+        .iter()
+        .filter(|(s, v)| **v == Some(true) && base_map.get(*s) == Some(&Some(false)))
+        .map(|(s, _)| s.clone())
+        .collect();
+    let mut added = sorted_set_diff(&fresh_map, &base_map);
+    let mut removed = sorted_set_diff(&base_map, &fresh_map);
+    newly_failing.sort();
+    newly_passing.sort();
+    added.sort();
+    removed.sort();
+
+    let mut div_failures: Vec<Value> = Vec::new();
+    if let Some(p) = divergence
+        && Path::new(p).exists()
+    {
+        match load(Path::new(p)) {
+            Some(d) => {
+                div_failures = d
+                    .get("failures")
+                    .and_then(|x| x.as_array())
+                    .cloned()
+                    .unwrap_or_default();
+            }
+            None => div_failures.push(json!({"reason": "divergence 输出无法解析"})),
+        }
+    }
+    let i2_failed = !matches!(fidelity.trim(), "" | "0");
+
+    let page_fresh = page.and_then(|p| load(Path::new(p))).map(|d| page_map(&d));
+    let page_base = page_baseline.and_then(|p| load(Path::new(p))).map(|d| page_map(&d));
+    let mut page_regressed: Vec<String> = Vec::new();
+    let mut page_improved: Vec<String> = Vec::new();
+    let mut page_added: Vec<String> = Vec::new();
+    let mut page_removed: Vec<String> = Vec::new();
+    if let (Some(pf), Some(pb)) = (&page_fresh, &page_base) {
+        page_regressed = pb
+            .iter()
+            .filter(|(s, v)| !PAGE_BAD.contains(&v.as_str()) && pf.get(*s).is_some_and(|x| PAGE_BAD.contains(&x.as_str())))
+            .map(|(s, _)| s.clone())
+            .collect();
+        page_improved = pf
+            .iter()
+            .filter(|(s, v)| !PAGE_BAD.contains(&v.as_str()) && pb.get(*s).is_some_and(|x| PAGE_BAD.contains(&x.as_str())))
+            .map(|(s, _)| s.clone())
+            .collect();
+        page_added = pf.keys().filter(|k| !pb.contains_key(*k)).cloned().collect();
+        page_removed = pb.keys().filter(|k| !pf.contains_key(*k)).cloned().collect();
+        page_regressed.sort();
+        page_improved.sort();
+        page_added.sort();
+        page_removed.sort();
+    }
+
+    let changed = !div_failures.is_empty()
+        || i2_failed
+        || !newly_failing.is_empty()
+        || !newly_passing.is_empty()
+        || !added.is_empty()
+        || !removed.is_empty()
+        || !page_regressed.is_empty()
+        || !page_improved.is_empty()
+        || !page_added.is_empty()
+        || !page_removed.is_empty();
+
+    let n_ok = fresh_map.values().filter(|v| **v == Some(true)).count();
+    let n_fail = fresh_map.values().filter(|v| **v == Some(false)).count();
+    let n_skip = fresh_map.values().filter(|v| v.is_none()).count();
+    let p_bad = page_fresh
+        .as_ref()
+        .map_or(0, |m| m.values().filter(|v| PAGE_BAD.contains(&v.as_str())).count());
+    let p_good = page_fresh.as_ref().map_or(0, |m| m.len()) - p_bad;
+
+    let mut report = Map::new();
+    report.insert("schema".into(), json!("sep-cn-roundtrip-drift/2"));
+    report.insert("generated_by".into(), json!("tools/roundtrip_drift.py"));
+    report.insert("changed".into(), json!(changed));
+    report.insert("en_pin_drift".into(), json!(div_failures.len()));
+    report.insert("i2_failed".into(), json!(i2_failed));
+    report.insert(
+        "assembly".into(),
+        json!({"ok": n_ok, "fail": n_fail, "skipped": n_skip}),
+    );
+    report.insert(
+        "page".into(),
+        if page_fresh.is_some() {
+            json!({"rule_pool": p_good, "bad": p_bad})
+        } else {
+            Value::Null
+        },
+    );
+    report.insert("newly_failing".into(), json!(newly_failing));
+    report.insert("newly_passing".into(), json!(newly_passing));
+    report.insert("added_slugs".into(), json!(added));
+    report.insert("removed_slugs".into(), json!(removed));
+    report.insert("page_regressed".into(), json!(page_regressed));
+    report.insert("page_improved".into(), json!(page_improved));
+    report.insert("page_added".into(), json!(page_added));
+    report.insert("page_removed".into(), json!(page_removed));
+    report.insert(
+        "divergence_failures".into(),
+        json!(div_failures.iter().take(MAX_LIST).cloned().collect::<Vec<_>>()),
+    );
+    let report = Value::Object(report);
+
+    if let Some(p) = json_out {
+        if let Some(parent) = Path::new(p).parent() {
+            let _ = std::fs::create_dir_all(parent);
+        }
+        let data = serde_json::to_string_pretty(&report).map_err(|e| e.to_string())?;
+        std::fs::write(p, format!("{data}\n")).map_err(|e| e.to_string())?;
+    }
+
+    let mut md: Vec<String> = vec![
+        "## EN 互转漂移巡检".into(),
+        String::new(),
+        "| 信号 | 结果 |".into(),
+        "| ---- | ---- |".into(),
+        format!("| 变动 | **{}** |", if changed { "有" } else { "无" }),
+        format!("| ① en 钉漂移 | {} 件 |", div_failures.len()),
+        format!(
+            "| ② I2 重放（md≡convert(en)） | {} |",
+            if i2_failed { "红灯" } else { "全绿" }
+        ),
+        format!("| ③ 装配转差（基线 ok→今 fail） | {} 件 |", newly_failing.len()),
+        format!("| ④ 装配转好（基线 fail→今 ok） | {} 件 |", newly_passing.len()),
+        format!("| ⑤ 词条增删 | +{} / −{} |", added.len(), removed.len()),
+        format!("| 装配面 | ok {n_ok}／fail {n_fail}／skip {n_skip} |"),
+    ];
+    if page_fresh.is_some() {
+        md.push(format!(
+            "| ⑥⑦ B3.2 页面判定 | rule+pool {p_good}／gap+stale {p_bad}；转差 {}／转好 {} |",
+            page_regressed.len(),
+            page_improved.len()
+        ));
+        md.push(format!(
+            "| ⑧ B3.2 词条增删 | +{} / −{} |",
+            page_added.len(),
+            page_removed.len()
+        ));
+    }
+    md.push(String::new());
+    if !div_failures.is_empty() {
+        md.push("### ① en 钉漂移".into());
+        md.push(String::new());
+        let items: Vec<String> = div_failures
+            .iter()
+            .map(|x| {
+                x.get("path")
+                    .or_else(|| x.get("reason"))
+                    .and_then(|v| v.as_str())
+                    .map(|s| s.to_string())
+                    .unwrap_or_else(|| x.to_string())
+            })
+            .collect();
+        md.push(lst(&items));
+        md.push(String::new());
+    }
+    if i2_failed {
+        md.push("### ② I2 红灯".into());
+        md.push(String::new());
+        md.push("`check_yuanwen_fidelity --gate` 非 0——md 与 convert(en) 不一致；先跑 `python tools/check_yuanwen_fidelity.py` 看逐件明细。".into());
+        md.push(String::new());
+    }
+    if !newly_failing.is_empty() {
+        md.push("### ③ 新残差（装配转差）".into());
+        md.push(String::new());
+        md.push(lst(&newly_failing));
+        md.push(String::new());
+    }
+    if !newly_passing.is_empty() {
+        md.push("### ④ 装配转好（基线可更新）".into());
+        md.push(String::new());
+        md.push(lst(&newly_passing));
+        md.push(String::new());
+    }
+    if !added.is_empty() || !removed.is_empty() {
+        md.push("### ⑤ 词条增删".into());
+        md.push(String::new());
+        if !added.is_empty() {
+            md.push(format!("新增：\n\n{}", lst(&added)));
+            md.push(String::new());
+        }
+        if !removed.is_empty() {
+            md.push(format!("缺失：\n\n{}", lst(&removed)));
+            md.push(String::new());
+        }
+    }
+    if page_fresh.is_some()
+        && (!page_regressed.is_empty()
+            || !page_improved.is_empty()
+            || !page_added.is_empty()
+            || !page_removed.is_empty())
+    {
+        md.push("### ⑥⑦⑧ B3.2 页面判定变动".into());
+        md.push(String::new());
+        if !page_regressed.is_empty() {
+            md.push(format!("页面转差（rule/pool → gap/stale）：\n\n{}", lst(&page_regressed)));
+            md.push(String::new());
+        }
+        if !page_improved.is_empty() {
+            md.push(format!("页面转好（基线可更新）：\n\n{}", lst(&page_improved)));
+            md.push(String::new());
+        }
+        if !page_added.is_empty() || !page_removed.is_empty() {
+            if !page_added.is_empty() {
+                md.push(format!(
+                    "新增：{}",
+                    page_added.iter().map(|s| format!("`{s}`")).collect::<Vec<_>>().join(", ")
+                ));
+            }
+            if !page_removed.is_empty() {
+                md.push(format!(
+                    "缺失：{}",
+                    page_removed.iter().map(|s| format!("`{s}`")).collect::<Vec<_>>().join(", ")
+                ));
+            }
+            md.push(String::new());
+        }
+    }
+    md.push("**落地方向**：③ 新残差 → 人审定四出口（勘误／补丁／转换器／例外登记）；④ 转好 → 重跑 `python specs/053-en-template-audit/bin/reassemble.py --all --out specs/053-en-template-audit/results/assembly-scan-all.json` 并提交基线；⑥ 转差 → 重跑 `page_assemble.py --all --build` 复核池面，人审缺口族；⑦ 转好 → 重跑 B3.2 判定并提交 page-scan-all 基线；① → 走 update 任务（specs/001）；② → 查 yuanwen 是否被手改。".into());
+    let md_text = format!("{}\n", md.join("\n"));
+    if let Some(p) = md_out {
+        if let Some(parent) = Path::new(p).parent() {
+            let _ = std::fs::create_dir_all(parent);
+        }
+        std::fs::write(p, &md_text).map_err(|e| e.to_string())?;
+    }
+    if !quiet {
+        print!("{md_text}");
+    }
+    if let Ok(out) = std::env::var("GITHUB_OUTPUT") {
+        use std::io::Write;
+        if let Ok(mut f) = std::fs::OpenOptions::new().append(true).create(true).open(out) {
+            let _ = writeln!(f, "changed={}", if changed { "true" } else { "false" });
+        }
+    }
+    Ok(report)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn scan_and_page_maps() {
+        let d = json!({"entries":[{"slug":"a","ok":true},{"slug":"b","ok":false},{"slug":"c","skipped":true}]});
+        let m = scan_map(&d);
+        assert_eq!(m["a"], Some(true));
+        assert_eq!(m["c"], None);
+        let p = page_map(&json!({"entries":[{"slug":"x","status":"rule"},{"slug":"y"}]}));
+        assert_eq!(p["x"], "rule");
+        assert_eq!(p["y"], "gap");
+    }
+}
