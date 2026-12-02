@@ -9,9 +9,9 @@
   "tests": 82,
   "rust": {
    "retire": 9,
-   "partial": 8,
+   "partial": 7,
    "missing": 42,
-   "ported": 53
+   "ported": 54
   },
   "batch": {
    "T041": 1,
@@ -475,7 +475,7 @@
    "purpose": "原始物分歧账（ADR-0045；ADR-0062 起语义收缩）：en/ 与上游真变的合并与核验。",
    "chain": "1.2",
    "batch": "T033",
-   "rust": "partial",
+   "rust": "ported",
    "deps": [],
    "notes": "分歧账合并核验"
   },

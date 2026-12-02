@@ -13,19 +13,19 @@
 | T035 | `check_doc_shape`／`check_images`／`check_layout`／`check_mulu_s`／`check_v2` → ported |
 | T036 | `check_term_concepts` → ported |
 | T038 | `standards_table` → ported |
-| T033 | `drift_scan` → ported；`en_patch_lib` 由 `patch_pool`／`yuanwen::patches` 覆盖 → ported；`rebuild_dir` 实测 check 口径已坏且其余遗留 → retire；`patch_pack` 无生产调用、列式打包为体积派生 → retire |
+| T033 | `drift_scan` → ported；`en_patch_lib` 由 `patch_pool`／`yuanwen::patches` 覆盖 → ported；`rebuild_dir` 实测 check 口径已坏且其余遗留 → retire；`patch_pack` 无生产调用、列式打包为体积派生 → retire；`divergence` 的 patch 原实现损坏 → retire，其余子命令 ported |
 
 ## 2 计数（非测试口径 112 件）
 
 | 状态 | 12-01 快照 | 12-02 回写 |
 | ---- | ----: | ----: |
-| ported | 30 | 53 |
-| partial | 7 | 8 |
+| ported | 30 | 54 |
+| partial | 7 | 7 |
 | missing | 70 | 42 |
 | retire | 5 | 9 |
 | 合计 | 112 | 112 |
 
-有效覆盖＝（ported 53＋retire 9＋partial×0.5 4）／112＝**66／112＝58.9%**；纯 ported 口径 47.3%。
+有效覆盖＝（ported 54＋retire 9＋partial×0.5 3.5）／112＝**66.5／112＝59.4%**；纯 ported 口径 48.2%。
 
 `counts.total` 仍为 196（含 T040 测试 84 件）；`counts.rust` 只统计 112 件非测试，与建清单口径一致。
 

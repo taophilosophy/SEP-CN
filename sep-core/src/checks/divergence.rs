@@ -410,6 +410,291 @@ pub fn unregister(root: &Path, path: &str, reason: Option<&str>) -> Envelope {
         .with_data(json!({"unregistered": p, "reason": reason}))
 }
 
+fn pristine_bytes(root: &Path, d: &Value, p: &str) -> Result<Vec<u8>, String> {
+    if let Some(snap) = d["base_snapshot"].as_str().filter(|s| !s.is_empty()) {
+        return std::fs::read(root.join(snap))
+            .map_err(|e| format!("原始字节不可取（{snap}）：{e}"));
+    }
+    let Some(base) = d["base_commit"].as_str().filter(|s| !s.is_empty()) else {
+        return Err("原始字节不可取（锚点缺失）".into());
+    };
+    let out = std::process::Command::new("git")
+        .args(["show", &format!("{base}:{p}")])
+        .current_dir(root)
+        .output()
+        .map_err(|e| format!("git show 失败：{e}"))?;
+    if !out.status.success() {
+        return Err(format!("原始字节不可取（base_commit {base}）"));
+    }
+    Ok(out.stdout)
+}
+
+fn three_way_merge(
+    base: &[u8],
+    ours: &[u8],
+    theirs: &[u8],
+    labels: (&str, &str, &str),
+) -> Result<(Vec<u8>, i32), String> {
+    let stamp: String = crate::summary_sync::utcnow_iso()
+        .chars()
+        .filter(|c| !matches!(c, ':' | '-'))
+        .collect();
+    let dir = std::env::temp_dir().join(format!("divcarry-{}-{stamp}", std::process::id()));
+    let _ = std::fs::remove_dir_all(&dir);
+    std::fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
+    let result = (|| {
+        for (name, data) in [("base", base), ("ours", ours), ("theirs", theirs)] {
+            std::fs::write(dir.join(name), data).map_err(|e| e.to_string())?;
+        }
+        let out = std::process::Command::new("git")
+            .current_dir(&dir)
+            .args([
+                "merge-file",
+                "-p",
+                "-L",
+                &format!("local({})", labels.0),
+                "-L",
+                &format!("base({})", labels.1),
+                "-L",
+                &format!("upstream({})", labels.2),
+                "ours",
+                "base",
+                "theirs",
+            ])
+            .output()
+            .map_err(|e| format!("git merge-file 失败：{e}"))?;
+        let code = out.status.code().unwrap_or(-1);
+        Ok((out.stdout, code))
+    })();
+    let _ = std::fs::remove_dir_all(&dir);
+    result
+}
+
+fn rel(root: &Path, p: &Path) -> String {
+    p.strip_prefix(root)
+        .unwrap_or(p)
+        .to_string_lossy()
+        .replace('\\', "/")
+}
+
+/// `divergence carry <path> --new <snapshot> [--merged <file>]`：逆向补丁搬运。
+pub fn carry(
+    root: &Path,
+    path: &str,
+    new_path: &str,
+    merged_path: Option<&str>,
+) -> Envelope {
+    let p = path.replace('\\', "/");
+    let mut doc = load_divergences_doc(root);
+    let Some(pos) = doc["divergences"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .position(|d| d["path"].as_str() == Some(p.as_str()))
+    else {
+        return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_NOT_FOUND", format!("{p} 未登记分歧"))]);
+    };
+    let mut d = doc["divergences"][pos].clone();
+    let full = root.join(&p);
+    if !full.is_file() {
+        return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_MISSING", format!("{p} 文件缺失"))]);
+    }
+    let ours = std::fs::read(&full).unwrap_or_default();
+    let ours_sha = sha256_hex(&ours);
+    if d["local_sha256"].as_str() != Some(ours_sha.as_str()) {
+        return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING).with_errors(vec![
+            Diagnostic::error("E_LOCAL", format!("{p} 现文件与账目 local_sha256 不符（登记后又被改），先核对")),
+        ]);
+    }
+    let theirs = match std::fs::read(new_path) {
+        Ok(b) => b,
+        Err(_) => {
+            return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_NEW", format!("新上游快照 {new_path} 不存在"))]);
+        }
+    };
+    let new_sha = sha256_hex(&theirs);
+    if d["upstream_sha256"].as_str() == Some(new_sha.as_str()) {
+        return Envelope::new("check.divergence.carry", EXIT_OK).with_data(json!({
+            "carry": p,
+            "result": "unchanged",
+            "note": "新上游与原始钉一致，无需搬运",
+        }));
+    }
+    let base = match pristine_bytes(root, &d, &p) {
+        Ok(b) => b,
+        Err(e) => {
+            return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_BASE", e)]);
+        }
+    };
+    let local8 = &ours_sha[..ours_sha.len().min(8)];
+    let up8 = d["upstream_sha256"]
+        .as_str()
+        .unwrap_or("")
+        .get(..8)
+        .unwrap_or("");
+    let new8 = &new_sha[..new_sha.len().min(8)];
+    let (merged, conflicts) = if let Some(mp) = merged_path {
+        match std::fs::read(mp) {
+            Ok(b) => (b, 0),
+            Err(e) => {
+                return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING)
+                    .with_errors(vec![Diagnostic::error("E_MERGED", e.to_string())]);
+            }
+        }
+    } else {
+        match three_way_merge(&base, &ours, &theirs, (local8, up8, new8)) {
+            Ok((_m, c)) if c < 0 => {
+                return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING)
+                    .with_errors(vec![Diagnostic::error("E_MERGE", "git merge-file 失败")]);
+            }
+            Ok(v) => v,
+            Err(e) => {
+                return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING)
+                    .with_errors(vec![Diagnostic::error("E_MERGE", e)]);
+            }
+        }
+    };
+    let merged_sha = sha256_hex(&merged);
+    if conflicts > 0 {
+        let outdir = root.join("script").join("tmp");
+        let _ = std::fs::create_dir_all(&outdir);
+        let stamp: String = crate::summary_sync::utcnow_iso()
+            .chars()
+            .filter(|c| !matches!(c, ':' | '-'))
+            .collect();
+        let slug = d["slug"].as_str().unwrap_or("");
+        let stem = format!("carry-{slug}-{stamp}");
+        let cf = outdir.join(format!("{stem}.html"));
+        let of = outdir.join(format!("{stem}-ours.html"));
+        let tf = outdir.join(format!("{stem}-theirs.html"));
+        let _ = std::fs::write(&cf, &merged);
+        let _ = std::fs::write(&of, &ours);
+        let _ = std::fs::write(&tf, &theirs);
+        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_data(json!({
+            "carry": p,
+            "result": "conflict",
+            "conflicts": conflicts,
+            "conflict_file": rel(root, &cf),
+            "ours_file": rel(root, &of),
+            "theirs_file": rel(root, &tf),
+            "note": format!("人工解决后复跑: sep check divergence carry {p} --new {new_path} --merged <解决件>"),
+        }));
+    }
+    if merged_sha == ours_sha {
+        return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING).with_errors(vec![
+            Diagnostic::error("E_SUSPICIOUS", "合并结果与本地一致（上游变更未体现，可疑）"),
+        ]);
+    }
+    let stamp: String = crate::summary_sync::utcnow_iso()
+        .chars()
+        .filter(|c| !matches!(c, ':' | '-'))
+        .collect();
+    let slug = d["slug"].as_str().unwrap_or("").to_string();
+    let snap_rel = format!(
+        "specs/001-sep-sync-pipeline/results/upstream-snapshots/{slug}-{stamp}.html"
+    );
+    let snap_path = root.join(&snap_rel);
+    if snap_path.exists() {
+        return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_SNAP", format!("快照 {snap_rel} 已存在，拒绝覆盖"))]);
+    }
+    if let Some(dir) = snap_path.parent() {
+        let _ = std::fs::create_dir_all(dir);
+    }
+    if let Err(e) = std::fs::write(&snap_path, &theirs) {
+        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
+    }
+    if let Err(e) = std::fs::write(&full, &merged) {
+        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
+    }
+    // 基线钉前移
+    let epath = root.join("baseline").join("entries.json");
+    if let Ok(text) = std::fs::read_to_string(&epath)
+        && let Ok(mut base_all) = serde_json::from_str::<Value>(&text)
+    {
+        if let Some(rec) = base_all["entries"]
+            .as_array_mut()
+            .into_iter()
+            .flatten()
+            .find(|r| r["slug"].as_str() == Some(slug.as_str()))
+            && let Some(f) = rec["files"]
+                .as_array_mut()
+                .into_iter()
+                .flatten()
+                .find(|x| x["path"].as_str() == Some(p.as_str()))
+        {
+            f["sha256"] = json!(new_sha);
+            f["bytes"] = json!(theirs.len());
+        }
+        if let Ok(body) = serde_json::to_string_pretty(&base_all) {
+            let _ = std::fs::write(&epath, body);
+        }
+    }
+    let old_up = d["upstream_sha256"].clone();
+    d["upstream_sha256"] = json!(new_sha);
+    d["local_sha256"] = json!(merged_sha);
+    d["bytes"] = json!({"upstream": theirs.len(), "local": merged.len()});
+    if let Some(o) = d.as_object_mut() {
+        o.remove("base_commit");
+    }
+    d["base_snapshot"] = json!(snap_rel);
+    if !d["history"].is_array() {
+        d["history"] = json!([]);
+    }
+    if let Some(h) = d["history"].as_array_mut() {
+        h.push(json!({
+            "event": "carry",
+            "at": crate::summary_sync::utcnow_iso(),
+            "from_upstream_sha256": old_up,
+            "to_upstream_sha256": new_sha,
+            "conflicts": conflicts,
+            "merged": if merged_path.is_some() { "manual" } else { "auto" },
+        }));
+    }
+    let (result, registered) = if merged_sha == new_sha {
+        if let Some(arr) = doc["divergences"].as_array_mut() {
+            arr.remove(pos);
+        }
+        if !doc["tombstones"].is_array() {
+            doc["tombstones"] = json!([]);
+        }
+        if let Some(t) = doc["tombstones"].as_array_mut() {
+            t.push(json!({
+                "path": p,
+                "slug": slug,
+                "reason": "carry 后与新上游一致（勘误失效）",
+                "history": d["history"],
+                "at": crate::summary_sync::utcnow_iso(),
+            }));
+        }
+        ("carried-and-unregistered", false)
+    } else {
+        if let Some(arr) = doc["divergences"].as_array_mut() {
+            arr[pos] = d;
+        }
+        ("carried", true)
+    };
+    if let Err(e) = save_divergences(root, &doc) {
+        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error("E_WRITE", e)]);
+    }
+    let _ = registered;
+    Envelope::new("check.divergence.carry", EXIT_OK).with_data(json!({
+        "carry": p,
+        "result": result,
+        "conflicts": conflicts,
+        "new_upstream_sha256": new_sha,
+        "merged_sha256": merged_sha,
+        "snapshot": snap_rel,
+    }))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -721,6 +1006,129 @@ mod tests {
         let env = register(&root, &["en/x/index.html".to_string()], None, None);
         assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
         assert!(env.errors[0].message.contains("不在台账"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn three_way_merge_clean_changes_on_different_lines() {
+        let (merged, code) =
+            three_way_merge(b"a\nb\nc\n", b"A\nb\nc\n", b"a\nb\nC\n", ("l", "b", "u")).unwrap();
+        assert_eq!(code, 0);
+        let text = String::from_utf8_lossy(&merged);
+        assert!(text.contains('A') && text.contains('C'), "{text}");
+    }
+
+    #[test]
+    fn pristine_bytes_reads_snapshot() {
+        let root = std::env::temp_dir().join(format!("sep-divsnap-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("specs/snap")).unwrap();
+        std::fs::write(root.join("specs/snap/x.html"), b"orig").unwrap();
+        let d = json!({"base_snapshot": "specs/snap/x.html"});
+        assert_eq!(pristine_bytes(&root, &d, "en/x/index.html").unwrap(), b"orig");
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn carry_rejects_unregistered_path() {
+        let root = std::env::temp_dir().join(format!("sep-divcarry-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("baseline/en-errata")).unwrap();
+        std::fs::write(
+            root.join("baseline/en-errata/divergences.json"),
+            r#"{"schema":"sep-cn-divergences/1","divergences":[]}"#,
+        )
+        .unwrap();
+        let env = carry(&root, "en/x/index.html", "new.html", None);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        assert!(env.errors[0].message.contains("未登记分歧"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    fn git(root: &Path, args: &[&str]) {
+        let st = std::process::Command::new("git")
+            .args(args)
+            .current_dir(root)
+            .status()
+            .unwrap();
+        assert!(st.success(), "git {args:?} 失败");
+    }
+
+    #[test]
+    fn carry_merges_upstream_and_moves_pin() {
+        let root = std::env::temp_dir().join(format!("sep-divcarry-e2e-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("baseline/en-errata")).unwrap();
+        std::fs::create_dir_all(root.join("en/x")).unwrap();
+        let base = b"a\nb\nc\n";
+        std::fs::write(root.join("en/x/index.html"), base).unwrap();
+        let pin = sha256_hex(base);
+        std::fs::write(
+            root.join("baseline/entries.json"),
+            serde_json::to_string(&json!({"entries": [{
+                "slug": "x",
+                "files": [{"kind": "main", "path": "en/x/index.html", "sha256": pin, "bytes": base.len()}]
+            }]})).unwrap(),
+        )
+        .unwrap();
+        git(&root, &["init", "-q"]);
+        git(&root, &["add", "."]);
+        git(
+            &root,
+            &[
+                "-c",
+                "user.name=t",
+                "-c",
+                "user.email=t@example.com",
+                "commit",
+                "-qm",
+                "base",
+            ],
+        );
+        let out = std::process::Command::new("git")
+            .args(["rev-parse", "HEAD"])
+            .current_dir(&root)
+            .output()
+            .unwrap();
+        let base_commit = String::from_utf8_lossy(&out.stdout).trim().to_string();
+        let ours = b"A\nb\nc\n";
+        std::fs::write(root.join("en/x/index.html"), ours).unwrap();
+        std::fs::write(
+            root.join("baseline/en-errata/divergences.json"),
+            serde_json::to_string(&json!({
+                "schema": SCHEMA,
+                "divergences": [{
+                    "slug": "x",
+                    "path": "en/x/index.html",
+                    "upstream_sha256": pin,
+                    "local_sha256": sha256_hex(ours),
+                    "base_commit": base_commit
+                }]
+            })).unwrap(),
+        )
+        .unwrap();
+        let new_path = root.join("new.html");
+        let theirs = b"a\nb\nC\n";
+        std::fs::write(&new_path, theirs).unwrap();
+        let env = carry(&root, "en/x/index.html", new_path.to_str().unwrap(), None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["result"], "carried");
+        let merged = std::fs::read(root.join("en/x/index.html")).unwrap();
+        assert_eq!(merged, b"A\nb\nC\n");
+        let baseline: Value =
+            serde_json::from_str(&std::fs::read_to_string(root.join("baseline/entries.json")).unwrap())
+                .unwrap();
+        assert_eq!(baseline["entries"][0]["files"][0]["sha256"], sha256_hex(theirs));
+        let doc: Value = serde_json::from_str(
+            &std::fs::read_to_string(root.join("baseline/en-errata/divergences.json")).unwrap(),
+        )
+        .unwrap();
+        let d = &doc["divergences"][0];
+        assert_eq!(d["upstream_sha256"], sha256_hex(theirs));
+        assert_eq!(d["local_sha256"], sha256_hex(&merged));
+        assert!(d["base_snapshot"].as_str().unwrap().ends_with(".html"));
+        assert_eq!(d["history"][0]["event"], "carry");
+        assert!(root.join(d["base_snapshot"].as_str().unwrap()).is_file());
         std::fs::remove_dir_all(&root).ok();
     }
 }

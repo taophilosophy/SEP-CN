@@ -430,6 +430,14 @@ pub enum DivergenceCommand {
     },
     /// 概览
     List,
+    /// 逆向补丁搬运（三方合并；快照归档、钉前移、账目更新）
+    Carry {
+        path: String,
+        #[arg(long)]
+        new: String,
+        #[arg(long)]
+        merged: Option<String>,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -1110,6 +1118,16 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     Some(DivergenceCommand::Unregister { path, reason }) => {
                         checks::divergence::unregister(root, &path, reason.as_deref())
                     }
+                    Some(DivergenceCommand::Carry {
+                        path,
+                        new,
+                        merged,
+                    }) => checks::divergence::carry(
+                        root,
+                        &path,
+                        &new,
+                        merged.as_deref(),
+                    ),
                 },
                 CheckCommand::EnPatches {
                     strict,
