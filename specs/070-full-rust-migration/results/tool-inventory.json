@@ -8,9 +8,9 @@
   "golden": 2,
   "tests": 82,
   "rust": {
-   "retire": 7,
+   "retire": 9,
    "partial": 8,
-   "missing": 44,
+   "missing": 42,
    "ported": 53
   },
   "batch": {
@@ -733,7 +733,7 @@
    "purpose": "装配补丁池列式化：打包 / 还原 / 往返校验 / 体积统计。",
    "chain": "1.2",
    "batch": "T033",
-   "rust": "missing",
+   "rust": "retire",
    "deps": [
     "patch_codec"
    ],
@@ -791,7 +791,7 @@
    "purpose": "上游同构重建工具（ADR-0007 立项；现役面仅 check，specs/040 F-26 澄清）。",
    "chain": "1.2",
    "batch": "T033",
-   "rust": "missing",
+   "rust": "retire",
    "deps": [],
    "notes": "上游同构重建"
   },
