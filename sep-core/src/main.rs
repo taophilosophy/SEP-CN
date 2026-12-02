@@ -19,6 +19,7 @@ mod fetch;
 mod golden;
 mod catalog_snapshot;
 mod convert_extract;
+mod detect_updates;
 mod html_entities;
 mod http;
 mod journal;
@@ -213,6 +214,31 @@ pub enum Command {
         /// 输出路径（默认 zh/PROGRESS.md）
         #[arg(long)]
         out: Option<String>,
+    },
+    /// 上游变更检测（1.3 阶段迁移）
+    DetectUpdates {
+        #[arg(long = "new-html")]
+        new_html: Option<String>,
+        #[arg(long)]
+        feed: Option<String>,
+        #[arg(long, default_value_t = 3)]
+        months: i64,
+        #[arg(long)]
+        archinfo: bool,
+        #[arg(long = "archinfo-max", default_value_t = 60)]
+        archinfo_max: usize,
+        #[arg(long, num_args = 1..)]
+        only: Option<Vec<String>>,
+        #[arg(long)]
+        out: Option<String>,
+        #[arg(long)]
+        md: Option<String>,
+        #[arg(long = "verify-web")]
+        verify_web: bool,
+        #[arg(long = "no-write")]
+        no_write: bool,
+        #[arg(long)]
+        quiet: bool,
     },
     /// 目录与规格索引（1.1 阶段迁移）
     Specs {
@@ -709,6 +735,32 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             stage_of::run(root, slug.as_deref(), all, node.as_deref())
         }
         Command::Progress { out } => progress::run(root, out.as_deref()),
+        Command::DetectUpdates {
+            new_html,
+            feed,
+            months,
+            archinfo,
+            archinfo_max,
+            only,
+            out,
+            md,
+            verify_web,
+            no_write,
+            quiet,
+        } => detect_updates::run(
+            root,
+            new_html.as_deref(),
+            feed.as_deref(),
+            months,
+            archinfo,
+            archinfo_max,
+            only.as_deref(),
+            out.as_deref(),
+            md.as_deref(),
+            verify_web,
+            no_write,
+            quiet,
+        ),
         Command::Journal { command } => match command {
             JournalCommand::View => journal_view::run(root),
             JournalCommand::Replay => replay_state::run(root),
