@@ -28,6 +28,7 @@ pub mod register;
 pub mod render_artifacts;
 pub mod roundtrip_drift;
 pub mod stages;
+pub mod standards;
 pub mod standards_table;
 pub mod style;
 pub mod summary;

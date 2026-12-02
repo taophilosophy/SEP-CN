@@ -25,6 +25,7 @@ mod parser;
 mod patch_pool;
 mod rebuild_catalog;
 mod specs_index;
+mod stage_of;
 mod summary_sync;
 mod task;
 mod termbase;
@@ -193,6 +194,14 @@ pub enum Command {
     Task {
         #[command(subcommand)]
         command: TaskCommand,
+    },
+    /// 阶段派生视图（1.3 阶段迁移）
+    Stage {
+        slug: Option<String>,
+        #[arg(long)]
+        all: bool,
+        #[arg(long)]
+        node: Option<String>,
     },
     /// 目录与规格索引（1.1 阶段迁移）
     Specs {
@@ -380,6 +389,7 @@ pub enum CheckCommand {
     Layout,
     Quotes,
     Stages,
+    Standards,
     StandardsTable {
         #[arg(long)]
         check: bool,
@@ -662,6 +672,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     .with_errors(vec![Diagnostic::error("E_TASK", e)]),
             }
         }
+        Command::Stage { slug, all, node } => {
+            stage_of::run(root, slug.as_deref(), all, node.as_deref())
+        }
         Command::Specs { command } => match command {
             SpecsCommand::Index { check } => specs_index::index(root, check),
         },
@@ -755,6 +768,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 CheckCommand::Layout => checks::layout::run(root),
                 CheckCommand::Quotes => checks::quotes::run(root),
                 CheckCommand::Stages => checks::stages::run(root),
+                CheckCommand::Standards => checks::standards::run(root),
                 CheckCommand::StandardsTable { check, write } => {
                     let _ = check;
                     checks::standards_table::run(root, write)

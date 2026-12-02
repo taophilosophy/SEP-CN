@@ -83,7 +83,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
         (
             "standards",
             "规范登记册一致性",
-            "python specs/046-standards-compliance/bin/verify_standards.py",
+            "state/sep check standards",
         ),
         (
             "standards-table",
