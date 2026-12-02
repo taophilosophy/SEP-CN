@@ -21,6 +21,8 @@ mod catalog_snapshot;
 mod convert_extract;
 mod html_entities;
 mod http;
+mod journal;
+mod journal_view;
 mod parser;
 mod patch_pool;
 mod rebuild_catalog;
@@ -232,6 +234,11 @@ pub enum Command {
         #[arg(long)]
         check_map: bool,
     },
+    /// journal 派生视图（1.3 阶段迁移）
+    Journal {
+        #[command(subcommand)]
+        command: JournalCommand,
+    },
     /// 登记表 TBX（069 WP-01 起）
     Termbase {
         #[command(subcommand)]
@@ -349,6 +356,12 @@ pub enum SpecsCommand {
         #[arg(long)]
         check: bool,
     },
+}
+
+#[derive(Debug, Subcommand)]
+pub enum JournalCommand {
+    /// 折叠 journal 的 pass 集合，输出派生计数
+    View,
 }
 
 #[derive(Debug, Subcommand)]
@@ -675,6 +688,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         Command::Stage { slug, all, node } => {
             stage_of::run(root, slug.as_deref(), all, node.as_deref())
         }
+        Command::Journal { command } => match command {
+            JournalCommand::View => journal_view::run(root),
+        },
         Command::Specs { command } => match command {
             SpecsCommand::Index { check } => specs_index::index(root, check),
         },
