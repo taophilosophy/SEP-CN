@@ -94,7 +94,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
         (
             "term-concepts",
             "术语概念层（ADR-0084 D5=B）",
-            "python tools/check_term_concepts.py",
+            "state/sep check term-concepts",
         ),
         (
             "unittest",

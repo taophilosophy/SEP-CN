@@ -31,4 +31,5 @@ pub mod standards_table;
 pub mod style;
 pub mod summary;
 pub mod taskfile;
+pub mod term_concepts;
 pub mod terms;

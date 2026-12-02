@@ -485,6 +485,16 @@ pub enum CheckCommand {
         #[arg(long)]
         quiet: bool,
     },
+    TermConcepts {
+        #[arg(long)]
+        registry: Option<String>,
+        #[arg(long)]
+        concepts: Option<String>,
+        #[arg(long, default_value = "2026-12-01")]
+        since: String,
+        #[arg(long)]
+        strict: bool,
+    },
     Terms {
         #[arg(long)]
         registry: Option<String>,
@@ -810,6 +820,18 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     strict,
                     !no_git_check,
                     no_public,
+                ),
+                CheckCommand::TermConcepts {
+                    registry,
+                    concepts,
+                    since,
+                    strict,
+                } => checks::term_concepts::run(
+                    root,
+                    registry.as_deref(),
+                    concepts.as_deref(),
+                    &since,
+                    strict,
                 ),
                 CheckCommand::Terms {
                     registry,
