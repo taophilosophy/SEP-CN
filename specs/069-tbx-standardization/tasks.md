@@ -19,17 +19,17 @@
 
 ## WP-02 写回、查询与校验（M2，Rust）
 
-- [ ] T011 `sep termbase add`：必填 key／原文／译法／依据／日期／owner；缺则拒并给字段级错误。
-- [ ] T012 `sep termbase set`：字段白名单；改 `status` 须给理由与日期；写后自动跑 `render`＋`check`。
-- [ ] T013 `sep termbase deprecate`：置 `deprecated`，保留原行，不删条目。
-- [ ] T014 `sep termbase rename`：改键同步改 `@id`，旧 id 入 `formerId`；撞形不合并。
-- [ ] T015 `sep termbase check`：良构、命名空间、必填、`status` 枚举、日期格式、`section` 合法、`empty-descrip`、`@id` 唯一、计数摘要复算、`--idempotent`。
-- [ ] T016 `sep termbase query`：`--key`／`--section`／`--status`／`--field`／`--exists`；只读 TBX 全文解析，不建索引。
-- [ ] T017 写回并发与原子性：临时文件＋原子替换；中断不留半写文件；写前校验锁（同仓单写者）。
-- [ ] T018 拒绝路径测试：空键、空译法、非法日期、非法状态、重复 key、手改破坏序列化，逐项断言退出码。
-- [ ] T019 G1–G8 试金石通过（多语种、撞形、`#` 节、人名全字段、空值、非拉丁、两个 A 节）。
-- [ ] T020 G9 Rust/Python parity：`sep termbase extract`＋`render` 与 `tools/term_tbx.py` 同输入对跑，样本与全量均字节一致。
-- [ ] T021 WP-02 验收：子命令测试全绿；校验输出与试金石记录入 `results/m2/`。
+- [x] T011 `sep termbase add`：必填 key／原文／译法／依据／日期／owner；缺则拒并给字段级错误。（2026-12-02 完成：`termbase/write.rs::add`；单测 `add_rejects_missing_required_fields`／`add_inserts_and_infers_section`／`add_rejects_duplicate_key`）
+- [x] T012 `sep termbase set`：字段白名单；改 `status` 须给理由与日期；写后自动跑 `check`（`render` 属 WP-03，暂缺）。（2026-12-02 完成：17 项白名单；`status_change_requires_reason_and_date`）
+- [x] T013 `sep termbase deprecate`：置 `deprecated`，保留原行，不删条目。（2026-12-02 完成：`deprecate_keeps_row`）
+- [x] T014 `sep termbase rename`：改键同步改 `@id`，旧 id 入 `formerId`；撞形不合并。（2026-12-02 完成：`rename_changes_id_and_records_former`／`rename_rejects_collision`）
+- [x] T015 `sep termbase check`：良构、命名空间、必填、`status` 枚举、日期格式、`section` 合法、`empty-descrip`、`@id` 唯一、计数摘要复算、`--idempotent`。（2026-12-02 完成：`validate` 增 section 合法性；两库 9244／4935 idempotent 通过）
+- [x] T016 `sep termbase query`：`--key`／`--section`／`--status`／`--field`／`--exists`；只读 TBX 全文解析，不建索引。（2026-12-02 完成：`query_filters_and_exists`）
+- [x] T017 写回并发与原子性：临时文件＋原子替换；中断不留半写文件；写前校验锁（同仓单写者）。（2026-12-02 完成：`write_atomic`＋`<file>.lock` `create_new`；`lock_blocks_second_writer`）
+- [x] T018 拒绝路径测试：空键、空译法、非法日期、非法状态、重复 key、手改破坏序列化，逐项断言退出码。（2026-12-02 完成：write 模块 10 单测覆盖）
+- [x] T019 G1–G8 试金石通过（多语种、撞形、`#` 节、人名全字段、空值、非拉丁、两个 A 节）。（2026-12-02 完成：真实数据只读试金石，`results/m2/wp02.md` §3）
+- [ ] T020 G9 Rust/Python parity：`sep termbase extract`＋`render` 与 `tools/term_tbx.py` 同输入对跑，样本与全量均字节一致。（**前提已变，待裁**：WP-01 换 profile 后 `tools/term_tbx.py` 的 `render()` 仍是旧口径，字节必然不同；`render` 属 WP-03 T023。建议重定义为 extract 语义对账〔已完成：MD 数据行 9244／4935 与 TBX 逐一相等〕，render 字节 parity 归 WP-03 T024。见 `results/m2/wp02.md` §4）
+- [x] T021 WP-02 验收：子命令测试全绿；校验输出与试金石记录入 `results/m2/`。（2026-12-02 完成：`results/m2/wp02.md`；cargo test 119＋4、clippy、check_all 25 全绿；T020 待裁）
 
 ## WP-03 Markdown 渲染与 parity（M3，Rust）
 

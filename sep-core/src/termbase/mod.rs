@@ -5,6 +5,7 @@ pub mod md;
 pub mod tbx;
 
 mod extract;
+mod write;
 
 use std::path::Path;
 
@@ -38,6 +39,91 @@ pub enum TermbaseCommand {
         #[arg(long)]
         idempotent: bool,
     },
+    /// 新增条目（六项必填：key／原文／译法／依据／日期／owner）
+    Add {
+        #[arg(long, default_value = "terms")]
+        kind: String,
+        #[arg(long)]
+        key: Option<String>,
+        #[arg(long)]
+        source: Option<String>,
+        #[arg(long)]
+        target: Option<String>,
+        #[arg(long = "source-ref")]
+        source_ref: Option<String>,
+        #[arg(long)]
+        date: Option<String>,
+        #[arg(long)]
+        owner: Option<String>,
+        #[arg(long)]
+        section: Option<String>,
+        #[arg(long)]
+        first: Option<String>,
+        #[arg(long)]
+        definition: Option<String>,
+        #[arg(long = "subject-field")]
+        subject_field: Option<String>,
+        #[arg(long)]
+        relation: Option<String>,
+        #[arg(long)]
+        alias: Option<String>,
+        #[arg(long)]
+        nationality: Option<String>,
+        #[arg(long)]
+        life: Option<String>,
+    },
+    /// 改字段（白名单；改 status 须 --reason 与 --date；写后自动 check）
+    Set {
+        #[arg(long, default_value = "terms")]
+        kind: String,
+        #[arg(long)]
+        key: String,
+        #[arg(long)]
+        field: String,
+        #[arg(long)]
+        value: String,
+        #[arg(long)]
+        date: Option<String>,
+        #[arg(long)]
+        reason: Option<String>,
+    },
+    /// 置 deprecated（保留原行）
+    Deprecate {
+        #[arg(long, default_value = "terms")]
+        kind: String,
+        #[arg(long)]
+        key: String,
+        #[arg(long)]
+        date: String,
+    },
+    /// 改键（同步改 @id，旧 id 入 formerId；撞形不合并）
+    Rename {
+        #[arg(long, default_value = "terms")]
+        kind: String,
+        #[arg(long = "old")]
+        old_key: String,
+        #[arg(long = "new")]
+        new_key: String,
+        #[arg(long)]
+        date: String,
+    },
+    /// 查询（只读全文解析；--exists 仅判存在）
+    Query {
+        #[arg(long, default_value = "terms")]
+        kind: String,
+        #[arg(long)]
+        key: Option<String>,
+        #[arg(long)]
+        section: Option<String>,
+        #[arg(long)]
+        status: Option<String>,
+        #[arg(long)]
+        field: Option<String>,
+        #[arg(long)]
+        value: Option<String>,
+        #[arg(long)]
+        exists: Option<String>,
+    },
 }
 
 pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
@@ -57,5 +143,88 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
         TermbaseCommand::Check { kind, idempotent } => {
             extract::run_check(root, &kind, idempotent)
         }
+        TermbaseCommand::Add {
+            kind,
+            key,
+            source,
+            target,
+            source_ref,
+            date,
+            owner,
+            section,
+            first,
+            definition,
+            subject_field,
+            relation,
+            alias,
+            nationality,
+            life,
+        } => write::add(
+            root,
+            &write::AddArgs {
+                kind: &kind,
+                key: key.as_deref().unwrap_or(""),
+                source: source.as_deref().unwrap_or(""),
+                target: target.as_deref().unwrap_or(""),
+                source_ref: source_ref.as_deref().unwrap_or(""),
+                date: date.as_deref().unwrap_or(""),
+                owner: owner.as_deref().unwrap_or(""),
+                section: section.as_deref(),
+                first: first.as_deref(),
+                definition: definition.as_deref(),
+                field: subject_field.as_deref(),
+                relation: relation.as_deref(),
+                alias: alias.as_deref(),
+                nationality: nationality.as_deref(),
+                life: life.as_deref(),
+            },
+        ),
+        TermbaseCommand::Set {
+            kind,
+            key,
+            field,
+            value,
+            date,
+            reason,
+        } => write::set(
+            root,
+            &write::SetArgs {
+                kind: &kind,
+                key: &key,
+                field: &field,
+                value: &value,
+                date: date.as_deref(),
+                reason: reason.as_deref(),
+            },
+        ),
+        TermbaseCommand::Deprecate { kind, key, date } => {
+            write::deprecate(root, &kind, &key, &date)
+        }
+        TermbaseCommand::Rename {
+            kind,
+            old_key,
+            new_key,
+            date,
+        } => write::rename(root, &kind, &old_key, &new_key, &date),
+        TermbaseCommand::Query {
+            kind,
+            key,
+            section,
+            status,
+            field,
+            value,
+            exists,
+        } => write::query(
+            root,
+            &write::QueryArgs {
+                kind: &kind,
+                key: key.as_deref(),
+                section: section.as_deref(),
+                status: status.as_deref(),
+                field: field.as_deref(),
+                value: value.as_deref(),
+                exists: exists.as_deref(),
+            },
+        ),
     }
 }

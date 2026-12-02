@@ -76,6 +76,7 @@ pub fn parse(path: &Path, default_header: &[&str]) -> Result<Table, String> {
         Some(default_header.iter().map(|s| s.to_string()).collect())
     };
     let mut section = String::new();
+    let mut fence = false;
     let mut pipe_lines = 0usize;
     let mut header_lines = 0usize;
     let mut separator_lines = 0usize;
@@ -84,6 +85,13 @@ pub fn parse(path: &Path, default_header: &[&str]) -> Result<Table, String> {
     for (idx, raw) in text.lines().enumerate() {
         let line_no = idx + 1;
         let line = raw.trim();
+        if line.starts_with("```") {
+            fence = !fence;
+            continue;
+        }
+        if fence {
+            continue;
+        }
         if let Some(rest) = line.strip_prefix("## ") {
             section = rest.trim().to_string();
             continue;
@@ -165,6 +173,17 @@ mod tests {
         assert_eq!(t.rows[2].order, 2);
         assert_eq!(t.header_lines, 2);
         assert_eq!(t.separator_lines, 2);
+    }
+
+    #[test]
+    fn fenced_code_block_rows_are_ignored() {
+        let p = tmp(
+            "fence",
+            "# t\n\n## A\n\n| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- |\n| 真行 | real | 真 | a/r | ADR | 2026-12-01 |\n\n## 登记格式说明\n\n```\n| 示例键 | ex | 示例 | a/e | ADR | 2026-12-01 |\n```\n",
+        );
+        let t = parse(&p, TERM_HEADER).expect("parse");
+        assert_eq!(t.rows.len(), 1);
+        assert_eq!(t.rows[0].cell("键"), "真行");
     }
 
     #[test]

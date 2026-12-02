@@ -524,6 +524,11 @@ pub fn validate(records: &[Record], kind: Kind) -> Vec<String> {
         if rec.owner.trim().is_empty() {
             errors.push(format!("{} 缺 owner", rec.id));
         }
+        if !(rec.section == "#"
+            || (rec.section.len() == 1 && rec.section.as_bytes()[0].is_ascii_uppercase()))
+        {
+            errors.push(format!("{} section 非法: {}", rec.id, rec.section));
+        }
         if rec.view != kind.view() {
             errors.push(format!("{} view 非法: {}", rec.id, rec.view));
         }

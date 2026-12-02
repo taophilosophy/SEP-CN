@@ -56,8 +56,8 @@
 
 ## W2 069 TBX（74 项，正本见 069 tasks.md）
 
-- [x] T020 执行 069 WP-01（T001–T010，10 项）：TBX 唯一载体、profile、extract、折叠等价、id、抽取对账、序列化确定性、封存、验收。（2026-12-01 完成：ADR-0106；`baseline/termbase/{terms,persons}.tbx` 与 profile；`sep termbase extract/check`；260 例折叠对账；cargo test 43、clippy、deny、check_all 24/24；证据 `specs/069-tbx-standardization/results/m1/`）
-- [ ] T021 执行 069 WP-02（T011–T021，11 项）：add／set／deprecate／rename／check／query、并发原子、拒绝路径、G1–G9、WP 验收。
+- [x] T020 执行 069 WP-01（T001–T010，10 项）：TBX 唯一载体、profile、extract、折叠等价、id、抽取对账、序列化确定性、封存、验收。（2026-12-01 完成：ADR-0106；`baseline/termbase/{terms,persons}.tbx` 与 profile；`sep termbase extract/check`；260 例折叠对账；cargo test 43、clippy、deny、check_all 24/24；证据 `specs/069-tbx-standardization/results/m1/`。**2026-12-02 WP-02 回修**：`md::parse` 原不跳过围栏代码块，误将人名表 `## 登记格式说明` 的 43 行示例抽为记录；已修并重抽，persons 4978→4935，独立行数对账 9244／4935 相等，见 `results/m2/wp02.md` §2）
+- [ ] T021 执行 069 WP-02（T011–T021，11 项）：add／set／deprecate／rename／check／query、并发原子、拒绝路径、G1–G9、WP 验收。（进展 2026-12-02：T011–T019、T021 完成，write 模块 10 单测、cargo test 119＋4 全绿，`specs/069-tbx-standardization/results/m2/wp02.md`；T020 G9 parity 因 WP-01 换 profile、`render` 属 WP-03 而前提失效，待裁）
 - [ ] T022 执行 069 WP-03（T022–T029，8 项）：MD 模板、render、字节 parity、幂等、头注入、check-md、删 Python、WP 验收。
 - [ ] T023 执行 069 WP-04（T031–T037，7 项）：写入器清零、读取器清点/回归、站点验证、零新增 Python、WP 验收。
 - [ ] T024 执行 069 WP-05（T041–T045，10 项）：切换 ADR、三次 parity、回退演练、文档同步、WP 验收。
