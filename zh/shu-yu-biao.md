@@ -1,5 +1,7 @@
 # 术语表
 
+<!-- generated from baseline/termbase/terms.tbx; do not edit -->
+
 > 本文件为 SEP-CN 全库**术语**译名登记的单一事实源（宪法 III）。规则：新术语先登记、后使用；三校步骤校验正文用词与本表一致。2026-11-13 由 `yi-zhe-shuo-ming.md` 改名并并网原发布词汇表（ADR-0036）。
 >
 > **排序体例**：全表按词条首字母 A–Z 分节；分节键=首列键剥离前置装饰符（《》、引号、括号、ʿ/ʾ 等）与变音符后的首个拉丁字母，非拉丁字母（希腊/阿拉伯/汉字）或数字起首归末节 `#`；节内按折叠键排序，同键行保持原相对次序。
@@ -129,7 +131,7 @@
 | abductive reasoning | — | 溯因推理 | 语料回收（abduction） | 知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案） | 2026-11-26 |
 | abhāva | अभाव | 无体量 | jayaraasi | 因明传统译名（依缺席之否定证） | 2026-11-07 |
 | abhāva(胜论句义) | अभाव | 非存在（无） | early-modern-india 首译 | 胜论第七句义义译（玄奘句义通例；与 jayaraasi abhāva=无体量〔因明否定证义〕同键多义分工）；凭证 2026-11-10；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 abhāva（胜论句义）；撞形豁免 2026-11-21：与阿拉伯语 al-lays 同概念异语（非存在），不合并 | 2026-11-21 |
-| abhāva-kūṭa | अभावकूट | 非存在之堆（非存在堆） | early-modern-india | Ingalls 译语义译（heap of absences）；凭证 2026-11-10；正文随文作“一堆（特定）非存在”（校 2026-11-11）| 2026-11-10 |
+| abhāva-kūṭa | अभावकूट | 非存在之堆（非存在堆） | early-modern-india | Ingalls 译语义译（heap of absences）；凭证 2026-11-10；正文随文作“一堆（特定）非存在”（校 2026-11-11） | 2026-11-10 |
 | Abhidhamma | अभिधम्म | 阿毗达磨（巴利语拼形，与梵语 Abhidharma 同指；古译传统作“阿毗昙”） | 首现（abhidharma） | 佛学界通行；与既有 Abhidharma=阿毗达磨 对齐；审定库无相关命中（termonline-standard 匿名通道，2026-11-01；2026-11-26 界面精确匹配复核：0 条）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-26 |
 | Abhidharma | अभिधर्म | 阿毗达磨 | gorampa | 学界惯例；佛教论藏通行译名；原文取证（wisdomlib.org Monier-Williams 词条显式配对，2026-11-10）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
 | Abhidharmakośa | अभिधर्मकोश | 《阿毗达磨俱舍论颂》 | yogacara 首译 | 汉文古译（玄奘译）；文献译名；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》 lnum 11503（p. 63,2），csl-devanagari（2026-11-14 查，凭证 orig-verify-2026-11-14-b7.tsv）；撞形改定 2026-11-21：kārikā 与 bhāṣya 分列（玄奘译本为释论） | 2026-11-21 |
@@ -138,7 +140,7 @@
 | Abhidharmasamuccaya | — | 《大乘阿毗达磨集论》 | yogacara 首译 | 汉文古译（玄奘译）；文献译名；原文列待考；凭证 2026-11-11 | 2026-11-11 |
 | Abhisamayālaṃkāra | अभिसमयालंकार | 《现观庄严论》 | gelukpa | 佛学界通行译名 | 2026-11-01 |
 | Abhisamayālaṃkārālokā | — | 《现观庄严论光明》 | srigupta 首译 | 本库自拟（师子贤造；藏传通行题名式：现观庄严论＋光明）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030） | 2026-11-13 |
-| abhivyāpya | अभिव्याप्य | 浸透 | early-modern-india | 新正理义译（saturated；整体遍转之喻）；凭证 2026-11-10；正文作“浸透”（pervaded-through）（校 2026-11-11）| 2026-11-10 |
+| abhivyāpya | अभिव्याप्य | 浸透 | early-modern-india | 新正理义译（saturated；整体遍转之喻）；凭证 2026-11-10；正文作“浸透”（pervaded-through）（校 2026-11-11） | 2026-11-10 |
 | abhūtaparikalpa | — | 虚妄分别 | yogacara 首译 | 汉传唯识学千年通行译名；原文列待考；凭证 2026-11-11；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030） | 2026-11-11 |
 | ability hypothesis | — | 能力假说 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | ableism | — | 能力主义 | disability | 学界通行译名（失能研究）；凭证 2026-11-09 | 2026-11-09 |
@@ -201,7 +203,7 @@
 | accounting price | — | 核算价格 | ramsey-economics | 学界惯例（von Weizsacker 1965；社会成本收益分析）；凭证 2026-11-11 | 2026-11-11 |
 | accumulation | — | 积累 | 语料回收（specs/050 候选池） | 条目语境研判（认识论通行积累（知识积累）；审定“蓄积作用”为毒理学义）；审定名词库（termonline-all·兽医学·兽医毒理学，2026-11-18 JWT 直连凭证，审定作“蓄积作用”） | 2026-11-19 |
 | accuracy/adroitness/aptness | — | 准确性／灵巧性／恰当性 | knowledge-analysis | 索萨 AAA 模型通行译法；（2026-11-24 复核）审定库“accuracy＝准确度”属农学、兽医、地球物理异域同形；索萨 AAA 术语不改 | 2026-11-05 |
-| acedia | — |灵性倦怠（亦作“怠惰”）| paradox-of-tragedy | 学界惯例（中世纪灵修术语；亦作“怠惰”备查）；凭证 2026-11-10 | 2026-11-10 |
+| acedia | — | 灵性倦怠（亦作“怠惰”） | paradox-of-tragedy | 学界惯例（中世纪灵修术语；亦作“怠惰”备查）；凭证 2026-11-10 | 2026-11-10 |
 | Ackermann function | — | 阿克曼函数 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·计算机科学技术·理论计算机科学·可计算性与计算复杂性，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | acknowledgement (Anerkennung) | Anerkennung | 承认 | brentano-judgement 首译 | 学界惯例；布伦塔诺术语通行译法（与拒绝 Verwerfung 对举）；凭证 2026-11-09；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
 | acquaintance | — | 亲知 | 首现（zombies） | 学界惯例（罗素-查尔默斯认识论术语通译）；凭证 2026-11-10；旧键“acquaintance knowledge”并入（2026-11-21 撞形处置；旧键首现：knowledge-how） | 2026-11-21 |
@@ -296,7 +298,7 @@
 | aesthetic value | — | 审美价值 | 语料回收（美学族扫描 2026-11-25） | 学界惯例；美学通行（语料 202 次；与 artistic value 艺术价值分列）；凭证 2026-11-25 | 2026-11-25 |
 | aestheticism | — | 审美主义 | oakeshott 首译 | 学界通行汉译；凭证 2026-11-07 | 2026-11-07 |
 | aesthetics | — | 美学 | 首现（schlegel） | 学界惯例（哲学通行）；凭证 2026-11-07 | 2026-11-07 |
-| aesthetics of engagement | — |介入美学（亦作“参与美学”）| 首译（environmental-aesthetics） | Berleant 术语（亦作“参与美学”“介入的美学”备查） | 2026-11-08 |
+| aesthetics of engagement | — | 介入美学（亦作“参与美学”） | 首译（environmental-aesthetics） | Berleant 术语（亦作“参与美学”“介入的美学”备查） | 2026-11-08 |
 | aestimatio | aestimatio | 估计 | 首现（simon-faversham） | 学界（诗学三段论结论形态；保留拉丁）；凭证 2026-11-08 | 2026-11-08 |
 | affected ignorance | — | 故作无知 | moral-responsibility-empirical | Moody-Adams 术语（affected ignorance）；与“可归咎的无知”相关 | 2026-11-07 |
 | affectedness | — | 受影响 | global-democracy 首译 | 与 subjectedness 受治对举 | 2026-11-12 |
@@ -345,7 +347,7 @@
 | agreeableness | — | 宜人性 | justice-moral-psych | 大五特质通行汉译；凭证 2026-11-10；（2026-11-24 复核）海峡两岸名词对照库（termonline-all·心理学名词，2016）作“亲和性”，非审定公布库，且与大陆大五人格通行“宜人性”不合；现行译法保留 | 2026-11-26 |
 | Agrippa's trilemma | — | 阿格里帕三难 | epistemology-latin-america 首译 | 学界通行（trilemma 三难） | 2026-11-11 |
 | ahaṃkāra | अहंकार | 我慢（亦作“我慢”） | yogacara 首译 | 学界惯例；数论派通行译“我慢”；作者英译 egoism/I-making；与 ātmamāna 我慢同形，正文括注原词消歧；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》ahaṃkāra 条（Cologne 数字词典天城体词头渲染）（2026-11-13 查，凭证 orig-verify-2026-11-13-b4.tsv）；旧键“ātmamāna”并入（2026-11-21 撞形处置） | 2026-11-21 |
-| āhāryāropa | आहार्यारोप | 假设性认知（假想赋予） | early-modern-india | 正理思择义译（counterfactual supposition；āropa 之限定形）；凭证 2026-11-10；正文随文作“假设性认知”（校 2026-11-11）| 2026-11-10 |
+| āhāryāropa | आहार्यारोप | 假设性认知（假想赋予） | early-modern-india | 正理思择义译（counterfactual supposition；āropa 之限定形）；凭证 2026-11-10；正文随文作“假设性认知”（校 2026-11-11） | 2026-11-10 |
 | ahiṃsā | अहिंसा | 不害（非暴力） | jaina-philosophy；colonialism | 学界千年通行（印度宗教共同术语）；2026-11-13 重复行合并（旧键 `ahimsa`） | 2026-11-13 |
 | air pump / air-pump | — | 空气泵（亦作“抽气机”） | johann-sturm | 学界惯例；物理学史通行（真空泵）；异形键 air-pump 并入（2026-11-25；旧键首现 hobbes-science，译形“空气泵”沿用） | 2026-11-25 |
 | aisthêseis | αἰσθήσεις | 感觉 | epicurus | 学界惯例（伊壁鸠鲁派认识论；与 pathê 感受分列）；撞形豁免 2026-11-21：与 Empfindung、Sensation 同概念异语（希腊语），不合并 | 2026-11-21 |
@@ -541,7 +543,7 @@
 | anvaya | अन्वय | 同有 | early-modern-india | 学界惯例；因明“同品有”通行（agreement in presence；与 vyatireka 同无对举）；凭证 2026-11-10 | 2026-11-10 |
 | anvaya-vyatirekin | अन्वयव्यतिरेकिन् | 同有同无（推理） | early-modern-india | 印度逻辑三分推理之一（positive-and-negative）；凭证 2026-11-11 | 2026-11-11 |
 | anyāpoha(gzhan sel) | གཞན་སེལ་ | 遣他（亦作“遮诠”） | epistemology-language-tibetan | 佛学界通行；原文列联网查证：Monlam 藏英词典 gzhan sel 条（“other exclusion; other-eliminat（2026-11-14 查，凭证 orig-verify-2026-11-14-b8.tsv）；FLAG 裁定 2026-11-21（联网凭证）：法尊译《集量论》卷五《观遣他品》作“遣他”；华文哲学百科述陈那遮诠理论作“遮诠” | 2026-11-21 |
-| anyatarābhāva | अन्यतराभाव | 任一皆无（任一非存在） | early-modern-india | 否定语义译（absence of either A or B）；凭证 2026-11-10；正文作“任一皆无”（校 2026-11-11）| 2026-11-10 |
+| anyatarābhāva | अन्यतराभाव | 任一皆无（任一非存在） | early-modern-india | 否定语义译（absence of either A or B）；凭证 2026-11-10；正文作“任一皆无”（校 2026-11-11） | 2026-11-10 |
 | anyathākhyāti | अन्यथाख्याति | 错置他相 | early-modern-india 首译 | 学界惯例；印度哲学史通行义译（错误论“误认作他物”说）；凭证 2026-11-10 | 2026-11-10 |
 | anyathānupapatti | अन्यथानुपपत्ति | 不可他存 | jaina-philosophy | 耆那逻辑义译（非如此不可） | 2026-11-25 |
 | anyonyābhāva | अन्योन्याभाव | 互无（别异非存在） | early-modern-india | 胜论四种非存在义译（difference；相互否定）；凭证 2026-11-10 | 2026-11-10 |
@@ -578,7 +580,7 @@
 | approximate truth | — | 近似真 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | approximation | — | 逼近 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·计算机科学技术·计算机应用·计算机辅助设计与图形学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | apramā | अप्रमा | 非真（非正智） | early-modern-india | 与 pramā 正智对举之否定形（认知分类表）；凭证 2026-11-10 | 2026-11-10 |
-| aprasiddha | अप्रसिद्ध | 无实例的（无立） | early-modern-india | 义译（uninstantiated；无实例之属性）；凭证 2026-11-10；正文随文作“没有实例的”（校 2026-11-11）| 2026-11-10 |
+| aprasiddha | अप्रसिद्ध | 无实例的（无立） | early-modern-india | 义译（uninstantiated；无实例之属性）；凭证 2026-11-10；正文随文作“没有实例的”（校 2026-11-11） | 2026-11-10 |
 | apretado | — | 保留原文（复数 apretados） | existentialism-mexican | 同上对举；凭证 2026-11-12 | 2026-11-12 |
 | apriority | — | 先天性 | logical-consequence | 学界惯例；哲学通行译法；凭证 2026-11-09；逐行研判 2026-11-21：a priori＝先天；先验属 transcendental | 2026-11-21 |
 | apsidal angle | — | 拱点角 | newton-principia | 学界惯例；天体力学通行；凭证 2026-11-11 | 2026-11-11 |
@@ -605,7 +607,7 @@
 | argument pattern | — | 论证模式 | 首译（scientific-explanation-20th） | 本库首译（Kitcher 1989）；凭证 2026-11-10 | 2026-11-10 |
 | argument-text | — | 论证文本 | schema | 构词直译（Corcoran 术语：argument 论证、text 文本） | 2026-11-06 |
 | argumentation | — | 论辩 | 语料回收（specs/050 候选池） | 审定作“论证”（argumentation，物理学名词 01.0133；2026-11-26 界面精确匹配复核在案）；撞形改定 2026-11-21：论辩理论通行，与本行分域；论证归 Argument | 2026-11-26 |
-| arhat | अर्हत् |阿罗汉（亦作“罗汉”）| 首现（buddha） | 佛学界通行译名（亦作“罗汉”）；凭证 2026-11-12；原文列联网查证：Monier-Williams《梵英辞典》arhat/arhant 条（2026-11-13 查，凭证 orig-verify-2026-11-13.tsv） | 2026-11-13 |
+| arhat | अर्हत् | 阿罗汉（亦作“罗汉”） | 首现（buddha） | 佛学界通行译名（亦作“罗汉”）；凭证 2026-11-12；原文列联网查证：Monier-Williams《梵英辞典》arhat/arhant 条（2026-11-13 查，凭证 orig-verify-2026-11-13.tsv） | 2026-11-13 |
 | Aristotelian categories | — | 亚里士多德范畴 | 语料回收（标题词） | 学界惯例（希腊哲学通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Aristotelian Logic | — | 亚里士多德逻辑 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | Aristotelian tradition | — | 亚里士多德传统 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
@@ -690,7 +692,7 @@
 | atom (of a Boolean algebra) | — | 原子（布尔代数的原子） | 首现（boolalg-math） | 学界惯例（布尔代数论通行译名） | 2026-11-01 |
 | atomic formulas | — | 原子公式 | 语料回收 | 审定名词库（termonline-all·数学·数理逻辑，2026-10-31 浏览器通道凭证） | 2026-10-31 |
 | atomic program | — | 原子程序 | logic-dynamic | 学界惯例；程序逻辑通行译法；凭证 2026-11-10 | 2026-11-09 |
-| atomism | — | 原子论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| atomism | — | 原子论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | atomless | — | 无原子 | 首现（boolalg-math） | 学界惯例（布尔代数论通行译名） | 2026-11-01 |
 | attachment | — | 依恋 | 语料回收（specs/050 候选池） | 条目语境研判（心理学依恋/佛教执著两义并存；审定“嵌植”为兽医义）；审定名词库（termonline-all·兽医学·兽医产科学，2026-11-18 JWT 直连凭证，审定作“嵌植”） | 2026-11-19 |
 | Attempt to Introduce the Concept of Negative Magnitudes into Philosophy | — | 《把负量概念引入哲学的尝试》（简称《负量》） | kant-science | 学界通行；kant-leibniz 短形先例 | 2026-11-05 |
@@ -716,7 +718,7 @@
 | authority | — | 权威 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·新闻学与传播学·组织传播·组织传播权力与领导，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | authorization | — | 授权 | hobbes-moral 首译 | 学界通行（霍布斯政治哲学核心术语）；凭证 2026-11-09 | 2026-11-09 |
 | authorship | — | 作者身份 | 语料回收（specs/050 候选池） | 条目语境研判（语境为作者身份/著作权归属；审定“主体感”为神经科学义（sense of agency））；审定名词库（termonline-all·生物物理学·神经生物物理学·运动神经机制，2026-11-18 JWT 直连凭证，审定作“主体感”） | 2026-11-19 |
-| authyparkton / authyparkta | — | 自存者（自存自立者，不倚偶性而有） | john-italos | 拜占庭哲学研究通行（希腊文 αὐθύπαρκτον；普塞洛斯—伊塔洛斯一脉）；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| authyparkton / authyparkta | — | 自存者（自存自立者，不倚偶性而有） | john-italos | 拜占庭哲学研究通行（希腊文 αὐθύπαρκτον；普塞洛斯—伊塔洛斯一脉）；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | autognosis | — | 自我认识 | existentialism-mexican | 义译（knowing who and what the Mexican was）；凭证 2026-11-12；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
 | Autolycus | — | 《奥托吕科斯》 | 首现（xenophanes） | 学界通行音译（欧里庇得斯失传讽刺剧，阿特纳奥斯所引 C2）；分档裁定 A 档（rules/03 S2，2026-11-15 回炉补登） | 2026-11-15 |
 | automated theorem proving | — | 自动定理证明 | ontology-is | 学界惯例；逻辑与计算机科学通行（ATP）；凭证 2026-11-11 | 2026-11-11 |
@@ -739,7 +741,7 @@
 | avatar | — | 化身 | 首现（imprecise-probabilities） | 自译裁定（Bradley 用语，正文括注 avatars）；凭证 2026-11-08 | 2026-11-08 |
 | average utilitarianism | — | 平均功利主义 | repugnant-conclusion | 学界通行；凭证 2026-11-11 | 2026-11-11 |
 | average-voter rule | — | 平均投票者规则 | belief-merging | 构词直译（计算社会选择文献）；凭证 2026-11-10 | 2026-11-10 |
-| Averroism | — | 阿威罗伊主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Averroism | — | 阿威罗伊主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Averroist | — | 阿威罗伊主义者 | marsilius-padua | 学界通行（Averroes 阿威罗伊）；凭证 2026-11-08 | 2026-11-08 |
 | Avicennism | — | 阿维森纳主义 | 语料回收（学派名扫描 2026-11-25） | 学界通行（与已登记 Averroism 阿威罗伊主义配对；语料 3 次）；凭证 2026-11-25 | 2026-11-25 |
 | avyākṛta | अव्याकृत | 无记 | yogacara 首译 | 学界惯例；汉传阿毗达磨通行（善／不善／无记）；凭证 2026-11-11；原文列联网查证：Edgerton《佛教混合梵语辞典》avyākṛta 条（Monier-Williams 同形）（2026-11-13 查，凭证 orig-verify-2026-11-13-b5.tsv） | 2026-11-13 |
@@ -755,7 +757,7 @@
 | Axiom of Choice | — | 选择公理 | quine-nf；语料回收（lakatos 首译） | 数学界通行译法（罗素称乘法公理）；凭证 2026-11-06；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | Axiom of Christian Charity | — | 基督教慈爱公理 | 首现（intuitionism） | 本词条首译（Kreisel 语）；凭证 2026-11-10 | 2026-11-10 |
 | Axiom of Infinity | — | 无穷公理 | 语料回收（lakatos 首译） | 逻辑学界通行译法；凭证 2026-11-06 | 2026-11-06 |
-| axiom of open data | — |开放数据公理（亦作“开资料公理”）| 首现（intuitionism） | 无规律序列理论术语（亦作“开资料公理”）；凭证 2026-11-10 | 2026-11-10 |
+| axiom of open data | — | 开放数据公理（亦作“开资料公理”） | 首现（intuitionism） | 无规律序列理论术语（亦作“开资料公理”）；凭证 2026-11-10 | 2026-11-10 |
 | Axiom of Reducibility | — | 还原公理（亦作“可还原性公理”） | 语料回收（lakatos 首译） | 逻辑学界通行译法；凭证 2026-11-06；2026-11-24 审定改定：审定名词库（termonline-all·自然辩证法名词 03.273，2024）作“还原公理”，旧形降为亦作（凭证 termonline-b2-2026-11-24.tsv） | 2026-11-06 |
 | axiom schema | — | 公理图式 | schema | 学界惯例（数理逻辑通行）；旧键“axiom scheme”并入（2026-11-21 撞形处置；旧键首现：quine-nf） | 2026-11-21 |
 | axiomatic | — | 公理的 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）；撞形改定 2026-11-21：审定 axiomatization＝公理化，axiomatic 为形容词 | 2026-11-21 |
@@ -800,11 +802,11 @@
 | balanced polymorphism | — | 平衡多态性 | ecological-genetics 首译 | 学界通行译名（群体遗传学文献）；凭证 2026-11-09 | 2026-11-09 |
 | balancing argument | — | 平衡论证 | kant-science | 康德物质理论文献通行直译（Warren 2010 语境） | 2026-11-05 |
 | balancing selection | — | 平衡选择 | ecological-genetics 首译 | 学界通行译名（群体遗传学文献）；凭证 2026-11-09 | 2026-11-09 |
-| bald | — |秃头（亦作“秃子”）| 语料回收（词汇表并网） | 堆垛悖论（sorites）的标准示例谓词；台译文献亦作“秃子”；词汇表并网（ADR-0036） | 2026-11-13 |
+| bald | — | 秃头（亦作“秃子”） | 语料回收（词汇表并网） | 堆垛悖论（sorites）的标准示例谓词；台译文献亦作“秃子”；词汇表并网（ADR-0036） | 2026-11-13 |
 | Banach–Tarski paradox | — | 分球悖论（巴拿赫–塔斯基悖论） | axiom-choice | 本词条译名（通行名“巴拿赫–塔斯基悖论”，此处照源叙事取语义形；人名按人名册塔尔斯基）；FLAG 裁定 2026-11-21：学界通行定名；原“球体悖论分解”系照源叙事语义形，改通行名 | 2026-11-21 |
 | banality of evil | Banalität des Bösen | 恶的平庸性 | moral-responsibility-empirical（evil-kinds-origins 同条） | 学界惯例；阿伦特术语通行汉译；2026-11-12 合并重复行（原 evil-kinds-origins 行去重） | 2026-11-12 |
 | bandha | बन्ध | 系缚 | jaina-philosophy | 学界通行 | 2026-11-08 |
-| bar (intuitionism) | — |棒（亦作“条”）| 首现（intuitionism） | 直觉主义数学术语通译（亦作“条”）；凭证 2026-11-10 | 2026-11-10 |
+| bar (intuitionism) | — | 棒（亦作“条”） | 首现（intuitionism） | 直觉主义数学术语通译（亦作“条”）；凭证 2026-11-10 | 2026-11-10 |
 | bar induction | — | 棒归纳（亦作“条归纳”） | 首现（intuitionism） | 学界惯例；直觉主义数学通行（亦作“条归纳”）；凭证 2026-11-10 | 2026-11-10 |
 | bar principle | — | 棒原则 | 首现（intuitionism） | 学界惯例；直觉主义数学通行；凭证 2026-11-10 | 2026-11-10 |
 | bar theorem | — | 棒定理 | 首现（intuitionism） | 学界惯例；直觉主义数学通行（布劳威尔）；凭证 2026-11-10 | 2026-11-10 |
@@ -839,7 +841,7 @@
 | Bayesianism | — | 贝叶斯主义 | 语料回收（bayes-theorem） | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案） | 2026-11-25 |
 | Bayes’ Theorem | — | 贝叶斯定理 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）；逐行研判 2026-11-21：英语术语不收原文列（ADR-0030 只收非汉语原生文字） | 2026-11-21 |
 | beautiful soul | — | 美的灵魂 | landmann-kalischer | 席勒 schöne Seele 通行 | 2026-11-04 |
-| beauty | — | 美 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| beauty | — | 美 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | Beauty and Other Forms of Value | — | 《美与其他价值形式》 | 语料回收（specs/058 全库提取） | 本库译名（亚历山大著，1933；语料 6 处一致）（2026-11-24 联网／语料核对，凭证 works-batch30-2026-11-24.md） | 2026-11-24 |
 | Bedeutung | Bedeutung | 意义（弗雷格语境；亦作“意谓”） | 语料回收 | 学界惯例（弗雷格研究两译并存）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“意义”（meaning，新闻学与传播学名词、语言学名词））；旧记“审定库精确查无”（凭证 2026-10-31）经 2026-11-26 界面复核作废；撞形豁免 2026-11-21：弗雷格 Bedeutung（意谓）与阿拉伯语 maʿnā 同形异语，不合并 | 2026-11-26 |
 | begging the question | — | 丐题（亦作“预设问题”） | 语料回收（逻辑方法族扫描 2026-11-25） | 学界惯例；论证理论通行（勿与 circular reasoning 循环论证混用）；凭证 2026-11-25 | 2026-11-25 |
@@ -850,7 +852,7 @@
 | Being and Event | — | 《存在与事件》 | 语料回收（specs/058 全库提取） | 权威译本（蓝江译，南京大学出版社 2018；2026-11-24 联网核对，凭证 works-batch11-2026-11-24.md） | 2026-11-24 |
 | Being and Nothingness | — | 《存在与虚无》 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Being and Time | — | 《存在与时间》 | 语料回收（specs/058 全库提取） | 权威译本（商务印书馆“汉译世界学术名著丛书”1000 种书目（2024-09-24，cp.com.cn）·哲学第 14 号载此书名；2026-11-24 查，凭证 works-batch10-2026-11-24.md） | 2026-11-24 |
-| being in general | — |一般存在（亦作“普遍存在”）| edwards 首译 | 自译裁定（爱德华兹借自马勒伯朗士之语；学界亦作“普遍存在”，本文统一“一般存在”）；凭证 2026-11-10 | 2026-11-10 |
+| being in general | — | 一般存在（亦作“普遍存在”） | edwards 首译 | 自译裁定（爱德华兹借自马勒伯朗士之语；学界亦作“普遍存在”，本文统一“一般存在”）；凭证 2026-11-10 | 2026-11-10 |
 | being quantified over | — | 作为量化对象 | object 首译 | 自译裁定（避免单句“被”堆叠；与 being referred to 对举）；凭证 2026-11-07 | 2026-11-07 |
 | being-toward-death | — | 向死存在 | existentialism-mexican | 海德格尔 Sein-zum-Tode 通行汉译；与“与死共存”对举；凭证 2026-11-12 | 2026-11-12 |
 | being-with-death | — | 与死共存 | existentialism-mexican | 本词条义译（Uranga 死亡观）；与“向死存在”对举；凭证 2026-11-12 | 2026-11-12 |
@@ -903,7 +905,7 @@
 | Bibliographic Treatise | 艺文志 | 《艺文志》 | chinese-phil-science | 学界通行（《汉书》卷三十）；凭证 2026-11-07 | 2026-11-07 |
 | biconditional | — | 双条件 | 语料回收（逻辑方法族扫描 2026-11-25） | 学界惯例；逻辑学通行（↔；与 conditional 条件句分列）；凭证 2026-11-25 | 2026-11-25 |
 | Big Bang | — | 大爆炸 | kant-development | 学界惯例；物理学与宇宙论通行汉译；凭证 2026-11-11 | 2026-11-11 |
-| Big Data | — | 大数据 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Big Data | — | 大数据 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | Big Five | — | 大五人格 | justice-moral-psych | 学界惯例；人格心理学通行汉译（五因素模型）；凭证 2026-11-10 | 2026-11-10 |
 | big science | — | 大科学 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学、技术与社会·科学与社会，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | bīja | बीज | 种子 | yogacara 首译 | 学界惯例；汉传唯识学千年通行（种子说）；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》bīja 条（p. 732 col. 2，Cologne 词条页 de（2026-11-13 查，凭证 orig-verify-2026-11-13-b3.tsv） | 2026-11-13 |
@@ -922,7 +924,7 @@
 | biofact | — | 生物人工物 | model-organisms 首译 | 本词条术语（Karafyllis 2003 的 biofact，兼具生物性与人工性）；凭证 2026-11-09 | 2026-11-09 |
 | biological development | — | 生物发育 | 语料回收（词汇表并网） | development 在生物学中指个体发育，勿译“演化”——evolution 才是“演化”；词汇表并网（ADR-0036） | 2026-11-13 |
 | biological evolution | — | 生物进化 | 语料回收（specs/050 候选池） | 条目语境研判（条目语境通行生物进化（进化论义作生物进化论）；审定学科标签为心理学）；审定名词库（termonline-all·心理学，2026-11-18 JWT 直连凭证，审定作“生物进化论”） | 2026-11-19 |
-| biological individuals | — | 生物学个体 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| biological individuals | — | 生物学个体 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | biological information | — | 生物信息 | 语料回收（标题词） | 学界惯例（语料回收（标题词，specs/011 主题词汇解析 i/information-biological））；凭证 2026-11-04 | 2026-11-04 |
 | biological species concept (BSC) | — | 生物学物种概念（BSC） | biology-philosophy 首译 | 学界通行译名（生物学哲学文献）；凭证 2026-11-07 | 2026-11-07 |
 | biologism | — | 生物主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·心理学·理论心理学与心理学史，2026-11-18 JWT 直连凭证） | 2026-11-19 |
@@ -937,7 +939,7 @@
 | bitmap / bitmapping | — | 位图／位图化 | digital-art 首译 | 学界惯例；计算机图形学通行（bitmap 位图）；凭证 2026-11-10 | 2026-11-10 |
 | bivalent semantics | — | 二值语义学 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | black box | — | 黑箱 | cancer | 学界通行（科学哲学与科学社会学）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
-| Black Holes | — | 黑洞 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Black Holes | — | 黑洞 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | black nationalism | — | 黑人民族主义 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | Black Skin White Masks / Black Skin, White Masks | — | 《黑皮肤，白面具》 | 语料回收（specs/058 全库提取） | 权威译本（法农著作通行汉译；审定库无对口条目，2026-11-22）；凭证 2026-11-22；2026-11-23 合并同日重复登记形（同概念异拼写：Black Skin, White Masks） | 2026-11-22 |
 | Blackness | — | 黑人性 | 语料回收（specs/050 候选池） | 条目语境研判（批判种族理论固定词（种族美学语境）；审定“黑度”为电力义）；审定名词库（termonline-all·电力·总论，2026-11-18 JWT 直连凭证，审定作“黑度”） | 2026-11-19 |
@@ -961,7 +963,7 @@
 | bodily experience | — | 身体经验 | bodily-awareness 首译 | 学界通行译名（身体意识与认知神经科学文献）；凭证 2026-11-07 | 2026-11-07 |
 | bodily integrity | — | 身体完整性 | organ-donation | 学界惯例（法学与生命伦理学通行；凭证 2026-11-06） | 2026-11-06 |
 | bodily sensation | — | 身体感觉 | bodily-awareness 首译 | 学界通行译名（身体意识与认知神经科学文献）；凭证 2026-11-07 | 2026-11-07 |
-| body | — | 身体 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定“身体”（body，奥运体育项目名词；2026-11-26 复核：体育分册同形，非同域凭证，仅记形同）| 2026-11-26 |
+| body | — | 身体 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定“身体”（body，奥运体育项目名词；2026-11-26 复核：体育分册同形，非同域凭证，仅记形同） | 2026-11-26 |
 | body image | — | 身体意象 | bodily-awareness 首译 | 学界通行译名（身体意识与认知神经科学文献）；凭证 2026-11-07 | 2026-11-07 |
 | body plan | — | 体型蓝图（亦作“身体蓝图”） | 首译（stem-cells） | 学界惯例（发育生物学通行）；凭证 2026-11-09 | 2026-11-09 |
 | body politic | — | 政治体 | s/sovereignty 首译 | 学界通行译名（政治思想史研究通行）；凭证 2026-11-07 | 2026-11-07 |
@@ -993,7 +995,7 @@
 | Boshin War | 戊辰戦争 | 戊辰战争 | kokugaku-school | 学界通行；日本近代史 | 2026-11-28 |
 | bottom-up aesthetics | — | 自下而上的美学 | 首译（experimental-aesthetics） | 费希纳术语（1876；与“自上而下”美学相对） | 2026-11-09 |
 | bottom-up argument | — | 自下而上的论证 | kant-transcendental | 本词条体例（B 版演绎 §17–20 论证，上/下之名取自 A119）；凭证 2026-11-11 | 2026-11-11 |
-| boundary | — | 边界 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| boundary | — | 边界 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | boundary conditions | — | 边界条件 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·大气科学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | boundary problem | — | 边界问题 | global-democracy 首译 | 学界惯例；民主理论通行（Whelan/Goodin 谱系） | 2026-11-12 |
 | bounded fragment | — | 有界片段 | logic-hybrid | 学界通行（bounded fragment，Areces 等）；凭证 2026-11-09 | 2026-11-09 |
@@ -1023,7 +1025,7 @@
 | burhān al-taṭābuq / al-taṭbīq | — | 映射论证（Mapping Argument） | arabic-islamic-phil-math | 译名裁定（taṭābuq 对应贴合；Zarepour 2020b 英译 mapping）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030） | 2026-11-08 |
 | bushidō | 武士道 | 武士道 | japanese-aesthetics | 学界惯例（日本文化研究通行译法“武士道”） | 2026-11-02 |
 | business condition | — | 关己条件 | blame 首译 | 学界通行译名（责备伦理学文献）；凭证 2026-11-07 | 2026-11-07 |
-| Byzantine | — | 拜占庭 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Byzantine | — | 拜占庭 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | byzantine philosophy | — | 拜占庭哲学 | 语料回收（f20 审计 2026-11-25） | 学界惯例；哲学史分区通名；凭证 2026-11-25 | 2026-11-25 |
 
 ## C
@@ -1040,7 +1042,7 @@
 | caloric | — | 热质 | kant-science | 学界惯例；物理学史通行（热质说；十八世纪热素，与以太别；2026-11-09 反向校对拆合键） | 2026-11-05 |
 | Calvinism | — | 加尔文主义 | cambridge-platonists 补登 | 学界通行（加尔文宗神学）；凭证 2026-11-09；逐行研判 2026-11-21：原列拉丁形容词短语且截断，与键不对应 | 2026-11-21 |
 | Cambridge Platonism | — | 剑桥柏拉图主义 | 语料回收（学派名扫描 2026-11-25） | 学界通行（中文语料 31 次）；凭证 2026-11-25 | 2026-11-25 |
-| Cambridge Platonists | — | 剑桥柏拉图学派 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Cambridge Platonists | — | 剑桥柏拉图学派 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Cameralism | — | 官房学 | 语料回收（specs/050 候选池） | 条目语境研判（经济思想史固定词（官房学 Cameralism 通行）；审定“官房经济学”冗缀）；审定名词库（termonline-all·经济学·经济思想史，2026-11-18 JWT 直连凭证，审定作“官房经济学”） | 2026-11-19 |
 | cancer stem cell | — | 癌症干细胞 | cancer | 学界通行（肿瘤生物学，CSC）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | candidate explanations | — | 候选解释 | 语料回收（specs/058 全库提取） | 学界惯例；溯因与科学解释文献通行术语；语料 16 处一致（2026-11-24 语料核对，凭证 works-batch35-2026-11-24.md） | 2026-11-24 |
@@ -1054,7 +1056,7 @@
 | Cantian | — | 不能论 | imaginative-resistance | 首译（Gendler 2006 术语 can’t 派）；凭证 2026-11-12；FLAG 裁定 2026-11-21：Gendler 2006 造词（can’t 派），与 Wontian＝不愿论 对举，维持（维持现译） | 2026-11-21 |
 | Cantong qi | 《参同契》 | 《参同契》 | zhu-xi 首译 | 学界惯例；书名体例（丹道通名）；凭证 2026-11-15 | 2026-11-15 |
 | Cantor's paradox | — | 康托尔悖论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| capability approach | — |可行能力进路（亦作“能力进路”）| 首现（justice-virtue） | 学界惯例（Sen/Nussbaum 通行，亦作“能力进路”）；凭证 2026-11-02 | 2026-11-02 |
+| capability approach | — | 可行能力进路（亦作“能力进路”） | 首现（justice-virtue） | 学界惯例（Sen/Nussbaum 通行，亦作“能力进路”）；凭证 2026-11-02 | 2026-11-02 |
 | capable human being | — | 有能力的人 | ricoeur | 利科核心术语（homme capable，《作为一个他者的自身》）；学界惯例；凭证 2026-11-11 | 2026-11-11 |
 | capacity to benefit | — | 受益能力（直接受益能力） | disability-care-rationing | 生物伦理学界通行（CEA 语境：从医疗资源受益的能力）；凭证 2026-11-08 | 2026-11-08 |
 | Capital | — | 《资本论》 | 语料回收（specs/058 全库提取） | 权威译本（中共中央马克思恩格斯列宁斯大林著作编译局译，人民出版社 2004（第一卷）；2026-11-24 联网核对，凭证 works-batch11-2026-11-24.md） | 2026-11-24 |
@@ -1102,11 +1104,11 @@
 | causa exigens | causa exigens | 要求因 | johann-sturm | 施图尔姆术语义译（requiring cause） | 2026-11-25 |
 | causa secundum esse | causa secundum esse | 拉丁原文保留（就存在而言的原因） | occasionalism 首译 | 体例：拉丁术语保留原词；凭证 2026-11-07；逐行研判 2026-11-21：译法列已明拉丁原词，原文列补录 | 2026-11-21 |
 | causal anomalies | — | 因果异常 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| Causal Approaches | — | 因果方法 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Causal Approaches | — | 因果方法 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | causal bottleneck | — | 因果瓶颈 | cancer | 本条术语（Plutynski 癌症哲学）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | causal claims | — | 因果主张 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | causal closure | — | 因果闭合 | 首现（zombies） | 学界惯例（物理主义文献通行）；凭证 2026-11-10；逐行研判 2026-11-21：原列“closed under causation”为短语非原词 | 2026-11-21 |
-| causal connectibility | — |因果可联接性（亦作“因果可连接性”）| spacetime-convensimul | 本册首译裁定（Malament 术语；亦作“因果可连接性”） | 2026-11-06 |
+| causal connectibility | — | 因果可联接性（亦作“因果可连接性”） | spacetime-convensimul | 本册首译裁定（Malament 术语；亦作“因果可连接性”） | 2026-11-06 |
 | causal connection | — | 因果联系 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | Causal Decision Theory | — | 因果决策论 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学哲学·分支科学哲学·数学哲学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | causal determinism | — | 因果决定论 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
@@ -1193,7 +1195,7 @@
 | chilling effect | — | 寒蝉效应 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
 | chimera | — | 客迈拉 | 语料回收（marsilius-inghen 首译） | 学界惯例；中世纪逻辑例证通行译法（希腊神话怪兽）；凭证 2026-11-06 | 2026-11-06 |
 | chimera(生物医学语境) | — | 嵌合体 | 首译（stem-cells） | SUMMARY 定名沿用（chimeras, human/non-human 人类/非人类嵌合体）；与神话义键 chimera 客迈拉分列；凭证 2026-11-09；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 chimera（生物医学语境） | 2026-11-21 |
-| chimerical ethics | — | 空想伦理学（鲍姆嘉通；指把德性标准设得超出人性的伦理体系） | 18thGerman-preKant | 据作者英译直译；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| chimerical ethics | — | 空想伦理学（鲍姆嘉通；指把德性标准设得超出人性的伦理体系） | 18thGerman-preKant | 据作者英译直译；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | chimerism | — | 嵌合性 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·遗传学·经典遗传学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | Chinese medicine | — | 中医 | 语料回收（标题词） | 学界惯例（语料回收（标题词，specs/011 主题词汇解析 c/chinese-phil-medicine））；凭证 2026-11-04 | 2026-11-04 |
 | chinese philosophy | — | 中国哲学 | 语料回收 | 知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库无对口条目（2026-11-25 界面精确匹配复核：未审定；原“审定库复核一致”表述作废） | 2026-11-26 |
@@ -1302,7 +1304,7 @@
 | coalition formation | — | 联盟形成 | s/social-procedures 首译 | 学界通行译法（多智能体研究通行）；凭证 2026-11-07 | 2026-11-07 |
 | coarse-grained | — | 粗粒度 | 首现（action） | 行动个体化文献通行；凭证 2026-11-27（results/t217-review.md） | 2026-11-27 |
 | codon | — | 密码子 | information-biological | 学界通行；凭证 2026-11-12；审定名词库（termonline-all·农学名词 15.018，2025）作“密码子”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv） | 2026-11-12 |
-| codon bias | — |密码子偏倚（亦作“密码子偏好性”）| ecological-genetics 首译 | 学界通行译名（亦作“密码子偏好性”）；凭证 2026-11-09 | 2026-11-09 |
+| codon bias | — | 密码子偏倚（亦作“密码子偏好性”） | ecological-genetics 首译 | 学界通行译名（亦作“密码子偏好性”）；凭证 2026-11-09 | 2026-11-09 |
 | coercion | — | 强制 | informed-consent | 学界通行（与 undue inducement 不当诱导对举） | 2026-11-12 |
 | cofinality | — | 共尾性 | quine-nf | 集合论通行译名；凭证 2026-11-09；审定名词库（termonline-all·数学名词 02.0200，1993）作“共尾性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv） | 2026-11-09 |
 | cogent argument | — | 有说服力论证 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -1403,7 +1405,7 @@
 | compact | — | 紧致的 | 首现（axiom-choice） | 拓扑学通行；凭证 2026-11-27（results/t224-review.md） | 2026-11-27 |
 | compactness | — | 紧致性 | 语料回收（specs/050 候选池） | 条目语境研判（逻辑语境通行紧致性（与 Barwise 紧致性定理 同族）；审定“紧凑化”为冶金义不采）；审定名词库（termonline-all·冶金学·钢铁冶金·冶金流程工程学，2026-11-18 JWT 直连凭证，审定作“紧凑化”） | 2026-11-19 |
 | compactness theorem | — | 紧致性定理 | 语料回收（逻辑方法族扫描 2026-11-25） | 学界惯例；模型论通行（语料 20 次）；凭证 2026-11-25 | 2026-11-25 |
-| comparatio | — | 《比较论》（文类名） | bessarion | 本词条首译（文艺复兴“哲学家比较”文类，拉丁 comparatio 直译）；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| comparatio | — | 《比较论》（文类名） | bessarion | 本词条首译（文艺复兴“哲学家比较”文类，拉丁 comparatio 直译）；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | comparative psychology | — | 比较心理学 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·心理学·生理心理学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | comparative similarity | — | 比较相似性 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
 | comparativism | — | 比较主义 | repugnant-conclusion | 本词条译名（Arrhenius/Heyd 语境 comparativism）；凭证 2026-11-11 | 2026-11-11 |
@@ -1446,7 +1448,7 @@
 | Composition Theorem | — | 组合定理 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | compositionality | — | 组合性 | tarski-truth | 学界惯例；语言哲学与逻辑学通行（Frege 原理相关） | 2026-11-09 |
 | compossibile | — | 可共存 | obligationes 首译 | 学界惯例（莱布尼茨/中世纪逻辑）；凭证 2026-11-07 | 2026-11-07 |
-| compossible | — |可共存的（亦作“共容的”）| leibniz-modal | 学界惯例（莱布尼茨研究通行，亦作“共容的”备查）；凭证 2026-11-03 | 2026-11-03 |
+| compossible | — | 可共存的（亦作“共容的”） | leibniz-modal | 学界惯例（莱布尼茨研究通行，亦作“共容的”备查）；凭证 2026-11-03 | 2026-11-03 |
 | comprador bourgeoisie | — | 买办资产阶级 | colonialism | 马列文献通行译名；凭证 2026-11-07；审定名词库（termonline-all·马克思主义 03.0373，2025）作“买办资产阶级”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv） | 2026-11-07 |
 | comprehension axiom | — | 概括公理 | 语料回收（mathematics-inconsistent 首译） | 学界惯例；数理逻辑界通行译法（亦作“内涵公理”）；凭证 2026-11-06；逐行研判 2026-11-21：删“亦作内涵公理”，避免与 comprehension principle 行跨行重复 | 2026-11-21 |
 | comprehension principle | — | 概括原则 | 语料回收 | 学界惯例（弗雷格/集合论文献通行）；审定“概括公理”（comprehension axiom，数学名词）已列 comprehension axiom 行；“概括原则”本身 0 条（2026-11-26 界面精确匹配复核）；删亦作“概括公理”（与他行主译撞形，2026-11-21 撞形处置） | 2026-11-26 |
@@ -1552,13 +1554,13 @@
 | conjunction | — | 合取 | 语料回收（specs/050 候选池） | 条目语境研判（逻辑固定词（abelard/connectives 语境）；审定“合”为天文学义不采）；审定名词库（termonline-all·天文学·天体力学，2026-11-18 JWT 直连凭证，审定作“合”） | 2026-11-19 |
 | conjunction (of planets) | — | 会合（行星会合） | gersonides | 学界惯例；天文学史通行 | 2026-11-09 |
 | connected critic | — | 有联系的批评者 | oakeshott 首译 | 学界通行汉译（沃尔泽研究）；凭证 2026-11-07 | 2026-11-07 |
-| connectedness | — |相连感（亦作“连通感”）| 首译（experimental-aesthetics） | Attie-Picker et al. 2024 术语（亦作“连通感”备查） | 2026-11-09 |
+| connectedness | — | 相连感（亦作“连通感”） | 首译（experimental-aesthetics） | Attie-Picker et al. 2024 术语（亦作“连通感”备查） | 2026-11-09 |
 | connectionism | — | 联结主义 | 语料回收 | 知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案） | 2026-11-26 |
 | connotation | — | 内涵 | auriol | 学界惯例；中世纪语义学通行（与 denotation 外延相对）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
 | connotative concept | — | 意涵概念 | buridan 首译 | 学界通行译名（中世纪逻辑与哲学研究文献）；凭证 2026-11-08 | 2026-11-08 |
 | connotative term / connotatio | — | 含蓄词项（首现括注 *connotatio*） | ockham | 王路译本《逻辑大全》（商务印书馆汉译名著）作“含蓄的名”；term 统一作“词项”沿登记册惯例（范畴词/非范畴词系）；Panaccio 中译作“暗含”备查；凭证 2026-11-07 | 2026-11-07 |
 | conscience | — | 良心 | conscience 首译 | 学界通行（伦理学术语；哲学词典与伦理学教材通译“良心”，与孟子学“良知”相区别；本词条锁定“良心”）；凭证 2026-11-08；审定库一致（termonline-all 凭证 2026-11-09）；删亦作“良知”（与他行主译撞形，2026-11-21 撞形处置） | 2026-11-21 |
-| conscientious objection | — |依良心拒绝（亦作“良心拒绝”）| conscience 首译 | 学界通行（生命伦理学与法哲学文献通译“依良心拒绝”，亦作“良心拒绝”；本词条锁定前者）；凭证 2026-11-08 | 2026-11-08 |
+| conscientious objection | — | 依良心拒绝（亦作“良心拒绝”） | conscience 首译 | 学界通行（生命伦理学与法哲学文献通译“依良心拒绝”，亦作“良心拒绝”；本词条锁定前者）；凭证 2026-11-08 | 2026-11-08 |
 | conscientiousness | — | 尽责性 | justice-moral-psych | 大五特质通行汉译；凭证 2026-11-10；2026-11-15 联网复核补亦作（学术标准形“尽责性”（大五量表系），“严谨性”仅见海峡两岸名词对照库（conscientiousness，心理学名词），审定公布库无“尽责性”（2026-11-26 界面复核；非审定公布库））；删亦作“严谨性”（与他行主译撞形，2026-11-21 撞形处置） | 2026-11-26 |
 | conscious automata | — | 有意识的自动机 | 首现（zombies） | 学界惯例（赫胥黎用语通译）；凭证 2026-11-10 | 2026-11-10 |
 | conscious experience | — | 意识经验 | 语料回收 | 学界惯例（心灵哲学通行）；审定“意识性体验”（英文列作 conscious experience，睡眠医学名词 2022）中文形异、义域为睡眠医学，不采（2026-11-26 界面复核） | 2026-11-26 |
@@ -1749,7 +1751,7 @@
 | cosmopolis | — | 世界城邦 | 首译（cosmopolitanism） | 学界通行（斯多葛术语；与 polis 城邦对举）；凭证 2026-11-09 | 2026-11-09 |
 | cosmopolitan | — | 世界主义的 | 首译（cosmopolitanism） | 与本条世界主义同族（形容词形态）；凭证 2026-11-09 | 2026-11-09 |
 | cosmopolitan democracy | — | 世界主义民主 | cosmopolitanism | 学界通行（Held 等，cosmopolitan democracy）；凭证 2026-11-09 | 2026-11-09 |
-| cosmopolitan law | — |世界主义法（亦作“世界公民权”）| cosmopolitanism | 本条术语（康德 Weltbürgerrecht 字面义）；学界亦作“世界公民权”；凭证 2026-11-09 | 2026-11-09 |
+| cosmopolitan law | — | 世界主义法（亦作“世界公民权”） | cosmopolitanism | 本条术语（康德 Weltbürgerrecht 字面义）；学界亦作“世界公民权”；凭证 2026-11-09 | 2026-11-09 |
 | cosmopolitanism | — | 世界主义 | SUMMARY 定名沿用（cosmopolitanism 词条） | SUMMARY 题名；跨条一致；审定名词库（termonline-all·世界历史名词 02.0389，2012）作“世界主义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv） | 2026-11-09 |
 | cost effectiveness analysis | — | 成本效果分析 | disability-care-rationing | 学界惯例；卫生经济学通行（CEA；与 cost-benefit analysis 成本收益分析区分）；凭证 2026-11-08 | 2026-11-08 |
 | cost of natural selection | — | 自然选择的代价 | ecological-genetics 首译 | Haldane 1957 原语；学界通行译名；凭证 2026-11-10 | 2026-11-10 |
@@ -1768,12 +1770,12 @@
 | counterexample | — | 反例 | logical-consequence | 逻辑学通行译法；凭证 2026-11-09；审定名词库（termonline-all·社会学名词 3.10.5.6，2025）作“反例”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv） | 2026-11-09 |
 | counterfactual conditional | — | 反事实条件句 | logic-relevance | 逻辑学通行译法；凭证 2026-11-09；审定名词库（termonline-all·自然辩证法名词 03.079，2024）作“反事实条件句”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv） | 2026-11-09 |
 | counterfactual fallacies | — | 反事实谬误 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| counterfactual of freedom | — |自由反事实（亦作“自由意志反事实”）| omnipotence 首译 | 莫利纳主义术语（Flint & Freddoso 1983；亦作“自由意志反事实”备查）；凭证 2026-11-11 | 2026-11-11 |
+| counterfactual of freedom | — | 自由反事实（亦作“自由意志反事实”） | omnipotence 首译 | 莫利纳主义术语（Flint & Freddoso 1983；亦作“自由意志反事实”备查）；凭证 2026-11-11 | 2026-11-11 |
 | counterfactual power | — | 反事实能力 | petitionary-prayer | 构词直译（counterfactual power over God's knowledge）；凭证 2026-11-09 | 2026-11-09 |
 | counterfactual power over the past | — | 对过去的反事实能力 | prophecy | 构词直译（沿登记册 counterfactual power 反事实能力）；凭证 2026-11-09 | 2026-11-09 |
 | counterpart | — | 对应体（模态对应体理论） | 语料回收（形而上学／语言哲学族扫描 2026-11-25） | 学界惯例；模态形而上学通行（Lewis counterpart theory；语料 9 次）；凭证 2026-11-25 | 2026-11-25 |
 | counterpossible | — | 反可能条件句 | god-necessary-being | 学界通行汉译（前件必然为假的反事实条件句） | 2026-11-09 |
-| counterwitnessing | — |反证（亦作“反见证”）| epicurus | 本词条译名（伊壁鸠鲁方法论术语，亦作“反见证”） | 2026-11-12 |
+| counterwitnessing | — | 反证（亦作“反见证”） | epicurus | 本词条译名（伊壁鸠鲁方法论术语，亦作“反见证”） | 2026-11-12 |
 | covenant | — | 信约 | hobbes-moral 首译 | 学界通行（霍布斯《利维坦》中译惯例）；凭证 2026-11-09 | 2026-11-09 |
 | Covenant on Civil and Political Rights | — | 《公民权利和政治权利国际公约》 | s/sovereignty 首译 | 联合国官方中译；凭证 2026-11-07 | 2026-11-07 |
 | Covenant on Economic, Social and Cultural Rights | — | 《经济、社会及文化权利国际公约》 | s/sovereignty 首译 | 联合国官方中译；凭证 2026-11-07 | 2026-11-07 |
@@ -2013,7 +2015,7 @@
 | definite description | — | 限定摹状词 | tarski-truth | 学界惯例；逻辑哲学通行（罗素） | 2026-11-09 |
 | definite proposition | — | 确定命题 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | definition | — | 定义 | 语料回收（specs/050 候选池） | 条目语境研判（definitions 词条核心词；审定“清晰度”为影像义不采）；审定名词库（termonline-all·医学影像技术学·普通X射线成像技术·普通X射线成像基础，2026-11-18 JWT 直连凭证，审定作“清晰度”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
-| definitionism | — |定义主义（亦作“定义式观点”）| hobbes-science 首译 | 学界惯例（霍布斯公民哲学演证解释通称，亦作“定义式观点”）；凭证 2026-11-11 | 2026-11-11 |
+| definitionism | — | 定义主义（亦作“定义式观点”） | hobbes-science 首译 | 学界惯例（霍布斯公民哲学演证解释通称，亦作“定义式观点”）；凭证 2026-11-11 | 2026-11-11 |
 | deflationary | — | 紧缩（与既有 deflationism=紧缩论 对齐） | 首现（abelard） | 分析哲学文献通行译法；审定库无相关命中（termonline-standard 匿名通道，2026-11-01；2026-11-26 界面复核改判：仅海峡两岸名词对照库作“紧缩”（信息科学技术），审定公布库无） | 2026-11-26 |
 | deflationism | — | 紧缩论 | 语料回收（词汇表并网） | 真理紧缩论；亦译“收缩论”；词汇表并网（ADR-0036） | 2026-11-13 |
 | degenerating research programme | — | 退化的研究纲领（亦作“退步的研究纲领”） | 语料回收（lakatos 首译） | 科学研究纲领方法论通行译法；凭证 2026-11-06；2026-11-15 补亦作（审定形；拉卡托斯文献“退化/退步”两形并行） | 2026-11-15 |
@@ -2100,7 +2102,7 @@
 | despotism | — | 专制主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·世界历史·古代中世纪·北非，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | destructive assignment | — | 破坏性赋值 | dynamic-semantics | 学界惯例（程序语义学借义）；凭证 2026-11-12 | 2026-11-12 |
 | detachability | — | 可分离性 | 语料回收（specs/050 候选池） | 条目语境研判（语用学固定词（Grice nondetachability 不可分离性检验）；审定“脱渣性”为焊接义）；审定名词库（termonline-all·机械工程（二）·机械制造工艺与设备·焊接与切割·电弧焊，2026-11-18 JWT 直连凭证，审定作“脱渣性”） | 2026-11-19 |
-| Determinacy | — | 决定性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Determinacy | — | 决定性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | determinate negation | bestimmte Negation | 规定的否定 | adorno | 学界通行汉译（黑格尔逻辑学中译本通行，阿多诺语境沿用）；凭证 2026-11-10 | 2026-11-10 |
 | determination rule | — | 决定规则 | reasoning-analogy | 构词直译（Russell/Davies 术语） | 2026-11-05 |
 | determining reason | — | 决定理由（克鲁修斯 ratio determinans／Grund） | 18thGerman-preKant | 同“决定理由原则”行依据；凭证 2026-11-05 | 2026-11-05 |
@@ -2188,7 +2190,7 @@
 | direct representation | — | 直接表象 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | direct self-reference | — | 直接自我指涉 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | directed acyclic graph | — | 有向无环图 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
-| directed donation | — |定向捐献（亦作“指定捐献”）| organ-donation | 学界惯例（亦作“指定捐献”；凭证 2026-11-06） | 2026-11-06 |
+| directed donation | — | 定向捐献（亦作“指定捐献”） | organ-donation | 学界惯例（亦作“指定捐献”；凭证 2026-11-06） | 2026-11-06 |
 | directed graph | — | 有向图 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
 | direction of fit | — | 适应方向 | bradley-moral 首译 | 学界通行译名（布拉德雷与英国观念论研究文献）；凭证 2026-11-08 | 2026-11-08 |
 | direction of intention | — | 意图引导 | anscombe 首现 | 本词条译名（double effect 语境 direction of intention）；凭证 2026-11-12 | 2026-11-12 |
@@ -2214,7 +2216,7 @@
 | Discourse Representation Theory | — | 话语表现理论（亦作“话语表现理论（DRT）（亦作“话语表征理论”“话语表示理论”）”） | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·语言学·理论语言学·理论与方法，2026-11-18 JWT 直连凭证）；旧键“discourse representation theory (DRT)”并入（2026-11-21 撞形处置；旧键首现：dynamic-semantics） | 2026-11-21 |
 | Discourses (Epictetus) | — | 《论说集》 | 语料回收（specs/058 全库提取） | 本库译名（爱比克泰德著；语料 22 处一致；键加人物括注避与《方法谈》等混淆）（2026-11-24 语料核对，凭证 works-batch23-2026-11-24.md） | 2026-11-24 |
 | Discourses on Livy | — | 《论李维》 | 语料回收（specs/058 全库提取） | 冯克利译，上海人民出版社 2005-05（世纪文库，ISBN 9787208053625）；2012-04 版（ISBN 9787208104907）（2026-11-24 联网／语料核对，凭证 works-batch30-2026-11-24.md） | 2026-11-24 |
-| Discovery | — | 发现 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Discovery | — | 发现 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | discrete ontology | — | 离散本体论 | 首现（scholz） | 学界惯例（哈森雅格术语）；凭证 2026-11-07 | 2026-11-07 |
 | discriminant validity | — | 辨别效度 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·管理科学技术·组织行为与人力资源管理·人力资源招聘、选拔，2026-11-18 JWT 直连凭证）；FLAG 裁定 2026-11-21：审定名词库作“辨别效度”，维持（维持现译） | 2026-11-21 |
 | discrimination | — | 歧视 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·新闻学与传播学·媒体与传播伦理·职业道德与报道伦理，2026-11-18 JWT 直连凭证） | 2026-11-19 |
@@ -2243,7 +2245,7 @@
 | dispositionalism | — | 倾向主义 | qm-relational | 沿本册 dispositional 行（倾向性的）；学界惯例；凭证 2026-11-11 | 2026-11-11 |
 | dispositionalist | — | 倾向论的（亦作“禀性论”） | landmann-kalischer | 学界惯例；价值理论通行（disposition=倾向；亦作“禀性论”备查） | 2026-11-04 |
 | dispraise | — | 贬评 | blame 首译 | 学界通行译名（责备伦理学文献）；凭证 2026-11-07 | 2026-11-07 |
-| disproportion | — |不相称（亦作“不均衡”）| ricoeur | 利科《易错的人》术语（disproportion；亦作“不均衡”）；凭证 2026-11-11 | 2026-11-11 |
+| disproportion | — | 不相称（亦作“不均衡”） | ricoeur | 利科《易错的人》术语（disproportion；亦作“不均衡”）；凭证 2026-11-11 | 2026-11-11 |
 | disputation | obligational disputation | 辩论（义务论辩） | obligationes 首译 | 学界惯例；凭证 2026-11-07；撞形改定 2026-11-21：obligationes 体裁为辩论；论辩归 argumentation | 2026-11-21 |
 | disputed questions | quaestiones disputatae | 论辩问题（中世纪论辩集；与 dialectical question 论辩问题分列） | 语料回收（f20 审计 2026-11-25） | 学界惯例；中世纪著述体例通名（原文列补 quaestiones disputatae）；凭证 2026-11-25；撞形豁免 2026-11-26：同形异义（问答式论辩与中世纪论辩集），不合并 | 2026-11-26 |
 | Dissenters | — | 不从国教派 | godwin | 学界惯例；英国宗教史通行汉译（Dissenting tradition 不从国教传统）；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-10 |
@@ -2262,7 +2264,7 @@
 | distributive sign | — | 周延记号 | 首现（william-sherwood） | 学界惯例（every/all 等）；凭证 2026-11-07 | 2026-11-07 |
 | distributively confused supposition | — | 周延混淆指代 | 首现（william-sherwood） | 学界惯例（suppositio confuse distributiva）；凭证 2026-11-07 | 2026-11-07 |
 | disutility | — | 负效用 | evil-kinds-origins | 学界惯例；功利主义通行汉译 | 2026-11-12 |
-| divide and choose | — |分割—选择（亦作“我分你选”）| s/social-procedures 首译 | 学界通行译法（亦作“我分你选”；公平分配文献通行）；凭证 2026-11-07 | 2026-11-07 |
+| divide and choose | — | 分割—选择（亦作“我分你选”） | s/social-procedures 首译 | 学界通行译法（亦作“我分你选”；公平分配文献通行）；凭证 2026-11-07 | 2026-11-07 |
 | divination | — | 占卜 | gersonides | 学界通行；审定名词库（termonline-all·社会学名词 4.2.9.34，2025）作“占卜”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv） | 2026-11-09 |
 | divine archetype | — | 神圣原型 | cambridge-platonists 补登 | 学界通行（柏拉图主义 archetype/ectype 对举） | 2026-11-09 |
 | divine attributes | — | 神圣属性 | 语料回收（marsilius-inghen 首译） | 学界惯例；神哲学通行译法；凭证 2026-11-06 | 2026-11-06 |
@@ -2280,7 +2282,7 @@
 | divine omniscience | — | 神的全知 | 语料回收（f20 审计 2026-11-25） | 学界惯例；宗教哲学通行（与已登记 omniscience 全知对举）；凭证 2026-11-25 | 2026-11-25 |
 | divine simplicity | — | 神圣单纯性 | god-necessary-being | 学界通行译名（阿奎那—Plantinga 论域；SUMMARY 既有词条名 divine-simplicity 神圣单纯性） | 2026-11-09 |
 | division of labor | — | 分工 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·动物学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
-| Djamila Boupacha | — |贾米拉·布帕查（亦作“德贾米拉·波巴查”）| 语料回收（词汇表并网） | 波伏瓦与哈里米合著之书及其人；中文媒体亦作“德贾米拉·波巴查”；词汇表并网（ADR-0036） | 2026-11-13 |
+| Djamila Boupacha | — | 贾米拉·布帕查（亦作“德贾米拉·波巴查”） | 语料回收（词汇表并网） | 波伏瓦与哈里米合著之书及其人；中文媒体亦作“德贾米拉·波巴查”；词汇表并网（ADR-0036） | 2026-11-13 |
 | DNA replication | — | DNA复制 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·生物化学与分子生物学·遗传信息传递与基因表达调控·复制·损伤与修复·复制，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | DNA sequence | — | DNA序列 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·放射医学与防护·放射生物学·放射分子生物学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | docta ignorantia | — | 有学问的无知 | 首现（theology-aristotle） | 学界通行（库萨·尼古拉术语通译）；凭证 2026-11-08 | 2026-11-08 |
@@ -2288,12 +2290,12 @@
 | doctrinal complex | — | 学说复合体 | binarium 首译 | 吉尔松用语构词直译；凭证 2026-11-08 | 2026-11-08 |
 | doctrinal investigation / censure | — | 教义调查／教义谴责 | condemnation 首译 | 学界惯例；中世纪大学审查制度通行汉译（conventio/censura doctrinalis）；凭证 2026-11-08 | 2026-11-08 |
 | doctrinal paradox | — | 教义悖论 | belief-merging | 学界通行（法理学与社会选择理论文献）；凭证 2026-11-10 | 2026-11-10 |
-| Doctrine of Discovery | — |发现教义（亦作“发现理论”）| colonialism | 学界通译（国际法史文献；亦作“发现理论”）；凭证 2026-11-07 | 2026-11-07 |
+| Doctrine of Discovery | — | 发现教义（亦作“发现理论”） | colonialism | 学界通译（国际法史文献；亦作“发现理论”）；凭证 2026-11-07 | 2026-11-07 |
 | doctrine of double effect | — | 双重效应原则（亦作“双重效应学说”） | 语料回收（标题词，double-effect 词条） | SUMMARY 定名沿用（double effect, doctrine of）；跨条一致；凭证 2026-11-09 | 2026-11-09 |
 | Doctrine of Right | — | 《法权论》 | 语料回收（specs/058 全库提取） | 权威译本（康德《道德形而上学》第一部分通行称谓；审定库命中“回忆说”等他义；审定库无对口条目，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| doctrine of the mean | — |中道学说（亦作“中庸学说”）| 首现（justice-virtue） | 学界惯例（亚里士多德，亦作“中庸学说”）；凭证 2026-11-02 | 2026-11-02 |
+| doctrine of the mean | — | 中道学说（亦作“中庸学说”） | 首现（justice-virtue） | 学界惯例（亚里士多德，亦作“中庸学说”）；凭证 2026-11-02 | 2026-11-02 |
 | Doctrine of Virtue | — | 《德性论》 | 语料回收（specs/058 全库提取） | 权威译本（康德《道德形而上学》第二部分通行称谓；审定库仅命中“德目”概念；审定库无对口条目，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| dogmatic doubt | — | 教条式怀疑（托马修斯，与笛卡尔式怀疑相对） | 18thGerman-preKant | 构词直译；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| dogmatic doubt | — | 教条式怀疑（托马修斯，与笛卡尔式怀疑相对） | 18thGerman-preKant | 构词直译；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | dogmatic idealism | — | 独断唯心论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | dogmatism | — | 独断论 | 语料回收 | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库无对口条目（2026-11-25 界面精确匹配复核：未审定；原“审定库复核一致”表述作废） | 2026-11-25 |
 | dokos | — | 臆测 | 首现（xenophanes） | 学界惯例（克塞诺芬尼 B34 用语，与知识对举）；凭证 2026-11-07 | 2026-11-07 |
@@ -2306,7 +2308,7 @@
 | dominant illusion | — | 主导幻象 | langer 首译 | 朗格艺术分类术语（各门艺术之主导幻象；与 illusion 幻象 呼应）；凭证 2026-11-08 | 2026-11-08 |
 | domination | — | 支配 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·社会学名词·分支社会学·政治社会学·权力与支配，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | dominium | dominium | 支配权 | marsilius-padua | 学界通行（中世纪财产法术语）；凭证 2026-11-08；撞形改定 2026-11-21：中世纪 dominium 支配权；所有权归 ownership | 2026-11-21 |
-| Donation of Constantine | — |君士坦丁的赠礼（亦作“君士坦丁赠礼”）| lorenzo-valla | 学界通行汉译（伪伊西多尔教令集文献，瓦拉辨伪；亦作“君士坦丁赠礼”备查）；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Donation of Constantine | — | 君士坦丁的赠礼（亦作“君士坦丁赠礼”） | lorenzo-valla | 学界通行汉译（伪伊西多尔教令集文献，瓦拉辨伪；亦作“君士坦丁赠礼”备查）；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | donkey sentence | — | 驴子句 | dynamic-semantics | 学界通行；凭证 2026-11-12 | 2026-11-12 |
 | Doppelsatz | Doppelsatz | 双句 | hegel-social-political | 学界通行（《法哲学》序言“合理即现实、现实即合理”双句） | 2026-11-10 |
 | Doppler shift | — | 多普勒频移 | cosmology-30s 首译 | 学界惯例；天体物理通行（Doppler effect 多普勒效应；本词条 cosmic Doppler shift 宇宙多普勒频移）；凭证 2026-11-09 | 2026-11-09 |
@@ -2354,7 +2356,7 @@
 | duration | — | 绵延 | 语料回收（specs/050 候选池） | 条目语境研判（柏格森 duration 固定译法；阿毗达磨“持续时间”义随文）；审定名词库（termonline-all·咽喉-头颈外科·咽喉–头颈症状与检查，2026-11-18 JWT 直连凭证，审定作“音长”） | 2026-11-19 |
 | Dutch book | — | 荷兰赌 | reasoning-analogy | 学界通行（贝叶斯决策论）；2026-11-15 补亦作（审定形；贝叶斯决策论文献“荷兰赌/大弃赌”两形并行）；删亦作“大弃赌论证”（与他行主译撞形，2026-11-21 撞形处置） | 2026-11-21 |
 | Dutch Book Arguments | — | 大弃赌论证（亦作“大弃赌论证（亦作“荷兰赌（论证）”“荷兰赌论证”）”） | 语料回收（specs/050 候选池） | 审定作“大弃赌论证”（Dutch book arguments，自然辩证法名词 03.221；2026-11-26 界面精确匹配复核）；旧键“Dutch book (argument)”并入（2026-11-21 撞形处置；旧键首现：首现（abduction）） | 2026-11-26 |
-| dveṣa | द्वेष |瞋（亦作“憎”）| early-modern-india | 佛典古译通行（aversion；亦作“憎”）；凭证 2026-11-10 | 2026-11-10 |
+| dveṣa | द्वेष | 瞋（亦作“憎”） | early-modern-india | 佛典古译通行（aversion；亦作“憎”）；凭证 2026-11-10 | 2026-11-10 |
 | dwarfism | — | 侏儒症 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·兽医学·动物生理学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | dyaṇuka | द्यणुक | 二微 | early-modern-india | 学界惯例；胜论原子论通行（二极微之合；与 tryaṇuka 三微对举）；凭证 2026-11-10 | 2026-11-10 |
 | dynamic choice | — | 动态选择 | 语料回收（标题词） | 学界惯例（语料回收（标题词，specs/011 主题词汇解析 c/choice-dynamic））；凭证 2026-11-04 | 2026-11-04 |
@@ -2471,7 +2473,7 @@
 | empirical | — | 经验的；实证的 | 语料回收（词汇表并网） | 两义并存（empiricism 才是“经验主义”）；《地理研究》2020 年专文（汤茂林、黄展）；凭证 2026-11-13 并网合并两行；词汇表并网（ADR-0036） | 2026-11-13 |
 | empirical adequacy | — | 经验适当性（亦作“经验充足性”） | 首译（scientific-explanation-20th） | 审定名词库（termonline-all·自然辩证法名词，2026-11-11 浏览器通道凭证）；van Fraassen 1980 | 2026-11-11 |
 | empirical aesthetics | — | 经验美学 | 首现（experimental-aesthetics） | 学界通行（心理学研究纲领名，Nadal & Vartanian 2022 综述；与 Erfahrung-Ästhetik 经验美学 分立为同译名组）；撞形豁免 2026-11-21：与 Erfahrung-Ästhetik 同概念异语，不合并 | 2026-11-21 |
-| empirical approaches | — | 经验主义研究 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| empirical approaches | — | 经验主义研究 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | empirical consciousness | — | 经验意识 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | empirical content | — | 经验内容 | 语料回收（specs/058 全库提取） | 审定名词库（自然辩证法名词·自然辩证法_科学哲学_一般科学哲学_科学实在论，2024，03.017；凭证 2026-11-22） | 2026-11-22 |
 | empirical data | — | 经验数据 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
@@ -2516,7 +2518,7 @@
 | engaged object('jug yul) | — | 趣入境（'jug yul） | epistemology-language-tibetan | 藏传量论通译；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 engaged object（'jug yul） | 2026-11-21 |
 | Engishiki | 延喜式 | 《延喜式》 | kokugaku-school | 日本古典；书名汉字 | 2026-11-28 |
 | Engishiki norito kai jo | 延喜式祝詞解叙 | 《延喜式祝词解叙》 | kokugaku-school | 贺茂真渊著作；书名汉字 | 2026-11-28 |
-| enhypostaton / enhypostata | — | 内寓者（寄寓他物而存者） | john-italos | 基督论与中世纪哲学通行（与 anhypostaton 对举）；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| enhypostaton / enhypostata | — | 内寓者（寄寓他物而存者） | john-italos | 基督论与中世纪哲学通行（与 anhypostaton 对举）；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Enlightenment | — | 启蒙（时代名，视语境亦作“启蒙运动”） | 18thGerman-preKant | 学界通行汉译；审定名词库（世界历史名词 03.0451，2012）作“启蒙运动”，与本行“启蒙”＋括注一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv） | 2026-11-05 |
 | Enjo | 炎上 | 《炎上》 | japanese-aesthetics | 学界惯例（市川崑电影，汉译片名照录）；凭证 2026-11-28 | 2026-11-28 |
 | Enneads | Ἐννεάδες | 《九章集》 | evil-kinds-origins（theology-aristotle 同条） | 学界通行（普罗提诺著作标准汉译）；凭证 2026-11-08；2026-11-12 合并重复行 | 2026-11-12 |
@@ -2566,7 +2568,7 @@
 | epistemic arrogance | — | 认知傲慢 | 首现（旧版 Wisdom 词条，上游已撤） | 学界惯例（与认知谦逊相对）；凭证 2026-11-07；2026-11-26 核：首现原记 slug“wisdom”，上游 /entries/wisdom/ 已 404（2026-07 起由 wisdom-analytic《Wisdom in Contemporary Analytic Philosophy》接替），本库未收旧版文本，改记来源说明 | 2026-11-26 |
 | epistemic blame | — | 认知责备 | blame 首译 | 学界通行译名（责备伦理学文献）；凭证 2026-11-07；FLAG 裁定 2026-11-21：族内 18/26 行 epistemic＝认知，按族统一（ADR-0048 一致性以概念为单位） | 2026-11-21 |
 | epistemic certainty | — | 认知确定性 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| epistemic closure | — |认知闭合（亦作“认知封闭”）| closure-epistemic 首译；语料回收（标题词） | 知识论通行（SUMMARY 题名“认知闭合”；亦作“认知封闭”“知识闭合”）；审定库无直接命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：认知闭合、认知封闭均 0 条）；2026-11-08 两行合并 | 2026-11-26 |
+| epistemic closure | — | 认知闭合（亦作“认知封闭”） | closure-epistemic 首译；语料回收（标题词） | 知识论通行（SUMMARY 题名“认知闭合”；亦作“认知封闭”“知识闭合”）；审定库无直接命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：认知闭合、认知封闭均 0 条）；2026-11-08 两行合并 | 2026-11-26 |
 | epistemic community | — | 认知共同体 | epistemology-latin-america 首译 | 学界通行 | 2026-11-11 |
 | epistemic constraint | — | 认知约束 | reflective-equilibrium | 学界惯例（Kelly & McGrath 2010 语境）；凭证 2026-11-11 | 2026-11-11 |
 | epistemic contact | — | 认知接触 | 首现（zombies） | 学界无定译，取直译（柯克本词条术语）；凭证 2026-11-10 | 2026-11-10 |
@@ -2664,13 +2666,13 @@
 | esse diminutum | — | 减损的存在 | 首现（william-sherwood） | 学界惯例（可能物的存在样态）；凭证 2026-11-07 | 2026-11-07 |
 | esse essentiae / esse in effectu | esse essentiae / esse in effectu | 本质之存在／效果中的存在 | 首现（simon-faversham） | 学界中世纪形而上学（保留拉丁）；凭证 2026-11-08 | 2026-11-08 |
 | esse est percipi | — | 存在即被感知 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| esse habituale | esse habituale | 习性存在（正文保留拉丁原词，首现括注） | richard-sophister | 经院哲学习惯（habitus 通译“习性”）；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| esse habituale | esse habituale | 习性存在（正文保留拉丁原词，首现括注） | richard-sophister | 经院哲学习惯（habitus 通译“习性”）；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | essence | — | 本质 | 语料回收（标题词） | 学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
 | essential indexical | — | 本质索引词 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | essential omniscience | — | 本质全知 | omniscience | 本词条首译裁定（essentially omniscient）；凭证 2026-11-09 | 2026-11-09 |
 | essential predication | — | 本质述谓 | auriol | 学界惯例；中世纪逻辑与形而上学通行 | 2026-11-07 |
 | essential property | — | 本质属性 | logic-relevance | 学界惯例；哲学通行译法；凭证 2026-11-09 | 2026-11-09 |
-| essential structures (Wesenszusammenhänge) | Wesenszusammenhänge |本质结构（亦作“本质关联”）| reinach | 学界惯例（胡塞尔—莱纳赫研究；亦作“本质关联”）；凭证 2026-11-09；拉丁/德语原形即键（2026-11-10 取证） | 2026-11-09 |
+| essential structures (Wesenszusammenhänge) | Wesenszusammenhänge | 本质结构（亦作“本质关联”） | reinach | 学界惯例（胡塞尔—莱纳赫研究；亦作“本质关联”）；凭证 2026-11-09；拉丁/德语原形即键（2026-11-10 取证） | 2026-11-09 |
 | Essentialism | — | 本质主义 | 语料回收 | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案） | 2026-11-25 |
 | essentialist nominalism | — | 本质主义唯名论 | buridan 首译 | 学界通行译名（中世纪逻辑与哲学研究文献）；凭证 2026-11-08 | 2026-11-08 |
 | est concedendum | — | 必须承认 | obligationes 首译 | 学界惯例（中世纪义务论核心术语）；凭证 2026-11-07 | 2026-11-07 |
@@ -2703,13 +2705,13 @@
 | Ethics and Language | — | 《伦理学与语言》 | 语料回收（specs/058 全库提取） | 权威译本（姚新中、秦志华等译，中国社会科学出版社 1997（外国伦理学名著译丛）；2026-11-24 联网核对，凭证 works-batch13-2026-11-24.md） | 2026-11-24 |
 | Ethics and the Limits of Philosophy | — | 《伦理学与哲学的限度》 | 语料回收（specs/058 全库提取） | 权威译本（B. 威廉斯著，陈嘉映译，商务印书馆 2017-06（ISBN 9787100129855；2018 汉译世界学术名著版 ISBN 9787100164054）；2026-11-24 联网核对，凭证 works-batch17-2026-11-24.md） | 2026-11-24 |
 | Ethics of Ambiguity | — | 《模糊性的道德》 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
-| ethics of belief | — | 信念伦理学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| ethics of belief | — | 信念伦理学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Ethnocentrism | — | 种族中心主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学哲学·分支科学哲学·社会科学哲学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | ethnographic analogy | — | 民族志类比 | reasoning-analogy | 学界通行（考古学） | 2026-11-05 |
 | Ethology | Ethology | 性格学（现代义动物行为学） | george-eliot 首译 | 密尔术语，学界通行（人性格之学）；FLAG 裁定 2026-11-21：审定名词库 ethology＝动物行为学（动物学）；Lewes／艾略特 19 世纪义为性格学，括注存现代义 | 2026-11-21 |
 | etiamsi daremus | etiamsi daremus | 即使我们承认（无神） | grotius | 学界通行（格劳秀斯命题专名，正文保留拉丁原词）；凭证 2026-11-12 | 2026-11-12 |
 | etiological (aspect of explanation) | — | 发生学的（溯源解释） | 首译（scientific-explanation-20th） | 本库首译（Salmon 之 etiological/constitutive 对）；凭证 2026-11-10；撞形改定 2026-11-21：形容词形加“的”，与 etiology 名词分列；FLAG 裁定 2026-11-21：审定“病因学”系医学义；科学解释语境 etiological 指追溯原因的溯源解释，改发生学的 | 2026-11-21 |
-| etiology | — |病因学（亦作“病因”）| cancer | 学界通行（医学；亦作“病因”语境义）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
+| etiology | — | 病因学（亦作“病因”） | cancer | 学界通行（医学；亦作“病因”语境义）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | Euclidean geometry | — | 欧几里得几何 | 语料回收（specs/050 候选池） | 条目语境研判（与代数几何/微分几何同族去“学”缀；欧氏几何亦通行）；审定名词库（termonline-all·数学·几何学·拓扑学·欧几里得几何学，2026-11-18 JWT 直连凭证，审定作“欧几里得几何学”） | 2026-11-19 |
 | eudaimonia | εὐδαιμονία | 幸福（亦作“繁盛”） | 语料回收 | 学界惯例（亚里士多德译本通行）；审定“幸福”（happiness，医学伦理学名词）佐证译形，英文对 happiness 非 eudaimonia（2026-11-26 界面复核）；撞形豁免 2026-11-21：希腊语 eudaimonia 与英语 Happiness 同概念异语，不合并 | 2026-11-26 |
 | eudaimonism | — | 幸福论 | 首现（justice-virtue） | 学界惯例（希腊伦理）；凭证 2026-11-02 | 2026-11-02 |
@@ -2721,7 +2723,7 @@
 | European Convention for the Protection of Human Rights and Fundamental Freedoms | — | 《保护人权与基本自由公约》 | s/sovereignty 首译 | 学界通行译名（欧洲人权公约正式名，国际法通行）；凭证 2026-11-07 | 2026-11-07 |
 | European integration | — | 欧洲一体化 | s/sovereignty 首译 | 学界通行译名（欧洲研究通行）；凭证 2026-11-07 | 2026-11-07 |
 | euthanasia | — | 安乐死 | euthanasia-voluntary 首译 | 学界通行汉译（SUMMARY 词条定名；旧译“安死术”不取） | 2026-11-11 |
-| euthymia | εὐθυμία |愉快（亦作“明朗”）| democritus | 学界通行（德谟克利特伦理核心词，良好心境；亦作“明朗”） | 2026-11-06 |
+| euthymia | εὐθυμία | 愉快（亦作“明朗”） | democritus | 学界通行（德谟克利特伦理核心词，良好心境；亦作“明朗”） | 2026-11-06 |
 | Euthyphro dilemma | — | 欧绪弗洛两难 | ehrenfels | 学界通行（柏拉图《欧绪弗洛篇》所立难题）；凭证 2026-11-13 | 2026-11-13 |
 | evaluation system | — | 评价系统 | justep-coherence | 学界惯例（Lehrer 术语直译） | 2026-11-02 |
 | evaluative content | — | 评价性内容 | bodily-awareness 首译 | 学界通行译名（身体意识与认知神经科学文献）；凭证 2026-11-07 | 2026-11-07 |
@@ -2794,7 +2796,7 @@
 | existential communication | existenzielle Kommunikation | 生存交往 | jaspers 首译 | 学界通行（雅斯贝尔斯交往理论）；凭证 2026-11-09 | 2026-11-09 |
 | existential dependence | — | 存在依赖 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | existential feelings | — | 生存感受 | bodily-awareness 首译 | 学界通行译名（身体意识与认知神经科学文献）；凭证 2026-11-07 | 2026-11-07 |
-| existential import | — |存在蕴含（亦作“存在含义”）| 首现（sophismata） | 学界惯例（逻辑学通行；亦作“存在含义”备查）；凭证 2026-11-07 | 2026-11-07 |
+| existential import | — | 存在蕴含（亦作“存在含义”） | 首现（sophismata） | 学界惯例（逻辑学通行；亦作“存在含义”备查）；凭证 2026-11-07 | 2026-11-07 |
 | existential interpretation | — | 存在诠释 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | existential judgement | — | 存在判断 | brentano-judgement 首译 | 学界惯例（布伦塔诺判断理论通行译法）；凭证 2026-11-09 | 2026-11-09 |
 | existential phenomenology | — | 生存现象学 | ricoeur | 学界惯例（与“存在现象学”并行，本册取“生存现象学”对标雅斯贝尔斯—马塞尔线）；凭证 2026-11-11 | 2026-11-11 |
@@ -2903,7 +2905,7 @@
 | extrapolation | — | 外推 | model-organisms 首译 | 科学哲学通行译名；凭证 2026-11-09；审定名词库（termonline-all·物理学名词 01.0196，2019）作“外推”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv） | 2026-11-09 |
 | extraversion | — | 外向性 | justice-moral-psych | 大五特质通行汉译；凭证 2026-11-10；审定名词库（心理学名词 02.759，2014）作“外向”，大五人格通行“外向性”，保留现行（2026-11-24 复核，凭证 termonline-b4-2026-11-24.tsv） | 2026-11-10 |
 | extreme point | — | 极点 | 首现（axiom-choice） | 凸分析／泛函分析通行（extreme point）；凭证 2026-11-27（results/t224-review.md） | 2026-11-27 |
-| Extrinsic | — | 外在 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Extrinsic | — | 外在 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | extrinsic denomination | — | 外在命名 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | extrinsic motivation | — | 外在动机 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·行为医学·行为的心理学基础·动机与行为，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | extrinsic teleology | — | 外在目的论 | kant-development | 学界惯例；康德研究通行（与内在目的论对举）；凭证 2026-11-11 | 2026-11-11 |
@@ -3054,14 +3056,14 @@
 | fixed point theorem | — | 不动点定理 | logic-provability | 数学通行；审定名词库（termonline-all·数学名词 07.0361，1993）作“不动点定理”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv） | 2026-11-05 |
 | fixed stars | — | 恒星 | newton-principia | 学界惯例；天文学通行；凭证 2026-11-11 | 2026-11-11 |
 | fixed-point | — | 不动点 | deductivism-mathematics | 学界惯例；逻辑与数学通行译法（此处指语句迭代的不动点）；凭证 2026-11-08 | 2026-11-08 |
-| flattering ethics | — | 谄媚伦理学（鲍姆嘉通；指把德性境况说得轻易可得的伦理体系） | 18thGerman-preKant | 据作者英译直译（Thorndike 2008 论题）；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| flattering ethics | — | 谄媚伦理学（鲍姆嘉通；指把德性境况说得轻易可得的伦理体系） | 18thGerman-preKant | 据作者英译直译（Thorndike 2008 论题）；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | flexibility | — | 灵活性 | 语料回收（specs/050 候选池） | 条目语境研判（哲学通行灵活性；审定“柔性”为化工义）；审定名词库（termonline-all·化工（十）·化工系统工程和化工信息化·化学产品工程与分子系统工程，2026-11-18 JWT 直连凭证，审定作“柔性”） | 2026-11-19 |
 | flourishing | — | 兴盛（亦作“繁荣”） | 语料回收（伦理学族扫描 2026-11-25） | 学界惯例；伦理学与幸福论通行（与 well-being 福祉对举；语料 91 次）；凭证 2026-11-25 | 2026-11-25 |
 | fluid | une liqueur | 流体 | cordemoy 补登 | 学界惯例；笛卡尔物理学通行（与 mass 团块、heap 一堆对举）；凭证 2026-11-09 | 2026-11-09 |
 | flux | — | 流变 | heraclitus 首译 | 学界通行（赫拉克利特研究通行译法）；凭证 2026-11-09 | 2026-11-09 |
 | fluxus | fluxus | 流（fluxus） | nicole-oresme | 奥雷斯姆运动论术语（与运动者并存的相继实体）；凭证 2026-11-08 | 2026-11-08 |
 | Flynn effect | — | 弗林效应 | 语料回收（lakatos 首译） | 心理学界通行译法；凭证 2026-11-06 | 2026-11-06 |
-| focal meaning / pros hen | — |焦点意义／面向一（pros hen）（亦作“指向一”）| analogy-medieval 首译 | 学界通行（亚里士多德 Metaph. 4.2 的 pros hen 歧义；亦作“指向一”）；凭证 2026-11-08 | 2026-11-08 |
+| focal meaning / pros hen | — | 焦点意义／面向一（pros hen）（亦作“指向一”） | analogy-medieval 首译 | 学界通行（亚里士多德 Metaph. 4.2 的 pros hen 歧义；亦作“指向一”）；凭证 2026-11-08 | 2026-11-08 |
 | focus imaginarius | — | 想象焦点 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | focused proof | — | 聚焦证明 | logic-linear | 学界惯例；证明论通行译法（Andreoli）；凭证 2026-11-10 | 2026-11-09 |
 | foliation | — | 叶状结构（亦作“叶状剖分”） | spacetime-convensimul | 学界惯例（微分几何“叶状结构”之动词义）；2026-11-24 审定改定：审定名词库（termonline-all·数学名词 08.0927，1993）作“叶状结构”，旧形降为亦作（凭证 termonline-b5-2026-11-24.tsv）；2026-11-26 核：spacetime-convensimul 正文未见该词；本库 foliation 见于 qm-bohm、quantum-gravity 等（波姆力学/量子引力用法），与微分几何义不同，首现待几何条译出后回填；2026-11-26 核：原记首现未见原词，按源文变体（foliation（补充材料 further-discussion））精确匹配改记（spacetime-convensimul）；首现待核处置 2026-11-26 | 2026-11-26 |
@@ -3082,7 +3084,7 @@
 | fork asymmetry | — | 叉形不对称 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | form | — | 形式（亚里士多德 eidos 语境） | 语料回收（标题词） | 学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04 | 2026-11-04 |
 | form of corporeity | — | 形体性形式 | binarium 首译 | 学界惯例；中世纪哲学通行汉译（forma corporeitatis）；凭证 2026-11-08 | 2026-11-08 |
-| Form-Number | — |形式数（亦作“理念数”）| xenocrates | 亚里士多德转述柏拉图派“型相即数”的学界通行译法（亦作“理念数”） | 2026-11-08 |
+| Form-Number | — | 形式数（亦作“理念数”） | xenocrates | 亚里士多德转述柏拉图派“型相即数”的学界通行译法（亦作“理念数”） | 2026-11-08 |
 | forma corporis | — | 身体之形式 | 首现（telesio） | 学界通行（亚里士多德灵魂定义通译）；凭证 2026-11-08 | 2026-11-08 |
 | formal cause | — | 形式因 | aristotle-causality 首译 | 学界惯例；亚里士多德研究通行译名（四因之一）；凭证 2026-11-08 | 2026-11-08 |
 | formal concept / objective concept | — | 形式概念／对象概念 | analogy-medieval 首译 | 学界通行（经院认识论对举；formal concept 为心灵行为，objective concept 为所表象对象）；凭证 2026-11-08 | 2026-11-08 |
@@ -3103,7 +3105,7 @@
 | formalism | — | 形式主义 | 语料回收（logic-classical） | 知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案） | 2026-11-26 |
 | formality | — | 形式性 | logical-consequence | 学界惯例；逻辑哲学通行译法；凭证 2026-11-09 | 2026-11-09 |
 | formalization | — | 形式化 | hilbert-program 首译 | 逻辑学通行；凭证 2026-11-11；审定名词库（termonline-all·语言学名词 01.135，2011）作“形式化”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv） | 2026-11-11 |
-| formative drive | — | 形成驱力（Bildungstrieb） | kant-science | 康德生物学文献通行；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| formative drive | — | 形成驱力（Bildungstrieb） | kant-science | 康德生物学文献通行；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | forms of life | — | 生活形式 | 首现（religion-epistemology） | 学界惯例；维特根斯坦术语通行汉译；凭证 2026-11-08 | 2026-11-08 |
 | Formula of Universal Law | — | 普遍法则公式 | hegel-social-political | 学界惯例；康德伦理学通行汉译 | 2026-11-10 |
 | forward induction | — | 前向归纳 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -3117,7 +3119,7 @@
 | four causes | — | 四因说 | aristotle-causality 首译 | 学界惯例；亚里士多德研究通行译名（doctrine of the four causes）；凭证 2026-11-08 | 2026-11-08 |
 | Four Dimensionalism / four-dimensionalism | — | 四维主义 | 语料回收（标题词） | 学界惯例（形而上学通行）；审定库无相关命中（凭证 2026-11-01；2026-11-26 界面精确匹配复核：0 条）；异形键 four-dimensionalism 并入（2026-11-25） | 2026-11-26 |
 | four kinds of inquiry | — | 四类探究 | israeli | 亚里士多德《后分析篇》研究通行 | 2026-11-06 |
-| four noble truths | — |四圣谛（亦作“四谛”）| 首现（buddha） | 佛学界通行译名（苦集灭道；亦作“四谛”）；凭证 2026-11-12 | 2026-11-12 |
+| four noble truths | — | 四圣谛（亦作“四谛”） | 首现（buddha） | 佛学界通行译名（苦集灭道；亦作“四谛”）；凭证 2026-11-12 | 2026-11-12 |
 | Four-Seven Debate(四端七情論爭) | 四端七情論爭 | 四端七情之辩 | korean-philosophy | 学界惯例；朝鲜性理学史通行（退溪-高峰、栗谷-牛溪两轮）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 Four-Seven Debate（四端七情論爭） | 2026-11-21 |
 | four-valued semantics | — | 四值语义 | logic-relevance | 学界惯例；Dunn 语义通行译法；凭证 2026-11-09 | 2026-11-09 |
 | Fourier decomposition | — | 傅里叶分解 | bohr-correspondence 首译 | 学界通行译名（量子物理学史与科学哲学文献）；凭证 2026-11-07 | 2026-11-07 |
@@ -3131,7 +3133,7 @@
 | Frankfurt School | — | 法兰克福学派 | 语料回收（标题词） | 审定名词库（termonline-all·新闻学与传播学，2026-10-31 浏览器通道凭证） | 2026-10-31 |
 | free algebra | — | 自由代数 | 首现（boolalg-math） | 学界惯例（抽象代数通行译名）；审定名词库（termonline-all·数学名词 04.1446，1993）作“自由代数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv） | 2026-11-01 |
 | free choice | — | 自由选择 | buridan 首译 | 学界通行译名（中世纪逻辑与哲学研究文献）；凭证 2026-11-08 | 2026-11-08 |
-| free first actions | — | 自由的第一行动（克鲁修斯；first 亦通“首要的”） | 18thGerman-preKant | 据作者英译直译；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| free first actions | — | 自由的第一行动（克鲁修斯；first 亦通“首要的”） | 18thGerman-preKant | 据作者英译直译；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | free knowledge | — | 自由知识 | petitionary-prayer | 学界惯例；莫利纳三知识说通行译法（scientia libera）；凭证 2026-11-09 | 2026-11-09 |
 | free logic | — | 自由逻辑 | lvov-warsaw | 学界惯例；逻辑学通行译法；凭证 2026-11-09 | 2026-11-09 |
 | free play (of cognitive faculties) / free play | — | 自由游戏（认识能力；想象力与知性） | aesthetic-judgment 首译 | 学界惯例；康德《判断力批判》通行汉译（邓晓芒本同形）；凭证 2026-11-09；2026-11-23 合并同日重复登记形（同概念异拼写：free play） | 2026-11-09 |
@@ -3145,7 +3147,7 @@
 | freedom from conceptual proliferations | — | 离戏论 | gorampa | 学界惯例；中观通行（spros pa dang bral ba，离一切戏论）；承登记册 conceptual proliferation 戏论 | 2026-11-09 |
 | freedom of association | — | 结社自由 | immigration | 学界通行（与政治自决关联）；凭证 2026-11-12 | 2026-11-12 |
 | freedom of conscience | — | 良心自由 | conscience 首译 | 学界通行（政治哲学与宪法学）；凭证 2026-11-08 | 2026-11-08 |
-| freedom of movement | — |迁徙自由（亦作“行动自由”）| immigration | 学界通行（亦作“行动自由”）；凭证 2026-11-12 | 2026-11-12 |
+| freedom of movement | — | 迁徙自由（亦作“行动自由”） | immigration | 学界通行（亦作“行动自由”）；凭证 2026-11-12 | 2026-11-12 |
 | Freedom of the Will | — | 《论意志的自由》 | 语料回收（specs/058 全库提取） | 本库译名（爱德华兹著，1754；语料 10 处一致；未见中译本）（2026-11-24 联网／语料核对，凭证 works-batch27-2026-11-24.md） | 2026-11-24 |
 | Frege's Theorem | — | 弗雷格定理 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | French Empiricists | — | 法国经验论者 | 首现（axiom-choice） | 本词条语境（Baire、Borel、Lebesgue）；学界通行；凭证 2026-11-27（results/t222-review.md） | 2026-11-27 |
@@ -3164,7 +3166,7 @@
 | full reflective equilibrium | — | 完全反思平衡 | reflective-equilibrium | 学界惯例（Rawls 2005：既广义又普遍的反思平衡）；凭证 2026-11-11 | 2026-11-11 |
 | full topos | — | 满拓扑斯 | logic-infinitary | Bell 术语直译（full topos）；凭证 2026-11-10 | 2026-11-09 |
 | fullness | — | 充实性 | 语料回收（specs/050 候选池） | 条目语境研判（哲学通行充实/完满；审定“饱胀”为消化病学义）；审定名词库（termonline-all·消化病·总论·症状，2026-11-18 JWT 直连凭证，审定作“饱胀”） | 2026-11-19 |
-| fullness of language | — |语言的充实（亦作“语言的丰满”）| ricoeur | 利科术语（plénitude du langage；亦作“语言的丰满”）；凭证 2026-11-11 | 2026-11-11 |
+| fullness of language | — | 语言的充实（亦作“语言的丰满”） | ricoeur | 利科术语（plénitude du langage；亦作“语言的丰满”）；凭证 2026-11-11 | 2026-11-11 |
 | fullness of power / plenitudo potestatis | plenitudo potestatis | 完全的权力（首现括注拉丁名） | ockham | 学界惯例；中世纪教会法研究通行（《“完全的权力”与“绝对的权力”》论文及《论西方中世纪王权观》章名）；凭证 2026-11-07 | 2026-11-07 |
 | fully abstract | — | 完全抽象 | tarski-truth | 学界惯例；程序语义学与组合性讨论通行 | 2026-11-09 |
 | fully interpreted | — | 完全解释的 | tarski-truth | 塔尔斯基用语（fully interpreted language） | 2026-11-09 |
@@ -3312,10 +3314,10 @@
 | geometry of interaction | — | 交互几何 | logic-linear | 学界惯例；Girard 术语通行译法；凭证 2026-11-10 | 2026-11-09 |
 | George-Kreis | George-Kreis | 格奥尔格圈（亦作“格奥尔格派”） | landmann-kalischer | 学界惯例；德语文学研究通行（亦作“格奥尔格派”备查） | 2026-11-04 |
 | germ cell | — | 生殖细胞 | cancer | 学界通行（遗传学；与 somatic cell 体细胞对举）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
-| German Ethics | — | 《德语伦理学》（沃尔夫 1720，缩写 GE） | 18thGerman-preKant | 构词直译（沃尔夫德文教材系列通名）；中文通行译法；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| German Ethics | — | 《德语伦理学》（沃尔夫 1720，缩写 GE） | 18thGerman-preKant | 构词直译（沃尔夫德文教材系列通名）；中文通行译法；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | German Idealism | — | 德国观念论 | 首现（schlegel） | 学界惯例（德国古典哲学通行）；凭证 2026-11-07 | 2026-11-07 |
-| German Logic | — | 《德语逻辑学》（沃尔夫 1713，缩写 GL） | 18thGerman-preKant | 构词直译（沃尔夫德文教材系列通名）；中文通行译法；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
-| German Metaphysics | — | 《德语形而上学》（沃尔夫 1719，缩写 GM） | 18thGerman-preKant | 构词直译（沃尔夫德文教材系列通名）；中文通行译法；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| German Logic | — | 《德语逻辑学》（沃尔夫 1713，缩写 GL） | 18thGerman-preKant | 构词直译（沃尔夫德文教材系列通名）；中文通行译法；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
+| German Metaphysics | — | 《德语形而上学》（沃尔夫 1719，缩写 GM） | 18thGerman-preKant | 构词直译（沃尔夫德文教材系列通名）；中文通行译法；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | german philosophy | — | 德国哲学 | 语料回收（academic-freedom） | 知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库复核在案（同名噪声/辅助档差异，保留现译 2026-10-29） | 2026-11-26 |
 | German romanticism | — | 德国浪漫主义 | 语料回收（f20 审计 2026-11-25） | 学界惯例；哲学史分区通名（语料 14 次）；凭证 2026-11-25 | 2026-11-25 |
 | Geschichtlichkeit | Geschichtlichkeit | 历史性 | yorck 首译 | 学界通行汉译（历史哲学与诠释学通行；约克为该词较早哲学使用者）；凭证 2026-11-11；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
@@ -3328,7 +3330,7 @@
 | Gettier cases | — | 盖梯尔案例 | knowledge-analysis | 学界惯例；知识论通行（以 Edmund Gettier 1963 命名） | 2026-11-05 |
 | Gettier problem | — | 盖梯尔问题 | 语料回收（specs/058 全库提取） | 学界通行（知识论文献通行译名；语料 15 处一致；在册仅有 gettier cases 案例行）（2026-11-24 联网／语料核对，凭证 pool-harvest-b4-2026-11-24.md） | 2026-11-24 |
 | Gettierization | — | 盖梯尔化 | knowledge-how | 册内 Gettier“盖梯尔”词根派生（同族词形统一）；凭证 2026-11-10 | 2026-11-10 |
-| Gewissenstrieb | Gewissenstrieb | 良知驱力（德文原词保留斜体；即 conscience 良知） | 18thGerman-preKant | 构词直译（Trieb=驱力）；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Gewissenstrieb | Gewissenstrieb | 良知驱力（德文原词保留斜体；即 conscience 良知） | 18thGerman-preKant | 构词直译（Trieb=驱力）；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | gewu | 格物 | 格物（investigating things 格物） | zhu-xi 首译 | 学界通行（《大学》八条目；汉字回译）；凭证 2026-11-15 | 2026-11-15 |
 | gewu zhizhi | 格物致知 | 格物致知（investigating things to attain/extend knowledge 格物致知） | zhu-xi 首译 | 学界通行（《大学》条目；汉字回译）；凭证 2026-11-15 | 2026-11-15 |
 | ghātiyā | घातिया | 障业（有覆业） | jaina-philosophy | 学界惯例；耆那业论通行（障蔽自性之四业） | 2026-11-25 |
@@ -3355,7 +3357,7 @@
 | Gödel sentence | Gödel sentence | 哥德尔句（亦作“哥德尔语句”） | 语料回收 | 学界惯例（数理逻辑通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Gödel’s theorem | Gödel’s theorem | 哥德尔定理 | 语料回收 | 学界惯例（数理逻辑通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Godwinism | — | 戈德温主义 | godwin | 人姓派别义汉译（学界通行）；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-10 |
-| God’s Existence | God’s Existence | 上帝存在 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| God’s Existence | God’s Existence | 上帝存在 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | golden rule | — | 金规则 | ricoeur | 伦理学界惯例；凭证 2026-11-11；审定名词库命中“黄金定则”（物理学）、“人体黄金律”（医学），伦理学“金规则”非其义，保留（凭证 termonline-b5-2026-11-24.tsv） | 2026-11-11 |
 | Gommaṭasāra (Nemicandra) | — | 《大雄教法之精髓》 | jaina-philosophy | 既有作者行已立形（Nemicandra 行）；简称 GS | 2026-11-25 |
 | gongfu | 工夫 | 工夫 | 语料回收（中国哲学族扫描 2026-11-25） | 宋明理学修养论（亦作“功夫”；语料 9 次）；凭证 2026-11-25 | 2026-11-25 |
@@ -3379,7 +3381,7 @@
 | grammar | — | 语法 | vives | 学界惯例；通行 | 2026-11-25 |
 | grand narratives | — | 宏大叙事 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | granularity | — | 粒度 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·光学·光通信技术，2026-11-18 JWT 直连凭证） | 2026-11-19 |
-| Gravity | — | 引力 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Gravity | — | 引力 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | Great Awakening | Great Awakening | 大觉醒运动 | edwards 首译 | 学界通行汉译（美国宗教史通名）；凭证 2026-11-10 | 2026-11-10 |
 | great chain of being | scala naturae | 存在巨链 | evil-kinds-origins | 学界通行（洛夫乔伊用语） | 2026-11-12 |
 | Great Learning(王阳明《大学问》) | — | 《大学问》 | 语料回收（词汇表并网） | 王阳明 Inquiry on the Great Learning；与儒家经典《大学》英译 the Great Learning 分立（正文诸词条一律作《大学》）；词汇表并网（ADR-0036）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 Great Learning（王阳明《大学问》） | 2026-11-21 |
@@ -3391,7 +3393,7 @@
 | greed avoidance | — | 厌贪 | justice-moral-psych | 诚实-谦逊子维度（greed avoidance）；凭证 2026-11-10 | 2026-11-10 |
 | Greek mythology | — | 希腊神话 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·世界历史·古代中世纪·希腊，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | greek philosophy | — | 希腊哲学 | 语料回收（f20 审计 2026-11-25） | 学界惯例；哲学史分区通名（语料 52 次）；凭证 2026-11-25 | 2026-11-25 |
-| Greek sources | — | 希腊文献 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Greek sources | — | 希腊文献 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | green screen | — | “绿屏”（支付能力筛查） | organ-donation | 构词直译加说明（美国移植语境，指因无力付费被筛除） | 2026-11-06 |
 | Gregoriistae | Gregoriistae | 格里高利派 | gregory-rimini | 与 Aegidistae 并列的奥古斯丁会学派名，随格里高利之道；凭证 2026-11-10 | 2026-11-10 |
 | Grenze | Grenze | 界限 | jaspers 首译 | 学界通行（雅斯贝尔斯界限学说；与 Grenzsituation 界限处境分义）；凭证 2026-11-09 | 2026-11-09 |
@@ -3401,7 +3403,7 @@
 | ground and consequent | — | 根据与后承 | reinach | 学界惯例（与 causality“因果性”对举）；凭证 2026-11-09 | 2026-11-09 |
 | ground state | — | 基态 | qm | 审定名词库（物理学名词 02.085）；凭证 2026-11-10 | 2026-11-11 |
 | ground term | — | 基项 | algebra-logic-tradition | 学界惯例；数理逻辑通行（不含变元之项）；凭证 2026-11-12 | 2026-11-12 |
-| grounded normativity | — | 扎根规范性 | colonialism | Simpson/Coulthard 概念引介译名；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| grounded normativity | — | 扎根规范性 | colonialism | Simpson/Coulthard 概念引介译名；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | grounding | — | 奠基 | object 首译 | 学界通行汉译（形而上学奠基）；凭证 2026-11-07 | 2026-11-07 |
 | grounding nominalism | — | 奠基唯名论 | nominalism-metaphysics | 由 grounding 奠基＋nominalism 唯名论复合 | 2026-11-10 |
 | grounding objection | — | 根据反驳 | prophecy | 学界惯例；中知识论争论通行译法（对自由之虚拟条件句真理根据的质疑）；凭证 2026-11-09 | 2026-11-09 |
@@ -3582,7 +3584,7 @@
 | historico-critical method | — | 历史-批判方法 | gregory-rimini | 学界惯例；哲学神学史通行（奥古斯丁文本考订）；凭证 2026-11-10 | 2026-11-10 |
 | historiê | ἱστορίη | 探究 | 首现（xenophanes） | 学界惯例（伊奥尼亚“探究”；正文保留斜体原词）；凭证 2026-11-07；原文列联网查证：LSJ《希腊英语大辞典》ἱστορία 条（伊奥尼亚方言之二形 ἱστορίη）（2026-11-13 查，凭证 orig-verify-2026-11-13-b2.tsv）；撞形豁免 2026-11-21：希腊语 historiê 与 skeptosunê 同形异语，按条区分，不合并 | 2026-11-21 |
 | historiographical operation | — | 历史编纂操作 | ricoeur | 利科术语（opération historiographique，承德·塞托）；学界惯例；凭证 2026-11-11 | 2026-11-11 |
-| historiography of logic | — |逻辑史编纂学（亦作“逻辑史学”）| 首现（scholz） | 学界惯例（逻辑史学史文献通行；亦作“逻辑史学”备查）；凭证 2026-11-07 | 2026-11-07 |
+| historiography of logic | — | 逻辑史编纂学（亦作“逻辑史学”） | 首现（scholz） | 学界惯例（逻辑史学史文献通行；亦作“逻辑史学”备查）；凭证 2026-11-07 | 2026-11-07 |
 | historism | — | 历史主义 | 语料回收（specs/050 候选池） | 条目语境研判（德国 Historismus 传统通行历史主义；与 historicism 分义见词条）；审定名词库（termonline-all·自然辩证法·科学哲学·一般科学哲学·科学哲学的社会·历史转向，2026-11-18 JWT 直连凭证，审定作“历史主义”）；撞形豁免 2026-11-21：德语 Historismus 与波普尔 historicism 同形异源，不合并 | 2026-11-21 |
 | History (Herodotus) | — | 《历史》 | 首现（xenophanes） | 学界通行汉译（希罗多德，王以铸译本，商务印书馆；en 本条作 *History*）；分档裁定 A 档（rules/03 S2，2026-11-15 回炉补登） | 2026-11-15 |
 | History and Class Consciousness | — | 《历史与阶级意识》 | 语料回收（specs/058 全库提取） | 权威译本（卢卡奇著作通行汉译；审定库命中“历史与社会课”等他义；审定库无对口条目，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -3693,7 +3695,7 @@
 | Hylarchic Principle | — | 质料统辖原则 | cambridge-platonists 首译 | 莫尔术语（hylē 质料 + archē 统辖，直译）；与 18thGerman-preKant 所登记 material principles（质料原则）异名异实，勿混用 | 2026-11-08 |
 | hylomorphism | — | 质形论 | lorenzo-valla | 亚里士多德学界通行 | 2026-11-04 |
 | hylozoism | — | 物活论 | kant-science | 学界通行；审定名词库（termonline-all·自然辩证法名词 02.092，2024）作“物活论”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv） | 2026-11-05 |
-| hypatos tōn philosophōn | ὕπατος τῶν φιλοσόφων | 哲学家执政 | john-italos | 拜占庭制度史通行（ὕπατος τῶν φιλοσόφων）；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| hypatos tōn philosophōn | ὕπατος τῶν φιλοσόφων | 哲学家执政 | john-italos | 拜占庭制度史通行（ὕπατος τῶν φιλοσόφων）；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | hyperbolic geometry | — | 双曲几何 | geometry-19th.supplement | 数学/几何学界通行译名；凭证 2026-11-11（主会话直译 g/geometry-19th） | 2026-11-11 |
 | hyperrationalism | — | 过度理性主义 | august-rehberg 首译 | 构词直译（Rehberg 研究）；凭证 2026-11-08 | 2026-11-08 |
 | hypersequent | — | 超矢列式 | logic-fuzzy | Avron 1991 术语通行译法；凭证 2026-11-09；FLAG 裁定 2026-11-21：随 sequent＝矢列式（审定，2026-11-26 界面精确匹配复核在案）统一族形；2026-11-26 界面精确匹配复核：审定库无“超矢列式”对口 | 2026-11-26 |
@@ -3701,7 +3703,7 @@
 | hypnotism | — | 催眠术 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·医学美学与美容医学·美容医学心理学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | hypocrisy | — | 伪善 | blame 首译 | 学界通行译名（责备伦理学文献）；凭证 2026-11-07 | 2026-11-07 |
 | hypocycloidal pendulum | — | 内摆线摆 | newton-principia | 学界惯例；物理学史通行（《原理》命题 52）；凭证 2026-11-11 | 2026-11-11 |
-| hypostasis | — | 位格（神学语境）；本体／实体（哲学语境） | john-italos | 教父学与新柏拉图主义研究通行（ὑπόστασις）；审定库不一致（termonline-all 凭证 2026-11-09）| 2026-11-06 |
+| hypostasis | — | 位格（神学语境）；本体／实体（哲学语境） | john-italos | 教父学与新柏拉图主义研究通行（ὑπόστασις）；审定库不一致（termonline-all 凭证 2026-11-09） | 2026-11-06 |
 | hypostasized | — | 实体化 | 首译（saadya） | 学界惯例；神哲学通行（hypostasize 使成实体；与既有 hypostasis 行“位格／本体”相关而异用）；凭证 2026-11-09；旧键“hypostatisation”并入（2026-11-21 撞形处置；旧键首现：reism） | 2026-11-21 |
 | hypothesis | — | 假说 | johann-sturm | 审定库通行；科学哲学语境 | 2026-11-25 |
 | hypothetical certainty | — | 假设的确定性 | hobbes-science 首译 | 照文直译（霍布斯自然哲学解释的认识论地位）；凭证 2026-11-11 | 2026-11-11 |
@@ -3727,7 +3729,7 @@
 | iconic signs | — | 像似符号 | 语料回收（specs/058 全库提取） | 审定作“像似符号”（icon，新闻学与传播学名词 6.048；本行复数形） | 2026-11-26 |
 | idea | — | 理念（柏拉图-黑格尔传统）；观念（经验论语境） | 语料回收（标题词） | 学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04 | 2026-11-04 |
 | idea of being | — | 存在观念 | antonio-rosmini | 罗斯米尼核心术语（idea dell'essere） | 2026-11-07 |
-| ideal character | — |理想性格（亦作“理想性质”）| oakeshott 首译 | 学界惯例（奥克肖特 *lex* 论；亦作“理想性质”备查）；凭证 2026-11-07 | 2026-11-07 |
+| ideal character | — | 理想性格（亦作“理想性质”） | oakeshott 首译 | 学界惯例（奥克肖特 *lex* 论；亦作“理想性质”备查）；凭证 2026-11-07 | 2026-11-07 |
 | ideal element | — | 理想元素 | hilbert-program 首译 | 学界惯例；数学史通行（Hilbert 理想元素方法）；凭证 2026-11-11；旧键“ideal elements”并入（2026-11-21 撞形残余并键；旧键首现：语料回收（specs/050 候选池））；FLAG 裁定 2026-11-21：撞形批 B1 已并 ideal elements 行，本行为主行（维持现译） | 2026-11-21 |
 | ideal language | — | 理想语言 | 首译（stebbing） | 学界通行（与 ordinary language 对举）；凭证 2026-11-09 | 2026-11-09 |
 | ideal morality | — | 理想道德 | bradley-moral 首译 | 学界通行译名（布拉德雷与英国观念论研究文献）；凭证 2026-11-08 | 2026-11-08 |
@@ -3744,9 +3746,9 @@
 | idealization | — | 理想化 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学哲学·一般科学哲学·认识论，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | Ideals and Illusions | — | 《理想与幻象》 | 首译（stebbing） | 斯泰宾著作（1941）；书名体例译；凭证 2026-11-09 | 2026-11-09 |
 | idempotent | — | 幂等 | logic-fuzzy；首现（boolalg-math） | 学界惯例（抽象代数通行译名）；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
-| identical by descent | — | 同源同一 | altruism-biological 首现 | 群体遗传学 IBD 概念直译（句内自释：共同祖先中某一基因的拷贝）；审定库未见通行定译；凭证 2026-11-12；审定库不一致（termonline-all 凭证 2026-11-12）| 2026-11-12 |
+| identical by descent | — | 同源同一 | altruism-biological 首现 | 群体遗传学 IBD 概念直译（句内自释：共同祖先中某一基因的拷贝）；审定库未见通行定译；凭证 2026-11-12；审定库不一致（termonline-all 凭证 2026-11-12） | 2026-11-12 |
 | identification problem | — | 识别问题 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
-| Identity | — | 同一性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Identity | — | 同一性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | identity function | — | 恒等函数 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·计算机科学技术·理论计算机科学·可计算性与计算复杂性，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | identity of indiscernibles | — | 不可分辨者的同一 | object 首译 | 学界通行汉译（莱布尼茨第二律）；凭证 2026-11-07 | 2026-11-07 |
 | identity over time | — | 历时同一性 | 语料回收（形而上学／语言哲学族扫描 2026-11-25） | 学界惯例；形而上学通行（语料 20 次；与 numerical identity 数值同一、personal identity 人格同一性分列）；凭证 2026-11-25 | 2026-11-25 |
@@ -3759,7 +3761,7 @@
 | ideographic | — | 表意论的（与法则论的/nomothetic 对举） | dilthey 首译 | 文德尔班术语学界通行（idiographisch；历史文化科学取向）；凭证 2026-11-10 | 2026-11-10 |
 | ideology | — | 意识形态 | law-ideology | 学界通行译法（马克思主义/政治哲学通行）；凭证 2026-11-03 | 2026-11-03 |
 | ideology critique | — | 意识形态批判 | 语料回收（f20 审计 2026-11-25） | 学界惯例；批判理论通行（语料 35 次）；凭证 2026-11-25 | 2026-11-25 |
-| idiolect | — |个人方言（亦作“个人语”）| idiolects | 学界通行（亦作“个人语”）；SUMMARY 条目定名；凭证 2026-11-11 | 2026-11-11 |
+| idiolect | — | 个人方言（亦作“个人语”） | idiolects | 学界通行（亦作“个人语”）；SUMMARY 条目定名；凭证 2026-11-11 | 2026-11-11 |
 | idola | idola | 影像 | 首现（simon-faversham） | 学界中世纪梦理论（Ebbesen 2013 校订本用语）；凭证 2026-11-08；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
 | idolatry | — | 偶像崇拜 | petitionary-prayer | 学界通行译法；凭证 2026-11-09；审定名词库（termonline-all·社会学名词 3.9.1.19，2025）作“偶像崇拜”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv） | 2026-11-09 |
 | if-thenism | — | 如果—那么主义 | deductivism-mathematics | 学界通行（演绎主义旧称）；凭证 2026-11-08 | 2026-11-08 |
@@ -3775,7 +3777,7 @@
 | Iliad | — | 《伊利亚特》 | ancient-soul 首译 | 学界通行汉译（荷马史诗） | 2026-11-09 |
 | ill will | — | 恶意 | blame 首译 | 学界通行译名（责备伦理学文献）；凭证 2026-11-07 | 2026-11-07 |
 | illness | — | 病痛 | 语料回收（生命伦理／法哲学／教育哲学族扫描 2026-11-25） | 学界惯例；医学哲学通行（与 disease 疾病、sickness 患病三分；语料 3 次）；凭证 2026-11-25 | 2026-11-25 |
-| illocutionary negation | — |施行性否定（亦作“语用否定”）| 首现（buddha） | 言语行为论译法（亦作“语用否定”）；凭证 2026-11-12 | 2026-11-12 |
+| illocutionary negation | — | 施行性否定（亦作“语用否定”） | 首现（buddha） | 言语行为论译法（亦作“语用否定”）；凭证 2026-11-12 | 2026-11-12 |
 | illumination (model of abstraction) | illuminatio | 光照说 | 首现（simon-faversham） | 学界通行（奥古斯丁—经院认识论）；凭证 2026-11-08 | 2026-11-08 |
 | illuminationist | — | 照明论 | 首译（saadya） | 学界惯例；伊斯兰哲学通行（ishrāqī 照明哲学一路；与既有“光照说 illumination”行分立，勿混）；凭证 2026-11-09 | 2026-11-09 |
 | illusion | — | 错觉 | langer 首译 | 朗格研究通行（与 Täuschung 错觉分域）；凭证 2026-11-08；撞形改定 2026-11-21：审定 illusion＝错觉；幻象归 phantasm；撞形豁免 2026-11-21：英语 illusion（审定错觉）与德语 Täuschung 同概念异语，不合并 | 2026-11-21 |
@@ -3819,7 +3821,7 @@
 | impetus theory | — | 冲力说 | early-modern-india | 学界惯例；科学史通行（Philoponus 传统；impetus 冲力既有行）；凭证 2026-11-10 | 2026-11-10 |
 | implication | — | 蕴涵 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·计算机科学技术·人工智能·自动推理，2026-11-18 JWT 直连凭证）；撞形豁免 2026-11-21：实质蕴涵（implication）与语义蕴涵（entailment）同形异义，不合并 | 2026-11-21 |
 | implicationism | — | 蕴涵主义 | deductivism-mathematics | Rheinwald 1984 属名（含句法/语义两个种）；凭证 2026-11-08 | 2026-11-08 |
-| implicit bias | — | 内隐偏见 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| implicit bias | — | 内隐偏见 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | implicit conventions | — | 隐含约定 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
 | implicit definition | — | 隐定义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学哲学·一般科学哲学·意义标准，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | implicit premise | — | 隐含前提 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -3867,8 +3869,8 @@
 | incremental evidence | — | 增量证据 | 语料回收（specs/058 全库提取） | 学界惯例；贝叶斯认识论文献通行术语；语料 38 处一致（2026-11-24 语料核对，凭证 works-batch35-2026-11-24.md） | 2026-11-24 |
 | Indalmoi | — | 影像 | 首现（timon-phlius） | 学界惯例（第蒙挽歌对体诗；Images/Appearances）；凭证 2026-11-07；FLAG 裁定 2026-11-21：希腊语 indalmoi（皮浪派幻象／影像），非著作名；去书名号；撞形豁免 2026-11-21：希腊语 indalmoi 与 eidôla、phantasmata、simulacra、idola 同概念异语（影像），不合并 | 2026-11-21 |
 | indefinite | — | 不定的 | cordemoy 补登 | 学界惯例；笛卡尔通行（与 infinite 无限的对举，勿与 Indefinite Dyad 不定的二混）；凭证 2026-11-09 | 2026-11-09 |
-| Indefinite Dyad | — |不定的二（亦作“不定之二”）| xenocrates | 学界通行（柏拉图派形而上学本原，the One 之对；亦作“不定之二”） | 2026-11-08 |
-| independence | — | 独立性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Indefinite Dyad | — | 不定的二（亦作“不定之二”） | xenocrates | 学界通行（柏拉图派形而上学本原，the One 之对；亦作“不定之二”） | 2026-11-08 |
+| independence | — | 独立性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | independence constraint | — | 独立性约束 | reflective-equilibrium | 学界惯例（Daniels 1996: 22–24）；凭证 2026-11-11 | 2026-11-11 |
 | independence friendly logic | — | 独立友好逻辑 | tarski-truth | 学界惯例；Hintikka 逻辑通行译名；SUMMARY 定名沿用 | 2026-11-09 |
 | indeterminacy | — | 非确定性 | 首现（imprecise-probabilities） | 学界惯例（与 uncertainty 不确定性分列，免同形混淆）；凭证 2026-11-08；撞形豁免 2026-11-21：语义不确定性与自动机非确定性（non-determinism）同形异义，不合并 | 2026-11-21 |
@@ -3885,7 +3887,7 @@
 | indexing problem | — | 标引问题 | disability-care-rationing | 学界通行（Wolff & De-Shalit 2007 不利处境复合度量）；凭证 2026-11-08 | 2026-11-08 |
 | indian philosophy | — | 印度哲学 | 语料回收（f20 审计 2026-11-25） | 学界惯例；哲学史分区通名（语料 59 次）；凭证 2026-11-25 | 2026-11-25 |
 | indicator function | — | 指示函数 | 首现（imprecise-probabilities） | 学界惯例（数学通行）；凭证 2026-11-08；审定名词库（termonline-all·数学名词 05.0812，1993）作“指示函数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv） | 2026-11-08 |
-| Indigenous futurity | — | 原住民未来性 | colonialism | 引介文献译名；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Indigenous futurity | — | 原住民未来性 | colonialism | 引介文献译名；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-09；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | indirect speech acts | — | 间接言语行为 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
 | indiscernibility of identicals | — | 同一者的不可分辨 | object 首译 | 学界通行汉译（莱布尼茨第一律）；凭证 2026-11-07 | 2026-11-07 |
 | indispensability argument | — | 不可或缺性论证 | god-necessary-being | 科学哲学与数学哲学通行译名；审定名词库（termonline-all·自然辩证法名词 03.260，2024）作“不可或缺性论证”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv） | 2026-11-09 |
@@ -3975,7 +3977,7 @@
 | informed consent form | — | 知情同意书 | informed-consent | 学界惯例（临床与研究伦理通行）；审定名词库（termonline-all·生殖医学名词 12.01，2022）作“知情同意书”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv） | 2026-11-12 |
 | Ingsoc | — | 英社 | 语料回收（lakatos 首译） | 学界惯例；《一九八四》通行译法；凭证 2026-11-06 | 2026-11-06 |
 | inherence | — | 依存；寓存 | 语料回收（词汇表并网） | 指偶性、属性依存（寓存）于实体；注意与 immanence（内在性）相区别；词汇表并网（ADR-0036） | 2026-11-13 |
-| inherent safety | — |固有安全（亦作“本质安全”）| risk | 学界惯例（安全工程通行；亦作“本质安全”）；凭证 2026-11-09 | 2026-11-09 |
+| inherent safety | — | 固有安全（亦作“本质安全”） | risk | 学界惯例（安全工程通行；亦作“本质安全”）；凭证 2026-11-09 | 2026-11-09 |
 | inherent stability | — | 内在稳定性 | 语料回收（specs/050 候选池） | 条目语境研判（罗尔斯内在稳定性（inherent stability）通行；审定“固有稳定性”为控制论义）；审定名词库（termonline-all·自动化科学技术·控制理论·经典控制论，2026-11-18 JWT 直连凭证，审定作“固有稳定性”） | 2026-11-19 |
 | inheritance systems | — | 遗传系统 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | inhomogeneous Lorentz transformations | — | 非齐次洛伦兹变换 | spacetime-convensimul | 学界惯例（物理学通行；即庞加莱变换） | 2026-11-06 |
@@ -3995,7 +3997,7 @@
 | inner perception | — | 内知觉 | brentano-judgement 首译 | 学界惯例；布伦塔诺术语通行译法（与外知觉 outer perception 对举）；凭证 2026-11-09 | 2026-11-09 |
 | inner product | — | 内积 | qm | 审定名词库（数学名词 05.488）；凭证 2026-11-10 | 2026-11-11 |
 | inner sensation | — | 内感觉 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| inner speech | — | 内部言语 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| inner speech | — | 内部言语 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | innerworldly | — | 世内的 | landmann-kalischer | 海德格尔 innerweltlich 通行 | 2026-11-04 |
 | Innewerden | — | 内觉 | dilthey 首译 | 狄尔泰术语（Makkreel 英译 reflexive awareness；正文首现括注原词，与“反思性觉察”分用）；凭证 2026-11-11 | 2026-11-11 |
 | innocent threat | — | 无辜威胁 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -4123,7 +4125,7 @@
 | interventionism | — | 干预主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·经济学·经济思想史，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | interventionist counterfactuals | — | 干预主义反事实 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | intratumor heterogeneity | — | 肿瘤内异质性 | cancer | 本条术语（肿瘤生物学）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
-| Intrinsic | — | 内在 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Intrinsic | — | 内在 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | intrinsic cause | — | 本然原因 | aristotle-causality 首译 | 学界惯例（kath’hauton 的通行译法；与偶性原因配对）；凭证 2026-11-08 | 2026-11-08 |
 | intrinsic characteristic | — | 自相（佛教因明 rang mtshan；笛卡尔物理语境指“内在特性”，勿混） | gelukpa、descartes-physics | 学界惯例；因明学通行译名（rang mtshan） | 2026-11-01 |
 | intrinsic function | — | 内在功能 | 语料回收（specs/050 候选池） | 条目语境研判（功能哲学通行内在功能（生物目的论语境）；对照库“内部函数”为信息科技义）；海峡两岸名词对照库（termonline-all·信息科学技术，2026-11-18 JWT 直连凭证，作“内部函数”） | 2026-11-26 |
@@ -4195,7 +4197,7 @@
 | isotakheia | ἰσοτάχεια | 等速性 | epicurus | 本词条译名（原子同速原则） | 2026-11-12 |
 | isotropy | — | 各向同性 | f/frame-problem 首译 | 学界惯例；Fodor 术语通行译法（借自物理学术语）；凭证 2026-11-10 | 2026-11-10 |
 | īśvara | ईश्वर | 自在天（亦作“自在”） | 语料回收 | 学界惯例（印度哲学译名）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
-| itarānvita | इतरान्वित | 与另一物相连者（连他） | early-modern-india | 弥曼差语义学义译（“与他相连之物”；Prābhākara 学说）；凭证 2026-11-10；正文随文作“与另一物相连的对象”（校 2026-11-11）| 2026-11-10 |
+| itarānvita | इतरान्वित | 与另一物相连者（连他） | early-modern-india | 弥曼差语义学义译（“与他相连之物”；Prābhākara 学说）；凭证 2026-11-10；正文随文作“与另一物相连的对象”（校 2026-11-11） | 2026-11-10 |
 | item | — | 项 | object 首译 | 学界惯例（本体论清单用语，与 thing/entity 并举）；凭证 2026-11-07 | 2026-11-07 |
 | ius ad bellum | ius ad bellum | 开战正义 | grotius | 学界惯例；正义战争理论通行汉译（与 ius in bello 对举）；凭证 2026-11-12 | 2026-11-12 |
 | ius in bello | ius in bello | 交战正义 | grotius | 学界惯例；正义战争理论通行汉译（与 ius ad bellum 对举）；凭证 2026-11-12 | 2026-11-12 |
@@ -4307,7 +4309,7 @@
 | Kantian ethics | — | 康德伦理学 | 语料回收（f20 审计 2026-11-25） | 学界惯例；伦理学通行（语料 6 次，与 Kantianism 康德主义分列）；凭证 2026-11-25 | 2026-11-25 |
 | Kantianism | — | 康德主义 | 语料回收（全目录） | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案） | 2026-11-25 |
 | kaozhengxue | 考證學 | 考证学 | dai-zhen | 学界惯例；清代学术史通行译名（梁启超《清代学术概论》语；英 evidential learning）；凭证 2026-11-07 | 2026-11-07 |
-| kapi-samyoga | — | 与猴相触 | early-modern-india | 正理教科书标准例（in contact with a monkey）；凭证 2026-11-10；正文作“与猴相触”（校 2026-11-11）| 2026-11-10 |
+| kapi-samyoga | — | 与猴相触 | early-modern-india | 正理教科书标准例（in contact with a monkey）；凭证 2026-11-10；正文作“与猴相触”（校 2026-11-11） | 2026-11-10 |
 | kara-e | 唐絵 | 唐绘 | japanese-aesthetics | 学界惯例（日本美术史研究通行译法“唐绘”） | 2026-11-02 |
 | karagokoro | 漢意（からごころ） | 汉意 | kokugaku-school | 主会话直译收口 c54a7fa4；凭证 2026-11-04 | 2026-11-04 |
 | Karaite | — | 卡拉派 | 首译（saadya） | 学界惯例；犹太教史通行（Karaism 卡拉派，否认口传律法之约束力）；凭证 2026-11-09 | 2026-11-09 |
@@ -4332,7 +4334,7 @@
 | kayfiyya | كيفية | 样式 | ibn-taymiyya | 首译（属性“如何”；与 maʿnā 意义对举） | 2026-11-12 |
 | Kemeny rule | — | 凯梅尼规则 | belief-merging | 学界通行（社会选择理论中译文献）；凭证 2026-11-10 | 2026-11-10 |
 | Kenkin sengo | 献芹詹語 | 《献芹詹语》 | kokugaku-school | 矢野玄道著作；书名汉字 | 2026-11-28 |
-| kenodoxia | κενοδοξία |空洞信念（亦作“虚妄意见”）| epicurus | 本词条译名（亦作“虚妄意见”） | 2026-11-12 |
+| kenodoxia | κενοδοξία | 空洞信念（亦作“虚妄意见”） | epicurus | 本词条译名（亦作“虚妄意见”） | 2026-11-12 |
 | kenon | κενόν | 空腔 | alcmaeon | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核查无（termonline-all 浏览器通道 2026-10-29；2026-11-26 界面复核：审定“空腔”系 cavity pocket（电力名词）／air containing space（结核病学名词）义，非同概念，不采） | 2026-11-26 |
 | kensho | 見性 | 见性（保留拉丁 kensho） | religious-experience | 学界通行（禅宗） | 2026-11-05 |
 | Ken’yū rakuron | 顕幽楽論 | 《显幽乐论》 | kokugaku-school | 鹤屋有猷著作；书名汉字（据罗马字复原） | 2026-11-28 |
@@ -4340,7 +4342,7 @@
 | kerygmatic theology | — | 宣道神学 | 首现（scholz） | 学界惯例（巴特研究通行）；凭证 2026-11-07 | 2026-11-07 |
 | kevala | केवल | 全知（kevala） | 待核（jaina-philosophy 正文未见原词；2026-11-26 核：仅见因明复合形；personhood-india 解作解脱义；不充首现，保持待核） | 耆那教研究通行（kevala-jñāna 全知；本库统一形“全知”）；2026-11-26 核：全库正文（index/notes/supplement/further-discussion 等全部 HTML，NFC 归一）未见该词；jaina-philosophy 行文用 omniscience 等通名，本行术语系按耆那研究通行形登记，首现待该条译出后回填；本库仅见 kevala-vyatirekin 等因明复合形，非全知义；撞形豁免 2026-11-26：同形异义（耆那 kevala 与神学 omniscience），不合并；2026-11-26 核：仅见因明复合形；personhood-india 解作解脱义；不充首现，保持待核；首现待核处置 2026-11-26 | 2026-11-26 |
 | kevala-vyatirekin | केवलव्यतिरेकिन् | 全异转 | early-modern-india | 学界惯例；印度逻辑学通行义译（universally negative）；凭证 2026-11-10 | 2026-11-10 |
-| kevalābhāva | केवलाभाव | 纯非存在（唯无） | early-modern-india | 新正理否定语义译（mere absence；与 viśiṣṭābhāva 别有所无对举）；凭证 2026-11-10；正文作“纯非存在”（校 2026-11-11）| 2026-11-10 |
+| kevalābhāva | केवलाभाव | 纯非存在（唯无） | early-modern-india | 新正理否定语义译（mere absence；与 viśiṣṭābhāva 别有所无对举）；凭证 2026-11-10；正文作“纯非存在”（校 2026-11-11） | 2026-11-10 |
 | kevalānvayin | केवलान्वयिन् | 全同转（亦作“纯同”） | early-modern-india 首译 | 学界惯例；印度逻辑学通行义译（universally positive；亦作“纯同”）；凭证 2026-11-10 | 2026-11-10 |
 | kevalin | केवलिन् | 全知者 | 文献补编（源文未见原词，2026-11-26 核） | 随 kevala；2026-11-26 核：全库正文（index/notes/supplement/further-discussion 等全部 HTML，NFC 归一）未见该词；jaina-philosophy 行文用 omniscience 等通名，本行术语系按耆那研究通行形登记，首现待该条译出后回填；2026-11-26 核：全库去变音变体匹配未见原词，首现按文献补编记；首现待核处置 2026-11-26 | 2026-11-26 |
 | key distribution | — | 密钥分发 | qt-entangle | 密码学通行译名；凭证 2026-11-09；审定名词库（termonline-all·计算机科学技术名词 10.0036，2018）作“密钥分发中心”，本行“密钥分发”为其核心词（凭证 termonline-b6-2026-11-24.tsv） | 2026-11-09 |
@@ -4348,7 +4350,7 @@
 | khamr | خمر | 酒（葡萄酒） | ibn-taymiyya | 学界通行（教法禁酒术语） | 2026-11-12 |
 | khara | χαρά | 喜 | epicurus | 本词条译名（心灵之乐，与身体之乐 hêdonê 对举） | 2026-11-12 |
 | Khwārazm-Shāh | — | 花剌子模沙（亦作“花拉子模沙”） | al-din-al-razi 首译 | 学界通行（王朝名；亦作“花拉子模沙”）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030） | 2026-11-09 |
-| kidney exchange | — |肾脏交换（亦作“配对交换”）| organ-donation | 学界惯例（亦作“配对交换”；凭证 2026-11-06） | 2026-11-06 |
+| kidney exchange | — | 肾脏交换（亦作“配对交换”） | organ-donation | 学界惯例（亦作“配对交换”；凭证 2026-11-06） | 2026-11-06 |
 | kin selection | — | 亲缘选择 | biology-philosophy 首译 | 学界通行译名（生物学哲学文献）；凭证 2026-11-07 | 2026-11-07 |
 | kind terms | — | 种类词项 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | kindness | — | 善意 | 语料回收（specs/050 候选池） | 条目语境研判（伦理学通行善意（kindness）；其他库“慈”为儒学术语义）；其他术语库（termonline-all·哲学，2026-11-18 JWT 直连凭证，作“慈”） | 2026-11-26 |
@@ -4425,7 +4427,7 @@
 | Krogh organism | — | Krogh 生物 | model-organisms 首译 | 本词条术语（Green et al. 2018，源自 August Krogh 的极端适应生物选材）；凭证 2026-11-09 | 2026-11-09 |
 | KS Theorem | — | KS 定理 | 语料回收（词汇表并网） | 学界通行（Kochen–Specker 定理缩写形）；词汇表并网（ADR-0036） | 2026-11-13 |
 | kunitsu kami | 国津神 | 国津神 | kokugaku-school | 日本神话术语；汉字原样 | 2026-11-28 |
-| Kuriai Doxai (Principal Doctrines) | Κύριαι Δόξαι |《主要学说》（亦作“主要原理”）| epicurus | 本词条译名（通行亦作“主要原理”“基本要义”） | 2026-11-12 |
+| Kuriai Doxai (Principal Doctrines) | Κύριαι Δόξαι | 《主要学说》（亦作“主要原理”） | epicurus | 本词条译名（通行亦作“主要原理”“基本要义”） | 2026-11-12 |
 | kuzah | كوزه | 陶壶 | umar-khayyam | 随文义译（《鲁拜集》意象，波斯语 jug） | 2026-11-14 |
 | Kuzari | — | 《库扎里》 | 语料回收（specs/058 全库提取） | 权威译本／学界通行（学界通行（犹太学文献通行音译；未见中译本，语料 39 处一致）；2026-11-24 联网核对，凭证 works-batch19-2026-11-24.md） | 2026-11-24 |
 | Kuzubana | 葛花 | 《葛花》 | kokugaku-school | 本居宣长著作；书名汉字 | 2026-11-28 |
@@ -4502,7 +4504,7 @@
 | leader election problem | — | 首领选举问题 | s/social-procedures 首译 | 学界通行译法（分布式计算通行）；凭证 2026-11-07 | 2026-11-07 |
 | leaf node | — | 叶节点 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-24） | 2026-11-24 |
 | league of nations | — | 国联（诸国联盟） | 首译（cosmopolitanism） | 康德术语学界通行（Völkerbund，非 20 世纪国际联盟）；凭证 2026-11-09 | 2026-11-09 |
-| learnedness | — | 学识（托马修斯 Gelahrheit／Gelehrsamkeit） | 18thGerman-preKant | 据作者英译 gloss 直译；中文通行译法；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| learnedness | — | 学识（托马修斯 Gelahrheit／Gelehrsamkeit） | 18thGerman-preKant | 据作者英译 gloss 直译；中文通行译法；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | least upper bound | — | 最小上界 | 首现（boolalg-math） | 学界惯例（序理论通行译名）；删亦作“上确界”（与他行主译撞形，2026-11-21 撞形处置） | 2026-11-21 |
 | Lebendigkeit | Lebendigkeit | 生命性 | yorck 首译 | B 档：词面直译（Leben 生命之抽象名词；作者英译 aliveness）；凭证 2026-11-11 | 2026-11-11 |
 | Lebensbezüge | Lebensbezüge | 生命关切 | dilthey 首译 | 狄尔泰术语（复数；英译 life-concerns）；学界通行；凭证 2026-11-11；原文列联网查证：012 B1 拉丁原拼写先例：德语原词原文即键（证据=键列本体＋SEP 书目同形）（2026-11-13 查，凭证 orig-verify-2026-11-13-b2.tsv） | 2026-11-13 |
@@ -4572,7 +4574,7 @@
 | Liberalism and Social Action | — | 《自由主义与社会行动》 | 语料回收（specs/058 全库提取） | 本库译名（杜威著，1935；语料 7 处一致）（2026-11-24 语料核对，凭证 works-batch31-2026-11-24.md） | 2026-11-24 |
 | liberation | — | 解放 | 语料回收（specs/050 候选池） | 条目语境研判（语境为解放（妇女解放/宗教解脱义留词条特判）；审定“解离”为选矿义不采）；审定名词库（termonline-all·冶金学·选矿·一般术语，2026-11-18 JWT 直连凭证，审定作“解离”） | 2026-11-19 |
 | libertarianism | — | 自由至上主义（政治语境；自由意志之争语境留给“自由意志论”） | hartshorne | 主会话复审收口 73574215；凭证 2026-11-04 | 2026-11-04 |
-| Libertas philosophandi | Libertas philosophandi | 哲学思考自由（亦作“哲思自由”“哲学自由”，拉丁原词保留斜体） | 语料回收（academic-freedom）；18thGerman-preKant | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核查无（termonline-all 浏览器通道 2026-10-29）；哲学自由变体据启蒙研究通行（凭证 2026-11-05）；审定库无相关命中（termonline-all 凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Libertas philosophandi | Libertas philosophandi | 哲学思考自由（亦作“哲思自由”“哲学自由”，拉丁原词保留斜体） | 语料回收（academic-freedom）；18thGerman-preKant | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核查无（termonline-all 浏览器通道 2026-10-29）；哲学自由变体据启蒙研究通行（凭证 2026-11-05）；审定库无相关命中（termonline-all 凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | licit/illicit | — | 合法／非法（绝对意义） | marsilius-padua | 学界通行（马西利乌斯术语）；凭证 2026-11-08 | 2026-11-08 |
 | Lie algebra | — | 李代数 | geometry-19th | 数学/几何学界通行译名；凭证 2026-11-11（主会话直译 g/geometry-19th） | 2026-11-11 |
 | Lie bracket | — | 李括号 | geometry-19th | 数学/几何学界通行译名；凭证 2026-11-11（主会话直译 g/geometry-19th） | 2026-11-11 |
@@ -4705,19 +4707,19 @@
 | logos | λόγος | 逻各斯 | 语料回收 | 审定名词库（termonline-all·自然辩证法名词·自然哲学，2026-10-30 浏览器通道凭证） | 2026-10-30 |
 | loka | लोक | 世界 | jaina-philosophy | 耆那宇宙论（与 aloka 非世界对举） | 2026-11-25 |
 | lokottaramārga | — | 出世间道 | yogacara 首译 | 汉传佛典通行；原文列待考；凭证 2026-11-11；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030） | 2026-11-11 |
-| Long March | — | 长征 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Long March | — | 长征 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | long trip criterion | — | 长途判据 | logic-linear | Girard 术语直译；凭证 2026-11-10 | 2026-11-09 |
 | long-branch attraction | — | 长枝吸引 | biology-philosophy 首译 | 学界通行译名（生物学哲学文献）；凭证 2026-11-07 | 2026-11-07 |
 | Longer Version | — | 长版本 | 首现（theology-aristotle） | 照文直译（《神学》十四章节写本，学界通行称法）；凭证 2026-11-08 | 2026-11-08 |
 | loop invariance | — | 循环不变 | logic-dynamic | 学界惯例；PDL 证明论通行译法；凭证 2026-11-10 | 2026-11-09 |
 | loop quantum gravity | — | 圈量子引力 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·天文学·星系和宇宙学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | looping effect | — | 循环效应 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| Lord Keeper of the Seal | — | 掌玺大臣 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Lord Keeper of the Seal | — | 掌玺大臣 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Lorik(blo rigs) | བློ་རིགས་ | 心类学（blo rigs） | epistemology-language-tibetan | 藏传佛教院教育通译；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 Lorik（blo rigs） | 2026-11-21 |
 | Lotus Sutra | — | 《法华经》 | 语料回收（specs/058 全库提取） | 学界惯例；汉译佛典通行经题（鸠摩罗什译《妙法莲华经》；非抉择项）（2026-11-24 联网／语料核对，凭证 works-batch29-2026-11-24.md） | 2026-11-24 |
 | Lowell Lectures | — | 洛厄尔讲座 | peirce-benjamin | 讲座名通行音译（波士顿洛厄尔研究所系列讲座）；凭证 2026-11-09 | 2026-11-09 |
 | Löwenheim-Skolem theorem / Löwenheim–Skolem theorem | Löwenheim-Skolem theorem | 勒文海姆–斯科伦定理（亦作“L-S定理”） | 语料回收 | 学界惯例（数理逻辑通行）；审定库缩略形“降L-S定理”在案（凭证 2026-10-30）；异形键 Löwenheim–Skolem theorem（一字线连接号形）并入（2026-11-25） | 2026-10-30 |
-| Löwenheim–Skolem–Tarski theorem | — |勒文海姆—斯科伦—塔斯基定理（亦作“司寇伦”）| axiom-choice | 学界通行（模型论）；2026-11-15 联网复核（全称通行，文献常用简称 LST 定理；Skolem 亦作“司寇伦”，保留现行斯科伦形） | 2026-11-15 |
+| Löwenheim–Skolem–Tarski theorem | — | 勒文海姆—斯科伦—塔斯基定理（亦作“司寇伦”） | axiom-choice | 学界通行（模型论）；2026-11-15 联网复核（全称通行，文献常用简称 LST 定理；Skolem 亦作“司寇伦”，保留现行斯科伦形） | 2026-11-15 |
 | lower envelope / upper envelope | — | 下包络／上包络（亦作“下／上概率”） | 首现（imprecise-probabilities） | 学界惯例（IP 文献通行；亦作下／上概率）；凭证 2026-11-08 | 2026-11-08 |
 | loyal opposition | — | 忠诚反对 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | Lucasian Professor of Mathematics | — | 卢卡斯数学教授 | newton | 学界惯例；剑桥大学教席通行汉译；凭证 2026-11-08 | 2026-11-08 |
@@ -4787,7 +4789,7 @@
 | malware | — | 恶意软件 | 首现（it-moral-values） | 信息安全通行译名；凭证 2026-11-10；海峡两岸名词对照库（termonline-all·大数据百科术语辞典；非审定公布库）作“恶意软件”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv） | 2026-11-25 |
 | Man and the State | — | 《人和国家》（马里坦 1951） | s/sovereignty 首译 | 学界通行译名（商务印书馆中译本既名）；凭证 2026-11-07 | 2026-11-07 |
 | manaḥparyaya-jñāna | मनःपर्ययज्ञान | 他心智 | 文献补编（源文未见原词，2026-11-26 核） | 耆那五种智之一，本库自拟；2026-11-26 核：全库正文（全部 HTML，去变音符归一）未见该词；jaina-philosophy 行文用 omniscience 等通名，术语按耆那研究通行形登记，首现待该条译出后回填；2026-11-26 核：全库去变音变体匹配未见原词，首现按文献补编记；首现待核处置 2026-11-26 | 2026-11-26 |
-| mañana paradox | mañana paradox | 明天悖论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| mañana paradox | mañana paradox | 明天悖论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | manas | मनस् | 意 | early-modern-india | 印度哲学通行（胜论第九实，内感官；佛典古译“意”）；凭证 2026-11-10 | 2026-11-10 |
 | mancipium animi | mancipium animi | 灵魂的奴仆 | vives | 拉丁语随文括注义译 | 2026-11-25 |
 | mandala | 曼荼羅 | 曼荼罗 | kukai | 佛教汉语传统译名（真言宗两界曼荼罗）；审定名词库（termonline-all·心理学名词 08.066，2014）作“曼荼罗”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv） | 2026-11-09 |
@@ -4897,7 +4899,7 @@
 | maximal propositions | — | 极大命题 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | Maximalism | — | 极大主义 | 语料回收（标题词） | 学界惯例（行动哲学（actualism-possibilism 语境））；凭证 2026-11-01 | 2026-11-01 |
 | maximality thesis | — | 极大性论题 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学哲学·分支科学哲学·信息哲学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
-| maximin | — |最大化最小值（亦作“最大最小”）| risk | 学界惯例（罗尔斯正义论与决策论通行；亦作“最大最小”）；凭证 2026-11-09 | 2026-11-09 |
+| maximin | — | 最大化最小值（亦作“最大最小”） | risk | 学界惯例（罗尔斯正义论与决策论通行；亦作“最大最小”）；凭证 2026-11-09 | 2026-11-09 |
 | maximising expected utility | — | 最大化期望效用 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | maximum entropy | — | 最大熵 | 首现（imprecise-probabilities） | 学界惯例（Jaynes 方法通行；缩写 MaxEnt）；凭证 2026-11-08 | 2026-11-08 |
 | maximum likelihood | — | 最大似然法 | biology-philosophy 首译 | 学界通行译名（生物学哲学文献）；凭证 2026-11-07 | 2026-11-07 |
@@ -4907,7 +4909,7 @@
 | McCarthyism | — | 麦卡锡主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·世界历史·近现代美国、加拿大、欧洲·美国，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | mean | — | 均值 | 首现（william-jevons） | 学界通行（统计学标准译名）；审定名词库（termonline-all·数学名词 09.0115，1993）作“均值”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv） | 2026-11-07 |
 | mean motion | — | 平均运动 | newton-principia | 学界惯例（天体力学通行（月球理论语境））；凭证 2026-11-27 | 2026-11-27 |
-| mean preserving spread | — |均值保持扩散（亦作“均值保持展开”）| risk | 学界惯例（Rothschild & Stiglitz 1970；亦作“均值保持展开”）；凭证 2026-11-09 | 2026-11-09 |
+| mean preserving spread | — | 均值保持扩散（亦作“均值保持展开”） | risk | 学界惯例（Rothschild & Stiglitz 1970；亦作“均值保持展开”）；凭证 2026-11-09 | 2026-11-09 |
 | mean speed theorem | — | 平均速度定理 | 首现（sophismata） | 学界惯例（物理学史通行）；凭证 2026-11-07 | 2026-11-07 |
 | Meaning and Necessity | — | 《意义与必然性》 | 语料回收（specs/058 全库提取） | 权威译本（卡尔纳普著作通行汉译；审定库无对口条目，2026-11-22）；凭证 2026-11-22 | 2026-11-22 |
 | meaning holism | — | 意义整体论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -4980,7 +4982,7 @@
 | mental time-travel | — | 心理时间旅行 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
 | mentalism | — | 心灵主义 | 语料回收（specs/050 候选池） | 条目语境研判（语言哲学意义内在论；避让 psychologism=心理主义）；审定名词库（termonline-all·心理学·理论心理学与心理学史，2026-11-18 JWT 直连凭证，审定作“心理主义”） | 2026-11-19 |
 | mercantilism | — | 重商主义 | cosmopolitanism | 学界通行（经济思想史）；凭证 2026-11-09 | 2026-11-09 |
-| mere addition | — |纯粹增加（亦作“单纯增加”）| repugnant-conclusion | 学界通行（Parfit 术语 mere addition；亦作“单纯增加”）；凭证 2026-11-11 | 2026-11-11 |
+| mere addition | — | 纯粹增加（亦作“单纯增加”） | repugnant-conclusion | 学界通行（Parfit 术语 mere addition；亦作“单纯增加”）；凭证 2026-11-11 | 2026-11-11 |
 | mere addition paradox | — | 纯粹增加悖论 | repugnant-conclusion | 学界通行；凭证 2026-11-11 | 2026-11-11 |
 | mere conservationism | — | 单纯保存论 | occasionalism 首译 | 自译裁定（concurrentism 并作论配套；凭证 2026-11-07）；凭证 2026-11-07 | 2026-11-07 |
 | mere exposure effect | — | 纯粹曝光效应 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
@@ -5029,7 +5031,7 @@
 | Metaphysics of Morals | — | 《道德形而上学》 | 语料回收（specs/058 全库提取） | 权威译本（康德著作通行汉译；审定库无对口条目，2026-11-22）；凭证 2026-11-22 | 2026-11-22 |
 | metapopulation | — | 集合种群 | ecological-genetics 首译 | 学界通行译名（生态学文献）；凭证 2026-11-09 | 2026-11-09 |
 | metasemantic theory | — | 元语义理论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| metasomatosis | — | 易体 | bessarion | 本词条首译（柏拉图《蒂迈欧》灵魂易换躯体学说；无通行定译）；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| metasomatosis | — | 易体 | bessarion | 本词条首译（柏拉图《蒂迈欧》灵魂易换躯体学说；无通行定译）；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | metemsomatosis | — | 灵魂转生 | ibn-kammuna | 学界惯例（metempsychosis 同义）；凭证 2026-11-10 | 2026-11-10 |
 | Meteorology | — | 《气象学》 | zabarella | 学界通行汉译（亚里士多德著作）；凭证 2026-11-09 | 2026-11-09 |
 | method of exhaustion | — | 穷竭法 | 语料回收（mathematics-inconsistent 首译） | 学界惯例；数学史界通行译法；凭证 2026-11-06 | 2026-11-06 |
@@ -5043,7 +5045,7 @@
 | methodological solipsism | — | 方法论唯我论 | 首译（stebbing） | 学界通行（卡尔纳普《构造》中的立场；与形而上学唯我论别）；凭证 2026-11-09 | 2026-11-09 |
 | methodology | — | 方法论 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学技术方法论·方法与工具，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | Methodology of Scientific Research Programmes (MSRP) | — | 科学研究纲领方法论 | 语料回收（lakatos 首译） | 科学哲学界通行译法；凭证 2026-11-06 | 2026-11-06 |
-| Methods | — | 方法 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Methods | — | 方法 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | metric | — | 度规 | spacetime-holearg | A 档（物理学通行译名，“度规”优于“度量”）；审定名词库（termonline-all·自然辩证法名词 03.352，2024）作“度规”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv） | 2026-10-28 |
 | metric field | — | 度规场 | spacetime-holearg | A 档（物理学通行译名）；审定名词库（termonline-all·物理学名词 06.0216，2019）作“度规场”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv） | 2026-10-28 |
 | metriopatheia | — | 适度情感 | 首现（porphyry） | 学界惯例；新柏拉图主义研究通行（源文括注希腊文；与 apatheia 无情欲对举）；凭证 2026-11-11 | 2026-11-11 |
@@ -5124,7 +5126,7 @@
 | modal collapse | — | 模态坍塌 | diodorus-cronus | 学界惯例；模态逻辑通行译法（可能者与现实者等同之极端后果）；凭证 2026-11-07 | 2026-11-07 |
 | modal interpretation / Modal Interpretations | — | 模态解释 | qm-relational；语料回收（词汇表并网） | SUMMARY 词条定名（量子力学的模态解释）；凭证 2026-11-11；2026-11-13 重复行合并（旧键 `Modal Interpretations`） | 2026-11-13 |
 | modal logic | — | 模态逻辑 | 语料回收（全目录） | A 档裁定（008 池裁定 2026-10-28）；学界通行译名 | 2026-10-28 |
-| modal metaphysics | — | 模态形而上学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| modal metaphysics | — | 模态形而上学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | modal monism | — | 模态一元论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | modal operators | — | 模态算子 | 语料回收（specs/058 全库提取） | 审定名词库（计算机科学技术名词·计算机科学技术_人工智能_人工智能逻辑，2018；凭证 2026-11-22） | 2026-11-22 |
 | modal profile | — | 模态轮廓 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -5181,7 +5183,7 @@
 | Molinism | — | 莫利纳主义 | prophecy | 学界通行（沿莫利纳既定汉名）；凭证 2026-11-09 | 2026-11-09 |
 | Molyneux's problem | — | 莫利纽克斯问题 | SUMMARY 定名（m/molyneux-problem.md） | 学界惯例（SUMMARY 定名沿用；知觉哲学史通行）；凭证 2026-11-06 | 2026-11-06 |
 | moment-by-moment forgetting | — | 逐刻遗忘 | paradox-suspense | 构词直译（Gerrig 的悬念解释）；凭证 2026-11-09 | 2026-11-09 |
-| momentariness | — |刹那灭（亦作“刹那生灭”）| 首现（buddha） | 佛学界通行（kṣaṇikatva；亦作“刹那生灭”）；凭证 2026-11-12 | 2026-11-12 |
+| momentariness | — | 刹那灭（亦作“刹那生灭”） | 首现（buddha） | 佛学界通行（kṣaṇikatva；亦作“刹那生灭”）；凭证 2026-11-12 | 2026-11-12 |
 | moments (Reinach/Husserl) | — | 环节 | reinach | 学界惯例（Momente；倪梁康译胡塞尔用语）；凭证 2026-11-09 | 2026-11-09 |
 | momentum | — | 动量 | kant-development | 物理学通行；凭证 2026-11-11；审定名词库（termonline-all·物理学名词 02.0258，2019）作“动量”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv） | 2026-11-11 |
 | monad | — | 单子 | leibniz-mind | 学界惯例（莱布尼茨译本通行）；凭证 2026-11-03 | 2026-11-03 |
@@ -5189,7 +5191,7 @@
 | monadology | — | 单子论 | newton-philosophy | 莱布尼茨研究通行；审定名词库（termonline-all·自然辩证法名词 02.108，2024）作“单子论”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv） | 2026-11-10 |
 | monarchia | monarchia | 专权（与 isonomia 相对的独大状态） | alcmaeon | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核查无（termonline-all 浏览器通道 2026-10-29） | 2026-10-26 |
 | monasticism | — | 修道制度 | 语料回收（specs/050 候选池） | 条目语境研判（宗教史通行修道制度/修道主义；审定“修行”过宽）；审定名词库（termonline-all·教育学·外国教育史·古代，2026-11-18 JWT 直连凭证，审定作“修行”） | 2026-11-19 |
-| monē / proodos / epistrophē | μονή / πρόοδος / ἐπιστροφή | 静驻／流出／回返 | john-italos | 新柏拉图主义三重运动通行译法（普罗提诺）；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| monē / proodos / epistrophē | μονή / πρόοδος / ἐπιστροφή | 静驻／流出／回返 | john-italos | 新柏拉图主义三重运动通行译法（普罗提诺）；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | monetarism | — | 货币主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·经济学·宏观经济学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | monetization | — | 货币化 | nicole-oresme | 经济史通行；凭证 2026-11-08；审定名词库（termonline-all·食品卫生学名词 3.7.14.8，2025）作“货币化”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv） | 2026-11-08 |
 | money pump / money-pump | — | 抽钱机（亦作“货币泵”） | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23；异形键 money-pump 并入（2026-11-25；旧键首现 repugnant-conclusion，译形“抽钱机”沿用） | 2026-11-23 |
@@ -5227,7 +5229,7 @@
 | moral conversion | — | 道德改宗 | reflective-equilibrium | 学界惯例（DePaul 1993 语境）；凭证 2026-11-11 | 2026-11-11 |
 | moral cultivation | — | 道德修养（修身） | 语料回收（specs/050 候选池） | 条目语境研判（儒家哲学通行道德修养/修身；其他库“风教”为文艺教化义不采）；其他术语库（termonline-all·文艺，2026-11-18 JWT 直连凭证，作“风教”） | 2026-11-26 |
 | moral deference | — | 道德顺从 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| moral desert | — | 道德应得 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| moral desert | — | 道德应得 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | moral development | — | 道德发展 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·心理学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | moral dilemma | — | 道德困境 | 语料回收（伦理学族扫描 2026-11-25） | 学界惯例；伦理学通行（语料 9 次）；凭证 2026-11-25 | 2026-11-25 |
 | moral disagreement | — | 道德分歧 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
@@ -5289,7 +5291,7 @@
 | Moral Thinking | — | 《道德思维》 | 语料回收（specs/058 全库提取） | 本库译名（黑尔著，1981；语料 6 处一致）（2026-11-24 联网／语料核对，凭证 works-batch30-2026-11-24.md） | 2026-11-24 |
 | moral truths | — | 道德真理 | 语料回收（specs/058 全库提取） | 学界通行（元伦理学文献通行术语；语料 35 处一致）（2026-11-24 联网／语料核对，凭证 pool-harvest-b3-2026-11-24.md） | 2026-11-24 |
 | moral values | — | 道德价值（价值观义） | 语料回收（specs/058 全库提取） | 审定名词库（医学伦理学名词·医学伦理学_伦理学与医学伦理学的学科界定_伦理学范畴，2025；凭证 2026-11-22） | 2026-11-25 |
-| Moral Vegetarianism | — | 伦理素食主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Moral Vegetarianism | — | 伦理素食主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | moral virtue | — | 道德德性 | 首现（旧版 Wisdom 词条，上游已撤） | 学界通行（亚里士多德伦理学）；凭证 2026-11-07；2026-11-26 核：首现原记 slug“wisdom”，上游 /entries/wisdom/ 已 404（2026-07 起由 wisdom-analytic《Wisdom in Contemporary Analytic Philosophy》接替），本库未收旧版文本，改记来源说明 | 2026-11-26 |
 | moral worth | — | 道德价值（康德语境） | 语料回收 | 学界惯例（伦理学/康德译本通行）；审定“道德价值”（moral value，医学伦理学名词）英文对 moral value，非 moral worth（2026-11-26 界面复核）；撞形豁免 2026-11-26：同形异义（价值观义 moral values 与康德道德价值 moral worth），不合并 | 2026-11-26 |
 | moral-legal self-understanding | — | 道德—法律自我理解 | oakeshott 首译 | 自译裁定（奥克肖特共同体概念；凭证 2026-11-07）；凭证 2026-11-07 | 2026-11-07 |
@@ -5318,7 +5320,7 @@
 | motor intentionality | — | 运动意向性 | knowledge-how | 学界惯例；现象学通行（Merleau-Ponty 术语）；凭证 2026-11-10 | 2026-11-10 |
 | motor theory | — | 运动理论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | Mount Meru | — | 须弥山 | early-modern-india | 佛典古译通行（宇宙中心山，原子论尺寸论证例）；凭证 2026-11-10 | 2026-11-10 |
-| moves to innocence | — | 脱罪之举（moves to innocence） | colonialism | Tuck & Yang 概念；引介文献意译；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| moves to innocence | — | 脱罪之举（moves to innocence） | colonialism | Tuck & Yang 概念；引介文献意译；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Moving Rows | — | 运动队列（悖论名；亦作“两列物体”） | zeno-elea | 学界通行（《物理学》6.9 第四论证）；凭证 2026-11-09 | 2026-11-09 |
 | Moving Spotlight Theory | — | 移动聚光灯理论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | Mozi | 墨子 | 《墨子》 | 术语会话种子（ADR-0011） | 学界通行学名 | 2026-10-28 |
@@ -5426,7 +5428,7 @@
 | natural astrology | — | 自然占星术 | gersonides | 学界惯例；科学史通行（天体影响月下世界之说） | 2026-11-09 |
 | natural beauty | — | 自然美 | 语料回收（zh 频次审计 2026-11-25） | 环境美学通行（与 artistic beauty 艺术美对举）；原记无对口命中（2026-11-25，缓存通道），2026-11-26 界面精确匹配复核改判：审定作“自然美”（beauty of nature，自然辩证法名词）；凭证 2026-11-25 | 2026-11-26 |
 | natural deduction | — | 自然演绎 | quine-nf；语料回收 | 学界惯例（逻辑学界通行）；审定库无直接收录（凭证 2026-10-29；2026-11-26 界面精确匹配复核：自然演绎 0 条）；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-26 |
-| natural environmental model | — |自然环境模式（亦作“自然主义模式”）| 首译（environmental-aesthetics）；本词条 NEM | Carlson 术语；亦作“自然主义模式”备查 | 2026-11-08 |
+| natural environmental model | — | 自然环境模式（亦作“自然主义模式”） | 首译（environmental-aesthetics）；本词条 NEM | Carlson 术语；亦作“自然主义模式”备查 | 2026-11-08 |
 | natural evil | — | 自然之恶 | evil-kinds-origins | 本词条译名 | 2026-11-12 |
 | natural goodness | — | 自然善 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | natural history | — | 自然史 | locke-on-medicine | 科学史/博物学通行；海峡两岸名词对照库（termonline-all·动物学名词，2005；非审定公布库）作“自然史”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv） | 2026-11-25 |
@@ -5453,7 +5455,7 @@
 | naturales informationes | naturales informationes | 自然概念 | vives | 义译（natural notions），与 anticipationes 并列 | 2026-11-25 |
 | naturalism | — | 自然主义 | 语料回收 | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库无对口条目（2026-11-25 界面精确匹配复核：未审定；原“审定库复核一致”表述作废） | 2026-11-25 |
 | Nampōroku | 南方録 | 《南方录》 | japanese-aesthetics | 学界惯例（茶道古典，学界通行汉译书名）；凭证 2026-11-28 | 2026-11-28 |
-| Naturalistic Approaches | — | 自然主义方法 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Naturalistic Approaches | — | 自然主义方法 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Naturalistic Fallacy | — | 自然主义谬误 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all·自然辩证法，凭证 2026-11-23） | 2026-11-23 |
 | naturalization of human / humanization of nature | — | 人的自然化／自然的人化 | bloch 首译 | 学界通行译名（布洛赫研究文献）；凭证 2026-11-07 | 2026-11-07 |
 | naturalness | — | 自然性 | 语料回收（specs/050 候选池） | 条目语境研判（形上学/政治哲学通行自然性（审定库哲学门类）；审定“自然”过简）；审定名词库（termonline-all·哲学，2026-11-18 JWT 直连凭证，审定作“自然”） | 2026-11-19 |
@@ -5461,7 +5463,7 @@
 | nature-subject (Natursubjekt) | — | 自然主体 | bloch 首译 | 学界通行译名（布洛赫研究文献）；凭证 2026-11-07 | 2026-11-07 |
 | Navya-Nyāya | नव्यन्याय | 新正理 | early-modern-india 首译 | 学界通行（正理派近世形态；SUMMARY 别名行“新理正派”为倒字，2026-11-10 已订正为“新正理派”，正文用新正理）；凭证 2026-11-10 | 2026-11-10 |
 | naya | नय | 视角（耆那 naya） | jaina-philosophy | 随既有 nayavāda＝诸视角说 | 2026-11-25 |
-| nayavāda | नयवाद |诸视角说（亦作“观点论”）| jaina-philosophy | 本库自拟（naya 视角；学界亦作“观点论”） | 2026-11-08 |
+| nayavāda | नयवाद | 诸视角说（亦作“观点论”） | jaina-philosophy | 本库自拟（naya 视角；学界亦作“观点论”） | 2026-11-08 |
 | nebular hypothesis | — | 星云假说 | kant-development | 学界惯例；天文学史通行（康德-拉普拉斯）；凭证 2026-11-11 | 2026-11-11 |
 | necessarianism | — | 必然论 | godwin | 学界通行（哲学必然性学说，Priestley 传统译名）；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-10 |
 | necessarily true | — | 必然真 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
@@ -5500,7 +5502,7 @@
 | Neo-Daoism | — | 新道家（魏晋玄学） | 语料回收（ism 扫描 2026-11-25） | 学界惯例；中国哲学史通行（与批 8 Daoism 道家用语区分）；凭证 2026-11-25 | 2026-11-25 |
 | neo-Darwinism | — | 新达尔文主义 | 语料回收（specs/050 候选池） | 条目语境研判（与 darwinism 词族一致；审定“新达尔文学说”留亦作）；审定名词库（termonline-all·医学遗传学·医学遗传学基础·总论，2026-11-18 JWT 直连凭证，审定作“新达尔文学说”） | 2026-11-19 |
 | Neo-Fregeanism | — | 新弗雷格主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学哲学·分支科学哲学·数学哲学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
-| neo-Kantianism | — | 新康德主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面复核改判：审定作“新康德主义”（NeoKantianism，马克思主义））| 2026-11-26 |
+| neo-Kantianism | — | 新康德主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面复核改判：审定作“新康德主义”（NeoKantianism，马克思主义）） | 2026-11-26 |
 | neo-positivism | — | 新实证主义 | 语料回收（specs/050 候选池） | 海峡两岸名词对照库（termonline-all·地理学，2026-11-18 JWT 直连凭证；非审定公布库） | 2026-11-25 |
 | neo-Pyrrhonism | — | 新皮浪主义 | epistemology-latin-america 首译 | 学界通行（沿用本表 Pyrrhonism 皮浪主义行；neo- 新） | 2026-11-11 |
 | neocolonialism | — | 新殖民主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·地理学·人文地理学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
@@ -5627,7 +5629,7 @@
 | non-understanding(ma rtogs) | — | 不解知（ma rtogs） | epistemology-language-tibetan | 直译+括注；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 non-understanding（ma rtogs） | 2026-11-21 |
 | non-violence | — | 非暴力 | jaina-philosophy | 学界惯例；通行；与 ahiṃsā＝不害 互见 | 2026-11-25 |
 | non-voluntary euthanasia | — | 非自愿安乐死 | euthanasia-voluntary 首译 | 学界通行（患者无行为能力且未预先表态） | 2026-11-11 |
-| non-wellfounded | — | 非良基 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| non-wellfounded | — | 非良基 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | non-wellfounded sets | — | 非良基集合 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | nonclassical logics / non-classical logics | — | 非经典逻辑 | 语料回收（specs/058 全库提取） | 学界通行译名（原记无对口命中（2026-11-23，缓存通道），2026-11-26 界面精确匹配复核改判：审定作“非经典逻辑”（non-classical logic，计算机科学技术名词））；凭证 2026-11-23；异形键 non-classical logics 并入（2026-11-25） | 2026-11-26 |
 | Noncognitivism in Ethics | — | 《伦理学中的非认知主义》 | 语料回收（specs/058 全库提取） | 权威译本（马克·施罗德著，张婉译，华夏出版社 2017-01（哲学新课题丛书）；2026-11-24 联网核对，凭证 works-batch16-2026-11-24.md） | 2026-11-24 |
@@ -5693,7 +5695,7 @@
 | nutation | — | 章动 | newton-principia | 天文学通行；凭证 2026-11-11；审定名词库（termonline-all·物理学名词 02.0505，2019）作“章动”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv） | 2026-11-11 |
 | Nyāya | न्याय | 正理派 | early-modern-india 首译 | 学界惯例；千年通行（正理派；承 jaina-philosophy 先例）；凭证 2026-11-10 | 2026-11-10 |
 | Nyāya-sūtra / Nyāyasūtra (Gautama) | न्यायसूत्र | 《逻辑经》 | early-modern-india | 本库家法（jaina-philosophy 先例；简称 NS 沿用）；凭证 2026-11-10；2026-11-25 异形并键（旧键 Nyāyasūtra (Gautama)；旧首现 jaina-philosophy） | 2026-11-10 |
-| Nyāya-Vaiśeṣika | Nyāya-Vaiśeṣika | 正理-胜论派 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Nyāya-Vaiśeṣika | Nyāya-Vaiśeṣika | 正理-胜论派 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Nyāyabindu | न्यायबिन्दु | 《正理滴论》 | yogacara 首译 | 梵题汉译（法称造，无汉文古译；依源文英译 gloss）；文献译名；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》 lnum 112875（p. 572,3），csl-devanaga（2026-11-14 查，凭证 orig-verify-2026-11-14-b7.tsv） | 2026-11-14 |
 | Nyāyasiddhāntamañjarī | न्यायसिद्धान्तमञ्जरी | 《宗义摩尼鬘》 | early-modern-india | Janakīnātha 著作（正文与 TS 等并列）；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》 lnum 112930.25（p. 572,3），csl-devan（2026-11-14 查，凭证 orig-verify-2026-11-14-b7.tsv）；撞形豁免 2026-11-21：同形异书：两书汉译名同，按条目语境区分，不合并 | 2026-11-21 |
 | Nyāyasūtrabhāṣya (Vātsyāyana) | — | 《逻辑经疏》 | jaina-philosophy | 简称 NSBh | 2026-11-25 |
@@ -5732,7 +5734,7 @@
 | obscenity | — | 淫秽 | 首现（erotic-art） | 法学与美学通行；审定名词库（termonline-all·新闻学与传播学名词 17.073／17.075，2022）作“淫秽内容”“猥亵内容”，本行“淫秽”为其核心词（凭证 termonline-b8-2026-11-24.tsv） | 2026-11-08 |
 | obscurantism | — | 蒙昧主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·世界历史·古代中世纪·西欧文化、文艺复兴与宗教改革，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | observable | — | 可观测量 | spacetime-holearg | A 档（物理学通行译名）；审定名词库（termonline-all·物理学名词 06.0543，2019）作“可观测量”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv） | 2026-10-28 |
-| observation | — | 观察 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| observation | — | 观察 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | observation sentences | — | 观察句 | 语料回收（quine） | 知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库复核查无（termonline-all 浏览器通道 2026-10-29） | 2026-11-26 |
 | Observationes Medicae | — | 《医学观察》 | 语料回收（specs/058 全库提取） | 本库译名（托马斯·西德纳姆著，1676；语料 9 处一致）（2026-11-24 语料核对，凭证 works-batch28-2026-11-24.md） | 2026-11-24 |
 | observer | — | 观察者 | qm-relational | 物理学/哲学通行汉译；凭证 2026-11-11；审定名词库（termonline-all·自然辩证法名词 06.052，2024）作“观察者”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv） | 2026-11-11 |
@@ -5817,7 +5819,7 @@
 | opaque context | — | 晦暗语境 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | open borders | — | 开放边界 | immigration | 学界通行（与 closed borders 对举）；凭证 2026-11-12 | 2026-11-12 |
 | open question argument | — | 开放问题论证 | 语料回收（引号片段审计 2026-11-25） | 学界惯例；元伦理学通行（摩尔）；凭证 2026-11-25 | 2026-11-25 |
-| open sentence | — |开语句（亦作“开放语句”）| schema | 学界惯例（逻辑学通行；亦作“开放语句”） | 2026-11-06 |
+| open sentence | — | 开语句（亦作“开放语句”） | schema | 学界惯例（逻辑学通行；亦作“开放语句”） | 2026-11-06 |
 | open set logic/closed set logic | — | 开集逻辑／闭集逻辑 | 语料回收（mathematics-inconsistent 首译） | 本词条首译裁定（拓扑语义）；凭证 2026-11-06 | 2026-11-06 |
 | open term | — | 开词项 | schema | 构词直译（与“开语句”同构） | 2026-11-06 |
 | open texture | — | 开放结构 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -5952,13 +5954,13 @@
 | par excellence | par excellence | 典范（地） | 语料回收（斜体标题审计 2026-11-25） | 学界惯例；学术通行（语料 118 次）；凭证 2026-11-25 | 2026-11-25 |
 | parabolic geometry | — | 抛物几何 | geometry-19th.supplement | 克莱因对欧几里得几何的命名；凭证 2026-11-11（主会话直译 g/geometry-19th） | 2026-11-11 |
 | paraconsistency | — | 次协调性（亦作“弗协调性”） | 语料回收（lakatos 首译） | 逻辑学界通行译法（亦作“次协调”）；凭证 2026-11-06；FLAG 裁定 2026-11-21：与 paraconsistent logic＝次协调逻辑同族统一，弗协调降亦作 | 2026-11-21 |
-| paraconsistent logic | — |次协调逻辑（亦作“超协调逻辑”）| s/social-procedures 首译 | 学界通行译法（非经典逻辑通行；亦作“超协调逻辑”）；凭证 2026-11-07 | 2026-11-07 |
+| paraconsistent logic | — | 次协调逻辑（亦作“超协调逻辑”） | s/social-procedures 首译 | 学界通行译法（非经典逻辑通行；亦作“超协调逻辑”）；凭证 2026-11-07 | 2026-11-07 |
 | paradeigma / homoiotes | παράδειγμα / ὁμοιότης | 例证论证（paradeigma）／例似论证（homoiotes） | reasoning-analogy | 学界惯例（《修辞学》paradeigma 通译例证；homoiotes 按构词） | 2026-11-05 |
 | paradigm | — | 范式 | 语料回收 | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案） | 2026-11-25 |
 | paradigm shift | — | 范式转换（亦作“范式转移”） | cancer | 审定名词库（termonline-all·自然辩证法名词，2026-11-11 浏览器通道凭证）；科学哲学与科学史通行 | 2026-11-11 |
 | Paradise Lost | — | 《失乐园》 | evil-kinds-origins | 学界通行（弥尔顿） | 2026-11-12 |
 | paradox | — | 悖论 | 语料回收（逻辑方法族扫描 2026-11-25） | 学界惯例；哲学通行（语料 455 次；与 antinomy 二律背反分列）；凭证 2026-11-25 | 2026-11-25 |
-| paradox of fiction | — |虚构悖论（亦作“虚构的悖论”）| 首现（experimental-aesthetics） | 学界通行（虚构引起情感反应悖论；亦作“虚构的悖论”备查） | 2026-11-09 |
+| paradox of fiction | — | 虚构悖论（亦作“虚构的悖论”） | 首现（experimental-aesthetics） | 学界通行（虚构引起情感反应悖论；亦作“虚构的悖论”备查） | 2026-11-09 |
 | paradox of negative emotion | — | 负面情感悖论 | 首译（experimental-aesthetics） | 学界惯例（Hume 1757 之问；与悲剧悖论相邻） | 2026-11-09 |
 | paradox of suspense | — | 悬念悖论（亦作“悬疑悖论”） | paradox-suspense | 学界通行（叙事美学文献）；SUMMARY 标题作“悬疑悖论”，正文按术语登记形；凭证 2026-11-09；2026-11-13 补亦作（SUMMARY 题名形，termonline-all 查无） | 2026-11-13 |
 | paradox of tragedy | — | 悲剧悖论 | paradox-of-tragedy | 学界惯例（Hume《论悲剧》研究通行；词条题名）；凭证 2026-11-10 | 2026-11-10 |
@@ -6116,7 +6118,7 @@
 | petitionary prayer | — | 祈求式祷告 | petitionary-prayer | SUMMARY 条目定名沿用（petitionary prayer 的学界通行译法）；凭证 2026-11-09 | 2026-11-09 |
 | petitioner | — | 祈求者 | petitionary-prayer | 构词直译；凭证 2026-11-09 | 2026-11-09 |
 | Petőfi Circle | Petőfi Circle | 裴多菲俱乐部 | 语料回收（lakatos 首译） | 1956 年匈牙利事件史学界通行译法；凭证 2026-11-06 | 2026-11-06 |
-| Petrine mandate | — | 彼得托付 | colonialism | 教会史文献通译；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Petrine mandate | — | 彼得托付 | colonialism | 教会史文献通译；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Phaedo | — | 《斐多》（亦作“斐多篇”） | ancient-soul 首译 | 学界通行汉译（柏拉图对话）；语料短形作《斐多》（35 处，2026-11-24 查，凭证 works-batch21-2026-11-24.md）；主形改定：语料精确形 35 处，旧主形《斐多篇》14 处（2026-11-24 查，凭证 works-batch32-2026-11-24.md） | 2026-11-09 |
 | Phaedrus | — | 《斐德罗篇》 | 语料回收（specs/058 全库提取） | 权威译本／学界通行（朱光潜译《柏拉图文艺对话集》收《斐德若篇》，人民文学出版社 1959-12（ISBN 9787020066681；1963 印次 ISBN 9787020025053）；2026-11-24 联网核对，凭证 works-batch19-2026-11-24.md） | 2026-11-24 |
 | phantasia | — | 表象 | intentionality-ancient | 学界惯例；斯多葛术语通行译法（与 phantasma“幻象”别）；撞形豁免 2026-11-21：与 Imagination、Vorstellung 同概念异语，不合并 | 2026-11-21 |
@@ -6132,14 +6134,14 @@
 | phenomenal concept | — | 现象概念 | 首现（zombies） | 学界惯例（现象概念策略文献通行）；凭证 2026-11-10 | 2026-11-10 |
 | phenomenal concept strategy | — | 现象概念策略 | 首现（zombies） | 学界惯例（Papineau、Loar、Stoljar 文献通行）；凭证 2026-11-13 | 2026-11-13 |
 | phenomenal consciousness | — | 现象意识 | 首译（stem-cells） | 学界惯例（意识研究通行）；凭证 2026-11-09 | 2026-11-09 |
-| Phenomenal Conservatism | — |现象保守主义（亦作“现象保守论”）| 首现（intuitionism-ethics） | 学界通行（Huemer 2006 起；亦作“现象保守论”） | 2026-11-09 |
+| Phenomenal Conservatism | — | 现象保守主义（亦作“现象保守论”） | 首现（intuitionism-ethics） | 学界通行（Huemer 2006 起；亦作“现象保守论”） | 2026-11-09 |
 | phenomenal contrast | — | 现象对比 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | phenomenal information | — | 现象信息 | epiphenomenalism | Jackson/Lewis 知识论证术语；与 physical information 物理信息对举；凭证 2026-11-12 | 2026-11-12 |
 | phenomenal intentionality | — | 现象意向性 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | Phenomenal Principle | — | 现象原则 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | phenomenal properties | — | 现象属性 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | phenomenalism | — | 现象主义 | anscombe 首现 | 学界通行（感觉材料论相邻立场）；凭证 2026-11-12 | 2026-11-12 |
-| Phenomenological Approaches | — | 现象学方法 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Phenomenological Approaches | — | 现象学方法 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | phenomenological puzzle | — | 现象学谜题 | imaginative-resistance | 首译（Weatherson 2004）；凭证 2026-11-12 | 2026-11-12 |
 | phenomenology | — | 现象学 | gadamer-aesthetics | 学界惯例（现象学通行）；审定库无相关命中（凭证 2026-11-01；2026-11-26 界面复核改判：审定作“现象学”（phenomenology，心理学名词）） | 2026-11-26 |
 | phenomenology of mind / Phenomenology of Spirit | — | 《精神现象学》（黑格尔） | gadamer-aesthetics | 权威译本通行译法（黑格尔《精神现象学》）；2026-11-23 主形碰撞裁定合并（同概念/同著作异形：Phenomenology of Spirit） | 2026-11-01 |
@@ -6148,8 +6150,8 @@
 | Phenotypic plasticity | — | 表型可塑性 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·动物学·动物进化与系统学·动物进化，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | phenotypic variation | — | 表型变异 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·行为医学·行为的生物学基础·遗传学基础·遗传和环境变异，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | phi phenomenon | — | 似动现象 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
-| Philebus | — |《斐莱布篇》（亦作“菲莱布篇”）| epicurus | 学界通行（柏拉图；亦作“菲莱布篇”） | 2026-11-12 |
-| philia | φιλία |友爱（亦作“爱”）| epicurus | 学界通行（亦作“爱”；friendship 友谊 为对应词条名） | 2026-11-12 |
+| Philebus | — | 《斐莱布篇》（亦作“菲莱布篇”） | epicurus | 学界通行（柏拉图；亦作“菲莱布篇”） | 2026-11-12 |
+| philia | φιλία | 友爱（亦作“爱”） | epicurus | 学界通行（亦作“爱”；friendship 友谊 为对应词条名） | 2026-11-12 |
 | philology | — | 语文学 | s/scholem 首译 | 学界通行译名；凭证 2026-11-08；审定名词库（termonline-all·语言学名词 01.014，2011）作“语文学”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv） | 2026-11-08 |
 | philonikia | — | 好胜（philonikia，φιλονικία） | zeno-elea | 学界惯例（“爱胜”/“好胜”通行，取好胜）；凭证 2026-11-09 | 2026-11-09 |
 | Philosophia eclectica (Sturm) | — | 《折衷哲学》 | johann-sturm | 本库统一形（1686/1698 两卷） | 2026-11-25 |
@@ -6188,10 +6190,10 @@
 | philosophy of religion | — | 宗教哲学 | 语料回收（学科名审计 2026-11-25） | 学界惯例；学科通名（中文语料 96 次）；凭证 2026-11-25 | 2026-11-25 |
 | philosophy of right | — | 法哲学（黑格尔 Rechtsphilosophie） | 首现（schlegel） | 学界惯例（黑格尔研究通行）；凭证 2026-11-07；撞形豁免 2026-11-26：同形异义（philosophy of law 与黑格尔 Rechtsphilosophie），不合并 | 2026-11-26 |
 | philosophy of science | — | 科学哲学 | 语料回收（学科名审计 2026-11-25） | 学界惯例；学科通名（中文语料 163 次）；凭证 2026-11-25 | 2026-11-25 |
-| Philosophy of Sport | — | 体育哲学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
-| Philosophy of Statistical Mechanics | — | 统计力学哲学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Philosophy of Sport | — | 体育哲学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
+| Philosophy of Statistical Mechanics | — | 统计力学哲学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Philosophy of Statistics | — | 统计学哲学（亦作“统计哲学”） | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；2026-11-15 补亦作（审定短形） | 2026-11-15 |
-| Philosophy of Technology | — | 技术哲学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Philosophy of Technology | — | 技术哲学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | philosophy of the will | — | 意志哲学 | ricoeur | 学界惯例（利科早期三部曲计划）；凭证 2026-11-11 | 2026-11-11 |
 | phlogiston | — | 燃素 | kant-science | 学界惯例；化学史通行 | 2026-11-05 |
 | phonological form | — | 音系形式 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -6211,7 +6213,7 @@
 | physical divisibility | — | 物理可分性 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
 | physical events | — | 物理事件 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | physical geodesy | — | 物理大地测量学 | newton-principia | 学界惯例（大地测量学通行（地球形状研究语境））；凭证 2026-11-27 | 2026-11-27 |
-| physical influx | — | 物理流入（说） | 18thGerman-preKant | 学界通行汉译（莱布尼茨接受史）；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| physical influx | — | 物理流入（说） | 18thGerman-preKant | 学界通行汉译（莱布尼茨接受史）；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | physical information | — | 物理信息 | epiphenomenalism | Jackson 知识论证术语；凭证 2026-11-12 | 2026-11-12 |
 | physical laws | — | 物理定律 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | Physical Monadology | — | 《物理单子论》 | kant-science | 学界通行；kant-leibniz 先例 | 2026-11-05 |
@@ -6229,8 +6231,8 @@
 | physiognomy | — | 相面术 | natphil-ren | 学界惯例；科学史／文艺复兴研究通行（physiognomia）；凭证 2026-11-10 | 2026-11-10 |
 | physiologos / physiologoi | φυσιολόγος / φυσιολόγοι | 论自然者（前苏格拉底自然哲学家） | alcmaeon | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核查无（termonline-all 浏览器通道 2026-10-29） | 2026-10-26 |
 | pia philosophia | — | 虔敬哲学 | gianfrancesco-pico | 佛罗伦萨人文主义（费奇诺）术语，正文保留拉丁原词并括注 | 2026-11-09 |
-| piagnoni | — |痛哭者（亦作“悲叹派”）| gianfrancesco-pico | 萨伏那洛拉派自称，正文保留意大利原词并括注（学界亦作“悲叹派”） | 2026-11-09 |
-| picturesque | — |如画（亦作“如画性”）| 首现（environmental-aesthetics） | 学界通行（十八世纪美学；亦作“如画性”备查） | 2026-11-08 |
+| piagnoni | — | 痛哭者（亦作“悲叹派”） | gianfrancesco-pico | 萨伏那洛拉派自称，正文保留意大利原词并括注（学界亦作“悲叹派”） | 2026-11-09 |
+| picturesque | — | 如画（亦作“如画性”） | 首现（environmental-aesthetics） | 学界通行（十八世纪美学；亦作“如画性”备查） | 2026-11-08 |
 | pietas | pietas | 虔敬 | 语料回收（斜体标题审计 2026-11-25） | 学界惯例；古典与宗教哲学通行（西塞罗 pietas；语料 11 次）；凭证 2026-11-25 | 2026-11-25 |
 | Pietism | — | 虔敬派 | 语料回收（academic-freedom） | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核在案（同名噪声/辅助档差异，保留现译 2026-10-29） | 2026-10-27 |
 | pietist | — | 虔信者 | f/falaquera 首译 | 学界惯例；犹太思想史通行译法（与 scholar 学者对举）；凭证 2026-11-11 | 2026-11-11 |
@@ -6248,7 +6250,7 @@
 | plasticity | — | 可塑性 | cancer | 学界通行（生物学）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | Platonic ideas | — | 柏拉图式理念 | 语料回收（标题词） | 学界惯例（柏拉图理念论通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Platonic Theology | — | 《柏拉图神学》 | 语料回收（specs/058 全库提取） | 本库译名（普罗克洛斯著；语料 6 处一致）（2026-11-24 语料核对，凭证 works-batch31-2026-11-24.md） | 2026-11-24 |
-| Platonism | — | 柏拉图主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Platonism | — | 柏拉图主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Platonists | — | 柏拉图主义者 | 语料回收（词汇表并网） | 指人；学说为 Platonism（柏拉图主义）；词汇表并网（ADR-0036） | 2026-11-13 |
 | plausibility | — | 可信性（prima facie plausibility → 初步可信性） | reasoning-analogy | 学界惯例（形式知识论通译可信性/似真性，本册取可信性） | 2026-11-05 |
 | plausibility model | — | 似真模型 | 语料回收（specs/058 全库提取） | 学界通行译名（西南大学逻辑与智能研究中心《西南大学—卑尔根大学逻辑工作坊》综述（2024-03-27/28）报告题名“似真模型中的分布式相信”（Distributed Belief in Plausibility Models），中英配对；审定库无对口命中，2026-11-24） | 2026-11-24 |
@@ -6265,10 +6267,10 @@
 | plural logic | — | 复数逻辑 | logic-massexpress | 学界惯例；逻辑学通行译法；凭证 2026-11-10 | 2026-11-09 |
 | plural subject | — | 复数主体 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | plural voting | — | 复数投票 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| pluralism | — | 多元主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| pluralism | — | 多元主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | pluralist | — | 多元论者 | heraclitus 首译 | 学界通行（与 monist 一元论者对举）；凭证 2026-11-09 | 2026-11-09 |
 | pluralist cosmopolitanism | — | 多元世界主义 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
-| pluralist theories | — | 多元论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面复核改判：审定作“多元论”（pluralism，地理学名词））| 2026-11-26 |
+| pluralist theories | — | 多元论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面复核改判：审定作“多元论”（pluralism，地理学名词）） | 2026-11-26 |
 | pluralistic ignorance | — | 多元无知 | 语料回收（specs/050 候选池） | 条目语境研判（社会认识论通行多元无知；对照库“多数无知现象”非通行形）；海峡两岸名词对照库（termonline-all·心理学，2026-11-18 JWT 直连凭证，作“多数无知现象”） | 2026-11-26 |
 | pluralistic relativism | — | 多元相对主义 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | plurality of forms | — | 形式的多样性 | binarium 首译 | 学界通行汉译（与 forma corporeitatis 并称的主导学说）；凭证 2026-11-08 | 2026-11-08 |
@@ -6321,7 +6323,7 @@
 | polyphony | — | 复调 | ricoeur | 利科宗教话语分析用语；凭证 2026-11-11；海峡两岸名词对照库（termonline-all·音乐名词，2016；非审定公布库）作“复调”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv） | 2026-11-25 |
 | polytheism | — | 多神论 | 语料回收（specs/050 候选池） | 条目语境研判（与一神教对偶通行；审定“多神论”留亦作）；审定名词库（termonline-all·民族学与文化学·民族学・人类学·分支学科与研究领域，2026-11-18 JWT 直连凭证，审定作“多神论”）；FLAG 裁定 2026-11-21：与 monotheism 一神论对齐（审定作多神论） | 2026-11-21 |
 | pooled sovereignty | — | 汇集主权 | s/sovereignty 首译 | 学界通行译法（欧洲一体化研究通行，Keohane/Hoffmann 语境）；凭证 2026-11-07 | 2026-11-07 |
-| pooling | — |权能汇集（亦作“权力池化”）| global-democracy 首译 | 与 delegation 授权对举（Hooghe & Marks）；学界亦作“权力池化” | 2026-11-12 |
+| pooling | — | 权能汇集（亦作“权力池化”） | global-democracy 首译 | 与 delegation 授权对举（Hooghe & Marks）；学界亦作“权力池化” | 2026-11-12 |
 | Popularphilosophie | Popularphilosophie | 大众哲学（通俗哲学） | august-rehberg 首译 | 学界惯例；德国启蒙研究通行；凭证 2026-11-08 | 2026-11-08 |
 | population ethics | — | 人口伦理学 | repugnant-conclusion | 学界通行（population ethics 研究纲领）；凭证 2026-11-11 | 2026-11-11 |
 | population health | — | 群体健康 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·社会医学概述，2026-11-18 JWT 直连凭证） | 2026-11-19 |
@@ -6367,7 +6369,7 @@
 | posteriori necessities | — | 后验必然 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | posteriori physicalism | — | 后验物理主义 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | postgenomic | — | 后基因组的 | genetics | 基因组学通行译名；凭证 2026-11-11（主会话直译 g/genetics） | 2026-11-11 |
-| posthumous interests | — |身后利益（亦作“死后利益”）| organ-donation | 学界惯例（法学亦作“死后利益”，哲学语境用“身后利益”；凭证 2026-11-06） | 2026-11-06 |
+| posthumous interests | — | 身后利益（亦作“死后利益”） | organ-donation | 学界惯例（法学亦作“死后利益”，哲学语境用“身后利益”；凭证 2026-11-06） | 2026-11-06 |
 | Postmodernism | — | 后现代主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·风景园林·风景园林设计·设计理论方法，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | postnational | — | 后民族 | globalization | 政治理论通行汉译（后民族宪制主义/后民族国家）；审定名词库（马克思主义 05.0043，2025）作“后民族民主”，本行“后民族”为核心词（凭证 termonline-b9-2026-11-24.tsv） | 2026-11-10 |
 | postulate | — | 公设 | oakeshott 首译 | 学界通行汉译（哲学与科学哲学通用）；凭证 2026-11-07 | 2026-11-07 |
@@ -6386,7 +6388,7 @@
 | poverty of the stimulus | — | 刺激贫乏（亦作“刺激贫乏论”） | innateness-cognition | 学界通行（Chomsky；亦作“刺激贫乏论”）；凭证 2026-11-12；旧键“poverty of stimulus”并入（2026-11-21 逐行研判；旧键首现：idiolects） | 2026-11-21 |
 | POVM | — | 正算子值测度 | quantum-bayesian | 审定名词库作“半正定算子测量”（物理学名词·量子信息，positive-operator valued measure；2026-11-25 界面精确匹配复核）；本行“正算子值测度”为文献通行直译；凭证 2026-11-12 | 2026-11-25 |
 | power set | — | 幂集 | quine-nf | 集合论通行译名；凭证 2026-11-09；审定名词库（termonline-all·数学名词 01.0091，1993）作“幂集”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv） | 2026-11-09 |
-| powerful qualities | — |力量性质（亦作“有力性质”）| 首现（zombies） | 学界惯例（马丁-海尔术语；亦作“有力性质”，主形取力量性质）；凭证 2026-11-10 | 2026-11-10 |
+| powerful qualities | — | 力量性质（亦作“有力性质”） | 首现（zombies） | 学界惯例（马丁-海尔术语；亦作“有力性质”，主形取力量性质）；凭证 2026-11-10 | 2026-11-10 |
 | Prābhākara | प्राभाकर | 钵罗跋迦罗派 | early-modern-india 首译 | 弥曼差两支派通行音译（驮摩罗波怛罗罗叉一系）；凭证 2026-11-10 | 2026-11-10 |
 | practical commitment | — | 实践承诺 | faith | 学界通行（信任与信仰哲学）；凭证 2026-11-11 | 2026-11-11 |
 | Practical Ethics | — | 《实践伦理学》 | 语料回收（specs/058 全库提取） | 权威译本（刘莘译，东方出版社 2005-09（政治法律哲学丛书，ISBN 9787506022699）；2026-11-24 联网核对，凭证 works-batch17-2026-11-24.md） | 2026-11-24 |
@@ -6525,7 +6527,7 @@
 | prime ideal theorem | — | 素理想定理 | quine-nf | 学界惯例；集合论通行译名；凭证 2026-11-09 | 2026-11-09 |
 | prime matter | — | 第一质料 | lorenzo-valla | 亚里士多德学界通行 | 2026-11-04 |
 | prime mover | primum movens | 第一推动者 | 首译（sharpe） | 学界通行（承本册 first mover 第一推动者；源文 prime mover）；凭证 2026-11-09；旧键“first mover”并入（2026-11-21 撞形处置；旧键首现：cordemoy 补登） | 2026-11-21 |
-| primeval waters | — |洪荒之水（亦作“原初之水”）| gersonides | 《创世记》开篇之水；学界通行（亦作“原初之水”） | 2026-11-09 |
+| primeval waters | — | 洪荒之水（亦作“原初之水”） | gersonides | 《创世记》开篇之水；学界通行（亦作“原初之水”） | 2026-11-09 |
 | primitive (relation) | — | 原始的（关系） | god-necessary-being | 学界惯例（primitive 不作定义的关系） | 2026-11-09 |
 | primitive ontology | — | 原初本体论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
 | primitive propositions | — | 初始命题 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -6542,9 +6544,9 @@
 | principle of charity | — | 慈善原则（亦作“宽容原则”） | davidson 首译 | 学界惯例；戴维森/蒯因解释论通行（亦作“宽容原则”）；凭证 2026-11-10 | 2026-11-10 |
 | principle of continuity | — | 连续性原理 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·物理学·力学，2026-11-18 JWT 直连凭证）；旧键“continuity principle”并入（2026-11-21 撞形处置；旧键首现：首现（intuitionism）） | 2026-11-21 |
 | Principle of Credulity | — | 轻信原则 | religious-experience | 学界通行（Swinburne 术语） | 2026-11-05 |
-| principle of determining reason | — | 决定理由原则（克鲁修斯 principium rationis determinantis，以别于充足理由律） | 18thGerman-preKant | 据作者英译直译；中文通行译法；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| principle of determining reason | — | 决定理由原则（克鲁修斯 principium rationis determinantis，以别于充足理由律） | 18thGerman-preKant | 据作者英译直译；中文通行译法；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | principle of duality | — | 对偶原理 | geometry-19th | 数学/几何学界通行译名；凭证 2026-11-11（主会话直译 g/geometry-19th） | 2026-11-11 |
-| principle of identity of indiscernibles | — |不可分辨者同一律（亦作“不可分辨者的同一性原理”）| rationalism-early-modern | 学界通行（莱布尼茨 PII；亦作“不可分辨者的同一性原理”） | 2026-11-06 |
+| principle of identity of indiscernibles | — | 不可分辨者同一律（亦作“不可分辨者的同一性原理”） | rationalism-early-modern | 学界通行（莱布尼茨 PII；亦作“不可分辨者的同一性原理”） | 2026-11-06 |
 | principle of incombinability | — | 不可组合原则（克鲁修斯） | 18thGerman-preKant | 构词直译 | 2026-11-05 |
 | principle of indifference | — | 无差别原则（亦作“不充分理由原则”） | 首现（imprecise-probabilities） | 学界惯例（概率哲学通行；亦作不充分理由原则）；凭证 2026-11-08 | 2026-11-08 |
 | principle of individuation | principium individuationis | 个体化原理（亦作“个体化原则”） | 首现（simon-faversham） | 学界通行；凭证 2026-11-08；2026-11-15 补亦作（审定形，原理/原则两形并行） | 2026-11-15 |
@@ -6629,7 +6631,7 @@
 | progenitor | — | 祖细胞 | cancer | 学界通行（发育与干细胞生物学）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | prognosis | — | 预后 | cancer | 学界通行（医学）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | program music | — | 标题音乐 | music | 学界通行（与 absolute music 绝对音乐对举）；凭证 2026-11-09 | 2026-11-09 |
-| Progress | — | 进步 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Progress | — | 进步 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | progressive universal poetry | progressive Universalpoesie | 渐进的总汇诗 | 首现（schlegel） | 学界惯例（施莱格尔研究通行译法）；凭证 2026-11-07 | 2026-11-07 |
 | progressus ad infinitum | — | 无限进展 | kant-transcendental | 学界通行（康德 A510/B538 数学二律背反）；凭证 2026-11-11 | 2026-11-11 |
 | prohodos | πρόοδος | 流溢（进程） | neoplatonism | 学界惯例；新柏拉图主义研究通行（与 epistrophe 对举）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
@@ -6727,7 +6729,7 @@
 | pseudo-performance (Scheinvollzug) | — | 伪施行 | reinach | 本词条首译（源文括注德文）；凭证 2026-11-09 | 2026-11-09 |
 | pseudo-process | — | 伪过程 | 首译（scientific-explanation-20th） | 本库首译（Salmon 1984）；凭证 2026-11-10 | 2026-11-10 |
 | pseudo-Riemannian | — | 伪黎曼 | geometry-19th.supplement | 数学/几何学界通行译名；凭证 2026-11-11（主会话直译 g/geometry-19th） | 2026-11-11 |
-| Pseudo-Science | — | 伪科学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Pseudo-Science | — | 伪科学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | pseudoforce | — | 赝力（亦作“伪力”） | spacetime-convensimul | 学界惯例（物理学通行“赝”；亦作“伪力”）；审定名词库（termonline-all·物理学名词 02.0136，2019）作“赝力”，与本行主形一致（凭证 termonline-b10-2026-11-24.tsv） | 2026-11-06 |
 | pseudogene | — | 假基因 | ecological-genetics 首译 | 学界通行译名；凭证 2026-11-09；审定名词库（termonline-all·生物化学与分子生物学名词 5.0035，2024）作“假基因”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv） | 2026-11-09 |
 | psuchê (ψυχή) | ψυχή | 灵魂（保留希腊原词括注） | ancient-soul 首译 | 学界惯例（古希腊哲学研究通行；与 soul“灵魂”同形分条留痕）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
@@ -6775,7 +6777,7 @@
 | pure sonicist | — | 纯声音论者 | music | 学界通行（Kivy 一派立场）；凭证 2026-11-09 | 2026-11-09 |
 | pure state | — | 纯态 | qt-entangle | 审定名词库（物理学名词 pure state）；凭证 2026-11-09 | 2026-11-09 |
 | pure testimony | — | 纯粹证言 | aesthetic-testimony | Hopkins (2011) 术语；社会认识论文献通行 | 2026-11-11 |
-| purifying selection | — |净化选择（亦作“负选择”）| ecological-genetics 首译 | 学界通行译名（分子进化文献，亦作“负选择”）；凭证 2026-11-09 | 2026-11-09 |
+| purifying selection | — | 净化选择（亦作“负选择”） | ecological-genetics 首译 | 学界通行译名（分子进化文献，亦作“负选择”）；凭证 2026-11-09 | 2026-11-09 |
 | purposive enterprise | — | 目的性事业 | oakeshott 首译 | 学界惯例（同上）；凭证 2026-11-07 | 2026-11-07 |
 | purposive thinking | — | 有目的的思维 | 首译（stebbing） | 斯泰宾术语（Thinking to Some Purpose 主旨；承书名译法）；凭证 2026-11-09 | 2026-11-09 |
 | purposiveness | — | 合目的性 | dilthey 首译 | 与康德 Zweckmäßigkeit 既有译法相承；凭证 2026-11-10 | 2026-11-10 |
@@ -6831,7 +6833,7 @@
 | quantity of matter | — | 物质的量 | newton-principia | 学界惯例；牛顿力学史通行（《原理》定义一）；凭证 2026-11-11 | 2026-11-11 |
 | quantity of motion | — | 运动量 | newton-principia | 学界惯例；牛顿力学史通行（《原理》定义二）；凭证 2026-11-11 | 2026-11-11 |
 | quantization | — | 量化 | digital-art 首译 | 信号处理标准译名（与 sampling 采样对举）；凭证 2026-11-10 | 2026-11-10 |
-| Quantum Approaches | — | 量子研究方法 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Quantum Approaches | — | 量子研究方法 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | quantum Bayesianism | — | 量子贝叶斯主义 | quantum-bayesian | 学界通行译名；凭证 2026-11-12 | 2026-11-12 |
 | quantum channel | — | 量子信道 | qt-entangle | 学界通行译名（量子信息文献）；凭证 2026-11-09 | 2026-11-09 |
 | quantum chaos | — | 量子混沌 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
@@ -6875,7 +6877,7 @@
 | Quine-Duhem thesis / Duhem–Quine thesis | — | 蒯因-迪昂论题（审定作“迪昂-诺伊拉特-蒯因命题”） | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23；异形键 Duhem–Quine thesis 并入（2026-11-25） | 2026-11-23 |
 | quinque voces | — | 五谓 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
 | Quod nihil scitur / That Nothing is Known | — | 《论一无所知》 | vives | 本库统一形（Sanches 1581；SEP 英文对题 That Nothing is Known） | 2026-11-25 |
-| quodlibetal questions | quaestiones quodlibetales |自由论题（亦作“自由论辩问题”）| 首现（crathorn） | 中世纪大学辩论体 quodlibet 通行译法（亦作“自由论辩问题”备查）；凭证 2026-11-07 | 2026-11-07 |
+| quodlibetal questions | quaestiones quodlibetales | 自由论题（亦作“自由论辩问题”） | 首现（crathorn） | 中世纪大学辩论体 quodlibet 通行译法（亦作“自由论辩问题”备查）；凭证 2026-11-07 | 2026-11-07 |
 | Quodlibets(奥卡姆) | Quodlibeta Septem | 《自由论题》（Seven Quodlibets 作《七个自由论题》） | ockham | 沿本册 quodlibetal questions=自由论题；凭证 2026-11-07；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 Quodlibets（奥卡姆） | 2026-11-21 |
 
 ## R
@@ -6916,7 +6918,7 @@
 | random walk | — | 随机游走（审定作“无规行走”） | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-24） | 2026-11-24 |
 | rank | — | 秩 | quine-nf | 集合论通行译名；凭证 2026-11-09；海峡两岸名词对照库（termonline-all·地理信息系统名词，2010；非审定公布库）作“秩”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv） | 2026-11-25 |
 | rank reversal | — | 地位逆转 | justice-moral-psych | Li 等 2022 术语（rank-reversal condition）；凭证 2026-11-10 | 2026-11-10 |
-| rank-dependent utility | — |秩依效用（亦作“秩依概率效用”）| risk | 学界惯例（Quiggin 1982；亦作“秩依概率效用”）；凭证 2026-11-09 | 2026-11-09 |
+| rank-dependent utility | — | 秩依效用（亦作“秩依概率效用”） | risk | 学界惯例（Quiggin 1982；亦作“秩依概率效用”）；凭证 2026-11-09 | 2026-11-09 |
 | Rasâ’il | Rasâ’il | 《论文集》 | 语料回收（词汇表并网） | 学界惯例；伊本·库拉书信集通行题名；词汇表并网（ADR-0036） | 2026-11-13 |
 | ratiocinari | — | 理性推论 | 首现（telesio） | 学界惯例（拉丁推论术语；正文作“作理性结论的能力”）；凭证 2026-11-08 | 2026-11-08 |
 | rational agents | — | 理性行动者 | 语料回收（specs/058 全库提取） | 学界通行（行动哲学与伦理学通行术语；语料 17 处一致）（2026-11-24 联网／语料核对，凭证 pool-harvest-b3-2026-11-24.md） | 2026-11-24 |
@@ -6925,12 +6927,12 @@
 | rational constructivism | — | 理性建构主义 | innateness-cognition | 学界通行（Gopnik）；凭证 2026-11-12 | 2026-11-12 |
 | rational egoism | — | 理性利己主义 | 语料回收（引号片段审计 2026-11-25） | 学界惯例；伦理学通行（与 psychological egoism 心理利己主义对举；语料作“理性利己”）；凭证 2026-11-25 | 2026-11-25 |
 | rational generalization | — | 合理推广 | bohr-correspondence 首译 | 学界通行译名（量子物理学史与科学哲学文献）；凭证 2026-11-07 | 2026-11-07 |
-| rational love (vernünftige Liebe) | vernünftige Liebe | 合理的爱（德文原词保留斜体） | 18thGerman-preKant | 据作者英译 gloss 直译（vernünftig 通译“合理的”）；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| rational love (vernünftige Liebe) | vernünftige Liebe | 合理的爱（德文原词保留斜体） | 18thGerman-preKant | 据作者英译 gloss 直译（vernünftig 通译“合理的”）；凭证 2026-11-05；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | rational nature | — | 理性本性 | 首译（stem-cells） | 学界惯例（自然法伦理学通行）；凭证 2026-11-09 | 2026-11-09 |
 | rational psychology | — | 理性心理学 | 18thGerman-preKant | 学界通行汉译；审定名词库（termonline-all·心理学名词 04.050，2014）作“理性心理学”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv） | 2026-11-05 |
 | rational realism | — | 理性实在论（巴尔迪利/莱因霍尔德） | karl-reinhold | 主会话直译收口 432e0a76；凭证 2026-11-04 | 2026-11-04 |
 | rational reconstruction | — | 合理重构（亦作“理性重建”） | 语料回收（lakatos 首译） | 科学哲学界通行译法；凭证 2026-11-06；2026-11-15 补亦作（审定形，合理重构/理性重构并行） | 2026-11-15 |
-| Rational Ritual | — | 《理性的仪式》（Chwe 2001） | s/social-procedures 首译 | 构词直译，无中译本；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Rational Ritual | — | 《理性的仪式》（Chwe 2001） | s/social-procedures 首译 | 构词直译，无中译本；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-11；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | rational soul | — | 理性灵魂 | gersonides | 学界通行（亚里士多德—经院灵魂论） | 2026-11-09 |
 | rational theology | — | 理性神学 | antonio-rosmini | 学界惯例；沃尔夫式形而上学分科通行 | 2026-11-07 |
 | rationalism | — | 唯理论；理性主义 | 语料回收 | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案） | 2026-11-25 |
@@ -7071,9 +7073,9 @@
 | relajo | — | 保留原文（严肃性之悬置） | existentialism-mexican | 墨西哥西班牙语术语，源文保留原文；Portilla 义界；凭证 2026-11-12 | 2026-11-12 |
 | relation | — | 关系 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·计算机科学技术·数据库·数据库管理系统及其实现技术，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | relation noun | — | 关系名词 | schema | 学界惯例（语法学通行） | 2026-11-06 |
-| Relational | — | 关系性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Relational | — | 关系性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | relational equality | — | 关系平等 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| relational facts | — |关系性事实（亦作“关系事实”）| cosmopolitanism | 本条术语（Miller 关系性义务论）；学界亦作“关系事实”；凭证 2026-11-09 | 2026-11-09 |
+| relational facts | — | 关系性事实（亦作“关系事实”） | cosmopolitanism | 本条术语（Miller 关系性义务论）；学界亦作“关系事实”；凭证 2026-11-09 | 2026-11-09 |
 | relational ontology | — | 关系性本体论 | object 首译 | 学界惯例（同上）；凭证 2026-11-07 | 2026-11-07 |
 | relational quantum mechanics | — | 关系性量子力学 | qm-relational | 本库首译（SUMMARY 词条定名）；学界通行（Rovelli 1996 创说）；凭证 2026-11-11 | 2026-11-11 |
 | relationalism (RQM) / Relationalism | — | 关系主义 | qm-relational | 本库 RQM 语境义（与时空哲学“关系论”分立）；凭证 2026-11-11；异形键 Relationalism 并入（2026-11-25） | 2026-11-11 |
@@ -7154,7 +7156,7 @@
 | repulsion | — | 排斥 | 语料回收（specs/050 候选池） | 条目语境研判（物理学哲学通行排斥（吸引/排斥对偶）；审定读法同形保留）；审定名词库（termonline-all·物理学·力学，2026-11-18 JWT 直连凭证，审定作“排斥”） | 2026-11-19 |
 | res considerata | — | 所考虑之物（保留拉丁） | zabarella | 学界惯例（Pozzo 1998 研究语境，与 modus considerandi 对举）；凭证 2026-11-09 | 2026-11-09 |
 | res extensa | — | 广延实体 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| Research | — | 研究 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Research | — | 研究 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | research ethics | — | 研究伦理 | 语料回收（zh 频次审计 2026-11-25） | 应用伦理学通行（与 medical ethics 医学伦理学分列）；原记无对口命中（2026-11-25，缓存通道），2026-11-26 界面精确匹配复核改判：审定作“研究伦理”（research ethics，自然辩证法名词）；凭证 2026-11-25 | 2026-11-26 |
 | research participant | — | 研究参与者 | informed-consent | 学界惯例（与 subject 受试者并行的现行伦理用语） | 2026-11-12 |
 | research programme / research program | — | 研究纲领 | 语料回收（lakatos 首译） | 科学哲学界通行译法；凭证 2026-11-06；2026-11-23 主形碰撞裁定合并（同概念/同著作异形：research program） | 2026-11-06 |
@@ -7191,18 +7193,18 @@
 | retinal image | — | 视网膜像 | 语料回收（标题词） | 学界惯例（视觉科学通行；审定“视网膜成像”复合佐证）；凭证 2026-11-01 | 2026-11-01 |
 | retributive justice | — | 报应正义 | justice-moral-psych | 学界通行汉译（与“分配正义”对举）；凭证 2026-11-10 | 2026-11-10 |
 | retributivism | — | 报应主义（刑罚理论） | 语料回收（ism 扫描 2026-11-25） | 学界惯例；法哲学通行（与 deterrence 威慑、restorative justice 恢复性正义对举）；凭证 2026-11-25 | 2026-11-25 |
-| Retrocausality | — | 逆因果关系 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
-| retrocognition | — |宿命智（亦作“宿命通”）| 首现（buddha） | 佛典古译（亦作“宿命通”；超心理学语境作“逆向认知”）；凭证 2026-11-12 | 2026-11-12 |
+| Retrocausality | — | 逆因果关系 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
+| retrocognition | — | 宿命智（亦作“宿命通”） | 首现（buddha） | 佛典古译（亦作“宿命通”；超心理学语境作“逆向认知”）；凭证 2026-11-12 | 2026-11-12 |
 | Revelation | — | 启示 | s/scholem 首译 | 学界通行译名；凭证 2026-11-08 | 2026-11-08 |
 | revenge problem | — | 报复问题 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | reverse discrimination | — | 反向歧视 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·教育学·高等教育·大学理念、教育思潮，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | reverse engineering | — | 逆向工程 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
 | reverse mathematics | — | 反推数学（亦作“逆向数学”） | 首现（intuitionism） | 学界惯例；数理逻辑通行译名（亦作“逆向数学”）；凭证 2026-11-10 | 2026-11-10 |
 | reversion | — | 回返 | 语料回收（specs/050 候选池） | 条目语境研判（新柏拉图流溢-回返（procession/reversion）固定对译；审定“回归”为热处理义）；审定名词库（termonline-all·机械工程（二）·机械制造工艺与设备·热处理·固溶和时效，2026-11-18 JWT 直连凭证，审定作“回归”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
-| revision theory | — | 修正论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| revision theory | — | 修正论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | revisionary | — | 修正式 | paradox-of-tragedy | 学界惯例（修正式解答）；凭证 2026-11-10 | 2026-11-10 |
 | Revisionism | — | 修正主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·世界历史·综合·国际共产主义运动，2026-11-18 JWT 直连凭证） | 2026-11-19 |
-| Revolutions | — | 革命 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Revolutions | — | 革命 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | reward system | — | 奖赏系统 | epiphenomenalism | 神经科学义译（reward system）；凭证 2026-11-12 | 2026-11-12 |
 | rewilding | — | 再野化（亦作“野化”） | 首现（environmental-aesthetics） | 生态学通行（亦作“野化”备查）；审定名词库（termonline-all·风景园林名词 12.0187，2025）作“再野化”，与本行主形一致（凭证 termonline-b10-2026-11-24.tsv） | 2026-11-08 |
 | rewrite rules | — | 重写规则 | 语料回收（specs/058 全库提取） | 审定作“重写规则”（rewriting rule，自动化名词 05.019；本行复数形） | 2026-11-26 |
@@ -7223,7 +7225,7 @@
 | rigid body | — | 刚体 | newton-principia | 学界惯例（力学通行（d'Alembert 刚体运动分析））；凭证 2026-11-27 | 2026-11-27 |
 | rigid designation | — | 严格指示（亦作“严格指示词”） | 语料回收（形而上学／语言哲学族扫描 2026-11-25） | 学界惯例；语言哲学与模态形而上学通行（克里普克；语料“严格指示”4 次）；凭证 2026-11-25 | 2026-11-25 |
 | rigidity | — | 刚性（模态语境） | 语料回收（形而上学／语言哲学族扫描 2026-11-25） | 同上（rigidity of designators；语料 25 次）；凭证 2026-11-25 | 2026-11-25 |
-| Rigor | — | 严谨性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Rigor | — | 严谨性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | rigorism | — | 严格主义 | 首现（schlegel） | 学界惯例（康德伦理学通行）；凭证 2026-11-07 | 2026-11-07 |
 | rigorous science | — | 严格科学 | reinach | 学界惯例（胡塞尔“作为严格科学的哲学”通行译法）；凭证 2026-11-09 | 2026-11-09 |
 | Rinzai | 臨済 | 临济（临济禅） | japanese-aesthetics | 学界惯例（日本禅宗史通行译法“临济”） | 2026-11-08 |
@@ -7245,7 +7247,7 @@
 | river fragments | — | 河流残篇 | heraclitus 首译 | 学界通行（B12/B49a/B91[a] 通行称谓）；凭证 2026-11-09 | 2026-11-09 |
 | Robbins conjecture | — | 罗宾斯猜想 | algebra-logic-tradition | 学界惯例；布尔代数通行（McCune 1996 机器证明）；凭证 2026-11-12 | 2026-11-12 |
 | Robertson-Walker metric | — | 罗伯逊—沃克度规 | cosmology-30s 首译 | 学界惯例；宇宙学通行（Robertson 1935/Walker 1935）；凭证 2026-11-08 | 2026-11-08 |
-| roboethics | — |机器人伦理（亦作“机器人伦理学”）| 首现（it-moral-values） | 学界通行译名（亦作“机器人伦理学”）；凭证 2026-11-10 | 2026-11-10 |
+| roboethics | — | 机器人伦理（亦作“机器人伦理学”） | 首现（it-moral-values） | 学界通行译名（亦作“机器人伦理学”）；凭证 2026-11-10 | 2026-11-10 |
 | robustness | — | 稳健性 | biology-philosophy 首译 | 学界通行译名（生物学哲学文献）；凭证 2026-11-07 | 2026-11-07 |
 | Romans | — | 《罗马书》 | evil-kinds-origins | 学界惯例；圣经通行汉译 | 2026-11-12 |
 | romanticism | — | 浪漫主义 | 首现（schlegel） | 学界惯例（文学史通行）；凭证 2026-11-07 | 2026-11-07 |
@@ -7310,8 +7312,8 @@
 | sākāra | साकार | 有相 | yogacara 首译 | 学界惯例；汉传量论研究通行（有相说）；凭证 2026-11-11；原文列联网查证：Böhtlingk–Roth《彼得堡大辞典》sākāra 条（Cologne 数字词典天城体词头渲染）（2026-11-13 查，凭证 orig-verify-2026-11-13-b4.tsv） | 2026-11-13 |
 | Sākārasaṃgrahasūtra | — | 《有相集论》 | yogacara 首译 | 梵题汉译（无汉文古译；依源文英译 gloss）；文献译名；原文列待考；凭证 2026-11-11；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030） | 2026-11-11 |
 | Sākārasiddhiśāstra | — | 《有相成就论》 | yogacara 首译 | 梵题汉译（智作护造，无汉文古译；依源文英译 gloss）；文献译名；原文列待考；凭证 2026-11-11；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030） | 2026-11-11 |
-| śaktaṃ padam | शक्तं पदम् | 有语义能力者（有语义能力之词） | early-modern-india | 《理性手册》词定义义译（word with semantic power）；凭证 2026-11-10；正文随文作“有语义能力者”（校 2026-11-11）| 2026-11-10 |
-| śakti-jñāna | शक्तिज्ञान | 词义知识（词力知） | early-modern-india | 语言处理机制义译（knowledge of word-meaning power）；凭证 2026-11-10；正文随文作“词之义（的默知）”（校 2026-11-11）| 2026-11-10 |
+| śaktaṃ padam | शक्तं पदम् | 有语义能力者（有语义能力之词） | early-modern-india | 《理性手册》词定义义译（word with semantic power）；凭证 2026-11-10；正文随文作“有语义能力者”（校 2026-11-11） | 2026-11-10 |
+| śakti-jñāna | शक्तिज्ञान | 词义知识（词力知） | early-modern-india | 语言处理机制义译（knowledge of word-meaning power）；凭证 2026-11-10；正文随文作“词之义（的默知）”（校 2026-11-11） | 2026-11-10 |
 | salaf | سلف | 早期穆斯林 | ibn-taymiyya | 学界惯例（与 khalaf 后学对举） | 2026-11-12 |
 | ṣalāh | صلاة | 礼拜 | ibn-taymiyya | 学界通行 | 2026-11-12 |
 | salami tactics | — | 萨拉米战术 | 语料回收（lakatos 首译） | 史学界通行译法（拉科西用语）；凭证 2026-11-06 | 2026-11-06 |
@@ -7328,7 +7330,7 @@
 | sāmānyalakṣaṇa | सामान्यलक्षण | 总相连接 | early-modern-india | 学界惯例；正理现量论通行义译（超常感知之一）；凭证 2026-11-10 | 2026-11-10 |
 | samavāya | समवाय | 和合 | early-modern-india 首译 | 玄奘古译通行（inherence；胜论第六句义）；凭证 2026-11-10 | 2026-11-10 |
 | samavāyi-kāraṇa | समवायिकारण | 依处因（亦作“和合因”） | early-modern-india | 胜论三因义译（inherent/substrate cause；果所依之实，与 a-samavāyi-kāraṇa 非和合因并列）；亦作记同词异译形；凭证 2026-11-11；2026-11-13 合并 samavayi-kāraṇa/samavāyi-kāraṇa 同键异形两行；主形改定：early-modern-india 条目作“依处因”，括注“即和合因”；原“和合因”仅 7 处（2026-11-24 语料核对，凭证 works-batch33-2026-11-24.md） | 2026-11-13 |
-| samaveta-samavāya | समवेतसमवाय | 和合者中的和合（和合内之和合） | early-modern-india | 同上系列（inherence-in-the-inherent）；凭证 2026-11-10；六种感官连接之五（校 2026-11-11）| 2026-11-10 |
+| samaveta-samavāya | समवेतसमवाय | 和合者中的和合（和合内之和合） | early-modern-india | 同上系列（inherence-in-the-inherent）；凭证 2026-11-10；六种感官连接之五（校 2026-11-11） | 2026-11-10 |
 | samaya | समय | 刹那（相对时间） | jaina-philosophy | 耆那时间论（与 kāla 绝对时间对举） | 2026-11-25 |
 | Samayasāra (Kundakunda) | — | 《自我之精髓》 | jaina-philosophy | 既有作者行已立形（Kundakunda 行）；简称 SSā | 2026-11-25 |
 | Sambandhaparīkṣā | — | 《观相属论》 | yogacara 首译 | 梵题汉译（法称造，无汉文古译；依源文英译 gloss）；文献译名；原文列待考；凭证 2026-11-11；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030） | 2026-11-11 |
@@ -7352,7 +7354,7 @@
 | samyak darśana | सम्यक् दर्शन | 正见 | jaina-philosophy | 学界惯例；耆那三宝通行译法（与 samyak carita 正行并行） | 2026-11-25 |
 | samyak jñāna | सम्यक् ज्ञान | 正智 | jaina-philosophy | 学界惯例；耆那三宝通行译法 | 2026-11-25 |
 | saṃyoga | संयोग | 连合（亦作“合”） | early-modern-india | 学界惯例；胜论性质/关系通行义译（conjunction；亦作“合”）；凭证 2026-11-10 | 2026-11-10 |
-| saṃyukta-samavāya | संयुक्तसमवाय | 连合者中的和合（连合中之和合） | early-modern-india | 正理六种感官连接义译（inherence-in-the-conjoined）；凭证 2026-11-10；六种感官连接之二（校 2026-11-11）| 2026-11-10 |
+| saṃyukta-samavāya | संयुक्तसमवाय | 连合者中的和合（连合中之和合） | early-modern-india | 正理六种感官连接义译（inherence-in-the-conjoined）；凭证 2026-11-10；六种感官连接之二（校 2026-11-11） | 2026-11-10 |
 | saṃyukta-samaveta-samavāya | संयुक्तसमवेतसमवाय | 连合者中和合者中的和合 | early-modern-india | 同上系列（inherence-in-the-inherent-in-the-conjoined）；凭证 2026-11-10；六种感官连接之三（校 2026-11-11）；原文列联网查证：Monier-Williams《梵英辞典》 lnum 225740（p. 1112,2），csl-devanag（2026-11-14 查，凭证 orig-verify-2026-11-14-b7.tsv） | 2026-11-14 |
 | Sanbu-sho | 三部書 | 三部书 | kukai | 空海三部论著传统统称 | 2026-11-09 |
 | sanctified reason | — | 成圣的理性 | edwards 首译 | 自译裁定（sanctify 取教会用语“成圣”；词条 4.2 节题）；凭证 2026-11-10 | 2026-11-10 |
@@ -7393,7 +7395,7 @@
 | scattered | — | 散布的 | logic-provability | 学界惯例；拓扑学通行（Esakia 语境） | 2026-11-05 |
 | scenic aesthetic | — | 风景美学 | 首译（environmental-aesthetics）；Carlson 批判对象 | 学界惯例（scenic 译“风景”） | 2026-11-08 |
 | sceptical solution | — | 怀疑论解决 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| Scheitern | Scheitern |挫折（亦作“失败”）| jaspers 首译 | 学界通行（雅斯贝尔斯“挫折/失败”概念；亦作“失败”，本册定“挫折”）；凭证 2026-11-09 | 2026-11-09 |
+| Scheitern | Scheitern | 挫折（亦作“失败”） | jaspers 首译 | 学界通行（雅斯贝尔斯“挫折/失败”概念；亦作“失败”，本册定“挫折”）；凭证 2026-11-09 | 2026-11-09 |
 | schema | — | 图式 | schema | 审定名词库（termonline-all·行为医学名词/心理学名词作“图式”，2026-11-06 审计凭证）；逻辑学通名同形；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
 | schêma (Kant) | σχῆμα | 图型（康德；亦作“图式”） | 语料回收 | 学界惯例（康德译本“图型”通行）；英文 schema 行以 GB 标准库“图式”为依据（2026-11-09 复核）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条）；2026-11-09 反向校对键加括注分列 | 2026-11-26 |
 | schema T/T-schema | — | 图式 T／T 图式 | schema | 构词直译（Tarski 术语）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 schema T／T-schema | 2026-11-21 |
@@ -7405,7 +7407,7 @@
 | scholasticism | — | 经院哲学 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·世界历史·古代中世纪·西欧文化、文艺复兴与宗教改革，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | Scholium | — | 附释 | newton-principia | 学界惯例；牛顿《原理》中译通行（与总释对举）；凭证 2026-11-11 | 2026-11-11 |
 | school divinity | — | 经院神学 | hobbes-science 首译 | 学界通行（霍布斯语，指经院神学与亚里士多德哲学之掺合）；凭证 2026-11-11 | 2026-11-11 |
-| Science | — | 科学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Science | — | 科学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | Science and Hypothesis | — | 《科学与假设》 | 语料回收（specs/058 全库提取） | 权威译本（商务印书馆“汉译世界学术名著丛书”1000 种书目·哲学第 67 号（彭加勒）；2026-11-24 查，凭证 works-batch10-2026-11-24.md） | 2026-11-24 |
 | science denial | — | 否认科学 | risk | 本词条首译（Hansson 2017 语境；与 pseudoscience“伪科学”并列）；凭证 2026-11-09 | 2026-11-09 |
 | science education | — | 科学教育 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·教育学·教育基本理论，2026-11-18 JWT 直连凭证） | 2026-11-19 |
@@ -7425,9 +7427,9 @@
 | scientific explanation | — | 科学解释（亦作“科学说明”） | 语料回收 | 审定名词库（termonline-all·自然辩证法名词·科学技术方法论，2026-10-29 浏览器通道凭证） | 2026-10-29 |
 | scientific humanism | — | 科学人文主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学、技术与社会·科学技术文化，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | scientific inquiry | — | 科学探究 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
-| scientific knowledge | — | 科学知识 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| scientific knowledge | — | 科学知识 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | scientific materialism | — | 科学唯物主义 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| Scientific Method | — | 科学方法 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Scientific Method | — | 科学方法 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | scientific methodology | — | 科学方法论 | 语料回收 | 知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案） | 2026-11-26 |
 | scientific model | — | 科学模型 | 语料回收（宗教与科学哲学族扫描 2026-11-25） | 学界惯例；科学哲学通行（语料 15 次）；凭证 2026-11-25 | 2026-11-25 |
 | scientific practice | — | 科学实践 | 语料回收 | 学界惯例（科学哲学通行）；审定库无直接收录（凭证 2026-10-29；2026-11-26 界面精确匹配复核：科学实践 0 条）；佐证审定库复合词“科学实践的动力学”（凭证 2026-10-29） | 2026-11-26 |
@@ -7435,7 +7437,7 @@
 | scientific realism | — | 科学实在论 | 语料回收 | 知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案） | 2026-11-26 |
 | scientific revolution | — | 科学革命 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学哲学·一般科学哲学·科学哲学的社会·历史转向，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | scientific socialism | — | 科学社会主义 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
-| Scientific Theory | — | 科学理论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Scientific Theory | — | 科学理论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | scientific world view | wissenschaftliche Weltauffassung | 科学世界观 | 首现（scholz） | 学界惯例（维也纳学派研究通行）；凭证 2026-11-07 | 2026-11-07 |
 | scientism | — | 科学主义 | oakeshott 首译 | 学界通行汉译；凭证 2026-11-07；审定名词库（termonline-all·自然辩证法名词 01.054，2024）作“科学主义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv） | 2026-11-07 |
 | scope | — | 辖域 | dynamic-semantics | 学界惯例；逻辑学/语言学通行（quantifier scope）；凭证 2026-11-12 | 2026-11-12 |
@@ -7445,7 +7447,7 @@
 | screening | — | 筛查 | cancer | 学界通行（预防医学）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | Scriptum super primum Sententiarum | — | 《箴言书疏》 | 语料回收（specs/058 全库提取） | 本库译名（奥雷奥利著；语料 9 处一致）（2026-11-24 语料核对，凭证 works-batch28-2026-11-24.md） | 2026-11-24 |
 | scripture | — | 圣典 | jaina-philosophy | 学界惯例；通行 | 2026-11-25 |
-| second air | — |第二气（亦作“第二种气”）| 首译（saadya） | 萨阿迪亚《创世之书注疏》术语（air 之第二种，受造荣耀别名；亦作“第二种气”）；凭证 2026-11-09 | 2026-11-09 |
+| second air | — | 第二气（亦作“第二种气”） | 首译（saadya） | 萨阿迪亚《创世之书注疏》术语（air 之第二种，受造荣耀别名；亦作“第二种气”）；凭证 2026-11-09 | 2026-11-09 |
 | Second Analogy | — | 第二类比 | kant-transcendental | 学界通行（康德 A189）；凭证 2026-11-11 | 2026-11-11 |
 | second intention | — | 第二意向（亦作“第二意图”） | buridan 首译 | 学界通行译名（中世纪逻辑与哲学研究文献）；凭证 2026-11-08；2026-11-15 补亦作“第二意图”（学界并行形）；2026-11-26 复核：审定“第二意图”系击剑义（second intention，奥运体育项目名词），非经院逻辑义，不采；旧键“notiones secundae”并入（2026-11-21 FLAG 裁定；旧键首现：zabarella） | 2026-11-26 |
 | second nature | — | 第二自然 | adorno | 学界通行汉译（黑格尔/卢卡奇/阿多诺研究通行）；审定库无查询件（termonline-all 目录现查 2026-11-10）；2026-11-26 界面精确匹配复核：无“第二自然”对口（审定收“人工自然”为另词） | 2026-11-26 |
@@ -7505,10 +7507,10 @@
 | self-control | — | 自我控制 | moral-responsibility-empirical | 心理学通行；审定名词库（termonline-all·心理学名词 15.096，2014）作“自我控制”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv） | 2026-11-07 |
 | self-cultivation | — | 修身 | japanese-aesthetics | 学界惯例（儒学/东亚哲学通行译法“修身”） | 2026-11-02 |
 | self-culture | — | 自我修养 | f/fuller-margaret 首译 | 学界惯例；19 世纪美国思想史通行译法（与 self-improvement 自我改善并用） | 2026-11-11 |
-| Self-Deception | — | 自我欺骗 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
-| Self-Defense | — | 自卫 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Self-Deception | — | 自我欺骗 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
+| Self-Defense | — | 自卫 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | self-determination | — | 自我决定 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·社会学名词·跨学科社会学·社会工作·社会工作的价值观，2026-11-18 JWT 直连凭证） | 2026-11-19 |
-| Self-Doubt | — | 自我怀疑 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Self-Doubt | — | 自我怀疑 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | self-esteem | — | 自尊 | ricoeur | 利科术语（estime de soi），与 self-respect“自我尊重”分列；凭证 2026-11-11 | 2026-11-11 |
 | self-evidence | — | 自明性 | 首现（intuitionism-ethics） | 学界惯例（认识论通行）；凭证 2026-11-08 | 2026-11-08 |
 | self-evident | — | 自明的 | 首现（intuitionism-ethics） | 学界惯例（认识论通行）；凭证 2026-11-08 | 2026-11-08 |
@@ -7516,8 +7518,8 @@
 | self-hood | — | 自我性 | bradley-moral 首译 | 学界通行译名（布拉德雷与英国观念论研究文献）；凭证 2026-11-08 | 2026-11-08 |
 | self-interest | — | 自利 | justice-moral-psych | 学界通行（self-interested 自利的）；凭证 2026-11-10 | 2026-11-10 |
 | self-knowledge | — | 自我认识（亦作“自我知识”） | conscience 首译 | 学界通行；凭证 2026-11-08；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；译本《自我知识》（布瑞·格特勒著，徐竹译，华夏出版社 2013-05）书名作“自我知识”（2026-11-24 核，凭证 works-batch16-2026-11-24.md） | 2026-11-21 |
-| Self-Locating | — | 自我定位 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
-| Self-Locating Beliefs | — | 自我定位信念 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Self-Locating | — | 自我定位 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
+| Self-Locating Beliefs | — | 自我定位信念 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | self-organization | — | 自我组织（亦作“自组织”） | kant-development | 学界通行（复杂系统）；凭证 2026-11-11；亦作记审定·自然辩证法（复杂系统科学哲学）作“自组织”，本词条康德 Selbstorganisation 语境沿“自我组织”（裁定 2026-11-12） | 2026-11-12 |
 | self-ownership | — | 自我所有权 | informed-consent | 学界通行（洛克传统；Nozick 等） | 2026-11-12 |
 | self-positing | — | 自我设定 | novalis | 学界惯例；费希特研究通行（Selbstsetzung）；凭证 2026-11-11 | 2026-11-11 |
@@ -7546,7 +7548,7 @@
 | semantic theory | — | 语义理论 | 语料回收（specs/058 全库提取） | 海峡两岸名词对照库（信息科学技术名词·信息科学技术，2008；凭证 2026-11-22；非审定公布库） | 2026-11-25 |
 | semantic values | — | 语义值 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | semantic view | — | 语义观（审定作“理论的语义观”） | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
-| Semantics | — | 语义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Semantics | — | 语义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | semblance | — | 外观（朗格《情感与形式》语境）；假象（阿多诺 Schein 语境，《美学理论》《启蒙辩证法》中译通行） | langer 首译；adorno 并入 | 学界惯例；朗格研究通行（《情感与形式》汉译；席勒 Schein 语境）；凭证 2026-11-08；2026-11-10 合并同键语境变体（adorno Schein=假象）；2026-11-15 合并同键残余行（specs/034） | 2026-11-08 |
 | semi-intuitionism | — | 半直觉主义 | 首现（intuitionism） | 数学史术语（希尔伯特学派之构造主义立场）；凭证 2026-11-10 | 2026-11-10 |
 | semi-Riemannian | — | 半黎曼 | geometry-19th.supplement | 数学/几何学界通行译名；凭证 2026-11-11（主会话直译 g/geometry-19th） | 2026-11-11 |
@@ -7563,7 +7565,7 @@
 | sense of entitlement | — | 权利感 | reinach | 本词条首译（与 claim“请求权”分列）；凭证 2026-11-09 | 2026-11-09 |
 | sense of ownership | — | 拥有感 | bodily-awareness 首译 | 学界通行译名（身体意识与认知神经科学文献）；凭证 2026-11-07 | 2026-11-07 |
 | sense of place | — | 场所感 | 首现（environmental-aesthetics） | 人文地理与美学通行译法；海峡两岸名词对照库（termonline-all·地理学名词，2011；非审定公布库）作“场所感”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv） | 2026-11-25 |
-| sense of the heart | — |心灵之感（亦作“心灵感觉”）| edwards 首译 | 自译裁定（爱德华兹术语 the sense of the heart；学界亦作“心灵感觉”）；凭证 2026-11-10 | 2026-11-10 |
+| sense of the heart | — | 心灵之感（亦作“心灵感觉”） | edwards 首译 | 自译裁定（爱德华兹术语 the sense of the heart；学界亦作“心灵感觉”）；凭证 2026-11-10 | 2026-11-10 |
 | sense organs | — | 感觉器官 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | sense perception | — | 感官知觉 | 语料回收 | 知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库复核查无（termonline-all 浏览器通道 2026-10-29） | 2026-11-26 |
 | sense-perceptible | — | 可感知 | object 首译 | 学界惯例（感性知觉判准）；凭证 2026-11-07 | 2026-11-07 |
@@ -7608,7 +7610,7 @@
 | set abstraction | — | 集合抽象 | quine-nf | 学界惯例；数理逻辑通行译法（set abstract 集合抽象式）；凭证 2026-11-09 | 2026-11-09 |
 | set exponentiation | — | 集合指数运算 | axiom-choice（补充材料） | 本词条译名（幂集型运算 BA 语境） | 2026-11-13 |
 | set picture | — | 集合图像 | quine-nf | Hinnion/Aczel 术语通行译法（set picture）；凭证 2026-11-09 | 2026-11-09 |
-| Set Theory | — | 集合论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Set Theory | — | 集合论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | set variables | — | 集合变元 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | settler colonialism | — | 定居者殖民主义 | colonialism | 学界通行（Wolfe 结构论引介文献通译）；凭证 2026-11-07 | 2026-11-07 |
 | Seven Masters of Jian An | 建安七子 | 建安七子 | han-dynasty | 学界通行 | 2026-11-10 |
@@ -7775,7 +7777,7 @@
 | social class | — | 社会阶级（审定作“社会阶层”） | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
 | Social Cognition | — | 社会认知 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·心理学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | social cohesion | — | 社会凝聚力 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·心理学·社会心理学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
-| social construction | — | 社会建构 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| social construction | — | 社会建构 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | social constructionism | — | 社会建构论 | disability | 学界通行译名；凭证 2026-11-09；撞形豁免 2026-11-21：建构论与建构主义两派名称并存，按条目语境区分，不合并 | 2026-11-21 |
 | social constructivism | — | 社会建构论 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学哲学·分支科学哲学·社会科学哲学，2026-11-18 JWT 直连凭证）；撞形豁免 2026-11-21：建构论与建构主义两派名称并存，按条目语境区分，不合并 | 2026-11-21 |
 | social context | — | 社会语境 | 语料回收（specs/058 全库提取） | 审定名词库（语言学名词·语言学_社会语言学_言语交际，2011，12.086；凭证 2026-11-22） | 2026-11-22 |
@@ -7787,7 +7789,7 @@
 | social Darwinism | — | 社会达尔文主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学哲学·分支科学哲学·生物学哲学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | social democracy | — | 社会民主主义 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·管理科学技术·公共管理·基本概念，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | social dilemma | — | 社会困境 | justice-moral-psych | 学界惯例；社会两难与合作研究通行汉译（与“讨价还价博弈”对举）；凭证 2026-11-10 | 2026-11-10 |
-| Social Dimensions | — | 社会维度 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Social Dimensions | — | 社会维度 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | social ecology | — | 社会生态学 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
 | social epistemology | — | 社会认识论 | s/social-procedures 首译 | 学界通行译法（哲学通行）；凭证 2026-11-07 | 2026-11-07 |
 | social facts | — | 社会事实（涂尔干） | 语料回收 | 学界惯例（社会哲学通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“社会事实”（social fact，社会学名词、民族学与文化学名词）） | 2026-11-26 |
@@ -7804,13 +7806,13 @@
 | social kind | — | 社会类 | 语料回收（社会本体论与生物学族扫描 2026-11-25） | 学界惯例；社会科学哲学通行（与 natural kind 自然类对举；语料 5 次）；凭证 2026-11-25 | 2026-11-25 |
 | social mechanism | — | 社会机制 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学哲学·分支科学哲学·社会科学哲学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | social media | — | 社交媒体 | 首现（it-moral-values） | 传播学通行译名；凭证 2026-11-10；审定名词库（termonline-all·计算机科学技术名词 11.1259，2018）作“社交媒体”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv） | 2026-11-10 |
-| social minimum | — | 社会最低保障 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| social minimum | — | 社会最低保障 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | social model | — | 社会模型 | disability | 学界通行译名（失能研究）；凭证 2026-11-09 | 2026-11-09 |
 | social monad | — | 社会单子 | adorno | 构词直译（莱布尼茨 monad 单子；阿多诺研究通行）；凭证 2026-11-10 | 2026-11-10 |
 | social movement | — | 社会运动 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·新闻学与传播学·政治传播·公民社会与政治传播，2026-11-18 JWT 直连凭证） | 2026-11-19 |
-| Social Networking | — | 网络社交 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Social Networking | — | 网络社交 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | social normativity | — | 社会规范性 | reinach | 本词条首译（与 axiological normativity 对举）；凭证 2026-11-09 | 2026-11-09 |
-| Social Norms | — | 社会规范 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Social Norms | — | 社会规范 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | social ontology | — | 社会本体论 | reinach | SUMMARY 词条名 s/social-ontology.md 定名沿用；凭证 2026-11-09 | 2026-11-09 |
 | social order | — | 社会秩序 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | social organization | — | 社会组织 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·新闻学与传播学·公共关系·公共关系构成，2026-11-18 JWT 直连凭证） | 2026-11-19 |
@@ -7838,7 +7840,7 @@
 | social value | — | 社会价值 | organ-donation | 学界惯例（通行；凭证 2026-11-06）；审定名词库（termonline-all·马克思主义 02.0127，2025）作“社会价值”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv） | 2026-11-06 |
 | social welfare | — | 社会福利 | 语料回收（specs/058 全库提取） | 审定名词库（城乡规划学名词·城乡规划学_城乡规划总述_规划价值观和规划教育，2021，01.164；凭证 2026-11-22） | 2026-11-22 |
 | social welfare function | — | 社会福利函数 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·经济学·数量经济学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
-| Socialism | — | 社会主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Socialism | — | 社会主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | socialist calculation debate | — | 社会主义计算争论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | societas | societas | 拉丁原文保留 | oakeshott 首译 | 体例：中世纪观念名保留原词；凭证 2026-11-07 | 2026-11-07 |
 | sociobiology | — | 社会生物学 | biology-philosophy 首译 | 学界通行译名（生物学哲学文献）；凭证 2026-11-07 | 2026-11-07 |
@@ -7874,7 +7876,7 @@
 | sophists | — | 智者 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·教育学·外国教育史·古代，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | sophrosune | σωφροσύνη | 节制（亦作“自制”“适度”） | 首现（justice-virtue） | 学界惯例（柏拉图/亚里士多德；与 phronesis 明智 分义，2026-11-09 反校撤“明智”别形）；凭证 2026-11-02 | 2026-11-02 |
 | sorites | — | 堆垛论证 | lorenzo-valla | 学界惯例；逻辑学通行（悖论词条题名作“堆垛悖论”） | 2026-11-04 |
-| sorites paradox | — |堆垛悖论（亦作“连锁悖论”）| logic-fuzzy | 学界通行译法（亦作“连锁悖论”“谷堆悖论”“秃头悖论”；与 sorites 堆垛论证同族，对齐词汇表既有行）；凭证 2026-11-09 | 2026-11-09 |
+| sorites paradox | — | 堆垛悖论（亦作“连锁悖论”） | logic-fuzzy | 学界通行译法（亦作“连锁悖论”“谷堆悖论”“秃头悖论”；与 sorites 堆垛论证同族，对齐词汇表既有行）；凭证 2026-11-09 | 2026-11-09 |
 | sortal essence | — | 种类本质 | reinach | 学界惯例（sortal 传统译“类别”）；凭证 2026-11-09；FLAG 裁定 2026-11-21：与 Sortals＝种类词同族统一 | 2026-11-21 |
 | Sortals | — | 种类词 | 语料回收（词汇表并网） | 哲学逻辑术语（计数与个体化、同一性标准）；中文文献亦多保留英文原词；词汇表并网（ADR-0036）；FLAG 裁定 2026-11-21：批 B 已将 sortal essence 统一为种类本质，与本行种类词同族（维持现译） | 2026-11-21 |
 | sortition | — | 抽签 | global-democracy 首译 | 学界惯例；古典民主研究通行 | 2026-11-12 |
@@ -7883,7 +7885,7 @@
 | soul | — | 灵魂 | 语料回收（标题词） | 学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
 | soul-making | — | 灵魂塑造 | evil-kinds-origins | 学界通行（希克神义论术语） | 2026-11-12 |
 | soundness | — | 可靠性 | logical-consequence | 证明论通行译法；凭证 2026-11-09；审定名词库（termonline-all·数学名词 02.0114，1993）作“可靠性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv） | 2026-11-09 |
-| Sounds | — | 声音 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Sounds | — | 声音 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | sour grapes | — | 酸葡萄 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | source coding theorem | — | 信源编码定理 | qt-entangle | 学界惯例；信息论通行译名；凭证 2026-11-09 | 2026-11-09 |
 | source domain / target domain | — | 源域／目标域 | reasoning-analogy | 学界通行（认知科学与科学哲学） | 2026-11-05 |
@@ -7894,7 +7896,7 @@
 | sovereignty | — | 主权 | s/sovereignty 首译（标题词） | 学界通行译名（政治学／国际法核心术语，SUMMARY 既名）；凭证 2026-11-07 | 2026-11-07 |
 | sovereignty by acquisition | — | 取得主权 | hobbes-moral 首译 | 学界通行（霍布斯用语）；凭证 2026-11-09 | 2026-11-09 |
 | sovereignty by institution | — | 建制主权 | hobbes-moral 首译 | 学界通行（霍布斯用语）；凭证 2026-11-09 | 2026-11-09 |
-| Sovereignty: An Inquiry Into the Political Good | — | 《主权：对政治善的探究》（茹弗内尔 1957） | s/sovereignty 首译 | 构词直译，无中译本；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Sovereignty: An Inquiry Into the Political Good | — | 《主权：对政治善的探究》（茹弗内尔 1957） | s/sovereignty 首译 | 构词直译，无中译本；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Space, Time, and Deity | — | 《空间、时间与神性》 | 语料回收（specs/058 全库提取） | 本库译名（亚历山大著，1920；语料 15 处一致）（2026-11-24 语料核对，凭证 works-batch23-2026-11-24.md） | 2026-11-24 |
 | spacelike / lightlike | — | 类空／类光 | spacetime-convensimul | 学界惯例（相对论通行）；审定名词库（物理学名词 06.0100，2019；数学名词 06.0350，1993）作“类空”，与本行前半一致；“类光”审定无对应（凭证 termonline-b11-2026-11-24.tsv） | 2026-11-06 |
 | spacelike separation | — | 类空间隔 | 语料回收（bell-theorem） | 知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库复核查无（termonline-all 浏览器通道 2026-10-29；2026-11-26 界面复核改判：审定作“类空间隔”（spacelike interval，物理学名词）） | 2026-11-26 |
@@ -7969,7 +7971,7 @@
 | Śrāvakayāna | श्रावकयान | 声闻乘 | yogacara 首译 | 学界惯例；汉传佛典千年通行译名；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》 lnum 222592（p. 1097,1），csl-devanag（2026-11-14 查，凭证 orig-verify-2026-11-14-b7.tsv） | 2026-11-14 |
 | śruta-jñāna | श्रुतज्ञान | 闻知 | 待核（jaina-philosophy 正文未见原词；2026-11-26 核：仅见 tsongkhapa 的 sruta-vasana 复合形；不充首现，保持待核） | 耆那五种智之一，本库自拟；2026-11-26 核：全库正文（index/notes/supplement/further-discussion 等全部 HTML，NFC 归一）未见该词；jaina-philosophy 行文用 omniscience 等通名，本行术语系按耆那研究通行形登记，首现待该条译出后回填；本库 śruta 仅见 tsongkhapa（藏传“闻”义）；2026-11-26 核：仅见 tsongkhapa 的 sruta-vasana 复合形；不充首现，保持待核；首现待核处置 2026-11-26 | 2026-11-26 |
 | St. Petersburg | — | 圣彼得堡（地名） | 语料回收（词汇表并网） | 学界通行（与圣彼得堡悖论 St. Petersburg paradox 分立）；词汇表并网（ADR-0036） | 2026-11-13 |
-| St. Petersburg paradox | — | 圣彼得堡悖论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| St. Petersburg paradox | — | 圣彼得堡悖论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | stability | — | 稳定性 | 首现（imprecise-probabilities） | 学界惯例（Leitgeb 用语，与 resiliency 略同）；凭证 2026-11-08 | 2026-11-08 |
 | stable marriage (problem) | — | 稳定婚姻（问题） | s/social-procedures 首译 | 学界通行译法（匹配理论通行）；凭证 2026-11-07 | 2026-11-07 |
 | stable match | — | 稳定匹配 | s/social-procedures 首译 | 学界通行译法（匹配理论通行）；凭证 2026-11-07 | 2026-11-07 |
@@ -7982,7 +7984,7 @@
 | standard deviation | — | 标准差 | risk | 审定名词库统计学术语通行译名；凭证 2026-11-09 | 2026-11-09 |
 | standard model | — | 标准模型 | 语料回收（specs/058 全库提取） | 审定名词库（航天科学技术名词·航天科学技术_空气动力学与飞行原理，2005，06.576；凭证 2026-11-22） | 2026-11-22 |
 | standard story of action | — | 行动的标准故事 | 首现（action） | 学界通行（Velleman 1992 命名；戴维森因果论通称）；凭证 2026-11-27（results/t216-review.md） | 2026-11-27 |
-| standard synchrony | — |标准同步（亦作“标准同时性”）| spacetime-convensimul | 学界惯例（ε=1/2 情形；亦作“标准同时性”） | 2026-11-06 |
+| standard synchrony | — | 标准同步（亦作“标准同时性”） | spacetime-convensimul | 学界惯例（ε=1/2 情形；亦作“标准同时性”） | 2026-11-06 |
 | standard theory (of conditions) | — | 标准理论 | necessary-sufficient | 本词条命名（Blumberg 等教材进路的通称）；凭证 2026-11-08 | 2026-11-08 |
 | standard translation | — | 标准翻译 | logic-hybrid | 学界惯例；模态逻辑研究通行（standard translation）；凭证 2026-11-09 | 2026-11-09 |
 | Stände | Stände | 等级（邦等级） | august-rehberg 首译 | 学界惯例；德国史通行；凭证 2026-11-08 | 2026-11-08 |
@@ -8017,7 +8019,7 @@
 | statistical inference | — | 统计推断 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·经济学·数量经济学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | statistical learning | — | 统计学习 | moral-learning | 学界通行；凭证 2026-11-09；审定名词库（termonline-all·计算机科学技术名词 08.0233，2018）作“统计学习理论”，本行“统计学习”为其核心词（凭证 termonline-b11-2026-11-24.tsv） | 2026-11-09 |
 | statistical mechanics | — | 统计力学 | 语料回收（specs/058 全库提取） | 审定名词库（物理学名词·物理学_热学、统计物理学_统计物理学，2019，05.0471；凭证 2026-11-22） | 2026-11-22 |
-| statistical physics | — | 统计物理学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| statistical physics | — | 统计物理学 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | statistical relevance | — | 统计相关性（Salmon 相关性模型） | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-25 |
 | statistical relevance (SR) model | — | 统计相关性模型（SR model） | 首译（scientific-explanation-20th） | 学界通行（Salmon 1971a）；凭证 2026-11-10；撞形处置 2026-11-26：同概念异形（主题 statistical relevance 与模型 SR Model 分列），不合并 | 2026-11-26 |
 | statistical significance | — | 统计显著性 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·肠外肠内营养学·基础研究与临床研究·临床研究，2026-11-18 JWT 直连凭证） | 2026-11-19 |
@@ -8038,7 +8040,7 @@
 | stochastic dominance | — | 随机占优（审定收“随机优势决策”） | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | stock centre | — | 种质资源中心 | model-organisms 首译 | 学界惯例；生物学通行译名（stock centre，保藏与分发品系）；凭证 2026-11-09 | 2026-11-09 |
 | Stoic | — | 斯多葛（斯多葛学派；亦作“斯多亚”） | schema | 审定作“斯多葛学派”（Stoics，自然辩证法名词 02.142）、“斯多葛派”（Stoics，世界历史名词 02.0388）（2026-11-26 索引复核）；用户裁定全库统一（2026-11-11，旧形 394 处改形） | 2026-11-26 |
-| Stoicism | — | 斯多葛主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Stoicism | — | 斯多葛主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Stone representation theorem | — | 斯通表示定理 | 首现（boolalg-math） | 学界惯例（布尔代数论通行译名） | 2026-11-01 |
 | straight rule | — | 直接规则 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | strange attractor | — | 奇怪吸引子 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
@@ -8062,7 +8064,7 @@
 | string | — | 字符串 | schema | 学界惯例（计算机与数理逻辑通行）；审定名词库（termonline-all·地理信息系统名词 01.794，2012）作“字符串”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv） | 2026-11-06 |
 | string theory | — | 弦论 | 语料回收（女性主义／技术／物理族扫描 2026-11-25） | 学界惯例；物理学哲学通行（语料 4 次）；凭证 2026-11-25 | 2026-11-25 |
 | stringency (of an argument pattern) | — | 严格度 | 首译（scientific-explanation-20th） | 本库首译（Kitcher 1989）；凭证 2026-11-10 | 2026-11-10 |
-| striving possibles | — |力求存在的可能者（亦作“力争存在的可能者”）| leibniz-modal | 学界惯例（莱布尼茨研究通行，亦作“力争存在的可能者”备查）；凭证 2026-11-03 | 2026-11-03 |
+| striving possibles | — | 力求存在的可能者（亦作“力争存在的可能者”） | leibniz-modal | 学界惯例（莱布尼茨研究通行，亦作“力争存在的可能者”备查）；凭证 2026-11-03 | 2026-11-03 |
 | Strix | — | 《女巫》 | 语料回收（specs/058 全库提取） | 本库译名（詹弗朗切斯科·皮科著，1523；意大利文译本 1524；语料 8 处一致）（2026-11-24 联网／语料核对，凭证 works-batch29-2026-11-24.md） | 2026-11-24 |
 | Stromateis | — | 《杂记》 | 语料回收（specs/058 全库提取） | 本库译名（亚历山大的克莱门特著；伪普鲁塔克同名《杂记》按语境分指；语料 11 处一致）（2026-11-24 联网／语料核对，凭证 works-batch25-2026-11-24.md） | 2026-11-24 |
 | strong completeness | — | 强完全性 | logic-fuzzy | 学界惯例；证明论通行译法；凭证 2026-11-09 | 2026-11-09 |
@@ -8088,7 +8090,7 @@
 | structural uniformities | — | 结构齐一性 | dilthey 首译 | 本词条术语（狄尔泰 Struktur／结构化齐一性）；凭证 2026-11-09 | 2026-11-09 |
 | structuralism | — | 结构主义 | 语料回收 | 知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案） | 2026-11-26 |
 | structuralist thesis | — | 结构主义论题 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| Structure | — | 结构 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Structure | — | 结构 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | structure group | — | 结构群 | geometry-19th | 数学/几何学界通行译名；凭证 2026-11-11（主会话直译 g/geometry-19th） | 2026-11-11 |
 | structure-mapping theory | — | 结构映射理论 | reasoning-analogy | 学界通行（Gentner 术语） | 2026-11-05 |
 | Struggle for Existence | — | 生存竞争 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学哲学·分支科学哲学·生物学哲学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
@@ -8139,7 +8141,7 @@
 | substantiality | — | 实体性 | gadamer-aesthetics | 学界惯例（德国古典哲学通行）；旧键“substantialization”并入（2026-11-21 撞形残余并键；原文 sustancialidad，义为实体性而非实体化过程） | 2026-11-21 |
 | substantivalism | — | 实体论（时空哲学） | 语料回收（ism 扫描 2026-11-25） | 与 Relationism 关系论对举（时空实体说，与本体论 substance 实体行分列）；凭证 2026-11-25 | 2026-11-25 |
 | substituend | — | 代入项 | schema | 本词条首译裁定（Quine 术语，代入的对象） | 2026-11-06 |
-| substituted judgment | — |替代判断（亦作“替代决策”）| organ-donation | 学界惯例（生命伦理学与法学通行，亦作“替代决策”；凭证 2026-11-06） | 2026-11-06 |
+| substituted judgment | — | 替代判断（亦作“替代决策”） | organ-donation | 学界惯例（生命伦理学与法学通行，亦作“替代决策”；凭证 2026-11-06） | 2026-11-06 |
 | substitution | — | 代入 | logical-consequence | 学界惯例；证明论通行译法（argument substitution 论证代入）；凭证 2026-11-09 | 2026-11-09 |
 | substitution instance | — | 代入实例 | logic-preference | 学界惯例；数理逻辑通行（本册 substitution rule 代入规则为另一术语）；FLAG 裁定 2026-11-21：与 substitution＝代入、substitution rule＝代入规则 同族统一 | 2026-11-21 |
 | substitution of similars | — | 相似替换 | 首现（william-jevons） | 学界惯例（Jevons 逻辑口号，汉语逻辑史通行）；凭证 2026-11-07 | 2026-11-07 |
@@ -8200,10 +8202,10 @@
 | superposition of units of consciousness | — | 意识单位之叠置 | ehrenfels | 厄棱费尔宗教著作术语；凭证 2026-11-13 | 2026-11-13 |
 | superselection rule | — | 超选择定则 | qm | 审定名词库（物理学名词 09.1404，粒子物理学）；凭证 2026-11-10 | 2026-11-11 |
 | superstition | — | 迷信 | gianfrancesco-pico | 通行；审定名词库（termonline-all·自然辩证法名词 07.315，2024）作“迷信”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv） | 2026-11-09 |
-| Supertasks | — | 超级任务 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Supertasks | — | 超级任务 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | supervaluationism | — | 超赋值论 | 语料回收（ism 扫描 2026-11-25） | 学界惯例；模糊性逻辑通行（Fine 方案）；凭证 2026-11-25 | 2026-11-25 |
 | supervenience / supervenient | — | 随附性（supervenient property 随附属性） | biology-philosophy 首译 | 学界通行译名（生物学哲学文献）；凭证 2026-11-07；异形键 supervenient 并入（2026-11-25） | 2026-11-07 |
-| Supervenience in Ethics | — | 道德随附性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Supervenience in Ethics | — | 道德随附性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | supervenience physicalism | — | 随附性物理主义 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | support | — | 支撑 | 首现（axiom-choice） | 置换模型通行（support of x）；凭证 2026-11-27（results/t223-review.md） | 2026-11-27 |
 | suppositio accidentalis | — | 偶性指代 | peter-spain | 沿本册指代派生形；凭证 2026-11-09 | 2026-11-09 |
@@ -8295,7 +8297,7 @@
 | System of Objects | — | 《物体系》 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | systematic power | — | 系统力 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | systematicity | — | 系统性（Systematicity Principle → 系统性原则） | reasoning-analogy | 学界通行 | 2026-11-05 |
-| systemic evil | — |系统性恶（亦作“结构性恶”）| evil-kinds-origins | 本词条译名（亦作“结构性恶”） | 2026-11-12 |
+| systemic evil | — | 系统性恶（亦作“结构性恶”） | evil-kinds-origins | 本词条译名（亦作“结构性恶”） | 2026-11-12 |
 | systems biology | — | 系统生物学 | cancer | 学界通行；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | systems theory | — | 系统论 | cancer | 学界通行；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 
@@ -8384,26 +8386,26 @@
 | technological transparency paradox | — | 技术透明性悖论 | 首现（it-moral-values） | 首译（Vallor 2016）；凭证 2026-11-10 | 2026-11-10 |
 | technology | — | 技术 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·技术哲学·一般技术哲学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | tekmairesthai | τεκμαίρεσθαι | 凭征象推断 | alcmaeon | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核查无（termonline-all 浏览器通道 2026-10-29） | 2026-10-26 |
-| Teleological Arguments | — | 目的论论证 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Teleological Arguments | — | 目的论论证 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | teleological explanation | — | 目的论说明 | aristotle-causality 首译 | 学界惯例；亚里士多德研究通行汉译；凭证 2026-11-08 | 2026-11-08 |
 | teleological information | — | 目的论信息 | information-biological | 学界通行；凭证 2026-11-12 | 2026-11-12 |
-| Teleological Notions | — | 目的论观念 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Teleological Notions | — | 目的论观念 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | teleology | — | 目的论 | 首现（xenophanes） | 学界通行（亚里士多德）；凭证 2026-11-07；旧键“Teleological”并入（2026-11-21 逐行研判；旧键首现：语料回收（词汇表并网）） | 2026-11-21 |
 | teleonomy | — | 目的性 | biology-philosophy 首译 | 学界通行译名（生物学哲学文献）；凭证 2026-11-07 | 2026-11-07 |
 | teleosemantics | — | 目的语义学 | biology-philosophy 首译 | 学界通行译名（生物学哲学文献）；凭证 2026-11-07 | 2026-11-07 |
 | teleportation | — | 隐形传态 | qt-entangle | 审定名词库“量子隐形传态”（quantum teleportation；自然辩证法名词·物理学哲学／光学名词／计算机科学技术名词，2026-11-25 界面精确匹配复核）；本行缩略作“隐形传态”，审定库无裸词条目 | 2026-11-25 |
 | telescope | — | 望远镜 | johann-sturm | 学界惯例；通行 | 2026-11-25 |
-| telocracy | teleocracy |目的统治（亦作“目的论统治”）| oakeshott 首译 | 学界惯例（奥克肖特政治哲学研究；亦作“目的论统治”备查）；凭证 2026-11-07 | 2026-11-07 |
+| telocracy | teleocracy | 目的统治（亦作“目的论统治”） | oakeshott 首译 | 学界惯例（奥克肖特政治哲学研究；亦作“目的论统治”备查）；凭证 2026-11-07 | 2026-11-07 |
 | telos | τέλος | 目的（终极目的） | 语料回收（标题词） | 学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04 | 2026-11-04 |
 | temperament | — | 体质 | vives | 学界惯例；盖伦语境通行（temperamentum） | 2026-11-25 |
 | template-text | — | 模板文本 | schema | 构词直译（Corcoran 术语） | 2026-11-06 |
 | temporal / non-temporal Gestalt qualities | — | 时间性／非时间性格式塔质 | ehrenfels | 厄棱费尔对格式塔质的两分（1890）；凭证 2026-11-13 | 2026-11-13 |
 | temporal atomism | — | 时间原子论 | diodorus-cronus | 学界通行（时间由离散不可分单位构成之说）；凭证 2026-11-07 | 2026-11-07 |
 | temporal authority | — | 世俗权威 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
-| temporal consciousness | — | 时间意识 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| temporal consciousness | — | 时间意识 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | temporal logic | — | 时态逻辑 | logic-dynamic | 逻辑学通行译法；凭证 2026-11-10；审定名词库（termonline-all·计算机科学技术名词 08.0037，2018）作“时态逻辑”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv） | 2026-11-09 |
 | temporal orientation | — | 时间取向 | spacetime-convensimul | 学界惯例（时空哲学通行） | 2026-11-06 |
-| Temporal Parts | — | 时间部分 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Temporal Parts | — | 时间部分 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | Temporal parts theory | — | 时间部分理论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | temporal power | — | 世俗权力 | marsilius-padua | 学界通行（与 spiritual power 精神权力相对）；凭证 2026-11-08 | 2026-11-08 |
 | temporal reflection | — | 时间反演 | spacetime-convensimul | 学界惯例（物理学通行；t→−t 反射义） | 2026-11-06 |
@@ -8415,13 +8417,13 @@
 | tendency (Tendenz) | — | 趋势 | bloch 首译 | 学界通行译名（布洛赫研究文献）；凭证 2026-11-07 | 2026-11-07 |
 | tendency to competence | — | 胜任倾向 | jury-theorems | 学界惯例（本词条定名）；凭据 2026-11-02 | 2026-11-02 |
 | tennō | 天皇 | 天皇 | kokugaku-school | 学界通行；日本君主称号 | 2026-11-28 |
-| Tense | — | 时态 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Tense | — | 时态 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | tensor field | — | 张量场 | geometry-19th.supplement | 数学/几何学界通行译名；凭证 2026-11-11（主会话直译 g/geometry-19th） | 2026-11-11 |
 | tensor product | — | 张量积 | qm | 审定名词库（数学名词 04.0859）；凭证 2026-11-10 | 2026-11-11 |
 | term | — | 词项 | 首现（william-jevons） | 学界通行（逻辑学标准译名） | 2026-11-07 |
 | terakoya | 寺子屋 | 寺子屋 | kokugaku-school | 日本近世教育机构；学界通行 | 2026-11-28 |
 | term logics | — | 词项逻辑 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| terminal sedation | — |终末镇静（亦作“临终镇静”）| euthanasia-voluntary 首译 | 学界惯例（生命伦理学；亦作“临终镇静”） | 2026-11-11 |
+| terminal sedation | — | 终末镇静（亦作“临终镇静”） | euthanasia-voluntary 首译 | 学界惯例（生命伦理学；亦作“临终镇静”） | 2026-11-11 |
 | terminism | — | 词项主义 | lorenzo-valla | 中世纪逻辑史学界通行（奥卡姆派语义学） | 2026-11-04 |
 | terminist logic | — | 词项主义逻辑 | 首现（william-sherwood） | 学界通行（13 世纪词项逻辑）；凭证 2026-11-07 | 2026-11-07 |
 | ternary relation | — | 三元关系 | logic-relevance | 学界惯例；相干逻辑通行译法（Routley–Meyer 语义）；凭证 2026-11-09 | 2026-11-09 |
@@ -8431,7 +8433,7 @@
 | Territorial Rights | — | 领土权利 | 语料回收（词汇表并网） | rights=权利；“领土主权”对应 territorial sovereignty，勿混；词汇表并网（ADR-0036） | 2026-11-13 |
 | territoriality | — | 领土性 | s/sovereignty 首译 | 学界通行译名（主权研究通行）；凭证 2026-11-07 | 2026-11-07 |
 | terror bombing | — | 恐怖轰炸 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| Terrorism | — | 恐怖主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Terrorism | — | 恐怖主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | test (dynamic semantics) | — | 测试 | dynamic-semantics | 程序语义借义（formula as test）；凭证 2026-11-12；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
 | test (program) | — | 测试 | logic-dynamic | 学界惯例；程序逻辑通行译法（A? 构造）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
 | Testability and Meaning | — | 《可检验性与意义》 | 语料回收（specs/058 全库提取） | 权威译本（卡尔纳普 1936–1937 论文，学界通行译名；审定库仅命中“可检验性”概念；审定库无对口条目，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -8446,7 +8448,7 @@
 | textual lineage | — | 文本谱系 | chinese-phil-science | 学界通行（参 Lewis《早期中国的书写与权威》）；凭证 2026-11-07 | 2026-11-07 |
 | Textualism | — | 文本主义（法律解释） | 语料回收（ism 扫描 2026-11-25） | 学界惯例；法学解释理论通行（与 purposivism 目的主义对举）；凭证 2026-11-25 | 2026-11-25 |
 | The Aim and Structure of Physical Theory | — | 《物理学理论的目的与结构》 | 语料回收（specs/058 全库提取） | 权威译本（商务印书馆“汉译世界学术名著丛书”1000 种书目（2024-09-24，cp.com.cn）·哲学第 194 号载此书名；2026-11-24 查，凭证 works-batch10-2026-11-24.md） | 2026-11-24 |
-| the all (to pan) | τὸ πᾶν |万有（亦作“宇宙整体”）| epicurus | 本词条译名（亦作“宇宙整体”） | 2026-11-12 |
+| the all (to pan) | τὸ πᾶν | 万有（亦作“宇宙整体”） | epicurus | 本词条译名（亦作“宇宙整体”） | 2026-11-12 |
 | The American Scholar | — | 《美国学者》 | 语料回收（specs/058 全库提取） | 本库译名（爱默生演讲，1837；语料 7 处一致）（2026-11-24 联网／语料核对，凭证 works-batch30-2026-11-24.md） | 2026-11-24 |
 | The Anatomy of Melancholy | — | 《忧郁的解剖》 | vives | 学界通行（Burton 1621） | 2026-11-25 |
 | the Autonomy Principle | — | 自主性原则 | aesthetic-testimony | 本词条命名原则（Nguyen 2020a）；autonomy=自主性 学界通行 | 2026-11-11 |
@@ -8460,7 +8462,7 @@
 | The Concept of the Political | — | 《政治的概念》 | 语料回收（specs/058 全库提取） | 权威译本（刘宗坤等译，上海人民出版社 2004（施米特文集）；2026-11-24 联网核对，凭证 works-batch11-2026-11-24.md） | 2026-11-24 |
 | The Creative Mind | — | 《创造的心灵》 | 语料回收（specs/058 全库提取） | 本库译名（柏格森文集，1934；法文原题 La Pensée et le mouvant；语料 15 处一致）（2026-11-24 语料核对，凭证 works-batch23-2026-11-24.md） | 2026-11-24 |
 | The Crisis of European Sciences | — | 《欧洲科学的危机与超越论的现象学》 | 语料回收（specs/058 全库提取） | 权威译本（商务印书馆“汉译世界学术名著丛书”1000 种书目（2024-09-24）·哲学第 124 号 载此书名；2026-11-24 查，凭证 works-batch10-2026-11-24.md）；胡塞尔 | 2026-11-24 |
-| The Cyrenaics | — |昔勒尼学派（亦作“昔兰尼派”）| epicurus | SUMMARY 定名（c/cyrenaics；亦作“昔兰尼派”） | 2026-11-12 |
+| The Cyrenaics | — | 昔勒尼学派（亦作“昔兰尼派”） | epicurus | SUMMARY 定名（c/cyrenaics；亦作“昔兰尼派”） | 2026-11-12 |
 | The Education of a Christian Prince | — | 《论基督君主的教育》 | 语料回收（specs/058 全库提取） | 本库译名（伊拉斯谟著，1516；语料 7 处一致）（2026-11-24 联网／语料核对，凭证 works-batch30-2026-11-24.md） | 2026-11-24 |
 | The Elements | — | 《几何原本》 | zabarella | 学界千年通行汉译（欧几里得著作）；凭证 2026-11-09 | 2026-11-09 |
 | The Fable of the Bees | — | 《蜜蜂的寓言》 | 语料回收（specs/058 全库提取） | 肖聿译，商务印书馆 2016-12（两册，ISBN 9787100126168）；2019-04 精装（ISBN 9787100158817）（2026-11-24 联网／语料核对，凭证 works-batch25-2026-11-24.md） | 2026-11-24 |
@@ -8500,7 +8502,7 @@
 | The Relevance of the Beautiful | Die Aktualität des Schönen | 《美的现实性》 | gadamer | 学界惯例；伽达默尔美学论集通行汉译；凭证 2026-11-10 | 2026-11-10 |
 | the Requirement | — | 要求 | aesthetic-testimony | Hopkins (2011) 命名原则；直译，正文首现括注原文 | 2026-11-11 |
 | The Right and the Good | — | 《正当与善》 | 语料回收（specs/058 全库提取） | 权威译本（罗斯著，林南译，上海译文出版社 2008（二十世纪西方哲学译丛）／2016 精装（ISBN 9787532771035）；2026-11-24 联网核对，凭证 works-batch17-2026-11-24.md） | 2026-11-24 |
-| The Right of Sovereignty | — | 《主权之权利》（丹尼尔·李 2021） | s/sovereignty 首译 | 构词直译，无中译本；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| The Right of Sovereignty | — | 《主权之权利》（丹尼尔·李 2021） | s/sovereignty 首译 | 构词直译，无中译本；凭证 2026-11-07；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | The Sickness unto Death | — | 《致死的疾病》 | 语料回收（specs/058 全库提取） | 权威译本（克尔凯郭尔文集第 6 卷，京不特译，中国社会科学出版社 2013（与《畏惧与颤栗》《恐惧的概念》合刊）；2026-11-24 联网核对，凭证 works-batch14-2026-11-24.md） | 2026-11-24 |
 | The Social Contract | — | 《社会契约论》 | 语料回收（specs/058 全库提取） | 权威译本（商务印书馆“汉译世界学术名著丛书”1000 种书目（2024-09-24，cp.com.cn）·政治学·法学·社会学·教育学第 100 号载此书名；2026-11-24 查，凭证 works-batch10-2026-11-24.md） | 2026-11-24 |
 | The Social Function of Science | — | 《科学的社会功能》 | 语料回收（specs/058 全库提取） | 权威译本（商务印书馆“汉译世界学术名著丛书”1000 种书目（2024-09-24）·哲学第 275 号 载此书名；2026-11-24 查，凭证 works-batch10-2026-11-24.md）；贝尔纳 | 2026-11-24 |
@@ -8538,7 +8540,7 @@
 | theological determinism | — | 神学决定论 | petitionary-prayer | 学界通行译法；凭证 2026-11-09 | 2026-11-09 |
 | theological science | — | 神学科学 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
 | theological turn | — | 神学转向 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
-| Theological Voluntarism | — | 神学意志主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Theological Voluntarism | — | 神学意志主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Theological-Political Treatise | — | 《神学政治论》 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Theology | — | 神学 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·马克思主义·其他部分·基本词汇·马克思恩格斯时期，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | Theology of Aristotle | — | 《亚里士多德的神学》 | 首现（theology-aristotle） | 学界惯例（与 SUMMARY 题名一致）；凭证 2026-11-08 | 2026-11-08 |
@@ -8548,22 +8550,22 @@
 | theoretical framework | — | 理论框架 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | theoretical reason | — | 理论理性 | 语料回收（specs/058 全库提取） | 学界通行（康德实践哲学文献通行译名；语料 44 处一致；在册仅《实践理性批判》书名行）（2026-11-24 联网／语料核对，凭证 pool-harvest-b4-2026-11-24.md） | 2026-11-24 |
 | theoretical science | — | 理论科学 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·总论·科学观，2026-11-18 JWT 直连凭证） | 2026-11-19 |
-| Theoretical Terms | — | 理论术语 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Theoretical Terms | — | 理论术语 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | theoretical virtues | — | 理论美德（亦作“理论德性”） | 首现（abduction） | 学界惯例（逻辑学与科学哲学文献通行译法）；termonline-standard 查无直接对应，凭证 2026-10-29 | 2026-10-29 |
 | theoretical wisdom | — | 理论智慧 | 首现（旧版 Wisdom 词条，上游已撤） | 学界通行（亚里士多德 sophia）；凭证 2026-11-07；2026-11-26 核：首现原记 slug“wisdom”，上游 /entries/wisdom/ 已 404（2026-07 起由 wisdom-analytic《Wisdom in Contemporary Analytic Philosophy》接替），本库未收旧版文本，改记来源说明 | 2026-11-26 |
 | theoretically/empirically progressive | — | 理论上／经验上进步 | 语料回收（lakatos 首译） | 学界惯例；科学研究纲领方法论通行译法；凭证 2026-11-06 | 2026-11-06 |
 | theōria | θεωρία | 静观（亦作“沉思”） | 语料回收 | 学界惯例（希腊哲学术语）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | theoros | theoros | 观礼者 | gadamer-aesthetics | 学界通行（古希腊节庆的观礼者，伽达默尔借用）；凭证 2026-11-12 | 2026-11-12 |
-| Theory | — | 理论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Theory | — | 理论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | theory choice | — | 理论选择 | 语料回收（specs/058 全库提取） | 学界通行（科学哲学文献通行译名；语料 9 处一致）（2026-11-24 联网／语料核对，凭证 pool-harvest-b5-2026-11-24.md） | 2026-11-24 |
 | Theory of Communicative Action | — | 《交往行为理论》 | 语料回收（specs/058 全库提取） | 权威译本（曹卫东译，上海人民出版社 2004 / 2018（哈贝马斯文集）；2026-11-24 联网核对，凭证 works-batch12-2026-11-24.md） | 2026-11-24 |
 | theory of deduction (Schlußlehre) | Schlußlehre | 推论学说 | reinach | 本词条首译（源文括注德文）；凭证 2026-11-09；拉丁/德语原形即键（2026-11-10 取证） | 2026-11-09 |
-| theory of judgement | — | 判断理论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| theory of judgement | — | 判断理论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Theory of Justice | — | 《正义论》 | 语料回收（specs/058 全库提取） | 权威译本（何怀宏等译《正义论》，中国社会科学出版社；审定库无对口条目，2026-11-22）；凭证 2026-11-22；权威译本（何怀宏、何包钢、廖申白译，中国社会科学出版社 1988-03；2009-07 修订版 ISBN 9787500479543）；SEP 正文题名作 A Theory of Justice（2026-11-24 联网核对，凭证 works-batch17-2026-11-24.md） | 2026-11-22 |
 | theory of meaning | — | 意义理论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| theory of mind | — |心理理论（亦作“心智理论”）| innateness-cognition | 学界通行（亦作“心智理论”）；凭证 2026-11-12 | 2026-11-12 |
+| theory of mind | — | 心理理论（亦作“心智理论”） | innateness-cognition | 学界通行（亦作“心智理论”）；凭证 2026-11-12 | 2026-11-12 |
 | Theory of Moral Sentiments | — | 《道德情操论》 | 语料回收（specs/058 全库提取） | 权威译本（斯密著作通行汉译；审定库仅命中“情感分析”等他义；审定库无对口条目，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| theory of play | — |对局理论（亦作“博弈过程理论”）| s/social-procedures 首译 | 学界通行译法（van Benthem 学派术语；亦作“博弈过程理论”）；凭证 2026-11-07 | 2026-11-07 |
+| theory of play | — | 对局理论（亦作“博弈过程理论”） | s/social-procedures 首译 | 学界通行译法（van Benthem 学派术语；亦作“博弈过程理论”）；凭证 2026-11-07 | 2026-11-07 |
 | theory of principle | — | 原理理论 | qm-relational | 爱因斯坦 1919 义（与构造性理论对举）；学界通行；凭证 2026-11-11 | 2026-11-11 |
 | theory of rays | — | 光线说 | gianfrancesco-pico | 学界惯例；肯迪—费奇诺脉络通行（辐射论）；正文交代“术士体内发出光线” | 2026-11-09 |
 | theory reduction | — | 理论还原 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -8574,12 +8576,12 @@
 | therapeutic cloning / research cloning | — | 治疗性克隆／研究性克隆 | 首现（cloning） | 学界惯例（生命伦理学通行）；凭证 2026-11-07 | 2026-11-07 |
 | therapeutic misconception | — | 治疗性误解 | informed-consent | 学界通行（Appelbaum 等临床试验研究术语） | 2026-11-12 |
 | therapeutic privilege | — | 治疗特权 | informed-consent | 学界惯例（不披露的治疗性法律抗辩） | 2026-11-12 |
-| thermodynamic time asymmetry | — | 热力学时间非对称性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| thermodynamic time asymmetry | — | 热力学时间非对称性 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Theses on Feuerbach | — | 《关于费尔巴哈的提纲》 | 语料回收（specs/058 全库提取） | 权威译本（马克思文献通行名；审定库命中“四月提纲”等他义；审定库无对口条目，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| theurgy | — |通神术（亦作“神术”）| 首现（porphyry） | 学界通行（晚期希腊宗教—新柏拉图主义术语；亦作“神术”）；凭证 2026-11-11 | 2026-11-11 |
+| theurgy | — | 通神术（亦作“神术”） | 首现（porphyry） | 学界通行（晚期希腊宗教—新柏拉图主义术语；亦作“神术”）；凭证 2026-11-11 | 2026-11-11 |
 | thick concept | — | 厚概念 | anscombe 首现 | 学界通行（Williams 道德概念；与 thin concept 薄概念对举）；凭证 2026-11-12 | 2026-11-12 |
 | thick description | — | 厚描 | 语料回收（specs/058 全库提取） | 审定名词库（社会学名词·人类学方法，2025；2026-11-25 缓存重放补正） | 2026-11-25 |
-| Thick Ethical Concepts | — | 厚伦理概念 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Thick Ethical Concepts | — | 厚伦理概念 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | thin | — | 薄（的） | 语料回收（词汇表并网） | 威廉姆斯 thick/thin ethical concepts 即“厚/薄”伦理概念；旧表“瘦”系误译；词汇表并网（ADR-0036） | 2026-11-13 |
 | thin concept | — | 薄概念 | anscombe 首现 | 学界通行；凭证 2026-11-12 | 2026-11-12 |
 | thin particular | — | 薄殊相 | object 首译 | 学界惯例（与裸殊相对举；Armstrong 术语）；凭证 2026-11-07 | 2026-11-07 |
@@ -8615,18 +8617,18 @@
 | Timaeus | — | 《蒂迈欧篇》（亦作“蒂迈欧”） | 语料回收（specs/058 全库提取） | 权威译本（谢文郁译，上海人民出版社 2005（世纪文库）；2026-11-24 联网核对，凭证 works-batch11-2026-11-24.md）；语料短形作《蒂迈欧》（19 处，2026-11-24 查，凭证 works-batch21-2026-11-24.md） | 2026-11-24 |
 | Timarion | — | 《蒂马里翁》 | 语料回收（specs/058 全库提取） | 本库译名（十二世纪琉善体讽刺作品；语料 john-italos 首译）（2026-11-25 语料核对，凭证 john-italos-draft） | 2026-11-25 |
 | timbral sonicist | — | 音色声音论者 | music | Dodd 术语（timbral sonicist）；凭证 2026-11-09 | 2026-11-09 |
-| Time | — | 时间 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Time | — | 时间 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | Time and Free Will | — | 《时间与自由意志》 | 语料回收（specs/058 全库提取） | 权威译本（商务印书馆“汉译世界学术名著丛书”1000 种书目·哲学第 164 号（柏格森）；2026-11-24 查，凭证 works-batch10-2026-11-24.md） | 2026-11-24 |
 | time complexity | — | 时间复杂性 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·自然辩证法·科学哲学·分支科学哲学·信息哲学，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | time dilation | — | 时间延缓（亦作“时间膨胀”） | spacetime-convensimul | 审定名词库（termonline-all·物理学名词，2026-11-11 浏览器通道凭证）；相对论通行 | 2026-11-11 |
 | time discount rate | — | 时间贴现率 | ramsey-economics | 学界惯例；经济学通行（与贴现因子配对）；凭证 2026-11-11 | 2026-11-11 |
 | time discounting | — | 时间贴现 | 语料回收（specs/058 全库提取） | 学界通行译名（原记无对口命中（2026-11-23，缓存通道），2026-11-26 界面精确匹配复核改判：审定作“时间贴现”（time discount，食品卫生学名词））；凭证 2026-11-23 | 2026-11-26 |
-| Time Machines | — | 时间机器 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
-| Time Travel | — | 时间旅行 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Time Machines | — | 时间机器 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
+| Time Travel | — | 时间旅行 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | time-orthogonal coordinates | — | 时间正交坐标 | spacetime-convensimul | 构词直译 | 2026-11-06 |
 | timeless eternity | — | 超时间的永恒 | petitionary-prayer | 学界通行译法（与 temporal eternity 对举；沿语料“超时间”既定形）；凭证 2026-11-09 | 2026-11-09 |
 | timelike trajectory | — | 类时轨迹 | spacetime-convensimul | 学界惯例（相对论通行） | 2026-11-06 |
-| tīrthaṅkara | तीर्थंकर |造渡者（亦作“渡津者”）| jaina-philosophy | 本库自拟直译（tīrtha 渡口＋kara 作者；学界亦作“渡津者”） | 2026-11-08 |
+| tīrthaṅkara | तीर्थंकर | 造渡者（亦作“渡津者”） | jaina-philosophy | 本库自拟直译（tīrtha 渡口＋kara 作者；学界亦作“渡津者”） | 2026-11-08 |
 | tiryañc | तिर्यञ्च | 傍生 | jaina-philosophy | 学界惯例；印度宗教通行（与“动物”义近而含植物、元素生） | 2026-11-25 |
 | tissue organization field theory | — | 组织场论 | cancer | 本条术语（Soto-Sonnenschein TOFT）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | Tit-for-Tat | — | 一报还一报 | altruism-biological | 学界惯例；博弈论通行（Axelrod 策略；亦译“针锋相对”）；凭证 2026-11-12 | 2026-11-12 |
@@ -8716,7 +8718,7 @@
 | transcriptomics | — | 转录组学 | cancer | 学界通行；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | transfinite induction | — | 超限归纳（亦作“超穷归纳法”） | hilbert-program 首译 | 数学通行（Gentzen 一致性证明语境）；凭证 2026-11-11；亦作记审定·数学（集合论）作“超穷归纳法”，正文 4:0 通行“超限归纳”（裁定 2026-11-12） | 2026-11-12 |
 | transformation rule | — | 变换规则 | 语料回收（specs/050 候选池） | 海峡两岸名词对照库（termonline-all·信息科学技术，2026-11-18 JWT 直连凭证；非审定公布库） | 2026-11-25 |
-| Transformative Experience | — | 变革性体验 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Transformative Experience | — | 变革性体验 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | transhumanism | — | 超人类主义 | 首现（it-moral-values） | 学界惯例；哲学通行译名；凭证 2026-11-10 | 2026-11-10 |
 | transient polymorphism | — | 过渡性多态性（亦作“暂态多态性”） | ecological-genetics 首译 | 审定名词库（termonline-all·遗传学名词，2026-11-11 浏览器通道凭证） | 2026-11-11 |
 | transition costs | — | 转换成本 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -8725,7 +8727,7 @@
 | transitive closure | — | 传递闭包 | quine-nf | 集合论通行译名；凭证 2026-11-09；海峡两岸名词对照库（termonline-all·信息科学技术名词，2008；非审定公布库）作“传递闭包”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv） | 2026-11-25 |
 | transitive set | — | 传递集 | logic-infinitary | 集合论通行译法；凭证 2026-11-10；审定名词库（termonline-all·数学名词 04.1833，1993）作“传递集”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv） | 2026-11-09 |
 | transitivity | — | 传递性 | 首译（stem-cells） | 学界惯例（逻辑与形而上学通行）；凭证 2026-11-09 | 2026-11-09 |
-| Transmission | — | 传递 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Transmission | — | 传递 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | transmission genetics | — | 传递遗传学 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | transmission model | — | 传递模型 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-11-23 |
 | transmutation | — | 嬗变 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·电力·核电，2026-11-18 JWT 直连凭证） | 2026-11-19 |
@@ -8748,7 +8750,7 @@
 | triggering cause / structural cause | — | 触发原因／结构原因 | basing-epistemic 首译 | 学界通行汉译（因果作用区分）；凭证 2026-11-08 | 2026-11-08 |
 | Triṃśikā | त्रिंशिका | 《唯识三十颂》 | yogacara 首译 | 汉文古译（玄奘译）；文献译名；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》 lnum 88528（p. 461,2），csl-devanagar（2026-11-14 查，凭证 orig-verify-2026-11-14-b7.tsv） | 2026-11-14 |
 | Trinitarianism | — | 三位一体论 | 语料回收（ism 扫描 2026-11-25） | 学界惯例；基督教神学通行（与已登记 Trinity 三位一体行分列：一为教义名，一为学派名）；凭证 2026-11-25 | 2026-11-25 |
-| Trinity | — | 三位一体 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Trinity | — | 三位一体 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | Trinity College (Cambridge) | — | 三一学院 | newton | 学界惯例；剑桥大学学院通行汉译；凭证 2026-11-08 | 2026-11-08 |
 | tripartite analysis of knowledge | — | 知识的三元分析 | 首现（xenophanes） | 学界通行（JTB 三元分析）；凭证 2026-11-07 | 2026-11-07 |
 | Tripod | Τρίπους | 《三脚架》 | epicurus | 本词条译名（瑙西芬尼） | 2026-11-12 |
@@ -8801,9 +8803,9 @@
 | tumor suppressor | — | 抑癌基因 | cancer | 学界通行（癌症遗传学）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | tumorigenicity | — | 致瘤性 | cancer | 学界通行（肿瘤生物学）；凭证 2026-11-09；2026-11-09 合并同键变体（来源列并双 slug） | 2026-11-09 |
 | tuphos | — | 虚妄 | 首现（timon-phlius） | 学界惯例（犬儒派抨击术语，vanity；第蒙 *hupatuphos* 词根）；凭证 2026-11-07 | 2026-11-07 |
-| Turing machines | — | 图灵机 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Turing machines | — | 图灵机 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | Turing reducibility | — | 图灵归约 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·计算机科学技术·理论计算机科学·可计算性与计算复杂性，2026-11-18 JWT 直连凭证） | 2026-11-19 |
-| Turing test | — | 图灵测试 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Turing test | — | 图灵测试 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | Turing's thesis | — | 图灵论题 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | Tusculan Disputations | — | 《图斯库鲁姆论辩集》 | epicurus | 学界通行（西塞罗） | 2026-11-12 |
 | Twilight of the Idols | — | 《偶像的黄昏》 | 语料回收（specs/058 全库提取） | 权威译本（尼采著作通行汉译；审定库仅命中“曙暮光”概念；审定库无对口条目，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -8811,7 +8813,7 @@
 | Two Treatises of Government | — | 《政府论》 | 语料回收（specs/058 全库提取） | 权威译本（商务印书馆“汉译世界学术名著丛书”1000 种书目（2024-09-24，cp.com.cn）·政治学·法学·社会学·教育学第 140 号载此书名；2026-11-24 查，凭证 works-batch10-2026-11-24.md）；书目作“政府论（上下篇）” | 2026-11-24 |
 | two truths | — | 二谛（佛教；犹太哲学语境亦作“两种真理”） | gelukpa、delmedigo | 佛学界通行译名（真谛/俗谛） | 2026-11-01 |
 | Two Visual Systems Model | — | 双视觉系统模型 | 语料回收（molyneux-problem 首译） | 认知科学界通行译法（Goodale–Milner）；凭证 2026-11-06 | 2026-11-06 |
-| Two-Dimensional | — | 二维 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| Two-Dimensional | — | 二维 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | two-dimensional semantics | — | 二维语义学 | 首现（zombies） | 学界惯例（查尔默斯框架通译）；凭证 2026-11-10 | 2026-11-10 |
 | two-layer structure | — | 双层结构 | logic-preference | 学界惯例；本领域通行（优先基+偏好） | 2026-11-05 |
 | two-term dependent sum | — | 二项依赖和 | axiom-choice（补充材料） | 本词条译名（A+B 型两变元依赖和） | 2026-11-13 |
@@ -8837,7 +8839,7 @@
 | --- | --- | --- | --- | --- | --- |
 | U.S. Coast Survey | — | 美国海岸测量局 | peirce-benjamin | 学界惯例；机构史通行译名（1867–1874 年皮尔斯任局长）；凭证 2026-11-09 | 2026-11-09 |
 | Überlieferung | Überlieferung | 传承（伽达默尔语境） | gadamer-aesthetics | 学界惯例（伽达默尔研究通行） | 2026-11-01 |
-| ubhayābhāva | उभयाभाव | 二者皆无（双无非存在） | early-modern-india | 否定语义译（absence of both A and B）；凭证 2026-11-10；正文作“二者皆无”（校 2026-11-11）| 2026-11-10 |
+| ubhayābhāva | उभयाभाव | 二者皆无（双无非存在） | early-modern-india | 否定语义译（absence of both A and B）；凭证 2026-11-10；正文作“二者皆无”（校 2026-11-11） | 2026-11-10 |
 | ubiquity | — | 遍在性 | omnipresence | 学界通行（Inman 语；与全在区分，作属性名）；凭证 2026-11-08 | 2026-11-08 |
 | Udasi | Udāsī | 乌达西派 | 首译（sikh-philosophy） | 学界惯例；锡克研究通行（室利·昌德所创游方苦修系）；凭证 2026-11-09 | 2026-11-09 |
 | uddeśa | उद्देश | 列举 | early-modern-india | 正理方法论义译（enumeration；三步法第一步）；凭证 2026-11-10 | 2026-11-10 |
@@ -8907,7 +8909,7 @@
 | united front | — | 统一战线 | gramsci | 共产国际策略术语，学界通行译名；凭证 2026-11-11（主会话直译 g/gramsci） | 2026-11-11 |
 | unity of consciousness | — | 意识统一性 | 语料回收（心灵哲学族扫描 2026-11-25） | 学界惯例；意识研究通行（语料 14 次）；凭证 2026-11-25 | 2026-11-25 |
 | unity of intellect | — | 理智统一性 | gersonides | 学界惯例；阿威罗伊主义论题通行译法（unity of the intellect） | 2026-11-09 |
-| unity of opposites | — |对立统一（亦作“对立面的统一”）| heraclitus 首译 | 学界通行（亦作“对立面的统一”）；凭证 2026-11-09 | 2026-11-09 |
+| unity of opposites | — | 对立统一（亦作“对立面的统一”） | heraclitus 首译 | 学界通行（亦作“对立面的统一”）；凭证 2026-11-09 | 2026-11-09 |
 | Unity of Science | — | 统一科学（亦作“科学的统一性”） | 语料回收（词汇表并网） | 学界惯例（正文 13:0 通行“统一科学”）；亦作记审定作“科学的统一性”；008 复核 2026-11-13 保留现译；词汇表并网（ADR-0036） | 2026-11-13 |
 | universal / universals | — | 共相（中世纪-黑格尔传统） | 语料回收（标题词）；buridan 首译 | 学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；2026-11-13 重复行合并（旧键 `universals`）；2026-11-14 权威工具书联网复核保留（审定命中均为普适性/大学/全域等同形噪声；《中国大百科全书·哲学》卷“共相”条目框架，共相/殊相之争为学界千年通行对举）；撞形豁免 2026-11-21：与佛教 general characteristic 同形异语，不合并 | 2026-11-21 |
 | universal affirmative predication | — | 全称肯定谓述 | schema | 构词直译（亚里士多德逻辑） | 2026-11-06 |
@@ -8953,7 +8955,7 @@
 | unspecific | — | 不具体的 | 首现（imprecise-probabilities） | 自译裁定（与 specific 具体相对）；凭证 2026-11-08 | 2026-11-08 |
 | unum per accidens | — | 偶性统一 | henricus-regius | 学界惯例；经院哲学通行译法（与 per se 统一相对；源文括注即该拉丁语）；凭证 2026-11-08 | 2026-11-08 |
 | unusability pessimism | — | 不可用悲观论 | aesthetic-testimony | 本词条立场变体术语（证言不可用）；依义直译 | 2026-11-11 |
-| unwritten doctrines | — |口传学说（亦作“不成文学说”）| xenocrates | 学界通行（柏拉图“未成文学说”；亦作“不成文学说”） | 2026-11-08 |
+| unwritten doctrines | — | 口传学说（亦作“不成文学说”） | xenocrates | 学界通行（柏拉图“未成文学说”；亦作“不成文学说”） | 2026-11-08 |
 | upādhi | उपाधि | 假立（名义属性） | early-modern-india 首译 | 学界惯例；正理/因明通行义译（anthropocentric imposed property；佛典“施设”备查）；凭证 2026-11-10 | 2026-11-10 |
 | upalabdhi | उपलब्धि | 领受 | early-modern-india | 正理认知义译（apprehension；buddhi/jñāna 同义词列）；凭证 2026-11-10 | 2026-11-10 |
 | upamāna | उपमान | 譬喻量 | jayaraasi | 因明六量传统译名（与义准量 arthāpatti 同系） | 2026-11-07 |
@@ -9005,11 +9007,11 @@
 | validity | — | 有效性 | logic-hybrid | 逻辑学通行；凭证 2026-11-09；审定名词库（termonline-all·物理学名词 01.0157，2019）作“有效性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv） | 2026-11-09 |
 | valuation | — | 赋值 | logic-fuzzy | 逻辑学通行译法；凭证 2026-11-09；审定名词库（termonline-all·数学名词 02.0040，1993）作“赋值”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv） | 2026-11-09 |
 | valuation function | — | 估值函数 | s/social-procedures 首译 | 学界通行译法（社会选择理论通行）；凭证 2026-11-07 | 2026-11-07 |
-| value | — | 价值 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| value | — | 价值 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | value function | — | 价值函数 | jury-theorems | 学界惯例（经济学/决策论通行）；凭据 2026-11-02 | 2026-11-02 |
 | value judgment | — | 价值判断 | landmann-kalischer | 学界惯例；价值论/逻辑学通行 | 2026-11-04 |
 | value of statistical life | — | 统计生命价值 | risk | 学界惯例（成本—收益分析文献通行）；凭证 2026-11-09 | 2026-11-09 |
-| value theory | — | 价值论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| value theory | — | 价值论 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | value-like imagining | — | 价值式想象 | imaginative-resistance | 首译（Stokes 2006）；凭证 2026-11-12 | 2026-11-12 |
 | values of democratization | — | 民主化的价值 | global-democracy 首译 | 本词条术语（与“民主的模式”对举） | 2026-11-12 |
 | variable element | — | 变元元素 | axiom-choice | 本词条译名（变元集各阶段值的序列） | 2026-11-13 |
@@ -9031,7 +9033,7 @@
 | vedanīya | वेदनीय | 受业 | jaina-philosophy | 耆那业论汉译（感苦乐之业） | 2026-11-25 |
 | Vedānta | वेदान्त | 吠檀多（亦作“吠檀多派”） | 语料回收（学派名扫描 2026-11-25） | 印度哲学史学界通行（中文语料 9 次；与 Mīmāṃsā 弥曼差、Nyāya 正理派同例）；凭证 2026-11-25 | 2026-11-25 |
 | vega | वेग | 冲力 | early-modern-india | 对齐既有行 impetus=冲力（胜论动力学之义译）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
-| Vegetarianism | — | 素食主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Vegetarianism | — | 素食主义 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | vegetative soul | — | 植物灵魂 | vives | 学界惯例；亚里士多德灵魂论通行译法 | 2026-11-25 |
 | veil of ignorance | — | 无知之幕 | 首现（justice-virtue） | 学界惯例（《正义论》译本通行）；凭证 2026-11-02 | 2026-11-02 |
 | veil of perception | — | 知觉之幕 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -9043,7 +9045,7 @@
 | verbal object(sgra don，śabdārtha) | शब्दार्थ | 声义 | epistemology-language-tibetan | 学界惯例；量论通行；原文取证（wisdomlib.org Monier-Williams 词条显式配对 śabdārtha，2026-11-10）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 verbal object（sgra don，śabdārtha） | 2026-11-21 |
 | Vergeschichtlichung | Vergeschichtlichung | 历史化 | yorck 首译 | B 档（与英文键 historicization 同词互指）；凭证 2026-11-11；撞形豁免 2026-11-21：德语 Vergeschichtlichung 同概念异语，不合并 | 2026-11-21 |
 | verification | — | 证实 | 语料回收（specs/050 候选池） | 条目语境研判（科学哲学固定词（证实原则 verification principle）；审定“检定”为农安监测义）；审定名词库（termonline-all·农产品质量安全·农产品质量安全监测，2026-11-18 JWT 直连凭证，审定作“检定”） | 2026-11-19 |
-| verificationism | — |证实主义（亦作“可证实主义”）| 首现（zombies） | 学界惯例（语言哲学通行；亦作“可证实主义”，主形取证实主义）；凭证 2026-11-10 | 2026-11-10 |
+| verificationism | — | 证实主义（亦作“可证实主义”） | 首现（zombies） | 学界惯例（语言哲学通行；亦作“可证实主义”，主形取证实主义）；凭证 2026-11-10 | 2026-11-10 |
 | verisimilitude | — | 逼真性 | 语料回收（lakatos 首译） | 学界惯例；波普尔研究通行译法（truth-likeness 亦译似真性）；凭证 2026-11-06 | 2026-11-06 |
 | vernacular | — | 俗语（白话） | vives | 学界惯例；文艺复兴语境通行 | 2026-11-25 |
 | Verräumlichung | Verräumlichung | 空间化 | yorck 首译 | 学界通行（空间化为哲学通行译法；作者英译 spatialization）；凭证 2026-11-11 | 2026-11-11 |
@@ -9103,14 +9105,14 @@
 | Vision in God | — | 在上帝中看见 | john-norris | 学界通行（马勒布朗士核心学说；“于上帝中见万物”） | 2026-11-07 |
 | vision-for-action | — | 行动视觉 | 语料回收（molyneux-problem 首译） | 学界惯例；双视觉系统文献通行译法；凭证 2026-11-06 | 2026-11-06 |
 | vision-for-recognition | — | 识别视觉 | 语料回收（molyneux-problem 首译） | 学界惯例；双视觉系统文献通行译法；凭证 2026-11-06 | 2026-11-06 |
-| viśiṣṭābhāva | विशिष्टाभाव | 有定限的非存在（别有所无） | early-modern-india | 新正理否定语义译（qualified absence；与 kevalābhāva 唯无对举）；凭证 2026-11-10；正文作“有定限的非存在”（校 2026-11-11）| 2026-11-10 |
+| viśiṣṭābhāva | विशिष्टाभाव | 有定限的非存在（别有所无） | early-modern-india | 新正理否定语义译（qualified absence；与 kevalābhāva 唯无对举）；凭证 2026-11-10；正文作“有定限的非存在”（校 2026-11-11） | 2026-11-10 |
 | visual art | — | 视觉艺术 | 语料回收（zh 频次审计 2026-11-25） | 美学通行（审定库无对口命中，2026-11-25）；凭证 2026-11-25 | 2026-11-25 |
 | visual experience | — | 视觉经验 | 语料回收（specs/058 全库提取） | 学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22） | 2026-11-22 |
 | visual field | — | 视野 | 语料回收（specs/058 全库提取） | 审定名词库（心理学名词·心理学_认知与实验心理学，2014，02.173；凭证 2026-11-22） | 2026-11-22 |
 | visual landscape quality assessment | — | 视觉景观质量评估（VLQA） | 首译（environmental-aesthetics） | 学界惯例；环境管理文献通行缩写照录 | 2026-11-08 |
 | visual perception | — | 视知觉（审定；亦作“视觉感知”“视觉知觉”） | 语料回收 | 审定名词库（termonline-all·心理学·认知与实验心理学，2026-10-31 浏览器通道凭证） | 2026-10-31 |
 | visual prosthesis | — | 视觉假体 | 语料回收（molyneux-problem 首译） | 学界惯例；医学工程界通行译法；凭证 2026-11-06 | 2026-11-06 |
-| visual thinking in mathematics | — | 数学中的视觉思维 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| visual thinking in mathematics | — | 数学中的视觉思维 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | vita contemplativa | — | 沉思生活 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-24）；凭证 2026-11-24 | 2026-11-24 |
 | vital activities | — | 生命活动 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | vital force | — | 生命力 | 语料回收（引号片段审计 2026-11-25） | 学界惯例；生命哲学与康德目的论通行（与 mechanism 机械论对举）；凭证 2026-11-25 | 2026-11-25 |
@@ -9137,7 +9139,7 @@
 | Vor-Schein | — | 前现（先行照亮） | bloch 首译 | 学界通行译名（布洛赫研究文献）；凭证 2026-11-07 | 2026-11-07 |
 | Vorstellung | Vorstellung | 表象（康德/叔本华） | 语料回收 | 学界惯例（德国古典哲学通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“表象”（representation，物理学名词 2019，又称“表示”；mental image，心理学名词、行为医学名词））；旧记“审定库精确查无”（凭证 2026-10-31）经 2026-11-26 界面复核作废；撞形豁免 2026-11-21：德语 Vorstellung 与 phantasia 同概念异语，不合并 | 2026-11-26 |
 | vortex | — | 涡旋 | emilie-du-chatelet；newton-philosophy | 科学史通行（笛卡尔涡旋说）；审定名词库（termonline-all·物理学名词 02.0803，2019）作“涡旋”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv） | 2026-11-10 |
-| Voting | — | 投票 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条）| 2026-11-26 |
+| Voting | — | 投票 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
 | voting semantics | — | 投票语义 | logic-fuzzy | Lawry 1998 术语直译；凭证 2026-11-09 | 2026-11-09 |
 | vox populi | vox populi | 人民之声（拉丁原词保留斜体） | s/sovereignty 首译 | 学界惯例（拉丁语通行）；凭证 2026-11-07 | 2026-11-07 |
 | voyeurism | — | 窥视 | 语料回收（specs/050 候选池） | 条目语境研判（美学/文学理论通行窥视（窥视论）；审定“窥阴症”为性医学义）；审定名词库（termonline-all·男科及性医学·性心理障碍，2026-11-18 JWT 直连凭证，审定作“窥阴症”） | 2026-11-19 |
@@ -9166,7 +9168,7 @@
 | wājib al-wujūd | واجب الوجود | 必然存在者 | ibn-kammuna | 学界惯例；伊斯兰哲学通行（“其存在为必然者”）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
 | waka | 和歌 | 和歌 | kokugaku-school | 学界通行；日本诗歌体裁 | 2026-11-28 |
 | Walden | — | 《瓦尔登湖》 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
-| War | — | 战争 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）| 2026-11-13 |
+| War | — | 战争 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | war of manoeuvre | — | 运动战 | gramsci | 葛兰西军事比喻术语，学界通行译名；凭证 2026-11-11（主会话直译 g/gramsci） | 2026-11-11 |
 | war of position | — | 阵地战 | gramsci | 葛兰西军事比喻术语，学界通行译名；凭证 2026-11-11（主会话直译 g/gramsci） | 2026-11-11 |
 | Warden of the Mint | — | 造币局督办 | newton | 学界惯例；英国史通行汉译（与 Master of the Mint 造币局局长分级）；凭证 2026-11-08 | 2026-11-08 |

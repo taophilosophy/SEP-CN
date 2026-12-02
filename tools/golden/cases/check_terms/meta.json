@@ -5,14 +5,14 @@
   "tools/check_terms.py",
   "--json"
  ],
- "commit": "3429cea99235e1676d62684c9a261f3a38224d46",
+ "commit": "5d19030e2e9948949959330f3eddb49b658537c9",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
  "exit_code": 0,
  "float_tolerance": 0,
  "name": "check_terms",
  "platform": "Windows-11-10.0.26300-SP0",
- "recorded_at": "2026-12-01T00:08:49+08:00",
+ "recorded_at": "2026-12-02T13:45:12+08:00",
  "result_schema": {
   "required": [
    "registry_rows",

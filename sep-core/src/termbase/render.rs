@@ -1,0 +1,332 @@
+//! `sep termbase render`／`check-md`：TBX 只读渲染两 MD（069 WP-03）。
+//!
+//! 模板 `baseline/termbase/{terms,persons}.tpl.md` 冻结静态骨架，
+//! 数据行位置以 `@@ROW:<id>@@` 标记，按记录 id 回填。render 不读其它数据来源。
+
+#![allow(clippy::result_large_err)]
+
+use std::fs;
+use std::path::{Path, PathBuf};
+
+use serde_json::json;
+
+use crate::{Diagnostic, Envelope, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+
+use super::tbx::{self, Kind, ParsedTbx, Record};
+
+pub fn header_of(kind: Kind) -> String {
+    format!(
+        "<!-- generated from baseline/termbase/{}; do not edit -->",
+        kind.file_name()
+    )
+}
+
+fn md_path(root: &Path, kind: Kind) -> PathBuf {
+    match kind {
+        Kind::Terms => root.join("zh/shu-yu-biao.md"),
+        Kind::Persons => root.join("zh/ren-ming-biao.md"),
+    }
+}
+
+fn tpl_path(root: &Path, kind: Kind) -> PathBuf {
+    let name = match kind {
+        Kind::Terms => "terms.tpl.md",
+        Kind::Persons => "persons.tpl.md",
+    };
+    root.join("baseline/termbase").join(name)
+}
+
+fn resolve_kind(name: &str) -> Result<Kind, Envelope> {
+    match name {
+        "terms" => Ok(Kind::Terms),
+        "persons" => Ok(Kind::Persons),
+        other => Err(Envelope::new("termbase", EXIT_INPUT_MISSING).with_errors(vec![
+            Diagnostic::error("E_KIND", format!("--kind 只接受 terms／persons，收到 {other}")),
+        ])),
+    }
+}
+
+fn dash(v: &str) -> &str {
+    if v.is_empty() { "—" } else { v }
+}
+
+fn term_row(r: &Record) -> String {
+    format!(
+        "| {} | {} | {} | {} | {} | {} |",
+        dash(&r.key),
+        dash(&r.source),
+        dash(&r.target),
+        dash(&r.first),
+        dash(&r.source_ref),
+        dash(&r.date)
+    )
+}
+
+fn person_row(r: &Record) -> String {
+    format!(
+        "| {} | {} | {} | {} | {} | {} | {} | {} |",
+        dash(&r.key),
+        dash(&r.alias),
+        dash(&r.target),
+        dash(&r.nationality),
+        dash(&r.life),
+        dash(&r.first),
+        dash(&r.source_ref),
+        dash(&r.date)
+    )
+}
+
+fn row_of(kind: Kind, r: &Record) -> String {
+    if kind == Kind::Terms {
+        term_row(r)
+    } else {
+        person_row(r)
+    }
+}
+
+fn flush_section(
+    kind: Kind,
+    records: &[Record],
+    section: &str,
+    used: &mut std::collections::HashSet<String>,
+    out: &mut String,
+) {
+    let mut rest: Vec<&Record> = records
+        .iter()
+        .filter(|r| r.section == section && !used.contains(&r.id))
+        .collect();
+    rest.sort_by(|a, b| a.order.cmp(&b.order).then(a.id.cmp(&b.id)));
+    for r in rest {
+        out.push_str(&row_of(kind, r));
+        out.push('\n');
+        used.insert(r.id.clone());
+    }
+}
+
+fn marker_id(line: &str) -> Option<&str> {
+    line.strip_prefix("@@ROW:")?.strip_suffix("@@")
+}
+
+/// 以冻结模板＋TBX 记录生成完整 MD 文本。
+///
+/// 模板逐行冻结：数据行位置写作 `@@ROW:<id>@@`，按记录 id 回填；
+/// 模板未覆盖的新记录（新增／改名后新 id）按节追加到该节末尾。
+pub fn render_text(kind: Kind, records: &[Record], template: &str) -> String {
+    use std::collections::{HashMap, HashSet};
+
+    let by_id: HashMap<&str, &Record> = records.iter().map(|r| (r.id.as_str(), r)).collect();
+    let mut used: HashSet<String> = HashSet::new();
+    let mut out = String::new();
+    let mut section = String::new();
+    for line in template.split_inclusive('\n') {
+        let s = line.trim_end_matches(['\n', '\r']).trim();
+        if let Some(rest) = s.strip_prefix("## ") {
+            if !section.is_empty() {
+                flush_section(kind, records, &section, &mut used, &mut out);
+            }
+            section = rest.trim().to_string();
+            out.push_str(line);
+            continue;
+        }
+        if let Some(id) = marker_id(s) {
+            if let Some(r) = by_id.get(id) {
+                out.push_str(&row_of(kind, r));
+                out.push('\n');
+                used.insert(id.to_string());
+            }
+            continue;
+        }
+        out.push_str(line);
+    }
+    if !section.is_empty() {
+        flush_section(kind, records, &section, &mut used, &mut out);
+    }
+    out
+}
+
+fn load(root: &Path, kind_name: &str) -> Result<(Kind, ParsedTbx), Envelope> {
+    let kind = resolve_kind(kind_name)?;
+    let path = root.join("baseline/termbase").join(kind.file_name());
+    if !path.exists() {
+        return Err(Envelope::new("termbase render", EXIT_INPUT_MISSING).with_errors(vec![
+            Diagnostic::error("E_INPUT_MISSING", format!("输入缺失: {}", path.display())),
+        ]));
+    }
+    let parsed = tbx::parse(&path).map_err(|e| {
+        Envelope::new("termbase render", EXIT_VIOLATION)
+            .with_errors(vec![Diagnostic::error("E_PARSE", e)])
+    })?;
+    Ok((kind, parsed))
+}
+
+fn first_diff(a: &str, b: &str) -> usize {
+    a.bytes()
+        .zip(b.bytes())
+        .position(|(x, y)| x != y)
+        .unwrap_or_else(|| a.len().min(b.len()))
+}
+
+/// 以 UTF-8 字符边界安全截取 [start, end) 区间。
+fn safe_slice(s: &str, start: usize, end: usize) -> &str {
+    let mut a = start.min(s.len());
+    while a > 0 && !s.is_char_boundary(a) {
+        a -= 1;
+    }
+    let mut b = end.min(s.len());
+    while b < s.len() && !s.is_char_boundary(b) {
+        b += 1;
+    }
+    &s[a..b]
+}
+
+fn render_or_check(root: &Path, kind_name: &str, check: bool) -> Envelope {
+    let (kind, parsed) = match load(root, kind_name) {
+        Ok(v) => v,
+        Err(e) => return e,
+    };
+    let tpl = tpl_path(root, kind);
+    let template = match fs::read_to_string(&tpl) {
+        Ok(t) => t,
+        Err(e) => {
+            return Envelope::new("termbase render", EXIT_INPUT_MISSING).with_errors(vec![
+                Diagnostic::error("E_TPL", format!("模板缺失 {}: {e}", tpl.display())),
+            ]);
+        }
+    };
+    let text = render_text(kind, &parsed.records, &template);
+    let target = md_path(root, kind);
+    let current = fs::read_to_string(&target).unwrap_or_default();
+    if check {
+        if text == current {
+            return Envelope::new("termbase render", EXIT_OK).with_data(json!({
+                "kind": kind_name,
+                "target": target.display().to_string(),
+                "up_to_date": true,
+                "entries": parsed.records.len(),
+            }));
+        }
+        let pos = first_diff(&text, &current);
+        let start = pos.saturating_sub(40);
+        let end = pos + 40;
+        let a = safe_slice(&text, start, end);
+        let b = safe_slice(&current, start, end);
+        return Envelope::new("termbase render", EXIT_VIOLATION).with_errors(vec![
+            Diagnostic::error(
+                "E_NOT_UP_TO_DATE",
+                format!("渲染结果与 {target:?} 不一致 @{pos} render={a:?} current={b:?}"),
+            ),
+        ]);
+    }
+    if let Err(e) = tbx::write_atomic(&target, &text) {
+        return Envelope::new("termbase render", EXIT_DATA_ERROR).with_errors(vec![
+            Diagnostic::error("E_WRITE", format!("{}: {e}", target.display())),
+        ]);
+    }
+    Envelope::new("termbase render", EXIT_OK).with_data(json!({
+        "kind": kind_name,
+        "target": target.display().to_string(),
+        "written": true,
+        "entries": parsed.records.len(),
+    }))
+}
+
+/// T023 `sep termbase render`：只读 TBX → 两 MD；`--check` 只比对不写。
+pub fn run(root: &Path, kind_name: &str, check: bool) -> Envelope {
+    render_or_check(root, kind_name, check)
+}
+
+/// T026 `sep termbase check-md`：缺头检测＋渲染是否与现文件一致。
+pub fn check_md(root: &Path, kind_name: &str) -> Envelope {
+    let kind = match resolve_kind(kind_name) {
+        Ok(k) => k,
+        Err(e) => return e,
+    };
+    let target = md_path(root, kind);
+    let text = match fs::read_to_string(&target) {
+        Ok(t) => t,
+        Err(e) => {
+            return Envelope::new("termbase check-md", EXIT_INPUT_MISSING).with_errors(vec![
+                Diagnostic::error("E_INPUT_MISSING", format!("{}: {e}", target.display())),
+            ]);
+        }
+    };
+    let want = header_of(kind);
+    let mut errors = Vec::new();
+    let head_has = text.lines().take(5).any(|l| l.trim() == want);
+    if !head_has {
+        errors.push(format!("缺生成头（前 5 行应含 {want:?}）"));
+    }
+    // 渲染一致性
+    let (_, parsed) = match load(root, kind_name) {
+        Ok(v) => v,
+        Err(e) => return e,
+    };
+    let tpl = tpl_path(root, kind);
+    if let Ok(template) = fs::read_to_string(&tpl) {
+        let rendered = render_text(kind, &parsed.records, &template);
+        if rendered != text {
+            let pos = first_diff(&rendered, &text);
+            errors.push(format!("文件与 TBX 渲染不一致 @{pos}"));
+        }
+    } else {
+        errors.push(format!("模板缺失：{}", tpl.display()));
+    }
+    let code = if errors.is_empty() {
+        EXIT_OK
+    } else {
+        EXIT_VIOLATION
+    };
+    Envelope::new("termbase check-md", code)
+        .with_errors(
+            errors
+                .iter()
+                .map(|e| Diagnostic::error("E_MD", e.clone()))
+                .collect(),
+        )
+        .with_data(json!({"kind": kind_name, "path": target.display().to_string()}))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn rec(section: &str, order: usize, key: &str) -> Record {
+        let mut r = Record::base(Kind::Terms, key, "", "译");
+        r.section = section.to_string();
+        r.order = order;
+        r.date = "2026-12-01".to_string();
+        r.source_ref = "ADR".to_string();
+        r
+    }
+
+    #[test]
+    fn renders_markers_by_id() {
+        let a = rec("A", 1, "a");
+        let b = rec("B", 2, "b");
+        let tpl = format!("## A\n\n@@ROW:{}@@\n\n## B\n\n@@ROW:{}@@\n", a.id, b.id);
+        let out = render_text(Kind::Terms, &[a.clone(), b.clone()], &tpl);
+        assert!(out.contains(&term_row(&a)));
+        assert!(out.contains(&term_row(&b)));
+        assert!(!out.contains("@@ROW:"));
+    }
+
+    #[test]
+    fn appends_records_not_in_template_at_section_end() {
+        let a = rec("A", 1, "a");
+        let new = rec("A", 2, "z");
+        let tpl = format!("## A\n\n@@ROW:{}@@\n\n## B\n", a.id);
+        let out = render_text(Kind::Terms, &[a.clone(), new.clone()], &tpl);
+        let ia = out.find(&term_row(&a)).expect("a");
+        let inew = out.find(&term_row(&new)).expect("new");
+        let ib = out.find("## B").expect("b");
+        assert!(ia < inew && inew < ib);
+    }
+
+    #[test]
+    fn empty_cells_become_dash() {
+        let r = rec("", 0, "k");
+        let tpl = format!("@@ROW:{}@@\n", r.id);
+        let out = render_text(Kind::Terms, &[r], &tpl);
+        assert_eq!(out, "| k | — | 译 | — | ADR | 2026-12-01 |\n");
+    }
+}

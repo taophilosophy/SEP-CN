@@ -5,6 +5,7 @@ pub mod md;
 pub mod tbx;
 
 mod extract;
+mod render;
 mod write;
 
 use std::path::Path;
@@ -124,6 +125,18 @@ pub enum TermbaseCommand {
         #[arg(long)]
         exists: Option<String>,
     },
+    /// 由 TBX 渲染两 MD（模板＋数据行注入；--check 只比对不写）
+    Render {
+        #[arg(long, default_value = "terms")]
+        kind: String,
+        #[arg(long)]
+        check: bool,
+    },
+    /// 检查 MD 生成头与渲染一致性
+    CheckMd {
+        #[arg(long, default_value = "terms")]
+        kind: String,
+    },
 }
 
 pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
@@ -226,5 +239,7 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
                 exists: exists.as_deref(),
             },
         ),
+        TermbaseCommand::Render { kind, check } => render::run(root, &kind, check),
+        TermbaseCommand::CheckMd { kind } => render::check_md(root, &kind),
     }
 }

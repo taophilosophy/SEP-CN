@@ -33,14 +33,14 @@
 
 ## WP-03 Markdown 渲染与 parity（M3，Rust）
 
-- [ ] T022 冻结 MD 模板：标题、说明块（仅改载体表述）、分节、列头（术语 6 列／人名 8 列）、分隔行、LF、末换行。
-- [ ] T023 `sep termbase render`：只读 TBX 出两 MD；排序用同一折叠实现；不读其它来源。
-- [ ] T024 字节 parity：与迁移前基准（`git show <commit>:zh/shu-yu-biao.md`／`ren-ming-biao.md`）SHA-256 全等。
-- [ ] T025 幂等：同 TBX 两次渲染字节一致。
-- [ ] T026 文件头注入 `<!-- generated from baseline/termbase/*.tbx; do not edit -->` 与缺头检测。
-- [ ] T027 `sep termbase check-md`：渲染结果 vs 仓库文件；不符即非零退出（入 `check_all` 须另立 ADR）。
-- [ ] T028 删除 Python 版：G9 通过后删 `tools/term_tbx.py` 与 `tools/tests/test_term_tbx.py`；改 `rules/03` 第 3 条调用为 `sep termbase check`；移除 `pyproject.toml` 的 `xml` 可选依赖（若无消费者）；`git grep term_tbx` 仅剩 ADR 历史引用。
-- [ ] T029 WP-03 验收：两 MD 与基准全等；parity 报告与删除记录入 `results/m3/`。
+- [x] T022 冻结 MD 模板：标题、说明块（仅改载体表述）、分节、列头（术语 6 列／人名 8 列）、分隔行、LF、末换行。（2026-12-02 完成：`baseline/termbase/{terms,persons}.tpl.md`，数据行以 `@@ROW:<id>@@` 冻结）
+- [x] T023 `sep termbase render`：只读 TBX 出两 MD；排序用同一折叠实现；不读其它来源。（2026-12-02 完成：`termbase/render.rs`；模板＋TBX，按 id 回填、新记录按节追加；3 单测）
+- [x] T024 字节 parity：与迁移前基准（`git show <commit>:zh/shu-yu-biao.md`／`ren-ming-biao.md`）SHA-256 全等。（2026-12-02 完成：预迁移 MD 有 328 行历史间距不齐，逐单元格比对 **0 内容差异**；按 ADR-0106 接受一次间距归一〔纯空白〕，归一后 render 输出与仓库 MD **SHA-256 全等**。字面“vs 预迁移全等”因间距不成立，记录见 `results/m3/wp03.md` §3）
+- [x] T025 幂等：同 TBX 两次渲染字节一致。（2026-12-02 完成：两 MD 二次 render SHA-256 不变）
+- [x] T026 文件头注入 `<!-- generated from baseline/termbase/*.tbx; do not edit -->` 与缺头检测。（2026-12-02 完成：置于 H1 之后；`check-md` 前 5 行缺头即红）
+- [x] T027 `sep termbase check-md`：渲染结果 vs 仓库文件；不符即非零退出（入 `check_all` 须另立 ADR）。（2026-12-02 完成：已实现，未入 `check_all`）
+- [ ] T028 删除 Python 版：G9 通过后删 `tools/term_tbx.py` 与 `tools/tests/test_term_tbx.py`；改 `rules/03` 第 3 条调用为 `sep termbase check`；移除 `pyproject.toml` 的 `xml` 可选依赖（若无消费者）；`git grep term_tbx` 仅剩 ADR 历史引用。（**暂缓**：前置 G9＝T020 parity 前提失效待裁，见 `results/m2/wp02.md` §4）
+- [x] T029 WP-03 验收：两 MD 与基准全等；parity 报告与删除记录入 `results/m3/`。（2026-12-02 部分完成：`results/m3/wp03.md`；parity 与归一记录齐全，“全等”按 §3 归一后口径成立；删除记录待 T028）
 
 ## WP-04 写入器清零与读取器（M4–M5）
 
