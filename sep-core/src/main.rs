@@ -370,6 +370,7 @@ pub enum CheckCommand {
         paths: Vec<String>,
     },
     Junk,
+    Layout,
     Quotes,
     Stages,
     Catalog,
@@ -718,6 +719,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             (false, Some(command)) => match command {
                 CheckCommand::DocSize { .. } => checks::doc_size::run(root),
                 CheckCommand::Junk => checks::junk::run(root),
+                CheckCommand::Layout => checks::layout::run(root),
                 CheckCommand::Quotes => checks::quotes::run(root),
                 CheckCommand::Stages => checks::stages::run(root),
                 CheckCommand::Catalog => checks::catalog::run(root),

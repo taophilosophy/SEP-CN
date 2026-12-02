@@ -11,6 +11,7 @@ pub mod en_source;
 pub mod fidelity;
 pub mod grammar;
 pub mod junk;
+pub mod layout;
 pub mod logic;
 pub mod gen_en_summary;
 pub mod math_zh;

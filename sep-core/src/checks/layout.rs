@@ -1,0 +1,282 @@
+//! 目录布局一致性（自 `tools/check_layout.py` 迁移，ADR-0067）。
+//!
+//! `rules/layout.json` 为唯一事实源，四谓词：L1 根目录 ⊆ 声明；L2 rules/01
+//! 职责表 ≡ 声明；L3 已跟踪容器有 index 或豁免；L4 specs 子项准入。
+//! 判官只读。
+
+use crate::{Envelope, EXIT_OK, EXIT_VIOLATION};
+use regex::Regex;
+use serde_json::{Value, json};
+use std::collections::BTreeSet;
+use std::path::Path;
+use std::sync::LazyLock;
+
+static BACKTICK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`([^`]+)`").unwrap());
+static NNN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\d{3}-").unwrap());
+static JSON_EXT_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\.(json|jsonl)$").unwrap());
+
+fn load_layout(root: &Path) -> Result<Value, String> {
+    let p = root.join("rules").join("layout.json");
+    let text = std::fs::read_to_string(&p).map_err(|e| format!("读 {} 失败: {e}", p.display()))?;
+    serde_json::from_str(&text).map_err(|e| format!("{} 非法 JSON: {e}", p.display()))
+}
+
+fn declared_paths(layout: &Value) -> BTreeSet<String> {
+    layout["entries"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .filter_map(|e| e["path"].as_str())
+        .filter_map(|p| p.split('/').next())
+        .map(|s| s.to_string())
+        .collect()
+}
+
+fn normalize_table_cell(cell: &str) -> BTreeSet<String> {
+    let mut out = BTreeSet::new();
+    for c in BACKTICK_RE.captures_iter(cell) {
+        let token = c
+            .get(1)
+            .map_or("", |m| m.as_str())
+            .replace("~~", "")
+            .trim()
+            .trim_end_matches('/')
+            .to_string();
+        if token.is_empty() {
+            continue;
+        }
+        let head = token.split('/').next().unwrap_or("");
+        if head.starts_with('<') {
+            out.insert(format!("{}>", head.split('>').next().unwrap_or("")));
+        }
+        out.insert(head.to_string());
+    }
+    out
+}
+
+fn table_paths(root: &Path) -> Result<BTreeSet<String>, String> {
+    let p = root.join("rules").join("01-repository-structure.md");
+    let text = std::fs::read_to_string(&p).map_err(|e| format!("读 {} 失败: {e}", p.display()))?;
+    let mut paths = BTreeSet::new();
+    let mut in_section = false;
+    for line in text.lines() {
+        if line.starts_with("## ") {
+            in_section = line.contains("目录职责");
+            continue;
+        }
+        if !in_section || !line.starts_with('|') {
+            continue;
+        }
+        let cell = line.split('|').nth(1).unwrap_or("");
+        if !cell.contains('`') {
+            continue;
+        }
+        paths.extend(normalize_table_cell(cell));
+    }
+    if paths.remove("<letter>") {
+        for c in "abcdefghijklmnopqrstuvwxyz1".chars() {
+            paths.insert(c.to_string());
+        }
+    }
+    Ok(paths)
+}
+
+fn check_l1(root: &Path, declared: &BTreeSet<String>) -> Vec<String> {
+    let Ok(rd) = std::fs::read_dir(root) else {
+        return Vec::new();
+    };
+    let mut out: Vec<String> = rd
+        .filter_map(|e| e.ok())
+        .filter_map(|e| e.file_name().into_string().ok())
+        .filter(|n| !declared.contains(n))
+        .collect();
+    out.sort();
+    out
+}
+
+fn check_l3(root: &Path, layout: &Value) -> Vec<Value> {
+    let mut bad = Vec::new();
+    for e in layout["entries"].as_array().into_iter().flatten() {
+        let path = e["path"].as_str().unwrap_or("");
+        let tracked = e["tracked"].as_bool().unwrap_or(false);
+        let full = root.join(path.replace('/', std::path::MAIN_SEPARATOR_STR));
+        if !tracked || !full.is_dir() {
+            continue;
+        }
+        let exempt = e["index_exempt"].as_bool().unwrap_or(false)
+            || e["index_exempt"]
+                .as_str()
+                .map(|s| !s.is_empty())
+                .unwrap_or(false);
+        if exempt {
+            continue;
+        }
+        let idx = e["index"].as_str().unwrap_or("");
+        if idx.is_empty() || !root.join(idx).exists() {
+            bad.push(json!([
+                path,
+                if idx.is_empty() { "（未登记 index）" } else { idx }
+            ]));
+        }
+    }
+    bad
+}
+
+fn check_l4(root: &Path, layout: &Value) -> (Vec<Value>, Vec<Value>) {
+    let spec = &layout["specs_container"];
+    let known: BTreeSet<String> = spec["known_subdirs"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .filter_map(|x| x.as_str().map(|s| s.to_string()))
+        .collect();
+    let forbidden: BTreeSet<String> = spec["forbidden_subdirs"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .filter_map(|x| x.as_str().map(|s| s.to_string()))
+        .collect();
+    let mut legacy: std::collections::BTreeMap<String, Value> = std::collections::BTreeMap::new();
+    for x in spec["legacy_exceptions"].as_array().into_iter().flatten() {
+        if let Some(p) = x["path"].as_str() {
+            legacy.insert(p.to_string(), x.clone());
+        }
+    }
+    let deny_root_json = spec["root_json_policy"].as_str() == Some("deny");
+    let required: Vec<String> = spec["required"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .filter_map(|x| x.as_str().map(|s| s.to_string()))
+        .collect();
+    let pairs: Vec<(String, String)> = spec["exclusive_pairs"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .filter_map(|p| {
+            let a = p.as_array()?;
+            Some((a.first()?.as_str()?.to_string(), a.get(1)?.as_str()?.to_string()))
+        })
+        .collect();
+    let base = root.join("specs");
+    let mut hard: Vec<Value> = Vec::new();
+    let mut warn: Vec<Value> = Vec::new();
+    let Ok(rd) = std::fs::read_dir(&base) else {
+        return (hard, warn);
+    };
+    let mut names: Vec<String> = rd
+        .filter_map(|e| e.ok())
+        .filter_map(|e| e.file_name().into_string().ok())
+        .collect();
+    names.sort();
+    for name in names {
+        let full = base.join(&name);
+        if !full.is_dir() {
+            continue;
+        }
+        let rel = format!("specs/{name}");
+        if !NNN_RE.is_match(&name) {
+            hard.push(json!([rel, "目录名不符 <NNN>-<slug>"]));
+            continue;
+        }
+        let (dirs, files): (BTreeSet<String>, BTreeSet<String>) =
+            match std::fs::read_dir(&full) {
+                Ok(rd) => {
+                    let mut dirs = BTreeSet::new();
+                    let mut files = BTreeSet::new();
+                    for e in rd.filter_map(|e| e.ok()) {
+                        let n = e.file_name().to_string_lossy().to_string();
+                        if e.path().is_dir() {
+                            dirs.insert(n);
+                        } else {
+                            files.insert(n);
+                        }
+                    }
+                    (dirs, files)
+                }
+                Err(_) => continue,
+            };
+        let exc = legacy.get(&rel);
+        for c in dirs.intersection(&forbidden) {
+            hard.push(json!([format!("{rel}/{c}"), "禁止子目录"]));
+        }
+        for c in dirs.difference(&known).filter(|c| !forbidden.contains(*c)) {
+            warn.push(json!([format!("{rel}/{c}"), "未知子目录（未登记 known_subdirs）"]));
+        }
+        let allow_missing = exc
+            .and_then(|x| x["allow_missing_spec"].as_bool())
+            .unwrap_or(false);
+        if let Some(req) = required.first()
+            && !files.contains(req)
+            && !allow_missing
+        {
+            hard.push(json!([rel, format!("缺 {req}")]));
+        }
+        if deny_root_json {
+            let allow_root = exc
+                .and_then(|x| x["allow_root_json"].as_bool())
+                .unwrap_or(false);
+            if !allow_root {
+                let allow_files: BTreeSet<String> = exc
+                    .and_then(|x| x["allow_root_json_files"].as_array())
+                    .into_iter()
+                    .flatten()
+                    .filter_map(|x| x.as_str().map(|s| s.to_string()))
+                    .collect();
+                for f in &files {
+                    if JSON_EXT_RE.is_match(f) && !allow_files.contains(f) {
+                        hard.push(json!([
+                            format!("{rel}/{f}"),
+                            "规格根不得放 JSON（归 results/）"
+                        ]));
+                    }
+                }
+            }
+        }
+        for (a, b) in &pairs {
+            if dirs.contains(a) && dirs.contains(b) {
+                hard.push(json!([rel, format!("并存：{a} 与 {b}")]));
+            }
+        }
+    }
+    (hard, warn)
+}
+
+pub fn run(root: &Path) -> Envelope {
+    let layout = match load_layout(root) {
+        Ok(v) => v,
+        Err(err) => return err_env(err),
+    };
+    let declared = declared_paths(&layout);
+    let table = match table_paths(root) {
+        Ok(v) => v,
+        Err(err) => return err_env(err),
+    };
+    let l1 = check_l1(root, &declared);
+    let l2_missing: Vec<String> = declared.difference(&table).cloned().collect();
+    let l2_extra: Vec<String> = table.difference(&declared).cloned().collect();
+    let l3 = check_l3(root, &layout);
+    let (l4, l4_warn) = check_l4(root, &layout);
+    let hard = !l1.is_empty()
+        || !l2_missing.is_empty()
+        || !l2_extra.is_empty()
+        || !l3.is_empty()
+        || !l4.is_empty();
+    let code = if hard { EXIT_VIOLATION } else { EXIT_OK };
+    Envelope::new("check.layout", code).with_data(json!({
+        "declared": declared.len(),
+        "L1_undeclared": l1,
+        "L2_missing_in_table": l2_missing,
+        "L2_extra_in_table": l2_extra,
+        "L3_no_index": l3,
+        "L4_specs_violation": l4,
+        "L4_specs_warning": l4_warn,
+        "ok": !hard,
+    }))
+}
+
+fn err_env(msg: String) -> Envelope {
+    Envelope::new("check.layout", crate::EXIT_DATA_ERROR)
+        .with_errors(vec![crate::Diagnostic::error("E_LAYOUT", msg)])
+}

@@ -45,7 +45,7 @@ struct Outcome {
 pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
     vec![
         ("summary", "SUMMARY 结构审计", "state/sep check summary"),
-        ("layout", "目录布局一致性", "python tools/check_layout.py"),
+        ("layout", "目录布局一致性", "state/sep check layout"),
         ("doc-shape", "文档形态三件套", "python tools/check_doc_shape.py"),
         ("stages", "判据登记表一致性", "state/sep check stages"),
         ("mulu", "分类目录对应性", "state/sep check mulu"),
