@@ -95,7 +95,7 @@ fn english_of(link_text: &str) -> String {
     t.to_lowercase()
 }
 
-fn utcnow_iso() -> String {
+pub(crate) fn utcnow_iso() -> String {
     let secs = std::time::SystemTime::now()
         .duration_since(std::time::UNIX_EPOCH)
         .map_or(0, |d| d.as_secs());

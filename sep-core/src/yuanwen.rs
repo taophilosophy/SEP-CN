@@ -7,6 +7,7 @@ use fancy_regex::Regex as FancyRegex;
 use rayon::prelude::*;
 use regex::Regex;
 use serde_json::{Value, json};
+use sha2::{Digest, Sha256};
 use std::collections::{HashMap, HashSet};
 use std::sync::LazyLock;
 
@@ -486,6 +487,56 @@ pub fn convert_supplement(html: &str, slug: &str, base: &str) -> String {
     )
 }
 
+fn sha256_hex(bytes: &[u8]) -> String {
+    Sha256::digest(bytes)
+        .iter()
+        .map(|b| format!("{b:02x}"))
+        .collect()
+}
+
+/// `update_baseline`：嵌套记录免抖动（仅 `converted_at` 变化视为未变）。
+fn update_baseline(root: &std::path::Path, slug: &str, patch: &Value) -> Result<(), String> {
+    let path = root.join("baseline").join("entries.json");
+    let text = std::fs::read_to_string(&path).map_err(|e| e.to_string())?;
+    let mut base: Value = serde_json::from_str(&text).map_err(|e| e.to_string())?;
+    let Some(entries) = base.get_mut("entries").and_then(|x| x.as_array_mut()) else {
+        return Err("entries.json 缺 entries".to_string());
+    };
+    let Some(rec) = entries
+        .iter_mut()
+        .find(|r| r.get("slug").and_then(|x| x.as_str()) == Some(slug))
+    else {
+        return Err(format!("entries.json 无 {slug}"));
+    };
+    let mut changed = false;
+    if let Some(obj) = patch.as_object() {
+        for (k, v) in obj {
+            if let (Some(old), Some(new)) = (
+                rec.get(k).and_then(|x| x.as_object()),
+                v.as_object(),
+            ) {
+                let mut old_wo = old.clone();
+                let mut new_wo = new.clone();
+                old_wo.remove("converted_at");
+                new_wo.remove("converted_at");
+                if old_wo != new_wo {
+                    rec[k] = v.clone();
+                    changed = true;
+                }
+            } else if rec.get(k) != Some(v) {
+                rec[k] = v.clone();
+                changed = true;
+            }
+        }
+    }
+    if changed {
+        base["updated_at"] = json!(crate::summary_sync::utcnow_iso());
+        let data = serde_json::to_string_pretty(&base).map_err(|e| e.to_string())?;
+        std::fs::write(&path, data).map_err(|e| e.to_string())?;
+    }
+    Ok(())
+}
+
 fn drop_duplicate_h1(md: &str) -> String {
     let lines: Vec<&str> = md.split('\n').collect();
     let mut fence = false;
@@ -609,6 +660,7 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
             }
         });
     let mut supplements: Vec<Value> = Vec::new();
+    let mut supp_files: Vec<String> = Vec::new();
     let src_dir = root.join("html").join(slug);
     if let Ok(rd) = std::fs::read_dir(&src_dir) {
         let mut files: Vec<String> = rd
@@ -686,6 +738,7 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
                 }
             }
             supplements.push(json!({"base": base, "markdown": sp}));
+            supp_files.push(format!("{slug}.{base}.md"));
         }
     }
     let keys = citations::build_cite_keys(&ctx.bib_entries, Some(slug), true);
@@ -773,6 +826,33 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
                         )]);
                 }
             }
+        }
+        let source_path = src_dir.join("index.html");
+        let source_sha = match std::fs::read(&source_path) {
+            Ok(b) => sha256_hex(&b),
+            Err(err) => {
+                return crate::Envelope::new("convert.entry", crate::EXIT_INPUT_MISSING)
+                    .with_errors(vec![crate::Diagnostic::error(
+                        "E_ENTRY",
+                        format!("读 {} 失败: {err}", source_path.display()),
+                    )]);
+            }
+        };
+        let patch = json!({"yuanwen": {
+            "md": format!("en/{letter}/{slug}.md"),
+            "sha256": sha256_hex(body.as_bytes()),
+            "source_sha256": source_sha,
+            "converted_at": crate::summary_sync::utcnow_iso(),
+            "cite_markers": cite_markers,
+            "cite_defs": keys.len(),
+            "supplements": supp_files,
+            "images": images,
+            "notes": note_defs.len(),
+        }});
+        if let Err(err) = update_baseline(root, slug, &patch) {
+            return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR).with_errors(vec![
+                crate::Diagnostic::error("E_ENTRY", format!("baseline 更新失败: {err}")),
+            ]);
         }
         written = true;
     }

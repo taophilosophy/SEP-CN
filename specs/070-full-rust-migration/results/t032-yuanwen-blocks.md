@@ -81,6 +81,13 @@
 
 结论：转换器链的 I2 字节等价在全库层面闭合；T032 余项仅为 `baseline/entries.json` 更新与删除 `tools/yuanwen.py`。
 
+## 2.6 baseline 更新（update_baseline）
+
+- `entry_slug --write` 写主 md／补充材料／资产后，计算 md sha256、源 `index.html` sha256、markers／defs／notes／supplements／images，更新 `baseline/entries.json`。
+- 免抖动：嵌套 `yuanwen` 记录仅 `converted_at` 变化视为未变，不写盘、保留旧时间戳。
+- 实跑 `sep convert entry action --write`：`baseline/entries.json` 写前写后 **4,803,232 字节逐字节相同**，`en/a/action.md` 无改动——Rust 计算结果与既有 Python 基线全等。
+- 余项：删除 `tools/yuanwen.py`（与 T041 批量退役同批）。
+
 ## 2 已知差异
 
 - 补充材料（`*.html` 非 index／notes）与图片复制、`entries.json` 基线更新、`en/SUMMARY.md` 尚未迁移；当前 `convert entry` 默认 dry-run，`--write` 只写主 md。
