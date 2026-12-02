@@ -24,11 +24,11 @@
 | 位置 | 内容 |
 | ---- | ---- |
 | 上游 `html/d/digital-art/index.html` | 书目 Ackermann 条作 `Andreas Rauscher, Andreas and Daniel Stein`（重复 `Andreas`） |
-| 勘误表 `baseline/en-errata/en-errata.md:732` | 判定“排印（重复名）”；中文承载＝句内译注；参考读法 `Andreas Rauscher, and Daniel Stein` |
+| 勘误表 `baseline/en-errata/en-errata.md:731` | 判定“排印（重复名）”；中文承载＝句内译注；参考读法 `Andreas Rauscher, and Daniel Stein` |
 | 译文 `zh/d/digital-art.md:185` | 句内译注：“原文书目 Ackermann 条作‘Andreas Rauscher, Andreas and Daniel Stein’，重复名 Andreas；译文书目按参考读法作……” |
 | 结果 | 中文正文按正确读法呈现；无圈号锚点；不触发 `note-anchor` 的书目冲突 |
 
-该样本满足 P-21：有勘误表行、有中文承载、不强制圈号、未改 `html/` 与英文书目。（注：勘误表 Ackermann 重复名条见第 732 行；第 731 行为同件 `we can expect to to learn` 重复 to 条。）
+该样本满足 P-21：有勘误表行、有中文承载、不强制圈号、未改 `html/` 与英文书目。（注：勘误表 Ackermann 重复名条见第 731 行；第 730 行为同件 `we can expect to to learn` 重复 to 条，第 732 行为 `pp.7-23` 缺空格条；2026-12-02 全量复核按实测行号订正。）
 
 ## 4 边界与不做什么
 

@@ -15,7 +15,7 @@
 | 070-1 | 064 治理与质量评估 | T006、T010–T012、T014、T019 | 无 | 任务间无依赖 |
 | 070-2 | 069 TBX | T020–T026 | 无 | T020→T021→T022→T023→T024→T025→T026 |
 | 070-3 | Rust 移植（1.1–1.3＋工具族） | T016、T017、T018、T031–T039 | 无 | T039 先行→T031–T038 分族；T032 为主线；T016／T017／T018 可先起 |
-| 070-4 | CI、缓存与形态门 | T028、T051、T053 | 无 | 三项独立；T051 已完成 |
+| 070-4 | CI、缓存与形态门 | T028、T051、T053、T054 | 无 | 四项独立；T051／T053／T054 已完成 |
 | 070-5 | 测试、删除与收口 | T040–T042、T060–T062 | 070-1～4、T013 | T040→T041→T042→T060→T061→T062 |
 | 070-T013-AZ | T013 全量普查 | T013、T013-0 | 无 | T013-0 前置→A–Z 26 组认领→T013-0 汇总 |
 
@@ -39,7 +39,7 @@
 - [x] T010 EP-04 评分卡与校准：MQM 2.0（Linear Calibrated／Multi-Range）二选一并记录理由；ISO 5060 评分卡版本化；抽样方案；按 ADR-0103 做单评校准并记录方法/局限；SQC 候选评估。验收：评分卡版本化＋校准记录＋不称“统计一致性”。（2026-12-01 完成：选 Linear Calibrated；scorecard version 2026-12-01；单评 11 件；SQC 暂不采用；`results/t010-ep04-scorecard.md`）
 - [x] T011 EP-05 QE 分流试点：CometKiwi／XCOMET 环境核验；可用则在试金石件产分流候选并与人工结论对照，出误分流率与成本；不可用则冻结方案与样本并标阻塞。验收：对照报告或明确阻塞记录；LLM-judge 只产候选。（2026-12-01 完成：环境不可用，阻塞记录与样本冻结；`results/t011-ep05-qe-blocked.md`、`t011-qe-sample.json`）
 - [x] T012 EP-06 PE 工时度量：定义“错误类型×方向”字段与计时台账；有真实工时时出分层基线；无工时时只登记缺口。验收：分层基线表或缺口记录；无“编辑距离＝省力”表述。（2026-12-01 完成：字段与 schema；无实际工时，缺口记录；`results/t012-ep06-pe-ledger.md`、`t012-pe-ledger.schema.json`）
-- [x] T013 G14 检测器噪声全量普查（用户 2026-12-01 裁定：全量，不抽样）：对 1873 件全部 `en_source_audit` typo 候选逐条人工定性（真缺陷／误报／待考），按字头分批，台账登记每件候选数与定性；产出全库误报率、每件平均人工时与调规则建议；不得用单件外推。验收：1873 件全覆盖（缺件列明原因）＋逐条台账＋全库统计；不填估计值。（并行执行：26 组 A–Z，数字开头 1 件并入 A；协议 `results/t013/protocol.md`，组清单 `results/t013/groups.json`，认领 `results/t013/claims/<组>.json`。**2026-12-02 完成**：26 组全 done，覆盖 1873/1873，候选 5168，真缺陷 844／误报 4324／待考 0，误报率 83.67%；`summary.md` 全库汇总）
+- [x] T013 G14 检测器噪声全量普查（用户 2026-12-01 裁定：全量，不抽样）：对 1873 件全部 `en_source_audit` typo 候选逐条人工定性（真缺陷／误报／待考），按字头分批，台账登记每件候选数与定性；产出全库误报率、每件平均人工时与调规则建议；不得用单件外推。验收：1873 件全覆盖（缺件列明原因）＋逐条台账＋全库统计；不填估计值。（并行执行：26 组 A–Z，数字开头 1 件并入 A；协议 `results/t013/protocol.md`，组清单 `results/t013/groups.json`，认领 `results/t013/claims/<组>.json`。**2026-12-02 完成**：26 组全 done，覆盖 1873/1873，候选 5168，真缺陷 854／误报 4314／待考 0，误报率 83.48%（递归复核 r11–r13 零变化收束，以 `summary.md`／`T013-0.md`／`review/routing.json` 三源为准）；`summary.md` 全库汇总）
 - [x] T013-0 T013 前置与收口（070-T013-AZ 的 0 组）：核验 `en_source_audit` 离线可跑并记录版本／commit；核验 `rules/11` §5.3＋ADR-0105；核验 `groups.json` 1873 件／26 组／A 161；用一件样本试跑并校验台账 schema；A–Z 收齐后汇总误报率、按 kind 分布与人工时，路由真缺陷，更新 `summary.md` 并勾选 T013。验收：`results/t013/T013-0.md` 前置清单＋收口汇总；26 组 claim 全 done。（前置 2026-12-01 通过；**收口 2026-12-02 完成**：`t013_check.py --all` 全绿，2 条 pending 改判误报＋逐条回原文纠正 3 条误判，854 文字层真缺陷路由清单 `review/routing.json`，236 hard 项处置见 §10；证据 `results/t013/T013-0.md` §9–§11）
 - [x] T014 G26 引块承载形态：核对 q1 §6 规范形与 11 件实做，二选一——登记“双语段／中文段＋清单英文”两合法形态，或统一回炉；不得两形并存而无登记。验收：q1 判据表或 `rules/04` 有落点＋11 件形态清单。（2026-12-01 完成：q1 §4 carrier＋§6 B1/B2；11 件清单；`results/t014-g26-citation-forms.md`）
 - [x] T015 G28 语域样章基准：按 060 T-17，请用户裁定 3–5 段（分析哲学／哲学史／逻辑各一），建 `baseline/register-baseline.md`；建前 R-g 记“未比对”。验收：基准文件＋用户裁定记录；未裁定则标阻塞，不以自选段冒充。（2026-12-01 完成：用户裁定“五段扩展集”；五段来源 action §1、newton-principia §2、logic-preference §5 与 §3.2、habermas §3；060 T-17 同步 done）
@@ -66,7 +66,7 @@
 
 ## W3 全量 Python→Rust（ADR-0102）
 
-- [x] T030 全量清单：枚举 `tools/*.py`、`tools/tests`、被调用脚本；逐文件登记用途、1.1/1.2/1.3 归属、现有 Rust 覆盖、外部依赖（playwright/cryptography）、迁移批次；产出 `results/tool-inventory.md`＋JSON。（2026-12-01 完成：196 件＝非测试 112＋golden 2＋tests 82；ported 26／partial 8／missing 73／retire 5；无第三方 import；`results/tool-inventory.md`、`tool-inventory.json`）
+- [x] T030 全量清单：枚举 `tools/*.py`、`tools/tests`、被调用脚本；逐文件登记用途、1.1/1.2/1.3 归属、现有 Rust 覆盖、外部依赖（playwright/cryptography）、迁移批次；产出 `results/tool-inventory.md`＋JSON。（2026-12-01 完成：196 件＝非测试 112＋golden 2＋tests 82；建清单时 ported 26／partial 8／missing 73／retire 5，后经 T031／T032 迁移推进，`tool-inventory.json` 现为 ported 30／partial 7／missing 70／retire 5，以 JSON 为准；无第三方 import；`results/tool-inventory.md`、`tool-inventory.json`）
 - [ ] T031 1.1 目录链：`fetch_catalog`／`fetch_entry`／`rebuild_catalog`／`summary_sync`／`sync_official_snapshot`／`catalog_drift`／`check_catalog_network`／`spec_index` 全部 Rust 化；已有部分补齐；验收：最新快照四方重建与钉存全等、G1–G5、删对应 Python。（进展 2026-12-02：`spec_index`／`catalog snapshot`／`fetch_*`／`drift`／`check catalog` 已迁；`rebuild_catalog`→`sep catalog rebuild`，check／build／build-account 逐字节全等；`summary_sync`→`sep catalog summary-*`，report／migrate-plan／dedupe 全等，remove／rename dry-run 计划全等；余 apply-add 实跑验收与删 Python）
 - [ ] T032 1.2 转换器链：`yuanwen`／`parser`／`extract_text` Rust 化；I2 字节＋I3 词元流全库重放；含公式、脚注、书目、表格样本；验收：全库 en 与钉全等、转换前后 HTML SHA-256 全等、删 Python。（进展 2026-12-02：全链 `convert_entry` 已迁；第四次全库 **1873 主 md／545 补充材料全部全等、0 错误**；assets 1830 全等、`en/SUMMARY.md` 与 Python 一致；余 baseline `entries.json` 更新与删 Python，待 T031／T041）
 - [ ] T033 1.2 辅助链：`en_patch_lib`／`check_en_patches`／`divergence`／`roundtrip_drift`／`rebuild_dir`／`gen_en_summary`／`check_render_artifacts` Rust 化；补丁池、勘误、往返重建全等；验收：逐项黄金＋删 Python。
@@ -86,6 +86,7 @@
 - [x] T051 首轮清理：干跑报告（路径/文件数/字节）→ 清理 Python/VitePress/node 缓存；`.mimosa`／`target` 按确认执行；报告落 `results/cache-2026-12-01.md`。（2026-12-01 完成：安全缓存删 23.8 MB；用户裁定只删 `.mimosa`，实删 962,995 文件／8.66 GB，failures 0；`target` 按裁定保留；复核时 `.mimosa` 已被并行扫描重建至 585 MB，属预期；证据 `results/cache-2026-12-01.md` §2）
 - [x] T052 Rust 构建体积：测量 release 二进制与 target 体积；评估 `panic="abort"`、LTO/strip；记录基线与预算，不牺牲测试/CI。（2026-12-01 完成；`panic="abort"` 采纳，二进制 9,267,200 → 6,396,416 B，−31.0%；`results/cache-2026-12-01.md` §3）
 - [x] T053 CI 缓存策略：只缓存 `~/.cargo/registry` 与必要 target 子目录；禁止整仓 target；文档同步 `rules/05/ci-workflows.md`。（2026-12-01 完成：`rust.yml` 增 `actions/cache@0057852b`，只保 registry＋debug/release 的 `.fingerprint`／`build`；键含 OS＋Cargo.lock 哈希；`rules/05` 与 `results/cache-2026-12-01.md` §4 同步；YAML 校验通过）
+- [x] T054 二进制与垃圾入库门禁：`.gitignore` 补 `/sep-core/target/`、`*.exe`／`*.pdb`／`*.dll`／`*.rlib`／`*.rmeta`／`*.dSYM/`；`check_junk.py` 增“Rust 构建目录／二进制”规则；`rust.yml` 增 `git ls-files` 断言；`rules/05` 同步。验收：跟踪清单无二进制；`git add -f` 样例被判红。（2026-12-01 完成：`ee0bc6f68`；`.gitignore` 7 模式、`check_junk.py` 3 规则、`rust.yml` `git ls-files` 断言、`rules/05/ci-workflows.md` 同步；§4 验收：跟踪清单 0 命中、正常树退出 0、`git add -f fake.exe` 命中退出 1；`results/t054-binary-gate.md`）
 
 ## W5 验证与收口
 
