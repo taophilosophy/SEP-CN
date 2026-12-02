@@ -97,6 +97,7 @@ fn strip_tags(input: &str) -> String {
 }
 
 type MainMap = Map<String, Value>;
+pub(crate) type ParsedCatalog = (PathBuf, MainMap, Vec<Value>, Vec<String>);
 
 fn parse_contents(raw: &[u8]) -> (MainMap, Vec<Value>, Vec<String>) {
     let text = unescape(&String::from_utf8_lossy(raw));
@@ -147,6 +148,15 @@ fn parse_contents(raw: &[u8]) -> (MainMap, Vec<Value>, Vec<String>) {
 
 fn get_str<'a>(v: &'a Value, key: &str) -> Option<&'a str> {
     v.get(key).and_then(|x| x.as_str())
+}
+
+/// G5 用：取最新 `contents.html` 快照并解析 main／alias／重复项。
+pub(crate) fn latest_parsed(root: &Path) -> Result<ParsedCatalog, String> {
+    let catdir = root.join("html").join("_catalog");
+    let snap = latest_snap(&catdir)?;
+    let raw = fs::read(&snap).map_err(|e| format!("读 {} 失败: {e}", snap.display()))?;
+    let (main, alias, dup) = parse_contents(&raw);
+    Ok((snap, main, alias, dup))
 }
 
 fn write_atomic(path: &Path, text: &str) -> Result<(), String> {

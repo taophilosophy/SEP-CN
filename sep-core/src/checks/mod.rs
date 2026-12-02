@@ -2,6 +2,7 @@ pub mod academic;
 pub mod all;
 pub mod audit_chain;
 pub mod catalog;
+pub mod catalog_network;
 pub mod cite;
 pub mod clean;
 pub mod doc_size;

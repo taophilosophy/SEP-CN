@@ -56,6 +56,11 @@ jobs:
         working-directory: sep-core
         run: cargo test --locked
 
+      # 1.1 目录链：五门冒烟（ADR-0107 先补后删；与 Python 版五门对账后的 CI 实跑面）
+      - name: 目录五门（1.1）
+        working-directory: sep-core
+        run: cargo run --release --locked -- --root .. check catalog-network --gate
+
       - name: Clippy（含禁 unsafe）
         working-directory: sep-core
         run: cargo clippy --all-targets --locked -- -D warnings -D unsafe_code

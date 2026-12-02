@@ -427,6 +427,10 @@ pub enum CheckCommand {
         all: bool,
         slugs: Vec<String>,
     },
+    CatalogNetwork {
+        #[arg(long)]
+        gate: bool,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -684,6 +688,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 CheckCommand::EnSource { all, slugs } => checks::en_source::run(root, all, &slugs),
                 CheckCommand::EnIntegrity { all, slugs } => {
                     checks::en_integrity::run(root, all, &slugs)
+                }
+                CheckCommand::CatalogNetwork { gate } => {
+                    checks::catalog_network::run(root, gate)
                 }
             },
         },

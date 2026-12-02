@@ -27,6 +27,9 @@ fn jobs() -> Vec<Job> {
             crate::checks::pairs::run(root, true, true, &[])
         }),
         ("summary", |root| crate::checks::summary::run(root)),
+        ("catalog-network", |root| {
+            crate::checks::catalog_network::run(root, true)
+        }),
         ("taskfile", |root| crate::checks::taskfile::run(root, true)),
     ]
 }
