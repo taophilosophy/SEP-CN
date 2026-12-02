@@ -26,6 +26,7 @@ mod journal_view;
 mod parser;
 mod patch_pool;
 mod rebuild_catalog;
+mod replay_state;
 mod specs_index;
 mod stage_of;
 mod summary_sync;
@@ -362,6 +363,8 @@ pub enum SpecsCommand {
 pub enum JournalCommand {
     /// 折叠 journal 的 pass 集合，输出派生计数
     View,
+    /// 从 journal 重放状态，与 tasks.state 逐条对照（诊断）
+    Replay,
 }
 
 #[derive(Debug, Subcommand)]
@@ -690,6 +693,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         }
         Command::Journal { command } => match command {
             JournalCommand::View => journal_view::run(root),
+            JournalCommand::Replay => replay_state::run(root),
         },
         Command::Specs { command } => match command {
             SpecsCommand::Index { check } => specs_index::index(root, check),
