@@ -40,7 +40,7 @@ jobs:
         run: |
           set -o pipefail
           gates=$(./sep-core/target/release/sep check --list-gates --json \
-            | python3 -c 'import json,sys;print(json.dumps(json.load(sys.stdin)["data"]["include"],ensure_ascii=False,separators=(",",":")))')
+            | python3 -c 'import json,sys;print(json.dumps(json.load(sys.stdin)["data"],ensure_ascii=False,separators=(",",":")))')
           echo "gates=$gates" >> "$GITHUB_OUTPUT"
 
   gates:
