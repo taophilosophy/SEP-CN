@@ -10,8 +10,8 @@
   "rust": {
    "retire": 7,
    "partial": 8,
-   "missing": 46,
-   "ported": 51
+   "missing": 44,
+   "ported": 53
   },
   "batch": {
    "T041": 1,
@@ -484,7 +484,7 @@
    "purpose": "全量回源 sha 核对（ADR-0045 跟进项，用户 2026-11-15 批准）。",
    "chain": "1.2",
    "batch": "T033",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
    "notes": "回源 sha 核对"
   },
@@ -502,7 +502,7 @@
    "purpose": "格式层补丁池目录正本：解析与准入（ADR-0062/0063）。",
    "chain": "1.2",
    "batch": "T033",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
    "notes": "补丁池解析/准入"
   },

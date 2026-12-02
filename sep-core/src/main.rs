@@ -21,6 +21,7 @@ mod catalog_snapshot;
 mod compare;
 mod convert_extract;
 mod detect_updates;
+mod drift_scan;
 mod html_entities;
 mod http;
 mod journal;
@@ -201,6 +202,17 @@ pub enum Command {
     Task {
         #[command(subcommand)]
         command: TaskCommand,
+    },
+    /// 全量回源 sha 核对（1.3 阶段迁移，批量只读审计）
+    DriftScan {
+        #[arg(long)]
+        limit: Option<usize>,
+        #[arg(long, num_args = 1..)]
+        only: Option<Vec<String>>,
+        #[arg(long, default_value_t = 64)]
+        channels: usize,
+        #[arg(long)]
+        report: bool,
     },
     /// 段落级变更比较（1.3 阶段迁移）
     Compare {
@@ -742,6 +754,12 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             stage_of::run(root, slug.as_deref(), all, node.as_deref())
         }
         Command::Progress { out } => progress::run(root, out.as_deref()),
+        Command::DriftScan {
+            limit,
+            only,
+            channels,
+            report,
+        } => drift_scan::run(root, limit, only.as_deref(), channels, report),
         Command::Compare { slugs, html } => compare::run(root, &slugs, html.as_deref()),
         Command::DetectUpdates {
             new_html,
@@ -1243,6 +1261,17 @@ fn print_envelope(envelope: &Envelope, json_mode: bool) {
 }
 
 fn main() -> StdExitCode {
+    // 070 起命令树增大：golden 会在进程内二次 `Cli::try_parse_from`，clap 构建
+    // 子命令树的栈需求超过 Windows 主线程默认 1 MB。统一给主线程 16 MB 栈。
+    std::thread::Builder::new()
+        .stack_size(16 * 1024 * 1024)
+        .spawn(run_main)
+        .expect("启动主线程失败")
+        .join()
+        .unwrap_or_else(|_| StdExitCode::from(1))
+}
+
+fn run_main() -> StdExitCode {
     let cli = Cli::parse();
     let envelope = run(cli.command, &cli.root);
     print_envelope(&envelope, cli.json);
@@ -1272,6 +1301,12 @@ mod tests {
         assert_eq!(env.exit_code, EXIT_OK);
         assert_eq!(env.data["tokio"], 42);
         assert_eq!(env.data["rayon"], 55);
+    }
+
+    #[test]
+    fn parse_selftest_tokens_does_not_overflow() {
+        let cli = Cli::try_parse_from(["sep", "selftest", "--json"]).unwrap();
+        assert!(matches!(cli.command, Command::Selftest));
     }
 
     #[test]
