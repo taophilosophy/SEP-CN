@@ -415,6 +415,7 @@ pub enum CheckCommand {
         strict: bool,
         paths: Vec<String>,
     },
+    Mulu,
     /// 渲染残留物扫描（裸 **／[^／](／@@M）
     RenderArtifacts {
         /// dist 目录（默认 .vitepress/dist）
@@ -751,6 +752,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 CheckCommand::MathZh { strict, paths } => {
                     checks::math_zh::run(root, &paths, strict)
                 }
+                CheckCommand::Mulu => checks::mulu::run(root),
                 CheckCommand::RenderArtifacts { dir } => {
                     let (data, has) = checks::render_artifacts::scan(root, dir.as_deref());
                     let code = if has { EXIT_VIOLATION } else { EXIT_OK };

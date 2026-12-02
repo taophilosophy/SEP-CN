@@ -48,7 +48,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
         ("layout", "目录布局一致性", "python tools/check_layout.py"),
         ("doc-shape", "文档形态三件套", "python tools/check_doc_shape.py"),
         ("stages", "判据登记表一致性", "./sep check stages"),
-        ("mulu", "分类目录对应性", "python tools/check_mulu_s.py"),
+        ("mulu", "分类目录对应性", "./sep check mulu"),
         ("docsize", "单体文件大小", "./sep check doc-size"),
         ("junk", "垃圾与产物入库", "./sep check junk"),
         ("clean", "缓存与临时物", "./sep clean --check --strict"),

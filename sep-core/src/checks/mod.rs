@@ -15,6 +15,7 @@ pub mod logic;
 pub mod gen_en_summary;
 pub mod math_zh;
 pub mod measure;
+pub mod mulu;
 pub mod pairs;
 pub mod prose;
 pub mod punct;
