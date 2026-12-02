@@ -1,3 +1,10 @@
+# 仓库内唯一的 CodeQL 配置（advanced setup）。
+# Actions 列表中的 dynamic/github-code-scanning/codeql 是 GitHub 托管的
+# Default setup 工作流：本仓库 default setup 已关闭（API state=not-configured），
+# 该条目只剩历史记录、不再产生分析；GitHub 托管工作流没有删除端点，停用请求
+# 返回 422，只能由仓库管理员在 Settings → Code security 切换（启用 Default 再
+# 切回 Advanced）尝试清理。
+# 语言、路径与查询套件只在本文件与 .github/codeql/codeql-config.yml 维护。
 name: CodeQL
 
 on:
