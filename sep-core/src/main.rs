@@ -411,6 +411,12 @@ pub enum CheckCommand {
         strict: bool,
         paths: Vec<String>,
     },
+    /// 渲染残留物扫描（裸 **／[^／](／@@M）
+    RenderArtifacts {
+        /// dist 目录（默认 .vitepress/dist）
+        #[arg(long)]
+        dir: Option<String>,
+    },
     Terms {
         #[arg(long)]
         registry: Option<String>,
@@ -593,7 +599,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                         residual_out.as_deref(),
                     )
                 } else if build_account {
-                    rebuild_catalog::build_account(root, snap.as_deref(), out.as_deref())
+                    rebuild_catalog::build_catalog_ledger(root, snap.as_deref(), out.as_deref())
                 } else {
                     rebuild_catalog::check(root, snap.as_deref())
                 }
@@ -680,6 +686,11 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 }
                 CheckCommand::MathZh { strict, paths } => {
                     checks::math_zh::run(root, &paths, strict)
+                }
+                CheckCommand::RenderArtifacts { dir } => {
+                    let (data, has) = checks::render_artifacts::scan(root, dir.as_deref());
+                    let code = if has { EXIT_VIOLATION } else { EXIT_OK };
+                    Envelope::new("check.render-artifacts", code).with_data(data)
                 }
                 CheckCommand::Terms {
                     registry,

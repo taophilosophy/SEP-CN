@@ -19,6 +19,7 @@ pub mod prose;
 pub mod punct;
 pub mod quotes;
 pub mod register;
+pub mod render_artifacts;
 pub mod stages;
 pub mod style;
 pub mod summary;
