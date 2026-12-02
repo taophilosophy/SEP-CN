@@ -448,6 +448,75 @@ pub enum TaskCommand {
         #[arg(long = "upstream-sync")]
         upstream_sync: bool,
     },
+    /// 建账（1.3.1；kind 仅 retranslate）
+    Create {        slug: String,
+        #[arg(long)]
+        kind: String,
+        #[arg(long = "zh-doc")]
+        zh_doc: Option<String>,
+        #[arg(long = "translation-mode", default_value = "human")]
+        translation_mode: String,
+        #[arg(long = "pe-level", default_value = "full")]
+        pe_level: String,
+        #[arg(long = "pe-system", default_value = "")]
+        pe_system: String,
+        #[arg(long = "pe-disclosure", default_value = "")]
+        pe_disclosure: String,
+    },
+    /// task_plan 只读决策面（ORDER／STEPS／expected_prev）
+    Plan,
+    /// 状态推进（ORDER／STEPS 由 pipeline＋naming 派生）
+    Advance {
+        slug: String,
+        #[arg(long)]
+        step: String,
+        #[arg(long, default_value = "?")]
+        actor: String,
+        #[arg(long)]
+        evidence: String,
+        #[arg(long)]
+        unblock: bool,
+        #[arg(long, default_value = "")]
+        mandate: String,
+    },
+    /// 调度侧阻塞登记
+    Block {
+        slug: String,
+        #[arg(long)]
+        reason: String,
+    },
+    /// 受控状态回退（ADR-0043／0063）
+    RevertState {
+        slug: String,
+        #[arg(long)]
+        to: String,
+        #[arg(long)]
+        reason: String,
+        #[arg(long, default_value = "?")]
+        actor: String,
+    },
+    /// 存量源审计补课（ADR-0052）
+    SourceAudit {
+        slug: String,
+        #[arg(long, default_value = "?")]
+        actor: String,
+        #[arg(long)]
+        evidence: String,
+    },
+    /// 审校能力记录（ISO 17100）
+    Competence {
+        slug: String,
+        #[arg(long)]
+        actor: String,
+        #[arg(long)]
+        qualification: String,
+        #[arg(long)]
+        experience: String,
+        #[arg(long)]
+        domain: String,
+        #[arg(long)]
+        training: String,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -736,6 +805,25 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             let ctx = task::Ctx::new(root);
             let out = match command {
                 TaskCommand::Show { slug } => task::show(&ctx, &slug),
+                TaskCommand::Plan => task::plan(&ctx),
+                TaskCommand::Create {
+                    slug,
+                    kind,
+                    zh_doc,
+                    translation_mode,
+                    pe_level,
+                    pe_system,
+                    pe_disclosure,
+                } => task::create(
+                    &ctx,
+                    &slug,
+                    &kind,
+                    zh_doc.as_deref(),
+                    &translation_mode,
+                    &pe_level,
+                    &pe_system,
+                    &pe_disclosure,
+                ),
                 TaskCommand::Clear { slug } => task::clear(&ctx, &slug),
                 TaskCommand::Reopen {
                     slug,
@@ -743,6 +831,42 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     actor,
                     upstream_sync,
                 } => task::reopen(&ctx, &slug, &reason, &actor, upstream_sync),
+                TaskCommand::Advance {
+                    slug,
+                    step,
+                    actor,
+                    evidence,
+                    unblock,
+                    mandate,
+                } => task::advance(&ctx, &slug, &step, &actor, &evidence, unblock, &mandate),
+                TaskCommand::Block { slug, reason } => task::block(&ctx, &slug, &reason),
+                TaskCommand::RevertState {
+                    slug,
+                    to,
+                    reason,
+                    actor,
+                } => task::revert_state(&ctx, &slug, &to, &reason, &actor),
+                TaskCommand::SourceAudit {
+                    slug,
+                    actor,
+                    evidence,
+                } => task::source_audit(&ctx, &slug, &actor, &evidence),
+                TaskCommand::Competence {
+                    slug,
+                    actor,
+                    qualification,
+                    experience,
+                    domain,
+                    training,
+                } => task::competence(
+                    &ctx,
+                    &slug,
+                    &actor,
+                    &qualification,
+                    &experience,
+                    &domain,
+                    &training,
+                ),
             };
             match out {
                 Ok(v) => Envelope::new("task", EXIT_OK).with_data(v),

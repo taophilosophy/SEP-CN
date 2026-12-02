@@ -8,8 +8,11 @@
 //! 「序列化→临时文件→读回比对→原子替换→再读回比对」，不留半截文件。
 
 
+use crate::journal::{self, Registry};
+use crate::{checks, EXIT_OK};
 use serde_json::{Map, Value, json};
 use sha2::{Digest, Sha256};
+use std::collections::{HashMap, HashSet};
 use std::fs;
 use std::io::Write;
 use std::path::{Path, PathBuf};
@@ -89,13 +92,64 @@ impl Ctx {
         }
         Ok(out)
     }
+
+    fn registry(&self) -> Result<Registry, String> {
+        Registry::load(&self.root)
+    }
+
+    fn pipeline(&self) -> Result<Value, String> {
+        let path = self.p("rules/pipeline.json");
+        let text = fs::read_to_string(&path).map_err(|e| format!("读 pipeline.json 失败: {e}"))?;
+        serde_json::from_str(&text).map_err(|e| format!("解析 pipeline.json 失败: {e}"))
+    }
+
+    /// ORDER：边界（pending／cleared／done）＋ pipeline 节点链中有状态映射的节点。
+    fn order(&self) -> Result<Vec<String>, String> {
+        let reg = self.registry()?;
+        let pipe = self.pipeline()?;
+        let nodes: Vec<&Value> = pipe["nodes"].as_array().map(|a| a.iter().collect()).unwrap_or_default();
+        let mut chain = Vec::new();
+        let mut cur = nodes
+            .iter()
+            .find(|n| n["prev"].as_str().is_none())
+            .and_then(|n| n["id"].as_str());
+        while let Some(c) = cur {
+            chain.push(c.to_string());
+            let next: Vec<&str> = nodes
+                .iter()
+                .filter(|n| n["prev"].as_str() == Some(c))
+                .filter_map(|n| n["id"].as_str())
+                .collect();
+            cur = if next.len() == 1 { Some(next[0]) } else { None };
+        }
+        let mut order = vec!["pending".to_string(), "cleared".to_string()];
+        for n in &chain {
+            if let Some(st) = reg.node_to_state.get(n) {
+                order.push(st.clone());
+            }
+        }
+        order.push("done".to_string());
+        Ok(order)
+    }
+
+    /// STEPS：全部 aliases／name／identifier → 状态名，另加 done。
+    fn steps(&self) -> Result<HashMap<String, String>, String> {
+        let reg = self.registry()?;
+        let mut out: HashMap<String, String> = reg
+            .by_alias
+            .iter()
+            .filter_map(|(alias, id)| reg.node_to_state.get(id).map(|st| (alias.clone(), st.clone())))
+            .collect();
+        out.insert("done".to_string(), "done".to_string());
+        Ok(out)
+    }
 }
 
-/// Python `json.dumps(obj, ensure_ascii=False, indent=2)` 的等价序列化。
+/// Python `json.dumps(obj, ensure_ascii=False, indent=2)` 的等价序列化（无末换行）。
 pub fn to_pretty(v: &Value) -> Result<Vec<u8>, String> {
-    let mut s = serde_json::to_string_pretty(v).map_err(|e| format!("序列化失败: {e}"))?;
-    s.push('\n');
-    Ok(s.into_bytes())
+    Ok(serde_json::to_string_pretty(v)
+        .map_err(|e| format!("序列化失败: {e}"))?
+        .into_bytes())
 }
 
 /// UTC 时间戳 `%Y-%m-%dT%H:%M:%SZ`（与 common.utcnow_iso 同格式）。
@@ -311,6 +365,7 @@ pub fn reopen(
     }
     push_step(&mut task, step);
     ctx.save_task(&task)?;
+    journal_append(ctx, &task, "reopen", reason, actor)?;
     Ok(task)
 }
 
@@ -333,5 +388,807 @@ fn push_step(task: &mut Value, step: Value) {
                 o.insert("steps".into(), Value::Array(vec![step]));
             }
         }
+    }
+}
+
+// ---------- task_ops 状态机扩展（advance／block／revert-state／source-audit／competence） ----------
+
+fn gate_ok(env: crate::Envelope, label: &str) -> Result<(), String> {
+    if env.exit_code == EXIT_OK {
+        return Ok(());
+    }
+    let msg = env
+        .errors
+        .iter()
+        .map(|e| e.message.clone())
+        .collect::<Vec<_>>()
+        .join("；");
+    Err(format!("{label}门禁未通过：{msg}"))
+}
+
+fn zh_doc(task: &Value) -> Option<String> {
+    task["zh_doc"]
+        .as_str()
+        .filter(|s| !s.trim().is_empty())
+        .map(str::to_string)
+}
+
+fn history_steps(task: &Value, reg: &Registry) -> HashSet<String> {
+    let mut out = HashSet::new();
+    for s in task["steps"].as_array().into_iter().flatten() {
+        let v = s["step"].as_str().unwrap_or("");
+        out.insert(reg.try_identifier(v).unwrap_or_else(|| v.to_string()));
+    }
+    out
+}
+
+fn expected_prev(
+    order: &[String],
+    steps: &HashMap<String, String>,
+    kind: &str,
+    step: &str,
+) -> Result<Option<String>, String> {
+    if kind != "retranslate" {
+        return Err(format!("非法任务类型 {kind}（状态机仅 retranslate）"));
+    }
+    let Some(tgt) = steps.get(step) else {
+        let mut keys: Vec<&str> = steps.keys().map(String::as_str).collect();
+        keys.sort();
+        return Err(format!("step 必须是 {}", keys.join("/")));
+    };
+    let Some(pos) = order.iter().position(|s| s == tgt) else {
+        return Err(format!(
+            "step {step} 的目标态 {tgt} 不属于 {kind} 状态序列（禁止跨 kind 推进，specs/040 F-01）"
+        ));
+    };
+    Ok(if pos == 0 {
+        None
+    } else {
+        Some(order[pos - 1].clone())
+    })
+}
+
+fn axis_gate(ctx: &Ctx, step: &str, zh: &str) -> Result<(), String> {
+    let paths = vec![zh.to_string()];
+    let env = match step {
+        "rv-03" => checks::cite::run(&ctx.root, Some(&paths), false, true, false, None),
+        "rv-04" => checks::logic::run(&ctx.root, Some(&paths), false, true, 0, None),
+        "rv-05" => checks::grammar::run(&ctx.root, Some(&paths), false, true, None),
+        "rv-06" => checks::register::run(&ctx.root, Some(&paths), false, true, None),
+        "rv-07" => checks::measure::run(&ctx.root, Some(&paths), false, true, None),
+        "rv-08" => checks::punct::run(&ctx.root, Some(&paths), false, true, None),
+        _ => return Ok(()),
+    };
+    gate_ok(env, step)
+}
+
+fn term_gate(ctx: &Ctx) -> Result<(), String> {
+    gate_ok(
+        checks::terms::run(&ctx.root, None, None),
+        "术语一致性（s2.4 校次）",
+    )
+}
+
+fn style_gate(ctx: &Ctx, zh: &str) -> Result<(), String> {
+    let paths = vec![zh.to_string()];
+    gate_ok(
+        checks::pairs::run(&ctx.root, false, true, &paths),
+        "体例轴结构/勘误",
+    )?;
+    gate_ok(checks::style::run(&ctx.root, &paths, false), "正文体例")
+}
+
+fn audit_gate(ctx: &Ctx, zh: &str) -> Result<(), String> {
+    let paths = vec![zh.to_string()];
+    gate_ok(checks::math_zh::run(&ctx.root, &paths, false), "公式体例")?;
+    gate_ok(checks::style::run(&ctx.root, &paths, false), "体例预检")
+}
+
+fn academic_gate(ctx: &Ctx, zh: &str, step: &str) -> Result<(), String> {
+    let paths = vec![zh.to_string()];
+    gate_ok(
+        checks::academic::run(&ctx.root, Some(&paths), true),
+        "学术规范",
+    )?;
+    gate_ok(
+        checks::math_zh::run(&ctx.root, &paths, true),
+        &format!("公式体例（{step} 校次）"),
+    )
+}
+
+fn source_gate(ctx: &Ctx, slug: &str) -> Result<(), String> {
+    let slugs = vec![slug.to_string()];
+    gate_ok(
+        checks::en_integrity::run(&ctx.root, false, &slugs),
+        "en 包完整性",
+    )?;
+    gate_ok(
+        checks::en_source::run(&ctx.root, false, &slugs),
+        "HTML 本体审计",
+    )
+}
+
+const PROJECT_SPEC_FIELDS: [&str; 16] = [
+    "language_pair",
+    "content_type",
+    "audience",
+    "purpose",
+    "subject_field",
+    "terminology_basis",
+    "register",
+    "workflow",
+    "pe_level",
+    "qa_level",
+    "pre_edit",
+    "risk_level",
+    "confidentiality",
+    "delivery",
+    "communication",
+    "qualifications",
+];
+const RISK_LEVELS: [&str; 3] = ["A 高", "B 中", "C 低／内部"];
+const PE_LEVELS: [&str; 3] = ["full", "light", "n/a（人工翻译）"];
+
+fn project_spec_gate(task: &Value) -> Result<(), String> {
+    let spec = &task["project_spec"];
+    let miss: Vec<&str> = PROJECT_SPEC_FIELDS
+        .iter()
+        .copied()
+        .filter(|k| spec[*k].as_str().unwrap_or("").trim().is_empty())
+        .collect();
+    if !miss.is_empty() {
+        return Err(format!(
+            "project_spec 缺项 {}（ISO 11669:2024 项目规格，ADR-0093）：补齐后再进 tr-02",
+            miss.join("/")
+        ));
+    }
+    let risk = spec["risk_level"].as_str().unwrap_or("");
+    if !RISK_LEVELS.contains(&risk) {
+        return Err(format!(
+            "project_spec.risk_level 须为 {}（ADR-0093）",
+            RISK_LEVELS.join("／")
+        ));
+    }
+    let pe_level = spec["pe_level"].as_str().unwrap_or("");
+    if !PE_LEVELS.contains(&pe_level) {
+        return Err(format!(
+            "project_spec.pe_level 须为 {}（ADR-0093）",
+            PE_LEVELS.join("／")
+        ));
+    }
+    if task["translation_mode"].as_str() == Some("llm-pe") {
+        if pe_level != task["pe"]["level"].as_str().unwrap_or("") {
+            return Err("project_spec.pe_level 与 task.pe.level 不一致（ADR-0093）".into());
+        }
+    } else if pe_level != "n/a（人工翻译）" {
+        return Err("human 任务的 project_spec.pe_level 须为 n/a（人工翻译）（ADR-0093）".into());
+    }
+    Ok(())
+}
+
+fn pe_gate(task: &Value, evidence: &str) -> Result<(), String> {
+    if task["translation_mode"].as_str() != Some("llm-pe") {
+        return Ok(());
+    }
+    let pe = &task["pe"];
+    let level = pe["level"].as_str().unwrap_or("");
+    if !matches!(level, "full" | "light") {
+        return Err("llm-pe 任务须有 pe.level=full／light（ADR-0084 D2=B）".into());
+    }
+    if level == "light" && pe["light_basis"].as_str().unwrap_or("").trim().is_empty() {
+        return Err("轻译后编辑须有用户逐件裁定记录（pe.light_basis）".into());
+    }
+    for (key, label) in [("system", "引擎与版本"), ("disclosure", "披露位置")] {
+        if pe[key].as_str().unwrap_or("").trim().is_empty() {
+            return Err(format!("llm-pe 任务缺 pe.{key}（{label}）"));
+        }
+    }
+    if !evidence.contains("译后编辑") && !evidence.contains("PE") {
+        return Err(
+            "llm-pe 任务 tr-02 evidence 须写明译后编辑（含“译后编辑”或“PE”），以对应 ISO 18587／GB/T 40036 的过程留痕（ADR-0084 D2=B）"
+                .into(),
+        );
+    }
+    Ok(())
+}
+
+fn competence_gate(task: &Value, actor: &str) -> Result<(), String> {
+    let rec = &task["competences"][actor];
+    let miss: Vec<&str> = ["qualification", "experience", "domain", "training"]
+        .iter()
+        .copied()
+        .filter(|k| rec[*k].as_str().unwrap_or("").trim().is_empty())
+        .collect();
+    if !miss.is_empty() {
+        return Err(format!(
+            "审校 actor {actor:?} 缺 competence 记录 {}（ISO 17100 3.1.3–3.1.7）：先 sep task competence {} --actor {actor:?} ...",
+            miss.join("/"),
+            task["slug"].as_str().unwrap_or("")
+        ));
+    }
+    Ok(())
+}
+
+fn journal_append(
+    ctx: &Ctx,
+    task: &Value,
+    step: &str,
+    evidence: &str,
+    actor: &str,
+) -> Result<(), String> {
+    let reg = ctx.registry()?;
+    let Some(ev) = journal::step_to_event(&reg, step, evidence, &now_iso(), actor, "main") else {
+        return Ok(());
+    };
+    let slug = task["slug"].as_str().ok_or("任务缺 slug")?;
+    journal::append_event(&ctx.root, slug, ev)?;
+    Ok(())
+}
+
+/// 状态推进（step 门禁＋tasks 写回＋journal 只追加）。
+pub fn advance(
+    ctx: &Ctx,
+    slug: &str,
+    step: &str,
+    actor: &str,
+    evidence: &str,
+    unblock: bool,
+    mandate: &str,
+) -> Result<Value, String> {
+    let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
+    if actor.trim().is_empty() {
+        return Err("actor 必填（写入路径追责字段）".into());
+    }
+    if evidence.trim().is_empty() {
+        return Err("evidence 必填（FR-017：哈希/diff/对照记录/检查输出）".into());
+    }
+    if unblock {
+        task["blockers"] = json!([]);
+        push_step(
+            &mut task,
+            json!({"step": "unblock", "status": "ok", "actor": actor, "at": now_iso(), "evidence": evidence}),
+        );
+        ctx.save_task(&task)?;
+        return Ok(task);
+    }
+    if task["blockers"].as_array().is_some_and(|a| !a.is_empty()) {
+        return Err("任务被阻塞；先 advance --unblock".into());
+    }
+    let reg = ctx.registry()?;
+    let steps = ctx.steps()?;
+    if !steps.contains_key(step) {
+        let mut keys: Vec<&str> = steps.keys().map(String::as_str).collect();
+        keys.sort();
+        return Err(format!("step 必须是 {}", keys.join("/")));
+    }
+    let step = reg.try_identifier(step).unwrap_or_else(|| step.to_string());
+    let kind = task["kind"].as_str().unwrap_or("");
+    let order = ctx.order()?;
+    let cur = task["state"].as_str().unwrap_or("").to_string();
+    let prev = expected_prev(&order, &steps, kind, &step)?;
+    if let Some(p) = prev
+        && cur != p
+    {
+        return Err(format!("step {step} 要求状态 {p}，当前 {cur}（禁止跳步）"));
+    }
+    if !order.contains(&cur) {
+        return Err(format!("非法状态 {cur}"));
+    }
+    let zh = zh_doc(&task);
+    if matches!(step.as_str(), "sg-01" | "sg-02" | "sg-03") {
+        if step == "sg-03" && mandate.trim().is_empty() {
+            return Err(
+                "终审须用户显式指定会话（ADR-0054）：advance --step sg-03 --mandate \"<用户指定记录：何时/何范围>\"（旧短名 r3 仍可用）；未指定时不进行终审，条目停 sg-02_checked"
+                    .into(),
+            );
+        }
+        competence_gate(&task, actor)?;
+    }
+    if matches!(step.as_str(), "rv-09" | "sg-03")
+        && let Some(z) = &zh
+    {
+        academic_gate(ctx, z, &step)?;
+    }
+    if step == "rv-01"
+        && let Some(z) = &zh
+    {
+        term_gate(ctx)?;
+        style_gate(ctx, z)?;
+    }
+    if step == "ex-04" {
+        source_gate(ctx, slug)?;
+    }
+    if step == "rv-09" && !history_steps(&task, &reg).contains("ex-04") {
+        return Err(
+            "进三校前必须已有源审计记录（ex-04，原 s0，ADR-0052）：在途件先跑 sep task source-audit 补课（specs/036），新件先 advance --step ex-04"
+                .into(),
+        );
+    }
+    if let Some(z) = &zh {
+        axis_gate(ctx, &step, z)?;
+    }
+    if step == "tr-02" {
+        project_spec_gate(&task)?;
+        pe_gate(&task, evidence)?;
+    }
+    if step == "rv-02"
+        && let Some(z) = &zh
+    {
+        term_gate(ctx)?;
+        style_gate(ctx, z)?;
+        audit_gate(ctx, z)?;
+    }
+    let target = steps
+        .get(&step)
+        .cloned()
+        .ok_or_else(|| format!("step {step} 无目标状态"))?;
+    set_state(&mut task, &target);
+    let mut rec =
+        json!({"step": step, "status": "ok", "actor": actor, "at": now_iso(), "evidence": evidence});
+    if step == "sg-03" {
+        rec["mandate"] = json!(mandate);
+    }
+    push_step(&mut task, rec);
+    ctx.save_task(&task)?;
+    journal_append(ctx, &task, &step, evidence, actor)?;
+    Ok(task)
+}
+
+/// 调度侧阻塞登记。
+pub fn block(ctx: &Ctx, slug: &str, reason: &str) -> Result<Value, String> {
+    let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
+    if !task["blockers"].is_array() {
+        task["blockers"] = json!([]);
+    }
+    if let Some(a) = task["blockers"].as_array_mut() {
+        a.push(json!(reason));
+    }
+    push_step(
+        &mut task,
+        json!({"step": "block", "status": "ok", "actor": "task_ops", "at": now_iso(), "evidence": reason}),
+    );
+    ctx.save_task(&task)?;
+    Ok(task)
+}
+
+/// 受控状态回退（ADR-0043／0063）。
+pub fn revert_state(
+    ctx: &Ctx,
+    slug: &str,
+    to_state: &str,
+    reason: &str,
+    actor: &str,
+) -> Result<Value, String> {
+    let reg = ctx.registry()?;
+    let to_state = reg.normalize_state(to_state);
+    let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
+    let naming: Value = serde_json::from_str(
+        &fs::read_to_string(ctx.p("rules/naming.json")).map_err(|e| e.to_string())?,
+    )
+    .map_err(|e| e.to_string())?;
+    let targets: Vec<String> = naming["revert_checkpoints"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .filter_map(|c| c.as_str())
+        .filter_map(|c| reg.node_to_state.get(c).cloned())
+        .collect();
+    if !targets.contains(&to_state) {
+        return Err(format!(
+            "revert-state 仅支持 --to {}（由 pipeline checkpoint 推导，ADR-0068 W5；旧状态名亦作别名接受）",
+            targets.join(" 或 ")
+        ));
+    }
+    if task["kind"].as_str() != Some("retranslate") {
+        return Err("revert-state 不适用于非词条任务".into());
+    }
+    if reason.trim().is_empty() {
+        return Err("revert-state 必须写明回退依据（--reason）".into());
+    }
+    if actor.trim().is_empty() {
+        return Err("actor 必填（写入路径追责字段）".into());
+    }
+    if task["blockers"].as_array().is_some_and(|a| !a.is_empty()) {
+        return Err("任务被阻塞；先 advance --unblock".into());
+    }
+    let cur = task["state"].as_str().unwrap_or("");
+    if !matches!(
+        cur,
+        "rv-02_checked" | "rv-09_checked" | "sg-01_checked" | "sg-02_checked" | "sg-03_checked" | "done"
+    ) {
+        return Err(format!(
+            "revert-state 要求状态 rv-02/rv-09/sg-01/sg-02/sg-03/done，当前 {cur}（更早的任务未经回退点，按新状态机自然推进）"
+        ));
+    }
+    let hist = history_steps(&task, &reg);
+    if to_state == "rv-01_checked" && !hist.contains("tr-04") && !hist.contains("rv-01") {
+        return Err(
+            "该任务历史无 tr-04/rv-01 记录（原 s2/s24），无法定位 rv-01 回退点（先补链，禁跳步）"
+                .into(),
+        );
+    }
+    let evidence = format!("回退到 {to_state}；依据：{reason}");
+    push_step(
+        &mut task,
+        json!({"step": "revert-state", "status": "ok", "actor": actor, "at": now_iso(), "evidence": evidence}),
+    );
+    set_state(&mut task, &to_state);
+    ctx.save_task(&task)?;
+    journal_append(ctx, &task, "revert-state", &evidence, actor)?;
+    Ok(task)
+}
+
+/// 存量源审计补课（ADR-0052 决策 5）。
+pub fn source_audit(ctx: &Ctx, slug: &str, actor: &str, evidence: &str) -> Result<Value, String> {
+    let reg = ctx.registry()?;
+    let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
+    if task["kind"].as_str() != Some("retranslate") {
+        return Err("source-audit 不适用于非词条任务".into());
+    }
+    if actor.trim().is_empty() {
+        return Err("actor 必填（写入路径追责字段）".into());
+    }
+    if evidence.trim().is_empty() {
+        return Err("evidence 必填（FR-017）".into());
+    }
+    if task["blockers"].as_array().is_some_and(|a| !a.is_empty()) {
+        return Err("任务被阻塞；先 advance --unblock".into());
+    }
+    let state = task["state"].as_str().unwrap_or("");
+    if matches!(state, "pending" | "cleared") {
+        return Err(format!(
+            "状态 {state} 用 advance --step ex-04（旧名 s0）正常推进，source-audit 仅补在途/done 存量"
+        ));
+    }
+    if history_steps(&task, &reg).contains("ex-04") {
+        return Err("任务历史已有源审计记录（ex-04，原 s0），勿重复补课".into());
+    }
+    source_gate(ctx, slug)?;
+    push_step(
+        &mut task,
+        json!({"step": "ex-04", "status": "ok", "actor": actor, "at": now_iso(), "evidence": format!("补课（ADR-0052，状态不迁移）：{evidence}")}),
+    );
+    ctx.save_task(&task)?;
+    journal_append(ctx, &task, "ex-04", &format!("补课（ADR-0052）：{evidence}"), actor)?;
+    Ok(task)
+}
+
+/// task_plan 只读决策面：ORDER／STEPS／expected_prev（T034 验收对拍用）。
+pub fn plan(ctx: &Ctx) -> Result<Value, String> {
+    let order = ctx.order()?;
+    let steps = ctx.steps()?;
+    let mut keys: Vec<&String> = steps.keys().collect();
+    keys.sort();
+    let mut steps_obj = Map::new();
+    let mut prev_obj = Map::new();
+    for k in keys {
+        steps_obj.insert(k.clone(), json!(steps[k]));
+        prev_obj.insert(
+            k.clone(),
+            json!(expected_prev(&order, &steps, "retranslate", k)?),
+        );
+    }
+    Ok(json!({
+        "order": order,
+        "steps": steps_obj,
+        "expected_prev": prev_obj,
+    }))
+}
+
+/// 审校能力记录（ISO 17100 3.1.3–3.1.7）。
+pub fn competence(    ctx: &Ctx,
+    slug: &str,
+    actor: &str,
+    qualification: &str,
+    experience: &str,
+    domain: &str,
+    training: &str,
+) -> Result<Value, String> {
+    let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
+    if actor.trim().is_empty() {
+        return Err("competence 须给 --actor".into());
+    }
+    let rec = json!({
+        "qualification": qualification.trim(),
+        "experience": experience.trim(),
+        "domain": domain.trim(),
+        "training": training.trim(),
+    });
+    let miss: Vec<&str> = ["qualification", "experience", "domain", "training"]
+        .iter()
+        .copied()
+        .filter(|k| rec[*k].as_str().unwrap_or("").is_empty())
+        .collect();
+    if !miss.is_empty() {
+        return Err(format!(
+            "competence 缺项 {}（ISO 17100 3.1.3–3.1.7）",
+            miss.join("/")
+        ));
+    }
+    if !task["competences"].is_object() {
+        task["competences"] = json!({});
+    }
+    task["competences"][actor] = rec;
+    ctx.save_task(&task)?;
+    Ok(task)
+}
+
+fn build_project_spec(pe_level: &str) -> Value {
+    json!({
+        "language_pair": "en → zh-Hans",
+        "content_type": "学术百科词条（SEP）",
+        "audience": "中文哲学读者（研究者与研究生为主）",
+        "purpose": "学术阅读与引用（SEP 词条简体中文译本）",
+        "subject_field": "哲学（按词条分支）",
+        "terminology_basis": "shu-yu-biao.md／ren-ming-biao.md／baseline/term-concepts.md",
+        "register": "现代汉语学术书面语",
+        "workflow": "retranslate 22 节点（rules/04）",
+        "pe_level": pe_level,
+        "qa_level": "CY/T 266＋ISO 5060（六轴机检＋人工复核）",
+        "pre_edit": "源审计后按 tr-01 术语摘录与提示词准备",
+        "risk_level": "B 中",
+        "confidentiality": "公开源；未公开草稿与审稿意见不入模型",
+        "delivery": "GitBook Markdown＋VitePress 双语站",
+        "communication": "任务 evidence＋journal",
+        "qualifications": "见 task.competences（ISO 17100 3.1.3–3.1.7）",
+    })
+}
+
+fn version_pin(ctx: &Ctx, slug: &str) -> Result<Value, String> {
+    let path = ctx.p("baseline/entries.json");
+    let text = fs::read_to_string(&path)
+        .map_err(|_| "baseline/entries.json 不存在，先建立基线".to_string())?;
+    let base: Value = serde_json::from_str(&text).map_err(|e| e.to_string())?;
+    let rec = base["entries"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .find(|e| e["slug"].as_str() == Some(slug))
+        .ok_or_else(|| format!("词条 {slug} 不在基线中（先 fetch_entry）"))?;
+    let date = rec["pubinfo"]["substantive_revision"]
+        .as_str()
+        .or_else(|| rec["pubinfo"]["first_published"].as_str());
+    let sha = rec["files"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .find(|f| f["kind"].as_str() == Some("main"))
+        .and_then(|f| f["sha256"].as_str());
+    Ok(json!({
+        "pubinfo_date": date,
+        "archive_edition": rec["archive_edition"],
+        "sha256": sha,
+    }))
+}
+
+/// SUMMARY → zh 相对路径；一、二级匹配（三级英文标题匹配见 T034 余项）。
+fn find_zh_doc(ctx: &Ctx, slug: &str) -> Option<String> {
+    let text = fs::read_to_string(ctx.p("zh/SUMMARY.md")).ok()?;
+    let esc = regex::escape(slug);
+    let re = regex::Regex::new(&format!(r"\]\(([a-z0-9]/{esc}\.md)\)")).ok()?;
+    if let Some(c) = re.captures(&text) {
+        let p = c[1].to_string();
+        if !p.to_lowercase().contains("-see-") {
+            return Some(p);
+        }
+    }
+    let basename = format!("{}.md", slug.to_lowercase());
+    let link_re = regex::Regex::new(r"\]\(([^)]+)\)").ok()?;
+    let mut cands: Vec<String> = Vec::new();
+    for line in text.lines() {
+        let Some(m) = link_re.captures(line) else {
+            continue;
+        };
+        let path = &m[1];
+        let link_text = &line[..m.get(0).map_or(0, |x| x.start())];
+        if path.to_lowercase().contains("-see-") || link_text.to_lowercase().contains("-see-") {
+            continue;
+        }
+        let base = path.rsplit('/').next().unwrap_or(path).to_lowercase();
+        if base == basename {
+            cands.push(path.to_string());
+        }
+    }
+    cands.sort_by_key(String::len);
+    cands.into_iter().next()
+}
+
+/// 建账（1.3.1）。kind 仅 retranslate（ADR-0068 W5）。
+#[allow(clippy::too_many_arguments)]
+pub fn create(
+    ctx: &Ctx,
+    slug: &str,
+    kind: &str,
+    zh_doc: Option<&str>,
+    translation_mode: &str,
+    pe_level: &str,
+    pe_system: &str,
+    pe_disclosure: &str,
+) -> Result<Value, String> {
+    if kind != "retranslate" {
+        return Err(
+            "kind 仅支持 retranslate（update 死序列已删，ADR-0068 W5；上游修订走 reopen --upstream-sync，ADR-0051）"
+                .into(),
+        );
+    }
+    if !matches!(translation_mode, "human" | "llm-pe") {
+        return Err("translation_mode 仅支持 human／llm-pe（ADR-0084 D2=B）".into());
+    }
+    if translation_mode == "llm-pe" && pe_system.trim().is_empty() {
+        return Err("llm-pe 任务须给 --pe-system（引擎与版本，ADR-0084 D2=B）".into());
+    }
+    if ctx.load_task(slug)?.is_some() {
+        return Err(format!("任务已存在: {slug}"));
+    }
+    let want_pe = if translation_mode == "llm-pe" {
+        pe_level
+    } else {
+        "n/a（人工翻译）"
+    };
+    let spec = build_project_spec(want_pe);
+    let mut task = json!({
+        "slug": slug,
+        "kind": kind,
+        "zh_doc": zh_doc,
+        "state": "pending",
+        "translation_mode": translation_mode,
+        "project_spec": spec,
+        "steps": [],
+        "blockers": [],
+        "created_at": now_iso(),
+    });
+    if translation_mode == "llm-pe" {
+        task["pe"] = json!({
+            "level": pe_level,
+            "system": pe_system,
+            "disclosure": if pe_disclosure.trim().is_empty() { "tr-02 evidence" } else { pe_disclosure },
+        });
+    }
+    task["version_pin"] = version_pin(ctx, slug)?;
+    if task["zh_doc"].is_null()
+        && let Some(z) = find_zh_doc(ctx, slug)
+    {
+        task["zh_doc"] = json!(format!("zh/{z}"));
+    }
+    ctx.save_task(&task)?;
+    Ok(task)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn setup(tag: &str) -> PathBuf {
+        let root = std::env::temp_dir().join(format!("sep-task-{}-{tag}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("rules")).unwrap();
+        fs::create_dir_all(root.join("tasks").join("a")).unwrap();
+        fs::create_dir_all(root.join("zh").join("a")).unwrap();
+        fs::create_dir_all(root.join("journal").join("a")).unwrap();
+        fs::write(root.join("zh").join("a").join("a.md"), "# A\n").unwrap();
+        let naming = json!({
+            "nodes": [
+                {"identifier": "x1", "name": "step.one", "aliases": ["s1"], "state": "x1_checked"}
+            ],
+            "state_aliases": {"old": "x1_checked"},
+            "revert_checkpoints": ["x1"]
+        });
+        let pipe = json!({"nodes": [{"id": "x1", "prev": null}]});
+        fs::write(
+            root.join("rules").join("naming.json"),
+            serde_json::to_string(&naming).unwrap(),
+        )
+        .unwrap();
+        fs::write(
+            root.join("rules").join("pipeline.json"),
+            serde_json::to_string(&pipe).unwrap(),
+        )
+        .unwrap();
+        let task = json!({
+            "slug": "a",
+            "kind": "retranslate",
+            "zh_doc": "zh/a/a.md",
+            "state": "cleared",
+            "translation_mode": "human",
+            "steps": [],
+            "blockers": [],
+            "created_at": "2026-01-01T00:00:00Z"
+        });
+        fs::write(
+            root.join("tasks").join("a").join("a.json"),
+            serde_json::to_string_pretty(&task).unwrap() + "\n",
+        )
+        .unwrap();
+        root
+    }
+
+    #[test]
+    fn order_and_steps_derive_from_pipeline_and_naming() {
+        let root = setup("order");
+        let ctx = Ctx::new(&root);
+        assert_eq!(ctx.order().unwrap(), vec!["pending", "cleared", "x1_checked", "done"]);
+        let steps = ctx.steps().unwrap();
+        assert_eq!(steps.get("s1").map(String::as_str), Some("x1_checked"));
+        assert_eq!(steps.get("x1").map(String::as_str), Some("x1_checked"));
+        assert_eq!(steps.get("done").map(String::as_str), Some("done"));
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn advance_rejects_skip_and_accepts_cleared() {
+        let root = setup("advance");
+        let ctx = Ctx::new(&root);
+        let mut task: Value =
+            serde_json::from_str(&fs::read_to_string(root.join("tasks/a/a.json")).unwrap()).unwrap();
+        task["state"] = json!("pending");
+        ctx.save_task(&task).unwrap();
+        let err = advance(&ctx, "a", "s1", "tester", "evidence", false, "").unwrap_err();
+        assert!(err.contains("要求状态 cleared"), "{err}");
+        task["state"] = json!("cleared");
+        ctx.save_task(&task).unwrap();
+        let out = advance(&ctx, "a", "s1", "tester", "evidence", false, "").unwrap();
+        assert_eq!(out["state"], "x1_checked");
+        assert_eq!(out["steps"][0]["step"], "x1");
+        let journal = fs::read_to_string(root.join("journal/a/a.ndjson")).unwrap();
+        assert!(journal.contains("\"type\":\"pass\""));
+        assert!(journal.contains("\"node\":\"x1\""));
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn block_and_competence_roundtrip() {
+        let root = setup("misc");
+        let ctx = Ctx::new(&root);
+        let out = block(&ctx, "a", "waiting").unwrap();
+        assert_eq!(out["blockers"][0], "waiting");
+        let out = competence(&ctx, "a", "tester", "q", "e", "d", "t").unwrap();
+        assert_eq!(out["competences"]["tester"]["qualification"], "q");
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn source_audit_requires_non_entry_state() {
+        let root = setup("source");
+        let ctx = Ctx::new(&root);
+        let err = source_audit(&ctx, "a", "tester", "evidence").unwrap_err();
+        assert!(err.contains("pending/cleared") || err.contains("状态 cleared"), "{err}");
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn to_pretty_matches_python_indent2_without_trailing_newline() {
+        let v = json!({"a": 1, "b": ["x"]});
+        let got = String::from_utf8(to_pretty(&v).unwrap()).unwrap();
+        assert_eq!(got, "{\n  \"a\": 1,\n  \"b\": [\n    \"x\"\n  ]\n}");
+        assert!(!got.ends_with('\n'));
+    }
+
+    #[test]
+    fn create_builds_spec_and_version_pin() {
+        let root = setup("create");
+        fs::remove_file(root.join("tasks/a/a.json")).unwrap();
+        fs::write(root.join("zh/SUMMARY.md"), "* [A](a/a.md)\n").unwrap();
+        fs::create_dir_all(root.join("baseline")).unwrap();
+        fs::write(
+            root.join("baseline/entries.json"),
+            serde_json::to_string(&json!({"entries": [{
+                "slug": "a",
+                "pubinfo": {"substantive_revision": "2024-01-01", "first_published": "2023-01-01"},
+                "archive_edition": "e1",
+                "files": [{"kind": "main", "sha256": "abc"}]
+            }]}))
+            .unwrap(),
+        )
+        .unwrap();
+        let ctx = Ctx::new(&root);
+        let out = create(&ctx, "a", "retranslate", None, "human", "full", "", "").unwrap();
+        assert_eq!(out["state"], "pending");
+        assert_eq!(out["zh_doc"], "zh/a/a.md");
+        assert_eq!(out["project_spec"]["pe_level"], "n/a（人工翻译）");
+        assert_eq!(out["version_pin"]["sha256"], "abc");
+        assert_eq!(out["version_pin"]["archive_edition"], "e1");
+        let err = create(&ctx, "a", "retranslate", None, "human", "full", "", "").unwrap_err();
+        assert!(err.contains("任务已存在"), "{err}");
+        fs::remove_dir_all(&root).ok();
     }
 }
