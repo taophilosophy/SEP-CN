@@ -212,7 +212,12 @@ fn drift_report(
     })
 }
 
-pub fn catalog_drift(root: &Path, latest: bool, fetched: Option<&str>) -> Envelope {
+pub fn catalog_drift(
+    root: &Path,
+    latest: bool,
+    fetched: Option<&str>,
+    assembly: bool,
+) -> Envelope {
     let mut targets: Vec<String> = Vec::new();
     if let Some(f) = fetched {
         targets.push(f.to_string());
@@ -290,7 +295,68 @@ pub fn catalog_drift(root: &Path, latest: bool, fetched: Option<&str>) -> Envelo
         .get("changed")
         .and_then(|x| x.as_bool())
         .unwrap_or(false);
+    if assembly {
+        let snap_name = p
+            .file_name()
+            .map_or("", |x| x.to_str().unwrap_or(""))
+            .to_string();
+        rep["assembly"] = assembly_check(root, &snap_name);
+    }
     Envelope::new("fetch.drift", if changed { 1 } else { 0 }).with_data(rep)
+}
+
+/// B3.2 装配核验：用本次快照现场 build 骨架／残差／账，再做 sha256 全等。
+fn assembly_check(root: &Path, snap_name: &str) -> Value {
+    let stamp = format!(
+        "{}-{}",
+        std::process::id(),
+        std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0)
+    );
+    let dir = std::env::temp_dir().join(format!("catalog-assembly-{stamp}"));
+    let _ = fs::create_dir_all(&dir);
+    let skel = dir.join("skeleton.json");
+    let resid = dir.join("residual.json");
+    let acc = dir.join("account.json");
+    let to_s = |p: &Path| p.to_string_lossy().to_string();
+    let result = (|| -> Value {
+        let b = crate::rebuild_catalog::build(
+            root,
+            Some(snap_name),
+            Some(&to_s(&skel)),
+            Some(&to_s(&resid)),
+        );
+        if b.exit_code != 0 {
+            return json!({"ok": false, "error": "build 失败（残差超出 A5 准入谓词或对齐失败）"});
+        }
+        let a =
+            crate::rebuild_catalog::build_catalog_ledger(root, Some(snap_name), Some(&to_s(&acc)));
+        if a.exit_code != 0 {
+            return json!({"ok": false, "error": "build-account 失败"});
+        }
+        let c = crate::rebuild_catalog::check_paths(
+            root,
+            Some(snap_name),
+            Some(&to_s(&acc)),
+            Some(&to_s(&skel)),
+            Some(&to_s(&resid)),
+        );
+        let d = &c.data;
+        json!({
+            "ok": d.get("equal").and_then(|x| x.as_bool()).unwrap_or(false),
+            "residual_count": d.get("residual_used"),
+            "sha_rebuilt": d.get("sha_rebuilt"),
+            "sha_snapshot": d.get("sha_snapshot"),
+            "error": d.get("error"),
+        })
+    })();
+    for p in [&skel, &resid, &acc] {
+        let _ = fs::remove_file(p);
+    }
+    let _ = fs::remove_dir(&dir);
+    result
 }
 
 pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
