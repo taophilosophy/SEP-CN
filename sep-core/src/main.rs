@@ -463,8 +463,8 @@ pub enum CheckCommand {
         page: Option<String>,
         #[arg(long = "page-baseline")]
         page_baseline: Option<String>,
-        #[arg(long)]
-        json: Option<String>,
+        #[arg(long = "json-out")]
+        json_out: Option<String>,
         #[arg(long)]
         md: Option<String>,
         #[arg(long)]
@@ -799,7 +799,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     fidelity,
                     page,
                     page_baseline,
-                    json,
+                    json_out,
                     md,
                     quiet,
                 } => match checks::roundtrip_drift::run(
@@ -809,7 +809,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     &fidelity,
                     page.as_deref(),
                     page_baseline.as_deref(),
-                    json.as_deref(),
+                    json_out.as_deref(),
                     md.as_deref(),
                     quiet,
                 ) {
