@@ -413,6 +413,26 @@ pub enum SpecsCommand {
 }
 
 #[derive(Debug, Subcommand)]
+pub enum DivergenceCommand {
+    /// 登记批准分歧
+    Register {
+        paths: Vec<String>,
+        #[arg(long)]
+        commit: Option<String>,
+        #[arg(long)]
+        reason: Option<String>,
+    },
+    /// 注销分歧登记（留 tombstone）
+    Unregister {
+        path: String,
+        #[arg(long)]
+        reason: Option<String>,
+    },
+    /// 概览
+    List,
+}
+
+#[derive(Debug, Subcommand)]
 pub enum JournalCommand {
     /// 折叠 journal 的 pass 集合，输出派生计数
     View,
@@ -612,6 +632,8 @@ pub enum CheckCommand {
         /// 加核 base_commit/base_snapshot 的原始字节
         #[arg(long)]
         deep: bool,
+        #[command(subcommand)]
+        command: Option<DivergenceCommand>,
     },
     /// 补丁池离线校验
     EnPatches {
@@ -1068,11 +1090,27 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     verbose,
                     no_groups,
                 ),
-                CheckCommand::Divergence { deep } => {
-                    let (data, failures) = checks::divergence::verify(root, deep);
-                    let code = if failures > 0 { EXIT_VIOLATION } else { EXIT_OK };
-                    Envelope::new("check.divergence", code).with_data(data)
-                }
+                CheckCommand::Divergence { deep, command } => match command {
+                    None => {
+                        let (data, failures) = checks::divergence::verify(root, deep);
+                        let code = if failures > 0 { EXIT_VIOLATION } else { EXIT_OK };
+                        Envelope::new("check.divergence", code).with_data(data)
+                    }
+                    Some(DivergenceCommand::List) => checks::divergence::list(root),
+                    Some(DivergenceCommand::Register {
+                        paths,
+                        commit,
+                        reason,
+                    }) => checks::divergence::register(
+                        root,
+                        &paths,
+                        commit.as_deref(),
+                        reason.as_deref(),
+                    ),
+                    Some(DivergenceCommand::Unregister { path, reason }) => {
+                        checks::divergence::unregister(root, &path, reason.as_deref())
+                    }
+                },
                 CheckCommand::EnPatches {
                     strict,
                     no_git_check,
