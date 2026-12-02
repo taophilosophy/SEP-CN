@@ -552,6 +552,8 @@ pub enum FetchCommand {
         latest: bool,
         #[arg(long)]
         fetched: Option<String>,
+        #[arg(long)]
+        assembly: bool,
     },
 }
 
@@ -736,9 +738,11 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             Some(FetchCommand::Audit { slugs, all, no_fix }) => {
                 fetch::fetch_audit(root, &slugs, all, no_fix)
             }
-            Some(FetchCommand::Drift { latest, fetched }) => {
-                fetch::catalog_drift(root, latest, fetched.as_deref())
-            }
+            Some(FetchCommand::Drift {
+                latest,
+                fetched,
+                assembly,
+            }) => fetch::catalog_drift(root, latest, fetched.as_deref(), assembly),
             None => fetch::fetch_all(
                 root,
                 only.as_deref(),

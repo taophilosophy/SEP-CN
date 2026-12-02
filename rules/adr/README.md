@@ -138,3 +138,4 @@
 | [0104](0104-缓存与构建体积治理.md) | 缓存与构建体积治理（`sep clean --cache` 白名单与干跑；`panic="abort"`；CI 只缓存 registry 与必要 target 子目录） | accepted |
 | [0105](0105-源审计候选定性豁免清单与变更程序.md) | 源审计候选定性豁免清单与变更程序（`rules/11` §5.3 A–E 的规范地位、责任人与变更条件；G13 收口） | accepted |
 | [0106](0106-登记表TBX唯一机器载体与Markdown装配化.md) | 登记表 TBX 唯一机器载体与 Markdown 装配化（terms／persons TBX；sha 前 16 位 id；profile／序列化固定；extract 一次性、render 唯一写者；回退与边界） | accepted |
+| [0107](0107-CI全Rust与重复工作流废除.md) | CI 全 Rust 与重复工作流废除（目标态全线 `sep`；先补后删；删 `uv-shadow.yml`／`render-artifact-audit.yml`；门禁矩阵单一事实源；网络抓取为例外） | accepted |
