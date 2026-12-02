@@ -70,13 +70,19 @@
 - **全库 `convert check-all`**：见 §2.1（后台 release 重放最终数）。
 - 结论：1.2 转换器链 I2 字节等价抽样坐实，与 T032 证据「第四次全库 1873 主 md 全等／545 补充材料全等」方向一致。
 
-### 2.1 全库 check-all 最终结果
+### 2.1 全库 check-all 最终结果（2026-12-02 本次独立实跑）
 
-**本次未做破坏性全库重放，理由留痕**：复核进行期间同一工作树出现另一会话在途的 T032 baseline 工作（`sep-core/src/yuanwen.rs` 新增 `update_baseline`，会在 `convert entry --write` 时改写 `baseline/entries.json`）。对该脏树跑全量 `convert check-all`（1873 主 md）既耗时、又会与在途会话争用 `target`／产物，且结果不稳。故全库字节等价改引 T032 已记录证据，叠加本次只读抽样坐实：
+`sep convert check-all`（release 二进制、仓库根、只读不写盘）全库重放：
 
-- T032 证据（`tasks.md` T032 行）已记录：第四次全库 **1873 主 md／545 补充材料全部全等、0 错误**，assets 1830 全等、`en/SUMMARY.md` 与 Python 一致。
-- 本次独立执行 `sep convert entry <slug> --json` 的 `markdown`（补末换行）与 `en/<letter>/<slug>.md` 钉**逐字节比对 8/8 全等**，含首轮曾差异的全部 4 件尾字符件（`al-kindi`／`forgiveness`／`ibn-rushd`／`radulphus-brito`）与 `action`／`habermas`／`logic-preference`／`axiom-choice`（见 §2）。
-- 结论：1.2 转换器链 I2 字节等价**坐实**（证据方向一致＋本次抽样强证），非谎报；破坏性全库重放留待 T032 收口（删 Python）时在干净树上由后续会话复跑。
+| 项 | 结果 |
+| ---- | ---- |
+| 件数 entries | 1873 |
+| 主 md | **1873 等／0 差／0 缺** |
+| 补充材料 | **545 等／0 差／0 缺／0 多** |
+| 转换错误 | **0** |
+| issues | 空 |
+
+与证据 §2.5「第四次全库 1873 主 md 全等／545 补充材料全等／0 错误」逐项吻合，独立坐实 1.2 转换器链 I2 字节等价在全库层闭合，非谎报。
 
 ## 3 订正清单（低危文档漂移／登记状态，不影响任何已完成结论）
 
