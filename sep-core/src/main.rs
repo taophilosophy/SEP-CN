@@ -25,6 +25,7 @@ mod journal;
 mod journal_view;
 mod parser;
 mod patch_pool;
+mod progress;
 mod rebuild_catalog;
 mod replay_state;
 mod specs_index;
@@ -205,6 +206,12 @@ pub enum Command {
         all: bool,
         #[arg(long)]
         node: Option<String>,
+    },
+    /// 进度汇总，生成 zh/PROGRESS.md（1.3 阶段迁移）
+    Progress {
+        /// 输出路径（默认 zh/PROGRESS.md）
+        #[arg(long)]
+        out: Option<String>,
     },
     /// 目录与规格索引（1.1 阶段迁移）
     Specs {
@@ -692,6 +699,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         Command::Stage { slug, all, node } => {
             stage_of::run(root, slug.as_deref(), all, node.as_deref())
         }
+        Command::Progress { out } => progress::run(root, out.as_deref()),
         Command::Journal { command } => match command {
             JournalCommand::View => journal_view::run(root),
             JournalCommand::Replay => replay_state::run(root),
