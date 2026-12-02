@@ -374,6 +374,12 @@ pub enum CheckCommand {
     Layout,
     Quotes,
     Stages,
+    StandardsTable {
+        #[arg(long)]
+        check: bool,
+        #[arg(long)]
+        write: bool,
+    },
     Catalog,
     Pairs {
         #[arg(long)]
@@ -730,6 +736,10 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 CheckCommand::Layout => checks::layout::run(root),
                 CheckCommand::Quotes => checks::quotes::run(root),
                 CheckCommand::Stages => checks::stages::run(root),
+                CheckCommand::StandardsTable { check, write } => {
+                    let _ = check;
+                    checks::standards_table::run(root, write)
+                }
                 CheckCommand::Catalog => checks::catalog::run(root),
                 CheckCommand::Pairs { all, gate, paths } => {
                     checks::pairs::run(root, all, gate, &paths)

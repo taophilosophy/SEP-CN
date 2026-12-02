@@ -88,7 +88,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
         (
             "standards-table",
             "规范标准表同步",
-            "python tools/standards_table.py --check",
+            "state/sep check standards-table --check",
         ),
         ("v2-checks", "流程 v2 校验", "python tools/check_v2.py"),
         (
