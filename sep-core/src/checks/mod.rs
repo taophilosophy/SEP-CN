@@ -12,6 +12,7 @@ pub mod en_integrity;
 pub mod en_source;
 pub mod fidelity;
 pub mod grammar;
+pub mod images;
 pub mod junk;
 pub mod layout;
 pub mod logic;

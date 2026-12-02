@@ -370,6 +370,12 @@ pub enum CheckCommand {
         paths: Vec<String>,
     },
     DocShape,
+    Images {
+        #[arg(long)]
+        gate: bool,
+        #[arg(long)]
+        out: Option<String>,
+    },
     Junk,
     Layout,
     Quotes,
@@ -742,6 +748,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             (false, Some(command)) => match command {
                 CheckCommand::DocSize { .. } => checks::doc_size::run(root),
                 CheckCommand::DocShape => checks::doc_shape::run(root),
+                CheckCommand::Images { gate, out } => {
+                    checks::images::run(root, gate, out.as_deref())
+                }
                 CheckCommand::Junk => checks::junk::run(root),
                 CheckCommand::Layout => checks::layout::run(root),
                 CheckCommand::Quotes => checks::quotes::run(root),

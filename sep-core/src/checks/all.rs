@@ -52,7 +52,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
         ("docsize", "单体文件大小", "state/sep check doc-size"),
         ("junk", "垃圾与产物入库", "state/sep check junk"),
         ("clean", "缓存与临时物", "state/sep clean --check --strict"),
-        ("images", "图片引用完整性", "python tools/check_images.py --gate"),
+        ("images", "图片引用完整性", "state/sep check images --gate"),
         ("terms", "术语一致性", "state/sep check terms"),
         ("quotes", "直角引号总检", "state/sep check quotes"),
         ("academic", "哲学学术规范", "state/sep check academic"),
