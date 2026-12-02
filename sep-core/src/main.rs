@@ -119,6 +119,7 @@ pub struct Cli {
 }
 
 #[derive(Debug, Subcommand)]
+#[allow(clippy::large_enum_variant)]
 pub enum Command {
     /// 判据检查（R3–R4 迁移）
     Check {
@@ -432,6 +433,19 @@ pub enum CheckCommand {
         #[arg(long)]
         out: Option<String>,
     },
+    /// 补丁池离线校验
+    EnPatches {
+        #[arg(long)]
+        strict: bool,
+        #[arg(long = "no-git-check")]
+        no_git_check: bool,
+        #[arg(long = "no-public")]
+        no_public: bool,
+        #[arg(long)]
+        slug: Option<String>,
+        #[arg(long)]
+        dir: Option<String>,
+    },
     Terms {
         #[arg(long)]
         registry: Option<String>,
@@ -722,6 +736,20 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     check,
                     verbose,
                     no_groups,
+                ),
+                CheckCommand::EnPatches {
+                    strict,
+                    no_git_check,
+                    no_public,
+                    slug,
+                    dir,
+                } => crate::yuanwen::patches::check(
+                    root,
+                    dir.as_deref(),
+                    slug.as_deref(),
+                    strict,
+                    !no_git_check,
+                    no_public,
                 ),
                 CheckCommand::Terms {
                     registry,

@@ -3,9 +3,19 @@
 //! 目录正本 `baseline/en-patches/*.patch`；行锚定，命中数必须等于 expect，
 //! 失配即该件转换硬失败（ADR-0062/0063）。
 
-use std::collections::HashMap;
+// 迁移期保留的判据函数，待 070-3 en-patches 命令接线后启用。
+#![allow(dead_code)]
+
+use regex::Regex;
+use serde_json::{Value, json};
+use std::collections::{HashMap, HashSet};
 use std::fs;
-use std::path::Path;
+use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
+
+static STRIP_TAG_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?s)<[^>]*>|<!--.*?-->").unwrap());
+static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
 
 #[derive(Debug, Clone)]
 pub struct Patch {
@@ -76,13 +86,41 @@ fn parse_patch(text: &str, patch_file: &str) -> Result<Patch, String> {
     })
 }
 
-/// 读目录正本 → {slug: [patch]}（按文件名排序）。
-pub fn load(root: &Path) -> Result<HashMap<String, Vec<Patch>>, String> {
-    let base = root.join("baseline").join("en-patches");
+/// C2 准入谓词：`blank`（空白差）／`tag`（标记差）／None（文字层）。
+pub fn admission(find: &str, replace: &str) -> Option<&'static str> {
+    let ws = |s: &str| WS_RE.replace_all(s, "").to_string();
+    if ws(find) == ws(replace) {
+        return Some("blank");
+    }
+    let tag = |s: &str| ws(&STRIP_TAG_RE.replace_all(s, ""));
+    if tag(find) == tag(replace) {
+        return Some("tag");
+    }
+    None
+}
+
+/// 变更核心 token（仅空白差）：find 有、replace 无的最长非空白 token（≥4）。
+pub fn probe_key(find: &str, replace: &str) -> Option<String> {
+    if admission(find, replace) != Some("blank") {
+        return None;
+    }
+    let toks = |s: &str| -> Vec<String> {
+        s.split_whitespace()
+            .map(|t| t.trim_matches(|c: char| ".,;:()[]\"“”‘’".contains(c)).to_string())
+            .collect()
+    };
+    let ft = toks(find);
+    let rt: HashSet<String> = toks(replace).into_iter().collect();
+    ft.into_iter()
+        .filter(|t| !t.is_empty() && !rt.contains(t) && t.chars().count() >= 4)
+        .max_by_key(|t| t.chars().count())
+}
+
+fn load_from(base: &Path) -> Result<HashMap<String, Vec<Patch>>, String> {
     if !base.is_dir() {
         return Err(format!("补丁池目录缺失：{}", base.display()));
     }
-    let mut files: Vec<_> = fs::read_dir(&base)
+    let mut files: Vec<_> = fs::read_dir(base)
         .map_err(|e| format!("读 {} 失败: {e}", base.display()))?
         .filter_map(|e| e.ok())
         .map(|e| e.path())
@@ -95,12 +133,16 @@ pub fn load(root: &Path) -> Result<HashMap<String, Vec<Patch>>, String> {
     }
     let mut out: HashMap<String, Vec<Patch>> = HashMap::new();
     for path in files {
-        let name = path.file_name().map_or("", |x| x.to_str().unwrap_or(""));
         let text = fs::read_to_string(&path).map_err(|e| format!("读 {} 失败: {e}", path.display()))?;
-        let p = parse_patch(&text, &format!("baseline/en-patches/{name}"))?;
+        let p = parse_patch(&text, &path.to_string_lossy())?;
         out.entry(p.slug.clone()).or_default().push(p);
     }
     Ok(out)
+}
+
+/// 读目录正本 → {slug: [patch]}（按文件名排序）。
+pub fn load(root: &Path) -> Result<HashMap<String, Vec<Patch>>, String> {
+    load_from(&root.join("baseline").join("en-patches"))
 }
 
 fn basename(path: &str) -> String {
@@ -146,6 +188,207 @@ pub fn apply(
         html = html.replace(&p.find, &p.replace);
     }
     Ok(html)
+}
+
+fn sha256_hex(bytes: &[u8]) -> String {
+    use sha2::{Digest, Sha256};
+    Sha256::digest(bytes)
+        .iter()
+        .map(|b| format!("{b:02x}"))
+        .collect()
+}
+
+fn index_issues(base: &Path) -> Vec<String> {
+    let path = base.join("INDEX.json");
+    if !path.exists() {
+        return vec!["INDEX.json 缺失（生成物：跑 specs/039 bin/migrate_en_patches.py --refresh）".to_string()];
+    }
+    let Ok(text) = fs::read_to_string(&path) else {
+        return vec!["INDEX.json 不可读".to_string()];
+    };
+    let Ok(idx) = serde_json::from_str::<Value>(&text) else {
+        return vec!["INDEX.json 不可解析".to_string()];
+    };
+    let listed: HashMap<String, String> = idx
+        .get("patches")
+        .and_then(|x| x.as_array())
+        .map(|arr| {
+            arr.iter()
+                .filter_map(|p| {
+                    Some((
+                        p.get("id")?.as_str()?.to_string(),
+                        p.get("sha256")?.as_str()?.to_string(),
+                    ))
+                })
+                .collect()
+        })
+        .unwrap_or_default();
+    let mut files: Vec<String> = fs::read_dir(base)
+        .ok()
+        .into_iter()
+        .flatten()
+        .filter_map(|e| e.ok())
+        .filter_map(|e| e.file_name().into_string().ok())
+        .filter(|n| n.ends_with(".patch"))
+        .collect();
+    files.sort();
+    let ids: HashSet<String> = files.iter().map(|f| f.trim_end_matches(".patch").to_string()).collect();
+    let mut issues = Vec::new();
+    if listed.keys().cloned().collect::<HashSet<_>>() != ids {
+        issues.push("INDEX 与正本 id 集合不一致".to_string());
+    }
+    for f in files {
+        let Ok(raw) = fs::read(base.join(&f)) else { continue };
+        let got = sha256_hex(&raw);
+        if listed.get(f.trim_end_matches(".patch")) != Some(&got) {
+            issues.push(format!("INDEX sha256 与正本不符：{f}（跑 --refresh 再生）"));
+        }
+    }
+    issues
+}
+
+fn public_hits(root: &Path, keys: &HashSet<String>) -> HashMap<String, Vec<String>> {
+    let mut out: HashMap<String, Vec<String>> = keys.iter().map(|k| (k.clone(), Vec::new())).collect();
+    if out.is_empty() {
+        return out;
+    }
+    let html = root.join("html");
+    let Ok(rd) = fs::read_dir(&html) else { return out };
+    let mut slugs: Vec<String> = rd
+        .filter_map(|e| e.ok())
+        .filter_map(|e| e.file_name().into_string().ok())
+        .collect();
+    slugs.sort();
+    for slug in slugs {
+        let p = html.join(&slug).join("index.html");
+        let Ok(txt) = fs::read_to_string(&p) else { continue };
+        for (k, v) in out.iter_mut() {
+            if txt.contains(k.as_str()) {
+                v.push(slug.clone());
+            }
+        }
+    }
+    out
+}
+
+/// `check_en_patches`：命中计数、准入谓词、INDEX、git apply 预演、公共性探针。
+pub fn check(
+    root: &Path,
+    dir: Option<&str>,
+    only: Option<&str>,
+    strict: bool,
+    git_check: bool,
+    no_public: bool,
+) -> crate::Envelope {
+    let base = dir.map_or_else(
+        || root.join("baseline").join("en-patches"),
+        |d| {
+            let p = PathBuf::from(d);
+            if p.is_absolute() { p } else { root.join(p) }
+        },
+    );
+    let loaded = match load_from(&base) {
+        Ok(v) => v,
+        Err(err) => {
+            return crate::Envelope::new("check.en-patches", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_PATCH", err)]);
+        }
+    };
+    let mut patches: Vec<&Patch> = Vec::new();
+    let mut slugs: Vec<&String> = loaded.keys().collect();
+    slugs.sort();
+    for slug in slugs {
+        if only.is_some_and(|o| o != slug) {
+            continue;
+        }
+        patches.extend(loaded[slug].iter());
+    }
+    let mut probes: HashMap<String, Vec<String>> = HashMap::new();
+    if !no_public {
+        let keys: HashSet<String> = patches
+            .iter()
+            .filter_map(|p| probe_key(&p.find, &p.replace))
+            .collect();
+        probes = public_hits(root, &keys);
+    }
+    let (mut bad, mut checked, mut admission_bad, mut index_bad, mut git_bad, mut public_candidates) =
+        (0usize, 0usize, 0usize, 0usize, 0usize, 0usize);
+    for p in &patches {
+        let kind = admission(&p.find, &p.replace);
+        if kind.is_none() {
+            eprintln!("TEXT-LAYER {} 补丁 {} 改动词符或词序，禁入池", p.slug, p.id);
+            admission_bad += 1;
+            if strict {
+                bad += 1;
+            }
+        }
+        let full = {
+            let fp = PathBuf::from(&p.file);
+            if fp.is_absolute() { fp } else { root.join(fp) }
+        };
+        if !full.exists() {
+            eprintln!("MISSING FILE {}（补丁 {}）", p.file, p.id);
+            bad += 1;
+            continue;
+        }
+        let html = fs::read_to_string(&full).unwrap_or_default();
+        let n = html.matches(&p.find).count();
+        checked += 1;
+        if n != p.expect {
+            eprintln!("MISMATCH {} 补丁 {} 命中 {} 次 expect {}（上游漂移？）", p.slug, p.id, n, p.expect);
+            bad += 1;
+        }
+        if git_check {
+            let ok = std::process::Command::new("git")
+                .args(["apply", "--check", &p.patch_file])
+                .current_dir(root)
+                .output()
+                .map(|o| o.status.success())
+                .unwrap_or(false);
+            if !ok {
+                eprintln!("GIT-CHECK {} 补丁 {} 上下文不适用", p.slug, p.id);
+                git_bad += 1;
+                bad += 1;
+            }
+        }
+        if let Some(key) = probe_key(&p.find, &p.replace)
+            && let Some(others) = probes.get(&key)
+        {
+            let others: Vec<&String> = others.iter().filter(|s| **s != p.slug).collect();
+            if !others.is_empty() {
+                public_candidates += 1;
+                eprintln!(
+                    "PUBLIC {} 补丁 {} 变更核心 {:?} 另见于 {} 件",
+                    p.slug,
+                    p.id,
+                    key,
+                    others.len()
+                );
+            }
+        }
+    }
+    if only.is_none() {
+        for msg in index_issues(&base) {
+            eprintln!("INDEX {msg}");
+            index_bad += 1;
+            bad += 1;
+        }
+    }
+    let code = if bad == 0 {
+        crate::EXIT_OK
+    } else {
+        crate::EXIT_VIOLATION
+    };
+    crate::Envelope::new("check.en-patches", code).with_data(json!({
+        "schema": "sep-cn-en-patches-dir/1",
+        "patches": patches.len(),
+        "checked": checked,
+        "mismatch": bad,
+        "admission_bad": admission_bad,
+        "index_bad": index_bad,
+        "git_check_bad": git_bad,
+        "public_candidates": public_candidates,
+    }))
 }
 
 #[cfg(test)]
