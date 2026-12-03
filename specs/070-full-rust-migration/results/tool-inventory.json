@@ -8,9 +8,9 @@
   "golden": 2,
   "tests": 82,
   "rust": {
-   "retire": 9,
+   "retire": 11,
    "partial": 7,
-   "missing": 41,
+   "missing": 39,
    "ported": 55
   },
   "batch": {
@@ -1798,7 +1798,7 @@
    "purpose": "置空翻译历史（用户 2026-11-25 追加授权：“允许置空翻译历史”）。",
    "chain": "1.3",
    "batch": "T034",
-   "rust": "missing",
+   "rust": "retire",
    "deps": [],
    "notes": "置空翻译历史"
   },
@@ -1807,7 +1807,7 @@
    "purpose": "全库置空：既有中文译文只留 H1，任务游标归零（用户 2026-11-25 裁定）。",
    "chain": "1.3",
    "batch": "T034",
-   "rust": "missing",
+   "rust": "retire",
    "deps": [],
    "notes": "全库置空"
   },
