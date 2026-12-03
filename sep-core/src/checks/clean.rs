@@ -28,7 +28,6 @@ const JUNK_DIRS: [&str; 6] = [
 ];
 const JUNK_FILES: [&str; 3] = [".DS_Store", "Thumbs.db", "desktop.ini"];
 const JUNK_SUFFIXES: [&str; 6] = [".pyc", ".pyo", ".tmp", ".bak", ".swp", ".log"];
-const JUNK_PREFIXES: [&str; 2] = [".vitepress/cache", ".vitepress/dist"];
 const NEVER_DELETE: [&str; 2] = [".secrets", ".env"];
 
 fn budget_for(kind: &str) -> u64 {
@@ -91,13 +90,11 @@ fn under(rel: &str, prefixes: &[&str]) -> bool {
 }
 
 fn is_junk_dir(rel: &str, name: &str) -> bool {
-    JUNK_DIRS.contains(&name) || under(rel, &JUNK_PREFIXES)
+    JUNK_DIRS.contains(&name)
 }
 
 fn is_junk_file(rel: &str, name: &str) -> bool {
-    JUNK_FILES.contains(&name)
-        || JUNK_SUFFIXES.iter().any(|suffix| name.ends_with(suffix))
-        || under(rel, &JUNK_PREFIXES)
+    JUNK_FILES.contains(&name) || JUNK_SUFFIXES.iter().any(|suffix| name.ends_with(suffix))
 }
 
 fn tracked_dirs(tracked: &HashSet<String>) -> HashSet<String> {
@@ -253,15 +250,11 @@ pub fn run_cache(
     include_script: bool,
     include_site: bool,
 ) -> Envelope {
-    let candidates: [(&str, &str, bool); 17] = [
+    let candidates: [(&str, &str, bool); 13] = [
         (".mimosa", "tool-cache", include_mimosa),
         ("sep-core/.mimosa", "tool-cache", include_mimosa),
         ("sep-core/target", "rust-build", include_target),
         (".sccache", "build-accel", include_target),
-        (".vitepress/cache", "site-cache", true),
-        (".vitepress/cache-build", "site-cache", include_site),
-        (".vitepress/dist", "site-build", include_site),
-        ("public/mathjax", "site-build", include_site),
         ("node_modules/.cache", "node-cache", true),
         (".pytest_cache", "python-cache", true),
         (".mypy_cache", "python-cache", true),
@@ -458,8 +451,6 @@ mod tests {
     fn junk_paths_are_recognised() {
         assert!(is_junk_dir("target", "target"));
         assert!(is_junk_dir("sep-core/target", "target"));
-        assert!(is_junk_dir(".vitepress/cache", "cache"));
-        assert!(is_junk_dir(".vitepress/dist", "dist"));
         assert!(is_junk_dir("tools/__pycache__", "__pycache__"));
         assert!(is_junk_dir(".pytest_cache", ".pytest_cache"));
         assert!(is_junk_dir(".mypy_cache", ".mypy_cache"));
@@ -468,7 +459,6 @@ mod tests {
         assert!(!is_junk_dir("src/cache", "cache"));
         assert!(is_junk_file("state/a.tmp", "a.tmp"));
         assert!(is_junk_file("tools/x.pyc", "x.pyc"));
-        assert!(is_junk_file(".vitepress/cache/x", "x"));
         assert!(!is_junk_file("state/keep.txt", "keep.txt"));
     }
 
@@ -493,7 +483,6 @@ mod tests {
             "state",
             "tools/__pycache__",
             "target",
-            ".vitepress/cache",
             "zh",
         ] {
             fs::create_dir_all(root.join(dir)).expect("建 fixture 目录失败");
@@ -507,7 +496,6 @@ mod tests {
             "state/a.tmp",
             "tools/__pycache__/x.pyc",
             "target/out.o",
-            ".vitepress/cache/data",
         ] {
             fs::write(root.join(rel), "").expect("写 fixture 文件失败");
         }
@@ -535,7 +523,6 @@ mod tests {
         assert!(rels.contains("state/a.tmp"));
         assert!(rels.contains("tools/__pycache__"));
         assert!(rels.contains("target"));
-        assert!(rels.contains(".vitepress/cache"));
         assert!(!rels.contains("keep.txt"));
         assert!(!rels.contains("en/index.html"));
         let kinds: std::collections::HashMap<&str, &str> = targets.iter().map(|t| (t.path.as_str(), t.kind)).collect();
@@ -558,7 +545,6 @@ mod tests {
         assert!(!root.join("target").exists());
         assert!(!root.join("state/a.tmp").exists());
         assert!(!root.join("tools/__pycache__").exists());
-        assert!(!root.join(".vitepress/cache").exists());
         assert!(root.join("keep.txt").exists());
         assert!(root.join("en/index.html").exists());
         fs::remove_dir_all(&root).expect("清理 fixture 失败");

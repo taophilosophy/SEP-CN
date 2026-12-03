@@ -50,10 +50,9 @@ static YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b\d{4}[a-z]?\b"
 static ND_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"-nd(-\d+)?$").unwrap());
 static OLD_YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"1[0-9]\d\?").unwrap());
 
-const EXCLUDE_DIRS: [&str; 21] = [
+const EXCLUDE_DIRS: [&str; 20] = [
     ".git",
     ".github",
-    ".vitepress",
     ".specify",
     ".zcode",
     "node_modules",
