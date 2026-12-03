@@ -200,6 +200,18 @@ static GREEK_UNI: LazyLock<Vec<(&'static str, char)>> = LazyLock::new(|| {
 });
 static GREEK_C_DEFER: [&str; 5] = ["Delta", "mu", "Omega", "Sigma", "Lambda"];
 
+pub(crate) fn sup_map() -> &'static HashMap<char, char> {
+    &SUP_MAP
+}
+
+pub(crate) fn sub_map() -> &'static HashMap<char, char> {
+    &SUB_MAP
+}
+
+pub(crate) fn greek_uni() -> &'static [(&'static str, char)] {
+    GREEK_UNI.as_slice()
+}
+
 static COMMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
 static MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)(\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\))").unwrap());
 static TAGLIKE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"</?[a-zA-Z][a-zA-Z0-9]*(?:[\s/>]|$)").unwrap());

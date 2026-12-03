@@ -1,0 +1,2548 @@
+//! B3.1 逆向装配器 R（`specs/053-en-template-audit/bin/reassemble.py` 移植）。
+//!
+//! 收缩对 C∘R=id_md：R 只做 md→HTML 的右逆，求值交 `crate::yuanwen` 生产函数。
+//! 与 Python 版逐字节对齐；歧义处按正文账（article-ledger）定位。
+//!
+//! 模块级可变状态在 Python 里是全局量，这里收进 [`Reassembler`]；入口
+//! [`reassemble_article`] 每次新建实例，等价于 Python 的入口重置。
+
+use crate::assembly::ledger::table_spans;
+use crate::assembly::strutil::py_isspace;
+use crate::yuanwen;
+use regex::Regex;
+use serde_json::Value;
+use sha1::{Digest, Sha1};
+use std::collections::{HashMap, HashSet};
+use std::sync::LazyLock;
+
+static MD_HEAD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(#{1,6})\s+(.*?)\s*$").unwrap());
+static MD_DEF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)^\[\^([^\]\s]+)\]:(.*)$").unwrap());
+static MD_LIST_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*)([-*+]|\d+[.])\s+(.*)$").unwrap());
+static OL_ITEM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\d+)\.(?:\s+(.*))?$").unwrap());
+static UL_ITEM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[-*+](?:\s+(.*))?$").unwrap());
+static PUBINFO_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*\*First published[^*]*\*\*").unwrap());
+static HEAD_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*#{1,6}\s").unwrap());
+static AUTHOR_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\*[^*]+\*$").unwrap());
+static CAPTION_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*\*[^*\n]").unwrap());
+static MK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*(?:>\s*)*\d+[.)] ").unwrap());
+static MD_TEXT_LINK_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\((?:[^()\s]|\([^()]*\))*\)").unwrap());
+static LINK_SUB_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\(((?:[^()\s]|\([^()]*\))*)\)").unwrap());
+static IMG_ASSETS_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\A\.\./assets/[A-Za-z0-9-]+/([A-Za-z0-9._%+-]+)\z").unwrap());
+static NOTE_MD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\Anotes\.html#note-(.+)\z").unwrap());
+static SLUG_MD_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\A([A-Za-z0-9_-]+)\.([A-Za-z0-9_-]+)\.md\z").unwrap());
+static BARE_HTML_FRAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\A[A-Za-z0-9._-]+\.html#.+\z").unwrap());
+static MD_URL_MD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\A[a-z0-9_-]+(\.[A-Za-z0-9_-]+)*\.md\z").unwrap());
+static MD_URL_HTML_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\A[A-Za-z0-9._-]+\.html(#.+)?\z").unwrap());
+static GREEK_WORD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\A[A-Za-z\u{0370}-\u{03FF}]+\z").unwrap());
+static ITAL_SENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\x15(\d+)\x15").unwrap());
+static CAPTION_MD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)\A\*(.+)\*\z").unwrap());
+static STRIP_SUP_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)\A<sup>\s*\[(.*)\]\s*</sup>\z").unwrap());
+static STAR3_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*\*\*([^*\n]+)\*\*\*").unwrap());
+static STAR2_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*\*([^*\n]+)\*\*").unwrap());
+static STAR1_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*([^*\n]+)\*").unwrap());
+static NEST_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^>(?:\s|$)").unwrap());
+static STRIP_IMG_SRC_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)(<img\b[^>]*\ssrc=)\.\./assets/[a-z0-9-]+/").unwrap());
+static MATH_GREEK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\\([A-Za-z]+)|[\u{0370}-\u{03FF}]").unwrap());
+static CITE_ANY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[^\]]*\]").unwrap());
+static VIS_NUM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\d+\]").unwrap());
+static DOLLAR_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$[^$]*\$").unwrap());
+static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
+static LEAD_BQ_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(?:>\s*)+").unwrap());
+static LEAD_MARK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(?:\d+|[a-z]{1,3})[.)]|^[-+]").unwrap());
+
+/// 记号内文 → H0 实体拼写（`reassemble.py` SUPSUB_ENT 同表）。
+static SUPSUB_ENT: LazyLock<HashMap<char, &'static str>> = LazyLock::new(|| {
+    let mut m = HashMap::new();
+    for (k, v) in [
+        ('\u{00a9}', "&copy;"),
+        ('\u{00b7}', "&middot;"),
+        ('\u{00e8}', "&egrave;"),
+        ('\u{0242}', "&#578;"),
+        ('\u{0387}', "&#903;"),
+        ('\u{0393}', "&Gamma;"),
+        ('\u{0394}', "&Delta;"),
+        ('\u{0398}', "&Theta;"),
+        ('\u{03a0}', "&Pi;"),
+        ('\u{03a6}', "&Phi;"),
+        ('\u{03a9}', "&Omega;"),
+        ('\u{03b1}', "&alpha;"),
+        ('\u{03b2}', "&beta;"),
+        ('\u{03b3}', "&gamma;"),
+        ('\u{03b4}', "&delta;"),
+        ('\u{03b7}', "&eta;"),
+        ('\u{03b8}', "&theta;"),
+        ('\u{03ba}', "&kappa;"),
+        ('\u{03bb}', "&lambda;"),
+        ('\u{03bc}', "&mu;"),
+        ('\u{03bd}', "&nu;"),
+        ('\u{03be}', "&xi;"),
+        ('\u{03bf}', "&omicron;"),
+        ('\u{03c0}', "&pi;"),
+        ('\u{03c4}', "&tau;"),
+        ('\u{03c6}', "&phi;"),
+        ('\u{03c8}', "&psi;"),
+        ('\u{03c9}', "&omega;"),
+        ('\u{2009}', "&thinsp;"),
+        ('\u{2013}', "&ndash;"),
+        ('\u{201c}', "&ldquo;"),
+        ('\u{2020}', "&dagger;"),
+        ('\u{2032}', "&prime;"),
+        ('\u{2033}', "&Prime;"),
+        ('\u{2119}', "&#8473;"),
+        ('\u{211d}', "&#8477;"),
+        ('\u{2135}', "&alefsym;"),
+        ('\u{2192}', "&rarr;"),
+        ('\u{2203}', "&exist;"),
+        ('\u{2208}', "&isin;"),
+        ('\u{2212}', "&minus;"),
+        ('\u{2217}', "&lowast;"),
+        ('\u{221e}', "&infin;"),
+        ('\u{2227}', "&and;"),
+        ('\u{2228}', "&or;"),
+        ('\u{227c}', "&#8828;"),
+        ('\u{2283}', "&sup;"),
+        ('\u{2295}', "&oplus;"),
+        ('\u{2297}', "&otimes;"),
+        ('\u{2298}', "&#8856;"),
+        ('\u{2308}', "&lceil;"),
+        ('\u{2309}', "&rceil;"),
+        ('\u{25a1}', "&#9633;"),
+        ('\u{25ca}', "&loz;"),
+        ('\u{266f}', "&#9839;"),
+        ('\u{29b8}', "&#10680;"),
+    ] {
+        m.insert(k, v);
+    }
+    m
+});
+
+static GREEK_UNI_MAP: LazyLock<HashMap<&'static str, char>> =
+    LazyLock::new(|| crate::yuanwen::inline::greek_uni().iter().copied().collect());
+
+static GREEK_REV: LazyLock<HashMap<char, &'static str>> = LazyLock::new(|| {
+    let mut m: HashMap<char, &'static str> = HashMap::new();
+    for (name, cp) in crate::yuanwen::inline::greek_uni() {
+        m.entry(*cp).or_insert(name);
+    }
+    m
+});
+
+const GREEK_C_DEFER: [&str; 5] = ["Delta", "mu", "Omega", "Sigma", "Lambda"];
+
+fn rev_pref_ascii(mp: &HashMap<char, char>) -> HashMap<char, char> {
+    let mut rev: HashMap<char, char> = HashMap::new();
+    for (&k, &v) in mp {
+        let better = match rev.get(&v) {
+            None => true,
+            Some(&cur) => (cur as u32) > 127 && (k as u32) < 128,
+        };
+        if better {
+            rev.insert(v, k);
+        }
+    }
+    rev
+}
+
+static SUP_REV: LazyLock<HashMap<char, char>> = LazyLock::new(|| rev_pref_ascii(crate::yuanwen::inline::sup_map()));
+static SUB_REV: LazyLock<HashMap<char, char>> = LazyLock::new(|| rev_pref_ascii(crate::yuanwen::inline::sub_map()));
+
+fn fullmatch(re: &Regex, s: &str) -> bool {
+    re.find(s).is_some_and(|m| m.start() == 0 && m.end() == s.len())
+}
+
+fn byte_to_char(s: &str, b: usize) -> usize {
+    s[..b].chars().count()
+}
+
+fn sha1_16(s: &str) -> String {
+    let mut h = Sha1::new();
+    h.update(s.as_bytes());
+    let d = h.finalize();
+    let hex: String = d.iter().map(|b| format!("{b:02x}")).collect();
+    hex[..16].to_string()
+}
+
+fn char_vec(s: &str) -> Vec<char> {
+    s.chars().collect()
+}
+
+fn chars_to_string(v: &[char]) -> String {
+    v.iter().collect()
+}
+
+// ------------------------------------------------------------ 扫描基础 ----
+
+/// 去 md 记号后的可见串 + 位置映射（`reassemble.py::_stripped_map`）。
+fn stripped_map(s: &str) -> (Vec<char>, Vec<usize>) {
+    let chars = char_vec(s);
+    let n = chars.len();
+    let mut out: Vec<char> = Vec::new();
+    let mut pos: Vec<usize> = Vec::new();
+    let mut stack = 0usize;
+    let mut i = 0usize;
+    while i < n {
+        if i + 1 < n && chars[i] == '[' && chars[i + 1] == '^' {
+            let mut j = i + 2;
+            while j < n && chars[j] != ']' {
+                j += 1;
+            }
+            if j < n && !chars[i + 2..j].iter().any(|c| py_isspace(*c)) {
+                i = j + 1;
+                continue;
+            }
+        }
+        if i + 1 < n && (chars[i] == '_' || chars[i] == '^') && chars[i + 1] == '{' {
+            stack += 1;
+            i += 2;
+            continue;
+        }
+        let c = chars[i];
+        if c == '}' && stack > 0 {
+            stack -= 1;
+            i += 1;
+            continue;
+        }
+        if c == '*' || c == '\\' {
+            i += 1;
+            continue;
+        }
+        out.push(c);
+        pos.push(i);
+        i += 1;
+    }
+    (out, pos)
+}
+
+/// 词界出现位置（ASCII 字母数字为界，`_occ_positions` 同式）。
+fn occ_positions(flat: &[char], t: &[char]) -> Vec<usize> {
+    let mut out = Vec::new();
+    if t.is_empty() || t.len() > flat.len() {
+        return out;
+    }
+    for p in 0..=flat.len() - t.len() {
+        if flat[p..p + t.len()] != *t {
+            continue;
+        }
+        if p > 0 && flat[p - 1].is_ascii_alphanumeric() {
+            continue;
+        }
+        if p + t.len() < flat.len() && flat[p + t.len()].is_ascii_alphanumeric() {
+            continue;
+        }
+        out.push(p);
+    }
+    out
+}
+
+/// 锚文左侧最后两个词（小写；`_lead_ctx` 同式）。
+fn lead_ctx(flat: &[char], i: usize) -> String {
+    let pre: String = flat[..i].iter().collect();
+    let pre = CITE_ANY_RE.replace_all(&pre, "");
+    let pre = VIS_NUM_RE.replace_all(&pre, "");
+    let pre = DOLLAR_SPAN_RE.replace_all(&pre, "");
+    let pre = WS_RE.replace_all(&pre, " ").trim().to_lowercase();
+    let pre = LEAD_BQ_RE.replace_all(&pre, "").to_string();
+    let pre = LEAD_MARK_RE.replace_all(&pre, "").trim().to_string();
+    let mut parts: Vec<&str> = if pre.is_empty() {
+        Vec::new()
+    } else {
+        pre.split(' ').collect()
+    };
+    parts.retain(|w| w.chars().any(|c| c.is_ascii_alphabetic()));
+    let tail: Vec<&str> = if parts.len() > 2 {
+        parts[parts.len() - 2..].to_vec()
+    } else {
+        parts
+    };
+    tail.join(" ")
+}
+
+fn inline_end(chars: &[char], i: usize) -> Option<usize> {
+    let n = chars.len();
+    let mut j = i;
+    while j < n {
+        if chars[j] == '\\' {
+            j += 2;
+            continue;
+        }
+        if chars[j] == '$' {
+            return Some(j);
+        }
+        j += 1;
+    }
+    None
+}
+
+fn display_end(chars: &[char], i: usize) -> Option<usize> {
+    let n = chars.len();
+    let mut j = i;
+    while j < n {
+        if chars[j] == '\\' {
+            j += 2;
+            continue;
+        }
+        if j + 1 < n && chars[j] == '$' && chars[j + 1] == '$' {
+            return Some(j);
+        }
+        if chars[j] == '$' {
+            let k = inline_end(chars, j + 1)?;
+            if k + 1 < n && chars[k] == '$' && chars[k + 1] == '$' {
+                return None;
+            }
+            j = k + 1;
+            continue;
+        }
+        j += 1;
+    }
+    None
+}
+
+/// 行内数学区间（字符下标；`_math_spans` 同判据、不占有）。
+fn math_spans(s: &str) -> Vec<(usize, usize)> {
+    let chars = char_vec(s);
+    let n = chars.len();
+    let mut spans = Vec::new();
+    let mut i = 0usize;
+    while i < n {
+        let c = chars[i];
+        if c == '\\' && i + 1 < n {
+            i += 2;
+            continue;
+        }
+        if c != '$' {
+            i += 1;
+            continue;
+        }
+        if i + 1 < n && chars[i + 1] == '$' {
+            if let Some(j) = display_end(&chars, i + 2) {
+                spans.push((i, j + 2));
+                i = j + 2;
+                continue;
+            }
+        } else if let Some(j) = inline_end(&chars, i + 1) {
+            spans.push((i, j + 1));
+            i = j + 1;
+            continue;
+        }
+        i += 1;
+    }
+    spans
+}
+
+#[derive(Clone)]
+struct LinkRec {
+    text: String,
+    href: String,
+    lead: String,
+}
+
+fn parse_links(v: Option<&Value>) -> Vec<LinkRec> {
+    let mut out = Vec::new();
+    for x in v.and_then(|v| v.as_array()).into_iter().flatten() {
+        out.push(LinkRec {
+            text: x.get("text").and_then(|v| v.as_str()).unwrap_or("").to_string(),
+            href: x.get("href").and_then(|v| v.as_str()).unwrap_or("").to_string(),
+            lead: x.get("lead").and_then(|v| v.as_str()).unwrap_or("").to_string(),
+        });
+    }
+    out
+}
+
+fn parse_note_forms(v: Option<&Value>) -> Option<Vec<(String, Option<String>)>> {
+    let arr = v?.as_array()?;
+    Some(
+        arr.iter()
+            .map(|x| {
+                (
+                    x.get("n").and_then(|v| v.as_str()).unwrap_or("").to_string(),
+                    x.get("form").and_then(|v| v.as_str()).map(String::from),
+                )
+            })
+            .collect(),
+    )
+}
+
+fn parse_char_list_map(v: Option<&Value>) -> Option<HashMap<char, Vec<String>>> {
+    let obj = v?.as_object()?;
+    let mut m = HashMap::new();
+    for (k, val) in obj {
+        if let Some(c) = k.chars().next() {
+            let list: Vec<String> = val
+                .as_array()
+                .map(|a| a.iter().map(|x| x.as_str().unwrap_or("").to_string()).collect())
+                .unwrap_or_default();
+            m.insert(c, list);
+        }
+    }
+    Some(m)
+}
+
+fn parse_char_str_map(v: Option<&Value>) -> Option<HashMap<char, String>> {
+    let obj = v?.as_object()?;
+    let mut m = HashMap::new();
+    for (k, val) in obj {
+        if let Some(c) = k.chars().next() {
+            m.insert(c, val.as_str().unwrap_or("").to_string());
+        }
+    }
+    Some(m)
+}
+
+fn parse_math_dollars(v: Option<&Value>) -> Vec<(String, String)> {
+    let mut out = Vec::new();
+    for x in v.and_then(|v| v.as_array()).into_iter().flatten() {
+        if let Some(a) = x.as_array()
+            && a.len() >= 2
+        {
+            out.push((
+                a[0].as_str().unwrap_or("").to_string(),
+                a[1].as_str().unwrap_or("").to_string(),
+            ));
+        }
+    }
+    out
+}
+
+// ------------------------------------------------------------ 段落装配 ----
+
+/// 行内公式体内指纹（`_blank_dollars` 同式）。
+fn blank_dollars(body: &str) -> String {
+    let body = WS_RE.replace_all(body, "").to_string();
+    let body = body.replace("\\$", "\x00").replace('$', "\x00");
+    sha1_16(&body)
+}
+
+fn strip_sup_wrap(f: &str) -> String {
+    STRIP_SUP_RE
+        .captures(f)
+        .and_then(|c| c.get(1).map(|m| m.as_str().to_string()))
+        .unwrap_or_else(|| f.to_string())
+}
+
+fn supsub_inner(x: &str, mp: Option<&HashMap<char, char>>) -> String {
+    if !x.chars().any(|c| SUPSUB_ENT.contains_key(&c)) {
+        if let Some(m) = mp
+            && !x.is_empty()
+            && x.chars().all(|c| m.contains_key(&c))
+        {
+            return x.chars().map(|c| format!("&#{};", c as u32)).collect();
+        }
+        return x.to_string();
+    }
+    x.chars()
+        .map(|c| {
+            SUPSUB_ENT
+                .get(&c)
+                .map(|s| s.to_string())
+                .unwrap_or_else(|| c.to_string())
+        })
+        .collect()
+}
+
+/// `_{…}`/`^{…}` → 标签（平衡花括号，内层优先）。
+fn replace_supsub(s: &str, lead: char, tag: &str, mp: &HashMap<char, char>) -> String {
+    let chars = char_vec(s);
+    let n = chars.len();
+    let mut res = String::new();
+    let mut i = 0usize;
+    loop {
+        let mut found = None;
+        let mut k = i;
+        while k + 1 < n {
+            if chars[k] == lead && chars[k + 1] == '{' {
+                found = Some(k);
+                break;
+            }
+            k += 1;
+        }
+        let Some(j) = found else {
+            res.push_str(&chars_to_string(&chars[i..]));
+            break;
+        };
+        let mut p = j;
+        while p > 0 && chars[p - 1].is_ascii_alphabetic() {
+            p -= 1;
+        }
+        if p > 0 && chars[p - 1] == '\x12' && p < j {
+            res.push_str(&chars_to_string(&chars[i..j + 2]));
+            i = j + 2;
+            continue;
+        }
+        let mut depth = 1i32;
+        let mut k2 = j + 2;
+        while k2 < n && depth > 0 {
+            if chars[k2] == '{' {
+                depth += 1;
+            } else if chars[k2] == '}' {
+                depth -= 1;
+            }
+            k2 += 1;
+        }
+        if depth > 0 {
+            res.push_str(&chars_to_string(&chars[i..]));
+            break;
+        }
+        let inner = chars_to_string(&chars[j + 2..k2 - 1]);
+        res.push_str(&chars_to_string(&chars[i..j]));
+        let inner2 = replace_supsub(&inner, lead, tag, mp);
+        res.push_str(&format!("<{tag}>{}</{tag}>", supsub_inner(&inner2, Some(mp))));
+        i = k2;
+    }
+    res
+}
+
+fn table_restore(tag: &str) -> String {
+    let tag = tag.replace("&#42;", "*");
+    // `\\<` → `\<`（C 消毒逆序；正则 `\\\\(?=<)` 的 lookahead 手写）
+    let chars = char_vec(&tag);
+    let mut buf = String::new();
+    let mut i = 0usize;
+    while i < chars.len() {
+        if chars[i] == '\\' && i + 2 < chars.len() && chars[i + 1] == '\\' && chars[i + 2] == '<' {
+            buf.push('\\');
+            i += 2;
+            continue;
+        }
+        buf.push(chars[i]);
+        i += 1;
+    }
+    let tag = buf.replace("&#124;", "|");
+    let tag = STRIP_IMG_SRC_RE.replace_all(&tag, "$1").to_string();
+    unstash_math_tbl(&tag)
+}
+
+fn unstash_math_tbl(t: &str) -> String {
+    let chars = char_vec(t);
+    let n = chars.len();
+    let mut out = String::new();
+    let mut i = 0usize;
+    while i < n {
+        if chars[i] == '\\' && i + 1 < n {
+            out.push(chars[i]);
+            out.push(chars[i + 1]);
+            i += 2;
+            continue;
+        }
+        if i + 1 < n && chars[i] == '$' && chars[i + 1] == '$' {
+            if let Some(j) = display_end(&chars, i + 2) {
+                out.push_str("\\[");
+                out.push_str(&chars_to_string(&chars[i + 2..j]));
+                out.push_str("\\]");
+                i = j + 2;
+                continue;
+            }
+        } else if chars[i] == '$'
+            && let Some(j) = inline_end(&chars, i + 1)
+        {
+            out.push_str("\\(");
+            out.push_str(&chars_to_string(&chars[i + 1..j]));
+            out.push_str("\\)");
+            i = j + 1;
+            continue;
+        }
+        out.push(chars[i]);
+        i += 1;
+    }
+    out
+}
+
+// ------------------------------------------------------------ R 状态 ----
+
+/// Python 版模块级全局态的等价物：一次 `reassemble_article` 的生命周期。
+pub struct Reassembler {
+    em: Option<HashMap<char, String>>,
+    greek: Option<HashMap<char, Vec<String>>>,
+    greek_idx: HashMap<char, usize>,
+    links: Vec<LinkRec>,
+    links_used: Vec<bool>,
+    link_idx: usize,
+    ital: String,
+    greek_form: Option<String>,
+    math_forms: Option<Vec<String>>,
+    math_dollars: Vec<(String, String)>,
+    math_idx: usize,
+    ital_names: Vec<(char, String)>,
+    sup_pos: Option<HashMap<char, Vec<String>>>,
+    sup_idx: HashMap<(String, char), usize>,
+    bq: Option<Vec<i64>>,
+    bq_idx: usize,
+    pubinfo_done: bool,
+    photo_pre: bool,
+    caption_line: String,
+    note_forms: Option<Vec<(String, Option<String>)>>,
+    note_idx: usize,
+    note_seen: HashMap<String, usize>,
+}
+
+impl Default for Reassembler {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
+impl Reassembler {
+    pub fn new() -> Self {
+        Self {
+            em: None,
+            greek: None,
+            greek_idx: HashMap::new(),
+            links: Vec::new(),
+            links_used: Vec::new(),
+            link_idx: 0,
+            ital: "em".to_string(),
+            greek_form: None,
+            math_forms: None,
+            math_dollars: Vec::new(),
+            math_idx: 0,
+            ital_names: Vec::new(),
+            sup_pos: None,
+            sup_idx: HashMap::new(),
+            bq: None,
+            bq_idx: 0,
+            pubinfo_done: false,
+            photo_pre: false,
+            caption_line: String::new(),
+            note_forms: None,
+            note_idx: 0,
+            note_seen: HashMap::new(),
+        }
+    }
+
+    /// 未消费的内部链接账条目（`link_misses`）。
+    pub fn link_misses(&self) -> Vec<(String, String)> {
+        self.links
+            .iter()
+            .enumerate()
+            .filter(|(i, _)| !self.links_used.get(*i).copied().unwrap_or(false))
+            .map(|(_, lk)| (lk.text.clone(), lk.href.clone()))
+            .collect()
+    }
+
+    fn em_policy(&self) -> Option<&HashMap<char, String>> {
+        self.em.as_ref().filter(|m| !m.is_empty())
+    }
+
+    fn restore_links(&mut self, line: &str) -> String {
+        if self.links.is_empty() {
+            return line.to_string();
+        }
+        if HEAD_LINE_RE.is_match(line) {
+            return line.to_string();
+        }
+        let (flat, pos) = stripped_map(line);
+        let chars = char_vec(line);
+        let mut mdtxt: Vec<(usize, usize)> = Vec::new();
+        for c in MD_TEXT_LINK_RE.captures_iter(line) {
+            if let Some(g) = c.get(1) {
+                mdtxt.push((byte_to_char(line, g.start()), byte_to_char(line, g.end())));
+            }
+        }
+        let is_caption = CAPTION_LINE_RE.is_match(line);
+        let mspans = math_spans(line);
+        let mk_end = MK_RE.find(line).map(|m| byte_to_char(line, m.end())).unwrap_or(0);
+        let mut picks: Vec<(usize, usize, usize, LinkRec)> = Vec::new();
+        let mut ceiling = 0usize;
+        let mut j = self.link_idx;
+        while j < self.links.len() {
+            let lk = self.links[j].clone();
+            let t = char_vec(&lk.text);
+            if t.is_empty() {
+                j += 1;
+                continue;
+            }
+            let mut cands = occ_positions(&flat, &t);
+            if cands.is_empty() && t.len() >= 2 && t[0].is_ascii_alphabetic() {
+                let lead0 = &lk.lead;
+                let lw = lead0.split(' ').next_back().unwrap_or("");
+                if !lw.is_empty() && lw.chars().all(|c| c.is_ascii_alphabetic()) && !lw.is_empty() {
+                    let lwchars = char_vec(lw);
+                    let mut p = 0usize;
+                    while p + t.len() <= flat.len() {
+                        if flat[p..p + t.len()] != t[..] {
+                            p += 1;
+                            continue;
+                        }
+                        let q = p as isize - lwchars.len() as isize;
+                        if q < 0 {
+                            p += 1;
+                            continue;
+                        }
+                        let q = q as usize;
+                        let seg: String = flat[q..p].iter().collect::<String>().to_lowercase();
+                        if seg != *lw {
+                            p += 1;
+                            continue;
+                        }
+                        if q > 0 && flat[q - 1].is_alphanumeric() {
+                            p += 1;
+                            continue;
+                        }
+                        let r = p + t.len();
+                        if r < flat.len() && flat[r].is_alphanumeric() {
+                            p += 1;
+                            continue;
+                        }
+                        cands.push(p);
+                        p += 1;
+                    }
+                }
+            }
+            let short = t.len() <= 3;
+            let mut lwords: Vec<String> = Vec::new();
+            if !lk.lead.is_empty() {
+                let words: Vec<&str> = lk.lead.split(' ').collect();
+                let selected: Vec<&str> = if short {
+                    words
+                } else {
+                    words[words.len() - 1..].to_vec()
+                };
+                lwords = selected
+                    .iter()
+                    .filter(|w| w.chars().any(|c| c.is_ascii_alphabetic()))
+                    .map(|s| s.to_string())
+                    .collect();
+            }
+            if !lwords.is_empty() {
+                let mut pref: Vec<usize> = Vec::new();
+                for &c in &cands {
+                    let ctx = lead_ctx(&flat, c);
+                    let cw: Vec<&str> = if ctx.is_empty() {
+                        Vec::new()
+                    } else {
+                        ctx.split(' ').collect()
+                    };
+                    if cw.is_empty() {
+                        pref.push(c);
+                        continue;
+                    }
+                    let nw = cw.len().min(lwords.len());
+                    if cw[cw.len() - nw..] == lwords[lwords.len() - nw..] {
+                        pref.push(c);
+                    }
+                }
+                if !pref.is_empty() {
+                    cands = pref;
+                } else if short {
+                    break;
+                }
+            }
+            let mut found: Option<(usize, usize, usize, LinkRec, usize)> = None;
+            for cand in cands {
+                if cand < ceiling {
+                    continue;
+                }
+                if is_caption && cand == 0 && flat.get(t.len()).copied() == Some(':') {
+                    continue;
+                }
+                let mut a0 = pos[cand];
+                if mspans.iter().any(|&(s0, e0)| s0 <= a0 && a0 < e0) {
+                    continue;
+                }
+                if a0 < mk_end {
+                    continue;
+                }
+                let mut b0 = pos[cand + t.len() - 1] + 1;
+                if mdtxt.iter().any(|&(s0, e0)| s0 < b0 && a0 < e0) {
+                    continue;
+                }
+                let mut ok = true;
+                for _ in 0..4 {
+                    let mut stars = 0usize;
+                    for x in a0..b0 {
+                        if chars[x] == '*' && (x == 0 || chars[x - 1] != '\\') {
+                            stars += 1;
+                        }
+                    }
+                    if stars.is_multiple_of(2) {
+                        break;
+                    }
+                    if a0 > 0 && chars[a0 - 1] == '*' && (a0 < 2 || chars[a0 - 2] != '\\') {
+                        a0 -= 1;
+                    } else if b0 < chars.len() && chars[b0] == '*' && chars[b0 - 1] != '\\' {
+                        b0 += 1;
+                    } else {
+                        ok = false;
+                        break;
+                    }
+                }
+                if !ok {
+                    continue;
+                }
+                found = Some((a0, b0, j, lk.clone(), cand));
+                break;
+            }
+            let Some((a0, b0, j0, lk0, st)) = found else {
+                break;
+            };
+            picks.push((a0, b0, j0, lk0));
+            ceiling = st + t.len();
+            j += 1;
+        }
+        self.link_idx = j;
+        picks.sort_by_key(|a| std::cmp::Reverse(a.0));
+        let mut line_chars = chars;
+        for (a, b, idx, lk) in picks {
+            let seg: String = line_chars[a..b]
+                .iter()
+                .map(|&c| match c {
+                    '[' => '\x06',
+                    ']' => '\x07',
+                    other => other,
+                })
+                .collect();
+            let repl = format!("[{seg}]({})", lk.href);
+            let mut next: Vec<char> = Vec::with_capacity(line_chars.len() + repl.chars().count());
+            next.extend_from_slice(&line_chars[..a]);
+            next.extend(repl.chars());
+            next.extend_from_slice(&line_chars[b..]);
+            line_chars = next;
+            if idx < self.links_used.len() {
+                self.links_used[idx] = true;
+            }
+        }
+        chars_to_string(&line_chars)
+    }
+
+    /// 连续同族上/下标字形段 → 单个 `<sup>`/`<sub>`（`_unsubsup` 同式）。
+    fn unsubsup(&mut self, s: &str, rev: &HashMap<char, char>, tag: &str) -> String {
+        if rev.is_empty() {
+            return s.to_string();
+        }
+        let keep: HashSet<char> = self
+            .em
+            .as_ref()
+            .map(|m| m.keys().copied().collect())
+            .unwrap_or_default();
+        let dual = self.sup_pos.as_ref();
+        let mut rev2: HashMap<char, char> = HashMap::new();
+        for (&c, &src) in rev {
+            if !keep.contains(&c) || dual.is_some_and(|d| d.contains_key(&c)) {
+                rev2.insert(c, src);
+            }
+        }
+        if rev2.is_empty() {
+            return s.to_string();
+        }
+        let chars = char_vec(s);
+        let n = chars.len();
+        let mut out = String::new();
+        let mut i = 0usize;
+        while i < n {
+            if !rev2.contains_key(&chars[i]) {
+                out.push(chars[i]);
+                i += 1;
+                continue;
+            }
+            let st = i;
+            while i < n && rev2.contains_key(&chars[i]) {
+                i += 1;
+            }
+            let mut outs = String::new();
+            let mut buf = String::new();
+            let flush = |buf: &mut String, outs: &mut String| {
+                if !buf.is_empty() {
+                    outs.push_str(&format!("<{tag}>{buf}</{tag}>"));
+                    buf.clear();
+                }
+            };
+            for &c in &chars[st..i] {
+                if let Some(d) = dual.and_then(|d| d.get(&c)) {
+                    let key = (tag.to_string(), c);
+                    let k = *self.sup_idx.get(&key).unwrap_or(&0);
+                    self.sup_idx.insert(key, k + 1);
+                    if k < d.len() && d[k] == "ent" {
+                        flush(&mut buf, &mut outs);
+                        outs.push(c);
+                        continue;
+                    }
+                    buf.push(*rev.get(&c).unwrap());
+                    continue;
+                }
+                if keep.contains(&c) {
+                    flush(&mut buf, &mut outs);
+                    outs.push(c);
+                    continue;
+                }
+                buf.push(*rev.get(&c).unwrap());
+            }
+            flush(&mut buf, &mut outs);
+            out.push_str(&outs);
+        }
+        out
+    }
+
+    fn pre_html(&self, lines: &[String]) -> String {
+        let mut parts = String::new();
+        for ln in lines {
+            if ln.is_empty() {
+                parts.push('\n');
+            } else {
+                let t = ln.replace('<', "&lt;").replace('>', "&gt;");
+                parts.push_str(&encode_outside_math(&t, self.em_policy()));
+                parts.push_str("&#10;");
+            }
+        }
+        format!("<pre>\n{parts}</pre>")
+    }
+
+    fn greek_cp(tok: &str) -> Option<char> {
+        if let Some(&cp) = GREEK_UNI_MAP.get(tok) {
+            return Some(cp);
+        }
+        let mut it = tok.chars();
+        if let (Some(c), None) = (it.next(), it.next())
+            && GREEK_REV.contains_key(&c)
+        {
+            return Some(c);
+        }
+        None
+    }
+
+    fn greek_next(&mut self, cp: char) -> Option<String> {
+        if let Some(seq) = self.greek.as_ref().and_then(|g| g.get(&cp))
+            && !seq.is_empty()
+        {
+            let i = *self.greek_idx.get(&cp).unwrap_or(&0);
+            if i < seq.len() {
+                self.greek_idx.insert(cp, i + 1);
+                return Some(seq[i].clone());
+            }
+        }
+        GREEK_REV.get(&cp).map(|s| s.to_string())
+    }
+
+    /// 孤立希腊斜体回写宏；其余包斜体（`_em` 同式）。
+    fn em_render(&mut self, inner: &str) -> String {
+        if let Some(m0) = ITAL_SENT_RE.captures(inner)
+            && m0.get(0).is_some_and(|m| m.start() == 0 && m.end() == inner.len())
+            && let Some(g) = m0.get(1)
+            && let Ok(k) = g.as_str().parse::<usize>()
+            && k < self.ital_names.len()
+        {
+            let (glyph, name) = self.ital_names[k].clone();
+            if name == "em" {
+                return format!("<{}>{}</{}>", self.ital, glyph, self.ital);
+            }
+            return format!(r"\({name}\)");
+        }
+        if fullmatch(&GREEK_WORD_RE, inner)
+            && inner.chars().count() == 1
+            && !GREEK_C_DEFER.contains(&inner)
+            && let Some(ch) = inner.chars().next()
+            && GREEK_REV.contains_key(&ch)
+        {
+            if self.greek_form.as_deref() == Some("em") {
+                return format!("<{}>{}</{}>", self.ital, inner, self.ital);
+            }
+            let name = self.greek_next(ch);
+            return format!(r"\({}\)", name.unwrap_or_else(|| "None".to_string()));
+        }
+        format!("<{}>{}</{}>", self.ital, inner, self.ital)
+    }
+}
+
+fn strip_cite_markers(s: &str) -> String {
+    let chars = char_vec(s);
+    let n = chars.len();
+    let mut out = String::new();
+    let mut i = 0usize;
+    while i < n {
+        if i + 1 < n && chars[i] == '[' && chars[i + 1] == '^' {
+            let is_note = i + 7 <= n && chars[i + 2..i + 7] == ['n', 'o', 't', 'e', '-'];
+            if !is_note {
+                let mut j = i + 2;
+                while j < n && chars[j] != ']' && !py_isspace(chars[j]) {
+                    j += 1;
+                }
+                if j < n && chars[j] == ']' && j > i + 2 {
+                    i = j + 1;
+                    continue;
+                }
+            }
+        }
+        out.push(chars[i]);
+        i += 1;
+    }
+    out
+}
+
+fn replace_unescaped_dollar(s: &str) -> String {
+    let chars = char_vec(s);
+    let mut out = String::new();
+    let mut i = 0usize;
+    while i < chars.len() {
+        if chars[i] == '\\' && i + 1 < chars.len() && chars[i + 1] == '$' && (i == 0 || chars[i - 1] != '\\') {
+            out.push('\x05');
+            i += 2;
+            continue;
+        }
+        out.push(chars[i]);
+        i += 1;
+    }
+    out
+}
+
+fn scan_stash_math(s: &str, store: &mut Vec<String>) -> String {
+    let chars = char_vec(s);
+    let n = chars.len();
+    let mut out = String::new();
+    let mut i = 0usize;
+    while i < n {
+        let c = chars[i];
+        if c == '\\' && i + 1 < n {
+            out.push(chars[i]);
+            out.push(chars[i + 1]);
+            i += 2;
+            continue;
+        }
+        if c != '$' {
+            out.push(c);
+            i += 1;
+            continue;
+        }
+        if i + 1 < n && chars[i + 1] == '$' {
+            if let Some(j) = display_end(&chars, i + 2) {
+                store.push(chars_to_string(&chars[i..j + 2]));
+                out.push('\x02');
+                out.push_str(&(store.len() - 1).to_string());
+                out.push('\x02');
+                i = j + 2;
+                continue;
+            }
+        } else if let Some(j) = inline_end(&chars, i + 1) {
+            store.push(chars_to_string(&chars[i..j + 1]));
+            out.push('\x02');
+            out.push_str(&(store.len() - 1).to_string());
+            out.push('\x02');
+            i = j + 1;
+            continue;
+        }
+        out.push(c);
+        i += 1;
+    }
+    out
+}
+
+fn stash_img(alt: &str, url: &str, store: &mut Vec<String>) -> String {
+    let src = IMG_ASSETS_RE
+        .captures(url)
+        .and_then(|c| c.get(1).map(|m| m.as_str().to_string()))
+        .unwrap_or_else(|| url.to_string());
+    store.push(format!("<img src=\"{src}\" alt=\"{alt}\" />"));
+    format!("\x03{}\x03", store.len() - 1)
+}
+
+fn stash_imgs(s: &str, store: &mut Vec<String>) -> String {
+    let chars = char_vec(s);
+    let n = chars.len();
+    let mut out = String::new();
+    let mut i = 0usize;
+    while i < n {
+        let mut j = i;
+        let mut found = None;
+        while j + 1 < n {
+            if chars[j] == '!' && chars[j + 1] == '[' {
+                found = Some(j);
+                break;
+            }
+            j += 1;
+        }
+        let Some(j) = found else {
+            out.push_str(&chars_to_string(&chars[i..]));
+            break;
+        };
+        let mut d = 1i32;
+        let mut k = j + 2;
+        while k < n && d != 0 {
+            let c = chars[k];
+            if c == '\\' {
+                k += 2;
+                continue;
+            }
+            if c == '[' {
+                d += 1;
+            } else if c == ']' {
+                d -= 1;
+            }
+            k += 1;
+        }
+        let mut e: Option<usize> = None;
+        if d == 0 && k < n && chars[k] == '(' {
+            let mut q = k + 1;
+            while q < n && chars[q] != ')' {
+                q += 1;
+            }
+            if q < n {
+                e = Some(q);
+            }
+        }
+        let url = match e {
+            Some(e) => chars_to_string(&chars[k + 1..e]),
+            None => String::new(),
+        };
+        if e.is_none() || url.is_empty() || url.chars().any(py_isspace) {
+            // 兜底：不平衡 alt（emotion 判例）——非贪婪取行内 `](url)`
+            let mut e2 = j + 2;
+            let mut done = false;
+            while e2 + 1 < n {
+                let c = chars[e2];
+                if c == '\\' {
+                    e2 += 2;
+                    continue;
+                }
+                if c == '\n' {
+                    break;
+                }
+                if c == ']' && chars[e2 + 1] == '(' {
+                    let u = e2 + 2;
+                    let mut ue = u;
+                    while ue < n && chars[ue] != ')' && !py_isspace(chars[ue]) {
+                        ue += 1;
+                    }
+                    if ue < n && chars[ue] == ')' && ue > u {
+                        let alt = chars_to_string(&chars[j + 2..e2]);
+                        let uurl = chars_to_string(&chars[u..ue]);
+                        out.push_str(&chars_to_string(&chars[i..j]));
+                        out.push_str(&stash_img(&alt, &uurl, store));
+                        i = ue + 1;
+                        done = true;
+                    }
+                    break;
+                }
+                e2 += 1;
+            }
+            if done {
+                continue;
+            }
+            out.push_str(&chars_to_string(&chars[i..j + 2]));
+            i = j + 2;
+            continue;
+        }
+        out.push_str(&chars_to_string(&chars[i..j]));
+        let alt = chars_to_string(&chars[j + 2..k - 1]);
+        out.push_str(&stash_img(&alt, &url, store));
+        i = e.unwrap() + 1;
+    }
+    out
+}
+
+fn is_md_url(url: &str) -> bool {
+    url.starts_with("http:")
+        || url.starts_with("https:")
+        || url.starts_with("../")
+        || url.starts_with('#')
+        || url.starts_with("notes.html#")
+        || MD_URL_MD_RE.is_match(url)
+        || MD_URL_HTML_RE.is_match(url)
+}
+
+impl Reassembler {
+    fn note_ref(&mut self, n: &str, bare: bool) -> String {
+        if let Some(forms) = self.note_forms.as_ref() {
+            let k = self.note_idx;
+            if k < forms.len() && forms[k].0 == n {
+                self.note_idx = k + 1;
+                if let Some(f) = &forms[k].1
+                    && !f.is_empty()
+                {
+                    return if bare { strip_sup_wrap(f) } else { f.clone() };
+                }
+            } else if k < forms.len() {
+                self.note_idx = k + 1;
+            }
+        }
+        let anchor = format!("<a href=\"notes.html#note-{n}\">{n}</a>");
+        if bare && self.note_forms.is_some() {
+            return anchor;
+        }
+        format!("<sup>[{anchor}]</sup>")
+    }
+
+    fn link_replacement(&mut self, caps: &regex::Captures) -> String {
+        let whole = caps.get(0).map(|m| m.as_str()).unwrap_or("");
+        let t0 = caps.get(1).map(|m| m.as_str()).unwrap_or("");
+        let url = caps.get(2).map(|m| m.as_str()).unwrap_or("");
+        let t = t0.replace('\x06', "[").replace('\x07', "]");
+        if !is_md_url(url) {
+            return whole.to_string();
+        }
+        if url.starts_with("http://") || url.starts_with("https://") {
+            return format!("<a href=\"{url}\" target=\"other\">{t}</a>");
+        }
+        if let Some(c) = IMG_ASSETS_RE.captures(url)
+            && let Some(f) = c.get(1)
+        {
+            return format!("<a href=\"{}\">{t}</a>", f.as_str());
+        }
+        if let Some(c) = NOTE_MD_RE.captures(url)
+            && let Some(n) = c.get(1)
+        {
+            if let Some(forms) = self.note_forms.as_ref() {
+                let k = self.note_idx;
+                if k < forms.len() && forms[k].0 == n.as_str() {
+                    self.note_idx = k + 1;
+                }
+            }
+            return format!("<a href=\"{url}\">{t}</a>");
+        }
+        if let Some(c) = SLUG_MD_RE.captures(url)
+            && let Some(base) = c.get(2)
+        {
+            return format!("<a href=\"{}.html\">{t}</a>", base.as_str());
+        }
+        if url.starts_with("../") || url.starts_with('#') {
+            return format!("<a href=\"{url}\">{t}</a>");
+        }
+        if BARE_HTML_FRAG_RE.is_match(url) {
+            return format!("<a href=\"{url}\">{t}</a>");
+        }
+        t
+    }
+
+    fn math_dollar_fix(&mut self, body: &str) -> String {
+        if self.math_dollars.is_empty() || !body.contains("\\$") {
+            return body.to_string();
+        }
+        let key = blank_dollars(body);
+        let mut pat: Option<String> = None;
+        if let Some(i) = self.math_dollars.iter().position(|(k, _)| *k == key) {
+            pat = Some(self.math_dollars.remove(i).1);
+        }
+        let Some(pat) = pat else {
+            return body.to_string();
+        };
+        let pc = char_vec(&pat);
+        let chars = char_vec(body);
+        let mut out = String::new();
+        let mut i = 0usize;
+        let mut j = 0usize;
+        while i < chars.len() {
+            if i + 1 < chars.len() && chars[i] == '\\' && chars[i + 1] == '$' {
+                if j < pc.len() && pc[j] == 'd' {
+                    out.push('$');
+                } else {
+                    out.push_str("\\$");
+                }
+                j += 1;
+                i += 2;
+                continue;
+            }
+            out.push(chars[i]);
+            i += 1;
+        }
+        out
+    }
+
+    fn close_mark(
+        &mut self,
+        out: &mut Vec<String>,
+        marks: &mut HashMap<&'static str, usize>,
+        runs: &mut HashMap<usize, String>,
+        kind: &'static str,
+    ) {
+        let start = marks.remove(kind).expect("未开标记");
+        let content: String = out[start..].concat();
+        out.truncate(start);
+        runs.remove(&start);
+        let cc = char_vec(&content);
+        let mut split = cc.len();
+        while split > 0 && py_isspace(cc[split - 1]) {
+            split -= 1;
+        }
+        let trail = chars_to_string(&cc[split..]);
+        let body = chars_to_string(&cc[..split]);
+        let pad = if trail.is_empty() {
+            String::new()
+        } else {
+            "&#32;".repeat(trail.chars().count())
+        };
+        if kind == "em" {
+            out.push(self.em_render(&format!("{}{pad}", body.trim())));
+        } else {
+            out.push(format!("<strong>{body}{pad}</strong>"));
+        }
+    }
+
+    fn open_mark(
+        out: &mut Vec<String>,
+        marks: &mut HashMap<&'static str, usize>,
+        runs: &mut HashMap<usize, String>,
+        kind: &'static str,
+    ) {
+        let slot = out.len();
+        marks.insert(kind, slot);
+        out.push(String::new());
+        runs.insert(slot, if kind == "strong" { "**" } else { "*" }.to_string());
+    }
+
+    fn star_parse(&mut self, s: &str) -> String {
+        // re.split(r"(\*+)", s)：文本与星串交替，首项恒为文本（可空）
+        let chars = char_vec(s);
+        let n = chars.len();
+        let mut parts: Vec<String> = Vec::new();
+        let mut i = 0usize;
+        while i < n {
+            let mut text = String::new();
+            while i < n && chars[i] != '*' {
+                text.push(chars[i]);
+                i += 1;
+            }
+            parts.push(text);
+            if i < n {
+                let st = i;
+                while i < n && chars[i] == '*' {
+                    i += 1;
+                }
+                parts.push(chars_to_string(&chars[st..i]));
+            }
+        }
+        if parts.is_empty() {
+            parts.push(String::new());
+        }
+        let trailing_stars = parts
+            .last()
+            .is_some_and(|p| !p.is_empty() && p.chars().all(|c| c == '*'));
+        if trailing_stars {
+            parts.push(String::new());
+        }
+        let mut out: Vec<String> = Vec::new();
+        let mut marks: HashMap<&'static str, usize> = HashMap::new();
+        let mut runs: HashMap<usize, String> = HashMap::new();
+        let mut i = 0usize;
+        while i < parts.len() {
+            if i.is_multiple_of(2) {
+                out.push(parts[i].clone());
+                i += 1;
+                continue;
+            }
+            let run = parts[i].clone();
+            let before = parts[i - 1].clone();
+            let after = parts.get(i + 1).cloned().unwrap_or_default();
+            let bc = char_vec(&before);
+            let prev_tight = !before.is_empty()
+                && (!py_isspace(*bc.last().unwrap())
+                    || (bc.len() > 1
+                        && !py_isspace(bc[bc.len() - 2])
+                        && (marks.contains_key("em") || marks.contains_key("strong"))));
+            let next_tight = !after.is_empty() && !py_isspace(after.chars().next().unwrap());
+            let mut nn = run.chars().count();
+            let nxt_run = parts.get(i + 2).cloned().unwrap_or_default();
+            if nn == 2
+                && prev_tight
+                && marks.contains_key("em")
+                && !marks.contains_key("strong")
+                && nxt_run.chars().count() == 1
+            {
+                self.close_mark(&mut out, &mut marks, &mut runs, "em");
+                Self::open_mark(&mut out, &mut marks, &mut runs, "em");
+                i += 1;
+                continue;
+            }
+            let can_open_st = nn >= 2 && next_tight && !marks.contains_key("strong");
+            let can_open_em = nn >= 1 && next_tight && !marks.contains_key("em");
+            let full_open =
+                (nn == 1 && can_open_em) || (nn == 2 && can_open_st) || (nn == 3 && can_open_st && can_open_em);
+            if full_open {
+                if nn == 3 {
+                    let slot = {
+                        Self::open_mark(&mut out, &mut marks, &mut runs, "strong");
+                        marks["strong"]
+                    };
+                    marks.insert("em", slot);
+                    runs.insert(slot, "***".to_string());
+                } else {
+                    Self::open_mark(&mut out, &mut marks, &mut runs, if nn == 2 { "strong" } else { "em" });
+                }
+                i += 1;
+                continue;
+            }
+            while nn > 0 && prev_tight {
+                let inner: Option<&'static str> = if marks.contains_key("em") && marks.contains_key("strong") {
+                    if marks["em"] == marks["strong"] {
+                        Some(if nn >= 2 { "strong" } else { "em" })
+                    } else if marks["em"] > marks["strong"] {
+                        Some("em")
+                    } else {
+                        Some("strong")
+                    }
+                } else if marks.contains_key("em") {
+                    Some("em")
+                } else if marks.contains_key("strong") {
+                    Some("strong")
+                } else {
+                    None
+                };
+                let Some(inner) = inner else { break };
+                if inner == "strong" {
+                    if nn < 2 {
+                        if marks.contains_key("em") {
+                            self.close_mark(&mut out, &mut marks, &mut runs, "em");
+                            nn -= 1;
+                            continue;
+                        }
+                        break;
+                    }
+                    self.close_mark(&mut out, &mut marks, &mut runs, "strong");
+                    nn -= 2;
+                } else {
+                    self.close_mark(&mut out, &mut marks, &mut runs, "em");
+                    nn -= 1;
+                }
+            }
+            if nn >= 2 && next_tight && !marks.contains_key("strong") {
+                Self::open_mark(&mut out, &mut marks, &mut runs, "strong");
+                nn -= 2;
+            } else if nn >= 1 && next_tight && !marks.contains_key("em") {
+                Self::open_mark(&mut out, &mut marks, &mut runs, "em");
+                nn -= 1;
+            }
+            if nn > 0 {
+                out.push("*".repeat(nn));
+            }
+            i += 1;
+        }
+        for (slot, run) in runs {
+            if slot < out.len() && out[slot].is_empty() {
+                out[slot] = run;
+            }
+        }
+        out.concat()
+    }
+
+    fn td(&mut self, cell: &str) -> String {
+        format!("<td>{}</td>", self.inline_md_to_html(cell.trim()))
+    }
+
+    fn render_bq(&mut self, q: &[String], depth: usize) -> String {
+        let mut bare_bq = 0i64;
+        if let Some(bq) = self.bq.as_ref() {
+            let i = self.bq_idx;
+            if i < bq.len() {
+                bare_bq = bq[i];
+                self.bq_idx = i + 1;
+            }
+        }
+        let lead_br = !q.is_empty() && q[0].trim().is_empty();
+        let trail_br = !q.is_empty() && q[q.len() - 1].trim().is_empty();
+        let mut blocks: Vec<Vec<String>> = Vec::new();
+        let mut cur: Vec<String> = Vec::new();
+        for line in q {
+            if !line.trim().is_empty() {
+                cur.push(line.clone());
+            } else if !cur.is_empty() {
+                blocks.push(std::mem::take(&mut cur));
+            }
+        }
+        if !cur.is_empty() {
+            blocks.push(cur);
+        }
+        let mut paras: Vec<(bool, Vec<String>)> = Vec::new();
+        for block in blocks {
+            let mut runs: Vec<(bool, Vec<String>)> = Vec::new();
+            let mut rc: Vec<String> = Vec::new();
+            let mut isnest: Option<bool> = None;
+            for ln in block {
+                let nst = NEST_RE.is_match(ln.trim_start());
+                if isnest.is_none() || Some(nst) == isnest {
+                    rc.push(ln);
+                    isnest = Some(nst);
+                } else {
+                    runs.push((isnest.unwrap(), std::mem::take(&mut rc)));
+                    rc.push(ln);
+                    isnest = Some(nst);
+                }
+            }
+            if !rc.is_empty() {
+                runs.push((isnest.unwrap(), rc));
+            }
+            for (nst, run) in runs {
+                if nst && depth < 4 {
+                    let sub: Vec<String> = run
+                        .iter()
+                        .map(|ln| {
+                            if NEST_RE.is_match(ln.trim_start()) {
+                                NEST_RE.replacen(ln, 1, "").to_string()
+                            } else {
+                                ln.clone()
+                            }
+                        })
+                        .collect();
+                    paras.push((true, sub));
+                } else {
+                    paras.push((false, run));
+                }
+            }
+        }
+        if paras.is_empty() {
+            return String::new();
+        }
+        if paras.len() == 1 && !paras[0].0 && paras[0].1[0].trim().starts_with('|') {
+            let rows = pipe_rows(&paras[0].1.join("\n"));
+            let mut trs = String::new();
+            for r in &rows {
+                let cells: Vec<String> = r.iter().map(|c| self.td(c)).collect();
+                trs.push_str(&format!("<tr>{}</tr>", cells.concat()));
+            }
+            return format!("<blockquote><table>{trs}</table></blockquote>");
+        }
+        let mut inner = String::new();
+        for (nested, p) in paras {
+            if nested {
+                inner.push_str(&self.render_bq(&p, depth + 1));
+                continue;
+            }
+            if p.first().is_some_and(|x| x.trim().starts_with('|')) {
+                let rows = pipe_rows(&p.join("\n"));
+                let mut trs = String::new();
+                for r in &rows {
+                    let cells: Vec<String> = r.iter().map(|c| self.td(c)).collect();
+                    trs.push_str(&format!("<tr>{}</tr>", cells.concat()));
+                }
+                inner.push_str(&format!("<table>{trs}</table>"));
+            } else if !p.is_empty()
+                && p.iter()
+                    .filter(|x| !x.trim().is_empty())
+                    .all(|x| OL_ITEM_RE.is_match(x.trim()))
+            {
+                let items: Vec<regex::Captures> = p
+                    .iter()
+                    .filter(|x| !x.trim().is_empty())
+                    .filter_map(|x| OL_ITEM_RE.captures(x.trim()))
+                    .collect();
+                let first_num: i64 = items[0].get(1).and_then(|m| m.as_str().parse().ok()).unwrap_or(0);
+                if first_num == 1 {
+                    let mut lis = String::new();
+                    for m in &items {
+                        let t = m.get(2).map(|x| x.as_str()).unwrap_or("");
+                        lis.push_str(&format!("<li>{}</li>", self.inline_md_to_html(t)));
+                    }
+                    inner.push_str(&format!("<ol>{lis}</ol>"));
+                } else {
+                    let joined: Vec<String> = p.iter().map(|x| self.inline_md_to_html(x)).collect();
+                    inner.push_str(&format!("<p>{}</p>", joined.join("<br>")));
+                }
+            } else if !p.is_empty()
+                && p.iter()
+                    .filter(|x| !x.trim().is_empty())
+                    .all(|x| UL_ITEM_RE.is_match(x.trim()))
+            {
+                let mut lis = String::new();
+                for x in p.iter().filter(|x| !x.trim().is_empty()) {
+                    let t = UL_ITEM_RE
+                        .captures(x.trim())
+                        .and_then(|m| m.get(1).map(|g| g.as_str().to_string()))
+                        .unwrap_or_default();
+                    lis.push_str(&format!("<li>{}</li>", self.inline_md_to_html(&t)));
+                }
+                inner.push_str(&format!("<ul>{lis}</ul>"));
+            } else if bare_bq != 0 {
+                let parts: Vec<String> = p.iter().map(|x| self.inline_md_to_html(x)).collect();
+                inner.push_str(&parts.join("<br />"));
+            } else {
+                let parts: Vec<String> = p.iter().map(|x| self.inline_md_to_html(x)).collect();
+                inner.push_str(&format!("<p>{}</p>", parts.join("<br>")));
+            }
+        }
+        if lead_br {
+            if inner.starts_with("<p>") {
+                inner = format!("<p><br />{}", &inner[3..]);
+            } else {
+                inner = format!("<br />{inner}");
+            }
+        }
+        if trail_br {
+            if inner.ends_with("</p>") {
+                inner = format!("{}<br /></p>", &inner[..inner.len() - 4]);
+            } else {
+                inner.push_str("<br />");
+            }
+        }
+        format!("<blockquote>{inner}</blockquote>")
+    }
+
+    /// md 行内 → 行内 HTML（`inline_to_md` 的右逆；`_inline_md_to_html` 同式）。
+    fn inline_md_to_html(&mut self, text: &str) -> String {
+        // 嵌套表原样透传：按深度配平取顶层区间占位
+        let mut tbl_store: Vec<String> = Vec::new();
+        let spans = table_spans(text);
+        tbl_store.extend(spans.iter().map(|(st, en)| text[*st..*en].to_string()));
+        let mut s = text.to_string();
+        for (k, (st, en)) in spans.iter().enumerate().rev() {
+            s = format!("{}\x07T{k}\x07{}", &s[..*st], &s[*en..]);
+        }
+        let mut img_store: Vec<String> = Vec::new();
+        // 表格单元管道转义先行占位（H0 全库无 &#124; 字面）
+        s = s.replace("&#124;", "\x1b");
+        s = s.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;");
+        s = stash_imgs(&s, &mut img_store);
+        // 引注标记剥除——link_citations 确定性重生成
+        s = strip_cite_markers(&s);
+        // 注释引用 → 站点原始形
+        s = {
+            let chars = char_vec(&s);
+            let n = chars.len();
+            let mut out = String::new();
+            let mut i = 0usize;
+            while i < n {
+                let is_note = i + 7 <= n
+                    && chars[i] == '['
+                    && chars[i + 1] == '^'
+                    && chars[i + 2..i + 7] == ['n', 'o', 't', 'e', '-'];
+                if is_note {
+                    let mut j = i + 7;
+                    while j < n && chars[j] != ']' && !py_isspace(chars[j]) {
+                        j += 1;
+                    }
+                    if j < n && chars[j] == ']' && j > i + 7 {
+                        let key = chars_to_string(&chars[i + 7..j]);
+                        let pre = chars_to_string(&chars[i.saturating_sub(3)..i]);
+                        let post = chars_to_string(&chars[j + 1..(j + 3).min(n)]);
+                        let is_bare = pre.ends_with("^{[") && post.starts_with("]}");
+                        out.push_str(&self.note_ref(&key, is_bare));
+                        i = j + 1;
+                        continue;
+                    }
+                }
+                out.push(chars[i]);
+                i += 1;
+            }
+            out
+        };
+        // 数学先占位——TeX 内的 _{x}/^{x} 不得被 sub/sup 规则改写
+        let mut math_store: Vec<String> = Vec::new();
+        s = scan_stash_math(&s, &mut math_store);
+        // 正文层字面星/美元/反斜杠占位（数学占位之后）
+        s = s.replace("\\\\", "\x12");
+        s = s.replace("\\*", "\x01");
+        s = replace_unescaped_dollar(&s);
+        s = s.replace("\\#", "\x13");
+        s = s.replace("\\.", "\x18");
+        s = s.replace("\\+", "\x19");
+        s = s.replace("\\-", "\x1a");
+        // 原生上/下标 Unicode 字形 → <sup>/<sub>
+        s = self.unsubsup(&s, &SUP_REV, "sup");
+        s = self.unsubsup(&s, &SUB_REV, "sub");
+        // 链接（分类还原；页内锚/index.html 链接 C 本就丢弃 → 纯文本）
+        s = LINK_SUB_RE
+            .replace_all(&s, |c: &regex::Captures| self.link_replacement(c))
+            .to_string();
+        // sub/sup 记号 → 标签
+        s = replace_supsub(&s, '_', "sub", crate::yuanwen::inline::sub_map());
+        s = replace_supsub(&s, '^', "sup", crate::yuanwen::inline::sup_map());
+        // 强调／粗体
+        s = self.star_parse(&s);
+        // 实体策略（按件位）
+        if let Some(policy) = self.em_policy() {
+            s = encode_outside_math(&s, Some(policy));
+        }
+        // 数学占位还原（$x$ → \(x\)；$$x$$ → \[x\]）
+        for (idx, val) in math_store.iter().enumerate() {
+            let val = val.clone();
+            let rep = if let Some(body) = val.strip_prefix("$$") {
+                let body = &body[..body.len().saturating_sub(2)];
+                let naked = self
+                    .math_forms
+                    .as_ref()
+                    .and_then(|f| f.get(self.math_idx))
+                    .is_some_and(|x| x == "naked");
+                self.math_idx += 1;
+                if naked {
+                    body.to_string()
+                } else {
+                    format!("\\[{body}\\]")
+                }
+            } else {
+                let body = &val[1..val.len() - 1];
+                format!(r"\({}\)", self.math_dollar_fix(body))
+            };
+            s = s.replace(&format!("\x02{idx}\x02"), &rep);
+        }
+        s = s.replace('\x01', "*");
+        s = s.replace('\x05', "$");
+        s = s.replace('\x12', "\\");
+        s = s.replace('\x13', "#");
+        s = s.replace('\x18', ".");
+        s = s.replace('\x19', "+");
+        s = s.replace('\x1a', "-");
+        for (idx, tag) in tbl_store.iter().enumerate() {
+            s = s.replace(&format!("\x07T{idx}\x07"), &table_restore(tag));
+        }
+        for (idx, tag) in img_store.iter().enumerate() {
+            s = s.replace(&format!("\x03{idx}\x03"), tag);
+        }
+        s = s.replace('\x1b', "|");
+        // 斜体希腊哨兵兜底
+        let names = self.ital_names.clone();
+        let ital = self.ital.clone();
+        s = ITAL_SENT_RE
+            .replace_all(&s, |c: &regex::Captures| {
+                let k: usize = c[1].parse().unwrap_or(usize::MAX);
+                if k < names.len() {
+                    let (glyph, name) = &names[k];
+                    if name == "em" {
+                        format!("<{ital}>{glyph}</{ital}>")
+                    } else {
+                        format!(r"\({name}\)")
+                    }
+                } else {
+                    c[0].to_string()
+                }
+            })
+            .to_string();
+        s
+    }
+}
+
+static PIPE_SEP_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[\s:|-]+$").unwrap());
+
+fn split_pipe_cells(line: &str) -> Vec<String> {
+    let chars = char_vec(line.trim());
+    let mut parts: Vec<String> = Vec::new();
+    let mut cur = String::new();
+    for (idx, &c) in chars.iter().enumerate() {
+        if c == '|' && (idx == 0 || chars[idx - 1] != '\\') {
+            parts.push(std::mem::take(&mut cur));
+        } else {
+            cur.push(c);
+        }
+    }
+    parts.push(cur);
+    if parts.first().is_some_and(|p| p.is_empty()) {
+        parts.remove(0);
+    }
+    if parts.last().is_some_and(|p| p.is_empty()) {
+        parts.pop();
+    }
+    parts.iter().map(|p| p.replace("\\|", "|")).collect()
+}
+
+fn is_pipe_sep(s: &str) -> bool {
+    s.contains('-') && PIPE_SEP_RE.is_match(s.trim_matches('|'))
+}
+
+fn pipe_rows(body: &str) -> Vec<Vec<String>> {
+    let mut rows = Vec::new();
+    for ln in body.split('\n') {
+        let s = ln.trim();
+        if !s.starts_with('|') {
+            continue;
+        }
+        if is_pipe_sep(s) {
+            continue;
+        }
+        rows.push(split_pipe_cells(s));
+    }
+    rows
+}
+
+fn pipe_rows_collect(lines: &[String], mut i: usize) -> (Vec<Vec<String>>, usize, bool) {
+    let mut rows = Vec::new();
+    let mut saw = false;
+    while i < lines.len() && lines[i].trim().starts_with('|') {
+        let s = lines[i].trim();
+        if is_pipe_sep(s) {
+            saw = true;
+        } else {
+            rows.push(split_pipe_cells(s));
+        }
+        i += 1;
+    }
+    (rows, i, saw)
+}
+
+fn table_html(rows: &[Vec<String>], cap_md: Option<&str>, ra: &mut Reassembler) -> String {
+    let mut trs = String::new();
+    for r in rows {
+        let cells: Vec<String> = r.iter().map(|c| ra.td(c)).collect();
+        trs.push_str(&format!("<tr>{}</tr>", cells.concat()));
+    }
+    let cap = match cap_md {
+        Some(c) => format!("<caption>{}</caption>", ra.inline_md_to_html(c)),
+        None => String::new(),
+    };
+    format!("<table>{cap}{trs}</table>")
+}
+
+enum ListBlock {
+    Table(Vec<Vec<String>>),
+    Para(String),
+}
+
+struct ListItem {
+    ordered: bool,
+    text: String,
+    blocks: Vec<ListBlock>,
+}
+
+fn indent_of(ln: &str) -> usize {
+    ln.chars().count() - ln.trim_start().chars().count()
+}
+
+fn collect_list(lines: &[String], mut i: usize) -> (Vec<ListItem>, usize) {
+    let mut items: Vec<ListItem> = Vec::new();
+    let base_indent = indent_of(&lines[i]);
+    while i < lines.len() {
+        let ln = &lines[i];
+        if ln.trim().is_empty() {
+            let mut j = i;
+            while j < lines.len() && lines[j].trim().is_empty() {
+                j += 1;
+            }
+            if j < lines.len() && !items.is_empty() && indent_of(&lines[j]) > base_indent {
+                let s2 = lines[j].trim().to_string();
+                if s2.starts_with('|') {
+                    let (rows, k, saw) = pipe_rows_collect(lines, j);
+                    if saw && !rows.is_empty() {
+                        items.last_mut().unwrap().blocks.push(ListBlock::Table(rows));
+                        i = k;
+                        continue;
+                    }
+                } else if !MD_LIST_RE.is_match(&lines[j]) {
+                    items.last_mut().unwrap().blocks.push(ListBlock::Para(s2));
+                    i = j + 1;
+                    continue;
+                }
+            }
+            break;
+        }
+        let Some(m) = MD_LIST_RE.captures(ln) else {
+            break;
+        };
+        let ind = indent_of(ln);
+        if ind < base_indent {
+            break;
+        }
+        let marker = m.get(2).map(|x| x.as_str()).unwrap_or("");
+        let ordered = marker.chars().next().is_some_and(|c| c.is_ascii_digit());
+        items.push(ListItem {
+            ordered,
+            text: m.get(3).map(|x| x.as_str().to_string()).unwrap_or_default(),
+            blocks: Vec::new(),
+        });
+        i += 1;
+    }
+    (items, i)
+}
+
+fn pubinfo_html(lines: &[String]) -> Option<String> {
+    for ln in lines {
+        let s = ln.trim();
+        if s.starts_with("**First published") && s.ends_with("**") {
+            return Some(format!("<div id=\"pubinfo\"><em>{}</em></div>", &s[2..s.len() - 2]));
+        }
+    }
+    None
+}
+
+/// `^note-(?!1[5-9]\d\d\b|20\d\d\b)\S+$`（lookahead 手写）。
+fn is_note_def_key(k: &str) -> bool {
+    let Some(rest) = k.strip_prefix("note-") else {
+        return false;
+    };
+    if rest.is_empty() || rest.chars().any(py_isspace) {
+        return false;
+    }
+    let cs = char_vec(rest);
+    if cs.len() >= 4
+        && cs[0].is_ascii_digit()
+        && cs[1].is_ascii_digit()
+        && cs[2].is_ascii_digit()
+        && cs[3].is_ascii_digit()
+    {
+        let y: u32 = cs[..4].iter().collect::<String>().parse().unwrap_or(0);
+        let yearish = (1500..=1999).contains(&y) || (2000..=2099).contains(&y);
+        let boundary = cs.get(4).is_none_or(|c| !c.is_alphanumeric() && *c != '_');
+        if yearish && boundary {
+            return false;
+        }
+    }
+    true
+}
+
+fn is_block_start(ln: &str) -> bool {
+    let s = ln.trim();
+    s.is_empty()
+        || s.starts_with('>')
+        || s.starts_with('|')
+        || MD_HEAD_RE.is_match(ln)
+        || MD_DEF_RE.is_match(ln)
+        || MD_LIST_RE.is_match(ln)
+        || fullmatch(&PUBINFO_LINE_RE, s)
+}
+
+impl Reassembler {
+    fn bib_ul_html(&mut self, defs: &[String]) -> String {
+        let mut lis = String::new();
+        for d in defs {
+            lis.push_str(&format!("<li>{}</li>", self.inline_md_to_html(d)));
+        }
+        format!("<ul>{lis}</ul>")
+    }
+
+    fn list_html(&mut self, items: &[ListItem]) -> String {
+        let tag = if items[0].ordered { "ol" } else { "ul" };
+        let mut parts = String::new();
+        for it in items {
+            let mut body = self.inline_md_to_html(&it.text);
+            for b in &it.blocks {
+                match b {
+                    ListBlock::Table(rows) => body.push_str(&table_html(rows, None, self)),
+                    ListBlock::Para(p) => body.push_str(&self.inline_md_to_html(p)),
+                }
+            }
+            parts.push_str(&format!("<li>{body}</li>"));
+        }
+        format!("<{tag}>{parts}</{tag}>")
+    }
+
+    /// md 全文 → 正文 HTML（`reassemble_article` 同式；title 恒 None）。
+    pub fn run(&mut self, md: &str, authors: &[String], led: Option<&Value>) -> String {
+        let authors: Vec<String> = authors.iter().filter(|a| !a.trim().is_empty()).cloned().collect();
+        let get = |k: &str| led.and_then(|v| v.get(k));
+        let greek = parse_char_list_map(get("greek"));
+        let greek_ital = parse_char_list_map(get("greek_ital"));
+        let (md2, names) = plan_ital_greek(md, greek.as_ref(), greek_ital.as_ref());
+        self.ital_names = names;
+        self.sup_pos = parse_char_list_map(get("sup_pos"));
+        self.sup_idx.clear();
+        self.bq = get("bq")
+            .and_then(|v| v.as_array())
+            .map(|a| a.iter().map(|x| x.as_i64().unwrap_or(0)).collect());
+        self.bq_idx = 0;
+        self.pubinfo_done = false;
+        self.photo_pre = get("photo_pre_h1")
+            .map(|v| v.as_bool().unwrap_or(false) || v.as_i64().unwrap_or(0) != 0)
+            .unwrap_or(false);
+        self.caption_line.clear();
+        self.greek = greek;
+        self.greek_idx.clear();
+        self.em = parse_char_str_map(get("entities"));
+        self.note_forms = parse_note_forms(get("note_forms"));
+        self.math_forms = get("math_forms")
+            .and_then(|v| v.as_array())
+            .map(|a| a.iter().filter_map(|x| x.as_str().map(String::from)).collect());
+        self.math_dollars = parse_math_dollars(get("math_dollars"));
+        self.math_idx = 0;
+        self.links = parse_links(get("links"));
+        self.links_used = vec![false; self.links.len()];
+        self.link_idx = 0;
+        self.note_idx = 0;
+        self.note_seen.clear();
+        self.ital = get("italics")
+            .and_then(|v| v.as_str())
+            .filter(|s| !s.is_empty())
+            .unwrap_or("em")
+            .to_string();
+        self.greek_form = get("greek_form").and_then(|v| v.as_str()).map(String::from);
+
+        let mut lines: Vec<String> = md2.split('\n').map(String::from).collect();
+        if self.photo_pre
+            && let Some(k0) = lines.iter().position(|ln| ln.contains("!["))
+        {
+            let mut grp = vec![lines[k0].clone()];
+            let mut j = k0 + 1;
+            while j < lines.len() && lines[j].trim().is_empty() {
+                j += 1;
+            }
+            let mut take = vec![k0];
+            if j < lines.len()
+                && lines[j].chars().count() <= 200
+                && !lines[j].trim_start().starts_with('#')
+                && !lines[j].trim_start().starts_with('|')
+                && !fullmatch(&PUBINFO_LINE_RE, lines[j].trim())
+                && !MD_LIST_RE.is_match(lines[j].trim())
+            {
+                grp.push(String::new());
+                grp.push(lines[j].clone());
+                take.push(j);
+                self.caption_line = lines[j].clone();
+            }
+            let rest: Vec<String> = lines
+                .iter()
+                .enumerate()
+                .filter(|(k, _)| !take.contains(k))
+                .map(|(_, v)| v.clone())
+                .collect();
+            let mut newlines = grp;
+            newlines.extend(rest);
+            lines = newlines;
+        }
+        if !self.links.is_empty() {
+            let mut infence = false;
+            let mut new = Vec::with_capacity(lines.len());
+            for ln in lines.drain(..) {
+                if ln.trim_start().starts_with("```") {
+                    infence = !infence;
+                    new.push(ln);
+                    continue;
+                }
+                if infence {
+                    new.push(ln);
+                } else {
+                    new.push(self.restore_links(&ln));
+                }
+            }
+            lines = new;
+        }
+        let mut bib_defs: Vec<String> = Vec::new();
+        for ln in &lines {
+            if let Some(c) = MD_DEF_RE.captures(ln) {
+                let key = c.get(1).map(|m| m.as_str()).unwrap_or("");
+                if !is_note_def_key(key) {
+                    bib_defs.push(c.get(2).map(|m| m.as_str()).unwrap_or("").trim().to_string());
+                }
+            }
+        }
+        let mut bib_ul_emitted = false;
+        let author_join = if authors.is_empty() {
+            None
+        } else {
+            Some(format!("*{}*", authors.join(", ")))
+        };
+        let mut out: Vec<String> = Vec::new();
+        let n = lines.len();
+        let mut i = 0usize;
+        while i < n {
+            let ln = lines[i].clone();
+            let stripped = ln.trim().to_string();
+            if stripped.is_empty() {
+                i += 1;
+                continue;
+            }
+            if !self.pubinfo_done && fullmatch(&PUBINFO_LINE_RE, &stripped) {
+                out.push(pubinfo_html(std::slice::from_ref(&stripped)).unwrap_or_default());
+                self.pubinfo_done = true;
+                i += 1;
+                continue;
+            }
+            if fullmatch(&AUTHOR_LINE_RE, &stripped)
+                && stripped != self.caption_line
+                && (i <= 3 || author_join.as_ref().is_some_and(|j| *j == stripped))
+            {
+                i += 1;
+                continue;
+            }
+            if let Some(m) = MD_HEAD_RE.captures(&ln) {
+                let lv = m.get(1).map(|x| x.as_str().chars().count()).unwrap_or(1);
+                let text = m.get(2).map(|x| x.as_str()).unwrap_or("").trim().to_string();
+                if lv == 1 {
+                    out.push(format!("<h1>{}</h1>", self.inline_md_to_html(&text)));
+                    i += 1;
+                    continue;
+                }
+                if text == "References（引用注释）" {
+                    out.push("<h2>Bibliography</h2>".to_string());
+                    i += 1;
+                    let mut seen_note = false;
+                    while i < n
+                        && (lines[i].trim().is_empty()
+                            || ((!seen_note) && (lines[i].starts_with("> ") || lines[i].trim() == ">")))
+                    {
+                        if lines[i].starts_with('>') {
+                            seen_note = true;
+                        }
+                        i += 1;
+                    }
+                    while i < n {
+                        let s2 = lines[i].trim().to_string();
+                        if s2.is_empty() {
+                            i += 1;
+                            continue;
+                        }
+                        if s2.starts_with("> ") || s2 == ">" {
+                            if s2.starts_with("> 原文参考文献已转为脚注引用") {
+                                i += 1;
+                                continue;
+                            }
+                            let mut q: Vec<String> = Vec::new();
+                            while i < n && lines[i].starts_with('>') {
+                                let seg = &lines[i][1..];
+                                q.push(seg.strip_prefix(' ').unwrap_or(seg).to_string());
+                                i += 1;
+                            }
+                            let bq = self.render_bq(&q, 0);
+                            if !bq.is_empty() {
+                                out.push(bq);
+                            }
+                            continue;
+                        }
+                        if let Some(mh) = MD_HEAD_RE.captures(&lines[i]) {
+                            let lv2 = mh.get(1).map(|x| x.as_str().chars().count()).unwrap_or(1);
+                            if lv2 <= 2 {
+                                break;
+                            }
+                            let htxt = mh.get(2).map(|x| x.as_str()).unwrap_or("").trim().to_string();
+                            if htxt == "References（引用注释）" {
+                                out.push(format!("<h{lv2}>References</h{lv2}>"));
+                                i += 1;
+                                if !bib_defs.is_empty() && !bib_ul_emitted {
+                                    out.push(self.bib_ul_html(&bib_defs));
+                                    bib_ul_emitted = true;
+                                }
+                                continue;
+                            }
+                            out.push(format!("<h{lv2}>{}</h{lv2}>", self.inline_md_to_html(&htxt)));
+                            i += 1;
+                            continue;
+                        }
+                        if MD_DEF_RE.is_match(&lines[i]) {
+                            i += 1;
+                            continue;
+                        }
+                        if s2.starts_with('|') || MD_LIST_RE.is_match(&lines[i]) {
+                            break;
+                        }
+                        out.push(format!("<p>{}</p>", self.inline_md_to_html(&s2)));
+                        i += 1;
+                    }
+                    if !bib_defs.is_empty() && !bib_ul_emitted {
+                        out.push(self.bib_ul_html(&bib_defs));
+                        bib_ul_emitted = true;
+                    }
+                    continue;
+                }
+                if text.starts_with("Notes（原文脚注") {
+                    i = n;
+                    continue;
+                }
+                out.push(format!("<h{lv}>{}</h{lv}>", self.inline_md_to_html(&text)));
+                i += 1;
+                continue;
+            }
+            if stripped.starts_with('>') {
+                let mut q: Vec<String> = Vec::new();
+                while i < n && lines[i].starts_with('>') {
+                    let seg = &lines[i][1..];
+                    q.push(seg.strip_prefix(' ').unwrap_or(seg).to_string());
+                    i += 1;
+                }
+                let bq = self.render_bq(&q, 0);
+                if !bq.is_empty() {
+                    out.push(bq);
+                }
+                continue;
+            }
+            if MD_DEF_RE.is_match(&ln) {
+                i += 1;
+                while i < n && !lines[i].trim().is_empty() {
+                    i += 1;
+                }
+                continue;
+            }
+            if stripped.starts_with("```") {
+                let mut j = i + 1;
+                let mut buf: Vec<String> = Vec::new();
+                while j < n && !lines[j].trim_start().starts_with("```") {
+                    buf.push(lines[j].clone());
+                    j += 1;
+                }
+                if j < n {
+                    j += 1;
+                }
+                out.push(self.pre_html(&buf));
+                i = j;
+                continue;
+            }
+            if stripped.starts_with('|') {
+                let start = i;
+                let (rows, ni, saw_sep) = pipe_rows_collect(&lines, i);
+                i = ni;
+                if saw_sep {
+                    out.push(table_html(&rows, None, self));
+                } else {
+                    let joined: Vec<&str> = lines[start..i].iter().map(|l| l.trim()).collect();
+                    out.push(format!("<p>{}</p>", self.inline_md_to_html(&joined.join(" "))));
+                }
+                continue;
+            }
+            if MD_LIST_RE.is_match(&ln) {
+                let (items, ni) = collect_list(&lines, i);
+                i = ni;
+                out.push(self.list_html(&items));
+                continue;
+            }
+            let mut para = vec![stripped.clone()];
+            i += 1;
+            while i < n && !lines[i].trim().is_empty() && !is_block_start(&lines[i]) {
+                para.push(lines[i].trim().to_string());
+                i += 1;
+            }
+            let text = para.join(" ");
+            let cap_ok = text.starts_with('*') && (!text.starts_with("**") || text.starts_with("***"));
+            let cm = if cap_ok { CAPTION_MD_RE.captures(&text) } else { None };
+            let mut j = i;
+            while j < n && lines[j].trim().is_empty() {
+                j += 1;
+            }
+            if let Some(cm) = cm
+                && j < n
+                && lines[j].trim_start().starts_with('|')
+            {
+                let cap = cm.get(1).map(|m| m.as_str().to_string()).unwrap_or_default();
+                let (rows, ni, saw_sep) = pipe_rows_collect(&lines, j);
+                i = ni;
+                if saw_sep {
+                    out.push(table_html(&rows, Some(&cap), self));
+                    continue;
+                }
+                out.push(format!("<p>{}</p>", self.inline_md_to_html(&text)));
+                let joined: Vec<&str> = lines[j..i].iter().map(|l| l.trim()).collect();
+                out.push(format!("<p>{}</p>", self.inline_md_to_html(&joined.join(" "))));
+                continue;
+            }
+            out.push(format!("<p>{}</p>", self.inline_md_to_html(&text)));
+        }
+        out.join("\n").replace("&#124;", "|")
+    }
+}
+
+/// md 全文 → 正文 HTML（`assemble` 的 `ra.reassemble_article` 入口）。
+pub fn reassemble_article(md: &str, authors: &[String], led: Option<&Value>) -> String {
+    let mut ra = Reassembler::new();
+    ra.run(md, authors, led)
+}
+
+/// 同源求值：复刻 `convert_entry` 主链（`convert_from_parts` 同式）。
+pub fn convert_from_parts(
+    slug: &str,
+    title: &str,
+    authors: &[String],
+    article_html: &str,
+    notes_html: Option<&str>,
+) -> String {
+    let authors: Vec<&String> = authors.iter().filter(|a| !a.trim().is_empty()).collect();
+    let article = yuanwen::strip_closed_comments(article_html);
+    let (article, stash) = yuanwen::protect_cross_block_math(&article);
+    let mut ctx = yuanwen::render::Ctx::new(slug);
+    yuanwen::render::render_blocks(&yuanwen::extract_blocks_raw(&article), &mut ctx, false);
+    let mut md = ctx.out.join("\n").trim().to_string();
+    if !md.starts_with("# ") {
+        md = format!("# {title}\n\n{md}");
+    }
+    md = yuanwen::drop_duplicate_h1(&md);
+    if !authors.is_empty()
+        && let Some(pos) = md.find("\n\n")
+    {
+        let joined: Vec<&str> = authors.iter().map(|s| s.as_str()).collect();
+        md = format!("{}\n\n*{}*\n\n{}", &md[..pos], joined.join(", "), &md[pos + 2..]);
+    }
+    if let Some(nh) = notes_html {
+        let note_defs = yuanwen::notes::convert_notes(nh, slug);
+        if !note_defs.is_empty() {
+            md.push_str("\n\n## Notes（原文脚注）\n\n");
+            md.push_str(&note_defs.join("\n\n"));
+        }
+    }
+    let keys = yuanwen::citations::build_cite_keys(&ctx.bib_entries, Some(slug), true);
+    if !keys.is_empty() {
+        let (linked, _markers, _used) = yuanwen::citations::link_citations(&md, &keys);
+        md = linked;
+        md.push_str("\n\n");
+        md.push_str(
+            &keys
+                .iter()
+                .map(|k| format!("[^{}]: {}", k.key, k.text))
+                .collect::<Vec<_>>()
+                .join("\n\n"),
+        );
+    }
+    yuanwen::restore_cross_block_math(&md, &stash)
+}
+
+/// 文本层非 ASCII 按件实体策略回写；数学段与占位公式原样（`encode_outside_math`）。
+fn encode_outside_math(s: &str, policy: Option<&HashMap<char, String>>) -> String {
+    let Some(policy) = policy else {
+        return s.to_string();
+    };
+    if policy.is_empty() {
+        return s.to_string();
+    }
+    let chars = char_vec(s);
+    let n = chars.len();
+    let mut keep: Vec<String> = Vec::new();
+    let mut out = String::new();
+    let mut i = 0usize;
+    while i < n {
+        if chars[i] == '\\' && i + 1 < n && (chars[i + 1] == '(' || chars[i + 1] == '[') {
+            let close = if chars[i + 1] == '(' { ')' } else { ']' };
+            let mut k = i + 2;
+            let mut end = None;
+            while k < n {
+                if chars[k] == close {
+                    if k > i + 2 && chars[k - 1] == '\\' {
+                        end = Some(k + 1);
+                    }
+                    break;
+                }
+                k += 1;
+            }
+            if let Some(e) = end {
+                keep.push(chars_to_string(&chars[i..e]));
+                out.push('\x04');
+                out.push_str(&(keep.len() - 1).to_string());
+                out.push('\x04');
+                i = e;
+                continue;
+            }
+        }
+        if chars[i] == '\x02' {
+            let mut k = i + 1;
+            while k < n && chars[k].is_ascii_digit() {
+                k += 1;
+            }
+            if k > i + 1 && k < n && chars[k] == '\x02' {
+                keep.push(chars_to_string(&chars[i..=k]));
+                out.push('\x04');
+                out.push_str(&(keep.len() - 1).to_string());
+                out.push('\x04');
+                i = k + 1;
+                continue;
+            }
+        }
+        match policy.get(&chars[i]) {
+            Some(v) => out.push_str(v),
+            None => out.push(chars[i]),
+        }
+        i += 1;
+    }
+    for (i, v) in keep.iter().enumerate() {
+        out = out.replace(&format!("\x04{i}\x04"), v);
+    }
+    out
+}
+
+/// 文档序预排斜体希腊宏名（`_plan_ital_greek` 同式）。
+fn plan_ital_greek(
+    md: &str,
+    greek: Option<&HashMap<char, Vec<String>>>,
+    greek_ital: Option<&HashMap<char, Vec<String>>>,
+) -> (String, Vec<(char, String)>) {
+    if greek.is_none() && greek_ital.is_none() {
+        return (md.to_string(), Vec::new());
+    }
+    let chars = char_vec(md);
+    let n = chars.len();
+    let mut cnt: HashMap<char, usize> = HashMap::new();
+    let mut ital_used: HashMap<char, usize> = HashMap::new();
+    let mut names: Vec<(char, String)> = Vec::new();
+    let mut out = String::new();
+    let mut i = 0usize;
+    while i < n {
+        let c = chars[i];
+        if i + 2 < n && chars[i] == '`' && chars[i + 1] == '`' && chars[i + 2] == '`' {
+            let mut j = i + 3;
+            let mut end = n;
+            while j + 2 < n {
+                if chars[j] == '`' && chars[j + 1] == '`' && chars[j + 2] == '`' {
+                    end = j + 3;
+                    break;
+                }
+                j += 1;
+            }
+            out.push_str(&chars_to_string(&chars[i..end]));
+            i = end;
+            continue;
+        }
+        if c == '`' {
+            let mut k = i;
+            while k < n && chars[k] == '`' {
+                k += 1;
+            }
+            let run: String = chars[i..k].iter().collect();
+            let run_len = k - i;
+            let mut j = k;
+            let mut end = n;
+            while j + run_len <= n {
+                if chars_to_string(&chars[j..j + run_len]) == run {
+                    end = j + run_len;
+                    break;
+                }
+                j += 1;
+            }
+            out.push_str(&chars_to_string(&chars[i..end]));
+            i = end;
+            continue;
+        }
+        if c == '\\' && i + 1 < n {
+            out.push(chars[i]);
+            out.push(chars[i + 1]);
+            i += 2;
+            continue;
+        }
+        if c == '$' {
+            if i + 1 < n && chars[i + 1] == '$' {
+                if let Some(j) = display_end(&chars, i + 2) {
+                    let seg: String = chars[i + 2..j].iter().collect();
+                    for m in MATH_GREEK_RE.find_iter(&seg) {
+                        let tok = m.as_str().replace('\\', "");
+                        if let Some(cp) = Reassembler::greek_cp(&tok) {
+                            let k = *cnt.get(&cp).unwrap_or(&0);
+                            cnt.insert(cp, k + 1);
+                        }
+                    }
+                    out.push_str(&chars_to_string(&chars[i..j + 2]));
+                    i = j + 2;
+                    continue;
+                }
+            } else if let Some(j) = inline_end(&chars, i + 1) {
+                let seg: String = chars[i + 1..j].iter().collect();
+                for m in MATH_GREEK_RE.find_iter(&seg) {
+                    let tok = m.as_str().replace('\\', "");
+                    if let Some(cp) = Reassembler::greek_cp(&tok) {
+                        let k = *cnt.get(&cp).unwrap_or(&0);
+                        cnt.insert(cp, k + 1);
+                    }
+                }
+                out.push_str(&chars_to_string(&chars[i..j + 1]));
+                i = j + 1;
+                continue;
+            }
+            out.push(c);
+            i += 1;
+            continue;
+        }
+        if c == '*' {
+            let rest = chars_to_string(&chars[i..]);
+            let mut matched = false;
+            for re in [&*STAR3_PREFIX_RE, &*STAR2_PREFIX_RE] {
+                if let Some(m) = re.find(&rest)
+                    && m.start() == 0
+                {
+                    out.push_str(m.as_str());
+                    i += m.end();
+                    matched = true;
+                    break;
+                }
+            }
+            if matched {
+                continue;
+            }
+            if let Some(m) = STAR1_PREFIX_RE.captures(&rest)
+                && m.get(0).is_some_and(|g| g.start() == 0)
+            {
+                let inner = m.get(1).map(|g| g.as_str().trim().to_string()).unwrap_or_default();
+                let inner_chars: Vec<char> = inner.chars().collect();
+                if inner_chars.len() == 1
+                    && GREEK_REV.contains_key(&inner_chars[0])
+                    && !GREEK_C_DEFER.contains(&inner.as_str())
+                {
+                    let cp = inner_chars[0];
+                    let seq = greek.and_then(|g| g.get(&cp));
+                    let k = *cnt.get(&cp).unwrap_or(&0);
+                    cnt.insert(cp, k + 1);
+                    let ilist = greek_ital.and_then(|g| g.get(&cp));
+                    let k2 = *ital_used.get(&cp).unwrap_or(&0);
+                    ital_used.insert(cp, k2 + 1);
+                    let mut nm = ilist.and_then(|v| v.get(k2)).filter(|s| !s.is_empty()).cloned();
+                    if nm.is_none() {
+                        nm = seq
+                            .and_then(|v| v.get(k))
+                            .filter(|s| !s.is_empty())
+                            .cloned()
+                            .or_else(|| GREEK_REV.get(&cp).map(|s| s.to_string()));
+                    }
+                    if let Some(nm) = nm {
+                        names.push((cp, nm));
+                        out.push_str(&format!("*\x15{}\x15*", names.len() - 1));
+                        i += m.get(0).map(|g| g.end()).unwrap_or(0);
+                        continue;
+                    }
+                }
+                out.push_str(m.get(0).map(|g| g.as_str()).unwrap_or(""));
+                i += m.get(0).map(|g| g.end()).unwrap_or(0);
+                continue;
+            }
+            out.push(c);
+            i += 1;
+            continue;
+        }
+        out.push(c);
+        i += 1;
+    }
+    (out, names)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::path::PathBuf;
+
+    fn repo_root() -> PathBuf {
+        PathBuf::from(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .expect("仓库根")
+            .to_path_buf()
+    }
+
+    fn read(p: &std::path::Path) -> String {
+        std::fs::read_to_string(p).unwrap_or_else(|e| panic!("读 {} 失败：{e}", p.display()))
+    }
+
+    fn assert_same(label: &str, got: &str, want: &str) {
+        if got == want {
+            return;
+        }
+        let a = char_vec(got);
+        let b = char_vec(want);
+        let mut i = 0;
+        while i < a.len() && i < b.len() && a[i] == b[i] {
+            i += 1;
+        }
+        let ctx = |v: &[char]| -> String {
+            let s = i.saturating_sub(50);
+            let e = (i + 110).min(v.len());
+            v[s..e].iter().collect()
+        };
+        panic!(
+            "{label} 不等：len {} vs {}，首差 @{i}\nrust: {:?}\npython: {:?}",
+            a.len(),
+            b.len(),
+            ctx(&a),
+            ctx(&b)
+        );
+    }
+
+    #[test]
+    fn reassemble_matches_python_fixtures() {
+        let dir = repo_root().join("state").join("t056-ra-fixtures");
+        if !dir.exists() {
+            eprintln!("跳过：无 state/t056-ra-fixtures（本地生成，不入库）");
+            return;
+        }
+        for slug in ["leucippus", "david", "evolution", "incommensurability"] {
+            let md0 = read(&dir.join(format!("{slug}.md0")));
+            let meta: Value = serde_json::from_str(&read(&dir.join(format!("{slug}.meta.json")))).expect("meta");
+            let authors: Vec<String> = meta["authors"]
+                .as_array()
+                .map(|a| a.iter().filter_map(|x| x.as_str().map(String::from)).collect())
+                .unwrap_or_default();
+            let title = meta["title"].as_str().unwrap_or(slug);
+            let notes_path = dir.join(format!("{slug}.notes.html"));
+            let notes = if notes_path.exists() {
+                Some(read(&notes_path))
+            } else {
+                None
+            };
+            let ledger: Value = serde_json::from_str(&read(&dir.join(format!("{slug}.ledger.json")))).expect("ledger");
+
+            let got_plain = reassemble_article(&md0, &authors, None);
+            let want_plain = read(&dir.join(format!("{slug}.article.plain.html")));
+            assert_same(&format!("{slug} 无账正文"), &got_plain, &want_plain);
+            let got_md2 = convert_from_parts(slug, title, &authors, &got_plain, notes.as_deref());
+            let want_md2 = read(&dir.join(format!("{slug}.md2.plain.txt")));
+            assert_same(&format!("{slug} 无账 md2"), &got_md2, &want_md2);
+
+            let got_led = reassemble_article(&md0, &authors, Some(&ledger));
+            let want_led = read(&dir.join(format!("{slug}.article.led.html")));
+            assert_same(&format!("{slug} 带账正文"), &got_led, &want_led);
+            let got_md2 = convert_from_parts(slug, title, &authors, &got_led, notes.as_deref());
+            let want_md2 = read(&dir.join(format!("{slug}.md2.led.txt")));
+            assert_same(&format!("{slug} 带账 md2"), &got_md2, &want_md2);
+        }
+    }
+}

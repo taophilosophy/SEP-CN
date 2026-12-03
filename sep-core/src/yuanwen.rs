@@ -495,7 +495,7 @@ fn update_baseline(root: &std::path::Path, slug: &str, patch: &Value) -> Result<
     Ok(())
 }
 
-fn drop_duplicate_h1(md: &str) -> String {
+pub(crate) fn drop_duplicate_h1(md: &str) -> String {
     let lines: Vec<&str> = md.split('\n').collect();
     let mut fence = false;
     let mut idx: Vec<usize> = Vec::new();

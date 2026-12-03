@@ -9,6 +9,7 @@ pub mod difflib;
 pub mod ledger;
 pub mod page_layout;
 pub mod pool;
+pub mod reassemble;
 pub mod strutil;
 
 #[cfg(test)]
