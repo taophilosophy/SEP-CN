@@ -62,6 +62,7 @@ Rust 单测覆盖：分类三档（pure／conn／susp／none／空串）、diff 
 ## 5 未做与后续
 
 - **未删** `tools/mech_audit.py` 与 `tools/tests/test_mech_audit.py`；按 T041 逐批删除。
+- **原器 `ins`／`del` 口径缺陷（保留同构，未修）**：`classify` 的 `ins` 取 `a[i1:i2]`（insert 时 i1==i2，恒空），`del` 仅取 delete 段的 `b[j1:j2]`；故 `why` 的 `ins=` 恒为空，`conn` 的“增删 ≤4 字”实际只约束删除段。修正会改变分类口径并需重跑全量候选，须另立任务，不与迁移混做。
 - `sep check --all` 仍未覆盖 mech-audit（非门禁项，不属 T055）。
 - `tool-inventory.md`（2026-12-01 生成）未重生成，统计仍为旧值；以 `tool-inventory.json` 为准（tasks.md T030 明示）。
 - 工作树另留 T038 其余项：`bench_check_all`／`campaign`／`mandatory_backfill`／`sync_guard`。
