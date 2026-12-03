@@ -6,6 +6,7 @@ pub mod tbx;
 
 mod coverage;
 mod extract;
+mod grade;
 mod prescreen;
 mod relations;
 mod render;
@@ -160,6 +161,13 @@ pub enum TermbaseCommand {
         #[arg(long = "dry-run")]
         dry_run: bool,
     },
+    /// 候选池 A/B/C 分档提议（只给建议档位与理由）
+    Grade {
+        #[arg(long)]
+        pool: Option<String>,
+        #[arg(long)]
+        out: Option<String>,
+    },
 }
 
 pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
@@ -265,5 +273,6 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
         TermbaseCommand::Prescreen { pool, out, dry_run } => {
             prescreen::run(root, pool.as_deref(), out.as_deref(), dry_run)
         }
+        TermbaseCommand::Grade { pool, out } => grade::run(root, pool.as_deref(), out.as_deref()),
     }
 }

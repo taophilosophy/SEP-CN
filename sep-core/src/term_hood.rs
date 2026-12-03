@@ -9,7 +9,7 @@ use std::collections::{HashMap, HashSet};
 use std::sync::LazyLock;
 use unicode_casefold::UnicodeCaseFold;
 
-static WORD_RE: LazyLock<Regex> = LazyLock::new(|| {
+pub(crate) static WORD_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(
         r"[A-Z\u{00c0}-\u{024f}\u{1e00}-\u{1eff}\u{02be}\u{02bf}a-z\u{00df}-\u{024f}\u{1e00}-\u{1eff}\u{02be}\u{02bf}][A-Z\u{00c0}-\u{024f}\u{1e00}-\u{1eff}\u{02be}\u{02bf}a-z\u{00df}-\u{024f}\u{1e00}-\u{1eff}\u{02be}\u{02bf}\u{2018}\u{2019}'\-]+",
     )
@@ -19,7 +19,7 @@ static PHRASE_TAIL_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"\b(Instead|Like|Also|Moreover|However|Thus|Therefore|Rather|According)\b").unwrap());
 static SUPPLEMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)\bsupplement\b").unwrap());
 static AND_OR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b(and|or)\b").unwrap());
-static TERM_SUFFIX_RE: LazyLock<Regex> = LazyLock::new(|| {
+pub(crate) static TERM_SUFFIX_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(
         r"(?i)(ism|isms|ology|ologies|tion|sion|ity|ities|ness|ship|hood|ment|ence|ance|graphy|cracy|nomy|metry|geny|morphism|logy|ist)s?$",
     )
@@ -35,15 +35,66 @@ static BIB_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
     FancyRegex::new(r"(?i)(?<![A-Za-z])(b|p|pp|ed|eds|vol|vols|no|nos|trans|n\.d|s\.v|cf|et al|ibid|op\. ?cit|repr)\.")
         .unwrap()
 });
-static NONASCII_LATIN_RE: LazyLock<Regex> =
+pub(crate) static NONASCII_LATIN_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"[\u{00c0}-\u{024f}\u{1e00}-\u{1eff}]").unwrap());
+pub(crate) static GERMAN_SUFFIX_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)(heit|keit|ung|schaft|tät|isch|lichkeit|smus)$").unwrap());
+
+pub(crate) static FOREIGN_LEXICON: LazyLock<HashSet<&'static str>> = LazyLock::new(|| {
+    "dasein
+lebenswelt
+weltanschauung
+aufhebung
+aufheben
+bildung
+geist
+wissenschaft
+urteil
+erlebnis
+einfuhlung
+einfühlung
+geltung
+anschauung
+begriff
+vorstellung
+ding an sich
+polis
+logos
+nous
+pathos
+ethos
+doxa
+paideia
+phronesis
+eudaimonia
+aretê
+arete
+techne
+episteme
+dharma
+karma
+nirvana
+dao
+qi
+ren
+xiao
+tian
+wu-wei
+atman
+ātman
+sunyata"
+        .lines()
+        .map(str::trim)
+        .filter(|x| !x.is_empty())
+        .collect()
+});
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
 
 fn set(words: &'static str) -> HashSet<&'static str> {
     words.split_whitespace().collect()
 }
 
-static COMMON_SINGLE: LazyLock<HashSet<&'static str>> = LazyLock::new(|| {
+pub(crate) static COMMON_SINGLE: LazyLock<HashSet<&'static str>> = LazyLock::new(|| {
     set("good true false yes no real natural possible impossible
 proof theorem rule definition element system person proposition formal internal
 external absolute relative religion god optimism pessimism knowledge belief truth

@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 7,
-   "missing": 14,
-   "ported": 80
+   "missing": 13,
+   "ported": 81
   },
   "batch": {
    "T041": 1,
@@ -953,9 +953,9 @@
    "purpose": "候选池全量 A/B/C 分档提议（specs/050 §6；rules/03 分档裁定的机器提议半）。",
    "chain": "term",
    "batch": "T036",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "候选池分档"
+   "notes": "候选池分档；2026-12-04：`sep termbase grade` 已迁；57099 条 new（A 11557／B 33326／C 3891／P 8325）与 Python 逐字段全等，MD 除日期行全等（报告日期取 UTC）"
   },
   {
    "path": "tools/term_harvest.py",
