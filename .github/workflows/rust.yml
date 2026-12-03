@@ -40,6 +40,7 @@ jobs:
       # T053：只缓存 cargo registry 与指纹/构建脚本子目录；禁止缓存整仓 sep-core/target。
       # T066：键含 OS＋rustc 版本＋Cargo.lock＋profile（release）。
       - name: 缓存 cargo registry 与必要 target 子目录
+        id: cargo-cache
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
         with:
           path: |
@@ -53,6 +54,17 @@ jobs:
           key: ${{ runner.os }}-cargo-release-${{ steps.rustver.outputs.version }}-${{ hashFiles('Cargo.lock') }}
           restore-keys: |
             ${{ runner.os }}-cargo-release-${{ steps.rustver.outputs.version }}-
+
+      - name: 缓存摘要
+        shell: bash
+        run: |
+          {
+            echo "### Cargo cache"
+            echo "- cache-hit: ${{ steps.cargo-cache.outputs.cache-hit }}"
+            echo "- rustc: $(rustc -V)"
+            echo "- lock: $(sha256sum Cargo.lock | cut -d' ' -f1)"
+            echo "- target: $(du -sh sep-core/target | cut -f1)"
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: 格式检查
         working-directory: sep-core
