@@ -9,9 +9,9 @@
   "tests": 81,
   "rust": {
    "retire": 11,
-   "partial": 7,
+   "partial": 6,
    "missing": 19,
-   "ported": 75
+   "ported": 76
   },
   "batch": {
    "T041": 1,
@@ -971,9 +971,9 @@
    "purpose": "审定引用配对判据的共享实现（ADR-0088，2026-11-26）。",
    "chain": "term",
    "batch": "T036",
-   "rust": "partial",
+   "rust": "ported",
    "deps": [],
-   "notes": "审定引用配对；2026-12-04：索引构建面已迁 `sep registry pair-index`（四部全等）；分类判定（classify_row／needs_pairing／库名如实）待接线"
+   "notes": "审定引用配对；2026-12-04：索引构建面已迁 `sep registry pair-index`（四部全等）；分类判定（classify_row／needs_pairing／库名如实）待接线；2026-12-04：分类判定（classify_row／classify_std_row／needs_pairing／audit_citation_libs）全迁并接线 `sep check terms`；五份告警清单与 Python 逐字节一致"
   },
   {
    "path": "tools/term_prescreen.py",

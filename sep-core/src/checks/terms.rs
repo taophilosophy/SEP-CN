@@ -2,15 +2,15 @@
 //! 术语登记册门禁（064 T091；`tools/check_terms.py` 门禁面移植）。
 //!
 //! 覆盖：两表解析与自洽（废弃链／重复／译法混 slug／缺日期／同键异译）、
-//! 非英语术语缺原文提醒、术语首现悬空。配对索引与 `--docs`／`--ledger` 生成侧
-//! 仍由 Python 人读模式承担（见 `results/t091-terms-math.md` 边界说明）。
+//! 非英语术语缺原文提醒、术语首现悬空、审订引用配对与库名如实（ADR-0088）。
+//! `--docs`／`--ledger` 人读生成侧仍由 Python 承担（见 `results/t091-terms-math.md`）。
 
 use crate::axis;
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde::Serialize;
 use serde_json::json;
-use std::collections::{HashMap, HashSet};
+use std::collections::{BTreeMap, HashMap, HashSet};
 use std::path::Path;
 use std::sync::LazyLock;
 use unicode_normalization::UnicodeNormalization;
@@ -445,6 +445,152 @@ fn term_dangling_first(root: &Path, rows: &[Row]) -> Vec<(String, String, usize)
     bad
 }
 
+const PAIR_REPORT: &str = "specs/058-term-full-reextraction/results/term-pairing-warnings.txt";
+const STD_PAIR_REPORT: &str = "specs/058-term-full-reextraction/results/std-pairing-warnings.txt";
+const LIB_REPORT: &str = "specs/058-term-full-reextraction/results/citation-lib-warnings.txt";
+const ORIG_REPORT: &str = "specs/008-terminology-campaign/results/orig-missing.txt";
+const TERM_FIRST_REPORT: &str = "specs/058-term-full-reextraction/results/term-dangling-first.txt";
+
+fn write_report(path: &Path, lines: &[String]) {
+    if let Some(parent) = path.parent() {
+        let _ = std::fs::create_dir_all(parent);
+    }
+    let _ = std::fs::write(path, format!("{}\n", lines.join("\n")));
+}
+
+/// ADR-0088：审定／标准库引用配对与库名如实（告警级，索引缺失即跳过）。
+fn audit_pairs(root: &Path, rows: &[Row], report: &mut Report) {
+    let pair_path = root.join(crate::term_pairing::INDEX_PATH);
+    let std_path = root.join(crate::term_pairing::STD_INDEX_PATH);
+    if pair_path.is_file() {
+        match crate::term_pairing::load_index(&pair_path) {
+            Ok(index) => {
+                let mut pair_bad: Vec<(String, String, &'static str, usize)> = Vec::new();
+                for row in rows {
+                    if crate::term_pairing::explicit_citation(&row.trans) {
+                        continue;
+                    }
+                    let claim = crate::term_pairing::claim_text(&row.trans, &row.basis);
+                    if !crate::term_pairing::needs_pairing(&claim) {
+                        continue;
+                    }
+                    let v = crate::term_pairing::classify_row(&row.term, &row.trans, &row.basis, &index);
+                    if v != "pair" {
+                        pair_bad.push((row.term.clone(), row.trans.clone(), v, row.line));
+                    }
+                }
+                for (term, trans, v, line) in pair_bad.iter().take(10) {
+                    report
+                        .warnings
+                        .push(format!("审定引用无配对（告警）: {term}「{trans}」档 {v}（行 {line}）"));
+                }
+                if pair_bad.len() > 10 {
+                    report
+                        .warnings
+                        .push(format!("…（其余 {} 条见清单）", pair_bad.len() - 10));
+                }
+                let mut lib_bad: Vec<(String, usize)> = Vec::new();
+                for row in rows {
+                    for msg in crate::term_pairing::audit_citation_libs(&index, &row.term, &row.basis) {
+                        lib_bad.push((msg, row.line));
+                    }
+                }
+                for (msg, line) in lib_bad.iter().take(10) {
+                    report
+                        .warnings
+                        .push(format!("引证库名失实（告警）: {msg}（行 {line}）"));
+                }
+                if lib_bad.len() > 10 {
+                    report
+                        .warnings
+                        .push(format!("…（其余 {} 条见清单）", lib_bad.len() - 10));
+                }
+                let mut pair_lines: Vec<String> = pair_bad
+                    .iter()
+                    .map(|(t, tr, v, n)| format!("{t}\t{tr}\t{v}\t{n}"))
+                    .collect();
+                pair_lines.push(format!("汇总\t{}\t审定引用无配对（ADR-0088）", pair_bad.len()));
+                let mut lib_lines: Vec<String> = lib_bad.iter().map(|(m, n)| format!("{m}\t{n}")).collect();
+                lib_lines.push(format!("汇总\t{}\t引证库名失实（ADR-0088 第 2 条）", lib_bad.len()));
+                write_report(&root.join(PAIR_REPORT), &pair_lines);
+                write_report(&root.join(LIB_REPORT), &lib_lines);
+            }
+            Err(err) => report.warnings.push(format!("审定引用配对索引读取失败（跳过）：{err}")),
+        }
+    }
+    if std_path.is_file() {
+        match crate::term_pairing::load_index(&std_path) {
+            Ok(index) => {
+                let mut std_bad: Vec<(String, String, &'static str, usize)> = Vec::new();
+                for row in rows {
+                    let claim = crate::term_pairing::claim_text(&row.trans, &row.basis);
+                    if !crate::term_pairing::needs_std_pairing(&claim) {
+                        continue;
+                    }
+                    let v = crate::term_pairing::classify_std_row(&row.term, &row.trans, &row.basis, &index);
+                    if v != "pair" {
+                        std_bad.push((row.term.clone(), row.trans.clone(), v, row.line));
+                    }
+                }
+                for (term, trans, v, line) in std_bad.iter().take(10) {
+                    report.warnings.push(format!(
+                        "标准库引用无配对（告警）: {term}「{trans}」档 {v}（行 {line}）"
+                    ));
+                }
+                if std_bad.len() > 10 {
+                    report
+                        .warnings
+                        .push(format!("…（其余 {} 条见清单）", std_bad.len() - 10));
+                }
+                let mut std_lines: Vec<String> = std_bad
+                    .iter()
+                    .map(|(t, tr, v, n)| format!("{t}\t{tr}\t{v}\t{n}"))
+                    .collect();
+                std_lines.push(format!("汇总\t{}\t审定引用无配对（ADR-0088）", std_bad.len()));
+                write_report(&root.join(STD_PAIR_REPORT), &std_lines);
+            }
+            Err(err) => report
+                .warnings
+                .push(format!("标准库引用配对索引读取失败（跳过）：{err}")),
+        }
+    }
+}
+
+/// 非英语术语缺原文与术语首现悬空清单（Python 人读模式同格式）。
+fn write_reports(root: &Path, report: &Report) {
+    let mut orig: Vec<String> = report
+        .orig_missing
+        .iter()
+        .map(|e| format!("{}\t{}\t{}", e.table, e.term, e.line))
+        .collect();
+    let mut counts: BTreeMap<&str, usize> = BTreeMap::new();
+    for e in &report.orig_missing {
+        *counts.entry(e.table).or_insert(0) += 1;
+    }
+    let detail = counts
+        .iter()
+        .map(|(k, v)| format!("{k} {v}"))
+        .collect::<Vec<_>>()
+        .join(" + ");
+    let suffix = if detail.is_empty() {
+        String::new()
+    } else {
+        format!("（{detail}）")
+    };
+    orig.push(format!("汇总\t{}\t非英语术语缺原文{suffix}", report.orig_missing.len()));
+    write_report(&root.join(ORIG_REPORT), &orig);
+    let mut dangling: Vec<String> = report
+        .dangling
+        .iter()
+        .map(|d| format!("{}\t{}\t{}", d.term, d.reference, d.line))
+        .collect();
+    dangling.push(format!(
+        "汇总\t{}\t术语首现悬空（ADR-0009 目录命名／补编落 supplement.html）",
+        report.dangling.len()
+    ));
+    write_report(&root.join(TERM_FIRST_REPORT), &dangling);
+}
+
 pub fn run(root: &Path, registry: Option<&str>, registry2: Option<&str>) -> Envelope {
     let reg_path = match registry {
         Some(p) => root.join(p),
@@ -472,6 +618,7 @@ pub fn run(root: &Path, registry: Option<&str>, registry2: Option<&str>) -> Enve
         dangling: Vec::new(),
         exit: 0,
     };
+    let mut reg_rows: Vec<Row> = Vec::new();
     for (label, path, warn_orig) in tables {
         let (rows, parse_warns) = parse_registry(&path);
         if warn_orig {
@@ -503,8 +650,12 @@ pub fn run(root: &Path, registry: Option<&str>, registry2: Option<&str>) -> Enve
                 .into_iter()
                 .map(|(term, reference, line)| Dangling { term, reference, line })
                 .collect();
+            reg_rows = rows.clone();
         }
     }
+    // ADR-0088 审定／标准库引用配对与库名如实（告警级；索引缺失即跳过）。
+    audit_pairs(root, &reg_rows, &mut report);
+    write_reports(root, &report);
     report.exit = if report.hard.is_empty() { 0 } else { 1 };
     let exit = if report.hard.is_empty() {
         EXIT_OK

@@ -5,12 +5,14 @@
 //! 判据正文见 ADR-0088；本模块先迁索引侧（2026-12-04），分类判定随后接线。
 
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
+use fancy_regex::Regex as FancyRegex;
 use flate2::Compression;
+use flate2::read::GzDecoder;
 use flate2::write::GzEncoder;
 use regex::Regex;
 use serde_json::{Map, Value, json};
 use std::collections::{HashMap, HashSet};
-use std::io::Write;
+use std::io::{Read, Write};
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 use unicode_casefold::UnicodeCaseFold;
@@ -34,6 +36,27 @@ static BRACKET_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[[^\]]*\]").
 static BRACKET_INNER_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[([^\]]*)\]").unwrap());
 static PAREN_CN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"（[^）]*）|\([^)]*\)").unwrap());
 static CACHE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[^0-9a-zA-Z]+").unwrap());
+static KEY_SLASH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s*/\s*").unwrap());
+static ZH_QUOTE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"[“"]([^”"]{1,14})[”"]"#).unwrap());
+static ZH_AUDIT_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"审定[^；。，]{0,16}?[＝作]([一-鿿]{2,10})").unwrap());
+static CJK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[一-鿿]").unwrap());
+static CODE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\d{2}\.\d{3,4}").unwrap());
+static ACK_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(
+        r"不采|不收录|无收录|仅收|无相关|无对口|无直接|无查询件|无精确命中|无命中|无裸词|无“|无独立|未收|查无|0 条|未见|非本词|命中他义|非审定|无该条|对照库|其他来源|不一致|义近|异义|异形|形异|同形异|异构形|异拼|异序|异概念|分义|英文对|英文列作|通名|相邻形|全称形|形容词形|直接命中|同名噪声|同形噪声|噪声命中|佐证|撞形|降为亦作|审定形|《数学名词》形|非哲学义|语序|并行|分立|复数形|省略|缩略|本行为|研判|同族|核心词|复合|简称|上限|豁免|本库首译|首译|收“|有“|定名系|定名裁定|对照形|作废|保留现译|统一族形|无审定|审定公布库无",
+    )
+    .unwrap()
+});
+static NEG_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"无相关|无对口|未收|查无|无命中|0 条|未见|无“|无独立|不收录|仅收|非本词|命中他义|非审定|对照库|其他来源|不一致|无该键配对条目|无配对条目|无[^；，]{0,24}对口")
+        .unwrap()
+});
+static CITE_CN_FANCY: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!亦)作“([^”]{1,30})”").unwrap());
+static EXPLICIT_FANCY: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"审定(?!库?无|库?未|公布库无)[^；“”]{0,60}?“|审定[^；]{0,40}?[＝=]").unwrap());
+const OTHER_MARKS: [&str; 5] = ["中华思想文化术语传播工程", "其他术语库", "百科", "维基", "辞典"];
+const TW_MARKS: [&str; 2] = ["海峡两岸", "对照库"];
 
 /// 折叠形：剥属格 's、去变音符、小写，只留拉丁字母数字与 CJK。
 pub fn strong(s: &str) -> String {
@@ -103,6 +126,255 @@ pub fn cache_filename(key: &str) -> String {
         .replace_all(&key.trim().to_lowercase(), "_")
         .trim_matches('_')
         .to_string()
+}
+
+/// 登记行内出现过的中文形集合：译法各形（分号／顿号／斜线分隔）＋所有引号内中文形
+/// ＋「审定…作／＝X」的 X。
+pub fn zh_forms(zh: &str, extra: &str) -> HashSet<String> {
+    let raw = PAREN_CN_RE.replace_all(zh, "").to_string();
+    let mut forms = HashSet::new();
+    for part in raw.split(['；', ';', '、', '／', '/', '|']) {
+        let p = part.trim_matches([' ', '《', '》', '\u{3000}']);
+        if !p.is_empty() {
+            forms.extend(cn_keys(p));
+        }
+    }
+    let joined = format!("{zh} {extra}");
+    for cap in ZH_QUOTE_RE.captures_iter(&joined) {
+        if CJK_RE.is_match(&cap[1]) {
+            forms.extend(cn_keys(&cap[1]));
+        }
+    }
+    for cap in ZH_AUDIT_RE.captures_iter(&joined) {
+        forms.extend(cn_keys(&cap[1]));
+    }
+    forms
+}
+
+/// 按分号切句，但括号内的分号不切。
+pub fn split_segments(text: &str) -> Vec<String> {
+    let mut out = Vec::new();
+    let mut buf = String::new();
+    let mut depth = 0i32;
+    for ch in text.chars() {
+        if ch == '（' || ch == '(' {
+            depth += 1;
+        } else if ch == '）' || ch == ')' {
+            depth = (depth - 1).max(0);
+        }
+        if (ch == '；' || ch == ';') && depth == 0 {
+            out.push(std::mem::take(&mut buf));
+        } else {
+            buf.push(ch);
+        }
+    }
+    out.push(buf);
+    out
+}
+
+/// 行内是否引出了审定的具体形：同一分段里出现「审定…作／形／收／有／＝“X”」或
+/// 「审定“X”」即算交代清楚。
+pub fn explicit_citation(text: &str) -> bool {
+    for seg in split_segments(text) {
+        if seg.contains("审定") && EXPLICIT_FANCY.is_match(&seg).unwrap_or(false) {
+            return true;
+        }
+    }
+    false
+}
+
+/// 待判文本：默认只看依据列；译法列自身写有“审定…”时才并入。
+pub fn claim_text(trans: &str, basis: &str) -> String {
+    if trans.contains("审定") {
+        format!("{trans}；{basis}")
+    } else {
+        basis.to_string()
+    }
+}
+
+/// 该依据是否主张审定命中且未说明（true = 需要配对否则告警）。
+pub fn needs_pairing(basis: &str) -> bool {
+    for seg in split_segments(basis) {
+        if !seg.contains("审定") {
+            continue;
+        }
+        if explicit_citation(&seg) {
+            continue;
+        }
+        if ACK_RE.is_match(&seg) || NEG_RE.is_match(&seg) {
+            continue;
+        }
+        return true;
+    }
+    false
+}
+
+/// 依据是否主张 GB 标准库命中且未说明（true = 需配对否则告警）。
+pub fn needs_std_pairing(basis: &str) -> bool {
+    if !basis.contains("GB 标准库") && !basis.contains("termonline-standard") {
+        return false;
+    }
+    if ["无收录", "查无", "无配对", "无直接对应", "无该键配对条目"]
+        .iter()
+        .any(|x| basis.contains(x))
+    {
+        return false;
+    }
+    if explicit_citation(basis) || ACK_RE.is_match(basis) {
+        return false;
+    }
+    true
+}
+
+fn tail_chars(s: &str, n: usize) -> String {
+    let chars: Vec<char> = s.chars().collect();
+    let start = chars.len().saturating_sub(n);
+    chars[start..].iter().collect()
+}
+
+fn pool_ids(index: &Index, key: &str, stems: &HashSet<String>, forms: &HashSet<String>) -> HashSet<usize> {
+    let mut ids = HashSet::new();
+    let segs = KEY_SLASH_RE.split(key);
+    for s in std::iter::once(key).chain(segs) {
+        if let Some(v) = index.by_key.map.get(&cache_filename(s)) {
+            ids.extend(v.iter().copied());
+        }
+    }
+    for e in stems {
+        if let Some(v) = index.en.map.get(e) {
+            ids.extend(v.iter().copied());
+        }
+    }
+    for f in forms {
+        if let Some(v) = index.cn.map.get(f) {
+            ids.extend(v.iter().copied());
+        }
+    }
+    ids
+}
+
+fn stems_of(key: &str) -> HashSet<String> {
+    let mut stems = en_stems(key);
+    for s in KEY_SLASH_RE.split(key) {
+        stems.extend(en_stems(s));
+    }
+    stems
+}
+
+fn en_hit(rec: &[String], stems: &HashSet<String>) -> bool {
+    !en_stems(&rec[1]).is_disjoint(stems)
+}
+
+fn cn_hit(rec: &[String], forms: &HashSet<String>) -> bool {
+    !cn_keys(&rec[0]).is_disjoint(forms)
+}
+
+/// 单行判定：返回 verdict ∈ pair/en-only/cn-only/tw-only/none（判据见 ADR-0088）。
+pub fn classify_row(key: &str, zh: &str, basis: &str, index: &Index) -> &'static str {
+    let forms = zh_forms(zh, basis);
+    let stems = stems_of(key);
+    let ids = pool_ids(index, key, &stems, &forms);
+    let audit_pool: Vec<&Vec<String>> = ids
+        .iter()
+        .map(|i| &index.records[*i])
+        .filter(|r| r[4] == LIB_AUDIT)
+        .collect();
+    let en_hits: Vec<&&Vec<String>> = audit_pool.iter().filter(|r| en_hit(r, &stems)).collect();
+    if en_hits.iter().any(|r| cn_hit(r, &forms)) {
+        return "pair";
+    }
+    if !en_hits.is_empty() {
+        return "en-only";
+    }
+    if audit_pool.iter().any(|r| cn_hit(r, &forms)) {
+        return "cn-only";
+    }
+    let tw = ids.iter().any(|i| {
+        let r = &index.records[*i];
+        r[4] == LIB_TW && (en_hit(r, &stems) || cn_hit(r, &forms))
+    });
+    if tw { "tw-only" } else { "none" }
+}
+
+/// 标准文件术语库（GB 标准）配对判定：同 classify_row，条目全按标准库计。
+pub fn classify_std_row(key: &str, zh: &str, basis: &str, index: &Index) -> &'static str {
+    let forms = zh_forms(zh, basis);
+    let stems = stems_of(key);
+    let ids = pool_ids(index, key, &stems, &forms);
+    let pool: Vec<&Vec<String>> = ids.iter().map(|i| &index.records[*i]).collect();
+    let en_hits: Vec<&&Vec<String>> = pool.iter().filter(|r| en_hit(r, &stems)).collect();
+    if en_hits.iter().any(|r| cn_hit(r, &forms)) {
+        return "pair";
+    }
+    if !en_hits.is_empty() {
+        return "en-only";
+    }
+    if pool.iter().any(|r| cn_hit(r, &forms)) {
+        return "cn-only";
+    }
+    "none"
+}
+
+/// 显式引证清单 [(声称库别, 所引中文形, 前文窗口, 是否带条文号)]。
+pub fn citation_claims(text: &str) -> Vec<(&'static str, String, String, bool)> {
+    let mut out = Vec::new();
+    for seg in split_segments(text) {
+        for cap in CITE_CN_FANCY.captures_iter(&seg).flatten() {
+            let cn = cap.get(1).map_or("", |m| m.as_str()).to_string();
+            if !CJK_RE.is_match(&cn) {
+                continue;
+            }
+            let start = cap.get(0).map_or(0, |m| m.start());
+            let w = tail_chars(&seg[..start], 90);
+            let audit = w.contains("审定")
+                && !["非审定", "审定公布库无", "审定库无", "审定无"]
+                    .iter()
+                    .any(|x| w.contains(x));
+            let tw = TW_MARKS.iter().any(|x| w.contains(x));
+            let other = OTHER_MARKS.iter().any(|x| w.contains(x));
+            let lib = if audit && (tw || other) {
+                "mixed"
+            } else if audit {
+                LIB_AUDIT
+            } else if tw {
+                LIB_TW
+            } else if other {
+                LIB_OTHER
+            } else {
+                continue;
+            };
+            out.push((lib, cn, tail_chars(&w, 46), CODE_RE.is_match(&w)));
+        }
+    }
+    out
+}
+
+/// 库名如实检查：返回问题描述列表（空＝无问题）。
+pub fn audit_citation_libs(index: &Index, key: &str, basis: &str) -> Vec<String> {
+    let mut bad = Vec::new();
+    for (lib, cn, _ctx, coded) in citation_claims(basis) {
+        if coded && lib != "mixed" {
+            continue;
+        }
+        let mut ids = HashSet::new();
+        for k in cn_keys(&cn) {
+            if let Some(v) = index.cn.map.get(&k) {
+                ids.extend(v.iter().copied());
+            }
+        }
+        if ids.is_empty() {
+            continue;
+        }
+        let libs: HashSet<&str> = ids.iter().map(|i| index.records[*i][4].as_str()).collect();
+        if lib == "mixed" {
+            bad.push(format!("{key}：同段既称审定又称对照库／其他库（引“{cn}”）"));
+        } else if !libs.contains(lib) {
+            let mut sorted: Vec<&str> = libs.into_iter().collect();
+            sorted.sort();
+            bad.push(format!("{key}：引“{cn}”作{lib}，索引内只见{}", sorted.join("／")));
+        }
+    }
+    bad
 }
 
 #[derive(Default)]
@@ -255,6 +527,48 @@ pub fn save_index(index: &Index, path: &Path) -> Result<usize, String> {
     Ok(payload.len())
 }
 
+/// 读取 gzip 索引（`run_build` 的逆操作）。
+pub fn load_index(path: &Path) -> Result<Index, String> {
+    let file = std::fs::File::open(path).map_err(|e| format!("读 {} 失败: {e}", path.display()))?;
+    let mut dec = GzDecoder::new(file);
+    let mut text = String::new();
+    dec.read_to_string(&mut text).map_err(|e| format!("解压失败: {e}"))?;
+    let v: Value = serde_json::from_str(&text).map_err(|e| format!("索引非法 JSON: {e}"))?;
+    let records = v
+        .get("records")
+        .and_then(Value::as_array)
+        .map(|arr| {
+            arr.iter()
+                .map(|r| {
+                    r.as_array()
+                        .map(|xs| xs.iter().map(|x| x.as_str().unwrap_or("").to_string()).collect())
+                        .unwrap_or_default()
+                })
+                .collect()
+        })
+        .unwrap_or_default();
+    let ordered = |name: &str| -> OrderedIndex {
+        let mut idx = OrderedIndex::default();
+        if let Some(m) = v.get(name).and_then(Value::as_object) {
+            for (k, arr) in m {
+                let ids: Vec<usize> = arr
+                    .as_array()
+                    .map(|xs| xs.iter().filter_map(Value::as_u64).map(|n| n as usize).collect())
+                    .unwrap_or_default();
+                idx.order.push(k.clone());
+                idx.map.insert(k.clone(), ids);
+            }
+        }
+        idx
+    };
+    Ok(Index {
+        records,
+        by_key: ordered("by_key"),
+        en: ordered("en"),
+        cn: ordered("cn"),
+    })
+}
+
 pub fn run_build(root: &Path, out: Option<&str>, std_out: Option<&str>) -> Envelope {
     let qd = root.join(QD);
     let std_qd = root.join(STD_QD);
@@ -345,5 +659,63 @@ mod tests {
     #[test]
     fn cache_name_normalizes() {
         assert_eq!(cache_filename("Café au lait"), "caf_au_lait");
+    }
+
+    fn demo_index() -> Index {
+        let mut idx = Index {
+            records: vec![
+                vec![
+                    "论证".into(),
+                    "argument".into(),
+                    "自然辩证法名词".into(),
+                    "06.155".into(),
+                    LIB_AUDIT.into(),
+                ],
+                vec![
+                    "反本质论".into(),
+                    "anti-essentialism".into(),
+                    "海峡两岸名词对照库".into(),
+                    "x".into(),
+                    LIB_TW.into(),
+                ],
+            ],
+            ..Default::default()
+        };
+        for (i, rec) in idx.records.iter().enumerate() {
+            idx.by_key.push(&rec[1], i);
+            for e in en_stems(&rec[1]) {
+                idx.en.push(&e, i);
+            }
+            for ck in cn_keys(&rec[0]) {
+                idx.cn.push(&ck, i);
+            }
+        }
+        idx
+    }
+
+    #[test]
+    fn pairing_needs_and_exemptions() {
+        assert!(needs_pairing("审定公布名词库命中"));
+        assert!(!needs_pairing("审定库无命中"));
+        assert!(!needs_pairing("审定作“论证”"));
+        assert!(!needs_pairing("海峡两岸对照库命中"));
+        assert!(needs_std_pairing("GB 标准库有相关条目"));
+        assert!(!needs_std_pairing("GB 标准库无收录"));
+    }
+
+    #[test]
+    fn classify_pair_and_mismatch() {
+        let idx = demo_index();
+        assert_eq!(classify_row("argument", "论证", "", &idx), "pair");
+        assert_eq!(classify_row("argument", "论据", "", &idx), "en-only");
+        assert_eq!(classify_row("anti-essentialism", "反本质论", "", &idx), "tw-only");
+        assert_eq!(classify_std_row("argument", "论证", "", &idx), "pair");
+    }
+
+    #[test]
+    fn citation_lib_mismatch_reported() {
+        let idx = demo_index();
+        let bad = audit_citation_libs(&idx, "反本质论", "审定公布库作“反本质论”");
+        assert!(bad.iter().any(|m| m.contains("索引内只见tw")));
     }
 }
