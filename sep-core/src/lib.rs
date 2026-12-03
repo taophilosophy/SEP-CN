@@ -214,6 +214,11 @@ pub enum Command {
     },
     /// 自检：启动 tokio multi-thread 与 rayon 线程池
     Selftest,
+    /// B3 逆向装配（T056）：B3.1 往返判官与 B3.2 页面判定
+    Assemble {
+        #[command(subcommand)]
+        command: AssembleCommand,
+    },
     /// 任务状态机与建账交割（1.3 阶段迁移）
     Task {
         #[command(subcommand)]
@@ -915,9 +920,58 @@ pub enum FetchCommand {
     },
 }
 
+#[derive(Debug, Subcommand)]
+pub enum AssembleCommand {
+    /// B3.1 往返不动点判官（reassemble.py --all）
+    Roundtrip {
+        /// 词条 slug（缺省 15 件校准集）
+        slugs: Vec<String>,
+        /// 全库
+        #[arg(long)]
+        all: bool,
+        /// 负向证伪（篡改 leucippus 一段必须破坏不动点）
+        #[arg(long)]
+        selftest: bool,
+        /// 结果 JSON 路径（缺省 specs/053-en-template-audit/results/assembly-trial.json）
+        #[arg(long)]
+        out: Option<PathBuf>,
+    },
+    /// B3.2 页面级判定（page_assemble.py）
+    Page {
+        slugs: Vec<String>,
+        /// 全库
+        #[arg(long)]
+        all: bool,
+        /// 抽取/更新补集池
+        #[arg(long)]
+        build: bool,
+        /// --build 时不落盘
+        #[arg(long)]
+        dry: bool,
+        /// 结果 JSON 路径（缺省 specs/053-en-template-audit/results/page-scan.json）
+        #[arg(long)]
+        out: Option<PathBuf>,
+    },
+}
+
 pub fn run(command: Command, root: &Path) -> Envelope {
     match command {
         Command::Selftest => selftest(),
+        Command::Assemble { command } => match command {
+            AssembleCommand::Roundtrip {
+                slugs,
+                all,
+                selftest,
+                out,
+            } => assembly::cli::roundtrip(root, &slugs, all, selftest, out.as_deref()),
+            AssembleCommand::Page {
+                slugs,
+                all,
+                build,
+                dry,
+                out,
+            } => assembly::cli::page(root, &slugs, all, build, dry, out.as_deref()),
+        },
         Command::Task { command } => {
             let ctx = task::Ctx::new(root);
             let out = match command {

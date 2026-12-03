@@ -3,14 +3,14 @@
  "generated": "2026-12-03",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 196,
+  "total": 195,
   "nontest": 112,
   "golden": 2,
-  "tests": 82,
+  "tests": 81,
   "rust": {
    "retire": 11,
    "partial": 7,
-   "missing": 31,
+   "missing": 30,
    "ported": 63
   },
   "batch": {
@@ -1525,17 +1525,6 @@
    "batch": "T040",
    "rust": "missing",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
-  },
-  {
-   "path": "tools/tests/test_reassemble.py",
-   "purpose": "单元测试：tests/test_reassemble.py",
-   "chain": "test",
-   "batch": "T040",
-   "rust": "missing",
-   "deps": [
-    "reassemble"
-   ],
    "notes": "迁 cargo test 或黄金 runner"
   },
   {

@@ -92,20 +92,20 @@ pub fn wrap_naked_envs(s: &str) -> String {
             pos += 1;
             continue;
         }
-        match ENV_SPAN_RE.find(rest) {
-            Ok(Some(m)) if m.start() == 0 => {
-                let span = m.as_str();
-                if display || inline {
-                    out.push_str(span);
-                } else {
-                    out.push_str("$$");
-                    out.push_str(span);
-                    out.push_str("$$");
-                }
-                pos += m.end();
-                continue;
+        if rest.starts_with("\\begin{")
+            && let Ok(Some(m)) = ENV_SPAN_RE.find(rest)
+            && m.start() == 0
+        {
+            let span = m.as_str();
+            if display || inline {
+                out.push_str(span);
+            } else {
+                out.push_str("$$");
+                out.push_str(span);
+                out.push_str("$$");
             }
-            _ => {}
+            pos += m.end();
+            continue;
         }
         out.push(ch);
         pos += ch.len_utf8();

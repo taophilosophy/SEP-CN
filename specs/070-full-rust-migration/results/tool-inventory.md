@@ -1,18 +1,26 @@
 # 工具清单（070 T030）
 
-- 生成日期：2026-12-01
-- 来源：`git ls-files 'tools/*.py'`（196 件：非测试 112、golden 2、tests 82）
+- 生成日期：2026-12-01（2026-12-03 T056 更新：删 `tools/tests/test_reassemble.py`）
+- 来源：`git ls-files 'tools/*.py'`（195 件：非测试 112、golden 2、tests 81）
 - 机读件：`tool-inventory.json`（schema `sep-cn-tool-inventory/1`）
 - Rust 状态口径：`ported` 已有等价命令；`partial` 部分覆盖或仅初版；`missing` 未迁；`retire` 不迁/退役
 - 外部依赖：全部 import 均为 Python 标准库或 `tools.*` 内部模块，无第三方包；Rust 侧以现有 `ureq`／`serde`／`regex`／`sha2` 等承接
+
+## Tier B（CI 直接调用，T056）
+
+| 文件 | 用途 | Rust 现状 | 备注 |
+| ---- | ---- | ---- | ---- |
+| `specs/053-en-template-audit/bin/reassemble.py` | B3.1 逆向装配判官（往返不动点） | ported | `sep assemble roundtrip`；2026-12-03 删 |
+| `specs/053-en-template-audit/bin/page_assemble.py` | B3.2 页面级判官／建池器 | ported | `sep assemble page`（`--build` 建池）；2026-12-03 删 |
+| `tools/tests/test_reassemble.py` | reassemble 单测 | ported | Rust `assembly::reassemble` parity 测试覆盖；2026-12-03 删 |
 
 ## 统计
 
 | 项 | 数量 |
 | ---- | ----: |
-| 合计 | 196 |
+| 合计 | 195 |
 | 非测试 | 112 |
-| 测试／黄金 | 82／2 |
+| 测试／黄金 | 81／2 |
 | 已迁 ported | 30 |
 | 部分 partial | 7 |
 | 未迁 missing | 70 |
@@ -183,7 +191,7 @@
 ## T040 测试与黄金（82＋2）
 
 * golden：2 件——`tools/golden/fixtures/fake_tool.py`、`tools/golden/run_golden.py`
-* tests：82 件——`tools/tests/__init__.py`、`tools/tests/test_adr0063.py`、`tools/tests/test_axis_gap_cases.py`、`tools/tests/test_biblio_audit.py`、`tools/tests/test_catalog_drift.py`、`tools/tests/test_check_academic.py`、`tools/tests/test_check_all.py`、`tools/tests/test_check_doc_size.py`、`tools/tests/test_check_images.py`、`tools/tests/test_check_junk.py`、`tools/tests/test_check_layout.py`、`tools/tests/test_check_math.py`、`tools/tests/test_check_math_zh.py`、`tools/tests/test_check_pairs_rules.py`、`tools/tests/test_check_prose.py`、`tools/tests/test_check_quotes.py`、`tools/tests/test_check_stages.py`、`tools/tests/test_check_style.py`、`tools/tests/test_check_summary_headers.py`、`tools/tests/test_check_summary_nav.py`、`tools/tests/test_check_tables_images.py`、`tools/tests/test_check_taskfile_invariant.py`、`tools/tests/test_check_terms.py`、`tools/tests/test_check_terms_person_terminal.py`、`tools/tests/test_check_v2.py`、`tools/tests/test_cite_audit.py`、`tools/tests/test_clean.py`、`tools/tests/test_cnki_query.py`、`tools/tests/test_common.py`、`tools/tests/test_compare.py`、`tools/tests/test_divergence.py`、`tools/tests/test_doc_shape.py`、`tools/tests/test_en_integrity.py`、`tools/tests/test_en_patch_pool.py`、`tools/tests/test_en_patch_reverse.py`、`tools/tests/test_en_patches_dir.py`、`tools/tests/test_en_source_audit.py`、`tools/tests/test_fetch_all.py`、`tools/tests/test_fetch_audit.py`、`tools/tests/test_fetch_entry.py`、`tools/tests/test_format_closure.py`、`tools/tests/test_gen_en_summary.py`、`tools/tests/test_golden.py`、`tools/tests/test_governance.py`、`tools/tests/test_greek_style.py`、`tools/tests/test_logic_scope.py`、`tools/tests/test_mandatory_backfill.py`、`tools/tests/test_measure_audit.py`、`tools/tests/test_mech_audit.py`、`tools/tests/test_model_registry.py`、`tools/tests/test_naming.py`、`tools/tests/test_patch_codec.py`、`tools/tests/test_progress.py`、`tools/tests/test_punct_audit.py`、`tools/tests/test_qa_sample.py`、`tools/tests/test_qa_scorecard.py`、`tools/tests/test_reassemble.py`、`tools/tests/test_rebuild_catalog.py`、`tools/tests/test_register_audit.py`、`tools/tests/test_register_lib.py`、`tools/tests/test_registry_azsort.py`、`tools/tests/test_risk_matrix.py`、`tools/tests/test_rust_parity.py`、`tools/tests/test_security_hardening.py`、`tools/tests/test_six_axis.py`、`tools/tests/test_stage_of.py`、`tools/tests/test_standard_monitor.py`、`tools/tests/test_sync_guard.py`、`tools/tests/test_t175.py`、`tools/tests/test_task_ops.py`、`tools/tests/test_tbx_quality.py`、`tools/tests/test_term_audit.py`、`tools/tests/test_term_concepts.py`、`tools/tests/test_term_flow_quotes.py`、`tools/tests/test_term_grade.py`、`tools/tests/test_term_harvest.py`、`tools/tests/test_term_pairing.py`、`tools/tests/test_term_prescreen.py`、`tools/tests/test_term_tbx.py`、`tools/tests/test_yuanwen.py`、`tools/tests/test_yuanwen_backslash.py`、`tools/tests/test_yuanwen_fidelity.py`
+* tests：82 件——`tools/tests/__init__.py`、`tools/tests/test_adr0063.py`、`tools/tests/test_axis_gap_cases.py`、`tools/tests/test_biblio_audit.py`、`tools/tests/test_catalog_drift.py`、`tools/tests/test_check_academic.py`、`tools/tests/test_check_all.py`、`tools/tests/test_check_doc_size.py`、`tools/tests/test_check_images.py`、`tools/tests/test_check_junk.py`、`tools/tests/test_check_layout.py`、`tools/tests/test_check_math.py`、`tools/tests/test_check_math_zh.py`、`tools/tests/test_check_pairs_rules.py`、`tools/tests/test_check_prose.py`、`tools/tests/test_check_quotes.py`、`tools/tests/test_check_stages.py`、`tools/tests/test_check_style.py`、`tools/tests/test_check_summary_headers.py`、`tools/tests/test_check_summary_nav.py`、`tools/tests/test_check_tables_images.py`、`tools/tests/test_check_taskfile_invariant.py`、`tools/tests/test_check_terms.py`、`tools/tests/test_check_terms_person_terminal.py`、`tools/tests/test_check_v2.py`、`tools/tests/test_cite_audit.py`、`tools/tests/test_clean.py`、`tools/tests/test_cnki_query.py`、`tools/tests/test_common.py`、`tools/tests/test_compare.py`、`tools/tests/test_divergence.py`、`tools/tests/test_doc_shape.py`、`tools/tests/test_en_integrity.py`、`tools/tests/test_en_patch_pool.py`、`tools/tests/test_en_patch_reverse.py`、`tools/tests/test_en_patches_dir.py`、`tools/tests/test_en_source_audit.py`、`tools/tests/test_fetch_all.py`、`tools/tests/test_fetch_audit.py`、`tools/tests/test_fetch_entry.py`、`tools/tests/test_format_closure.py`、`tools/tests/test_gen_en_summary.py`、`tools/tests/test_golden.py`、`tools/tests/test_governance.py`、`tools/tests/test_greek_style.py`、`tools/tests/test_logic_scope.py`、`tools/tests/test_mandatory_backfill.py`、`tools/tests/test_measure_audit.py`、`tools/tests/test_mech_audit.py`、`tools/tests/test_model_registry.py`、`tools/tests/test_naming.py`、`tools/tests/test_patch_codec.py`、`tools/tests/test_progress.py`、`tools/tests/test_punct_audit.py`、`tools/tests/test_qa_sample.py`、`tools/tests/test_qa_scorecard.py`、`tools/tests/test_rebuild_catalog.py`、`tools/tests/test_register_audit.py`、`tools/tests/test_register_lib.py`、`tools/tests/test_registry_azsort.py`、`tools/tests/test_risk_matrix.py`、`tools/tests/test_rust_parity.py`、`tools/tests/test_security_hardening.py`、`tools/tests/test_six_axis.py`、`tools/tests/test_stage_of.py`、`tools/tests/test_standard_monitor.py`、`tools/tests/test_sync_guard.py`、`tools/tests/test_t175.py`、`tools/tests/test_task_ops.py`、`tools/tests/test_tbx_quality.py`、`tools/tests/test_term_audit.py`、`tools/tests/test_term_concepts.py`、`tools/tests/test_term_flow_quotes.py`、`tools/tests/test_term_grade.py`、`tools/tests/test_term_harvest.py`、`tools/tests/test_term_pairing.py`、`tools/tests/test_term_prescreen.py`、`tools/tests/test_term_tbx.py`、`tools/tests/test_yuanwen.py`、`tools/tests/test_yuanwen_backslash.py`、`tools/tests/test_yuanwen_fidelity.py`
 
 验收：迁 `cargo test`／黄金 runner 后，`python -m unittest` 不再作为门禁。
 

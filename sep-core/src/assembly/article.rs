@@ -1131,7 +1131,11 @@ fn render_acad(acad: &[usize], rest: &[String], hid_map: &HashMap<usize, Option<
         "\n<div id=\"academic-tools\">\n{}\n\n<blockquote>\n<table class=\"vert-top\">\n",
         heading_tag(
             2,
-            hid_map.get(&acad[0]).and_then(|x| x.as_deref()).or(Some("Aca")),
+            hid_map
+                .get(&acad[0])
+                .and_then(|x| x.as_deref())
+                .filter(|s| !s.is_empty())
+                .or(Some("Aca")),
             head_txt.trim()
         )
     )];
@@ -1190,7 +1194,11 @@ fn render_other(oth: &[usize], rest: &[String], hid_map: &HashMap<usize, Option<
         "\n<div id=\"other-internet-resources\">\n\n{}\n\n{body}\n</div>\n",
         heading_tag(
             2,
-            hid_map.get(&oth[0]).and_then(|x| x.as_deref()).or(Some("Oth")),
+            hid_map
+                .get(&oth[0])
+                .and_then(|x| x.as_deref())
+                .filter(|s| !s.is_empty())
+                .or(Some("Oth")),
             txt.trim()
         )
     )
@@ -1249,7 +1257,14 @@ fn render_rel(rel: &[usize], rest: &[String], hid_map: &HashMap<usize, Option<St
             }
         }
         para = lines.join("\n");
-        if ledger.get("rel_lead").and_then(|v| v.as_bool()).unwrap_or(false) {
+        if ledger.get("rel_lead").is_some_and(|v| match v {
+            Value::Bool(b) => *b,
+            Value::Number(n) => n.as_i64().unwrap_or(0) != 0,
+            Value::String(s) => !s.is_empty(),
+            Value::Array(a) => !a.is_empty(),
+            Value::Object(o) => !o.is_empty(),
+            Value::Null => false,
+        }) {
             para = format!(
                 " |\n{}",
                 if para.starts_with(' ') {
@@ -1267,7 +1282,11 @@ fn render_rel(rel: &[usize], rest: &[String], hid_map: &HashMap<usize, Option<St
         "\n<div id=\"related-entries\">\n\n{}\n\n<p>\n{para}\n\n</p>\n</div>\n",
         heading_tag(
             2,
-            hid_map.get(&rel[0]).and_then(|x| x.as_deref()).or(Some("Rel")),
+            hid_map
+                .get(&rel[0])
+                .and_then(|x| x.as_deref())
+                .filter(|s| !s.is_empty())
+                .or(Some("Rel")),
             txt.trim()
         )
     );

@@ -38,10 +38,29 @@ B3.2 判据：`judge` 状态逐字段（slug／status／page_len／n_patches／p
 作废条件：上述任一 Python 文件或 `baseline/en-template/*`、`baseline/entries.json`、`en/**.md` 在迁移期
 有语义变更；出现即重跑本基准并更新哈希。
 
-## 5. 路径修复后的全库现状（2026-12-03）
+## 6. 阶段 C／D 完成（2026-12-03）
 
-`reassemble.py --all` 实跑：`1873` 件，不动点 `1185`／失败 `688`／跳过 `0`。
-失败首差集中在相关条目／文献区，指示 `baseline/en-template/article-ledger.json` 与当前 `en/**.md`
-存在漂移（旧基线 `1873 ok` 产生于 S16 之前且此后 B3.1 一直静默跳过）。工作流切换 Rust 前须先由
-本地会话按现行流程重生正文账并复核；本记录不擅自改基线。
+- 新增 `sep-core/src/assembly/reassemble.rs`（R 主体）、`page.rs`（B3.2 判官／建池）、`cli.rs`（`sep assemble`）；
+  `sep assemble roundtrip|page` 等价 `reassemble.py`／`page_assemble.py`。
+- 夹具 `state/t056-ra-fixtures`（12 件，本地不入库）：无账＋带账两口径的 R 输出与 `convert_from_parts`
+  两遍 md2 逐字节相等（`cargo test assembly::reassemble`）。
+- **全库 parity（Python oracle，`sec` 不计）**：
+  - B3.1：Rust `1185 ok／688 fail／0 skipped`，与 Python **0 条字段差异**；耗时 6m20（Python 10m40，4 核并行）。
+  - B3.2：Rust `1873 pool`，`page_bytes=236108340`、`pool_bytes=123168227`，与基线 **0 条字段差异**；耗时 1m43。
+- 性能修复（顺带，T032 面；不改变 parity）：
+  - `wrap_naked_envs` 逐字符调 fancy `ENV_SPAN_RE.find(rest)`（二次方）→ 仅当 `\begin{` 前缀才调（线性）；
+    实测 `idealism` render 8.6s→0.18s、单件 convert 9.3s→1.1s。
+  - `citations` 按键 fancy 编译（`habermas` keys 32.7s）→ `regex` 定位姓名＋词界手检＋年份窗口试配（0.3s）；
+    `link_citations` 的组扫描同步改写（保持原 `(?<!\])…(?!\()` 语义）。
+  - `base64` 由 `=0.22.1` 对齐到 `=0.23.1`（与 ureq 同版，`cargo deny check` bans 通过）。
+- 删除：`reassemble.py`、`page_assemble.py`、`tools/tests/test_reassemble.py`；`en-roundtrip.yml` ③／③′ 切
+  `sep assemble`，工作流不再出现 `python specs/053...`。
+- **基线刷新**：`results/assembly-scan-all.json` 由旧「1873 ok」（B3.1 静默跳过期）替换为修复后全量实跑
+  （1185 ok／688 fail，已知残差）；`results/page-scan-all.json` 逐字段不变。
+- 路径口径：`--build` 的 H0 由 S16 前 `en/<slug>/index.html` 改为现行 `html/<slug>/index.html`（与 judge 一致）；
+  B3.1 判官的 `notes.html` 仍按 Python 原样取 `en/<slug>/notes.html`（S16 前遗留、恒不存在），本轮为保逐字段
+  parity 不改，随 B3.1 残差专项处置。
+- 遗留（Tier C 留档，不修）：`gap_probe.py`／`oldpool_judge.py` 仍 import 已删的 `page_assemble.py`；
+  `page_layout.py`／`article_build.py`／`assembly_pool.py`／`patch_codec.py` 按 Q1 A 留档，待 T041 退役。
+
 

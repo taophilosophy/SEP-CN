@@ -8,7 +8,7 @@
 **裁定**：采用 **A＝Tier A＋Tier B**。
 
 - **Tier A**：`rules/05/tools.md` 登记的非废弃长期工具（2026-12-03：非测试 112 件＝ported 58／partial 7／missing 36／retire 11；测试 81 件＝已迁 7／余 74）→ 全部 Rust 化。
-- **Tier B**：CI 直接调用、未登记脚本（当前 `specs/053-en-template-audit/bin/reassemble.py`／`page_assemble.py`，T056）→ Rust 化。
+- **Tier B**：CI 直接调用、未登记脚本（`specs/053-en-template-audit/bin/reassemble.py`／`page_assemble.py`，T056）→ 已迁 `sep assemble roundtrip|page`，2026-12-03 删脚本。
 - **Tier C**：`specs/**/bin` 一次性战役脚本（404 个 py）→ 只分类留档；仍被文档调用者升 Tier B，不逐个重写。
 - **Tier D**：`script/` 本地草稿（2.1 GB）→ 不迁，按 T067 清理。
 

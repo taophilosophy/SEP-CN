@@ -71,7 +71,7 @@
 | `test_punct_audit.py` | punct_audit | ported | candidate（Rust 覆盖后可退） |
 | `test_qa_sample.py` | qa_sample | missing | keep（待移植） |
 | `test_qa_scorecard.py` | check_qa_scorecard | missing | keep（待移植） |
-| `test_reassemble.py` | reassemble | unknown | candidate（Rust 覆盖后可退） |
+| `test_reassemble.py` | reassemble | ported | retired（T056：Rust parity 测试覆盖，2026-12-03 删） |
 | `test_rebuild_catalog.py` | common、parser、rebuild_catalog | partial/ported/missing | keep（待移植） |
 | `test_register_audit.py` | register_audit | ported | candidate（Rust 覆盖后可退） |
 | `test_register_lib.py` | check_terms、cnki_query、register_lib、registry_azsort | ported/retire/missing/missing | keep（待移植） |

@@ -89,11 +89,11 @@ fn under(rel: &str, prefixes: &[&str]) -> bool {
     prefixes.iter().any(|p| rel == *p || rel.starts_with(&format!("{p}/")))
 }
 
-fn is_junk_dir(rel: &str, name: &str) -> bool {
+fn is_junk_dir(_rel: &str, name: &str) -> bool {
     JUNK_DIRS.contains(&name)
 }
 
-fn is_junk_file(rel: &str, name: &str) -> bool {
+fn is_junk_file(_rel: &str, name: &str) -> bool {
     JUNK_FILES.contains(&name) || JUNK_SUFFIXES.iter().any(|suffix| name.ends_with(suffix))
 }
 
@@ -248,7 +248,7 @@ pub fn run_cache(
     include_mimosa: bool,
     include_state: bool,
     include_script: bool,
-    include_site: bool,
+    _include_site: bool,
 ) -> Envelope {
     let candidates: [(&str, &str, bool); 13] = [
         (".mimosa", "tool-cache", include_mimosa),
@@ -476,15 +476,7 @@ mod tests {
             .as_nanos();
         let root = std::env::temp_dir().join(format!("sep-clean-test-{}-{tag}-{nanos}", std::process::id()));
         let _ = fs::remove_dir_all(&root);
-        for dir in [
-            "en",
-            "html",
-            "baseline",
-            "state",
-            "tools/__pycache__",
-            "target",
-            "zh",
-        ] {
+        for dir in ["en", "html", "baseline", "state", "tools/__pycache__", "target", "zh"] {
             fs::create_dir_all(root.join(dir)).expect("建 fixture 目录失败");
         }
         for rel in [

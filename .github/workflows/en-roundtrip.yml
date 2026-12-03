@@ -4,7 +4,8 @@ name: EN 互转漂移巡检（HTML ↔ markdown）
 # 相对已提交基线检测变动，有变动时开/更新 issue（specs/053 B3 系列运营化）。
 #
 #   正向 en→md：check_yuanwen_fidelity --gate（I2 重放等值，md ≡ convert(en)）
-#   反向 md→en：specs/053 bin/reassemble.py --all（B3.1 往返不动点 C(R(md))≡md）
+#   反向 md→en：sep assemble roundtrip --all（B3.1 往返不动点 C(R(md))≡md）
+#   页面判定：sep assemble page --all（B3.2 页面级 rule／pool／gap／stale）
 #   根因守卫：divergence.py verify（en/ 与原始钉逐字节一致）
 #
 # “变动”口径＝相对基线扫描（results/assembly-scan-all.json）的**差集**，不是
@@ -38,6 +39,13 @@ jobs:
         with:
           python-version: "3.15"
 
+      - name: 安装 Rust stable
+        run: rustup toolchain install stable --profile minimal
+
+      - name: 构建 sep（B3 装配全 Rust 执行）
+        working-directory: sep-core
+        run: cargo build --release --locked
+
       - name: ① en 钉核验（en/ ↔ 原始钉）
         id: divergence
         continue-on-error: true
@@ -69,25 +77,35 @@ jobs:
           fi
           tail -n 1 "$RUNNER_TEMP/patches.json" || true
 
-      - name: ③ 逆向装配全库（B3.1 往返不动点，约 12–20 分钟）
+      - name: ③ 逆向装配全库（B3.1 往返不动点）
         id: assemble
         continue-on-error: true
         run: |
           set -o pipefail
-          python -u specs/053-en-template-audit/bin/reassemble.py --all \
-            --out "$RUNNER_TEMP/assembly-scan.json" 2>&1 \
-            | tail -n 40 | tee "$RUNNER_TEMP/assembly.log" || true
-          test -f "$RUNNER_TEMP/assembly-scan.json" && echo "ok=1" >> "$GITHUB_OUTPUT" || echo "ok=0" >> "$GITHUB_OUTPUT"
+          ./sep-core/target/release/sep --root . --quiet assemble roundtrip --all \
+            --out "$RUNNER_TEMP/assembly-scan.json" || true
+          if [ -f "$RUNNER_TEMP/assembly-scan.json" ]; then
+            jq -r '"B3.1 \(.total) 件：不动点 \(.ok)／失败 \(.fail)／跳过 \(.skipped)"' \
+              "$RUNNER_TEMP/assembly-scan.json" | tee "$RUNNER_TEMP/assembly.log"
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+          fi
 
-      - name: ③′ B3.2 页面级判定（只读判官，约 10 分钟）
+      - name: ③′ B3.2 页面级判定（只读判官）
         id: page
         continue-on-error: true
         run: |
           set -o pipefail
-          python -u specs/053-en-template-audit/bin/page_assemble.py --all \
-            --out "$RUNNER_TEMP/page-scan.json" 2>&1 \
-            | tail -n 20 | tee "$RUNNER_TEMP/page.log" || true
-          test -f "$RUNNER_TEMP/page-scan.json" && echo "ok=1" >> "$GITHUB_OUTPUT" || echo "ok=0" >> "$GITHUB_OUTPUT"
+          ./sep-core/target/release/sep --root . --quiet assemble page --all \
+            --out "$RUNNER_TEMP/page-scan.json" || true
+          if [ -f "$RUNNER_TEMP/page-scan.json" ]; then
+            jq -r '"B3.2 \(.total) 件：\(.counts | to_entries | map("\(.key) \(.value)") | join("／"))；池 \(.pool_bytes) B / 页 \(.page_bytes) B"' \
+              "$RUNNER_TEMP/page-scan.json" | tee "$RUNNER_TEMP/page.log"
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: ④ 与基线对比（变动＝差集）
         id: drift
@@ -134,7 +152,7 @@ jobs:
                  --json number --jq '.[0].number' 2>/dev/null || true)
           {
             echo "运行：[${GITHUB_RUN_ID}](https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID})"
-            echo "核验链：en 钉（divergence verify）→ I2 正向重放（fidelity --gate）→ 补丁池体检（check_en_patches --strict）→ B3.1 逆向装配（reassemble --all）→ B3.2 页面判定（page_assemble --all）"
+            echo "核验链：en 钉（divergence verify）→ I2 正向重放（fidelity --gate）→ 补丁池体检（check_en_patches --strict）→ B3.1 逆向装配（sep assemble roundtrip）→ B3.2 页面判定（sep assemble page）"
             if [ "${{ steps.patches.outputs.ok }}" = "1" ]; then
               echo "补丁池体检（ADR-0085）：通过"
             else

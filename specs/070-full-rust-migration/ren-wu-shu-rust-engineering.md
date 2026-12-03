@@ -228,7 +228,7 @@
 - **目标**：登记在册的长期脚本与 CI 调用脚本全部由 `sep` 承担；Python 仅存于明确退役／一次性留档。
 - **范围**（分层，Q1 已裁 **A**：Tier A＋B）：
   - **Tier A**：`rules/05/tools.md` 登记的非废弃长期工具（当前非测试 112 件：ported 58／partial 7／missing 36／retire 11）。
-  - **Tier B**：CI 直接调用的脚本（当前 `specs/053` 的 `reassemble.py`／`page_assemble.py`，T056）。
+  - **Tier B**：CI 直接调用的脚本（`specs/053` 的 `reassemble.py`／`page_assemble.py`，T056；2026-12-03 已迁 `sep assemble` 并删脚本）。
   - **Tier C**：`specs/**/bin` 一次性战役脚本（当前 404 个 py，含 `specs/001`、`005`、`007`–`011` 等）；不逐个重写，按“一次性／留档／仍被文档调用”分类，后者升 Tier B。
   - **Tier D**：`script/` 本地草稿（2.1 GB，已 gitignore）；不迁，按 T067 清理。
 - **任务**：

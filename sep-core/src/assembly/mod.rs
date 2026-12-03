@@ -4,9 +4,11 @@
 //! 试金石 `leucippus`／`david`／`evolution`／`incommensurability`（补丁件）。
 
 pub mod article;
+pub mod cli;
 pub mod codec;
 pub mod difflib;
 pub mod ledger;
+pub mod page;
 pub mod page_layout;
 pub mod pool;
 pub mod reassemble;
@@ -19,6 +21,7 @@ mod parity_tests {
     use std::path::PathBuf;
 
     const TRIAL: [&str; 4] = ["leucippus", "david", "evolution", "incommensurability"];
+    const AB_EXTRA: [&str; 4] = ["feminist-science", "friedrich-lange", "plato-ethics", "realism"];
 
     fn repo_root() -> PathBuf {
         PathBuf::from(env!("CARGO_MANIFEST_DIR"))
@@ -75,7 +78,7 @@ mod parity_tests {
             eprintln!("跳过：无 state/t056-ab-fixtures（本地生成，不入库）");
             return;
         }
-        for slug in TRIAL {
+        for slug in TRIAL.into_iter().chain(AB_EXTRA) {
             let flat = std::fs::read_to_string(dir.join(format!("{slug}.flat.html"))).expect("flat");
             let ledger: serde_json::Value = serde_json::from_str(
                 &std::fs::read_to_string(dir.join(format!("{slug}.ledger.json"))).expect("ledger"),

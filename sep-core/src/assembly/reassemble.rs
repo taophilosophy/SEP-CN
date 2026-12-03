@@ -46,7 +46,7 @@ static STAR2_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*\*([^*
 static STAR1_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*([^*\n]+)\*").unwrap());
 static NEST_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^>(?:\s|$)").unwrap());
 static STRIP_IMG_SRC_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)(<img\b[^>]*\ssrc=)\.\./assets/[a-z0-9-]+/").unwrap());
+    LazyLock::new(|| Regex::new(r#"(?i)(<img\b[^>]*\ssrc=")\.\./assets/[a-z0-9-]+/"#).unwrap());
 static MATH_GREEK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\\([A-Za-z]+)|[\u{0370}-\u{03FF}]").unwrap());
 static CITE_ANY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[^\]]*\]").unwrap());
 static VIS_NUM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\d+\]").unwrap());
@@ -928,7 +928,7 @@ impl Reassembler {
             if name == "em" {
                 return format!("<{}>{}</{}>", self.ital, glyph, self.ital);
             }
-            return format!(r"\({name}\)");
+            return format!("{}\\{name}{}", "\\(", "\\)");
         }
         if fullmatch(&GREEK_WORD_RE, inner)
             && inner.chars().count() == 1
@@ -940,7 +940,7 @@ impl Reassembler {
                 return format!("<{}>{}</{}>", self.ital, inner, self.ital);
             }
             let name = self.greek_next(ch);
-            return format!(r"\({}\)", name.unwrap_or_else(|| "None".to_string()));
+            return format!("{}\\{}{}", "\\(", name.unwrap_or_else(|| "None".to_string()), "\\)");
         }
         format!("<{}>{}</{}>", self.ital, inner, self.ital)
     }
@@ -1687,7 +1687,7 @@ impl Reassembler {
                     if name == "em" {
                         format!("<{ital}>{glyph}</{ital}>")
                     } else {
-                        format!(r"\({name}\)")
+                        format!("{}\\{name}{}", "\\(", "\\)")
                     }
                 } else {
                     c[0].to_string()
@@ -1864,7 +1864,7 @@ fn is_note_def_key(k: &str) -> bool {
     true
 }
 
-fn is_block_start(ln: &str) -> bool {
+pub(crate) fn is_block_start(ln: &str) -> bool {
     let s = ln.trim();
     s.is_empty()
         || s.starts_with('>')
@@ -2203,8 +2203,15 @@ impl Reassembler {
 
 /// md 全文 → 正文 HTML（`assemble` 的 `ra.reassemble_article` 入口）。
 pub fn reassemble_article(md: &str, authors: &[String], led: Option<&Value>) -> String {
+    reassemble_with_misses(md, authors, led).0
+}
+
+/// 同 [`reassemble_article`]，并返回未消费的内部链接账条目（`link_misses`）。
+pub fn reassemble_with_misses(md: &str, authors: &[String], led: Option<&Value>) -> (String, Vec<(String, String)>) {
     let mut ra = Reassembler::new();
-    ra.run(md, authors, led)
+    let html = ra.run(md, authors, led);
+    let misses = ra.link_misses();
+    (html, misses)
 }
 
 /// 同源求值：复刻 `convert_entry` 主链（`convert_from_parts` 同式）。
@@ -2216,10 +2223,14 @@ pub fn convert_from_parts(
     notes_html: Option<&str>,
 ) -> String {
     let authors: Vec<&String> = authors.iter().filter(|a| !a.trim().is_empty()).collect();
+    let timing = std::env::var_os("SEP_T056_TIMING").is_some();
+    let t0 = std::time::Instant::now();
     let article = yuanwen::strip_closed_comments(article_html);
     let (article, stash) = yuanwen::protect_cross_block_math(&article);
+    let t1 = std::time::Instant::now();
     let mut ctx = yuanwen::render::Ctx::new(slug);
     yuanwen::render::render_blocks(&yuanwen::extract_blocks_raw(&article), &mut ctx, false);
+    let t2 = std::time::Instant::now();
     let mut md = ctx.out.join("\n").trim().to_string();
     if !md.starts_with("# ") {
         md = format!("# {title}\n\n{md}");
@@ -2239,6 +2250,7 @@ pub fn convert_from_parts(
         }
     }
     let keys = yuanwen::citations::build_cite_keys(&ctx.bib_entries, Some(slug), true);
+    let t3 = std::time::Instant::now();
     if !keys.is_empty() {
         let (linked, _markers, _used) = yuanwen::citations::link_citations(&md, &keys);
         md = linked;
@@ -2249,6 +2261,17 @@ pub fn convert_from_parts(
                 .map(|k| format!("[^{}]: {}", k.key, k.text))
                 .collect::<Vec<_>>()
                 .join("\n\n"),
+        );
+    }
+    let t4 = std::time::Instant::now();
+    if timing {
+        eprintln!(
+            "[t056-convert] {slug} strip+protect={:.2}s render={:.2}s keys={:.2}s link={:.2}s blocks={}",
+            (t1 - t0).as_secs_f64(),
+            (t2 - t1).as_secs_f64(),
+            (t3 - t2).as_secs_f64(),
+            (t4 - t3).as_secs_f64(),
+            ctx.out.len()
         );
     }
     yuanwen::restore_cross_block_math(&md, &stash)
@@ -2414,7 +2437,7 @@ fn plan_ital_greek(
                     && m.start() == 0
                 {
                     out.push_str(m.as_str());
-                    i += m.end();
+                    i += m.as_str().chars().count();
                     matched = true;
                     break;
                 }
@@ -2449,12 +2472,12 @@ fn plan_ital_greek(
                     if let Some(nm) = nm {
                         names.push((cp, nm));
                         out.push_str(&format!("*\x15{}\x15*", names.len() - 1));
-                        i += m.get(0).map(|g| g.end()).unwrap_or(0);
+                        i += m.get(0).map(|g| g.as_str().chars().count()).unwrap_or(0);
                         continue;
                     }
                 }
                 out.push_str(m.get(0).map(|g| g.as_str()).unwrap_or(""));
-                i += m.get(0).map(|g| g.end()).unwrap_or(0);
+                i += m.get(0).map(|g| g.as_str().chars().count()).unwrap_or(0);
                 continue;
             }
             out.push(c);
@@ -2514,7 +2537,20 @@ mod tests {
             eprintln!("跳过：无 state/t056-ra-fixtures（本地生成，不入库）");
             return;
         }
-        for slug in ["leucippus", "david", "evolution", "incommensurability"] {
+        for slug in [
+            "leucippus",
+            "david",
+            "evolution",
+            "incommensurability",
+            "algebra",
+            "anaphora",
+            "action",
+            "feminist-science",
+            "friedrich-lange",
+            "nonwellfounded-set-theory",
+            "plato-ethics",
+            "realism",
+        ] {
             let md0 = read(&dir.join(format!("{slug}.md0")));
             let meta: Value = serde_json::from_str(&read(&dir.join(format!("{slug}.meta.json")))).expect("meta");
             let authors: Vec<String> = meta["authors"]

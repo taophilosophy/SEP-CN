@@ -69,6 +69,7 @@ cargo deny check
 | `sep fetch entry`／`fetch catalog` | `tools/fetch_entry.py`／`fetch_catalog.py` | R5（T072） | `fetch_entry_parse`／`fetch_catalog_parse` |
 | `sep fetch audit`／`fetch drift` | `tools/fetch_audit.py`／`catalog_drift.py` | R5（T072/T073） | `fetch_audit`／`catalog_drift` |
 | `sep audit --axis qN` | 六轴 `*_audit.py` | R7（T090–T093） | 待录 |
+| `sep assemble roundtrip`／`assemble page` | `specs/053-en-template-audit/bin/reassemble.py`／`page_assemble.py` | T056（070 W6） | 无黄金案例；parity 夹具 `state/t056-ra-fixtures`（本地）＋`cargo test assembly::reassemble` |
 | `sep golden` | `tools/golden/run_golden.py`（Rust 回放半） | 070-5（T040） | 全部 31 例 |
 
 ### 黄金回放（070-5 T040）
