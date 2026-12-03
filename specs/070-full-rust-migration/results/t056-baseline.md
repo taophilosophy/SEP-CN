@@ -31,9 +31,17 @@ B3.2 判据：`judge` 状态逐字段（slug／status／page_len／n_patches／p
 ## 4. 分阶段与作废条件
 
 1. 阶段 A（已完成）：`strutil`／`difflib`（SequenceMatcher 等价）／`page_layout`／`patch_codec`／`assembly_pool`。
-2. 阶段 B：`article_build`（正文段脚手架）。
+2. 阶段 B（已完成）：`article_build`＋`article_ledger` 的表块扫描／嵌套暂存；4 件试金石正文装配与 Python 逐字节相等。
 3. 阶段 C：`reassemble`（R(md) 主体与 B3.1 判官）。
 4. 阶段 D：`page_assemble` CLI、工作流切换、删两脚本与依赖模块。
 
 作废条件：上述任一 Python 文件或 `baseline/en-template/*`、`baseline/entries.json`、`en/**.md` 在迁移期
 有语义变更；出现即重跑本基准并更新哈希。
+
+## 5. 路径修复后的全库现状（2026-12-03）
+
+`reassemble.py --all` 实跑：`1873` 件，不动点 `1185`／失败 `688`／跳过 `0`。
+失败首差集中在相关条目／文献区，指示 `baseline/en-template/article-ledger.json` 与当前 `en/**.md`
+存在漂移（旧基线 `1873 ok` 产生于 S16 之前且此后 B3.1 一直静默跳过）。工作流切换 Rust 前须先由
+本地会话按现行流程重生正文账并复核；本记录不擅自改基线。
+
