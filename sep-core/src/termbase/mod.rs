@@ -4,6 +4,7 @@ pub mod fold;
 pub mod md;
 pub mod tbx;
 
+mod coverage;
 mod extract;
 mod render;
 mod write;
@@ -137,6 +138,11 @@ pub enum TermbaseCommand {
         #[arg(long, default_value = "terms")]
         kind: String,
     },
+    /// 术语落地全覆盖核验（英文源出现、中文零变体＝未落实；只报告）
+    Coverage {
+        /// 指定词条（默认全部非存根；接受 zh/<letter>/<slug>.md 或 <letter>/<slug>.md）
+        docs: Vec<String>,
+    },
 }
 
 pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
@@ -237,5 +243,6 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
         ),
         TermbaseCommand::Render { kind, check } => render::run(root, &kind, check),
         TermbaseCommand::CheckMd { kind } => render::check_md(root, &kind),
+        TermbaseCommand::Coverage { docs } => coverage::run(root, &docs),
     }
 }

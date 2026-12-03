@@ -75,15 +75,20 @@ static FOREIGN_WORDS: LazyLock<HashSet<&'static str>> = LazyLock::new(|| {
 });
 
 #[derive(Debug, Clone)]
-struct Row {
-    term: String,
-    orig: Option<String>,
-    trans: String,
-    first: String,
+pub(crate) struct Row {
+    pub(crate) term: String,
+    pub(crate) orig: Option<String>,
+    pub(crate) trans: String,
+    pub(crate) first: String,
+    pub(crate) basis: String,
     #[allow(dead_code)]
-    basis: String,
-    date: String,
-    line: usize,
+    pub(crate) date: String,
+    pub(crate) line: usize,
+}
+
+/// 供术语覆盖核验等消费方读取登记册行（与门禁同一解析口径）。
+pub(crate) fn registry_rows(path: &Path) -> Vec<Row> {
+    parse_registry(path).0
 }
 
 #[derive(Debug, Serialize)]

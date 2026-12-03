@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 6,
-   "missing": 19,
-   "ported": 76
+   "missing": 18,
+   "ported": 77
   },
   "batch": {
    "T041": 1,
@@ -935,9 +935,9 @@
    "purpose": "术语落地全覆盖核验（specs/008 常态流程，2026-10-31）。",
    "chain": "term",
    "batch": "T036",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "术语落地覆盖"
+   "notes": "术语落地覆盖；2026-12-04：`sep termbase coverage` 已迁；按 zh/<letter>/<slug> 布局解析（修 Python 根级 [a-z1]/ 失效）；14 词条／14221 行／677 缺口与 Python 修正版逐字段全等"
   },
   {
    "path": "tools/term_flow.py",
