@@ -4,7 +4,7 @@
 
 ## 1 SBOM
 
-1. 每次 release 生成 crate 清单 SBOM（SPDX 3.0 或 CycloneDX 1.7，二选一并在 release note 记录理由）。
+1. 每次 release 生成 crate 清单 SBOM，格式为 SPDX 3.0.1（Q6 裁 B；不用 CycloneDX），并在 release note 记录版本与生成器。
 2. 字段至少含：组件名、版本、许可证、来源（registry）、哈希；传递依赖全列。
 3. SBOM 与二进制同归档；缺失不阻断 Python 门禁，只阻断 Rust 发布件。
 

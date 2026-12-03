@@ -67,14 +67,14 @@
 
 ## Q6 SBOM／签名：B（2026-12-03）
 
-**裁定**：采用 **B——SPDX 3.0＋GitHub attestation＋SHA-256 checksum**。
+**裁定**：采用 **B——SPDX 3.0.1＋GitHub attestation＋SHA-256 checksum**。
 
-- SBOM 用 SPDX 3.0；生成器候选 `cargo-spdx`／`syft`，过 ≥3 件试金石后定；ISO/IEC 5962 版本对应关系待核，不声称 SPDX 3.0 已获 ISO 编号。
+- SBOM 用 SPDX 3.0.1；生成器候选 `cargo-spdx`／`syft`，过 ≥3 件试金石后定；ISO/IEC 5962:2021 对应 SPDX 2.2.1，SPDX 3.0.x 非 ISO 编号；ISO/IEC 5962 Ed.2（对应 SPDX 3.0）2026-12 处 60.00 付印，发布后另评，不声称已获号。
 - GitHub `actions/attest-build-provenance` 出 SLSA provenance；SHA-256 checksums 随 release。
 - 不用 CycloneDX，不用 cosign 额外签名。
 - release note 记录 `rustc -V`、`Cargo.lock` 哈希、SPDX 文件与校验和。
 
-**影响**：T065 发布链按 SPDX 3.0 落地；`SUPPLY-CHAIN.md` 从草案转正时同步格式选择与证据；T070 把该规则写入既有规则。
+**影响**：T065 发布链按 SPDX 3.0.1 落地；`SUPPLY-CHAIN.md` 从草案转正时同步格式选择与证据；T070 把该规则写入既有规则。
 
 ## 任务增补：T070（2026-12-03）
 
@@ -114,7 +114,7 @@
 | `cargo-nextest` | 测试运行器 | 本地；可选 CI | 与 `cargo test` 同 pass／fail |
 | `cargo-llvm-cov` | 覆盖率 | 本地／CI 报告 | 基线＋ratchet；未裁阈值前不硬拦 |
 | `zizmor` | Actions 安全分析 | 本地；进 CI 须增 §7.2 行 | 只产报告；规则稳定前不阻断 |
-| `cargo-spdx`／`syft` | SPDX 3.0 SBOM | release | 钉版；SPDX 3.0 校验；不声称 ISO 编号 |
+| `cargo-spdx`／`syft` | SPDX 3.0.1 SBOM | release | 钉版；SPDX 3.0.1 校验；不声称 ISO 编号 |
 | `cargo-bloat` | 体积分析 | 本地／报告 | 对照 10 MB 预算 |
 | `cargo-machete`／`cargo-shear` | 未用依赖 | 本地／审计 | 只产候选，人工裁定 |
 | `cargo-semver-checks` | API 兼容 | lib 化后 | 仅公共 API；基线前不阻断 |

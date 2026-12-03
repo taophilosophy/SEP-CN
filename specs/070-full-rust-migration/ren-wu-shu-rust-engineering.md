@@ -68,8 +68,8 @@
 ### 0.7 适用规范基线（初筛，T063 定稿）
 
 - 已登记可复用：ISO/IEC/IEEE 12207:2026（C45／S21）、ISO/IEC/IEEE 29148:2018（C50）、ISO/IEC/IEEE 15289:2019（C52）、ISO/IEC/IEEE 26514:2022（C51）、ISO 15489-1／GB/T 26162（记录管理）、ISO/IEC 11179-5（标识）。
-- 候选待核证：ISO/IEC 25010:2023（仅 `sep-core` 软件产品质量，不用于译文质量）、ISO/IEC 25040、ISO/IEC/IEEE 29119 系列、ISO/IEC 5055、ISO/IEC 27001／27002（参考，不认证）、ISO/IEC 5230（OpenChain）、ISO/IEC 5962（SPDX）、GB/T 8567（软件文档）、GB/T 25000.51（SQuaRE 就绪可用软件产品）、GB/T 22239（等级保护，适用性待裁）、GB/T 38674（应用软件安全编程，待核）。
-- 行业框架：SLSA v1.0、OpenSSF Scorecard、NIST SSDF SP 800-218、SPDX 3.0（Q6 裁 B；CycloneDX 1.7／ECMA-424 列为备选不采用）、Sigstore／in-toto、REUSE 3.3、SemVer 2.0.0、Keep a Changelog 1.1.0、Conventional Commits 1.0.0。
+- 候选待核证：ISO/IEC 25010:2023（仅 `sep-core` 软件产品质量，不用于译文质量）、ISO/IEC 25040、ISO/IEC/IEEE 29119 系列、ISO/IEC 5055、ISO/IEC 27001／27002（参考，不认证）、ISO/IEC 5230（OpenChain）、ISO/IEC 5962（SPDX 2.2.1）、GB/T 8567（软件文档）、GB/T 25000.51（SQuaRE 就绪可用软件产品）、GB/T 22239（等级保护，适用性待裁）、GB/T 38674（应用软件安全编程，待核）。
+- 行业框架：SLSA v1.0、OpenSSF Scorecard、NIST SSDF SP 800-218、SPDX 3.0.1（Q6 裁 B；CycloneDX 1.7／ECMA-424 列为备选不采用）、Sigstore／in-toto、REUSE 3.3、SemVer 2.0.0、Keep a Changelog 1.1.0、Conventional Commits 1.0.0。
 - 规则：候选标准未按 `rules/03` 核证并写入 `rules/standards.json` 前，**不得**作为验收依据或对外声称“符合”。
 
 ## 1 现状基线（2026-12-03 实测，T063 复核）
@@ -117,7 +117,7 @@
 | 结构质量 | ISO/IEC 5055:2021 | 候选 | 自动源码质量度量 | clippy／Sonar | 缺度量基线与阈值 |
 | 安全治理 | ISO/IEC 27001:2022／27002:2022 | 候选（参考，不认证） | 访问控制、供应链、事件 | `.github/SECURITY.md`、dependabot | 缺资产清单／风险评估／事件演练 |
 | 许可合规 | ISO/IEC 5230:2020 | 候选 | 开源许可合规程序 | `deny.toml`、LICENSE | 缺 OpenChain 式程序与培训记录 |
-| SBOM | SPDX 3.0（Q6 裁 B）；ISO/IEC 5962:2021 版本对应待核 | 已裁 B | 依赖清单与许可证 | `SUPPLY-CHAIN.md` 草案 | 未生成、未随 release 归档 |
+| SBOM | SPDX 3.0.1（Q6 裁 B）；ISO/IEC 5962:2021 对应 SPDX 2.2.1；SPDX 3.0.x 非 ISO 编号 | 已裁 B | 依赖清单与许可证 | `SUPPLY-CHAIN.md` 草案 | 未生成、未随 release 归档 |
 | 供应链 | SLSA v1.0／NIST SSDF／OpenSSF Scorecard | 候选 | 构建出处、基线加固、度量 | 无 | 无 provenance、无 scorecard 基线 |
 | 文档（GB） | GB/T 8567（版本待核） | 候选 | 软件文档编制 | README／specs | 缺软件设计／测试／运维文档 |
 | 质量（GB） | GB/T 25000.51（版本待核） | 候选 | 就绪可用软件产品质量要求与测试 | 无 | 需映射功能／性能／安全指标 |
@@ -187,7 +187,7 @@
   2. 构建配置：workspace `[workspace.lints]`、`[workspace.dependencies]`、`[profile.release]`（LTO／codegen-units／strip／panic）、`[profile.dev]`；`cargo fmt --check`、`cargo clippy -D warnings -D unsafe_code`、`cargo doc` 入 CI。
   3. 依赖治理：`DEPENDENCIES.md` 逐项用途／许可证／替代方案／体积／MSRV；`cargo tree -d` 清零或白名单；`cargo deny` 收紧（`multiple-versions`、`bans`、`sources`）；`cargo machete`／`cargo shear` 查未用依赖；锁文件升级策略。
   4. 可复现：`--locked`、`--remap-path-prefix`、`SOURCE_DATE_EPOCH`、strip；两次净构 SHA-256 比对；非确定性逐项登记。
-  5. 供应链（**Q6 已裁 B**）：SBOM 用 **SPDX 3.0**（生成器候选 `cargo-spdx`／`syft`，过 ≥3 件试金石后定；ISO/IEC 5962 版本对应关系待核，不声称 SPDX 3.0 已获 ISO 编号）；`cargo auditable`；GitHub attest-build-provenance（SLSA）；SHA-256 checksums；release note 记 `rustc -V` 与锁文件哈希；不用 CycloneDX／cosign。
+  5. 供应链（**Q6 已裁 B**）：SBOM 用 **SPDX 3.0.1**（生成器候选 `cargo-spdx`／`syft`，过 ≥3 件试金石后定；ISO/IEC 5962:2021 对应 SPDX 2.2.1，SPDX 3.0.x 非 ISO 编号；ISO/IEC 5962 Ed.2（对应 SPDX 3.0）2026-12 处 60.00 付印，发布后另评，不声称已获号）；`cargo auditable`；GitHub attest-build-provenance（SLSA）；SHA-256 checksums；release note 记 `rustc -V` 与锁文件哈希；不用 CycloneDX／cosign。
   6. 体积与性能：`cargo bloat` 基线；二进制预算（建议 ≤10 MB）；cold／warm 构建时间基线；`cargo build --timings` 热点。
 - **验收**：`cargo fmt --check`／`clippy`／`test`／`deny`／`doc` 全绿；`cargo tree -d` 为空或有白名单；SBOM＋provenance＋checksums 随 release；两次净构字节一致；二进制与构建时间在预算内；`DEPENDENCIES.md` 覆盖全部直接依赖。
 - **证据**：`DEPENDENCIES.md`、SBOM、provenance、checksums、两次净构哈希、`cargo bloat` 报告、CI 运行记录。
@@ -373,7 +373,7 @@
 | `cargo-nextest` | 测试运行器 | 本地；可选 CI | 与 `cargo test` 同 pass／fail；不改变门禁判据 |
 | `cargo-llvm-cov` | 覆盖率 | 本地／CI 报告 | 先建基线＋ratchet；未裁阈值前不硬拦 |
 | `zizmor` | GitHub Actions 安全分析 | 本地；进 CI 须归“分析”类并增 §7.2 行 | 只产报告；规则稳定前不阻断 |
-| `cargo-spdx`／`syft` | SPDX 3.0 SBOM | release | 钉版；SPDX 3.0 校验；不声称 ISO 编号 |
+| `cargo-spdx`／`syft` | SPDX 3.0.1 SBOM | release | 钉版；SPDX 3.0.1 校验；不声称 ISO 编号 |
 | `cargo-bloat` | 体积分析 | 本地／报告 | 基线；对照 10 MB 预算 |
 | `cargo-machete`／`cargo-shear` | 未用依赖 | 本地／审计 | 只产候选，人工裁定 |
 | `cargo-semver-checks` | API 兼容 | lib 化后本地／CI | 仅公共 API；基线前不阻断 |
@@ -416,7 +416,7 @@
 | Q3 | “符合标准”口径 | 对标＋条款映射＋证据；或认证 | **已裁 A（2026-12-03）**：条款级对标，不认证；矩阵逐条给证据与偏离 | 决定 T063 交付形态 |
 | Q4 | 项目结构 | 单 crate；workspace＋单 crate；workspace＋lib＋bin | **已裁 C（2026-12-03）**：workspace＋lib＋bin，分 C1（workspace）／C2（lib＋bin）两步 | 决定 T064 改动面；C2 前并行仍受 `main.rs` 单点限制 |
 | Q5 | MSRV／工具链 | 保持 1.100；或降至 edition 2024 最低 1.85；或滚动 latest stable | **已裁 C（2026-12-03）**：滚动 latest stable，不钉版本、不承诺 MSRV；可复现限同一 rustc 版本 | 决定 T065 工具链与 CI；跨版本不承诺字节一致 |
-| Q6 | SBOM／签名 | SPDX 3.0 或 CycloneDX 1.7；GitHub attestation 或 Sigstore | **已裁 B（2026-12-03）**：SPDX 3.0＋GitHub attestation＋SHA-256；不用 CycloneDX／cosign | 决定 T065 发布链 |
+| Q6 | SBOM／签名 | SPDX 3.0.1 或 CycloneDX 1.7；GitHub attestation 或 Sigstore | **已裁 B（2026-12-03）**：SPDX 3.0.1＋GitHub attestation＋SHA-256；不用 CycloneDX／cosign | 决定 T065 发布链 |
 | Q7 | 预算数值 | target 3 GB／CI 5 GB／.mimosa 1 GB／script 500 MB／state 500 MB／二进制 10 MB | **已裁 C（2026-12-03）从宽档**：target 4 GB／CI 5 GB／.mimosa 1 GB／script 1 GB／state 1 GB／二进制 10 MB；按需清理，不自动删除 | 决定 T066／T067 红线与清理频率 |
 | Q8 | 第三方 Rust 工具 | 允许 sccache／nextest／llvm-cov／zizmor／cargo-spdx／syft 等 | **已裁 A（2026-12-03）**：允许作构建／测试／审计辅助；钉版、理由、可替换；不进 Q2 白名单、不承载门禁判据 | 决定 T065／T069 工具面 |
 

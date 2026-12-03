@@ -1,6 +1,6 @@
 {
  "schema": "sep-cn-standards/2",
- "date": "2026-11-25",
+ "date": "2026-12-03",
  "note": "双层登记：cited＝引用事实（标准号/版本状态/落点/来源/检索日）；adopted＝采纳三元组（承接规则与工具）；deviations＝合法偏离；not_adopted＝明确不采纳。README 标准表由 tools/standards_table.py 从 cited 生成（标记区间）。V5 校验 rules 正文引用可解析。",
  "categories": {
   "翻译质量": [
@@ -894,6 +894,32 @@
    "owner": "rules/04",
    "source": "iso.org/standard/5446.html",
    "checked": "2026-11-29"
+  },
+  {
+   "id": "C68",
+   "std": "SPDX 3.0.1",
+   "std_key": [
+    "SPDX 3.0.1"
+   ],
+   "title": "System Package Data Exchange (SPDX) Specification v3.0.1",
+   "status": "现行（2024-12 维护版；ISO/IEC 5962:2021 对应 SPDX 2.2.1；SPDX 3.0.x 非 ISO 编号）",
+   "domain": "供应链安全",
+   "owner": "sep-core/SUPPLY-CHAIN.md（T065 转正）；rules/05/rust-engineering.md（T070 建）",
+   "source": "spdx.github.io/spdx-spec/v3.0.1/",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C69",
+   "std": "ISO/IEC 5962:2021",
+   "std_key": [
+    "ISO/IEC 5962"
+   ],
+   "title": "信息技术——SPDX 规范 v2.2.1",
+   "status": "现行（2021；对应 SPDX 2.2.1；Ed.2 对应 SPDX 3.0，2026-12 处 60.00 付印）",
+   "domain": "供应链安全",
+   "owner": "sep-core/SUPPLY-CHAIN.md（T065 转正）",
+   "source": "iso.org/standard/81870.html",
+   "checked": "2026-12-03"
   }
  ],
  "adopted": [
