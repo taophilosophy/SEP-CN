@@ -841,7 +841,8 @@ fn collect_docs(root: &Path) -> Vec<PathBuf> {
         if !parts.is_empty()
             && (EXCLUDE_DIRS.contains(&parts[0])
                 || EXCLUDE_DIRS_EXTRA.contains(&parts[0])
-                || rel_str.starts_with('.'))
+                || rel_str.starts_with('.')
+                || parts.contains(&"target"))
         {
             return;
         }

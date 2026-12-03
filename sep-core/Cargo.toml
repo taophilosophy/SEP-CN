@@ -8,7 +8,7 @@ license.workspace = true
 
 [[bin]]
 name = "sep"
-path = "src/main.rs"
+path = "src/bin/sep.rs"
 
 [dependencies]
 clap.workspace = true
