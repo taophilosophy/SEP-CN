@@ -10,6 +10,7 @@ name = "sep"
 path = "src/bin/sep.rs"
 
 [dependencies]
+pyipaddress-rs.workspace = true
 clap.workspace = true
 fancy-regex.workspace = true
 tokio.workspace = true

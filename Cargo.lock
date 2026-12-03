@@ -427,6 +427,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "pyipaddress-rs"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a0932f97bfc543e0668dcdf733927b3c1e7ee8d70d0f7bb526f6d7a7766b2a60"
+
+[[package]]
 name = "quote"
 version = "1.0.47"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -539,6 +545,7 @@ version = "0.1.0"
 dependencies = [
  "clap",
  "fancy-regex",
+ "pyipaddress-rs",
  "rayon",
  "regex",
  "serde",

@@ -15,6 +15,7 @@
 | `unicode-normalization` | 0.1 | Unicode 归一化 | MIT OR Apache-2.0 | 自研表 | 术语与文本比较 |
 | `unicode-casefold` | 0.2 | Unicode case folding | MIT OR Apache-2.0 | `unicode-normalization` | 术语大小写归一 |
 | `ureq` | =3.5.2 | 同步 HTTP 抓取 | MIT OR Apache-2.0 | `reqwest` | 精确钉版；rustls＋ring；CDLA 根证书见 ADR-0101 |
+| `pyipaddress-rs` | =0.1.0 | IP 公网分类（SSRF 护栏） | MIT | 手写 IANA 特殊地址表／`ipnet` | CPython `ipaddress` 移植；`is_global` 与 Python 同表；仅 `net_guard` 使用 |
 
 ## 审计工具（非运行时依赖）
 

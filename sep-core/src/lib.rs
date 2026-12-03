@@ -675,6 +675,10 @@ pub enum CheckCommand {
     Math {
         slugs: Vec<String>,
     },
+    /// 外部链接公网护栏（SSRF；只校验不抓取）
+    NetGuard {
+        urls: Vec<String>,
+    },
     Mulu,
     /// 渲染残留物扫描（裸 `**`／`[^`／`](`／`@@M`）
     RenderArtifacts {
@@ -1100,6 +1104,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     CheckCommand::Academic { docs, strict } => checks::academic::run(root, docs.as_deref(), strict),
                     CheckCommand::MathZh { strict, paths } => checks::math_zh::run(root, &paths, strict),
                     CheckCommand::Math { slugs } => checks::math::run(root, &slugs),
+                    CheckCommand::NetGuard { urls } => checks::net_guard::run(root, &urls),
                     CheckCommand::Mulu => checks::mulu::run(root),
                     CheckCommand::RenderArtifacts { dir } => {
                         let (data, has) = checks::render_artifacts::scan(root, dir.as_deref());

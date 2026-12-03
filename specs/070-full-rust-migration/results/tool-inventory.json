@@ -9,8 +9,8 @@
   "tests": 82,
   "rust": {
    "retire": 11,
-   "partial": 7,
-   "missing": 32,
+   "partial": 8,
+   "missing": 31,
    "ported": 62
   },
   "batch": {
@@ -715,9 +715,9 @@
    "purpose": "外部链接的公网可达性护栏（链接检查器用，2026-11-28 安全审计）。",
    "chain": "shared",
    "batch": "T039",
-   "rust": "missing",
+   "rust": "partial",
    "deps": [],
-   "notes": "公网可达性护栏"
+   "notes": "公网可达性护栏；validate_public_url 与 sep check net-guard 已迁（T068），重定向逐跳待接"
   },
   {
    "path": "tools/parser.py",
