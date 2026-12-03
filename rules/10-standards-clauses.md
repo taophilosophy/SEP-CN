@@ -117,4 +117,25 @@ P5 G-Proof 按 `results/t173-academic-checklist.md` 逐项验收：copyedit、pa
 | ISO/IEC/IEEE 15289:2019 | 现行（2019 版；2025 确认；2026-06-11 转 90.92 修订） | 信息项／文档内容：部分适用；信息项模板未按标准分类建立（064 spec §5） |
 | ISO/IEC/IEEE 26514:2022 | 现行（2022 版） | 用户文档设计与开发：仅登记引用事实，未采纳承接——本库无面向终端用户的软件文档产品 |
 | ISO/IEC/IEEE 12207:2026 | 现行（2026-04；2017 版 2026-04-29 废止） | 生命周期与配置：采纳，承接见 `adopted` S21（`rules/09` 过程标准化；`check_stages`／`check_layout`） |
-| ISO/IEC 25010:2023 | 现行（第 2 版） | 九特性、ICT／软件产品质量模型、非译文质量模型；**不直接适用、不纳登**，仅可作工具产品质量或类比分类；不得把“功能适合性”等同译文准确性（`not_adopted` 已登记理由） |
+| ISO/IEC 25010:2023 | 现行（第 2 版） | 九特性、ICT／软件产品质量模型、非译文质量模型；**不直接适用于译文、限定 sep-core 工具质量**，仅可作工具产品质量或类比分类；不得把“功能适合性”等同译文准确性（`not_adopted` 已登记理由） |
+
+## 10.9 软件工程与供应链安全条款（070 W6，2026-12-03）
+
+版本状态与官方页以 `rules/standards.json` 为准（C68–C91）；本表只登记承接与证据，不复制标准原文。条款级对标，不认证（Q3 裁 A）。
+
+| 标准／框架 | 承接正文 | 判定器／证据 | 状态 |
+| ---- | ---- | ---- | ---- |
+| ISO/IEC 25010:2023 | `rules/05/rust-engineering.md` §4 | `cargo test`／`clippy`／`bloat`；`results/t065-bloat.md` | 仅工具质量；候选 |
+| ISO/IEC 25040:2024 | `rules/05/rust-engineering.md` §10 | 基线、预算、复算记录 | 候选；2011 版已撤销 |
+| ISO/IEC/IEEE 29119 系列 | `rules/05/rust-engineering.md` §4 | 单测、黄金、parity 报告 | 候选 |
+| ISO/IEC 5055:2021 | `rules/05/rust-engineering.md` §4 | clippy 基线、结构度量 | 候选 |
+| ISO/IEC 27001:2022／27002:2022 | `.github/SECURITY.md`；§7 | 安全策略、Scorecard | 参考，不认证 |
+| ISO/IEC 5230:2020 | `GOVERNANCE.md`；§3 | `cargo deny`、REUSE lint | 候选 |
+| SPDX 3.0.1（C68） | `rules/05/rust-engineering.md` §3；`SUPPLY-CHAIN.md` | `release.yml`、SBOM、checksums | 已登记；非 ISO 编号 |
+| ISO/IEC 5962:2021（C69） | 同上 | 对应 SPDX 2.2.1 | 已登记；Ed.2 2026-12 处 60.00 付印 |
+| GB/T 8567-2006 | `rules/05/rust-engineering.md` §1／§4 | 文档清单、`check_doc_shape` | 候选 |
+| GB/T 25000.51-2016 | `rules/05/rust-engineering.md` §4 | 测试与发布证据 | 候选 |
+| GB/T 38674-2020 | `rules/05/rust-engineering.md` §4 | clippy、错误码、审计 | 候选；复审结论待核 |
+| GB/T 22239-2019 | — | — | 不采纳（静态站＋CLI，非定级对象） |
+
+矩阵与缺口见 `specs/070-full-rust-migration/results/engineering-standards-matrix.md`；不得在未核证时写“符合某标准”。

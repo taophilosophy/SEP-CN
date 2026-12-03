@@ -4,7 +4,7 @@
 
 > 历史注记：本文件曾误植另一项目（UNIX 书翻译）的规范全文，2026-10-27（ADR-0001）改写为入口指针。
 
-**当前工程治理（2026-12-03 立项，暂不执行）**：Rust 项目结构与工程管理、缓存／构建／产物／清理、标准对标与全面 Rust 化，任务正本 `specs/070-full-rust-migration/ren-wu-shu-rust-engineering.md`（T063–T070）。Q1–Q8 已裁，开工待批准；Rust 规则以该任务书与 `rules/` 为准，本文件只做入口指针。
+**当前工程治理（2026-12-03 已开工）**：Rust 项目结构与工程管理、缓存／构建／产物／清理、标准对标与全面 Rust 化，任务正本 `specs/070-full-rust-migration/ren-wu-shu-rust-engineering.md`（T063–T070）。Q1–Q8 已裁；T063 完成，T064–T067 主要完成，T068–T070 进行中。Rust 约束正文见 `rules/05/rust-engineering.md`；本文件只做入口指针。
 
 ## 规范层级（冲突时上位覆盖下位）
 
@@ -23,7 +23,7 @@
 | 改目录、标题、结构 | `rules/01-repository-structure.md`：`zh/SUMMARY.md` 唯一数据源；词条为 `zh/<letter>/<slug>.md`（ADR-0009）；`zh/mu-lu-s.md` 为手编分类目录 |
 | 接入新词条、更新任务 | `specs/001-sep-sync-pipeline/contracts/cli.md` 职责权属表：`apply-add` 唯一入口；`compare` 产出变更文件后建账置空待译（done 件 `reopen --clear`、在途件 `reopen --upstream-sync`、无账件 `create --from`，ADR-0050/0051/0068） |
 | 提交、用工具、CI | `rules/05/index.md`、`rules/05/ci-workflows.md`、`rules/05/tools.md` |
-| Rust 工程改动／构建／缓存／CI／脚本迁移 | `specs/070-full-rust-migration/ren-wu-shu-rust-engineering.md`（任务正本与 Q1–Q8）、`rules/05`、`rules/10`、`sep-core/README.md` |
+| Rust 工程改动／构建／缓存／CI／脚本迁移 | `rules/05/rust-engineering.md`（唯一正文）、`specs/070-full-rust-migration/ren-wu-shu-rust-engineering.md`（任务正本与 Q1–Q8）、`rules/10`、`sep-core/README.md` |
 | 贡献、安全、发布与开源治理 | `CONTRIBUTING.md`、`.github/SECURITY.md`、`CODE_OF_CONDUCT.md`、`LICENSE`、`CHANGELOG.md`／`GOVERNANCE.md`（T064 建） |
 | 标准与合规 | `rules/10-standards-clauses.md`、`rules/standards.json`、任务书 §2；Q3 A：条款级对标，不认证，未核证不得写“符合” |
 | 引入新手段、新工具、新脚本、新写回流程 | `rules/08-intent-first.md` §10：先选 **≥3 件**试金石＋回源定性＋论证留痕（为何此手段／替代方案／替换条件）；样本不过即停（ADR-0039） |
@@ -49,8 +49,8 @@
 | 知难行易 | 先明确方向与验收判据，再选手段；工具与文档篇幅都不是完成证据 | `rules/08-intent-first.md`、宪法 VII |
 | 零信任 | 既有中文译文不作底稿或修改依据；可疑处回 `en/`、`html/` 核对；成品可回溯到英文源版本钉（pubinfo、存档版名、SHA-256） | 宪法、ADR-0027 |
 | 主代理单干 | 禁止调用子代理（`Agent`、`Task` 及 workflow 扇出）；唯一例外是用户当轮显式批准并写明范围 | ADR-0034 |
-| Rust 禁 unsafe | 一律禁止 `unsafe`；crate 级 `#![forbid(unsafe_code)]`＋`Cargo.toml [lints.rust]`＋CI `clippy -D unsafe_code`，违者即红 | 用户 2026-11-30 全局要求；`sep-core/README.md` |
-| Rust 工程治理 | Q1 A：Tier A＋B；Q2 B：CI 白名单仅格式／分析／PDF；Q3 A：标准条款级对标不认证；Q4 C：workspace＋lib＋bin；Q5 C：滚动 stable、不钉版本；Q6 B：SPDX 3.0.1＋attestation＋checksum；Q7 C：预算从宽档；Q8 A：第三方 Rust 辅助工具允许（钉版／理由／可替换，不进 CI 白名单）；缓存／产物／清理有预算；T063–T070 立项未执行 | `specs/070-full-rust-migration/ren-wu-shu-rust-engineering.md` |
+| Rust 禁 unsafe | 一律禁止 `unsafe`；crate 级 `#![forbid(unsafe_code)]`＋根 `Cargo.toml [workspace.lints.rust]`＋CI `clippy -D unsafe_code`，违者即红 | 用户 2026-11-30 全局要求；`rules/05/rust-engineering.md` §4 |
+| Rust 工程治理 | Q1 A：Tier A＋B；Q2 B：CI 白名单仅格式／分析／PDF；Q3 A：标准条款级对标不认证；Q4 C：workspace＋lib＋bin；Q5 C：滚动 stable、不钉版本；Q6 B：SPDX 3.0.1＋attestation＋checksum；Q7 C：预算从宽档；Q8 A：第三方 Rust 辅助工具允许（钉版／理由／可替换，不进 CI 白名单）；缓存／产物／清理有预算；T063 完成，T064–T067 主要完成，T068–T070 进行中 | `rules/05/rust-engineering.md`、任务书 |
 | 单一事实源 | 结构 `zh/SUMMARY.md`、术语 `zh/shu-yu-biao.md`、人名 `zh/ren-ming-biao.md`、版本 `baseline/`、任务 `tasks/`、标准 `rules/standards.json`；不一致时修弱势方 | ADR-0012、ADR-0036 |
 | 流程先行 | 动笔前先建任务；先登记术语后使用；每步留 `evidence` | `rules/04`、`rules/03` |
 | 提交纪律 | 小步提交、中文一行信息、只提交相关文件、直接提交 main；**提交即推**（自动 push；推前 fetch，落后先 pull --rebase；禁 force）；收工核对 `git log origin/main..main` 为空 | `rules/06`、ADR-0026、ADR-0059 |
@@ -70,4 +70,4 @@
 
 ## 现状与进度
 
-阶段、计数与主战场一律看 `zh/PROGRESS.md`（`tools/progress.py` 生成）与 `specs/005-translation-campaign/session-handoff.md`（开工卡：status、next、claim）；**本文件不复制数字**（ADR-0015）。多机克隆与同步协议（定岗已取消，ADR-0066；只经 `origin/main` 同步）见 `rules/06-governance.md` 的多机并行一节。Rust 工程治理（W6，T063–T070）的裁定与状态看 `specs/070-full-rust-migration/ren-wu-shu-rust-engineering.md` §10 与 `results/w6-rulings.md`；未执行前不改变现行门禁与脚本入口。
+阶段、计数与主战场一律看 `zh/PROGRESS.md`（`tools/progress.py` 生成）与 `specs/005-translation-campaign/session-handoff.md`（开工卡：status、next、claim）；**本文件不复制数字**（ADR-0015）。多机克隆与同步协议（定岗已取消，ADR-0066；只经 `origin/main` 同步）见 `rules/06-governance.md` 的多机并行一节。Rust 工程治理（W6，T063–T070）的裁定与状态看 `specs/070-full-rust-migration/ren-wu-shu-rust-engineering.md` §10 与 `results/w6-rulings.md`；约束正文见 `rules/05/rust-engineering.md`。T063 完成，T064–T067 主要完成，T068–T070 进行中；未完成的 Python 入口仍按现行规则运行。

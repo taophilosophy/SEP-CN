@@ -1,6 +1,6 @@
 # sep-core 供应链契约（草案）
 
-064 T184／EP-09。状态：契约草案；`.github/workflows/release.yml` 已建，SBOM 生成器为 Syft v1.18+（SPDX 3.0.1），首跑待验证。本文件不新增现行门禁。
+064 T184／EP-09。状态：**生效**（2026-12-03，T065）；`.github/workflows/release.yml` 已建，SBOM 生成器为 Syft v1.18+（SPDX 3.0.1），首跑待 tag 验证。本文件不新增现行门禁。
 
 ## 1 SBOM
 

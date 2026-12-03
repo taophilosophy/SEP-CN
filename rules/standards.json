@@ -48,7 +48,8 @@
    "C81",
    "C82",
    "C83",
-   "C91"
+   "C91",
+   "C92"
   ],
   "供应链安全": [
    "C68",
@@ -1233,6 +1234,19 @@
    "domain": "软件工程",
    "owner": "rules/10-standards-clauses.md",
    "source": "iso.org/standard/61579.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C92",
+   "std": "ISO/IEC/IEEE 29119",
+   "std_key": [
+    "ISO/IEC/IEEE 29119"
+   ],
+   "title": "软件测试系列标准",
+   "status": "系列；分册 -1:2022、-2:2021、-3:2021、-4:2021、-5:2024 均现行",
+   "domain": "软件工程",
+   "owner": "rules/09-process-standard.md",
+   "source": "iso.org/standard/81291.html",
    "checked": "2026-12-03"
   }
  ],

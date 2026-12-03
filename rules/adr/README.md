@@ -135,7 +135,7 @@
 | [0101](0101-R5抓取依赖与CDLA许可准入.md) | R5 抓取依赖与 CDLA 许可准入（`ureq` 阻塞＋tokio spawn_blocking；白名单逐跳；双账与 unchanged；CDLA 依赖准入与供应链审计） | accepted |
 | [0102](0102-全量Python程序Rust化.md) | 全量 Python 程序 Rust 化（含 1.1／1.2／1.3 与转换器；取代 064 LPR-3 的禁迁与范围限制） | accepted |
 | [0103](0103-全项目双审豁免.md) | 全项目双审豁免（取消 actor 分离与双评强制；保留机检、CI、用户 sg-03 与 Critical 一票否决） | accepted |
-| [0104](0104-缓存与构建体积治理.md) | 缓存与构建体积治理（`sep clean --cache` 白名单与干跑；`panic="abort"`；CI 只缓存 registry 与必要 target 子目录） | accepted |
+| [0104](0104-缓存与构建体积治理.md) | 缓存与构建体积治理（`sep clean --cache` 白名单与干跑；`panic="abort"`；CI 只缓存 registry 与必要 target 子目录；**预算与清理口径由 [0111](0111-缓存与产物治理.md) 扩展／取代**） | accepted |
 | [0105](0105-源审计候选定性豁免清单与变更程序.md) | 源审计候选定性豁免清单与变更程序（`rules/11` §5.3 A–E 的规范地位、责任人与变更条件；G13 收口） | accepted |
 | [0106](0106-登记表TBX唯一机器载体与Markdown装配化.md) | 登记表 TBX 唯一机器载体与 Markdown 装配化（terms／persons TBX；sha 前 16 位 id；profile／序列化固定；extract 一次性、render 唯一写者；回退与边界） | accepted |
 | [0107](0107-CI全Rust与重复工作流废除.md) | CI 全 Rust 与重复工作流废除（目标态全线 `sep`；先补后删；删 `uv-shadow.yml`／`render-artifact-audit.yml`；门禁矩阵单一事实源；网络抓取为例外） | accepted |

@@ -19,7 +19,7 @@
 | [02-style.md](02-style.md) | 编写体例：引号、空格、代码块、表格、图片 | 译文与说明页 |
 | [03-terminology.md](03-terminology.md) | 术语治理：两登记册的职责与登记流程、落地差异处置（D1–D5、禁机械替换、差异查证；ADR-0036/0048）、审定引用须配对与库名如实（ADR-0088）、GB 标准库同判据（ADR-0089）、机检口径与引证库名如实检查（ADR-0090）、非英语原文查无留“—”为终态且输出为提醒（ADR-0087） | 译文 |
 | [04-translation-workflow.md](04-translation-workflow.md) | 翻译与三审三校流程、任务联动、重译纪律 | 翻译与校对会话 |
-| [05/](05/index.md) | CI 工作流约定、本地工具清单、批量改写纪律、判定权与规则所有权、提交策略（2026-11-19 按 ADR-0004 拆为目录） | 全部会话 |
+| [05/](05/index.md) | CI 工作流约定、本地工具清单、批量改写纪律、判定权与规则所有权、提交策略、**Rust 工程治理**（`05/rust-engineering.md`；2026-11-19 按 ADR-0004 拆为目录） | 全部会话 |
 | [06-governance.md](06-governance.md) | 软件工程治理：单一事实源登记表、变更管理、并发会话纪律、质量门 | 全部会话 |
 | [07-academic-norms.md](07-academic-norms.md) | 哲学学术规范：版本事实、引文文献、禁幻觉引文、结构完整、译注、审校挂钩 | 译文与校对会话 |
 | [08-intent-first.md](08-intent-first.md) | 任务意图与方向先行（知难行易）：方向声明、先问不猜、手段后置、以验收判据验收、开工前标准文献启发式研读 | 全部会话 |
@@ -145,6 +145,7 @@
 | 供应链安全 | Keep a Changelog 1.1.0 | 行业规范（非 ISO/GB 标准） | rules/06-governance.md |
 | 供应链安全 | Conventional Commits 1.0.0 | 行业规范（非 ISO/GB 标准；与现行中文一行提交并存，不强制改写历史） | rules/06-governance.md |
 | 软件工程 | ISO/IEC 25051:2014 | 现行（Ed.2，2014-02；被 GB/T 25000.51-2016 采用） | rules/10-standards-clauses.md |
+| 软件工程 | ISO/IEC/IEEE 29119 | 系列；分册 -1:2022、-2:2021、-3:2021、-4:2021、-5:2024 均现行 | rules/09-process-standard.md |
 <!-- standards:end -->
 
 **偏离登记**（单一事实源 `rules/standards.json` 的 `deviations`）：①引号与西文/数字间保留半角空格（偏离 CY/T 154-2017 8.2）；②着重号以加粗替代、中文不用斜体；③参考文献骨架、数学定界符与单位照录（豁免 GB/T 7714、GB 3100、GB/T 15834 连接号）；④三审前两审与初译同人的偏离已撤销（ADR-0093：译者≠初审≠复审≠终审，无补偿）；⑤2026-11-25 之前的 journal 与 steps 历史已按用户授权清空（ADR-0082／0084 D4=B，此后恢复只追加）；⑥全项目双审豁免（ADR-0103，2026-12-01）：四审 actor 分离与双评强制取消，单审须记录方法与局限，偏离 ISO 17100 5.3.3／GB/T 19363.1／ISO 5060 §4。
@@ -170,6 +171,7 @@
 * 批次/阶段符合性自检、信息项凭证规格、评审与度量口径 → 按 [09](09-process-standard.md) 三张自检单与字段表（ADR-0044）。
 * 单体文档超 1000 行或 100KB → 按文件夹拆分（登记册与生成物豁免），见 [01](01-repository-structure.md) 与 ADR-0004。
 * 根目录出现散件/未知目录 → 迁 `script/`（本地草稿）、`state/`（运行态）或 `specs/<NNN>-*/bin|results/`（入库凭证）；根目录白名单见 [01](01-repository-structure.md) 与 ADR-0023，门禁 `tools/check_junk.py`。
+* 改 Rust 结构 / 工具链 / 依赖 / 构建 / 缓存 / 发布 / 脚本迁移 / CI 白名单 → 先读 [05/rust-engineering.md](05/rust-engineering.md)；预算数值以 ADR-0111 表 1 为准，标准登记以 `rules/standards.json` 为准。
 * 改站点构建 / 主题 / 搜索 → 先读 [`.vitepress/README.md`](../.vitepress/README.md)；命令与门禁口径仍以 [05](05/index.md) 为准。
 * 标准化中文 markdown / 尾序·编号·H1·脚注位次 / 回退重走体例校 → 按 [04](04-translation-workflow.md) rv-01 双轴与 ADR-0063；体例判定表在 04，判定权与规则所有权在 [05](05/index.md)。
 * 动 `html/` 或 `en/` 的"看起来错了"处 → 先读 ADR-0062 三出口（文字→全局勘误表＋译注；HTML 格式→`baseline/en-patches/`；转换器缺陷→改 `tools/yuanwen.py`）；`html/` 与 `en/` 文字一致性由不变量 I2/I3 机检（ADR-0063），禁手改产物。
