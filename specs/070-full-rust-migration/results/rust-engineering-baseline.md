@@ -46,6 +46,7 @@
 | `sep check --all` | 仓库根：9/9 通过；`sep-core/` 下：2/9（路径错） | `sep check --all` | `--all` 只覆盖 9 门，不等于 25 门 |
 | CI 工作流 | 10 个；含 `setup-python` 4 个（checks／catalog-drift／create-pdf／en-roundtrip）；codeql 语言矩阵含 python；sonar 有 `pip install coverage` | `.github/workflows` 只读盘点 | `create-pdf` 按 2026-12-03 裁定豁免；其余待 T069 |
 | CI 工具链 | `checks.yml` 安装 1.100；`rust.yml` 安装 1.100 | 工作流读取 | 与 Q5 C 冲突；缓存键缺工具链／profile／target |
+| CI 运行时长（基线） | Rust 211 s；checks 矩阵 277 s；CodeQL 422 s；sonar 179 s（run 47035658502 等同批，2026-12-03） | `gh run list` createdAt→updatedAt | 仅单次样本；T069 以多次运行中位数复测；Rust 作业当次因 yanked `pin-project-lite 0.2.18` 红，已升级 0.2.19 |
 
 ## 3 差距与优先级
 
