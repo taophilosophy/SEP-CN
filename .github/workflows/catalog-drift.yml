@@ -41,17 +41,20 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
 
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7
-        with:
-          python-version: "3.15"
+      - name: 安装 Rust stable
+        run: rustup toolchain install stable --profile minimal
+
+      - name: 构建 sep（巡检全 Rust 执行）
+        working-directory: sep-core
+        run: cargo build --release --locked
 
       - name: 抓取上游 contents.html（只落快照，不动 baseline）
         id: fetch
         run: |
           set -o pipefail
-          python tools/fetch_catalog.py --snapshot-only > "$RUNNER_TEMP/fetch.json"
-          python -c "import json;d=json.load(open('$RUNNER_TEMP/fetch.json',encoding='utf-8'));print('上游快照 %s：主条目 %d／别名行 %d／簇母行 %d' % (d['snapshot'], d['entries'], d['alias_rows'], d['cluster_mothers']))"
-          SNAP=$(python -c "import json;print(json.load(open('$RUNNER_TEMP/fetch.json',encoding='utf-8'))['snapshot'])")
+          ./sep-core/target/release/sep --json fetch catalog --snapshot-only > "$RUNNER_TEMP/fetch.json"
+          jq -r '"上游快照 \(.data.snapshot)：主条目 \(.data.entries)／别名行 \(.data.alias_rows)／簇母行 \(.data.cluster_mothers)"' "$RUNNER_TEMP/fetch.json"
+          SNAP=$(jq -r '.data.snapshot' "$RUNNER_TEMP/fetch.json")
           echo "snapshot=$SNAP" >> "$GITHUB_OUTPUT"
           cp "$RUNNER_TEMP/fetch.json" "$RUNNER_TEMP/snapshot-meta.json"
 
@@ -60,10 +63,10 @@ jobs:
         if: always() && steps.fetch.outputs.snapshot != ''
         run: |
           set -o pipefail
-          python tools/catalog_drift.py --fetched "${{ steps.fetch.outputs.snapshot }}" --assembly \
-            --json "$RUNNER_TEMP/drift.json" --md "$RUNNER_TEMP/drift.md" --quiet || true
-          python -c "import json;d=json.load(open('$RUNNER_TEMP/drift.json',encoding='utf-8'));print('changed=%s' % str(d['changed']).lower())" >> "$GITHUB_OUTPUT"
-          python -c "import json;d=json.load(open('$RUNNER_TEMP/drift.json',encoding='utf-8'));c=d['catalog'];l=d['local'];a=d.get('assembly') or {};print('目录漂移：%s（新增 %d／删除 %d／改名 %d／作者 %d／别名＋%d－%d；SUMMARY 缺 %d 多 %d；mu-lu-s 缺 %d 多 %d；装配核验：%s）' % ('有' if d['changed'] else '无', len(c['added']), len(c['removed']), len(c['renamed']), len(c['authors_changed']), len(c['alias_added']), len(c['alias_removed']), len(l['upstream_missing_in_summary']), len(l['summary_only_upstream']), len(l['upstream_missing_in_mulu']), len(l['mulu_only_upstream']), '全等' if a.get('ok') else '不等'))"
+          ./sep-core/target/release/sep --quiet fetch drift --fetched "${{ steps.fetch.outputs.snapshot }}" --assembly \
+            --json-out "$RUNNER_TEMP/drift.json" --md "$RUNNER_TEMP/drift.md" || true
+          echo "changed=$(jq -r '.changed' "$RUNNER_TEMP/drift.json")" >> "$GITHUB_OUTPUT"
+          jq -r '"目录漂移：\(if .changed then "有" else "无" end)（新增 \(.catalog.added|length)／删除 \(.catalog.removed|length)／改名 \(.catalog.renamed|length)／作者 \(.catalog.authors_changed|length)／别名＋\(.catalog.alias_added|length)－\(.catalog.alias_removed|length)；SUMMARY 缺 \(.local.upstream_missing_in_summary|length) 多 \(.local.summary_only_upstream|length)；mu-lu-s 缺 \(.local.upstream_missing_in_mulu|length) 多 \(.local.mulu_only_upstream|length)；装配核验：\(if (.assembly.ok == true) then "全等" else "不等" end)）"' "$RUNNER_TEMP/drift.json"
 
       - name: 目录网络五门（G1–G5，只读重放；不改账）
         id: net
@@ -71,12 +74,12 @@ jobs:
         continue-on-error: true
         run: |
           set -o pipefail
-          if python tools/check_catalog_network.py --gate > "$RUNNER_TEMP/net.json" 2>"$RUNNER_TEMP/net.err"; then
+          if ./sep-core/target/release/sep --json check catalog-network --gate > "$RUNNER_TEMP/net.json" 2>"$RUNNER_TEMP/net.err"; then
             echo "ok=1" >> "$GITHUB_OUTPUT"
           else
             echo "ok=0" >> "$GITHUB_OUTPUT"
           fi
-          python -c "import json;d=json.load(open('$RUNNER_TEMP/net.json',encoding='utf-8'));print('目录五门：%s（%d 门）' % ('全绿' if d.get('ok') else '有红', len(d.get('gates') or [])))" 2>/dev/null || echo "目录五门：输出不可解析（见工件）"
+          jq -r '"目录五门：\(if .data.ok then "全绿" else "有红" end)（\(.data.gates|length) 门）"' "$RUNNER_TEMP/net.json" 2>/dev/null || echo "目录五门：输出不可解析（见工件）"
 
       - name: 上游变更检测（new.html ＋ 版次核对；仅目录干净时执行，结果只落工件）
         id: updates
@@ -84,10 +87,10 @@ jobs:
         continue-on-error: true
         run: |
           set -o pipefail
-          python tools/detect_updates.py --archinfo --archinfo-max 40 --verify-web \
+          ./sep-core/target/release/sep --quiet detect-updates --archinfo --archinfo-max 40 --verify-web \
             --out "$RUNNER_TEMP/queue.json" --md "$RUNNER_TEMP/queue.md" --quiet
           if [ -f "$RUNNER_TEMP/queue.json" ]; then
-            python -c "import json;d=json.load(open('$RUNNER_TEMP/queue.json',encoding='utf-8'));print('上游正文变更检测完成（窗口 %d 个月；结果仅落工件，不报告条数）' % d['window_months'])"
+            jq -r '"上游正文变更检测完成（窗口 \(.window_months) 个月；结果仅落工件，不报告条数）"' "$RUNNER_TEMP/queue.json"
           else
             echo "上游正文变更检测中断，queue.json 未生成（见上方日志）"
           fi

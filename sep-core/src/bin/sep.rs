@@ -18,6 +18,6 @@ fn main() -> StdExitCode {
 fn run_main() -> StdExitCode {
     let cli = Cli::parse();
     let envelope = run(cli.command, &cli.root);
-    print_envelope(&envelope, cli.json);
+    print_envelope(&envelope, cli.json, cli.quiet);
     StdExitCode::from(envelope.exit_code.clamp(0, 255) as u8)
 }

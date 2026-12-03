@@ -123,6 +123,9 @@ pub struct Cli {
     /// 结构化输出
     #[arg(long, global = true)]
     pub json: bool,
+    /// 不打印 stdout（告警与错误仍走 stderr；退出码照旧）
+    #[arg(long, global = true)]
+    pub quiet: bool,
     /// 仓库根目录（默认当前目录）
     #[arg(long, global = true, default_value = ".")]
     pub root: PathBuf,
@@ -902,6 +905,12 @@ pub enum FetchCommand {
         fetched: Option<String>,
         #[arg(long)]
         assembly: bool,
+        /// 裸报告 JSON 输出路径（非信封）
+        #[arg(long = "json-out")]
+        json_out: Option<String>,
+        /// 报告 Markdown 输出路径
+        #[arg(long)]
+        md: Option<String>,
     },
 }
 
@@ -1237,7 +1246,16 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 latest,
                 fetched,
                 assembly,
-            }) => fetch::catalog_drift(root, latest, fetched.as_deref(), assembly),
+                json_out,
+                md,
+            }) => fetch::catalog_drift(
+                root,
+                latest,
+                fetched.as_deref(),
+                assembly,
+                json_out.as_deref(),
+                md.as_deref(),
+            ),
             None => fetch::fetch_all(
                 root,
                 only.as_deref(),
@@ -1399,18 +1417,20 @@ fn selftest() -> Envelope {
         .with_warnings(vec![Diagnostic::warn("W_SKELETON", "R2 骨架；判据迁移尚未开始")])
 }
 
-pub fn print_envelope(envelope: &Envelope, json_mode: bool) {
-    if json_mode {
-        match serde_json::to_string_pretty(envelope) {
-            Ok(text) => println!("{text}"),
-            Err(err) => {
-                eprintln!("sep: 序列化失败：{err}");
+pub fn print_envelope(envelope: &Envelope, json_mode: bool, quiet: bool) {
+    if !quiet {
+        if json_mode {
+            match serde_json::to_string_pretty(envelope) {
+                Ok(text) => println!("{text}"),
+                Err(err) => {
+                    eprintln!("sep: 序列化失败：{err}");
+                }
             }
+            return;
         }
-        return;
-    }
-    if !envelope.data.is_null() {
-        println!("{}", serde_json::to_string_pretty(&envelope.data).unwrap_or_default());
+        if !envelope.data.is_null() {
+            println!("{}", serde_json::to_string_pretty(&envelope.data).unwrap_or_default());
+        }
     }
     for warning in &envelope.warnings {
         eprintln!("warning[{}]: {}", warning.code, warning.message);

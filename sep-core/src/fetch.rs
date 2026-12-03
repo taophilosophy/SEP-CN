@@ -177,7 +177,136 @@ fn drift_report(
     })
 }
 
-pub fn catalog_drift(root: &Path, latest: bool, fetched: Option<&str>, assembly: bool) -> Envelope {
+fn render_drift_md(rep: &Value) -> String {
+    let get = |path: &[&str]| -> Vec<&Value> {
+        let mut cur = rep;
+        for k in path {
+            cur = cur.get(*k).unwrap_or(&Value::Null);
+        }
+        cur.as_array().map(|a| a.iter().collect()).unwrap_or_default()
+    };
+    let mut l: Vec<String> = Vec::new();
+    l.push("## 上游目录漂移巡检".to_string());
+    l.push(String::new());
+    l.push(format!(
+        "- 生成时间：{}",
+        rep.get("generated_at").and_then(|v| v.as_str()).unwrap_or("—")
+    ));
+    l.push(format!(
+        "- 上游快照：{}",
+        rep.get("snapshot").and_then(|v| v.as_str()).unwrap_or("—")
+    ));
+    let up = rep.get("upstream").cloned().unwrap_or(Value::Null);
+    l.push(format!(
+        "- 上游统计：主条目 {}／别名行 {}／簇母行 {}",
+        up.get("items").and_then(|v| v.as_u64()).unwrap_or(0),
+        up.get("alias_rows").and_then(|v| v.as_u64()).unwrap_or(0),
+        up.get("cluster_mothers").and_then(|v| v.as_u64()).unwrap_or(0),
+    ));
+    l.push(String::new());
+
+    let sections: [(&str, &str, Vec<&Value>); 10] = [
+        ("上游新增条目（待接入 ADD）", "上游新增条目", get(&["catalog", "added"])),
+        (
+            "上游删除条目（待裁撤 REMOVE）",
+            "上游删除条目",
+            get(&["catalog", "removed"]),
+        ),
+        ("上游改名", "上游改名", get(&["catalog", "renamed"])),
+        ("作者变更", "作者变更", get(&["catalog", "authors_changed"])),
+        ("别名新增", "别名新增", get(&["catalog", "alias_added"])),
+        ("别名消失", "别名消失", get(&["catalog", "alias_removed"])),
+        (
+            "上游有而 SUMMARY 无",
+            "上游有而 SUMMARY 无",
+            get(&["local", "upstream_missing_in_summary"]),
+        ),
+        (
+            "SUMMARY 有而上游无",
+            "SUMMARY 有而上游无",
+            get(&["local", "summary_only_upstream"]),
+        ),
+        (
+            "上游有而 mu-lu-s 无",
+            "上游有而 mu-lu-s 无",
+            get(&["local", "upstream_missing_in_mulu"]),
+        ),
+        (
+            "mu-lu-s 有而上游无",
+            "mu-lu-s 有而上游无",
+            get(&["local", "mulu_only_upstream"]),
+        ),
+    ];
+    let mut empty_titles: Vec<&str> = Vec::new();
+    for (title, short, rows) in sections {
+        if rows.is_empty() {
+            empty_titles.push(short);
+            continue;
+        }
+        l.push(format!("### {title}（{}）", rows.len()));
+        for r in rows.iter().take(50) {
+            let line = match r {
+                Value::String(s) => s.clone(),
+                other => serde_json::to_string(other).unwrap_or_default(),
+            };
+            l.push(format!("- {line}"));
+        }
+        if rows.len() > 50 {
+            l.push(format!("- …… 余 {} 条，见 JSON 报告", rows.len() - 50));
+        }
+        l.push(String::new());
+    }
+    if !empty_titles.is_empty() {
+        l.push(format!(
+            "其余 {} 项均无差异：{}",
+            empty_titles.len(),
+            empty_titles.join("、")
+        ));
+        l.push(String::new());
+    }
+    if let Some(susp) = rep.get("suspended").and_then(|v| v.as_array()) {
+        if !susp.is_empty() {
+            let names: Vec<&str> = susp.iter().filter_map(|v| v.as_str()).collect();
+            l.push(format!("（已挂起不计：{}）", names.join("、")));
+            l.push(String::new());
+        }
+    }
+    if let Some(a) = rep.get("assembly").and_then(|v| v.as_object()) {
+        l.push("### 装配核验（B3.2）".to_string());
+        l.push(format!(
+            "- 结果：{}",
+            if a.get("ok").and_then(|v| v.as_bool()).unwrap_or(false) {
+                "全等"
+            } else {
+                "不等/失败"
+            }
+        ));
+        if let Some(n) = a.get("residual_count").filter(|v| !v.is_null()) {
+            l.push(format!("- 残差池：{n} 条（A5 准入四类之外即格式层漂移）"));
+        }
+        if let Some(err) = a.get("error").and_then(|v| v.as_str()) {
+            l.push(format!("- 错误：{err}"));
+        }
+        l.push(String::new());
+    }
+    l.push("### 处置路线（specs/054 §3 单向波纹）".to_string());
+    l.push("1. `sep fetch catalog`（落快照＋重写 baseline/catalog.json＋与上次快照 diff）".to_string());
+    l.push("2. `sep catalog summary-report`（裁决表 ADD/REMOVE/RENAME）".to_string());
+    l.push("3. 人工裁定中文标题与归类 → `sep catalog summary-add`／`summary-rename`／`summary-remove`".to_string());
+    l.push("4. `sep catalog rebuild --build`（池随快照重冻）→ `--check` 全等".to_string());
+    l.push("5. `sep check catalog-network --gate` 四门全绿".to_string());
+    l.push(String::new());
+    l.join("\n")
+}
+
+pub fn catalog_drift(
+    root: &Path,
+    latest: bool,
+    fetched: Option<&str>,
+    assembly: bool,
+    json_out: Option<&str>,
+    md: Option<&str>,
+) -> Envelope {
     let mut targets: Vec<String> = Vec::new();
     if let Some(f) = fetched {
         targets.push(f.to_string());
@@ -240,11 +369,23 @@ pub fn catalog_drift(root: &Path, latest: bool, fetched: Option<&str>, assembly:
             .map(|x| x.to_string_lossy().to_string())
             .unwrap_or_default()
     );
-    let changed = rep.get("changed").and_then(|x| x.as_bool()).unwrap_or(false);
     if assembly {
         let snap_name = p.file_name().map_or("", |x| x.to_str().unwrap_or("")).to_string();
         rep["assembly"] = assembly_check(root, &snap_name);
+        // 装配核验不等同于目录漂移：显式置 changed，避免"目录全等但链路坏"漏报。
+        if !rep["assembly"]["ok"].as_bool().unwrap_or(false) {
+            rep["changed"] = json!(true);
+        }
     }
+    if let Some(path) = json_out {
+        if let Ok(text) = serde_json::to_string_pretty(&rep) {
+            let _ = fs::write(path, format!("{text}\n"));
+        }
+    }
+    if let Some(path) = md {
+        let _ = fs::write(path, format!("{}\n", render_drift_md(&rep)));
+    }
+    let changed = rep.get("changed").and_then(|x| x.as_bool()).unwrap_or(false);
     Envelope::new("fetch.drift", if changed { 1 } else { 0 }).with_data(rep)
 }
 
