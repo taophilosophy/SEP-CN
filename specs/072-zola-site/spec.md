@@ -1,7 +1,7 @@
 # 072 — 阅读站迁移至 Zola（Rust 构建器 + Pagefind）
 
 - 编号：`specs/072-zola-site`；立项日期：2026-12-03
-- **状态**：rev 2 草案；方向已获用户确认（Zola／Rust；URL 迁移不在范围；**2026-12-03 用户裁定：不做中英文比较阅读，对照任务撤销**）；试点已跑（4,333 页／15.7–21.5 s／730 MiB／Pagefind 140.6 s）；主题仓 `taophilosophy/zola-sep` 已建并公开；主站已切 Zola 并上线；**实施待批准**
+- **状态**：rev 2 草案；方向已获用户确认（Zola／Rust；URL 迁移不在范围；**2026-12-03 用户裁定：不做中英文比较阅读，对照任务撤销**）；试点已跑（4,333 页／15.7–21.5 s／730 MiB／Pagefind 140.6 s）；主题仓 `taophilosophy/zola-sep` 已建并公开；**主站已切 Zola 并上线，VitePress 已退役；后续硬化项待批准**
 - 承办：主会话（ADR-0034 主代理单干）
 - 上位：宪法 III（单一事实源）、VI（体例即契约）、VII（知难行易）；`rules/01`、`05`、`08`；ADR-0039（手段试金石）、ADR-0055（构建壳分层）、ADR-0062（`html/` 冻结）
 - 编号说明：`specs/` 现最新为 071（待批准），072 未占用（实测 2026-12-03）
@@ -153,4 +153,4 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
 
 本规格待用户批准后，按 T001→T007 顺序执行；每完成一个任务即跑对应验收并更新 `results/`。批准前只保留试点、主题仓与规格，不改 `.vitepress/`、不改构建壳、不提交站点切换。
 
-本轮已完成：规格草案、Rust 暂存器试点、最小 Zola 站点、全量构建与内存实测、主题仓 `zola-sep` 发布（含 Pages 演示）。未完成（待批准）：主题移植、Pagefind 接入、CI 切换。
+本轮已完成：规格、Rust 构建器试点、主题仓 `zola-sep` 发布、主站 Zola 切换与上线、VitePress 退役、Pagefind 双语索引、CI 单作业部署。未完成（待批准或待排期）：锚点显式 ID 固化、`lastUpdated`、littlefoot 脚注气泡、字体自托管；详见 `results/zola-hardening-2026-12-03.md`。
