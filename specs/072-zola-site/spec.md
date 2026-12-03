@@ -1,0 +1,148 @@
+# 072 — 阅读站迁移至 Zola（Rust 构建器 + Pagefind）
+
+- 编号：`specs/072-zola-site`；立项日期：2026-12-03
+- **状态**：rev 1 草案；方向已获用户确认（Zola／Rust；URL 迁移不在范围）；试点已跑（2026-12-03，4,333 页／15.7–21.5 s／730 MiB／Pagefind 140.6 s）；**实施待批准**
+- 承办：主会话（ADR-0034 主代理单干）
+- 上位：宪法 III（单一事实源）、VI（体例即契约）、VII（知难行易）；`rules/01`、`05`、`08`；ADR-0039（手段试金石）、ADR-0055（构建壳分层）、ADR-0062（`html/` 冻结）
+- 编号说明：`specs/` 现最新为 071（待批准），072 未占用（实测 2026-12-03）
+- 试点凭证：`results/pilot-2026-12-03.md`；暂存器 `bin/stager/`；最小站点 `bin/site/`
+
+## 0 方向声明（`rules/08` §1）
+
+### 0.0 意图复述
+
+用户原话：**“我预期 zola, rust，不用管 URL 迁移。”** 即：阅读站从 VitePress 迁到 Zola；构建侧用 Rust；旧 `.html` URL 的兼容、重定向与外部引用不在本次范围。
+
+### 0.1 目标
+
+1. **换栈**：以 Zola 0.23.6 + Rust 暂存器 + Pagefind 替换 VitePress 2.0 alpha + bun + 四分片构建；目标态 CI 不装 Node/bun。
+2. **性能**：4,333 页全量构建 ≤ 2 min，端到端（含 Pagefind）≤ 4 min，峰值 RSS ≤ 1.5 GB；每页运行时 JS ≤ 50 KB（对照现状约 940 KB 原始 JS）；彻底移除全站 hashmap 与 Vue 水合税。
+3. **语义保真**：2,848 条正文相对 `.md` 链接（不含 SUMMARY）全部解析；`^{…}`／`_{…}`、脚注、MathJax、版本钉、双语配对不丢。
+4. **双语对照分阶段**：先覆盖 31 篇有实质译文的词条（三布局、localStorage、URL 参数、滚动同步、`en-` id 前缀、MathJax 重排）；其余先英文只读。
+5. **构建治理**：`zh/SUMMARY.md` 仍是唯一目录源，`baseline/entries.json` 仍是版本钉唯一源；暂存树是产物，不入库、不手改。
+
+### 0.2 非目标
+
+- **不做 URL 迁移**：不生成旧 `.html` 重定向桩、不改托管、不做 301、不维护别名表；接受 Zola 目录式 URL（`/en/a/abduction/`）与大小写／下划线保留。
+- 不改 `zh/`、`en/`、`html/` 的任何内容；不重译、不补译、不改勘误。
+- 不更换 GitHub Pages；不改站点信息架构与视觉体例（主题移植属实现，不是改版）。
+- 不在本期做全量双语对照；不删除 `.vitepress/`，直到全量 parity 通过。
+- 不做 Pagefind 之外的搜索后端；不引入数据库或服务端。
+
+### 0.3 验收判据
+
+| 目标 | 判据（二值／可复核） |
+| ---- | ---- |
+| 暂存 | `stager --repo . --out <tmp>/content` 输出 `pages=4333`、`unresolved=0`；源树 `git status` 无改动 |
+| 全量构建 | `zola --root <tmp> build` 退出 0；`find public -name '*.html' \| wc -l ≥ 4333`；墙钟 ≤ 120 s；峰值 RSS ≤ 1.5 GB（`tasklist` 采样，方法见试点报告） |
+| 链接 | `zola check` 站内错误 0；2,848 条正文链接逐条有归属（改写／确证代码段／登记例外），未登记遗留 0 |
+| 版式 | 三件试金石（`en/w/weyl.md`、`zh/h/habermas.md`、`en/a/abduction.md`）的标题、上下标、脚注、公式、参考文献与 VitePress 产物逐节对照无缺项 |
+| 运行时 | 产物无 SPA bundle；主题 JS（对照／MathJax／页脚）单页 gzip ≤ 50 KB；无 `metadata.*.js`、无 `hashmap.json` |
+| 搜索 | Pagefind 中文分词可用；10 个中文术语召回人工判定通过；4,335 页索引 ≤ 240 s（试点 140.6 s） |
+| 双语 | 31 篇有译文的词条三布局可用；`bili-open`／`bili-layout`／`bili-show` 与 URL 参数行为不变 |
+| 工程 | `cargo clippy -- -D warnings` 通过；无 `unsafe`；CI 无 `bun`／`node` 构建步骤；Zola 与 Pagefind 版本、校验和入库 |
+
+### 0.4 作废条件
+
+- 全量构建 > 5 min，或峰值 RSS > 2 GB，且无合理解释与改进路径。
+- 链接改写后仍有未登记的死链，或锚点在大规模抽样中失配（标题 ID 变化导致深链失效）。
+- 迁移提交触及 `zh/`、`en/`、`html/` 内容，或手改暂存产物。
+- 双语对照在 31 篇样本上出现布局、滚动同步、脚注锚点或 MathJax 回归且无法在 T004 内收口。
+- Zola 版本未钉死，或升级到未评估的 Tera v2 破坏性版本。
+- 用户改判 URL 政策，要求保留旧 `.html`（本规格的非目标被推翻）。
+
+### 0.5 约束与代价
+
+- Zola 0.23 是破坏性版本（Tera v2、短代码改组件），主题生态滞后；本项目自建模板，影响可控，但必须钉 0.23.6。
+- Zola 无增量构建；全量 15.7–21.5 s 可接受，dev 反馈以 `zola serve` 全量重建为准。
+- 暂存器是新增维护面；试点脚本不是生产件，T001 必须换成 AST 级实现。
+- URL 变更由用户明确接受；外部引用、书签、搜索引擎旧链接的损失由本项目承担，不在本规格内补救。
+- Pagefind 约 5.3 min 的索引时间不会被 Zola 消除；它将成为 CI 的新关键路径，T005 单独设预算。
+
+### 0.6 适用规范基线
+
+- `rules/08` §10（≥3 件试金石、回源定性、替换条件）；ADR-0039。
+- `rules/05`（构建、CI、抓取失败显式化）；ADR-0055（内容仓／构建壳分工）。
+- ADR-0062（`html/` 冻结）、ADR-0012（单一事实源）、ADR-0023（根目录白名单）。
+- 无直接适用的 ISO／国标条款；本规格不涉及标准符合性声明。
+
+## 1 决策
+
+| 项 | 决定 | 理由 |
+| ---- | ---- | ---- |
+| 生成器 | Zola 0.23.6 | Rust 单二进制；零 JS；4,333 页 15.7–21.5 s／730 MiB；Tera 足够表达现有配置逻辑 |
+| 暂存器 | Rust（std-only 试点 → `pulldown-cmark` 生产件） | 与 `sep-core` 同栈；把 36 KB `config.mts` 的逻辑收敛为可测试构建器 |
+| 搜索 | Pagefind 扩展版 | 已有中文分词与分块索引；不引入服务端 |
+| 路径 | `slugify.paths = "safe"` | 默认 `on` 会把 `_` 与 `-` 归一，已实测路径碰撞；`safe` 保留原文件名 |
+| 正文模板 | `skip_content_templating = ["**/*.md"]` | 数学 `{{\cal P}}` 被 Tera 误判；本项目正文不需要 Tera 变量 |
+| 锚点 | `slugify.anchors = "safe"` + 显式 `{#id}` 固化 | 默认 `on` 把中文标题转拼音；`safe` 也不等于 VitePress slug，需逐页固化 |
+| URL | 不做迁移 | 用户明示；旧 `.html` 不保留 |
+
+## 2 架构
+
+```text
+zh/、en/、baseline/entries.json、zh/SUMMARY.md
+        │
+        ▼  sep-site（Rust，生产件）
+        │  1. 暂存：硬链接/复制正文，注入 title/template/lang/pair/version pin/updated
+        │  2. 链接：相对 .md → @/，锚点 → 显式 id
+        │  3. 目录：由 SUMMARY 生成卷/章 _index.md 或 nav.json
+        ▼
+   zola build（0.23.6）
+        ▼
+   pagefind（扩展版，中文分词）
+        ▼
+      dist/ → GitHub Pages
+```
+
+构建壳（`taophilosophy.github.io`）的契约要改：不再 `bun --bun x vitepress`，改为调用钉版的 `zola` 与 `pagefind` 二进制；内容仓仍不声明依赖，二进制版本与校验和由壳或 `DEPENDENCIES.md` 记录。此变更走 ADR-0055 的修订，不在本规格内直接改壳。
+
+## 3 试点结果（摘要）
+
+| 指标 | VitePress（现状） | Zola 试点 |
+| ---- | ---- | ---- |
+| 页面 | 4,326 | 4,333 暂存，4,335 HTML |
+| 单进程构建 | 约 20 min | 15.7–21.5 s |
+| 分片 CI | 6 min 21 s | 单作业 15.7–21.5 s + 暂存 5.6–6.2 s |
+| 峰值内存 | 约 8 GB | 约 730 MiB |
+| 每页 JS | 约 940 KB 原始 | 0（主题另计） |
+| 产物 JS | 单分片 90 MB | 0 |
+| Pagefind | 约 5.3 min | 140.6 s／146 MB |
+| 端到端 | 6 min 21 s（分片 CI） | 约 162 s |
+
+两个已踩的坑：`paths` 碰撞（`leibniz_equivalence` vs `leibniz-equivalence`）与正文 `{{` 被 Tera 解释。详见 `results/pilot-2026-12-03.md`。
+
+## 4 任务
+
+| 任务 | 内容 | 验收 |
+| ---- | ---- | ---- |
+| T001 | 暂存器生产化：`pulldown-cmark` AST；从 SUMMARY 生成卷/章 `_index.md` 或 nav 数据；注入 version pin／`updated`／pair；硬链接资源 | 4,333 页 0 解析失败；源树无改动；`cargo clippy -D warnings` 绿 |
+| T002 | 链接与锚点：2,848 条正文链接逐条归属；2 条差异定性；标题显式 `{#id}` 固化；`zola check` 接管死链门禁 | 未登记遗留 0；三件试金石深链全通；`zola check` 站内错误 0 |
+| T003 | 主题移植：CSS、页眉页脚、版本钉、脚注编号与文末顺序、MathJax 4.1.3 离线、代码高亮 | 三件试金石与 VitePress 逐节对照无缺项；单页 CSS gzip ≤ 50 KB |
+| T004 | 双语对照：683 行 Vue + 381 行对齐算法移植为 vanilla TS；31 篇有译文词条先行 | 三布局、localStorage、URL 参数、滚动同步、`en-` id 前缀、MathJax 重排全部通过 |
+| T005 | 搜索：Pagefind 扩展版；中文分词；按语言分片并行；排除导航区；召回测试 | 10 个中文术语召回通过；索引耗时与体积入账；预算 ≤ 240 s，端到端 ≤ 4 min |
+| T006 | 门禁与 CI：构建预算、死链、搜索 smoke、无 Node/bun、产物体积、Pages 工作流 | 单作业 CI 绿；超预算即红；`git grep` 无 bun 构建依赖 |
+| T007 | 构建壳契约：ADR-0055 修订；Zola／Pagefind 二进制钉版与校验和；子模块同步 | 壳仓按新契约构建成功；回滚路径可用 |
+| T008 | 全量 parity 与回滚：VitePress 并行保留；全量逐节抽样；切换与回滚演练 | 全量抽样通过；回滚 ≤ 10 min；用户批准后才删 VitePress |
+
+## 5 风险
+
+1. **锚点失配**：Zola 的 slug 规则与 VitePress 不同，中文尤甚；必须在 T002 用显式 id 固化，不能靠 `safe` 碰运气。
+2. **Pagefind 成为新瓶颈**：渲染从 20 min 降到 15.7–21.5 s，但索引仍占端到端约 87%（试点 140.6 s）；若不做并行/裁剪，CI 收益会被吞掉。
+3. **暂存器复杂度**：链接、脚注、上下标、代码段、资源路径都在一层里；试点用简化扫描，生产件必须 AST 化并加黄金样本。
+4. **Zola 0.23 生态滞后**：Tera v2 与短代码移除；主题/插件不可直接复用，需自建模板。
+5. **URL 断裂**：用户已接受；但仍应在切换公告与 sitemap 中显式说明，避免把“旧链接 404”误判为站点故障。
+6. **双语对照移植**：最大固定成本；31 篇先行可把风险限制在可人工复核的范围。
+7. **孤儿页面**：不生成 section 时 4,327 页 orphan；T001 必须补卷/章索引，否则没有导航与“上一卷/下一卷”。
+
+## 6 与既有规格的边界
+
+- **070**：管 Rust 工程与工具链；本规格管站点栈。生产暂存器最终应落在 `sep-core` 或 `script/`（ADR-0023 根目录白名单），不长期留在 `specs/`。
+- **037／038**：VitePress 主题与双语对照的历史正本；本规格只做移植，不改其规则结论。
+- **005**：翻译战役；本规格不触碰译文与任务状态。
+
+## 7 批准与下一步
+
+本规格待用户批准后，按 T001→T008 顺序执行；每完成一个任务即跑对应验收并更新 `results/`。批准前只保留试点与规格，不改 `.vitepress/`、不改构建壳、不提交站点切换。
+
+本轮已完成：规格草案、Rust 暂存器试点、最小 Zola 站点、全量构建与内存实测。未完成（待批准）：主题移植、双语对照移植、Pagefind 接入、CI 切换。

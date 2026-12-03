@@ -1,0 +1,25 @@
+base_url = "https://example.invalid"
+title = "SEP-CN Zola pilot"
+description = "Zola 迁移试点"
+default_language = "zh"
+output_dir = "public"
+
+compile_sass = false
+skip_content_templating = ["**/*.md"]
+build_search_index = false
+generate_feeds = false
+generate_sitemap = false
+generate_robots_txt = false
+
+[markdown]
+bottom_footnotes = true
+smart_punctuation = false
+insert_anchor_links = "right"
+
+[slugify]
+paths = "safe"
+anchors = "safe"
+
+[link_checker]
+internal_level = "warn"
+external_level = "warn"
