@@ -55,6 +55,13 @@
 | `Cargo.toml` | 根 workspace 配置（成员、依赖、lints、profiles；ADR-0108） | 是 |
 | `Cargo.lock` | workspace 锁文件（C1 起由 `sep-core/` 移至根；ADR-0108） | 是 |
 | `rust-toolchain.toml` | Rust 工具链声明（C1 起由 `sep-core/` 移至根；ADR-0108／0109） | 是 |
+| `.reuse/` | REUSE 许可登记（dep5；T064） | 是 |
+| `LICENSES/` | 许可证全文（BSD-2-Clause／CC BY-NC-SA 4.0；T064） | 是 |
+| `CHANGELOG.md` | 变更日志（Keep a Changelog 1.1.0；T064） | 是 |
+| `GOVERNANCE.md` | 治理规则（T064） | 是 |
+| `CITATION.cff` | 引用元数据（T064） | 是 |
+| `NOTICE` | 第三方材料与许可归属（T064） | 是 |
+| `DEPENDENCIES.md` | 直接依赖清单（T064／T065） | 是 |
 | `.editorconfig` | 跨编辑器格式约定（UTF-8／LF／缩进；T064） | 是 |
 | `clippy.toml` | clippy 配置入口（T064） | 是 |
 | `rustfmt.toml` | rustfmt 配置（edition 2024／max_width 120；T064） | 是 |

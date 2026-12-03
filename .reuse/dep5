@@ -1,0 +1,11 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: SEP-CN
+Source: https://github.com/taophilosophy/SEP-CN
+
+Files: *
+Copyright: 2024-2026 ykla and contributors
+License: BSD-2-Clause
+
+Files: zh/* en/* html/* assets/*
+Copyright: 2024-2026 ykla and contributors; Stanford Encyclopedia of Philosophy
+License: CC-BY-NC-SA-4.0

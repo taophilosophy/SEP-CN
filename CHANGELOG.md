@@ -1,0 +1,32 @@
+# 变更日志
+
+本文件记录 `sep` 工程与仓库工程治理变更，不替代词条内容变更记录。格式遵循 Keep a Changelog 1.1.0；版本遵循 SemVer 2.0.0。
+
+## [Unreleased]
+
+### Added
+
+- 070 W6：根 workspace、`sep-core` lib＋bin 结构、统一 profiles／lints／dependencies（ADR-0108）。
+- 070 W6：标准登记册新增软件工程与供应链安全域；登记 SPDX 3.0.1 与 ISO/IEC 5962:2021（C68／C69）。
+- 070 W6：结构、工具链、依赖与供应链、缓存与产物治理 4 份 ADR（0108–0111）。
+- 开源治理文件：GOVERNANCE、CODEOWNERS、issue／PR 模板、CITATION、LICENSES、NOTICE、DEPENDENCIES。
+
+### Changed
+
+- `cargo fmt` 统一为 edition 2024／max_width 120；补齐 `.editorconfig`、`.gitattributes`、`clippy.toml`、`rustfmt.toml`。
+- `check_academic` 跳过任意 `target/` 目录，避免构建产物中的第三方许可证 `.md` 被计为非词条文档。
+
+### Fixed
+
+- 升级 `pin-project-lite` 0.2.18 → 0.2.19，修复 yanked 依赖导致的 CI `cargo deny` 红。
+
+## [0.1.0] - 2026-12-01
+
+### Added
+
+- `sep` Rust 内核：判据检查、抓取、术语、目录、journal、任务与黄金回放。
+- `sep clean --cache`：默认干跑、白名单、`.mimosa`／`target` 显式开关。
+- 1.1／1.2／1.3 链的 Rust 迁移与 Python parity 证据。
+
+[Unreleased]: https://github.com/taophilosophy/SEP-CN/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/taophilosophy/SEP-CN/releases/tag/v0.1.0

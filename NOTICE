@@ -1,0 +1,21 @@
+SEP-CN
+Copyright (c) 2024-2026 ykla and contributors
+
+本仓库包含以下第三方材料与许可信息：
+
+1. 《斯坦福哲学百科全书》（Stanford Encyclopedia of Philosophy）英文原文
+   - 来源：https://plato.stanford.edu/
+   - 许可：Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）
+   - 本项目译文与原文的发布遵循该许可；原文版权归原作者与 SEP 所有。
+
+2. Rust 依赖
+   - 直接依赖与许可见 `DEPENDENCIES.md`；完整传递依赖以 `Cargo.lock` 与 `cargo deny` 许可证检查为准。
+   - 许可证全文见各 crate 的 `LICENSE` 文件与 `LICENSES/`。
+
+3. 站点与排版组件
+   - VitePress、MathJax、Pagefind 等由构建壳或站点依赖提供，许可随各自发行版；本仓库不重新分发其源码，除非明确列入 `LICENSES/`。
+
+4. 图片与引文
+   - “reprinted with permission”图片在译文中标注来源；引文与参考文献按学术规范照录并注明出处。
+
+如发现遗漏或错误的归属，请按 `.github/SECURITY.md` 或 issue 模板报告。

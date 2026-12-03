@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "引用本项目时请使用以下元数据。"
+title: "SEP-CN：斯坦福哲学百科全书简体中文翻译"
+abstract: "《斯坦福哲学百科全书》（Stanford Encyclopedia of Philosophy）简体中文翻译项目，含 GitBook 发布、VitePress 双语阅读站与 Rust 工程工具链。"
+type: software
+authors:
+  - name: "SEP-CN Contributors"
+repository-code: "https://github.com/taophilosophy/SEP-CN"
+url: "https://github.com/taophilosophy/SEP-CN"
+license: BSD-2-Clause
+keywords:
+  - philosophy
+  - SEP
+  - translation
+  - Chinese
+  - Rust
