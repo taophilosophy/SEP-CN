@@ -5,6 +5,6 @@
 * **构建链**：Rust 构建器 `docs → content/ + static/` → `zola build → public/` → Pagefind 索引。主题 `themes/zola-sep` 是壳仓子模块，钉提交，不在本仓复制。
 * **命令**（在壳仓根）：`git submodule update --init` → `bun install` → `bun run build`；本地预览 `bun run serve`（需 Zola 0.23.6 在 `PATH`）。包管理统一 bun，不使用 npm / npx（ADR-0014）。
 * **页面范围**：构建器只暂存 `zh/`、`en/`、根 `README.md` 与 `public/`；`rules/`、`specs/`、`tools/`、`tasks/` 等治理目录天然不进站点。新增内容目录时须确认构建器会暂存，新增治理目录无需再补 `srcExclude`。
-* **静态源**：`public/` 保留为唯一静态源（favicon、logo、`mathjax/tex-svg.js`）；构建器复制到 `static/` 后由 Zola 发布。`public/mathjax/` 必须入库，否则 CI 无离线数学。
+* **静态源**：`public/` 只放站点自有静态物（`favicon.ico`、`logo.svg`），构建器复制到 `static/` 后由 Zola 发布。MathJax、中文字体、littlefoot 等主题级资源归 `taophilosophy/zola-sep` 的 `static/`，不在本仓复制。
 * **URL**：`/zh/…`、`/en/…`，词条为目录式 URL（如 `/zh/a/abduction/`）；旧 `.html` 不迁移（072 裁定）。
 * **回滚点**：VitePress 最后状态见 tag `vitepress-final-2026-12-03`；`.vitepress/` 已删除，不再恢复为日常构建路径。
