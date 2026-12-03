@@ -12,7 +12,8 @@ use std::sync::LazyLock;
 use std::time::Duration;
 
 pub const BASE: &str = "https://plato.stanford.edu";
-pub const UA: &str = "SEP-CN-translation-pipeline/0.1 (GitBook community project; contact via github.com/taophilosophy/SEP-CN)";
+pub const UA: &str =
+    "SEP-CN-translation-pipeline/0.1 (GitBook community project; contact via github.com/taophilosophy/SEP-CN)";
 pub const BACKOFF_S: u64 = 1;
 
 const ALLOWED_HOSTS: [&str; 2] = ["plato.stanford.edu", "www.plato.stanford.edu"];
@@ -127,12 +128,7 @@ fn sha256_hex(data: &[u8]) -> String {
 }
 
 /// GET 一个 URL；dest 给出时落盘原始字节。返回 (status, data)。
-pub fn get(
-    root: &Path,
-    url: &str,
-    dest: Option<&Path>,
-    retries: usize,
-) -> Result<(u16, Vec<u8>), FetchError> {
+pub fn get(root: &Path, url: &str, dest: Option<&Path>, retries: usize) -> Result<(u16, Vec<u8>), FetchError> {
     if let Err(e) = validate_url(url) {
         log_record(
             root,

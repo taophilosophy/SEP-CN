@@ -14,20 +14,14 @@ use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
 fn sha256_hex(bytes: &[u8]) -> String {
-    Sha256::digest(bytes)
-        .iter()
-        .map(|b| format!("{b:02x}"))
-        .collect()
+    Sha256::digest(bytes).iter().map(|b| format!("{b:02x}")).collect()
 }
 
-static SECTION_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r#"(?is)<h2[^>]*>\s*<a[^>]*\bid="([^"]*)"[^>]*>(.*?)</a>\s*</h2>"#).unwrap()
-});
+static SECTION_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?is)<h2[^>]*>\s*<a[^>]*\bid="([^"]*)"[^>]*>(.*?)</a>\s*</h2>"#).unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
-static HEAD_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<!--\s*BEGIN ARTICLE HTML\s*-->").unwrap());
-static TAIL_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<!--\s*END ARTICLE HTML\s*-->").unwrap());
+static HEAD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<!--\s*BEGIN ARTICLE HTML\s*-->").unwrap());
+static TAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<!--\s*END ARTICLE HTML\s*-->").unwrap());
 static P_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<p[^>]*>(.*?)</p>").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
 static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^##\s+(.*)$").unwrap());
@@ -48,7 +42,8 @@ fn strip_tags(html: &str) -> String {
 }
 
 #[derive(Clone)]
-struct Section {    anchor: String,
+struct Section {
+    anchor: String,
     title: String,
     paras: Vec<String>,
 }
@@ -64,12 +59,7 @@ fn parse_sections(html: &str) -> Vec<Section> {
         .captures_iter(article)
         .map(|c| {
             let whole = c.get(0).unwrap();
-            (
-                c[1].to_string(),
-                strip_tags(&c[2]),
-                whole.start(),
-                whole.end(),
-            )
+            (c[1].to_string(), strip_tags(&c[2]), whole.start(), whole.end())
         })
         .collect();
     if marks.is_empty() {
@@ -92,10 +82,7 @@ fn parse_sections(html: &str) -> Vec<Section> {
     for (i, (anchor, title, _, end)) in marks.iter().enumerate() {
         let body_end = marks.get(i + 1).map_or(article.len(), |x| x.2);
         let body = &article[*end..body_end];
-        let mut paras: Vec<String> = P_RE
-            .captures_iter(body)
-            .map(|c| strip_tags(&c[1]))
-            .collect();
+        let mut paras: Vec<String> = P_RE.captures_iter(body).map(|c| strip_tags(&c[1])).collect();
         let rest = strip_tags(&P_RE.replace_all(body, " "));
         if !rest.is_empty() {
             paras.push(rest);
@@ -133,7 +120,11 @@ fn longest_match(
                 if j >= bhi {
                     break;
                 }
-                let prev = if j == 0 { 0 } else { j2len.get(&(j - 1)).copied().unwrap_or(0) };
+                let prev = if j == 0 {
+                    0
+                } else {
+                    j2len.get(&(j - 1)).copied().unwrap_or(0)
+                };
                 let k = prev + 1;
                 newj2len.insert(j, k);
                 if k > bestsize {
@@ -150,21 +141,14 @@ fn longest_match(
         bestj -= 1;
         bestsize += 1;
     }
-    while besti + bestsize < ahi
-        && bestj + bestsize < bhi
-        && a[besti + bestsize] == b[bestj + bestsize]
-    {
+    while besti + bestsize < ahi && bestj + bestsize < bhi && a[besti + bestsize] == b[bestj + bestsize] {
         bestsize += 1;
     }
     (besti, bestj, bestsize)
 }
 
 /// Python `difflib.SequenceMatcher(...).get_matching_blocks()` 的等价实现（含哨兵）。
-fn matching_blocks_impl(
-    a: &[String],
-    b: &[String],
-    autojunk: bool,
-) -> Vec<(usize, usize, usize)> {
+fn matching_blocks_impl(a: &[String], b: &[String], autojunk: bool) -> Vec<(usize, usize, usize)> {
     let mut b2j: HashMap<&str, Vec<usize>> = HashMap::new();
     for (j, s) in b.iter().enumerate() {
         b2j.entry(s.as_str()).or_default().push(j);
@@ -211,16 +195,11 @@ pub(crate) fn matching_blocks(a: &[String], b: &[String]) -> Vec<(usize, usize, 
 }
 
 /// `autojunk=True`（Python `SequenceMatcher` 默认，`mech_audit` 口径）。
-pub(crate) fn matching_blocks_autojunk(
-    a: &[String],
-    b: &[String],
-) -> Vec<(usize, usize, usize)> {
+pub(crate) fn matching_blocks_autojunk(a: &[String], b: &[String]) -> Vec<(usize, usize, usize)> {
     matching_blocks_impl(a, b, true)
 }
 
-fn opcodes_from(
-    merged: Vec<(usize, usize, usize)>,
-) -> Vec<(&'static str, usize, usize, usize, usize)> {
+fn opcodes_from(merged: Vec<(usize, usize, usize)>) -> Vec<(&'static str, usize, usize, usize, usize)> {
     let mut out = Vec::new();
     let (mut i, mut j) = (0usize, 0usize);
     for (ai, bj, size) in merged {
@@ -248,10 +227,7 @@ pub(crate) fn opcodes(a: &[String], b: &[String]) -> Vec<(&'static str, usize, u
 }
 
 /// 同 `opcodes`，但按 Python 默认 `autojunk=True`（`mech_audit` 用）。
-pub(crate) fn opcodes_autojunk(
-    a: &[String],
-    b: &[String],
-) -> Vec<(&'static str, usize, usize, usize, usize)> {
+pub(crate) fn opcodes_autojunk(a: &[String], b: &[String]) -> Vec<(&'static str, usize, usize, usize, usize)> {
     opcodes_from(matching_blocks_autojunk(a, b))
 }
 
@@ -260,10 +236,8 @@ fn excerpt(s: &str, n: usize) -> String {
 }
 
 fn diff_sections(old: &[Section], new: &[Section]) -> Vec<Value> {
-    let old_by: HashMap<&str, &Section> =
-        old.iter().map(|s| (s.anchor.as_str(), s)).collect();
-    let new_by: HashMap<&str, &Section> =
-        new.iter().map(|s| (s.anchor.as_str(), s)).collect();
+    let old_by: HashMap<&str, &Section> = old.iter().map(|s| (s.anchor.as_str(), s)).collect();
+    let new_by: HashMap<&str, &Section> = new.iter().map(|s| (s.anchor.as_str(), s)).collect();
     let mut changes = Vec::new();
     for s in new {
         if !old_by.contains_key(s.anchor.as_str()) {
@@ -285,8 +259,7 @@ fn diff_sections(old: &[Section], new: &[Section]) -> Vec<Value> {
             }));
         }
     }
-    let old_titles: HashMap<&str, &str> =
-        old.iter().map(|s| (s.title.as_str(), s.anchor.as_str())).collect();
+    let old_titles: HashMap<&str, &str> = old.iter().map(|s| (s.title.as_str(), s.anchor.as_str())).collect();
     for s in new {
         if old_by.contains_key(s.anchor.as_str()) || s.anchor == "(intro)" {
             continue;
@@ -378,9 +351,7 @@ fn map_zh(root: &Path, changes: &mut [Value], zh_doc: &str) {
         }
         if hit.is_none() {
             for (i, h) in &heads {
-                if SPECIAL.iter().any(|s| h.starts_with(s))
-                    && SPECIAL.iter().any(|s| title.starts_with(s))
-                {
+                if SPECIAL.iter().any(|s| h.starts_with(s)) && SPECIAL.iter().any(|s| title.starts_with(s)) {
                     hit = Some((*i, h.clone()));
                     break;
                 }
@@ -415,8 +386,7 @@ fn divergence_for(root: &Path, path: &Path, pin: Option<&str>) -> Option<Value> 
         .to_string_lossy()
         .replace('\\', "/");
     load_divergences(root).into_iter().find(|d| {
-        d["path"].as_str() == Some(rel.as_str())
-            && pin.is_none_or(|p| d["upstream_sha256"].as_str() == Some(p))
+        d["path"].as_str() == Some(rel.as_str()) && pin.is_none_or(|p| d["upstream_sha256"].as_str() == Some(p))
     })
 }
 
@@ -459,9 +429,7 @@ fn pristine_html(root: &Path, slug: &str, rec: &Value) -> Result<String, Value> 
         .current_dir(root)
         .output();
     match out {
-        Ok(o) if o.status.success() => {
-            Ok(String::from_utf8_lossy(&o.stdout).to_string())
-        }
+        Ok(o) if o.status.success() => Ok(String::from_utf8_lossy(&o.stdout).to_string()),
         _ => Err(json!({
             "slug": slug,
             "error": format!("原始字节不可取（base_commit {}，需完整 git 历史）", &base[..base.len().min(10)]),
@@ -470,10 +438,7 @@ fn pristine_html(root: &Path, slug: &str, rec: &Value) -> Result<String, Value> 
 }
 
 fn relpath(root: &Path, p: &Path) -> String {
-    p.strip_prefix(root)
-        .unwrap_or(p)
-        .to_string_lossy()
-        .replace('\\', "/")
+    p.strip_prefix(root).unwrap_or(p).to_string_lossy().replace('\\', "/")
 }
 
 fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>) -> (Value, i32) {
@@ -531,10 +496,7 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>) -> (Value, i32)
     let mut changes = diff_sections(&old_secs, &new_secs);
     map_zh(root, &mut changes, zh_doc);
     let changed = !changes.is_empty();
-    let anchors: std::collections::HashSet<&str> = changes
-        .iter()
-        .filter_map(|c| c["anchor"].as_str())
-        .collect();
+    let anchors: std::collections::HashSet<&str> = changes.iter().filter_map(|c| c["anchor"].as_str()).collect();
     eprintln!("[compare] {slug}: {} 处变更", changes.len());
     let mut result = json!({
         "slug": slug,
@@ -545,10 +507,7 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>) -> (Value, i32)
         "changes": changes,
     });
     if changed {
-        let outdir = root
-            .join("specs")
-            .join("001-sep-sync-pipeline")
-            .join("compare");
+        let outdir = root.join("specs").join("001-sep-sync-pipeline").join("compare");
         let _ = std::fs::create_dir_all(&outdir);
         let out_path = outdir.join(format!("{slug}.json"));
         let text = serde_json::to_string_pretty(&result).unwrap_or_default() + "\n";
@@ -623,12 +582,28 @@ mod tests {
     #[test]
     fn diff_sections_add_remove_move_modify() {
         let old = vec![
-            Section { anchor: "s1".into(), title: "A".into(), paras: ss(&["p1"]) },
-            Section { anchor: "s2".into(), title: "B".into(), paras: ss(&["p2"]) },
+            Section {
+                anchor: "s1".into(),
+                title: "A".into(),
+                paras: ss(&["p1"]),
+            },
+            Section {
+                anchor: "s2".into(),
+                title: "B".into(),
+                paras: ss(&["p2"]),
+            },
         ];
         let new = vec![
-            Section { anchor: "s1".into(), title: "A".into(), paras: ss(&["p1x"]) },
-            Section { anchor: "s3".into(), title: "B".into(), paras: ss(&["p2"]) },
+            Section {
+                anchor: "s1".into(),
+                title: "A".into(),
+                paras: ss(&["p1x"]),
+            },
+            Section {
+                anchor: "s3".into(),
+                title: "B".into(),
+                paras: ss(&["p2"]),
+            },
         ];
         let ch = diff_sections(&old, &new);
         let types: Vec<&str> = ch.iter().filter_map(|c| c["type"].as_str()).collect();
@@ -644,11 +619,7 @@ mod tests {
         let root = std::env::temp_dir().join(format!("sep-compare-{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&root);
         std::fs::create_dir_all(root.join("zh").join("a")).unwrap();
-        std::fs::write(
-            root.join("zh").join("a").join("x.md"),
-            "# X\n\n## 第一节\nbody\n",
-        )
-        .unwrap();
+        std::fs::write(root.join("zh").join("a").join("x.md"), "# X\n\n## 第一节\nbody\n").unwrap();
         let mut changes = vec![json!({"type":"added","anchor":"s1","title":"第一节","excerpt":""})];
         map_zh(&root, &mut changes, "zh/a/x.md");
         assert_eq!(changes[0]["zh_line"], 3);

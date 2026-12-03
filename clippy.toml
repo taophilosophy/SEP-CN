@@ -1,0 +1,2 @@
+# 070 W6 T064：clippy 配置入口。lint 选择与 -D warnings 由 CI 命令行决定。
+too-many-arguments-threshold = 10

@@ -17,10 +17,7 @@ struct Seg {
 }
 
 fn sha256_hex(bytes: &[u8]) -> String {
-    Sha256::digest(bytes)
-        .iter()
-        .map(|b| format!("{b:02x}"))
-        .collect()
+    Sha256::digest(bytes).iter().map(|b| format!("{b:02x}")).collect()
 }
 
 fn segments(text: &str) -> Vec<Seg> {
@@ -73,8 +70,7 @@ fn plan(path: &str, min_ratio: f64, min_segments: usize) -> Result<serde_json::V
     }
     // 分层：H2 首次出现顺序；同层取 hash 最小段。
     let mut section_order: Vec<String> = Vec::new();
-    let mut by_section: std::collections::HashMap<String, Vec<usize>> =
-        std::collections::HashMap::new();
+    let mut by_section: std::collections::HashMap<String, Vec<usize>> = std::collections::HashMap::new();
     for (i, s) in segs.iter().enumerate() {
         if !by_section.contains_key(&s.section) {
             section_order.push(s.section.clone());
@@ -132,8 +128,7 @@ pub fn run(root: &Path, doc: &str, min_ratio: f64, min_segments: usize) -> Envel
     let path_s = path.to_string_lossy().to_string();
     match plan(&path_s, min_ratio, min_segments) {
         Ok(v) => Envelope::new("qa-sample", EXIT_OK).with_data(v),
-        Err(e) => Envelope::new("qa-sample", EXIT_INPUT_MISSING)
-            .with_errors(vec![Diagnostic::error("E_INPUT", e)]),
+        Err(e) => Envelope::new("qa-sample", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error("E_INPUT", e)]),
     }
 }
 

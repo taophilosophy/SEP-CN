@@ -8,7 +8,7 @@ use serde::Serialize;
 use serde_json::json;
 use sha2::{Digest, Sha256};
 
-use crate::{Diagnostic, Envelope, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 
 use super::md;
 use super::tbx::{self, Kind, Record};
@@ -121,11 +121,7 @@ fn build_terms(
     out
 }
 
-fn build_persons(
-    table: &md::Table,
-    stats: &mut FileStats,
-    errors: &mut Vec<String>,
-) -> Vec<Record> {
+fn build_persons(table: &md::Table, stats: &mut FileStats, errors: &mut Vec<String>) -> Vec<Record> {
     let mut out = Vec::new();
     let mut keys = BTreeSet::new();
     for row in &table.rows {
@@ -200,12 +196,7 @@ fn folded_collisions(records: &[Record]) -> usize {
     n
 }
 
-fn stats_for(
-    path: &Path,
-    table: &md::Table,
-    records: &[Record],
-    sha: &str,
-) -> FileStats {
+fn stats_for(path: &Path, table: &md::Table, records: &[Record], sha: &str) -> FileStats {
     FileStats {
         path: path.display().to_string(),
         rows: table.rows.len(),
@@ -218,10 +209,7 @@ fn stats_for(
         basis_missing: records.iter().filter(|r| r.source_ref.trim().is_empty()).count(),
         owner_missing: records.iter().filter(|r| r.owner.trim().is_empty()).count(),
         und_lang: records.iter().filter(|r| r.source_lang == "und").count(),
-        definitions: records
-            .iter()
-            .filter(|r| !r.definition.trim().is_empty())
-            .count(),
+        definitions: records.iter().filter(|r| !r.definition.trim().is_empty()).count(),
         folded_collisions: 0,
         by_lang: tbx::by_lang(records),
         by_section: tbx::by_section(records),
@@ -244,10 +232,7 @@ fn markdown_table(rows: &[SampleRow], persons: bool) -> String {
         } else {
             vec![&r.key, &r.source, &r.target, &r.first, &r.basis, &r.date]
         };
-        let line: Vec<String> = cells
-            .iter()
-            .map(|c| c.replace('|', "\\|").replace('\n', " "))
-            .collect();
+        let line: Vec<String> = cells.iter().map(|c| c.replace('|', "\\|").replace('\n', " ")).collect();
         s.push_str("| ");
         s.push_str(&line.join(" | "));
         s.push_str(" |\n");
@@ -271,9 +256,10 @@ pub fn run_extract(
     };
     for p in [&terms_path, &persons_path, &concepts_path] {
         if !p.exists() {
-            return Envelope::new("termbase extract", EXIT_INPUT_MISSING).with_errors(vec![
-                Diagnostic::error("E_INPUT_MISSING", format!("输入缺失: {}", p.display())),
-            ]);
+            return Envelope::new("termbase extract", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_INPUT_MISSING",
+                format!("输入缺失: {}", p.display()),
+            )]);
         }
     }
 
@@ -281,21 +267,21 @@ pub fn run_extract(
         Ok(t) => t,
         Err(e) => {
             return Envelope::new("termbase extract", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_PARSE", e)])
+                .with_errors(vec![Diagnostic::error("E_PARSE", e)]);
         }
     };
     let persons_table = match md::parse(&persons_path, md::PERSON_HEADER) {
         Ok(t) => t,
         Err(e) => {
             return Envelope::new("termbase extract", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_PARSE", e)])
+                .with_errors(vec![Diagnostic::error("E_PARSE", e)]);
         }
     };
     let concepts_table = match md::parse(&concepts_path, md::CONCEPT_HEADER) {
         Ok(t) => t,
         Err(e) => {
             return Envelope::new("termbase extract", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_PARSE", e)])
+                .with_errors(vec![Diagnostic::error("E_PARSE", e)]);
         }
     };
 
@@ -364,12 +350,16 @@ pub fn run_extract(
     let term_path = out.join(Kind::Terms.file_name());
     let person_path = out.join(Kind::Persons.file_name());
     if let Err(e) = tbx::write_atomic(&term_path, &term_text) {
-        return Envelope::new("termbase extract", EXIT_DATA_ERROR)
-            .with_errors(vec![Diagnostic::error("E_WRITE", format!("{}: {}", term_path.display(), e))]);
+        return Envelope::new("termbase extract", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_WRITE",
+            format!("{}: {}", term_path.display(), e),
+        )]);
     }
     if let Err(e) = tbx::write_atomic(&person_path, &person_text) {
-        return Envelope::new("termbase extract", EXIT_DATA_ERROR)
-            .with_errors(vec![Diagnostic::error("E_WRITE", format!("{}: {}", person_path.display(), e))]);
+        return Envelope::new("termbase extract", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_WRITE",
+            format!("{}: {}", person_path.display(), e),
+        )]);
     }
 
     let term_sha = sha256_hex(&term_text);
@@ -443,8 +433,10 @@ pub fn run_extract(
     }
     let json_path = report_dir.join("extract-report.json");
     let md_path = report_dir.join("extract-report.md");
-    if let Err(e) = fs::write(&json_path, serde_json::to_string_pretty(&report).unwrap_or_default() + "\n")
-    {
+    if let Err(e) = fs::write(
+        &json_path,
+        serde_json::to_string_pretty(&report).unwrap_or_default() + "\n",
+    ) {
         return Envelope::new("termbase extract", EXIT_DATA_ERROR)
             .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
     }
@@ -453,14 +445,13 @@ pub fn run_extract(
             .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
     }
 
-    Envelope::new("termbase extract", EXIT_OK)
-        .with_data(json!({
-            "terms": {"rows": terms_table.rows.len(), "entries": terms.len(), "sha256": term_stats.sha256},
-            "persons": {"rows": persons_table.rows.len(), "entries": persons.len(), "sha256": person_stats.sha256},
-            "concepts": {"rows": concepts_table.rows.len(), "concept_only": concept_only.len()},
-            "checks": {"serialization_idempotent": idempotent, "row_counts_match": true},
-            "report": {"json": json_path.display().to_string(), "md": md_path.display().to_string()}
-        }))
+    Envelope::new("termbase extract", EXIT_OK).with_data(json!({
+        "terms": {"rows": terms_table.rows.len(), "entries": terms.len(), "sha256": term_stats.sha256},
+        "persons": {"rows": persons_table.rows.len(), "entries": persons.len(), "sha256": person_stats.sha256},
+        "concepts": {"rows": concepts_table.rows.len(), "concept_only": concept_only.len()},
+        "checks": {"serialization_idempotent": idempotent, "row_counts_match": true},
+        "report": {"json": json_path.display().to_string(), "md": md_path.display().to_string()}
+    }))
 }
 
 pub fn run_check(root: &Path, kind_name: &str, idempotent: bool) -> Envelope {
@@ -468,22 +459,23 @@ pub fn run_check(root: &Path, kind_name: &str, idempotent: bool) -> Envelope {
         "terms" => Kind::Terms,
         "persons" => Kind::Persons,
         other => {
-            return Envelope::new("termbase check", EXIT_INPUT_MISSING).with_errors(vec![
-                Diagnostic::error("E_KIND", format!("--kind 只接受 terms／persons，收到 {}", other)),
-            ])
+            return Envelope::new("termbase check", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_KIND",
+                format!("--kind 只接受 terms／persons，收到 {}", other),
+            )]);
         }
     };
     let path = root.join("baseline/termbase").join(kind.file_name());
     if !path.exists() {
-        return Envelope::new("termbase check", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_INPUT_MISSING", format!("输入缺失: {}", path.display())),
-        ]);
+        return Envelope::new("termbase check", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_INPUT_MISSING",
+            format!("输入缺失: {}", path.display()),
+        )]);
     }
     let parsed = match tbx::parse(&path) {
         Ok(p) => p,
         Err(e) => {
-            return Envelope::new("termbase check", EXIT_VIOLATION)
-                .with_errors(vec![Diagnostic::error("E_PARSE", e)])
+            return Envelope::new("termbase check", EXIT_VIOLATION).with_errors(vec![Diagnostic::error("E_PARSE", e)]);
         }
     };
     let mut errors = tbx::validate(&parsed.records, kind);

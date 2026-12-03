@@ -68,10 +68,7 @@ fn golden_unmapped_case_fails_explicitly() {
     let check = sep(&["golden", "--check-map", "--json", "--root", &root_arg]);
     assert!(!check.status.success(), "未映射案例应使 check-map 失败");
     let value = envelope(&check);
-    assert_eq!(
-        value["data"]["unmapped"].as_array().map(Vec::len),
-        Some(1)
-    );
+    assert_eq!(value["data"]["unmapped"].as_array().map(Vec::len), Some(1));
 
     let replay = sep(&["golden", "unmapped", "--json", "--root", &root_arg]);
     assert!(!replay.status.success(), "未映射案例应回放失败");

@@ -13,20 +13,20 @@ use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
 static PUNCT: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(
-        r#"[\s—–\-−:：,，、。;；!！?？\u{201c}\u{201d}\u{2018}\u{2019}'"()（）\[\]〔〕【】《》<>·…\.]"#,
-    )
-    .unwrap()
+    Regex::new(r#"[\s—–\-−:：,，、。;；!！?？\u{201c}\u{201d}\u{2018}\u{2019}'"()（）\[\]〔〕【】《》<>·…\.]"#).unwrap()
 });
-static CJK_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"[\u{4e00}-\u{9fff}]").unwrap());
+static CJK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\u{4e00}-\u{9fff}]").unwrap());
 
 fn strip_punct(s: &str) -> String {
     PUNCT.replace_all(s, "").to_string()
 }
 
 fn py_repr(s: &str) -> String {
-    let quote = if s.contains('\'') && !s.contains('"') { '"' } else { '\'' };
+    let quote = if s.contains('\'') && !s.contains('"') {
+        '"'
+    } else {
+        '\''
+    };
     let mut out = String::new();
     out.push(quote);
     for c in s.chars() {
@@ -81,10 +81,7 @@ fn classify(old: &str, new: &str) -> (Option<&'static str>, String) {
         }
     }
     if ratio >= 0.95 && ins.chars().count() <= 4 && dele.chars().count() <= 4 {
-        return (
-            Some("conn"),
-            format!("ins={} del={}", py_repr(&ins), py_repr(&dele)),
-        );
+        return (Some("conn"), format!("ins={} del={}", py_repr(&ins), py_repr(&dele)));
     }
     if ratio >= 0.85 {
         let i12: String = ins.chars().take(12).collect();
@@ -159,11 +156,7 @@ fn audit(root: &Path, slug: &str, since: &str, marker: &str) -> Vec<Value> {
     let path = path.to_string();
     let cur_text = std::fs::read_to_string(root.join(&path)).unwrap_or_default();
     let cur_lines: Vec<&str> = cur_text.lines().collect();
-    let mut log_args: Vec<String> = vec![
-        "log".into(),
-        "--format=%H|%ad|%s".into(),
-        "--date=short".into(),
-    ];
+    let mut log_args: Vec<String> = vec!["log".into(), "--format=%H|%ad|%s".into(), "--date=short".into()];
     if !since.is_empty() {
         log_args.push(format!("--since={since}"));
     }
@@ -225,13 +218,7 @@ fn to_indent1(v: &Value) -> Result<String, String> {
 }
 
 /// CLI 入口：`sep mech-audit <slug>... [--since DATE] [--marker CHAR] [--out PATH]`。
-pub fn run(
-    root: &Path,
-    slugs: &[String],
-    since: &str,
-    marker: &str,
-    out: Option<&str>,
-) -> Envelope {
+pub fn run(root: &Path, slugs: &[String], since: &str, marker: &str, out: Option<&str>) -> Envelope {
     if slugs.is_empty() {
         return Envelope::new("mech-audit", EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_NO_SLUG", "至少给一个 slug")]);
@@ -257,8 +244,7 @@ pub fn run(
     let body = match to_indent1(&Value::Array(spots.clone())) {
         Ok(s) => s + "\n",
         Err(e) => {
-            return Envelope::new("mech-audit", EXIT_INPUT_MISSING)
-                .with_errors(vec![Diagnostic::error("E_JSON", e)]);
+            return Envelope::new("mech-audit", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error("E_JSON", e)]);
         }
     };
     if let Err(e) = std::fs::write(&dst, body) {
@@ -344,10 +330,7 @@ mod tests {
 
     #[test]
     fn pick_path_prefers_zh() {
-        assert_eq!(
-            pick_path("en/a/demo.md\nzh/a/demo.md\n"),
-            Some("zh/a/demo.md".into())
-        );
+        assert_eq!(pick_path("en/a/demo.md\nzh/a/demo.md\n"), Some("zh/a/demo.md".into()));
         assert_eq!(pick_path("en/a/demo.md\n"), Some("en/a/demo.md".into()));
         assert_eq!(pick_path(""), None);
     }
@@ -362,13 +345,7 @@ mod tests {
             b[i] = "a".into();
         }
         assert_eq!(matching_blocks(&a, &b).iter().map(|x| x.2).sum::<usize>(), 1);
-        assert_eq!(
-            matching_blocks_autojunk(&a, &b)
-                .iter()
-                .map(|x| x.2)
-                .sum::<usize>(),
-            0
-        );
+        assert_eq!(matching_blocks_autojunk(&a, &b).iter().map(|x| x.2).sum::<usize>(), 0);
     }
 
     #[test]
@@ -391,11 +368,7 @@ mod tests {
         std::fs::create_dir_all(root.join("zh/a")).unwrap();
         std::fs::create_dir_all(root.join("en/a")).unwrap();
         let git = |args: &[&str]| {
-            let out = Command::new("git")
-                .args(args)
-                .current_dir(&root)
-                .output()
-                .expect("git");
+            let out = Command::new("git").args(args).current_dir(&root).output().expect("git");
             assert!(out.status.success(), "git {args:?}: {:?}", out);
         };
         git(&["init", "-q"]);
@@ -425,7 +398,10 @@ mod tests {
         assert_eq!(spots[0]["cat"], "pure");
         assert_eq!(spots[0]["path"], "zh/a/demo.md");
         assert_eq!(spots[0]["cur_lineno"], json!([1]));
-        assert_eq!(spots[0]["cur_line"], "这一论证依赖前提的必然性，因此结论成立且无可置疑地稳固！");
+        assert_eq!(
+            spots[0]["cur_line"],
+            "这一论证依赖前提的必然性，因此结论成立且无可置疑地稳固！"
+        );
     }
 
     #[test]

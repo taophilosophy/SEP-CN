@@ -13,18 +13,14 @@ use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
 static TEXTCMD_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(
-        r"\\(?:text|textrm|mbox|textnormal|textbf|textit|textsf|texttt|textup|hbox|operatorname\*?)\s*\{",
-    )
-    .unwrap()
+    Regex::new(r"\\(?:text|textrm|mbox|textnormal|textbf|textit|textsf|texttt|textup|hbox|operatorname\*?)\s*\{")
+        .unwrap()
 });
-static CJK_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]").unwrap());
+static CJK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]").unwrap());
 // 零宽/控制字符用 alternation 表达（Sonar S5868 不接受字符类中的这些码点）；
 // 每条分支均为单码点，与字符类等价。
-static INVIS_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?:\u200b|\u200c|\u200d|\u2060|\ufeff|\x01|\x02|\x03|\x00)").unwrap()
-});
+static INVIS_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?:\u200b|\u200c|\u200d|\u2060|\ufeff|\x01|\x02|\x03|\x00)").unwrap());
 static MACRO_USE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\\([A-Za-z]+)").unwrap());
 static ENGLISH_TEXT_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(
@@ -112,11 +108,7 @@ fn load_data(root: &Path) -> Data {
         .and_then(|v| {
             v.get("needs_expansion")
                 .and_then(|x| x.as_array())
-                .map(|a| {
-                    a.iter()
-                        .filter_map(|x| x.as_str().map(|s| s.to_string()))
-                        .collect()
-                })
+                .map(|a| a.iter().filter_map(|x| x.as_str().map(|s| s.to_string())).collect())
         })
         .unwrap_or_default();
     Data { macro_names, needs }
@@ -274,12 +266,7 @@ fn mask_text_cmds(span: &[char]) -> Vec<char> {
     chars
 }
 
-fn check_file(
-    root: &Path,
-    path: &Path,
-    rel: &str,
-    data: &Data,
-) -> Vec<(usize, &'static str, String)> {
+fn check_file(root: &Path, path: &Path, rel: &str, data: &Data) -> Vec<(usize, &'static str, String)> {
     let Some(text) = axis::read_doc(path) else {
         return Vec::new();
     };
@@ -296,11 +283,7 @@ fn check_file(
         .macro_names
         .get(&slug)
         .and_then(|v| v.as_array())
-        .map(|a| {
-            a.iter()
-                .filter_map(|x| x.as_str().map(|s| s.to_string()))
-                .collect()
-        })
+        .map(|a| a.iter().filter_map(|x| x.as_str().map(|s| s.to_string())).collect())
         .unwrap_or_default();
     let fence = fence_ranges(&text);
     let chars: Vec<char> = text.chars().collect();
@@ -367,36 +350,22 @@ fn check_file(
             issues.push((
                 start,
                 "C8",
-                format!(
-                    "公式内英文连接语：{}",
-                    m.as_str().chars().take(40).collect::<String>()
-                ),
+                format!("公式内英文连接语：{}", m.as_str().chars().take(40).collect::<String>()),
             ));
         }
         if !disp {
             let cmds = greek_cmds();
             let lone = cmds.iter().any(|c| inner_s == format!("\\{c}"));
             if lone {
-                issues.push((
-                    start,
-                    "C10",
-                    "孤立希腊字母公式（ADR-0049：应转文字）".to_string(),
-                ));
+                issues.push((start, "C10", "孤立希腊字母公式（ADR-0049：应转文字）".to_string()));
             }
         }
     }
-    let covered: Vec<(usize, usize)> = math_spans(&text, &fence)
-        .into_iter()
-        .map(|(a, b, _)| (a, b))
-        .collect();
+    let covered: Vec<(usize, usize)> = math_spans(&text, &fence).into_iter().map(|(a, b, _)| (a, b)).collect();
     let mut i = 0usize;
     while i < chars.len() {
         if chars[i] == '\\' {
-            if i + 1 < chars.len()
-                && chars[i + 1] == '('
-                && !in_ranges(i, &covered)
-                && !in_ranges(i, &fence)
-            {
+            if i + 1 < chars.len() && chars[i + 1] == '(' && !in_ranges(i, &covered) && !in_ranges(i, &fence) {
                 issues.push((i, "C9", "散文中的 \\(…\\)（应改 $…$）".to_string()));
             }
             i += 1;
@@ -489,9 +458,7 @@ pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
     let data = load_data(root);
     let mut targets = Vec::new();
     iter_targets(root, paths, &mut targets);
-    let mut hard: HashSet<&str> = ["C1", "C2", "C3", "C4", "C5", "C6", "C8"]
-        .into_iter()
-        .collect();
+    let mut hard: HashSet<&str> = ["C1", "C2", "C3", "C4", "C5", "C6", "C8"].into_iter().collect();
     if strict {
         hard.extend(["C7", "C9"]);
     }
@@ -518,18 +485,11 @@ pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
         }
         files += 1;
         total += file_issues.len();
-        fails += file_issues
-            .iter()
-            .filter(|(_, code, _)| hard.contains(code))
-            .count();
+        fails += file_issues.iter().filter(|(_, code, _)| hard.contains(code)).count();
         if let Some(text) = axis::read_doc(&root.join(&rel)) {
             let chars: Vec<char> = text.chars().collect();
             for (pos, code, msg) in file_issues {
-                let line = chars[..pos.min(chars.len())]
-                    .iter()
-                    .filter(|c| **c == '\n')
-                    .count()
-                    + 1;
+                let line = chars[..pos.min(chars.len())].iter().filter(|c| **c == '\n').count() + 1;
                 issues.push(Issue {
                     path: rel.clone(),
                     line,
@@ -546,13 +506,10 @@ pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
         issues,
     };
     let exit = if fails > 0 { EXIT_VIOLATION } else { EXIT_OK };
-    let mut envelope = Envelope::new("check.math-zh", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("check.math-zh", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {
-        envelope = envelope.with_errors(vec![Diagnostic::error(
-            "E_MATH_ZH",
-            format!("{fails} 条公式硬错误"),
-        )]);
+        envelope = envelope.with_errors(vec![Diagnostic::error("E_MATH_ZH", format!("{fails} 条公式硬错误"))]);
     }
     envelope
 }

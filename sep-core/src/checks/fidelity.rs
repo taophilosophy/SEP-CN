@@ -22,15 +22,11 @@ const ALT_MIN: usize = 40;
 const MAX_SPAN: usize = 6000;
 const SENTINEL: char = '\u{e000}';
 
-static HEAD_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<!--\s*BEGIN ARTICLE HTML\s*-->").unwrap());
-static TAIL_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<!--\s*END ARTICLE HTML\s*-->").unwrap());
+static HEAD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<!--\s*BEGIN ARTICLE HTML\s*-->").unwrap());
+static TAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<!--\s*END ARTICLE HTML\s*-->").unwrap());
 static COMMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
-static SCRIPT_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?is)<script\b.*?</script>").unwrap());
-static STYLE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?is)<style\b.*?</style>").unwrap());
+static SCRIPT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<script\b.*?</script>").unwrap());
+static STYLE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<style\b.*?</style>").unwrap());
 static BLOCK_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(
         r"(?i)</?(?:p|div|br|li|ul|ol|dl|dt|dd|h[1-6]|table|thead|tbody|tr|td|th|blockquote|pre|section|figure|figcaption|hr)\b[^>]*>",
@@ -38,8 +34,7 @@ static BLOCK_RE: LazyLock<Regex> = LazyLock::new(|| {
     .unwrap()
 });
 static SUP_MARK_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r#"(?i)<sup[^>]*>\s*\[?\s*<a\b[^>]*>\s*[0-9]+[a-z]?[.]?\s*</a>\s*\]?\s*</sup>"#)
-        .unwrap()
+    Regex::new(r#"(?i)<sup[^>]*>\s*\[?\s*<a\b[^>]*>\s*[0-9]+[a-z]?[.]?\s*</a>\s*\]?\s*</sup>"#).unwrap()
 });
 static ANCHOR_NUM_DOT_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?i)<a\b[^>]*>\s*[0-9]+[a-z]?\.\s*</a>"#).unwrap());
@@ -50,17 +45,12 @@ static ALT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"alt="([^"]*)""#)
 static NOTES_H2_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?is)<h2[^>]*>\s*Notes to[\s\S]{0,300}?</h2>").unwrap());
 static DIV_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<div\b|</div\s*>").unwrap());
-static SUPP_LINE_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?m)^#\s+.*（supplement）\s*$|^>\s*（《.*》词条补充材料.*）\s*$").unwrap()
-});
-static CONV_NOTE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?m)^>\s*原文参考文献已转为脚注引用.*$").unwrap());
-static AUTHOR_LINE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?m)^\*[^*\n]+\*\s*$").unwrap());
-static FENCE_BODY_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?ms)^```[^\n]*\n(.*?)^```").unwrap());
-static TEX_IN_FENCE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\\[A-Za-z]+|[${}]").unwrap());
+static SUPP_LINE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?m)^#\s+.*（supplement）\s*$|^>\s*（《.*》词条补充材料.*）\s*$").unwrap());
+static CONV_NOTE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^>\s*原文参考文献已转为脚注引用.*$").unwrap());
+static AUTHOR_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^\*[^*\n]+\*\s*$").unwrap());
+static FENCE_BODY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?ms)^```[^\n]*\n(.*?)^```").unwrap());
+static TEX_IN_FENCE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\\[A-Za-z]+|[${}]").unwrap());
 static CODE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`[^`]*`").unwrap());
 static MD_TAG_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(concat!(
@@ -79,20 +69,16 @@ static MD_TARGET_RE: LazyLock<Regex> = LazyLock::new(|| {
     ))
     .unwrap()
 });
-static LINK_TEXT_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\[([^\]]*)\]\([^)]*\)").unwrap());
+static LINK_TEXT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[([^\]]*)\]\([^)]*\)").unwrap());
 static HEADING_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^#+\s*").unwrap());
 static QUOTE_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^>\s*").unwrap());
 static BULLET_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^[*+-]\s+").unwrap());
 static EMPHASIS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[*_]{1,3}").unwrap());
-static IMG_ALT_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"!\[([^\[\]]*)\]\([^()]*\)").unwrap());
-static FOOT_DEF_PREFIX_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\[\^[^\]]+\]:").unwrap());
+static IMG_ALT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"!\[([^\[\]]*)\]\([^()]*\)").unwrap());
+static FOOT_DEF_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[^\]]+\]:").unwrap());
 static FOOT_MARK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[^\]]+\]").unwrap());
 static REF_WORD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\bReferences\b").unwrap());
-static REF_WORD_LOWER_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\breferences\b").unwrap());
+static REF_WORD_LOWER_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\breferences\b").unwrap());
 
 const TITLE_ANNOT: [&str; 3] = ["（引用注释）", "（原文脚注，引自主文）", "（原文脚注）"];
 
@@ -157,12 +143,7 @@ fn load_baseline(root: &Path) -> HashMap<String, Value> {
         .unwrap_or_default()
 }
 
-fn iter_entries(
-    root: &Path,
-    only: Option<&str>,
-    letter: Option<&str>,
-    limit: Option<usize>,
-) -> Vec<(String, PathBuf)> {
+fn iter_entries(root: &Path, only: Option<&str>, letter: Option<&str>, limit: Option<usize>) -> Vec<(String, PathBuf)> {
     let mut out = Vec::new();
     let en = root.join("en");
     let Ok(entries) = fs::read_dir(&en) else {
@@ -171,11 +152,7 @@ fn iter_entries(
     let mut dirs: Vec<String> = entries
         .flatten()
         .map(|e| e.file_name().to_string_lossy().to_string())
-        .filter(|d| {
-            d.chars().count() == 1
-                && d.chars()
-                    .all(|c| c.is_ascii_digit() || c.is_ascii_lowercase())
-        })
+        .filter(|d| d.chars().count() == 1 && d.chars().all(|c| c.is_ascii_digit() || c.is_ascii_lowercase()))
         .collect();
     dirs.sort();
     for dir in dirs {
@@ -223,10 +200,7 @@ fn check_pins(slug: &str, relpath: &Path, baseline: &HashMap<String, Value>) -> 
         }];
     }
     let mut issues = Vec::new();
-    let md_sha = yw
-        .get("sha256")
-        .and_then(|v| v.as_str())
-        .unwrap_or_default();
+    let md_sha = yw.get("sha256").and_then(|v| v.as_str()).unwrap_or_default();
     if relpath.exists() && !md_sha.is_empty() {
         if let Some(got) = sha256_file(relpath) {
             if got != md_sha {
@@ -356,9 +330,7 @@ fn html_text(root: &Path, slug: &str) -> Option<(String, MathStats)> {
         _ => (0, raw.len()),
     };
     let region = if region_start <= region_end {
-        COMMENT_RE
-            .replace_all(&raw[region_start..region_end], " ")
-            .to_string()
+        COMMENT_RE.replace_all(&raw[region_start..region_end], " ").to_string()
     } else {
         String::new()
     };
@@ -424,18 +396,12 @@ fn md_text(text: &str) -> (String, MathStats) {
                     .trim_start_matches("</")
                     .trim_start_matches('<')
                     .trim_start_matches('/');
-                let name_end = inner
-                    .find(|c: char| !c.is_ascii_alphanumeric())
-                    .unwrap_or(inner.len());
+                let name_end = inner.find(|c: char| !c.is_ascii_alphanumeric()).unwrap_or(inner.len());
                 let rest = &inner[name_end..];
                 let rest = rest.strip_suffix('>').unwrap_or(rest);
                 rest.is_empty() || rest == "/"
             };
-            if has_eq || bare {
-                " ".to_string()
-            } else {
-                m.to_string()
-            }
+            if has_eq || bare { " ".to_string() } else { m.to_string() }
         })
         .to_string();
     t = unescape(&t);
@@ -495,9 +461,7 @@ fn tokens(text: &str) -> Vec<String> {
 
 fn chars(text: &str) -> Vec<char> {
     let mut t = REF_WORD_RE.replace_all(text, "Bibliography").to_string();
-    t = REF_WORD_LOWER_RE
-        .replace_all(&t, "bibliography")
-        .to_string();
+    t = REF_WORD_LOWER_RE.replace_all(&t, "bibliography").to_string();
     let normalized: String = t.nfkd().collect();
     normalized
         .chars()
@@ -530,13 +494,7 @@ fn render_multiset(counts: &[(char, usize)]) -> String {
     sorted
         .into_iter()
         .take(12)
-        .map(|(c, n)| {
-            if n > 1 {
-                format!("{c}×{n}")
-            } else {
-                c.to_string()
-            }
-        })
+        .map(|(c, n)| if n > 1 { format!("{c}×{n}") } else { c.to_string() })
         .collect()
 }
 
@@ -630,10 +588,7 @@ fn check_entry(
     // 源钉核对：html/<slug>/index.html
     if let Some(rec) = baseline.get(slug) {
         if let Some(yw) = rec.get("yuanwen") {
-            let src_sha = yw
-                .get("source_sha256")
-                .and_then(|v| v.as_str())
-                .unwrap_or_default();
+            let src_sha = yw.get("source_sha256").and_then(|v| v.as_str()).unwrap_or_default();
             let src_path = root.join("html").join(slug).join("index.html");
             if src_path.exists() && !src_sha.is_empty() {
                 if let Some(got) = sha256_file(&src_path) {
@@ -662,20 +617,15 @@ fn check_entry(
         return (issues, false, false);
     };
     let (b, st_b) = md_text(&raw);
-    let asym = st_a.spans != st_b.spans
-        || st_a.oversize > 0
-        || st_b.oversize > 0
-        || st_a.unclosed > 0
-        || st_b.unclosed > 0;
+    let asym =
+        st_a.spans != st_b.spans || st_a.oversize > 0 || st_b.oversize > 0 || st_a.unclosed > 0 || st_b.unclosed > 0;
     if let Some((n_missing, n_extra, missing, extra, _words)) = multiset_diff(&a, &b) {
         let dd = digit_count(&a) - digit_count(&b);
         if !asym {
             issues.push(Issue {
                 slug: slug.to_string(),
                 rule: "text-stream-diff",
-                detail: format!(
-                    "缺 {n_missing} 字母「{missing}」；多 {n_extra}「{extra}」；数字差 {dd:+}（软信号）"
-                ),
+                detail: format!("缺 {n_missing} 字母「{missing}」；多 {n_extra}「{extra}」；数字差 {dd:+}（软信号）"),
             });
         } else {
             issues.push(Issue {
@@ -683,9 +633,14 @@ fn check_entry(
                 rule: "math-asymmetric-diff",
                 detail: format!(
                     "跨度 html {}(超{}/缺{}) / md {}(超{}/缺{}) 不对称；字母差 缺{} 多{}（判据不适用，审计档）",
-                    st_a.spans, st_a.oversize, st_a.unclosed,
-                    st_b.spans, st_b.oversize, st_b.unclosed,
-                    n_missing, n_extra
+                    st_a.spans,
+                    st_a.oversize,
+                    st_a.unclosed,
+                    st_b.spans,
+                    st_b.oversize,
+                    st_b.unclosed,
+                    n_missing,
+                    n_extra
                 ),
             });
         }
@@ -710,16 +665,12 @@ pub fn run(
                 .with_errors(vec![Diagnostic::error("E_INPUT", "--dump 需配 --slug")]);
         };
         let Some((a, sa)) = html_text(root, slug) else {
-            return Envelope::new("check.fidelity", 2)
-                .with_errors(vec![Diagnostic::error("E_INPUT", "html 侧缺失")]);
+            return Envelope::new("check.fidelity", 2).with_errors(vec![Diagnostic::error("E_INPUT", "html 侧缺失")]);
         };
         let Some((_slug, relpath)) = entries.first() else {
-            return Envelope::new("check.fidelity", 2)
-                .with_errors(vec![Diagnostic::error("E_INPUT", "en 侧缺失")]);
+            return Envelope::new("check.fidelity", 2).with_errors(vec![Diagnostic::error("E_INPUT", "en 侧缺失")]);
         };
-        let b = read_text(relpath)
-            .map(|raw| md_text(&raw).0)
-            .unwrap_or_default();
+        let b = read_text(relpath).map(|raw| md_text(&raw).0).unwrap_or_default();
         return Envelope::new("check.fidelity", EXIT_OK).with_data(json!({
             "dump": true,
             "slug": slug,
@@ -746,11 +697,7 @@ pub fn run(
     }
     let issue_total = issues.len();
     let blocking = issues.iter().any(|i| i.rule != "no-baseline");
-    let exit = if gate && blocking {
-        EXIT_VIOLATION
-    } else {
-        EXIT_OK
-    };
+    let exit = if gate && blocking { EXIT_VIOLATION } else { EXIT_OK };
     let report = Report {
         schema: "sep-cn-yuanwen-fidelity/1",
         checked: entries.len(),
@@ -759,8 +706,8 @@ pub fn run(
         issues: issues.into_iter().take(400).collect(),
         issue_total,
     };
-    let mut envelope = Envelope::new("check.fidelity", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("check.fidelity", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_FIDELITY",

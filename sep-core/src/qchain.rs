@@ -40,10 +40,7 @@ fn summarize(node: &str, data: &Value) -> Value {
             .iter()
             .map(|f| f["sentences"].as_u64().unwrap_or(0) as usize)
             .sum(),
-        _ => files
-            .iter()
-            .map(|f| f["issues"].as_u64().unwrap_or(0) as usize)
-            .sum(),
+        _ => files.iter().map(|f| f["issues"].as_u64().unwrap_or(0) as usize).sum(),
     };
     json!({
         "files": files.len(),
@@ -61,13 +58,7 @@ fn to_indent1(v: &Value) -> Result<String, String> {
 }
 
 /// CLI 入口：`sep qchain [paths...] [--all] [--gate] [--out PATH]`。
-pub fn run(
-    root: &Path,
-    paths: &[String],
-    all: bool,
-    gate: bool,
-    out: Option<&str>,
-) -> Envelope {
+pub fn run(root: &Path, paths: &[String], all: bool, gate: bool, out: Option<&str>) -> Envelope {
     let targets: Vec<String> = if all {
         axis::target_paths(root, None)
             .into_iter()
@@ -135,15 +126,10 @@ pub fn run(
             }
         }
         Err(e) => {
-            return Envelope::new("qchain", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_JSON", e)]);
+            return Envelope::new("qchain", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_JSON", e)]);
         }
     }
-    let code = if gate && fails > 0 {
-        EXIT_VIOLATION
-    } else {
-        EXIT_OK
-    };
+    let code = if gate && fails > 0 { EXIT_VIOLATION } else { EXIT_OK };
     Envelope::new("qchain", code).with_data(doc)
 }
 
@@ -154,10 +140,7 @@ mod tests {
     #[test]
     fn indent1_matches_python_json_dump() {
         let v = json!({"a": 1, "b": ["x"]});
-        assert_eq!(
-            to_indent1(&v).unwrap(),
-            "{\n \"a\": 1,\n \"b\": [\n  \"x\"\n ]\n}"
-        );
+        assert_eq!(to_indent1(&v).unwrap(), "{\n \"a\": 1,\n \"b\": [\n  \"x\"\n ]\n}");
     }
 
     #[test]

@@ -38,9 +38,8 @@ const EX_LODGING: [(&str, &str); 5] = [
     ("ex-05", "1.3.4"),
 ];
 const RESERVED_IDS: [&str; 26] = [
-    "1.4", "1.5", "1.6", "1.7", "1.8", "1.9", "2.6", "2.7", "2.8", "2.9", "3.10", "3.11", "3.12",
-    "3.13", "3.14", "3.15", "3.16", "3.17", "3.18", "3.19", "4.4", "4.5", "4.6", "4.7", "4.8",
-    "4.9",
+    "1.4", "1.5", "1.6", "1.7", "1.8", "1.9", "2.6", "2.7", "2.8", "2.9", "3.10", "3.11", "3.12", "3.13", "3.14",
+    "3.15", "3.16", "3.17", "3.18", "3.19", "4.4", "4.5", "4.6", "4.7", "4.8", "4.9",
 ];
 
 fn load_json(path: &Path) -> Result<Value, String> {
@@ -49,10 +48,7 @@ fn load_json(path: &Path) -> Result<Value, String> {
 }
 
 fn s(v: &Value, key: &str) -> String {
-    v.get(key)
-        .and_then(|x| x.as_str())
-        .unwrap_or_default()
-        .to_string()
+    v.get(key).and_then(|x| x.as_str()).unwrap_or_default().to_string()
 }
 
 fn arr<'a>(v: &'a Value, key: &str) -> &'a [Value] {
@@ -64,8 +60,7 @@ fn arr<'a>(v: &'a Value, key: &str) -> &'a [Value] {
 
 fn obj<'a>(v: &'a Value, key: &str) -> &'a serde_json::Map<String, Value> {
     v.get(key).and_then(|x| x.as_object()).unwrap_or_else(|| {
-        static EMPTY: std::sync::OnceLock<serde_json::Map<String, Value>> =
-            std::sync::OnceLock::new();
+        static EMPTY: std::sync::OnceLock<serde_json::Map<String, Value>> = std::sync::OnceLock::new();
         EMPTY.get_or_init(serde_json::Map::new)
     })
 }
@@ -137,8 +132,7 @@ pub fn run(root: &Path) -> Envelope {
     let pipe = match load_json(&pipe_path) {
         Ok(v) => v,
         Err(e) => {
-            return Envelope::new("check.stages", 2)
-                .with_errors(vec![Diagnostic::error("E_INPUT", e)]);
+            return Envelope::new("check.stages", 2).with_errors(vec![Diagnostic::error("E_INPUT", e)]);
         }
     };
     let mut hits: Vec<Hit> = Vec::new();
@@ -154,13 +148,10 @@ pub fn run(root: &Path) -> Envelope {
     let nodes = arr(&pipe, "nodes");
     let by: HashMap<String, &Value> = nodes.iter().map(|n| (s(n, "id"), n)).collect();
     let ids: HashSet<String> = by.keys().cloned().collect();
-    let mand: HashSet<String> = arr(
-        pipe.get("mandatory_minimum").unwrap_or(&Value::Null),
-        "nodes",
-    )
-    .iter()
-    .map(|v| v.as_str().unwrap_or_default().to_string())
-    .collect();
+    let mand: HashSet<String> = arr(pipe.get("mandatory_minimum").unwrap_or(&Value::Null), "nodes")
+        .iter()
+        .map(|v| v.as_str().unwrap_or_default().to_string())
+        .collect();
     let owner: HashMap<String, Vec<String>> = obj(&pipe, "criteria_owner")
         .iter()
         .filter(|(k, _)| k.as_str() != "note")
@@ -168,11 +159,7 @@ pub fn run(root: &Path) -> Envelope {
             (
                 k.clone(),
                 v.as_array()
-                    .map(|a| {
-                        a.iter()
-                            .map(|x| x.as_str().unwrap_or_default().to_string())
-                            .collect()
-                    })
+                    .map(|a| a.iter().map(|x| x.as_str().unwrap_or_default().to_string()).collect())
                     .unwrap_or_default(),
             )
         })
@@ -186,25 +173,11 @@ pub fn run(root: &Path) -> Envelope {
         .collect();
     let prevs: HashSet<String> = nodes
         .iter()
-        .filter_map(|n| {
-            n.get("prev")
-                .and_then(|v| v.as_str())
-                .map(|x| x.to_string())
-        })
+        .filter_map(|n| n.get("prev").and_then(|v| v.as_str()).map(|x| x.to_string()))
         .collect();
     let tails: Vec<String> = by.keys().filter(|k| !prevs.contains(*k)).cloned().collect();
-    rec(
-        "S1",
-        "链首唯一",
-        heads.len() == 1,
-        format!("链首={heads:?}"),
-    );
-    rec(
-        "S1",
-        "链尾唯一",
-        tails.len() == 1,
-        format!("链尾={tails:?}"),
-    );
+    rec("S1", "链首唯一", heads.len() == 1, format!("链首={heads:?}"));
+    rec("S1", "链尾唯一", tails.len() == 1, format!("链尾={tails:?}"));
     let mut cyc = false;
     for start in by.keys() {
         let mut path = HashSet::new();
@@ -224,12 +197,7 @@ pub fn run(root: &Path) -> Envelope {
             }
         }
     }
-    rec(
-        "S1",
-        "无环",
-        !cyc,
-        if cyc { "有环".into() } else { "无".into() },
-    );
+    rec("S1", "无环", !cyc, if cyc { "有环".into() } else { "无".into() });
     let dangling: Vec<String> = nodes
         .iter()
         .filter_map(|n| {
@@ -238,20 +206,12 @@ pub fn run(root: &Path) -> Envelope {
                 .map(|x| format!("{}->{}", s(n, "id"), x))
         })
         .collect();
-    rec(
-        "S1",
-        "prev 无悬挂",
-        dangling.is_empty(),
-        format!("悬挂={dangling:?}"),
-    );
+    rec("S1", "prev 无悬挂", dangling.is_empty(), format!("悬挂={dangling:?}"));
 
     // S2
     let mut hard: HashMap<String, Vec<String>> = HashMap::new();
     for n in nodes {
-        if n.get("gate_owner")
-            .and_then(|v| v.as_bool())
-            .unwrap_or(false)
-        {
+        if n.get("gate_owner").and_then(|v| v.as_bool()).unwrap_or(false) {
             for c in arr(n, "criteria").iter().filter_map(|x| x.as_str()) {
                 hard.entry(c.to_string()).or_default().push(s(n, "id"));
             }
@@ -262,20 +222,11 @@ pub fn run(root: &Path) -> Envelope {
         .filter(|(_, v)| v.len() > 1)
         .map(|(k, v)| format!("{k}:{v:?}"))
         .collect();
-    rec(
-        "S2",
-        "判据硬拦唯一",
-        multi.is_empty(),
-        format!("多挂={multi:?}"),
-    );
+    rec("S2", "判据硬拦唯一", multi.is_empty(), format!("多挂={multi:?}"));
     let mut unreg = Vec::new();
     let mut back = Vec::new();
     for n in nodes {
-        if !n
-            .get("gate_owner")
-            .and_then(|v| v.as_bool())
-            .unwrap_or(false)
-        {
+        if !n.get("gate_owner").and_then(|v| v.as_bool()).unwrap_or(false) {
             continue;
         }
         for c in arr(n, "criteria").iter().filter_map(|x| x.as_str()) {
@@ -294,18 +245,8 @@ pub fn run(root: &Path) -> Envelope {
             }
         }
     }
-    rec(
-        "S2",
-        "硬拦判据已登记",
-        unreg.is_empty(),
-        format!("未登记={unreg:?}"),
-    );
-    rec(
-        "S2",
-        "登记表反向完备",
-        back.is_empty(),
-        format!("悬挂={back:?}"),
-    );
+    rec("S2", "硬拦判据已登记", unreg.is_empty(), format!("未登记={unreg:?}"));
+    rec("S2", "登记表反向完备", back.is_empty(), format!("悬挂={back:?}"));
 
     // S3
     rec(
@@ -328,23 +269,13 @@ pub fn run(root: &Path) -> Envelope {
         .filter(|n| !TYPES.contains(&s(n, "type").as_str()))
         .map(|n| s(n, "id"))
         .collect();
-    rec(
-        "S4",
-        "type 值域合法",
-        badtype.is_empty(),
-        format!("非法={badtype:?}"),
-    );
+    rec("S4", "type 值域合法", badtype.is_empty(), format!("非法={badtype:?}"));
     let lax: Vec<String> = nodes
         .iter()
         .filter(|n| s(n, "type") == "review" && !mand.contains(&s(n, "id")))
         .map(|n| s(n, "id"))
         .collect();
-    rec(
-        "S4",
-        "review 必属强制",
-        lax.is_empty(),
-        format!("非强制={lax:?}"),
-    );
+    rec("S4", "review 必属强制", lax.is_empty(), format!("非强制={lax:?}"));
 
     // S5
     let mut dangling_carrier = Vec::new();
@@ -365,11 +296,7 @@ pub fn run(root: &Path) -> Envelope {
     let mut level_bad = Vec::new();
     let hard_gates: HashSet<String> = nodes
         .iter()
-        .filter(|n| {
-            n.get("gate_owner")
-                .and_then(|v| v.as_bool())
-                .unwrap_or(false)
-        })
+        .filter(|n| n.get("gate_owner").and_then(|v| v.as_bool()).unwrap_or(false))
         .flat_map(|n| {
             arr(n, "criteria")
                 .iter()
@@ -379,9 +306,7 @@ pub fn run(root: &Path) -> Envelope {
         .collect();
     for g in &hard_gates {
         let c = obj(&pipe, "criteria_carrier").get(g);
-        let lvl = c
-            .map(|v| s(v, "level"))
-            .unwrap_or_else(|| "hard".to_string());
+        let lvl = c.map(|v| s(v, "level")).unwrap_or_else(|| "hard".to_string());
         if lvl != "hard" {
             level_bad.push(format!("{g}（level={lvl}）"));
         }
@@ -423,11 +348,7 @@ pub fn run(root: &Path) -> Envelope {
         }
         let ocs: HashSet<String> = match oc {
             Some(Value::String(x)) => [x.clone()].into_iter().collect(),
-            Some(Value::Array(a)) => a
-                .iter()
-                .filter_map(|x| x.as_str())
-                .map(|x| x.to_string())
-                .collect(),
+            Some(Value::Array(a)) => a.iter().filter_map(|x| x.as_str()).map(|x| x.to_string()).collect(),
             _ => HashSet::new(),
         };
         for g in &crit {
@@ -454,10 +375,7 @@ pub fn run(root: &Path) -> Envelope {
         }
     };
     let mut reg_errs = validate_naming(&reg);
-    let reg_ids: HashSet<String> = arr(&reg, "nodes")
-        .iter()
-        .map(|n| s(n, "identifier"))
-        .collect();
+    let reg_ids: HashSet<String> = arr(&reg, "nodes").iter().map(|n| s(n, "identifier")).collect();
     if reg_ids != ids {
         let missing: Vec<_> = ids.difference(&reg_ids).cloned().collect();
         let extra: Vec<_> = reg_ids.difference(&ids).cloned().collect();
@@ -477,13 +395,9 @@ pub fn run(root: &Path) -> Envelope {
         reg_ids == ids,
         format!("登记 {} / 管线 {}", reg_ids.len(), ids.len()),
     );
-    let seg_prefix: HashMap<&str, Vec<&str>> = [
-        ("seg1", vec!["ex"]),
-        ("seg2", vec!["tr"]),
-        ("seg3", vec!["rv", "sg"]),
-    ]
-    .into_iter()
-    .collect();
+    let seg_prefix: HashMap<&str, Vec<&str>> = [("seg1", vec!["ex"]), ("seg2", vec!["tr"]), ("seg3", vec!["rv", "sg"])]
+        .into_iter()
+        .collect();
     let mut seg_bad = Vec::new();
     for n in nodes {
         let nid = s(n, "id");
@@ -506,12 +420,7 @@ pub fn run(root: &Path) -> Envelope {
         .filter(|n| n.get("label").is_some() || n.get("name").is_some())
         .map(|n| s(n, "id"))
         .collect();
-    rec(
-        "S7",
-        "命名属性不在管线重复",
-        dup.is_empty(),
-        format!("重复={dup:?}"),
-    );
+    rec("S7", "命名属性不在管线重复", dup.is_empty(), format!("重复={dup:?}"));
     // 历史节点名与任务状态
     let mut aliases: HashMap<String, String> = HashMap::new();
     for n in arr(&reg, "nodes") {
@@ -551,12 +460,7 @@ pub fn run(root: &Path) -> Envelope {
         .into_iter()
         .filter(|x| !known_states.contains(x))
         .collect();
-    rec(
-        "S7",
-        "任务状态名在词表内",
-        stray.is_empty(),
-        format!("游离={stray:?}"),
-    );
+    rec("S7", "任务状态名在词表内", stray.is_empty(), format!("游离={stray:?}"));
 
     stage_track(root, &pipe, &reg, &mut hits);
     finish(hits, nodes.len())
@@ -572,13 +476,10 @@ fn finish(hits: Vec<Hit>, node_count: usize) -> Envelope {
         results: hits,
     };
     let exit = if fails == 0 { EXIT_OK } else { EXIT_VIOLATION };
-    let mut envelope = Envelope::new("check.stages", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("check.stages", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if fails > 0 {
-        envelope = envelope.with_errors(vec![Diagnostic::error(
-            "E_STAGES",
-            format!("{fails} 项失败"),
-        )]);
+        envelope = envelope.with_errors(vec![Diagnostic::error("E_STAGES", format!("{fails} 项失败"))]);
     }
     envelope
 }
@@ -655,10 +556,7 @@ fn validate_naming(reg: &Value) -> Vec<String> {
     if !ids.is_disjoint(&reserved) {
         errs.push("在用号占用预留号段".into());
     }
-    for st in arr(reg, "non_node_states")
-        .iter()
-        .filter_map(|x| x.as_str())
-    {
+    for st in arr(reg, "non_node_states").iter().filter_map(|x| x.as_str()) {
         if states.contains(st) {
             errs.push(format!("非节点状态与节点状态重名: {st}"));
         }
@@ -672,10 +570,7 @@ fn validate_naming(reg: &Value) -> Vec<String> {
             errs.push(format!("state_aliases 旧名与现行状态重名: {old}"));
         }
     }
-    for c in arr(reg, "revert_checkpoints")
-        .iter()
-        .filter_map(|x| x.as_str())
-    {
+    for c in arr(reg, "revert_checkpoints").iter().filter_map(|x| x.as_str()) {
         if !ids.contains(c) {
             errs.push(format!("revert_checkpoints 含未知节点: {c}"));
         }
@@ -767,11 +662,7 @@ fn journal_nodes(root: &Path) -> Vec<String> {
         .flat_map_iter(|text| {
             text.lines()
                 .filter_map(|line| serde_json::from_str::<Value>(line).ok())
-                .filter_map(|v| {
-                    v.get("node")
-                        .and_then(|x| x.as_str())
-                        .map(|n| n.to_string())
-                })
+                .filter_map(|v| v.get("node").and_then(|x| x.as_str()).map(|n| n.to_string()))
                 .collect::<Vec<_>>()
         })
         .collect();
@@ -786,11 +677,7 @@ fn task_states(root: &Path) -> Vec<String> {
         .filter_map(|p| fs::read_to_string(p).ok())
         .filter_map(|text| serde_json::from_str::<Value>(&text).ok())
         .filter(|v| v.get("kind").and_then(|x| x.as_str()) == Some("retranslate"))
-        .filter_map(|v| {
-            v.get("state")
-                .and_then(|x| x.as_str())
-                .map(|s| s.to_string())
-        })
+        .filter_map(|v| v.get("state").and_then(|x| x.as_str()).map(|s| s.to_string()))
         .collect();
     out.into_iter().collect()
 }
@@ -809,8 +696,7 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
     let marks = arr(reg, "marks");
     let smap = obj(reg, "state_stage_map");
     let stage_set: HashSet<String> = stages.iter().map(|x| s(x, "id")).collect();
-    let node_by: HashMap<String, &Value> =
-        arr(pipe, "nodes").iter().map(|n| (s(n, "id"), n)).collect();
+    let node_by: HashMap<String, &Value> = arr(pipe, "nodes").iter().map(|n| (s(n, "id"), n)).collect();
     let owner: HashMap<String, Vec<String>> = obj(pipe, "criteria_owner")
         .iter()
         .filter(|(k, _)| k.as_str() != "note")
@@ -818,11 +704,7 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
             (
                 k.clone(),
                 v.as_array()
-                    .map(|a| {
-                        a.iter()
-                            .map(|x| x.as_str().unwrap_or_default().to_string())
-                            .collect()
-                    })
+                    .map(|a| a.iter().map(|x| x.as_str().unwrap_or_default().to_string()).collect())
                     .unwrap_or_default(),
             )
         })
@@ -839,13 +721,7 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
         "ST1",
         "阶段轨基数 60／6／8／19",
         stages.len() == 60 && campaigns.len() == 6 && marks.len() == 8 && smap.len() == 19,
-        format!(
-            "{}／{}／{}／{}",
-            stages.len(),
-            campaigns.len(),
-            marks.len(),
-            smap.len()
-        ),
+        format!("{}／{}／{}／{}", stages.len(), campaigns.len(), marks.len(), smap.len()),
     );
     let mut dup = Vec::new();
     let mut seen = HashSet::new();
@@ -855,10 +731,7 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
         if !seen.insert(id.clone()) {
             dup.push(id.clone());
         }
-        if !Regex::new(r"^[1-9]\.[0-9]{1,2}(\.[0-9]{1,2})?$")
-            .unwrap()
-            .is_match(&id)
-        {
+        if !Regex::new(r"^[1-9]\.[0-9]{1,2}(\.[0-9]{1,2})?$").unwrap().is_match(&id) {
             bad_id.push(id);
         }
     }
@@ -960,11 +833,7 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
             seg_bad.push(format!("{sid}：非预留须恰一节点"));
             continue;
         }
-        let num: u32 = sid
-            .split('.')
-            .nth(1)
-            .and_then(|x| x.parse().ok())
-            .unwrap_or(0);
+        let num: u32 = sid.split('.').nth(1).and_then(|x| x.parse().ok()).unwrap_or(0);
         let nnum: u32 = nodes[0]
             .as_str()
             .unwrap_or_default()
@@ -993,10 +862,7 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
     }
     let ex04_in_12: Vec<String> = stages
         .iter()
-        .filter(|x| {
-            s(x, "id").starts_with("1.2")
-                && arr(x, "nodes").iter().any(|n| n.as_str() == Some("ex-04"))
-        })
+        .filter(|x| s(x, "id").starts_with("1.2") && arr(x, "nodes").iter().any(|n| n.as_str() == Some("ex-04")))
         .map(|x| s(x, "id"))
         .collect();
     rec(
@@ -1030,12 +896,7 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
             }
         }
     }
-    rec(
-        "ST5",
-        "marks 注册自洽",
-        mk_bad.is_empty(),
-        format!("不符={mk_bad:?}"),
-    );
+    rec("ST5", "marks 注册自洽", mk_bad.is_empty(), format!("不符={mk_bad:?}"));
     let mut camp_bad = Vec::new();
     let mut cids = HashSet::new();
     for c in campaigns {
@@ -1090,12 +951,7 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
             free.push(s(st, "id"));
         }
     }
-    rec(
-        "ST6",
-        "非节点子节不游离",
-        free.is_empty(),
-        format!("游离={free:?}"),
-    );
+    rec("ST6", "非节点子节不游离", free.is_empty(), format!("游离={free:?}"));
 
     // ST7
     let reserved: HashSet<String> = stages
@@ -1123,10 +979,7 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
         "ST7",
         "已用号与预留号不重叠",
         used.is_disjoint(&reserved),
-        format!(
-            "重叠={:?}",
-            used.intersection(&reserved).collect::<Vec<_>>()
-        ),
+        format!("重叠={:?}", used.intersection(&reserved).collect::<Vec<_>>()),
     );
     let retired: HashSet<String> = stages
         .iter()
@@ -1246,11 +1099,7 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
     for st in stages {
         for nid in arr(st, "nodes").iter().filter_map(|x| x.as_str()) {
             let Some(n) = node_by.get(nid) else { continue };
-            if !n
-                .get("gate_owner")
-                .and_then(|x| x.as_bool())
-                .unwrap_or(false)
-            {
+            if !n.get("gate_owner").and_then(|x| x.as_bool()).unwrap_or(false) {
                 continue;
             }
             let owned: Vec<String> = owner
@@ -1305,8 +1154,7 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
     // ST13
     let std_keys = standard_keys(root);
     let mut std_bad = Vec::new();
-    let token_re =
-        Regex::new(r"(?:ISO(?:/IEC)?(?:/IEEE)?|GB(?:/T)?|CY/T)\s*[0-9]+(?:\.[0-9]+)?").unwrap();
+    let token_re = Regex::new(r"(?:ISO(?:/IEC)?(?:/IEEE)?|GB(?:/T)?|CY/T)\s*[0-9]+(?:\.[0-9]+)?").unwrap();
     for item in stages.iter().chain(campaigns.iter()) {
         let txt = s(item, "standard");
         if txt.starts_with("不适用") || txt.starts_with("自身即") {
@@ -1357,8 +1205,7 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
 }
 
 fn std_base(s: &str) -> String {
-    let re =
-        Regex::new(r"(ISO(?:/IEC)?(?:/IEEE)?|GB(?:/T)?|CY/T)\s*([0-9]+(?:\.[0-9]+)?)").unwrap();
+    let re = Regex::new(r"(ISO(?:/IEC)?(?:/IEEE)?|GB(?:/T)?|CY/T)\s*([0-9]+(?:\.[0-9]+)?)").unwrap();
     if let Some(c) = re.captures(s) {
         format!("{} {}", &c[1], &c[2])
     } else {

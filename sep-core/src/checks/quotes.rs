@@ -60,17 +60,14 @@ pub fn run(root: &Path) -> Envelope {
     let files = match tracked_md(root) {
         Ok(f) => f,
         Err(err) => {
-            return Envelope::new("check.quotes", 3)
-                .with_errors(vec![Diagnostic::error("E_GIT", err)]);
+            return Envelope::new("check.quotes", 3).with_errors(vec![Diagnostic::error("E_GIT", err)]);
         }
     };
     let (hits, allowed) = match scan_files(root, &files) {
         Ok(result) => result,
         Err((rel, err)) => {
-            return Envelope::new("check.quotes", 3).with_errors(vec![Diagnostic::error(
-                "E_READ",
-                format!("读取失败：{rel}（{err}）"),
-            )]);
+            return Envelope::new("check.quotes", 3)
+                .with_errors(vec![Diagnostic::error("E_READ", format!("读取失败：{rel}（{err}）"))]);
         }
     };
     let violations: usize = hits.iter().map(|h| h.found.len()).sum();
@@ -83,8 +80,8 @@ pub fn run(root: &Path) -> Envelope {
         ok,
     };
     let exit = if ok { EXIT_OK } else { EXIT_VIOLATION };
-    let mut envelope = Envelope::new("check.quotes", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("check.quotes", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if !ok {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_QUOTES",
@@ -105,8 +102,7 @@ fn scan_files(root: &Path, rels: &[String]) -> Result<(Vec<Hit>, usize), (String
         .par_iter()
         .map(|rel| {
             let path = root.join(rel);
-            let text =
-                fs::read_to_string(&path).map_err(|err| ((*rel).clone(), err.to_string()))?;
+            let text = fs::read_to_string(&path).map_err(|err| ((*rel).clone(), err.to_string()))?;
             let is_allowed = ALLOW_FILES.contains(&rel.as_str());
             let mut hits = Vec::new();
             let mut allowed = 0usize;
@@ -120,11 +116,7 @@ fn scan_files(root: &Path, rels: &[String]) -> Result<(Vec<Hit>, usize), (String
                     });
                     continue;
                 }
-                let found: Vec<String> = line
-                    .chars()
-                    .filter_map(label)
-                    .map(|s| s.to_string())
-                    .collect();
+                let found: Vec<String> = line.chars().filter_map(label).map(|s| s.to_string()).collect();
                 if found.is_empty() {
                     continue;
                 }
@@ -162,8 +154,7 @@ mod tests {
 
     const CLEAN: &str = "说“如此”即可，单引号用‘甲’。\n";
     const DIRTY: &str = "音译连接号用间隔号「·」；ibn 译「伊本」。\n";
-    const JAPANESE: &str =
-        "[^x]: 大橋良介, 1986, 「切れ」の構造, 東京：中央公論社.\n";
+    const JAPANESE: &str = "[^x]: 大橋良介, 1986, 「切れ」の構造, 東京：中央公論社.\n";
 
     fn tmp_root(tag: &str) -> std::path::PathBuf {
         let root = std::env::temp_dir().join(format!("sep-quotes-{}-{tag}", std::process::id()));
@@ -220,8 +211,7 @@ mod tests {
     fn allowlist_is_counted_not_reported() {
         let root = tmp_root("allow");
         write(&root, "j/japanese-aesthetics.md", JAPANESE);
-        let (hits, allowed) =
-            scan_files(&root, &["j/japanese-aesthetics.md".to_string()]).expect("扫描失败");
+        let (hits, allowed) = scan_files(&root, &["j/japanese-aesthetics.md".to_string()]).expect("扫描失败");
         assert!(hits.is_empty());
         assert_eq!(allowed, 2);
         fs::remove_dir_all(&root).expect("清理临时目录失败");
@@ -230,12 +220,7 @@ mod tests {
     #[test]
     fn excluded_prefix_is_skipped() {
         let root = tmp_root("exclude");
-        let rels = [
-            "specs/s/exec.md",
-            "en/a/page.md",
-            "html/a/page.md",
-            "a/real.md",
-        ];
+        let rels = ["specs/s/exec.md", "en/a/page.md", "html/a/page.md", "a/real.md"];
         for rel in rels {
             write(&root, rel, DIRTY);
         }
@@ -258,15 +243,11 @@ mod tests {
             "ren-ming-biao.md",
             "| 甲 | — | 乙 |\n<<<<<<< Updated upstream\n| 丙 |\n=======\n| 丁 |\n>>>>>>> Stashed changes\n",
         );
-        let (hits, _) =
-            scan_files(&root, &["ren-ming-biao.md".to_string()]).expect("扫描失败");
+        let (hits, _) = scan_files(&root, &["ren-ming-biao.md".to_string()]).expect("扫描失败");
         let labels: Vec<Vec<String>> = hits.iter().map(|h| h.found.clone()).collect();
         assert_eq!(
             labels,
-            vec![
-                vec!["合并冲突标记".to_string()],
-                vec!["合并冲突标记".to_string()]
-            ]
+            vec![vec!["合并冲突标记".to_string()], vec!["合并冲突标记".to_string()]]
         );
         assert_eq!(hits.iter().map(|h| h.line).collect::<Vec<_>>(), vec![2, 6]);
         fs::remove_dir_all(&root).expect("清理临时目录失败");

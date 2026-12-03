@@ -16,23 +16,15 @@ use std::sync::LazyLock;
 
 static MIXED_G5_CAUSE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"原因是[^。]{0,40}(造成的|所致|引起的)").unwrap());
-static MIXED_G5_BENZHE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"本着[^。]{0,30}为原则").unwrap());
-static MIXED_G5_DUIYU: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"对于[^。]{0,20}上(，|,)").unwrap());
-static MIXED_G5_YOUYU: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"由于[^。]{0,30}(使得|导致)").unwrap());
-static MIXED_G7_BUDAN: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"不但[^。]{0,30}反而").unwrap());
-static MIXED_G7_ZHIYOU: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"只有[^。]{0,30}就").unwrap());
-static MIXED_G7_SUIRAN: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"虽然[^。]{0,40}但是[^。]{0,20}但是").unwrap());
-static MIXED_G7_WULUN: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"无论[^。]{0,30}也").unwrap());
-static G1_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"^(由于|针对|对于|关于)[^。]{4,40}(，|,)\s*(导致|使|造成|致使)").unwrap()
-});
+static MIXED_G5_BENZHE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"本着[^。]{0,30}为原则").unwrap());
+static MIXED_G5_DUIYU: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"对于[^。]{0,20}上(，|,)").unwrap());
+static MIXED_G5_YOUYU: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"由于[^。]{0,30}(使得|导致)").unwrap());
+static MIXED_G7_BUDAN: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"不但[^。]{0,30}反而").unwrap());
+static MIXED_G7_ZHIYOU: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"只有[^。]{0,30}就").unwrap());
+static MIXED_G7_SUIRAN: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"虽然[^。]{0,40}但是[^。]{0,20}但是").unwrap());
+static MIXED_G7_WULUN: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"无论[^。]{0,30}也").unwrap());
+static G1_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^(由于|针对|对于|关于)[^。]{4,40}(，|,)\s*(导致|使|造成|致使)").unwrap());
 
 const FALSE_POSITIVE: [&str; 9] = [
     "正如",
@@ -86,9 +78,7 @@ struct Report {
 }
 
 fn state_path(root: &Path, slug: &str) -> PathBuf {
-    root.join("state")
-        .join("axis")
-        .join(format!("{slug}.grammar.json"))
+    root.join("state").join("axis").join(format!("{slug}.grammar.json"))
 }
 
 fn load_ja_lexicon(root: &Path) -> (Vec<String>, Vec<String>) {
@@ -102,11 +92,7 @@ fn load_ja_lexicon(root: &Path) -> (Vec<String>, Vec<String>) {
     let list = |k: &str| -> Vec<String> {
         v.get(k)
             .and_then(|x| x.as_array())
-            .map(|a| {
-                a.iter()
-                    .filter_map(|x| x.as_str().map(|s| s.to_string()))
-                    .collect()
-            })
+            .map(|a| a.iter().filter_map(|x| x.as_str().map(|s| s.to_string())).collect())
             .unwrap_or_default()
     };
     (list("undecided"), list("deprecated"))
@@ -242,21 +228,14 @@ fn gate(root: &Path, slug: &str, issues: &[Issue]) -> Vec<String> {
     probs
 }
 
-pub fn run(
-    root: &Path,
-    paths: Option<&[String]>,
-    init: bool,
-    gate_flag: bool,
-    out: Option<&str>,
-) -> Envelope {
+pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, out: Option<&str>) -> Envelope {
     let targets: Vec<PathBuf> = if let Some(paths) = paths {
         axis::target_paths(root, Some(paths))
     } else {
         axis::target_paths(root, None)
     };
     if targets.is_empty() && paths.is_some() {
-        return Envelope::new("audit.grammar", 2)
-            .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+        return Envelope::new("audit.grammar", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
     let scanned: Vec<(String, Vec<Issue>, String)> = targets
         .par_iter()
@@ -278,28 +257,13 @@ pub fn run(
             let mut old: BTreeMap<(String, usize, String), String> = BTreeMap::new();
             if let Some(text) = old_text {
                 if let Ok(v) = serde_json::from_str::<Value>(&text) {
-                    for it in v
-                        .get("issues")
-                        .and_then(|x| x.as_array())
-                        .into_iter()
-                        .flatten()
-                    {
+                    for it in v.get("issues").and_then(|x| x.as_array()).into_iter().flatten() {
                         let k = (
-                            it.get("rule")
-                                .and_then(|x| x.as_str())
-                                .unwrap_or("")
-                                .to_string(),
+                            it.get("rule").and_then(|x| x.as_str()).unwrap_or("").to_string(),
                             it.get("line").and_then(|x| x.as_u64()).unwrap_or(0) as usize,
-                            it.get("detail")
-                                .and_then(|x| x.as_str())
-                                .unwrap_or("")
-                                .to_string(),
+                            it.get("detail").and_then(|x| x.as_str()).unwrap_or("").to_string(),
                         );
-                        let verdict = it
-                            .get("verdict")
-                            .and_then(|x| x.as_str())
-                            .unwrap_or("")
-                            .to_string();
+                        let verdict = it.get("verdict").and_then(|x| x.as_str()).unwrap_or("").to_string();
                         old.insert(k, verdict);
                     }
                 }
@@ -344,8 +308,8 @@ pub fn run(
     } else {
         EXIT_OK
     };
-    let mut envelope = Envelope::new("audit.grammar", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("audit.grammar", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if let Some(out) = out {
         if let Ok(text) = serde_json::to_string_pretty(&report) {
             let _ = fs::write(root.join(out), text + "\n");

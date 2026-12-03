@@ -20,8 +20,7 @@ const C_ST: char = '\x10';
 static LOWER_SPAN_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?i)<span\s+class="lower"\s*>|</span\s*>"#).unwrap());
 static MATH_SLOT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\x00(\d+)\x00").unwrap());
-static HREF_HTML_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^[a-zA-Z0-9][a-zA-Z0-9._-]*\.html$").unwrap());
+static HREF_HTML_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[a-zA-Z0-9][a-zA-Z0-9._-]*\.html$").unwrap());
 
 static SUP_MAP: LazyLock<HashMap<char, char>> = LazyLock::new(|| {
     let mut m = HashMap::new();
@@ -202,10 +201,8 @@ static GREEK_UNI: LazyLock<Vec<(&'static str, char)>> = LazyLock::new(|| {
 static GREEK_C_DEFER: [&str; 5] = ["Delta", "mu", "Omega", "Sigma", "Lambda"];
 
 static COMMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
-static MATH_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?s)(\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\))").unwrap());
-static TAGLIKE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"</?[a-zA-Z][a-zA-Z0-9]*(?:[\s/>]|$)").unwrap());
+static MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)(\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\))").unwrap());
+static TAGLIKE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"</?[a-zA-Z][a-zA-Z0-9]*(?:[\s/>]|$)").unwrap());
 static ENV_SPAN_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
     FancyRegex::new(
         r"\\begin\{(align\*?|aligned|gather\*?|gathered|multline\*?|equation\*?|eqnarray\*?|displaymath)\}[\s\S]*?\\end\{\1\}",
@@ -218,11 +215,9 @@ static NOTE_REF_RE: LazyLock<Regex> = LazyLock::new(|| {
     )
     .unwrap()
 });
-static LINK_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r#"(?is)<a\b[^>]*href="(?P<href>[^"]*)"[^>]*>(?P<t>.*?)</a>"#).unwrap()
-});
-static CODE_SRC_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?s)<code>([^<]*)</code>").unwrap());
+static LINK_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?is)<a\b[^>]*href="(?P<href>[^"]*)"[^>]*>(?P<t>.*?)</a>"#).unwrap());
+static CODE_SRC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<code>([^<]*)</code>").unwrap());
 static CODE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`[^`]*`").unwrap());
 static ESC_LIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>|[^<]+").unwrap());
 static BR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<br\s*/?>").unwrap());
@@ -230,35 +225,23 @@ static SPAN_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</?span[
 static IMG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<img[^>]*>").unwrap());
 static TAG_STRIP_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[ \t\r\n\f\v]+").unwrap());
-static WS_ENTITY_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?:[ \t\r\n\f\v\xa0\u2028\u2029]|&nbsp;?|&#160;|&#xa0;|&#8232;|&#8233;)").unwrap()
-});
-static EMPH_TAG_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<(/?)(em|i|strong|b)(?:\s[^>]*)?>").unwrap());
+static WS_ENTITY_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?:[ \t\r\n\f\v\xa0\u2028\u2029]|&nbsp;?|&#160;|&#xa0;|&#8232;|&#8233;)").unwrap());
+static EMPH_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<(/?)(em|i|strong|b)(?:\s[^>]*)?>").unwrap());
 static EMPH_BLOCK_RE: LazyLock<FancyRegex> =
     LazyLock::new(|| FancyRegex::new(r"(?is)<(em|i|strong|b)\b[^>]*>.*?</\1>").unwrap());
-static SUPSUB_OPEN_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"(?i)<span\s+class="supsub"\s*>"#).unwrap());
-static SPAN_SCAN_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<span\b[^>]*>|</span\s*>").unwrap());
-static SUP_PREFIX_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<sup[^>]*>\s*\[?\s*$").unwrap());
-static NUMISH_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?s)^\[?\s*[A-Za-z]?\d+\.?\s*\]?$").unwrap());
+static SUPSUB_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)<span\s+class="supsub"\s*>"#).unwrap());
+static SPAN_SCAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<span\b[^>]*>|</span\s*>").unwrap());
+static SUP_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<sup[^>]*>\s*\[?\s*$").unwrap());
+static NUMISH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)^\[?\s*[A-Za-z]?\d+\.?\s*\]?$").unwrap());
 static IMG_SRC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"\ssrc="([^"]*)""#).unwrap());
 static IMG_ALT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"\salt="([^"]*)""#).unwrap());
-static IMG_LOCAL_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^[A-Za-z0-9._%+-]+$").unwrap());
-static PLAIN_TAG_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)</?(?:font|span)\b[^>]*>").unwrap());
-static SUB_OPEN_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<sub[^>]*>").unwrap());
-static SUB_CLOSE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)</sub\s*>").unwrap());
-static SUP_OPEN_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<sup[^>]*>").unwrap());
-static SUP_CLOSE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)</sup\s*>").unwrap());
+static IMG_LOCAL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[A-Za-z0-9._%+-]+$").unwrap());
+static PLAIN_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</?(?:font|span)\b[^>]*>").unwrap());
+static SUB_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<sub[^>]*>").unwrap());
+static SUB_CLOSE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</sub\s*>").unwrap());
+static SUP_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<sup[^>]*>").unwrap());
+static SUP_CLOSE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</sup\s*>").unwrap());
 static EMPH_CLOSE_WS_RE: LazyLock<Regex> = LazyLock::new(|| {
     let ws = WS_ENTITY_RE.as_str();
     Regex::new(&format!(r"({ws}+)([{C_EM}{C_ST}])")).unwrap()
@@ -267,11 +250,9 @@ static EMPH_OPEN_WS_RE: LazyLock<Regex> = LazyLock::new(|| {
     let ws = WS_ENTITY_RE.as_str();
     Regex::new(&format!(r"([{O_EM}{O_ST}])({ws}+)")).unwrap()
 });
-static IMG_HTML_HREF_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"^[A-Za-z0-9._%+-]+\.(?:png|jpe?g|gif|svg|webp|pdf)$").unwrap()
-});
-static MATH_NAME_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^\\([A-Za-z]+)$").unwrap());
+static IMG_HTML_HREF_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^[A-Za-z0-9._%+-]+\.(?:png|jpe?g|gif|svg|webp|pdf)$").unwrap());
+static MATH_NAME_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\\([A-Za-z]+)$").unwrap());
 
 fn esc_math_dollar(body: &str, display: bool) -> String {
     if display {
@@ -418,11 +399,7 @@ fn emph_tags_to_md(s: &str) -> String {
         }
         let caps = EMPH_TAG_RE.captures(m.as_str()).unwrap();
         let name = caps.get(2).map_or("", |x| x.as_str()).to_lowercase();
-        let kind = if name == "strong" || name == "b" {
-            's'
-        } else {
-            'e'
-        };
+        let kind = if name == "strong" || name == "b" { 's' } else { 'e' };
         if caps.get(1).is_some_and(|g| !g.as_str().is_empty()) {
             if let Some(hit) = stack.iter().rposition(|f| f.kind == kind) {
                 while stack.len() > hit + 1 {
@@ -504,11 +481,7 @@ fn noteref_ref(ref_: &str) -> String {
 
 fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
     let caps = LINK_RE.captures(m).unwrap();
-    let href = caps
-        .name("href")
-        .map_or("", |x| x.as_str())
-        .trim()
-        .to_string();
+    let href = caps.name("href").map_or("", |x| x.as_str()).trim().to_string();
     let text = caps.name("t").map_or("", |x| x.as_str()).to_string();
     if href.starts_with('#') || href == "index.html" || href.starts_with("index.html#") {
         return text;
@@ -520,15 +493,10 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
         }
         let plain = TAG_STRIP_RE.replace_all(&text, "").trim().to_string();
         let pre_chars: Vec<char> = s_before.chars().collect();
-        let pre: String = pre_chars[pre_chars.len().saturating_sub(24)..]
-            .iter()
-            .collect();
+        let pre: String = pre_chars[pre_chars.len().saturating_sub(24)..].iter().collect();
         let in_sup = SUP_PREFIX_RE.is_match(&pre);
         let mut numish = plain.replace("^{", "").replace("_{", "").replace('}', "");
-        numish = numish
-            .chars()
-            .map(|c| *SUPSUB_REV.get(&c).unwrap_or(&c))
-            .collect();
+        numish = numish.chars().map(|c| *SUPSUB_REV.get(&c).unwrap_or(&c)).collect();
         if !plain.is_empty() && !in_sup && !NUMISH_RE.is_match(&numish) {
             return format!("[{text}](notes.html#note-{ref_})");
         }
@@ -559,9 +527,7 @@ fn img_replace(tag: &str, slug: Option<&str>) -> String {
     let Some(sm) = IMG_SRC_RE.captures(tag) else {
         return String::new();
     };
-    let src = unescape(sm.get(1).map_or("", |x| x.as_str()))
-        .trim()
-        .to_string();
+    let src = unescape(sm.get(1).map_or("", |x| x.as_str())).trim().to_string();
     let alt = IMG_ALT_RE
         .captures(tag)
         .map(|c| unescape(c.get(1).map_or("", |x| x.as_str())))
@@ -596,9 +562,7 @@ fn restore_math_value(val: &str, idx: usize, s: &str) -> String {
                 let key = format!("\x00{idx}\x00");
                 let p = s.find(&key);
                 let prev_c = p.and_then(|p| s[..p].chars().next_back()).unwrap_or('\0');
-                let after = p
-                    .and_then(|p| s[p + key.len()..].chars().next())
-                    .unwrap_or('\0');
+                let after = p.and_then(|p| s[p + key.len()..].chars().next()).unwrap_or('\0');
                 if s.contains(&format!("\x15{idx}\x15")) || prev_c == '*' || after == '*' {
                     return format!("\\(\\{name}\\)");
                 }
@@ -675,9 +639,7 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
         .to_string();
 
     s = ESC_LIT_RE
-        .replace_all(&s, |caps: &regex::Captures| {
-            esc_lit(caps.get(0).unwrap().as_str())
-        })
+        .replace_all(&s, |caps: &regex::Captures| esc_lit(caps.get(0).unwrap().as_str()))
         .to_string();
     for (i, v) in cstore.iter().enumerate() {
         s = s.replace(&format!("\x07{i}\x07"), v);
@@ -742,25 +704,16 @@ mod tests {
 
     #[test]
     fn inline_math_and_greek() {
-        assert_eq!(
-            inline_to_md(r"值 \(x+1\) 与 \(\phi\)", None),
-            "值 $x+1$ 与 *φ*"
-        );
+        assert_eq!(inline_to_md(r"值 \(x+1\) 与 \(\phi\)", None), "值 $x+1$ 与 *φ*");
     }
 
     #[test]
     fn greek_in_strong_keeps_single_backslash() {
-        assert_eq!(
-            inline_to_md(r"<strong>\(\lambda\)</strong>", None),
-            r"**\(\lambda\)**"
-        );
+        assert_eq!(inline_to_md(r"<strong>\(\lambda\)</strong>", None), r"**\(\lambda\)**");
     }
 
     #[test]
     fn sup_sub_native_chars() {
-        assert_eq!(
-            inline_to_md("x<sup>2</sup> and H<sub>2</sub>O", None),
-            "x² and H₂O"
-        );
+        assert_eq!(inline_to_md("x<sup>2</sup> and H<sub>2</sub>O", None), "x² and H₂O");
     }
 }

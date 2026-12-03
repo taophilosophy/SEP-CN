@@ -3,7 +3,7 @@
 //! 指称层 `zh/shu-yu-biao.md` 中裁定日期 ≥ since 的键，必须在
 //! `baseline/term-concepts.md` 有定义与学科域都非空的概念行。
 
-use crate::{Envelope, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use crate::{EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::json;
 use std::collections::{BTreeMap, BTreeSet};
@@ -81,13 +81,7 @@ fn resolve(root: &Path, rel: &str) -> PathBuf {
     }
 }
 
-pub fn run(
-    root: &Path,
-    registry: Option<&str>,
-    concepts: Option<&str>,
-    since: &str,
-    strict: bool,
-) -> Envelope {
+pub fn run(root: &Path, registry: Option<&str>, concepts: Option<&str>, since: &str, strict: bool) -> Envelope {
     let reg = resolve(root, registry.unwrap_or(REG));
     let con = resolve(root, concepts.unwrap_or(CON));
     for p in [&reg, &con] {

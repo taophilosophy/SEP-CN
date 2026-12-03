@@ -110,9 +110,7 @@ pub fn parse(path: &Path, default_header: &[&str]) -> Result<Table, String> {
             header_lines += 1;
             continue;
         }
-        if cells.first().map(|s| s.as_str()) == Some("键")
-            || cells.first().map(|s| s.as_str()) == Some("原文")
-        {
+        if cells.first().map(|s| s.as_str()) == Some("键") || cells.first().map(|s| s.as_str()) == Some("原文") {
             header_lines += 1;
             continue;
         }

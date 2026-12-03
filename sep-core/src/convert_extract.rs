@@ -3,7 +3,7 @@
 //! 判据：块渲染文本与 Python 版逐字节一致；输出 JSON 字段同构。
 
 use crate::parser;
-use crate::{Diagnostic, Envelope, EXIT_OK, EXIT_VIOLATION};
+use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
 use std::fs;
@@ -83,9 +83,7 @@ fn render_blocks(entry: &Value) -> String {
             }
             "img" => format!(
                 "[FIGURE] {} | src={} | alt={}",
-                b.get("figlabel")
-                    .and_then(|v| v.as_str())
-                    .unwrap_or("(unlabelled)"),
+                b.get("figlabel").and_then(|v| v.as_str()).unwrap_or("(unlabelled)"),
                 b.get("src").and_then(|v| v.as_str()).unwrap_or(""),
                 b.get("alt").and_then(|v| v.as_str()).unwrap_or(""),
             ),
@@ -98,9 +96,7 @@ fn render_blocks(entry: &Value) -> String {
 }
 
 fn abs(root: &Path, rel: &str) -> PathBuf {
-    fs::canonicalize(root)
-        .unwrap_or_else(|_| root.to_path_buf())
-        .join(rel)
+    fs::canonicalize(root).unwrap_or_else(|_| root.to_path_buf()).join(rel)
 }
 
 pub fn extract(root: &Path, slugs: &[String], to: Option<&str>) -> Envelope {
@@ -149,10 +145,7 @@ pub fn extract(root: &Path, slugs: &[String], to: Option<&str>) -> Envelope {
                 continue;
             }
         };
-        let blocks = entry
-            .get("blocks")
-            .and_then(|b| b.as_array())
-            .map_or(0, |a| a.len());
+        let blocks = entry.get("blocks").and_then(|b| b.as_array()).map_or(0, |a| a.len());
         results.push(json!({
             "slug": slug,
             "source": format!("html/{slug}/index.html"),

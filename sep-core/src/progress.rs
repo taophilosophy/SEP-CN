@@ -11,10 +11,8 @@ use std::collections::{BTreeMap, BTreeSet, HashSet};
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
-static SECTION_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^##\s+([A-Za-z0-9])\s*$").unwrap());
-static LINK_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^\s*\* \[(.*)\]\(([^)]*)\)\s*$").unwrap());
+static SECTION_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^##\s+([A-Za-z0-9])\s*$").unwrap());
+static LINK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*\* \[(.*)\]\(([^)]*)\)\s*$").unwrap());
 static PLAIN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*\* (.*)$").unwrap());
 static COMMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
 static H1_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^#\s+.*$").unwrap());
@@ -201,10 +199,7 @@ fn load_journal(root: &Path) -> Result<JournalLoad, String> {
     walk_ndjson(&root.join("journal"), &mut files);
     files.sort();
     for p in files {
-        let Some(slug) = p
-            .file_stem()
-            .map(|s| s.to_string_lossy().to_string())
-        else {
+        let Some(slug) = p.file_stem().map(|s| s.to_string_lossy().to_string()) else {
             continue;
         };
         let Ok(text) = std::fs::read_to_string(&p) else {
@@ -300,11 +295,7 @@ fn count_skeletons(root: &Path, paths: &[String], journal_slugs: &HashSet<String
 
 fn join_blockers(t: &Value) -> String {
     match &t["blockers"] {
-        Value::Array(a) => a
-            .iter()
-            .filter_map(Value::as_str)
-            .collect::<Vec<_>>()
-            .join("；"),
+        Value::Array(a) => a.iter().filter_map(Value::as_str).collect::<Vec<_>>().join("；"),
         Value::String(s) => s.clone(),
         _ => String::new(),
     }
@@ -315,8 +306,7 @@ pub fn run(root: &Path, out: Option<&str>) -> Envelope {
     let summary = match load_summary(root) {
         Ok(s) => s,
         Err(e) => {
-            return Envelope::new("progress", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_SUMMARY", e)]);
+            return Envelope::new("progress", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_SUMMARY", e)]);
         }
     };
     let (baseline_n, baseline_slugs) = load_baseline(root);
@@ -324,15 +314,13 @@ pub fn run(root: &Path, out: Option<&str>) -> Envelope {
     let (nodes, mand) = match load_pipeline(root) {
         Ok(v) => v,
         Err(e) => {
-            return Envelope::new("progress", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_PIPELINE", e)]);
+            return Envelope::new("progress", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_PIPELINE", e)]);
         }
     };
     let (passed, node_count, backfilled) = match load_journal(root) {
         Ok(v) => v,
         Err(e) => {
-            return Envelope::new("progress", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_NAMING", e)]);
+            return Envelope::new("progress", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_NAMING", e)]);
         }
     };
     let core: BTreeSet<String> = CORE.iter().map(|s| (*s).to_string()).collect();
@@ -448,10 +436,7 @@ pub fn run(root: &Path, out: Option<&str>) -> Envelope {
         if formal == 0 {
             continue;
         }
-        let base_n = baseline_slugs
-            .iter()
-            .filter(|s| s.starts_with(ch))
-            .count();
+        let base_n = baseline_slugs.iter().filter(|s| s.starts_with(ch)).count();
         let task_n = passed.keys().filter(|s| s.starts_with(ch)).count();
         let done_n = core_done_sorted.iter().filter(|s| s.starts_with(ch)).count();
         lines.push(format!(
@@ -507,9 +492,10 @@ pub fn run(root: &Path, out: Option<&str>) -> Envelope {
         None => root.join("zh").join("PROGRESS.md"),
     };
     if let Err(e) = std::fs::write(&out_path, lines.join("\n")) {
-        return Envelope::new("progress", EXIT_DATA_ERROR).with_errors(vec![
-            Diagnostic::error("E_WRITE", format!("{}: {e}", out_path.display())),
-        ]);
+        return Envelope::new("progress", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_WRITE",
+            format!("{}: {e}", out_path.display()),
+        )]);
     }
     let rel = out_path.strip_prefix(root).unwrap_or(&out_path);
     Envelope::new("progress", EXIT_OK).with_data(json!({

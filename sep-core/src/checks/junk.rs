@@ -63,10 +63,8 @@ struct Report {
 
 fn root_allow(root: &Path) -> Result<HashSet<String>, String> {
     let path = root.join("rules").join("layout.json");
-    let text = fs::read_to_string(&path)
-        .map_err(|e| format!("rules/layout.json 缺失或不可读（ADR-0067）：{e}"))?;
-    let layout: serde_json::Value =
-        serde_json::from_str(&text).map_err(|e| format!("layout.json 解析失败：{e}"))?;
+    let text = fs::read_to_string(&path).map_err(|e| format!("rules/layout.json 缺失或不可读（ADR-0067）：{e}"))?;
+    let layout: serde_json::Value = serde_json::from_str(&text).map_err(|e| format!("layout.json 解析失败：{e}"))?;
     let mut allow = HashSet::new();
     if let Some(entries) = layout.get("entries").and_then(|v| v.as_array()) {
         for entry in entries {
@@ -153,15 +151,13 @@ pub fn run(root: &Path) -> Envelope {
     let allow = match root_allow(root) {
         Ok(a) => a,
         Err(err) => {
-            return Envelope::new("check.junk", 3)
-                .with_errors(vec![Diagnostic::error("E_LAYOUT", err)]);
+            return Envelope::new("check.junk", 3).with_errors(vec![Diagnostic::error("E_LAYOUT", err)]);
         }
     };
     let tracked = match git_tracked(root) {
         Ok(t) => t,
         Err(err) => {
-            return Envelope::new("check.junk", 3)
-                .with_errors(vec![Diagnostic::error("E_GIT", err)]);
+            return Envelope::new("check.junk", 3).with_errors(vec![Diagnostic::error("E_GIT", err)]);
         }
     };
     let patterns: Vec<(Regex, &str)> = PATTERNS
@@ -192,8 +188,7 @@ pub fn run(root: &Path) -> Envelope {
         ok,
     };
     let exit = if ok { EXIT_OK } else { EXIT_VIOLATION };
-    let mut envelope = Envelope::new("check.junk", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope = Envelope::new("check.junk", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if !ok {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_JUNK",
@@ -225,10 +220,7 @@ mod tests {
             .duration_since(std::time::UNIX_EPOCH)
             .expect("system clock")
             .as_nanos();
-        let root = std::env::temp_dir().join(format!(
-            "sep-junk-test-{}-{tag}-{nanos}",
-            std::process::id()
-        ));
+        let root = std::env::temp_dir().join(format!("sep-junk-test-{}-{tag}-{nanos}", std::process::id()));
         let _ = fs::remove_dir_all(&root);
         fs::create_dir_all(&root).expect("建临时目录失败");
         root
@@ -251,10 +243,7 @@ mod tests {
         let root = tmp_root("allow");
         fs::create_dir_all(root.join("zh")).expect("建 zh 失败");
         fs::create_dir_all(root.join("rules")).expect("建 rules 失败");
-        let hits = hits_of(
-            &root,
-            &owned(&["zh/SUMMARY.md", "rules/x.md", "zh/a/b.md"]),
-        );
+        let hits = hits_of(&root, &owned(&["zh/SUMMARY.md", "rules/x.md", "zh/a/b.md"]));
         assert!(hits.is_empty(), "{hits:?}");
         fs::remove_dir_all(&root).expect("清理临时目录失败");
     }
@@ -275,10 +264,7 @@ mod tests {
     fn stray_tracked_file_is_flagged_even_when_cleaned() {
         let root = tmp_root("tracked");
         let hits = hits_of(&root, &owned(&["trans_p1.json"]));
-        assert!(
-            hits.get("trans_p1.json")
-                .is_some_and(|why| why.contains("已入库"))
-        );
+        assert!(hits.get("trans_p1.json").is_some_and(|why| why.contains("已入库")));
         fs::remove_dir_all(&root).expect("清理临时目录失败");
     }
 

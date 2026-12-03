@@ -18,20 +18,16 @@ use unicode_normalization::char::canonical_combining_class;
 
 const DEPRECATED_MARK: &str = "已废弃";
 
-static SLUG_TAIL_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"；\s*[a-z][a-z0-9]*(?:-[a-z0-9]+)*\s*$").unwrap());
+static SLUG_TAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"；\s*[a-z][a-z0-9]*(?:-[a-z0-9]+)*\s*$").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
-static ARABIC_NAME_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\b(?:ibn|bint|abu)\b|\bal-[a-z]").unwrap());
+static ARABIC_NAME_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b(?:ibn|bint|abu)\b|\bal-[a-z]").unwrap());
 static PAREN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[（(]([^（）()]*)[）)]").unwrap());
 static VARIANT_SPLIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[/／]").unwrap());
 static MAIN_SPLIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[；;（(]").unwrap());
 static FIRST_PATH_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^([a-z])/([A-Za-z0-9][A-Za-z0-9_.-]*)$").unwrap());
-static PAREN_REF_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"[（(]([A-Za-z0-9][A-Za-z0-9_.-]*)[）)]").unwrap());
-static SUPPLEMENT_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^(.+)\.supplement$").unwrap());
+static PAREN_REF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[（(]([A-Za-z0-9][A-Za-z0-9_.-]*)[）)]").unwrap());
+static SUPPLEMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(.+)\.supplement$").unwrap());
 
 const HEADER_WORDS: [&str; 17] = [
     "原文",
@@ -164,9 +160,7 @@ fn parse_registry(path: &Path) -> (Vec<Row>, Vec<String>) {
             let basis = cells[6].clone();
             let date = cells[7].clone();
             if n > 8 {
-                warns.push(format!(
-                    "第 {lineno} 行 {n} 列（应为 8，已取前 8 列）：{term}"
-                ));
+                warns.push(format!("第 {lineno} 行 {n} 列（应为 8，已取前 8 列）：{term}"));
             }
             if basis.is_empty() {
                 warns.push(format!("缺依据列（告警）：{term}（第 {lineno} 行）"));
@@ -250,10 +244,7 @@ fn norm_key_quote(text: &str) -> String {
         })
         .collect();
     let nfd: String = folded.nfd().collect();
-    let stripped: String = nfd
-        .chars()
-        .filter(|c| canonical_combining_class(*c) == 0)
-        .collect();
+    let stripped: String = nfd.chars().filter(|c| canonical_combining_class(*c) == 0).collect();
     casefold(&WS_RE.replace_all(&stripped, " "))
 }
 
@@ -272,14 +263,8 @@ fn check_registry_self(rows: &[Row]) -> (Vec<String>, Vec<String>) {
         }
     }
     for items in &by_key {
-        let live: Vec<&&Row> = items
-            .iter()
-            .filter(|r| !r.trans.contains(DEPRECATED_MARK))
-            .collect();
-        let deprecated: Vec<&&Row> = items
-            .iter()
-            .filter(|r| r.trans.contains(DEPRECATED_MARK))
-            .collect();
+        let live: Vec<&&Row> = items.iter().filter(|r| !r.trans.contains(DEPRECATED_MARK)).collect();
+        let deprecated: Vec<&&Row> = items.iter().filter(|r| r.trans.contains(DEPRECATED_MARK)).collect();
         if !deprecated.is_empty() && live.is_empty() {
             errors.push(format!(
                 "废弃链断裂：{} 仅剩废弃行（第 {} 行），无有效新行",
@@ -294,10 +279,7 @@ fn check_registry_self(rows: &[Row]) -> (Vec<String>, Vec<String>) {
         let mut seen: HashMap<(String, String), usize> = HashMap::new();
         for row in items {
             if row.date.trim().is_empty() || row.date.chars().all(|c| ":- ".contains(c)) {
-                warns.push(format!(
-                    "缺裁定日期（告警）：{}（第 {} 行）",
-                    row.term, row.line
-                ));
+                warns.push(format!("缺裁定日期（告警）：{}（第 {} 行）", row.term, row.line));
             }
             if SLUG_TAIL_RE.is_match(&row.trans) {
                 errors.push(format!(
@@ -356,18 +338,12 @@ fn has_foreign_char(text: &str) -> bool {
 fn key_variants(term: &str) -> HashSet<String> {
     let mut out: HashSet<String> = HashSet::new();
     fn add(out: &mut HashSet<String>, s: &str) {
-        let s = WS_RE
-            .replace_all(s.trim(), " ")
-            .replace('’', "'")
-            .to_string();
+        let s = WS_RE.replace_all(s.trim(), " ").replace('’', "'").to_string();
         if s.is_empty() {
             return;
         }
         out.insert(casefold(&s));
-        let bare: String = s
-            .chars()
-            .filter(|c| !matches!(c, '\'' | '\u{02bc}' | '`'))
-            .collect();
+        let bare: String = s.chars().filter(|c| !matches!(c, '\'' | '\u{02bc}' | '`')).collect();
         if bare != s {
             out.insert(casefold(&bare));
         }
@@ -397,9 +373,7 @@ fn is_non_english(term: &str) -> bool {
     if ARABIC_NAME_RE.is_match(&casefold(term)) {
         return true;
     }
-    key_variants(term)
-        .iter()
-        .any(|v| FOREIGN_WORDS.contains(v.as_str()))
+    key_variants(term).iter().any(|v| FOREIGN_WORDS.contains(v.as_str()))
 }
 
 fn orig_missing(rows: &[Row]) -> Vec<(String, usize)> {
@@ -454,11 +428,7 @@ fn first_targets(fs: &str) -> Vec<String> {
 
 fn first_exists(root: &Path, reference: &str) -> bool {
     if let Some(c) = SUPPLEMENT_RE.captures(reference) {
-        return root
-            .join("html")
-            .join(&c[1])
-            .join("supplement.html")
-            .is_file();
+        return root.join("html").join(&c[1]).join("supplement.html").is_file();
     }
     root.join("html").join(reference).is_dir()
 }
@@ -488,8 +458,7 @@ pub fn run(root: &Path, registry: Option<&str>, registry2: Option<&str>) -> Enve
             None => root.join("zh").join("ren-ming-biao.md"),
         })
     };
-    let mut tables: Vec<(&'static str, std::path::PathBuf, bool)> =
-        vec![("登记册", reg_path, true)];
+    let mut tables: Vec<(&'static str, std::path::PathBuf, bool)> = vec![("登记册", reg_path, true)];
     if let Some(p) = person_path {
         tables.push(("人名表", p, false));
     }
@@ -514,17 +483,15 @@ pub fn run(root: &Path, registry: Option<&str>, registry2: Option<&str>) -> Enve
             .parse_warnings
             .extend(parse_warns.into_iter().map(|x| format!("{label} {x}")));
         let (errors, warns) = check_registry_self(&rows);
-        report
-            .hard
-            .extend(errors.into_iter().map(|x| format!("{label} {x}")));
+        report.hard.extend(errors.into_iter().map(|x| format!("{label} {x}")));
         report
             .warnings
             .extend(warns.into_iter().map(|x| format!("{label} {x}")));
         if warn_orig {
             for (term, line) in orig_missing(&rows) {
-                report.warnings.push(format!(
-                    "非英语术语缺原文（提醒）: {label} {term}（行 {line}）"
-                ));
+                report
+                    .warnings
+                    .push(format!("非英语术语缺原文（提醒）: {label} {term}（行 {line}）"));
                 report.orig_missing.push(OrigMissing {
                     table: label,
                     term,
@@ -534,11 +501,7 @@ pub fn run(root: &Path, registry: Option<&str>, registry2: Option<&str>) -> Enve
             let dangling = term_dangling_first(root, &rows);
             report.dangling = dangling
                 .into_iter()
-                .map(|(term, reference, line)| Dangling {
-                    term,
-                    reference,
-                    line,
-                })
+                .map(|(term, reference, line)| Dangling { term, reference, line })
                 .collect();
         }
     }
@@ -548,8 +511,7 @@ pub fn run(root: &Path, registry: Option<&str>, registry2: Option<&str>) -> Enve
     } else {
         EXIT_VIOLATION
     };
-    let mut envelope = Envelope::new("check.terms", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope = Envelope::new("check.terms", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_TERMS",

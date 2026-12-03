@@ -4,7 +4,7 @@
 //! G4 目录↔SUMMARY 对账、G5 官方基线快照。判官只读，不写任何账。
 
 use crate::rebuild_catalog;
-use crate::{Diagnostic, Envelope, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::{Map, Value, json};
 use std::collections::{BTreeSet, HashMap};
@@ -20,11 +20,9 @@ const OLD_ACCOUNT: &str = "specs/054-catalog-network-replay/results/catalog-2026
 const OLD_SKEL: &str = "specs/054-catalog-network-replay/results/catalog-skeleton-20261027.json";
 const OLD_RESID: &str = "specs/054-catalog-network-replay/results/catalog-residual-20261027.json";
 
-static LINK_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^(\s*)\*\s\[(.+)\]\(([^)]+)\)\s*$").unwrap());
-static SUMMARY_SLUG_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"^(?:zh/)?[a-z0-9]/[A-Za-z0-9][A-Za-z0-9.\-]*\.md$").unwrap()
-});
+static LINK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*)\*\s\[(.+)\]\(([^)]+)\)\s*$").unwrap());
+static SUMMARY_SLUG_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^(?:zh/)?[a-z0-9]/[A-Za-z0-9][A-Za-z0-9.\-]*\.md$").unwrap());
 static LINE_LINK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\]\(([^)]+)\)").unwrap());
 static WORD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[A-Za-z]+").unwrap());
 
@@ -49,9 +47,7 @@ fn normalize_key(path: &str) -> String {
 }
 
 fn unescape_md(s: &str) -> String {
-    s.replace("\\[", "[")
-        .replace("\\]", "]")
-        .replace("\\*", "*")
+    s.replace("\\[", "[").replace("\\]", "]").replace("\\*", "*")
 }
 
 /// SUMMARY 的 link 行：路径 → 链接文字（重复路径文字不一致时报错）。
@@ -86,11 +82,7 @@ fn replay_mulu(root: &Path) -> Result<String, String> {
                 continue;
             };
             let order = arr.first().and_then(|x| x.as_i64()).unwrap_or(0);
-            let text = arr
-                .get(1)
-                .and_then(|x| x.as_str())
-                .unwrap_or("")
-                .to_string();
+            let text = arr.get(1).and_then(|x| x.as_str()).unwrap_or("").to_string();
             fixed.entry(order).or_default().push(text);
         }
     }
@@ -116,18 +108,12 @@ fn replay_mulu(root: &Path) -> Result<String, String> {
                 }
                 out.push(format!("{indent}* [{map_text}]({path})"));
             } else {
-                out.push(format!(
-                    "{indent}* \\*{}",
-                    row["text"].as_str().unwrap_or("")
-                ));
+                out.push(format!("{indent}* \\*{}", row["text"].as_str().unwrap_or("")));
             }
         }
     }
     if let Some(tail) = doc["skeleton"]["tail"].as_array() {
-        out.extend(
-            tail.iter()
-                .filter_map(|x| x.as_str().map(|s| s.to_string())),
-        );
+        out.extend(tail.iter().filter_map(|x| x.as_str().map(|s| s.to_string())));
     }
     Ok(out.join("\n"))
 }
@@ -209,11 +195,7 @@ fn find_zh_doc(slug: &str, title_en: Option<&str>, text: &str, lines: &[&str]) -
             .filter(|w| w.len() > 1)
             .collect();
         if words.len() >= 2 {
-            let phrase = words
-                .iter()
-                .map(|w| regex::escape(w))
-                .collect::<Vec<_>>()
-                .join(r"\s+");
+            let phrase = words.iter().map(|w| regex::escape(w)).collect::<Vec<_>>().join(r"\s+");
             let re = Regex::new(&format!(r"\b{phrase}\b")).ok()?;
             let mut hits: Vec<String> = Vec::new();
             for line in lines {
@@ -267,12 +249,7 @@ fn g4(root: &Path) -> Value {
         if !SUMMARY_SLUG_RE.is_match(p) {
             continue;
         }
-        let slug = p
-            .rsplit('/')
-            .next()
-            .unwrap_or("")
-            .trim_end_matches(".md")
-            .to_string();
+        let slug = p.rsplit('/').next().unwrap_or("").trim_end_matches(".md").to_string();
         if !slug.to_lowercase().contains("-see-") {
             slugs_in_summary.insert(slug);
         }
@@ -330,16 +307,21 @@ fn g5(root: &Path) -> Value {
     if let Some(items) = account["items"].as_array() {
         for it in items {
             let alias_of = it.get("alias_of").map(|v| {
-                v.as_str().map(|s| !s.is_empty()).unwrap_or_else(|| v.as_bool().unwrap_or(false))
+                v.as_str()
+                    .map(|s| !s.is_empty())
+                    .unwrap_or_else(|| v.as_bool().unwrap_or(false))
             });
             if alias_of == Some(true) {
                 continue;
             }
             if let Some(slug) = value_str(it, "slug") {
-                am.insert(slug.to_string(), json!({
-                    "title": it.get("title").cloned().unwrap_or(Value::Null),
-                    "authors": it.get("authors").cloned().unwrap_or(Value::Null),
-                }));
+                am.insert(
+                    slug.to_string(),
+                    json!({
+                        "title": it.get("title").cloned().unwrap_or(Value::Null),
+                        "authors": it.get("authors").cloned().unwrap_or(Value::Null),
+                    }),
+                );
             }
         }
     }
@@ -367,18 +349,14 @@ fn g5(root: &Path) -> Value {
     let title_chg: Vec<String> = bm
         .keys()
         .filter(|s| main_new.contains_key(*s))
-        .filter(|s| {
-            bm[*s].get("title").and_then(|x| x.as_str())
-                != main_new[*s].get("title").and_then(|x| x.as_str())
-        })
+        .filter(|s| bm[*s].get("title").and_then(|x| x.as_str()) != main_new[*s].get("title").and_then(|x| x.as_str()))
         .cloned()
         .collect();
     let auth_chg: Vec<String> = bm
         .keys()
         .filter(|s| main_new.contains_key(*s))
         .filter(|s| {
-            bm[*s].get("authors").and_then(|x| x.as_str())
-                != main_new[*s].get("authors").and_then(|x| x.as_str())
+            bm[*s].get("authors").and_then(|x| x.as_str()) != main_new[*s].get("authors").and_then(|x| x.as_str())
         })
         .cloned()
         .collect();
@@ -386,10 +364,8 @@ fn g5(root: &Path) -> Value {
         .keys()
         .filter(|s| bm.contains_key(*s))
         .filter(|s| {
-            am[*s].get("title").and_then(|x| x.as_str())
-                != bm[*s].get("title").and_then(|x| x.as_str())
-                || am[*s].get("authors").and_then(|x| x.as_str())
-                    != bm[*s].get("authors").and_then(|x| x.as_str())
+            am[*s].get("title").and_then(|x| x.as_str()) != bm[*s].get("title").and_then(|x| x.as_str())
+                || am[*s].get("authors").and_then(|x| x.as_str()) != bm[*s].get("authors").and_then(|x| x.as_str())
         })
         .cloned()
         .collect();
@@ -421,13 +397,7 @@ fn g5(root: &Path) -> Value {
 
 fn g1(root: &Path) -> Value {
     let latest = rebuild_catalog::check_paths(root, None, None, None, None);
-    let old = rebuild_catalog::check_paths(
-        root,
-        Some(OLD_SNAP),
-        Some(OLD_ACCOUNT),
-        Some(OLD_SKEL),
-        Some(OLD_RESID),
-    );
+    let old = rebuild_catalog::check_paths(root, Some(OLD_SNAP), Some(OLD_ACCOUNT), Some(OLD_SKEL), Some(OLD_RESID));
     let mut checks = Vec::new();
     for (tag, env) in [("latest", latest), ("20261027", old)] {
         let mut v = env.data.clone();
@@ -449,11 +419,7 @@ fn g1(root: &Path) -> Value {
 
 fn g2(root: &Path) -> Value {
     let env = crate::yuanwen::write_summary(root, false);
-    let matches = env
-        .data
-        .get("matches")
-        .and_then(|x| x.as_bool())
-        .unwrap_or(false);
+    let matches = env.data.get("matches").and_then(|x| x.as_bool()).unwrap_or(false);
     let detail = if matches {
         "en/SUMMARY.md 与 zh/SUMMARY.md 重放一致".to_string()
     } else {
@@ -476,9 +442,8 @@ fn gate(root: &Path) -> Envelope {
 
 pub fn run(root: &Path, gate_only: bool) -> Envelope {
     if !gate_only {
-        return Envelope::new("check.catalog-network", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_INPUT", "需 --gate（--build-mulu 尚未迁移）"),
-        ]);
+        return Envelope::new("check.catalog-network", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "需 --gate（--build-mulu 尚未迁移）")]);
     }
     gate(root)
 }

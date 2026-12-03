@@ -9,15 +9,12 @@ use super::inline::inline_to_md;
 use super::table::{split_tables, table_to_md};
 
 static LI_SPLIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<li[^>]*>").unwrap());
-static LI_CLOSE_TAIL_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)</li>\s*$").unwrap());
-static SUBLIST_TAIL_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?is)(<ul[^>]*>.*</ul>|<ol[^>]*>.*</ol>)\s*$").unwrap()
-});
+static LI_CLOSE_TAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</li>\s*$").unwrap());
+static SUBLIST_TAIL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?is)(<ul[^>]*>.*</ul>|<ol[^>]*>.*</ol>)\s*$").unwrap());
 // 外层括号显式限定 alternation 与 ^／$ 的作用域（Sonar S5850）；语义与原式一致。
-static SUBLIST_STRIP_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?i)(?:^(?:<(?:ul|ol)[^>]*>)|(?:</(?:ul|ol)>\s*$))").unwrap()
-});
+static SUBLIST_STRIP_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)(?:^(?:<(?:ul|ol)[^>]*>)|(?:</(?:ul|ol)>\s*$))").unwrap());
 
 fn strip_one_sublist_tag(s: &str) -> String {
     let Some(m) = SUBLIST_STRIP_RE.find(s) else {
@@ -40,10 +37,7 @@ pub fn list_to_md(inner: &str, ordered: bool, slug: Option<&str>, indent: usize)
             it = it[..sm.start()].to_string();
             let sub_o = sub_html.to_lowercase().starts_with("<ol");
             let nested = strip_one_sublist_tag(&sub_html);
-            sub = format!(
-                "\n{}",
-                list_to_md(&nested, sub_o, slug, indent + 2)
-            );
+            sub = format!("\n{}", list_to_md(&nested, sub_o, slug, indent + 2));
         }
         let marker = if ordered {
             format!("{}. ", idx + 1)

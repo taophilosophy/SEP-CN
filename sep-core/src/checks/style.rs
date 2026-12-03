@@ -17,62 +17,45 @@ const HAN: &str = r"\u4e00-\u9fff\u3400-\u4dbf";
 const AFTER_PUNCT: &str = "，。、；：？！）】》”’…—（《,.!?)]}";
 
 static HTML_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"</?[a-zA-Z][^>]*>").unwrap());
-static ASCIIART_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\b(?:xref|link):[^\s\[]*\[").unwrap());
-static TEXT_FENCE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?m)^\s*```text\s*$").unwrap());
-static CJK_GAP_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(&format!(r"(?<=[{HAN}])[A-Za-z0-9]|(?<=[A-Za-z0-9])[{HAN}]")).unwrap()
-});
+static ASCIIART_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b(?:xref|link):[^\s\[]*\[").unwrap());
+static TEXT_FENCE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^\s*```text\s*$").unwrap());
+static CJK_GAP_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(&format!(r"(?<=[{HAN}])[A-Za-z0-9]|(?<=[A-Za-z0-9])[{HAN}]")).unwrap());
 static EMPH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*\*[^*\n]+\*\*").unwrap());
 static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(#{1,6})\s").unwrap());
-static BIB_HEADING_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?i)^#{1,6}\s*(?:参考文献|Bibliography|References（引用注释）)\s*$").unwrap()
-});
+static BIB_HEADING_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)^#{1,6}\s*(?:参考文献|Bibliography|References（引用注释）)\s*$").unwrap());
 static CJK_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(&format!(r"[{HAN}]")).unwrap());
 static FN_DEF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\[\^[^\]]+\]:\s").unwrap());
-static START_QUOTE_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?<![\u4e00-\u9fff\w])['‘’](?=[^\W\d_])(?![\u4e00-\u9fff])").unwrap()
-});
+static START_QUOTE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?<![\u4e00-\u9fff\w])['‘’](?=[^\W\d_])(?![\u4e00-\u9fff])").unwrap());
 static CONNECTOR_URL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"https?://\S+").unwrap());
-static CONNECTOR_MATH_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\$\$.+?\$\$|\$[^$]+\$").unwrap());
-static CONNECTOR_CITE_PRE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?:\.\s*|第\s*)$").unwrap());
+static CONNECTOR_MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$\$.+?\$\$|\$[^$]+\$").unwrap());
+static CONNECTOR_CITE_PRE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?:\.\s*|第\s*)$").unwrap());
 static CONNECTOR_CITE_POST_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^\s*(?:页码|页|行|卷|期|章|节|条)").unwrap());
 static MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$\$.+?\$\$|\$[^$]+\$").unwrap());
-static MATH_LINE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\$\$.+?\$\$|\$[^$\n]+?\$").unwrap());
+static MATH_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$\$.+?\$\$|\$[^$\n]+?\$").unwrap());
 static WORD_APOS_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(
-        r"(?<![\u4e00-\u9fff])[^\W\d_\u4e00-\u9fff]['‘’][^\W\d_\u4e00-\u9fff](?![\u4e00-\u9fff])",
-    )
-    .unwrap()
+    Regex::new(r"(?<![\u4e00-\u9fff])[^\W\d_\u4e00-\u9fff]['‘’][^\W\d_\u4e00-\u9fff](?![\u4e00-\u9fff])").unwrap()
 });
-static POSSESSIVE_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?<=[^\W\d_\u4e00-\u9fff])['‘’](?=\s+[^\W\d_\u4e00-\u9fff])").unwrap()
-});
+static POSSESSIVE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?<=[^\W\d_\u4e00-\u9fff])['‘’](?=\s+[^\W\d_\u4e00-\u9fff])").unwrap());
 static FOOT_KEY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[^\]]*\]").unwrap());
 static LINK_TARGET_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\]\([^)]*\)").unwrap());
 static NOTATION_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"\[\!\[.*?\]\!\]|\\llbracket.*?\\rrbracket").unwrap());
-static AYN_LEFT_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?<=[^\W\d_\u4e00-\u9fff])[’'‘](?=[^\W\d_\u4e00-\u9fff])").unwrap()
-});
+static AYN_LEFT_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?<=[^\W\d_\u4e00-\u9fff])[’'‘](?=[^\W\d_\u4e00-\u9fff])").unwrap());
 static TAIL_APOS_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?<=[^\W\d_\u4e00-\u9fff])[’'](?=\s*[0-9A-Za-z(（])").unwrap());
 static QS_MASK_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"\[\^[^\]]*\]|\]\([^)]*\)|\[[^\]\n]*\]\[[^\]\n]*\]").unwrap());
-static QS_WORD_APOS_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?<=[^\W\d_\u4e00-\u9fff])[’'](?=[^\W\d_\u4e00-\u9fff])").unwrap()
-});
-static QS_SPAN_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"[A-Za-z0-9][‘“]|[’”][A-Za-z0-9]").unwrap());
-static MULTIWORD_ITALIC_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\*[^*\n]+?\*").unwrap());
-static SINGLEWORD_ITALIC_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\*([^* \x00]+)\*").unwrap());
+static QS_WORD_APOS_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?<=[^\W\d_\u4e00-\u9fff])[’'](?=[^\W\d_\u4e00-\u9fff])").unwrap());
+static QS_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[A-Za-z0-9][‘“]|[’”][A-Za-z0-9]").unwrap());
+static MULTIWORD_ITALIC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*[^*\n]+?\*").unwrap());
+static SINGLEWORD_ITALIC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*([^* \x00]+)\*").unwrap());
 static CJK_ITALIC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[一-鿿]").unwrap());
 
 static CONNECTOR_PATTERNS: LazyLock<Vec<(Regex, &'static str)>> = LazyLock::new(|| {
@@ -138,8 +121,9 @@ fn splitlines(text: &str) -> Vec<&str> {
                     1
                 }
             }
-            '\u{000b}' | '\u{000c}' | '\u{001c}' | '\u{001d}' | '\u{001e}' | '\u{0085}'
-            | '\u{2028}' | '\u{2029}' => c.len_utf8(),
+            '\u{000b}' | '\u{000c}' | '\u{001c}' | '\u{001d}' | '\u{001e}' | '\u{0085}' | '\u{2028}' | '\u{2029}' => {
+                c.len_utf8()
+            }
             _ => 0,
         };
         if break_len > 0 {
@@ -302,8 +286,7 @@ fn connector_line(path: &str, lineno: usize, line: &str, warnings: &mut Vec<Issu
             for m in pat.find_iter(&seg).flatten() {
                 let left_raw = &seg[..m.start()];
                 let left = {
-                    static TRAIL_DIGITS: LazyLock<Regex> =
-                        LazyLock::new(|| Regex::new(r"\d+\s*$").unwrap());
+                    static TRAIL_DIGITS: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\d+\s*$").unwrap());
                     TRAIL_DIGITS.replace(left_raw, "").to_string()
                 };
                 let pre: String = left
@@ -315,8 +298,7 @@ fn connector_line(path: &str, lineno: usize, line: &str, warnings: &mut Vec<Issu
                     .rev()
                     .collect();
                 let post_raw: String = seg[m.end()..].chars().take(6).collect();
-                static LEAD_DIGITS: LazyLock<Regex> =
-                    LazyLock::new(|| Regex::new(r"^\d+").unwrap());
+                static LEAD_DIGITS: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\d+").unwrap());
                 let post = LEAD_DIGITS.replace(&post_raw, "").to_string();
                 if CONNECTOR_CITE_PRE_RE.is_match(&pre).unwrap_or(false)
                     || CONNECTOR_CITE_POST_RE.is_match(&post).unwrap_or(false)
@@ -402,10 +384,7 @@ fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
                             path: path.to_string(),
                             line: lineno,
                             rule: "curly-quotes",
-                            detail: format!(
-                                "右引号先于左引号: {}",
-                                seg.trim().chars().take(40).collect::<String>()
-                            ),
+                            detail: format!("右引号先于左引号: {}", seg.trim().chars().take(40).collect::<String>()),
                         });
                         depth = 0;
                     }
@@ -465,8 +444,7 @@ fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
             };
             let after = seg[end..].chars().next();
             if let Some(b) = before {
-                if !" \t".contains(b) && !"（“‘【《—…，。、；：？！）】》”’".contains(b)
-                {
+                if !" \t".contains(b) && !"（“‘【《—…，。、；：？！）】》”’".contains(b) {
                     let s0 = seg[..start]
                         .chars()
                         .rev()
@@ -481,20 +459,14 @@ fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
                         rule: "bold-spacing",
                         detail: format!(
                             "** 前缺空格: …{}",
-                            format!("{s0}{}", &seg[start..end])
-                                .chars()
-                                .take(30)
-                                .collect::<String>()
+                            format!("{s0}{}", &seg[start..end]).chars().take(30).collect::<String>()
                         ),
                     });
                 }
             }
             if let Some(a) = after {
                 if !" \t".contains(a) && !AFTER_PUNCT.contains(a) {
-                    let tail: String = seg[start..]
-                        .chars()
-                        .take(seg[start..end].chars().count() + 8)
-                        .collect();
+                    let tail: String = seg[start..].chars().take(seg[start..end].chars().count() + 8).collect();
                     let last30: String = tail
                         .chars()
                         .rev()
@@ -648,10 +620,8 @@ fn collect_md(path: &Path, out: &mut Vec<PathBuf>) {
 
 pub fn run(root: &Path, paths: &[String], connector: bool) -> Envelope {
     if paths.is_empty() {
-        return Envelope::new("check.style", 2).with_errors(vec![Diagnostic::error(
-            "E_INPUT",
-            "用法: sep check style <路径>...",
-        )]);
+        return Envelope::new("check.style", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "用法: sep check style <路径>...")]);
     }
     let mut files: Vec<String> = Vec::new();
     for raw in paths {
@@ -674,10 +644,7 @@ pub fn run(root: &Path, paths: &[String], connector: bool) -> Envelope {
             files.push(raw.replace('\\', "/"));
         }
     }
-    let results: Vec<(Vec<Issue>, Vec<Issue>)> = files
-        .par_iter()
-        .map(|f| check_file(f, root, connector))
-        .collect();
+    let results: Vec<(Vec<Issue>, Vec<Issue>)> = files.par_iter().map(|f| check_file(f, root, connector)).collect();
     let mut issues = Vec::new();
     let mut warnings = Vec::new();
     for (file_issues, file_warnings) in &results {
@@ -685,18 +652,13 @@ pub fn run(root: &Path, paths: &[String], connector: bool) -> Envelope {
         warnings.extend(file_warnings.clone());
     }
     let nfiles = files.len();
-    let exit = if issues.is_empty() {
-        EXIT_OK
-    } else {
-        EXIT_VIOLATION
-    };
+    let exit = if issues.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
     let report = Report {
         files: nfiles,
         issues: issues.clone(),
         warnings: connector.then_some(warnings),
     };
-    let mut envelope = Envelope::new("check.style", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope = Envelope::new("check.style", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_STYLE",

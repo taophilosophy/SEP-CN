@@ -54,9 +54,8 @@ fn str_set(v: Option<&Value>) -> BTreeSet<String> {
 pub fn run(root: &Path) -> Envelope {
     let pipe_path = root.join("rules").join("pipeline.json");
     let Ok(text) = std::fs::read_to_string(&pipe_path) else {
-        return Envelope::new("journal.view", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_PIPELINE", "输入缺失: rules/pipeline.json"),
-        ]);
+        return Envelope::new("journal.view", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_PIPELINE", "输入缺失: rules/pipeline.json")]);
     };
     let pipe: Value = match serde_json::from_str(&text) {
         Ok(v) => v,
@@ -73,8 +72,7 @@ pub fn run(root: &Path) -> Envelope {
     let reg = match Registry::load(root) {
         Ok(r) => r,
         Err(e) => {
-            return Envelope::new("journal.view", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_NAMING", e)]);
+            return Envelope::new("journal.view", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_NAMING", e)]);
         }
     };
 

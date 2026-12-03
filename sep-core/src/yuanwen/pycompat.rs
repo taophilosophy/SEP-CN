@@ -32,8 +32,7 @@ pub fn find_year(s: &str) -> Option<YearMatch> {
             continue;
         }
         let y = &s[i..i + 4];
-        let ok = (y.starts_with('1') && matches!(y.as_bytes()[1], b'6'..=b'9'))
-            || y.starts_with("20");
+        let ok = (y.starts_with('1') && matches!(y.as_bytes()[1], b'6'..=b'9')) || y.starts_with("20");
         if !ok {
             continue;
         }
@@ -77,8 +76,7 @@ pub fn has_plain_year(s: &str) -> bool {
             continue;
         }
         let y = &s[i..i + 4];
-        let ok = (y.starts_with('1') && matches!(y.as_bytes()[1], b'6'..=b'9'))
-            || y.starts_with("20");
+        let ok = (y.starts_with('1') && matches!(y.as_bytes()[1], b'6'..=b'9')) || y.starts_with("20");
         if !ok {
             continue;
         }

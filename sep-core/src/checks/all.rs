@@ -23,9 +23,7 @@ fn jobs() -> Vec<Job> {
         ("quotes", |root| crate::checks::quotes::run(root)),
         ("stages", |root| crate::checks::stages::run(root)),
         ("catalog", |root| crate::checks::catalog::run(root)),
-        ("pairs", |root| {
-            crate::checks::pairs::run(root, true, true, &[])
-        }),
+        ("pairs", |root| crate::checks::pairs::run(root, true, true, &[])),
         ("summary", |root| crate::checks::summary::run(root)),
         ("catalog-network", |root| {
             crate::checks::catalog_network::run(root, true)
@@ -80,11 +78,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
             "目录四方重放网络",
             "state/sep check catalog-network --gate",
         ),
-        (
-            "standards",
-            "规范登记册一致性",
-            "state/sep check standards",
-        ),
+        ("standards", "规范登记册一致性", "state/sep check standards"),
         (
             "standards-table",
             "规范标准表同步",
@@ -96,11 +90,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
             "术语概念层（ADR-0084 D5=B）",
             "state/sep check term-concepts",
         ),
-        (
-            "unittest",
-            "管线单元测试",
-            "python -m unittest discover -s tools/tests",
-        ),
+        ("unittest", "管线单元测试", "python -m unittest discover -s tools/tests"),
     ]
 }
 

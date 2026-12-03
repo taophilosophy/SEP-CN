@@ -26,16 +26,12 @@ static NOTE_REF_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?i)<a href="notes\.html#([A-Za-z0-9_-]+)""#).unwrap());
 static SUPP_HREF_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?i)<a href="([a-z0-9][a-z0-9._-]*\.html)""#).unwrap());
-static IMG_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"(?i)<img[^>]*\ssrc="([^"]+)"[^>]*>"#).unwrap());
+static IMG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)<img[^>]*\ssrc="([^"]+)"[^>]*>"#).unwrap());
 static ALT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)\salt="([^"]*)""#).unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
-static SEE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)(?:\u{2014}|&mdash;|\u{2013})\s*see\b").unwrap());
-static BEFORE_DASH_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?:^|\s)[\u{2014}\u{2013}]\s*$").unwrap());
-static ENTRY_HREF_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"entries/([^/"]+)/?$"#).unwrap());
+static SEE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)(?:\u{2014}|&mdash;|\u{2013})\s*see\b").unwrap());
+static BEFORE_DASH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?:^|\s)[\u{2014}\u{2013}]\s*$").unwrap());
+static ENTRY_HREF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"entries/([^/"]+)/?$"#).unwrap());
 
 #[derive(Debug, Clone)]
 struct Token {
@@ -67,12 +63,7 @@ fn parse_attrs(rest: &str) -> (Vec<(String, String)>, bool) {
             break;
         }
         let start = i;
-        while i < chars.len()
-            && !chars[i].is_whitespace()
-            && chars[i] != '='
-            && chars[i] != '>'
-            && chars[i] != '/'
-        {
+        while i < chars.len() && !chars[i].is_whitespace() && chars[i] != '=' && chars[i] != '>' && chars[i] != '/' {
             i += 1;
         }
         let name: String = chars[start..i].iter().collect::<String>().to_lowercase();
@@ -248,10 +239,7 @@ impl BlockParser {
     }
 
     fn open(&mut self, btype: &str, attrs: &[(String, String)]) {
-        let id = attrs
-            .iter()
-            .find(|(k, _)| k == "id")
-            .map(|(_, v)| v.clone());
+        let id = attrs.iter().find(|(k, _)| k == "id").map(|(_, v)| v.clone());
         self.cur = Some(Block {
             btype: btype.to_string(),
             attrs_id: id.clone(),
@@ -397,10 +385,7 @@ pub fn parse_entry(html_text: &str) -> Value {
         bp.cur = None;
     }
     let mut blocks = bp.blocks;
-    let figlabels: Vec<String> = FIG_RE
-        .captures_iter(article)
-        .map(|c| c[1].trim().to_string())
-        .collect();
+    let figlabels: Vec<String> = FIG_RE.captures_iter(article).map(|c| c[1].trim().to_string()).collect();
     let mut it = figlabels.into_iter();
     for b in blocks.iter_mut() {
         if b.get("type").and_then(|x| x.as_str()) == Some("img") {
@@ -429,11 +414,7 @@ pub fn parse_entry(html_text: &str) -> Value {
     let mut images = Vec::new();
     for c in IMG_RE.captures_iter(article) {
         let src = c[1].to_string();
-        if src.starts_with("../")
-            || src.starts_with("http:")
-            || src.starts_with("https:")
-            || src.starts_with('/')
-        {
+        if src.starts_with("../") || src.starts_with("http:") || src.starts_with("https:") || src.starts_with('/') {
             continue;
         }
         let alt = ALT_RE
@@ -461,19 +442,14 @@ pub fn parse_entry(html_text: &str) -> Value {
 
 #[allow(dead_code)]
 pub fn parse_archinfo(html_text: &str) -> Value {
-    let stripped = Regex::new(r"<[^>]+>")
-        .unwrap()
-        .replace_all(html_text, " ")
-        .to_string();
+    let stripped = Regex::new(r"<[^>]+>").unwrap().replace_all(html_text, " ").to_string();
     let text = WS_RE.replace_all(&stripped, " ").to_string();
     let mut latest_edition: Option<String> = None;
     let mut latest_change_type: Option<String> = None;
     let mut pending: Option<String> = None;
-    let m = Regex::new(
-        r"following archive edition:\s*((Spring|Summer|Fall|Winter) \d{4})\s*\(([^)]*)\)",
-    )
-    .unwrap()
-    .captures(&text);
+    let m = Regex::new(r"following archive edition:\s*((Spring|Summer|Fall|Winter) \d{4})\s*\(([^)]*)\)")
+        .unwrap()
+        .captures(&text);
     if let Some(c) = &m {
         latest_edition = Some(c[1].to_string());
         latest_change_type = Some(c[3].trim().to_string());
@@ -490,9 +466,7 @@ pub fn parse_archinfo(html_text: &str) -> Value {
         .captures_iter(&text)
     {
         if Some(hm[1].to_string()) != latest_edition {
-            history.push(
-                json!({"edition": hm[1].to_string(), "change_type": hm[3].trim().to_string()}),
-            );
+            history.push(json!({"edition": hm[1].to_string(), "change_type": hm[3].trim().to_string()}));
         }
     }
     json!({
@@ -671,11 +645,7 @@ impl CatalogParser {
                 .trim_matches(|c| c == '(' || c == ')' || c == ' ')
                 .trim()
                 .to_string();
-            let authors_v = if authors.is_empty() {
-                json!([])
-            } else {
-                json!(authors)
-            };
+            let authors_v = if authors.is_empty() { json!([]) } else { json!(authors) };
             self.items.push(json!({
                 "slug": slug,
                 "title": title,
@@ -702,8 +672,7 @@ pub fn parse_catalog(html_text: &str) -> Vec<Value> {
             }
         }
     }
-    let mut standalone: std::collections::BTreeMap<String, Value> =
-        std::collections::BTreeMap::new();
+    let mut standalone: std::collections::BTreeMap<String, Value> = std::collections::BTreeMap::new();
     if let Some(rows) = full.get("alias_rows").and_then(|x| x.as_array()) {
         for ar in rows {
             let Some(tgt) = ar.get("slug").and_then(|s| s.as_str()) else {
@@ -732,12 +701,7 @@ pub fn parse_catalog(html_text: &str) -> Vec<Value> {
     }
     let mut out: Vec<Value> = by_slug.into_values().collect();
     out.extend(standalone.into_values());
-    out.sort_by_key(|it| {
-        it.get("slug")
-            .and_then(|s| s.as_str())
-            .unwrap_or("")
-            .to_string()
-    });
+    out.sort_by_key(|it| it.get("slug").and_then(|s| s.as_str()).unwrap_or("").to_string());
     out
 }
 

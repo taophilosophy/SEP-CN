@@ -21,22 +21,14 @@ pub mod render;
 pub mod table;
 
 static BLOCK_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(
-        r"(?i)<(?P<tag>h1|h2|h3|h4|h5|h6|p|blockquote|table|ul|ol|dl|pre|div)\b(?P<attrs>[^>]*)>",
-    )
-    .unwrap()
+    Regex::new(r"(?i)<(?P<tag>h1|h2|h3|h4|h5|h6|p|blockquote|table|ul|ol|dl|pre|div)\b(?P<attrs>[^>]*)>").unwrap()
 });
 static IMPLIED_END_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(
-        r"(?i)</p\s*>|</li\s*>|</blockquote\s*>|<(?:p|div|ul|ol|dl|table|blockquote|pre|h[1-6])\b",
-    )
-    .unwrap()
+    Regex::new(r"(?i)</p\s*>|</li\s*>|</blockquote\s*>|<(?:p|div|ul|ol|dl|table|blockquote|pre|h[1-6])\b").unwrap()
 });
-static CROSS_MATH_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?s)(\\\[.*?\\\]|\\\(.*?\\\))").unwrap());
-static CROSS_BLOCK_TAG_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?i)</?(?:p|div|table|ul|ol|blockquote|h[1-6]|dl|pre)\b").unwrap()
-});
+static CROSS_MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)(\\\[.*?\\\]|\\\(.*?\\\))").unwrap());
+static CROSS_BLOCK_TAG_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)</?(?:p|div|table|ul|ol|blockquote|h[1-6]|dl|pre)\b").unwrap());
 static CROSS_HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<h[1-6]\b").unwrap());
 static CROSS_BLOCK_COUNT_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)<(?:p|div|ul|ol|li|table|blockquote|dl|pre)\b").unwrap());
@@ -49,17 +41,14 @@ static ENV_SPAN_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
     .unwrap()
 });
 static WS_RUN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[ \t\r\n\f\v]+").unwrap());
-static DIV_CLOSE_TAIL_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?s)</div>\s*$").unwrap());
+static DIV_CLOSE_TAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)</div>\s*$").unwrap());
 static TITLE_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?i)<meta name="citation_title" content="([^"]*)""#).unwrap());
 static AUTHOR_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?i)<meta name="citation_author" content="([^"]*)""#).unwrap());
 static BLANK3_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\n{3,}").unwrap());
-static SUPP_REF_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\[\^(note-[^\]\s]+)\]").unwrap());
-static DEF_KEY_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^\[\^(note-[^\]]+)\]:").unwrap());
+static SUPP_REF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^(note-[^\]\s]+)\]").unwrap());
+static DEF_KEY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\[\^(note-[^\]]+)\]:").unwrap());
 
 #[derive(Debug, Clone, PartialEq)]
 pub struct RawBlock {
@@ -209,9 +198,7 @@ pub fn div_kind(attrs: &str) -> &'static str {
 /// 与 `start` 处开标签配对的闭标签结束位置；找不到返回 `len(html)`。
 pub fn find_close(html: &str, tag: &str, start: usize) -> usize {
     if tag.eq_ignore_ascii_case("p") {
-        return IMPLIED_END_RE
-            .find_at(html, start)
-            .map_or(html.len(), |m| m.start());
+        return IMPLIED_END_RE.find_at(html, start).map_or(html.len(), |m| m.start());
     }
     let pat = format!(r"(?i)<(/?){}\b[^>]*>", regex::escape(tag));
     let re = Regex::new(&pat).unwrap();
@@ -289,11 +276,7 @@ pub fn extract_blocks_raw(html: &str) -> Vec<RawBlock> {
             .unwrap()
             .replace(&inner, "")
             .to_string();
-        blocks.push(RawBlock {
-            ty: tag,
-            attrs,
-            inner,
-        });
+        blocks.push(RawBlock { ty: tag, attrs, inner });
         i = end2;
     }
     blocks
@@ -301,8 +284,7 @@ pub fn extract_blocks_raw(html: &str) -> Vec<RawBlock> {
 
 fn patched_index(root: &std::path::Path, slug: &str) -> Result<String, String> {
     let path = root.join("html").join(slug).join("index.html");
-    let html =
-        std::fs::read_to_string(&path).map_err(|e| format!("读 {} 失败: {e}", path.display()))?;
+    let html = std::fs::read_to_string(&path).map_err(|e| format!("读 {} 失败: {e}", path.display()))?;
     let patches = patches::load(root)?;
     patches::apply(&patches, slug, html, "index.html")
 }
@@ -318,10 +300,7 @@ fn article_from_html(html: &str) -> (String, Vec<(String, String)>) {
     protect_cross_block_math(&article)
 }
 
-fn article_and_stash(
-    root: &std::path::Path,
-    slug: &str,
-) -> Result<(String, Vec<(String, String)>), String> {
+fn article_and_stash(root: &std::path::Path, slug: &str) -> Result<(String, Vec<(String, String)>), String> {
     let html = patched_index(root, slug)?;
     Ok(article_from_html(&html))
 }
@@ -339,12 +318,8 @@ pub fn blocks(root: &std::path::Path, slug: &str) -> crate::Envelope {
                 .with_errors(vec![crate::Diagnostic::error("E_BLOCKS", err)]);
         }
     };
-    let blocks: Vec<Value> = extract_blocks_raw(&article)
-        .iter()
-        .map(RawBlock::to_json)
-        .collect();
-    crate::Envelope::new("convert.blocks", crate::EXIT_OK)
-        .with_data(json!({"slug": slug, "blocks": blocks}))
+    let blocks: Vec<Value> = extract_blocks_raw(&article).iter().map(RawBlock::to_json).collect();
+    crate::Envelope::new("convert.blocks", crate::EXIT_OK).with_data(json!({"slug": slug, "blocks": blocks}))
 }
 
 /// 调试／对照入口：对某词条第 N 块执行行内转换。
@@ -359,10 +334,7 @@ pub fn inline_block(root: &std::path::Path, slug: &str, index: usize) -> crate::
     let blocks = extract_blocks_raw(&article);
     let Some(block) = blocks.get(index) else {
         return crate::Envelope::new("convert.inline", crate::EXIT_DATA_ERROR).with_errors(vec![
-            crate::Diagnostic::error(
-                "E_INLINE",
-                format!("块序号 {index} 越界（共 {} 块）", blocks.len()),
-            ),
+            crate::Diagnostic::error("E_INLINE", format!("块序号 {index} 越界（共 {} 块）", blocks.len())),
         ]);
     };
     let text = inline::inline_to_md(&block.inner, Some(slug));
@@ -395,8 +367,7 @@ pub fn inline_all(root: &std::path::Path, slug: &str) -> crate::Envelope {
             })
         })
         .collect();
-    crate::Envelope::new("convert.inline-all", crate::EXIT_OK)
-        .with_data(json!({"slug": slug, "blocks": out}))
+    crate::Envelope::new("convert.inline-all", crate::EXIT_OK).with_data(json!({"slug": slug, "blocks": out}))
 }
 
 /// 调试／对照入口：块渲染为 Markdown（不写盘）。
@@ -412,8 +383,7 @@ pub fn render_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
     let mut ctx = render::Ctx::new(slug);
     render::render_blocks(&blocks, &mut ctx, false);
     let md = ctx.out.join("\n").trim().to_string();
-    crate::Envelope::new("convert.render", crate::EXIT_OK)
-        .with_data(json!({"slug": slug, "markdown": md}))
+    crate::Envelope::new("convert.render", crate::EXIT_OK).with_data(json!({"slug": slug, "markdown": md}))
 }
 
 /// 调试／对照入口：notes.html → 脚注定义列表（不写盘）。
@@ -422,11 +392,9 @@ pub fn notes_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
     let html = match std::fs::read_to_string(&path) {
         Ok(h) => h,
         Err(err) => {
-            return crate::Envelope::new("convert.notes", crate::EXIT_INPUT_MISSING)
-                .with_errors(vec![crate::Diagnostic::error(
-                    "E_NOTES",
-                    format!("读 {} 失败: {err}", path.display()),
-                )]);
+            return crate::Envelope::new("convert.notes", crate::EXIT_INPUT_MISSING).with_errors(vec![
+                crate::Diagnostic::error("E_NOTES", format!("读 {} 失败: {err}", path.display())),
+            ]);
         }
     };
     let patches = match patches::load(root) {
@@ -444,8 +412,7 @@ pub fn notes_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
         }
     };
     let defs = notes::convert_notes(&html, slug);
-    crate::Envelope::new("convert.notes", crate::EXIT_OK)
-        .with_data(json!({"slug": slug, "defs": defs}))
+    crate::Envelope::new("convert.notes", crate::EXIT_OK).with_data(json!({"slug": slug, "defs": defs}))
 }
 
 /// 调试／对照入口：正文引用建键与链接（不写盘）。
@@ -463,10 +430,7 @@ pub fn citations_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
     let md = ctx.out.join("\n").trim().to_string();
     let keys = citations::build_cite_keys(&ctx.bib_entries, Some(slug), true);
     let (linked, markers, _used) = citations::link_citations(&md, &keys);
-    let key_rows: Vec<Value> = keys
-        .iter()
-        .map(|k| json!({"key": k.key, "text": k.text}))
-        .collect();
+    let key_rows: Vec<Value> = keys.iter().map(|k| json!({"key": k.key, "text": k.text})).collect();
     crate::Envelope::new("convert.citations", crate::EXIT_OK).with_data(json!({
         "slug": slug,
         "markdown": linked,
@@ -488,10 +452,7 @@ pub fn convert_supplement(html: &str, slug: &str, base: &str) -> String {
 }
 
 fn sha256_hex(bytes: &[u8]) -> String {
-    Sha256::digest(bytes)
-        .iter()
-        .map(|b| format!("{b:02x}"))
-        .collect()
+    Sha256::digest(bytes).iter().map(|b| format!("{b:02x}")).collect()
 }
 
 /// `update_baseline`：嵌套记录免抖动（仅 `converted_at` 变化视为未变）。
@@ -511,10 +472,7 @@ fn update_baseline(root: &std::path::Path, slug: &str, patch: &Value) -> Result<
     let mut changed = false;
     if let Some(obj) = patch.as_object() {
         for (k, v) in obj {
-            if let (Some(old), Some(new)) = (
-                rec.get(k).and_then(|x| x.as_object()),
-                v.as_object(),
-            ) {
+            if let (Some(old), Some(new)) = (rec.get(k).and_then(|x| x.as_object()), v.as_object()) {
                 let mut old_wo = old.clone();
                 let mut new_wo = new.clone();
                 old_wo.remove("converted_at");
@@ -616,12 +574,7 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
     if !authors.is_empty()
         && let Some(pos) = md.find("\n\n")
     {
-        md = format!(
-            "{}\n\n*{}*\n\n{}",
-            &md[..pos],
-            authors.join(", "),
-            &md[pos + 2..]
-        );
+        md = format!("{}\n\n*{}*\n\n{}", &md[..pos], authors.join(", "), &md[pos + 2..]);
     }
     let notes_path = root.join("html").join(slug).join("notes.html");
     let mut note_defs: Vec<String> = Vec::new();
@@ -629,11 +582,9 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
         let notes_html = match std::fs::read_to_string(&notes_path) {
             Ok(h) => h,
             Err(err) => {
-                return crate::Envelope::new("convert.entry", crate::EXIT_INPUT_MISSING)
-                    .with_errors(vec![crate::Diagnostic::error(
-                        "E_ENTRY",
-                        format!("读 {} 失败: {err}", notes_path.display()),
-                    )]);
+                return crate::Envelope::new("convert.entry", crate::EXIT_INPUT_MISSING).with_errors(vec![
+                    crate::Diagnostic::error("E_ENTRY", format!("读 {} 失败: {err}", notes_path.display())),
+                ]);
             }
         };
         let notes_html = match patches::apply(&patches, slug, notes_html, "notes.html") {
@@ -649,16 +600,13 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
             md.push_str(&note_defs.join("\n\n"));
         }
     }
-    let letter = slug
-        .chars()
-        .next()
-        .map_or("1".to_string(), |c| {
-            if c.is_ascii_alphabetic() {
-                slug[..1].to_string()
-            } else {
-                "1".to_string()
-            }
-        });
+    let letter = slug.chars().next().map_or("1".to_string(), |c| {
+        if c.is_ascii_alphabetic() {
+            slug[..1].to_string()
+        } else {
+            "1".to_string()
+        }
+    });
     let mut supplements: Vec<Value> = Vec::new();
     let mut supp_files: Vec<String> = Vec::new();
     let src_dir = root.join("html").join(slug);
@@ -674,11 +622,12 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
             let shtml = match std::fs::read_to_string(src_dir.join(&fname)) {
                 Ok(h) => h,
                 Err(err) => {
-                    return crate::Envelope::new("convert.entry", crate::EXIT_INPUT_MISSING)
-                        .with_errors(vec![crate::Diagnostic::error(
+                    return crate::Envelope::new("convert.entry", crate::EXIT_INPUT_MISSING).with_errors(vec![
+                        crate::Diagnostic::error(
                             "E_ENTRY",
                             format!("读 {} 失败: {err}", src_dir.join(&fname).display()),
-                        )]);
+                        ),
+                    ]);
                 }
             };
             let shtml = match patches::apply(&patches, slug, shtml, &fname) {
@@ -710,10 +659,7 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
                         defmap.entry(k.as_str().to_string()).or_insert_with(|| d.clone());
                     }
                 }
-                let extra: Vec<String> = need
-                    .iter()
-                    .filter_map(|n| defmap.get(n).cloned())
-                    .collect();
+                let extra: Vec<String> = need.iter().filter_map(|n| defmap.get(n).cloned()).collect();
                 if !extra.is_empty() {
                     sp.push_str("\n\n## Notes（原文脚注，引自主文）\n\n");
                     sp.push_str(&extra.join("\n\n"));
@@ -722,19 +668,15 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
             if write {
                 let dir = root.join("en").join(&letter);
                 if let Err(err) = std::fs::create_dir_all(&dir) {
-                    return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR)
-                        .with_errors(vec![crate::Diagnostic::error(
-                            "E_ENTRY",
-                            format!("建 {} 失败: {err}", dir.display()),
-                        )]);
+                    return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR).with_errors(vec![
+                        crate::Diagnostic::error("E_ENTRY", format!("建 {} 失败: {err}", dir.display())),
+                    ]);
                 }
                 let path = dir.join(format!("{slug}.{base}.md"));
                 if let Err(err) = std::fs::write(&path, &sp) {
-                    return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR)
-                        .with_errors(vec![crate::Diagnostic::error(
-                            "E_ENTRY",
-                            format!("写 {} 失败: {err}", path.display()),
-                        )]);
+                    return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR).with_errors(vec![
+                        crate::Diagnostic::error("E_ENTRY", format!("写 {} 失败: {err}", path.display())),
+                    ]);
                 }
             }
             supplements.push(json!({"base": base, "markdown": sp}));
@@ -764,10 +706,7 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
         .collect();
     if !leak.is_empty() {
         return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR).with_errors(vec![
-            crate::Diagnostic::error(
-                "E_ENTRY",
-                format!("md 哨兵泄漏 {leak:?}（内部占位未还原，禁写盘）"),
-            ),
+            crate::Diagnostic::error("E_ENTRY", format!("md 哨兵泄漏 {leak:?}（内部占位未还原，禁写盘）")),
         ]);
     }
     let mut written = false;
@@ -799,31 +738,24 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
                     .extension()
                     .map_or(String::new(), |x| x.to_string_lossy().to_lowercase());
                 let dst = assets_dir.join(&fname);
-                if matches!(ext.as_str(), "png" | "jpg" | "jpeg" | "gif" | "svg" | "webp" | "pdf")
-                {
+                if matches!(ext.as_str(), "png" | "jpg" | "jpeg" | "gif" | "svg" | "webp" | "pdf") {
                     if let Err(err) = std::fs::create_dir_all(&assets_dir) {
-                        return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR)
-                            .with_errors(vec![crate::Diagnostic::error(
-                                "E_ENTRY",
-                                format!("建 {} 失败: {err}", assets_dir.display()),
-                            )]);
+                        return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR).with_errors(vec![
+                            crate::Diagnostic::error("E_ENTRY", format!("建 {} 失败: {err}", assets_dir.display())),
+                        ]);
                     }
                     if let Err(err) = std::fs::copy(&fpath, &dst) {
-                        return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR)
-                            .with_errors(vec![crate::Diagnostic::error(
-                                "E_ENTRY",
-                                format!("复制 {} 失败: {err}", fpath.display()),
-                            )]);
+                        return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR).with_errors(vec![
+                            crate::Diagnostic::error("E_ENTRY", format!("复制 {} 失败: {err}", fpath.display())),
+                        ]);
                     }
                     images.push(format!("en/assets/{slug}/{fname}"));
                 } else if dst.exists()
                     && let Err(err) = std::fs::remove_file(&dst)
                 {
-                    return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR)
-                        .with_errors(vec![crate::Diagnostic::error(
-                            "E_ENTRY",
-                            format!("删 {} 失败: {err}", dst.display()),
-                        )]);
+                    return crate::Envelope::new("convert.entry", crate::EXIT_DATA_ERROR).with_errors(vec![
+                        crate::Diagnostic::error("E_ENTRY", format!("删 {} 失败: {err}", dst.display())),
+                    ]);
                 }
             }
         }
@@ -831,11 +763,9 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
         let source_sha = match std::fs::read(&source_path) {
             Ok(b) => sha256_hex(&b),
             Err(err) => {
-                return crate::Envelope::new("convert.entry", crate::EXIT_INPUT_MISSING)
-                    .with_errors(vec![crate::Diagnostic::error(
-                        "E_ENTRY",
-                        format!("读 {} 失败: {err}", source_path.display()),
-                    )]);
+                return crate::Envelope::new("convert.entry", crate::EXIT_INPUT_MISSING).with_errors(vec![
+                    crate::Diagnostic::error("E_ENTRY", format!("读 {} 失败: {err}", source_path.display())),
+                ]);
             }
         };
         let patch = json!({"yuanwen": {
@@ -909,11 +839,7 @@ pub fn check_all(root: &std::path::Path) -> crate::Envelope {
                 if !env.ok {
                     return (
                         slug.clone(),
-                        Err(env
-                            .errors
-                            .first()
-                            .map(|e| e.message.clone())
-                            .unwrap_or_default()),
+                        Err(env.errors.first().map(|e| e.message.clone()).unwrap_or_default()),
                     );
                 }
                 let md = env.data["markdown"].as_str().unwrap_or("").to_string();
@@ -1035,11 +961,9 @@ pub fn write_summary(root: &std::path::Path, write: bool) -> crate::Envelope {
     let src = match std::fs::read_to_string(&src_path) {
         Ok(s) => s,
         Err(err) => {
-            return crate::Envelope::new("convert.summary", crate::EXIT_INPUT_MISSING)
-                .with_errors(vec![crate::Diagnostic::error(
-                    "E_SUMMARY",
-                    format!("读 {} 失败: {err}", src_path.display()),
-                )]);
+            return crate::Envelope::new("convert.summary", crate::EXIT_INPUT_MISSING).with_errors(vec![
+                crate::Diagnostic::error("E_SUMMARY", format!("读 {} 失败: {err}", src_path.display())),
+            ]);
         }
     };
     let link_re = Regex::new(r"\]\(([^)#\s]+)(#[^)]*)?\)").unwrap();

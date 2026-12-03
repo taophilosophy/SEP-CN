@@ -20,8 +20,7 @@ impl Registry {
     pub fn load(root: &Path) -> Result<Self, String> {
         let p = root.join("rules").join("naming.json");
         let text = std::fs::read_to_string(&p).map_err(|e| format!("{}: {e}", p.display()))?;
-        let reg: Value =
-            serde_json::from_str(&text).map_err(|e| format!("{}: {e}", p.display()))?;
+        let reg: Value = serde_json::from_str(&text).map_err(|e| format!("{}: {e}", p.display()))?;
         let mut by_alias = HashMap::new();
         let mut node_to_state = HashMap::new();
         for n in reg["nodes"].as_array().into_iter().flatten() {
@@ -95,8 +94,7 @@ pub fn read_events(root: &Path, slug: &str) -> Result<Vec<Value>, String> {
     };
     let mut out = Vec::new();
     for line in text.lines().map(str::trim).filter(|l| !l.is_empty()) {
-        let v: Value =
-            serde_json::from_str(line).map_err(|e| format!("{}: {e}", path.display()))?;
+        let v: Value = serde_json::from_str(line).map_err(|e| format!("{}: {e}", path.display()))?;
         out.push(v);
     }
     Ok(out)
@@ -158,7 +156,10 @@ pub fn step_to_event(
     if step == "revert-state" {
         let to = regex::Regex::new(r"回退到\s*([A-Za-z0-9._\-]+)")
             .ok()
-            .and_then(|re| re.captures(evidence).and_then(|c| c.get(1).map(|m| m.as_str().to_string())))
+            .and_then(|re| {
+                re.captures(evidence)
+                    .and_then(|c| c.get(1).map(|m| m.as_str().to_string()))
+            })
             .and_then(|s| reg.node_of_state(&s));
         return Some(json!({
             "type": "rework",
@@ -251,15 +252,7 @@ mod tests {
     fn revert_state_maps_old_state_to_identifier() {
         let root = setup("revert");
         let reg = Registry::load(&root).unwrap();
-        let ev = step_to_event(
-            &reg,
-            "revert-state",
-            "回退到 old_state 重做",
-            "t",
-            "actor",
-            "main",
-        )
-        .unwrap();
+        let ev = step_to_event(&reg, "revert-state", "回退到 old_state 重做", "t", "actor", "main").unwrap();
         assert_eq!(ev["type"], "rework");
         assert_eq!(ev["from_node"], "tr-02");
         std::fs::remove_dir_all(&root).ok();

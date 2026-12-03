@@ -98,12 +98,7 @@ pub fn load(root: &Path) -> PatchPool {
 }
 
 /// 消费视图：对指定文件应用该 slug 的补丁；返回 (文本, 失配列表)。
-pub fn apply(
-    pool: &PatchPool,
-    slug: &str,
-    fname: &str,
-    text: &str,
-) -> (String, Vec<(String, usize, usize)>) {
+pub fn apply(pool: &PatchPool, slug: &str, fname: &str, text: &str) -> (String, Vec<(String, usize, usize)>) {
     let mut out = text.to_string();
     let mut mismatches = Vec::new();
     if let Some(patches) = pool.by_slug.get(slug) {

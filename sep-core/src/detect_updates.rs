@@ -21,10 +21,7 @@ static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap(
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
 
 fn strip_html(t: &str) -> String {
-    WS_RE
-        .replace_all(&TAG_RE.replace_all(t, " "), " ")
-        .trim()
-        .to_string()
+    WS_RE.replace_all(&TAG_RE.replace_all(t, " "), " ").trim().to_string()
 }
 
 fn parse_new_html(text: &str) -> Vec<Value> {
@@ -134,22 +131,16 @@ fn parse_feed(text: &str) -> Option<Vec<Value>> {
     for b in block_re.captures_iter(text) {
         let inner = &b[1];
         let mut rec = serde_json::Map::new();
-        for name in [
-            "title",
-            "link",
-            "pubDate",
-            "updated",
-            "published",
-            "description",
-        ] {
-            let pat = format!(
-                r"(?s)<(?:[A-Za-z0-9_.-]+:)?{name}\b[^>]*>(.*?)</(?:[A-Za-z0-9_.-]+:)?{name}>"
-            );
+        for name in ["title", "link", "pubDate", "updated", "published", "description"] {
+            let pat = format!(r"(?s)<(?:[A-Za-z0-9_.-]+:)?{name}\b[^>]*>(.*?)</(?:[A-Za-z0-9_.-]+:)?{name}>");
             if let Ok(re) = Regex::new(&pat)
                 && let Some(c) = re.captures(inner)
             {
                 let raw = TAG_RE.replace_all(&c[1], " ");
-                rec.insert(name.to_string(), json!(strip_html(&crate::html_entities::unescape(&raw))));
+                rec.insert(
+                    name.to_string(),
+                    json!(strip_html(&crate::html_entities::unescape(&raw))),
+                );
             }
         }
         if !rec.is_empty() {
@@ -186,10 +177,7 @@ fn filter_synced(web_items: &[Value], baseline: &Value) -> (Vec<Value>, usize) {
 }
 
 fn sha256_hex(bytes: &[u8]) -> String {
-    Sha256::digest(bytes)
-        .iter()
-        .map(|b| format!("{b:02x}"))
-        .collect()
+    Sha256::digest(bytes).iter().map(|b| format!("{b:02x}")).collect()
 }
 
 fn main_pin(rec: &Value) -> Option<String> {
@@ -301,7 +289,10 @@ fn archinfo_drift(root: &Path, slugs: &[Value], baseline: &Value, limit: usize) 
 fn build_queue(web_items: &[Value], arch_items: &[Value]) -> Vec<Value> {
     let mut q: Vec<Value> = Vec::new();
     let mut seen: std::collections::HashMap<(String, String), usize> = std::collections::HashMap::new();
-    let push = |rec: Value, key: (String, String), q: &mut Vec<Value>, seen: &mut std::collections::HashMap<(String, String), usize>| {
+    let push = |rec: Value,
+                key: (String, String),
+                q: &mut Vec<Value>,
+                seen: &mut std::collections::HashMap<(String, String), usize>| {
         if let Some(&i) = seen.get(&key) {
             if let Some(src) = q[i]["sources"].as_array_mut() {
                 src.push(rec["sources"][0].clone());
@@ -314,9 +305,21 @@ fn build_queue(web_items: &[Value], arch_items: &[Value]) -> Vec<Value> {
     for it in web_items {
         let slug = it["slug"].as_str().unwrap_or("").to_string();
         let (action, reason) = if it["event"].as_str() == Some("new") {
-            ("retranslate", format!("web:new:{}", it["when"].as_str().unwrap_or(it["date"].as_str().unwrap_or(""))))
+            (
+                "retranslate",
+                format!(
+                    "web:new:{}",
+                    it["when"].as_str().unwrap_or(it["date"].as_str().unwrap_or(""))
+                ),
+            )
         } else {
-            ("update", format!("web:revised:{}", it["when"].as_str().unwrap_or(it["date"].as_str().unwrap_or(""))))
+            (
+                "update",
+                format!(
+                    "web:revised:{}",
+                    it["when"].as_str().unwrap_or(it["date"].as_str().unwrap_or(""))
+                ),
+            )
         };
         let rec = json!({
             "slug": slug,
@@ -350,10 +353,7 @@ fn build_queue(web_items: &[Value], arch_items: &[Value]) -> Vec<Value> {
 }
 
 fn render_queue_md(doc: &Value) -> String {
-    let mut l = vec![
-        "## 上游变更待办（new.html ＋ 版次核对）".to_string(),
-        String::new(),
-    ];
+    let mut l = vec!["## 上游变更待办（new.html ＋ 版次核对）".to_string(), String::new()];
     let srcs: Vec<String> = doc["sources"]
         .as_object()
         .into_iter()
@@ -375,10 +375,7 @@ fn render_queue_md(doc: &Value) -> String {
         .collect();
     l.push(format!("- 数据源：{}", srcs.join("；")));
     let q = doc["queue"].as_array().map(Vec::as_slice).unwrap_or(&[]);
-    l.push(format!(
-        "- 窗口：近 {} 个月；队列 {} 条",
-        doc["window_months"], q.len()
-    ));
+    l.push(format!("- 窗口：近 {} 个月；队列 {} 条", doc["window_months"], q.len()));
     l.push(String::new());
     for it in q.iter().take(60) {
         let src = it["sources"]
@@ -388,7 +385,10 @@ fn render_queue_md(doc: &Value) -> String {
             .filter_map(Value::as_str)
             .collect::<Vec<_>>()
             .join(", ");
-        let tail = it["changes"].as_str().filter(|s| !s.is_empty()).map_or_else(String::new, |s| format!("：{s}"));
+        let tail = it["changes"]
+            .as_str()
+            .filter(|s| !s.is_empty())
+            .map_or_else(String::new, |s| format!("：{s}"));
         l.push(format!(
             "- `{}` → {}（{}）{}",
             it["slug"].as_str().unwrap_or(""),
@@ -425,7 +425,13 @@ pub fn run(
         Some(p) => {
             sources.insert(
                 "new_html".into(),
-                json!(format!("local:{}", Path::new(p).file_name().map(|s| s.to_string_lossy()).unwrap_or_default())),
+                json!(format!(
+                    "local:{}",
+                    Path::new(p)
+                        .file_name()
+                        .map(|s| s.to_string_lossy())
+                        .unwrap_or_default()
+                )),
             );
             match std::fs::read_to_string(p) {
                 Ok(t) => t,
@@ -475,7 +481,10 @@ pub fn run(
             match get(root, &url, None, 2) {
                 Ok((200, data)) => {
                     let f = parse_feed(&String::from_utf8_lossy(&data));
-                    sources.insert("feed".into(), json!(if f.is_some() { "ok" } else { "unavailable:not-a-feed" }));
+                    sources.insert(
+                        "feed".into(),
+                        json!(if f.is_some() { "ok" } else { "unavailable:not-a-feed" }),
+                    );
                     f
                 }
                 Ok((st, _)) => {
@@ -496,8 +505,10 @@ pub fn run(
     {
         Some(v) => v,
         None => {
-            return Envelope::new("detect-updates", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_BASELINE", "baseline/entries.json 缺失或不可解析")]);
+            return Envelope::new("detect-updates", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_BASELINE",
+                "baseline/entries.json 缺失或不可解析",
+            )]);
         }
     };
     let (web_items, synced_skipped) = filter_synced(&web_items, &baseline);

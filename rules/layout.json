@@ -700,6 +700,49 @@
    "desc": "Cargo 配置目录（config.toml 固定 target-dir=sep-core/target；T064 C1）"
   },
   {
+   "path": ".editorconfig",
+   "domain": "build",
+   "role": "decision",
+   "naming": "fixed",
+   "lifecycle": "permanent",
+   "retention": "编辑器与换行约定；改动即提交",
+   "writer": "工程治理会话",
+   "gate": [],
+   "index": null,
+   "tracked": true,
+   "desc": "跨编辑器格式约定（UTF-8／LF／缩进；T064）"
+  },
+  {
+   "path": "clippy.toml",
+   "domain": "build",
+   "role": "decision",
+   "naming": "fixed",
+   "lifecycle": "permanent",
+   "retention": "clippy 配置；改动即提交",
+   "writer": "工程治理会话",
+   "gate": [
+    "rust.yml"
+   ],
+   "index": null,
+   "tracked": true,
+   "desc": "clippy 配置入口（T064；lint 选择由 CI 命令行决定）"
+  },
+  {
+   "path": "rustfmt.toml",
+   "domain": "build",
+   "role": "decision",
+   "naming": "fixed",
+   "lifecycle": "permanent",
+   "retention": "rustfmt 配置；改动即提交",
+   "writer": "工程治理会话",
+   "gate": [
+    "rust.yml"
+   ],
+   "index": null,
+   "tracked": true,
+   "desc": "rustfmt 配置（edition 2024；max_width 120；T064）"
+  },
+  {
    "path": "Cargo.toml",
    "domain": "build",
    "role": "decision",

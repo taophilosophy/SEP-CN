@@ -3,7 +3,7 @@
 //! 判据：与 Python 版生成文本一致（同样的标题/状态提取、排序、表格与页脚）；
 //! `--check` 只读，不写盘；写入后读回比对，失败即非零退出。
 
-use crate::{Diagnostic, Envelope, EXIT_OK, EXIT_VIOLATION};
+use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use std::fs;
 use std::io::{BufRead, BufReader};
@@ -19,23 +19,16 @@ const HEADER: &str = "# 规格目录索引\n\n\
 | --- | --- | --- | --- | --- | --- |\n";
 
 static TITLE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^#\s+(.+?)\s*$").unwrap());
-static TITLE_PREFIX_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^specs/\d{3}[^：:]*[：:]\s*").unwrap());
-static STATE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\*\*状态\*\*\s*[：:]\s*([^｜|\n]+)").unwrap());
-static STATE_ROW_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^\|\s*状态\s*\|\s*([^|]+)\|").unwrap());
+static TITLE_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^specs/\d{3}[^：:]*[：:]\s*").unwrap());
+static STATE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*\*状态\*\*\s*[：:]\s*([^｜|\n]+)").unwrap());
+static STATE_ROW_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\|\s*状态\s*\|\s*([^|]+)\|").unwrap());
 static DIR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\d{3}-").unwrap());
 
 fn head_lines(path: &Path, n: usize) -> Vec<String> {
     let Ok(file) = fs::File::open(path) else {
         return Vec::new();
     };
-    BufReader::new(file)
-        .lines()
-        .take(n)
-        .map_while(Result::ok)
-        .collect()
+    BufReader::new(file).lines().take(n).map_while(Result::ok).collect()
 }
 
 fn title_of(spec_md: &Path) -> String {
@@ -59,11 +52,7 @@ fn state_of(spec_md: &Path) -> String {
                 .to_string();
         }
         if let Some(caps) = STATE_ROW_RE.captures(&line) {
-            return caps
-                .get(1)
-                .map_or("", |m| m.as_str())
-                .trim()
-                .to_string();
+            return caps.get(1).map_or("", |m| m.as_str()).trim().to_string();
         }
     }
     "—".to_string()
@@ -112,7 +101,11 @@ fn build(root: &Path) -> (String, usize) {
             "—".to_string()
         };
         let bin_mark = if kids.iter().any(|k| k == "bin") { "✓" } else { "—" };
-        let res_mark = if kids.iter().any(|k| k == "results") { "✓" } else { "—" };
+        let res_mark = if kids.iter().any(|k| k == "results") {
+            "✓"
+        } else {
+            "—"
+        };
         let log_mark = if kids.iter().any(|k| k == "execution-log") {
             "目录"
         } else if kids.iter().any(|k| k == "execution-log.md") {
@@ -147,12 +140,10 @@ pub fn index(root: &Path, check: bool) -> Envelope {
     if check {
         let cur = fs::read_to_string(&path).unwrap_or_default();
         if cur.trim() != text.trim() {
-            return Envelope::new("specs.index", EXIT_VIOLATION).with_errors(vec![
-                Diagnostic::error(
-                    "E_SPEC_INDEX",
-                    "specs/README.md 与目录不一致（运行 sep specs index 重生成）",
-                ),
-            ]);
+            return Envelope::new("specs.index", EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
+                "E_SPEC_INDEX",
+                "specs/README.md 与目录不一致（运行 sep specs index 重生成）",
+            )]);
         }
         return Envelope::new("specs.index", EXIT_OK).with_data(serde_json::json!({
             "path": "specs/README.md",
@@ -162,8 +153,7 @@ pub fn index(root: &Path, check: bool) -> Envelope {
         }));
     }
     if let Err(err) = write_atomic(&path, &text) {
-        return Envelope::new("specs.index", EXIT_VIOLATION)
-            .with_errors(vec![Diagnostic::error("E_SPEC_INDEX", err)]);
+        return Envelope::new("specs.index", EXIT_VIOLATION).with_errors(vec![Diagnostic::error("E_SPEC_INDEX", err)]);
     }
     Envelope::new("specs.index", EXIT_OK).with_data(serde_json::json!({
         "path": "specs/README.md",
@@ -182,10 +172,7 @@ mod tests {
             .duration_since(std::time::UNIX_EPOCH)
             .expect("clock")
             .as_nanos();
-        let root = std::env::temp_dir().join(format!(
-            "sep-spec-index-{}-{tag}-{nanos}",
-            std::process::id()
-        ));
+        let root = std::env::temp_dir().join(format!("sep-spec-index-{}-{tag}-{nanos}", std::process::id()));
         fs::create_dir_all(root.join("specs/001-alpha")).expect("fixture alpha");
         fs::create_dir_all(root.join("specs/002-beta")).expect("fixture beta");
         fs::write(

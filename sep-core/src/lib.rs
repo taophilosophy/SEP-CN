@@ -13,14 +13,14 @@ use serde_json::{Value, json};
 use std::path::{Path, PathBuf};
 
 mod axis;
-mod checks;
-mod fetch;
-mod golden;
 mod catalog_snapshot;
+mod checks;
 mod compare;
 mod convert_extract;
 mod detect_updates;
 mod drift_scan;
+mod fetch;
+mod golden;
 mod html_entities;
 mod http;
 mod journal;
@@ -266,7 +266,8 @@ pub enum Command {
         out: Option<String>,
     },
     /// 上游变更检测（1.3 阶段迁移）
-    DetectUpdates {        #[arg(long = "new-html")]
+    DetectUpdates {
+        #[arg(long = "new-html")]
         new_html: Option<String>,
         #[arg(long)]
         feed: Option<String>,
@@ -489,13 +490,9 @@ pub enum JournalCommand {
 #[derive(Debug, Subcommand)]
 pub enum TaskCommand {
     /// 输出任务 JSON
-    Show {
-        slug: String,
-    },
+    Show { slug: String },
     /// 置空：仅留 H1，state → cleared（1.3.2）
-    Clear {
-        slug: String,
-    },
+    Clear { slug: String },
     /// 打回 pending：质量返工或上游同步（1.3.1）
     Reopen {
         slug: String,
@@ -507,7 +504,8 @@ pub enum TaskCommand {
         upstream_sync: bool,
     },
     /// 建账（1.3.1；kind 仅 retranslate）
-    Create {        slug: String,
+    Create {
+        slug: String,
         #[arg(long)]
         kind: String,
         #[arg(long = "zh-doc")]
@@ -906,11 +904,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     reason,
                     actor,
                 } => task::revert_state(&ctx, &slug, &to, &reason, &actor),
-                TaskCommand::SourceAudit {
-                    slug,
-                    actor,
-                    evidence,
-                } => task::source_audit(&ctx, &slug, &actor, &evidence),
+                TaskCommand::SourceAudit { slug, actor, evidence } => {
+                    task::source_audit(&ctx, &slug, &actor, &evidence)
+                }
                 TaskCommand::Competence {
                     slug,
                     actor,
@@ -918,37 +914,21 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     experience,
                     domain,
                     training,
-                } => task::competence(
-                    &ctx,
-                    &slug,
-                    &actor,
-                    &qualification,
-                    &experience,
-                    &domain,
-                    &training,
-                ),
+                } => task::competence(&ctx, &slug, &actor, &qualification, &experience, &domain, &training),
             };
             match out {
                 Ok(v) => Envelope::new("task", EXIT_OK).with_data(v),
-                Err(e) => Envelope::new("task", EXIT_DATA_ERROR)
-                    .with_errors(vec![Diagnostic::error("E_TASK", e)]),
+                Err(e) => Envelope::new("task", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_TASK", e)]),
             }
         }
-        Command::Stage { slug, all, node } => {
-            stage_of::run(root, slug.as_deref(), all, node.as_deref())
-        }
+        Command::Stage { slug, all, node } => stage_of::run(root, slug.as_deref(), all, node.as_deref()),
         Command::Progress { out } => progress::run(root, out.as_deref()),
         Command::QaSample {
             doc,
             min_ratio,
             min_segments,
         } => qa_sample::run(root, &doc, min_ratio, min_segments),
-        Command::Qchain {
-            paths,
-            all,
-            gate,
-            out,
-        } => qchain::run(root, &paths, all, gate, out.as_deref()),
+        Command::Qchain { paths, all, gate, out } => qchain::run(root, &paths, all, gate, out.as_deref()),
         Command::MechAudit {
             slugs,
             since,
@@ -991,17 +971,13 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         Command::Journal { command } => match command {
             JournalCommand::View => journal_view::run(root),
             JournalCommand::Replay => replay_state::run(root),
-            JournalCommand::Migrate { go, report } => {
-                journal_migrate::run(root, go, report.as_deref())
-            }
+            JournalCommand::Migrate { go, report } => journal_migrate::run(root, go, report.as_deref()),
         },
         Command::Specs { command } => match command {
             SpecsCommand::Index { check } => specs_index::index(root, check),
         },
         Command::Catalog { command } => match command {
-            CatalogCommand::Snapshot { snap, write } => {
-                catalog_snapshot::snapshot(root, snap.as_deref(), write)
-            }
+            CatalogCommand::Snapshot { snap, write } => catalog_snapshot::snapshot(root, snap.as_deref(), write),
             CatalogCommand::Rebuild {
                 snap,
                 build,
@@ -1011,12 +987,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 residual_out,
             } => {
                 if build {
-                    rebuild_catalog::build(
-                        root,
-                        snap.as_deref(),
-                        skeleton_out.as_deref(),
-                        residual_out.as_deref(),
-                    )
+                    rebuild_catalog::build(root, snap.as_deref(), skeleton_out.as_deref(), residual_out.as_deref())
                 } else if build_account {
                     rebuild_catalog::build_catalog_ledger(root, snap.as_deref(), out.as_deref())
                 } else {
@@ -1024,26 +995,18 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 }
             }
             CatalogCommand::SummaryReport => summary_sync::report(root),
-            CatalogCommand::SummaryAdd {
-                slug,
-                title_zh,
-                file,
-            } => summary_sync::apply_add(root, &slug, &title_zh, file.as_deref()),
-            CatalogCommand::SummaryRemove { slug, yes } => {
-                summary_sync::apply_remove(root, &slug, yes)
+            CatalogCommand::SummaryAdd { slug, title_zh, file } => {
+                summary_sync::apply_add(root, &slug, &title_zh, file.as_deref())
             }
-            CatalogCommand::SummaryRename {
-                slug,
-                new_slug,
-                yes,
-            } => summary_sync::apply_rename(root, &slug, &new_slug, yes),
+            CatalogCommand::SummaryRemove { slug, yes } => summary_sync::apply_remove(root, &slug, yes),
+            CatalogCommand::SummaryRename { slug, new_slug, yes } => {
+                summary_sync::apply_rename(root, &slug, &new_slug, yes)
+            }
             CatalogCommand::MuLuSDedupe => summary_sync::mu_lu_s_dedupe(root),
             CatalogCommand::MigratePlan => summary_sync::migrate_plan(root),
         },
         Command::Convert { command } => match command {
-            ConvertCommand::Extract { slugs, to } => {
-                convert_extract::extract(root, &slugs, to.as_deref())
-            }
+            ConvertCommand::Extract { slugs, to } => convert_extract::extract(root, &slugs, to.as_deref()),
             ConvertCommand::Blocks { slug } => yuanwen::blocks(root, &slug),
             ConvertCommand::Inline { slug, index } => yuanwen::inline_block(root, &slug, index),
             ConvertCommand::InlineAll { slug } => yuanwen::inline_all(root, &slug),
@@ -1065,183 +1028,126 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 return checks::all::list_gates();
             }
             match (all, command) {
-            (true, None) => checks::all::run(root, full),
-            (true, Some(_)) => {
-                Envelope::new("check", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
-                    "E_CONFLICT",
-                    "--all 与具体子命令不可同时使用",
-                )])
-            }
-            (false, None) => {
-                Envelope::new("check", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
-                    "E_NO_COMMAND",
-                    "缺少子命令；全量用 --all",
-                )])
-            }
-            (false, Some(command)) => match command {
-                CheckCommand::DocSize { .. } => checks::doc_size::run(root),
-                CheckCommand::DocShape => checks::doc_shape::run(root),
-                CheckCommand::Images { gate, out } => {
-                    checks::images::run(root, gate, out.as_deref())
-                }
-                CheckCommand::Junk => checks::junk::run(root),
-                CheckCommand::Layout => checks::layout::run(root),
-                CheckCommand::Quotes => checks::quotes::run(root),
-                CheckCommand::Stages => checks::stages::run(root),
-                CheckCommand::Standards => checks::standards::run(root),
-                CheckCommand::StandardsTable { check, write } => {
-                    let _ = check;
-                    checks::standards_table::run(root, write)
-                }
-                CheckCommand::Catalog => checks::catalog::run(root),
-                CheckCommand::Pairs { all, gate, paths } => {
-                    checks::pairs::run(root, all, gate, &paths)
-                }
-                CheckCommand::Summary => checks::summary::run(root),
-                CheckCommand::Taskfile { strict } => checks::taskfile::run(root, strict),
-                CheckCommand::Fidelity {
-                    slug,
-                    letter,
-                    limit,
-                    deep,
-                    gate,
-                    dump,
-                } => checks::fidelity::run(
-                    root,
-                    slug.as_deref(),
-                    letter.as_deref(),
-                    limit,
-                    deep,
-                    gate,
-                    dump,
-                ),
-                CheckCommand::Style {
-                    connector_scan,
-                    paths,
-                } => checks::style::run(root, &paths, connector_scan),
-                CheckCommand::Academic { docs, strict } => {
-                    checks::academic::run(root, docs.as_deref(), strict)
-                }
-                CheckCommand::MathZh { strict, paths } => {
-                    checks::math_zh::run(root, &paths, strict)
-                }
-                CheckCommand::Mulu => checks::mulu::run(root),
-                CheckCommand::RenderArtifacts { dir } => {
-                    let (data, has) = checks::render_artifacts::scan(root, dir.as_deref());
-                    let code = if has { EXIT_VIOLATION } else { EXIT_OK };
-                    Envelope::new("check.render-artifacts", code).with_data(data)
-                }
-                CheckCommand::GenEnSummary {
-                    check,
-                    verbose,
-                    no_groups,
-                    summary,
-                    out,
-                } => checks::gen_en_summary::run(
-                    root,
-                    summary.as_deref(),
-                    out.as_deref(),
-                    check,
-                    verbose,
-                    no_groups,
-                ),
-                CheckCommand::Divergence { deep, command } => match command {
-                    None => {
-                        let (data, failures) = checks::divergence::verify(root, deep);
-                        let code = if failures > 0 { EXIT_VIOLATION } else { EXIT_OK };
-                        Envelope::new("check.divergence", code).with_data(data)
+                (true, None) => checks::all::run(root, full),
+                (true, Some(_)) => Envelope::new("check", EXIT_INPUT_MISSING)
+                    .with_errors(vec![Diagnostic::error("E_CONFLICT", "--all 与具体子命令不可同时使用")]),
+                (false, None) => Envelope::new("check", EXIT_INPUT_MISSING)
+                    .with_errors(vec![Diagnostic::error("E_NO_COMMAND", "缺少子命令；全量用 --all")]),
+                (false, Some(command)) => match command {
+                    CheckCommand::DocSize { .. } => checks::doc_size::run(root),
+                    CheckCommand::DocShape => checks::doc_shape::run(root),
+                    CheckCommand::Images { gate, out } => checks::images::run(root, gate, out.as_deref()),
+                    CheckCommand::Junk => checks::junk::run(root),
+                    CheckCommand::Layout => checks::layout::run(root),
+                    CheckCommand::Quotes => checks::quotes::run(root),
+                    CheckCommand::Stages => checks::stages::run(root),
+                    CheckCommand::Standards => checks::standards::run(root),
+                    CheckCommand::StandardsTable { check, write } => {
+                        let _ = check;
+                        checks::standards_table::run(root, write)
                     }
-                    Some(DivergenceCommand::List) => checks::divergence::list(root),
-                    Some(DivergenceCommand::Register {
-                        paths,
-                        commit,
-                        reason,
-                    }) => checks::divergence::register(
-                        root,
-                        &paths,
-                        commit.as_deref(),
-                        reason.as_deref(),
-                    ),
-                    Some(DivergenceCommand::Unregister { path, reason }) => {
-                        checks::divergence::unregister(root, &path, reason.as_deref())
+                    CheckCommand::Catalog => checks::catalog::run(root),
+                    CheckCommand::Pairs { all, gate, paths } => checks::pairs::run(root, all, gate, &paths),
+                    CheckCommand::Summary => checks::summary::run(root),
+                    CheckCommand::Taskfile { strict } => checks::taskfile::run(root, strict),
+                    CheckCommand::Fidelity {
+                        slug,
+                        letter,
+                        limit,
+                        deep,
+                        gate,
+                        dump,
+                    } => checks::fidelity::run(root, slug.as_deref(), letter.as_deref(), limit, deep, gate, dump),
+                    CheckCommand::Style { connector_scan, paths } => checks::style::run(root, &paths, connector_scan),
+                    CheckCommand::Academic { docs, strict } => checks::academic::run(root, docs.as_deref(), strict),
+                    CheckCommand::MathZh { strict, paths } => checks::math_zh::run(root, &paths, strict),
+                    CheckCommand::Mulu => checks::mulu::run(root),
+                    CheckCommand::RenderArtifacts { dir } => {
+                        let (data, has) = checks::render_artifacts::scan(root, dir.as_deref());
+                        let code = if has { EXIT_VIOLATION } else { EXIT_OK };
+                        Envelope::new("check.render-artifacts", code).with_data(data)
                     }
-                    Some(DivergenceCommand::Carry {
-                        path,
-                        new,
-                        merged,
-                    }) => checks::divergence::carry(
+                    CheckCommand::GenEnSummary {
+                        check,
+                        verbose,
+                        no_groups,
+                        summary,
+                        out,
+                    } => {
+                        checks::gen_en_summary::run(root, summary.as_deref(), out.as_deref(), check, verbose, no_groups)
+                    }
+                    CheckCommand::Divergence { deep, command } => match command {
+                        None => {
+                            let (data, failures) = checks::divergence::verify(root, deep);
+                            let code = if failures > 0 { EXIT_VIOLATION } else { EXIT_OK };
+                            Envelope::new("check.divergence", code).with_data(data)
+                        }
+                        Some(DivergenceCommand::List) => checks::divergence::list(root),
+                        Some(DivergenceCommand::Register { paths, commit, reason }) => {
+                            checks::divergence::register(root, &paths, commit.as_deref(), reason.as_deref())
+                        }
+                        Some(DivergenceCommand::Unregister { path, reason }) => {
+                            checks::divergence::unregister(root, &path, reason.as_deref())
+                        }
+                        Some(DivergenceCommand::Carry { path, new, merged }) => {
+                            checks::divergence::carry(root, &path, &new, merged.as_deref())
+                        }
+                    },
+                    CheckCommand::EnPatches {
+                        strict,
+                        no_git_check,
+                        no_public,
+                        slug,
+                        dir,
+                    } => crate::yuanwen::patches::check(
                         root,
-                        &path,
-                        &new,
-                        merged.as_deref(),
+                        dir.as_deref(),
+                        slug.as_deref(),
+                        strict,
+                        !no_git_check,
+                        no_public,
                     ),
+                    CheckCommand::TermConcepts {
+                        registry,
+                        concepts,
+                        since,
+                        strict,
+                    } => checks::term_concepts::run(root, registry.as_deref(), concepts.as_deref(), &since, strict),
+                    CheckCommand::Terms { registry, registry2 } => {
+                        checks::terms::run(root, registry.as_deref(), registry2.as_deref())
+                    }
+                    CheckCommand::V2 => checks::v2::run(root),
+                    CheckCommand::EnSource { all, slugs } => checks::en_source::run(root, all, &slugs),
+                    CheckCommand::EnIntegrity { all, slugs } => checks::en_integrity::run(root, all, &slugs),
+                    CheckCommand::RoundtripDrift {
+                        fresh,
+                        baseline,
+                        divergence,
+                        fidelity,
+                        page,
+                        page_baseline,
+                        json_out,
+                        md,
+                        quiet,
+                    } => match checks::roundtrip_drift::run(
+                        &fresh,
+                        &baseline,
+                        divergence.as_deref(),
+                        &fidelity,
+                        page.as_deref(),
+                        page_baseline.as_deref(),
+                        json_out.as_deref(),
+                        md.as_deref(),
+                        quiet,
+                    ) {
+                        Ok(v) => Envelope::new("check.roundtrip-drift", EXIT_OK).with_data(v),
+                        Err(e) => Envelope::new("check.roundtrip-drift", EXIT_DATA_ERROR)
+                            .with_errors(vec![Diagnostic::error("E_INPUT", e)]),
+                    },
+                    CheckCommand::CatalogNetwork { gate } => checks::catalog_network::run(root, gate),
                 },
-                CheckCommand::EnPatches {
-                    strict,
-                    no_git_check,
-                    no_public,
-                    slug,
-                    dir,
-                } => crate::yuanwen::patches::check(
-                    root,
-                    dir.as_deref(),
-                    slug.as_deref(),
-                    strict,
-                    !no_git_check,
-                    no_public,
-                ),
-                CheckCommand::TermConcepts {
-                    registry,
-                    concepts,
-                    since,
-                    strict,
-                } => checks::term_concepts::run(
-                    root,
-                    registry.as_deref(),
-                    concepts.as_deref(),
-                    &since,
-                    strict,
-                ),
-                CheckCommand::Terms {
-                    registry,
-                    registry2,
-                } => checks::terms::run(root, registry.as_deref(), registry2.as_deref()),
-                CheckCommand::V2 => checks::v2::run(root),
-                CheckCommand::EnSource { all, slugs } => checks::en_source::run(root, all, &slugs),
-                CheckCommand::EnIntegrity { all, slugs } => {
-                    checks::en_integrity::run(root, all, &slugs)
-                }
-                CheckCommand::RoundtripDrift {
-                    fresh,
-                    baseline,
-                    divergence,
-                    fidelity,
-                    page,
-                    page_baseline,
-                    json_out,
-                    md,
-                    quiet,
-                } => match checks::roundtrip_drift::run(
-                    &fresh,
-                    &baseline,
-                    divergence.as_deref(),
-                    &fidelity,
-                    page.as_deref(),
-                    page_baseline.as_deref(),
-                    json_out.as_deref(),
-                    md.as_deref(),
-                    quiet,
-                ) {
-                    Ok(v) => Envelope::new("check.roundtrip-drift", EXIT_OK).with_data(v),
-                    Err(e) => Envelope::new("check.roundtrip-drift", EXIT_DATA_ERROR)
-                        .with_errors(vec![Diagnostic::error("E_INPUT", e)]),
-                },
-                CheckCommand::CatalogNetwork { gate } => {
-                    checks::catalog_network::run(root, gate)
-                }
             }
-            }
-        },
+        }
         Command::Fetch {
             only,
             config,
@@ -1253,8 +1159,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             command,
         } => match command {
             Some(FetchCommand::Entry {
-                parse_only: Some(path),
-                ..
+                parse_only: Some(path), ..
             }) => fetch::parse_entry_file(root, &path),
             Some(FetchCommand::Entry {
                 slugs,
@@ -1263,16 +1168,13 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 parse_only: None,
             }) => fetch::entry::fetch_slugs(root, &slugs, force, archive_edition.as_deref()),
             Some(FetchCommand::Catalog {
-                parse_only: Some(path),
-                ..
+                parse_only: Some(path), ..
             }) => fetch::parse_catalog_file(root, &path),
             Some(FetchCommand::Catalog {
                 parse_only: None,
                 snapshot_only,
             }) => fetch::fetch_catalog_live(root, snapshot_only),
-            Some(FetchCommand::Audit { slugs, all, no_fix }) => {
-                fetch::fetch_audit(root, &slugs, all, no_fix)
-            }
+            Some(FetchCommand::Audit { slugs, all, no_fix }) => fetch::fetch_audit(root, &slugs, all, no_fix),
             Some(FetchCommand::Drift {
                 latest,
                 fetched,
@@ -1303,18 +1205,10 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 checks::clean::run(root, check, strict, go)
             }
         }
-        Command::Audit {
-            axis,
-            serial,
-            command,
-        } => match (axis, command) {
+        Command::Audit { axis, serial, command } => match (axis, command) {
             (Some(axis), None) => checks::audit_chain::run(root, &axis, serial),
-            (Some(_), Some(_)) => {
-                Envelope::new("audit", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
-                    "E_CONFLICT",
-                    "--axis 与子命令不可同时使用",
-                )])
-            }
+            (Some(_), Some(_)) => Envelope::new("audit", EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_CONFLICT", "--axis 与子命令不可同时使用")]),
             (
                 None,
                 Some(AuditCommand::Grammar {
@@ -1324,13 +1218,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     gate,
                     out,
                 }),
-            ) => checks::grammar::run(
-                root,
-                audit_paths(all, &paths).as_deref(),
-                init,
-                gate,
-                out.as_deref(),
-            ),
+            ) => checks::grammar::run(root, audit_paths(all, &paths).as_deref(), init, gate, out.as_deref()),
             (
                 None,
                 Some(AuditCommand::Cite {
@@ -1358,13 +1246,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     gate,
                     out,
                 }),
-            ) => checks::measure::run(
-                root,
-                audit_paths(all, &paths).as_deref(),
-                init,
-                gate,
-                out.as_deref(),
-            ),
+            ) => checks::measure::run(root, audit_paths(all, &paths).as_deref(), init, gate, out.as_deref()),
             (
                 None,
                 Some(AuditCommand::Punct {
@@ -1374,13 +1256,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     gate,
                     out,
                 }),
-            ) => checks::punct::run(
-                root,
-                audit_paths(all, &paths).as_deref(),
-                init,
-                gate,
-                out.as_deref(),
-            ),
+            ) => checks::punct::run(root, audit_paths(all, &paths).as_deref(), init, gate, out.as_deref()),
             (
                 None,
                 Some(AuditCommand::Logic {
@@ -1408,19 +1284,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     gate,
                     out,
                 }),
-            ) => checks::register::run(
-                root,
-                audit_paths(all, &paths).as_deref(),
-                init,
-                gate,
-                out.as_deref(),
-            ),
-            (None, None) => {
-                Envelope::new("audit", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
-                    "E_NO_COMMAND",
-                    "缺少审计子命令或 --axis",
-                )])
-            }
+            ) => checks::register::run(root, audit_paths(all, &paths).as_deref(), init, gate, out.as_deref()),
+            (None, None) => Envelope::new("audit", EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_NO_COMMAND", "缺少审计子命令或 --axis")]),
         },
         Command::Golden {
             case,
@@ -1443,8 +1309,7 @@ fn selftest() -> Envelope {
                 .with_errors(vec![Diagnostic::error("E_TOKIO", err.to_string())]);
         }
     };
-    let tokio_value: u64 =
-        runtime.block_on(async { tokio::spawn(async { 42_u64 }).await.unwrap_or(0) });
+    let tokio_value: u64 = runtime.block_on(async { tokio::spawn(async { 42_u64 }).await.unwrap_or(0) });
 
     let pool = match rayon::ThreadPoolBuilder::new().num_threads(2).build() {
         Ok(pool) => pool,
@@ -1457,10 +1322,7 @@ fn selftest() -> Envelope {
 
     Envelope::new("selftest", EXIT_OK)
         .with_data(json!({"tokio": tokio_value, "rayon": rayon_sum}))
-        .with_warnings(vec![Diagnostic::warn(
-            "W_SKELETON",
-            "R2 骨架；判据迁移尚未开始",
-        )])
+        .with_warnings(vec![Diagnostic::warn("W_SKELETON", "R2 骨架；判据迁移尚未开始")])
 }
 
 pub fn print_envelope(envelope: &Envelope, json_mode: bool) {
@@ -1474,10 +1336,7 @@ pub fn print_envelope(envelope: &Envelope, json_mode: bool) {
         return;
     }
     if !envelope.data.is_null() {
-        println!(
-            "{}",
-            serde_json::to_string_pretty(&envelope.data).unwrap_or_default()
-        );
+        println!("{}", serde_json::to_string_pretty(&envelope.data).unwrap_or_default());
     }
     for warning in &envelope.warnings {
         eprintln!("warning[{}]: {}", warning.code, warning.message);
@@ -1555,15 +1414,7 @@ mod tests {
     fn envelope_serializes_expected_keys() {
         let env = Envelope::new("selftest", EXIT_OK).with_data(json!({"a": 1}));
         let value: Value = serde_json::from_str(&serde_json::to_string(&env).unwrap()).unwrap();
-        for key in [
-            "tool",
-            "command",
-            "ok",
-            "exit_code",
-            "warnings",
-            "errors",
-            "data",
-        ] {
+        for key in ["tool", "command", "ok", "exit_code", "warnings", "errors", "data"] {
             assert!(value.get(key).is_some(), "缺键 {key}");
         }
     }

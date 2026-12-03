@@ -32,10 +32,7 @@ fn order(reg: &Registry, pipe: &Value) -> Vec<String> {
             .collect();
         cur = if next.len() == 1 { Some(next[0]) } else { None };
     }
-    chain
-        .iter()
-        .filter_map(|n| reg.node_to_state.get(n).cloned())
-        .collect()
+    chain.iter().filter_map(|n| reg.node_to_state.get(n).cloned()).collect()
 }
 
 /// 折叠事件 → (state, 依据列表)。
@@ -68,19 +65,14 @@ fn replay(reg: &Registry, root: &Path, slug: &str) -> (Option<String>, Vec<Strin
                 }
             }
             Some("rework") => {
-                let fnid = ev["from_node"]
-                    .as_str()
-                    .and_then(|n| reg.try_identifier(n));
+                let fnid = ev["from_node"].as_str().and_then(|n| reg.try_identifier(n));
                 cur = Some(
                     fnid.as_ref()
                         .and_then(|f| reg.node_to_state.get(f))
                         .cloned()
                         .unwrap_or_else(|| "pending".to_string()),
                 );
-                why.push(format!(
-                    "rework:{}",
-                    fnid.unwrap_or_else(|| "reopen".to_string())
-                ));
+                why.push(format!("rework:{}", fnid.unwrap_or_else(|| "reopen".to_string())));
             }
             _ => {}
         }
@@ -95,9 +87,7 @@ fn classify(rank: &HashMap<String, usize>, state: &str, cur: Option<&str>) -> St
     let Some(cur) = cur else {
         return "no-journal-evidence".to_string();
     };
-    if matches!(state, "pending" | "cleared" | "done")
-        || matches!(cur, "pending" | "cleared" | "done")
-    {
+    if matches!(state, "pending" | "cleared" | "done") || matches!(cur, "pending" | "cleared" | "done") {
         return if state == "done" {
             "done-not-evented".to_string()
         } else {

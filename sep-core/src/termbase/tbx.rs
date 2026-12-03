@@ -156,9 +156,7 @@ pub fn source_lang(source: &str, first: &str) -> String {
 }
 
 pub fn escape(text: &str) -> String {
-    text.replace('&', "&amp;")
-        .replace('<', "&lt;")
-        .replace('>', "&gt;")
+    text.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;")
 }
 
 pub fn unescape(text: &str) -> String {
@@ -291,10 +289,7 @@ pub fn serialize(kind: Kind, records: &[Record], counts: &HeaderCounts) -> Strin
         "    <encodingDesc><p>{}</p></encodingDesc>\n",
         escape(&counts.line())
     ));
-    out.push_str(&format!(
-        "    <descrip type=\"profile\">{}</descrip>\n",
-        kind.profile()
-    ));
+    out.push_str(&format!("    <descrip type=\"profile\">{}</descrip>\n", kind.profile()));
     out.push_str(&format!(
         "    <descrip type=\"profileVersion\">{}</descrip>\n",
         PROFILE_VERSION
@@ -452,11 +447,7 @@ pub fn parse(path: &Path) -> Result<ParsedTbx, String> {
                 "owner" => rec.owner = value,
                 "view" => rec.view = value,
                 "section" => rec.section = value,
-                "order" => {
-                    rec.order = value
-                        .parse()
-                        .map_err(|_| format!("order 非整数: {}", value))?
-                }
+                "order" => rec.order = value.parse().map_err(|_| format!("order 非整数: {}", value))?,
                 "firstOccurrence" => rec.first = value,
                 "alias" => rec.alias = value,
                 "nationality" => rec.nationality = value,
@@ -468,8 +459,7 @@ pub fn parse(path: &Path) -> Result<ParsedTbx, String> {
         if t.starts_with("<langSec ") {
             let rec = current.as_mut().ok_or_else(|| "langSec 在条目外".to_string())?;
             let lang = attr(t, "xml:lang").ok_or_else(|| "langSec 缺 xml:lang".to_string())?;
-            let term = between(t, "<term>", "</term>")
-                .ok_or_else(|| "langSec 缺 term".to_string())?;
+            let term = between(t, "<term>", "</term>").ok_or_else(|| "langSec 缺 term".to_string())?;
             let term = unescape(&term);
             if lang == "zh-Hans" {
                 rec.target = term;
@@ -524,9 +514,7 @@ pub fn validate(records: &[Record], kind: Kind) -> Vec<String> {
         if rec.owner.trim().is_empty() {
             errors.push(format!("{} 缺 owner", rec.id));
         }
-        if !(rec.section == "#"
-            || (rec.section.len() == 1 && rec.section.as_bytes()[0].is_ascii_uppercase()))
-        {
+        if !(rec.section == "#" || (rec.section.len() == 1 && rec.section.as_bytes()[0].is_ascii_uppercase())) {
             errors.push(format!("{} section 非法: {}", rec.id, rec.section));
         }
         if rec.view != kind.view() {
@@ -560,10 +548,7 @@ pub fn write_atomic(path: &Path, content: &str) -> io::Result<()> {
     if let Some(parent) = path.parent() {
         fs::create_dir_all(parent)?;
     }
-    let file = path
-        .file_name()
-        .and_then(|s| s.to_str())
-        .unwrap_or("termbase.tbx");
+    let file = path.file_name().and_then(|s| s.to_str()).unwrap_or("termbase.tbx");
     let tmp = path.with_file_name(format!(".{}.tmp-{}", file, std::process::id()));
     fs::write(&tmp, content.as_bytes())?;
     if fs::rename(&tmp, path).is_ok() {

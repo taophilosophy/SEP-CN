@@ -10,7 +10,7 @@ use std::path::{Path, PathBuf};
 
 use serde_json::{Value, json};
 
-use crate::{Diagnostic, Envelope, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 
 use super::tbx::{self, Kind, ParsedTbx, Record};
 
@@ -18,9 +18,12 @@ fn resolve_kind(name: &str) -> Result<Kind, Envelope> {
     match name {
         "terms" => Ok(Kind::Terms),
         "persons" => Ok(Kind::Persons),
-        other => Err(Envelope::new("termbase", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_KIND", format!("--kind 只接受 terms／persons，收到 {other}")),
-        ])),
+        other => Err(
+            Envelope::new("termbase", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_KIND",
+                format!("--kind 只接受 terms／persons，收到 {other}"),
+            )]),
+        ),
     }
 }
 
@@ -31,14 +34,15 @@ fn file_of(root: &Path, kind: Kind) -> PathBuf {
 fn load(root: &Path, kind: Kind) -> Result<ParsedTbx, Envelope> {
     let path = file_of(root, kind);
     if !path.exists() {
-        return Err(Envelope::new("termbase", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_INPUT_MISSING", format!("输入缺失: {}", path.display())),
-        ]));
+        return Err(
+            Envelope::new("termbase", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_INPUT_MISSING",
+                format!("输入缺失: {}", path.display()),
+            )]),
+        );
     }
-    tbx::parse(&path).map_err(|e| {
-        Envelope::new("termbase", EXIT_VIOLATION)
-            .with_errors(vec![Diagnostic::error("E_PARSE", e)])
-    })
+    tbx::parse(&path)
+        .map_err(|e| Envelope::new("termbase", EXIT_VIOLATION).with_errors(vec![Diagnostic::error("E_PARSE", e)]))
 }
 
 /// 单写者锁：`<file>.lock` 以 create_new 建立；退出时删除。
@@ -57,16 +61,19 @@ impl Lock {
             }
             Err(e) if e.kind() == std::io::ErrorKind::AlreadyExists => {
                 let holder = fs::read_to_string(&path).unwrap_or_default();
-                Err(Envelope::new("termbase", EXIT_VIOLATION).with_errors(vec![
-                    Diagnostic::error(
+                Err(
+                    Envelope::new("termbase", EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
                         "E_LOCKED",
                         format!("写库锁已被占用（{}）：{}", holder.trim(), path.display()),
-                    ),
-                ]))
+                    )]),
+                )
             }
-            Err(e) => Err(Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![
-                Diagnostic::error("E_LOCK", format!("建锁失败 {}: {e}", path.display())),
-            ])),
+            Err(e) => Err(
+                Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                    "E_LOCK",
+                    format!("建锁失败 {}: {e}", path.display()),
+                )]),
+            ),
         }
     }
 }
@@ -142,12 +149,8 @@ fn missing(fields: &[(&str, bool)]) -> Vec<String> {
 }
 
 fn reject(name: &str, errors: Vec<String>) -> Envelope {
-    Envelope::new(name, EXIT_INPUT_MISSING).with_errors(
-        errors
-            .iter()
-            .map(|e| Diagnostic::error("E_FIELD", e.clone()))
-            .collect(),
-    )
+    Envelope::new(name, EXIT_INPUT_MISSING)
+        .with_errors(errors.iter().map(|e| Diagnostic::error("E_FIELD", e.clone())).collect())
 }
 
 fn ok(name: &str, data: Value) -> Envelope {
@@ -158,15 +161,11 @@ fn check_after(root: &Path, kind: Kind) -> Result<Value, Envelope> {
     let parsed = load(root, kind)?;
     let errors = tbx::validate(&parsed.records, kind);
     let recomputed = tbx::counts(&parsed.records);
-    let counts_match = recomputed.entries == parsed.header.entries
-        && recomputed.keys_unique == parsed.header.keys_unique;
+    let counts_match =
+        recomputed.entries == parsed.header.entries && recomputed.keys_unique == parsed.header.keys_unique;
     if !errors.is_empty() || !counts_match {
-        return Err(Envelope::new("termbase check", EXIT_VIOLATION).with_errors(
-            errors
-                .iter()
-                .map(|e| Diagnostic::error("E_CHECK", e.clone()))
-                .collect(),
-        ));
+        return Err(Envelope::new("termbase check", EXIT_VIOLATION)
+            .with_errors(errors.iter().map(|e| Diagnostic::error("E_CHECK", e.clone())).collect()));
     }
     Ok(json!({"entries": parsed.records.len(), "counts_match": counts_match}))
 }
@@ -299,10 +298,7 @@ pub fn set(root: &Path, a: &SetArgs<'_>) -> Envelope {
         return reject("termbase set", vec![format!("不可写字段：{}", a.field)]);
     }
     if matches!(a.field, "date" | "status") && a.date.is_none() {
-        return reject(
-            "termbase set",
-            vec![format!("改 {} 须 --date YYYY-MM-DD", a.field)],
-        );
+        return reject("termbase set", vec![format!("改 {} 须 --date YYYY-MM-DD", a.field)]);
     }
     if let Some(d) = a.date
         && !date_ok(d)
@@ -490,8 +486,7 @@ pub fn query(root: &Path, a: &QueryArgs<'_>) -> Envelope {
     if let Some(exists) = a.exists {
         let hit = find_index(&parsed.records, exists).is_some();
         let code = if hit { EXIT_OK } else { EXIT_VIOLATION };
-        return Envelope::new("termbase query", code)
-            .with_data(json!({"kind": a.kind, "key": exists, "exists": hit}));
+        return Envelope::new("termbase query", code).with_data(json!({"kind": a.kind, "key": exists, "exists": hit}));
     }
     let mut hits: Vec<Value> = Vec::new();
     for rec in &parsed.records {
@@ -518,10 +513,7 @@ pub fn query(root: &Path, a: &QueryArgs<'_>) -> Envelope {
                 "nationality" => rec.nationality.clone(),
                 "life" => rec.life.clone(),
                 other => {
-                    return reject(
-                        "termbase query",
-                        vec![format!("不可查询字段：{other}")],
-                    );
+                    return reject("termbase query", vec![format!("不可查询字段：{other}")]);
                 }
             };
             if let Some(v) = a.value
@@ -746,8 +738,7 @@ mod tests {
     #[test]
     fn lock_blocks_second_writer() {
         let root = setup("lock");
-        fs::write(file_of(&root, Kind::Terms).with_extension("terms.tbx.lock"), "pid=1")
-            .expect("lock");
+        fs::write(file_of(&root, Kind::Terms).with_extension("terms.tbx.lock"), "pid=1").expect("lock");
         let e = add(&root, &base_args("terms", "存在"));
         assert_ne!(e.exit_code, EXIT_OK);
         assert!(failed(&e).contains("E_LOCKED"));

@@ -8,17 +8,12 @@ use std::sync::LazyLock;
 
 const HAN: &str = r"\u4e00-\u9fff\u3400-\u4dbf";
 
-static BIB_HEADING_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?i)^#{1,6}\s*(?:参考文献|Bibliography|References（引用注释）)\s*$").unwrap()
-});
+static BIB_HEADING_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)^#{1,6}\s*(?:参考文献|Bibliography|References（引用注释）)\s*$").unwrap());
 static MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$\$.+?\$\$|\$[^$]+\$").unwrap());
 static CODE_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`[^`]*`").unwrap());
-static WEAK_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(&format!(
-        r"(?:进行|作出|加以|予以)了?(?:进一步|初步)?[{HAN}]{{2}}"
-    ))
-    .unwrap()
-});
+static WEAK_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(&format!(r"(?:进行|作出|加以|予以)了?(?:进一步|初步)?[{HAN}]{{2}}")).unwrap());
 static MEN_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(
         r"(?:作者|科学家|哲学家|读者|批评者|辩护者|支持者|反对者|回应者|论者|逻辑学家|认识论者|参与者|使用者|观察者|行动者)们",
@@ -27,14 +22,9 @@ static MEN_RE: LazyLock<Regex> = LazyLock::new(|| {
 });
 static AS_ONE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"作为一个").unwrap());
 static EXISTS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"存在着").unwrap());
-static DANG_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"当[^。；！？\n]{1,20}的时候").unwrap());
-static DE_CHAIN_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(&format!(
-        r"[{HAN}]的[^。；！？\n]{{0,12}}的[^。；！？\n]{{0,12}}的"
-    ))
-    .unwrap()
-});
+static DANG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"当[^。；！？\n]{1,20}的时候").unwrap());
+static DE_CHAIN_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(&format!(r"[{HAN}]的[^。；！？\n]{{0,12}}的[^。；！？\n]{{0,12}}的")).unwrap());
 static HAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(&format!("[{HAN}]")).unwrap());
 static TENSE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"曾于|已于").unwrap());
 static CONJ_HE_VERB_RE: LazyLock<Regex> = LazyLock::new(|| {
@@ -96,9 +86,7 @@ fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
                 });
             }
         }
-        let de_text = sent
-            .replace("目的论", "\x00\x00\x00")
-            .replace("目的", "\x00\x00");
+        let de_text = sent.replace("目的论", "\x00\x00\x00").replace("目的", "\x00\x00");
         if DE_CHAIN_RE.is_match(&de_text) || de_text.matches('的').count() >= 6 {
             issues.push(Issue {
                 path: path.to_string(),

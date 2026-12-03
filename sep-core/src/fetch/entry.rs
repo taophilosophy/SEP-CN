@@ -15,9 +15,8 @@ use std::sync::Mutex;
 
 static SOFT404_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)<title>\s*(?:Document Not Found|Update Your Link)").unwrap());
-static SCRIPT_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r#"(?:src|href)="([A-Za-z0-9][A-Za-z0-9._-]*\.(?:js|css))""#).unwrap()
-});
+static SCRIPT_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?:src|href)="([A-Za-z0-9][A-Za-z0-9._-]*\.(?:js|css))""#).unwrap());
 static LOG_LOCK: Mutex<()> = Mutex::new(());
 
 pub struct BaselineState {
@@ -54,11 +53,7 @@ impl BaselineState {
             .as_array()?
             .iter()
             .find(|f| f.get("kind").and_then(|k| k.as_str()) == Some("main"))
-            .and_then(|f| {
-                f.get("sha256")
-                    .and_then(|s| s.as_str())
-                    .map(|s| s.to_string())
-            })
+            .and_then(|f| f.get("sha256").and_then(|s| s.as_str()).map(|s| s.to_string()))
     }
 
     fn files_map(&self, slug: &str) -> Vec<(String, String)> {
@@ -79,11 +74,7 @@ impl BaselineState {
     }
 
     pub fn upsert(&mut self, root: &Path, mut rec: Value) -> Result<(), String> {
-        let slug = rec
-            .get("slug")
-            .and_then(|s| s.as_str())
-            .unwrap_or("")
-            .to_string();
+        let slug = rec.get("slug").and_then(|s| s.as_str()).unwrap_or("").to_string();
         let new_main = main_sha_of(rec.get("files"));
         let mut entries = self.entries();
         let mut old_main = None;
@@ -99,12 +90,7 @@ impl BaselineState {
         }
         entries.retain(|e| e.get("slug").and_then(|s| s.as_str()) != Some(slug.as_str()));
         entries.push(rec.clone());
-        entries.sort_by_key(|e| {
-            e.get("slug")
-                .and_then(|s| s.as_str())
-                .unwrap_or("")
-                .to_string()
-        });
+        entries.sort_by_key(|e| e.get("slug").and_then(|s| s.as_str()).unwrap_or("").to_string());
         self.doc["entries"] = json!(entries);
         self.doc["updated_at"] = json!(crate::checks::en_source::utc_now_iso());
         let path = root.join("baseline").join("entries.json");
@@ -120,11 +106,7 @@ fn main_sha_of(files: Option<&Value>) -> Option<String> {
         .as_array()?
         .iter()
         .find(|f| f.get("kind").and_then(|k| k.as_str()) == Some("main"))
-        .and_then(|f| {
-            f.get("sha256")
-                .and_then(|s| s.as_str())
-                .map(|s| s.to_string())
-        })
+        .and_then(|f| f.get("sha256").and_then(|s| s.as_str()).map(|s| s.to_string()))
 }
 
 fn merge_files(old: &[Value], new: Option<&Vec<Value>>) -> Vec<Value> {
@@ -223,18 +205,10 @@ pub struct Ctx {
 
 pub fn load_ctx(root: &Path) -> Ctx {
     let mut divergent = std::collections::HashSet::new();
-    let path = root
-        .join("baseline")
-        .join("en-errata")
-        .join("divergences.json");
+    let path = root.join("baseline").join("en-errata").join("divergences.json");
     if let Ok(t) = fs::read_to_string(path) {
         if let Ok(v) = serde_json::from_str::<Value>(&t) {
-            for d in v
-                .get("divergences")
-                .and_then(|x| x.as_array())
-                .into_iter()
-                .flatten()
-            {
+            for d in v.get("divergences").and_then(|x| x.as_array()).into_iter().flatten() {
                 if let Some(s) = d.get("slug").and_then(|x| x.as_str()) {
                     divergent.insert(s.to_string());
                 }
@@ -306,13 +280,10 @@ pub fn fetch_one(
     }
     let html_text = String::from_utf8_lossy(&fs::read(&idx_path).unwrap_or_default()).to_string();
     let entry = parser::parse_entry(&html_text);
-    let pubinfo = entry
-        .get("blocks")
-        .and_then(|b| b.as_array())
-        .and_then(|a| {
-            a.iter()
-                .find(|b| b.get("type").and_then(|t| t.as_str()) == Some("pubinfo"))
-        });
+    let pubinfo = entry.get("blocks").and_then(|b| b.as_array()).and_then(|a| {
+        a.iter()
+            .find(|b| b.get("type").and_then(|t| t.as_str()) == Some("pubinfo"))
+    });
     let title = entry.get("title").cloned().unwrap_or(Value::Null);
     rec["title"] = title.clone();
     rec["authors"] = entry.get("authors").cloned().unwrap_or(json!([]));
@@ -320,10 +291,7 @@ pub fn fetch_one(
         "first_published": pubinfo.and_then(|p| p.get("first_published")).cloned().unwrap_or(Value::Null),
         "substantive_revision": pubinfo.and_then(|p| p.get("substantive_revision")).cloned().unwrap_or(Value::Null),
     });
-    rec["in_article_markers"] = entry
-        .get("in_article_markers")
-        .cloned()
-        .unwrap_or(json!(false));
+    rec["in_article_markers"] = entry.get("in_article_markers").cloned().unwrap_or(json!(false));
     let zh = find_zh_doc(ctx, slug, title.as_str());
     rec["zh_doc"] = match zh {
         Some(z) => json!(format!("zh/{z}")),
@@ -332,8 +300,7 @@ pub fn fetch_one(
 
     let save = |relpath: &str, payload: &[u8], kind: &str| -> Option<Value> {
         let path = safe_join(&edir, relpath)?;
-        let same =
-            path.exists() && sha256_file(&path).as_deref() == Some(sha256_hex(payload).as_str());
+        let same = path.exists() && sha256_file(&path).as_deref() == Some(sha256_hex(payload).as_str());
         if force || !same {
             if let Some(parent) = path.parent() {
                 let _ = fs::create_dir_all(parent);
@@ -362,8 +329,7 @@ pub fn fetch_one(
         .cloned()
         .unwrap_or_default();
     if !refs.is_empty() {
-        let (st, notes) =
-            http::get(root, &format!("{base}notes.html"), None, 3).unwrap_or((0, Vec::new()));
+        let (st, notes) = http::get(root, &format!("{base}notes.html"), None, 3).unwrap_or((0, Vec::new()));
         if st == 200 {
             if let Some(f) = save("notes.html", &notes, "notes") {
                 files.push(f);
@@ -379,8 +345,7 @@ pub fn fetch_one(
         .unwrap_or_default()
     {
         let name = supp.as_str().unwrap_or("").to_string();
-        let (st, body) =
-            http::get(root, &format!("{base}{name}"), None, 3).unwrap_or((0, Vec::new()));
+        let (st, body) = http::get(root, &format!("{base}{name}"), None, 3).unwrap_or((0, Vec::new()));
         if st == 200 {
             if let Some(f) = save(&name, &body, "supplement") {
                 files.push(f);
@@ -397,15 +362,10 @@ pub fn fetch_one(
     {
         let src = img.get("src").and_then(|s| s.as_str()).unwrap_or("");
         let rel = src.split('?').next().unwrap_or("");
-        if rel.starts_with("../")
-            || rel.starts_with("http:")
-            || rel.starts_with("https:")
-            || rel.starts_with('/')
-        {
+        if rel.starts_with("../") || rel.starts_with("http:") || rel.starts_with("https:") || rel.starts_with('/') {
             continue;
         }
-        let (st, body) =
-            http::get(root, &format!("{base}{rel}"), None, 3).unwrap_or((0, Vec::new()));
+        let (st, body) = http::get(root, &format!("{base}{rel}"), None, 3).unwrap_or((0, Vec::new()));
         if st == 200 {
             if let Some(f) = save(rel, &body, "image") {
                 files.push(f);
@@ -427,8 +387,7 @@ pub fn fetch_one(
         if have.contains(&rel) {
             continue;
         }
-        let (st, body) =
-            http::get(root, &format!("{base}{rel}"), None, 3).unwrap_or((0, Vec::new()));
+        let (st, body) = http::get(root, &format!("{base}{rel}"), None, 3).unwrap_or((0, Vec::new()));
         if st == 200 {
             if let Some(f) = save(&rel, &body, "script") {
                 files.push(f);
@@ -440,10 +399,7 @@ pub fn fetch_one(
     }
     let (st, ai) = http::get(
         root,
-        &format!(
-            "{}/cgi-bin/encyclopedia/archinfo.cgi?entry={slug}",
-            http::BASE
-        ),
+        &format!("{}/cgi-bin/encyclopedia/archinfo.cgi?entry={slug}", http::BASE),
         None,
         3,
     )
@@ -455,10 +411,7 @@ pub fn fetch_one(
     };
     rec["archive_edition"] = match archive_edition {
         Some(ed) => json!(ed),
-        None => rec["archinfo"]
-            .get("latest_edition")
-            .cloned()
-            .unwrap_or(Value::Null),
+        None => rec["archinfo"].get("latest_edition").cloned().unwrap_or(Value::Null),
     };
     rec["files"] = json!(files);
     rec["missing"] = json!(missing);
@@ -475,9 +428,7 @@ pub fn fetch_one(
             .collect();
         let prev: std::collections::BTreeMap<String, String> = prev_files.into_iter().collect();
         let changed = now.iter().any(|(p, s)| prev.get(p) != Some(s));
-        let gone = prev
-            .keys()
-            .any(|p| !now.contains_key(p) && !p.ends_with("index.html"));
+        let gone = prev.keys().any(|p| !now.contains_key(p) && !p.ends_with("index.html"));
         if !changed && !gone {
             return json!({
                 "slug": slug,
@@ -489,12 +440,7 @@ pub fn fetch_one(
     rec
 }
 
-pub fn fetch_slugs(
-    root: &Path,
-    slugs: &[String],
-    force: bool,
-    archive_edition: Option<&str>,
-) -> Envelope {
+pub fn fetch_slugs(root: &Path, slugs: &[String], force: bool, archive_edition: Option<&str>) -> Envelope {
     let state = Mutex::new(BaselineState::load(root));
     let ctx = load_ctx(root);
     let mut fetched = Vec::new();
@@ -519,8 +465,7 @@ pub fn fetch_slugs(
         }
     }
     let exit = if failures.is_empty() { EXIT_OK } else { 1 };
-    let mut envelope =
-        Envelope::new("fetch", exit).with_data(json!({"fetched": fetched, "failures": failures}));
+    let mut envelope = Envelope::new("fetch", exit).with_data(json!({"fetched": fetched, "failures": failures}));
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error("E_FETCH", "抓取失败")]);
     }

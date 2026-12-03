@@ -9,13 +9,10 @@ use sha2::{Digest, Sha256};
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
-static NO_CLOSE_LI_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\s*</li>\s*$").unwrap());
-static CLUSTER_LINE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^\s*<li> ").unwrap());
+static NO_CLOSE_LI_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s*</li>\s*$").unwrap());
+static CLUSTER_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*<li> ").unwrap());
 
-const ALLOWED_KINDS: [&str; 4] =
-    ["trailing-space", "inline-markup", "no-close-li", "entity-encoding"];
+const ALLOWED_KINDS: [&str; 4] = ["trailing-space", "inline-markup", "no-close-li", "entity-encoding"];
 
 fn html4_name(ch: char) -> Option<&'static str> {
     // 与 Python `html.entities.codepoint2name` 对齐；Latin Extended 长音符号
@@ -151,10 +148,7 @@ fn events_from_account(account: &Value) -> Vec<Value> {
     evs
 }
 
-fn align_events(
-    lines: &[String],
-    events: &[Value],
-) -> (Vec<Value>, Vec<Value>, Vec<String>, Vec<Value>) {
+fn align_events(lines: &[String], events: &[Value]) -> (Vec<Value>, Vec<Value>, Vec<String>, Vec<Value>) {
     let mut resid: Vec<Value> = Vec::new();
     let mut skeleton: Vec<Value> = Vec::new();
     let mut unmatched: Vec<Value> = Vec::new();
@@ -164,8 +158,8 @@ fn align_events(
         let order = ev.get("doc_order").and_then(|v| v.as_i64()).unwrap_or(0);
         let mut found: Option<(usize, Vec<String>)> = None;
         for (j, got) in lines.iter().enumerate().skip(k) {
-            let candidate = got.contains("href=\"entries/")
-                || (ev.get("slug").is_none() && CLUSTER_LINE_RE.is_match(got));
+            let candidate =
+                got.contains("href=\"entries/") || (ev.get("slug").is_none() && CLUSTER_LINE_RE.is_match(got));
             if !candidate {
                 continue;
             }
@@ -205,7 +199,9 @@ fn rebuild(account: &Value, skel_doc: &Value, resid_doc: &Value) -> String {
     if let Some(rows) = skel_doc.get("fixed_rows").and_then(|x| x.as_array()) {
         for row in rows {
             let Some(arr) = row.as_array() else { continue };
-            let Some(order) = arr.first().and_then(|v| v.as_i64()) else { continue };
+            let Some(order) = arr.first().and_then(|v| v.as_i64()) else {
+                continue;
+            };
             if let Some(text) = arr.get(1).and_then(|v| v.as_str()) {
                 fixed.entry(order).or_default().push(text.to_string());
             }
@@ -332,11 +328,9 @@ pub fn check_paths(
     {
         Some(v) => v,
         None => {
-            return crate::Envelope::new("catalog.rebuild", crate::EXIT_INPUT_MISSING)
-                .with_errors(vec![crate::Diagnostic::error(
-                    "E_CATALOG",
-                    format!("{} 不可读或非法 JSON", account_file.display()),
-                )]);
+            return crate::Envelope::new("catalog.rebuild", crate::EXIT_INPUT_MISSING).with_errors(vec![
+                crate::Diagnostic::error("E_CATALOG", format!("{} 不可读或非法 JSON", account_file.display())),
+            ]);
         }
     };
     if !same_snapshot_content(
@@ -359,11 +353,9 @@ pub fn check_paths(
     {
         Some(v) => v,
         None => {
-            return crate::Envelope::new("catalog.rebuild", crate::EXIT_INPUT_MISSING)
-                .with_errors(vec![crate::Diagnostic::error(
-                    "E_CATALOG",
-                    format!("{} 不可读或非法 JSON", skel_file.display()),
-                )]);
+            return crate::Envelope::new("catalog.rebuild", crate::EXIT_INPUT_MISSING).with_errors(vec![
+                crate::Diagnostic::error("E_CATALOG", format!("{} 不可读或非法 JSON", skel_file.display())),
+            ]);
         }
     };
     let resid_file = resolve(root, residual_path, "baseline/catalog-residual.json");
@@ -373,22 +365,16 @@ pub fn check_paths(
     {
         Some(v) => v,
         None => {
-            return crate::Envelope::new("catalog.rebuild", crate::EXIT_INPUT_MISSING)
-                .with_errors(vec![crate::Diagnostic::error(
-                    "E_CATALOG",
-                    format!("{} 不可读或非法 JSON", resid_file.display()),
-                )]);
+            return crate::Envelope::new("catalog.rebuild", crate::EXIT_INPUT_MISSING).with_errors(vec![
+                crate::Diagnostic::error("E_CATALOG", format!("{} 不可读或非法 JSON", resid_file.display())),
+            ]);
         }
     };
     let rebuilt = rebuild(&account, &skel_doc, &resid_doc);
     let sha_rebuilt = sha256_hex(rebuilt.as_bytes());
     let sha_snapshot = sha256_hex(text.as_bytes());
     let equal = sha_rebuilt == sha_snapshot;
-    let code = if equal {
-        crate::EXIT_OK
-    } else {
-        crate::EXIT_VIOLATION
-    };
+    let code = if equal { crate::EXIT_OK } else { crate::EXIT_VIOLATION };
     crate::Envelope::new("catalog.rebuild", code).with_data(json!({
         "equal": equal,
         "sha_rebuilt": sha_rebuilt,
@@ -479,10 +465,7 @@ pub fn build(
         .get("fixed_rows")
         .and_then(|x| x.as_array())
         .map_or(0, |x| x.len());
-    let residual_n = resid_doc
-        .get("count")
-        .and_then(|x| x.as_u64())
-        .unwrap_or(0) as usize;
+    let residual_n = resid_doc.get("count").and_then(|x| x.as_u64()).unwrap_or(0) as usize;
     crate::Envelope::new("catalog.rebuild", crate::EXIT_OK).with_data(json!({
         "exact": events.len().saturating_sub(residual_n),
         "residual_count": residual_n,
@@ -518,7 +501,11 @@ pub fn build_catalog_ledger(root: &Path, snap: Option<&str>, out: Option<&str>) 
         }
     };
     let full = crate::parser::parse_catalog_full(&text);
-    let mut items = full.get("items").and_then(|x| x.as_array()).cloned().unwrap_or_default();
+    let mut items = full
+        .get("items")
+        .and_then(|x| x.as_array())
+        .cloned()
+        .unwrap_or_default();
     items.sort_by_key(|x| x.get("slug").and_then(|v| v.as_str()).unwrap_or("").to_string());
     let mut aliases = full
         .get("alias_rows")

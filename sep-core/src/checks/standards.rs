@@ -3,7 +3,7 @@
 //! 三性质＋V5：充分性（owner+tool）、一致性（id 唯一）、完备性（五类覆盖）、
 //! 规则正文标准号可解析到登记册（cited.std_key／not_adopted.std）。
 
-use crate::{Envelope, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use crate::{EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use std::collections::BTreeSet;
@@ -63,11 +63,7 @@ fn walk(base: &Path, dir: &Path, out: &mut Vec<(String, String)>) {
         } else if p.extension().is_some_and(|x| x == "md")
             && let Ok(text) = std::fs::read_to_string(&p)
         {
-            let rel = p
-                .strip_prefix(base)
-                .unwrap_or(&p)
-                .to_string_lossy()
-                .replace('\\', "/");
+            let rel = p.strip_prefix(base).unwrap_or(&p).to_string_lossy().replace('\\', "/");
             out.push((rel, text));
         }
     }
@@ -105,17 +101,19 @@ pub fn run(root: &Path) -> Envelope {
     let text = match std::fs::read_to_string(&p) {
         Ok(v) => v,
         Err(err) => {
-            return Envelope::new("check.standards", EXIT_INPUT_MISSING).with_errors(vec![
-                crate::Diagnostic::error("E_STANDARDS", format!("读 {} 失败: {err}", p.display())),
-            ]);
+            return Envelope::new("check.standards", EXIT_INPUT_MISSING).with_errors(vec![crate::Diagnostic::error(
+                "E_STANDARDS",
+                format!("读 {} 失败: {err}", p.display()),
+            )]);
         }
     };
     let d: Value = match serde_json::from_str(&text) {
         Ok(v) => v,
         Err(err) => {
-            return Envelope::new("check.standards", EXIT_INPUT_MISSING).with_errors(vec![
-                crate::Diagnostic::error("E_STANDARDS", format!("{} 非法 JSON: {err}", p.display())),
-            ]);
+            return Envelope::new("check.standards", EXIT_INPUT_MISSING).with_errors(vec![crate::Diagnostic::error(
+                "E_STANDARDS",
+                format!("{} 非法 JSON: {err}", p.display()),
+            )]);
         }
     };
     let adopted: Vec<Value> = d["adopted"].as_array().cloned().unwrap_or_default();
@@ -134,11 +132,7 @@ pub fn run(root: &Path) -> Envelope {
         .map(|a| a["id"].as_str().unwrap_or("").to_string())
         .collect();
     ids.sort();
-    let dup: Vec<String> = ids
-        .windows(2)
-        .filter(|w| w[0] == w[1])
-        .map(|w| w[0].clone())
-        .collect();
+    let dup: Vec<String> = ids.windows(2).filter(|w| w[0] == w[1]).map(|w| w[0].clone()).collect();
     let cats = categories.as_object().cloned().unwrap_or_default();
     let empty: Vec<String> = cats
         .iter()
@@ -153,10 +147,7 @@ pub fn run(root: &Path) -> Envelope {
     let texts = rules_texts(root);
     let unresolved = citation_resolution(
         d["cited"].as_array().map(|x| x.as_slice()).unwrap_or(&[]),
-        d["not_adopted"]
-            .as_array()
-            .map(|x| x.as_slice())
-            .unwrap_or(&[]),
+        d["not_adopted"].as_array().map(|x| x.as_slice()).unwrap_or(&[]),
         &texts,
     );
 
@@ -185,15 +176,8 @@ pub fn run(root: &Path) -> Envelope {
             format!("未解析={:?}", unresolved.iter().take(8).collect::<Vec<_>>())
         },
     }));
-    let failed = rows
-        .iter()
-        .filter(|r| !r["ok"].as_bool().unwrap_or(false))
-        .count();
-    let code = if failed == 0 {
-        EXIT_OK
-    } else {
-        EXIT_VIOLATION
-    };
+    let failed = rows.iter().filter(|r| !r["ok"].as_bool().unwrap_or(false)).count();
+    let code = if failed == 0 { EXIT_OK } else { EXIT_VIOLATION };
     Envelope::new("check.standards", code).with_data(json!({
         "total": rows.len(),
         "passed": rows.len() - failed,

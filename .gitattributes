@@ -1,22 +1,10 @@
-# 行尾统一 LF（ADR 级约定：库内与工作区一律 LF，禁止 CRLF 入库）
-# 全局侧配套：git config --global core.autocrlf false && core.eol lf
 * text=auto eol=lf
 
-# 二进制资产不做行尾/文本过滤
-*.png binary
-*.jpg binary
-*.gif binary
-*.ico binary
-
-# 原始物入库（ADR-0027）：逐字节保真，禁用行尾转换。
-# 原始抓取 HTML 与转换镜像混有 CRLF/LF，任何归一化都会破坏「不可变原始物」与
-# en/ ↔ yuanwen/ 的逐字符一致性（sha256 对不上）。
-/en/** -text
-/yuanwen/** -text
-# html/ 同为原始钉（ADR-0062）：现有件含 mixed/CRLF，eol=lf 会在下次检出时改写字节。
-/html/** -text
-
-*.md linguist-vendored=false
-*.md linguist-generated=false
-*.md linguist-documentation=false
-*.md linguist-detectable=true
+*.md text eol=lf
+*.rs text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.sh text eol=lf
+*.ps1 text eol=crlf

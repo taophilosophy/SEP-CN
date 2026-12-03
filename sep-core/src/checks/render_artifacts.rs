@@ -9,12 +9,10 @@ use serde_json::{Value, json};
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
-static CODE_PRE_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
-    FancyRegex::new(r"(?is)<(code|pre)\b[^>]*>.*?</\1>").unwrap()
-});
-static SCRIPT_STYLE_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?is)<script\b[^>]*>.*?</script[^>]*>|<style\b[^>]*>.*?</style[^>]*>").unwrap()
-});
+static CODE_PRE_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(?is)<(code|pre)\b[^>]*>.*?</\1>").unwrap());
+static SCRIPT_STYLE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?is)<script\b[^>]*>.*?</script[^>]*>|<style\b[^>]*>.*?</style[^>]*>").unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 
 fn text_of(path: &Path) -> String {
@@ -43,15 +41,10 @@ pub fn scan(root: &Path, dir: Option<&str>) -> (Value, bool) {
     let mut files = Vec::new();
     walk_html(&dist, &mut files);
     files.sort();
-    let mut by_kind: std::collections::BTreeMap<&str, Vec<(String, usize)>> =
-        std::collections::BTreeMap::new();
+    let mut by_kind: std::collections::BTreeMap<&str, Vec<(String, usize)>> = std::collections::BTreeMap::new();
     for p in &files {
         let s = text_of(p);
-        let rel = p
-            .strip_prefix(&dist)
-            .unwrap_or(p)
-            .to_string_lossy()
-            .replace('\\', "/");
+        let rel = p.strip_prefix(&dist).unwrap_or(p).to_string_lossy().replace('\\', "/");
         for (k, pat) in [
             ("literal**", "**"),
             ("raw[^", "[^"),
@@ -64,25 +57,14 @@ pub fn scan(root: &Path, dir: Option<&str>) -> (Value, bool) {
             }
         }
     }
-    let pages_with: std::collections::HashSet<String> = by_kind
-        .values()
-        .flatten()
-        .map(|(f, _)| f.clone())
-        .collect();
+    let pages_with: std::collections::HashSet<String> = by_kind.values().flatten().map(|(f, _)| f.clone()).collect();
     let pages_with_n = pages_with.len();
     let mut kinds = serde_json::Map::new();
     for (k, mut v) in by_kind {
         v.sort_by_key(|a| std::cmp::Reverse(a.1));
         let total: usize = v.iter().map(|(_, n)| *n).sum();
-        let top: Vec<Value> = v
-            .iter()
-            .take(8)
-            .map(|(f, n)| json!({"file": f, "count": n}))
-            .collect();
-        kinds.insert(
-            k.to_string(),
-            json!({"pages": v.len(), "total": total, "top": top}),
-        );
+        let top: Vec<Value> = v.iter().take(8).map(|(f, n)| json!({"file": f, "count": n})).collect();
+        kinds.insert(k.to_string(), json!({"pages": v.len(), "total": total, "top": top}));
     }
     let has = !kinds.is_empty();
     (

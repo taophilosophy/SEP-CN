@@ -48,17 +48,14 @@ fn body_cjk(text: &str) -> usize {
     for line in no_comments.split_inclusive('\n') {
         if !removed_h1 {
             let trimmed = line.trim_end_matches(['\n', '\r']);
-            if trimmed.starts_with('#') && trimmed.chars().nth(1).is_some_and(|c| c.is_whitespace())
-            {
+            if trimmed.starts_with('#') && trimmed.chars().nth(1).is_some_and(|c| c.is_whitespace()) {
                 removed_h1 = true;
                 continue;
             }
         }
         out.push_str(line);
     }
-    out.chars()
-        .filter(|c| ('\u{4e00}'..='\u{9fff}').contains(c))
-        .count()
+    out.chars().filter(|c| ('\u{4e00}'..='\u{9fff}').contains(c)).count()
 }
 
 fn iter_tasks(root: &Path) -> Vec<serde_json::Value> {
@@ -87,11 +84,7 @@ fn iter_tasks(root: &Path) -> Vec<serde_json::Value> {
 }
 
 fn journal_passed(root: &Path, slug: &str) -> Option<Vec<String>> {
-    let letter = slug
-        .chars()
-        .next()
-        .filter(|c| c.is_alphanumeric())
-        .unwrap_or('0');
+    let letter = slug.chars().next().filter(|c| c.is_alphanumeric()).unwrap_or('0');
     let path = root
         .join("journal")
         .join(letter.to_string())
@@ -120,8 +113,7 @@ fn journal_passed(root: &Path, slug: &str) -> Option<Vec<String>> {
 pub fn run(root: &Path, strict: bool) -> Envelope {
     let tasks_dir = root.join("tasks");
     if !tasks_dir.is_dir() {
-        return Envelope::new("check.taskfile", 2)
-            .with_errors(vec![Diagnostic::error("E_INPUT", "tasks/ 缺失")]);
+        return Envelope::new("check.taskfile", 2).with_errors(vec![Diagnostic::error("E_INPUT", "tasks/ 缺失")]);
     }
     // 每份任务账独立核验（只读），并行后按 slug/rule 统一排序。
     let per_task: Vec<Vec<Violation>> = iter_tasks(root)
@@ -139,10 +131,7 @@ pub fn run(root: &Path, strict: bool) -> Envelope {
             if zh_doc.is_empty() {
                 return violations;
             }
-            let kind = task
-                .get("kind")
-                .and_then(|v| v.as_str())
-                .unwrap_or_default();
+            let kind = task.get("kind").and_then(|v| v.as_str()).unwrap_or_default();
             let fp = if Path::new(&zh_doc).is_absolute() {
                 PathBuf::from(&zh_doc)
             } else {
@@ -227,18 +216,11 @@ pub fn run(root: &Path, strict: bool) -> Envelope {
         by_rule,
         violations,
     };
-    let exit = if strict && total > 0 {
-        EXIT_VIOLATION
-    } else {
-        EXIT_OK
-    };
-    let mut envelope = Envelope::new("check.taskfile", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let exit = if strict && total > 0 { EXIT_VIOLATION } else { EXIT_OK };
+    let mut envelope =
+        Envelope::new("check.taskfile", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if strict && total > 0 {
-        envelope = envelope.with_errors(vec![Diagnostic::error(
-            "E_TASKFILE",
-            format!("{total} 项账实违例"),
-        )]);
+        envelope = envelope.with_errors(vec![Diagnostic::error("E_TASKFILE", format!("{total} 项账实违例"))]);
     }
     envelope
 }

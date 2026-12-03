@@ -256,18 +256,16 @@ const ENTITIES: [(&str, char); 244] = [
 
 /// 无分号也合法的 legacy 实体（CPython html5 表中不带 ';' 的键，限语料用到的）。
 const LEGACY: [&str; 84] = [
-    "AElig", "Aacute", "Acirc", "Agrave", "Aring", "Auml", "Ccedil", "Eacute", "Ecirc", "Egrave",
-    "Euml", "Iacute", "Icirc", "Ntilde", "Oacute", "Ocirc", "Oslash", "Ouml", "Uacute", "Uuml",
-    "aacute", "acirc", "acute", "aelig", "agrave", "amp", "aring", "atilde", "auml", "brvbar",
-    "ccedil", "cedil", "cent", "copy", "curren", "deg", "eacute", "ecirc", "egrave", "eth", "euml",
-    "frac12", "frac14", "frac34", "gt", "iacute", "icirc", "igrave", "iquest", "iuml", "laquo",
-    "lt", "macr", "micro", "middot", "nbsp", "not", "ntilde", "oacute", "ocirc", "ograve", "ordm",
-    "oslash", "otilde", "ouml", "para", "plusmn", "pound", "quot", "raquo", "sect", "shy", "sup2",
-    "szlig", "thorn", "times", "uacute", "ucirc", "ugrave", "uml", "uuml", "yacute", "yen", "yuml",
+    "AElig", "Aacute", "Acirc", "Agrave", "Aring", "Auml", "Ccedil", "Eacute", "Ecirc", "Egrave", "Euml", "Iacute",
+    "Icirc", "Ntilde", "Oacute", "Ocirc", "Oslash", "Ouml", "Uacute", "Uuml", "aacute", "acirc", "acute", "aelig",
+    "agrave", "amp", "aring", "atilde", "auml", "brvbar", "ccedil", "cedil", "cent", "copy", "curren", "deg", "eacute",
+    "ecirc", "egrave", "eth", "euml", "frac12", "frac14", "frac34", "gt", "iacute", "icirc", "igrave", "iquest",
+    "iuml", "laquo", "lt", "macr", "micro", "middot", "nbsp", "not", "ntilde", "oacute", "ocirc", "ograve", "ordm",
+    "oslash", "otilde", "ouml", "para", "plusmn", "pound", "quot", "raquo", "sect", "shy", "sup2", "szlig", "thorn",
+    "times", "uacute", "ucirc", "ugrave", "uml", "uuml", "yacute", "yen", "yuml",
 ];
 
-static MAP: LazyLock<HashMap<&'static str, char>> =
-    LazyLock::new(|| ENTITIES.iter().copied().collect());
+static MAP: LazyLock<HashMap<&'static str, char>> = LazyLock::new(|| ENTITIES.iter().copied().collect());
 static LEGACY_SET: LazyLock<std::collections::HashSet<&'static str>> =
     LazyLock::new(|| LEGACY.iter().copied().collect());
 
@@ -334,12 +332,11 @@ pub fn unescape(input: &str) -> String {
         }
         // &#123; / &#x1F; / 命名实体
         if i + 1 < chars.len() && chars[i + 1] == '#' {
-            let (hex, start) =
-                if i + 2 < chars.len() && (chars[i + 2] == 'x' || chars[i + 2] == 'X') {
-                    (true, i + 3)
-                } else {
-                    (false, i + 2)
-                };
+            let (hex, start) = if i + 2 < chars.len() && (chars[i + 2] == 'x' || chars[i + 2] == 'X') {
+                (true, i + 3)
+            } else {
+                (false, i + 2)
+            };
             let mut j = start;
             while j < chars.len()
                 && if hex {

@@ -4,7 +4,7 @@
 //! 职责表 ≡ 声明；L3 已跟踪容器有 index 或豁免；L4 specs 子项准入。
 //! 判官只读。
 
-use crate::{Envelope, EXIT_OK, EXIT_VIOLATION};
+use crate::{EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use std::collections::BTreeSet;
@@ -13,8 +13,7 @@ use std::sync::LazyLock;
 
 static BACKTICK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`([^`]+)`").unwrap());
 static NNN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\d{3}-").unwrap());
-static JSON_EXT_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\.(json|jsonl)$").unwrap());
+static JSON_EXT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\.(json|jsonl)$").unwrap());
 
 fn load_layout(root: &Path) -> Result<Value, String> {
     let p = root.join("rules").join("layout.json");
@@ -105,19 +104,13 @@ fn check_l3(root: &Path, layout: &Value) -> Vec<Value> {
             continue;
         }
         let exempt = e["index_exempt"].as_bool().unwrap_or(false)
-            || e["index_exempt"]
-                .as_str()
-                .map(|s| !s.is_empty())
-                .unwrap_or(false);
+            || e["index_exempt"].as_str().map(|s| !s.is_empty()).unwrap_or(false);
         if exempt {
             continue;
         }
         let idx = e["index"].as_str().unwrap_or("");
         if idx.is_empty() || !root.join(idx).exists() {
-            bad.push(json!([
-                path,
-                if idx.is_empty() { "（未登记 index）" } else { idx }
-            ]));
+            bad.push(json!([path, if idx.is_empty() { "（未登记 index）" } else { idx }]));
         }
     }
     bad
@@ -180,23 +173,22 @@ fn check_l4(root: &Path, layout: &Value) -> (Vec<Value>, Vec<Value>) {
             hard.push(json!([rel, "目录名不符 <NNN>-<slug>"]));
             continue;
         }
-        let (dirs, files): (BTreeSet<String>, BTreeSet<String>) =
-            match std::fs::read_dir(&full) {
-                Ok(rd) => {
-                    let mut dirs = BTreeSet::new();
-                    let mut files = BTreeSet::new();
-                    for e in rd.filter_map(|e| e.ok()) {
-                        let n = e.file_name().to_string_lossy().to_string();
-                        if e.path().is_dir() {
-                            dirs.insert(n);
-                        } else {
-                            files.insert(n);
-                        }
+        let (dirs, files): (BTreeSet<String>, BTreeSet<String>) = match std::fs::read_dir(&full) {
+            Ok(rd) => {
+                let mut dirs = BTreeSet::new();
+                let mut files = BTreeSet::new();
+                for e in rd.filter_map(|e| e.ok()) {
+                    let n = e.file_name().to_string_lossy().to_string();
+                    if e.path().is_dir() {
+                        dirs.insert(n);
+                    } else {
+                        files.insert(n);
                     }
-                    (dirs, files)
                 }
-                Err(_) => continue,
-            };
+                (dirs, files)
+            }
+            Err(_) => continue,
+        };
         let exc = legacy.get(&rel);
         for c in dirs.intersection(&forbidden) {
             hard.push(json!([format!("{rel}/{c}"), "禁止子目录"]));
@@ -204,9 +196,7 @@ fn check_l4(root: &Path, layout: &Value) -> (Vec<Value>, Vec<Value>) {
         for c in dirs.difference(&known).filter(|c| !forbidden.contains(*c)) {
             warn.push(json!([format!("{rel}/{c}"), "未知子目录（未登记 known_subdirs）"]));
         }
-        let allow_missing = exc
-            .and_then(|x| x["allow_missing_spec"].as_bool())
-            .unwrap_or(false);
+        let allow_missing = exc.and_then(|x| x["allow_missing_spec"].as_bool()).unwrap_or(false);
         if let Some(req) = required.first()
             && !files.contains(req)
             && !allow_missing
@@ -214,9 +204,7 @@ fn check_l4(root: &Path, layout: &Value) -> (Vec<Value>, Vec<Value>) {
             hard.push(json!([rel, format!("缺 {req}")]));
         }
         if deny_root_json {
-            let allow_root = exc
-                .and_then(|x| x["allow_root_json"].as_bool())
-                .unwrap_or(false);
+            let allow_root = exc.and_then(|x| x["allow_root_json"].as_bool()).unwrap_or(false);
             if !allow_root {
                 let allow_files: BTreeSet<String> = exc
                     .and_then(|x| x["allow_root_json_files"].as_array())
@@ -226,10 +214,7 @@ fn check_l4(root: &Path, layout: &Value) -> (Vec<Value>, Vec<Value>) {
                     .collect();
                 for f in &files {
                     if JSON_EXT_RE.is_match(f) && !allow_files.contains(f) {
-                        hard.push(json!([
-                            format!("{rel}/{f}"),
-                            "规格根不得放 JSON（归 results/）"
-                        ]));
+                        hard.push(json!([format!("{rel}/{f}"), "规格根不得放 JSON（归 results/）"]));
                     }
                 }
             }
@@ -258,11 +243,7 @@ pub fn run(root: &Path) -> Envelope {
     let l2_extra: Vec<String> = table.difference(&declared).cloned().collect();
     let l3 = check_l3(root, &layout);
     let (l4, l4_warn) = check_l4(root, &layout);
-    let hard = !l1.is_empty()
-        || !l2_missing.is_empty()
-        || !l2_extra.is_empty()
-        || !l3.is_empty()
-        || !l4.is_empty();
+    let hard = !l1.is_empty() || !l2_missing.is_empty() || !l2_extra.is_empty() || !l3.is_empty() || !l4.is_empty();
     let code = if hard { EXIT_VIOLATION } else { EXIT_OK };
     Envelope::new("check.layout", code).with_data(json!({
         "declared": declared.len(),
@@ -277,6 +258,5 @@ pub fn run(root: &Path) -> Envelope {
 }
 
 fn err_env(msg: String) -> Envelope {
-    Envelope::new("check.layout", crate::EXIT_DATA_ERROR)
-        .with_errors(vec![crate::Diagnostic::error("E_LAYOUT", msg)])
+    Envelope::new("check.layout", crate::EXIT_DATA_ERROR).with_errors(vec![crate::Diagnostic::error("E_LAYOUT", msg)])
 }

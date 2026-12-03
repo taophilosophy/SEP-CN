@@ -137,16 +137,8 @@ fn item(_slug: &str, line_no: usize, form: &'static str, inner: &str) -> Item {
         origin_lang: "unknown".to_string(),
         original: "—".to_string(),
         original_status: "unavailable".to_string(),
-        english: if plain {
-            inner.to_string()
-        } else {
-            "—".to_string()
-        },
-        english_source: if plain {
-            "self".to_string()
-        } else {
-            "—".to_string()
-        },
+        english: if plain { inner.to_string() } else { "—".to_string() },
+        english_source: if plain { "self".to_string() } else { "—".to_string() },
         register_system: "—".to_string(),
         anchor: String::new(),
         hash: sha16(inner),
@@ -184,9 +176,7 @@ fn build_items(text: &str, slug: &str) -> Vec<Item> {
 }
 
 fn manifest_path(root: &Path, slug: &str) -> PathBuf {
-    root.join("state")
-        .join("axis")
-        .join(format!("{slug}.cite.json"))
+    root.join("state").join("axis").join(format!("{slug}.cite.json"))
 }
 
 fn load_manifest(root: &Path, slug: &str) -> Option<Value> {
@@ -197,12 +187,7 @@ fn load_manifest(root: &Path, slug: &str) -> Option<Value> {
 fn merge_manifest(root: &Path, slug: &str, fresh: Vec<Item>) -> (Value, usize) {
     let old = load_manifest(root, slug).unwrap_or_else(|| json!({"slug": slug, "items": []}));
     let mut by_hash: BTreeMap<String, Value> = BTreeMap::new();
-    for it in old
-        .get("items")
-        .and_then(|v| v.as_array())
-        .into_iter()
-        .flatten()
-    {
+    for it in old.get("items").and_then(|v| v.as_array()).into_iter().flatten() {
         if let Some(h) = it.get("hash").and_then(|v| v.as_str()) {
             by_hash.insert(h.to_string(), it.clone());
         }
@@ -264,11 +249,7 @@ fn gate(root: &Path, slug: &str, items: &[Item]) -> Vec<String> {
             .unwrap_or_else(|_| manifest_path(root, slug).to_string_lossy().to_string());
         return vec![format!("清单缺失：先跑 --init（{rel}）")];
     };
-    let mi = m
-        .get("items")
-        .and_then(|v| v.as_array())
-        .cloned()
-        .unwrap_or_default();
+    let mi = m.get("items").and_then(|v| v.as_array()).cloned().unwrap_or_default();
     let mut have: BTreeMap<String, &Value> = BTreeMap::new();
     for it in &mi {
         if let Some(h) = it.get("hash").and_then(|v| v.as_str()) {
@@ -281,11 +262,7 @@ fn gate(root: &Path, slug: &str, items: &[Item]) -> Vec<String> {
             problems.push(format!("C-1 未登记直引 {}", it.loc));
             continue;
         };
-        let missing: Vec<&str> = FIELDS
-            .iter()
-            .copied()
-            .filter(|k| got.get(*k).is_none())
-            .collect();
+        let missing: Vec<&str> = FIELDS.iter().copied().filter(|k| got.get(*k).is_none()).collect();
         if !missing.is_empty() {
             problems.push(format!("C-2 {} 缺字段 {}", it.id, missing.join(",")));
         }
@@ -301,10 +278,7 @@ fn gate(root: &Path, slug: &str, items: &[Item]) -> Vec<String> {
                 py_repr(got.get("form"))
             ));
         }
-        if valid(
-            "original_status",
-            &["na", "present", "verifiable", "unavailable"],
-        ) {
+        if valid("original_status", &["na", "present", "verifiable", "unavailable"]) {
             problems.push(format!(
                 "C-2 {} 字段 original_status 取值非法：{:?}",
                 it.id,
@@ -313,14 +287,7 @@ fn gate(root: &Path, slug: &str, items: &[Item]) -> Vec<String> {
         }
         if valid(
             "english_source",
-            &[
-                "self",
-                "sep-inline",
-                "sep-paraphrase",
-                "published",
-                "editorial",
-                "—",
-            ],
+            &["self", "sep-inline", "sep-paraphrase", "published", "editorial", "—"],
         ) {
             problems.push(format!(
                 "C-2 {} 字段 english_source 取值非法：{:?}",
@@ -350,11 +317,7 @@ fn gate(root: &Path, slug: &str, items: &[Item]) -> Vec<String> {
         }
     }
     if mi.len() != items.len() {
-        problems.push(format!(
-            "C-1 清单条数 {} ≠ 文中直引 {}",
-            mi.len(),
-            items.len()
-        ));
+        problems.push(format!("C-1 清单条数 {} ≠ 文中直引 {}", mi.len(), items.len()));
     }
     let current: std::collections::HashSet<String> = items.iter().map(|i| i.hash.clone()).collect();
     for it in &mi {
@@ -384,12 +347,7 @@ fn check_hash(root: &Path, slug: &str, items: &[Item]) -> Vec<String> {
                 .and_then(|v| v.as_str())
                 .is_some_and(|h| !h.is_empty() && !cur.contains(h))
         })
-        .map(|it| {
-            format!(
-                "C-7 {} 引文已变动",
-                it.get("id").and_then(|v| v.as_str()).unwrap_or("")
-            )
-        })
+        .map(|it| format!("C-7 {} 引文已变动", it.get("id").and_then(|v| v.as_str()).unwrap_or("")))
         .collect()
 }
 
@@ -403,8 +361,7 @@ pub fn run(
 ) -> Envelope {
     let targets = axis::target_paths(root, paths);
     if targets.is_empty() && paths.is_some() {
-        return Envelope::new("audit.cite", 2)
-            .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+        return Envelope::new("audit.cite", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
     let mut report = Report {
         schema: "cite-audit/v1",
@@ -463,13 +420,9 @@ pub fn run(
             let _ = fs::write(root.join(out), text + "\n");
         }
     }
-    let mut envelope = Envelope::new("audit.cite", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope = Envelope::new("audit.cite", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {
-        envelope = envelope.with_errors(vec![Diagnostic::error(
-            "E_CITE",
-            format!("{} 项问题", problems.len()),
-        )]);
+        envelope = envelope.with_errors(vec![Diagnostic::error("E_CITE", format!("{} 项问题", problems.len()))]);
     }
     envelope
 }

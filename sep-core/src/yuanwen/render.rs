@@ -13,43 +13,31 @@ use super::list::list_to_md;
 use super::table::{split_tables, table_to_md};
 use crate::html_entities::unescape;
 
-static REF_HEAD_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)^(references|bibliography)$").unwrap());
-static BR_LINE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"[ \t\r\n\f\v]*<br\s*/?>[ \t\r\n\f\v]*").unwrap());
-static KEEP_OPEN_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<(table|ul|ol|dl|pre)\b").unwrap());
+static REF_HEAD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)^(references|bibliography)$").unwrap());
+static BR_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[ \t\r\n\f\v]*<br\s*/?>[ \t\r\n\f\v]*").unwrap());
+static KEEP_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<(table|ul|ol|dl|pre)\b").unwrap());
 static FIGLABEL_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?is)<span class="figlabel">(.*?)</span>"#).unwrap());
-static DT_DD_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?is)<dt[^>]*>(.*?)</dt>|<dd[^>]*>(.*?)</dd>").unwrap()
-});
-static P_SPLIT_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)</?p\b[^>]*>").unwrap());
-static DL_STRIP_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)</?(?:dl|dt|dd)\b[^>]*>").unwrap());
+static DT_DD_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?is)<dt[^>]*>(.*?)</dt>|<dd[^>]*>(.*?)</dd>").unwrap());
+static P_SPLIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</?p\b[^>]*>").unwrap());
+static DL_STRIP_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</?(?:dl|dt|dd)\b[^>]*>").unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
-static BOLD_ONLY_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^\*\*[^*]+\*\*$").unwrap());
-static LIST_LINE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^\s*(?:[-*+]|\d+[.)])\s").unwrap());
+static BOLD_ONLY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\*\*[^*]+\*\*$").unwrap());
+static LIST_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*(?:[-*+]|\d+[.)])\s").unwrap());
 static BLANK_RUN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\n{2,}").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
 static LI_SPLIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<li[^>]*>").unwrap());
-static LI_TAIL_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)</li>\s*$").unwrap());
+static LI_TAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</li>\s*$").unwrap());
 static NESTED_LIST_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?is)<ul[^>]*>.*</ul>|<ol[^>]*>.*</ol>").unwrap());
-static GAP_DT_DD_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<(?:dt|dd)\b").unwrap());
+static GAP_DT_DD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<(?:dt|dd)\b").unwrap());
 static OUTER_LIST_TAG_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)^<(?:ul|ol)[^>]*>|</(?:ul|ol)>\s*$").unwrap());
-static DL_DT_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
-    FancyRegex::new(r"(?is)<dt([^>]*)>((?:(?!</?(?:dt|dd)\b).)*?)(?=<dd\b|</dl>|\z)").unwrap()
-});
-static DL_DD_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
-    FancyRegex::new(r"(?is)<dd([^>]*)>((?:(?!</?(?:dt|dd)\b).)*?)(?=</dl>|\z)").unwrap()
-});
+static DL_DT_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(?is)<dt([^>]*)>((?:(?!</?(?:dt|dd)\b).)*?)(?=<dd\b|</dl>|\z)").unwrap());
+static DL_DD_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(?is)<dd([^>]*)>((?:(?!</?(?:dt|dd)\b).)*?)(?=</dl>|\z)").unwrap());
 
 pub struct Ctx {
     pub slug: String,
@@ -120,10 +108,7 @@ fn split_br_lines(inner: &str) -> String {
     let mut pos = 0usize;
     while let Some(caps) = KEEP_OPEN_RE.captures_at(inner, pos) {
         let m = caps.get(0).unwrap();
-        let tag = caps
-            .get(1)
-            .map_or("", |x| x.as_str())
-            .to_lowercase();
+        let tag = caps.get(1).map_or("", |x| x.as_str()).to_lowercase();
         let stop = container_end(inner, m.start(), &tag);
         out.push_str(&BR_LINE_RE.replace_all(&inner[last..m.start()], BR_MARK));
         out.push_str(&inner[m.start()..stop]);
@@ -331,10 +316,7 @@ pub fn render_blocks(blocks: &[RawBlock], ctx: &mut Ctx, bib_container: bool) {
                 }
                 if ctx.in_bib {
                     let trimmed = text.trim_end();
-                    if trimmed.ends_with(':')
-                        || trimmed.ends_with('：')
-                        || BOLD_ONLY_RE.is_match(text.trim())
-                    {
+                    if trimmed.ends_with(':') || trimmed.ends_with('：') || BOLD_ONLY_RE.is_match(text.trim()) {
                         ctx.out.push(String::new());
                         ctx.out.push(escape_leading_hash(&text));
                     } else if super::pycompat::has_plain_year(&text) {
@@ -358,10 +340,7 @@ pub fn render_blocks(blocks: &[RawBlock], ctx: &mut Ctx, bib_container: bool) {
                     ctx.out.push(String::new());
                     for ln in body.split('\n') {
                         let mut line = ln.to_string();
-                        if line.starts_with(' ')
-                            && !line.trim().is_empty()
-                            && !LIST_LINE_RE.is_match(&line)
-                        {
+                        if line.starts_with(' ') && !line.trim().is_empty() && !LIST_LINE_RE.is_match(&line) {
                             line = line.trim_start().to_string();
                         }
                         if line.trim().is_empty() {
@@ -393,8 +372,7 @@ pub fn render_blocks(blocks: &[RawBlock], ctx: &mut Ctx, bib_container: bool) {
                 } else {
                     ctx.out.push(String::new());
                     let stripped = strip_outer_list_once(inner);
-                    ctx.out
-                        .push(list_to_md(&stripped, t == "ol", Some(&ctx.slug), 0));
+                    ctx.out.push(list_to_md(&stripped, t == "ol", Some(&ctx.slug), 0));
                 }
             }
             "dl" => render_dl(inner, ctx),

@@ -14,24 +14,18 @@ use super::{protect_cross_block_math, restore_cross_block_math, strip_closed_com
 use crate::html_entities::unescape;
 use crate::parser::{HEAD_RE, TAIL_RE};
 
-static NOTE_ANCHOR_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r#"(?i)<(?:a|div|p|li|dt|dd)\b[^>]*\bid="(note-[A-Za-z0-9_-]+)"[^>]*>"#).unwrap()
-});
-static NOTES_TITLE_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
-    FancyRegex::new(r"(?is)<h[1-4][^>]*>(?:(?!</h[1-4]>).)*?</h[1-4]>").unwrap()
-});
-static BACKLINK_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r#"(?is)<a\b[^>]*\bhref="index\.html#[^"]*"[^>]*>\s*(?:\d+\.?|\^)?\s*</a>"#).unwrap()
-});
-static ID_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"(?i)\bid="(note-[A-Za-z0-9_-]+)""#).unwrap());
+static NOTE_ANCHOR_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)<(?:a|div|p|li|dt|dd)\b[^>]*\bid="(note-[A-Za-z0-9_-]+)"[^>]*>"#).unwrap());
+static NOTES_TITLE_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(?is)<h[1-4][^>]*>(?:(?!</h[1-4]>).)*?</h[1-4]>").unwrap());
+static BACKLINK_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?is)<a\b[^>]*\bhref="index\.html#[^"]*"[^>]*>\s*(?:\d+\.?|\^)?\s*</a>"#).unwrap());
+static ID_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)\bid="(note-[A-Za-z0-9_-]+)""#).unwrap());
 static NM_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r#"(?i)^\s*<a href="index\.html#(?:note-)?([A-Za-z0-9_-]+)"[^>]*>\s*\d*\.?\s*</a>"#)
-        .unwrap()
+    Regex::new(r#"(?i)^\s*<a href="index\.html#(?:note-)?([A-Za-z0-9_-]+)"[^>]*>\s*\d*\.?\s*</a>"#).unwrap()
 });
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
-static NOTES_WORD_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)\bnotes?\b").unwrap());
+static NOTES_WORD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)\bnotes?\b").unwrap());
 
 fn replace_first(re: &Regex, s: &str, repl: &str) -> String {
     match re.find(s) {
@@ -106,10 +100,7 @@ pub fn convert_notes(html: &str, slug: &str) -> Vec<String> {
             }
             let body = render_note_inner(&article[*start..end], slug);
             if !body.is_empty() {
-                defs.push(format!(
-                    "[^note-{}]: {body}",
-                    key.strip_prefix("note-").unwrap_or(key)
-                ));
+                defs.push(format!("[^note-{}]: {body}", key.strip_prefix("note-").unwrap_or(key)));
             }
             pos = end;
         }
@@ -126,19 +117,13 @@ pub fn convert_notes(html: &str, slug: &str) -> Vec<String> {
                     let key = idm.get(1).map_or("", |m| m.as_str());
                     let body = inline_to_md(&replace_first(&BACKLINK_RE, inner, ""), Some(slug));
                     if !body.is_empty() {
-                        defs.push(format!(
-                            "[^note-{}]: {body}",
-                            key.strip_prefix("note-").unwrap_or(key)
-                        ));
+                        defs.push(format!("[^note-{}]: {body}", key.strip_prefix("note-").unwrap_or(key)));
                     }
                 } else if let Some(nm) = NM_RE.find(inner) {
                     let caps = NM_RE.captures(inner).unwrap();
                     let key = caps.get(1).map_or("", |m| m.as_str());
                     let body = inline_to_md(&inner[nm.end()..], Some(slug));
-                    defs.push(format!(
-                        "[^note-{}]: {body}",
-                        key.strip_prefix("note-").unwrap_or(key)
-                    ));
+                    defs.push(format!("[^note-{}]: {body}", key.strip_prefix("note-").unwrap_or(key)));
                 } else {
                     let txt = inline_to_md(inner, Some(slug));
                     if !txt.is_empty() {
@@ -155,9 +140,7 @@ pub fn convert_notes(html: &str, slug: &str) -> Vec<String> {
             }
         }
     }
-    defs.into_iter()
-        .map(|d| restore_cross_block_math(&d, &stash))
-        .collect()
+    defs.into_iter().map(|d| restore_cross_block_math(&d, &stash)).collect()
 }
 
 #[cfg(test)]

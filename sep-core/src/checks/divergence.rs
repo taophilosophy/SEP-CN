@@ -3,7 +3,7 @@
 //! `baseline/entries.json` files[] 的原始钉 vs 当前文件 vs `divergences.json`；
 //! `--deep` 加核 `base_snapshot` 或 `base_commit` 的原始字节。
 
-use crate::{Diagnostic, Envelope, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
 use std::collections::HashMap;
@@ -15,10 +15,7 @@ type ShaFn<'a> = &'a dyn Fn(&str) -> Option<String>;
 type BlobFn<'a> = &'a dyn Fn(&str, &str) -> Option<String>;
 
 fn sha256_hex(bytes: &[u8]) -> String {
-    Sha256::digest(bytes)
-        .iter()
-        .map(|b| format!("{b:02x}"))
-        .collect()
+    Sha256::digest(bytes).iter().map(|b| format!("{b:02x}")).collect()
 }
 
 fn sha_of(root: &Path, rel: &str) -> Option<String> {
@@ -276,10 +273,7 @@ fn ledger_records(root: &Path) -> Option<LedgerRecords> {
             let (Some(path), Some(sha)) = (f["path"].as_str(), f["sha256"].as_str()) else {
                 continue;
             };
-            out.insert(
-                path.to_string(),
-                (slug.clone(), sha.to_string(), f["bytes"].as_u64()),
-            );
+            out.insert(path.to_string(), (slug.clone(), sha.to_string(), f["bytes"].as_u64()));
         }
     }
     Some(out)
@@ -298,16 +292,10 @@ pub fn list(root: &Path) -> Envelope {
 }
 
 /// `divergence register <path>...`：登记批准分歧。
-pub fn register(
-    root: &Path,
-    paths: &[String],
-    commit: Option<&str>,
-    reason: Option<&str>,
-) -> Envelope {
+pub fn register(root: &Path, paths: &[String], commit: Option<&str>, reason: Option<&str>) -> Envelope {
     let Some(records) = ledger_records(root) else {
-        return Envelope::new("check.divergence.register", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_LEDGER", "baseline/entries.json 缺失"),
-        ]);
+        return Envelope::new("check.divergence.register", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_LEDGER", "baseline/entries.json 缺失")]);
     };
     let mut doc = load_divergences_doc(root);
     let mut known: std::collections::HashSet<String> = doc["divergences"]
@@ -320,8 +308,9 @@ pub fn register(
     for raw in paths {
         let p = raw.replace('\\', "/");
         let Some((slug, pin, bytes)) = records.get(&p) else {
-            return Envelope::new("check.divergence.register", EXIT_INPUT_MISSING)
-                .with_errors(vec![Diagnostic::error("E_PATH", format!("{p} 不在台账，先 fetch_entry"))]);
+            return Envelope::new("check.divergence.register", EXIT_INPUT_MISSING).with_errors(vec![
+                Diagnostic::error("E_PATH", format!("{p} 不在台账，先 fetch_entry")),
+            ]);
         };
         let full = root.join(&p);
         if !full.is_file() {
@@ -406,14 +395,12 @@ pub fn unregister(root: &Path, path: &str, reason: Option<&str>) -> Envelope {
         return Envelope::new("check.divergence.unregister", EXIT_DATA_ERROR)
             .with_errors(vec![Diagnostic::error("E_WRITE", e)]);
     }
-    Envelope::new("check.divergence.unregister", EXIT_OK)
-        .with_data(json!({"unregistered": p, "reason": reason}))
+    Envelope::new("check.divergence.unregister", EXIT_OK).with_data(json!({"unregistered": p, "reason": reason}))
 }
 
 fn pristine_bytes(root: &Path, d: &Value, p: &str) -> Result<Vec<u8>, String> {
     if let Some(snap) = d["base_snapshot"].as_str().filter(|s| !s.is_empty()) {
-        return std::fs::read(root.join(snap))
-            .map_err(|e| format!("原始字节不可取（{snap}）：{e}"));
+        return std::fs::read(root.join(snap)).map_err(|e| format!("原始字节不可取（{snap}）：{e}"));
     }
     let Some(base) = d["base_commit"].as_str().filter(|s| !s.is_empty()) else {
         return Err("原始字节不可取（锚点缺失）".into());
@@ -471,19 +458,11 @@ fn three_way_merge(
 }
 
 fn rel(root: &Path, p: &Path) -> String {
-    p.strip_prefix(root)
-        .unwrap_or(p)
-        .to_string_lossy()
-        .replace('\\', "/")
+    p.strip_prefix(root).unwrap_or(p).to_string_lossy().replace('\\', "/")
 }
 
 /// `divergence carry <path> --new <snapshot> [--merged <file>]`：逆向补丁搬运。
-pub fn carry(
-    root: &Path,
-    path: &str,
-    new_path: &str,
-    merged_path: Option<&str>,
-) -> Envelope {
+pub fn carry(root: &Path, path: &str, new_path: &str, merged_path: Option<&str>) -> Envelope {
     let p = path.replace('\\', "/");
     let mut doc = load_divergences_doc(root);
     let Some(pos) = doc["divergences"]
@@ -504,15 +483,18 @@ pub fn carry(
     let ours = std::fs::read(&full).unwrap_or_default();
     let ours_sha = sha256_hex(&ours);
     if d["local_sha256"].as_str() != Some(ours_sha.as_str()) {
-        return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_LOCAL", format!("{p} 现文件与账目 local_sha256 不符（登记后又被改），先核对")),
-        ]);
+        return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_LOCAL",
+            format!("{p} 现文件与账目 local_sha256 不符（登记后又被改），先核对"),
+        )]);
     }
     let theirs = match std::fs::read(new_path) {
         Ok(b) => b,
         Err(_) => {
-            return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING)
-                .with_errors(vec![Diagnostic::error("E_NEW", format!("新上游快照 {new_path} 不存在"))]);
+            return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_NEW",
+                format!("新上游快照 {new_path} 不存在"),
+            )]);
         }
     };
     let new_sha = sha256_hex(&theirs);
@@ -531,11 +513,7 @@ pub fn carry(
         }
     };
     let local8 = &ours_sha[..ours_sha.len().min(8)];
-    let up8 = d["upstream_sha256"]
-        .as_str()
-        .unwrap_or("")
-        .get(..8)
-        .unwrap_or("");
+    let up8 = d["upstream_sha256"].as_str().unwrap_or("").get(..8).unwrap_or("");
     let new8 = &new_sha[..new_sha.len().min(8)];
     let (merged, conflicts) = if let Some(mp) = merged_path {
         match std::fs::read(mp) {
@@ -585,22 +563,23 @@ pub fn carry(
         }));
     }
     if merged_sha == ours_sha {
-        return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_SUSPICIOUS", "合并结果与本地一致（上游变更未体现，可疑）"),
-        ]);
+        return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_SUSPICIOUS",
+            "合并结果与本地一致（上游变更未体现，可疑）",
+        )]);
     }
     let stamp: String = crate::summary_sync::utcnow_iso()
         .chars()
         .filter(|c| !matches!(c, ':' | '-'))
         .collect();
     let slug = d["slug"].as_str().unwrap_or("").to_string();
-    let snap_rel = format!(
-        "specs/001-sep-sync-pipeline/results/upstream-snapshots/{slug}-{stamp}.html"
-    );
+    let snap_rel = format!("specs/001-sep-sync-pipeline/results/upstream-snapshots/{slug}-{stamp}.html");
     let snap_path = root.join(&snap_rel);
     if snap_path.exists() {
-        return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING)
-            .with_errors(vec![Diagnostic::error("E_SNAP", format!("快照 {snap_rel} 已存在，拒绝覆盖"))]);
+        return Envelope::new("check.divergence.carry", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_SNAP",
+            format!("快照 {snap_rel} 已存在，拒绝覆盖"),
+        )]);
     }
     if let Some(dir) = snap_path.parent() {
         let _ = std::fs::create_dir_all(dir);
@@ -733,12 +712,7 @@ mod tests {
     }
 
     fn sha_from<'a>(files: &'a [(&'a str, &'a [u8])]) -> impl Fn(&str) -> Option<String> + 'a {
-        move |p| {
-            files
-                .iter()
-                .find(|(k, _)| *k == p)
-                .map(|(_, b)| sha256_hex(b))
-        }
+        move |p| files.iter().find(|(k, _)| *k == p).map(|(_, b)| sha256_hex(b))
     }
 
     fn has_reason(failures: &[Value], needle: &str) -> bool {
@@ -888,14 +862,7 @@ mod tests {
         d["base_commit"] = Value::Null;
         d["base_snapshot"] = json!("specs/001-sep-sync-pipeline/results/upstream-snapshots/x-1.html");
         let snap = |_: &str| Some(pin());
-        let (_, f) = check_consistency(
-            Some(id.as_slice()),
-            &[d],
-            &sha,
-            true,
-            None,
-            Some(&snap as ShaFn<'_>),
-        );
+        let (_, f) = check_consistency(Some(id.as_slice()), &[d], &sha, true, None, Some(&snap as ShaFn<'_>));
         assert!(f.is_empty());
     }
 
@@ -908,14 +875,7 @@ mod tests {
         d["base_commit"] = Value::Null;
         d["base_snapshot"] = json!("specs/001-sep-sync-pipeline/results/upstream-snapshots/x-1.html");
         let snap = |_: &str| None;
-        let (_, f) = check_consistency(
-            Some(id.as_slice()),
-            &[d],
-            &sha,
-            true,
-            None,
-            Some(&snap as ShaFn<'_>),
-        );
+        let (_, f) = check_consistency(Some(id.as_slice()), &[d], &sha, true, None, Some(&snap as ShaFn<'_>));
         assert!(has_reason(&f, "快照缺失"));
     }
 
@@ -983,10 +943,9 @@ mod tests {
         assert_eq!(env.data["count"], 1);
         let env = unregister(&root, "en/x/index.html", Some("test"));
         assert_eq!(env.exit_code, EXIT_OK);
-        let doc: Value = serde_json::from_str(
-            &std::fs::read_to_string(root.join("baseline/en-errata/divergences.json")).unwrap(),
-        )
-        .unwrap();
+        let doc: Value =
+            serde_json::from_str(&std::fs::read_to_string(root.join("baseline/en-errata/divergences.json")).unwrap())
+                .unwrap();
         assert!(doc["divergences"].as_array().unwrap().is_empty());
         assert_eq!(doc["tombstones"].as_array().unwrap().len(), 1);
         assert_eq!(doc["tombstones"][0]["unregister_reason"], "test");
@@ -998,11 +957,7 @@ mod tests {
         let root = std::env::temp_dir().join(format!("sep-divreg-{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&root);
         std::fs::create_dir_all(root.join("baseline")).unwrap();
-        std::fs::write(
-            root.join("baseline/entries.json"),
-            r#"{"entries":[]}"#,
-        )
-        .unwrap();
+        std::fs::write(root.join("baseline/entries.json"), r#"{"entries":[]}"#).unwrap();
         let env = register(&root, &["en/x/index.html".to_string()], None, None);
         assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
         assert!(env.errors[0].message.contains("不在台账"));
@@ -1011,8 +966,7 @@ mod tests {
 
     #[test]
     fn three_way_merge_clean_changes_on_different_lines() {
-        let (merged, code) =
-            three_way_merge(b"a\nb\nc\n", b"A\nb\nc\n", b"a\nb\nC\n", ("l", "b", "u")).unwrap();
+        let (merged, code) = three_way_merge(b"a\nb\nc\n", b"A\nb\nc\n", b"a\nb\nC\n", ("l", "b", "u")).unwrap();
         assert_eq!(code, 0);
         let text = String::from_utf8_lossy(&merged);
         assert!(text.contains('A') && text.contains('C'), "{text}");
@@ -1068,7 +1022,8 @@ mod tests {
             serde_json::to_string(&json!({"entries": [{
                 "slug": "x",
                 "files": [{"kind": "main", "path": "en/x/index.html", "sha256": pin, "bytes": base.len()}]
-            }]})).unwrap(),
+            }]}))
+            .unwrap(),
         )
         .unwrap();
         git(&root, &["init", "-q"]);
@@ -1104,7 +1059,8 @@ mod tests {
                     "local_sha256": sha256_hex(ours),
                     "base_commit": base_commit
                 }]
-            })).unwrap(),
+            }))
+            .unwrap(),
         )
         .unwrap();
         let new_path = root.join("new.html");
@@ -1116,13 +1072,11 @@ mod tests {
         let merged = std::fs::read(root.join("en/x/index.html")).unwrap();
         assert_eq!(merged, b"A\nb\nC\n");
         let baseline: Value =
-            serde_json::from_str(&std::fs::read_to_string(root.join("baseline/entries.json")).unwrap())
-                .unwrap();
+            serde_json::from_str(&std::fs::read_to_string(root.join("baseline/entries.json")).unwrap()).unwrap();
         assert_eq!(baseline["entries"][0]["files"][0]["sha256"], sha256_hex(theirs));
-        let doc: Value = serde_json::from_str(
-            &std::fs::read_to_string(root.join("baseline/en-errata/divergences.json")).unwrap(),
-        )
-        .unwrap();
+        let doc: Value =
+            serde_json::from_str(&std::fs::read_to_string(root.join("baseline/en-errata/divergences.json")).unwrap())
+                .unwrap();
         let d = &doc["divergences"][0];
         assert_eq!(d["upstream_sha256"], sha256_hex(theirs));
         assert_eq!(d["local_sha256"], sha256_hex(&merged));

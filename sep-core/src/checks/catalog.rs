@@ -26,10 +26,7 @@ fn load_json(path: &Path) -> Result<Value, String> {
 }
 
 fn s(v: &Value, key: &str) -> String {
-    v.get(key)
-        .and_then(|x| x.as_str())
-        .unwrap_or_default()
-        .to_string()
+    v.get(key).and_then(|x| x.as_str()).unwrap_or_default().to_string()
 }
 
 fn arr<'a>(v: &'a Value, key: &str) -> &'a [Value] {
@@ -59,12 +56,7 @@ fn html4() -> &'static HashMap<char, String> {
         let raw: HashMap<String, String> =
             serde_json::from_str(include_str!("html4_entities.json")).unwrap_or_default();
         raw.into_iter()
-            .filter_map(|(k, v)| {
-                k.parse::<u32>()
-                    .ok()
-                    .and_then(char::from_u32)
-                    .map(|c| (c, v))
-            })
+            .filter_map(|(k, v)| k.parse::<u32>().ok().and_then(char::from_u32).map(|c| (c, v)))
             .collect()
     })
 }
@@ -96,11 +88,7 @@ fn enc(t: &str) -> String {
 fn render_event(ev: &Value) -> String {
     let level2 = ev.get("level").and_then(|v| v.as_i64()) == Some(2);
     if ev.get("slug").is_none() && ev.get("label").is_some() {
-        return format!(
-            "{}<li> {}",
-            if level2 { "   " } else { "" },
-            enc(&s(ev, "label"))
-        );
+        return format!("{}<li> {}", if level2 { "   " } else { "" }, enc(&s(ev, "label")));
     }
     if let Some(href_text) = ev.get("href_text").and_then(|v| v.as_str()) {
         return format!(
@@ -172,23 +160,12 @@ fn rebuild(account: &Value, skel: &Value, resid: &Value) -> String {
     out.join("\n")
 }
 
-fn same_snapshot_content(
-    root: &Path,
-    account: &Value,
-    snap_path: &Path,
-    snap_bytes: &[u8],
-) -> bool {
+fn same_snapshot_content(root: &Path, account: &Value, snap_path: &Path, snap_bytes: &[u8]) -> bool {
     let source = s(account, "source");
     if source.is_empty() {
         return true;
     }
-    let base = |p: &str| {
-        p.replace('\\', "/")
-            .rsplit('/')
-            .next()
-            .unwrap_or(p)
-            .to_string()
-    };
+    let base = |p: &str| p.replace('\\', "/").rsplit('/').next().unwrap_or(p).to_string();
     if base(&source) == snap_path.file_name().unwrap_or_default().to_string_lossy() {
         return true;
     }
@@ -213,26 +190,21 @@ fn compute(
         Ok(b) => b,
         Err(e) => return json!({"equal": false, "error": format!("快照不可读：{e}")}),
     };
-    let account =
-        match load_json(account_path.unwrap_or(&root.join("baseline").join("catalog.json"))) {
-            Ok(v) => v,
-            Err(e) => return json!({"equal": false, "error": e}),
-        };
-    if !same_snapshot_content(root, &account, snap_path, &snap_bytes) {
-        return json!({"equal": false, "error": "账与快照不同时点", "snapshot": snap_path.file_name().unwrap_or_default().to_string_lossy()});
-    }
-    let skel = match load_json(
-        skel_path.unwrap_or(&root.join("baseline").join("catalog-skeleton.json")),
-    ) {
+    let account = match load_json(account_path.unwrap_or(&root.join("baseline").join("catalog.json"))) {
         Ok(v) => v,
         Err(e) => return json!({"equal": false, "error": e}),
     };
-    let resid =
-        match load_json(resid_path.unwrap_or(&root.join("baseline").join("catalog-residual.json")))
-        {
-            Ok(v) => v,
-            Err(e) => return json!({"equal": false, "error": e}),
-        };
+    if !same_snapshot_content(root, &account, snap_path, &snap_bytes) {
+        return json!({"equal": false, "error": "账与快照不同时点", "snapshot": snap_path.file_name().unwrap_or_default().to_string_lossy()});
+    }
+    let skel = match load_json(skel_path.unwrap_or(&root.join("baseline").join("catalog-skeleton.json"))) {
+        Ok(v) => v,
+        Err(e) => return json!({"equal": false, "error": e}),
+    };
+    let resid = match load_json(resid_path.unwrap_or(&root.join("baseline").join("catalog-residual.json"))) {
+        Ok(v) => v,
+        Err(e) => return json!({"equal": false, "error": e}),
+    };
     let rebuilt = rebuild(&account, &skel, &resid);
     let h_rb = sha(rebuilt.as_bytes());
     let h_snap = sha(&snap_bytes);
@@ -266,13 +238,7 @@ fn g1(root: &Path) -> Value {
             continue;
         }
         let entry = if tag == "latest" {
-            compute(
-                root,
-                &root.join("html").join("_catalog").join(&snap),
-                None,
-                None,
-                None,
-            )
+            compute(root, &root.join("html").join("_catalog").join(&snap), None, None, None)
         } else {
             compute(
                 root,
@@ -282,10 +248,7 @@ fn g1(root: &Path) -> Value {
                 Some(&root.join(OLD_RESID)),
             )
         };
-        let equal = entry
-            .get("equal")
-            .and_then(|v| v.as_bool())
-            .unwrap_or(false);
+        let equal = entry.get("equal").and_then(|v| v.as_bool()).unwrap_or(false);
         let mut e = entry;
         e["tag"] = json!(tag);
         e["ok"] = json!(equal);
@@ -357,11 +320,7 @@ fn g3(root: &Path) -> Value {
             let Some(st) = spt.get(&key) else {
                 return json!({"gate": "G3", "ok": false, "error": "SUMMARY 缺 mu-lu-s 链接路径", "path": s(r, "path")});
             };
-            let unesc = |x: &str| {
-                x.replace("\\[", "[")
-                    .replace("\\]", "]")
-                    .replace("\\*", "*")
-            };
+            let unesc = |x: &str| x.replace("\\[", "[").replace("\\]", "]").replace("\\*", "*");
             if unesc(&s(r, "text")) != unesc(st) {
                 return json!({"gate": "G3", "ok": false, "error": "mu-lu-s 文字未跟随 SUMMARY", "path": s(r, "path")});
             }
@@ -504,11 +463,7 @@ fn g4(root: &Path) -> Value {
     if let Ok(vd) = load_json(&root.join(VERDICT)) {
         for r in arr(&vd, "remove") {
             let path = s(r, "path");
-            if let Some(stem) = path
-                .rsplit('/')
-                .next()
-                .and_then(|x| x.rsplit_once('.').map(|(a, _)| a))
-            {
+            if let Some(stem) = path.rsplit('/').next().and_then(|x| x.rsplit_once('.').map(|(a, _)| a)) {
                 suspended.insert(stem.to_string());
             }
         }
@@ -557,18 +512,13 @@ fn parse_contents(raw: &[u8]) -> (HashMap<String, Value>, Vec<Value>, Vec<String
             continue;
         };
         let title = tag_re.replace_all(&t[1], "").trim().to_string();
-        let mut authors = tag_re
-            .replace_all(&inner[t.get(0).unwrap().end()..], "")
-            .to_string();
+        let mut authors = tag_re.replace_all(&inner[t.get(0).unwrap().end()..], "").to_string();
         authors = Regex::new(r"\s+")
             .unwrap()
             .replace_all(&authors, " ")
             .trim()
             .to_string();
-        authors = authors
-            .trim_matches(|c| c == '(' || c == ')')
-            .trim()
-            .to_string();
+        authors = authors.trim_matches(|c| c == '(' || c == ')').trim().to_string();
         if main.contains_key(&slug) {
             dup.push(slug.clone());
         }
@@ -621,27 +571,16 @@ fn g5(root: &Path) -> Value {
     };
     let raw = fs::read(root.join("html").join("_catalog").join(snap_name)).unwrap_or_default();
     let (main_new, alias_new, dup) = parse_contents(&raw);
-    let base = load_json(
-        &root
-            .join(".github")
-            .join("sep-baseline")
-            .join("official-snapshot.json"),
-    )
-    .unwrap_or(Value::Null);
+    let base =
+        load_json(&root.join(".github").join("sep-baseline").join("official-snapshot.json")).unwrap_or(Value::Null);
     let account = load_json(&root.join("baseline").join("catalog.json")).unwrap_or(Value::Null);
     let bm = obj(&base, "main");
     let ba = arr(&base, "alias");
-    let b_alias: HashSet<(String, String)> =
-        ba.iter().map(|x| (s(x, "alias"), s(x, "slug"))).collect();
-    let n_alias: HashSet<(String, String)> = alias_new
-        .iter()
-        .map(|x| (s(x, "alias"), s(x, "slug")))
-        .collect();
+    let b_alias: HashSet<(String, String)> = ba.iter().map(|x| (s(x, "alias"), s(x, "slug"))).collect();
+    let n_alias: HashSet<(String, String)> = alias_new.iter().map(|x| (s(x, "alias"), s(x, "slug"))).collect();
     let am: HashMap<String, &Value> = arr(&account, "items")
         .iter()
-        .filter(|it| {
-            it.get("alias_of").is_none() || it.get("alias_of").is_some_and(|v| v.is_null())
-        })
+        .filter(|it| it.get("alias_of").is_none() || it.get("alias_of").is_some_and(|v| v.is_null()))
         .map(|it| (s(it, "slug"), it))
         .collect();
     let bm_keys: HashSet<String> = bm.keys().cloned().collect();
@@ -705,10 +644,7 @@ fn g2(root: &Path) -> Value {
 
 fn english_title(title: &str) -> Option<String> {
     let mark_re = Regex::new(r"^(\*|\\\*)").unwrap();
-    let prefix = mark_re
-        .captures(title)
-        .map(|c| c[1].to_string())
-        .unwrap_or_default();
+    let prefix = mark_re.captures(title).map(|c| c[1].to_string()).unwrap_or_default();
     let body = &title[prefix.len()..];
     let cjk = Regex::new(r"[\u3400-\u4dbf\u4e00-\u9fff]").unwrap();
     let trim_chars = " \t\u{3000}（）《》〈〉「」『』【】，．。、：；！？…·‧—–－";
@@ -719,11 +655,7 @@ fn english_title(title: &str) -> Option<String> {
             tail = tail[cut..].trim_start().to_string();
         }
         if !tail.is_empty() {
-            return Some(format!(
-                "{}{}",
-                prefix,
-                tail.replace('、', ", ").replace("  ", " ")
-            ));
+            return Some(format!("{}{}", prefix, tail.replace('、', ", ").replace("  ", " ")));
         }
     }
     let head = cjk.split(body).next().unwrap_or("").trim();
@@ -805,17 +737,14 @@ fn build_en_summary(root: &Path) -> Result<String, String> {
 
 pub fn run(root: &Path) -> Envelope {
     // G1–G5 彼此只读同一快照、无依赖；并行收集仍按 g1..g5 序。
-    let gates: Vec<Value> = [g1, g2, g3, g4, g5]
-        .into_par_iter()
-        .map(|gate| gate(root))
-        .collect();
+    let gates: Vec<Value> = [g1, g2, g3, g4, g5].into_par_iter().map(|gate| gate(root)).collect();
     let ok = gates
         .iter()
         .all(|g| g.get("ok").and_then(|v| v.as_bool()).unwrap_or(false));
     let report = Report { ok, gates };
     let exit = if ok { EXIT_OK } else { EXIT_VIOLATION };
-    let mut envelope = Envelope::new("check.catalog", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("check.catalog", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if !ok {
         envelope = envelope.with_errors(vec![Diagnostic::error("E_CATALOG", "目录五门有红")]);
     }

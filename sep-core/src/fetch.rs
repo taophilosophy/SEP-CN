@@ -14,10 +14,8 @@ use std::fs;
 use std::path::Path;
 use std::sync::LazyLock;
 
-static ASSET_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"(?:src|href)="([^"]+)""#).unwrap());
-static HTML_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<h2|<html|<body|<!DOCTYPE").unwrap());
+static ASSET_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?:src|href)="([^"]+)""#).unwrap());
+static HTML_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<h2|<html|<body|<!DOCTYPE").unwrap());
 static COMMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
 static FILENAME_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?s)^[A-Za-z0-9][A-Za-z0-9._-]*\.[A-Za-z0-9._-]+$").unwrap());
@@ -71,41 +69,20 @@ fn drift_report(
         .map(|a| a.iter().collect())
         .unwrap_or_default();
     let mut up_sorted = up_items.clone();
-    up_sorted.sort_by_key(|it| {
-        it.get("slug")
-            .and_then(|s| s.as_str())
-            .unwrap_or("")
-            .to_string()
-    });
+    up_sorted.sort_by_key(|it| it.get("slug").and_then(|s| s.as_str()).unwrap_or("").to_string());
     let up_map: std::collections::BTreeMap<String, &Value> = up_sorted
         .iter()
-        .filter_map(|it| {
-            it.get("slug")
-                .and_then(|s| s.as_str())
-                .map(|s| (s.to_string(), *it))
-        })
+        .filter_map(|it| it.get("slug").and_then(|s| s.as_str()).map(|s| (s.to_string(), *it)))
         .collect();
     let base_map: std::collections::BTreeMap<String, &Value> = baseline
         .get("items")
         .and_then(|x| x.as_array())
         .into_iter()
         .flatten()
-        .filter_map(|it| {
-            it.get("slug")
-                .and_then(|s| s.as_str())
-                .map(|s| (s.to_string(), it))
-        })
+        .filter_map(|it| it.get("slug").and_then(|s| s.as_str()).map(|s| (s.to_string(), it)))
         .collect();
-    let added: Vec<String> = up_map
-        .keys()
-        .filter(|k| !base_map.contains_key(*k))
-        .cloned()
-        .collect();
-    let removed: Vec<String> = base_map
-        .keys()
-        .filter(|k| !up_map.contains_key(*k))
-        .cloned()
-        .collect();
+    let added: Vec<String> = up_map.keys().filter(|k| !base_map.contains_key(*k)).cloned().collect();
+    let removed: Vec<String> = base_map.keys().filter(|k| !up_map.contains_key(*k)).cloned().collect();
     let mut renamed = Vec::new();
     let mut authors_changed = Vec::new();
     for slug in up_map.keys() {
@@ -115,15 +92,12 @@ fn drift_report(
             let a = base.get("title").and_then(|v| v.as_str()).unwrap_or("");
             let b = up.get("title").and_then(|v| v.as_str()).unwrap_or("");
             if a != b {
-                renamed
-                    .push(json!({"slug": slug, "old": base.get("title"), "new": up.get("title")}));
+                renamed.push(json!({"slug": slug, "old": base.get("title"), "new": up.get("title")}));
             }
             let aa = norm_authors(base.get("authors"));
             let bb = norm_authors(up.get("authors"));
             if aa != bb {
-                authors_changed.push(
-                    json!({"slug": slug, "old": base.get("authors"), "new": up.get("authors")}),
-                );
+                authors_changed.push(json!({"slug": slug, "old": base.get("authors"), "new": up.get("authors")}));
             }
         }
     }
@@ -132,22 +106,14 @@ fn drift_report(
         .and_then(|x| x.as_array())
         .into_iter()
         .flatten()
-        .filter_map(|r| {
-            r.get("slug")
-                .and_then(|s| s.as_str())
-                .map(|s| s.to_string())
-        })
+        .filter_map(|r| r.get("slug").and_then(|s| s.as_str()).map(|s| s.to_string()))
         .collect();
     let base_alias: Vec<String> = baseline
         .get("alias_rows")
         .and_then(|x| x.as_array())
         .into_iter()
         .flatten()
-        .filter_map(|r| {
-            r.get("slug")
-                .and_then(|s| s.as_str())
-                .map(|s| s.to_string())
-        })
+        .filter_map(|r| r.get("slug").and_then(|s| s.as_str()).map(|s| s.to_string()))
         .collect();
     let up_as: BTreeSet<String> = up_alias.into_iter().collect();
     let base_as: BTreeSet<String> = base_alias.into_iter().collect();
@@ -211,12 +177,7 @@ fn drift_report(
     })
 }
 
-pub fn catalog_drift(
-    root: &Path,
-    latest: bool,
-    fetched: Option<&str>,
-    assembly: bool,
-) -> Envelope {
+pub fn catalog_drift(root: &Path, latest: bool, fetched: Option<&str>, assembly: bool) -> Envelope {
     let mut targets: Vec<String> = Vec::new();
     if let Some(f) = fetched {
         targets.push(f.to_string());
@@ -234,10 +195,8 @@ pub fn catalog_drift(
         }
     }
     if targets.is_empty() {
-        return Envelope::new("fetch.drift", 2).with_errors(vec![Diagnostic::error(
-            "E_INPUT",
-            "需 --fetched <路径> 或 --latest",
-        )]);
+        return Envelope::new("fetch.drift", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "需 --fetched <路径> 或 --latest")]);
     }
     let snap = &targets[0];
     let p = if Path::new(snap).is_absolute() {
@@ -246,17 +205,13 @@ pub fn catalog_drift(
         root.join(snap)
     };
     let Some(text) = read_file(&p) else {
-        return Envelope::new("fetch.drift", 2).with_errors(vec![Diagnostic::error(
-            "E_INPUT",
-            format!("快照不存在：{snap}"),
-        )]);
+        return Envelope::new("fetch.drift", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", format!("快照不存在：{snap}"))]);
     };
     let upstream = parser::parse_catalog_full(&text);
     let Some(baseline) = load_json(&root.join("baseline").join("catalog.json")) else {
-        return Envelope::new("fetch.drift", 2).with_errors(vec![Diagnostic::error(
-            "E_INPUT",
-            "baseline/catalog.json 不可读",
-        )]);
+        return Envelope::new("fetch.drift", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "baseline/catalog.json 不可读")]);
     };
     let summary = read_file(&root.join("zh").join("SUMMARY.md"))
         .map(|t| slugs_from_md(&t))
@@ -271,12 +226,7 @@ pub fn catalog_drift(
             .join("001-sep-sync-pipeline")
             .join("catalog-verdict.json"),
     ) {
-        for r in vd
-            .get("remove")
-            .and_then(|x| x.as_array())
-            .into_iter()
-            .flatten()
-        {
+        for r in vd.get("remove").and_then(|x| x.as_array()).into_iter().flatten() {
             if let Some(p) = r.get("path").and_then(|x| x.as_str()) {
                 let base = p.rsplit('/').next().unwrap_or(p);
                 let stem = base.rsplit('.').next().unwrap_or(base);
@@ -290,15 +240,9 @@ pub fn catalog_drift(
             .map(|x| x.to_string_lossy().to_string())
             .unwrap_or_default()
     );
-    let changed = rep
-        .get("changed")
-        .and_then(|x| x.as_bool())
-        .unwrap_or(false);
+    let changed = rep.get("changed").and_then(|x| x.as_bool()).unwrap_or(false);
     if assembly {
-        let snap_name = p
-            .file_name()
-            .map_or("", |x| x.to_str().unwrap_or(""))
-            .to_string();
+        let snap_name = p.file_name().map_or("", |x| x.to_str().unwrap_or("")).to_string();
         rep["assembly"] = assembly_check(root, &snap_name);
     }
     Envelope::new("fetch.drift", if changed { 1 } else { 0 }).with_data(rep)
@@ -321,17 +265,11 @@ fn assembly_check(root: &Path, snap_name: &str) -> Value {
     let acc = dir.join("account.json");
     let to_s = |p: &Path| p.to_string_lossy().to_string();
     let result = (|| -> Value {
-        let b = crate::rebuild_catalog::build(
-            root,
-            Some(snap_name),
-            Some(&to_s(&skel)),
-            Some(&to_s(&resid)),
-        );
+        let b = crate::rebuild_catalog::build(root, Some(snap_name), Some(&to_s(&skel)), Some(&to_s(&resid)));
         if b.exit_code != 0 {
             return json!({"ok": false, "error": "build 失败（残差超出 A5 准入谓词或对齐失败）"});
         }
-        let a =
-            crate::rebuild_catalog::build_catalog_ledger(root, Some(snap_name), Some(&to_s(&acc)));
+        let a = crate::rebuild_catalog::build_catalog_ledger(root, Some(snap_name), Some(&to_s(&acc)));
         if a.exit_code != 0 {
             return json!({"ok": false, "error": "build-account 失败"});
         }
@@ -373,8 +311,7 @@ pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
     ) {
         Ok(x) => x,
         Err(e) => {
-            return Envelope::new("fetch.catalog", 1)
-                .with_errors(vec![Diagnostic::error("E_FETCH", e.to_string())]);
+            return Envelope::new("fetch.catalog", 1).with_errors(vec![Diagnostic::error("E_FETCH", e.to_string())]);
         }
     };
     if status != 200 {
@@ -391,12 +328,7 @@ pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
         .and_then(|x| x.as_array())
         .cloned()
         .unwrap_or_default();
-    items.sort_by_key(|it| {
-        it.get("slug")
-            .and_then(|s| s.as_str())
-            .unwrap_or("")
-            .to_string()
-    });
+    items.sort_by_key(|it| it.get("slug").and_then(|s| s.as_str()).unwrap_or("").to_string());
     let mut alias_rows: Vec<Value> = full
         .get("alias_rows")
         .and_then(|x| x.as_array())
@@ -444,8 +376,7 @@ pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
             .collect();
         snaps.sort();
         if let Some(prev_name) = snaps.last() {
-            if let Some(prev_text) = read_file(&root.join("html").join("_catalog").join(prev_name))
-            {
+            if let Some(prev_text) = read_file(&root.join("html").join("_catalog").join(prev_name)) {
                 let prev = parser::parse_catalog(&prev_text);
                 let prev_map: std::collections::BTreeMap<String, Value> = prev
                     .iter()
@@ -468,25 +399,15 @@ pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
                             .map(|s| (s.to_string(), i.clone()))
                     })
                     .collect();
-                let added: Vec<String> = cur_map
-                    .keys()
-                    .filter(|k| !prev_map.contains_key(*k))
-                    .cloned()
-                    .collect();
-                let removed: Vec<String> = prev_map
-                    .keys()
-                    .filter(|k| !cur_map.contains_key(*k))
-                    .cloned()
-                    .collect();
+                let added: Vec<String> = cur_map.keys().filter(|k| !prev_map.contains_key(*k)).cloned().collect();
+                let removed: Vec<String> = prev_map.keys().filter(|k| !cur_map.contains_key(*k)).cloned().collect();
                 let mut renamed = Vec::new();
                 let mut alias_changed = Vec::new();
                 for slug in cur_map.keys() {
                     if let Some(p) = prev_map.get(slug) {
                         let c = &cur_map[slug];
                         if p.get("title") != c.get("title") {
-                            renamed.push(
-                                json!({"slug": slug, "old": p.get("title"), "new": c.get("title")}),
-                            );
+                            renamed.push(json!({"slug": slug, "old": p.get("title"), "new": c.get("title")}));
                         }
                         let pa = p.get("alias_of").is_some_and(|x| !x.is_null());
                         let ca = c.get("alias_of").is_some_and(|x| !x.is_null());
@@ -572,29 +493,21 @@ pub fn fetch_audit(root: &Path, slugs: &[String], all: bool, no_fix: bool) -> En
         slugs.to_vec()
     } else if all {
         let Some(base) = load_json(&root.join("baseline").join("entries.json")) else {
-            return Envelope::new("fetch.audit", 2).with_errors(vec![Diagnostic::error(
-                "E_INPUT",
-                "baseline/entries.json 不可读",
-            )]);
+            return Envelope::new("fetch.audit", 2)
+                .with_errors(vec![Diagnostic::error("E_INPUT", "baseline/entries.json 不可读")]);
         };
         base.get("entries")
             .and_then(|x| x.as_array())
             .into_iter()
             .flatten()
-            .filter_map(|r| {
-                r.get("slug")
-                    .and_then(|s| s.as_str())
-                    .map(|s| s.to_string())
-            })
+            .filter_map(|r| r.get("slug").and_then(|s| s.as_str()).map(|s| s.to_string()))
             .collect()
     } else {
         Vec::new()
     };
     if targets.is_empty() {
-        return Envelope::new("fetch.audit", 2).with_errors(vec![Diagnostic::error(
-            "E_INPUT",
-            "用法: <slug>... | --all [--no-fix]",
-        )]);
+        return Envelope::new("fetch.audit", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "用法: <slug>... | --all [--no-fix]")]);
     }
     let mut results: Vec<Value> = Vec::new();
     let mut code = 0;
@@ -606,11 +519,7 @@ pub fn fetch_audit(root: &Path, slugs: &[String], all: bool, no_fix: bool) -> En
             continue;
         }
         let refs = referenced_assets(root, &slug);
-        let missing: Vec<String> = refs
-            .iter()
-            .filter(|r| !d.join(r.as_str()).is_file())
-            .cloned()
-            .collect();
+        let missing: Vec<String> = refs.iter().filter(|r| !d.join(r.as_str()).is_file()).cloned().collect();
         let fetchable: Vec<Value> = missing
             .iter()
             .map(|r| json!({"asset": r, "http": Value::Null}))
@@ -629,9 +538,7 @@ pub fn fetch_audit(root: &Path, slugs: &[String], all: bool, no_fix: bool) -> En
         .iter()
         .filter(|r| {
             r.get("error").is_none()
-                && r.get("fixed")
-                    .and_then(|x| x.as_array())
-                    .is_some_and(|a| a.is_empty())
+                && r.get("fixed").and_then(|x| x.as_array()).is_some_and(|a| a.is_empty())
                 && r.get("missing_fetchable")
                     .and_then(|x| x.as_array())
                     .is_some_and(|a| a.is_empty())
@@ -646,11 +553,7 @@ pub fn fetch_audit(root: &Path, slugs: &[String], all: bool, no_fix: bool) -> En
                 .unwrap_or(0)
         })
         .sum();
-    let errors: Vec<Value> = results
-        .iter()
-        .filter(|r| r.get("error").is_some())
-        .cloned()
-        .collect();
+    let errors: Vec<Value> = results.iter().filter(|r| r.get("error").is_some()).cloned().collect();
     let summary = json!({
         "audited": results.len(),
         "ran_at": crate::checks::en_source::utc_now_iso(),
@@ -671,10 +574,8 @@ pub fn parse_entry_file(root: &Path, path: &str) -> Envelope {
         root.join(path)
     };
     let Some(text) = read_file(&p) else {
-        return Envelope::new("fetch.entry.parse", 2).with_errors(vec![Diagnostic::error(
-            "E_INPUT",
-            format!("文件不存在：{path}"),
-        )]);
+        return Envelope::new("fetch.entry.parse", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", format!("文件不存在：{path}"))]);
     };
     Envelope::new("fetch.entry.parse", EXIT_OK).with_data(parser::parse_entry(&text))
 }
@@ -686,10 +587,8 @@ pub fn parse_catalog_file(root: &Path, path: &str) -> Envelope {
         root.join(path)
     };
     let Some(text) = read_file(&p) else {
-        return Envelope::new("fetch.catalog.parse", 2).with_errors(vec![Diagnostic::error(
-            "E_INPUT",
-            format!("文件不存在：{path}"),
-        )]);
+        return Envelope::new("fetch.catalog.parse", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", format!("文件不存在：{path}"))]);
     };
     Envelope::new("fetch.catalog.parse", EXIT_OK).with_data(parser::parse_catalog_full(&text))
 }
@@ -716,11 +615,7 @@ pub(super) fn select_slugs(
                 .into_iter()
                 .flatten()
                 .filter(|it| it.get("alias_of").is_none_or(|a| a.is_null()))
-                .filter_map(|it| {
-                    it.get("slug")
-                        .and_then(|s| s.as_str())
-                        .map(|s| s.to_string())
-                })
+                .filter_map(|it| it.get("slug").and_then(|s| s.as_str()).map(|s| s.to_string()))
                 .collect();
             v.sort();
             v
@@ -775,8 +670,7 @@ pub fn fetch_all(
 ) -> Envelope {
     let cfg = config.unwrap_or("B");
     if cfg != "A" && cfg != "B" {
-        return Envelope::new("fetch", 2)
-            .with_errors(vec![Diagnostic::error("E_INPUT", "--config 只能是 A 或 B")]);
+        return Envelope::new("fetch", 2).with_errors(vec![Diagnostic::error("E_INPUT", "--config 只能是 A 或 B")]);
     }
     if !dry_run {
         return all::run(root, only, config, limit, resume, no_convert);

@@ -11,7 +11,7 @@
 //! - 不比对 stderr：Python 工具的进度行属展示层，Rust 的结构化告警在
 //!   `warnings`，数据契约由 `data` 承担。`timeout` 只能事后判定，不能中断。
 
-use crate::{Cli, Diagnostic, Envelope, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use crate::{Cli, Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use clap::Parser;
 use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
@@ -72,7 +72,7 @@ pub fn run(root: &Path, case: Option<&str>, all: bool, list: bool, check_map: bo
         Ok(cases) => cases,
         Err(err) => {
             return Envelope::new("golden", EXIT_INPUT_MISSING)
-                .with_errors(vec![Diagnostic::error("E_GOLDEN_CASES", err)])
+                .with_errors(vec![Diagnostic::error("E_GOLDEN_CASES", err)]);
         }
     };
 
@@ -100,11 +100,7 @@ pub fn run(root: &Path, case: Option<&str>, all: bool, list: bool, check_map: bo
                 Err(err) => unmapped.push(format!("{name}（meta 读取失败：{err}）")),
             }
         }
-        let exit = if unmapped.is_empty() {
-            EXIT_OK
-        } else {
-            EXIT_VIOLATION
-        };
+        let exit = if unmapped.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
         let data = json!({
             "cases": cases.len(),
             "mapped": cases.len() - unmapped.len(),
@@ -115,33 +111,26 @@ pub fn run(root: &Path, case: Option<&str>, all: bool, list: bool, check_map: bo
 
     let selected: Vec<(String, PathBuf)> = if let Some(name) = case {
         if !valid_case_name(name) {
-            return Envelope::new("golden", EXIT_INPUT_MISSING).with_errors(vec![
-                Diagnostic::error("E_GOLDEN_NAME", format!("非法案例名：{name}")),
-            ]);
+            return Envelope::new("golden", EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_GOLDEN_NAME", format!("非法案例名：{name}"))]);
         }
         match cases.iter().find(|(n, _)| n == name) {
             Some((n, dir)) => vec![(n.clone(), dir.clone())],
             None => {
-                return Envelope::new("golden", EXIT_INPUT_MISSING).with_errors(vec![
-                    Diagnostic::error("E_GOLDEN_CASE", format!("案例不存在：{name}")),
-                ]);
+                return Envelope::new("golden", EXIT_INPUT_MISSING)
+                    .with_errors(vec![Diagnostic::error("E_GOLDEN_CASE", format!("案例不存在：{name}"))]);
             }
         }
     } else if all {
         cases.clone()
     } else {
-        return Envelope::new("golden", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error(
-                "E_GOLDEN_ARG",
-                "缺少案例名或 --all；列案例用 --list，校验映射用 --check-map",
-            ),
-        ]);
+        return Envelope::new("golden", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_GOLDEN_ARG",
+            "缺少案例名或 --all；列案例用 --list，校验映射用 --check-map",
+        )]);
     };
 
-    let results: Vec<CaseResult> = selected
-        .iter()
-        .map(|(name, dir)| replay(root, name, dir))
-        .collect();
+    let results: Vec<CaseResult> = selected.iter().map(|(name, dir)| replay(root, name, dir)).collect();
     let failed = results.iter().filter(|r| !r.ok).count();
     let report = Report {
         cases: results.len(),
@@ -149,11 +138,7 @@ pub fn run(root: &Path, case: Option<&str>, all: bool, list: bool, check_map: bo
         failed,
         results,
     };
-    let exit = if failed == 0 {
-        EXIT_OK
-    } else {
-        EXIT_VIOLATION
-    };
+    let exit = if failed == 0 { EXIT_OK } else { EXIT_VIOLATION };
     Envelope::new("golden", exit).with_data(json!(report))
 }
 
@@ -176,15 +161,12 @@ fn case_dirs(root: &Path) -> Result<Vec<(String, PathBuf)>, String> {
 }
 
 fn read_meta(dir: &Path) -> Result<Meta, String> {
-    let raw =
-        fs::read_to_string(dir.join("meta.json")).map_err(|e| format!("读 meta.json 失败：{e}"))?;
+    let raw = fs::read_to_string(dir.join("meta.json")).map_err(|e| format!("读 meta.json 失败：{e}"))?;
     serde_json::from_str(&raw).map_err(|e| format!("解析 meta.json 失败：{e}"))
 }
 
 fn has_mapping(meta: &Meta) -> bool {
-    meta.sep_command
-        .as_ref()
-        .is_some_and(|argv| !argv.is_empty())
+    meta.sep_command.as_ref().is_some_and(|argv| !argv.is_empty())
 }
 
 fn valid_case_name(name: &str) -> bool {
@@ -211,11 +193,7 @@ fn replay(root: &Path, name: &str, dir: &Path) -> CaseResult {
     }
     let mode = meta.compare_mode.as_deref().unwrap_or("canonical-json");
     if mode != "canonical-json" {
-        return fail(
-            name,
-            true,
-            vec![format!("compare_mode={mode} 尚未在 Rust 回放器实现")],
-        );
+        return fail(name, true, vec![format!("compare_mode={mode} 尚未在 Rust 回放器实现")]);
     }
     let argv = meta.sep_command.clone().unwrap_or_default();
     if argv.iter().any(|a| a == "--json") {
@@ -232,9 +210,8 @@ fn replay(root: &Path, name: &str, dir: &Path) -> CaseResult {
     }
     let expected: Expected = match fs::read_to_string(dir.join("expected.json"))
         .map_err(|e| format!("读 expected.json 失败：{e}"))
-        .and_then(|raw| {
-            serde_json::from_str(&raw).map_err(|e| format!("解析 expected.json 失败：{e}"))
-        }) {
+        .and_then(|raw| serde_json::from_str(&raw).map_err(|e| format!("解析 expected.json 失败：{e}")))
+    {
         Ok(expected) => expected,
         Err(err) => return fail(name, true, vec![err]),
     };
@@ -266,13 +243,7 @@ fn replay(root: &Path, name: &str, dir: &Path) -> CaseResult {
         drop_dynamic(&mut want, &path);
         drop_dynamic(&mut got, &path);
     }
-    diff(
-        &want,
-        &got,
-        meta.float_tolerance.unwrap_or(0.0),
-        "$",
-        &mut failures,
-    );
+    diff(&want, &got, meta.float_tolerance.unwrap_or(0.0), "$", &mut failures);
     CaseResult {
         case: name.to_string(),
         ok: failures.is_empty(),
@@ -420,10 +391,7 @@ mod tests {
 
     #[test]
     fn tokens_expand_array_markers() {
-        assert_eq!(
-            tokens("reports.[].checked_at"),
-            vec!["reports", "[]", "checked_at"]
-        );
+        assert_eq!(tokens("reports.[].checked_at"), vec!["reports", "[]", "checked_at"]);
         assert_eq!(tokens("a[].b[]"), vec!["a", "[]", "b", "[]"]);
         assert!(tokens("").is_empty());
     }

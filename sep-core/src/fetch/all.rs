@@ -22,11 +22,7 @@ fn flog(root: &Path, rec: &Value) {
         let _ = std::fs::create_dir_all(parent);
     }
     use std::io::Write;
-    if let Ok(mut f) = std::fs::OpenOptions::new()
-        .create(true)
-        .append(true)
-        .open(p)
-    {
+    if let Ok(mut f) = std::fs::OpenOptions::new().create(true).append(true).open(p) {
         let _ = writeln!(f, "{rec}");
     }
 }
@@ -59,8 +55,7 @@ pub fn run(
         "A" => 16usize,
         "B" => 64usize,
         _ => {
-            return Envelope::new("fetch", 2)
-                .with_errors(vec![Diagnostic::error("E_INPUT", "--config 只能是 A 或 B")]);
+            return Envelope::new("fetch", 2).with_errors(vec![Diagnostic::error("E_INPUT", "--config 只能是 A 或 B")]);
         }
     };
     let (slugs, _skipped) = match super::select_slugs(root, only, limit, resume) {
@@ -85,8 +80,7 @@ pub fn run(
     {
         Ok(rt) => rt,
         Err(err) => {
-            return Envelope::new("fetch", 3)
-                .with_errors(vec![Diagnostic::error("E_TOKIO", err.to_string())]);
+            return Envelope::new("fetch", 3).with_errors(vec![Diagnostic::error("E_TOKIO", err.to_string())]);
         }
     };
     let results: Vec<(String, Value)> = runtime.block_on(async {
@@ -150,8 +144,7 @@ pub fn run(
                             .unwrap_or(0)
                     );
                     entry["missing"] = rec.get("missing").cloned().unwrap_or(Value::Null);
-                    entry["archive_edition"] =
-                        rec.get("archive_edition").cloned().unwrap_or(Value::Null);
+                    entry["archive_edition"] = rec.get("archive_edition").cloned().unwrap_or(Value::Null);
                     to_convert.push(slug.clone());
                 }
                 Err(e) => {

@@ -13,12 +13,9 @@ use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
 static DATE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b\d{4}-\d{2}-\d{2}\b").unwrap());
-static RANGE_ASCII: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(\d+(?:[.,]\d+)?)-(\d+(?:[.,]\d+)?)").unwrap());
-static RANGE_ENDASH: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(\d+(?:[.,]\d+)?)–(\d+(?:[.,]\d+)?)").unwrap());
-static RANGE_TILDE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(\d+(?:[.,]\d+)?)~(\d+(?:[.,]\d+)?)").unwrap());
+static RANGE_ASCII: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(\d+(?:[.,]\d+)?)-(\d+(?:[.,]\d+)?)").unwrap());
+static RANGE_ENDASH: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(\d+(?:[.,]\d+)?)–(\d+(?:[.,]\d+)?)").unwrap());
+static RANGE_TILDE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(\d+(?:[.,]\d+)?)~(\d+(?:[.,]\d+)?)").unwrap());
 static HALF: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\u4e00-\u9fff][,;:?!]").unwrap());
 static QUOTE_GAP: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"[“”][ \t]+[\u4e00-\u9fff]|[\u4e00-\u9fff][ \t]+[“”]").unwrap());
@@ -110,14 +107,7 @@ fn line_of_chars(masked: &[char], pos: usize) -> usize {
     masked[..pos].iter().filter(|c| **c == '\n').count() + 1
 }
 
-fn add(
-    rules: &Rules,
-    masked: &[char],
-    issues: &mut Vec<Issue>,
-    rule: &'static str,
-    pos: usize,
-    detail: String,
-) {
+fn add(rules: &Rules, masked: &[char], issues: &mut Vec<Issue>, rule: &'static str, pos: usize, detail: String) {
     issues.push(Issue {
         rule,
         clause: Some(rules.clauses.get(rule).cloned().unwrap_or_default()),
@@ -164,10 +154,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
         }
     }
     for (i, ch) in chars.iter().enumerate() {
-        if *ch == '\''
-            && !(i > 0 && is_latin(chars[i - 1]))
-            && !(i + 1 < chars.len() && is_latin(chars[i + 1]))
-        {
+        if *ch == '\'' && !(i > 0 && is_latin(chars[i - 1])) && !(i + 1 < chars.len() && is_latin(chars[i + 1])) {
             add(
                 rules,
                 &chars,
@@ -197,12 +184,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
             if *ch == left.chars().next().unwrap() {
                 stack.push(i);
             } else if *ch == right.chars().next().unwrap() {
-                if right == "’"
-                    && i > 0
-                    && i + 1 < chars.len()
-                    && is_latin(chars[i - 1])
-                    && is_latin(chars[i + 1])
-                {
+                if right == "’" && i > 0 && i + 1 < chars.len() && is_latin(chars[i - 1]) && is_latin(chars[i + 1]) {
                     continue;
                 }
                 if stack.pop().is_none() {
@@ -211,14 +193,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
             }
         }
         for i in idx {
-            add(
-                rules,
-                &chars,
-                &mut issues,
-                rule,
-                i,
-                format!("{left}{right} 右先于左"),
-            );
+            add(rules, &chars, &mut issues, rule, i, format!("{left}{right} 右先于左"));
         }
         if let Some(first) = stack.first() {
             add(
@@ -394,9 +369,7 @@ fn scan_text(text: &str, slug: &str, rules: &Rules) -> Manifest {
 }
 
 fn report_path(root: &Path, slug: &str) -> PathBuf {
-    root.join("state")
-        .join("axis")
-        .join(format!("{slug}.punct.json"))
+    root.join("state").join("axis").join(format!("{slug}.punct.json"))
 }
 
 fn merge(root: &Path, fresh: &mut Manifest) {
@@ -407,30 +380,13 @@ fn merge(root: &Path, fresh: &mut Manifest) {
         return;
     };
     let mut old: HashMap<(String, u64, String), String> = HashMap::new();
-    for it in data
-        .get("issues")
-        .and_then(|x| x.as_array())
-        .into_iter()
-        .flatten()
-    {
+    for it in data.get("issues").and_then(|x| x.as_array()).into_iter().flatten() {
         let k = (
-            it.get("rule")
-                .and_then(|x| x.as_str())
-                .unwrap_or("")
-                .to_string(),
+            it.get("rule").and_then(|x| x.as_str()).unwrap_or("").to_string(),
             it.get("line").and_then(|x| x.as_u64()).unwrap_or(0),
-            it.get("detail")
-                .and_then(|x| x.as_str())
-                .unwrap_or("")
-                .to_string(),
+            it.get("detail").and_then(|x| x.as_str()).unwrap_or("").to_string(),
         );
-        old.insert(
-            k,
-            it.get("verdict")
-                .and_then(|x| x.as_str())
-                .unwrap_or("")
-                .to_string(),
-        );
+        old.insert(k, it.get("verdict").and_then(|x| x.as_str()).unwrap_or("").to_string());
     }
     for it in &mut fresh.issues {
         let k = (it.rule.to_string(), it.line as u64, it.detail.clone());
@@ -450,12 +406,7 @@ fn gate(root: &Path, slug: &str, rules: &Rules) -> Vec<String> {
         return vec!["报告缺失：先跑 --init".to_string()];
     };
     let mut probs = Vec::new();
-    for it in data
-        .get("issues")
-        .and_then(|x| x.as_array())
-        .into_iter()
-        .flatten()
-    {
+    for it in data.get("issues").and_then(|x| x.as_array()).into_iter().flatten() {
         let rule = it.get("rule").and_then(|x| x.as_str()).unwrap_or("");
         let verdict = it.get("verdict").and_then(|x| x.as_str()).unwrap_or("");
         if rules.hard.contains(rule) && (verdict.is_empty() || verdict == "pending") {
@@ -471,17 +422,10 @@ fn gate(root: &Path, slug: &str, rules: &Rules) -> Vec<String> {
     probs
 }
 
-pub fn run(
-    root: &Path,
-    paths: Option<&[String]>,
-    init: bool,
-    gate_flag: bool,
-    out: Option<&str>,
-) -> Envelope {
+pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, out: Option<&str>) -> Envelope {
     let targets = axis::target_paths(root, paths);
     if targets.is_empty() && paths.is_some() {
-        return Envelope::new("audit.punct", 2)
-            .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+        return Envelope::new("audit.punct", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
     let rules = load_rules(root);
     let mut files = Vec::new();
@@ -534,8 +478,7 @@ pub fn run(
             let _ = fs::write(root.join(out), text + "\n");
         }
     }
-    let mut envelope = Envelope::new("audit.punct", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope = Envelope::new("audit.punct", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_PUNCT",

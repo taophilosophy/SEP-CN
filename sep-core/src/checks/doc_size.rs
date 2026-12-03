@@ -55,9 +55,7 @@ fn posix(path: &Path) -> String {
 }
 
 fn rel(root: &Path, path: &Path) -> String {
-    path.strip_prefix(root)
-        .map(posix)
-        .unwrap_or_else(|_| posix(path))
+    path.strip_prefix(root).map(posix).unwrap_or_else(|_| posix(path))
 }
 
 fn is_exempt(rel: &str) -> bool {
@@ -162,8 +160,7 @@ fn scan(root: &Path) -> Result<Vec<(String, usize, usize)>, String> {
 
 pub fn run(root: &Path) -> Envelope {
     if !root.is_dir() {
-        return Envelope::new("check.doc-size", 2)
-            .with_errors(vec![Diagnostic::error("E_INPUT", "根目录不存在")]);
+        return Envelope::new("check.doc-size", 2).with_errors(vec![Diagnostic::error("E_INPUT", "根目录不存在")]);
     }
     let rows = match scan(root) {
         Ok(rows) => rows,
@@ -205,8 +202,8 @@ pub fn run(root: &Path) -> Envelope {
     } else {
         EXIT_VIOLATION
     };
-    let mut envelope = Envelope::new("check.doc-size", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("check.doc-size", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if !report.violations.is_empty() {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_DOC_SIZE",
@@ -237,19 +234,10 @@ mod tests {
 
     #[test]
     fn rule_limits_are_stricter() {
-        assert_eq!(
-            limits_for("rules/01-repository-structure.md"),
-            (300, 30 * 1024)
-        );
-        assert_eq!(
-            limits_for("rules/05-ci-and-tools.md"),
-            (300, 30 * 1024)
-        );
+        assert_eq!(limits_for("rules/01-repository-structure.md"), (300, 30 * 1024));
+        assert_eq!(limits_for("rules/05-ci-and-tools.md"), (300, 30 * 1024));
         assert_eq!(limits_for("rules/README.md"), (1000, 102400));
-        assert_eq!(
-            limits_for("rules/adr/0005-目录重建.md"),
-            (1000, 102400)
-        );
+        assert_eq!(limits_for("rules/adr/0005-目录重建.md"), (1000, 102400));
         assert_eq!(limits_for("specs/064/tasks.md"), (1000, 102400));
     }
 
@@ -257,23 +245,17 @@ mod tests {
     fn registry_and_daily_reports_are_exempt() {
         assert!(is_exempt("zh/PROGRESS.md"));
         assert!(is_exempt("zh/shu-yu-biao.md"));
-        assert!(is_exempt(
-            "specs/008-terminology-campaign/results/audit-2026-11-18.md"
-        ));
+        assert!(is_exempt("specs/008-terminology-campaign/results/audit-2026-11-18.md"));
         assert!(is_exempt(
             "specs/016-mulu-history-recategorize/results/mu-lu-s.preview.md"
         ));
         assert!(!is_exempt("specs/064-flow-spec-audit/tasks.md"));
-        assert!(!is_exempt(
-            "specs/008-terminology-campaign/results/audit-all.md"
-        ));
+        assert!(!is_exempt("specs/008-terminology-campaign/results/audit-all.md"));
         assert!(!is_exempt(
             "specs/008-terminology-campaign/results/audit-2026-11-12.json"
         ));
         assert!(!is_exempt("mu-lu-s.preview.md"));
-        assert!(!is_exempt(
-            "specs/016-mulu-history-recategorize/results/scheme.md"
-        ));
+        assert!(!is_exempt("specs/016-mulu-history-recategorize/results/scheme.md"));
         assert!(!is_exempt(
             "specs/016-mulu-history-recategorize/results/mu-lu-s.preview.md.bak"
         ));
@@ -286,7 +268,10 @@ mod tests {
         fs::write(root.join("a.md"), "一行\n两行\n").expect("写 a.md 失败");
         fs::write(root.join("rules/b.md"), "x\n").expect("写 b.md 失败");
         let rows = scan(&root).expect("扫描失败");
-        assert_eq!(rows, vec![("a.md".to_string(), 2, 14), ("rules/b.md".to_string(), 1, 2)]);
+        assert_eq!(
+            rows,
+            vec![("a.md".to_string(), 2, 14), ("rules/b.md".to_string(), 1, 2)]
+        );
         fs::remove_dir_all(&root).expect("清理临时目录失败");
     }
 }

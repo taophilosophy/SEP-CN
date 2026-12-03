@@ -3,7 +3,7 @@
 //! 六项检查：坏链、路径不在 SUMMARY、覆盖缺口分类、共有路径标题不一致、
 //! 重复收录、空节（整子树无条目）。硬错误为坏链／不在 SUMMARY／标题不一致／空节。
 
-use crate::{Envelope, EXIT_OK, EXIT_VIOLATION};
+use crate::{EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use std::collections::BTreeMap;
@@ -13,12 +13,9 @@ use std::sync::LazyLock;
 const SUMMARY: &str = "zh/SUMMARY.md";
 const MULU: &str = "zh/mu-lu-s.md";
 
-static SUMMARY_LINE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^\s*\* \[(.*)\]\(([^)]*)\)\s*$").unwrap());
-static MULU_LINK_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\[((?:\\.|[^\\\]])*)\]\(([^)]*)\)").unwrap());
-static FAKE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\s+—\s*see\s+(.*)$").unwrap());
+static SUMMARY_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*\* \[(.*)\]\(([^)]*)\)\s*$").unwrap());
+static MULU_LINK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[((?:\\.|[^\\\]])*)\]\(([^)]*)\)").unwrap());
+static FAKE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+—\s*see\s+(.*)$").unwrap());
 static HEAD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(#{1,6}) (.+?)\s*$").unwrap());
 static ENTRY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*\* \[").unwrap());
 
@@ -105,11 +102,7 @@ pub fn run(root: &Path) -> Envelope {
         }
     }
 
-    let not_in_summary: Vec<String> = mulu
-        .keys()
-        .filter(|p| !summary.contains_key(*p))
-        .cloned()
-        .collect();
+    let not_in_summary: Vec<String> = mulu.keys().filter(|p| !summary.contains_key(*p)).cloned().collect();
 
     let mut fake: Vec<String> = Vec::new();
     let mut alias: Vec<String> = Vec::new();
@@ -130,7 +123,8 @@ pub fn run(root: &Path) -> Envelope {
         }
     }
 
-    let mut title_diff: Vec<Value> = Vec::new();    for p in summary.keys() {
+    let mut title_diff: Vec<Value> = Vec::new();
+    for p in summary.keys() {
         let Some(titles) = mulu.get(p) else {
             continue;
         };
@@ -176,16 +170,9 @@ pub fn run(root: &Path) -> Envelope {
         }
     }
 
-    let missing_total = summary
-        .keys()
-        .filter(|p| !mulu.contains_key(*p))
-        .count();
+    let missing_total = summary.keys().filter(|p| !mulu.contains_key(*p)).count();
     let hard = broken.len() + not_in_summary.len() + title_diff.len() + empty_sections.len();
-    let code = if hard == 0 {
-        EXIT_OK
-    } else {
-        EXIT_VIOLATION
-    };
+    let code = if hard == 0 { EXIT_OK } else { EXIT_VIOLATION };
     Envelope::new("check.mulu", code).with_data(json!({
         "summary_paths": summary.len(),
         "mulu_paths": mulu.len(),
@@ -206,6 +193,5 @@ pub fn run(root: &Path) -> Envelope {
 }
 
 fn err_env(msg: String) -> Envelope {
-    Envelope::new("check.mulu", crate::EXIT_DATA_ERROR)
-        .with_errors(vec![crate::Diagnostic::error("E_MULU", msg)])
+    Envelope::new("check.mulu", crate::EXIT_DATA_ERROR).with_errors(vec![crate::Diagnostic::error("E_MULU", msg)])
 }

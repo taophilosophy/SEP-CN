@@ -7,9 +7,8 @@
 //! 硬约束：零 unsafe（crate 级 `forbid(unsafe_code)`）；写入走
 //! 「序列化→临时文件→读回比对→原子替换→再读回比对」，不留半截文件。
 
-
 use crate::journal::{self, Registry};
-use crate::{checks, EXIT_OK};
+use crate::{EXIT_OK, checks};
 use serde_json::{Map, Value, json};
 use sha2::{Digest, Sha256};
 use std::collections::{HashMap, HashSet};
@@ -154,11 +153,22 @@ pub fn to_pretty(v: &Value) -> Result<Vec<u8>, String> {
 
 /// UTC 时间戳 `%Y-%m-%dT%H:%M:%SZ`（与 common.utcnow_iso 同格式）。
 pub fn now_iso() -> String {
-    let secs = SystemTime::now().duration_since(UNIX_EPOCH).map(|d| d.as_secs()).unwrap_or(0) as i64;
+    let secs = SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .map(|d| d.as_secs())
+        .unwrap_or(0) as i64;
     let days = secs.div_euclid(86_400);
     let rem = secs.rem_euclid(86_400);
     let (y, m, d) = civil_from_days(days);
-    format!("{:04}-{:02}-{:02}T{:02}:{:02}:{:02}Z", y, m, d, rem / 3600, (rem % 3600) / 60, rem % 60)
+    format!(
+        "{:04}-{:02}-{:02}T{:02}:{:02}:{:02}Z",
+        y,
+        m,
+        d,
+        rem / 3600,
+        (rem % 3600) / 60,
+        rem % 60
+    )
 }
 
 /// Howard Hinnant 的 civil_from_days（无外部依赖，避免引入 chrono）。
@@ -186,7 +196,11 @@ pub fn gate_passes(ctx: &Ctx, slug: &str) -> Result<(bool, Value), String> {
     let recs: Vec<&Value> = base
         .get("entries")
         .and_then(|e| e.as_array())
-        .map(|a| a.iter().filter(|r| r.get("slug").and_then(|s| s.as_str()) == Some(slug)).collect())
+        .map(|a| {
+            a.iter()
+                .filter(|r| r.get("slug").and_then(|s| s.as_str()) == Some(slug))
+                .collect()
+        })
         .unwrap_or_default();
 
     // 分歧账：path → 记录
@@ -251,11 +265,17 @@ pub fn gate_passes(ctx: &Ctx, slug: &str) -> Result<(bool, Value), String> {
 }
 
 fn hash_fail_is_empty(v: &Value) -> bool {
-    v.get("hash_fail").and_then(|x| x.as_array()).map(|a| a.is_empty()).unwrap_or(false)
+    v.get("hash_fail")
+        .and_then(|x| x.as_array())
+        .map(|a| a.is_empty())
+        .unwrap_or(false)
 }
 
 fn missing_is_empty(v: &Value) -> bool {
-    v.get("missing_files").and_then(|x| x.as_array()).map(|a| a.is_empty()).unwrap_or(false)
+    v.get("missing_files")
+        .and_then(|x| x.as_array())
+        .map(|a| a.is_empty())
+        .unwrap_or(false)
 }
 
 fn sha256_file(path: &Path) -> Result<String, String> {
@@ -264,7 +284,9 @@ fn sha256_file(path: &Path) -> Result<String, String> {
     let mut h = Sha256::new();
     let mut buf = [0u8; 1 << 16];
     loop {
-        let n = f.read(&mut buf).map_err(|e| format!("读失败 {}: {e}", path.display()))?;
+        let n = f
+            .read(&mut buf)
+            .map_err(|e| format!("读失败 {}: {e}", path.display()))?;
         if n == 0 {
             break;
         }
@@ -305,7 +327,11 @@ pub fn clear(ctx: &Ctx, slug: &str) -> Result<Value, String> {
         .and_then(|z| z.as_str())
         .ok_or("中文文档未指定")?
         .to_string();
-    let full = if Path::new(&zh).is_absolute() { PathBuf::from(&zh) } else { ctx.p(&zh) };
+    let full = if Path::new(&zh).is_absolute() {
+        PathBuf::from(&zh)
+    } else {
+        ctx.p(&zh)
+    };
     if !full.exists() {
         return Err(format!("中文文档缺失: {zh:?}"));
     }
@@ -318,20 +344,17 @@ pub fn clear(ctx: &Ctx, slug: &str) -> Result<Value, String> {
     fs::write(&full, new_text).map_err(|e| format!("写中文文档失败: {e}"))?;
 
     set_state(&mut task, "cleared");
-    push_step(&mut task, json!({"step": "clear", "status": "ok", "actor": "task_ops",
-        "at": now_iso(), "evidence": "baseline gate: hash_ok"}));
+    push_step(
+        &mut task,
+        json!({"step": "clear", "status": "ok", "actor": "task_ops",
+        "at": now_iso(), "evidence": "baseline gate: hash_ok"}),
+    );
     ctx.save_task(&task)?;
     Ok(task)
 }
 
 /// 1.3.1 打回 pending：质量返工或上游同步（ADR-0033/0050/0051）。
-pub fn reopen(
-    ctx: &Ctx,
-    slug: &str,
-    reason: &str,
-    actor: &str,
-    upstream_sync: bool,
-) -> Result<Value, String> {
+pub fn reopen(ctx: &Ctx, slug: &str, reason: &str, actor: &str, upstream_sync: bool) -> Result<Value, String> {
     let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
     if task.get("kind").and_then(|k| k.as_str()) != Some("retranslate") {
         return Err("reopen 仅适用于 retranslate 任务".into());
@@ -342,15 +365,15 @@ pub fn reopen(
     }
     if upstream_sync {
         if matches!(state.as_str(), "pending" | "cleared" | "done") {
-            return Err(format!(
-                "reopen --upstream-sync 适用于在途状态；当前 {state}"
-            ));
+            return Err(format!("reopen --upstream-sync 适用于在途状态；当前 {state}"));
         }
         if !is_known_state(ctx, &state)? {
             return Err(format!("未知状态 {state}（naming.json 未登记）"));
         }
     } else if state != "done" {
-        return Err(format!("reopen 要求状态 done，当前 {state}（在途件遇上游同步用 --upstream-sync，ADR-0051）"));
+        return Err(format!(
+            "reopen 要求状态 done，当前 {state}（在途件遇上游同步用 --upstream-sync，ADR-0051）"
+        ));
     }
     if let Some(b) = task.get("blockers").and_then(|x| x.as_array())
         && !b.is_empty()
@@ -441,11 +464,7 @@ fn expected_prev(
             "step {step} 的目标态 {tgt} 不属于 {kind} 状态序列（禁止跨 kind 推进，specs/040 F-01）"
         ));
     };
-    Ok(if pos == 0 {
-        None
-    } else {
-        Some(order[pos - 1].clone())
-    })
+    Ok(if pos == 0 { None } else { Some(order[pos - 1].clone()) })
 }
 
 fn axis_gate(ctx: &Ctx, step: &str, zh: &str) -> Result<(), String> {
@@ -463,18 +482,12 @@ fn axis_gate(ctx: &Ctx, step: &str, zh: &str) -> Result<(), String> {
 }
 
 fn term_gate(ctx: &Ctx) -> Result<(), String> {
-    gate_ok(
-        checks::terms::run(&ctx.root, None, None),
-        "术语一致性（s2.4 校次）",
-    )
+    gate_ok(checks::terms::run(&ctx.root, None, None), "术语一致性（s2.4 校次）")
 }
 
 fn style_gate(ctx: &Ctx, zh: &str) -> Result<(), String> {
     let paths = vec![zh.to_string()];
-    gate_ok(
-        checks::pairs::run(&ctx.root, false, true, &paths),
-        "体例轴结构/勘误",
-    )?;
+    gate_ok(checks::pairs::run(&ctx.root, false, true, &paths), "体例轴结构/勘误")?;
     gate_ok(checks::style::run(&ctx.root, &paths, false), "正文体例")
 }
 
@@ -486,10 +499,7 @@ fn audit_gate(ctx: &Ctx, zh: &str) -> Result<(), String> {
 
 fn academic_gate(ctx: &Ctx, zh: &str, step: &str) -> Result<(), String> {
     let paths = vec![zh.to_string()];
-    gate_ok(
-        checks::academic::run(&ctx.root, Some(&paths), true),
-        "学术规范",
-    )?;
+    gate_ok(checks::academic::run(&ctx.root, Some(&paths), true), "学术规范")?;
     gate_ok(
         checks::math_zh::run(&ctx.root, &paths, true),
         &format!("公式体例（{step} 校次）"),
@@ -498,14 +508,8 @@ fn academic_gate(ctx: &Ctx, zh: &str, step: &str) -> Result<(), String> {
 
 fn source_gate(ctx: &Ctx, slug: &str) -> Result<(), String> {
     let slugs = vec![slug.to_string()];
-    gate_ok(
-        checks::en_integrity::run(&ctx.root, false, &slugs),
-        "en 包完整性",
-    )?;
-    gate_ok(
-        checks::en_source::run(&ctx.root, false, &slugs),
-        "HTML 本体审计",
-    )
+    gate_ok(checks::en_integrity::run(&ctx.root, false, &slugs), "en 包完整性")?;
+    gate_ok(checks::en_source::run(&ctx.root, false, &slugs), "HTML 本体审计")
 }
 
 const PROJECT_SPEC_FIELDS: [&str; 16] = [
@@ -609,13 +613,7 @@ fn competence_gate(task: &Value, actor: &str) -> Result<(), String> {
     Ok(())
 }
 
-fn journal_append(
-    ctx: &Ctx,
-    task: &Value,
-    step: &str,
-    evidence: &str,
-    actor: &str,
-) -> Result<(), String> {
+fn journal_append(ctx: &Ctx, task: &Value, step: &str, evidence: &str, actor: &str) -> Result<(), String> {
     let reg = ctx.registry()?;
     let Some(ev) = journal::step_to_event(&reg, step, evidence, &now_iso(), actor, "main") else {
         return Ok(());
@@ -723,8 +721,7 @@ pub fn advance(
         .cloned()
         .ok_or_else(|| format!("step {step} 无目标状态"))?;
     set_state(&mut task, &target);
-    let mut rec =
-        json!({"step": step, "status": "ok", "actor": actor, "at": now_iso(), "evidence": evidence});
+    let mut rec = json!({"step": step, "status": "ok", "actor": actor, "at": now_iso(), "evidence": evidence});
     if step == "sg-03" {
         rec["mandate"] = json!(mandate);
     }
@@ -752,20 +749,13 @@ pub fn block(ctx: &Ctx, slug: &str, reason: &str) -> Result<Value, String> {
 }
 
 /// 受控状态回退（ADR-0043／0063）。
-pub fn revert_state(
-    ctx: &Ctx,
-    slug: &str,
-    to_state: &str,
-    reason: &str,
-    actor: &str,
-) -> Result<Value, String> {
+pub fn revert_state(ctx: &Ctx, slug: &str, to_state: &str, reason: &str, actor: &str) -> Result<Value, String> {
     let reg = ctx.registry()?;
     let to_state = reg.normalize_state(to_state);
     let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
-    let naming: Value = serde_json::from_str(
-        &fs::read_to_string(ctx.p("rules/naming.json")).map_err(|e| e.to_string())?,
-    )
-    .map_err(|e| e.to_string())?;
+    let naming: Value =
+        serde_json::from_str(&fs::read_to_string(ctx.p("rules/naming.json")).map_err(|e| e.to_string())?)
+            .map_err(|e| e.to_string())?;
     let targets: Vec<String> = naming["revert_checkpoints"]
         .as_array()
         .into_iter()
@@ -802,10 +792,7 @@ pub fn revert_state(
     }
     let hist = history_steps(&task, &reg);
     if to_state == "rv-01_checked" && !hist.contains("tr-04") && !hist.contains("rv-01") {
-        return Err(
-            "该任务历史无 tr-04/rv-01 记录（原 s2/s24），无法定位 rv-01 回退点（先补链，禁跳步）"
-                .into(),
-        );
+        return Err("该任务历史无 tr-04/rv-01 记录（原 s2/s24），无法定位 rv-01 回退点（先补链，禁跳步）".into());
     }
     let evidence = format!("回退到 {to_state}；依据：{reason}");
     push_step(
@@ -863,10 +850,7 @@ pub fn plan(ctx: &Ctx) -> Result<Value, String> {
     let mut prev_obj = Map::new();
     for k in keys {
         steps_obj.insert(k.clone(), json!(steps[k]));
-        prev_obj.insert(
-            k.clone(),
-            json!(expected_prev(&order, &steps, "retranslate", k)?),
-        );
+        prev_obj.insert(k.clone(), json!(expected_prev(&order, &steps, "retranslate", k)?));
     }
     Ok(json!({
         "order": order,
@@ -876,7 +860,8 @@ pub fn plan(ctx: &Ctx) -> Result<Value, String> {
 }
 
 /// 审校能力记录（ISO 17100 3.1.3–3.1.7）。
-pub fn competence(    ctx: &Ctx,
+pub fn competence(
+    ctx: &Ctx,
     slug: &str,
     actor: &str,
     qualification: &str,
@@ -900,10 +885,7 @@ pub fn competence(    ctx: &Ctx,
         .filter(|k| rec[*k].as_str().unwrap_or("").is_empty())
         .collect();
     if !miss.is_empty() {
-        return Err(format!(
-            "competence 缺项 {}（ISO 17100 3.1.3–3.1.7）",
-            miss.join("/")
-        ));
+        return Err(format!("competence 缺项 {}（ISO 17100 3.1.3–3.1.7）", miss.join("/")));
     }
     if !task["competences"].is_object() {
         task["competences"] = json!({});
@@ -936,8 +918,7 @@ fn build_project_spec(pe_level: &str) -> Value {
 
 fn version_pin(ctx: &Ctx, slug: &str) -> Result<Value, String> {
     let path = ctx.p("baseline/entries.json");
-    let text = fs::read_to_string(&path)
-        .map_err(|_| "baseline/entries.json 不存在，先建立基线".to_string())?;
+    let text = fs::read_to_string(&path).map_err(|_| "baseline/entries.json 不存在，先建立基线".to_string())?;
     let base: Value = serde_json::from_str(&text).map_err(|e| e.to_string())?;
     let rec = base["entries"]
         .as_array()
@@ -1118,8 +1099,7 @@ mod tests {
     fn advance_rejects_skip_and_accepts_cleared() {
         let root = setup("advance");
         let ctx = Ctx::new(&root);
-        let mut task: Value =
-            serde_json::from_str(&fs::read_to_string(root.join("tasks/a/a.json")).unwrap()).unwrap();
+        let mut task: Value = serde_json::from_str(&fs::read_to_string(root.join("tasks/a/a.json")).unwrap()).unwrap();
         task["state"] = json!("pending");
         ctx.save_task(&task).unwrap();
         let err = advance(&ctx, "a", "s1", "tester", "evidence", false, "").unwrap_err();

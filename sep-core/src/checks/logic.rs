@@ -18,47 +18,25 @@ static OPERATORS: LazyLock<Vec<(&'static str, Regex)>> = LazyLock::new(|| {
     vec![
         ("all", Regex::new(r"(?i)\b(all|every|each)\b").unwrap()),
         ("some", Regex::new(r"(?i)\b(some|several|a few)\b").unwrap()),
-        (
-            "no",
-            Regex::new(r"(?i)\b(no|none|nobody|nothing)\b").unwrap(),
-        ),
+        ("no", Regex::new(r"(?i)\b(no|none|nobody|nothing)\b").unwrap()),
         ("not", Regex::new(r"(?i)\b(not|never)\b").unwrap()),
-        (
-            "if",
-            Regex::new(r"(?i)\b(if|provided that|in case)\b").unwrap(),
-        ),
+        ("if", Regex::new(r"(?i)\b(if|provided that|in case)\b").unwrap()),
         ("unless", Regex::new(r"(?i)\b(unless)\b").unwrap()),
-        (
-            "must",
-            Regex::new(r"(?i)\b(must|has to|have to)\b").unwrap(),
-        ),
+        ("must", Regex::new(r"(?i)\b(must|has to|have to)\b").unwrap()),
         ("should", Regex::new(r"(?i)\b(should|ought)\b").unwrap()),
         ("may", Regex::new(r"(?i)\b(may|might|can)\b").unwrap()),
     ]
 });
 static ZH: LazyLock<Vec<(&'static str, Vec<Regex>)>> = LazyLock::new(|| {
-    let mk =
-        |pats: &[&str]| -> Vec<Regex> { pats.iter().map(|p| Regex::new(p).unwrap()).collect() };
+    let mk = |pats: &[&str]| -> Vec<Regex> { pats.iter().map(|p| Regex::new(p).unwrap()).collect() };
     vec![
         (
             "all",
-            mk(&[
-                "所有", "每个", "每一", "一切", "都", "全部", "凡", "均", "皆",
-            ]),
+            mk(&["所有", "每个", "每一", "一切", "都", "全部", "凡", "均", "皆"]),
         ),
         (
             "some",
-            mk(&[
-                "有些",
-                "某些",
-                "有的",
-                "一些",
-                "部分",
-                "某个",
-                "某种",
-                "若干",
-                "一部分",
-            ]),
+            mk(&["有些", "某些", "有的", "一些", "部分", "某个", "某种", "若干", "一部分"]),
         ),
         (
             "no",
@@ -69,10 +47,7 @@ static ZH: LazyLock<Vec<(&'static str, Vec<Regex>)>> = LazyLock::new(|| {
         ("unless", mk(&["除非"])),
         ("must", mk(&["必须", "务必", "一定要", "不得不", "只能"])),
         ("should", mk(&["应当", "应该", "理应", "应"])),
-        (
-            "may",
-            mk(&["可以", "可能", "也许", "或许", "能够", "能", "可"]),
-        ),
+        ("may", mk(&["可以", "可能", "也许", "或许", "能够", "能", "可"])),
     ]
 });
 static STRONG_OPS: [&str; 35] = [
@@ -112,10 +87,8 @@ static STRONG_OPS: [&str; 35] = [
     "必要",
     "当且仅当",
 ];
-static EN_NEG: LazyLock<FRegex> =
-    LazyLock::new(|| FRegex::new(r"(?i)\b(not|no|never|none)\b").unwrap());
-static EN_QUANT: LazyLock<FRegex> =
-    LazyLock::new(|| FRegex::new(r"(?i)\b(all|every|each|any|some)\b").unwrap());
+static EN_NEG: LazyLock<FRegex> = LazyLock::new(|| FRegex::new(r"(?i)\b(not|no|never|none)\b").unwrap());
+static EN_QUANT: LazyLock<FRegex> = LazyLock::new(|| FRegex::new(r"(?i)\b(all|every|each|any|some)\b").unwrap());
 static ZH_NEG: LazyLock<FRegex> = LazyLock::new(|| {
     FRegex::new(
         r"(?:并非|不是|没有|不(?!同|仅|但|断|久|妨|得|管|论|如|少|只|光|失|外|禁|觉|免|无|啻|过|由)|没|非(?!常|但|仅)|未(?!来|必))",
@@ -124,8 +97,7 @@ static ZH_NEG: LazyLock<FRegex> = LazyLock::new(|| {
 });
 static ZH_QUANT: LazyLock<FRegex> =
     LazyLock::new(|| FRegex::new(r"(所有|每个|每一|任何|任一|有些|某些|都|全部|无一)").unwrap());
-static SENT_SPLIT: LazyLock<FRegex> =
-    LazyLock::new(|| FRegex::new(r"(?<=[。！？；])\s*|(?<=[.!?])\s+").unwrap());
+static SENT_SPLIT: LazyLock<FRegex> = LazyLock::new(|| FRegex::new(r"(?<=[。！？；])\s*|(?<=[.!?])\s+").unwrap());
 
 #[derive(Debug, Serialize)]
 struct FileReport {
@@ -167,11 +139,7 @@ fn scope_seq(text: &str, neg: &FRegex, quant: &FRegex) -> Vec<&'static str> {
             continue;
         }
         if let Some((neg_first, _q)) = scope_pattern(&sent, neg, quant) {
-            seq.push(if neg_first {
-                "neg_first"
-            } else {
-                "quant_first"
-            });
+            seq.push(if neg_first { "neg_first" } else { "quant_first" });
         }
     }
     seq
@@ -183,11 +151,7 @@ fn scope_candidates(sec: &str, eloc: usize, en: &str, zloc: usize, zh: &str) -> 
     if es.is_empty() || zs.is_empty() || es == zs {
         return Vec::new();
     }
-    let signal = if es.is_disjoint(&zs) {
-        "strong"
-    } else {
-        "partial"
-    };
+    let signal = if es.is_disjoint(&zs) { "strong" } else { "partial" };
     vec![json!({
         "rule": "L-3/4 scope",
         "signal": signal,
@@ -210,11 +174,7 @@ fn is_logic_bearing(sent: &str) -> bool {
 }
 
 fn en_sections(root: &Path, slug: &str) -> Vec<(String, String)> {
-    let first = slug
-        .chars()
-        .next()
-        .map(|c| c.to_string())
-        .unwrap_or_default();
+    let first = slug.chars().next().map(|c| c.to_string()).unwrap_or_default();
     let path = root.join("en").join(first).join(format!("{slug}.md"));
     match axis::read_doc(&path) {
         Some(text) => axis::h2_sections(&text),
@@ -304,33 +264,20 @@ fn load_jsonl(path: &Path) -> Option<Vec<Value>> {
 }
 
 fn gate(root: &Path, slug: &str, rows: &[Value]) -> Vec<String> {
-    let path = root
-        .join("state")
-        .join("axis")
-        .join(format!("{slug}.logic.jsonl"));
+    let path = root.join("state").join("axis").join(format!("{slug}.logic.jsonl"));
     let Some(saved) = load_jsonl(&path) else {
         return vec!["骨架缺失：先跑 --init".to_string()];
     };
     let mut probs = Vec::new();
     if (saved.len() as f64) < 0.9 * rows.len() as f64 {
-        probs.push(format!(
-            "覆盖率不足：骨架 {} / 散句 {}",
-            saved.len(),
-            rows.len()
-        ));
+        probs.push(format!("覆盖率不足：骨架 {} / 散句 {}", saved.len(), rows.len()));
     }
     for r in &saved {
         let v = r.get("verdict").and_then(|x| x.as_str()).unwrap_or("");
         if v.is_empty() || v == "pending" {
-            let bearing = r
-                .get("logic_bearing")
-                .and_then(|x| x.as_bool())
-                .unwrap_or(true);
+            let bearing = r.get("logic_bearing").and_then(|x| x.as_bool()).unwrap_or(true);
             if bearing {
-                probs.push(format!(
-                    "{} 未裁定",
-                    r.get("id").and_then(|x| x.as_str()).unwrap_or("")
-                ));
+                probs.push(format!("{} 未裁定", r.get("id").and_then(|x| x.as_str()).unwrap_or("")));
             }
             continue;
         }
@@ -364,8 +311,7 @@ pub fn run(
 ) -> Envelope {
     let targets = axis::target_paths(root, paths);
     if targets.is_empty() && paths.is_some() {
-        return Envelope::new("audit.logic", 2)
-            .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+        return Envelope::new("audit.logic", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
     let scanned: Vec<(String, Vec<Value>, Vec<Value>, String)> = targets
         .par_iter()
@@ -422,8 +368,7 @@ pub fn run(
             let _ = fs::write(root.join(out), text + "\n");
         }
     }
-    let mut envelope = Envelope::new("audit.logic", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope = Envelope::new("audit.logic", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_LOGIC",

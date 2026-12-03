@@ -18,7 +18,9 @@ fn load(path: &Path) -> Option<Value> {
 fn scan_map(doc: &Value) -> HashMap<String, Option<bool>> {
     let mut out = HashMap::new();
     for e in doc.get("entries").and_then(|x| x.as_array()).into_iter().flatten() {
-        let Some(slug) = e.get("slug").and_then(|x| x.as_str()) else { continue };
+        let Some(slug) = e.get("slug").and_then(|x| x.as_str()) else {
+            continue;
+        };
         let v = if e.get("skipped").and_then(|x| x.as_bool()).unwrap_or(false) {
             None
         } else {
@@ -32,7 +34,9 @@ fn scan_map(doc: &Value) -> HashMap<String, Option<bool>> {
 fn page_map(doc: &Value) -> HashMap<String, String> {
     let mut out = HashMap::new();
     for e in doc.get("entries").and_then(|x| x.as_array()).into_iter().flatten() {
-        let Some(slug) = e.get("slug").and_then(|x| x.as_str()) else { continue };
+        let Some(slug) = e.get("slug").and_then(|x| x.as_str()) else {
+            continue;
+        };
         out.insert(
             slug.to_string(),
             e.get("status").and_then(|x| x.as_str()).unwrap_or("gap").to_string(),
@@ -45,16 +49,9 @@ fn lst(items: &[String]) -> String {
     if items.is_empty() {
         return "（无）".to_string();
     }
-    let mut lines: Vec<String> = items
-        .iter()
-        .take(MAX_LIST)
-        .map(|x| format!("- `{x}`"))
-        .collect();
+    let mut lines: Vec<String> = items.iter().take(MAX_LIST).map(|x| format!("- `{x}`")).collect();
     if items.len() > MAX_LIST {
-        lines.push(format!(
-            "- …另 {} 件（完整清单见报告 JSON）",
-            items.len() - MAX_LIST
-        ));
+        lines.push(format!("- …另 {} 件（完整清单见报告 JSON）", items.len() - MAX_LIST));
     }
     lines.join("\n")
 }
@@ -126,12 +123,16 @@ pub fn run(
     if let (Some(pf), Some(pb)) = (&page_fresh, &page_base) {
         page_regressed = pb
             .iter()
-            .filter(|(s, v)| !PAGE_BAD.contains(&v.as_str()) && pf.get(*s).is_some_and(|x| PAGE_BAD.contains(&x.as_str())))
+            .filter(|(s, v)| {
+                !PAGE_BAD.contains(&v.as_str()) && pf.get(*s).is_some_and(|x| PAGE_BAD.contains(&x.as_str()))
+            })
             .map(|(s, _)| s.clone())
             .collect();
         page_improved = pf
             .iter()
-            .filter(|(s, v)| !PAGE_BAD.contains(&v.as_str()) && pb.get(*s).is_some_and(|x| PAGE_BAD.contains(&x.as_str())))
+            .filter(|(s, v)| {
+                !PAGE_BAD.contains(&v.as_str()) && pb.get(*s).is_some_and(|x| PAGE_BAD.contains(&x.as_str()))
+            })
             .map(|(s, _)| s.clone())
             .collect();
         page_added = pf.keys().filter(|k| !pb.contains_key(*k)).cloned().collect();
@@ -285,7 +286,10 @@ pub fn run(
         md.push("### ⑥⑦⑧ B3.2 页面判定变动".into());
         md.push(String::new());
         if !page_regressed.is_empty() {
-            md.push(format!("页面转差（rule/pool → gap/stale）：\n\n{}", lst(&page_regressed)));
+            md.push(format!(
+                "页面转差（rule/pool → gap/stale）：\n\n{}",
+                lst(&page_regressed)
+            ));
             md.push(String::new());
         }
         if !page_improved.is_empty() {
@@ -296,13 +300,21 @@ pub fn run(
             if !page_added.is_empty() {
                 md.push(format!(
                     "新增：{}",
-                    page_added.iter().map(|s| format!("`{s}`")).collect::<Vec<_>>().join(", ")
+                    page_added
+                        .iter()
+                        .map(|s| format!("`{s}`"))
+                        .collect::<Vec<_>>()
+                        .join(", ")
                 ));
             }
             if !page_removed.is_empty() {
                 md.push(format!(
                     "缺失：{}",
-                    page_removed.iter().map(|s| format!("`{s}`")).collect::<Vec<_>>().join(", ")
+                    page_removed
+                        .iter()
+                        .map(|s| format!("`{s}`"))
+                        .collect::<Vec<_>>()
+                        .join(", ")
                 ));
             }
             md.push(String::new());

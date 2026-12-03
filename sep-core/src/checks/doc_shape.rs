@@ -3,7 +3,7 @@
 //! 三查：specs 容器 spec／plan／tasks 三件形态；rules 头部禁手写 applies_to；
 //! pipeline.json 的 criteria_owner 与承载体闭合。
 
-use crate::{Envelope, EXIT_OK, EXIT_VIOLATION};
+use crate::{EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use std::collections::{BTreeMap, BTreeSet};
@@ -11,10 +11,8 @@ use std::path::Path;
 use std::sync::LazyLock;
 
 static SPEC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\d{3}-").unwrap());
-static RULE_FILE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^0\d-.*\.md$").unwrap());
-static HAND_SCOPE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?mi)^\s*applies_to\s*:").unwrap());
+static RULE_FILE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^0\d-.*\.md$").unwrap());
+static HAND_SCOPE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?mi)^\s*applies_to\s*:").unwrap());
 
 fn sorted_names(dir: &Path) -> Vec<String> {
     let Ok(rd) = std::fs::read_dir(dir) else {
@@ -148,11 +146,7 @@ fn check_rule_scope(root: &Path) -> Vec<Value> {
 pub fn run(root: &Path) -> Envelope {
     let mut issues = check_specs(root);
     issues.extend(check_rule_scope(root));
-    let code = if issues.is_empty() {
-        EXIT_OK
-    } else {
-        EXIT_VIOLATION
-    };
+    let code = if issues.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
     Envelope::new("check.doc-shape", code).with_data(json!({
         "root": root.to_string_lossy(),
         "issues": issues,

@@ -11,33 +11,26 @@ use std::sync::LazyLock;
 
 const HAN: &str = r"\u4e00-\u9fff\u3400-\u4dbf";
 
-static FENCE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?ms)^[ \t]*```.*?^[ \t]*```").unwrap());
+static FENCE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?ms)^[ \t]*```.*?^[ \t]*```").unwrap());
 static INLINE_CODE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`[^`\n]*`").unwrap());
-static MATH: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\$\$.*?\$\$|\$[^$\n]{1,400}\$").unwrap());
+static MATH: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$\$.*?\$\$|\$[^$\n]{1,400}\$").unwrap());
 static URL: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"https?://\S+").unwrap());
 static HTML_COMMENT: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
-static BIB_HEAD: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?im)^#{1,3}\s*(参考文献|References|Bibliography|Works Cited)").unwrap()
-});
+static BIB_HEAD: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?im)^#{1,3}\s*(参考文献|References|Bibliography|Works Cited)").unwrap());
 static HEADING: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s{0,3}#{1,6}\s").unwrap());
 static TABLE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*\|").unwrap());
 static LIST: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*(?:[*+-]|\d+[.)])\s").unwrap());
 static FOOTDEF: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*\[\^[^\]]+\]:").unwrap());
 static QUOTEBLOCK: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*>").unwrap());
 static H2_LINE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^##\s+.*$").unwrap());
-static QUOTE_PAIR: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"[“]([^”\n]{2,600})[”]").unwrap());
+static QUOTE_PAIR: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[“]([^”\n]{2,600})[”]").unwrap());
 static HAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(&format!("[{HAN}]")).unwrap());
 static KANA_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\u3040-\u30ff]").unwrap());
 static GREEK_MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\^\\=₂³]|\d\s*\^").unwrap());
 static WORDS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[A-Za-zÀ-ÿĀ-ſ]+").unwrap());
 static DIACRITIC_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(
-        r"[àáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿĀāĂăĄąĆćĈĉĊċČčĎđĘęĚěĞğİıŁłŃŅņŌōŐőŘřŚŜśŠšŢţŤůŮŰũŸźŻżž]",
-    )
-    .unwrap()
+    Regex::new(r"[àáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿĀāĂăĄąĆćĈĉĊċČčĎđĘęĚěĞğİıŁłŃŅņŌōŐőŘřŚŜśŠšŢţŤůŮŰũŸźŻżž]").unwrap()
 });
 static WHITESPACE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
 
@@ -72,15 +65,14 @@ fn count_script(text: &str, script: &str) -> usize {
 }
 
 const EN_STOP: &[&str] = &[
-    "the", "of", "and", "to", "a", "in", "that", "is", "are", "was", "were", "be", "it", "its",
-    "as", "for", "with", "on", "by", "not", "this", "these", "those", "which", "or", "from", "at",
-    "an", "has", "have", "had", "he", "she", "they", "we", "you", "i", "his", "her", "their",
-    "our", "your", "there", "here", "what", "when", "who", "whom", "whose", "why", "how", "then",
-    "so", "if", "but", "no", "yes", "all", "any", "some", "each", "every", "into", "over", "under",
-    "between", "through", "during", "before", "after", "above", "below", "can", "could", "may",
-    "might", "must", "shall", "should", "will", "would", "do", "does", "did", "also", "only",
-    "very", "just", "more", "most", "other", "another", "such", "than", "one", "two", "three",
-    "first", "second", "third", "new", "same", "own", "s", "t", "don", "now",
+    "the", "of", "and", "to", "a", "in", "that", "is", "are", "was", "were", "be", "it", "its", "as", "for", "with",
+    "on", "by", "not", "this", "these", "those", "which", "or", "from", "at", "an", "has", "have", "had", "he", "she",
+    "they", "we", "you", "i", "his", "her", "their", "our", "your", "there", "here", "what", "when", "who", "whom",
+    "whose", "why", "how", "then", "so", "if", "but", "no", "yes", "all", "any", "some", "each", "every", "into",
+    "over", "under", "between", "through", "during", "before", "after", "above", "below", "can", "could", "may",
+    "might", "must", "shall", "should", "will", "would", "do", "does", "did", "also", "only", "very", "just", "more",
+    "most", "other", "another", "such", "than", "one", "two", "three", "first", "second", "third", "new", "same",
+    "own", "s", "t", "don", "now",
 ];
 
 static LATIN_HINTS: LazyLock<[(&str, &[&str]); 4]> = LazyLock::new(|| {
@@ -88,29 +80,28 @@ static LATIN_HINTS: LazyLock<[(&str, &[&str]); 4]> = LazyLock::new(|| {
         (
             "german",
             &[
-                "der", "die", "das", "und", "ist", "nicht", "von", "als", "ein", "eine", "sich",
-                "auch", "werden", "wurde", "dass", "mit",
+                "der", "die", "das", "und", "ist", "nicht", "von", "als", "ein", "eine", "sich", "auch", "werden",
+                "wurde", "dass", "mit",
             ],
         ),
         (
             "french",
             &[
-                "le", "la", "les", "des", "est", "que", "pour", "dans", "ne", "pas", "qui", "sur",
-                "avec", "cela", "être",
+                "le", "la", "les", "des", "est", "que", "pour", "dans", "ne", "pas", "qui", "sur", "avec", "cela",
+                "être",
             ],
         ),
         (
             "italian",
             &[
-                "il", "lo", "gli", "della", "che", "non", "sono", "questa", "questo", "per",
-                "come", "anche", "del",
+                "il", "lo", "gli", "della", "che", "non", "sono", "questa", "questo", "per", "come", "anche", "del",
             ],
         ),
         (
             "latin",
             &[
-                "est", "non", "et", "in", "ad", "quod", "quae", "esse", "cum", "sed", "per",
-                "sunt", "qui", "quid", "vel", "nec", "anima", "deus", "ens", "ratio", "naturae",
+                "est", "non", "et", "in", "ad", "quod", "quae", "esse", "cum", "sed", "per", "sunt", "qui", "quid",
+                "vel", "nec", "anima", "deus", "ens", "ratio", "naturae",
             ],
         ),
     ]
@@ -155,9 +146,7 @@ pub fn target_paths(root: &Path, paths: Option<&[String]>) -> Vec<PathBuf> {
             p.is_dir()
                 && p.file_name().is_some_and(|n| {
                     let s = n.to_string_lossy();
-                    s.chars().count() == 1
-                        && s.chars()
-                            .all(|c| c.is_ascii_digit() || c.is_ascii_lowercase())
+                    s.chars().count() == 1 && s.chars().all(|c| c.is_ascii_digit() || c.is_ascii_lowercase())
                 })
         })
         .collect();
@@ -173,11 +162,7 @@ pub fn target_paths(root: &Path, paths: Option<&[String]>) -> Vec<PathBuf> {
             .collect();
         names.sort();
         for p in names {
-            let name = p
-                .file_name()
-                .unwrap_or_default()
-                .to_string_lossy()
-                .to_string();
+            let name = p.file_name().unwrap_or_default().to_string_lossy().to_string();
             let stem = &name[..name.len().saturating_sub(3)];
             if stem.contains('.') {
                 continue;
@@ -192,9 +177,7 @@ pub fn target_paths(root: &Path, paths: Option<&[String]>) -> Vec<PathBuf> {
 }
 
 fn blank_chars(s: &str) -> String {
-    s.chars()
-        .map(|c| if c == '\n' { '\n' } else { ' ' })
-        .collect()
+    s.chars().map(|c| if c == '\n' { '\n' } else { ' ' }).collect()
 }
 
 fn blank_re(re: &Regex, text: &str) -> String {
@@ -243,8 +226,7 @@ fn masked_lines(masked: &str) -> Vec<(usize, String)> {
                 start = i + 1;
                 i += 1;
             }
-            '\u{000b}' | '\u{000c}' | '\u{001c}' | '\u{001d}' | '\u{001e}' | '\u{0085}'
-            | '\u{2028}' | '\u{2029}' => {
+            '\u{000b}' | '\u{000c}' | '\u{001c}' | '\u{001d}' | '\u{001e}' | '\u{0085}' | '\u{2028}' | '\u{2029}' => {
                 out.push((start, chars[start..i].iter().collect()));
                 start = i + 1;
                 i += 1;
@@ -322,11 +304,7 @@ pub fn h2_sections(text: &str) -> Vec<(String, String)> {
     let lines = masked_lines(&masked);
     let marks: Vec<(usize, String)> = lines
         .iter()
-        .filter_map(|(start, line)| {
-            H2_LINE
-                .find(line)
-                .map(|m| (*start, m.as_str().trim().to_string()))
-        })
+        .filter_map(|(start, line)| H2_LINE.find(line).map(|m| (*start, m.as_str().trim().to_string())))
         .collect();
     let mut out = Vec::new();
     for (k, (pos, head)) in marks.iter().enumerate() {
@@ -405,10 +383,7 @@ pub fn lang_of(text: &str) -> &'static str {
     let mut scored: Vec<(usize, &str)> = LATIN_HINTS
         .iter()
         .map(|(k, hints)| {
-            let n = hints
-                .iter()
-                .map(|h| words.iter().filter(|w| *w == h).count())
-                .sum();
+            let n = hints.iter().map(|h| words.iter().filter(|w| *w == h).count()).sum();
             (n, *k)
         })
         .collect();

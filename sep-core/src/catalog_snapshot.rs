@@ -5,7 +5,7 @@
 //! 才写回。判据：与 Python 版报告 JSON 与写回文件逐字节一致。
 
 use crate::html_entities::unescape;
-use crate::{Diagnostic, Envelope, EXIT_DATA_ERROR, EXIT_OK};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, Envelope};
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Map, Value, json};
@@ -17,17 +17,13 @@ use std::time::{SystemTime, UNIX_EPOCH};
 const MIN_MAIN: usize = 1800;
 const MIN_ALIAS: usize = 600;
 
-static LI_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^(?s)\s*<li>\s*(.*?)\s*(?:</li>)?\s*$").unwrap());
-static ALIAS_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^(.*?)\s*[—–]\s*see\s+").unwrap());
-static HREF_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"href="entries/([^"/]+)/""#).unwrap());
+static LI_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(?s)\s*<li>\s*(.*?)\s*(?:</li>)?\s*$").unwrap());
+static ALIAS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(.*?)\s*[—–]\s*see\s+").unwrap());
+static HREF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"href="entries/([^"/]+)/""#).unwrap());
 static STRONG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<strong>(.*?)</strong>").unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
-static SNAP_TIME_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^(\d{8})T(\d{6})Z").unwrap());
+static SNAP_TIME_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\d{8})T(\d{6})Z").unwrap());
 
 fn latest_snap(catdir: &Path) -> Result<PathBuf, String> {
     let mut snaps: Vec<PathBuf> = fs::read_dir(catdir)
@@ -112,10 +108,7 @@ fn parse_contents(raw: &[u8]) -> (MainMap, Vec<Value>, Vec<String>) {
             continue;
         };
         let slug = sm.get(1).map_or("", |m| m.as_str()).to_string();
-        let inner = LI_RE
-            .captures(line)
-            .and_then(|c| c.get(1))
-            .map_or(line, |m| m.as_str());
+        let inner = LI_RE.captures(line).and_then(|c| c.get(1)).map_or(line, |m| m.as_str());
         if let Some(am) = ALIAS_RE.captures(inner)
             && !inner.contains("<strong>")
         {
@@ -128,9 +121,7 @@ fn parse_contents(raw: &[u8]) -> (MainMap, Vec<Value>, Vec<String>) {
         let Some(tm) = STRONG_RE.captures(inner) else {
             continue;
         };
-        let title = strip_tags(tm.get(1).map_or("", |m| m.as_str()))
-            .trim()
-            .to_string();
+        let title = strip_tags(tm.get(1).map_or("", |m| m.as_str())).trim().to_string();
         let tail = &inner[tm.get(0).map_or(0, |m| m.end())..];
         let authors = WS_RE
             .replace_all(&strip_tags(tail), " ")
@@ -183,9 +174,10 @@ pub fn snapshot(root: &Path, snap_name: Option<&str>, write: bool) -> Envelope {
         },
     };
     if !snap.exists() {
-        return Envelope::new("catalog.snapshot", EXIT_DATA_ERROR).with_errors(vec![
-            Diagnostic::error("E_SNAPSHOT", format!("快照不存在：{}", snap.display())),
-        ]);
+        return Envelope::new("catalog.snapshot", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_SNAPSHOT",
+            format!("快照不存在：{}", snap.display()),
+        )]);
     }
     let raw = match fs::read(&snap) {
         Ok(b) => b,
@@ -196,16 +188,14 @@ pub fn snapshot(root: &Path, snap_name: Option<&str>, write: bool) -> Envelope {
     };
     let (main_new, alias_new, dup) = parse_contents(&raw);
     if main_new.len() < MIN_MAIN || alias_new.len() < MIN_ALIAS {
-        return Envelope::new("catalog.snapshot", EXIT_DATA_ERROR).with_errors(vec![
-            Diagnostic::error(
-                "E_SNAPSHOT",
-                format!(
-                    "解析结果异常（main {} / alias {}），低于护栏 {MIN_MAIN}/{MIN_ALIAS}，不写回",
-                    main_new.len(),
-                    alias_new.len()
-                ),
+        return Envelope::new("catalog.snapshot", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_SNAPSHOT",
+            format!(
+                "解析结果异常（main {} / alias {}），低于护栏 {MIN_MAIN}/{MIN_ALIAS}，不写回",
+                main_new.len(),
+                alias_new.len()
             ),
-        ]);
+        )]);
     }
     let base_path = root.join(".github/sep-baseline/official-snapshot.json");
     let base: Value = match fs::read_to_string(&base_path)
@@ -214,12 +204,15 @@ pub fn snapshot(root: &Path, snap_name: Option<&str>, write: bool) -> Envelope {
     {
         Ok(v) => v,
         Err(err) => {
-            return Envelope::new("catalog.snapshot", EXIT_DATA_ERROR).with_errors(vec![
-                Diagnostic::error("E_SNAPSHOT", format!("读基线失败: {err}")),
-            ]);
+            return Envelope::new("catalog.snapshot", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_SNAPSHOT", format!("读基线失败: {err}"))]);
         }
     };
-    let bm = base.get("main").and_then(|v| v.as_object()).cloned().unwrap_or_default();
+    let bm = base
+        .get("main")
+        .and_then(|v| v.as_object())
+        .cloned()
+        .unwrap_or_default();
     let ba = base
         .get("alias")
         .and_then(|v| v.as_array())
@@ -235,26 +228,12 @@ pub fn snapshot(root: &Path, snap_name: Option<&str>, write: bool) -> Envelope {
     let b_alias: std::collections::BTreeSet<(String, String)> = ba.iter().map(pair).collect();
     let n_alias: std::collections::BTreeSet<(String, String)> = alias_new.iter().map(pair).collect();
 
-    let mut added_main: Vec<String> = main_new
-        .keys()
-        .filter(|k| !bm.contains_key(*k))
-        .cloned()
-        .collect();
+    let mut added_main: Vec<String> = main_new.keys().filter(|k| !bm.contains_key(*k)).cloned().collect();
     added_main.sort();
-    let mut removed_main: Vec<String> = bm
-        .keys()
-        .filter(|k| !main_new.contains_key(*k))
-        .cloned()
-        .collect();
+    let mut removed_main: Vec<String> = bm.keys().filter(|k| !main_new.contains_key(*k)).cloned().collect();
     removed_main.sort();
-    let alias_added: Vec<Value> = n_alias
-        .difference(&b_alias)
-        .map(|(a, s)| json!([a, s]))
-        .collect();
-    let alias_removed: Vec<Value> = b_alias
-        .difference(&n_alias)
-        .map(|(a, s)| json!([a, s]))
-        .collect();
+    let alias_added: Vec<Value> = n_alias.difference(&b_alias).map(|(a, s)| json!([a, s])).collect();
+    let alias_removed: Vec<Value> = b_alias.difference(&n_alias).map(|(a, s)| json!([a, s])).collect();
 
     let mut title_changed = Vec::new();
     let mut authors_changed = Vec::new();
@@ -287,7 +266,10 @@ pub fn snapshot(root: &Path, snap_name: Option<&str>, write: bool) -> Envelope {
 
     let mut report = Map::new();
     report.insert("snapshot".into(), json!(snapshot_name));
-    report.insert("baseline_fetched_at".into(), base.get("fetched_at").cloned().unwrap_or(Value::Null));
+    report.insert(
+        "baseline_fetched_at".into(),
+        base.get("fetched_at").cloned().unwrap_or(Value::Null),
+    );
     report.insert("new_fetched_at".into(), json!(new_fetched_at));
     report.insert(
         "main".into(),
@@ -318,14 +300,11 @@ pub fn snapshot(root: &Path, snap_name: Option<&str>, write: bool) -> Envelope {
         doc.insert("main".into(), Value::Object(main_new));
         doc.insert("alias".into(), Value::Array(alias_new));
         let mut buf = Vec::new();
-        let mut ser = serde_json::Serializer::with_formatter(
-            &mut buf,
-            serde_json::ser::PrettyFormatter::with_indent(b" "),
-        );
+        let mut ser =
+            serde_json::Serializer::with_formatter(&mut buf, serde_json::ser::PrettyFormatter::with_indent(b" "));
         if let Err(err) = Value::Object(doc).serialize(&mut ser) {
-            return Envelope::new("catalog.snapshot", EXIT_DATA_ERROR).with_errors(vec![
-                Diagnostic::error("E_SNAPSHOT", format!("序列化基线失败: {err}")),
-            ]);
+            return Envelope::new("catalog.snapshot", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_SNAPSHOT", format!("序列化基线失败: {err}"))]);
         }
         buf.push(b'\n');
         let text = String::from_utf8_lossy(&buf).into_owned();

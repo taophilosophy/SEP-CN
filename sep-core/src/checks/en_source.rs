@@ -13,36 +13,26 @@ use std::path::Path;
 use std::sync::LazyLock;
 use std::time::{SystemTime, UNIX_EPOCH};
 
-static SCRIPT_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?is)<script\b.*?</script>").unwrap());
-static STYLE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?is)<style\b.*?</style>").unwrap());
+static SCRIPT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<script\b.*?</script>").unwrap());
+static STYLE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<style\b.*?</style>").unwrap());
 static COMMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
-static MATH_BLOCK_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?is)<math\b.*?</math>").unwrap());
+static MATH_BLOCK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<math\b.*?</math>").unwrap());
 static IMG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<img\b[^>]*>").unwrap());
 static SRC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)src="([^"]+)""#).unwrap());
 static HREF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)href="([^"]+)""#).unwrap());
 static ID_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"\b(?:id|name)="([^"]+)""#).unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<h([1-6])\b").unwrap());
-static TABLE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?is)<table\b.*?</table>").unwrap());
-static EMPTY_P_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)<p>(?:\s|&nbsp;|&#160;)*</p>").unwrap());
+static TABLE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<table\b.*?</table>").unwrap());
+static EMPTY_P_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<p>(?:\s|&nbsp;|&#160;)*</p>").unwrap());
 static DOI_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"doi:\S+").unwrap());
-static EMAIL_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"[A-Za-z0-9._+-]+ *@ *[A-Za-z0-9. -]+").unwrap());
-static WORD_DIGIT_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\b[A-Za-z]{2}[A-Za-z0-9=]*").unwrap());
-static DOUBLED_WORD_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\b[A-Za-z]{3,}\b").unwrap());
-static DIGIT_FOR_LETTER_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\b\d{1,3}[sz]\b").unwrap());
+static EMAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[A-Za-z0-9._+-]+ *@ *[A-Za-z0-9. -]+").unwrap());
+static WORD_DIGIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b[A-Za-z]{2}[A-Za-z0-9=]*").unwrap());
+static DOUBLED_WORD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b[A-Za-z]{3,}\b").unwrap());
+static DIGIT_FOR_LETTER_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b\d{1,3}[sz]\b").unwrap());
 static PP_NO_SPACE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\bpp\.\d").unwrap());
 static COMMA_NO_SPACE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[a-z],[a-z]").unwrap());
-static SCHEME_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^[A-Za-z][A-Za-z0-9+.-]*:").unwrap());
+static SCHEME_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[A-Za-z][A-Za-z0-9+.-]*:").unwrap());
 
 const MARKERS: [&str; 9] = [
     "attention required",
@@ -114,9 +104,7 @@ fn char_window(text: &str, start: usize, end: usize, pad: usize) -> String {
         .rev()
         .collect();
     let post: String = text[end..].chars().take(pad).collect();
-    format!("{pre}{}{post}", &text[start..end])
-        .trim()
-        .to_string()
+    format!("{pre}{}{post}", &text[start..end]).trim().to_string()
 }
 
 fn strip_math_delims(text: &str) -> String {
@@ -125,16 +113,8 @@ fn strip_math_delims(text: &str) -> String {
     let mut i = 0usize;
     while i < chars.len() {
         let escaped = i > 0 && chars[i - 1] == '\\';
-        if !escaped
-            && chars[i] == '\\'
-            && i + 1 < chars.len()
-            && (chars[i + 1] == '(' || chars[i + 1] == '[')
-        {
-            let (close, opener_len) = if chars[i + 1] == '(' {
-                (")", 2)
-            } else {
-                ("]", 2)
-            };
+        if !escaped && chars[i] == '\\' && i + 1 < chars.len() && (chars[i + 1] == '(' || chars[i + 1] == '[') {
+            let (close, opener_len) = if chars[i + 1] == '(' { (")", 2) } else { ("]", 2) };
             let mut j = i + opener_len;
             let mut found = None;
             while j + 1 < chars.len() {
@@ -229,10 +209,7 @@ fn classify(src: &str, slug: &str) -> (&'static str, Option<String>, Option<Stri
     classify_path(&joined, frag)
 }
 
-fn classify_path(
-    path: &str,
-    frag: Option<String>,
-) -> (&'static str, Option<String>, Option<String>) {
+fn classify_path(path: &str, frag: Option<String>) -> (&'static str, Option<String>, Option<String>) {
     let norm = normalize_path(path);
     if let Some(rest) = norm.strip_prefix("/entries/") {
         return ("entry", Some(rest.to_string()), frag);
@@ -240,11 +217,7 @@ fn classify_path(
     ("site", None, frag)
 }
 
-fn entry_target(
-    slug: &str,
-    rest: &str,
-    catalog: Option<&HashSet<String>>,
-) -> (String, Option<String>) {
+fn entry_target(slug: &str, rest: &str, catalog: Option<&HashSet<String>>) -> (String, Option<String>) {
     let first = rest.split('/').next().unwrap_or("");
     if first.is_empty() {
         return (slug.to_string(), None);
@@ -253,11 +226,7 @@ fn entry_target(
         let sub = rest[first.len()..].trim_start_matches('/');
         return (
             slug.to_string(),
-            if sub.is_empty() {
-                None
-            } else {
-                Some(sub.to_string())
-            },
+            if sub.is_empty() { None } else { Some(sub.to_string()) },
         );
     }
     if catalog.is_some_and(|c| c.contains(first)) || rest.ends_with('/') {
@@ -386,9 +355,7 @@ fn check_links(
     let mut entry_counts: HashMap<String, usize> = HashMap::new();
     let mut external = Vec::new();
     for c in HREF_RE.captures_iter(&body) {
-        let href = unescape(c.get(1).map(|x| x.as_str()).unwrap_or(""))
-            .trim()
-            .to_string();
+        let href = unescape(c.get(1).map(|x| x.as_str()).unwrap_or("")).trim().to_string();
         if href.is_empty() || href == "#" {
             continue;
         }
@@ -396,9 +363,7 @@ fn check_links(
         if scope == "fragment" {
             if let Some(f) = frag {
                 if !ids.contains(&f) {
-                    hard.push(
-                        json!({"class": "anchor_missing", "msg": "页内锚点无目标", "href": href}),
-                    );
+                    hard.push(json!({"class": "anchor_missing", "msg": "页内锚点无目标", "href": href}));
                 }
             }
             continue;
@@ -468,12 +433,7 @@ fn count_delims(raw: &str, opener: &str) -> usize {
     n
 }
 
-fn check_math(
-    raw: &str,
-    hard: &mut Vec<Value>,
-    warn: &mut Vec<Value>,
-    counts: &mut BTreeMap<String, usize>,
-) {
+fn check_math(raw: &str, hard: &mut Vec<Value>, warn: &mut Vec<Value>, counts: &mut BTreeMap<String, usize>) {
     let n_open_i = raw.matches("\\(").count();
     let n_close_i = raw.matches("\\)").count();
     let n_open_d = count_delims(raw, "\\[");
@@ -513,21 +473,13 @@ fn check_math(
             hard.push(json!({"class": "math_brace", "msg": format!("TeX 花括号不平衡: {}", m.as_str().chars().take(100).collect::<String>())}));
         }
     }
-    let n_uni = Regex::new(r"\\unicode\b|\\char\b")
-        .unwrap()
-        .find_iter(raw)
-        .count();
+    let n_uni = Regex::new(r"\\unicode\b|\\char\b").unwrap().find_iter(raw).count();
     if n_uni > 0 {
         warn.push(json!({"cls": "math_unicode", "msg": format!("\\unicode/\\char 共 {n_uni} 处（ADR-0049 渲染问题族，逐处核对）")}));
     }
 }
 
-fn check_tables(
-    raw: &str,
-    hard: &mut Vec<Value>,
-    info: &mut Vec<Value>,
-    counts: &mut BTreeMap<String, usize>,
-) {
+fn check_tables(raw: &str, hard: &mut Vec<Value>, info: &mut Vec<Value>, counts: &mut BTreeMap<String, usize>) {
     let tables: Vec<&str> = TABLE_RE.find_iter(raw).map(|m| m.as_str()).collect();
     counts.insert("tables".to_string(), tables.len());
     let tr_re = Regex::new(r"(?i)<tr[\s>]").unwrap();
@@ -541,12 +493,7 @@ fn check_tables(
     }
 }
 
-fn check_structure(
-    raw: &str,
-    ids: &HashSet<String>,
-    warn: &mut Vec<Value>,
-    counts: &mut BTreeMap<String, usize>,
-) {
+fn check_structure(raw: &str, ids: &HashSet<String>, warn: &mut Vec<Value>, counts: &mut BTreeMap<String, usize>) {
     let heads: Vec<i32> = HEADING_RE
         .captures_iter(raw)
         .filter_map(|c| c.get(1).and_then(|m| m.as_str().parse().ok()))
@@ -559,9 +506,7 @@ fn check_structure(
     }
     if EMPTY_P_RE.is_match(raw) {
         let n = EMPTY_P_RE.find_iter(raw).count();
-        warn.push(
-            json!({"cls": "empty_paragraph", "msg": format!("存在空段落 <p></p>（共 {n} 处）")}),
-        );
+        warn.push(json!({"cls": "empty_paragraph", "msg": format!("存在空段落 <p></p>（共 {n} 处）")}));
     }
     let mut refs = HashSet::new();
     for c in HREF_RE.captures_iter(raw) {
@@ -573,10 +518,7 @@ fn check_structure(
     let mut orphans: Vec<&String> = ids
         .iter()
         .filter(|i| {
-            (i.starts_with("note-")
-                || i.starts_with("note_")
-                || i.starts_with("fn-")
-                || i.starts_with("fn_"))
+            (i.starts_with("note-") || i.starts_with("note_") || i.starts_with("fn-") || i.starts_with("fn_"))
                 && !refs.contains(*i)
         })
         .collect();
@@ -608,16 +550,7 @@ fn audit_slug(root: &Path, slug: &str) -> Option<Report> {
         .captures_iter(&raw)
         .filter_map(|c| c.get(1).map(|m| unescape(m.as_str())))
         .collect();
-    let _external = check_links(
-        root,
-        &raw,
-        slug,
-        &ids,
-        catalog.as_ref(),
-        &lower,
-        &mut hard,
-        &mut counts,
-    );
+    let _external = check_links(root, &raw, slug, &ids, catalog.as_ref(), &lower, &mut hard, &mut counts);
     check_images(root, &raw, slug, &mut hard, &mut warn);
     check_math(&raw, &mut hard, &mut warn, &mut counts);
     check_tables(&raw, &mut hard, &mut info, &mut counts);
@@ -640,11 +573,7 @@ fn load_catalog(root: &Path) -> Option<HashSet<String>> {
         v.get("entries")?
             .as_array()?
             .iter()
-            .filter_map(|e| {
-                e.get("slug")
-                    .and_then(|s| s.as_str())
-                    .map(|s| s.to_string())
-            })
+            .filter_map(|e| e.get("slug").and_then(|s| s.as_str()).map(|s| s.to_string()))
             .collect(),
     )
 }
@@ -694,13 +623,10 @@ pub fn run(root: &Path, all: bool, slugs: &[String]) -> Envelope {
         errors,
         reports,
     };
-    let mut envelope = Envelope::new("check.en-source", exit)
-        .with_data(serde_json::to_value(&summary).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("check.en-source", exit).with_data(serde_json::to_value(&summary).unwrap_or(json!({})));
     if hard_total > 0 {
-        envelope = envelope.with_errors(vec![Diagnostic::error(
-            "E_EN_SOURCE",
-            format!("{hard_total} 处硬问题"),
-        )]);
+        envelope = envelope.with_errors(vec![Diagnostic::error("E_EN_SOURCE", format!("{hard_total} 处硬问题"))]);
     }
     envelope
 }

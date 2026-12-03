@@ -23,17 +23,11 @@ fn active_stages(reg: &Value) -> Vec<&Value> {
 }
 
 fn stage_by_id<'a>(reg: &'a Value, sid: &str) -> Option<&'a Value> {
-    reg["stages"]
-        .as_array()?
-        .iter()
-        .find(|s| s["id"].as_str() == Some(sid))
+    reg["stages"].as_array()?.iter().find(|s| s["id"].as_str() == Some(sid))
 }
 
 fn next_stage(reg: &Value, sid: Option<&str>) -> Option<String> {
-    let seq: Vec<&str> = active_stages(reg)
-        .iter()
-        .filter_map(|s| s["id"].as_str())
-        .collect();
+    let seq: Vec<&str> = active_stages(reg).iter().filter_map(|s| s["id"].as_str()).collect();
     match sid {
         None => seq.contains(&"1.3.1").then(|| "1.3.1".to_string()),
         Some(s) => {
@@ -95,11 +89,7 @@ fn node_stage<'a>(reg: &'a Value, node_id: &str) -> Option<&'a Value> {
     })
 }
 
-fn nearest_predecessor_state(
-    reg: &Value,
-    pipe: &Value,
-    node_id: &str,
-) -> Option<(String, String)> {
+fn nearest_predecessor_state(reg: &Value, pipe: &Value, node_id: &str) -> Option<(String, String)> {
     let nodes: HashMap<&str, &Value> = pipe["nodes"]
         .as_array()?
         .iter()
@@ -110,10 +100,7 @@ fn nearest_predecessor_state(
         .iter()
         .filter_map(|n| n["identifier"].as_str().map(|id| (id, n)))
         .collect();
-    let mut cur = nodes
-        .get(node_id)
-        .and_then(|n| n["prev"].as_str())
-        .map(str::to_string);
+    let mut cur = nodes.get(node_id).and_then(|n| n["prev"].as_str()).map(str::to_string);
     let mut seen = BTreeSet::new();
     while let Some(c) = cur {
         if !seen.insert(c.clone()) {
@@ -155,10 +142,8 @@ fn show_slug(reg: &Value, tasks: &BTreeMap<String, Value>, slug: &str) -> Envelo
 
 fn show_node(reg: &Value, pipe: &Value, node_id: &str) -> Envelope {
     let Some(st) = node_stage(reg, node_id) else {
-        return Envelope::new("stage", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
-            "E_NODE",
-            format!("未知节点：{node_id}"),
-        )]);
+        return Envelope::new("stage", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_NODE", format!("未知节点：{node_id}"))]);
     };
     if st["status"].as_str() == Some("reserved") {
         return Envelope::new("stage", EXIT_OK).with_data(json!({
@@ -182,10 +167,7 @@ fn show_node(reg: &Value, pipe: &Value, node_id: &str) -> Envelope {
         st["id"].as_str().map(str::to_string)
     } else if let Some((pred, pred_state)) = nearest_predecessor_state(reg, pipe, node_id) {
         let (sid, _) = state_stage(reg, &pred_state);
-        data["derived_from"] = json!(format!(
-            "最近前驱 {pred}（state={pred_state}）→ {}",
-            sid.unwrap_or("")
-        ));
+        data["derived_from"] = json!(format!("最近前驱 {pred}（state={pred_state}）→ {}", sid.unwrap_or("")));
         data["current_stage"] = json!(sid);
         sid.map(str::to_string)
     } else {
@@ -224,8 +206,7 @@ pub fn run(root: &Path, slug: Option<&str>, all: bool, node: Option<&str>) -> En
     let reg = match load_json(root, "rules/naming.json") {
         Ok(v) => v,
         Err(e) => {
-            return Envelope::new("stage", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_NAMING", e)]);
+            return Envelope::new("stage", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_NAMING", e)]);
         }
     };
     if all {
@@ -235,8 +216,7 @@ pub fn run(root: &Path, slug: Option<&str>, all: bool, node: Option<&str>) -> En
         let pipe = match load_json(root, "rules/pipeline.json") {
             Ok(v) => v,
             Err(e) => {
-                return Envelope::new("stage", EXIT_DATA_ERROR)
-                    .with_errors(vec![Diagnostic::error("E_PIPELINE", e)]);
+                return Envelope::new("stage", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_PIPELINE", e)]);
             }
         };
         return show_node(&reg, &pipe, n);
@@ -244,10 +224,8 @@ pub fn run(root: &Path, slug: Option<&str>, all: bool, node: Option<&str>) -> En
     if let Some(s) = slug {
         return show_slug(&reg, &load_tasks(root), s);
     }
-    Envelope::new("stage", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
-        "E_NO_COMMAND",
-        "需要 slug、--all 或 --node",
-    )])
+    Envelope::new("stage", EXIT_INPUT_MISSING)
+        .with_errors(vec![Diagnostic::error("E_NO_COMMAND", "需要 slug、--all 或 --node")])
 }
 
 #[cfg(test)]
@@ -255,10 +233,7 @@ mod tests {
     use super::*;
 
     fn setup(tag: &str) -> PathBuf {
-        let root = std::env::temp_dir().join(format!(
-            "sep-stage-{}-{tag}",
-            std::process::id()
-        ));
+        let root = std::env::temp_dir().join(format!("sep-stage-{}-{tag}", std::process::id()));
         let _ = std::fs::remove_dir_all(&root);
         std::fs::create_dir_all(root.join("rules")).unwrap();
         std::fs::create_dir_all(root.join("tasks").join("a")).unwrap();

@@ -3,7 +3,7 @@
 //! 由 `rules/standards.json` 的 `cited` 层渲染 `rules/README.md` 标记区；
 //! `--check` 只比对不写。标记缺失即错误，不猜位置。
 
-use crate::{Envelope, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use crate::{EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use serde_json::Value;
 use std::path::Path;
 
@@ -18,11 +18,7 @@ fn render(root: &Path) -> Result<(String, usize), String> {
         "| 域 | 标准 | 版本/状态 | 落点 |".to_string(),
         "| ---- | ---- | ---- | ---- |".to_string(),
     ];
-    let cited = d
-        .get("cited")
-        .and_then(|x| x.as_array())
-        .cloned()
-        .unwrap_or_default();
+    let cited = d.get("cited").and_then(|x| x.as_array()).cloned().unwrap_or_default();
     for c in &cited {
         rows.push(format!(
             "| {} | {} | {} | {} |",
@@ -52,11 +48,9 @@ pub fn run(root: &Path, write: bool) -> Envelope {
     let text = match std::fs::read_to_string(&readme) {
         Ok(v) => v,
         Err(err) => {
-            return Envelope::new("check.standards-table", EXIT_INPUT_MISSING)
-                .with_errors(vec![crate::Diagnostic::error(
-                    "E_README",
-                    format!("读 {} 失败: {err}", readme.display()),
-                )]);
+            return Envelope::new("check.standards-table", EXIT_INPUT_MISSING).with_errors(vec![
+                crate::Diagnostic::error("E_README", format!("读 {} 失败: {err}", readme.display())),
+            ]);
         }
     };
     let (table, cited) = match render(root) {
@@ -81,11 +75,7 @@ pub fn run(root: &Path, write: bool) -> Envelope {
         return Envelope::new("check.standards-table", crate::EXIT_DATA_ERROR)
             .with_errors(vec![crate::Diagnostic::error("E_WRITE", err.to_string())]);
     }
-    let code = if matches || write {
-        EXIT_OK
-    } else {
-        EXIT_VIOLATION
-    };
+    let code = if matches || write { EXIT_OK } else { EXIT_VIOLATION };
     Envelope::new("check.standards-table", code).with_data(serde_json::json!({
         "matches": matches,
         "written": write && !matches,

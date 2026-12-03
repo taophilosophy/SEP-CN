@@ -12,13 +12,10 @@ use std::fs;
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
-static NUM_UNIT: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(\d+(?:[.,]\d+)?)\s*([A-Za-zµμ°Ω%‰′″][A-Za-z0-9µμ°Ω/·^²³⁻¹′″]*)").unwrap()
-});
-static RANGE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(\d+(?:[.,]\d+)?)\s*([-–—~～])\s*(\d+(?:[.,]\d+)?)\s*([A-Za-zµμ°Ω%‰/²³]*)")
-        .unwrap()
-});
+static NUM_UNIT: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(\d+(?:[.,]\d+)?)\s*([A-Za-zµμ°Ω%‰′″][A-Za-z0-9µμ°Ω/·^²³⁻¹′″]*)").unwrap());
+static RANGE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(\d+(?:[.,]\d+)?)\s*([-–—~～])\s*(\d+(?:[.,]\d+)?)\s*([A-Za-zµμ°Ω%‰/²³]*)").unwrap());
 static BAD_M2: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"\b([A-Za-z]+)\s*\^\s*([23])\b|\b([A-Za-z]+)([23])\b").unwrap());
 
@@ -126,10 +123,7 @@ fn load_tables(root: &Path) -> Tables {
         .into_iter()
         .map(|(k, v)| (k.to_string(), v.to_string()))
         .collect();
-    let mut no_space: HashSet<String> = ["%", "‰", "°", "′", "″"]
-        .iter()
-        .map(|x| x.to_string())
-        .collect();
+    let mut no_space: HashSet<String> = ["%", "‰", "°", "′", "″"].iter().map(|x| x.to_string()).collect();
     let path = root.join("tools").join("data").join("units.json");
     if let Some(text) = axis::read_doc(&path) {
         if let Ok(v) = serde_json::from_str::<Value>(&text) {
@@ -156,11 +150,7 @@ fn load_tables(root: &Path) -> Tables {
             }
         }
     }
-    Tables {
-        units,
-        bad,
-        no_space,
-    }
+    Tables { units, bad, no_space }
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -335,9 +325,7 @@ fn scan_text(text: &str, slug: &str, tables: &Tables) -> Manifest {
     let mut by_q: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
     for it in &items {
         if !it.quantity.is_empty() {
-            by_q.entry(it.quantity.clone())
-                .or_default()
-                .insert(it.unit.clone());
+            by_q.entry(it.quantity.clone()).or_default().insert(it.unit.clone());
         }
     }
     for (q, us) in by_q {
@@ -345,10 +333,7 @@ fn scan_text(text: &str, slug: &str, tables: &Tables) -> Manifest {
             issues.push(Issue {
                 rule: "M-5",
                 line: 0,
-                detail: format!(
-                    "同量多单位 {q}：{}",
-                    us.into_iter().collect::<Vec<_>>().join("／")
-                ),
+                detail: format!("同量多单位 {q}：{}", us.into_iter().collect::<Vec<_>>().join("／")),
                 verdict: "pending".to_string(),
             });
         }
@@ -363,9 +348,7 @@ fn scan_text(text: &str, slug: &str, tables: &Tables) -> Manifest {
 }
 
 fn report_path(root: &Path, slug: &str) -> PathBuf {
-    root.join("state")
-        .join("axis")
-        .join(format!("{slug}.measure.json"))
+    root.join("state").join("axis").join(format!("{slug}.measure.json"))
 }
 
 fn merge(root: &Path, fresh: &mut Manifest) {
@@ -376,30 +359,13 @@ fn merge(root: &Path, fresh: &mut Manifest) {
         return;
     };
     let mut old: HashMap<(String, u64, String), String> = HashMap::new();
-    for it in data
-        .get("issues")
-        .and_then(|x| x.as_array())
-        .into_iter()
-        .flatten()
-    {
+    for it in data.get("issues").and_then(|x| x.as_array()).into_iter().flatten() {
         let k = (
-            it.get("rule")
-                .and_then(|x| x.as_str())
-                .unwrap_or("")
-                .to_string(),
+            it.get("rule").and_then(|x| x.as_str()).unwrap_or("").to_string(),
             it.get("line").and_then(|x| x.as_u64()).unwrap_or(0),
-            it.get("detail")
-                .and_then(|x| x.as_str())
-                .unwrap_or("")
-                .to_string(),
+            it.get("detail").and_then(|x| x.as_str()).unwrap_or("").to_string(),
         );
-        old.insert(
-            k,
-            it.get("verdict")
-                .and_then(|x| x.as_str())
-                .unwrap_or("")
-                .to_string(),
-        );
+        old.insert(k, it.get("verdict").and_then(|x| x.as_str()).unwrap_or("").to_string());
     }
     for it in &mut fresh.issues {
         let k = (it.rule.to_string(), it.line as u64, it.detail.clone());
@@ -419,17 +385,10 @@ fn gate(root: &Path, slug: &str) -> Vec<String> {
         return vec!["报告缺失：先跑 --init".to_string()];
     };
     let mut probs = Vec::new();
-    for it in data
-        .get("issues")
-        .and_then(|x| x.as_array())
-        .into_iter()
-        .flatten()
-    {
+    for it in data.get("issues").and_then(|x| x.as_array()).into_iter().flatten() {
         let rule = it.get("rule").and_then(|x| x.as_str()).unwrap_or("");
         let verdict = it.get("verdict").and_then(|x| x.as_str()).unwrap_or("");
-        if ["M-1", "M-2", "M-4", "M-5"].contains(&rule)
-            && (verdict.is_empty() || verdict == "pending")
-        {
+        if ["M-1", "M-2", "M-4", "M-5"].contains(&rule) && (verdict.is_empty() || verdict == "pending") {
             probs.push(format!(
                 "{rule}@{} 未处置",
                 it.get("line").map(|x| x.to_string()).unwrap_or_default()
@@ -440,17 +399,10 @@ fn gate(root: &Path, slug: &str) -> Vec<String> {
     probs
 }
 
-pub fn run(
-    root: &Path,
-    paths: Option<&[String]>,
-    init: bool,
-    gate_flag: bool,
-    out: Option<&str>,
-) -> Envelope {
+pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, out: Option<&str>) -> Envelope {
     let targets = axis::target_paths(root, paths);
     if targets.is_empty() && paths.is_some() {
-        return Envelope::new("audit.measure", 2)
-            .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+        return Envelope::new("audit.measure", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
     let tables = load_tables(root);
     let mut files = Vec::new();
@@ -499,8 +451,8 @@ pub fn run(
             let _ = fs::write(root.join(out), text + "\n");
         }
     }
-    let mut envelope = Envelope::new("audit.measure", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("audit.measure", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_MEASURE",

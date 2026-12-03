@@ -25,17 +25,14 @@ static WESTERN_PUB_RE: LazyLock<Regex> = LazyLock::new(|| {
     )
     .unwrap()
 });
-static EN_TITLE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?:“[A-Z][^”]{10,}”|\*[A-Z][^*]{10,}\*)").unwrap());
+static EN_TITLE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?:“[A-Z][^”]{10,}”|\*[A-Z][^*]{10,}\*)").unwrap());
 static RE_PUBINFO: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"首次发表于").unwrap());
 static RE_ZH_DATE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(\d{4})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日").unwrap());
-static RE_EN_DATE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"([A-Za-z]+)\s+(\d{1,2})\s*,\s*(\d{4})").unwrap());
+static RE_EN_DATE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"([A-Za-z]+)\s+(\d{1,2})\s*,\s*(\d{4})").unwrap());
 static RE_FOOTREF: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^([^\]\s]+)\]").unwrap());
 static RE_FOOTDEF: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\[\^([^\]\s]+)\]:").unwrap());
-static RE_HEADING: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^(#{1,6})\s+(.*?)\s*#*\s*$").unwrap());
+static RE_HEADING: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(#{1,6})\s+(.*?)\s*#*\s*$").unwrap());
 static CJK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\u3400-\u9fff]").unwrap());
 static KANA_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\u3040-\u30ff]").unwrap());
 static CLASSIC_RE: LazyLock<Regex> = LazyLock::new(|| {
@@ -48,8 +45,7 @@ static SURNAME_RE: LazyLock<Regex> = LazyLock::new(|| {
     let surnames = "Cai|Cao|Chang|Chao|Chen|Cheng|Cheung|Chiang|Chong|Chu|Chuan|Chung|Dong|Feng|Gao|Gong|Guo|Han|Hong|Hsieh|Hsiao|Hsu|Hu|Hua|Huang|Hui|Hung|Ji|Jia|Jiang|Jin|Kong|Kung|Kwong|Lao|Lei|Li|Liang|Liao|Lin|Ling|Liu|Lo|Long|Lu|Luo|Mei|Meng|Mi|Miao|Mo|Mou|Ni|Nie|Niu|Ou|Pan|Pang|Peng|Pi|Qi|Qian|Qin|Qiu|Qu|Ren|Ruan|Shang|Shao|Shen|Sheng|Shi|Shou|Shu|Si|Song|Su|Sui|Sun|Tai|Tan|Tang|Tao|Teng|Tian|Ting|Tong|Tu|Wan|Wang|Wei|Wen|Wong|Wu|Xi|Xia|Xiang|Xiao|Xie|Xin|Xing|Xiong|Xu|Xue|Yan|Yang|Yao|Ye|Yi|Yin|Ying|Yong|You|Yu|Yuan|Yue|Yun|Zeng|Zha|Zhai|Zhang|Zhao|Zhen|Zheng|Zhong|Zhou|Zhu|Zhuang|Zou";
     Regex::new(&format!(r"\b(?:{surnames}),\s*[A-Z]\.")).unwrap()
 });
-static NOTES_REF_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"notes\.html#([A-Za-z0-9_-]+)").unwrap());
+static NOTES_REF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"notes\.html#([A-Za-z0-9_-]+)").unwrap());
 static YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b\d{4}[a-z]?\b").unwrap());
 static ND_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"-nd(-\d+)?$").unwrap());
 static OLD_YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"1[0-9]\d\?").unwrap());
@@ -154,8 +150,9 @@ fn splitlines(text: &str) -> Vec<&str> {
                     1
                 }
             }
-            '\u{000b}' | '\u{000c}' | '\u{001c}' | '\u{001d}' | '\u{001e}' | '\u{0085}'
-            | '\u{2028}' | '\u{2029}' => c.len_utf8(),
+            '\u{000b}' | '\u{000c}' | '\u{001c}' | '\u{001d}' | '\u{001e}' | '\u{0085}' | '\u{2028}' | '\u{2029}' => {
+                c.len_utf8()
+            }
             _ => 0,
         };
         if break_len > 0 {
@@ -181,10 +178,7 @@ fn norm_rel(path: &Path, root: &Path) -> String {
             .unwrap_or_else(|_| PathBuf::from("."))
             .join(root)
     });
-    let rel = abs
-        .strip_prefix(&base)
-        .map(|p| p.to_path_buf())
-        .unwrap_or(abs);
+    let rel = abs.strip_prefix(&base).map(|p| p.to_path_buf()).unwrap_or(abs);
     rel.to_string_lossy().replace('\\', "/")
 }
 
@@ -258,23 +252,10 @@ fn resolve_record<'a>(
     if cands.len() > 1 {
         let longest = cands
             .iter()
-            .map(|r| {
-                r.get("slug")
-                    .and_then(|v| v.as_str())
-                    .unwrap_or("")
-                    .chars()
-                    .count()
-            })
+            .map(|r| r.get("slug").and_then(|v| v.as_str()).unwrap_or("").chars().count())
             .max()
             .unwrap_or(0);
-        cands.retain(|r| {
-            r.get("slug")
-                .and_then(|v| v.as_str())
-                .unwrap_or("")
-                .chars()
-                .count()
-                == longest
-        });
+        cands.retain(|r| r.get("slug").and_then(|v| v.as_str()).unwrap_or("").chars().count() == longest);
         if cands.len() > 1 {
             let pins: HashSet<String> = cands
                 .iter()
@@ -291,11 +272,7 @@ fn resolve_record<'a>(
                     "[baseline-lookup-miss] {rel} slug 词元歧义（{}），pubinfo 不核",
                     cands
                         .iter()
-                        .map(|r| r
-                            .get("slug")
-                            .and_then(|v| v.as_str())
-                            .unwrap_or("")
-                            .to_string())
+                        .map(|r| r.get("slug").and_then(|v| v.as_str()).unwrap_or("").to_string())
                         .collect::<Vec<_>>()
                         .join("、")
                 ));
@@ -411,17 +388,12 @@ fn check_doc(
                 .filter(|line| line.contains("照录") || line.contains("已转为脚注引用"))
                 .collect();
             if note_lines.is_empty() {
-                warns.push(format!(
-                    "[biblio-note-missing] {rel}:{start} “参考文献”节缺“照录”说明"
-                ));
+                warns.push(format!("[biblio-note-missing] {rel}:{start} “参考文献”节缺“照录”说明"));
             } else if !note_lines.iter().any(|line| line.contains("中国文献")) {
-                if !note_lines
-                    .iter()
-                    .any(|line| line.contains("已转为脚注引用"))
-                {
+                if !note_lines.iter().any(|line| line.contains("已转为脚注引用")) {
                     warns.push(format!(
-                    "[biblio-note-outdated] {rel}:{start} 节首说明为 ADR-0011 前旧措辞，应含“中国文献译为中文”"
-                ));
+                        "[biblio-note-outdated] {rel}:{start} 节首说明为 ADR-0011 前旧措辞，应含“中国文献译为中文”"
+                    ));
                 }
             }
             let mut zh_rows = 0usize;
@@ -470,9 +442,7 @@ fn check_doc(
     }
 
     let has_scholar = heads.iter().any(|(_, _, t)| {
-        t.to_lowercase() == "学术工具"
-            || t.to_lowercase() == "scholarly tools"
-            || t.contains("如何引用")
+        t.to_lowercase() == "学术工具" || t.to_lowercase() == "scholarly tools" || t.contains("如何引用")
     }) || ne.iter().any(|(_, line)| line.contains("如何引用本词条"));
     if !has_scholar && !is_supp && !defer_tail {
         warns.push(format!(
@@ -485,9 +455,7 @@ fn check_doc(
         .take(PUBINFO_WINDOW)
         .find(|(_, t)| RE_PUBINFO.is_match(t))
         .cloned();
-    pubinfo
-        .map(|(ln, t)| (Some(ln), Some(t)))
-        .unwrap_or((None, None))
+    pubinfo.map(|(ln, t)| (Some(ln), Some(t))).unwrap_or((None, None))
 }
 
 fn check_pubinfo(
@@ -503,14 +471,8 @@ fn check_pubinfo(
     if !pubv.is_object() || pubv.as_object().is_none_or(|o| o.is_empty()) {
         return;
     }
-    let first = pubv
-        .get("first_published")
-        .and_then(|v| v.as_str())
-        .unwrap_or("");
-    let rev = pubv
-        .get("substantive_revision")
-        .and_then(|v| v.as_str())
-        .unwrap_or("");
+    let first = pubv.get("first_published").and_then(|v| v.as_str()).unwrap_or("");
+    let rev = pubv.get("substantive_revision").and_then(|v| v.as_str()).unwrap_or("");
     let b_first = parse_en_date(first);
     let b_rev = parse_en_date(rev);
     if b_first.is_none() {
@@ -547,8 +509,7 @@ fn check_pubinfo(
         return;
     }
     let d_rev = dates.get(1).copied();
-    if b_rev.is_none() != d_rev.is_none() || (b_rev.is_some() && d_rev.is_some() && b_rev != d_rev)
-    {
+    if b_rev.is_none() != d_rev.is_none() || (b_rev.is_some() && d_rev.is_some() && b_rev != d_rev) {
         hard.push(format!(
             "[pubinfo-mismatch] {rel} 修订日期 文内 {} ≠ baseline {}",
             d_rev.map(fmt_zh).unwrap_or_else(|| "（无）".to_string()),
@@ -580,8 +541,7 @@ fn check_footnotes(
             continue;
         }
         if let Some(c) = RE_FOOTDEF.captures(s) {
-            defs.entry(c[1].to_string())
-                .or_insert_with(|| (*lineno, s.to_string()));
+            defs.entry(c[1].to_string()).or_insert_with(|| (*lineno, s.to_string()));
             continue;
         }
         if s.contains("已转为脚注引用") || s.contains("引用组后附") {
@@ -597,9 +557,7 @@ fn check_footnotes(
     }
     for (key, lineno) in &refs {
         if !defs.contains_key(key) && !defer_tail {
-            hard.push(format!(
-                "[orphan-ref] {rel}:{lineno} 脚注引注 [^{key}] 无文末定义"
-            ));
+            hard.push(format!("[orphan-ref] {rel}:{lineno} 脚注引注 [^{key}] 无文末定义"));
         }
     }
     for (key, (lineno, dline)) in &defs {
@@ -623,9 +581,7 @@ fn check_footnotes(
         if YEAR_RE.is_match(dline) || ND_RE.is_match(key) || OLD_YEAR_RE.is_match(dline) {
             continue;
         }
-        hard.push(format!(
-            "[orphan-def] {rel}:{lineno} 文末定义 [^{key}]: 无正文引用"
-        ));
+        hard.push(format!("[orphan-def] {rel}:{lineno} 文末定义 [^{key}]: 无正文引用"));
     }
 }
 
@@ -650,12 +606,7 @@ fn load_naming(root: &Path) -> HashSet<String> {
             if let Some(name) = node.get("name").and_then(|x| x.as_str()) {
                 aliases.insert(name.to_string());
             }
-            for a in node
-                .get("aliases")
-                .and_then(|x| x.as_array())
-                .into_iter()
-                .flatten()
-            {
+            for a in node.get("aliases").and_then(|x| x.as_array()).into_iter().flatten() {
                 if let Some(a) = a.as_str() {
                     aliases.insert(a.to_string());
                 }
@@ -691,11 +642,7 @@ fn check_tasks(
         let rec: serde_json::Value = match serde_json::from_str(&text) {
             Ok(v) => v,
             Err(err) => {
-                warns.push(format!(
-                    "[task-parse-failed] {}（{}）",
-                    norm_rel(&fp, root),
-                    err
-                ));
+                warns.push(format!("[task-parse-failed] {}（{}）", norm_rel(&fp, root), err));
                 continue;
             }
         };
@@ -746,17 +693,10 @@ fn check_tasks(
             }
         }
         if !missing.is_empty() {
-            hard.push(format!(
-                "[task-pin-missing] {rel} version_pin 缺 {}",
-                missing.join("/")
-            ));
+            hard.push(format!("[task-pin-missing] {rel} version_pin 缺 {}", missing.join("/")));
         }
         if rec.get("state").and_then(|v| v.as_str()) == Some("done") {
-            let steps = rec
-                .get("steps")
-                .and_then(|v| v.as_array())
-                .cloned()
-                .unwrap_or_default();
+            let steps = rec.get("steps").and_then(|v| v.as_array()).cloned().unwrap_or_default();
             if steps.len() < DONE_MIN_STEPS {
                 hard.push(format!(
                     "[task-evidence-missing] {rel} done 任务仅 {} 步（应 ≥{DONE_MIN_STEPS}）",
@@ -859,11 +799,7 @@ fn collect_docs(root: &Path) -> Vec<PathBuf> {
         let mut files = Vec::new();
         for e in entries.flatten() {
             let p = e.path();
-            let name = p
-                .file_name()
-                .unwrap_or_default()
-                .to_string_lossy()
-                .to_string();
+            let name = p.file_name().unwrap_or_default().to_string_lossy().to_string();
             if p.is_dir() {
                 if !name.starts_with('_') {
                     dirs.push(p);
@@ -883,10 +819,7 @@ fn collect_docs(root: &Path) -> Vec<PathBuf> {
         }
     }
     walk(root, root, &mut docs);
-    let mut out: Vec<String> = docs
-        .iter()
-        .map(|p| p.to_string_lossy().replace('\\', "/"))
-        .collect();
+    let mut out: Vec<String> = docs.iter().map(|p| p.to_string_lossy().replace('\\', "/")).collect();
     out.sort();
     out.into_iter().map(PathBuf::from).collect()
 }
@@ -997,10 +930,8 @@ pub fn run(root: &Path, docs: Option<&[String]>, strict: bool) -> Envelope {
                 root.join(path)
             };
             if !fp.is_file() {
-                return Envelope::new("check.academic", 2).with_errors(vec![Diagnostic::error(
-                    "E_INPUT",
-                    format!("用法错误：文档不存在 {p}"),
-                )]);
+                return Envelope::new("check.academic", 2)
+                    .with_errors(vec![Diagnostic::error("E_INPUT", format!("用法错误：文档不存在 {p}"))]);
             }
             paths.push(fp);
         }
@@ -1010,16 +941,7 @@ pub fn run(root: &Path, docs: Option<&[String]>, strict: bool) -> Envelope {
                 let mut h = Vec::new();
                 let mut w = Vec::new();
                 let mut s = Stats::default();
-                check_one_doc(
-                    fp,
-                    root,
-                    &by_zh,
-                    &records,
-                    &mut h,
-                    &mut w,
-                    &mut s,
-                    &task_states,
-                );
+                check_one_doc(fp, root, &by_zh, &records, &mut h, &mut w, &mut s, &task_states);
                 (h, w, s)
             })
             .collect();
@@ -1040,16 +962,7 @@ pub fn run(root: &Path, docs: Option<&[String]>, strict: bool) -> Envelope {
                 let mut h = Vec::new();
                 let mut w = Vec::new();
                 let mut s = Stats::default();
-                check_one_doc(
-                    fp,
-                    root,
-                    &by_zh,
-                    &records,
-                    &mut h,
-                    &mut w,
-                    &mut s,
-                    &task_states,
-                );
+                check_one_doc(fp, root, &by_zh, &records, &mut h, &mut w, &mut s, &task_states);
                 (h, w, s)
             })
             .collect();
@@ -1061,30 +974,20 @@ pub fn run(root: &Path, docs: Option<&[String]>, strict: bool) -> Envelope {
             stats.nonentry += s.nonentry;
             stats.inflight += s.inflight;
         }
-        tasks_count = Some(check_tasks(
-            root,
-            &mut hard,
-            &mut warns,
-            &records,
-            &load_naming(root),
-        ));
+        tasks_count = Some(check_tasks(root, &mut hard, &mut warns, &records, &load_naming(root)));
     }
     if strict && !warns.is_empty() {
         hard.append(&mut warns);
     }
-    let exit = if hard.is_empty() {
-        EXIT_OK
-    } else {
-        EXIT_VIOLATION
-    };
+    let exit = if hard.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
     let report = Report {
         stats,
         tasks: tasks_count,
         hard: hard.clone(),
         warnings: warns,
     };
-    let mut envelope = Envelope::new("check.academic", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("check.academic", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_ACADEMIC",

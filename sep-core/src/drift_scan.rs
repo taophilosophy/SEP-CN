@@ -12,15 +12,11 @@ use sha2::{Digest, Sha256};
 use std::path::Path;
 use std::sync::LazyLock;
 
-static SOFT404_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?i)<title>\s*(?:Document Not Found|Update Your Link)").unwrap()
-});
+static SOFT404_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)<title>\s*(?:Document Not Found|Update Your Link)").unwrap());
 
 fn sha256_hex(bytes: &[u8]) -> String {
-    Sha256::digest(bytes)
-        .iter()
-        .map(|b| format!("{b:02x}"))
-        .collect()
+    Sha256::digest(bytes).iter().map(|b| format!("{b:02x}")).collect()
 }
 
 fn is_soft404(head: &str) -> bool {
@@ -65,13 +61,7 @@ fn scan_one(root: &Path, slug: &str, pin: &str) -> (String, &'static str, Option
 }
 
 /// CLI 入口：`sep drift-scan [--limit N] [--only slug...] [--channels 64] [--report]`。
-pub fn run(
-    root: &Path,
-    limit: Option<usize>,
-    only: Option<&[String]>,
-    channels: usize,
-    report: bool,
-) -> Envelope {
+pub fn run(root: &Path, limit: Option<usize>, only: Option<&[String]>, channels: usize, report: bool) -> Envelope {
     let Ok(text) = std::fs::read_to_string(root.join("baseline").join("entries.json")) else {
         return Envelope::new("drift-scan", EXIT_DATA_ERROR)
             .with_errors(vec![Diagnostic::error("E_BASELINE", "baseline/entries.json 缺失")]);
@@ -80,8 +70,7 @@ pub fn run(
         return Envelope::new("drift-scan", EXIT_DATA_ERROR)
             .with_errors(vec![Diagnostic::error("E_BASELINE", "baseline/entries.json 不可解析")]);
     };
-    let want: Option<std::collections::HashSet<&str>> =
-        only.map(|v| v.iter().map(String::as_str).collect());
+    let want: Option<std::collections::HashSet<&str>> = only.map(|v| v.iter().map(String::as_str).collect());
     let mut items: Vec<(String, String)> = Vec::new();
     for r in base["entries"].as_array().into_iter().flatten() {
         let slug = r["slug"].as_str().unwrap_or("");
@@ -109,20 +98,10 @@ pub fn run(
     let total = items.len();
     eprintln!("[drift_scan] {total} 词条，{channels} 路并发");
 
-    let pool = rayon::ThreadPoolBuilder::new()
-        .num_threads(channels.max(1))
-        .build();
+    let pool = rayon::ThreadPoolBuilder::new().num_threads(channels.max(1)).build();
     let results: Vec<(String, &'static str, Option<Value>)> = match pool {
-        Ok(p) => p.install(|| {
-            items
-                .par_iter()
-                .map(|(slug, pin)| scan_one(root, slug, pin))
-                .collect()
-        }),
-        Err(_) => items
-            .iter()
-            .map(|(slug, pin)| scan_one(root, slug, pin))
-            .collect(),
+        Ok(p) => p.install(|| items.par_iter().map(|(slug, pin)| scan_one(root, slug, pin)).collect()),
+        Err(_) => items.iter().map(|(slug, pin)| scan_one(root, slug, pin)).collect(),
     };
 
     let mut unchanged = 0usize;
@@ -171,9 +150,7 @@ pub fn run(
             }
         }
     }
-    let by_slug = |a: &Value, b: &Value| {
-        a["slug"].as_str().unwrap_or("").cmp(b["slug"].as_str().unwrap_or(""))
-    };
+    let by_slug = |a: &Value, b: &Value| a["slug"].as_str().unwrap_or("").cmp(b["slug"].as_str().unwrap_or(""));
     changed.sort_by(by_slug);
     soft404.sort_by(by_slug);
     http_404.sort_by(by_slug);
@@ -215,19 +192,16 @@ pub fn run(
             return Envelope::new("drift-scan", EXIT_DATA_ERROR)
                 .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
         }
-        out["report"] = json!(rp
-            .strip_prefix(root)
-            .unwrap_or(&rp)
-            .to_string_lossy()
-            .replace('\\', "/"));
+        out["report"] = json!(
+            rp.strip_prefix(root)
+                .unwrap_or(&rp)
+                .to_string_lossy()
+                .replace('\\', "/")
+        );
     }
 
     let ok = total == 0 || unchanged + changed_n + soft_n + http404_n + http_err_n > 0;
-    Envelope::new(
-        "drift-scan",
-        if ok { EXIT_OK } else { EXIT_VIOLATION },
-    )
-    .with_data(out)
+    Envelope::new("drift-scan", if ok { EXIT_OK } else { EXIT_VIOLATION }).with_data(out)
 }
 
 #[cfg(test)]

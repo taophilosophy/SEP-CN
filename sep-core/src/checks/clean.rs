@@ -65,9 +65,7 @@ fn tracked_set(root: &Path) -> Result<HashSet<String>, String> {
 }
 
 fn under(rel: &str, prefixes: &[&str]) -> bool {
-    prefixes
-        .iter()
-        .any(|p| rel == *p || rel.starts_with(&format!("{p}/")))
+    prefixes.iter().any(|p| rel == *p || rel.starts_with(&format!("{p}/")))
 }
 
 fn is_junk_dir(rel: &str, name: &str) -> bool {
@@ -92,28 +90,15 @@ fn tracked_dirs(tracked: &HashSet<String>) -> HashSet<String> {
     dirs
 }
 
-fn handle_dir(
-    root: &Path,
-    path: &Path,
-    tracked: &HashSet<String>,
-    dirs: &HashSet<String>,
-    out: &mut Vec<Target>,
-) {
-    let name = path
-        .file_name()
-        .unwrap_or_default()
-        .to_string_lossy()
-        .to_string();
+fn handle_dir(root: &Path, path: &Path, tracked: &HashSet<String>, dirs: &HashSet<String>, out: &mut Vec<Target>) {
+    let name = path.file_name().unwrap_or_default().to_string_lossy().to_string();
     let rel = posix(path.strip_prefix(root).unwrap_or(path));
     if SKIP_DIRS.contains(&name.as_str()) {
         return;
     }
     if is_junk_dir(&rel, &name) {
         if !dirs.contains(&rel) {
-            out.push(Target {
-                path: rel,
-                kind: "dir",
-            });
+            out.push(Target { path: rel, kind: "dir" });
         }
         return;
     }
@@ -125,11 +110,7 @@ fn handle_file(root: &Path, path: &Path, tracked: &HashSet<String>, out: &mut Ve
     if tracked.contains(&rel) {
         return;
     }
-    let name = path
-        .file_name()
-        .unwrap_or_default()
-        .to_string_lossy()
-        .to_string();
+    let name = path.file_name().unwrap_or_default().to_string_lossy().to_string();
     if is_junk_file(&rel, &name) {
         out.push(Target {
             path: rel,
@@ -138,13 +119,7 @@ fn handle_file(root: &Path, path: &Path, tracked: &HashSet<String>, out: &mut Ve
     }
 }
 
-fn scan_children(
-    root: &Path,
-    dir: &Path,
-    tracked: &HashSet<String>,
-    dirs: &HashSet<String>,
-    out: &mut Vec<Target>,
-) {
+fn scan_children(root: &Path, dir: &Path, tracked: &HashSet<String>, dirs: &HashSet<String>, out: &mut Vec<Target>) {
     let Ok(entries) = fs::read_dir(dir) else {
         return;
     };
@@ -322,8 +297,7 @@ pub fn run_cache(root: &Path, go: bool, include_target: bool, include_mimosa: bo
         failures: failures.clone(),
     };
     let exit = if failures.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
-    let mut envelope = Envelope::new("clean.cache", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope = Envelope::new("clean.cache", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if !failures.is_empty() {
         envelope = envelope.with_errors(vec![Diagnostic::error("E_CACHE", "缓存清理失败")]);
     }
@@ -386,13 +360,9 @@ pub fn run(root: &Path, _check: bool, strict: bool, go: bool) -> Envelope {
         ok,
     };
     let exit = if ok { EXIT_OK } else { EXIT_VIOLATION };
-    let mut envelope =
-        Envelope::new("clean", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope = Envelope::new("clean", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if !ok {
-        envelope = envelope.with_errors(vec![Diagnostic::error(
-            "E_CLEAN",
-            format!("{} 项问题", issues.len()),
-        )]);
+        envelope = envelope.with_errors(vec![Diagnostic::error("E_CLEAN", format!("{} 项问题", issues.len()))]);
     }
     envelope
 }
@@ -431,10 +401,7 @@ mod tests {
             .duration_since(std::time::UNIX_EPOCH)
             .expect("system clock")
             .as_nanos();
-        let root = std::env::temp_dir().join(format!(
-            "sep-clean-test-{}-{tag}-{nanos}",
-            std::process::id()
-        ));
+        let root = std::env::temp_dir().join(format!("sep-clean-test-{}-{tag}-{nanos}", std::process::id()));
         let _ = fs::remove_dir_all(&root);
         for dir in [
             "en",
@@ -488,10 +455,7 @@ mod tests {
         assert!(rels.contains(".vitepress/cache"));
         assert!(!rels.contains("keep.txt"));
         assert!(!rels.contains("en/index.html"));
-        let kinds: std::collections::HashMap<&str, &str> = targets
-            .iter()
-            .map(|t| (t.path.as_str(), t.kind))
-            .collect();
+        let kinds: std::collections::HashMap<&str, &str> = targets.iter().map(|t| (t.path.as_str(), t.kind)).collect();
         assert_eq!(kinds["target"], "dir");
         assert_eq!(kinds["state/a.tmp"], "file");
         fs::remove_dir_all(&root).expect("清理 fixture 失败");
@@ -522,10 +486,7 @@ mod tests {
         let root = clean_fixture("protected");
         assert!(protected_issues(&root, &[]).is_empty());
         fs::remove_file(root.join("zh/SUMMARY.md")).expect("删 SUMMARY 失败");
-        assert_eq!(
-            protected_issues(&root, &[]),
-            vec!["保护件缺失：zh/SUMMARY.md"]
-        );
+        assert_eq!(protected_issues(&root, &[]), vec!["保护件缺失：zh/SUMMARY.md"]);
         fs::remove_dir_all(&root).expect("清理 fixture 失败");
     }
 
@@ -534,10 +495,7 @@ mod tests {
             .duration_since(std::time::UNIX_EPOCH)
             .expect("system clock")
             .as_nanos();
-        let root = std::env::temp_dir().join(format!(
-            "sep-cache-test-{}-{tag}-{nanos}",
-            std::process::id()
-        ));
+        let root = std::env::temp_dir().join(format!("sep-cache-test-{}-{tag}-{nanos}", std::process::id()));
         fs::create_dir_all(root.join("tools/__pycache__")).expect("fixture pycache");
         fs::write(root.join("tools/__pycache__/a.pyc"), b"abc").expect("fixture pyc");
         fs::create_dir_all(root.join(".mimosa")).expect("fixture mimosa");
@@ -559,10 +517,7 @@ mod tests {
         assert_eq!(pyc["files"], 1);
         assert_eq!(pyc["bytes"], 3);
         assert_eq!(pyc["eligible"], true);
-        let mimosa = targets
-            .iter()
-            .find(|t| t["path"] == ".mimosa")
-            .expect("mimosa target");
+        let mimosa = targets.iter().find(|t| t["path"] == ".mimosa").expect("mimosa target");
         assert_eq!(mimosa["eligible"], false);
         assert_eq!(mimosa["reason"], "flag-required");
         assert!(root.join("tools/__pycache__/a.pyc").exists());

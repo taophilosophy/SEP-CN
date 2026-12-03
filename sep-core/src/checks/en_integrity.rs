@@ -15,17 +15,12 @@ use std::sync::LazyLock;
 
 static REF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?:src|href)="([^"]+)""#).unwrap());
 static COMMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
-static IMG_EXT_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)\.(png|jpe?g|gif|svg|webp)$").unwrap());
-static MATH_ASSET_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)(eqn|equat|formula|math)").unwrap());
-static INLINE_MATH_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"<math[\s>]|\\\(|\\\[").unwrap());
+static IMG_EXT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)\.(png|jpe?g|gif|svg|webp)$").unwrap());
+static MATH_ASSET_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)(eqn|equat|formula|math)").unwrap());
+static INLINE_MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<math[\s>]|\\\(|\\\[").unwrap());
 static MULTI_SLASH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"/{2,}").unwrap());
-static SCHEME_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^([A-Za-z][A-Za-z0-9+.-]*):(.*)$").unwrap());
-static TITLE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?is)<title[^>]*>(.*?)</title>").unwrap());
+static SCHEME_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^([A-Za-z][A-Za-z0-9+.-]*):(.*)$").unwrap());
+static TITLE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<title[^>]*>(.*?)</title>").unwrap());
 static H1_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<h1[^>]*>(.*?)</h1>").unwrap());
 
 const MARKERS: [&str; 14] = [
@@ -132,12 +127,7 @@ fn resolve_ref(src: &str, slug: &str) -> Option<(&'static str, String, String)> 
         let scheme = c.get(1).map(|m| m.as_str()).unwrap_or("");
         let rest = c.get(2).map(|m| m.as_str()).unwrap_or("");
         if scheme != "http" && scheme != "https" {
-            let seg = rest
-                .trim_start_matches('/')
-                .split('/')
-                .next()
-                .unwrap_or("")
-                .to_string();
+            let seg = rest.trim_start_matches('/').split('/').next().unwrap_or("").to_string();
             return Some(("site", seg, rest.to_string()));
         }
     }
@@ -157,12 +147,7 @@ fn resolve_path(path: &str) -> Option<(&'static str, String, String)> {
         let fname = it.next().unwrap_or("").to_string();
         return Some(("entry", slug2, fname));
     }
-    let seg = path
-        .trim_start_matches('/')
-        .split('/')
-        .next()
-        .unwrap_or("")
-        .to_string();
+    let seg = path.trim_start_matches('/').split('/').next().unwrap_or("").to_string();
     Some(("site", seg, path))
 }
 
@@ -226,10 +211,7 @@ fn audit_dir(
 ) -> (Value, usize) {
     let d = html_root.join(slug);
     if !d.is_dir() {
-        return (
-            json!({"slug": slug, "error": format!("html/{slug} 不存在")}),
-            1,
-        );
+        return (json!({"slug": slug, "error": format!("html/{slug} 不存在")}), 1);
     }
     let mut res: BTreeMap<String, Value> = BTreeMap::new();
     res.insert("slug".to_string(), json!(slug));
@@ -239,22 +221,12 @@ fn audit_dir(
     let mut subdirs: Vec<String> = listing
         .iter()
         .filter(|p| p.is_dir())
-        .map(|p| {
-            p.file_name()
-                .unwrap_or_default()
-                .to_string_lossy()
-                .to_string()
-        })
+        .map(|p| p.file_name().unwrap_or_default().to_string_lossy().to_string())
         .collect();
     let mut files: Vec<String> = listing
         .iter()
         .filter(|p| p.is_file())
-        .map(|p| {
-            p.file_name()
-                .unwrap_or_default()
-                .to_string_lossy()
-                .to_string()
-        })
+        .map(|p| p.file_name().unwrap_or_default().to_string_lossy().to_string())
         .collect();
     subdirs.sort();
     files.sort();
@@ -276,10 +248,7 @@ fn audit_dir(
         hard += 1;
     }
 
-    let pages: Vec<&String> = files
-        .iter()
-        .filter(|f| f.to_lowercase().ends_with(".html"))
-        .collect();
+    let pages: Vec<&String> = files.iter().filter(|f| f.to_lowercase().ends_with(".html")).collect();
     let pages_len = pages.len();
     let mut entry_targets: BTreeSet<(String, String)> = BTreeSet::new();
     let mut dir_targets: BTreeSet<String> = BTreeSet::new();
@@ -417,10 +386,7 @@ fn audit_dir(
             if files.contains(fname) {
                 continue;
             }
-            if let Some(hit) = files
-                .iter()
-                .find(|f| f.to_lowercase() == fname.to_lowercase())
-            {
+            if let Some(hit) = files.iter().find(|f| f.to_lowercase() == fname.to_lowercase()) {
                 case_mismatch.push(json!({"ref": fname, "on_disk": hit}));
             } else if default_absent.contains(fname) {
                 defaults.push(fname.clone());
@@ -444,13 +410,8 @@ fn audit_dir(
             if names2.contains(fname) {
                 continue;
             }
-            if let Some(hit) = names2
-                .iter()
-                .find(|f| f.to_lowercase() == fname.to_lowercase())
-            {
-                case_mismatch.push(
-                    json!({"ref": format!("{slug2}/{fname}"), "on_disk": format!("{slug2}/{hit}")}),
-                );
+            if let Some(hit) = names2.iter().find(|f| f.to_lowercase() == fname.to_lowercase()) {
+                case_mismatch.push(json!({"ref": format!("{slug2}/{fname}"), "on_disk": format!("{slug2}/{hit}")}));
             } else {
                 cross_missing.push(json!({"entry": slug2, "asset": fname}));
             }
@@ -513,11 +474,7 @@ fn audit_dir(
     if !unreg_ref.is_empty() {
         res.insert("fetched_not_registered".to_string(), json!(unreg_ref));
     }
-    let mut reg_missing: Vec<String> = registered
-        .iter()
-        .filter(|f| !files.contains(*f))
-        .cloned()
-        .collect();
+    let mut reg_missing: Vec<String> = registered.iter().filter(|f| !files.contains(*f)).cloned().collect();
     reg_missing.sort();
     if !reg_missing.is_empty() {
         res.insert("registered_missing".to_string(), json!(reg_missing));
@@ -567,12 +524,7 @@ fn load_baseline(root: &Path) -> (BTreeMap<String, HashSet<String>>, Vec<String>
     };
     let mut reg = BTreeMap::new();
     let mut order = Vec::new();
-    for rec in v
-        .get("entries")
-        .and_then(|x| x.as_array())
-        .into_iter()
-        .flatten()
-    {
+    for rec in v.get("entries").and_then(|x| x.as_array()).into_iter().flatten() {
         let Some(slug) = rec.get("slug").and_then(|x| x.as_str()) else {
             continue;
         };
@@ -603,12 +555,7 @@ fn load_default_absent(root: &Path) -> HashMap<String, HashSet<String>> {
     let Ok(v) = serde_json::from_str::<Value>(&text) else {
         return out;
     };
-    for r in v
-        .get("results")
-        .and_then(|x| x.as_array())
-        .into_iter()
-        .flatten()
-    {
+    for r in v.get("results").and_then(|x| x.as_array()).into_iter().flatten() {
         if let (Some(slug), Some(missing)) = (
             r.get("slug").and_then(|x| x.as_str()),
             r.get("missing_default").and_then(|x| x.as_array()),
@@ -633,10 +580,8 @@ pub fn run(root: &Path, all: bool, slugs: &[String]) -> Envelope {
         Vec::new()
     };
     if targets.is_empty() {
-        return Envelope::new("check.en-integrity", 2).with_errors(vec![Diagnostic::error(
-            "E_INPUT",
-            "用法: <slug>... | --all",
-        )]);
+        return Envelope::new("check.en-integrity", 2)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "用法: <slug>... | --all")]);
     }
     let html_root = root.join("html");
     let inbound = inbound_map(&html_root, &targets);
@@ -668,16 +613,8 @@ pub fn run(root: &Path, all: bool, slugs: &[String]) -> Envelope {
         hard_total += hard;
         let info = res.get("info").cloned().unwrap_or(Value::Null);
         mathjax_n += info.get("mathjax").and_then(|x| x.as_u64()).unwrap_or(0) as usize;
-        math_inline_n += info
-            .get("math_inline")
-            .and_then(|x| x.as_u64())
-            .unwrap_or(0) as usize;
-        math_assets_n += usize::from(
-            info.get("math_assets")
-                .and_then(|x| x.as_u64())
-                .unwrap_or(0)
-                > 0,
-        );
+        math_inline_n += info.get("math_inline").and_then(|x| x.as_u64()).unwrap_or(0) as usize;
+        math_assets_n += usize::from(info.get("math_assets").and_then(|x| x.as_u64()).unwrap_or(0) > 0);
         defaults_n += res
             .get("default_absent")
             .and_then(|x| x.as_array())
@@ -732,8 +669,8 @@ pub fn run(root: &Path, all: bool, slugs: &[String]) -> Envelope {
     } else {
         EXIT_OK
     };
-    let mut envelope = Envelope::new("check.en-integrity", exit)
-        .with_data(serde_json::to_value(&summary).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("check.en-integrity", exit).with_data(serde_json::to_value(&summary).unwrap_or(json!({})));
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_EN_INTEGRITY",

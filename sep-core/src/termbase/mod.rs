@@ -153,9 +153,7 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
             concepts.as_deref(),
             out_dir.as_deref(),
         ),
-        TermbaseCommand::Check { kind, idempotent } => {
-            extract::run_check(root, &kind, idempotent)
-        }
+        TermbaseCommand::Check { kind, idempotent } => extract::run_check(root, &kind, idempotent),
         TermbaseCommand::Add {
             kind,
             key,
@@ -210,9 +208,7 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
                 reason: reason.as_deref(),
             },
         ),
-        TermbaseCommand::Deprecate { kind, key, date } => {
-            write::deprecate(root, &kind, &key, &date)
-        }
+        TermbaseCommand::Deprecate { kind, key, date } => write::deprecate(root, &kind, &key, &date),
         TermbaseCommand::Rename {
             kind,
             old_key,

@@ -3,23 +3,18 @@
 //! 悬空引用、大小写不符、未本地化外链、站点绝对路径、未引用资产。
 //! `--gate`：悬空／大小写／外链任一 >0 退出 1；未引用资产只告警。
 
-use crate::{Envelope, EXIT_OK, EXIT_VIOLATION};
+use crate::{EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::json;
 use std::collections::BTreeSet;
 use std::path::{Component, Path, PathBuf};
 use std::sync::LazyLock;
 
-static MD_IMG: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"!\[(?:[^\[\]]|\[[^\[\]]*\])*\]\(\s*([^)\s]+)").unwrap()
-});
-static HTML_IMG: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"(?i)<img[^>]*\bsrc=["']([^"']+)["']"#).unwrap());
-static LINK_IMG: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"(?i)\]\(\s*([^)\s]+\.(?:png|jpe?g|gif|svg|webp|bmp))(?:\s|\))").unwrap()
-});
-static REMOTE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)^(https?:|data:|mailto:|ftp:|//)").unwrap());
+static MD_IMG: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"!\[(?:[^\[\]]|\[[^\[\]]*\])*\]\(\s*([^)\s]+)").unwrap());
+static HTML_IMG: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)<img[^>]*\bsrc=["']([^"']+)["']"#).unwrap());
+static LINK_IMG: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)\]\(\s*([^)\s]+\.(?:png|jpe?g|gif|svg|webp|bmp))(?:\s|\))").unwrap());
+static REMOTE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)^(https?:|data:|mailto:|ftp:|//)").unwrap());
 static ABS_PATH: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^/").unwrap());
 static INLINE_CODE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`[^`]*`").unwrap());
 
@@ -46,7 +41,10 @@ fn walk_md(dir: &Path, out: &mut Vec<PathBuf>) {
     entries.sort();
     for p in entries {
         if p.is_dir() {
-            let name = p.file_name().map(|x| x.to_string_lossy().to_string()).unwrap_or_default();
+            let name = p
+                .file_name()
+                .map(|x| x.to_string_lossy().to_string())
+                .unwrap_or_default();
             if !SKIP_DIRS.contains(&name.as_str()) {
                 walk_md(&p, out);
             }
@@ -131,10 +129,7 @@ fn case_hit(target: &Path) -> Option<PathBuf> {
 }
 
 fn rel(root: &Path, p: &Path) -> String {
-    p.strip_prefix(root)
-        .unwrap_or(p)
-        .to_string_lossy()
-        .replace('\\', "/")
+    p.strip_prefix(root).unwrap_or(p).to_string_lossy().replace('\\', "/")
 }
 
 struct Report {

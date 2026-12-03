@@ -3,7 +3,7 @@
 //! 依次校验：TBX 样例、风险矩阵、模型登记、QA 评分卡、治理记录、T175 清单。
 //! 任一子项有错即退出 1；输入缺失退出 2。
 
-use crate::{Envelope, EXIT_OK, EXIT_VIOLATION};
+use crate::{EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
@@ -15,11 +15,7 @@ static DATE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\d{4}-\d{2}-\d{
 static SHA_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[0-9a-f]{64}$").unwrap());
 
 const RISK_REQUIRED: [&str; 5] = ["name", "criteria", "method", "review", "publication"];
-const RISK_EXPECTED: [(&str, &str); 3] = [
-    ("A", "human-led"),
-    ("B", "llm-pe-full"),
-    ("C", "llm-light"),
-];
+const RISK_EXPECTED: [(&str, &str); 3] = [("A", "human-led"), ("B", "llm-pe-full"), ("C", "llm-light")];
 const MODEL_REQUIRED: [&str; 9] = [
     "id",
     "provider",
@@ -42,7 +38,14 @@ const QA_CATEGORIES: [&str; 7] = [
 ];
 const QA_SEVERITIES: [&str; 3] = ["Critical", "Major", "Minor"];
 const ARCHIVE_TYPES: [&str; 8] = [
-    "spec", "source", "tbx", "model", "review", "scorecard", "editing", "release",
+    "spec",
+    "source",
+    "tbx",
+    "model",
+    "review",
+    "scorecard",
+    "editing",
+    "release",
 ];
 const METRICS: [&str; 8] = [
     "critical",
@@ -54,13 +57,7 @@ const METRICS: [&str; 8] = [
     "post_publication_errata",
     "cycle_cost",
 ];
-const POST_ENTRIES: [&str; 5] = [
-    "errata",
-    "feedback",
-    "upstream_update",
-    "spot_audit",
-    "version_record",
-];
+const POST_ENTRIES: [&str; 5] = ["errata", "feedback", "upstream_update", "spot_audit", "version_record"];
 const T175_SOURCES: [&str; 6] = [
     "rules/04",
     "rules/05",
@@ -123,10 +120,7 @@ fn check_risk(d: &Value) -> Vec<String> {
             }
         }
         if rec.get("method").and_then(|x| x.as_str()) != Some(expected) {
-            errors.push(format!(
-                "{key} 方法应为 {expected}，实际 {:?}",
-                rec.get("method")
-            ));
+            errors.push(format!("{key} 方法应为 {expected}，实际 {:?}", rec.get("method")));
         }
     }
     if levels
@@ -137,7 +131,11 @@ fn check_risk(d: &Value) -> Vec<String> {
     {
         errors.push("C 级不得出版".to_string());
     }
-    let pub_meta = d.get("publication").and_then(|x| x.as_object()).cloned().unwrap_or_default();
+    let pub_meta = d
+        .get("publication")
+        .and_then(|x| x.as_object())
+        .cloned()
+        .unwrap_or_default();
     if pub_meta.get("pe_level").and_then(|x| x.as_str()) != Some("full") {
         errors.push("出版件 pe_level 须为 full".to_string());
     }
@@ -168,11 +166,7 @@ fn check_model(d: &Value) -> Vec<String> {
     let mut seen: BTreeSet<String> = BTreeSet::new();
     for (i, rec) in models.iter().enumerate() {
         let id = str_of(rec, "id");
-        let label = if id.is_empty() {
-            format!("#{i}")
-        } else {
-            id.clone()
-        };
+        let label = if id.is_empty() { format!("#{i}") } else { id.clone() };
         for f in MODEL_REQUIRED {
             if empty(rec.get(f)) {
                 errors.push(format!("{label} 缺 {f}"));
@@ -228,7 +222,11 @@ fn check_qa(card: &Value, ev: &Value) -> Vec<String> {
     if empty(card.get("formula")) {
         errors.push("缺 formula".to_string());
     }
-    let metrics = card.get("metrics").and_then(|x| x.as_object()).cloned().unwrap_or_default();
+    let metrics = card
+        .get("metrics")
+        .and_then(|x| x.as_object())
+        .cloned()
+        .unwrap_or_default();
     let pub_metrics = metrics.get("publication").cloned().unwrap_or(Value::Null);
     let svc = metrics.get("service").cloned().unwrap_or(Value::Null);
     if pub_metrics.get("limit").and_then(|x| x.as_str()) != Some("1/10000") {
@@ -240,8 +238,13 @@ fn check_qa(card: &Value, ev: &Value) -> Vec<String> {
     if pub_metrics.get("limit") == svc.get("limit") {
         errors.push("出版与服务口径不得混用".to_string());
     }
-    let th = card.get("thresholds").and_then(|x| x.as_object()).cloned().unwrap_or_default();
-    if th.get("publication")
+    let th = card
+        .get("thresholds")
+        .and_then(|x| x.as_object())
+        .cloned()
+        .unwrap_or_default();
+    if th
+        .get("publication")
         .and_then(|x| x.get("critical"))
         .and_then(|x| x.as_i64())
         != Some(0)
@@ -260,10 +263,7 @@ fn check_qa(card: &Value, ev: &Value) -> Vec<String> {
     if sampling.get("min_per_stratum").and_then(|x| x.as_i64()).unwrap_or(0) < 1 {
         errors.push("sampling.manual.min_per_stratum 须 >=1".to_string());
     }
-    let ratio = sampling
-        .get("min_ratio")
-        .and_then(|x| x.as_f64())
-        .unwrap_or(0.0);
+    let ratio = sampling.get("min_ratio").and_then(|x| x.as_f64()).unwrap_or(0.0);
     if !(ratio > 0.0 && ratio <= 1.0) {
         errors.push("sampling.manual.min_ratio 须在 (0,1]".to_string());
     }
@@ -290,7 +290,11 @@ fn check_qa(card: &Value, ev: &Value) -> Vec<String> {
             }
         }
     }
-    let cal = ev.get("calibration").and_then(|x| x.as_object()).cloned().unwrap_or_default();
+    let cal = ev
+        .get("calibration")
+        .and_then(|x| x.as_object())
+        .cloned()
+        .unwrap_or_default();
     let method = cal.get("method").and_then(|x| x.as_str()).unwrap_or("");
     if method != "single" && method != "double" {
         errors.push("calibration.method 须为 single 或 double".to_string());
@@ -347,14 +351,21 @@ fn check_archive(root: &Path, schema: &Value, manifest: &Value) -> Vec<String> {
         .and_then(|x| x.as_array())
         .map(|a| a.iter().filter_map(|x| x.as_str().map(|s| s.to_string())).collect())
         .unwrap_or_else(|| vec!["present".to_string(), "missing".to_string()]);
-    let items = manifest.get("items").and_then(|x| x.as_array()).cloned().unwrap_or_default();
+    let items = manifest
+        .get("items")
+        .and_then(|x| x.as_array())
+        .cloned()
+        .unwrap_or_default();
     let mut seen: BTreeSet<String> = BTreeSet::new();
     for item in &items {
         let typ = str_of(item, "type");
         seen.insert(typ.clone());
         for f in &fields {
             if !item.as_object().map(|o| o.contains_key(f)).unwrap_or(false) {
-                errors.push(format!("{} 缺字段 {f}", if typ.is_empty() { "<无 type>" } else { &typ }));
+                errors.push(format!(
+                    "{} 缺字段 {f}",
+                    if typ.is_empty() { "<无 type>" } else { &typ }
+                ));
             }
         }
         let status = str_of(item, "status");
@@ -417,7 +428,11 @@ fn check_retention(d: &Value) -> Vec<String> {
 
 fn check_metrics(d: &Value) -> Vec<String> {
     let mut errors = Vec::new();
-    let metrics = d.get("metrics").and_then(|x| x.as_object()).cloned().unwrap_or_default();
+    let metrics = d
+        .get("metrics")
+        .and_then(|x| x.as_object())
+        .cloned()
+        .unwrap_or_default();
     for key in METRICS {
         let Some(rec) = metrics.get(key).and_then(|x| x.as_object()) else {
             errors.push(format!("缺指标 {key}"));
@@ -473,8 +488,7 @@ fn check_ai(d: &Value) -> Vec<String> {
     if d.get("disclosure").is_some() {
         errors.push("不设公开 AI 披露（T174 裁定）".to_string());
     }
-    if d
-        .get("incident_handling")
+    if d.get("incident_handling")
         .and_then(|x| x.get("steps"))
         .map(|x| empty(Some(x)))
         .unwrap_or(true)
@@ -486,7 +500,11 @@ fn check_ai(d: &Value) -> Vec<String> {
 
 fn check_postpub(d: &Value) -> Vec<String> {
     let mut errors = Vec::new();
-    let entries = d.get("entries").and_then(|x| x.as_object()).cloned().unwrap_or_default();
+    let entries = d
+        .get("entries")
+        .and_then(|x| x.as_object())
+        .cloned()
+        .unwrap_or_default();
     for key in POST_ENTRIES {
         let Some(rec) = entries.get(key).and_then(|x| x.as_object()) else {
             errors.push(format!("缺发布后项 {key}"));
@@ -602,14 +620,11 @@ fn check_tbx_sample(root: &Path) -> Vec<String> {
     static CE_RE: LazyLock<Regex> =
         LazyLock::new(|| Regex::new(r"(?s)<conceptEntry\b([^>]*)>(.*?)</conceptEntry>").unwrap());
     static ID_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"\bid="([^"]*)""#).unwrap());
-    static D_RE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r#"(?s)<descrip\b[^>]*\btype="([^"]*)"[^>]*>(.*?)</descrip>"#).unwrap()
-    });
-    static LS_RE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r#"(?s)<langSec\b[^>]*\bxml:lang="([^"]*)"[^>]*>(.*?)</langSec>"#).unwrap()
-    });
-    static TERM_RE: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r"(?s)<term>(.*?)</term>").unwrap());
+    static D_RE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r#"(?s)<descrip\b[^>]*\btype="([^"]*)"[^>]*>(.*?)</descrip>"#).unwrap());
+    static LS_RE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r#"(?s)<langSec\b[^>]*\bxml:lang="([^"]*)"[^>]*>(.*?)</langSec>"#).unwrap());
+    static TERM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<term>(.*?)</term>").unwrap());
     static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 
     fn unescape(t: &str) -> String {
@@ -651,9 +666,7 @@ fn check_tbx_sample(root: &Path) -> Vec<String> {
         let mut view = String::new();
         for d in D_RE.captures_iter(body) {
             let typ = d.get(1).map_or("", |x| x.as_str());
-            let val = TAG_RE
-                .replace_all(d.get(2).map_or("", |x| x.as_str()), "")
-                .to_string();
+            let val = TAG_RE.replace_all(d.get(2).map_or("", |x| x.as_str()), "").to_string();
             let val = unescape(val.trim());
             match typ {
                 "status" => status = val,
@@ -671,11 +684,7 @@ fn check_tbx_sample(root: &Path) -> Vec<String> {
             let Some(term) = TERM_RE.captures(inner) else {
                 continue;
             };
-            let val = unescape(
-                TAG_RE
-                    .replace_all(term.get(1).map_or("", |x| x.as_str()), "")
-                    .trim(),
-            );
+            let val = unescape(TAG_RE.replace_all(term.get(1).map_or("", |x| x.as_str()), "").trim());
             if lang.starts_with("zh") {
                 target = val;
             } else {
@@ -720,7 +729,10 @@ pub fn run(root: &Path) -> Envelope {
             Err(e) => checks.push((name, vec![e])),
         }
     }
-    match (load(root, "rules/qa-scorecard.json"), load(root, "rules/evaluator-registry.json")) {
+    match (
+        load(root, "rules/qa-scorecard.json"),
+        load(root, "rules/evaluator-registry.json"),
+    ) {
         (Ok(card), Ok(ev)) => checks.push(("qa_scorecard", check_qa(&card, &ev))),
         (a, b) => {
             let mut errs = Vec::new();
@@ -771,10 +783,6 @@ pub fn run(root: &Path) -> Envelope {
         out.insert(name.to_string(), json!(errs));
     }
     out.insert("ok".into(), json!(total == 0));
-    let code = if total == 0 {
-        EXIT_OK
-    } else {
-        EXIT_VIOLATION
-    };
+    let code = if total == 0 { EXIT_OK } else { EXIT_VIOLATION };
     Envelope::new("check.v2", code).with_data(Value::Object(out))
 }

@@ -9,8 +9,7 @@ use serde_json::{Value, json};
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
-static REVERT_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"回退到\s*([A-Za-z0-9._]+)").unwrap());
+static REVERT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"回退到\s*([A-Za-z0-9._]+)").unwrap());
 
 const NODE_MAP: &[(&str, &str)] = &[
     ("s0", "s0"),
@@ -37,13 +36,13 @@ fn map_step(step: &str, evidence: &str) -> Option<Mapped> {
         return Some(Mapped::Pass(node));
     }
     if step == "revert-state" {
-        let to = REVERT_RE.captures(evidence).and_then(|c| {
-            match c.get(1).map(|m| m.as_str()) {
+        let to = REVERT_RE
+            .captures(evidence)
+            .and_then(|c| match c.get(1).map(|m| m.as_str()) {
                 Some("s2.4_termchecked") => Some("s2.4"),
                 Some("s2.5_checked") => Some("global"),
                 _ => None,
-            }
-        });
+            });
         return Some(Mapped::Rework(to));
     }
     if step == "reopen" || step.starts_with("rework") {
@@ -175,9 +174,7 @@ pub fn run(root: &Path, go: bool, report_path: Option<&str>) -> Envelope {
         let Ok(task) = serde_json::from_str::<Value>(&text) else {
             continue;
         };
-        if task["slug"].as_str().is_none()
-            || !matches!(task["kind"].as_str(), Some("retranslate" | "update"))
-        {
+        if task["slug"].as_str().is_none() || !matches!(task["kind"].as_str(), Some("retranslate" | "update")) {
             continue;
         }
         let slug = task["slug"].as_str().unwrap_or_default().to_string();

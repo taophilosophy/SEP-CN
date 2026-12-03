@@ -13,8 +13,7 @@ use std::fs;
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
-static STRIP_TAG_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?s)<[^>]*>|<!--.*?-->").unwrap());
+static STRIP_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<[^>]*>|<!--.*?-->").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
 
 #[derive(Debug, Clone)]
@@ -129,7 +128,10 @@ fn load_from(base: &Path) -> Result<HashMap<String, Vec<Patch>>, String> {
     files.sort();
     let index_present = base.join("INDEX.json").exists();
     if files.is_empty() && !index_present {
-        return Err(format!("补丁池目录为空（无 *.patch 且无 INDEX.json）：{}", base.display()));
+        return Err(format!(
+            "补丁池目录为空（无 *.patch 且无 INDEX.json）：{}",
+            base.display()
+        ));
     }
     let mut out: HashMap<String, Vec<Patch>> = HashMap::new();
     for path in files {
@@ -146,11 +148,7 @@ pub fn load(root: &Path) -> Result<HashMap<String, Vec<Patch>>, String> {
 }
 
 fn basename(path: &str) -> String {
-    path.replace('\\', "/")
-        .rsplit('/')
-        .next()
-        .unwrap_or("")
-        .to_string()
+    path.replace('\\', "/").rsplit('/').next().unwrap_or("").to_string()
 }
 
 /// 对单件应用补丁；filename 限定作用文件（index.html／notes.html／supp）。
@@ -192,10 +190,7 @@ pub fn apply(
 
 fn sha256_hex(bytes: &[u8]) -> String {
     use sha2::{Digest, Sha256};
-    Sha256::digest(bytes)
-        .iter()
-        .map(|b| format!("{b:02x}"))
-        .collect()
+    Sha256::digest(bytes).iter().map(|b| format!("{b:02x}")).collect()
 }
 
 fn index_issues(base: &Path) -> Vec<String> {
@@ -305,10 +300,7 @@ pub fn check(
     }
     let mut probes: HashMap<String, Vec<String>> = HashMap::new();
     if !no_public {
-        let keys: HashSet<String> = patches
-            .iter()
-            .filter_map(|p| probe_key(&p.find, &p.replace))
-            .collect();
+        let keys: HashSet<String> = patches.iter().filter_map(|p| probe_key(&p.find, &p.replace)).collect();
         probes = public_hits(root, &keys);
     }
     let (mut bad, mut checked, mut admission_bad, mut index_bad, mut git_bad, mut public_candidates) =
@@ -335,7 +327,10 @@ pub fn check(
         let n = html.matches(&p.find).count();
         checked += 1;
         if n != p.expect {
-            eprintln!("MISMATCH {} 补丁 {} 命中 {} 次 expect {}（上游漂移？）", p.slug, p.id, n, p.expect);
+            eprintln!(
+                "MISMATCH {} 补丁 {} 命中 {} 次 expect {}（上游漂移？）",
+                p.slug, p.id, n, p.expect
+            );
             bad += 1;
         }
         if git_check {

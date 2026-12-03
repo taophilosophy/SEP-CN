@@ -93,7 +93,12 @@ mod tests {
             let want_k = c["norm_key"].as_str().expect("key");
             let want_n = c["fold_nfd"].as_str().expect("nfd");
             if norm_key_quote(input) != want_q {
-                bad.push(format!("quote {:?}: {:?} != {:?}", input, norm_key_quote(input), want_q));
+                bad.push(format!(
+                    "quote {:?}: {:?} != {:?}",
+                    input,
+                    norm_key_quote(input),
+                    want_q
+                ));
             }
             if norm_key(input) != want_k {
                 bad.push(format!("key {:?}: {:?} != {:?}", input, norm_key(input), want_k));
@@ -102,6 +107,11 @@ mod tests {
                 bad.push(format!("nfd {:?}: {:?} != {:?}", input, fold_nfd(input), want_n));
             }
         }
-        assert!(bad.is_empty(), "fold parity failures ({}):\n{}", bad.len(), bad.join("\n"));
+        assert!(
+            bad.is_empty(),
+            "fold parity failures ({}):\n{}",
+            bad.len(),
+            bad.join("\n")
+        );
     }
 }

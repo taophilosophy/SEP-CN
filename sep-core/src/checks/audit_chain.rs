@@ -44,11 +44,7 @@ fn run_axis(root: &Path, axis: &str) -> Option<AxisResult> {
         .data
         .get("problems")
         .and_then(|v| v.as_array())
-        .map(|a| {
-            a.iter()
-                .filter_map(|x| x.as_str().map(|s| s.to_string()))
-                .collect()
-        })
+        .map(|a| a.iter().filter_map(|x| x.as_str().map(|s| s.to_string())).collect())
         .unwrap_or_default();
     Some(AxisResult {
         axis: axis.to_string(),
@@ -84,8 +80,7 @@ pub fn run(root: &Path, spec: &str, serial: bool) -> Envelope {
     let axes = match parse_axes(spec) {
         Ok(a) => a,
         Err(err) => {
-            return Envelope::new("audit --axis", 2)
-                .with_errors(vec![Diagnostic::error("E_INPUT", err)]);
+            return Envelope::new("audit --axis", 2).with_errors(vec![Diagnostic::error("E_INPUT", err)]);
         }
     };
     let results: Vec<Option<AxisResult>> = if serial {
@@ -98,10 +93,8 @@ pub fn run(root: &Path, spec: &str, serial: bool) -> Envelope {
         match res {
             Some(r) => out.push(r),
             None => {
-                return Envelope::new("audit --axis", 3).with_errors(vec![Diagnostic::error(
-                    "E_AXIS",
-                    format!("轴 {axis} 无迁移实现"),
-                )]);
+                return Envelope::new("audit --axis", 3)
+                    .with_errors(vec![Diagnostic::error("E_AXIS", format!("轴 {axis} 无迁移实现"))]);
             }
         }
     }
@@ -113,13 +106,10 @@ pub fn run(root: &Path, spec: &str, serial: bool) -> Envelope {
         mode: if serial { "serial" } else { "parallel" },
         axes: out,
     };
-    let mut envelope = Envelope::new("audit --axis", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("audit --axis", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {
-        envelope = envelope.with_errors(vec![Diagnostic::error(
-            "E_AXIS_GATE",
-            format!("{failed} 个轴未通过"),
-        )]);
+        envelope = envelope.with_errors(vec![Diagnostic::error("E_AXIS_GATE", format!("{failed} 个轴未通过"))]);
     }
     envelope
 }

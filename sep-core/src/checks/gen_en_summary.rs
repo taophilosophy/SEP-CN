@@ -7,10 +7,8 @@ use serde_json::{Value, json};
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
-static CJK: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"[\u{3400}-\u{4dbf}\u{4e00}-\u{9fff}]").unwrap());
-static ENTRY: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^(\s*)\* \[(.*?)\]\((.*?)\)\s*$").unwrap());
+static CJK: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[\u{3400}-\u{4dbf}\u{4e00}-\u{9fff}]").unwrap());
+static ENTRY: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*)\* \[(.*?)\]\((.*?)\)\s*$").unwrap());
 static SECTION: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^##\s+(.*)$").unwrap());
 static MARK: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\*|\\\*)").unwrap());
 static BARE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*)\* (.+?)\s*$").unwrap());
@@ -32,10 +30,7 @@ fn english_title(title: &str) -> Option<String> {
             tail = tail[ch.len_utf8()..].trim_start().to_string();
         }
         if !tail.is_empty() {
-            return Some(format!(
-                "{prefix}{}",
-                tail.replace('、', ", ").replace("  ", " ")
-            ));
+            return Some(format!("{prefix}{}", tail.replace('、', ", ").replace("  ", " ")));
         }
     }
     let head = CJK
@@ -212,7 +207,10 @@ mod tests {
 
     #[test]
     fn english_title_tail_and_head() {
-        assert_eq!(english_title("\\*Confucianism 儒学").as_deref(), Some("\\*Confucianism"));
+        assert_eq!(
+            english_title("\\*Confucianism 儒学").as_deref(),
+            Some("\\*Confucianism")
+        );
         assert_eq!(english_title("美学 aesthetics").as_deref(), Some("aesthetics"));
     }
 }

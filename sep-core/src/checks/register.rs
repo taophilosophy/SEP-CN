@@ -29,13 +29,10 @@ static CLASSICAL: LazyLock<Vec<(Regex, &'static str)>> = LazyLock::new(|| {
         (r"若夫", "文言连词“若夫”"),
         (r"至若", "文言连词“至若”"),
     ];
-    pats.iter()
-        .map(|(p, l)| (Regex::new(p).unwrap(), *l))
-        .collect()
+    pats.iter().map(|(p, l)| (Regex::new(p).unwrap(), *l)).collect()
 });
 static COLLOQUIAL: [&str; 15] = [
-    "搞", "弄", "咋", "啥", "挺", "蛮", "贼", "忽悠", "点赞", "干货", "走心", "上头", "破防",
-    "内卷", "躺平",
+    "搞", "弄", "咋", "啥", "挺", "蛮", "贼", "忽悠", "点赞", "干货", "走心", "上头", "破防", "内卷", "躺平",
 ];
 static ADDRESS: [(&str, &str); 1] = [("您", "第二人称敬称“您”（本库用“你”）")];
 
@@ -47,20 +44,11 @@ struct Lexicon {
 
 fn load_lexicon(root: &Path) -> Lexicon {
     let mut lex = Lexicon {
-        classical: CLASSICAL
-            .iter()
-            .map(|(r, l)| (r.clone(), l.to_string()))
-            .collect(),
+        classical: CLASSICAL.iter().map(|(r, l)| (r.clone(), l.to_string())).collect(),
         colloquial: COLLOQUIAL.iter().map(|s| s.to_string()).collect(),
-        address: ADDRESS
-            .iter()
-            .map(|(a, b)| (a.to_string(), b.to_string()))
-            .collect(),
+        address: ADDRESS.iter().map(|(a, b)| (a.to_string(), b.to_string())).collect(),
     };
-    let path = root
-        .join("tools")
-        .join("data")
-        .join("register-lexicon.json");
+    let path = root.join("tools").join("data").join("register-lexicon.json");
     let Some(text) = axis::read_doc(&path) else {
         return lex;
     };
@@ -81,10 +69,7 @@ fn load_lexicon(root: &Path) -> Lexicon {
         }
     }
     if let Some(a) = v.get("colloquial").and_then(|x| x.as_array()) {
-        let items: Vec<String> = a
-            .iter()
-            .filter_map(|x| x.as_str().map(|s| s.to_string()))
-            .collect();
+        let items: Vec<String> = a.iter().filter_map(|x| x.as_str().map(|s| s.to_string())).collect();
         if !items.is_empty() {
             lex.colloquial = items;
         }
@@ -94,10 +79,7 @@ fn load_lexicon(root: &Path) -> Lexicon {
             .iter()
             .filter_map(|x| {
                 let arr = x.as_array()?;
-                Some((
-                    arr.first()?.as_str()?.to_string(),
-                    arr.get(1)?.as_str()?.to_string(),
-                ))
+                Some((arr.first()?.as_str()?.to_string(), arr.get(1)?.as_str()?.to_string()))
             })
             .collect();
         if !items.is_empty() {
@@ -172,9 +154,7 @@ fn scan_text(text: &str, slug: &str, lex: &Lexicon) -> (Vec<Value>, Vec<Value>) 
 }
 
 fn report_path(root: &Path, slug: &str) -> std::path::PathBuf {
-    root.join("state")
-        .join("axis")
-        .join(format!("{slug}.register.json"))
+    root.join("state").join("axis").join(format!("{slug}.register.json"))
 }
 
 fn merge(root: &Path, slug: &str, fresh: &mut Value) {
@@ -185,33 +165,17 @@ fn merge(root: &Path, slug: &str, fresh: &mut Value) {
         return;
     };
     let mut old_sections: HashMap<String, Value> = HashMap::new();
-    for s in old
-        .get("sections")
-        .and_then(|x| x.as_array())
-        .into_iter()
-        .flatten()
-    {
+    for s in old.get("sections").and_then(|x| x.as_array()).into_iter().flatten() {
         if let Some(name) = s.get("section").and_then(|x| x.as_str()) {
             old_sections.insert(name.to_string(), s.clone());
         }
     }
     let mut old_issues: HashMap<(String, i64, String), Value> = HashMap::new();
-    for it in old
-        .get("issues")
-        .and_then(|x| x.as_array())
-        .into_iter()
-        .flatten()
-    {
+    for it in old.get("issues").and_then(|x| x.as_array()).into_iter().flatten() {
         let k = (
-            it.get("rule")
-                .and_then(|x| x.as_str())
-                .unwrap_or("")
-                .to_string(),
+            it.get("rule").and_then(|x| x.as_str()).unwrap_or("").to_string(),
             it.get("line").and_then(|x| x.as_i64()).unwrap_or(0),
-            it.get("label")
-                .and_then(|x| x.as_str())
-                .unwrap_or("")
-                .to_string(),
+            it.get("label").and_then(|x| x.as_str()).unwrap_or("").to_string(),
         );
         old_issues.insert(k, it.clone());
     }
@@ -235,15 +199,9 @@ fn merge(root: &Path, slug: &str, fresh: &mut Value) {
     if let Some(arr) = fresh.get_mut("issues").and_then(|x| x.as_array_mut()) {
         for it in arr {
             let k = (
-                it.get("rule")
-                    .and_then(|x| x.as_str())
-                    .unwrap_or("")
-                    .to_string(),
+                it.get("rule").and_then(|x| x.as_str()).unwrap_or("").to_string(),
                 it.get("line").and_then(|x| x.as_i64()).unwrap_or(0),
-                it.get("label")
-                    .and_then(|x| x.as_str())
-                    .unwrap_or("")
-                    .to_string(),
+                it.get("label").and_then(|x| x.as_str()).unwrap_or("").to_string(),
             );
             if let Some(prev) = old_issues.get(&k) {
                 let verdict = prev.get("verdict").and_then(|x| x.as_str()).unwrap_or("");
@@ -263,29 +221,15 @@ fn gate(root: &Path, slug: &str) -> Vec<String> {
         return vec!["报告缺失：先跑 --init".to_string()];
     };
     let mut probs = Vec::new();
-    for s in saved
-        .get("sections")
-        .and_then(|x| x.as_array())
-        .into_iter()
-        .flatten()
-    {
-        if s.get("register")
-            .and_then(|x| x.as_str())
-            .unwrap_or("")
-            .is_empty()
-        {
+    for s in saved.get("sections").and_then(|x| x.as_array()).into_iter().flatten() {
+        if s.get("register").and_then(|x| x.as_str()).unwrap_or("").is_empty() {
             probs.push(format!(
                 "R-a 节未定档位：{}",
                 s.get("section").and_then(|x| x.as_str()).unwrap_or("")
             ));
         }
     }
-    for it in saved
-        .get("issues")
-        .and_then(|x| x.as_array())
-        .into_iter()
-        .flatten()
-    {
+    for it in saved.get("issues").and_then(|x| x.as_array()).into_iter().flatten() {
         let verdict = it.get("verdict").and_then(|x| x.as_str()).unwrap_or("");
         if verdict.is_empty() || verdict == "pending" {
             probs.push(format!(
@@ -299,17 +243,10 @@ fn gate(root: &Path, slug: &str) -> Vec<String> {
     probs
 }
 
-pub fn run(
-    root: &Path,
-    paths: Option<&[String]>,
-    init: bool,
-    gate_flag: bool,
-    out: Option<&str>,
-) -> Envelope {
+pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, out: Option<&str>) -> Envelope {
     let targets = axis::target_paths(root, paths);
     if targets.is_empty() && paths.is_some() {
-        return Envelope::new("audit.register", 2)
-            .with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+        return Envelope::new("audit.register", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
     let lex = load_lexicon(root);
     let scanned: Vec<(String, String, Vec<Value>)> = targets
@@ -322,7 +259,8 @@ pub fn run(
             let text = axis::read_doc(p).unwrap_or_default();
             let slug = axis::slug_of(p);
             let (sections, issues) = scan_text(&text, &slug, &lex);
-            let mut data = json!({"schema": "register-report/v1", "slug": slug, "sections": sections, "issues": issues});
+            let mut data =
+                json!({"schema": "register-report/v1", "slug": slug, "sections": sections, "issues": issues});
             if init {
                 merge(root, &slug, &mut data);
                 let dir = root.join("state").join("axis");
@@ -376,8 +314,8 @@ pub fn run(
             let _ = fs::write(root.join(out), text + "\n");
         }
     }
-    let mut envelope = Envelope::new("audit.register", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("audit.register", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_REGISTER",

@@ -21,26 +21,18 @@ static SECTION_AUTHOR_2: LazyLock<Regex> = LazyLock::new(|| {
     .unwrap()
 });
 static ABBR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\[[^\]]{1,16}\]\s*").unwrap());
-static NAME_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"[A-ZÀ-ÿ][\p{Alphabetic}\p{N}_'’\-]*\.?").unwrap()
-});
-static INITIAL_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"^[A-ZÀ-ÿ]\.?$").unwrap());
+static NAME_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[A-ZÀ-ÿ][\p{Alphabetic}\p{N}_'’\-]*\.?").unwrap());
+static INITIAL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[A-ZÀ-ÿ]\.?$").unwrap());
 static APOS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"['’ʼ]").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
-static IMG_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"!\[(?:[^\[\]]|\[[^\[\]]*\])*\]\((?:[^()\s]|\([^()]*\))*\)").unwrap()
-});
+static IMG_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"!\[(?:[^\[\]]|\[[^\[\]]*\])*\]\((?:[^()\s]|\([^()]*\))*\)").unwrap());
 static BARE_CITE_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(
-        r"^\(\s*\d{4}[a-e]?(?:(?:\s*[,;]\s*\d{4}[a-e]?)*)(?:\s*[,:]\s*\d+(?:\s*[–—-]\s*\d+)?)?\s*\)$",
-    )
-    .unwrap()
+    Regex::new(r"^\(\s*\d{4}[a-e]?(?:(?:\s*[,;]\s*\d{4}[a-e]?)*)(?:\s*[,:]\s*\d+(?:\s*[–—-]\s*\d+)?)?\s*\)$").unwrap()
 });
-static GROUP_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
-    FancyRegex::new(r"\([^()]{0,300}?\)|(?<!\])\[[^()\[\]]{0,300}?\](?!\()").unwrap()
-});
+static GROUP_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"\([^()]{0,300}?\)|(?<!\])\[[^()\[\]]{0,300}?\](?!\()").unwrap());
 static APOS_CLASS: &str = "['’ʼ]";
 const WB_START: &str = r"(?<![\p{Alphabetic}\p{N}_])";
 const WB_END: &str = r"(?![\p{Alphabetic}\p{N}_])";
@@ -101,7 +93,11 @@ pub fn build_cite_keys(
         }
         let abbr = ABBR_RE.find(&text);
         let scan = abbr.map_or(text.as_str(), |m| {
-            if m.end() < text.len() { &text[m.end()..] } else { text.as_str() }
+            if m.end() < text.len() {
+                &text[m.end()..]
+            } else {
+                text.as_str()
+            }
         });
         if prev_section.as_deref() != Some(section) {
             if !section_free {
@@ -144,8 +140,7 @@ pub fn build_cite_keys(
                 .map(|m| m.as_str().to_string())
                 .filter(|t| {
                     let t2 = t.trim_end_matches('.');
-                    !INITIAL_RE.is_match(t)
-                        && !excluded.contains(&t2.to_lowercase().as_str())
+                    !INITIAL_RE.is_match(t) && !excluded.contains(&t2.to_lowercase().as_str())
                 })
                 .map(|t| t.trim_end_matches('.').to_string())
                 .collect();
@@ -171,12 +166,7 @@ pub fn build_cite_keys(
         let first = apos_fold(&surnames[0]);
         let joined = apos_fold(&surnames.join(" "));
         let acronym = if surnames.len() >= 2 {
-            apos_fold(
-                &surnames
-                    .iter()
-                    .filter_map(|s| s.chars().next())
-                    .collect::<String>(),
-            )
+            apos_fold(&surnames.iter().filter_map(|s| s.chars().next()).collect::<String>())
         } else {
             String::new()
         };
@@ -197,9 +187,7 @@ pub fn build_cite_keys(
                 } else {
                     WB_NEXT_WORD
                 };
-                let pat = format!(
-                    r"{WB_START}{np}{wb_name_end}[^;()\[\]]{{0,60}}?{WB_START}{y}{suffix}{WB_END}"
-                );
+                let pat = format!(r"{WB_START}{np}{wb_name_end}[^;()\[\]]{{0,60}}?{WB_START}{y}{suffix}{WB_END}");
                 if let Ok(re) = FancyRegex::new(&pat) {
                     pats.push(re);
                 }
@@ -295,7 +283,11 @@ mod tests {
 
     #[test]
     fn key_and_marker() {
-        let keys = build_cite_keys(&[entry("Davidson, Donald. 1963. Actions, Reasons, and Causes.")], Some("x"), true);
+        let keys = build_cite_keys(
+            &[entry("Davidson, Donald. 1963. Actions, Reasons, and Causes.")],
+            Some("x"),
+            true,
+        );
         assert_eq!(keys.len(), 1);
         assert_eq!(keys[0].key, "davidson-1963");
         let (md, n, _) = link_citations("See (Davidson 1963).", &keys);

@@ -13,35 +13,23 @@ use super::inline::inline_to_md;
 
 static TABLE_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<table[\s>]").unwrap());
 static FONT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</?font\b[^>]*>").unwrap());
-static IMG_SRC_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r#"(?i)(<img\b[^>]*\ssrc=")([A-Za-z0-9._%+-]+)(")"#).unwrap()
-});
-static TABLE_OPEN_ONLY_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)^\s*<table[^>]*>").unwrap());
-static TABLE_CLOSE_TAIL_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)</table>\s*$").unwrap());
-static CAPTION_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?is)<caption[^>]*>(.*?)</caption>").unwrap());
+static IMG_SRC_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)(<img\b[^>]*\ssrc=")([A-Za-z0-9._%+-]+)(")"#).unwrap());
+static TABLE_OPEN_ONLY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)^\s*<table[^>]*>").unwrap());
+static TABLE_CLOSE_TAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</table>\s*$").unwrap());
+static CAPTION_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<caption[^>]*>(.*?)</caption>").unwrap());
 static TR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<tr[^>]*>(.*?)</tr>").unwrap());
 static TD_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<t[dh][^>]*>").unwrap());
-static CELL_CLOSE_TAIL_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?i)</t[dh]>\s*$").unwrap());
+static CELL_CLOSE_TAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</t[dh]>\s*$").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[ \t\r\n\f\v]+").unwrap());
-static NEWLINE_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"[ \t]*\n\s*").unwrap());
-static ESC_PAREN_OPEN_RE: LazyLock<FancyRegex> =
-    LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\(").unwrap());
-static ESC_PAREN_CLOSE_RE: LazyLock<FancyRegex> =
-    LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\)").unwrap());
-static ESC_BRACKET_OPEN_RE: LazyLock<FancyRegex> =
-    LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\[").unwrap());
-static ESC_BRACKET_CLOSE_RE: LazyLock<FancyRegex> =
-    LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\]").unwrap());
-static ESC_LT_RE: LazyLock<FancyRegex> =
-    LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\<").unwrap());
-static MATH_SPLIT_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
-    FancyRegex::new(r"(?s)(\$\$.*?\$\$|(?<!\\)\$(?:\\.|[^$\\])*\$)").unwrap()
-});
+static NEWLINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[ \t]*\n\s*").unwrap());
+static ESC_PAREN_OPEN_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\(").unwrap());
+static ESC_PAREN_CLOSE_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\)").unwrap());
+static ESC_BRACKET_OPEN_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\[").unwrap());
+static ESC_BRACKET_CLOSE_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\]").unwrap());
+static ESC_LT_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\<").unwrap());
+static MATH_SPLIT_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(?s)(\$\$.*?\$\$|(?<!\\)\$(?:\\.|[^$\\])*\$)").unwrap());
 
 fn fancy_replace_all(re: &FancyRegex, s: &str, repl: &str) -> String {
     let mut out = String::with_capacity(s.len());
@@ -180,17 +168,11 @@ pub fn table_to_md(inner: &str, slug: Option<&str>) -> String {
             r.push(" ".to_string());
         }
     }
-    let mut lines: Vec<String> = rows
-        .iter()
-        .map(|r| format!("| {} |", r.join(" | ")))
-        .collect();
+    let mut lines: Vec<String> = rows.iter().map(|r| format!("| {} |", r.join(" | "))).collect();
     lines.insert(1, format!("|{}", " --- |".repeat(width)));
     let mut table = lines.join("\n");
     for (i, v) in tstash.iter().enumerate() {
-        table = table.replace(
-            &format!("\x00T{i}\x00"),
-            NEWLINE_RE.replace_all(v, " ").as_ref(),
-        );
+        table = table.replace(&format!("\x00T{i}\x00"), NEWLINE_RE.replace_all(v, " ").as_ref());
     }
     if cap.is_empty() {
         table

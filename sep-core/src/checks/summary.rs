@@ -64,9 +64,7 @@ fn posix(path: &Path) -> String {
 }
 
 fn is_cjk(ch: char) -> bool {
-    (CJK_MIN..=CJK_MAX).contains(&ch)
-        || (PUNCT_MIN..=PUNCT_MAX).contains(&ch)
-        || (FULL_MIN..=FULL_MAX).contains(&ch)
+    (CJK_MIN..=CJK_MAX).contains(&ch) || (PUNCT_MIN..=PUNCT_MAX).contains(&ch) || (FULL_MIN..=FULL_MAX).contains(&ch)
 }
 
 fn unescape_title(t: &str) -> String {
@@ -146,8 +144,7 @@ fn first_line(path: &Path) -> Option<String> {
 pub fn run(root: &Path) -> Envelope {
     let summary_path = root.join("zh").join("SUMMARY.md");
     let Ok(text) = fs::read_to_string(&summary_path) else {
-        return Envelope::new("check.summary", 2)
-            .with_errors(vec![Diagnostic::error("E_INPUT", "zh/SUMMARY.md 缺失")]);
+        return Envelope::new("check.summary", 2).with_errors(vec![Diagnostic::error("E_INPUT", "zh/SUMMARY.md 缺失")]);
     };
     let line_re = Regex::new(r"^\s*\*\s+(.*)$").unwrap();
     let title_re = Regex::new(r"\[([^]]*)\]").unwrap();
@@ -261,10 +258,7 @@ pub fn run(root: &Path) -> Envelope {
                 .filter(|(_, ch)| is_cjk(*ch))
                 .map(|(i, ch)| i + ch.len_utf8())
                 .next_back();
-            let frag = idx
-                .map(|i| left[i..].trim())
-                .unwrap_or("")
-                .replace("\\*", "");
+            let frag = idx.map(|i| left[i..].trim()).unwrap_or("").replace("\\*", "");
             let frag = frag.trim();
             let nf = norm_title(frag);
             let nr = norm_title(right);
@@ -329,12 +323,9 @@ pub fn run(root: &Path) -> Envelope {
     let mut bad_names = Vec::new();
     for (_t, p, _i) in &entries {
         let name = p.rsplit('/').next().unwrap_or(p);
-        let bad = name.chars().any(|c| {
-            c.is_whitespace()
-                || c == ':'
-                || is_cjk(c)
-                || matches!(c, '<' | '>' | '|' | '?' | '*' | '"')
-        });
+        let bad = name
+            .chars()
+            .any(|c| c.is_whitespace() || c == ':' || is_cjk(c) || matches!(c, '<' | '>' | '|' | '?' | '*' | '"'));
         if bad {
             bad_names.push(p.clone());
         }
@@ -362,10 +353,7 @@ pub fn run(root: &Path) -> Envelope {
             };
             let content = content.strip_prefix('\u{feff}').unwrap_or(&content);
             let lines: Vec<&str> = content.split('\n').collect();
-            let fm = lines
-                .first()
-                .is_some_and(|l| l.trim() == "---")
-                .then(|| p.clone());
+            let fm = lines.first().is_some_and(|l| l.trim() == "---").then(|| p.clone());
             let near = lines.iter().filter(|l| !l.trim().is_empty()).count() <= 1;
             (fm, near)
         })
@@ -407,13 +395,10 @@ pub fn run(root: &Path) -> Envelope {
         ok: hard == 0,
     };
     let exit = if hard == 0 { EXIT_OK } else { EXIT_VIOLATION };
-    let mut envelope = Envelope::new("check.summary", exit)
-        .with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut envelope =
+        Envelope::new("check.summary", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if hard > 0 {
-        envelope = envelope.with_errors(vec![Diagnostic::error(
-            "E_SUMMARY",
-            format!("{hard} 项硬错误"),
-        )]);
+        envelope = envelope.with_errors(vec![Diagnostic::error("E_SUMMARY", format!("{hard} 项硬错误"))]);
     }
     envelope
 }

@@ -10,7 +10,7 @@ use std::path::{Path, PathBuf};
 
 use serde_json::json;
 
-use crate::{Diagnostic, Envelope, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 
 use super::tbx::{self, Kind, ParsedTbx, Record};
 
@@ -40,9 +40,12 @@ fn resolve_kind(name: &str) -> Result<Kind, Envelope> {
     match name {
         "terms" => Ok(Kind::Terms),
         "persons" => Ok(Kind::Persons),
-        other => Err(Envelope::new("termbase", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_KIND", format!("--kind 只接受 terms／persons，收到 {other}")),
-        ])),
+        other => Err(
+            Envelope::new("termbase", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_KIND",
+                format!("--kind 只接受 terms／persons，收到 {other}"),
+            )]),
+        ),
     }
 }
 
@@ -148,13 +151,15 @@ fn load(root: &Path, kind_name: &str) -> Result<(Kind, ParsedTbx), Envelope> {
     let kind = resolve_kind(kind_name)?;
     let path = root.join("baseline/termbase").join(kind.file_name());
     if !path.exists() {
-        return Err(Envelope::new("termbase render", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error("E_INPUT_MISSING", format!("输入缺失: {}", path.display())),
-        ]));
+        return Err(
+            Envelope::new("termbase render", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_INPUT_MISSING",
+                format!("输入缺失: {}", path.display()),
+            )]),
+        );
     }
     let parsed = tbx::parse(&path).map_err(|e| {
-        Envelope::new("termbase render", EXIT_VIOLATION)
-            .with_errors(vec![Diagnostic::error("E_PARSE", e)])
+        Envelope::new("termbase render", EXIT_VIOLATION).with_errors(vec![Diagnostic::error("E_PARSE", e)])
     })?;
     Ok((kind, parsed))
 }
@@ -188,9 +193,10 @@ fn render_or_check(root: &Path, kind_name: &str, check: bool) -> Envelope {
     let template = match fs::read_to_string(&tpl) {
         Ok(t) => t,
         Err(e) => {
-            return Envelope::new("termbase render", EXIT_INPUT_MISSING).with_errors(vec![
-                Diagnostic::error("E_TPL", format!("模板缺失 {}: {e}", tpl.display())),
-            ]);
+            return Envelope::new("termbase render", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_TPL",
+                format!("模板缺失 {}: {e}", tpl.display()),
+            )]);
         }
     };
     let text = render_text(kind, &parsed.records, &template);
@@ -210,17 +216,14 @@ fn render_or_check(root: &Path, kind_name: &str, check: bool) -> Envelope {
         let end = pos + 40;
         let a = safe_slice(&text, start, end);
         let b = safe_slice(&current, start, end);
-        return Envelope::new("termbase render", EXIT_VIOLATION).with_errors(vec![
-            Diagnostic::error(
-                "E_NOT_UP_TO_DATE",
-                format!("渲染结果与 {target:?} 不一致 @{pos} render={a:?} current={b:?}"),
-            ),
-        ]);
+        return Envelope::new("termbase render", EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
+            "E_NOT_UP_TO_DATE",
+            format!("渲染结果与 {target:?} 不一致 @{pos} render={a:?} current={b:?}"),
+        )]);
     }
     if let Err(e) = tbx::write_atomic(&target, &text) {
-        return Envelope::new("termbase render", EXIT_DATA_ERROR).with_errors(vec![
-            Diagnostic::error("E_WRITE", format!("{}: {e}", target.display())),
-        ]);
+        return Envelope::new("termbase render", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error("E_WRITE", format!("{}: {e}", target.display()))]);
     }
     Envelope::new("termbase render", EXIT_OK).with_data(json!({
         "kind": kind_name,
@@ -245,9 +248,10 @@ pub fn check_md(root: &Path, kind_name: &str) -> Envelope {
     let text = match fs::read_to_string(&target) {
         Ok(t) => t,
         Err(e) => {
-            return Envelope::new("termbase check-md", EXIT_INPUT_MISSING).with_errors(vec![
-                Diagnostic::error("E_INPUT_MISSING", format!("{}: {e}", target.display())),
-            ]);
+            return Envelope::new("termbase check-md", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_INPUT_MISSING",
+                format!("{}: {e}", target.display()),
+            )]);
         }
     };
     let want = header_of(kind);
@@ -271,18 +275,9 @@ pub fn check_md(root: &Path, kind_name: &str) -> Envelope {
     } else {
         errors.push(format!("模板缺失：{}", tpl.display()));
     }
-    let code = if errors.is_empty() {
-        EXIT_OK
-    } else {
-        EXIT_VIOLATION
-    };
+    let code = if errors.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
     Envelope::new("termbase check-md", code)
-        .with_errors(
-            errors
-                .iter()
-                .map(|e| Diagnostic::error("E_MD", e.clone()))
-                .collect(),
-        )
+        .with_errors(errors.iter().map(|e| Diagnostic::error("E_MD", e.clone())).collect())
         .with_data(json!({"kind": kind_name, "path": target.display().to_string()}))
 }
 
