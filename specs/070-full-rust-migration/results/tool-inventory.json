@@ -9,9 +9,9 @@
   "tests": 81,
   "rust": {
    "retire": 11,
-   "partial": 6,
-   "missing": 21,
-   "ported": 74
+   "partial": 7,
+   "missing": 19,
+   "ported": 75
   },
   "batch": {
    "T041": 1,
@@ -77,9 +77,9 @@
    "purpose": "预建审定条目配对索引（ADR-0088，2026-11-26）。",
    "chain": "term",
    "batch": "T036",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "审定配对索引"
+   "notes": "审定配对索引；2026-12-04：`sep registry pair-index` 已迁；主库 24104 缓存→167947 条、标准库 1198→3911 条，records／by_key／en／cn 四部与 Python 全等"
   },
   {
    "path": "tools/campaign.py",
@@ -971,9 +971,9 @@
    "purpose": "审定引用配对判据的共享实现（ADR-0088，2026-11-26）。",
    "chain": "term",
    "batch": "T036",
-   "rust": "missing",
+   "rust": "partial",
    "deps": [],
-   "notes": "审定引用配对"
+   "notes": "审定引用配对；2026-12-04：索引构建面已迁 `sep registry pair-index`（四部全等）；分类判定（classify_row／needs_pairing／库名如实）待接线"
   },
   {
    "path": "tools/term_prescreen.py",

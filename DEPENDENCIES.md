@@ -6,6 +6,7 @@
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | `clap` | 4.6 | CLI 解析与子命令 | MIT OR Apache-2.0 | `argh`／手写解析 | 生态成熟；derive 减少样板 |
 | `fancy-regex` | =0.11.0 | 回溯／lookaround 正则兼容 | MIT | `regex`（不支持 lookaround） | 精确钉版；仅用于 Python 语义兼容 |
+| `flate2` | 1.1 | gzip 读写（审定配对索引 `.json.gz`） | MIT OR Apache-2.0 | `zlib-rs` | 已在 `ureq` 传递树中（1.1.11），不新增 crate |
 | `tokio` | 1.54 | 异步运行时与并发 I/O | MIT | `async-std`／`smol` | 仅用 multi-thread、fs、process、time |
 | `rayon` | 1.12 | 数据并行 | MIT OR Apache-2.0 | 手写线程池 | 保持输出顺序 |
 | `regex` | 1.13 | 线性正则 | MIT OR Apache-2.0 | `fancy-regex` | 热路径优先 |

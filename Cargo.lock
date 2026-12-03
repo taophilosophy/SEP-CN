@@ -546,6 +546,7 @@ dependencies = [
  "base64",
  "clap",
  "fancy-regex",
+ "flate2",
  "pyipaddress-rs",
  "rayon",
  "regex",

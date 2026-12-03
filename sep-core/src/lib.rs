@@ -41,6 +41,7 @@ mod stage_of;
 mod summary_sync;
 mod sync_guard;
 mod task;
+mod term_pairing;
 mod termbase;
 mod yuanwen;
 
@@ -370,6 +371,13 @@ pub enum RegistryCommand {
         apply: bool,
         #[arg(long = "allow-dirty")]
         allow_dirty: bool,
+    },
+    /// 预建审定条目配对索引（ADR-0088；gzip 落盘）
+    PairIndex {
+        #[arg(long)]
+        out: Option<String>,
+        #[arg(long = "std-out")]
+        std_out: Option<String>,
     },
 }
 
@@ -1179,6 +1187,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 apply,
                 allow_dirty,
             } => registry_azsort::run(root, &paths, apply, allow_dirty),
+            RegistryCommand::PairIndex { out, std_out } => {
+                term_pairing::run_build(root, out.as_deref(), std_out.as_deref())
+            }
         },
         Command::Check {
             all,
