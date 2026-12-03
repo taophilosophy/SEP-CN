@@ -1,7 +1,7 @@
 # W6 任务书裁定台账（2026-12-03 起）
 
 - 用途：逐项记录用户对 `ren-wu-shu-rust-engineering.md` §10 Q1–Q8 的裁定；本文件只记裁定，不执行任务
-- 状态：Q1 已裁；Q2–Q8 待裁
+- 状态：Q1、Q2 已裁；Q3–Q8 待裁
 
 ## Q1 本地长期脚本范围：A（2026-12-03）
 
@@ -16,11 +16,26 @@
 
 **落点**：任务书 §3/T068、§7.1、§10 Q1；`tasks.md` T068；`spec.md` §7。
 
-## Q2–Q8 待裁
+## Q2 CI 必要第三方白名单：B（2026-12-03）
+
+**裁定**：采用 **B＝只把“格式／分析／PDF”三类放白名单**。
+
+| 类别 | 工具 | 工作流 | 说明 |
+| ---- | ---- | ---- | ---- |
+| 格式 | markdownlint-cli2／autocorrect／md-padding | `format.yml` | Bun 直跑；无 Python |
+| 分析 | lychee | `links.yml` | Rust 二进制，直接运行 |
+| 分析 | CodeQL | `codeql.yml` | GitHub 原生；Rust 语言支持待核 |
+| 分析 | SonarQube Cloud | `sonar.yml` | 外部服务；移除 Python coverage |
+| PDF | weasyprint／mdconv | `create-pdf.yml` | 2026-12-03 已裁定豁免 |
+
+**不计入白名单**：`Auto-Assign`（仅 issue／PR 自动化、无 Python、钉版）与 GitHub 平台 action（checkout／cache／artifact／attestation，平台原语）不占名额，但不得承载门禁判据；`cargo-deny-action` 改直跑 `cargo deny`。
+
+**影响**：T069 验收以“五类白名单条目＋平台自动化”为准；白名单外一切 `setup-python`／`python tools/`／内联 Python 清除；`rules/05/ci-workflows.md` 逐项登记理由与替代方案。
+
+## Q3–Q8 待裁
 
 | 编号 | 问题 | 状态 |
 | ---- | ---- | ---- |
-| Q2 | CI 必要第三方白名单 | 待裁 |
 | Q3 | “符合标准”口径（对标 vs 认证） | 待裁 |
 | Q4 | 项目结构（单 crate／workspace＋单 crate／workspace＋lib＋bin） | 待裁 |
 | Q5 | MSRV／工具链 | 待裁 |

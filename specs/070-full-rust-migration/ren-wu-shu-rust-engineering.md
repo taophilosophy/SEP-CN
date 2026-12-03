@@ -1,7 +1,7 @@
 # 任务书：Rust 工程治理、缓存／构建／清理与全面 Rust 化
 
 - 出单：2026-12-03（用户指令）
-- 状态：**任务书草案，暂不执行**；Q1 已裁 **A**（2026-12-03），Q2–Q8 待裁
+- 状态：**任务书草案，暂不执行**；Q1 已裁 **A**、Q2 已裁 **B**（2026-12-03），Q3–Q8 待裁
 - 裁定台账：`results/w6-rulings.md`（逐项记录，只记裁定不执行）
 - 依据：用户 2026-12-03 指令——① 全面优化 Rust 项目结构与工程管理，符合开源／行业／软件工程／国家与国际标准及最佳实践，重点缓存、构建（依赖与产物）、垃圾清理，明确目标／范围／验收，重审既往全部相关内容；② 除 CI 必要第三方工具外，本地长期脚本与 CI 全面 Rust 化；③ 仅修订任务书，暂不执行；实施前有歧义逐个提问
 - 上位：宪法、`rules/`、ADR-0039（知难行易五机制）、ADR-0102（全量 Rust）、ADR-0104（缓存治理）、ADR-0107（CI 全 Rust）
@@ -20,7 +20,7 @@
 2. **构建可复现**：工具链、依赖、profile、锁文件、特性、目标三元组全部显式；cold／warm 构建时间、二进制体积、目标目录体积有基线、预算与回归门；release 产物可复现、可追溯。
 3. **缓存可治理**：本地与 CI 缓存有分类、白名单、键设计、失效条件、体积预算、命中率与冷构建复验；禁止整仓 `target` 入 CI 缓存；缓存不得成为“绿在缓存、红在净构”的假绿来源。
 4. **产物与垃圾可清理**：编译产物、测试产物、运行报告、会话草稿、工具缓存、站点缓存、Python 缓存、密钥材料分类管理；默认干跑、显式删除、保护件不可越界、保留期与预算可审计。
-5. **全面 Rust 化**：`rules/05/tools.md` 登记的非废弃长期工具、CI 直接调用的脚本、CI 门禁与巡检全部由 `sep` 承担；除白名单第三方工具外，工作流中无 `setup-python`、无 `python tools/`、无内联 Python。
+5. **全面 Rust 化**：`rules/05/tools.md` 登记的非废弃长期工具、CI 直接调用的脚本、CI 门禁与巡检全部由 `sep` 承担；除白名单第三方工具（Q2 已裁 B：仅格式／分析／PDF 三类）外，工作流中无 `setup-python`、无 `python tools/`、无内联 Python。
 6. **标准可对标**：建立“标准—条款—任务—证据”矩阵；已登记标准复用，软件工程／供应链标准按 `rules/03` 核证后入 `rules/standards.json`；对标（alignment）而非认证（certification），不声称未取得的认证。
 
 ### 0.3 非目标
@@ -247,7 +247,7 @@
 - **任务**：
   1. 工作流逐项盘点：每步分类为“Rust 原生／必要第三方／待迁／可删”。
   2. 消除 `setup-python` 与 `python tools/`：`checks.yml` plan 的 `python3 -c` 改 `sep check --list-gates --matrix`；`catalog-drift` 各步改 `sep fetch catalog`／`sep check catalog-network`／`sep detect-updates`；`en-roundtrip` 各步改 `sep`（T056 完成后）。
-  3. 必要第三方白名单（§7.2）：markdownlint／autocorrect／md-padding、lychee、CodeQL、Sonar、create-pdf（weasyprint）、Auto-Assign、GitHub 平台 action；`cargo-deny-action` 评估改直跑 `cargo deny`。
+  3. 必要第三方白名单（§7.2，Q2 已裁 B）：格式（markdownlint／autocorrect／md-padding）、分析（lychee／CodeQL／Sonar）、PDF（create-pdf）；Auto-Assign 与 GitHub 平台 action 不占白名单；`cargo-deny-action` 改直跑 `cargo deny`。
   4. 门禁矩阵单一事实源：`checks.yml` 只读 `sep check --list-gates`；矩阵 25 门；`unittest` 门移除（T040 完成后）。
   5. 新增 Rust 原生检查：`cargo fmt --check`、`cargo doc`、`zizmor`（Rust，试金石后）等；不引入无法说明理由的第三方。
   6. 文档与红项演练：`rules/05/ci-workflows.md` 同步；故意改一行触发红→恢复绿，记录 job 名与日志。
@@ -334,20 +334,17 @@
 
 > 2026-12-03 Q1 裁定 **A**：Tier A＋B 全迁；Tier C 只分类留档（仍被文档调用者升 B）；Tier D 只清理，不迁。
 
-### 7.2 CI 第三方白名单（拟）
+### 7.2 CI 第三方白名单（Q2 已裁 **B**：仅格式／分析／PDF）
 
-| 工具 | 用途 | 保留理由 | 替代评估 |
-| ---- | ---- | ---- | ---- |
-| markdownlint-cli2／autocorrect／md-padding | Markdown 格式与机械修复 | Rust 无等价规则集；ADR-0014 已定 Bun 直跑 | 自研成本高于收益 |
-| lychee | 链接检查 | 已是 Rust 二进制，非 Python | 保留 |
-| CodeQL | SAST | GitHub 原生；Rust 支持待核 | 保留 actions／JS；Rust 语言支持核证后定 |
-| SonarQube Cloud | 静态分析／质量门 | 外部服务；Rust 覆盖率接入待核 | 保留，移除 Python coverage |
-| create-pdf（weasyprint／mdconv） | PDF／EPUB | 2026-12-03 用户裁定豁免 | 保留 |
-| Auto-Assign | issue／PR 分配 | GitHub 自动化，无 Python | 保留 |
-| GitHub 平台 action | checkout／cache／artifact／attestation | 平台原语 | 保留 |
-| cargo-deny-action | 依赖门 | 可改直跑 `cargo deny` | 优先直跑，减少包装 |
+| 类别 | 工具 | 工作流 | 用途 | 保留理由 | 替代评估 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| 格式 | markdownlint-cli2／autocorrect／md-padding | `format.yml` | Markdown 格式与机械修复 | Rust 无等价规则集；ADR-0014 已定 Bun 直跑 | 自研成本高于收益 |
+| 分析 | lychee | `links.yml` | 链接检查 | Rust 二进制；直接运行，不经 Python | 保留 |
+| 分析 | CodeQL | `codeql.yml` | SAST | GitHub 原生；Rust 支持待核 | 保留 actions／JS；Rust 语言支持核证后定 |
+| 分析 | SonarQube Cloud | `sonar.yml` | 静态分析／质量门 | 外部服务；Rust 覆盖率接入待核 | 保留，移除 Python coverage |
+| PDF | weasyprint／mdconv | `create-pdf.yml` | PDF／EPUB | 2026-12-03 用户裁定豁免 | 保留 |
 
-> 白名单外的一切 `setup-python`／`python tools/`／内联 Python 均须清除；白名单每项在 `rules/05/ci-workflows.md` 注明理由与替代方案。
+> 白名单**只有三类**：格式／分析／PDF。以下不占白名单名额，但也不得承载门禁判据：`cargo-deny-action` 改直跑 `cargo deny`；`Auto-Assign` 仅 issue／PR 自动化、无 Python、钉版；GitHub 平台 action 属平台原语。白名单外的一切 `setup-python`／`python tools/`／内联 Python 均须清除；白名单每项在 `rules/05/ci-workflows.md` 注明理由与替代方案。
 
 ## 8 执行顺序与并行分组
 
@@ -377,7 +374,7 @@
 | 编号 | 问题 | 选项 | 推荐默认 | 影响 |
 | ---- | ---- | ---- | ---- | ---- |
 | Q1 | “本地长期脚本”范围 | A＝登记表＋CI 调用；B＝A＋全部 `specs/**/bin`；C＝仅 `tools/*.py` | **已裁 A（2026-12-03）**：Tier A＋B；Tier C 分类留档；Tier D 清理 | T068 范围为登记表＋CI 调用；404 个 `specs/**/bin` 不逐个重写 |
-| Q2 | CI 必要第三方白名单 | 见 §7.2；可增删 | **§7.2 表** | 决定 T069 验收口径 |
+| Q2 | CI 必要第三方白名单 | 见 §7.2；可增删 | **已裁 B（2026-12-03）**：仅格式／分析／PDF 三类；Auto-Assign／平台 action 不计入；cargo-deny 直跑 | 决定 T069 验收口径 |
 | Q3 | “符合标准”口径 | 对标＋条款映射＋证据；或认证 | **对标，不认证** | 决定 T063 交付形态 |
 | Q4 | 项目结构 | 单 crate；workspace＋单 crate；workspace＋lib＋bin | **workspace＋lib＋bin**（ADR 三案比较后定） | 决定 T064 改动面 |
 | Q5 | MSRV／工具链 | 保持 1.100；或降至 edition 2024 最低 1.85 | **先审计，默认保持 1.100** | 决定依赖与 CI 兼容面 |
