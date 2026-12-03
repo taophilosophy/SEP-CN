@@ -671,6 +671,10 @@ pub enum CheckCommand {
         strict: bool,
         paths: Vec<String>,
     },
+    /// 数学保真门禁（公式逐字、占位符、$ 配对）
+    Math {
+        slugs: Vec<String>,
+    },
     Mulu,
     /// 渲染残留物扫描（裸 `**`／`[^`／`](`／`@@M`）
     RenderArtifacts {
@@ -1095,6 +1099,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     CheckCommand::Style { connector_scan, paths } => checks::style::run(root, &paths, connector_scan),
                     CheckCommand::Academic { docs, strict } => checks::academic::run(root, docs.as_deref(), strict),
                     CheckCommand::MathZh { strict, paths } => checks::math_zh::run(root, &paths, strict),
+                    CheckCommand::Math { slugs } => checks::math::run(root, &slugs),
                     CheckCommand::Mulu => checks::mulu::run(root),
                     CheckCommand::RenderArtifacts { dir } => {
                         let (data, has) = checks::render_artifacts::scan(root, dir.as_deref());

@@ -19,6 +19,7 @@ pub mod images;
 pub mod junk;
 pub mod layout;
 pub mod logic;
+pub mod math;
 pub mod math_zh;
 pub mod measure;
 pub mod mulu;

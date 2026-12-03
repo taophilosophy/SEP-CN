@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 7,
-   "missing": 33,
-   "ported": 61
+   "missing": 32,
+   "ported": 62
   },
   "batch": {
    "T041": 1,
@@ -203,9 +203,9 @@
    "purpose": "数学保真门禁（用户 2026-10-27 裁定：内含大量数学公式，必须格式准确）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "数学保真"
+   "notes": "数学保真；已迁 sep check math（T068）"
   },
   {
    "path": "tools/check_math_zh.py",
@@ -1121,9 +1121,9 @@
    "purpose": "单元测试：tests/test_check_math.py",
    "chain": "test",
    "batch": "T040",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "Rust 单测已覆盖（T068）；Python 测试随 T041 删除"
   },
   {
    "path": "tools/tests/test_check_math_zh.py",
