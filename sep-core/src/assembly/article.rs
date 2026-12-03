@@ -36,7 +36,7 @@ static BLOCK_OPEN_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^<(?:p|ul|ol|blockquote|table|div|figure|dl|pre|h[1-6])\b").unwrap());
 static ACK_HEAD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^Acknowl").unwrap());
 static WRAP_TOKEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<a\b[^>]*>.*?</a>|<[^>]*>|[^<]+").unwrap());
-static LEFT_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^</[^>]*>|<[^>]*?/>").unwrap());
+static LEFT_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?:^</[^>]*>)|(?:<[^>]*?/>)").unwrap());
 static P_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<p>\n?(.*?)</p>").unwrap());
 static LI_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<li>(.*?)</li>").unwrap());
 static TABLE_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)^<table([^>]*)>").unwrap());

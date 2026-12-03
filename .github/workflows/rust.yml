@@ -109,9 +109,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
 
-      - name: cargo-deny
-        uses: EmbarkStudios/cargo-deny-action@2739ab21c6af9681b483ae4fe5f3d56604407b2b  # v2.1.5
+      # T069 R7.3：不再用 cargo-deny-action 封装，install-action 仅作二进制安装器，
+      # 判据由 `cargo deny check` 直跑（版本与本地一致）。
+      - name: 安装 cargo-deny
+        uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a  # v2
         with:
-          manifest-path: sep-core/Cargo.toml
-          command: check
-          arguments: --all-features --config deny.toml
+          tool: cargo-deny@0.22.2
+
+      - name: cargo deny（直跑）
+        working-directory: sep-core
+        run: cargo deny --config ../deny.toml check

@@ -4,6 +4,10 @@
 # rust:S5856（正则语法有效性）对 sep-core/src/checks/style.rs 不适用：该文件的正则
 # 由 fancy-regex 执行，lookaround（(?<=…)／(?<!…)）合法且运行时已由测试验证；
 # Sonar 的 Rust 校验器按标准 regex 语法判定，故对 6 处 lookaround 误报。按规则+文件排除。
+# rust:S4790（弱哈希）对 B3 装配三文件的 SHA-1 不适用：该哈希是内容指纹（era_id/
+# seg_sha/sha1_16），不是安全原语；与 Python 原实现及已入库池的 ID 兼容，改算法会破坏
+# 逐字节 parity。按规则+文件排除。
+# T069：覆盖率面移除（coverage 指标对本仓不适用，原 Python coverage 步骤已删）。
 name: sonar
 on:
   push:
@@ -18,12 +22,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - name: Python 覆盖率（coverage.py；测试失败仍出报告）
-        run: |
-          pip install --only-binary :all: coverage==7.17.5
-          coverage run --source=tools -m unittest discover -s tools/tests || true
-          coverage xml -o coverage.xml
-
       - name: SonarQube Cloud scan
         uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
         env:
@@ -40,11 +38,14 @@ jobs:
             ${{ github.event_name == 'pull_request' && format('-Dsonar.pullrequest.key={0}', github.event.pull_request.number) || '' }}
             ${{ github.event_name == 'pull_request' && format('-Dsonar.pullrequest.branch={0}', github.head_ref) || '' }}
             ${{ github.event_name == 'pull_request' && format('-Dsonar.pullrequest.base={0}', github.base_ref) || '' }}
-            -Dsonar.python.coverage.reportPaths=coverage.xml
-            -Dsonar.tests=tools/tests
-            -Dsonar.test.inclusions=tools/tests/**/*.py
             -Dsonar.coverage.exclusions=**
-            -Dsonar.issue.ignore.multicriteria=e1
+            -Dsonar.issue.ignore.multicriteria=e1,e2,e3,e4
             -Dsonar.issue.ignore.multicriteria.e1.ruleKey=rust:S5856
             -Dsonar.issue.ignore.multicriteria.e1.resourceKey=sep-core/src/checks/style.rs
+            -Dsonar.issue.ignore.multicriteria.e2.ruleKey=rust:S4790
+            -Dsonar.issue.ignore.multicriteria.e2.resourceKey=sep-core/src/assembly/reassemble.rs
+            -Dsonar.issue.ignore.multicriteria.e3.ruleKey=rust:S4790
+            -Dsonar.issue.ignore.multicriteria.e3.resourceKey=sep-core/src/assembly/page_layout.rs
+            -Dsonar.issue.ignore.multicriteria.e4.ruleKey=rust:S4790
+            -Dsonar.issue.ignore.multicriteria.e4.resourceKey=sep-core/src/assembly/pool.rs
             -Dsonar.exclusions=html/**,zh/**,en/**,baseline/**,tasks/**,state/**,script/**,specs/*/results/**,specs/*/bin/**,node_modules/**,tools/tests/fixtures/**,**/*.pdf,**/*.zip,**/*.woff,**/*.woff2,**/*.png,**/*.jpg,**/*.gif,**/*.ico
