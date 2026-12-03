@@ -5,7 +5,7 @@
 - 唯一账：`specs/070-full-rust-migration/results/tool-inventory.json`；2026-12-03 共 196 件 `tools/*.py`＝非测试 112（ported 58／partial 7／missing 36／retire 11）＋golden 2＋tests 82。
 - Rust 映射与分层规则：`rules/05/rust-engineering.md` §8；Tier A＋B 全迁，Tier C 分类留档，Tier D 只清理。
 - 已迁并进门禁的代表：`sep check --list-gates`、`sep check v2`、`sep termbase extract|check|render`、`sep golden`、`sep clean --cache`、`sep catalog`、`sep journal`、`sep task`、`sep compare`、`sep stage`、`sep progress`。
-- T068 新迁（独立命令，暂未入门禁矩阵）：`sep sync pull|status`、`sep check standard-monitor`、`sep check format-closure <路径>...`。
+- T068 新迁（独立命令，暂未入门禁矩阵）：`sep sync pull|status`、`sep check standard-monitor`、`sep check format-closure <路径>...`、`sep audit baseline [slug...]`。
 - 仍在 `tools/` 的：下表所列 Python 工具；迁移完成前不得删除，删除须按 `rules/05/rust-engineering.md` §8.3 做 parity。
 - 退役状态：`retire` 11 件与一次性战役脚本按 T041 分批删除；`tools/__init__.py` 最后删，`python -m unittest` 门随之移除。
 

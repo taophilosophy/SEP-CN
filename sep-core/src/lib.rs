@@ -840,6 +840,8 @@ pub enum AuditCommand {
         #[arg(long)]
         out: Option<String>,
     },
+    /// 基线完整性审计（宪法门 I；ADR-0045）
+    Baseline { slugs: Vec<String> },
 }
 
 fn audit_paths(all: bool, paths: &[String]) -> Option<Vec<String>> {
@@ -1332,6 +1334,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     out,
                 }),
             ) => checks::register::run(root, audit_paths(all, &paths).as_deref(), init, gate, out.as_deref()),
+            (None, Some(AuditCommand::Baseline { slugs })) => checks::baseline_audit::run(root, &slugs),
             (None, None) => Envelope::new("audit", EXIT_INPUT_MISSING)
                 .with_errors(vec![Diagnostic::error("E_NO_COMMAND", "缺少审计子命令或 --axis")]),
         },

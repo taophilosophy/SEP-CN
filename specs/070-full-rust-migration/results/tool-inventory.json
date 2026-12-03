@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 7,
-   "missing": 34,
-   "ported": 60
+   "missing": 33,
+   "ported": 61
   },
   "batch": {
    "T041": 1,
@@ -50,9 +50,9 @@
    "purpose": "基线完整性审计（宪法门 I 的机器实现，FR-002/017）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "基线完整性审计"
+   "notes": "基线完整性审计；已迁 sep audit baseline（T068）"
   },
   {
    "path": "tools/bench_check_all.py",
