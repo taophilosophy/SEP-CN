@@ -7,7 +7,6 @@ name: "SEP-CN CodeQL configuration"
 # 扫完全仓却看不到任何 *.rs，finalize 报 "no source code seen"（2026-11-29 实测）。
 paths:
   - .github/workflows
-  - .vitepress
   - sep-core
   - tools
   - specs
@@ -18,8 +17,6 @@ paths-ignore:
   # 纳入分析会触发 "Unexpected token" 解析告警。
   - html/**
   # 生成物与依赖
-  - .vitepress/dist-*
-  - .vitepress/cache/**
   - '**/node_modules/**'
   - '**/dist/**'
   - '**/coverage/**'

@@ -1,6 +1,6 @@
 # AGENTS.md
 
-本文件是 AI 编码代理在本仓库工作的**入口指针**：只放仓库定位、规范层级、按任务必读与硬约束，规则正文一律以 `rules/` 为准。仓库是《斯坦福哲学百科全书》（Stanford Encyclopedia of Philosophy, SEP）简体中文翻译项目：GitBook 格式，辅以本地 VitePress 双语阅读站。
+本文件是 AI 编码代理在本仓库工作的**入口指针**：只放仓库定位、规范层级、按任务必读与硬约束，规则正文一律以 `rules/` 为准。仓库是《斯坦福哲学百科全书》（Stanford Encyclopedia of Philosophy, SEP）简体中文翻译项目：GitBook 格式，辅以 Zola 阅读站（构建壳 taophilosophy.github.io）。
 
 > 历史注记：本文件曾误植另一项目（UNIX 书翻译）的规范全文，2026-10-27（ADR-0001）改写为入口指针。
 

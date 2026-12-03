@@ -47,4 +47,4 @@ jobs:
             -Dsonar.issue.ignore.multicriteria=e1
             -Dsonar.issue.ignore.multicriteria.e1.ruleKey=rust:S5856
             -Dsonar.issue.ignore.multicriteria.e1.resourceKey=sep-core/src/checks/style.rs
-            -Dsonar.exclusions=html/**,zh/**,en/**,baseline/**,tasks/**,state/**,script/**,specs/*/results/**,specs/*/bin/**,.vitepress/cache/**,.vitepress/dist/**,node_modules/**,tools/tests/fixtures/**,**/*.pdf,**/*.zip,**/*.woff,**/*.woff2,**/*.png,**/*.jpg,**/*.gif,**/*.ico
+            -Dsonar.exclusions=html/**,zh/**,en/**,baseline/**,tasks/**,state/**,script/**,specs/*/results/**,specs/*/bin/**,node_modules/**,tools/tests/fixtures/**,**/*.pdf,**/*.zip,**/*.woff,**/*.woff2,**/*.png,**/*.jpg,**/*.gif,**/*.ico

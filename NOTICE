@@ -13,7 +13,7 @@ Copyright (c) 2024-2026 ykla and contributors
    - 许可证全文见各 crate 的 `LICENSE` 文件与 `LICENSES/`。
 
 3. 站点与排版组件
-   - VitePress、MathJax、Pagefind 等由构建壳或站点依赖提供，许可随各自发行版；本仓库不重新分发其源码，除非明确列入 `LICENSES/`。
+   - Zola、MathJax、Pagefind 等由构建壳或站点依赖提供，许可随各自发行版；本仓库不重新分发其源码，除非明确列入 `LICENSES/`。
 
 4. 图片与引文
    - “reprinted with permission”图片在译文中标注来源；引文与参考文献按学术规范照录并注明出处。

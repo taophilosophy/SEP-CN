@@ -24,7 +24,6 @@
 | `specs/`、`.specify/` | 工程规格与项目宪法（spec-kit 体系） | 是 |
 | `tools/` | 管线与治理脚本（Python，仅标准库） | 是 |
 | `.github/` | CI 工作流与 lint 配置 | 是 |
-| `.vitepress/` | 本地双语阅读站：配置、主题、构建期准备脚本；构建细节见其 `README.md`（实现说明，非规则） | 是 |
 | `zh/fang-fa-lun/` | **已退役**（2026-11-15 归一化折叠：活条款入 rules/03/06/07，历史版本存 `rules/reference/`；仅存退役存根 README，ADR 历史链接保留） | 是 |
 | `zh/jian-yi-shu/` | 分类目录核查建议书等一次性交付物（不入 SUMMARY） | 是 |
 | `en/` | 英文原文**转换镜像**：`en/<letter>/<slug>.md`，与 `html/` 文字一致（ADR-0009/0062）；图片存 `en/assets/<slug>/` | 是 |
@@ -71,7 +70,7 @@
 
 ## 根目录白名单（ADR-0023）
 
-根目录是**可枚举的契约面**：只允许登记在 `tools/check_junk.py` 的 `ROOT_ALLOW` 中的条目，四类——工具链配置（`.github/`、`.vitepress/`、`.specify/`、`.zcode/` 与点文件）、顶层叙事文档（`README.md` 等访客文档）、结构目录（`zh/`、`html/`、`en/`、`rules/`、`specs/`、`tools/`、`tasks/`、`baseline/`、`assets/` 等）与构建壳历史豁免。
+根目录是**可枚举的契约面**：只允许登记在 `tools/check_junk.py` 的 `ROOT_ALLOW` 中的条目，四类——工具链配置（`.github/`、`.specify/`、`.zcode/` 与点文件）、顶层叙事文档（`README.md` 等访客文档）、结构目录（`zh/`、`html/`、`en/`、`rules/`、`specs/`、`tools/`、`tasks/`、`baseline/`、`assets/` 等）与构建壳历史豁免。
 
 * **新增根级条目须走 ADR**（`rules/adr/`），同时在 `ROOT_ALLOW` 登记说明；不登记即门禁红灯。
 * **散件归置唯一路径**：本地会话草稿 → `script/`；运行态与临时文件（含 `*.tmp`）→ `state/`；批次工件与入库凭证 → `specs/<NNN>-*/bin|results/`。根目录不放中间产物、一次性脚本、抓取快照、提示词工作台。

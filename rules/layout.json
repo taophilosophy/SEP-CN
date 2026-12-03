@@ -179,21 +179,6 @@
    "desc": "GitBook 中文空间配置；英文空间配置在 yuanwen/.gitbook.yaml"
   },
   {
-   "path": ".vitepress",
-   "domain": "build",
-   "role": "tool",
-   "naming": "fixed",
-   "lifecycle": "permanent",
-   "retention": "实现文档随构建演进；构建细节以其中 README 为准",
-   "writer": "站点会话",
-   "gate": [
-    "render-artifact-audit.yml"
-   ],
-   "index": ".vitepress/README.md",
-   "tracked": true,
-   "desc": "本地双语阅读站配置、主题与构建期准备脚本"
-  },
-  {
    "path": ".specify",
    "domain": "normative",
    "role": "decision",

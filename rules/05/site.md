@@ -1,8 +1,10 @@
 # 站点运行（本地预演）
 
-阅读站的构建机制是实现细节，见 [`.vitepress/README.md`](../../.vitepress/README.md)（**说明而非规则**）；本节只记命令与硬约束。
+阅读站已切到 Zola。构建入口在壳仓 `taophilosophy.github.io`（`docs/` 为指向本仓的子模块，ADR-0055）；本仓只提供内容、`public/` 静态源与主题所需数据，不持有站点构建依赖。
 
-* 依赖与构建入口在壳仓 `taophilosophy.github.io`（docs/ 为指向本仓的子模块，[ADR-0055](../adr/0055-构建壳与内容仓分权.md)）：clone 壳 → `git submodule update --init` → 在壳根 `bun install` → `bun run dev` / `build` / `preview`（VitePress root = `docs`）。本仓不持有 `package.json` / `bun.lock`，不在本仓跑包管理；包管理统一 bun，不使用 npm / npx（[ADR-0014](../adr/0014-包管理统一bun弃用npm.md)）。
-* dev 固定 `0.0.0.0:81` 且 `strictPort`：端口被占即启动失败，不换端口、不静默降级。
-* `dev` 与 `build` 由壳脚本先跑 `.vitepress/prepare-assets.mjs`（MathJax 离线资源）与 `prepare-gitstamps.mjs`（页脚时间戳）；依赖被 hoist 到壳根时脚本自 `.vitepress/` 逐级向上解析 `node_modules`，产物固定写回本仓。`preview` 不跑这两步，故须先 `build`。
-* 页面范围由 `.vitepress/config.mts` 的 `srcExclude` 控制：治理/管线目录（`rules/`、`specs/`、`tools/`、`tasks/`、`.qoder/` 等）一律不进站点；**新增此类目录须同步补 `srcExclude`**，否则会被构建为页面并进入全文搜索索引。
+* **构建链**：Rust 构建器 `docs → content/ + static/` → `zola build → public/` → Pagefind 索引。主题 `themes/zola-sep` 是壳仓子模块，钉提交，不在本仓复制。
+* **命令**（在壳仓根）：`git submodule update --init` → `bun install` → `bun run build`；本地预览 `bun run serve`（需 Zola 0.23.6 在 `PATH`）。包管理统一 bun，不使用 npm / npx（ADR-0014）。
+* **页面范围**：构建器只暂存 `zh/`、`en/`、根 `README.md` 与 `public/`；`rules/`、`specs/`、`tools/`、`tasks/` 等治理目录天然不进站点。新增内容目录时须确认构建器会暂存，新增治理目录无需再补 `srcExclude`。
+* **静态源**：`public/` 保留为唯一静态源（favicon、logo、`mathjax/tex-svg.js`）；构建器复制到 `static/` 后由 Zola 发布。`public/mathjax/` 必须入库，否则 CI 无离线数学。
+* **URL**：`/zh/…`、`/en/…`，词条为目录式 URL（如 `/zh/a/abduction/`）；旧 `.html` 不迁移（072 裁定）。
+* **回滚点**：VitePress 最后状态见 tag `vitepress-final-2026-12-03`；`.vitepress/` 已删除，不再恢复为日常构建路径。

@@ -3,7 +3,7 @@
 
 用法: python tools/check_junk.py
 规则一（全库，跟踪清单）: 运行时报告（.github/sep-sync-report/）、
-      字节码缓存、构建产物（node_modules、.vitepress/cache|dist、.astro、.turbo、dist、coverage）、
+      字节码缓存、构建产物（node_modules、.astro、.turbo、dist、coverage）、
       系统与编辑器杂物（.DS_Store、Thumbs.db、desktop.ini、*~、*.swp、*.tmp、*.bak、*.log）
       一律不得入库。可入库的事实源：baseline/、.github/sep-baseline/、PROGRESS.md（生成但受控）、
       en/ 与 html/（转换镜像与原始物，ADR-0027 起入库）。
@@ -38,7 +38,6 @@ PATTERNS = [
     (r"(^|/)Thumbs\.db$", "Windows 缩略图缓存"),
     (r"(^|/)desktop\.ini$", "Windows 桌面配置"),
     (r"^node_modules/", "Node 依赖（构建产物）"),
-    (r"^\.vitepress/(cache|dist)/", "VitePress 构建产物"),
     (r"^\.astro/", "Astro 构建产物"),
     (r"^\.turbo/", "Turbo 缓存"),
     (r"^sep-core/target/", "Rust 构建目录（target 不入库）"),

@@ -110,7 +110,7 @@
 | pre_edit | 过程 | string | 是 | 源审计后按 tr-01 准备 |
 | risk_level | 其他 | enum | 是 | A 高／B 中／C 低／内部 |
 | confidentiality | 其他 | string | 是 | 未公开草稿不入模型 |
-| delivery | 其他 | string | 是 | GitBook Markdown＋VitePress |
+| delivery | 其他 | string | 是 | GitBook Markdown＋Zola |
 | communication | 其他 | string | 是 | 任务 evidence＋journal |
 | qualifications | 其他 | string | 是 | 见 task.competences |
 

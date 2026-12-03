@@ -98,12 +98,6 @@ dist
 # Sveltekit cache directory
 .svelte-kit/
 
-# vitepress build output
-**/.vitepress/dist
-
-# vitepress cache directory
-**/.vitepress/cache
-
 # 依赖与构建入口在构建壳 taophilosophy.github.io（ADR-0055）
 # 内容仓不持有 package.json / 锁文件；误跑包管理产生的文件不入库
 /package.json
@@ -159,8 +153,6 @@ vite.config.ts.timestamp-*
 /tools/__pycache__
 *.pyc
 
-# SEP-CN 本地站点（VitePress）生成物
-
 # SEP 上游同步检查的运行时报告（基线 .github/sep-baseline/ 需提交，报告不入库）
 /.github/sep-sync-report/
 
@@ -173,8 +165,6 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 target/
-.vitepress/cache/
-.vitepress/dist/
 .DS_Store
 Thumbs.db
 desktop.ini
@@ -196,8 +186,6 @@ specs/008-terminology-campaign/results/harvest-cache/
 .secrets/
 
 # 站点派生缓存（ADR-0014 时代构建链，config.mts transformPageData 消费）
-.vitepress/git-stamps.json
-/.vitepress/cache-build
 
 # 根目录白名单（ADR-0023）：根层只放 tools/check_junk.py ROOT_ALLOW 登记项。
 # 会话散件写 script/（本地草稿）或 state/（运行态），临时文件不落根目录；
@@ -206,7 +194,6 @@ specs/008-terminology-campaign/results/harvest-cache/
 # 工具本地记忆（不入库，根目录白名单外）
 .workbuddy-ai/
 /node_modules.sepc-keep
-/.vitepress/dist-*
 
 # mimosa 本地缓存（不入库）
 *.mimosa*

@@ -91,7 +91,7 @@ jobs:
             ':(exclude)en/**' ':(exclude)yuanwen/**' \
             ':(exclude)script/**' ':(exclude)state/**' \
             ':(exclude).zcode/**' ':(exclude).specify/**' \
-            ':(exclude).vitepress/dist*/**' ':(exclude)node_modules/**' \
+            ':(exclude)node_modules/**' \
             ':(exclude)tools/tests/fixtures/**' ':(exclude).github/sep-sync-report/**' \
             ':(exclude)SUMMARY.md' ':(exclude)shu-yu-biao.md' ':(exclude)ren-ming-biao.md' \
             | tr '\0' '\n' > "$RUNNER_TEMP/files.txt"
