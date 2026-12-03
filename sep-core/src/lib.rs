@@ -41,6 +41,7 @@ mod stage_of;
 mod summary_sync;
 mod sync_guard;
 mod task;
+mod term_hood;
 mod term_pairing;
 mod termbase;
 mod yuanwen;
@@ -710,6 +711,13 @@ pub enum CheckCommand {
     Math {
         slugs: Vec<String>,
     },
+    /// 候选池术语性门禁（I1 无回归／I2 可追溯；T068 自 check_term_pool.py 迁移）
+    TermPool {
+        #[arg(long)]
+        pool: Option<String>,
+        #[arg(long)]
+        manifest: Option<String>,
+    },
     /// 反欧化语言质量预检（告警级；`--strict` 升硬；T068 自 check_prose.py 迁移）
     Prose {
         #[arg(num_args = 1..)]
@@ -1237,6 +1245,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     CheckCommand::Academic { docs, strict } => checks::academic::run(root, docs.as_deref(), strict),
                     CheckCommand::MathZh { strict, paths } => checks::math_zh::run(root, &paths, strict),
                     CheckCommand::Math { slugs } => checks::math::run(root, &slugs),
+                    CheckCommand::TermPool { pool, manifest } => {
+                        checks::term_pool::run(root, pool.as_deref(), manifest.as_deref())
+                    }
                     CheckCommand::Prose { paths, strict } => checks::prose::run(root, &paths, strict),
                     CheckCommand::TablesImages { yuanwen, corpus, gate } => {
                         checks::tables_images::run(root, yuanwen, corpus.as_deref(), gate)

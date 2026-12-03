@@ -41,5 +41,6 @@ pub mod summary;
 pub mod tables_images;
 pub mod taskfile;
 pub mod term_concepts;
+pub mod term_pool;
 pub mod terms;
 pub mod v2;

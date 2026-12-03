@@ -2,10 +2,10 @@
 
 ## Rust 迁移状态（070 W6 T068）
 
-- 唯一账：`specs/070-full-rust-migration/results/tool-inventory.json`；2026-12-04 共 195 件 `tools/*.py`＝非测试 112（ported 78／partial 6／missing 17／retire 11）＋golden 2＋tests 81。
+- 唯一账：`specs/070-full-rust-migration/results/tool-inventory.json`；2026-12-04 共 195 件 `tools/*.py`＝非测试 112（ported 79／partial 7／missing 15／retire 11）＋golden 2＋tests 81。
 - Rust 映射与分层规则：`rules/05/rust-engineering.md` §8；Tier A＋B 全迁，Tier C 分类留档，Tier D 只清理。
 - 已迁并进门禁的代表：`sep check --list-gates`、`sep check v2`、`sep termbase extract|check|render`、`sep golden`、`sep clean --cache`、`sep catalog`、`sep journal`、`sep task`、`sep compare`、`sep stage`、`sep progress`。
-- T068 新迁（独立命令，暂未入门禁矩阵）：`sep sync pull|status`、`sep check standard-monitor`、`sep check format-closure <路径>...`、`sep audit baseline [slug...]`、`sep check math [slug...]`、`sep check net-guard [--fetch] <url>...`（公网校验；`--fetch` 实发 HEAD/GET 并逐跳复核重定向）、`sep check en-source [--net] [--net-refresh] <slug>...`（外链活体检查缓存 `state/link_cache.json`）、`sep check prose <路径>... [--strict]`（2026-12-04 迁，全库 1917 件 parity 0 差异）、`sep audit biblio [slug...] | --all`（2026-12-04 迁，全库 1873 件逐字段全等，除 `ran_at`）、`sep check tables-images [--yuanwen] [--corpus <out>] [--gate]`（2026-12-04 迁，zh／yuanwen／corpus 三模式与 Python 全等）、`sep registry azsort [路径...] [--apply] [--allow-dirty]`（2026-12-04 迁，乱序副本写回与 Python 逐字节相等，守恒／幂等规则一致）、`sep registry pair-index [--out] [--std-out]`（2026-12-04 迁，主库 167947 条＋标准库 3911 条，records／by_key／en／cn 四部与 Python 全等）、`sep termbase coverage [词条...]`（2026-12-04 迁，14 个非存根词条／14221 登记行／677 缺口与 Python 修正版逐字段全等）、`sep termbase relations [词条...] [--out]`（2026-12-04 迁，75 行报告与 Python 修正版逐行全等；报告头日期取 UTC）；`sep check terms` 已接 ADR-0088 配对与库名如实战警（五份清单逐字节一致）。
+- T068 新迁（独立命令，暂未入门禁矩阵）：`sep sync pull|status`、`sep check standard-monitor`、`sep check format-closure <路径>...`、`sep audit baseline [slug...]`、`sep check math [slug...]`、`sep check net-guard [--fetch] <url>...`（公网校验；`--fetch` 实发 HEAD/GET 并逐跳复核重定向）、`sep check en-source [--net] [--net-refresh] <slug>...`（外链活体检查缓存 `state/link_cache.json`）、`sep check prose <路径>... [--strict]`（2026-12-04 迁，全库 1917 件 parity 0 差异）、`sep audit biblio [slug...] | --all`（2026-12-04 迁，全库 1873 件逐字段全等，除 `ran_at`）、`sep check tables-images [--yuanwen] [--corpus <out>] [--gate]`（2026-12-04 迁，zh／yuanwen／corpus 三模式与 Python 全等）、`sep registry azsort [路径...] [--apply] [--allow-dirty]`（2026-12-04 迁，乱序副本写回与 Python 逐字节相等，守恒／幂等规则一致）、`sep registry pair-index [--out] [--std-out]`（2026-12-04 迁，主库 167947 条＋标准库 3911 条，records／by_key／en／cn 四部与 Python 全等）、`sep termbase coverage [词条...]`（2026-12-04 迁，14 个非存根词条／14221 登记行／677 缺口与 Python 修正版逐字段全等）、`sep termbase relations [词条...] [--out]`（2026-12-04 迁，75 行报告与 Python 修正版逐行全等；报告头日期取 UTC）、`sep check term-pool [--pool] [--manifest]`（2026-12-04 迁，I1/I2 与 Python 同判：71936 候选／new 非人名 48774 全过，280 例 termhood 夹具全等）；`sep check terms` 已接 ADR-0088 配对与库名如实战警（五份清单逐字节一致）。
 - 仍在 `tools/` 的：下表所列 Python 工具；迁移完成前不得删除，删除须按 `rules/05/rust-engineering.md` §8.3 做 parity。
 - 退役状态：`retire` 11 件与一次性战役脚本按 T041 分批删除；`tools/__init__.py` 最后删，`python -m unittest` 门随之移除。
 
@@ -63,7 +63,8 @@
 | `en_integrity.py` | 英文镜像逐词条深度复核（纯离线）：页面真实性（SEP 签名/截断/零字节）、引用闭包按上游 URL 语义解析（大小写精确、跨词条与子目录资产）、目录结构一致性（在盘文件＝被引用（含跨词条入站）∪已登记，否则游离）、数学形态盘点；全量凭证 `specs/001-sep-sync-pipeline/en-integrity-full.json` |
 | `biblio_audit.py` | 参考文献结构盘点与中文文献定位（ADR-0011）：条目量/链接域统计；三探针（实体解码汉字/典籍专名/作者位拼音）标出需按 ADR-0011 还原的词条与条目，供 tr-03 一校与质检定位。**已迁 `sep audit biblio`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
 | `cnki_query.py` | 术语依据查询（ADR-0012 译名依据源）：知网系权威源（CNKI 翻译助手、术语在线）在线查询与缓存；2026-11-14 起为存量凭证通道，不再新增查询（rules/03） |
-| `term_audit.py` / `term_harvest.py` | 术语战役工具（specs/008）：登记册审计与候选收割（008 池裁定流水线） |
+| `term_audit.py` / `term_harvest.py` | 术语战役工具（specs/008）：登记册审计与候选收割（008 池裁定流水线）。`term_harvest` 的 `termhood_ok` 守卫已迁 Rust（`src/term_hood.rs`，280 例夹具全等），提取引擎待迁 |
+| `check_term_pool.py` | 候选池术语性门禁（specs/050）：I1 new 非人名不得违反 termhood_ok、I2 自动预筛可追溯。**已迁 `sep check term-pool`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
 | `campaign.py` | 全局统计表与批次调度（specs/005 并行设计）：a–z 批次账本（认领/阶段/断点续上），计数实时推导零漂移，多会话独立无耦合 |
 | `check_math_zh.py` | 译文侧公式体例门禁（021 战役，D26 接线）：C1 宏残留/C2 内侧空白/C3 不可见字符/C4 未转义 %#/C5 中文入公式/C6 裸 $/C7 未转义货币/C8 英连接语/C9 散文 `\\(` 九类；默认 C1–C6+C8 硬错误，`--strict` 加 C7/C9（check_all 与 rv-09/sg-03 任务门用 strict） |
 | `check_pairs.py` | 格式配对与一致性预检（ADR-0046，**告警级**，不进 CI）：全角括号/书名号配对与方向（序次语 N）豁免）、文内作者-年份引注与书目一致（en 书目交叉、破折号承接链）、书目键重复、节/书目/公式数量对照（zh vs en/yuanwen）、相对链接悬空、出版信息行形态、省略号六连点；输出 JSON，默认退出码 0，`--strict` 升硬 |
