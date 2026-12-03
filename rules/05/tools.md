@@ -5,7 +5,7 @@
 - 唯一账：`specs/070-full-rust-migration/results/tool-inventory.json`；2026-12-03 共 196 件 `tools/*.py`＝非测试 112（ported 58／partial 7／missing 36／retire 11）＋golden 2＋tests 82。
 - Rust 映射与分层规则：`rules/05/rust-engineering.md` §8；Tier A＋B 全迁，Tier C 分类留档，Tier D 只清理。
 - 已迁并进门禁的代表：`sep check --list-gates`、`sep check v2`、`sep termbase extract|check|render`、`sep golden`、`sep clean --cache`、`sep catalog`、`sep journal`、`sep task`、`sep compare`、`sep stage`、`sep progress`。
-- T068 新迁（独立命令，暂未入门禁矩阵）：`sep sync pull|status`、`sep check standard-monitor`、`sep check format-closure <路径>...`、`sep audit baseline [slug...]`、`sep check math [slug...]`、`sep check net-guard [--fetch] <url>...`（公网校验；`--fetch` 实发 HEAD/GET 并逐跳复核重定向）、`sep check en-source [--net] [--net-refresh] <slug>...`（外链活体检查缓存 `state/link_cache.json`）、`sep check prose <路径>... [--strict]`（2026-12-04 迁，全库 1917 件 parity 0 差异）、`sep audit biblio [slug...] | --all`（2026-12-04 迁，全库 1873 件逐字段全等，除 `ran_at`）。
+- T068 新迁（独立命令，暂未入门禁矩阵）：`sep sync pull|status`、`sep check standard-monitor`、`sep check format-closure <路径>...`、`sep audit baseline [slug...]`、`sep check math [slug...]`、`sep check net-guard [--fetch] <url>...`（公网校验；`--fetch` 实发 HEAD/GET 并逐跳复核重定向）、`sep check en-source [--net] [--net-refresh] <slug>...`（外链活体检查缓存 `state/link_cache.json`）、`sep check prose <路径>... [--strict]`（2026-12-04 迁，全库 1917 件 parity 0 差异）、`sep audit biblio [slug...] | --all`（2026-12-04 迁，全库 1873 件逐字段全等，除 `ran_at`）、`sep check tables-images [--yuanwen] [--corpus <out>] [--gate]`（2026-12-04 迁，zh／yuanwen／corpus 三模式与 Python 全等）。
 - 仍在 `tools/` 的：下表所列 Python 工具；迁移完成前不得删除，删除须按 `rules/05/rust-engineering.md` §8.3 做 parity。
 - 退役状态：`retire` 11 件与一次性战役脚本按 T041 分批删除；`tools/__init__.py` 最后删，`python -m unittest` 门随之移除。
 
@@ -46,7 +46,7 @@
 | `check_junk.py` | 垃圾/产物入库门禁（ADR-0003 + ADR-0023 + ADR-0027）：缓存、构建产物、系统杂物命中即退出码 1（`en/`、`html/` 已入库，不再判违规）；根目录白名单对跟踪清单与工作区双向核对，根级散件无论是否入库一律红灯 |
 | `catalog_drift.py` | 上游目录四方漂移巡检（specs/054 运营化，`catalog-drift.yml` 调用）：上游 contents.html ↔ catalog 账／SUMMARY／mu-lu-s，报增删、改名、作者变、别名变与两向覆盖缺口；`--assembly` 加做 B3.2 装配核验（残差超 A5 四类即格式层漂移）；`--latest` 取最新快照；只报告，退出码 1＝有漂移 |
 | `detect_updates.py` | 上游变更检测（specs/001 T020-21 契约）：`new.html` 的 NEW/REVISED（默认 90 天窗；`sep.xml` 已失效记 `feed=unavailable`）＋ `archinfo.cgi` 版次核对 → 队列（new→retranslate／revised→update）；`--verify-web` 抓 index.html 核内容钉剔除假阳性（列表标改、实际与钉一致）；`synced_skipped`（`fetched_at` ≥ 事件日）与 `verified_same` 两栏解释被剔原因；`--no-write` 仅抑制默认 `baseline/queue.json` |
-| `check_tables_images.py` | 表格与图片预检（ADR-0037，**告警级**，不进 CI）：表块结构（缺分隔行、列数不一致）、单元格全角空格与多空格填充、表内未译英文散文候选、学术工具节表形态、图片 alt 非中文、引用基座违规与解析失败；`--yuanwen` 扫镜像结构项、`--corpus` 出并集清单；默认退出码 0，`--gate` 时基座违规/解析失败升硬（图片项与 `check_images.py --gate` 重叠处以后者入闸为准） |
+| `check_tables_images.py` | 表格与图片预检（ADR-0037，**告警级**，不进 CI）：表块结构（缺分隔行、列数不一致）、单元格全角空格与多空格填充、表内未译英文散文候选、学术工具节表形态、图片 alt 非中文、引用基座违规与解析失败；`--yuanwen` 扫镜像结构项、`--corpus` 出并集清单；默认退出码 0，`--gate` 时基座违规/解析失败升硬（图片项与 `check_images.py --gate` 重叠处以后者入闸为准）。**已迁 `sep check tables-images`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
 | `check_terms.py` | 术语一致性门禁（specs/002、specs/031）：两登记册自洽（废弃链断裂、同键同译法重复为硬错误，退出码 1）；缺依据/裁定日期、非英语术语缺原文、人名缺籍属生卒为告警；`--docs` 定点核销告警级；`--ledger <路径>` 写判读台账骨架、`--check-ledger <路径>` 校验台账闭合（D 类/三出口/证据/凭证/复核人，ADR-0048） |
 | `check_term_concepts.py` | 术语概念层校验（ADR-0084 D5=B）：2026-12-01 起新登记术语须有定义＋学科域；`--since` 改起点、`--strict` 升硬 |
 | `term_tbx.py` | 术语导出 TBX Core（DCT 风格）：GB/T 44227-2024（MOD ISO 30042:2019），只读 `shu-yu-biao.md`＋`baseline/term-concepts.md`、确定性排序、XML 良构；`--out` 落盘（ADR-0086 §10.6） |

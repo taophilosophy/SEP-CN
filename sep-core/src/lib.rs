@@ -691,6 +691,17 @@ pub enum CheckCommand {
         #[arg(long)]
         strict: bool,
     },
+    /// 表格与图片预检（告警级；`--gate` 只升硬客观项；T068 自 check_tables_images.py 迁移）
+    TablesImages {
+        /// 扫 en 镜像（只查列数与图片解析）
+        #[arg(long)]
+        yuanwen: bool,
+        /// 出表格/图片词条并集清单（020 台账）
+        #[arg(long)]
+        corpus: Option<String>,
+        #[arg(long)]
+        gate: bool,
+    },
     /// 外部链接公网护栏（SSRF；默认只校验，`--fetch` 实际发起请求）
     NetGuard {
         urls: Vec<String>,
@@ -1191,6 +1202,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     CheckCommand::MathZh { strict, paths } => checks::math_zh::run(root, &paths, strict),
                     CheckCommand::Math { slugs } => checks::math::run(root, &slugs),
                     CheckCommand::Prose { paths, strict } => checks::prose::run(root, &paths, strict),
+                    CheckCommand::TablesImages { yuanwen, corpus, gate } => {
+                        checks::tables_images::run(root, yuanwen, corpus.as_deref(), gate)
+                    }
                     CheckCommand::NetGuard { urls, fetch } => checks::net_guard::run(root, &urls, fetch),
                     CheckCommand::Mulu => checks::mulu::run(root),
                     CheckCommand::RenderArtifacts { dir } => {

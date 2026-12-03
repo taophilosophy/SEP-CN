@@ -21,7 +21,7 @@ fn strip_punct(s: &str) -> String {
     PUNCT.replace_all(s, "").to_string()
 }
 
-fn py_repr(s: &str) -> String {
+pub(crate) fn py_repr(s: &str) -> String {
     let quote = if s.contains('\'') && !s.contains('"') {
         '"'
     } else {

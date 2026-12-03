@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 6,
-   "missing": 30,
-   "ported": 65
+   "missing": 29,
+   "ported": 66
   },
   "batch": {
    "T041": 1,
@@ -340,9 +340,9 @@
    "purpose": "表格与图片预检（ADR-0037；020 表格图片复核战役的候选清单生成器）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "表格图片预检"
+   "notes": "表格图片预检；2026-12-04：`sep check tables-images` 已迁；zh／yuanwen／corpus 三模式与 Python 全等（zh 1890 件、corpus 599 条）"
   },
   {
    "path": "tools/check_taskfile_invariant.py",
