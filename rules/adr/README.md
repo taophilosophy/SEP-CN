@@ -139,3 +139,7 @@
 | [0105](0105-源审计候选定性豁免清单与变更程序.md) | 源审计候选定性豁免清单与变更程序（`rules/11` §5.3 A–E 的规范地位、责任人与变更条件；G13 收口） | accepted |
 | [0106](0106-登记表TBX唯一机器载体与Markdown装配化.md) | 登记表 TBX 唯一机器载体与 Markdown 装配化（terms／persons TBX；sha 前 16 位 id；profile／序列化固定；extract 一次性、render 唯一写者；回退与边界） | accepted |
 | [0107](0107-CI全Rust与重复工作流废除.md) | CI 全 Rust 与重复工作流废除（目标态全线 `sep`；先补后删；删 `uv-shadow.yml`／`render-artifact-audit.yml`；门禁矩阵单一事实源；网络抓取为例外） | accepted |
+| [0108](0108-workspace与lib-bin结构.md) | workspace 与 lib＋bin 结构（C1 根 workspace／C2 `lib.rs`＋`bin/sep.rs`＋`cli/*`；`main.rs` ≤300 行；212 测试＋黄金 31/31 硬门） | accepted |
+| [0109](0109-工具链滚动stable.md) | 工具链滚动 stable 与可复现口径（Q5 C：不钉版、不承诺 MSRV；同一 `rustc` 内两次净构一致；漂移事件登记） | accepted |
+| [0110](0110-依赖与供应链治理.md) | 依赖与供应链治理（Q6 B：SPDX 3.0.1＋GitHub attestation＋SHA-256；`DEPENDENCIES.md`；deny 收紧；不声称 ISO 编号） | accepted |
+| [0111](0111-缓存与产物治理.md) | 缓存与产物治理（Q7 C 从宽档：target 4 GB／CI 5 GB／script 1 GB／state 1 GB；默认干跑；保护件与净构复验） | accepted |
