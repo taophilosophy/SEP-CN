@@ -1,17 +1,16 @@
 # sep-core：Rust 稳态判据内核
 
-064 R2（T040–T043）。二进制名 `sep`；迁移期间与 Python 工具链并存，未迁移命令显式返回 exit 3。
+064 R2（T040–T043）。二进制名 `sep`；迁移期间与 Python 工具链并存，未迁移命令显式返回 exit 3。T064 C1 起 `sep-core` 是根 workspace 成员。
 
 ## 构建
 
 ```bash
-cd sep-core
-cargo build --release      # target/release/sep（Windows: sep.exe）
+cargo build --release      # 产物在 sep-core/target/release/sep（Windows: sep.exe）
 cargo test
 cargo deny check
 ```
 
-工具链由 `rust-toolchain.toml` 钉 1.100；**禁止 unsafe**：crate 级 `#![forbid(unsafe_code)]`＋`Cargo.toml [lints.rust] unsafe_code = "forbid"`＋CI `cargo clippy -- -D warnings -D unsafe_code`，任何 unsafe 即编译／CI 失败。
+工具链由根 `rust-toolchain.toml` 声明（当前 1.100，T065 按 Q5 C 改滚动 stable）；锁文件在根 `Cargo.lock`；**禁止 unsafe**：crate 级 `#![forbid(unsafe_code)]`＋根 `Cargo.toml [workspace.lints.rust] unsafe_code = "forbid"`＋CI `cargo clippy -- -D warnings -D unsafe_code`，任何 unsafe 即编译／CI 失败。
 
 **并发默认（用户 2026-11-30 全局要求）**：能并发的并发、能多线程的多线程。独立工作单元（文件、词条、闸门、检查轴）用 rayon 索引并行并保持原序；网络 I/O 用 tokio multi-thread；固定正则与只读登记表用 `LazyLock` 预编译／预加载，热循环禁止 `Regex::new`。并行化不得改变输出集合与顺序（Python parity 为准）。性能数字见 `specs/064-flow-spec-audit/results/t065-bench.json`。
 

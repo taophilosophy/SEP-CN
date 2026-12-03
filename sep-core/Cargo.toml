@@ -1,33 +1,27 @@
 [package]
 name = "sep-core"
 version = "0.1.0"
-edition = "2024"
-rust-version = "1.100"
+edition.workspace = true
+rust-version.workspace = true
 description = "SEP-CN 稳态判据内核与并发抓取（064 迁移轨）"
-license = "BSD-2-Clause"
+license.workspace = true
 
 [[bin]]
 name = "sep"
 path = "src/main.rs"
 
 [dependencies]
-clap = { version = "4.6", features = ["derive"] }
-fancy-regex = "=0.11.0"
-tokio = { version = "1.54", features = ["rt-multi-thread", "macros", "time", "fs", "process", "io-util"] }
-rayon = "1.12"
-regex = "1.13"
-serde = { version = "1.0", features = ["derive"] }
-serde_json = { version = "1.0", features = ["preserve_order"] }
-sha2 = "0.10"
-unicode-normalization = "0.1"
-unicode-casefold = "0.2"
-ureq = "=3.5.2"
+clap.workspace = true
+fancy-regex.workspace = true
+tokio.workspace = true
+rayon.workspace = true
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+unicode-normalization.workspace = true
+unicode-casefold.workspace = true
+ureq.workspace = true
 
-[profile.release]
-lto = "thin"
-codegen-units = 1
-strip = "symbols"
-panic = "abort"
-
-[lints.rust]
-unsafe_code = "forbid"
+[lints]
+workspace = true

@@ -51,6 +51,10 @@
 | `uv.lock` | Python 依赖锁（uv 生成，CI `--frozen`；ADR-0098） | 是 |
 | `.venv/` | 本地 uv 虚拟环境；不入库（ADR-0098） | 否 |
 | `sep-core/` | Rust 内核工程（二进制 `sep`；ADR-0099） | 是 |
+| `.cargo/` | Cargo 配置；`config.toml` 固定 `target-dir=sep-core/target`（ADR-0108） | 是 |
+| `Cargo.toml` | 根 workspace 配置（成员、依赖、lints、profiles；ADR-0108） | 是 |
+| `Cargo.lock` | workspace 锁文件（C1 起由 `sep-core/` 移至根；ADR-0108） | 是 |
+| `rust-toolchain.toml` | Rust 工具链声明（C1 起由 `sep-core/` 移至根；ADR-0108／0109） | 是 |
 
 > 上表与 `rules/layout.json` 同源：路径集合由 `tools/check_layout.py` 的 L2 谓词双向核对（缺一或多一即红，ADR-0067）。新增根级条目须先登记 layout.json 并走 ADR。
 

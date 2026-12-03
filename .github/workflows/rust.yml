@@ -44,7 +44,7 @@ jobs:
             sep-core/target/debug/build
             sep-core/target/release/.fingerprint
             sep-core/target/release/build
-          key: ${{ runner.os }}-cargo-${{ hashFiles('sep-core/Cargo.lock') }}
+          key: ${{ runner.os }}-cargo-${{ hashFiles('Cargo.lock') }}
           restore-keys: |
             ${{ runner.os }}-cargo-
 

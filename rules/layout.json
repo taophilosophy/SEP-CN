@@ -684,6 +684,67 @@
    "desc": "bun 锁文件（历史豁免）"
   },
   {
+   "path": ".cargo",
+   "domain": "build",
+   "role": "decision",
+   "naming": "fixed",
+   "lifecycle": "permanent",
+   "retention": "workspace 构建配置；随结构演进，改动即提交",
+   "writer": "工程治理会话",
+   "gate": [
+    "rust.yml"
+   ],
+   "index": null,
+   "index_exempt": true,
+   "tracked": true,
+   "desc": "Cargo 配置目录（config.toml 固定 target-dir=sep-core/target；T064 C1）"
+  },
+  {
+   "path": "Cargo.toml",
+   "domain": "build",
+   "role": "decision",
+   "naming": "fixed",
+   "lifecycle": "permanent",
+   "retention": "workspace 配置；随结构与依赖策略演进，改动即提交",
+   "writer": "工程治理会话",
+   "gate": [
+    "rust.yml"
+   ],
+   "index": "sep-core/README.md",
+   "tracked": true,
+   "desc": "根 workspace：成员、workspace.dependencies、workspace.lints 与 profiles（T064 C1；ADR-0108）"
+  },
+  {
+   "path": "Cargo.lock",
+   "domain": "build",
+   "role": "record",
+   "naming": "fixed",
+   "lifecycle": "permanent",
+   "retention": "依赖解析事实；升级独立提交，改动即提交",
+   "writer": "cargo",
+   "gate": [
+    "rust.yml"
+   ],
+   "index": null,
+   "tracked": true,
+   "desc": "workspace 锁文件（C1 起由 sep-core 移至根；ADR-0108）"
+  },
+  {
+   "path": "rust-toolchain.toml",
+   "domain": "build",
+   "role": "decision",
+   "naming": "fixed",
+   "lifecycle": "permanent",
+   "retention": "工具链声明；T065 按 Q5 C 改滚动 stable",
+   "writer": "工程治理会话",
+   "gate": [
+    "rust.yml"
+   ],
+   "index": null,
+   "tracked": true,
+   "desc": "Rust 工具链声明（C1 起由 sep-core 移至根；ADR-0108／0109）"
+  },
+  {
    "path": "sep-core",
    "domain": "build",
    "role": "tool",
