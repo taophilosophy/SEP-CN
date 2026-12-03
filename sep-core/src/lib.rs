@@ -621,6 +621,13 @@ pub enum CheckCommand {
         #[arg(long)]
         write: bool,
     },
+    /// 标准状态监测表校验（T176）
+    StandardMonitor,
+    /// 格式闭合检查（ex-05；T166／T281）
+    FormatClosure {
+        #[arg(num_args = 1..)]
+        paths: Vec<String>,
+    },
     Catalog,
     Pairs {
         #[arg(long)]
@@ -1069,6 +1076,8 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                         let _ = check;
                         checks::standards_table::run(root, write)
                     }
+                    CheckCommand::StandardMonitor => checks::standard_monitor::run(root),
+                    CheckCommand::FormatClosure { paths } => checks::format_closure::run(root, &paths),
                     CheckCommand::Catalog => checks::catalog::run(root),
                     CheckCommand::Pairs { all, gate, paths } => checks::pairs::run(root, all, gate, &paths),
                     CheckCommand::Summary => checks::summary::run(root),

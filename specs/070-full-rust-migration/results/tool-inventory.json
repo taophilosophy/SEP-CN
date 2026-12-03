@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 7,
-   "missing": 36,
-   "ported": 58
+   "missing": 34,
+   "ported": 60
   },
   "batch": {
    "T041": 1,
@@ -158,9 +158,9 @@
    "purpose": "ex-05 格式闭合检查（rules/11 §6 八项；T166／T281）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "ex-05 八项"
+   "notes": "ex-05 八项；已迁 sep check format-closure（T068）"
   },
   {
    "path": "tools/check_governance.py",
@@ -304,9 +304,9 @@
    "purpose": "标准状态监测表校验（064 T176／EP-01）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "标准状态监测"
+   "notes": "标准状态监测；已迁 sep check standard-monitor（T068）"
   },
   {
    "path": "tools/check_style.py",
@@ -1386,9 +1386,9 @@
    "purpose": "单元测试：tests/test_format_closure.py",
    "chain": "test",
    "batch": "T040",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "Rust 单测已覆盖（T068）；Python 测试随 T041 删除"
   },
   {
    "path": "tools/tests/test_gen_en_summary.py",
@@ -1624,9 +1624,9 @@
    "purpose": "单元测试：tests/test_standard_monitor.py",
    "chain": "test",
    "batch": "T040",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "Rust 单测已覆盖（T068）；Python 测试随 T041 删除"
   },
   {
    "path": "tools/tests/test_sync_guard.py",
