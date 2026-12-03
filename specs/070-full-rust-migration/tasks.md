@@ -105,7 +105,7 @@
 
 > 任务正本：`ren-wu-shu-rust-engineering.md`。以下为摘要与勾选，目标／范围／验收以任务书 §3 为准；实施前先裁 Q1–Q8。
 
-- [ ] T063 工程基线与标准适用性裁定（任务书 §3/T063）：复算现状；产 `results/rust-engineering-baseline.md`＋`engineering-standards-matrix.md`；候选标准按 `rules/03` 核证后入 `rules/standards.json`；出结构／工具链／依赖／缓存 4 份 ADR。验收：基线 100% 实测；标准矩阵 100% 含 status／applicability／owner／evidence／gap；`sep check standards`＋`standards-table --check` 绿；4 ADR accepted；无“未核证即符合”。
+- [ ] T063 工程基线与标准适用性裁定（任务书 §3/T063；Q3 已裁 A：条款级对标，不认证）：复算现状；产 `results/rust-engineering-baseline.md`＋`engineering-standards-matrix.md`；候选标准按 `rules/03` 核证后入 `rules/standards.json`；出结构／工具链／依赖／缓存 4 份 ADR。验收：基线 100% 实测；标准矩阵 100% 含 status／applicability／owner／evidence／gap；`sep check standards`＋`standards-table --check` 绿；4 ADR accepted；无“未核证即符合”。
 - [ ] T064 项目结构与开源治理（任务书 §3/T064）：workspace＋lib＋bin 三案 ADR；`main.rs` 命令按域拆；社区文件（CHANGELOG／GOVERNANCE／CODEOWNERS／issue／PR／CITATION）；REUSE／SPDX；`rustfmt.toml`／`clippy.toml`／`.editorconfig`／`.gitattributes`。验收：`cargo metadata` 显示 workspace；`cargo build/test/clippy/fmt --check/doc` 全绿；`main.rs` ≤300 行；社区清单 100%；REUSE 0 未标注；黄金 31/31。
 - [ ] T065 构建、依赖与发布治理（任务书 §3/T065）：MSRV／edition／profile／workspace lints；`DEPENDENCIES.md`；`cargo deny` 收紧；`fmt`／`doc` 入 CI；两次净构可复现；SBOM＋provenance＋checksum；`cargo bloat` 与体积预算。验收：`fmt`／`clippy`／`test`／`deny`／`doc` 全绿；`cargo tree -d` 空或白名单；release 附件齐全；两次净构一致；二进制 ≤10 MB（Q7 待裁）。
 - [ ] T066 缓存治理二期（任务书 §3/T066＋§4）：缓存分类表；CI 键含 OS＋工具链＋`Cargo.lock`＋profile／target；命中率／体积／恢复时长报告；每周净构复验；本地／CI 预算。验收：分类 100%；键四要素齐备；命中率 ≥80%；`target` ≤3 GB、CI 缓存 ≤5 GB；连续 4 周净构通过；禁整仓 target。
