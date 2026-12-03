@@ -1,7 +1,7 @@
 # 任务书：Rust 工程治理、缓存／构建／清理与全面 Rust 化
 
 - 出单：2026-12-03（用户指令）
-- 状态：**任务书草案，暂不执行**；Q1 已裁 **A**、Q2 已裁 **B**、Q3 已裁 **A**、Q4 已裁 **C**、Q5 已裁 **C**、Q6 已裁 **B**（2026-12-03），Q7–Q8 待裁
+- 状态：**任务书草案，暂不执行**；Q1 已裁 **A**、Q2 已裁 **B**、Q3 已裁 **A**、Q4 已裁 **C**、Q5 已裁 **C**、Q6 已裁 **B**、Q7 已裁 **C**（2026-12-03），Q8 待裁
 - 裁定台账：`results/w6-rulings.md`（逐项记录，只记裁定不执行）
 - 依据：用户 2026-12-03 指令——① 全面优化 Rust 项目结构与工程管理，符合开源／行业／软件工程／国家与国际标准及最佳实践，重点缓存、构建（依赖与产物）、垃圾清理，明确目标／范围／验收，重审既往全部相关内容；② 除 CI 必要第三方工具外，本地长期脚本与 CI 全面 Rust 化；③ 仅修订任务书，暂不执行；实施前有歧义逐个提问
 - 上位：宪法、`rules/`、ADR-0039（知难行易五机制）、ADR-0102（全量 Rust）、ADR-0104（缓存治理）、ADR-0107（CI 全 Rust）
@@ -204,7 +204,7 @@
   3. 观测：`cache-hit`、恢复时长、缓存体积、命中率；job summary 输出；超预算告警。
   4. 失效复验：每周一次净构（清 target＋CI 缓存）跑全门；失败即红，防“缓存假绿”。
   5. 本地：`target` 预算、`CARGO_TARGET_DIR` 评估、`sccache` 试金石（≥3 件）、`cargo clean` 保留策略。
-- **验收**：分类表 100% 覆盖；CI 键含四要素；缓存命中率与体积有报告；净构复验连续 4 周通过；`target` ≤3 GB、CI 缓存 ≤5 GB（建议值，Q7 裁定）；无整仓 target 缓存。
+- **验收**：分类表 100% 覆盖；CI 键含四要素；缓存命中率与体积有报告；净构复验连续 4 周通过；`target` ≤4 GB、CI 缓存 ≤5 GB（Q7 裁 C）；无整仓 target 缓存。
 - **证据**：`results/cache-policy.md`、CI 运行记录、`du` 报告、净构日志。
 - **依赖**：T063；T065 的 profile／工具链定案。
 - **待裁**：Q7、Q8。
@@ -218,7 +218,7 @@
   2. 扩展 `sep clean`：`--cache` 覆盖 `script/`、`state/`、`.vitepress/cache-build`、`public/mathjax` 等；新增 `--state`／`--script`／`--artifacts` 或统一 `--class`；`--json` 输出预算与超限；默认干跑、`--go` 删除、保护件／符号链接／越界拒绝。
   3. 保留期：`target` release 二进制保留；debug／incremental 按天清；`state/` 30 天；`script/` 7 天；`.mimosa` 7 天；CI artifacts 14 天；release 资产永久。
   4. 垃圾门禁：`check junk` 与 `clean --check --strict` 对齐；根目录白名单；`git clean -ndX` 报告；不误删 `.secrets/`。
-- **验收**：分类表 100%；`sep clean --cache --json` 覆盖全部类；干跑报告含路径／文件数／字节／预算／超限；`--go` 幂等；保护件 0 误删；`check junk` 绿；磁盘从基线下降 ≥30%（不含 release 必需件）。
+- **验收**：分类表 100%；`sep clean --cache --json` 覆盖全部类；干跑报告含路径／文件数／字节／预算／超限；`--go` 幂等；保护件 0 误删；`check junk` 绿；各分类不超预算（target ≤4 GB／script ≤1 GB／state ≤1 GB／.mimosa ≤1 GB；Q7 裁 C）。
 - **证据**：`results/cleanup-policy.md`、`sep clean --cache --json` 报告、误删演练、`du` 前后对比。
 - **依赖**：T063；T066 的分类口径。
 - **待裁**：Q7。
@@ -281,13 +281,13 @@
 | 类 | 路径 | 所有者 | 默认动作 | 预算／保留 | 保护级 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | 源码依赖缓存 | `~/.cargo/registry/{index,cache,src}`、`~/.cargo/git/db` | Cargo | 保留；可清 | 5 GB／30 天 | 中 |
-| 构建缓存 | `sep-core/target/{debug,release}` | Cargo | 保留；按预算清 | 3 GB／7 天 | 中 |
+| 构建缓存 | `sep-core/target/{debug,release}` | Cargo | 保留；按预算清 | 4 GB／7 天 | 中 |
 | 构建加速 | `.sccache`（若采纳） | sccache | 保留；可清 | 2 GB／7 天 | 低 |
 | 工具缓存 | `.mimosa` | 安全扫描插件 | 按开关清 | 1 GB／7 天 | 低 |
 | 站点缓存 | `.vitepress/cache`、`cache-build`、`node_modules/.cache` | 站点 | 可清 | 1 GB／7 天 | 低 |
 | 站点产物 | `.vitepress/dist`、`public/mathjax` | 构建 | 可清／可再生 | 500 MB／按需 | 低 |
-| 运行报告 | `state/` | 各工具 | 保留近期；按天清 | 500 MB／30 天 | 中（含证据） |
-| 会话草稿 | `script/` | 会话 | 按天清 | 500 MB／7 天 | 低（不可入库） |
+| 运行报告 | `state/` | 各工具 | 保留近期；按天清 | 1 GB／30 天 | 中（含证据） |
+| 会话草稿 | `script/` | 会话 | 按天清 | 1 GB／7 天 | 低（不可入库） |
 | Python 缓存 | `__pycache__`、`.pytest_cache`、`.mypy_cache`、`.ruff_cache` | Python | 可清 | 100 MB／7 天 | 低 |
 | CI 缓存 | `actions/cache` | CI | 键控；按预算 | 5 GB | 中 |
 | 密钥／凭证 | `.secrets/`、环境变量 | 用户 | **永不清理** | — | 最高 |
@@ -296,8 +296,9 @@
 
 - 冷构（清 target＋CI 缓存）≤ 基线＋20%；热构（缓存命中）≤ 基线 50%。
 - CI 缓存命中率 ≥80%（依赖不变时）；恢复时长 ≤60 s。
-- 本地 `target` ≤3 GB；CI 缓存 ≤5 GB；`.mimosa` ≤1 GB；`script/` ≤500 MB；`state/` ≤500 MB。
+- 本地 `target` ≤4 GB；CI 缓存 ≤5 GB；`.mimosa` ≤1 GB；`script/` ≤1 GB；`state/` ≤1 GB（Q7 裁 C：从宽档，按需清理）。
 - 净构复验每周一次；连续 4 周无“缓存假绿”。
+- 超预算只告警并写报告，不自动删除；`--go` 仍需显式。
 - 缓存键变更必须写 changelog；旧键保留 7 天后清理。
 
 ### 4.3 验收
@@ -336,7 +337,7 @@
 ### 6.2 验收
 
 - 分类表 100%；`sep clean --cache --json` 覆盖全部类；干跑含预算与超限；`--go` 幂等；保护件 0 误删；符号链接／越界拒绝；Windows 长路径与只读文件失败逐项报告。
-- 磁盘目标：从 2026-12-03 基线（target 4.0 GB＋script 2.1 GB＋state 667 MB＋.mimosa 605 MB ≈7.4 GB）降至 ≤4 GB（不含 release 必需件与 `state` 证据），并连续 4 周保持。
+- 磁盘目标（Q7 裁 C，从宽档）：`target` ≤4 GB、`script/` ≤1 GB、`state/` ≤1 GB、`.mimosa` ≤1 GB；不设单一总盘硬线；超预算告警，按需清理，不自动删除。
 - `check junk`＋`clean --check --strict` 双绿；根目录白名单不变；`git clean -ndX` 无意外可删源文件。
 
 ## 7 全面 Rust 化范围矩阵（T068／T069）
@@ -399,7 +400,7 @@
 | Q4 | 项目结构 | 单 crate；workspace＋单 crate；workspace＋lib＋bin | **已裁 C（2026-12-03）**：workspace＋lib＋bin，分 C1（workspace）／C2（lib＋bin）两步 | 决定 T064 改动面；C2 前并行仍受 `main.rs` 单点限制 |
 | Q5 | MSRV／工具链 | 保持 1.100；或降至 edition 2024 最低 1.85；或滚动 latest stable | **已裁 C（2026-12-03）**：滚动 latest stable，不钉版本、不承诺 MSRV；可复现限同一 rustc 版本 | 决定 T065 工具链与 CI；跨版本不承诺字节一致 |
 | Q6 | SBOM／签名 | SPDX 3.0 或 CycloneDX 1.7；GitHub attestation 或 Sigstore | **已裁 B（2026-12-03）**：SPDX 3.0＋GitHub attestation＋SHA-256；不用 CycloneDX／cosign | 决定 T065 发布链 |
-| Q7 | 预算数值 | target 3 GB／CI 5 GB／.mimosa 1 GB／script 500 MB／state 500 MB／二进制 10 MB | **按此试运行一季再调** | 决定 T066／T067 红线和清理频率 |
+| Q7 | 预算数值 | target 3 GB／CI 5 GB／.mimosa 1 GB／script 500 MB／state 500 MB／二进制 10 MB | **已裁 C（2026-12-03）从宽档**：target 4 GB／CI 5 GB／.mimosa 1 GB／script 1 GB／state 1 GB／二进制 10 MB；按需清理，不自动删除 | 决定 T066／T067 红线与清理频率 |
 | Q8 | 第三方 Rust 工具 | 允许 sccache／nextest／llvm-cov／zizmor／cargo-cyclonedx 等 | **允许作构建／测试／审计工具，须钉版＋理由＋可替换** | 决定 T065／T069 工具面 |
 
 > 用户已明示“逐个提问，耐心答复”；实施前按 Q1→Q2→…顺序确认，未确认项不得开工。任务书本身可先按“推荐默认”编写验收，确认后改定。

@@ -4,7 +4,7 @@
 
 > 历史注记：本文件曾误植另一项目（UNIX 书翻译）的规范全文，2026-10-27（ADR-0001）改写为入口指针。
 
-**当前工程治理（2026-12-03 立项，暂不执行）**：Rust 项目结构与工程管理、缓存／构建／产物／清理、标准对标与全面 Rust 化，任务正本 `specs/070-full-rust-migration/ren-wu-shu-rust-engineering.md`（T063–T070）。Q1–Q6 已裁、Q7–Q8 待裁；Rust 规则以该任务书与 `rules/` 为准，本文件只做入口指针。
+**当前工程治理（2026-12-03 立项，暂不执行）**：Rust 项目结构与工程管理、缓存／构建／产物／清理、标准对标与全面 Rust 化，任务正本 `specs/070-full-rust-migration/ren-wu-shu-rust-engineering.md`（T063–T070）。Q1–Q7 已裁、Q8 待裁；Rust 规则以该任务书与 `rules/` 为准，本文件只做入口指针。
 
 ## 规范层级（冲突时上位覆盖下位）
 
