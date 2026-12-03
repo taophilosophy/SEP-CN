@@ -154,3 +154,15 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
 本规格待用户批准后，按 T001→T007 顺序执行；每完成一个任务即跑对应验收并更新 `results/`。批准前只保留试点、主题仓与规格，不改 `.vitepress/`、不改构建壳、不提交站点切换。
 
 本轮已完成：规格、Rust 构建器试点、主题仓 `zola-sep` 发布、主站 Zola 切换与上线、VitePress 退役、Pagefind 双语索引、CI 单作业部署。未完成（待批准或待排期）：锚点显式 ID 固化、`lastUpdated`、littlefoot 脚注气泡、字体自托管；详见 `results/zola-hardening-2026-12-03.md`。
+
+## 2026-12-04 多语言迁移与版面修订
+
+用户裁定：不管 URL、启用 Zola 原生多语言、默认中文；第 5 节增强项全部批准；`.vitepress` 删除；脚注与字体自托管；MathJax、字体、littlefoot 归主题仓。
+
+- **多语言**：`default_language = "zh"` + `[languages.en]`；内容按 `<page>.md` / `<page>.en.md` 组织；zh 在站点根，en 在 `/en/`；旧 `/zh/…` 由构建器写入 `aliases` 保留跳转。顶层 `title`/`description` 与 `[languages.zh]` 冲突，故只在语言表内声明。
+- **URL 固定**：构建器为每个页面写 `path`，不依赖 Zola 的 slug 规则；文件名中的 `.` 在多语言下会被误判为语言码，构建器统一替换为 `-`。
+- **GitBook 兼容**：`README.md` → section 首页，`SUMMARY.md` 只作顺序来源，`assets/` → 静态目录；不引入非 GitBook 约定。
+- **版面修订**：删除页顶横幅；作者取 `baseline/entries.json` 的 `authors`，按“名 姓”显示；日期按语言本地化（`Sep 15, 2023` → `2023年9月15日`）；SHA-256 移到文末 colophon；新增“在 GitHub 编辑此页”（`extra.edit_base` + `extra.source`）；顶栏品牌改为“斯坦福哲学百科全书”。
+- **资源归属**：MathJax（1.8 MB）、LXGW WenKai Screen（97 子集，5.1 MB）、littlefoot 进入主题 `static/`；内容仓 `public/` 只留 favicon/logo。
+- **门禁**：CI 增加 `zola check --skip-external-links`；本地 4,332 页 / 59 sections，0 错误，18.5 s。
+- **未做**：Pagefind 按语言并行——CLI 无分语言并行参数，索引仍为单次全量（约 110–160 s）。如需缩短，只能按 `--glob` 分片后合并，收益不抵复杂度。
