@@ -1,7 +1,7 @@
 # 任务书：Rust 工程治理、缓存／构建／清理与全面 Rust 化
 
 - 出单：2026-12-03（用户指令）
-- 状态：**任务书草案，暂不执行**；Q1 已裁 **A**、Q2 已裁 **B**、Q3 已裁 **A**、Q4 已裁 **C**、Q5 已裁 **C**、Q6 已裁 **B**、Q7 已裁 **C**（2026-12-03），Q8 待裁
+- 状态：**任务书（Q1–Q8 已裁，2026-12-03），暂不执行；开工待用户批准**
 - 裁定台账：`results/w6-rulings.md`（逐项记录，只记裁定不执行）
 - 依据：用户 2026-12-03 指令——① 全面优化 Rust 项目结构与工程管理，符合开源／行业／软件工程／国家与国际标准及最佳实践，重点缓存、构建（依赖与产物）、垃圾清理，明确目标／范围／验收，重审既往全部相关内容；② 除 CI 必要第三方工具外，本地长期脚本与 CI 全面 Rust 化；③ 仅修订任务书，暂不执行；实施前有歧义逐个提问
 - 上位：宪法、`rules/`、ADR-0039（知难行易五机制）、ADR-0102（全量 Rust）、ADR-0104（缓存治理）、ADR-0107（CI 全 Rust）
@@ -192,7 +192,7 @@
 - **验收**：`cargo fmt --check`／`clippy`／`test`／`deny`／`doc` 全绿；`cargo tree -d` 为空或有白名单；SBOM＋provenance＋checksums 随 release；两次净构字节一致；二进制与构建时间在预算内；`DEPENDENCIES.md` 覆盖全部直接依赖。
 - **证据**：`DEPENDENCIES.md`、SBOM、provenance、checksums、两次净构哈希、`cargo bloat` 报告、CI 运行记录。
 - **依赖**：T063；T064 的结构定案。
-- **待裁**：Q7。
+- **待裁**：无（Q7 已裁）。
 
 ### T066 缓存治理二期
 
@@ -207,7 +207,7 @@
 - **验收**：分类表 100% 覆盖；CI 键含四要素；缓存命中率与体积有报告；净构复验连续 4 周通过；`target` ≤4 GB、CI 缓存 ≤5 GB（Q7 裁 C）；无整仓 target 缓存。
 - **证据**：`results/cache-policy.md`、CI 运行记录、`du` 报告、净构日志。
 - **依赖**：T063；T065 的 profile／工具链定案。
-- **待裁**：Q7、Q8。
+- **待裁**：无（Q7／Q8 已裁）。
 
 ### T067 编译产物与垃圾清理二期
 
@@ -221,7 +221,7 @@
 - **验收**：分类表 100%；`sep clean --cache --json` 覆盖全部类；干跑报告含路径／文件数／字节／预算／超限；`--go` 幂等；保护件 0 误删；`check junk` 绿；各分类不超预算（target ≤4 GB／script ≤1 GB／state ≤1 GB／.mimosa ≤1 GB；Q7 裁 C）。
 - **证据**：`results/cleanup-policy.md`、`sep clean --cache --json` 报告、误删演练、`du` 前后对比。
 - **依赖**：T063；T066 的分类口径。
-- **待裁**：Q7。
+- **待裁**：无（Q7 已裁）。
 
 ### T068 本地长期脚本全面 Rust 化
 
@@ -255,7 +255,7 @@
 - **验收**：除白名单外，工作流无 `setup-python`／`python tools/`／内联 Python；25 门全 `sep`；`catalog-drift`／`en-roundtrip` 全 Rust；无重复工作流；CI 运行时长 ≤ 基线＋20%；红项演练通过。
 - **证据**：`results/ci-rustification.md`、工作流 diff、`grep` 输出、CI 运行记录、红项演练日志。
 - **依赖**：T068（Tier B）、T055、T063。
-- **待裁**：Q8。
+- **待裁**：无（Q8 已裁）。
 
 ### T070 Rust 规则合入既有规则与软件工程理论
 
@@ -272,7 +272,7 @@
 - **验收**：每条 Rust 约束有单一 owner；`rules/README` 地图完整；无重复／冲突条款；`AGENTS.md` 链接 100% 有效且与任务书一致；`check_all` 25 门绿；`sep check standards`＋`standards-table --check` 绿；无“未核证即符合”。
 - **证据**：`results/rust-rules-integration.md`、`rules/` diff、`AGENTS.md` diff、门禁输出、链接检查报告。
 - **依赖**：T063（标准矩阵）、T064（结构）、T065–T069（结论）、Q7／Q8 已裁；排在 T069 之后。
-- **待裁**：无；但 Q7／Q8 未裁不得开工。
+- **待裁**：无（Q1–Q8 已裁）。
 
 ## 4 缓存治理专章（T066 细化）
 
@@ -365,6 +365,21 @@
 
 > 白名单**只有三类**：格式／分析／PDF。以下不占白名单名额，但也不得承载门禁判据：`cargo-deny-action` 改直跑 `cargo deny`；`Auto-Assign` 仅 issue／PR 自动化、无 Python、钉版；GitHub 平台 action 属平台原语。白名单外的一切 `setup-python`／`python tools/`／内联 Python 均须清除；白名单每项在 `rules/05/ci-workflows.md` 注明理由与替代方案。
 
+### 7.3 第三方 Rust 辅助工具（Q8 已裁 A）
+
+| 工具 | 用途 | 默认使用面 | 硬条件 |
+| ---- | ---- | ---- | ---- |
+| `sccache` | 编译缓存 | 本地；可选 CI | 钉版；报命中率与净构复验；不替代 registry 缓存 |
+| `cargo-nextest` | 测试运行器 | 本地；可选 CI | 与 `cargo test` 同 pass／fail；不改变门禁判据 |
+| `cargo-llvm-cov` | 覆盖率 | 本地／CI 报告 | 先建基线＋ratchet；未裁阈值前不硬拦 |
+| `zizmor` | GitHub Actions 安全分析 | 本地；进 CI 须归“分析”类并增 §7.2 行 | 只产报告；规则稳定前不阻断 |
+| `cargo-spdx`／`syft` | SPDX 3.0 SBOM | release | 钉版；SPDX 3.0 校验；不声称 ISO 编号 |
+| `cargo-bloat` | 体积分析 | 本地／报告 | 基线；对照 10 MB 预算 |
+| `cargo-machete`／`cargo-shear` | 未用依赖 | 本地／审计 | 只产候选，人工裁定 |
+| `cargo-semver-checks` | API 兼容 | lib 化后本地／CI | 仅公共 API；基线前不阻断 |
+
+> 共同条件：钉版并记入 `DEPENDENCIES.md` 式清单；写用途、替代方案、替换条件；过 ≥3 件试金石（ADR-0039）；不得成为运行时依赖；不得借“辅助工具”进入门禁或绕过 Q2 白名单。任何一项要进 CI 门禁，须按 §11 另行批准并补 §7.2。
+
 ## 8 执行顺序与并行分组
 
 | 阶段 | 组 | 任务 | 依赖 | 文件域 |
@@ -390,7 +405,9 @@
 4. **返工归因**：按 R1 验收维度缺口／R2 手段先行／R3 基准漂移／R4 写入路径脱核／R5 证据推演登记；同一成因二次发案升级防线。
 5. **证据落点**：`results/<task>-*.md`；标准矩阵 `results/engineering-standards-matrix.md`；缓存／清理策略 `results/cache-policy.md`／`results/cleanup-policy.md`；CI `results/ci-rustification.md`。
 
-## 10 待裁问题（实施前逐个确认）
+## 10 裁定问题（Q1–Q8 已闭合，2026-12-03）
+
+> Q1–Q8 已全部裁定；实施前如需变更，按 §11 重新裁定并更新 `results/w6-rulings.md`。未获批开工前不得执行 T063–T070。
 
 | 编号 | 问题 | 选项 | 推荐默认 | 影响 |
 | ---- | ---- | ---- | ---- | ---- |
@@ -401,13 +418,13 @@
 | Q5 | MSRV／工具链 | 保持 1.100；或降至 edition 2024 最低 1.85；或滚动 latest stable | **已裁 C（2026-12-03）**：滚动 latest stable，不钉版本、不承诺 MSRV；可复现限同一 rustc 版本 | 决定 T065 工具链与 CI；跨版本不承诺字节一致 |
 | Q6 | SBOM／签名 | SPDX 3.0 或 CycloneDX 1.7；GitHub attestation 或 Sigstore | **已裁 B（2026-12-03）**：SPDX 3.0＋GitHub attestation＋SHA-256；不用 CycloneDX／cosign | 决定 T065 发布链 |
 | Q7 | 预算数值 | target 3 GB／CI 5 GB／.mimosa 1 GB／script 500 MB／state 500 MB／二进制 10 MB | **已裁 C（2026-12-03）从宽档**：target 4 GB／CI 5 GB／.mimosa 1 GB／script 1 GB／state 1 GB／二进制 10 MB；按需清理，不自动删除 | 决定 T066／T067 红线与清理频率 |
-| Q8 | 第三方 Rust 工具 | 允许 sccache／nextest／llvm-cov／zizmor／cargo-cyclonedx 等 | **允许作构建／测试／审计工具，须钉版＋理由＋可替换** | 决定 T065／T069 工具面 |
+| Q8 | 第三方 Rust 工具 | 允许 sccache／nextest／llvm-cov／zizmor／cargo-spdx／syft 等 | **已裁 A（2026-12-03）**：允许作构建／测试／审计辅助；钉版、理由、可替换；不进 Q2 白名单、不承载门禁判据 | 决定 T065／T069 工具面 |
 
-> 用户已明示“逐个提问，耐心答复”；实施前按 Q1→Q2→…顺序确认，未确认项不得开工。任务书本身可先按“推荐默认”编写验收，确认后改定。
+> Q1–Q8 已闭合；变更须按 §11 重新裁定并更新 `results/w6-rulings.md`。
 
 ## 11 变更控制
 
 - 本任务书修订须经用户批准；任务号、验收判据、白名单、预算数值的任何变更记入 `tasks.md` 头注与 `results/` 变更记录。
 - 新增标准、放宽依赖白名单、删除工作流、改变结构、删除 Python 均属不可逆或高影响动作，须先出 ADR／任务书修订，再执行。
-- 执行中发现范围扩大、验收不可达或与既有规则冲突，立即停手，按 §10 提问，不得自行降级验收。
+- 执行中发现范围扩大、验收不可达或与既有规则冲突，立即停手，向用户提问并按 §10／§11 登记裁定，不得自行降级验收。
 - 本任务书不替代 070 spec／plan／tasks；冲突时以用户最新裁定为准，其次本任务书，其次 070 tasks.md。

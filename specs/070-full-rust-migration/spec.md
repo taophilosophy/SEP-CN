@@ -122,5 +122,5 @@ W0 治理/合并 → W4 缓存首轮（立即）→ W3 1.1 链 → W3 1.2 转换
 - **范围**：`sep-core` 结构与工程管理（workspace／lib＋bin、依赖、构建、缓存、产物、清理、发布、开源治理、标准对标）；本地长期脚本与 CI 的全面 Rust 化（CI 必要第三方工具白名单除外）。不含译文、`en/`／`html/`、站点栈。
 - **验收**：以任务书 §0.4 总表与 §3 各任务判据为准；关键红线为 Tier A＋B 脚本 Python 计数 0、白名单外工作流无 `setup-python`／`python tools/`、`sep check --list-gates` 25 门全 Rust、缓存／清理有预算与净构复验、标准矩阵无“未核证即符合”。
 - **顺序**：T063（基线／标准／ADR）→ T064–T067（结构／构建／缓存／清理，可并行但共享面串行）→ T068（本地脚本）→ T069（CI）→ T070（规则合入 rules／AGENTS.md）→ T060–T062 收口。
-- **前置裁定**：Q1 已裁 **A**（Tier A＋B；Tier C 留档；Tier D 清理）、Q2 已裁 **B**（CI 白名单仅格式／分析／PDF）、Q3 已裁 **A**（条款级对标，不认证）、Q4 已裁 **C**（workspace＋lib＋bin，分 C1／C2）、Q5 已裁 **C**（滚动 latest stable，不钉版本）、Q6 已裁 **B**（SPDX 3.0＋attestation＋SHA-256）、Q7 已裁 **C**（预算从宽档：target 4 GB／CI 5 GB／.mimosa 1 GB／script 1 GB／state 1 GB／二进制 10 MB，2026-12-03）；Q8 实施前确认；未确认不得开工。T063 的 4 份 ADR 未 accepted 前，T064–T070 不得动结构、依赖白名单、缓存策略与工作流。
+- **前置裁定**：Q1–Q8 已于 2026-12-03 全部裁定（A／B／A／C／C／B／C／A；详见任务书 §10 与 `results/w6-rulings.md`），开工待用户批准；未批准不得执行 T063–T070。T063 的 4 份 ADR 未 accepted 前，T064–T070 不得动结构、依赖白名单、缓存策略与工作流。
 - **关系**：T063 复用并扩展 `rules/standards.json`；T068 承接 T039／T031／T034／T056／T040；T069 承接 T055 与 `create-pdf` 豁免（2026-12-03 裁定）；T070 把 W6 结论合入 `rules/` 与 `AGENTS.md`；T060–T062 的最终验证与收口覆盖 W6。

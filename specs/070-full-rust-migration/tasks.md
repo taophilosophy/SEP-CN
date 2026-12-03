@@ -6,7 +6,7 @@
 >
 > **2026-12-03 三项裁定（已登记，070 暂不执行）**：① T022／T028 的 G9 前提按 extract 语义对账**放行**，T028 解冻；② `create-pdf.yml` **豁免** T055 的“工作流无 `setup-python`”判据（PDF 链保留 Python，ADR-0107 §5）；③ **补 T056**：`specs/053-en-template-audit/bin/reassemble.py`／`page_assemble.py` 迁 Rust，T042 的 CI 面随之复核。证据 `results/rulings-2026-12-03.md`；本轮只登记，不动代码、不删文件、不切 CI。
 >
-> **2026-12-03 新增 W6（仅立项，暂不执行）**：用户指令——Rust 项目结构与工程管理全面优化（缓存／构建／依赖／产物／清理／开源治理／标准对标），本地长期脚本与 CI 全面 Rust 化（CI 必要第三方工具除外）。任务正本 `ren-wu-shu-rust-engineering.md`；T063–T070 为摘要与勾选。实施前按任务书 §10 的 Q1–Q8 逐个裁定，未确认不得开工。
+> **2026-12-03 新增 W6（仅立项，暂不执行）**：用户指令——Rust 项目结构与工程管理全面优化（缓存／构建／依赖／产物／清理／开源治理／标准对标），本地长期脚本与 CI 全面 Rust 化（CI 必要第三方工具除外）。任务正本 `ren-wu-shu-rust-engineering.md`；T063–T070 为摘要与勾选。Q1–Q8 已裁（2026-12-03），开工待批准；如需变更按任务书 §11 重新裁定。
 
 > 合并来源：`specs/064-flow-spec-audit` 未执行 T179–T181、2026-12-01 全量复核残留 G13／G14／G26／G28／G29／G31／G32／G33／形态门／状态同步（见 `results/064-recheck-2026-12-01.md`）；`specs/069-tbx-standardization` 全部 74 项（T001–T105，其中 74 个编号有效）。069 子任务文本仍以其 tasks.md 为正本；本卡以 WP 粒度跟踪并在完成时两处同步。
 > 用户 2026-12-01 新增：所有 `tools/*.py` 长期程序与 1.1／1.2／1.3 全链 Python 按 Rust 重写（ADR-0102）；全项目双审豁免（ADR-0103）；缓存治理并立刻执行（ADR-0104）。
@@ -103,11 +103,11 @@
 
 ## W6 Rust 工程治理与标准化（2026-12-03 新增，暂不执行）
 
-> 任务正本：`ren-wu-shu-rust-engineering.md`。以下为摘要与勾选，目标／范围／验收以任务书 §3 为准；Q1–Q6 已裁，Q7–Q8 待裁，未裁不得开工。
+> 任务正本：`ren-wu-shu-rust-engineering.md`。以下为摘要与勾选，目标／范围／验收以任务书 §3 为准；Q1–Q8 已裁；开工待批准。
 
 - [ ] T063 工程基线与标准适用性裁定（任务书 §3/T063；Q3 已裁 A：条款级对标，不认证）：复算现状；产 `results/rust-engineering-baseline.md`＋`engineering-standards-matrix.md`；候选标准按 `rules/03` 核证后入 `rules/standards.json`；出结构／工具链／依赖／缓存 4 份 ADR。验收：基线 100% 实测；标准矩阵 100% 含 status／applicability／owner／evidence／gap；`sep check standards`＋`standards-table --check` 绿；4 ADR accepted；无“未核证即符合”。
 - [ ] T064 项目结构与开源治理（任务书 §3/T064；Q4 已裁 C：workspace＋lib＋bin，分 C1／C2）：C1 建 workspace、统一 profiles／lints／dependencies；C2 拆 `lib.rs`＋`bin/sep.rs`＋`cli/*` 域；社区文件（CHANGELOG／GOVERNANCE／CODEOWNERS／issue／PR／CITATION）；REUSE／SPDX（代码／配置／规则面）；`rustfmt.toml`／`clippy.toml`／`.editorconfig`／`.gitattributes`。验收：`cargo metadata` 显示 workspace；`cargo build/test/clippy/fmt --check/doc` 全绿；`main.rs` ≤300 行；社区清单 100%；REUSE 代码面 0 未标注；黄金 31/31。
-- [ ] T065 构建、依赖与发布治理（任务书 §3/T065；Q5 已裁 C：滚动 latest stable，不钉版本；Q6 已裁 B：SPDX 3.0）：工具链／edition／profile／workspace lints；`DEPENDENCIES.md`；`cargo deny` 收紧；`fmt`／`doc` 入 CI；同一 rustc 版本内两次净构可复现；SPDX 3.0 SBOM＋provenance＋checksum；`cargo bloat` 与体积预算。验收：`fmt`／`clippy`／`test`／`deny`／`doc` 全绿；`cargo tree -d` 空或白名单；release 附件齐全；同版本两次净构一致；二进制 ≤10 MB（Q7 待裁）。
+- [ ] T065 构建、依赖与发布治理（任务书 §3/T065；Q5 已裁 C：滚动 latest stable，不钉版本；Q6 已裁 B：SPDX 3.0）：工具链／edition／profile／workspace lints；`DEPENDENCIES.md`；`cargo deny` 收紧；`fmt`／`doc` 入 CI；同一 rustc 版本内两次净构可复现；SPDX 3.0 SBOM＋provenance＋checksum；`cargo bloat` 与体积预算。验收：`fmt`／`clippy`／`test`／`deny`／`doc` 全绿；`cargo tree -d` 空或白名单；release 附件齐全；同版本两次净构一致；二进制 ≤10 MB（Q7 裁 C：4 GB／10 MB）。
 - [ ] T066 缓存治理二期（任务书 §3/T066＋§4）：缓存分类表；CI 键含 OS＋工具链＋`Cargo.lock`＋profile／target；命中率／体积／恢复时长报告；每周净构复验；本地／CI 预算。验收：分类 100%；键四要素齐备；命中率 ≥80%；`target` ≤4 GB、CI 缓存 ≤5 GB（Q7 裁 C）；连续 4 周净构通过；禁整仓 target。
 - [ ] T067 编译产物与垃圾清理二期（任务书 §3/T067＋§6）：产物／垃圾分类与保留期；扩展 `sep clean --cache` 覆盖 `script/`／`state/`／站点产物；预算与超限；保护件／符号链接／越界拒绝；与 `check junk` 对齐。验收：报告覆盖 100%；默认干跑；`--go` 幂等；0 误删；各分类不超预算（target 4 GB／script 1 GB／state 1 GB／.mimosa 1 GB，Q7 裁 C）；`check junk`＋`clean --check --strict` 双绿。
 - [ ] T068 本地长期脚本全面 Rust 化（任务书 §3/T068＋§7.1；Q1 已裁 A）：Tier A（登记表）＋Tier B（CI 调用）全迁；Tier C（`specs/**/bin` 一次性）分类留档；Tier D（`script/`）清理；含 T039／T031／T034／T056／T040；删 `pyproject.toml`／`uv.lock`／`tools/__init__.py`。验收：Tier A＋B Python 计数 0；`git ls-files 'tools/*.py'` 为空；25 门全 Rust；文档无 `python tools/`（Tier A／B 面）。
