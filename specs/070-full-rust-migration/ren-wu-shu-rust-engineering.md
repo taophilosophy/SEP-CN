@@ -1,12 +1,12 @@
 # 任务书：Rust 工程治理、缓存／构建／清理与全面 Rust 化
 
 - 出单：2026-12-03（用户指令）
-- 状态：**任务书草案，暂不执行**；Q1 已裁 **A**、Q2 已裁 **B**、Q3 已裁 **A**、Q4 已裁 **C**、Q5 已裁 **C**（2026-12-03），Q6–Q8 待裁
+- 状态：**任务书草案，暂不执行**；Q1 已裁 **A**、Q2 已裁 **B**、Q3 已裁 **A**、Q4 已裁 **C**、Q5 已裁 **C**、Q6 已裁 **B**（2026-12-03），Q7–Q8 待裁
 - 裁定台账：`results/w6-rulings.md`（逐项记录，只记裁定不执行）
 - 依据：用户 2026-12-03 指令——① 全面优化 Rust 项目结构与工程管理，符合开源／行业／软件工程／国家与国际标准及最佳实践，重点缓存、构建（依赖与产物）、垃圾清理，明确目标／范围／验收，重审既往全部相关内容；② 除 CI 必要第三方工具外，本地长期脚本与 CI 全面 Rust 化；③ 仅修订任务书，暂不执行；实施前有歧义逐个提问
 - 上位：宪法、`rules/`、ADR-0039（知难行易五机制）、ADR-0102（全量 Rust）、ADR-0104（缓存治理）、ADR-0107（CI 全 Rust）
-- 关联：`specs/070-full-rust-migration/spec.md` §7、`plan.md` 070-6、`tasks.md` T063–T069
-- 定位：本文件是 T063–T069 的**任务正本**；`tasks.md` 只存摘要与勾选，冲突以本文件的任务定义为准，计数以 `tasks.md` 与实测为准
+- 关联：`specs/070-full-rust-migration/spec.md` §7、`plan.md` 070-6、`tasks.md` T063–T070
+- 定位：本文件是 T063–T070 的**任务正本**；`tasks.md` 只存摘要与勾选，冲突以本文件的任务定义为准，计数以 `tasks.md` 与实测为准
 
 ## 0 方向声明（rules/08 §1）
 
@@ -69,7 +69,7 @@
 
 - 已登记可复用：ISO/IEC/IEEE 12207:2026（C45／S21）、ISO/IEC/IEEE 29148:2018（C50）、ISO/IEC/IEEE 15289:2019（C52）、ISO/IEC/IEEE 26514:2022（C51）、ISO 15489-1／GB/T 26162（记录管理）、ISO/IEC 11179-5（标识）。
 - 候选待核证：ISO/IEC 25010:2023（仅 `sep-core` 软件产品质量，不用于译文质量）、ISO/IEC 25040、ISO/IEC/IEEE 29119 系列、ISO/IEC 5055、ISO/IEC 27001／27002（参考，不认证）、ISO/IEC 5230（OpenChain）、ISO/IEC 5962（SPDX）、GB/T 8567（软件文档）、GB/T 25000.51（SQuaRE 就绪可用软件产品）、GB/T 22239（等级保护，适用性待裁）、GB/T 38674（应用软件安全编程，待核）。
-- 行业框架：SLSA v1.0、OpenSSF Scorecard、NIST SSDF SP 800-218、CycloneDX 1.7／ECMA-424、Sigstore／in-toto、REUSE 3.3、SemVer 2.0.0、Keep a Changelog 1.1.0、Conventional Commits 1.0.0。
+- 行业框架：SLSA v1.0、OpenSSF Scorecard、NIST SSDF SP 800-218、SPDX 3.0（Q6 裁 B；CycloneDX 1.7／ECMA-424 列为备选不采用）、Sigstore／in-toto、REUSE 3.3、SemVer 2.0.0、Keep a Changelog 1.1.0、Conventional Commits 1.0.0。
 - 规则：候选标准未按 `rules/03` 核证并写入 `rules/standards.json` 前，**不得**作为验收依据或对外声称“符合”。
 
 ## 1 现状基线（2026-12-03 实测，T063 复核）
@@ -117,7 +117,7 @@
 | 结构质量 | ISO/IEC 5055:2021 | 候选 | 自动源码质量度量 | clippy／Sonar | 缺度量基线与阈值 |
 | 安全治理 | ISO/IEC 27001:2022／27002:2022 | 候选（参考，不认证） | 访问控制、供应链、事件 | `.github/SECURITY.md`、dependabot | 缺资产清单／风险评估／事件演练 |
 | 许可合规 | ISO/IEC 5230:2020 | 候选 | 开源许可合规程序 | `deny.toml`、LICENSE | 缺 OpenChain 式程序与培训记录 |
-| SBOM | ISO/IEC 5962:2021（SPDX）／CycloneDX 1.7 | 候选 | 依赖清单与许可证 | `SUPPLY-CHAIN.md` 草案 | 未生成、未随 release 归档 |
+| SBOM | SPDX 3.0（Q6 裁 B）；ISO/IEC 5962:2021 版本对应待核 | 已裁 B | 依赖清单与许可证 | `SUPPLY-CHAIN.md` 草案 | 未生成、未随 release 归档 |
 | 供应链 | SLSA v1.0／NIST SSDF／OpenSSF Scorecard | 候选 | 构建出处、基线加固、度量 | 无 | 无 provenance、无 scorecard 基线 |
 | 文档（GB） | GB/T 8567（版本待核） | 候选 | 软件文档编制 | README／specs | 缺软件设计／测试／运维文档 |
 | 质量（GB） | GB/T 25000.51（版本待核） | 候选 | 就绪可用软件产品质量要求与测试 | 无 | 需映射功能／性能／安全指标 |
@@ -144,7 +144,7 @@
 | 测试金字塔＋黄金／性质测试 | 单测→集成→黄金回放→全库 parity；解析器与分类器加性质测试 |
 | 度量驱动 | 构建时间、缓存命中率、二进制体积、target 体积、依赖年龄、漏洞 MTTR、覆盖率基线 |
 
-## 3 工作分解（T063–T069）
+## 3 工作分解（T063–T070）
 
 > 每个任务均须在开工前写方向声明，钉基准（commit＋toolchain＋`Cargo.lock` 哈希＋target triple＋日期），并按 ADR-0039 做独立复算。
 
@@ -161,7 +161,7 @@
 - **验收**：基线表 100% 有实测值；标准矩阵 100% 有 `status／applicability／owner／evidence／gap`；register 校验绿；4 份 ADR accepted；无“未核证即符合”表述。
 - **证据**：两份 results、4 份 ADR、register diff、门禁输出。
 - **依赖**：无；先行。
-- **待裁**：Q3、Q5。
+- **待裁**：无（Q3／Q5 已裁）。
 
 ### T064 项目结构与开源治理
 
@@ -176,7 +176,7 @@
 - **验收**：`cargo metadata --no-deps` 显示 workspace；`cargo build/test/clippy/fmt --check/doc` 全绿；`main.rs` ≤300 行且无命令枚举；社区文件清单 100%；REUSE lint 在代码／配置／规则面 0 未标注；OpenSSF Scorecard 基线记录；黄金 31/31 不变。
 - **证据**：结构 ADR、`cargo metadata`、`cargo doc`、社区文件清单、REUSE 输出、scorecard 基线。
 - **依赖**：T063。
-- **待裁**：Q4。
+- **待裁**：无（Q4 已裁）。
 
 ### T065 构建、依赖与发布治理
 
@@ -187,12 +187,12 @@
   2. 构建配置：workspace `[workspace.lints]`、`[workspace.dependencies]`、`[profile.release]`（LTO／codegen-units／strip／panic）、`[profile.dev]`；`cargo fmt --check`、`cargo clippy -D warnings -D unsafe_code`、`cargo doc` 入 CI。
   3. 依赖治理：`DEPENDENCIES.md` 逐项用途／许可证／替代方案／体积／MSRV；`cargo tree -d` 清零或白名单；`cargo deny` 收紧（`multiple-versions`、`bans`、`sources`）；`cargo machete`／`cargo shear` 查未用依赖；锁文件升级策略。
   4. 可复现：`--locked`、`--remap-path-prefix`、`SOURCE_DATE_EPOCH`、strip；两次净构 SHA-256 比对；非确定性逐项登记。
-  5. 供应链：SBOM（SPDX 3.0 或 CycloneDX 1.7，ADR 二选一）；`cargo auditable`；GitHub attest-build-provenance（SLSA）；SHA-256 checksums；release note 记工具链与锁文件哈希。
+  5. 供应链（**Q6 已裁 B**）：SBOM 用 **SPDX 3.0**（生成器候选 `cargo-spdx`／`syft`，过 ≥3 件试金石后定；ISO/IEC 5962 版本对应关系待核，不声称 SPDX 3.0 已获 ISO 编号）；`cargo auditable`；GitHub attest-build-provenance（SLSA）；SHA-256 checksums；release note 记 `rustc -V` 与锁文件哈希；不用 CycloneDX／cosign。
   6. 体积与性能：`cargo bloat` 基线；二进制预算（建议 ≤10 MB）；cold／warm 构建时间基线；`cargo build --timings` 热点。
 - **验收**：`cargo fmt --check`／`clippy`／`test`／`deny`／`doc` 全绿；`cargo tree -d` 为空或有白名单；SBOM＋provenance＋checksums 随 release；两次净构字节一致；二进制与构建时间在预算内；`DEPENDENCIES.md` 覆盖全部直接依赖。
 - **证据**：`DEPENDENCIES.md`、SBOM、provenance、checksums、两次净构哈希、`cargo bloat` 报告、CI 运行记录。
 - **依赖**：T063；T064 的结构定案。
-- **待裁**：Q5、Q6、Q7。
+- **待裁**：Q7。
 
 ### T066 缓存治理二期
 
@@ -239,7 +239,7 @@
 - **验收**：Tier A＋B 的 `git ls-files` Python 计数 0；`git ls-files 'tools/*.py'` 为空；`sep` 覆盖登记表全部命令；`check_all` 的 25 门全 Rust；文档无 `python tools/`（Tier A／B 面）；`tools/README`／`rules/05/tools.md` 同步。
 - **证据**：`results/rustification-inventory.md`、逐件 parity 报告、删除清单、`git ls-files` 输出、门禁绿。
 - **依赖**：T039／T031／T034／T056／T040；T063 的标准与结构定案。
-- **待裁**：Q1。
+- **待裁**：无（Q1 已裁）。
 
 ### T069 CI 全面 Rust 化
 
@@ -255,7 +255,24 @@
 - **验收**：除白名单外，工作流无 `setup-python`／`python tools/`／内联 Python；25 门全 `sep`；`catalog-drift`／`en-roundtrip` 全 Rust；无重复工作流；CI 运行时长 ≤ 基线＋20%；红项演练通过。
 - **证据**：`results/ci-rustification.md`、工作流 diff、`grep` 输出、CI 运行记录、红项演练日志。
 - **依赖**：T068（Tier B）、T055、T063。
-- **待裁**：Q2、Q8。
+- **待裁**：Q8。
+
+### T070 Rust 规则合入既有规则与软件工程理论
+
+- **目标**：把 W6 的结论（Q1–Q8、T063–T070）固化进既有规则体系与工程理论，不另立平行规则；同步 `AGENTS.md` 入口指针，使开源实践与学术规范可执行、可追溯。
+- **范围**：`rules/README.md`、`rules/01`–`rules/11`（按需）、`rules/05/`（CI／工具）、`rules/09`、`rules/10`、`rules/standards.json`（与 T063 同步）、`rules/reference/engineering-doctrine/`、`AGENTS.md`；不含代码与译文。
+- **任务**：
+  1. 盘点 Rust 规则散落点：ADR-0102／0104／0107、`rules/05`、`sep-core/README.md`、`SUPPLY-CHAIN.md`、本任务书；逐条列“现值／归属／冲突／缺口”。
+  2. 定归属：优先改既有规则；确需新文件时用 `rules/05/rust-engineering.md`（`rules/05` 子文件）；新增 `rules/12` 须 ADR。禁止同一约束两处正文。
+  3. 写条款：结构（Q4 C：workspace＋lib＋bin）、工具链（Q5 C：滚动 stable）、依赖／构建／发布（Q6 B：SPDX＋attestation＋checksum）、缓存／清理（Q7）、CI 白名单（Q2 B：仅格式／分析／PDF）、脚本分层（Q1 A）、标准对标（Q3 A）、安全／供应链、开源治理。每条给 owner、判定器／证据、偏离出口。
+  4. 工程理论：新增 `rules/reference/engineering-doctrine/11-rust-engineering.md`（参考层，不约束），写构建／缓存／供应链／测试／度量与引用；采纳进 `rules/` 才生效。
+  5. 更新规则地图 `rules/README.md`、`rules/10` 标准条款、`rules/standards.json`（与 T063 同步）、`specs/README.md`（生成）。
+  6. 更新 `AGENTS.md`：规范层级、必读表、硬约束、W6 状态与 Q1–Q8 裁定；不复制计数；链接 100% 有效。
+  7. 学术规范：术语一致、标准号／版本按 `rules/03` 核证、引用可追溯；不写“符合某认证”；跑 `check_governance`／`check_doc_shape`／`check_doc_size`／链接检查。
+- **验收**：每条 Rust 约束有单一 owner；`rules/README` 地图完整；无重复／冲突条款；`AGENTS.md` 链接 100% 有效且与任务书一致；`check_all` 25 门绿；`sep check standards`＋`standards-table --check` 绿；无“未核证即符合”。
+- **证据**：`results/rust-rules-integration.md`、`rules/` diff、`AGENTS.md` diff、门禁输出、链接检查报告。
+- **依赖**：T063（标准矩阵）、T064（结构）、T065–T069（结论）、Q7／Q8 已裁；排在 T069 之后。
+- **待裁**：无；但 Q7／Q8 未裁不得开工。
 
 ## 4 缓存治理专章（T066 细化）
 
@@ -355,12 +372,14 @@
 | P1 | 结构／构建／缓存／清理 | T064、T065、T066、T067 | T063；T065→T066 | 根／Cargo／CI／clean |
 | P2 | 本地脚本 | T068 | T039／T031／T034／T056／T040；T063 | tools／sep-core |
 | P3 | CI | T069 | T068、T055、T063 | workflows／rules/05 |
-| P4 | 收口 | T060–T062 | 全部 | 全仓 |
+| P4 | 规则合入 | T070 | T063–T069；Q7／Q8 已裁 | rules／AGENTS.md |
+| P5 | 收口 | T060–T062 | 全部 | 全仓 |
 
 - 同树写串行提交；P1 四任务可跨会话并行，但 `Cargo.toml`／`main.rs`／`checks/all.rs` 为共享面，须先分区或串行。
 - P2 与 P1 可部分并行（脚本域 vs 构建域），但 `sep-core/src/main.rs` 仍为单点；若并行，先完成 T064 的 CLI 分区。
 - P3 必须等 T068 的 Tier B 与 T055 的门禁齐备；不得提前删 Python CI（ADR-0107 先补后删）。
-- P4 的 T060 全量验证、T061 文档同步、T062 收口不并行。
+- P4 的 T070 只改规则与 `AGENTS.md`，不改代码；Q7／Q8 未裁不得开工。
+- P5 的 T060 全量验证、T061 文档同步、T062 收口不并行。
 
 ## 9 证据、独立复算与返工归因
 
@@ -379,7 +398,7 @@
 | Q3 | “符合标准”口径 | 对标＋条款映射＋证据；或认证 | **已裁 A（2026-12-03）**：条款级对标，不认证；矩阵逐条给证据与偏离 | 决定 T063 交付形态 |
 | Q4 | 项目结构 | 单 crate；workspace＋单 crate；workspace＋lib＋bin | **已裁 C（2026-12-03）**：workspace＋lib＋bin，分 C1（workspace）／C2（lib＋bin）两步 | 决定 T064 改动面；C2 前并行仍受 `main.rs` 单点限制 |
 | Q5 | MSRV／工具链 | 保持 1.100；或降至 edition 2024 最低 1.85；或滚动 latest stable | **已裁 C（2026-12-03）**：滚动 latest stable，不钉版本、不承诺 MSRV；可复现限同一 rustc 版本 | 决定 T065 工具链与 CI；跨版本不承诺字节一致 |
-| Q6 | SBOM／签名 | SPDX 3.0 或 CycloneDX 1.7；GitHub attestation 或 Sigstore | **CycloneDX＋GitHub attestation＋SHA-256** | 决定 T065 发布链 |
+| Q6 | SBOM／签名 | SPDX 3.0 或 CycloneDX 1.7；GitHub attestation 或 Sigstore | **已裁 B（2026-12-03）**：SPDX 3.0＋GitHub attestation＋SHA-256；不用 CycloneDX／cosign | 决定 T065 发布链 |
 | Q7 | 预算数值 | target 3 GB／CI 5 GB／.mimosa 1 GB／script 500 MB／state 500 MB／二进制 10 MB | **按此试运行一季再调** | 决定 T066／T067 红线和清理频率 |
 | Q8 | 第三方 Rust 工具 | 允许 sccache／nextest／llvm-cov／zizmor／cargo-cyclonedx 等 | **允许作构建／测试／审计工具，须钉版＋理由＋可替换** | 决定 T065／T069 工具面 |
 

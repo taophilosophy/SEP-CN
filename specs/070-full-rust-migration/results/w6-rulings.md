@@ -1,7 +1,7 @@
 # W6 任务书裁定台账（2026-12-03 起）
 
 - 用途：逐项记录用户对 `ren-wu-shu-rust-engineering.md` §10 Q1–Q8 的裁定；本文件只记裁定，不执行任务
-- 状态：Q1–Q5 已裁；Q6–Q8 待裁
+- 状态：Q1–Q6 已裁；Q7–Q8 待裁；另增补 T070（规则合入，2026-12-03）
 
 ## Q1 本地长期脚本范围：A（2026-12-03）
 
@@ -65,10 +65,26 @@
 
 **影响**：T065 的工具链验收从“钉版一致”改为“同版本可复现＋release 记录版本”；T066 缓存键四要素中的“工具链”由 `rustc -V` 承担；T069 的 CI 安装步骤改为 stable。
 
-## Q6–Q8 待裁
+## Q6 SBOM／签名：B（2026-12-03）
+
+**裁定**：采用 **B——SPDX 3.0＋GitHub attestation＋SHA-256 checksum**。
+
+- SBOM 用 SPDX 3.0；生成器候选 `cargo-spdx`／`syft`，过 ≥3 件试金石后定；ISO/IEC 5962 版本对应关系待核，不声称 SPDX 3.0 已获 ISO 编号。
+- GitHub `actions/attest-build-provenance` 出 SLSA provenance；SHA-256 checksums 随 release。
+- 不用 CycloneDX，不用 cosign 额外签名。
+- release note 记录 `rustc -V`、`Cargo.lock` 哈希、SPDX 文件与校验和。
+
+**影响**：T065 发布链按 SPDX 3.0 落地；`SUPPLY-CHAIN.md` 从草案转正时同步格式选择与证据；T070 把该规则写入既有规则。
+
+## 任务增补：T070（2026-12-03）
+
+**指令**：把 Rust 规则合入既有规则与软件工程理论；同步按 070 任务书修订 `AGENTS.md`，符合最佳开源实践与项目学术规范。
+
+**落点**：任务书 §3/T070；`tasks.md` W6；`spec.md` §7；`AGENTS.md` 已按 Q1–Q6 与任务书更新（Q7–Q8 待裁，不写死）。
+
+## Q7–Q8 待裁
 
 | 编号 | 问题 | 状态 |
 | ---- | ---- | ---- |
-| Q6 | SBOM／签名 | 待裁 |
 | Q7 | 预算数值 | 待裁 |
 | Q8 | 第三方 Rust 工具 | 待裁 |
