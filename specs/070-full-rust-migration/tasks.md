@@ -3,6 +3,8 @@
 > **2026-12-02 三组全量复核（用户批准）**：070-1（T006／T010–T012／T014／T019）、070-4（T028／T051／T053）、070-5（T040–T042／T060–T062）经独立复算全部坐实——已勾项证据无谎报，未勾项（070-5 及其前置 T013／T031–T039）依赖未满足、状态真实。复算含：069 计数、pilot 11 件 214,140 字与分数区间、EP-05 环境核验独立复跑、schema 字段、q1/q6 落点、11 件译文未改、doc-shape gate 25 项、rust.yml 缓存策略、`tools/*.py` 仍 196 个。订正 4 处低危文档瑕疵：T010 §6“统计一致性”措辞、T014 carrier/form 字段名、T019 勘误表行号 731→732、T051/T053 actions/cache 版本追记。详见各 results 文件。
 >
 > **2026-12-02 后续**：T013／T013-0 已收口（26 组 done）；T040 的 Rust 黄金回放器 `sep golden` 落地并 31/31 全绿（`results/070-5/t040-golden-runner.md`），余 `tools/tests` 随 070-3 端口迁移；T041／T042／T060–T062 仍等 070-2／070-3。
+>
+> **2026-12-03 三项裁定（已登记，070 暂不执行）**：① T022／T028 的 G9 前提按 extract 语义对账**放行**，T028 解冻；② `create-pdf.yml` **豁免** T055 的“工作流无 `setup-python`”判据（PDF 链保留 Python，ADR-0107 §5）；③ **补 T056**：`specs/053-en-template-audit/bin/reassemble.py`／`page_assemble.py` 迁 Rust，T042 的 CI 面随之复核。证据 `results/rulings-2026-12-03.md`；本轮只登记，不动代码、不删文件、不切 CI。
 
 > 合并来源：`specs/064-flow-spec-audit` 未执行 T179–T181、2026-12-01 全量复核残留 G13／G14／G26／G28／G29／G31／G32／G33／形态门／状态同步（见 `results/064-recheck-2026-12-01.md`）；`specs/069-tbx-standardization` 全部 74 项（T001–T105，其中 74 个编号有效）。069 子任务文本仍以其 tasks.md 为正本；本卡以 WP 粒度跟踪并在完成时两处同步。
 > 用户 2026-12-01 新增：所有 `tools/*.py` 长期程序与 1.1／1.2／1.3 全链 Python 按 Rust 重写（ADR-0102）；全项目双审豁免（ADR-0103）；缓存治理并立刻执行（ADR-0104）。
@@ -22,6 +24,7 @@
 - 070-1～070-4 与 070-T013-AZ 是五个可并行的独立组；070-5 等全部组完成后执行。
 - **070-1 于 2026-12-01 完成**：T006／T010–T012／T014／T019；证据 `results/t006-069-sync-checklist.md`、`t010-ep04-scorecard.md`、`t011-ep05-qe-blocked.md`、`t012-ep06-pe-ledger.md`、`t014-g26-citation-forms.md`、`t019-g33-bibliographic-errata.md`。
 - 同树写仍串行提交；组间只经 `origin/main` 同步，不调用子代理（ADR-0034）。
+- **2026-12-03 补立 T056**（归 070-3；组表待 070 开工时一并同步）：CI 直接调用的 `specs/053` 两脚本不在 `tools/*.py` 清单内，另立端口任务。
 
 ## W0 合并与治理
 
@@ -58,7 +61,7 @@
 
 - [x] T020 执行 069 WP-01（T001–T010，10 项）：TBX 唯一载体、profile、extract、折叠等价、id、抽取对账、序列化确定性、封存、验收。（2026-12-01 完成：ADR-0106；`baseline/termbase/{terms,persons}.tbx` 与 profile；`sep termbase extract/check`；260 例折叠对账；cargo test 43、clippy、deny、check_all 24/24；证据 `specs/069-tbx-standardization/results/m1/`。**2026-12-02 WP-02 回修**：`md::parse` 原不跳过围栏代码块，误将人名表 `## 登记格式说明` 的 43 行示例抽为记录；已修并重抽，persons 4978→4935，独立行数对账 9244／4935 相等，见 `results/m2/wp02.md` §2）
 - [x] T021 执行 069 WP-02（T011–T021，11 项）：add／set／deprecate／rename／check／query、并发原子、拒绝路径、G1–G9、WP 验收。（2026-12-02 完成：T011–T019、T021 完成，write 模块 10 单测、cargo test 119＋4 全绿；T020 G9 经主代理全权裁定改为 **extract 语义对账**——MD 数据行 9244／4935 与 TBX 逐条相等已完成，旧 Python render 旧 profile 字节一致不再作为验收项，render parity 归 T024 归一后 SHA-256 全等；证据 `specs/069-tbx-standardization/results/m2/wp02.md` §2／§4、`results/m3/wp03.md` §3）
-- [ ] T022 执行 069 WP-03（T022–T029，8 项）：MD 模板、render、字节 parity、幂等、头注入、check-md、删 Python、WP 验收。（进展 2026-12-02：T022–T027、T029 完成——模板冻结、`sep termbase render/check-md`、归一后 SHA-256 全等、幂等、生成头；T028 删 Python 暂缓〔G9／T020 前提失效待裁〕；`results/m3/wp03.md`）
+- [ ] T022 执行 069 WP-03（T022–T029，8 项）：MD 模板、render、字节 parity、幂等、头注入、check-md、删 Python、WP 验收。（进展 2026-12-02：T022–T027、T029 完成——模板冻结、`sep termbase render/check-md`、归一后 SHA-256 全等、幂等、生成头；`results/m3/wp03.md`；2026-12-03 用户裁定：G9 按 extract 语义对账放行，T028 解冻，待 070 开工执行）
 - [ ] T023 执行 069 WP-04（T031–T037，7 项）：写入器清零、读取器清点/回归、站点验证、零新增 Python、WP 验收。
 - [ ] T024 执行 069 WP-05（T041–T045，10 项）：切换 ADR、三次 parity、回退演练、文档同步、WP 验收。
 - [ ] T025 执行 069 WP-07（T081–T105，25 项）：标准基线、追溯矩阵、TBD 裁决、并发一致性、零 unsafe、DCA、profile 版本化、repair/rebuild、proptest、RNG、采购、观察表、Merkle、无库验证、报告层、Merkle 实现/测试、数量控制、分卷预案。
@@ -76,9 +79,10 @@
 - [ ] T037 抓取/浏览器：`tl_crawler`／`tl_browser_batch`／`tl_jwt_crawl`／`net_guard` 等；先做 Rust CDP／HTTP 方案试金石（≥3 件），不可行则显式留项并经 ADR，不静默保留 Python。
 - [ ] T038 生成器/运维：`standards_table`／`registry_azsort`／`mandatory_backfill`／`mech_audit`／`sync_guard`／`drift_scan`／`qa_sample`／`qchain`／`indep_review`／`wipe_history`／`wipe_translations`／`compose_from_ledger` 等；验收：幂等＋产物字节全等＋删 Python。（进展 2026-12-03：`standards_table`／`drift_scan`／`qa_sample` 已迁；`qa_sample` 在 `action` 上 total 539／target 54／sections 15／selected 54 逐项全等，2 单测，`results/t038-qa-sample.md`；`wipe_history`／`wipe_translations` 为 2026-11-25 已执行的一次性破坏性工具（ADR-0081/0082），处置=retire（`results/t038-wipe-retire.md`）；`qchain`→`sep qchain` 已迁（六轴汇总全等、工单字节全等，3 单测，`results/t038-qchain.md`）；余 `registry_azsort`／`mandatory_backfill`／`mech_audit`／`sync_guard`／`indep_review` 等）
 - [ ] T039 共享库：`common`／`naming_lib`／`register_lib`／`en_patch_lib`／`term_pairing`／`patch_codec`／`journal_lib` 的 Rust 等价层；验收：调用方全部切换、无 Python import。
+- [ ] T056 1.2 辅助链补口（2026-12-03 用户裁定补立）：`specs/053-en-template-audit/bin/reassemble.py`／`page_assemble.py` 迁 Rust；二者为 `en-roundtrip.yml` ③／③′ 的 Python 依赖，不在 T030 的 `tools/*.py` 清单内。验收：`sep` 等价子命令、全库往返与页面判定逐字节／逐字段 parity、工作流切 Rust、删两脚本；先做 ≥3 件试金石（ADR-0039）；归 070-3。
 - [ ] T040 测试支撑：`tools/tests` 与 unittest 发现迁 Rust（`cargo test`／黄金 runner）；最终 `python -m unittest` 不再作为门禁。（进展 2026-12-02：Rust 黄金回放器 `sep golden` 落地，31/31 全绿，`cargo test --test golden` 4 件；映射写入各案例 `meta.sep_command`，`--check-map` 强制覆盖；首批 6 件 Python 测试已迁 Rust（doc_size／quotes／clean／junk／cite／en_source，六模块 35 passed，新增 25，黄金 6 例复绿，`results/070-5/t040-test-migration.md`）；余 `tools/tests` 75 件随 070-3 端口迁移）
 - [ ] T041 删除与退役：逐批删除对应 `tools/*.py`；最终删 `tools/__init__.py`、`pyproject.toml`／`uv.lock`／`uv-shadow.yml` Python 工具链（若不再需要），CI Python 作业移除或改 Rust。
-- [ ] T042 零 Python 门禁：`git ls-files 'tools/*.py'` 为空；`sep check`／`sep fetch`／`sep audit`／`sep termbase` 覆盖全部原命令；CI 绿。
+- [ ] T042 零 Python 门禁：`git ls-files 'tools/*.py'` 为空；`sep check`／`sep fetch`／`sep audit`／`sep termbase` 覆盖全部原命令；CI 绿。（2026-12-03 补：CI 实际调用面另含 T056 的两脚本；本地判据仍为 `tools/*.py` 为空，CI 面以“工作流无 python 调用”复核）
 
 ## W4 缓存与构建体积（ADR-0104，立即执行）
 
@@ -87,7 +91,7 @@
 - [x] T052 Rust 构建体积：测量 release 二进制与 target 体积；评估 `panic="abort"`、LTO/strip；记录基线与预算，不牺牲测试/CI。（2026-12-01 完成；`panic="abort"` 采纳，二进制 9,267,200 → 6,396,416 B，−31.0%；`results/cache-2026-12-01.md` §3）
 - [x] T053 CI 缓存策略：只缓存 `~/.cargo/registry` 与必要 target 子目录；禁止整仓 target；文档同步 `rules/05/ci-workflows.md`。（2026-12-01 完成：`rust.yml` 增 `actions/cache@0057852b`，只保 registry＋debug/release 的 `.fingerprint`／`build`；键含 OS＋Cargo.lock 哈希；`rules/05` 与 `results/cache-2026-12-01.md` §4 同步；YAML 校验通过）
 - [x] T054 二进制与垃圾入库门禁：`.gitignore` 补 `/sep-core/target/`、`*.exe`／`*.pdb`／`*.dll`／`*.rlib`／`*.rmeta`／`*.dSYM/`；`check_junk.py` 增“Rust 构建目录／二进制”规则；`rust.yml` 增 `git ls-files` 断言；`rules/05` 同步。验收：跟踪清单无二进制；`git add -f` 样例被判红。（2026-12-01 完成：`ee0bc6f68`；`.gitignore` 7 模式、`check_junk.py` 3 规则、`rust.yml` `git ls-files` 断言、`rules/05/ci-workflows.md` 同步；§4 验收：跟踪清单 0 命中、正常树退出 0、`git add -f fake.exe` 命中退出 1；`results/t054-binary-gate.md`）
-- [ ] T055 CI 去重与全 Rust 门禁矩阵（ADR-0107）：已删 `uv-shadow.yml`（与 `checks.yml` 重复）与 `render-artifact-audit.yml`（从未运行）；后续 `checks.yml` 的 `plan` 改 `sep check --list-gates`、矩阵作业改 `sep check <gate>`；`en-roundtrip.yml` 与 `checks.yml` 同名门合并；`catalog-drift.yml` 五门与 `catalog-net` 合并。验收：工作流中无 `python tools/`／`setup-python`；Rust 门与 Python 对账记录齐全；门禁数量不减少。（进展 2026-12-02：`sep check --list-gates` 落地，25 门 key 集合与顺序与 Python `check_all --list-gates` 全等；`checks.yml` 改为 plan 构建 `sep`＋上传 artifact、矩阵作业下载 `state/sep` 并执行 Rust 清单；202dce407／743d00fd3／523d4a7e4 实跑矩阵全绿；24 门已走 `sep`，仅 `unittest`（T040）暂留 Python；`catalog-network` 五门与 Python 对账 G1／G3／G4／G5 逐字段全等、G2 仅 `detail` 文案不同）
+- [ ] T055 CI 去重与全 Rust 门禁矩阵（ADR-0107）：已删 `uv-shadow.yml`（与 `checks.yml` 重复）与 `render-artifact-audit.yml`（从未运行）；后续 `checks.yml` 的 `plan` 改 `sep check --list-gates`、矩阵作业改 `sep check <gate>`；`en-roundtrip.yml` 与 `checks.yml` 同名门合并；`catalog-drift.yml` 五门与 `catalog-net` 合并。验收：工作流中无 `python tools/`／`setup-python`；Rust 门与 Python 对账记录齐全；门禁数量不减少。（进展 2026-12-02：`sep check --list-gates` 落地，25 门 key 集合与顺序与 Python `check_all --list-gates` 全等；`checks.yml` 改为 plan 构建 `sep`＋上传 artifact、矩阵作业下载 `state/sep` 并执行 Rust 清单；202dce407／743d00fd3／523d4a7e4 实跑矩阵全绿；24 门已走 `sep`，仅 `unittest`（T040）暂留 Python；`catalog-network` 五门与 Python 对账 G1／G3／G4／G5 逐字段全等、G2 仅 `detail` 文案不同；2026-12-03 用户裁定：`create-pdf.yml` 豁免“无 setup-python”判据，其余工作流仍全域适用；T056 完成前 `en-roundtrip.yml` 不得宣称无 Python）
 
 ## W5 验证与收口
 

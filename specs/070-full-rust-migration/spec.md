@@ -82,6 +82,8 @@ G27 由 q1 §3／C-3／C-4b 闭合；G30 由 ADR-0103 关闭；G34 早已闭合�
 
 以 T030 产出的逐文件清单为准，按族分批（检查/审计、术语/登记、抓取/浏览器、生成器/运维、库与测试）。任何文件不得因“低频/B 级/D 级”留下；用户裁定覆盖 064 LPR-3 的例外。
 
+**CI 调用面补口（2026-12-03 用户裁定）**：`specs/053-en-template-audit/bin/reassemble.py`／`page_assemble.py` 不被 T030 的 `tools/*.py` 清单覆盖，却由 `en-roundtrip.yml` 直接调用；由 T056 迁移。T042 的本地判据仍为 `git ls-files 'tools/*.py'` 为空，CI 面另以“工作流无 python 调用”复核（`create-pdf.yml` 按 2026-12-03 裁定豁免）。
+
 ### 2.3 语义风险
 
 `yuanwen`／`parser` 受 I2／I3 逐字节锁定；`re` 的回溯/反向引用/lookaround 与 `unicodedata` 行为须逐条重放；浏览器抓取器须另选 Rust CDP 方案并过试金石。样本不过即停（ADR-0039）。
