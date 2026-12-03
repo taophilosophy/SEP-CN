@@ -1,12 +1,16 @@
 //! 外部链接公网护栏（自 `tools/net_guard.py` 迁移；2026-11-28 安全审计）。
 //!
-//! 只允许 http/https，且 DNS 解析结果全为公网地址；重定向逐跳校验由调用方
-//! 在每个 `Location` 上重复调用 `validate_public_url`。DNS 重绑定窗口不承诺对抗。
+//! 只允许 http/https，且 DNS 解析结果全为公网地址；`fetch_public` 手动跟随重定向，
+//! 每个 `Location` 目标在发起下一跳请求前重复校验。DNS 重绑定窗口不承诺对抗。
 
 use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use serde_json::{Value, json};
 use std::net::ToSocketAddrs;
 use std::path::Path;
+use std::time::Duration;
+
+const MAX_REDIRECTS: usize = 10;
+const UA: &str = "SEP-CN-audit/1.0";
 
 pub fn validate_public_url(url: &str) -> Result<(), String> {
     let uri: ureq::http::Uri = url.parse().map_err(|_| format!("URL 非法：{url}"))?;
@@ -45,7 +49,64 @@ pub fn validate_public_url(url: &str) -> Result<(), String> {
     Ok(())
 }
 
-pub fn run(_root: &Path, urls: &[String]) -> Envelope {
+/// 重定向目标先解析为绝对地址，再过公网护栏；不发起请求。
+fn next_hop(current: &str, location: &str) -> Result<String, FetchError> {
+    let next = crate::http::resolve_redirect(current, location);
+    validate_public_url(&next).map_err(FetchError::Blocked)?;
+    Ok(next)
+}
+
+#[derive(Debug)]
+pub enum FetchError {
+    /// 公网护栏拒绝（初始 URL 或重定向目标）
+    Blocked(String),
+    /// 传输层失败（解析、连接、超时、重定向超限）
+    Network(String),
+}
+
+#[derive(Debug)]
+pub struct PublicFetch {
+    pub status: u16,
+    pub hops: usize,
+}
+
+/// 按公网护栏发起请求并逐跳复核重定向。`method` 取 HEAD 或 GET。
+pub fn fetch_public(url: &str, method: &str, timeout_secs: u64) -> Result<PublicFetch, FetchError> {
+    validate_public_url(url).map_err(FetchError::Blocked)?;
+    let agent = ureq::Agent::config_builder()
+        .http_status_as_error(false)
+        .max_redirects(0)
+        .timeout_global(Some(Duration::from_secs(timeout_secs)))
+        .build()
+        .new_agent();
+    let mut current = url.to_string();
+    for hop in 0..=MAX_REDIRECTS {
+        let req = if method.eq_ignore_ascii_case("HEAD") {
+            agent.head(&current)
+        } else {
+            agent.get(&current)
+        };
+        let resp = req
+            .header("User-Agent", UA)
+            .call()
+            .map_err(|e| FetchError::Network(format!("{current}：{e}")))?;
+        let status = resp.status().as_u16();
+        if (300..400).contains(&status)
+            && let Some(loc) = resp.headers().get("location").and_then(|v| v.to_str().ok())
+        {
+            if hop == MAX_REDIRECTS {
+                return Err(FetchError::Network(format!("重定向超过 {MAX_REDIRECTS} 跳：{url}")));
+            }
+            current = next_hop(&current, loc)?;
+            continue;
+        }
+        drop(resp);
+        return Ok(PublicFetch { status, hops: hop });
+    }
+    Err(FetchError::Network(format!("重定向超过 {MAX_REDIRECTS} 跳：{url}")))
+}
+
+pub fn run(_root: &Path, urls: &[String], fetch: bool) -> Envelope {
     if urls.is_empty() {
         return Envelope::new("check.net-guard", EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_INPUT", "用法：sep check net-guard <url>...")]);
@@ -53,17 +114,40 @@ pub fn run(_root: &Path, urls: &[String]) -> Envelope {
     let mut results: Vec<Value> = Vec::new();
     let mut failed = 0usize;
     for url in urls {
-        match validate_public_url(url) {
-            Ok(()) => results.push(json!({"url": url, "ok": true, "error": null})),
-            Err(err) => {
-                failed += 1;
-                results.push(json!({"url": url, "ok": false, "error": err}));
+        if fetch {
+            let probed = match fetch_public(url, "HEAD", 30) {
+                Ok(r) if r.status == 405 => fetch_public(url, "GET", 30),
+                other => other,
+            };
+            match probed {
+                Ok(r) => results.push(json!({
+                    "url": url, "ok": true, "status": r.status, "hops": r.hops, "blocked": false, "error": null
+                })),
+                Err(FetchError::Blocked(err)) => {
+                    failed += 1;
+                    results.push(json!({"url": url, "ok": false, "status": null, "blocked": true, "error": err}));
+                }
+                Err(FetchError::Network(err)) => {
+                    failed += 1;
+                    results.push(json!({"url": url, "ok": false, "status": null, "blocked": false, "error": err}));
+                }
+            }
+        } else {
+            match validate_public_url(url) {
+                Ok(()) => {
+                    results.push(json!({"url": url, "ok": true, "status": null, "blocked": false, "error": null}))
+                }
+                Err(err) => {
+                    failed += 1;
+                    results.push(json!({"url": url, "ok": false, "status": null, "blocked": true, "error": err}));
+                }
             }
         }
     }
     let code = if failed == 0 { EXIT_OK } else { EXIT_VIOLATION };
     Envelope::new("check.net-guard", code).with_data(json!({
         "checked": urls.len(),
+        "fetch": fetch,
         "ok": failed == 0,
         "results": results,
     }))
@@ -98,5 +182,33 @@ mod tests {
     fn public_literal_passes() {
         assert!(validate_public_url("http://93.184.216.34/").is_ok());
         assert!(validate_public_url("https://93.184.216.34/").is_ok());
+    }
+
+    #[test]
+    fn redirect_target_is_validated_before_following() {
+        for loc in [
+            "http://169.254.169.254/latest/meta-data",
+            "http://127.0.0.1/admin",
+            "http://192.168.0.1/",
+            "file:///etc/passwd",
+        ] {
+            assert!(next_hop("https://example.com/", loc).is_err(), "{loc} 应被拒绝");
+        }
+        assert_eq!(
+            next_hop("https://example.com/a/b", "/c").unwrap(),
+            "https://example.com/c"
+        );
+    }
+
+    #[test]
+    fn fetch_blocks_private_before_request() {
+        assert!(matches!(
+            fetch_public("http://127.0.0.1/", "HEAD", 5),
+            Err(FetchError::Blocked(_))
+        ));
+        assert!(matches!(
+            fetch_public("http://169.254.169.254/latest/meta-data", "GET", 5),
+            Err(FetchError::Blocked(_))
+        ));
     }
 }

@@ -509,7 +509,10 @@ fn academic_gate(ctx: &Ctx, zh: &str, step: &str) -> Result<(), String> {
 fn source_gate(ctx: &Ctx, slug: &str) -> Result<(), String> {
     let slugs = vec![slug.to_string()];
     gate_ok(checks::en_integrity::run(&ctx.root, false, &slugs), "en 包完整性")?;
-    gate_ok(checks::en_source::run(&ctx.root, false, &slugs), "HTML 本体审计")
+    gate_ok(
+        checks::en_source::run(&ctx.root, false, false, false, &slugs),
+        "HTML 本体审计",
+    )
 }
 
 const PROJECT_SPEC_FIELDS: [&str; 16] = [

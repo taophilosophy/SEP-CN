@@ -92,7 +92,7 @@ fn validate_url(url: &str) -> Result<(), FetchError> {
     Ok(())
 }
 
-fn resolve_redirect(base: &str, loc: &str) -> String {
+pub(crate) fn resolve_redirect(base: &str, loc: &str) -> String {
     if loc.starts_with("http://") || loc.starts_with("https://") {
         return loc.to_string();
     }

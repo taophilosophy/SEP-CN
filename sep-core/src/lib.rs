@@ -675,9 +675,12 @@ pub enum CheckCommand {
     Math {
         slugs: Vec<String>,
     },
-    /// 外部链接公网护栏（SSRF；只校验不抓取）
+    /// 外部链接公网护栏（SSRF；默认只校验，`--fetch` 实际发起请求）
     NetGuard {
         urls: Vec<String>,
+        /// 发起 HEAD 请求（405 降级 GET），重定向逐跳复核
+        #[arg(long)]
+        fetch: bool,
     },
     Mulu,
     /// 渲染残留物扫描（裸 `**`／`[^`／`](`／`@@M`）
@@ -763,6 +766,12 @@ pub enum CheckCommand {
     EnSource {
         #[arg(long)]
         all: bool,
+        /// 外链活体检查（HEAD，405 降级 GET；逐跳公网护栏）
+        #[arg(long)]
+        net: bool,
+        /// 忽略缓存重检
+        #[arg(long = "net-refresh")]
+        net_refresh: bool,
         slugs: Vec<String>,
     },
     EnIntegrity {
@@ -1104,7 +1113,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     CheckCommand::Academic { docs, strict } => checks::academic::run(root, docs.as_deref(), strict),
                     CheckCommand::MathZh { strict, paths } => checks::math_zh::run(root, &paths, strict),
                     CheckCommand::Math { slugs } => checks::math::run(root, &slugs),
-                    CheckCommand::NetGuard { urls } => checks::net_guard::run(root, &urls),
+                    CheckCommand::NetGuard { urls, fetch } => checks::net_guard::run(root, &urls, fetch),
                     CheckCommand::Mulu => checks::mulu::run(root),
                     CheckCommand::RenderArtifacts { dir } => {
                         let (data, has) = checks::render_artifacts::scan(root, dir.as_deref());
@@ -1161,7 +1170,12 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                         checks::terms::run(root, registry.as_deref(), registry2.as_deref())
                     }
                     CheckCommand::V2 => checks::v2::run(root),
-                    CheckCommand::EnSource { all, slugs } => checks::en_source::run(root, all, &slugs),
+                    CheckCommand::EnSource {
+                        all,
+                        net,
+                        net_refresh,
+                        slugs,
+                    } => checks::en_source::run(root, all, net, net_refresh, &slugs),
                     CheckCommand::EnIntegrity { all, slugs } => checks::en_integrity::run(root, all, &slugs),
                     CheckCommand::RoundtripDrift {
                         fresh,

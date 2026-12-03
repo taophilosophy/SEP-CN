@@ -1,6 +1,7 @@
 #![allow(clippy::collapsible_if, clippy::too_many_arguments)]
-//! html 源文档本体审计（064 T092；`tools/en_source_audit.py` 离线面移植）。
-//! 页面真实性／typo 候选／死链与锚点／图片／公式／表格／结构；`--net` 活体检查未迁移。
+//! html 源文档本体审计（064 T092；`tools/en_source_audit.py` 移植）。
+//! 页面真实性／typo 候选／死链与锚点／图片／公式／表格／结构；`--net` 活体检查
+//! 走 `net_guard::fetch_public`（逐跳公网护栏），缓存 `state/link_cache.json`。
 
 use crate::html_entities::unescape;
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
@@ -11,7 +12,7 @@ use std::collections::{BTreeMap, HashMap, HashSet};
 use std::fs;
 use std::path::Path;
 use std::sync::LazyLock;
-use std::time::{SystemTime, UNIX_EPOCH};
+use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 static SCRIPT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<script\b.*?</script>").unwrap());
 static STYLE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<style\b.*?</style>").unwrap());
@@ -529,7 +530,129 @@ fn check_structure(raw: &str, ids: &HashSet<String>, warn: &mut Vec<Value>, coun
     }
 }
 
-fn audit_slug(root: &Path, slug: &str) -> Option<Report> {
+fn load_link_cache(path: &Path) -> serde_json::Map<String, Value> {
+    fs::read_to_string(path)
+        .ok()
+        .and_then(|s| serde_json::from_str::<Value>(&s).ok())
+        .and_then(|v| v.as_object().cloned())
+        .unwrap_or_default()
+}
+
+fn save_link_cache(path: &Path, cache: &serde_json::Map<String, Value>) {
+    if let Some(dir) = path.parent() {
+        let _ = fs::create_dir_all(dir);
+    }
+    if let Ok(text) = serde_json::to_string_pretty(&Value::Object(cache.clone())) {
+        let _ = fs::write(path, format!("{text}\n"));
+    }
+}
+
+enum LinkProbe {
+    Status(u16),
+    Blocked(String),
+    Dead,
+}
+
+fn probe_link(url: &str) -> LinkProbe {
+    for attempt in 0..3 {
+        let result = match crate::checks::net_guard::fetch_public(url, "HEAD", 30) {
+            Ok(r) if r.status == 405 => crate::checks::net_guard::fetch_public(url, "GET", 30),
+            other => other,
+        };
+        match result {
+            Ok(r) => return LinkProbe::Status(r.status),
+            Err(crate::checks::net_guard::FetchError::Blocked(err)) => return LinkProbe::Blocked(err),
+            Err(crate::checks::net_guard::FetchError::Network(_)) => {}
+        }
+        if attempt < 2 {
+            std::thread::sleep(Duration::from_secs(2 * (attempt as u64 + 1)));
+        }
+    }
+    LinkProbe::Dead
+}
+
+fn status_alive(status: &Value) -> bool {
+    matches!(status.as_u64(), Some(200 | 301 | 302 | 303 | 307 | 308 | 999))
+}
+
+/// 外链活体检查：URL 级缓存＋退避；死链 warn（登记不修），护栏拒绝单列 blocked。
+fn net_check(
+    root: &Path,
+    external: &[String],
+    warn: &mut Vec<Value>,
+    counts: &mut BTreeMap<String, usize>,
+    refresh: bool,
+) {
+    let cache_path = root.join("state").join("link_cache.json");
+    let mut cache = load_link_cache(&cache_path);
+    let mut urls: Vec<&str> = external.iter().map(|s| s.as_str()).collect();
+    urls.sort_unstable();
+    urls.dedup();
+    let mut dead: Vec<Value> = Vec::new();
+    let mut blocked: Vec<Value> = Vec::new();
+    let mut checked = 0usize;
+    for url in urls {
+        let lower = url.to_lowercase();
+        if !lower.starts_with("http://") && !lower.starts_with("https://") {
+            continue;
+        }
+        if let Err(err) = crate::checks::net_guard::validate_public_url(url) {
+            blocked.push(json!({"url": url, "status": "blocked", "error": err}));
+            continue;
+        }
+        let cached = if refresh {
+            None
+        } else {
+            cache.get(url).map(|r| r.get("status").cloned().unwrap_or(Value::Null))
+        };
+        let status = match cached {
+            Some(s) => s,
+            None => match probe_link(url) {
+                LinkProbe::Status(code) => {
+                    let v = json!(code);
+                    cache.insert(url.to_string(), json!({"status": v, "checked_at": utc_now_iso()}));
+                    save_link_cache(&cache_path, &cache);
+                    checked += 1;
+                    v
+                }
+                LinkProbe::Blocked(err) => {
+                    blocked.push(json!({"url": url, "status": "blocked", "error": err}));
+                    continue;
+                }
+                LinkProbe::Dead => {
+                    let v = json!("net_error");
+                    cache.insert(url.to_string(), json!({"status": v, "checked_at": utc_now_iso()}));
+                    save_link_cache(&cache_path, &cache);
+                    checked += 1;
+                    v
+                }
+            },
+        };
+        if !status_alive(&status) {
+            dead.push(json!({"url": url, "status": status}));
+        }
+    }
+    counts.insert("net_checked".to_string(), checked);
+    for d in dead {
+        warn.push(json!({
+            "cls": "dead_link",
+            "url": d["url"],
+            "status": d["status"],
+            "note": "登记不修（上游时效，不属缺陷面；ADR-0062）",
+        }));
+    }
+    for b in blocked {
+        warn.push(json!({
+            "cls": "blocked_url",
+            "url": b["url"],
+            "status": b["status"],
+            "error": b["error"],
+            "note": "安全护栏拒绝：非公网或非 http(s) 目标，不发起请求",
+        }));
+    }
+}
+
+fn audit_slug(root: &Path, slug: &str, net: bool, net_refresh: bool) -> Option<Report> {
     let path = root.join("html").join(slug).join("index.html");
     let Ok(raw) = fs::read_to_string(&path) else {
         return None;
@@ -550,12 +673,15 @@ fn audit_slug(root: &Path, slug: &str) -> Option<Report> {
         .captures_iter(&raw)
         .filter_map(|c| c.get(1).map(|m| unescape(m.as_str())))
         .collect();
-    let _external = check_links(root, &raw, slug, &ids, catalog.as_ref(), &lower, &mut hard, &mut counts);
+    let external = check_links(root, &raw, slug, &ids, catalog.as_ref(), &lower, &mut hard, &mut counts);
     check_images(root, &raw, slug, &mut hard, &mut warn);
     check_math(&raw, &mut hard, &mut warn, &mut counts);
     check_tables(&raw, &mut hard, &mut info, &mut counts);
     check_structure(&raw, &ids, &mut warn, &mut counts);
     check_typo(&text_nodes(&raw), &mut warn);
+    if net {
+        net_check(root, &external, &mut warn, &mut counts, net_refresh);
+    }
     Some(Report {
         slug: slug.to_string(),
         hard,
@@ -578,7 +704,7 @@ fn load_catalog(root: &Path) -> Option<HashSet<String>> {
     )
 }
 
-pub fn run(root: &Path, all: bool, slugs: &[String]) -> Envelope {
+pub fn run(root: &Path, all: bool, net: bool, net_refresh: bool, slugs: &[String]) -> Envelope {
     let mut targets: Vec<String> = if all {
         let mut v = Vec::new();
         if let Ok(entries) = fs::read_dir(root.join("html")) {
@@ -602,7 +728,7 @@ pub fn run(root: &Path, all: bool, slugs: &[String]) -> Envelope {
     let mut errors = 0usize;
     let mut hard_total = 0usize;
     for slug in targets.drain(..) {
-        match audit_slug(root, &slug) {
+        match audit_slug(root, &slug, net, net_refresh) {
             Some(rep) => {
                 hard_total += rep.hard.len();
                 reports.push(rep);
