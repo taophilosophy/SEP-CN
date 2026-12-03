@@ -72,7 +72,7 @@
 | ---- | ---- | ---- |
 | 生成器 | Zola 0.23.6 | Rust 单二进制；零 JS；4,333 页 15.7–21.5 s／730 MiB；Tera 足够表达现有配置逻辑 |
 | 暂存器 | Rust（std-only 试点 → `pulldown-cmark` 生产件） | 与 `sep-core` 同栈；把 36 KB `config.mts` 的逻辑收敛为可测试构建器 |
-| 搜索 | Pagefind 扩展版 | 已有中文分词与分块索引；不引入服务端 |
+| 搜索 | Pagefind 扩展版（不启用 Zola 原生） | 预编译 0.23.6 不支持 `zh` 索引；英文 4,333 页为 17 MB 单文件 JSON；Pagefind 按语言/页分块 |
 | 路径 | `slugify.paths = "safe"` | 默认 `on` 会把 `_` 与 `-` 归一，已实测路径碰撞；`safe` 保留原文件名 |
 | 正文模板 | `skip_content_templating = ["**/*.md"]` | 数学 `{{\cal P}}` 被 Tera 误判；本项目正文不需要 Tera 变量 |
 | 锚点 | `slugify.anchors = "safe"` + 显式 `{#id}` 固化 | 默认 `on` 把中文标题转拼音；`safe` 也不等于 VitePress slug，需逐页固化 |
@@ -94,6 +94,14 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
         ▼
       dist/ → GitHub Pages
 ```
+
+### 2.1 主题仓（2026-12-03 提议，待批准）
+
+- 主题独立为 `taophilosophy/zola-sep`：主题-only、BSD-2-Clause、私有起步，`v1.0.0` 后公开。
+- 内容仓以 git submodule 钉 tag（`themes/zola-sep`），不复制主题文件、不跟 `main`。
+- 主题只消费 front matter 与 Zola section 树，不读 `zh/`、`en/`、`baseline/`、`SUMMARY.md`；数据由 stager 注入。
+- 不搬 VitePress 主题：复用 SEP 配色/版式规格与行为契约，Tera + 语义 HTML + 原生 ES 模块重写。
+- 详见 `results/theme-repo-plan-2026-12-03.md`。
 
 构建壳（`taophilosophy.github.io`）的契约要改：不再 `bun --bun x vitepress`，改为调用钉版的 `zola` 与 `pagefind` 二进制；内容仓仍不声明依赖，二进制版本与校验和由壳或 `DEPENDENCIES.md` 记录。此变更走 ADR-0055 的修订，不在本规格内直接改壳。
 
@@ -118,7 +126,7 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
 | ---- | ---- | ---- |
 | T001 | 暂存器生产化：`pulldown-cmark` AST；从 SUMMARY 生成卷/章 `_index.md` 或 nav 数据；注入 version pin／`updated`／pair；硬链接资源 | 4,333 页 0 解析失败；源树无改动；`cargo clippy -D warnings` 绿 |
 | T002 | 链接与锚点：2,848 条正文链接逐条归属；2 条差异定性；标题显式 `{#id}` 固化；`zola check` 接管死链门禁 | 未登记遗留 0；三件试金石深链全通；`zola check` 站内错误 0 |
-| T003 | 主题移植：CSS、页眉页脚、版本钉、脚注编号与文末顺序、MathJax 4.1.3 离线、代码高亮 | 三件试金石与 VitePress 逐节对照无缺项；单页 CSS gzip ≤ 50 KB |
+| T003 | 主题仓 `zola-sep` + 移植：tokens CSS、页眉页脚、版本钉、脚注编号与文末顺序、MathJax 4.1.3 离线、代码高亮 | 三件试金石与 VitePress 逐节对照无缺项；单页 CSS gzip ≤ 50 KB |
 | T004 | 双语对照：683 行 Vue + 381 行对齐算法移植为 vanilla TS；31 篇有译文词条先行 | 三布局、localStorage、URL 参数、滚动同步、`en-` id 前缀、MathJax 重排全部通过 |
 | T005 | 搜索：Pagefind 扩展版；中文分词；按语言分片并行；排除导航区；召回测试 | 10 个中文术语召回通过；索引耗时与体积入账；预算 ≤ 240 s，端到端 ≤ 4 min |
 | T006 | 门禁与 CI：构建预算、死链、搜索 smoke、无 Node/bun、产物体积、Pages 工作流 | 单作业 CI 绿；超预算即红；`git grep` 无 bun 构建依赖 |
