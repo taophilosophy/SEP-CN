@@ -6,6 +6,7 @@ pub mod tbx;
 
 mod coverage;
 mod extract;
+mod prescreen;
 mod relations;
 mod render;
 mod write;
@@ -150,6 +151,15 @@ pub enum TermbaseCommand {
         #[arg(long)]
         out: Option<String>,
     },
+    /// 候选池自动预筛（默认实写，`--dry-run` 只报告）
+    Prescreen {
+        #[arg(long)]
+        pool: Option<String>,
+        #[arg(long)]
+        out: Option<String>,
+        #[arg(long = "dry-run")]
+        dry_run: bool,
+    },
 }
 
 pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
@@ -252,5 +262,8 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
         TermbaseCommand::CheckMd { kind } => render::check_md(root, &kind),
         TermbaseCommand::Coverage { docs } => coverage::run(root, &docs),
         TermbaseCommand::Relations { docs, out } => relations::run(root, &docs, out.as_deref()),
+        TermbaseCommand::Prescreen { pool, out, dry_run } => {
+            prescreen::run(root, pool.as_deref(), out.as_deref(), dry_run)
+        }
     }
 }

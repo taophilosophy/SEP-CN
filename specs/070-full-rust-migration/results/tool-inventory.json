@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 7,
-   "missing": 15,
-   "ported": 79
+   "missing": 14,
+   "ported": 80
   },
   "batch": {
    "T041": 1,
@@ -980,9 +980,9 @@
    "purpose": "候选池自动预筛（specs/050 治标）：对 term-pool.json 的 new 候选逐条判非术语，",
    "chain": "term",
    "batch": "T036",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "候选预筛"
+   "notes": "候选预筛；2026-12-04：`sep termbase prescreen` 已迁；干跑 48774 保留／0 噪声与 Python 同；280 例分类夹具全等；写回副本池与 manifest 全等（manifest 日期 UTC）"
   },
   {
    "path": "tools/term_relations.py",
