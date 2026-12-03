@@ -61,7 +61,7 @@ pub fn translations(cell: &str) -> HashSet<String> {
     variants
 }
 
-fn nonstub_docs(root: &Path) -> Vec<String> {
+pub(crate) fn nonstub_docs(root: &Path) -> Vec<String> {
     let zh = root.join("zh");
     let mut dirs: Vec<PathBuf> = std::fs::read_dir(&zh)
         .map(|rd| {

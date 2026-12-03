@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 6,
-   "missing": 18,
-   "ported": 77
+   "missing": 17,
+   "ported": 78
   },
   "batch": {
    "T041": 1,
@@ -989,9 +989,9 @@
    "purpose": "三表术语关系审计（specs/008 常态流程，2026-10-31）。",
    "chain": "term",
    "batch": "T036",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "三表术语关系"
+   "notes": "三表术语关系；2026-12-04：`sep termbase relations` 已迁；按 zh/<letter>/<slug> 解析（修 Python 根级路径失效）；75 行报告与 Python 修正版逐行全等（报告头日期 UTC 与本地日期在 00:00–08:00 差一日）"
   },
   {
    "path": "tools/term_tbx.py",

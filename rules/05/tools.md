@@ -2,10 +2,10 @@
 
 ## Rust 迁移状态（070 W6 T068）
 
-- 唯一账：`specs/070-full-rust-migration/results/tool-inventory.json`；2026-12-04 共 195 件 `tools/*.py`＝非测试 112（ported 77／partial 6／missing 18／retire 11）＋golden 2＋tests 81。
+- 唯一账：`specs/070-full-rust-migration/results/tool-inventory.json`；2026-12-04 共 195 件 `tools/*.py`＝非测试 112（ported 78／partial 6／missing 17／retire 11）＋golden 2＋tests 81。
 - Rust 映射与分层规则：`rules/05/rust-engineering.md` §8；Tier A＋B 全迁，Tier C 分类留档，Tier D 只清理。
 - 已迁并进门禁的代表：`sep check --list-gates`、`sep check v2`、`sep termbase extract|check|render`、`sep golden`、`sep clean --cache`、`sep catalog`、`sep journal`、`sep task`、`sep compare`、`sep stage`、`sep progress`。
-- T068 新迁（独立命令，暂未入门禁矩阵）：`sep sync pull|status`、`sep check standard-monitor`、`sep check format-closure <路径>...`、`sep audit baseline [slug...]`、`sep check math [slug...]`、`sep check net-guard [--fetch] <url>...`（公网校验；`--fetch` 实发 HEAD/GET 并逐跳复核重定向）、`sep check en-source [--net] [--net-refresh] <slug>...`（外链活体检查缓存 `state/link_cache.json`）、`sep check prose <路径>... [--strict]`（2026-12-04 迁，全库 1917 件 parity 0 差异）、`sep audit biblio [slug...] | --all`（2026-12-04 迁，全库 1873 件逐字段全等，除 `ran_at`）、`sep check tables-images [--yuanwen] [--corpus <out>] [--gate]`（2026-12-04 迁，zh／yuanwen／corpus 三模式与 Python 全等）、`sep registry azsort [路径...] [--apply] [--allow-dirty]`（2026-12-04 迁，乱序副本写回与 Python 逐字节相等，守恒／幂等规则一致）、`sep registry pair-index [--out] [--std-out]`（2026-12-04 迁，主库 167947 条＋标准库 3911 条，records／by_key／en／cn 四部与 Python 全等）、`sep termbase coverage [词条...]`（2026-12-04 迁，14 个非存根词条／14221 登记行／677 缺口与 Python 修正版逐字段全等）；`sep check terms` 已接 ADR-0088 配对与库名如实战警（五份清单逐字节一致）。
+- T068 新迁（独立命令，暂未入门禁矩阵）：`sep sync pull|status`、`sep check standard-monitor`、`sep check format-closure <路径>...`、`sep audit baseline [slug...]`、`sep check math [slug...]`、`sep check net-guard [--fetch] <url>...`（公网校验；`--fetch` 实发 HEAD/GET 并逐跳复核重定向）、`sep check en-source [--net] [--net-refresh] <slug>...`（外链活体检查缓存 `state/link_cache.json`）、`sep check prose <路径>... [--strict]`（2026-12-04 迁，全库 1917 件 parity 0 差异）、`sep audit biblio [slug...] | --all`（2026-12-04 迁，全库 1873 件逐字段全等，除 `ran_at`）、`sep check tables-images [--yuanwen] [--corpus <out>] [--gate]`（2026-12-04 迁，zh／yuanwen／corpus 三模式与 Python 全等）、`sep registry azsort [路径...] [--apply] [--allow-dirty]`（2026-12-04 迁，乱序副本写回与 Python 逐字节相等，守恒／幂等规则一致）、`sep registry pair-index [--out] [--std-out]`（2026-12-04 迁，主库 167947 条＋标准库 3911 条，records／by_key／en／cn 四部与 Python 全等）、`sep termbase coverage [词条...]`（2026-12-04 迁，14 个非存根词条／14221 登记行／677 缺口与 Python 修正版逐字段全等）、`sep termbase relations [词条...] [--out]`（2026-12-04 迁，75 行报告与 Python 修正版逐行全等；报告头日期取 UTC）；`sep check terms` 已接 ADR-0088 配对与库名如实战警（五份清单逐字节一致）。
 - 仍在 `tools/` 的：下表所列 Python 工具；迁移完成前不得删除，删除须按 `rules/05/rust-engineering.md` §8.3 做 parity。
 - 退役状态：`retire` 11 件与一次性战役脚本按 T041 分批删除；`tools/__init__.py` 最后删，`python -m unittest` 门随之移除。
 
@@ -79,7 +79,7 @@
 | `sync_guard.py` | 双机同步护栏：`pull`（fetch＋rebase＋判弃自检实拦，ADR-0028）与 `status`（未推送自查；收工核对 `git log origin/main..main` 为空，ADR-0059）。**已迁 `sep sync pull|status`（T068）**；本行保留至 T041 删除 Python |
 | `rebuild_dir.py` | 上游同构重建（ADR-0007 立项）：现役面＝`check` 镜像覆盖核验（rules/06 结构改动 done 判据）；`toletters` 为 ADR-0009 一次性迁移；rebuild/stubs/yuanwen 遗留废弃（specs/040 F-26） |
 | `repair_loop.py` | 断链递归修复（2026-10-27 一次性工具，留档） |
-| `term_coverage.py` / `term_relations.py` | 术语落地全覆盖核验与三表关系审计（specs/008 常态流程；只报告不修改，告警走 rules/03 三出口）。**`term_coverage` 已迁 `sep termbase coverage`（T068，2026-12-04）**：按 `zh/<letter>/<slug>` 布局解析（修 Python 原实现根级 `[a-z1]/` 失效），14 词条／677 缺口与 Python 修正版全等；`term_relations` 待迁 |
+| `term_coverage.py` / `term_relations.py` | 术语落地全覆盖核验与三表关系审计（specs/008 常态流程；只报告不修改，告警走 rules/03 三出口）。**两者均已迁（T068，2026-12-04）**：`term_coverage`→`sep termbase coverage`（按 `zh/<letter>/<slug>` 解析，修 Python 根级 `[a-z1]/` 失效；14 词条／677 缺口全等）；`term_relations`→`sep termbase relations`（75 行报告逐行全等；报告头日期取 UTC，本地 00:00–08:00 会与 Python 本地日期差一日） |
 | `term_flow.py` | 术语落册统一流水线（rowspec 驱动幂等落册，specs/008） |
 | `registry_azsort.py` | 登记册 A–Z 分节重排（行序守恒门＋幂等，specs/033 消费方）。**已迁 `sep registry azsort`（T068，2026-12-04）**；迁移中发现并修正 Python 侧人名册判定 bug（`basename(path) == PERSON_FILE` 恒假，会把人名表按术语表头重写）；本行保留至 T041 删除 Python |
 | `gen_en_summary.py` | 生成 GitBook 英文空间 TOC `en/SUMMARY-en.md`（ADR-0056，生成物不手改）；`--check` 只校验（已并入 `check_catalog_network.py` 的 G2 门） |

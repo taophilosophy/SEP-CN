@@ -6,6 +6,7 @@ pub mod tbx;
 
 mod coverage;
 mod extract;
+mod relations;
 mod render;
 mod write;
 
@@ -143,6 +144,12 @@ pub enum TermbaseCommand {
         /// 指定词条（默认全部非存根；接受 zh/<letter>/<slug>.md 或 <letter>/<slug>.md）
         docs: Vec<String>,
     },
+    /// 三表术语关系审计（重名／别名／一词多义／匿名；只报告）
+    Relations {
+        docs: Vec<String>,
+        #[arg(long)]
+        out: Option<String>,
+    },
 }
 
 pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
@@ -244,5 +251,6 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
         TermbaseCommand::Render { kind, check } => render::run(root, &kind, check),
         TermbaseCommand::CheckMd { kind } => render::check_md(root, &kind),
         TermbaseCommand::Coverage { docs } => coverage::run(root, &docs),
+        TermbaseCommand::Relations { docs, out } => relations::run(root, &docs, out.as_deref()),
     }
 }
