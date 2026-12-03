@@ -36,6 +36,7 @@ rg 'setup-python|python tools/|python3? ' .github/workflows
 3. **`sonar.yml`＋`state/sonar-project.properties`：`rust:S4790` 定向排除**。B3 装配三文件（`assembly/reassemble.rs`、`assembly/page_layout.rs`、`assembly/pool.rs`）的 SHA-1 是内容指纹（`era_id`／`seg_sha`／`sha1_16`），非安全原语；改算法会破坏与 Python 原实现及已入库池 ID 的 parity。按规则+文件排除，与 `rust:S5856` 同一机制。
 4. **`assembly/article.rs`：正则分组显式化**（Sonar `rust:S4823` 类告警的实际修复）。`LEFT_TAG_RE` 由 `^</[^>]*>|<[^>]*?/>` 改为 `(?:^</[^>]*>)|(?:<[^>]*?/>)`，语义不变（调用方仍要求 `m.start() == 0`）。
 5. **`rules/05/ci-workflows.md` 同步**：checks／rust／sonar 三行更新；`unittest` 门现状与 T040 依赖写明。
+6. **`checks.yml` plan 增缓存（T066／T069）**：矩阵长 pole 是 `plan` 每次净构 `sep` release（实测 263 s）；增 registry＋`target/release/{.fingerprint,build}` 缓存，键含 OS＋`rustc -V`＋`Cargo.lock`，与 `rust.yml` 同策略、不同键前缀，禁整仓 `target`。
 
 ## 3 CI 时长基线（多次运行中位数复测）
 
@@ -61,8 +62,23 @@ T063 基线为单次样本（Rust 211 s／checks 277 s／CodeQL 422 s／sonar 17
 
 ## 5 红项演练
 
-（见 §5.1；演练于本次推送后执行，记录 job 名、运行 ID 与日志摘要。）
+### 5.1 演练记录（2026-12-04）
 
-### 5.1 演练记录
+| 项 | 值 |
+| ---- | ---- |
+| 分支 | `drill/t069-red-2026-12-04`（演练后已删，不合并 main） |
+| 注入 | 根目录新增已跟踪散件 `drill-red.txt`（1 行） |
+| 运行 | `checks.yml` run `47178846580`，结论 `failure` |
+| 红灯作业 | **目录布局一致性**（`L1_undeclared: ["drill-red.txt"]`）；**垃圾与产物入库**（`error[E_JUNK]: 0 个垃圾文件、2 项根目录越界`，`drill-red.txt` 已入库＋工作区两报） |
+| 其余 | 23 门 job 全部 `success`（`fail-fast: false` 生效，一次看全） |
+| 恢复 | 删除远程与本地分支；main 未受影响，工作树干净 |
 
-待填。
+### 5.2 改动后实测
+
+| 工作流 | 运行 ID | 结论 | 时长 |
+| ---- | ---- | ---- | ---- |
+| Rust 内核 | 47175023579 | success（build ubuntu/windows＋deny 全绿） | 367 s |
+| sonar | 47175023577 | **success（原持续红 → 绿）** | 157 s（基线 179 s，−12%） |
+| 仓库一致性门禁（矩阵） | 47175023417 | success | 362 s（冷构；plan 263 s 为长 pole） |
+
+`checks.yml` 已加 plan 缓存；暖构样本在下一次手动 `workflow_dispatch` 复测后补记。

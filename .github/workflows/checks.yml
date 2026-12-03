@@ -23,6 +23,26 @@ jobs:
       - name: 安装 Rust stable
         run: rustup toolchain install stable --profile minimal
 
+      - name: 读取 Rust 版本
+        id: rustver
+        shell: bash
+        run: echo "version=$(rustc -V | cut -d' ' -f2)" >> "$GITHUB_OUTPUT"
+
+      # T066／T069：矩阵的 plan 每次都要构建 sep；缓存 registry 与 release 指纹/构建脚本，
+      # 键含 OS＋rustc＋Cargo.lock（禁止整仓 target；与 rust.yml 同策略、不同键前缀）。
+      - name: 缓存 cargo registry 与 release 构建子目录
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            ~/.cargo/git/db
+            sep-core/target/release/.fingerprint
+            sep-core/target/release/build
+          key: ${{ runner.os }}-cargo-checks-release-${{ steps.rustver.outputs.version }}-${{ hashFiles('Cargo.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-cargo-checks-release-${{ steps.rustver.outputs.version }}-
+
       - name: 构建 sep（矩阵清单与 Rust 门执行器）
         working-directory: sep-core
         run: cargo build --release --locked
