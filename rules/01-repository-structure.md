@@ -56,7 +56,7 @@
 | `Cargo.lock` | workspace 锁文件（C1 起由 `sep-core/` 移至根；ADR-0108） | 是 |
 | `deny.toml` | cargo-deny 配置（C1 起由 `sep-core/` 移至根；T065） | 是 |
 | `rust-toolchain.toml` | Rust 工具链声明（C1 起由 `sep-core/` 移至根；ADR-0108／0109） | 是 |
-| `.reuse/` | REUSE 许可登记（dep5；T064） | 是 |
+| `REUSE.toml` | REUSE 许可登记（T064） | 是 |
 | `LICENSES/` | 许可证全文（BSD-2-Clause／CC BY-NC-SA 4.0；T064） | 是 |
 | `CHANGELOG.md` | 变更日志（Keep a Changelog 1.1.0；T064） | 是 |
 | `GOVERNANCE.md` | 治理规则（T064） | 是 |

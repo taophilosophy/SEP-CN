@@ -1,6 +1,6 @@
 #![allow(clippy::collapsible_if)]
 //! q6 标点扫描器（064 T090；`tools/punct_audit.py` 移植）。
-//! 形态可机判，语义类只出告警；`--init` 写 state/axis/<slug>.punct.json。
+//! 形态可机判，语义类只出告警；`--init` 写 `state/axis/<slug>.punct.json`。
 
 use crate::axis;
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};

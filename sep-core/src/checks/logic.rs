@@ -1,6 +1,6 @@
 #![allow(clippy::collapsible_if)]
 //! q2 逻辑一致性扫描器（064 T093；`tools/logic_audit.py` 移植）。
-//! 机检为筛、人审为判；`--init` 写 state/axis/<slug>.logic.jsonl。
+//! 机检为筛、人审为判；`--init` 写 `state/axis/<slug>.logic.jsonl`。
 
 use crate::axis;
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};

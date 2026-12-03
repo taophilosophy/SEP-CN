@@ -1,0 +1,70 @@
+name: Release
+
+# T065：tag 发布链。SBOM 用 Syft v1.18+ 的 SPDX 3.0.1 输出；provenance 用
+# GitHub attest-build-provenance；checksums 用 SHA-256。首跑须验证 Syft 的
+# `spdx-json@3.0.1` 输出；若生成器不支持，失败即停，不静默降级到 SPDX 2.3。
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+
+      - name: 安装 Rust stable
+        run: rustup toolchain install stable --profile minimal
+
+      - name: 构建（release）
+        working-directory: sep-core
+        run: cargo build --release --locked
+
+      - name: 安装 Syft
+        uses: anchore/sbom-action/download-syft@e22c389904149dbc22b58101806040fa8d37a610  # v0
+        with:
+          syft-version: v1.18.0
+
+      - name: 生成 SPDX 3.0.1 SBOM
+        run: |
+          syft version
+          syft scan dir:. -o spdx-json@3.0.1 > sep-core.spdx.json
+          test -s sep-core.spdx.json
+
+      - name: 生成 SHA-256 校验和
+        run: |
+          sha256sum sep-core/target/release/sep sep-core.spdx.json > SHA256SUMS
+          cat SHA256SUMS
+
+      - name: 构建出处 attestation
+        uses: actions/attest-build-provenance@96b4a1ef7235a096b17240c259729fdd70c83d45  # v2
+        with:
+          subject-path: |
+            sep-core/target/release/sep
+            sep-core.spdx.json
+            SHA256SUMS
+
+      - name: 发布 GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "rustc: $(rustc -V)"
+            echo "cargo: $(cargo -V)"
+            echo "lock: $(sha256sum Cargo.lock | cut -d' ' -f1)"
+            echo "SBOM: sep-core.spdx.json（SPDX 3.0.1）"
+          } > release-notes.txt
+          gh release create "${GITHUB_REF_NAME}" \
+            sep-core/target/release/sep \
+            sep-core.spdx.json \
+            SHA256SUMS \
+            --title "${GITHUB_REF_NAME}" \
+            --notes-file release-notes.txt

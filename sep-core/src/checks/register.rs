@@ -1,6 +1,6 @@
 #![allow(clippy::collapsible_if)]
 //! q4 语域扫描器（064 T093；`tools/register_audit.py` 移植）。
-//! 语义判断归人审，机检只产候选；`--init` 写 state/axis/<slug>.register.json。
+//! 语义判断归人审，机检只产候选；`--init` 写 `state/axis/<slug>.register.json`。
 
 use crate::axis;
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};

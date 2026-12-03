@@ -1,10 +1,10 @@
 # sep-core 供应链契约（草案）
 
-064 T184／EP-09。状态：契约草案；SBOM 生成器待 WP-R1 后续批次实施。本文件不新增现行门禁。
+064 T184／EP-09。状态：契约草案；`.github/workflows/release.yml` 已建，SBOM 生成器为 Syft v1.18+（SPDX 3.0.1），首跑待验证。本文件不新增现行门禁。
 
 ## 1 SBOM
 
-1. 每次 release 生成 crate 清单 SBOM，格式为 SPDX 3.0.1（Q6 裁 B；不用 CycloneDX），并在 release note 记录版本与生成器。
+1. 每次 release 生成 crate 清单 SBOM，格式为 SPDX 3.0.1（Q6 裁 B；不用 CycloneDX），并在 release note 记录版本与生成器。生成器候选 `cargo-spdx`／`syft`，当前 release workflow 采用 Syft v1.18+；若 `spdx-json@3.0.1` 输出不支持，失败即停，不静默降级到 SPDX 2.3。
 2. 字段至少含：组件名、版本、许可证、来源（registry）、哈希；传递依赖全列。
 3. SBOM 与二进制同归档；缺失不阻断 Python 门禁，只阻断 Rust 发布件。
 

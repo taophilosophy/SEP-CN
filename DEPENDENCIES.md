@@ -24,7 +24,7 @@
 | `cargo-bloat` | 二进制体积分析 | 否（报告） | 对照 10 MB 预算 |
 | `cargo-machete`／`cargo-shear` | 未用依赖候选 | 否（人工裁定） | 只产候选 |
 | `cargo-semver-checks` | 公共 API 兼容 | 否（lib 化后） | 基线前不阻断 |
-| `cargo-spdx`／`syft` | SPDX 3.0.1 SBOM | 否（发布链） | 先过 ≥3 件试金石 |
+| `cargo-spdx`／`syft` | SPDX 3.0.1 SBOM | 否（发布链） | release.yml 采用 Syft v1.18+；首跑验证 `spdx-json@3.0.1` |
 | `sccache` | 编译缓存 | 否（本地可选） | 不替代 registry 缓存 |
 | `cargo-nextest` | 测试运行器 | 否（本地可选） | 与 `cargo test` 同 pass／fail |
 | `cargo-llvm-cov` | 覆盖率 | 否（报告） | 先建基线＋ratchet |

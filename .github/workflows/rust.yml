@@ -54,6 +54,10 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-cargo-release-${{ steps.rustver.outputs.version }}-
 
+      - name: 格式检查
+        working-directory: sep-core
+        run: cargo fmt --all -- --check
+
       - name: 构建（release）
         working-directory: sep-core
         run: cargo build --release --locked
@@ -70,6 +74,12 @@ jobs:
       - name: Clippy（含禁 unsafe）
         working-directory: sep-core
         run: cargo clippy --all-targets --locked -- -D warnings -D unsafe_code
+
+      - name: Rustdoc（严格）
+        working-directory: sep-core
+        env:
+          RUSTDOCFLAGS: -D warnings
+        run: cargo doc --no-deps
 
       - name: 归档二进制
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7

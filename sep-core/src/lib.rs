@@ -365,7 +365,7 @@ pub enum ConvertCommand {
     Notes { slug: String },
     /// 正文引用建键与链接（调试／对照，不写盘）
     Citations { slug: String },
-    /// 完整词条转换（默认 dry-run；--write 写 en/<letter>/<slug>.md）
+    /// 完整词条转换（默认 dry-run；--write 写 `en/<letter>/<slug>.md`）
     Entry {
         slug: String,
         #[arg(long)]
@@ -651,7 +651,7 @@ pub enum CheckCommand {
         paths: Vec<String>,
     },
     Mulu,
-    /// 渲染残留物扫描（裸 **／[^／](／@@M）
+    /// 渲染残留物扫描（裸 `**`／`[^`／`](`／`@@M`）
     RenderArtifacts {
         /// dist 目录（默认 .vitepress/dist）
         #[arg(long)]

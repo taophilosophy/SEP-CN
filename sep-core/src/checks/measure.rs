@@ -1,6 +1,6 @@
 #![allow(clippy::collapsible_if)]
 //! q5 计量扫描器（064 T090；`tools/measure_audit.py` 移植）。
-//! 机检做形态与白名单，人审判换算与语境；`--init` 写 state/axis/<slug>.measure.json。
+//! 机检做形态与白名单，人审判换算与语境；`--init` 写 `state/axis/<slug>.measure.json`。
 
 use crate::axis;
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};

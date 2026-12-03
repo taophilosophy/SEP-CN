@@ -1,6 +1,6 @@
 #![allow(clippy::collapsible_if)]
 //! q1 引文锁定扫描器（064 T090；`tools/cite_audit.py` 移植）。
-//! 机检为筛、人审为判；`--init` 写 state/axis/<slug>.cite.json。
+//! 机检为筛、人审为判；`--init` 写 `state/axis/<slug>.cite.json`。
 
 use crate::axis;
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};

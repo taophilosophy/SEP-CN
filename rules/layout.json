@@ -684,7 +684,7 @@
    "desc": "bun 锁文件（历史豁免）"
   },
   {
-   "path": ".reuse",
+   "path": "REUSE.toml",
    "domain": "governance",
    "role": "record",
    "naming": "fixed",
@@ -695,7 +695,7 @@
    "index": null,
    "index_exempt": true,
    "tracked": true,
-   "desc": "REUSE 许可登记目录（dep5；T064）"
+   "desc": "REUSE 许可登记（REUSE.toml；T064）"
   },
   {
    "path": "LICENSES",
