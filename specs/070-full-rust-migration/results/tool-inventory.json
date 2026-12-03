@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 6,
-   "missing": 29,
-   "ported": 66
+   "missing": 22,
+   "ported": 73
   },
   "batch": {
    "T041": 1,
@@ -167,9 +167,9 @@
    "purpose": "记录／归档／度量／AI 治理／发布后校验（T174／CP-S14-26–31；ADR-0096）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "记录/度量治理"
+   "notes": "记录/度量治理；`sep check v2` 的 governance 子项已覆盖（T035：逐项与 Python 一致）"
   },
   {
    "path": "tools/check_images.py",
@@ -221,9 +221,9 @@
    "purpose": "模型／提示登记校验（T172／CP-S14-17；ADR-0094）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "模型/提示登记"
+   "notes": "模型/提示登记；`sep check v2` 的 model_registry 子项已覆盖（T035）"
   },
   {
    "path": "tools/check_mulu_s.py",
@@ -259,9 +259,9 @@
    "purpose": "ISO 5060 评分卡校验与计分（T173／CP-S14-19–22；ADR-0095）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "ISO 5060 评分卡"
+   "notes": "ISO 5060 评分卡；`sep check v2` 的 qa_scorecard 子项已覆盖（T035）"
   },
   {
    "path": "tools/check_quotes.py",
@@ -286,9 +286,9 @@
    "purpose": "风险分级矩阵校验（T172／CP-S14-16；ADR-0094）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "风险矩阵"
+   "notes": "风险矩阵；`sep check v2` 的 risk_matrix 子项已覆盖（T035）"
   },
   {
    "path": "tools/check_stages.py",
@@ -331,9 +331,9 @@
    "purpose": "T175 清单校验：规则差异表、11 件 pilot 计划、G5 检查单、收口声明。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "T175 清单"
+   "notes": "T175 清单；`sep check v2` 的 t175 子项已覆盖（T035）"
   },
   {
    "path": "tools/check_tables_images.py",
@@ -358,9 +358,9 @@
    "purpose": "TBX 样本数据质量校验（064 T177／EP-02）。",
    "chain": "term",
    "batch": "T036",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "TBX 样本质量"
+   "notes": "TBX 样本质量；`sep check v2` 的 tbx 子项已覆盖（T035）"
   },
   {
    "path": "tools/check_term_concepts.py",
@@ -899,9 +899,9 @@
    "purpose": "双机同步护栏（ADR-0028）：pull 判弃自检与积压自查。",
    "chain": "ops",
    "batch": "T038",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "双机同步护栏"
+   "notes": "双机同步护栏；`sep sync pull|status` 已迁（T068，2026-12-03）"
   },
   {
    "path": "tools/sync_official_snapshot.py",
