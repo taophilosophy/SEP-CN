@@ -838,6 +838,21 @@
    "desc": "rustfmt 配置（edition 2024；max_width 120；T064）"
   },
   {
+   "path": "deny.toml",
+   "domain": "build",
+   "role": "decision",
+   "naming": "fixed",
+   "lifecycle": "permanent",
+   "retention": "依赖许可证／漏洞／来源策略；改动即提交",
+   "writer": "工程治理会话",
+   "gate": [
+    "rust.yml"
+   ],
+   "index": null,
+   "tracked": true,
+   "desc": "cargo-deny 配置（C1 起由 sep-core 移至根；T065）"
+  },
+  {
    "path": "Cargo.toml",
    "domain": "build",
    "role": "decision",

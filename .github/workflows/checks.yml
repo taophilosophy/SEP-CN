@@ -20,8 +20,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
 
-      - name: 安装 Rust 1.100
-        run: rustup toolchain install 1.100 --profile minimal
+      - name: 安装 Rust stable
+        run: rustup toolchain install stable --profile minimal
 
       - name: 构建 sep（矩阵清单与 Rust 门执行器）
         working-directory: sep-core

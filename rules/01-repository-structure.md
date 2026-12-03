@@ -54,6 +54,7 @@
 | `.cargo/` | Cargo 配置；`config.toml` 固定 `target-dir=sep-core/target`（ADR-0108） | 是 |
 | `Cargo.toml` | 根 workspace 配置（成员、依赖、lints、profiles；ADR-0108） | 是 |
 | `Cargo.lock` | workspace 锁文件（C1 起由 `sep-core/` 移至根；ADR-0108） | 是 |
+| `deny.toml` | cargo-deny 配置（C1 起由 `sep-core/` 移至根；T065） | 是 |
 | `rust-toolchain.toml` | Rust 工具链声明（C1 起由 `sep-core/` 移至根；ADR-0108／0109） | 是 |
 | `.reuse/` | REUSE 许可登记（dep5；T064） | 是 |
 | `LICENSES/` | 许可证全文（BSD-2-Clause／CC BY-NC-SA 4.0；T064） | 是 |

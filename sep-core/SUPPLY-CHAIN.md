@@ -10,7 +10,7 @@
 
 ## 2 构建出处（SLSA v1.0）
 
-1. provenance 记录：源码 commit、toolchain（1.100）、构建命令（`cargo build --release --locked`）、产物 sha256。
+1. provenance 记录：源码 commit、`rustc -V`／`cargo -V`、构建命令（`cargo build --release --locked`）、产物 sha256。
 2. CI 上传 artifact 时附 provenance；本地构建只记录，不作为发布件。
 3. 构建脚本变更须同步本文件与 `rust.yml`。
 

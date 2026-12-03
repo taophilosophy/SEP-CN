@@ -29,8 +29,8 @@ jobs:
             exit 1
           fi
 
-      - name: 安装 Rust 1.100
-        run: rustup toolchain install 1.100 --profile minimal --component rustfmt,clippy
+      - name: 安装 Rust stable
+        run: rustup toolchain install stable --profile minimal --component rustfmt,clippy
 
       # T053：只缓存 cargo registry 与指纹/构建脚本子目录；禁止缓存整仓 sep-core/target。
       - name: 缓存 cargo registry 与必要 target 子目录
@@ -86,3 +86,4 @@ jobs:
         with:
           manifest-path: sep-core/Cargo.toml
           command: check
+          arguments: --all-features --config deny.toml

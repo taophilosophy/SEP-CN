@@ -130,7 +130,7 @@
 | [0096](0096-记录归档度量与AI治理.md) | 记录、归档、度量与 AI 治理（八类归档 manifest 与缺项硬红；留存／销毁／访问；八项指标基线 pending_pilot；AI 风险／影响／回归／供应商／事件；发布后五项） | accepted |
 | [0097](0097-阶段轨与线级标记登记.md) | 阶段轨与线级标记登记（naming v2：stages 60／campaigns 6／marks 8／state_stage_map 19；阶段为派生视图、永不写入；ST1–ST9＋ST10–ST14；`stage_of.py` 唯一读取入口；specs/063 实施） | accepted |
 | [0098](0098-Python项目根文件.md) | Python 项目根文件（允许 `pyproject.toml`／`uv.lock`；requires-python `>=3.15`、运行时零依赖、crawl／pdf／xml 可选组；`.venv` 本地态；layout v2 根白名单三条；uv 锁与 7 天冷却） | accepted |
-| [0099](0099-Rust内核工程根目录.md) | Rust 内核工程根目录（`sep-core/`，二进制 `sep`；toolchain 1.100；`forbid(unsafe_code)`；clap／tokio／rayon／serde；退出码 0／1／2／3 与告警不入失败码；cargo-deny；layout v3） | accepted |
+| [0099](0099-Rust内核工程根目录.md) | Rust 内核工程根目录（`sep-core/`，二进制 `sep`；toolchain 1.100；`forbid(unsafe_code)`；clap／tokio／rayon／serde；退出码 0／1／2／3 与告警不入失败码；cargo-deny；layout v3；**工具链部分由 [0109](0109-工具链滚动stable.md) 取代**） | accepted |
 | [0100](0100-本地运行态根目录登记.md) | 本地运行态根目录登记（仅保留 `.mimosa`；撤回 `.screenshots` 与 `CLAUDE-SECURITY-SMOKE`，后者与 ADR-0023／clean.py 冲突或无引用） | accepted |
 | [0101](0101-R5抓取依赖与CDLA许可准入.md) | R5 抓取依赖与 CDLA 许可准入（`ureq` 阻塞＋tokio spawn_blocking；白名单逐跳；双账与 unchanged；CDLA 依赖准入与供应链审计） | accepted |
 | [0102](0102-全量Python程序Rust化.md) | 全量 Python 程序 Rust 化（含 1.1／1.2／1.3 与转换器；取代 064 LPR-3 的禁迁与范围限制） | accepted |

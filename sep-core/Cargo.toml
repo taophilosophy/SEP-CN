@@ -2,7 +2,6 @@
 name = "sep-core"
 version = "0.1.0"
 edition.workspace = true
-rust-version.workspace = true
 description = "SEP-CN 稳态判据内核与并发抓取（064 迁移轨）"
 license.workspace = true
 
