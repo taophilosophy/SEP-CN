@@ -1,7 +1,7 @@
 # 任务书：Rust 工程治理、缓存／构建／清理与全面 Rust 化
 
 - 出单：2026-12-03（用户指令）
-- 状态：**任务书草案，暂不执行**；Q1 已裁 **A**、Q2 已裁 **B**、Q3 已裁 **A**（2026-12-03），Q4–Q8 待裁
+- 状态：**任务书草案，暂不执行**；Q1 已裁 **A**、Q2 已裁 **B**、Q3 已裁 **A**、Q4 已裁 **C**（2026-12-03），Q5–Q8 待裁
 - 裁定台账：`results/w6-rulings.md`（逐项记录，只记裁定不执行）
 - 依据：用户 2026-12-03 指令——① 全面优化 Rust 项目结构与工程管理，符合开源／行业／软件工程／国家与国际标准及最佳实践，重点缓存、构建（依赖与产物）、垃圾清理，明确目标／范围／验收，重审既往全部相关内容；② 除 CI 必要第三方工具外，本地长期脚本与 CI 全面 Rust 化；③ 仅修订任务书，暂不执行；实施前有歧义逐个提问
 - 上位：宪法、`rules/`、ADR-0039（知难行易五机制）、ADR-0102（全量 Rust）、ADR-0104（缓存治理）、ADR-0107（CI 全 Rust）
@@ -168,7 +168,7 @@
 - **目标**：结构可演进、社区文件齐备、许可与版权可机器核验。
 - **范围**：仓库根、`sep-core`、`.github/`；不含译文与站点壳仓。
 - **任务**：
-  1. 结构 ADR 定案：单 crate／workspace＋单 crate／workspace＋lib＋bin 三案比较；推荐 workspace＋lib＋bin，`src/lib.rs` 暴露可测 API，`src/bin/sep.rs` 只做 CLI；`main.rs` 的 76 个命令按域拆 `cli/{check,fetch,term,catalog,journal,ops}.rs`。
+  1. 结构 ADR 定案（**Q4 已裁 C：workspace＋lib＋bin**，分两步）：C1 建根 workspace、统一 profiles／lints／dependencies；C2 拆 `src/lib.rs`（可测 API）＋`src/bin/sep.rs`（只做 CLI）＋`cli/{check,fetch,term,catalog,journal,ops}.rs`。C2 完成前不改命令语义；`sep golden --all` 31/31＋`cargo test` 全绿为硬门。
   2. 模块边界与公共 API 清单；`pub(crate)` 最小化；`rustdoc` 文档与 `cargo doc --no-deps` 0 warning。
   3. 开源治理文件：CHANGELOG、GOVERNANCE、MAINTAINERS／CODEOWNERS、issue／PR 模板、CITATION、SECURITY 复核、CONTRIBUTING 更新。
   4. 许可与版权：**代码／配置／规则**逐文件 REUSE 3.3 或 SPDX 头；**内容目录**（`zh/`／`en/`／`html/`）按 CC BY-NC-SA 整体登记，不逐文件加头；`LICENSES/` 分列 BSD-2-Clause 与 CC BY-NC-SA；第三方 NOTICE；`cargo about` 或等价许可证汇总。CHANGELOG 管 `sep` 与工程变更，不替代内容变更记录。
@@ -377,7 +377,7 @@
 | Q1 | “本地长期脚本”范围 | A＝登记表＋CI 调用；B＝A＋全部 `specs/**/bin`；C＝仅 `tools/*.py` | **已裁 A（2026-12-03）**：Tier A＋B；Tier C 分类留档；Tier D 清理 | T068 范围为登记表＋CI 调用；404 个 `specs/**/bin` 不逐个重写 |
 | Q2 | CI 必要第三方白名单 | 见 §7.2；可增删 | **已裁 B（2026-12-03）**：仅格式／分析／PDF 三类；Auto-Assign／平台 action 不计入；cargo-deny 直跑 | 决定 T069 验收口径 |
 | Q3 | “符合标准”口径 | 对标＋条款映射＋证据；或认证 | **已裁 A（2026-12-03）**：条款级对标，不认证；矩阵逐条给证据与偏离 | 决定 T063 交付形态 |
-| Q4 | 项目结构 | 单 crate；workspace＋单 crate；workspace＋lib＋bin | **workspace＋lib＋bin**（ADR 三案比较后定） | 决定 T064 改动面 |
+| Q4 | 项目结构 | 单 crate；workspace＋单 crate；workspace＋lib＋bin | **已裁 C（2026-12-03）**：workspace＋lib＋bin，分 C1（workspace）／C2（lib＋bin）两步 | 决定 T064 改动面；C2 前并行仍受 `main.rs` 单点限制 |
 | Q5 | MSRV／工具链 | 保持 1.100；或降至 edition 2024 最低 1.85 | **先审计，默认保持 1.100** | 决定依赖与 CI 兼容面 |
 | Q6 | SBOM／签名 | SPDX 3.0 或 CycloneDX 1.7；GitHub attestation 或 Sigstore | **CycloneDX＋GitHub attestation＋SHA-256** | 决定 T065 发布链 |
 | Q7 | 预算数值 | target 3 GB／CI 5 GB／.mimosa 1 GB／script 500 MB／state 500 MB／二进制 10 MB | **按此试运行一季再调** | 决定 T066／T067 红线和清理频率 |

@@ -1,7 +1,7 @@
 # W6 任务书裁定台账（2026-12-03 起）
 
 - 用途：逐项记录用户对 `ren-wu-shu-rust-engineering.md` §10 Q1–Q8 的裁定；本文件只记裁定，不执行任务
-- 状态：Q1、Q2、Q3 已裁；Q4–Q8 待裁
+- 状态：Q1、Q2、Q3、Q4 已裁；Q5–Q8 待裁
 
 ## Q1 本地长期脚本范围：A（2026-12-03）
 
@@ -43,11 +43,20 @@
 
 **影响**：T063 交付形态为“矩阵＋证据＋偏离”，不是证书；T064–T067 的验收均引用矩阵条目，不引用“符合某认证”。
 
-## Q4–Q8 待裁
+## Q4 项目结构：C（2026-12-03）
+
+**裁定**：采用 **C——workspace＋lib＋bin**，分两步。
+
+- **C1**：根 `Cargo.toml` 虚拟 workspace；统一 `[workspace.lints]`、`[workspace.dependencies]`、`[profile.*]`；`sep-core` 仍是唯一成员。
+- **C2**：`src/lib.rs` 暴露可测 API；`src/bin/sep.rs` 只做 CLI；`main.rs` 的 76 个命令按域拆 `cli/{check,fetch,term,catalog,journal,ops}.rs`。C2 完成前不改命令语义。
+- **硬门**：`sep golden --all` 31/31、`cargo test` 208＋4 全绿、`cargo clippy -D warnings -D unsafe_code` 通过；任何一项红即停。
+
+**影响**：T064 按 C1→C2 拆；C2 完成前并行仍受 `main.rs` 单点限制；C2 完成后 T068／T069 的共享面冲突显著下降。结构 ADR 仍须列 A／B 两案比较与回退。
+
+## Q5–Q8 待裁
 
 | 编号 | 问题 | 状态 |
 | ---- | ---- | ---- |
-| Q4 | 项目结构（单 crate／workspace＋单 crate／workspace＋lib＋bin） | 待裁 |
 | Q5 | MSRV／工具链 | 待裁 |
 | Q6 | SBOM／签名 | 待裁 |
 | Q7 | 预算数值 | 待裁 |
