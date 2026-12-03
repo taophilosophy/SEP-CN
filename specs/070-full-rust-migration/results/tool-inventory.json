@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 7,
-   "missing": 39,
-   "ported": 55
+   "missing": 38,
+   "ported": 56
   },
   "batch": {
    "T041": 1,
@@ -773,7 +773,7 @@
    "purpose": "六轴工序编排器（ADR-0079；只编排不裁判）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
    "notes": "六轴编排（sep audit --axis all 已部分替代）"
   },

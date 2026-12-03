@@ -31,6 +31,7 @@ mod parser;
 mod patch_pool;
 mod progress;
 mod qa_sample;
+mod qchain;
 mod rebuild_catalog;
 mod replay_state;
 mod specs_index;
@@ -243,6 +244,16 @@ pub enum Command {
         min_ratio: f64,
         #[arg(long = "min-segments", default_value_t = 20)]
         min_segments: usize,
+    },
+    /// 六轴编排（只编排不裁判；T038）
+    Qchain {
+        paths: Vec<String>,
+        #[arg(long)]
+        all: bool,
+        #[arg(long)]
+        gate: bool,
+        #[arg(long)]
+        out: Option<String>,
     },
     /// 上游变更检测（1.3 阶段迁移）
     DetectUpdates {        #[arg(long = "new-html")]
@@ -922,6 +933,12 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             min_ratio,
             min_segments,
         } => qa_sample::run(root, &doc, min_ratio, min_segments),
+        Command::Qchain {
+            paths,
+            all,
+            gate,
+            out,
+        } => qchain::run(root, &paths, all, gate, out.as_deref()),
         Command::DriftScan {
             limit,
             only,
