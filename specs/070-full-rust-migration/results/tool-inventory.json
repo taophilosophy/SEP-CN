@@ -1,6 +1,6 @@
 {
  "schema": "sep-cn-tool-inventory/1",
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
   "total": 195,
@@ -9,9 +9,9 @@
   "tests": 81,
   "rust": {
    "retire": 11,
-   "partial": 7,
+   "partial": 6,
    "missing": 30,
-   "ported": 63
+   "ported": 65
   },
   "batch": {
    "T041": 1,
@@ -68,9 +68,9 @@
    "purpose": "参考文献结构盘点与中文文献定位（specs/001 biblio-analysis 优化建议 5，2026-10-28）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "参考文献盘点"
+   "notes": "参考文献盘点；2026-12-04：`sep audit biblio` 已迁；全库 1873 件 JSON 逐字段全等（除 ran_at）"
   },
   {
    "path": "tools/build_term_pair_index.py",
@@ -250,9 +250,9 @@
    "purpose": "语言质量预检（反欧化；ADR-0020，告警级，不进 CI）。",
    "chain": "check",
    "batch": "T035",
-   "rust": "partial",
+   "rust": "ported",
    "deps": [],
-   "notes": "prose.rs 模块存在，CLI 未接"
+   "notes": "prose.rs 模块存在，CLI 未接；2026-12-04：`sep check prose` CLI 已迁；全库 1917 件与 Python 逐字段全等（0 差异）"
   },
   {
    "path": "tools/check_qa_scorecard.py",

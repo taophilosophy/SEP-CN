@@ -2,8 +2,10 @@
 //! 反欧化语言质量预检（064 T090 依赖；`tools/check_prose.py` 移植）。
 //! 供 q3 语法审计复用；规则与阈值逐条照搬，只读。
 
+use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
-use std::path::Path;
+use serde_json::json;
+use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
 const HAN: &str = r"\u4e00-\u9fff\u3400-\u4dbf";
@@ -166,6 +168,39 @@ fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
     }
 }
 
+/// CLI 入口：逐文件预检，输出 `{files, issues}`；默认退出码 0（告警级），
+/// `--strict` 有 issue 时退出 1；路径不可读显式 exit 2（不静默跳过）。
+pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
+    let mut issues = Vec::new();
+    let mut missing = Vec::new();
+    for p in paths {
+        let abs = if Path::new(p).is_absolute() {
+            PathBuf::from(p)
+        } else {
+            root.join(p)
+        };
+        if !abs.is_file() {
+            missing.push(p.clone());
+            continue;
+        }
+        issues.extend(check_file(&abs, p));
+    }
+    let code = if !missing.is_empty() {
+        EXIT_INPUT_MISSING
+    } else if strict && !issues.is_empty() {
+        EXIT_VIOLATION
+    } else {
+        EXIT_OK
+    };
+    let errors: Vec<Diagnostic> = missing
+        .iter()
+        .map(|p| Diagnostic::error("E_INPUT_MISSING", format!("找不到文件：{p}")))
+        .collect();
+    Envelope::new("check.prose", code)
+        .with_errors(errors)
+        .with_data(json!({"files": paths.len(), "issues": issues}))
+}
+
 pub fn check_file(path: &Path, rel: &str) -> Vec<Issue> {
     let Some(text) = crate::axis::read_doc(path) else {
         return Vec::new();
@@ -194,4 +229,40 @@ pub fn check_file(path: &Path, rel: &str) -> Vec<Issue> {
         check_line(rel, lineno + 1, line, &mut issues);
     }
     issues
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn rules(line: &str) -> Vec<&'static str> {
+        let mut issues = Vec::new();
+        check_line("t.md", 1, line, &mut issues);
+        issues.iter().map(|i| i.rule).collect()
+    }
+
+    #[test]
+    fn detects_weak_verb_and_masking() {
+        assert!(rules("他们进行了讨论，这个问题的答案并不简单。").contains(&"weak-verb"));
+        assert!(!rules("研究进行中得到足够多的支持，这个句子的意思很清楚。").contains(&"weak-verb"));
+    }
+
+    #[test]
+    fn detects_as_one_and_exists() {
+        assert!(rules("作为一个学者，他读过的书非常多，见识也很广。").contains(&"as-one"));
+        assert!(rules("存在着一个长期争论的问题，学界至今没有定论。").contains(&"exists-there"));
+    }
+
+    #[test]
+    fn passive_masks_terms() {
+        assert!(rules("他被批评，又被误解，于是决定离开这个领域。").contains(&"passive-bei"));
+        assert!(!rules("被动语态与被试设计在实验中出现，这个句子足够长。").contains(&"passive-bei"));
+    }
+
+    #[test]
+    fn missing_path_is_explicit() {
+        let env = run(Path::new("."), &["definitely/not/here.md".to_string()], false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        assert!(!env.errors.is_empty());
+    }
 }

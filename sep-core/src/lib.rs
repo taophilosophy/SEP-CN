@@ -684,6 +684,13 @@ pub enum CheckCommand {
     Math {
         slugs: Vec<String>,
     },
+    /// 反欧化语言质量预检（告警级；`--strict` 升硬；T068 自 check_prose.py 迁移）
+    Prose {
+        #[arg(num_args = 1..)]
+        paths: Vec<String>,
+        #[arg(long)]
+        strict: bool,
+    },
     /// 外部链接公网护栏（SSRF；默认只校验，`--fetch` 实际发起请求）
     NetGuard {
         urls: Vec<String>,
@@ -868,6 +875,12 @@ pub enum AuditCommand {
     },
     /// 基线完整性审计（宪法门 I；ADR-0045）
     Baseline { slugs: Vec<String> },
+    /// 参考文献结构盘点与中文文献定位（T068 自 biblio_audit.py 迁移）
+    Biblio {
+        slugs: Vec<String>,
+        #[arg(long)]
+        all: bool,
+    },
 }
 
 fn audit_paths(all: bool, paths: &[String]) -> Option<Vec<String>> {
@@ -1177,6 +1190,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     CheckCommand::Academic { docs, strict } => checks::academic::run(root, docs.as_deref(), strict),
                     CheckCommand::MathZh { strict, paths } => checks::math_zh::run(root, &paths, strict),
                     CheckCommand::Math { slugs } => checks::math::run(root, &slugs),
+                    CheckCommand::Prose { paths, strict } => checks::prose::run(root, &paths, strict),
                     CheckCommand::NetGuard { urls, fetch } => checks::net_guard::run(root, &urls, fetch),
                     CheckCommand::Mulu => checks::mulu::run(root),
                     CheckCommand::RenderArtifacts { dir } => {
@@ -1432,6 +1446,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 }),
             ) => checks::register::run(root, audit_paths(all, &paths).as_deref(), init, gate, out.as_deref()),
             (None, Some(AuditCommand::Baseline { slugs })) => checks::baseline_audit::run(root, &slugs),
+            (None, Some(AuditCommand::Biblio { slugs, all })) => checks::biblio::run(root, &slugs, all),
             (None, None) => Envelope::new("audit", EXIT_INPUT_MISSING)
                 .with_errors(vec![Diagnostic::error("E_NO_COMMAND", "缺少审计子命令或 --axis")]),
         },
