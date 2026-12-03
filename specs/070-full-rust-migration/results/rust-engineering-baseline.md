@@ -31,8 +31,9 @@
 | 格式 | `cargo fmt --check` **失败**；56 个 `.rs` 文件有差异、396 个 diff 段 | 主代理复跑，`Diff in` 去重计数 | 无 `rustfmt.toml`；差异多为 import 排序与长行折叠 |
 | 测试 | **212 通过／0 失败**（lib 208＋golden 4） | `cargo test --locked`，9.19s＋0.19s | 无失败；测试数与任务书一致 |
 | Clippy | **通过**；`-D warnings -D unsafe_code` 零告警 | `cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` | 无 |
-| rustdoc | 子代理新鲜运行 **13 warnings**；主代理缓存运行 0 warning | `cargo doc --no-deps`；`RUSTDOCFLAGS=-D warnings` 子代理运行 exit 101 | 未解析链接、`<slug>` 未闭合 HTML、脚注链接；T065 需逐条修 |
-| release 二进制 | `sep.exe` **8,999,424 B（8.58 MiB）** | `cargo build --release --locked` 后 `ls`／子代理测量 | 在 10 MB 预算内；无 `cargo bloat` 基线 |
+| rustdoc | 普通 `cargo doc --no-deps` exit 0、0 warning；`RUSTDOCFLAGS=-D warnings` **exit 101**，至少 8 处 lint（`<slug>`／`<letter>` 未闭合 HTML、broken footnote） | 独立 `target-doc` 净跑；严格模式实跑 | 普通文档不阻断；严格门未开；T065 逐条修后再入 CI |
+| release 二进制 | `sep.exe` **8,999,424 B（8.58 MiB）** | 冷构建独立 target 实测 | 在 10 MB 预算内；无 `cargo bloat` 基线 |
+| 冷构建 | **249.4 s**；冷构二进制 8,999,424 B | 独立 `CARGO_TARGET_DIR=target-cold`，`cargo build --release --locked`；完成后 `cargo clean` | 已测；热构建 1.2 s（缓存命中） |
 | `sep-core/target` | **4,200.5 MB**（debug 4,021.1／release 495.0／doc 7.4） | 递归求和 | 超 4 GB 预算（Q7 C）；debug 占 95.7% |
 | `script/` | **2,077.7 MB** | 递归求和 | 超 1 GB 预算；T067 清理对象 |
 | `state/` | **695.1 MB** | 递归求和 | 在 1 GB 预算内；30 天保留待落地 |
@@ -64,8 +65,8 @@
 
 ## 4 未测项与复算计划
 
-1. **冷构建耗时**：本机 release 构建命中缓存（0.49s），冷构建未测；T065 用独立 `CARGO_TARGET_DIR` 或净构环境复测，双次取中位数。
-2. **rustdoc 新鲜告警**：子代理新鲜运行为 13 warnings，主代理缓存运行为 0；T065 先 `cargo clean -p sep-core` 再复跑，逐条登记。
+1. **冷构建耗时**：已用独立 `CARGO_TARGET_DIR=target-cold` 实测 249.4 s；T065 复测双次取中位数，并记录 CI runner 差异。
+2. **rustdoc 严格门**：普通 `cargo doc` 0 warning；`RUSTDOCFLAGS=-D warnings` exit 101，至少 8 处 lint（`unclosed HTML tag` 与 `broken-footnote`）。T065 逐条修后再把 `cargo doc -D warnings` 入 CI。
 3. **`sep check --all` 全 25 门耗时**：`--all` 只跑 9 门；其余 16 门需逐门单跑，T055／T060 记录。
 4. **CI 实跑时长与 Ubuntu 行为**：本地无法复现 GitHub runner；T069 以 CI 运行记录为准。
 5. **`.vitepress` 未整体 gitignore 的成因**：T067 分类时核对，避免误删站点源。
