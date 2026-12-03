@@ -1890,8 +1890,11 @@ def judge_slug(slug, baseline):
     rec = baseline.get(slug)
     if not rec:
         return {"slug": slug, "ok": False, "skipped": "not in baseline"}
-    en_idx = repo_path("en", slug, "index.html")
-    md_path = repo_path("yuanwen", rec.get("zh_doc") or "")
+    en_idx = repo_path("html", slug, "index.html")
+    md_rel = (rec.get("yuanwen") or {}).get("md")
+    if not md_rel:
+        return {"slug": slug, "ok": False, "skipped": "no yuanwen md"}
+    md_path = repo_path(md_rel)
     if not os.path.exists(en_idx):
         return {"slug": slug, "ok": False, "skipped": "no en package"}
     if not os.path.exists(md_path):
@@ -1947,14 +1950,14 @@ def selftest(baseline):
     """负向证伪：篡改 md 任一段 → 不动点必须破坏。"""
     slug = "leucippus"
     rec = baseline[slug]
-    md0 = io.open(repo_path("yuanwen", rec["zh_doc"]), encoding="utf-8").read()
+    md0 = io.open(repo_path((rec.get("yuanwen") or {})["md"]), encoding="utf-8").read()
     md0 = md0.rstrip("\n")
     lines = md0.split("\n")
     # 删一个正文段（首个非空、非结构、非定义行）
     idx = next(i for i, ln in enumerate(lines)
                if ln.strip() and not _is_block_start(ln) and i > 3)
     bad = "\n".join(lines[:idx] + lines[idx + 1:])
-    html0 = read_text(repo_path("en", slug, "index.html"))
+    html0 = read_text(repo_path("html", slug, "index.html"))
     authors = [html_unescape(a) for a in
                re.findall(r'<meta name="citation_author" content="([^"]*)"',
                           html0)]

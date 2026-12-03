@@ -12,6 +12,7 @@ use serde::Serialize;
 use serde_json::{Value, json};
 use std::path::{Path, PathBuf};
 
+pub mod assembly;
 mod axis;
 mod catalog_snapshot;
 mod checks;
