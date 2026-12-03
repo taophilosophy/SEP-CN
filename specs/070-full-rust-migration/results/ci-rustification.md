@@ -80,5 +80,7 @@ T063 基线为单次样本（Rust 211 s／checks 277 s／CodeQL 422 s／sonar 17
 | Rust 内核 | 47175023579 | success（build ubuntu/windows＋deny 全绿） | 367 s |
 | sonar | 47175023577 | **success（原持续红 → 绿）** | 157 s（基线 179 s，−12%） |
 | 仓库一致性门禁（矩阵） | 47175023417 | success | 362 s（冷构；plan 263 s 为长 pole） |
+| 仓库一致性门禁（矩阵，加缓存后冷构） | 47180690598 | success | 249 s（plan 171 s） |
+| 仓库一致性门禁（矩阵，暖构） | 47181531627 | success | **222 s（plan 134 s；≤ 基线 277 s，亦 ≤ 332 s 预算）** |
 
-`checks.yml` 已加 plan 缓存；暖构样本在下一次手动 `workflow_dispatch` 复测后补记。
+`checks.yml` plan 缓存已生效：plan 263 s → 171 s（冷）→ 134 s（暖）；矩阵总时长 362 s → 249 s → 222 s。CI 时长判据（基线 277 s＋20%＝332 s）在冷/暖两档均达标。

@@ -46,7 +46,8 @@ fn rewrite(text: &str, table: &str) -> Result<String, String> {
 pub fn run(root: &Path, write: bool) -> Envelope {
     let readme = root.join("rules").join("README.md");
     let text = match std::fs::read_to_string(&readme) {
-        Ok(v) => v,
+        // Python 文本模式按通用换行读入；Rust 保持同一口径，避免 Windows 检出 CRLF 假红。
+        Ok(v) => v.replace("\r\n", "\n").replace('\r', "\n"),
         Err(err) => {
             return Envelope::new("check.standards-table", EXIT_INPUT_MISSING).with_errors(vec![
                 crate::Diagnostic::error("E_README", format!("读 {} 失败: {err}", readme.display())),
