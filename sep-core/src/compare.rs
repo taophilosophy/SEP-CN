@@ -159,11 +159,21 @@ fn longest_match(
     (besti, bestj, bestsize)
 }
 
-/// Python `difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes()` 的等价实现。
-fn opcodes(a: &[String], b: &[String]) -> Vec<(&'static str, usize, usize, usize, usize)> {
+/// Python `difflib.SequenceMatcher(...).get_matching_blocks()` 的等价实现（含哨兵）。
+fn matching_blocks_impl(
+    a: &[String],
+    b: &[String],
+    autojunk: bool,
+) -> Vec<(usize, usize, usize)> {
     let mut b2j: HashMap<&str, Vec<usize>> = HashMap::new();
     for (j, s) in b.iter().enumerate() {
         b2j.entry(s.as_str()).or_default().push(j);
+    }
+    // Python SequenceMatcher 默认 autojunk=True：b 长 ≥200 时，出现次数 > n//100+1
+    // 的元素视为 popular，移出 b2j（仅影响锚点，延伸匹配仍可跨过）。
+    if autojunk && b.len() >= 200 {
+        let ntest = b.len() / 100 + 1;
+        b2j.retain(|_, v| v.len() <= ntest);
     }
     let mut queue = vec![(0usize, a.len(), 0usize, b.len())];
     let mut blocks: Vec<(usize, usize, usize)> = Vec::new();
@@ -192,7 +202,25 @@ fn opcodes(a: &[String], b: &[String]) -> Vec<(&'static str, usize, usize, usize
         merged.push((i, j, k));
     }
     merged.push((a.len(), b.len(), 0));
+    merged
+}
 
+/// `autojunk=False`（`sep compare` 口径，与 `compare.py` 一致）。
+pub(crate) fn matching_blocks(a: &[String], b: &[String]) -> Vec<(usize, usize, usize)> {
+    matching_blocks_impl(a, b, false)
+}
+
+/// `autojunk=True`（Python `SequenceMatcher` 默认，`mech_audit` 口径）。
+pub(crate) fn matching_blocks_autojunk(
+    a: &[String],
+    b: &[String],
+) -> Vec<(usize, usize, usize)> {
+    matching_blocks_impl(a, b, true)
+}
+
+fn opcodes_from(
+    merged: Vec<(usize, usize, usize)>,
+) -> Vec<(&'static str, usize, usize, usize, usize)> {
     let mut out = Vec::new();
     let (mut i, mut j) = (0usize, 0usize);
     for (ai, bj, size) in merged {
@@ -212,6 +240,19 @@ fn opcodes(a: &[String], b: &[String]) -> Vec<(&'static str, usize, usize, usize
         j = bj + size;
     }
     out
+}
+
+/// Python `difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes()` 的等价实现。
+pub(crate) fn opcodes(a: &[String], b: &[String]) -> Vec<(&'static str, usize, usize, usize, usize)> {
+    opcodes_from(matching_blocks(a, b))
+}
+
+/// 同 `opcodes`，但按 Python 默认 `autojunk=True`（`mech_audit` 用）。
+pub(crate) fn opcodes_autojunk(
+    a: &[String],
+    b: &[String],
+) -> Vec<(&'static str, usize, usize, usize, usize)> {
+    opcodes_from(matching_blocks_autojunk(a, b))
 }
 
 fn excerpt(s: &str, n: usize) -> String {

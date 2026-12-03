@@ -27,6 +27,7 @@ mod http;
 mod journal;
 mod journal_migrate;
 mod journal_view;
+mod mech_audit;
 mod parser;
 mod patch_pool;
 mod progress;
@@ -252,6 +253,16 @@ pub enum Command {
         all: bool,
         #[arg(long)]
         gate: bool,
+        #[arg(long)]
+        out: Option<String>,
+    },
+    /// 机械替换回溯审计（T038）
+    MechAudit {
+        slugs: Vec<String>,
+        #[arg(long, default_value = "")]
+        since: String,
+        #[arg(long, default_value = "")]
+        marker: String,
         #[arg(long)]
         out: Option<String>,
     },
@@ -939,6 +950,12 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             gate,
             out,
         } => qchain::run(root, &paths, all, gate, out.as_deref()),
+        Command::MechAudit {
+            slugs,
+            since,
+            marker,
+            out,
+        } => mech_audit::run(root, &slugs, &since, &marker, out.as_deref()),
         Command::DriftScan {
             limit,
             only,

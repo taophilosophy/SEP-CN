@@ -1,6 +1,6 @@
 {
  "schema": "sep-cn-tool-inventory/1",
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
   "total": 196,
@@ -10,14 +10,14 @@
   "rust": {
    "retire": 11,
    "partial": 7,
-   "missing": 38,
-   "ported": 56
+   "missing": 36,
+   "ported": 58
   },
   "batch": {
    "T041": 1,
    "T039": 5,
-   "T035": 38,
-   "T038": 6,
+   "T035": 37,
+   "T038": 7,
    "T036": 15,
    "T031": 11,
    "T033": 11,
@@ -448,9 +448,9 @@
    "purpose": "段落级变更比较（spec 001 US-3，用户 2026-10-27 指令实现）。",
    "chain": "1.3",
    "batch": "T034",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "段落级变更比较"
+   "notes": "段落级变更比较；已迁 sep compare（2026-12-03 清单修正，原漏记）"
   },
   {
    "path": "tools/compose_from_ledger.py",
@@ -678,10 +678,10 @@
    "path": "tools/mech_audit.py",
    "purpose": "机械替换回溯审计器（自 specs/015 破折号线工具泛化，specs/031 FR-3）。",
    "chain": "check",
-   "batch": "T035",
-   "rust": "missing",
+   "batch": "T038",
+   "rust": "ported",
    "deps": [],
-   "notes": "机械替换回溯"
+   "notes": "机械替换回溯；已迁 sep mech-audit（zh/ 优先修正、autojunk=True、13 单测，2026-12-03）"
   },
   {
    "path": "tools/migrate_exec.py",
@@ -1458,9 +1458,9 @@
    "purpose": "单元测试：tests/test_mech_audit.py",
    "chain": "test",
    "batch": "T040",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "迁 cargo test 或黄金 runner"
+   "notes": "13 单测已迁 mech_audit.rs；Python 文件待 T041 删"
   },
   {
    "path": "tools/tests/test_model_registry.py",

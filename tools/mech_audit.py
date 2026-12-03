@@ -89,6 +89,11 @@ def audit(slug, since="", marker=""):
     """单篇审计：返回 spots 列表（字段与 specs/015 原器同构）。"""
     spots = []
     files = git("ls-files", f"**/{slug}.md").strip().splitlines()
+    # 2026-11-27 S16 互换 en/yuanwen 后，git 先返回 en/<x>/<slug>.md；本器审的是中文词条，
+    # 必须优先 zh/，否则恒审英文镜像（单条初始提交）而恒得 0 候选（2026-12-03 修）。
+    zh_files = [f for f in files if f.startswith("zh/")]
+    if zh_files:
+        files = zh_files
     if not files:
         print(f"!! {slug}: 未找到词条文件")
         return spots
@@ -160,7 +165,8 @@ def main(argv=None):
         spots.extend(audit(slug, since=since, marker=marker))
 
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(spots, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    # 显式 LF：Windows 默认文本模式写 CRLF，与仓内 UTF-8/LF 口径及 Rust 版不一致。
+    out.write_text(json.dumps(spots, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
     c = Counter((s["slug"], s["cat"]) for s in spots)
     for slug in slugs:
