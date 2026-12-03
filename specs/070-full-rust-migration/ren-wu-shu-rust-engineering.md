@@ -1,7 +1,7 @@
 # 任务书：Rust 工程治理、缓存／构建／清理与全面 Rust 化
 
 - 出单：2026-12-03（用户指令）
-- 状态：**任务书草案，暂不执行**；Q1 已裁 **A**、Q2 已裁 **B**、Q3 已裁 **A**、Q4 已裁 **C**（2026-12-03），Q5–Q8 待裁
+- 状态：**任务书草案，暂不执行**；Q1 已裁 **A**、Q2 已裁 **B**、Q3 已裁 **A**、Q4 已裁 **C**、Q5 已裁 **C**（2026-12-03），Q6–Q8 待裁
 - 裁定台账：`results/w6-rulings.md`（逐项记录，只记裁定不执行）
 - 依据：用户 2026-12-03 指令——① 全面优化 Rust 项目结构与工程管理，符合开源／行业／软件工程／国家与国际标准及最佳实践，重点缓存、构建（依赖与产物）、垃圾清理，明确目标／范围／验收，重审既往全部相关内容；② 除 CI 必要第三方工具外，本地长期脚本与 CI 全面 Rust 化；③ 仅修订任务书，暂不执行；实施前有歧义逐个提问
 - 上位：宪法、`rules/`、ADR-0039（知难行易五机制）、ADR-0102（全量 Rust）、ADR-0104（缓存治理）、ADR-0107（CI 全 Rust）
@@ -17,7 +17,7 @@
 ### 0.2 目标
 
 1. **结构可演进**：明确 workspace／crate／lib＋bin／模块边界与公共 API，消除 `main.rs` 单文件承载全部命令的结构性耦合；开源治理文件齐备，社区健康度可度量。
-2. **构建可复现**：工具链、依赖、profile、锁文件、特性、目标三元组全部显式；cold／warm 构建时间、二进制体积、目标目录体积有基线、预算与回归门；release 产物可复现、可追溯。
+2. **构建可复现（Q5 裁 C：滚动 stable，不钉版本）**：依赖、profile、锁文件、特性、目标三元组显式；工具链按 release 记录 `rustc -V`；**同一 rustc 版本内**两次净构可复现，跨版本不承诺；cold／warm 构建时间、二进制体积、目标目录体积有基线、预算与回归门；release 产物可追溯。
 3. **缓存可治理**：本地与 CI 缓存有分类、白名单、键设计、失效条件、体积预算、命中率与冷构建复验；禁止整仓 `target` 入 CI 缓存；缓存不得成为“绿在缓存、红在净构”的假绿来源。
 4. **产物与垃圾可清理**：编译产物、测试产物、运行报告、会话草稿、工具缓存、站点缓存、Python 缓存、密钥材料分类管理；默认干跑、显式删除、保护件不可越界、保留期与预算可审计。
 5. **全面 Rust 化**：`rules/05/tools.md` 登记的非废弃长期工具、CI 直接调用的脚本、CI 门禁与巡检全部由 `sep` 承担；除白名单第三方工具（Q2 已裁 B：仅格式／分析／PDF 三类）外，工作流中无 `setup-python`、无 `python tools/`、无内联 Python。
@@ -37,7 +37,7 @@
 | 维度 | 判据（二值） |
 | ---- | ---- |
 | 结构 | `cargo metadata --no-deps` 能列 workspace／crate；`main.rs` 不再承载全部命令注册；`cargo build/test/clippy/fmt --check/doc` 全绿 |
-| 构建 | 两次净构产物 SHA-256 相同（或非确定性逐项登记）；cold／warm 构建时间与二进制体积在预算内；`cargo tree -d` 为空或白名单登记 |
+| 构建 | 同一 rustc 版本下两次净构产物 SHA-256 相同（跨版本不承诺；非确定性逐项登记）；cold／warm 构建时间与二进制体积在预算内；`cargo tree -d` 为空或白名单登记 |
 | 依赖 | `cargo deny check` 全绿；无 yanked／advisory；许可证全在白名单；新增依赖有 `DEPENDENCIES.md` 理由与替代方案 |
 | 缓存 | 本地／CI 缓存分类表 100% 覆盖；CI 缓存键含 OS＋工具链＋锁文件＋profile；命中率与体积有报告；净构复验通过 |
 | 清理 | `sep clean --cache --json` 覆盖全部缓存类；默认干跑；保护件 0 误删；预算超限可红；`check junk` 绿 |
@@ -181,9 +181,9 @@
 ### T065 构建、依赖与发布治理
 
 - **目标**：构建可复现、依赖可追溯、发布可验证、体积可控制。
-- **范围**：`Cargo.toml`／`Cargo.lock`／`rust-toolchain.toml`／`deny.toml`／`rust.yml`／发布流程。
+- **范围**：`Cargo.toml`／`Cargo.lock`／`rust-toolchain.toml`／`deny.toml`／`rust.yml`／`SUPPLY-CHAIN.md`／发布流程。
 - **任务**：
-  1. 工具链与 MSRV：edition 2024；`rust-version` 与 CI 钉版一致；评估 1.100 是否必要，给出 MSRV 策略（固定 vs 滚动）。
+  1. 工具链与 MSRV（**Q5 已裁 C**）：edition 2024；**滚动最新 stable，不钉版本，不承诺 MSRV**；`rust-toolchain.toml` 改 `channel = "stable"` 或移除；CI 用 latest stable；release 记录 `rustc -V`；可复现口径限定“同一 rustc 版本内两次净构”。
   2. 构建配置：workspace `[workspace.lints]`、`[workspace.dependencies]`、`[profile.release]`（LTO／codegen-units／strip／panic）、`[profile.dev]`；`cargo fmt --check`、`cargo clippy -D warnings -D unsafe_code`、`cargo doc` 入 CI。
   3. 依赖治理：`DEPENDENCIES.md` 逐项用途／许可证／替代方案／体积／MSRV；`cargo tree -d` 清零或白名单；`cargo deny` 收紧（`multiple-versions`、`bans`、`sources`）；`cargo machete`／`cargo shear` 查未用依赖；锁文件升级策略。
   4. 可复现：`--locked`、`--remap-path-prefix`、`SOURCE_DATE_EPOCH`、strip；两次净构 SHA-256 比对；非确定性逐项登记。
@@ -291,7 +291,7 @@
 
 | 环节 | 目标 | 验收 |
 | ---- | ---- | ---- |
-| 工具链 | 单一钉版；MSRV 策略明文 | `rustc -V`＝`rust-toolchain.toml`；CI 与本地一致 |
+| 工具链 | Q5 裁 C：滚动 latest stable，不钉版本；release 记录 `rustc -V`；不承诺 MSRV | CI 与本地同版本；release note 有 `rustc -V`；跨版本不承诺字节一致 |
 | 依赖 | 直接依赖有理由；传递依赖无重复／无漏洞／许可证合规 | `DEPENDENCIES.md` 100%；`cargo deny` 绿；`cargo tree -d` 空或白名单 |
 | 锁文件 | 入库、`--locked`、升级独立提交 | `Cargo.lock` 变更单独 commit；CI `--locked` |
 | Profile | release 体积／性能平衡；dev 可调试 | `cargo bloat` 基线；二进制 ≤10 MB；`panic=abort` 保留 |
@@ -378,7 +378,7 @@
 | Q2 | CI 必要第三方白名单 | 见 §7.2；可增删 | **已裁 B（2026-12-03）**：仅格式／分析／PDF 三类；Auto-Assign／平台 action 不计入；cargo-deny 直跑 | 决定 T069 验收口径 |
 | Q3 | “符合标准”口径 | 对标＋条款映射＋证据；或认证 | **已裁 A（2026-12-03）**：条款级对标，不认证；矩阵逐条给证据与偏离 | 决定 T063 交付形态 |
 | Q4 | 项目结构 | 单 crate；workspace＋单 crate；workspace＋lib＋bin | **已裁 C（2026-12-03）**：workspace＋lib＋bin，分 C1（workspace）／C2（lib＋bin）两步 | 决定 T064 改动面；C2 前并行仍受 `main.rs` 单点限制 |
-| Q5 | MSRV／工具链 | 保持 1.100；或降至 edition 2024 最低 1.85 | **先审计，默认保持 1.100** | 决定依赖与 CI 兼容面 |
+| Q5 | MSRV／工具链 | 保持 1.100；或降至 edition 2024 最低 1.85；或滚动 latest stable | **已裁 C（2026-12-03）**：滚动 latest stable，不钉版本、不承诺 MSRV；可复现限同一 rustc 版本 | 决定 T065 工具链与 CI；跨版本不承诺字节一致 |
 | Q6 | SBOM／签名 | SPDX 3.0 或 CycloneDX 1.7；GitHub attestation 或 Sigstore | **CycloneDX＋GitHub attestation＋SHA-256** | 决定 T065 发布链 |
 | Q7 | 预算数值 | target 3 GB／CI 5 GB／.mimosa 1 GB／script 500 MB／state 500 MB／二进制 10 MB | **按此试运行一季再调** | 决定 T066／T067 红线和清理频率 |
 | Q8 | 第三方 Rust 工具 | 允许 sccache／nextest／llvm-cov／zizmor／cargo-cyclonedx 等 | **允许作构建／测试／审计工具，须钉版＋理由＋可替换** | 决定 T065／T069 工具面 |
