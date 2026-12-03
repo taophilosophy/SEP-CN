@@ -1,7 +1,7 @@
 {
  "schema": "sep-cn-standards/2",
  "date": "2026-12-03",
- "note": "双层登记：cited＝引用事实（标准号/版本状态/落点/来源/检索日）；adopted＝采纳三元组（承接规则与工具）；deviations＝合法偏离；not_adopted＝明确不采纳。README 标准表由 tools/standards_table.py 从 cited 生成（标记区间）。V5 校验 rules 正文引用可解析。",
+ "note": "双层登记：cited＝引用事实（标准号/版本状态/落点/来源/检索日）；adopted＝采纳三元组（承接规则与工具）；deviations＝合法偏离；not_adopted＝明确不采纳。README 标准表由 sep check standards-table --write 从 cited 生成（标记区间）。V5 校验 rules 正文引用可解析。2026-12-03 起增‘软件工程’‘供应链安全’两类，当前映射 cited 层（候选），adopted 待 T070 条款落地。",
  "categories": {
   "翻译质量": [
    "S01",
@@ -35,6 +35,34 @@
   ],
   "术语": [
    "S18"
+  ],
+  "软件工程": [
+   "C70",
+   "C71",
+   "C72",
+   "C73",
+   "C74",
+   "C75",
+   "C76",
+   "C77",
+   "C81",
+   "C82",
+   "C83",
+   "C91"
+  ],
+  "供应链安全": [
+   "C68",
+   "C69",
+   "C78",
+   "C79",
+   "C80",
+   "C84",
+   "C85",
+   "C86",
+   "C87",
+   "C88",
+   "C89",
+   "C90"
   ]
  },
  "cited": [
@@ -920,6 +948,292 @@
    "owner": "sep-core/SUPPLY-CHAIN.md（T065 转正）",
    "source": "iso.org/standard/81870.html",
    "checked": "2026-12-03"
+  },
+  {
+   "id": "C70",
+   "std": "ISO/IEC 25010:2023",
+   "std_key": [
+    "ISO/IEC 25010"
+   ],
+   "title": "系统与软件质量模型",
+   "status": "现行（Ed.2，2023-11，60.60；仅工具质量域）",
+   "domain": "软件工程",
+   "owner": "rules/10-standards-clauses.md（T070 迁 rules/05/rust-engineering.md）",
+   "source": "iso.org/standard/78176.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C71",
+   "std": "ISO/IEC 25040:2024",
+   "std_key": [
+    "ISO/IEC 25040"
+   ],
+   "title": "系统与软件质量评价框架",
+   "status": "现行（Ed.2，2024-09；2011 版已撤销 95.99）",
+   "domain": "软件工程",
+   "owner": "rules/09-process-standard.md",
+   "source": "iso.org/standard/83467.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C72",
+   "std": "ISO/IEC/IEEE 29119-1:2022",
+   "std_key": [
+    "ISO/IEC/IEEE 29119-1"
+   ],
+   "title": "软件测试——第 1 部分：概念与定义",
+   "status": "现行（Ed.2，2022）",
+   "domain": "软件工程",
+   "owner": "rules/09-process-standard.md",
+   "source": "iso.org/standard/81291.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C73",
+   "std": "ISO/IEC/IEEE 29119-2:2021",
+   "std_key": [
+    "ISO/IEC/IEEE 29119-2"
+   ],
+   "title": "软件测试——第 2 部分：测试过程",
+   "status": "现行（Ed.2，2021）",
+   "domain": "软件工程",
+   "owner": "rules/09-process-standard.md",
+   "source": "iso.org/standard/79428.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C74",
+   "std": "ISO/IEC/IEEE 29119-3:2021",
+   "std_key": [
+    "ISO/IEC/IEEE 29119-3"
+   ],
+   "title": "软件测试——第 3 部分：测试文档",
+   "status": "现行（Ed.2，2021）",
+   "domain": "软件工程",
+   "owner": "rules/09-process-standard.md",
+   "source": "iso.org/standard/79429.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C75",
+   "std": "ISO/IEC/IEEE 29119-4:2021",
+   "std_key": [
+    "ISO/IEC/IEEE 29119-4"
+   ],
+   "title": "软件测试——第 4 部分：测试技术",
+   "status": "现行（Ed.2，2021）",
+   "domain": "软件工程",
+   "owner": "rules/09-process-standard.md",
+   "source": "iso.org/standard/79430.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C76",
+   "std": "ISO/IEC/IEEE 29119-5:2024",
+   "std_key": [
+    "ISO/IEC/IEEE 29119-5"
+   ],
+   "title": "软件测试——第 5 部分：关键字驱动测试",
+   "status": "现行（Ed.2，2024）",
+   "domain": "软件工程",
+   "owner": "rules/09-process-standard.md",
+   "source": "iso.org/standard/87233.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C77",
+   "std": "ISO/IEC 5055:2021",
+   "std_key": [
+    "ISO/IEC 5055"
+   ],
+   "title": "系统与软件质量——自动源码质量度量",
+   "status": "现行（Ed.1，2021-03）",
+   "domain": "软件工程",
+   "owner": "rules/10-standards-clauses.md",
+   "source": "iso.org/standard/80623.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C78",
+   "std": "ISO/IEC 27001:2022",
+   "std_key": [
+    "ISO/IEC 27001"
+   ],
+   "title": "信息安全、网络安全与隐私保护——信息安全管理体系要求",
+   "status": "现行（2022；含 Amd 1:2024；参考，不认证）",
+   "domain": "供应链安全",
+   "owner": ".github/SECURITY.md",
+   "source": "iso.org/standard/27001.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C79",
+   "std": "ISO/IEC 27002:2022",
+   "std_key": [
+    "ISO/IEC 27002"
+   ],
+   "title": "信息安全、网络安全与隐私保护——信息安全控制",
+   "status": "现行（Ed.3，2022；参考，不认证）",
+   "domain": "供应链安全",
+   "owner": ".github/SECURITY.md",
+   "source": "iso.org/standard/75652.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C80",
+   "std": "ISO/IEC 5230:2020",
+   "std_key": [
+    "ISO/IEC 5230"
+   ],
+   "title": "信息技术——OpenChain 许可合规规范",
+   "status": "现行（Ed.1，2020-12）",
+   "domain": "供应链安全",
+   "owner": "rules/06-governance.md",
+   "source": "iso.org/standard/81039.html",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C81",
+   "std": "GB/T 8567-2006",
+   "std_key": [
+    "GB/T 8567"
+   ],
+   "title": "计算机软件文档编制规范",
+   "status": "现行（2006-07-01 实施）",
+   "domain": "软件工程",
+   "owner": "rules/10-standards-clauses.md",
+   "source": "std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7FDE1D3A7E05397BE0A0AB82A",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C82",
+   "std": "GB/T 25000.51-2016",
+   "std_key": [
+    "GB/T 25000.51"
+   ],
+   "title": "系统与软件工程——系统与软件质量要求和评价（SQuaRE）——第 51 部分：就绪可用软件产品（RUSP）的质量要求和测试细则",
+   "status": "现行（2016；采 ISO/IEC 25051:2014）",
+   "domain": "软件工程",
+   "owner": "rules/10-standards-clauses.md",
+   "source": "std.samr.gov.cn/gb/search/gbDetailed?id=71F772D816A4D3A7E05397BE0A0AB82A",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C83",
+   "std": "GB/T 38674-2020",
+   "std_key": [
+    "GB/T 38674"
+   ],
+   "title": "信息安全技术——应用软件安全编程指南",
+   "status": "现行（2020；2025-12-08 复审，结论待核）",
+   "domain": "软件工程",
+   "owner": "rules/10-standards-clauses.md",
+   "source": "std.samr.gov.cn/gb/search/gbDetailed?id=A47A713B764A14ABE05397BE0A0ABB25",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C84",
+   "std": "SLSA v1.0",
+   "std_key": [
+    "SLSA v1.0"
+   ],
+   "title": "Supply-chain Levels for Software Artifacts v1.0",
+   "status": "行业框架（2023-04-19 稳定；非 ISO/GB 标准）",
+   "domain": "供应链安全",
+   "owner": "sep-core/SUPPLY-CHAIN.md",
+   "source": "slsa.dev/spec/v1.0/",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C85",
+   "std": "NIST SP 800-218",
+   "std_key": [
+    "NIST SP 800-218"
+   ],
+   "title": "Secure Software Development Framework (SSDF) v1.1",
+   "status": "行业框架（2022-02 终稿；v1.2 草案待核；非 ISO/GB 标准）",
+   "domain": "供应链安全",
+   "owner": ".github/SECURITY.md",
+   "source": "csrc.nist.gov/pubs/sp/800/218/final",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C86",
+   "std": "OpenSSF Scorecard",
+   "std_key": [
+    "OpenSSF Scorecard"
+   ],
+   "title": "OpenSSF Scorecard",
+   "status": "行业工具（持续更新，无固定版；非 ISO/GB 标准）",
+   "domain": "供应链安全",
+   "owner": "rules/06-governance.md",
+   "source": "github.com/ossf/scorecard",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C87",
+   "std": "REUSE 3.3",
+   "std_key": [
+    "REUSE 3.3"
+   ],
+   "title": "REUSE Specification 3.3",
+   "status": "行业规范（2024-11-14；非 ISO/GB 标准）",
+   "domain": "供应链安全",
+   "owner": "rules/06-governance.md",
+   "source": "reuse.software/spec-3.3/",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C88",
+   "std": "SemVer 2.0.0",
+   "std_key": [
+    "SemVer 2.0.0"
+   ],
+   "title": "Semantic Versioning 2.0.0",
+   "status": "行业规范（非 ISO/GB 标准）",
+   "domain": "供应链安全",
+   "owner": "rules/06-governance.md",
+   "source": "semver.org",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C89",
+   "std": "Keep a Changelog 1.1.0",
+   "std_key": [
+    "Keep a Changelog 1.1.0"
+   ],
+   "title": "Keep a Changelog 1.1.0",
+   "status": "行业规范（非 ISO/GB 标准）",
+   "domain": "供应链安全",
+   "owner": "rules/06-governance.md",
+   "source": "keepachangelog.com/en/1.1.0/",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C90",
+   "std": "Conventional Commits 1.0.0",
+   "std_key": [
+    "Conventional Commits 1.0.0"
+   ],
+   "title": "Conventional Commits 1.0.0",
+   "status": "行业规范（非 ISO/GB 标准；与现行中文一行提交并存，不强制改写历史）",
+   "domain": "供应链安全",
+   "owner": "rules/06-governance.md",
+   "source": "conventionalcommits.org/en/v1.0.0/",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "C91",
+   "std": "ISO/IEC 25051:2014",
+   "std_key": [
+    "ISO/IEC 25051"
+   ],
+   "title": "系统与软件质量要求和评价（SQuaRE）——就绪可用软件产品（RUSP）的质量要求与测试说明",
+   "status": "现行（Ed.2，2014-02；被 GB/T 25000.51-2016 采用）",
+   "domain": "软件工程",
+   "owner": "rules/10-standards-clauses.md",
+   "source": "iso.org/standard/61579.html",
+   "checked": "2026-12-03"
   }
  ],
  "adopted": [
@@ -1185,7 +1499,11 @@
   },
   {
    "std": "ISO/IEC 25010:2023",
-   "reason": "第 2 版九特性，适用于 ICT／软件产品质量，不是译文质量模型；功能适合性不得等同译文准确性，亦不得据此声称译文符合 25010。裁定不直接适用、不纳登，仅可作工具产品质量或类比分类（064 spec §2.5／G12；官方页 https://www.iso.org/standard/78176.html；检索日 2026-11-27）"
+   "reason": "第 2 版九特性，适用于 ICT／软件产品质量，不是译文质量模型；功能适合性不得等同译文准确性，亦不得据此声称译文符合 25010。裁定不直接适用于译文质量；070 W6 T063 限定仅用于 sep-core 工具质量（064 spec §2.5／G12；官方页 https://www.iso.org/standard/78176.html；检索日 2026-11-27）"
+  },
+  {
+   "std": "GB/T 22239-2019",
+   "reason": "网络安全等级保护基本要求；本项目为静态站＋CLI，不是境内定级对象，不参与定级备案与等级保护测评，不声称等级保护合规"
   }
  ]
 }

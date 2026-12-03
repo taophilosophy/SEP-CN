@@ -123,6 +123,28 @@
 | 索引 | ISO 999:1996 | 现行（ISO/FDIS 999 在研，发布后重评） | rules/04 |
 | 供应链安全 | SPDX 3.0.1 | 现行（2024-12 维护版；ISO/IEC 5962:2021 对应 SPDX 2.2.1；SPDX 3.0.x 非 ISO 编号） | sep-core/SUPPLY-CHAIN.md（T065 转正）；rules/05/rust-engineering.md（T070 建） |
 | 供应链安全 | ISO/IEC 5962:2021 | 现行（2021；对应 SPDX 2.2.1；Ed.2 对应 SPDX 3.0，2026-12 处 60.00 付印） | sep-core/SUPPLY-CHAIN.md（T065 转正） |
+| 软件工程 | ISO/IEC 25010:2023 | 现行（Ed.2，2023-11，60.60；仅工具质量域） | rules/10-standards-clauses.md（T070 迁 rules/05/rust-engineering.md） |
+| 软件工程 | ISO/IEC 25040:2024 | 现行（Ed.2，2024-09；2011 版已撤销 95.99） | rules/09-process-standard.md |
+| 软件工程 | ISO/IEC/IEEE 29119-1:2022 | 现行（Ed.2，2022） | rules/09-process-standard.md |
+| 软件工程 | ISO/IEC/IEEE 29119-2:2021 | 现行（Ed.2，2021） | rules/09-process-standard.md |
+| 软件工程 | ISO/IEC/IEEE 29119-3:2021 | 现行（Ed.2，2021） | rules/09-process-standard.md |
+| 软件工程 | ISO/IEC/IEEE 29119-4:2021 | 现行（Ed.2，2021） | rules/09-process-standard.md |
+| 软件工程 | ISO/IEC/IEEE 29119-5:2024 | 现行（Ed.2，2024） | rules/09-process-standard.md |
+| 软件工程 | ISO/IEC 5055:2021 | 现行（Ed.1，2021-03） | rules/10-standards-clauses.md |
+| 供应链安全 | ISO/IEC 27001:2022 | 现行（2022；含 Amd 1:2024；参考，不认证） | .github/SECURITY.md |
+| 供应链安全 | ISO/IEC 27002:2022 | 现行（Ed.3，2022；参考，不认证） | .github/SECURITY.md |
+| 供应链安全 | ISO/IEC 5230:2020 | 现行（Ed.1，2020-12） | rules/06-governance.md |
+| 软件工程 | GB/T 8567-2006 | 现行（2006-07-01 实施） | rules/10-standards-clauses.md |
+| 软件工程 | GB/T 25000.51-2016 | 现行（2016；采 ISO/IEC 25051:2014） | rules/10-standards-clauses.md |
+| 软件工程 | GB/T 38674-2020 | 现行（2020；2025-12-08 复审，结论待核） | rules/10-standards-clauses.md |
+| 供应链安全 | SLSA v1.0 | 行业框架（2023-04-19 稳定；非 ISO/GB 标准） | sep-core/SUPPLY-CHAIN.md |
+| 供应链安全 | NIST SP 800-218 | 行业框架（2022-02 终稿；v1.2 草案待核；非 ISO/GB 标准） | .github/SECURITY.md |
+| 供应链安全 | OpenSSF Scorecard | 行业工具（持续更新，无固定版；非 ISO/GB 标准） | rules/06-governance.md |
+| 供应链安全 | REUSE 3.3 | 行业规范（2024-11-14；非 ISO/GB 标准） | rules/06-governance.md |
+| 供应链安全 | SemVer 2.0.0 | 行业规范（非 ISO/GB 标准） | rules/06-governance.md |
+| 供应链安全 | Keep a Changelog 1.1.0 | 行业规范（非 ISO/GB 标准） | rules/06-governance.md |
+| 供应链安全 | Conventional Commits 1.0.0 | 行业规范（非 ISO/GB 标准；与现行中文一行提交并存，不强制改写历史） | rules/06-governance.md |
+| 软件工程 | ISO/IEC 25051:2014 | 现行（Ed.2，2014-02；被 GB/T 25000.51-2016 采用） | rules/10-standards-clauses.md |
 <!-- standards:end -->
 
 **偏离登记**（单一事实源 `rules/standards.json` 的 `deviations`）：①引号与西文/数字间保留半角空格（偏离 CY/T 154-2017 8.2）；②着重号以加粗替代、中文不用斜体；③参考文献骨架、数学定界符与单位照录（豁免 GB/T 7714、GB 3100、GB/T 15834 连接号）；④三审前两审与初译同人的偏离已撤销（ADR-0093：译者≠初审≠复审≠终审，无补偿）；⑤2026-11-25 之前的 journal 与 steps 历史已按用户授权清空（ADR-0082／0084 D4=B，此后恢复只追加）；⑥全项目双审豁免（ADR-0103，2026-12-01）：四审 actor 分离与双评强制取消，单审须记录方法与局限，偏离 ISO 17100 5.3.3／GB/T 19363.1／ISO 5060 §4。
