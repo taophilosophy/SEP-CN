@@ -110,7 +110,7 @@
 - [ ] T065 构建、依赖与发布治理（任务书 §3/T065）：MSRV／edition／profile／workspace lints；`DEPENDENCIES.md`；`cargo deny` 收紧；`fmt`／`doc` 入 CI；两次净构可复现；SBOM＋provenance＋checksum；`cargo bloat` 与体积预算。验收：`fmt`／`clippy`／`test`／`deny`／`doc` 全绿；`cargo tree -d` 空或白名单；release 附件齐全；两次净构一致；二进制 ≤10 MB（Q7 待裁）。
 - [ ] T066 缓存治理二期（任务书 §3/T066＋§4）：缓存分类表；CI 键含 OS＋工具链＋`Cargo.lock`＋profile／target；命中率／体积／恢复时长报告；每周净构复验；本地／CI 预算。验收：分类 100%；键四要素齐备；命中率 ≥80%；`target` ≤3 GB、CI 缓存 ≤5 GB；连续 4 周净构通过；禁整仓 target。
 - [ ] T067 编译产物与垃圾清理二期（任务书 §3/T067＋§6）：产物／垃圾分类与保留期；扩展 `sep clean --cache` 覆盖 `script/`／`state/`／站点产物；预算与超限；保护件／符号链接／越界拒绝；与 `check junk` 对齐。验收：报告覆盖 100%；默认干跑；`--go` 幂等；0 误删；磁盘 ≤4 GB；`check junk`＋`clean --check --strict` 双绿。
-- [ ] T068 本地长期脚本全面 Rust 化（任务书 §3/T068＋§7.1）：Tier A（登记表）＋Tier B（CI 调用）全迁；Tier C（`specs/**/bin` 一次性）分类留档；Tier D（`script/`）清理；含 T039／T031／T034／T056／T040；删 `pyproject.toml`／`uv.lock`／`tools/__init__.py`。验收：Tier A＋B Python 计数 0；`git ls-files 'tools/*.py'` 为空；25 门全 Rust；文档无 `python tools/`（Tier A／B 面）。
+- [ ] T068 本地长期脚本全面 Rust 化（任务书 §3/T068＋§7.1；Q1 已裁 A）：Tier A（登记表）＋Tier B（CI 调用）全迁；Tier C（`specs/**/bin` 一次性）分类留档；Tier D（`script/`）清理；含 T039／T031／T034／T056／T040；删 `pyproject.toml`／`uv.lock`／`tools/__init__.py`。验收：Tier A＋B Python 计数 0；`git ls-files 'tools/*.py'` 为空；25 门全 Rust；文档无 `python tools/`（Tier A／B 面）。
 - [ ] T069 CI 全面 Rust 化（任务书 §3/T069＋§7.2）：工作流逐项盘点；第三方白名单；`checks.yml` plan 改 `sep check --list-gates --matrix`；`catalog-drift`／`en-roundtrip` 全 `sep`；除 `create-pdf` 外移除 `setup-python`；红项演练。验收：白名单外无 `setup-python`／`python tools/`／内联 Python；25 门全 `sep`；无重复工作流；CI 时长 ≤基线＋20%。
 
 ## 开放项
