@@ -1,7 +1,7 @@
 # 072 — 阅读站迁移至 Zola（Rust 构建器 + Pagefind）
 
 - 编号：`specs/072-zola-site`；立项日期：2026-12-03
-- **状态**：rev 2 草案；方向已获用户确认（Zola／Rust；URL 迁移不在范围；**2026-12-03 用户裁定：不做中英文比较阅读，对照任务撤销**）；试点已跑（4,333 页／15.7–21.5 s／730 MiB／Pagefind 140.6 s）；主题仓 `taophilosophy/zola-sep` 已建并公开；**实施待批准**
+- **状态**：rev 2 草案；方向已获用户确认（Zola／Rust；URL 迁移不在范围；**2026-12-03 用户裁定：不做中英文比较阅读，对照任务撤销**）；试点已跑（4,333 页／15.7–21.5 s／730 MiB／Pagefind 140.6 s）；主题仓 `taophilosophy/zola-sep` 已建并公开；主站已切 Zola 并上线；**实施待批准**
 - 承办：主会话（ADR-0034 主代理单干）
 - 上位：宪法 III（单一事实源）、VI（体例即契约）、VII（知难行易）；`rules/01`、`05`、`08`；ADR-0039（手段试金石）、ADR-0055（构建壳分层）、ADR-0062（`html/` 冻结）
 - 编号说明：`specs/` 现最新为 071（待批准），072 未占用（实测 2026-12-03）
@@ -15,7 +15,7 @@
 
 ### 0.1 目标
 
-1. **换栈**：以 Zola 0.23.6 + Rust 暂存器 + Pagefind 替换 VitePress 2.0 alpha + bun + 四分片构建；目标态 CI 不装 Node/bun。
+1. **换栈**：以 Zola 0.23.6 + Rust 暂存器 + Pagefind 替换 VitePress 2.0 alpha + bun + 四分片构建；CI 用 Bun 编排、Zola 渲染；移除 VitePress 与 npm 链路。
 2. **性能**：4,333 页全量构建 ≤ 2 min，端到端（含 Pagefind）≤ 4 min，峰值 RSS ≤ 1.5 GB；每页运行时 JS ≤ 50 KB（对照现状约 940 KB 原始 JS）；彻底移除全站 hashmap 与 Vue 水合税。
 3. **语义保真**：2,848 条正文相对 `.md` 链接（不含 SUMMARY）全部解析；`^{…}`／`_{…}`、脚注、MathJax、版本钉不丢；`extra.lang` 保留。
 4. **构建治理**：`zh/SUMMARY.md` 仍是唯一目录源，`baseline/entries.json` 仍是版本钉唯一源；暂存树是产物，不入库、不手改。
@@ -39,7 +39,7 @@
 | 版式 | 三件试金石（`en/w/weyl.md`、`zh/h/habermas.md`、`en/a/abduction.md`）的标题、上下标、脚注、公式、参考文献与 VitePress 产物逐节对照无缺项 |
 | 运行时 | 产物无 SPA bundle；主题 JS（MathJax／页脚）单页 gzip ≤ 50 KB；无 `metadata.*.js`、无 `hashmap.json` |
 | 搜索 | Pagefind 中文分词可用；10 个中文术语召回人工判定通过；4,335 页索引 ≤ 240 s（试点 140.6 s） |
-| 工程 | `cargo clippy -- -D warnings` 通过；无 `unsafe`；CI 无 `bun`／`node` 构建步骤；Zola 与 Pagefind 版本、校验和入库 |
+| 工程 | `cargo clippy -- -D warnings` 通过；无 `unsafe`；CI 无 VitePress／npm；Bun 仅用于编排与 Pagefind；Zola 与 Pagefind 版本、校验和入库 |
 
 ### 0.4 作废条件
 
@@ -77,6 +77,7 @@
 | 正文模板 | `skip_content_templating = ["**/*.md"]` | 数学 `{{\cal P}}` 被 Tera 误判；本项目正文不需要 Tera 变量 |
 | 锚点 | `slugify.anchors = "safe"` + 显式 `{#id}` 固化 | 默认 `on` 把中文标题转拼音；`safe` 也不等于 VitePress slug，需逐页固化 |
 | URL | 不做迁移 | 用户明示；旧 `.html` 不保留 |
+| 编排 | Bun + `package.json` scripts | 用户 2026-12-03 指示优先 Bun；Zola/Rust 仍是实际渲染 |
 
 ## 2 架构
 
@@ -128,7 +129,7 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
 | T002 | 链接与锚点：2,848 条正文链接逐条归属；2 条差异定性；标题显式 `{#id}` 固化；`zola check` 接管死链门禁 | 未登记遗留 0；三件试金石深链全通；`zola check` 站内错误 0 |
 | T003 | 主题仓 `zola-sep` + 移植：tokens CSS、页眉页脚、版本钉、脚注编号与文末顺序、MathJax 4.1.3 离线、代码高亮 | 三件试金石与 VitePress 逐节对照无缺项；单页 CSS gzip ≤ 50 KB |
 | T004 | 搜索：Pagefind 扩展版；中文分词；按语言分片并行；排除导航区；召回测试 | 10 个中文术语召回通过；索引耗时与体积入账；预算 ≤ 240 s，端到端 ≤ 4 min |
-| T005 | 门禁与 CI：构建预算、死链、搜索 smoke、无 Node/bun、产物体积、Pages 工作流 | 单作业 CI 绿；超预算即红；`git grep` 无 bun 构建依赖 |
+| T005 | 门禁与 CI：构建预算、死链、搜索 smoke、无 VitePress/npm、产物体积、Pages 工作流 | 单作业 CI 绿；超预算即红；`git grep` 无 bun 构建依赖 |
 | T006 | 构建壳契约：ADR-0055 修订；Zola／Pagefind 二进制钉版与校验和；子模块同步 | 壳仓按新契约构建成功；回滚路径可用 |
 | T007 | 全量 parity 与回滚：VitePress 并行保留；全量逐节抽样；切换与回滚演练 | 全量抽样通过；回滚 ≤ 10 min；用户批准后才删 VitePress |
 

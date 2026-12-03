@@ -1,6 +1,6 @@
 # 贡献指南
 
-本项目是《斯坦福哲学百科全书》（Stanford Encyclopedia of Philosophy）的简体中文翻译，基于 GitBook 发布、辅以本地 VitePress 双语阅读站。贡献前请先读：
+本项目是《斯坦福哲学百科全书》（Stanford Encyclopedia of Philosophy）的简体中文翻译，基于 GitBook 发布、辅以 Zola 阅读站。贡献前请先读：
 
 * [AGENTS.md](AGENTS.md) —— AI 代理入口与规范层级
 * [规则目录](rules/README.md) —— 仓库结构、编写体例、术语、翻译流程、CI、治理
