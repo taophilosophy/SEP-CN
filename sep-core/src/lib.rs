@@ -34,6 +34,7 @@ mod progress;
 mod qa_sample;
 mod qchain;
 mod rebuild_catalog;
+mod registry_azsort;
 mod replay_state;
 mod specs_index;
 mod stage_of;
@@ -352,6 +353,23 @@ pub enum Command {
     Termbase {
         #[command(subcommand)]
         command: termbase::TermbaseCommand,
+    },
+    /// 登记册维护（T068）
+    Registry {
+        #[command(subcommand)]
+        command: RegistryCommand,
+    },
+}
+
+#[derive(Debug, Subcommand)]
+pub enum RegistryCommand {
+    /// A–Z 分节重排（默认干跑；`--apply` 写回）
+    Azsort {
+        paths: Vec<String>,
+        #[arg(long)]
+        apply: bool,
+        #[arg(long = "allow-dirty")]
+        allow_dirty: bool,
     },
 }
 
@@ -1155,6 +1173,13 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::Summary { write } => yuanwen::write_summary(root, write),
         },
         Command::Termbase { command } => termbase::run(root, command),
+        Command::Registry { command } => match command {
+            RegistryCommand::Azsort {
+                paths,
+                apply,
+                allow_dirty,
+            } => registry_azsort::run(root, &paths, apply, allow_dirty),
+        },
         Command::Check {
             all,
             full,

@@ -53,6 +53,90 @@ pub fn fold_variants(text: &str) -> (String, String, String) {
     (norm_key_quote(text), norm_key(text), fold_nfd(text))
 }
 
+/// 前置装饰符（与 `tools/register_lib.py` 的 DECOR 同集）：书名号/引号/括号/
+/// 星号/反引号/转写修饰符等；分节时逐个剥离并去掉紧随空白。
+fn is_decor(c: char) -> bool {
+    "《》〈〉「」『』“”‘’\"'`*\\_~([{（【［〔 \t\u{02bf}\u{02be}\u{02bb}\u{02bc}\u{2018}\u{2019}\u{0060}".contains(c)
+}
+
+fn fold_char(c: char) -> Option<&'static str> {
+    Some(match c {
+        'Ł' => "L",
+        'ł' => "l",
+        'Ø' => "O",
+        'ø' => "o",
+        'Đ' => "D",
+        'đ' => "d",
+        'Æ' => "A",
+        'æ' => "a",
+        'Œ' => "O",
+        'œ' => "o",
+        'ß' => "S",
+        'Þ' => "T",
+        'þ' => "t",
+        'Ð' => "D",
+        'ð' => "d",
+        'ı' => "i",
+        _ => return None,
+    })
+}
+
+fn greek_bucket(c: char) -> Option<&'static str> {
+    Some(match c {
+        'α' => "A",
+        'β' => "B",
+        'γ' => "G",
+        'δ' => "D",
+        'ε' => "E",
+        'ζ' => "Z",
+        'η' => "E",
+        'θ' => "T",
+        'ι' => "I",
+        'κ' => "K",
+        'λ' => "L",
+        'μ' => "M",
+        'ν' => "N",
+        'ξ' => "X",
+        'ο' => "O",
+        'π' => "P",
+        'ρ' => "R",
+        'σ' => "S",
+        'ς' => "S",
+        'τ' => "T",
+        'υ' => "U",
+        'φ' => "F",
+        'χ' => "C",
+        'ψ' => "Y",
+        'ω' => "O",
+        _ => return None,
+    })
+}
+
+/// 首字母分节桶：A–Z 或 `#`（registry_azsort 分节；与 Python `bucket_of` 等价）。
+pub fn bucket_of(key: &str) -> char {
+    let mut s = key.trim();
+    while let Some(c) = s.chars().next() {
+        if !is_decor(c) {
+            break;
+        }
+        s = s[c.len_utf8()..].trim_start();
+    }
+    let Some(c) = s.chars().next() else {
+        return '#';
+    };
+    let base = c.to_string().nfd().next().unwrap_or(c);
+    if base.is_ascii_alphabetic() {
+        return base.to_ascii_uppercase();
+    }
+    if let Some(v) = fold_char(c) {
+        return v.chars().next().unwrap_or('#');
+    }
+    if let Some(v) = greek_bucket(c) {
+        return v.chars().next().unwrap_or('#');
+    }
+    '#'
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -72,6 +156,18 @@ mod tests {
     #[test]
     fn fold_nfd_keeps_quotes_but_removes_diacritics() {
         assert_eq!(fold_nfd("  Ṣafāʾ  "), "safaʾ");
+    }
+
+    #[test]
+    fn bucket_of_matches_register_lib() {
+        assert_eq!(bucket_of("Ikhwān al-Ṣafāʾ"), 'I');
+        assert_eq!(bucket_of("ʿAql"), 'A');
+        assert_eq!(bucket_of("《论语》"), '#');
+        assert_eq!(bucket_of("Łukasiewicz"), 'L');
+        assert_eq!(bucket_of("α"), 'A');
+        assert_eq!(bucket_of("ά"), '#');
+        assert_eq!(bucket_of("123"), '#');
+        assert_eq!(bucket_of(""), '#');
     }
 
     #[test]

@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 6,
-   "missing": 22,
-   "ported": 73
+   "missing": 21,
+   "ported": 74
   },
   "batch": {
    "T041": 1,
@@ -827,9 +827,9 @@
    "purpose": "登记册 A–Z 分节重排（术语表 / 人名表，specs/008 配套设施）。",
    "chain": "term",
    "batch": "T036",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "登记册 A–Z 重排"
+   "notes": "登记册 A–Z 重排；2026-12-04：`sep registry azsort` 已迁；乱序副本写回与 Python 逐字节相等；同时修正 Python 人名册判定 bug（basename 比较恒假）"
   },
   {
    "path": "tools/repair_loop.py",

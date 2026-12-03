@@ -219,7 +219,7 @@ def process(path, allow_dirty=False, apply=False):
     text_before = "".join(before)
     header, rows, docs = scan(before)
 
-    if os.path.basename(path) == PERSON_FILE:
+    if os.path.basename(path) == os.path.basename(PERSON_FILE):
         if MARKER not in text_before and not any("排序体例" in ln for ln in header):
             # 在说明块引结尾后插入排序体例
             pos = max(i for i, ln in enumerate(header) if ln.startswith(">")) + 1
@@ -230,7 +230,7 @@ def process(path, allow_dirty=False, apply=False):
         if MARKER not in text_before:
             header = [ln + "\n" if not ln.endswith("\n") else ln for ln in TERM_LEGEND]
 
-    content, buckets = render(header, rows, docs, person=os.path.basename(path) == PERSON_FILE)
+    content, buckets = render(header, rows, docs, person=os.path.basename(path) == os.path.basename(PERSON_FILE))
 
     # 守恒门：数据行字节多重集相等
     new_lines = content.splitlines(True)
