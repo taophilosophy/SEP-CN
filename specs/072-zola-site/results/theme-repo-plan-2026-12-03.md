@@ -5,8 +5,9 @@
 1. **独立仓是对的**：`taophilosophy/zola-sep`，主题-only；内容仓只留配置、数据与装配，主题仓只管呈现。按 ADR-0055 的分层，这是把“主题层”从内容仓彻底拆出去。
 2. **不要搬 VitePress 主题**：现有 `.vitepress/theme` 是 Vue 组件 + `vp-*` DOM + `--vp-*` 令牌，直接搬会把 VitePress 的耦合带进 Zola。应做 clean-room：复用 SEP 配色、版式规格与行为契约，重写 Tera + 语义 HTML + CSS + 原生 ES 模块。
 3. **先冻数据契约，再写主题**：主题只消费 front matter 与 Zola section 树，不读 `zh/`、`en/`、`baseline/`、`SUMMARY.md`；否则主题不可复用，也违反单一事实源。
-4. **公开仓从私有起步**：先建私有仓，v0.1.0 的 CI、许可、NOTICE、免责声明、演示页全绿后再转公开；避免半成品公开后被引用。
-5. **原生搜索不进生产**：预编译 Zola 0.23.6 直接拒绝 `zh` 索引（实测报错）；英文 4,333 页是 17 MB 单文件 JSON（gzip 1.7 MB）。保留 Pagefind 的分块索引与中文分词。
+4. **已公开（2026-12-03）**：`taophilosophy/zola-sep` 已建为公开仓，BSD-2-Clause；仅作为主题仓，不部署 Pages 演示（用户裁定）。
+5. **不做中英文对照（2026-12-03 用户裁定）**：主题只做单语阅读版式，`extra.pair` 不注入。
+6. **原生搜索不进生产**：预编译 Zola 0.23.6 直接拒绝 `zh` 索引（实测报错）；英文 4,333 页是 17 MB 单文件 JSON（gzip 1.7 MB）。保留 Pagefind 的分块索引与中文分词。
 
 ## 1 为什么独立仓
 
@@ -14,7 +15,7 @@
 - **复用**：同一主题可服务 SEP-CN 主站、卷册子站、演示站；不必在每个站复制模板。
 - **CI 边界**：主题仓跑 Zola 0.23.6 + Pagefind 的最小演示；内容仓跑 4,333 页真实构建。两边失败互不掩盖。
 - **许可边界**：主题代码 BSD-2-Clause；SEP 正文 CC BY-NC-SA 4.0；字体 OFL；三者不能混在一个 LICENSE 里。
-- **职责边界**：内容仓的 stager 负责 `SUMMARY → section`、版本钉、`pair`、`lang`；主题只负责“拿到这些字段怎么排”。
+- **职责边界**：内容仓的 stager 负责 `SUMMARY → section`、版本钉、`lang`；主题只负责“拿到这些字段怎么排”。
 
 ## 2 仓结构
 
@@ -41,10 +42,8 @@ zola-sep/
 │  │  ├─ base.css
 │  │  ├─ layout.css
 │  │  ├─ components.css
-│  │  ├─ compare.css
 │  │  └─ print.css
 │  └─ js/
-│     ├─ compare.js           # 双语对照（无框架）
 │     ├─ math.js              # MathJax 按需加载与重排
 │     ├─ footnotes.js
 │     └─ search.js            # Pagefind UI 按需加载
@@ -57,7 +56,7 @@ zola-sep/
 └─ CHANGELOG.md
 ```
 
-不引入 Node 构建链：`compare.js`／`search.js` 用原生 ES 模块，CSS 直接写；`zola build` 即主题构建。若以后要 TypeScript，只在开发期编译并提交产物，不让内容仓依赖 Node。
+不引入 Node 构建链：`search.js` 等用原生 ES 模块，CSS 直接写；`zola build` 即主题构建。若以后要 TypeScript，只在开发期编译并提交产物，不让内容仓依赖 Node。
 
 ## 3 数据契约（主题的唯一输入）
 
@@ -65,7 +64,6 @@ zola-sep/
 | ---- | ---- | ---- |
 | `title` | stager 从 H1／front matter 提取 | `<title>`、页头、目录 |
 | `extra.lang` | stager 按 `en/`／`zh/` 注入 | `<html lang>`、字体与标点策略、搜索语言 |
-| `extra.pair` | stager 按同名文件配对 | 双语对照按钮与 `data-pair-url` |
 | `extra.source` | stager 注入源相对路径 | 页脚来源、调试 |
 | `extra.version` | `baseline/entries.json` → stager | 版本钉（首发布、实质修订、存档版、SHA-256、sourceUrl） |
 | `extra.authors` | 源条目作者 | 题区作者行 |
@@ -108,19 +106,18 @@ zola-sep/
 | 题区/元信息 | `entry-meta.html` | `extra.authors`、`extra.pubinfo` |
 | 版本钉 | `version-pin.html` | `extra.version.*`；`en` 镜像显示“原文镜像” |
 | 脚注 | `footnotes.js` + CSS | 保留现有编号与文末顺序；锚点 `fn-*` |
-| 数学 | `math.js` | MathJax 4.1.3 离线；仅在含 `.math-tex` 的页面加载；对照面板重排 |
-| 双语对照 | `compare.js` | `data-pair-url`、`data-lang`；三布局、localStorage、URL 参数、滚动同步、`en-` id 前缀 |
+| 数学 | `math.js` | MathJax 4.1.3 离线；仅在含 `.math-tex` 的页面加载 |
 | 搜索 | `search.js` | Pagefind 扩展版；按需加载 `/pagefind/pagefind.js`；中文分词 |
 | 404 | `404.html` | 站内搜索入口 + 返回目录 |
 
-`compare.js` 是最大工作量，建议单独一个文件、单独一套黄金样本（`en/a/abduction`、`zh/h/habermas`、`en/w/weyl`），不要把逻辑塞进模板。
+
 
 ## 6 许可、品牌与免责声明
 
 - **代码**：BSD-2-Clause（与 SEP-CN 主仓一致）。
 - **字体**：OFL-1.1，随字体包分发；主题仓不打包时在 README 给来源与许可见 `OFL.txt`。
 - **演示内容**：最多 3–5 段自写占位文本，不放 SEP 正文；如放，必须 CC BY-NC-SA 4.0 并注明来源。
-- **品牌**：`zola-sep` 是“非官方主题”，README 首段写明 “Unofficial Zola theme for the SEP-CN bilingual reading site; not affiliated with Stanford University or the Stanford Encyclopedia of Philosophy.” 不使用 SEP 徽标、不复制 SEP 官网图片。
+- **品牌**：`zola-sep` 是“非官方主题”，README 首段写明 “Unofficial Zola theme for the SEP-CN reading site; not affiliated with Stanford University or the Stanford Encyclopedia of Philosophy.” 不使用 SEP 徽标、不复制 SEP 官网图片。
 - **NOTICE**：列 Pagefind（MIT）、MathJax（Apache-2.0）、字体（OFL）与 SEP 正文许可边界。
 
 ## 7 版本与消费
@@ -135,11 +132,11 @@ zola-sep/
 
 | 阶段 | 内容 | 门 |
 | ---- | ---- | ---- |
-| P0 | 私有仓 + `theme.toml` + tokens + base/page/section + 演示 3 页 | `zola build` 绿；截图 |
+| P0 | 公开仓 + `theme.toml` + tokens + base/page/section + 演示 3 页 | `zola build` 绿 |
 | P1 | 冻结数据契约（与 T001/T002 对齐） | 契约表评审通过；主题不读内容仓文件 |
 | P2 | T003 主题移植：题区、页脚、版本钉、脚注、数学、打印 | 三件试金石逐节对照 |
-| P3 | T004 双语对照 + T005 搜索 | 31 篇译文回归；中文召回 |
-| P4 | `v1.0.0` → 转公开 → 内容仓钉 tag | 全量 parity；回滚演练 |
+| P3 | T004 搜索（不做对照） | 中文召回 |
+| P4 | `v1.0.0` → 内容仓钉 tag | 全量 parity；回滚演练 |
 
 P0 可与 T001/T002 并行，但 P2 必须等契约冻结；不要先写死模板再回头改数据。
 

@@ -1,32 +1,32 @@
 # 072 — 阅读站迁移至 Zola（Rust 构建器 + Pagefind）
 
 - 编号：`specs/072-zola-site`；立项日期：2026-12-03
-- **状态**：rev 1 草案；方向已获用户确认（Zola／Rust；URL 迁移不在范围）；试点已跑（2026-12-03，4,333 页／15.7–21.5 s／730 MiB／Pagefind 140.6 s）；**实施待批准**
+- **状态**：rev 2 草案；方向已获用户确认（Zola／Rust；URL 迁移不在范围；**2026-12-03 用户裁定：不做中英文比较阅读，对照任务撤销**）；试点已跑（4,333 页／15.7–21.5 s／730 MiB／Pagefind 140.6 s）；主题仓 `taophilosophy/zola-sep` 已建并公开；**实施待批准**
 - 承办：主会话（ADR-0034 主代理单干）
 - 上位：宪法 III（单一事实源）、VI（体例即契约）、VII（知难行易）；`rules/01`、`05`、`08`；ADR-0039（手段试金石）、ADR-0055（构建壳分层）、ADR-0062（`html/` 冻结）
 - 编号说明：`specs/` 现最新为 071（待批准），072 未占用（实测 2026-12-03）
-- 试点凭证：`results/pilot-2026-12-03.md`；暂存器 `bin/stager/`；最小站点 `bin/site/`
+- 试点凭证：`results/pilot-2026-12-03.md`；主题方案 `results/theme-repo-plan-2026-12-03.md`；暂存器 `bin/stager/`
 
 ## 0 方向声明（`rules/08` §1）
 
 ### 0.0 意图复述
 
-用户原话：**“我预期 zola, rust，不用管 URL 迁移。”** 即：阅读站从 VitePress 迁到 Zola；构建侧用 Rust；旧 `.html` URL 的兼容、重定向与外部引用不在本次范围。
+用户原话：**“我预期 zola, rust，不用管 URL 迁移”**；随后裁定：**“不做中英文比较阅读”**。即：阅读站从 VitePress 迁到 Zola；构建侧用 Rust；旧 `.html` URL 不在范围；**不做双语对照**，只做单语阅读版式。
 
 ### 0.1 目标
 
 1. **换栈**：以 Zola 0.23.6 + Rust 暂存器 + Pagefind 替换 VitePress 2.0 alpha + bun + 四分片构建；目标态 CI 不装 Node/bun。
 2. **性能**：4,333 页全量构建 ≤ 2 min，端到端（含 Pagefind）≤ 4 min，峰值 RSS ≤ 1.5 GB；每页运行时 JS ≤ 50 KB（对照现状约 940 KB 原始 JS）；彻底移除全站 hashmap 与 Vue 水合税。
-3. **语义保真**：2,848 条正文相对 `.md` 链接（不含 SUMMARY）全部解析；`^{…}`／`_{…}`、脚注、MathJax、版本钉、双语配对不丢。
-4. **双语对照分阶段**：先覆盖 31 篇有实质译文的词条（三布局、localStorage、URL 参数、滚动同步、`en-` id 前缀、MathJax 重排）；其余先英文只读。
-5. **构建治理**：`zh/SUMMARY.md` 仍是唯一目录源，`baseline/entries.json` 仍是版本钉唯一源；暂存树是产物，不入库、不手改。
+3. **语义保真**：2,848 条正文相对 `.md` 链接（不含 SUMMARY）全部解析；`^{…}`／`_{…}`、脚注、MathJax、版本钉不丢；`extra.lang` 保留。
+4. **构建治理**：`zh/SUMMARY.md` 仍是唯一目录源，`baseline/entries.json` 仍是版本钉唯一源；暂存树是产物，不入库、不手改。
 
 ### 0.2 非目标
 
 - **不做 URL 迁移**：不生成旧 `.html` 重定向桩、不改托管、不做 301、不维护别名表；接受 Zola 目录式 URL（`/en/a/abduction/`）与大小写／下划线保留。
+- **不做中英文比较阅读**（2026-12-03 用户裁定）：主题不提供对照面板，`extra.pair` 不注入、不迁移 `BilingualCompare.vue`／`bili-paragraph.ts`。
 - 不改 `zh/`、`en/`、`html/` 的任何内容；不重译、不补译、不改勘误。
 - 不更换 GitHub Pages；不改站点信息架构与视觉体例（主题移植属实现，不是改版）。
-- 不在本期做全量双语对照；不删除 `.vitepress/`，直到全量 parity 通过。
+- 不删除 `.vitepress/`，直到全量 parity 通过。
 - 不做 Pagefind 之外的搜索后端；不引入数据库或服务端。
 
 ### 0.3 验收判据
@@ -37,9 +37,8 @@
 | 全量构建 | `zola --root <tmp> build` 退出 0；`find public -name '*.html' \| wc -l ≥ 4333`；墙钟 ≤ 120 s；峰值 RSS ≤ 1.5 GB（`tasklist` 采样，方法见试点报告） |
 | 链接 | `zola check` 站内错误 0；2,848 条正文链接逐条有归属（改写／确证代码段／登记例外），未登记遗留 0 |
 | 版式 | 三件试金石（`en/w/weyl.md`、`zh/h/habermas.md`、`en/a/abduction.md`）的标题、上下标、脚注、公式、参考文献与 VitePress 产物逐节对照无缺项 |
-| 运行时 | 产物无 SPA bundle；主题 JS（对照／MathJax／页脚）单页 gzip ≤ 50 KB；无 `metadata.*.js`、无 `hashmap.json` |
+| 运行时 | 产物无 SPA bundle；主题 JS（MathJax／页脚）单页 gzip ≤ 50 KB；无 `metadata.*.js`、无 `hashmap.json` |
 | 搜索 | Pagefind 中文分词可用；10 个中文术语召回人工判定通过；4,335 页索引 ≤ 240 s（试点 140.6 s） |
-| 双语 | 31 篇有译文的词条三布局可用；`bili-open`／`bili-layout`／`bili-show` 与 URL 参数行为不变 |
 | 工程 | `cargo clippy -- -D warnings` 通过；无 `unsafe`；CI 无 `bun`／`node` 构建步骤；Zola 与 Pagefind 版本、校验和入库 |
 
 ### 0.4 作废条件
@@ -47,7 +46,6 @@
 - 全量构建 > 5 min，或峰值 RSS > 2 GB，且无合理解释与改进路径。
 - 链接改写后仍有未登记的死链，或锚点在大规模抽样中失配（标题 ID 变化导致深链失效）。
 - 迁移提交触及 `zh/`、`en/`、`html/` 内容，或手改暂存产物。
-- 双语对照在 31 篇样本上出现布局、滚动同步、脚注锚点或 MathJax 回归且无法在 T004 内收口。
 - Zola 版本未钉死，或升级到未评估的 Tera v2 破坏性版本。
 - 用户改判 URL 政策，要求保留旧 `.html`（本规格的非目标被推翻）。
 
@@ -57,7 +55,8 @@
 - Zola 无增量构建；全量 15.7–21.5 s 可接受，dev 反馈以 `zola serve` 全量重建为准。
 - 暂存器是新增维护面；试点脚本不是生产件，T001 必须换成 AST 级实现。
 - URL 变更由用户明确接受；外部引用、书签、搜索引擎旧链接的损失由本项目承担，不在本规格内补救。
-- Pagefind 约 5.3 min 的索引时间不会被 Zola 消除；它将成为 CI 的新关键路径，T005 单独设预算。
+- Pagefind 约 5.3 min 的索引时间不会被 Zola 消除；它将成为 CI 的新关键路径，搜索任务单独设预算。
+- 对照功能撤销意味着 `specs/038`（双语对照）不再迁移，其历史正本保留但不再作为本规格目标。
 
 ### 0.6 适用规范基线
 
@@ -73,6 +72,7 @@
 | 生成器 | Zola 0.23.6 | Rust 单二进制；零 JS；4,333 页 15.7–21.5 s／730 MiB；Tera 足够表达现有配置逻辑 |
 | 暂存器 | Rust（std-only 试点 → `pulldown-cmark` 生产件） | 与 `sep-core` 同栈；把 36 KB `config.mts` 的逻辑收敛为可测试构建器 |
 | 搜索 | Pagefind 扩展版（不启用 Zola 原生） | 预编译 0.23.6 不支持 `zh` 索引；英文 4,333 页为 17 MB 单文件 JSON；Pagefind 按语言/页分块 |
+| 对照 | **不做** | 2026-12-03 用户裁定；主题只做单语阅读版式 |
 | 路径 | `slugify.paths = "safe"` | 默认 `on` 会把 `_` 与 `-` 归一，已实测路径碰撞；`safe` 保留原文件名 |
 | 正文模板 | `skip_content_templating = ["**/*.md"]` | 数学 `{{\cal P}}` 被 Tera 误判；本项目正文不需要 Tera 变量 |
 | 锚点 | `slugify.anchors = "safe"` + 显式 `{#id}` 固化 | 默认 `on` 把中文标题转拼音；`safe` 也不等于 VitePress slug，需逐页固化 |
@@ -84,7 +84,7 @@
 zh/、en/、baseline/entries.json、zh/SUMMARY.md
         │
         ▼  sep-site（Rust，生产件）
-        │  1. 暂存：硬链接/复制正文，注入 title/template/lang/pair/version pin/updated
+        │  1. 暂存：硬链接/复制正文，注入 title/template/lang/version pin/updated
         │  2. 链接：相对 .md → @/，锚点 → 显式 id
         │  3. 目录：由 SUMMARY 生成卷/章 _index.md 或 nav.json
         ▼
@@ -95,12 +95,12 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
       dist/ → GitHub Pages
 ```
 
-### 2.1 主题仓（2026-12-03 提议，待批准）
+### 2.1 主题仓（2026-12-03 已建）
 
-- 主题独立为 `taophilosophy/zola-sep`：主题-only、BSD-2-Clause、私有起步，`v1.0.0` 后公开。
+- 主题独立仓 `taophilosophy/zola-sep`：主题-only、BSD-2-Clause，**已公开**（2026-12-03 建仓并启用 Pages 演示 `https://taophilosophy.github.io/zola-sep/`）。
+- 结构对齐 VitePress（顶部导航、左栏目录、右页内 TOC），配色按 SEP；品牌“SEP CN 主题”。
 - 内容仓以 git submodule 钉 tag（`themes/zola-sep`），不复制主题文件、不跟 `main`。
 - 主题只消费 front matter 与 Zola section 树，不读 `zh/`、`en/`、`baseline/`、`SUMMARY.md`；数据由 stager 注入。
-- 不搬 VitePress 主题：复用 SEP 配色/版式规格与行为契约，Tera + 语义 HTML + 原生 ES 模块重写。
 - 详见 `results/theme-repo-plan-2026-12-03.md`。
 
 构建壳（`taophilosophy.github.io`）的契约要改：不再 `bun --bun x vitepress`，改为调用钉版的 `zola` 与 `pagefind` 二进制；内容仓仍不声明依赖，二进制版本与校验和由壳或 `DEPENDENCIES.md` 记录。此变更走 ADR-0055 的修订，不在本规格内直接改壳。
@@ -124,14 +124,13 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
 
 | 任务 | 内容 | 验收 |
 | ---- | ---- | ---- |
-| T001 | 暂存器生产化：`pulldown-cmark` AST；从 SUMMARY 生成卷/章 `_index.md` 或 nav 数据；注入 version pin／`updated`／pair；硬链接资源 | 4,333 页 0 解析失败；源树无改动；`cargo clippy -D warnings` 绿 |
+| T001 | 暂存器生产化：`pulldown-cmark` AST；从 SUMMARY 生成卷/章 `_index.md` 或 nav 数据；注入 version pin／`updated`；硬链接资源 | 4,333 页 0 解析失败；源树无改动；`cargo clippy -D warnings` 绿 |
 | T002 | 链接与锚点：2,848 条正文链接逐条归属；2 条差异定性；标题显式 `{#id}` 固化；`zola check` 接管死链门禁 | 未登记遗留 0；三件试金石深链全通；`zola check` 站内错误 0 |
 | T003 | 主题仓 `zola-sep` + 移植：tokens CSS、页眉页脚、版本钉、脚注编号与文末顺序、MathJax 4.1.3 离线、代码高亮 | 三件试金石与 VitePress 逐节对照无缺项；单页 CSS gzip ≤ 50 KB |
-| T004 | 双语对照：683 行 Vue + 381 行对齐算法移植为 vanilla TS；31 篇有译文词条先行 | 三布局、localStorage、URL 参数、滚动同步、`en-` id 前缀、MathJax 重排全部通过 |
-| T005 | 搜索：Pagefind 扩展版；中文分词；按语言分片并行；排除导航区；召回测试 | 10 个中文术语召回通过；索引耗时与体积入账；预算 ≤ 240 s，端到端 ≤ 4 min |
-| T006 | 门禁与 CI：构建预算、死链、搜索 smoke、无 Node/bun、产物体积、Pages 工作流 | 单作业 CI 绿；超预算即红；`git grep` 无 bun 构建依赖 |
-| T007 | 构建壳契约：ADR-0055 修订；Zola／Pagefind 二进制钉版与校验和；子模块同步 | 壳仓按新契约构建成功；回滚路径可用 |
-| T008 | 全量 parity 与回滚：VitePress 并行保留；全量逐节抽样；切换与回滚演练 | 全量抽样通过；回滚 ≤ 10 min；用户批准后才删 VitePress |
+| T004 | 搜索：Pagefind 扩展版；中文分词；按语言分片并行；排除导航区；召回测试 | 10 个中文术语召回通过；索引耗时与体积入账；预算 ≤ 240 s，端到端 ≤ 4 min |
+| T005 | 门禁与 CI：构建预算、死链、搜索 smoke、无 Node/bun、产物体积、Pages 工作流 | 单作业 CI 绿；超预算即红；`git grep` 无 bun 构建依赖 |
+| T006 | 构建壳契约：ADR-0055 修订；Zola／Pagefind 二进制钉版与校验和；子模块同步 | 壳仓按新契约构建成功；回滚路径可用 |
+| T007 | 全量 parity 与回滚：VitePress 并行保留；全量逐节抽样；切换与回滚演练 | 全量抽样通过；回滚 ≤ 10 min；用户批准后才删 VitePress |
 
 ## 5 风险
 
@@ -140,17 +139,17 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
 3. **暂存器复杂度**：链接、脚注、上下标、代码段、资源路径都在一层里；试点用简化扫描，生产件必须 AST 化并加黄金样本。
 4. **Zola 0.23 生态滞后**：Tera v2 与短代码移除；主题/插件不可直接复用，需自建模板。
 5. **URL 断裂**：用户已接受；但仍应在切换公告与 sitemap 中显式说明，避免把“旧链接 404”误判为站点故障。
-6. **双语对照移植**：最大固定成本；31 篇先行可把风险限制在可人工复核的范围。
-7. **孤儿页面**：不生成 section 时 4,327 页 orphan；T001 必须补卷/章索引，否则没有导航与“上一卷/下一卷”。
+6. **孤儿页面**：不生成 section 时 4,327 页 orphan；T001 必须补卷/章索引，否则没有导航与“上一卷/下一卷”。
 
 ## 6 与既有规格的边界
 
 - **070**：管 Rust 工程与工具链；本规格管站点栈。生产暂存器最终应落在 `sep-core` 或 `script/`（ADR-0023 根目录白名单），不长期留在 `specs/`。
-- **037／038**：VitePress 主题与双语对照的历史正本；本规格只做移植，不改其规则结论。
+- **037**：VitePress 主题的历史正本；本规格沿用其配色/版式结论做 Zola 移植。
+- **038**：双语对照的历史正本；**本规格不再迁移对照**（用户裁定），038 结论保留但退出本规格范围。
 - **005**：翻译战役；本规格不触碰译文与任务状态。
 
 ## 7 批准与下一步
 
-本规格待用户批准后，按 T001→T008 顺序执行；每完成一个任务即跑对应验收并更新 `results/`。批准前只保留试点与规格，不改 `.vitepress/`、不改构建壳、不提交站点切换。
+本规格待用户批准后，按 T001→T007 顺序执行；每完成一个任务即跑对应验收并更新 `results/`。批准前只保留试点、主题仓与规格，不改 `.vitepress/`、不改构建壳、不提交站点切换。
 
-本轮已完成：规格草案、Rust 暂存器试点、最小 Zola 站点、全量构建与内存实测。未完成（待批准）：主题移植、双语对照移植、Pagefind 接入、CI 切换。
+本轮已完成：规格草案、Rust 暂存器试点、最小 Zola 站点、全量构建与内存实测、主题仓 `zola-sep` 发布（含 Pages 演示）。未完成（待批准）：主题移植、Pagefind 接入、CI 切换。

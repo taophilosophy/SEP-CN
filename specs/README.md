@@ -76,6 +76,6 @@
 | [069-tbx-standardization](069-tbx-standardization/spec.md) | 069 — 登记表 TBX 标准化与 Markdown 装配化任务书 | 任务书 rev 16（五库已废弃；已获原则批准；历史沿革见 git） | — | ✓ | — |
 | [070-full-rust-migration](070-full-rust-migration/spec.md) | 070 — 064／069 剩余工作合并、全量 Rust 化与缓存治理 | rev 3（2026-12-03 增补 Rust 工程治理任务书与 T063–T070；用户 2026-12-03 批准开工，T063 已完成；rev 2 为 2026-12-01 全量复核 064 后并入 E2E 残留 G13／G14／G26／G28／G29／G31／G32／G33、形态门与状态同步；rev 1 经用户 2026-12-01 批准：合并 064 剩余与 069 全部剩余；所有 `tools/*.py` 与 1.1／1.2／1.3 全链按 Rust 重写；全项目双审豁免；新增缓存清理机制并立刻执行） | ✓ | ✓ | — |
 | [071-az-term-person-sweep](071-az-term-person-sweep/spec.md) | 071 — AZ 全量遍历：术语／人名登记收口与概念层生成 | rev 1，**待用户批准，未批准前不实施任何写库动作** | — | — | — |
-| [072-zola-site](072-zola-site/spec.md) | 072 — 阅读站迁移至 Zola（Rust 构建器 + Pagefind） | rev 1 草案；方向已获用户确认（Zola／Rust；URL 迁移不在范围）；试点已跑（2026-12-03，4,333 页／15.7–21.5 s／730 MiB／Pagefind 140.6 s）；**实施待批准** | ✓ | ✓ | — |
+| [072-zola-site](072-zola-site/spec.md) | 072 — 阅读站迁移至 Zola（Rust 构建器 + Pagefind） | rev 2 草案；方向已获用户确认（Zola／Rust；URL 迁移不在范围；**2026-12-03 用户裁定：不做中英文比较阅读，对照任务撤销**）；试点已跑（4,333 页／15.7–21.5 s／730 MiB／Pagefind 140.6 s）；主题仓 `taophilosophy/zola-sep` 已建并公开；**实施待批准** | ✓ | ✓ | — |
 
 共 71 个规格目录。
