@@ -63,4 +63,15 @@ B3.2 判据：`judge` 状态逐字段（slug／status／page_len／n_patches／p
 - 遗留（Tier C 留档，不修）：`gap_probe.py`／`oldpool_judge.py` 仍 import 已删的 `page_assemble.py`；
   `page_layout.py`／`article_build.py`／`assembly_pool.py`／`patch_codec.py` 按 Q1 A 留档，待 T041 退役。
 
+## 7. 补遗（2026-12-03 同日）
+
+- `en-roundtrip.yml` 全线 Rust：①`sep check divergence` ②`sep check fidelity --gate`
+  ②′`sep check en-patches --strict` ④`sep check roundtrip-drift`；删除 `actions/setup-python`，
+  工作流无任何 Python 调用。
+- 对账（Python oracle；样本＝当前全库）：divergence `failures` 逐条相同（0）；fidelity 退出码 0＝0；
+  en-patches 退出码 0＝0 且 `patches/checked/mismatch/admission_bad/index_bad/git_check_bad/public_candidates`
+  相同；roundtrip-drift 报告去时间戳后逐字段相等（`changed=false`）。
+- 调试计时桩（`SEP_T056_TIMING`）已移除；保留逐件慢日志（>5s）与每 50 件进度（stderr），与 Python 版诊断口径一致。
+
+
 

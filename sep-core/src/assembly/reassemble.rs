@@ -2223,14 +2223,10 @@ pub fn convert_from_parts(
     notes_html: Option<&str>,
 ) -> String {
     let authors: Vec<&String> = authors.iter().filter(|a| !a.trim().is_empty()).collect();
-    let timing = std::env::var_os("SEP_T056_TIMING").is_some();
-    let t0 = std::time::Instant::now();
     let article = yuanwen::strip_closed_comments(article_html);
     let (article, stash) = yuanwen::protect_cross_block_math(&article);
-    let t1 = std::time::Instant::now();
     let mut ctx = yuanwen::render::Ctx::new(slug);
     yuanwen::render::render_blocks(&yuanwen::extract_blocks_raw(&article), &mut ctx, false);
-    let t2 = std::time::Instant::now();
     let mut md = ctx.out.join("\n").trim().to_string();
     if !md.starts_with("# ") {
         md = format!("# {title}\n\n{md}");
@@ -2250,7 +2246,6 @@ pub fn convert_from_parts(
         }
     }
     let keys = yuanwen::citations::build_cite_keys(&ctx.bib_entries, Some(slug), true);
-    let t3 = std::time::Instant::now();
     if !keys.is_empty() {
         let (linked, _markers, _used) = yuanwen::citations::link_citations(&md, &keys);
         md = linked;
@@ -2261,17 +2256,6 @@ pub fn convert_from_parts(
                 .map(|k| format!("[^{}]: {}", k.key, k.text))
                 .collect::<Vec<_>>()
                 .join("\n\n"),
-        );
-    }
-    let t4 = std::time::Instant::now();
-    if timing {
-        eprintln!(
-            "[t056-convert] {slug} strip+protect={:.2}s render={:.2}s keys={:.2}s link={:.2}s blocks={}",
-            (t1 - t0).as_secs_f64(),
-            (t2 - t1).as_secs_f64(),
-            (t3 - t2).as_secs_f64(),
-            (t4 - t3).as_secs_f64(),
-            ctx.out.len()
         );
     }
     yuanwen::restore_cross_block_math(&md, &stash)

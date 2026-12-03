@@ -139,12 +139,8 @@ fn judge_slug(
     } else {
         None
     };
-    let t_re = Instant::now();
     let article_r = reassemble::reassemble_article(&md0, &authors, None);
-    let t_re = t_re.elapsed();
-    let t_parse = Instant::now();
     let pr = crate::parser::parse_entry(&article_r);
-    let t_parse = t_parse.elapsed();
     let sections = pr.get("blocks").and_then(|b| b.as_array()).is_some_and(|blocks| {
         blocks.iter().any(|b| {
             b.get("type")
@@ -152,17 +148,7 @@ fn judge_slug(
                 .is_some_and(|t| t.starts_with('h'))
         })
     });
-    let t_md2 = Instant::now();
     let md2 = reassemble::convert_from_parts(slug, &title, &authors, &article_r, notes_html.as_deref());
-    let t_md2 = t_md2.elapsed();
-    if std::env::var_os("SEP_T056_TIMING").is_some() {
-        eprintln!(
-            "[t056] {slug} reassemble={:.2}s parse={:.2}s convert={:.2}s",
-            t_re.as_secs_f64(),
-            t_parse.as_secs_f64(),
-            t_md2.as_secs_f64()
-        );
-    }
     let ok = md2 == md0;
     let mut res = Map::new();
     res.insert("slug".into(), json!(slug));

@@ -3,10 +3,11 @@ name: EN 互转漂移巡检（HTML ↔ markdown）
 # 每日三次核验“本地 HTML 目录（en/）↔ 英文 markdown（yuanwen/）”双向互转，
 # 相对已提交基线检测变动，有变动时开/更新 issue（specs/053 B3 系列运营化）。
 #
-#   正向 en→md：check_yuanwen_fidelity --gate（I2 重放等值，md ≡ convert(en)）
+#   正向 en→md：sep check fidelity --gate（I2 重放等值，md ≡ convert(en)）
 #   反向 md→en：sep assemble roundtrip --all（B3.1 往返不动点 C(R(md))≡md）
 #   页面判定：sep assemble page --all（B3.2 页面级 rule／pool／gap／stale）
-#   根因守卫：divergence.py verify（en/ 与原始钉逐字节一致）
+#   根因守卫：sep check divergence（en/ 与原始钉逐字节一致）
+#   补丁池：sep check en-patches --strict（命中/准入/INDEX/公共性，ADR-0085）
 #
 # “变动”口径＝相对基线扫描（results/assembly-scan-all.json）的**差集**，不是
 # “有失败”：B3.1 存已知残差（规则闭合率约 66%），每次都有 fail 属正常。
@@ -35,10 +36,6 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
 
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7
-        with:
-          python-version: "3.15"
-
       - name: 安装 Rust stable
         run: rustup toolchain install stable --profile minimal
 
@@ -50,8 +47,15 @@ jobs:
         id: divergence
         continue-on-error: true
         run: |
-          python tools/divergence.py verify > "$RUNNER_TEMP/divergence.json" 2>"$RUNNER_TEMP/divergence.err" || true
-          COUNT=$(python -c "import json;d=json.load(open('$RUNNER_TEMP/divergence.json',encoding='utf-8'));print(len(d.get('failures') or []))" 2>/dev/null || echo 0)
+          ./sep-core/target/release/sep --root . --json check divergence \
+            > "$RUNNER_TEMP/divergence-envelope.json" || true
+          if jq -e '.data' "$RUNNER_TEMP/divergence-envelope.json" \
+            > "$RUNNER_TEMP/divergence.json" 2>/dev/null; then
+            COUNT=$(jq -r '.failures | length' "$RUNNER_TEMP/divergence.json")
+          else
+            COUNT=0
+            echo "divergence 输出不可解析（见工件）"
+          fi
           echo "failures=$COUNT" >> "$GITHUB_OUTPUT"
 
       - name: ② I2 正向重放（md ≡ convert(en)）
@@ -59,7 +63,8 @@ jobs:
         continue-on-error: true
         run: |
           set -o pipefail
-          if python tools/check_yuanwen_fidelity.py --gate 2>&1 | tee "$RUNNER_TEMP/fidelity.txt"; then
+          if ./sep-core/target/release/sep --root . --quiet check fidelity --gate \
+            2>&1 | tee "$RUNNER_TEMP/fidelity.txt"; then
             echo "code=0" >> "$GITHUB_OUTPUT"
           else
             echo "code=1" >> "$GITHUB_OUTPUT"
@@ -69,8 +74,8 @@ jobs:
         id: patches
         continue-on-error: true
         run: |
-          set -o pipefail
-          if python tools/check_en_patches.py --strict > "$RUNNER_TEMP/patches.json" 2>&1; then
+          if ./sep-core/target/release/sep --root . --json check en-patches --strict \
+            > "$RUNNER_TEMP/patches.json" 2>&1; then
             echo "ok=1" >> "$GITHUB_OUTPUT"
           else
             echo "ok=0" >> "$GITHUB_OUTPUT"
@@ -112,14 +117,15 @@ jobs:
         if: always() && steps.assemble.outputs.ok == '1'
         run: |
           set -o pipefail
-          python tools/roundtrip_drift.py \
+          ./sep-core/target/release/sep --root . --quiet check roundtrip-drift \
             --fresh "$RUNNER_TEMP/assembly-scan.json" \
             --baseline specs/053-en-template-audit/results/assembly-scan-all.json \
             --divergence "$RUNNER_TEMP/divergence.json" \
             --fidelity "${{ steps.fidelity.outputs.code }}" \
             --page "$RUNNER_TEMP/page-scan.json" \
             --page-baseline specs/053-en-template-audit/results/page-scan-all.json \
-            --json "$RUNNER_TEMP/drift.json" --md "$RUNNER_TEMP/drift.md" --quiet
+            --json-out "$RUNNER_TEMP/drift.json" --md "$RUNNER_TEMP/drift.md" --quiet || true
+          echo "changed=$(jq -r '.changed' "$RUNNER_TEMP/drift.json")" >> "$GITHUB_OUTPUT"
 
       - name: 归档报告
         if: always()
@@ -152,7 +158,7 @@ jobs:
                  --json number --jq '.[0].number' 2>/dev/null || true)
           {
             echo "运行：[${GITHUB_RUN_ID}](https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID})"
-            echo "核验链：en 钉（divergence verify）→ I2 正向重放（fidelity --gate）→ 补丁池体检（check_en_patches --strict）→ B3.1 逆向装配（sep assemble roundtrip）→ B3.2 页面判定（sep assemble page）"
+            echo "核验链：en 钉（sep check divergence）→ I2 正向重放（sep check fidelity --gate）→ 补丁池体检（sep check en-patches --strict）→ B3.1 逆向装配（sep assemble roundtrip）→ B3.2 页面判定（sep assemble page）→ 差集（sep check roundtrip-drift）"
             if [ "${{ steps.patches.outputs.ok }}" = "1" ]; then
               echo "补丁池体检（ADR-0085）：通过"
             else
