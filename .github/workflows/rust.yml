@@ -32,7 +32,13 @@ jobs:
       - name: 安装 Rust stable
         run: rustup toolchain install stable --profile minimal --component rustfmt,clippy
 
+      - name: 读取 Rust 版本
+        id: rustver
+        shell: bash
+        run: echo "version=$(rustc -V | cut -d' ' -f2)" >> "$GITHUB_OUTPUT"
+
       # T053：只缓存 cargo registry 与指纹/构建脚本子目录；禁止缓存整仓 sep-core/target。
+      # T066：键含 OS＋rustc 版本＋Cargo.lock＋profile（release）。
       - name: 缓存 cargo registry 与必要 target 子目录
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
         with:
@@ -44,9 +50,9 @@ jobs:
             sep-core/target/debug/build
             sep-core/target/release/.fingerprint
             sep-core/target/release/build
-          key: ${{ runner.os }}-cargo-${{ hashFiles('Cargo.lock') }}
+          key: ${{ runner.os }}-cargo-release-${{ steps.rustver.outputs.version }}-${{ hashFiles('Cargo.lock') }}
           restore-keys: |
-            ${{ runner.os }}-cargo-
+            ${{ runner.os }}-cargo-release-${{ steps.rustver.outputs.version }}-
 
       - name: 构建（release）
         working-directory: sep-core

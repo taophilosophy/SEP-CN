@@ -1,2 +1,7 @@
 [build]
 target-dir = "sep-core/target"
+
+[target.x86_64-pc-windows-msvc]
+# MSVC 链接器 /Brepro：去掉 PE 头时间戳，配合 --remap-path-prefix 与
+# SOURCE_DATE_EPOCH 实现同一 rustc 版本内两次净构字节一致（T065）。
+rustflags = ["-C", "link-arg=/Brepro"]

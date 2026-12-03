@@ -29,6 +29,28 @@ const JUNK_DIRS: [&str; 6] = [
 const JUNK_FILES: [&str; 3] = [".DS_Store", "Thumbs.db", "desktop.ini"];
 const JUNK_SUFFIXES: [&str; 6] = [".pyc", ".pyo", ".tmp", ".bak", ".swp", ".log"];
 const JUNK_PREFIXES: [&str; 2] = [".vitepress/cache", ".vitepress/dist"];
+const NEVER_DELETE: [&str; 2] = [".secrets", ".env"];
+
+fn budget_for(kind: &str) -> u64 {
+    match kind {
+        "rust-build" => 4 * 1024 * 1024 * 1024,
+        "build-accel" => 2 * 1024 * 1024 * 1024,
+        "tool-cache" | "site-cache" | "site-build" | "node-cache" | "session-draft" | "run-report" => {
+            1024 * 1024 * 1024
+        }
+        "python-cache" => 100 * 1024 * 1024,
+        _ => 1024 * 1024 * 1024,
+    }
+}
+
+fn retention_days_for(kind: &str) -> u32 {
+    match kind {
+        "run-report" => 30,
+        "rust-build" | "build-accel" | "site-cache" | "site-build" | "node-cache" | "python-cache" => 7,
+        "tool-cache" | "session-draft" => 7,
+        _ => 7,
+    }
+}
 
 #[derive(Debug, Serialize, Clone)]
 struct Target {
@@ -174,6 +196,9 @@ struct CacheTarget {
     kind: &'static str,
     files: usize,
     bytes: u64,
+    budget_bytes: u64,
+    over_budget: bool,
+    retention_days: u32,
     eligible: bool,
     reason: &'static str,
 }
@@ -184,6 +209,10 @@ struct CacheReport {
     dry_run: bool,
     targets: Vec<CacheTarget>,
     total_bytes: u64,
+    budget_bytes: u64,
+    over_budget: bool,
+    over_budget_targets: Vec<String>,
+    never_deleted: Vec<String>,
     deleted: Vec<String>,
     failures: Vec<String>,
 }
@@ -212,14 +241,27 @@ fn dir_usage(path: &Path) -> (usize, u64) {
 }
 
 /// 缓存清理：只处理白名单缓存目录；默认干跑，`--go` 才删除。
-/// `include_target` 允许删除 Rust 构建目录（会丢失增量编译与 release 二进制）；
-/// `include_mimosa` 允许删除安全扫描插件缓存（约 90 万文件）。
-pub fn run_cache(root: &Path, go: bool, include_target: bool, include_mimosa: bool) -> Envelope {
-    let candidates: [(&str, &str, bool); 11] = [
+/// `include_target` 允许删除 Rust 构建目录与 sccache；
+/// `include_mimosa` 允许删除安全扫描插件缓存（约 90 万文件）；
+/// `include_state`／`include_script`／`include_site` 分别允许删除运行报告、会话草稿与站点产物。
+pub fn run_cache(
+    root: &Path,
+    go: bool,
+    include_target: bool,
+    include_mimosa: bool,
+    include_state: bool,
+    include_script: bool,
+    include_site: bool,
+) -> Envelope {
+    let candidates: [(&str, &str, bool); 17] = [
         (".mimosa", "tool-cache", include_mimosa),
+        ("sep-core/.mimosa", "tool-cache", include_mimosa),
         ("sep-core/target", "rust-build", include_target),
+        (".sccache", "build-accel", include_target),
         (".vitepress/cache", "site-cache", true),
-        (".vitepress/dist", "site-build", true),
+        (".vitepress/cache-build", "site-cache", include_site),
+        (".vitepress/dist", "site-build", include_site),
+        ("public/mathjax", "site-build", include_site),
         ("node_modules/.cache", "node-cache", true),
         (".pytest_cache", "python-cache", true),
         (".mypy_cache", "python-cache", true),
@@ -227,6 +269,8 @@ pub fn run_cache(root: &Path, go: bool, include_target: bool, include_mimosa: bo
         ("__pycache__", "python-cache", true),
         ("tools/__pycache__", "python-cache", true),
         ("script/__pycache__", "python-cache", true),
+        ("state", "run-report", include_state),
+        ("script", "session-draft", include_script),
     ];
     let root_canon = fs::canonicalize(root).unwrap_or_else(|_| root.to_path_buf());
     let scanned: Vec<Option<CacheTarget>> = candidates
@@ -236,12 +280,17 @@ pub fn run_cache(root: &Path, go: bool, include_target: bool, include_mimosa: bo
             let Ok(meta) = fs::symlink_metadata(&path) else {
                 return None;
             };
+            let budget = budget_for(kind);
+            let retention = retention_days_for(kind);
             if meta.file_type().is_symlink() {
                 return Some(CacheTarget {
                     path: (*rel).to_string(),
                     kind,
                     files: 0,
                     bytes: 0,
+                    budget_bytes: budget,
+                    over_budget: false,
+                    retention_days: retention,
                     eligible: false,
                     reason: "symlink",
                 });
@@ -256,8 +305,24 @@ pub fn run_cache(root: &Path, go: bool, include_target: bool, include_mimosa: bo
                     kind,
                     files: 0,
                     bytes: 0,
+                    budget_bytes: budget,
+                    over_budget: false,
+                    retention_days: retention,
                     eligible: false,
                     reason: "outside-root",
+                });
+            }
+            if under(rel, &NEVER_DELETE) {
+                return Some(CacheTarget {
+                    path: (*rel).to_string(),
+                    kind,
+                    files: 0,
+                    bytes: 0,
+                    budget_bytes: budget,
+                    over_budget: false,
+                    retention_days: retention,
+                    eligible: false,
+                    reason: "protected",
                 });
             }
             let (files, bytes) = dir_usage(&path);
@@ -266,6 +331,9 @@ pub fn run_cache(root: &Path, go: bool, include_target: bool, include_mimosa: bo
                 kind,
                 files,
                 bytes,
+                budget_bytes: budget,
+                over_budget: bytes > budget,
+                retention_days: retention,
                 eligible: *eligible_by_flag,
                 reason: if *eligible_by_flag { "eligible" } else { "flag-required" },
             })
@@ -274,11 +342,22 @@ pub fn run_cache(root: &Path, go: bool, include_target: bool, include_mimosa: bo
     let mut targets: Vec<CacheTarget> = scanned.into_iter().flatten().collect();
     targets.sort_by(|a, b| a.path.cmp(&b.path));
     let total_bytes: u64 = targets.iter().map(|t| t.bytes).sum();
+    let budget_bytes: u64 = targets.iter().map(|t| t.budget_bytes).sum();
+    let over_budget_targets: Vec<String> = targets
+        .iter()
+        .filter(|t| t.over_budget)
+        .map(|t| t.path.clone())
+        .collect();
+    let never_deleted: Vec<String> = NEVER_DELETE
+        .iter()
+        .filter(|p| root.join(p).exists())
+        .map(|p| (*p).to_string())
+        .collect();
     let mut deleted = Vec::new();
     let mut failures = Vec::new();
     if go {
         for target in &targets {
-            if !target.eligible {
+            if !target.eligible || under(&target.path, &NEVER_DELETE) {
                 continue;
             }
             let path = root.join(&target.path);
@@ -293,6 +372,10 @@ pub fn run_cache(root: &Path, go: bool, include_target: bool, include_mimosa: bo
         dry_run: !go,
         targets,
         total_bytes,
+        budget_bytes,
+        over_budget: !over_budget_targets.is_empty(),
+        over_budget_targets,
+        never_deleted,
         deleted,
         failures: failures.clone(),
     };
@@ -506,7 +589,7 @@ mod tests {
     #[test]
     fn cache_dry_run_reports_without_deleting() {
         let root = cache_fixture("dry");
-        let env = run_cache(&root, false, false, false);
+        let env = run_cache(&root, false, false, false, false, false, false);
         assert_eq!(env.exit_code, EXIT_OK);
         let targets = env.data["targets"].as_array().expect("targets");
         assert_eq!(targets.len(), 2);
@@ -529,7 +612,7 @@ mod tests {
     #[test]
     fn cache_go_deletes_only_eligible_targets() {
         let root = cache_fixture("go");
-        let env = run_cache(&root, true, false, false);
+        let env = run_cache(&root, true, false, false, false, false, false);
         assert_eq!(env.exit_code, EXIT_OK);
         assert!(!root.join("tools/__pycache__").exists());
         assert!(root.join(".mimosa/cache.bin").exists());
@@ -542,7 +625,7 @@ mod tests {
     #[test]
     fn cache_go_with_flags_deletes_opt_in_targets() {
         let root = cache_fixture("flags");
-        let env = run_cache(&root, true, true, true);
+        let env = run_cache(&root, true, true, true, false, false, false);
         assert_eq!(env.exit_code, EXIT_OK);
         assert!(!root.join("tools/__pycache__").exists());
         assert!(!root.join(".mimosa").exists());

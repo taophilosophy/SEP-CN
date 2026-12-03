@@ -186,6 +186,15 @@ pub enum Command {
         /// 允许删除 .mimosa 安全扫描缓存（约 90 万文件）
         #[arg(long)]
         include_mimosa: bool,
+        /// 允许删除 state/ 运行报告（30 天保留）
+        #[arg(long)]
+        include_state: bool,
+        /// 允许删除 script/ 会话草稿（7 天保留）
+        #[arg(long)]
+        include_script: bool,
+        /// 允许删除站点产物（.vitepress/dist、public/mathjax）
+        #[arg(long)]
+        include_site: bool,
     },
     /// 六轴审计（R7 迁移）
     Audit {
@@ -1198,9 +1207,20 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             cache,
             include_target,
             include_mimosa,
+            include_state,
+            include_script,
+            include_site,
         } => {
             if cache {
-                checks::clean::run_cache(root, go, include_target, include_mimosa)
+                checks::clean::run_cache(
+                    root,
+                    go,
+                    include_target,
+                    include_mimosa,
+                    include_state,
+                    include_script,
+                    include_site,
+                )
             } else {
                 checks::clean::run(root, check, strict, go)
             }
