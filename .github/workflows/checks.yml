@@ -39,8 +39,7 @@ jobs:
         id: matrix
         run: |
           set -o pipefail
-          gates=$(./sep-core/target/release/sep check --list-gates --json \
-            | python3 -c 'import json,sys;print(json.dumps(json.load(sys.stdin)["data"],ensure_ascii=False,separators=(",",":")))')
+          gates=$(./sep-core/target/release/sep check --list-gates --json | jq -c '.data')
           echo "gates=$gates" >> "$GITHUB_OUTPUT"
 
   gates:
@@ -65,7 +64,8 @@ jobs:
           chmod +x state/sep
           state/sep --version
 
-      - name: Setup Python
+      - name: Setup Python（仅 unittest 门）
+        if: matrix.key == 'unittest'
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7
         with:
           python-version: '3.15'

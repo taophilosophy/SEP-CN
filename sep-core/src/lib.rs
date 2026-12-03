@@ -37,6 +37,7 @@ mod replay_state;
 mod specs_index;
 mod stage_of;
 mod summary_sync;
+mod sync_guard;
 mod task;
 mod termbase;
 mod yuanwen;
@@ -214,6 +215,11 @@ pub enum Command {
         #[command(subcommand)]
         command: TaskCommand,
     },
+    /// 双机同步护栏（T068）
+    Sync {
+        #[command(subcommand)]
+        command: SyncCommand,
+    },
     /// 全量回源 sha 核对（1.3 阶段迁移，批量只读审计）
     DriftScan {
         #[arg(long)]
@@ -338,6 +344,14 @@ pub enum Command {
         #[command(subcommand)]
         command: termbase::TermbaseCommand,
     },
+}
+
+#[derive(Debug, Subcommand)]
+pub enum SyncCommand {
+    /// fetch + rebase origin/main，拉后核对判弃
+    Pull,
+    /// 显示未推送提交（收工自查）
+    Status,
 }
 
 #[derive(Debug, Subcommand)]
@@ -1225,6 +1239,10 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                 checks::clean::run(root, check, strict, go)
             }
         }
+        Command::Sync { command } => match command {
+            SyncCommand::Pull => sync_guard::pull(root),
+            SyncCommand::Status => sync_guard::status(root),
+        },
         Command::Audit { axis, serial, command } => match (axis, command) {
             (Some(axis), None) => checks::audit_chain::run(root, &axis, serial),
             (Some(_), Some(_)) => Envelope::new("audit", EXIT_INPUT_MISSING)

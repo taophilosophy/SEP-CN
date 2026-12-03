@@ -35,7 +35,7 @@
 开工（每会话按序做完）：
 
 0. **方向确认**：按 `rules/08-intent-first.md` 复述用户到底要什么，写清目标、非目标与验收判据；含糊先问不猜，禁止猜着做；动笔前按 `rules/08` §13 筛查适用标准文献（知难行易的重要体现，ADR-0042）；**若本轮采用新手段（新脚本／新工具链／新写回流程），先按 §10 列试金石件（≥3）并写入方向声明**。
-1. **基点核对**：`git log --oneline -5`、`git status`；开工先 `python tools/sync_guard.py pull`（判弃自检实拦，ADR-0028），落后不干活。双机克隆任一机可做全部工作（定岗取消，ADR-0066 收编 2026-11-16 裁定）。
+1. **基点核对**：`git log --oneline -5`、`git status`；开工先 `sep sync pull`（判弃自检实拦，ADR-0028；T068 已迁），落后不干活。双机克隆任一机可做全部工作（定岗取消，ADR-0066 收编 2026-11-16 裁定）。
 2. **读规则地图**：`rules/README.md` 的规则地图与快速判例。
 3. **跑门禁**：`python tools/check_all.py`（门禁清单以 `--list-gates` 为准，应全绿；本文件不复制项数）。涉及 Rust 时另跑 `cd sep-core && cargo test --locked`、`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`、`cargo deny check`；`sep check --list-gates` 是 CI 矩阵唯一事实源。
 4. **看进度与任务**：`zh/PROGRESS.md`、`python tools/task_ops.py show <slug>`。

@@ -22,7 +22,7 @@
 ## 1. 开工四件事（每个会话）
 
 ```
-python tools/sync_guard.py pull            # 落后不干活（ADR-0028）
+sep sync pull                              # 落后不干活（ADR-0028；T068 已迁）
 python tools/campaign.py status            # 全局统计表（断点即在此）
 python tools/campaign.py next              # 取未认领批次建议
 python tools/campaign.py claim <批次> --session <你的会话名>
