@@ -98,6 +98,9 @@ EXCLUDE_FILES = {
     "CODE_OF_CONDUCT.md",
     "CONTRIBUTING.md",
     "RELEASE-NOTES.md",  # G5 发布登记页（ADR-0016），非词条（008 第八轮补）
+    "CHANGELOG.md",  # 工程变更日志（T064），非 SEP 词条
+    "GOVERNANCE.md",  # 治理规则（T064），非 SEP 词条
+    "DEPENDENCIES.md",  # 依赖清单（T064），非 SEP 词条
     "开源翻译.md",  # 调研整理，非 SEP 词条
 }
 

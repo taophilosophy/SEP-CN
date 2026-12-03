@@ -74,7 +74,7 @@ const EXCLUDE_DIRS: [&str; 21] = [
     "jian-yi-shu",
 ];
 const EXCLUDE_DIRS_EXTRA: [&str; 1] = ["guan-yu"];
-const EXCLUDE_FILES: [&str; 10] = [
+const EXCLUDE_FILES: [&str; 13] = [
     "README.md",
     "SUMMARY.md",
     "mu-lu-s.md",
@@ -85,6 +85,9 @@ const EXCLUDE_FILES: [&str; 10] = [
     "CODE_OF_CONDUCT.md",
     "CONTRIBUTING.md",
     "RELEASE-NOTES.md",
+    "CHANGELOG.md",
+    "GOVERNANCE.md",
+    "DEPENDENCIES.md",
 ];
 const EXCLUDE_FILES_EXTRA: [&str; 1] = ["开源翻译.md"];
 const BIBLIO_HEADINGS: [&str; 8] = [
