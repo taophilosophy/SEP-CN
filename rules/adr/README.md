@@ -144,3 +144,4 @@
 | [0110](0110-依赖与供应链治理.md) | 依赖与供应链治理（Q6 B：SPDX 3.0.1＋GitHub attestation＋SHA-256；`DEPENDENCIES.md`；deny 收紧；不声称 ISO 编号） | accepted |
 | [0111](0111-缓存与产物治理.md) | 缓存与产物治理（Q7 C 从宽档：target 4 GB／CI 5 GB／script 1 GB／state 1 GB；默认干跑；保护件与净构复验） | accepted |
 | [0112](0112-supplement并入词条原子单位与阶段扩面.md) | supplement 并入词条原子单位与阶段扩面（545 件五类归属；shared 2 件归属包唯一建账；1.1 包内清单／1.2.3 保真扩面／1.3.1 建账分支／2.1–2.3 同批；既有 11 件重评；不新增阶段号） | accepted |
+| [0113](0113-T037术语在线通道显式留项.md) | T037 术语在线通道显式留项（会话过期无法试金石；四件保留 Python，不新增 DPAPI／浏览器依赖；恢复会话后再复评） | accepted |

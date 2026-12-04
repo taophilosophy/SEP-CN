@@ -663,7 +663,7 @@
    "deps": [
     "naming_lib"
    ],
-   "notes": "强制集回补"
+   "notes": "强制集回补；暂缓（2026-12-04）：依赖 check_terms 的 --docs 定点模式，该模式仍为 Python（T091 注记）；待 `sep check terms --docs` 迁完再按 Python oracle 全库 parity，不以全库检查替代定点判据"
   },
   {
    "path": "tools/measure_audit.py",
@@ -1011,7 +1011,7 @@
    "batch": "T037",
    "rust": "missing",
    "deps": [],
-   "notes": "术语在线 token 解密（ctypes DPAPI）"
+   "notes": "术语在线 token 解密（ctypes DPAPI）；ADR-0113 显式留项：会话过期无法试金石，不新增 DPAPI 依赖，恢复会话后复评"
   },
   {
    "path": "tools/tests/__init__.py",
@@ -1759,7 +1759,7 @@
    "batch": "T037",
    "rust": "missing",
    "deps": [],
-   "notes": "术语在线浏览器通道"
+   "notes": "术语在线浏览器通道；ADR-0113 显式留项：会话过期无法试金石，恢复会话后复评"
   },
   {
    "path": "tools/tl_crawler.py",
@@ -1771,7 +1771,7 @@
     "cryptography",
     "playwright"
    ],
-   "notes": "术语在线 HTTP 爬虫"
+   "notes": "术语在线 HTTP 爬虫；ADR-0113 显式留项：会话过期无法试金石，恢复会话后复评"
   },
   {
    "path": "tools/tl_jwt_crawl.py",
@@ -1780,7 +1780,7 @@
    "batch": "T037",
    "rust": "missing",
    "deps": [],
-   "notes": "术语在线 JWT 直连"
+   "notes": "术语在线 JWT 直连；ADR-0113 显式留项：会话过期无法试金石；恢复有效会话后以三条查询试金石，通过再迁 HTTP 面"
   },
   {
    "path": "tools/wipe_history.py",

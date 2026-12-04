@@ -80,7 +80,7 @@
 | `clean.py` | 本地垃圾清理器：默认／`--check` 只读列出目标（有垃圾退 0）；`--check --strict` 仅在保护件缺失或目标越界时退 1；`--go` 删除未跟踪缓存与临时文件（不触碰跟踪文件，跳过 .git/node_modules/en/html/baseline/script 等保护目录）；已入 `check_all` 的 clean 门禁 |
 | `progress.py` | 生成 `PROGRESS.md` 进度汇总（自动生成，不手改）；含二维账与“账实不符”行（引用 `check_taskfile_invariant`） |
 | `check_taskfile_invariant.py` | 任务账本↔译文一致性（specs/051，2026-11-19 起**严格档入 CI**）：I1 `cleared` ⟹ 译文仅 H1；I2 有正文 ⟹ journal 至少一个 `pass`；另列 `zh-doc-missing`／`maintenance-doc-missing` |
-| `mandatory_backfill.py` | 强制集回补（specs/052/ADR-0075）：按现行判据重算 ex-04/rv-01/rv-02，记 pass/fail；状态不迁移，fail 即停 |
+| `mandatory_backfill.py` | 强制集回补（specs/052/ADR-0075）：按现行判据重算 ex-04/rv-01/rv-02，记 pass/fail；状态不迁移，fail 即停。**暂缓迁 Rust（2026-12-04）**：依赖 `check_terms --docs` 定点模式，该模式仍为 Python（T091） |
 | `summary_sync.py` | SUMMARY/mu-lu-s 目录同步与 intake（`apply-add` 为新词条接入唯一入口，职责权属见 specs/001 cli.md；report/apply-add/remove） |
 | `sync_guard.py` | 双机同步护栏：`pull`（fetch＋rebase＋判弃自检实拦，ADR-0028）与 `status`（未推送自查；收工核对 `git log origin/main..main` 为空，ADR-0059）。**已迁 `sep sync pull|status`（T068）**；本行保留至 T041 删除 Python |
 | `rebuild_dir.py` | 上游同构重建（ADR-0007 立项）：现役面＝`check` 镜像覆盖核验（rules/06 结构改动 done 判据）；`toletters` 为 ADR-0009 一次性迁移；rebuild/stubs/yuanwen 遗留废弃（specs/040 F-26） |
@@ -93,7 +93,7 @@
 | `common.py` | 管线共享库（UTF-8 读写＋写后读回核验、SHA-256、SUMMARY 三级 zh_doc 匹配；非 CLI） |
 | `compose_from_ledger.py` | 【已废弃留档】旧布局（tasks/h/）账本拼装器（specs/040 F-25） |
 | `migrate_exec.py` | 【已废弃留档】拼音 slug 迁移执行器（ADR-0007/0008 后布局已不存在） |
-| `termonline_token.py` / `tl_browser_batch.py` / `tl_crawler.py` | 术语在线通道三件（token 解密／浏览器批次／编程爬虫，specs/008；2026-11-14 起不再新增查询，存量凭证） |
+| `termonline_token.py` / `tl_browser_batch.py` / `tl_crawler.py` / `tl_jwt_crawl.py` | 术语在线通道四件（token 解密／浏览器批次／编程爬虫／JWT 直连，specs/008；2026-11-14 起不再新增查询，存量凭证）。**ADR-0113 显式留项（2026-12-04）**：JWT 会话 2026-11-27 过期，无法试金石与 parity，保留 Python；恢复会话后按三条查询复评 |
 | `tests/` | 管线单元测试（unittest，金样本 fixtures） |
 
 * 快速命令：
