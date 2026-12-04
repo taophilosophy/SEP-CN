@@ -1,20 +1,21 @@
 # -*- coding: utf-8 -*-
-"""P11 别名行分诊器（specs/075，只读、可复跑）。
+"""P11 别名行分诊器（specs/073 H 组，只读、可复跑）。
 
+原 specs/075 已于 2026-12-04 并入 073-H 并销号；脚本随证据迁入 073/bin。
 P11 谓词（specs/059 recheck.py）：别名行左段英文既非 baseline 任一完整标题、
-也不等于右段索引名 → 记一条。谓词本身不区分「上游照录」与「本地残缺」，
+也不等于右段索引名 → 记一条。谓词本身不区分“上游照录”与“本地残缺”，
 故 484 条需按三源（上游 contents 快照、baseline 标题、本地结构）分诊。
 
 分诊类（优先级自上而下，命中即止）：
-  A_upstream   左段、右段与上游 contents 的「X — see Y」逐字对应（忽略大小写）——有意照录
+  A_upstream   左段、右段与上游 contents 的“X — see Y”逐字对应（忽略大小写）——有意照录
   B_index_title 左段是上游索引项、右段是 baseline 完整标题——右段本地可读化
   D_artifact   左段两源皆无：疑括号/书名号泄漏或截断残段（待逐条核）
   D_variant    左段两源皆无但形态正常：旧快照索引词或异体拼写（待逐条核）
   C_title      左段为 baseline 标题（P11 本应放行；若出现说明谓词口径漂移）
 
 用法：
-  python -I specs/075-alias-fragment-cleanup/bin/triage.py            # 写 results/
-  python -I specs/075-alias-fragment-cleanup/bin/triage.py --check    # 只复算，不写
+  python -I specs/073-residual-consolidation/bin/p11_triage.py            # 写 results/
+  python -I specs/073-residual-consolidation/bin/p11_triage.py --check    # 只复算，不写
 """
 import glob
 import html
@@ -27,8 +28,8 @@ import sys
 sys.dont_write_bytecode = True
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 SUMMARY = os.path.join(ROOT, "zh", "SUMMARY.md")
-OUT_TSV = os.path.join(ROOT, "specs", "075-alias-fragment-cleanup", "results", "p11-inventory.tsv")
-OUT_JSON = os.path.join(ROOT, "specs", "075-alias-fragment-cleanup", "results", "p11-triage.json")
+OUT_TSV = os.path.join(ROOT, "specs", "073-residual-consolidation", "results", "p11-inventory.tsv")
+OUT_JSON = os.path.join(ROOT, "specs", "073-residual-consolidation", "results", "p11-triage.json")
 COLS = ["line", "zh_index", "zh_target", "left", "right", "class", "note"]
 
 
@@ -64,8 +65,8 @@ def load_titles():
 def split_alias(line):
     """按 recheck P11 的同一口径取左段/右段，另解析中文索引词与中文目标（仅供人读）。
 
-    左段＝首个「— see」之前、最后一个汉字之后的英文片段（去 `\\*`）；
-    右段＝首个「— see」之后的原文。阈值与 recheck.py 逐字一致，保证 484 可复算。
+    左段＝首个“— see”之前、最后一个汉字之后的英文片段（去 `\\*`）；
+    右段＝首个“— see”之后的原文。阈值与 recheck.py 逐字一致，保证 484 可复算。
     """
     left_raw, right = line.split("— see", 1)
     k = max((i for i, ch in enumerate(left_raw) if "\u4e00" <= ch <= "\u9fff"), default=-1)
