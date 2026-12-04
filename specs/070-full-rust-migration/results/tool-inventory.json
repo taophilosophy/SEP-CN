@@ -9,8 +9,8 @@
   "tests": 81,
   "rust": {
    "retire": 13,
-   "partial": 7,
-   "missing": 7,
+   "partial": 9,
+   "missing": 5,
    "ported": 85
   },
   "batch": {
@@ -706,9 +706,9 @@
    "purpose": "命名登记表读取与别名解析（ADR-0080）。",
    "chain": "shared",
    "batch": "T039",
-   "rust": "missing",
+   "rust": "partial",
    "deps": [],
-   "notes": "命名登记与别名"
+   "notes": "命名登记与别名；Rust 等价：`journal::Registry`（try_identifier／normalize_state／node_of_state）、`checks::stages::validate_naming`（登记表自洽校验）、`checks::academic::step_matches`（读侧归一）。未单列 label／name／steps_table 等仅测试消费的读取 API；Python 消费方（check_pairs／task_ops 残项等）清零后删"
   },
   {
    "path": "tools/net_guard.py",
@@ -818,9 +818,9 @@
    "purpose": "登记册共享解析/折叠库（specs/033）。",
    "chain": "shared",
    "batch": "T039",
-   "rust": "missing",
+   "rust": "partial",
    "deps": [],
-   "notes": "登记册解析/折叠"
+   "notes": "登记册解析/折叠；Rust 等价：`termbase::fold`（norm_key_quote／norm_key／fold_nfd／bucket_of，260 例夹具）、`checks::terms::registry_rows`（split_row／is_data_row／parse_registry 投影）、`registry_azsort`（分节与守恒）。未暴露 8 列 nation／years 字段（当前无 Rust 消费方）；Python 消费方清零后删"
   },
   {
    "path": "tools/registry_azsort.py",
