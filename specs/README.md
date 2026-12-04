@@ -75,7 +75,10 @@
 | [068-duckdb-storage-eval](068-duckdb-storage-eval/spec.md) | 068 — 全项目 DuckDB 2.0.1 存储适用性评估 | 评估完成（结论＋证据＋建议＋改判表；不含生产迁移） | ✓ | ✓ | 单文件 |
 | [069-tbx-standardization](069-tbx-standardization/spec.md) | 069 — 登记表 TBX 标准化与 Markdown 装配化任务书 | 任务书 rev 16（五库已废弃；已获原则批准；历史沿革见 git） | — | ✓ | — |
 | [070-full-rust-migration](070-full-rust-migration/spec.md) | 070 — 064／069 剩余工作合并、全量 Rust 化与缓存治理 | rev 3（2026-12-03 增补 Rust 工程治理任务书与 T063–T070；用户 2026-12-03 批准开工，T063 已完成；rev 2 为 2026-12-01 全量复核 064 后并入 E2E 残留 G13／G14／G26／G28／G29／G31／G32／G33、形态门与状态同步；rev 1 经用户 2026-12-01 批准：合并 064 剩余与 069 全部剩余；所有 `tools/*.py` 与 1.1／1.2／1.3 全链按 Rust 重写；全项目双审豁免；新增缓存清理机制并立刻执行） | ✓ | ✓ | — |
-| [071-az-term-person-sweep](071-az-term-person-sweep/spec.md) | 071 — AZ 全量遍历：术语／人名登记收口与概念层生成 | rev 1，**待用户批准，未批准前不实施任何写库动作** | — | — | — |
+| [071-az-term-person-sweep](071-az-term-person-sweep/spec.md) | 071 — AZ 全量遍历：术语／人名登记收口与概念层生成 | rev 2（2026-12-04），**任务书修订已获用户指令批准并落纸；写库动作仍按批次另行批准** | ✓ | ✓ | 单文件 |
 | [072-zola-site](072-zola-site/spec.md) | 072 — 阅读站迁移至 Zola（Rust 构建器 + Pagefind） | rev 2 草案；方向已获用户确认（Zola／Rust；URL 迁移不在范围；**2026-12-03 用户裁定：不做中英文比较阅读，对照任务撤销**）；试点已跑（4,333 页／15.7–21.5 s／730 MiB／Pagefind 140.6 s）；主题仓 `taophilosophy/zola-sep` 已建并公开；**主站已切 Zola 并上线，VitePress 已退役；后续硬化项待批准** | ✓ | ✓ | — |
+| [073-residual-consolidation](073-residual-consolidation/spec.md) | 073 — 070 剩余与 071 合并收口（AZ 遍历外交付） | rev 1 任务书（2026-12-04）；**只出任务书、合并映射与进度基线，不执行迁移、写库、删除、CI 变更**；执行须按批次另行批准 | — | ✓ | 单文件 |
+| [074-az-sweep-execution](074-az-sweep-execution/spec.md) | 074 — AZ 条目遍历与术语／人名抽取（外交付执行包） | 外交付任务书 rev 1；**待 073-A0 签门后开工**；交付其他模型执行，不占 073 的 A–H 组 | — | — | 单文件 |
+| [075-alias-fragment-cleanup](075-alias-fragment-cleanup/spec.md) | （缺 spec.md） | — | ✓ | ✓ | — |
 
-共 71 个规格目录。
+共 74 个规格目录。
