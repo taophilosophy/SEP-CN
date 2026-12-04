@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 7,
-   "missing": 13,
-   "ported": 81
+   "missing": 12,
+   "ported": 82
   },
   "batch": {
    "T041": 1,
@@ -926,9 +926,9 @@
    "purpose": "两登记册全量逐条审阅驱动器（specs/008-terminology-campaign US-3）。",
    "chain": "term",
    "batch": "T036",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "两登记册逐条审阅"
+   "notes": "两登记册逐条审阅；2026-12-04：`sep termbase audit` 已迁（含 cnki_query.safe_key 希腊音译）；14221 行（术语 9243＋人名 4978）四态与 Python 全等（一致 2184／不一致 1069／查无 9685／未查证 1283，维基 17），JSON 逐字段全等、MD 除日期行全等（日期取 UTC）"
   },
   {
    "path": "tools/term_coverage.py",

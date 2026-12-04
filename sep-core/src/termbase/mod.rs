@@ -4,6 +4,7 @@ pub mod fold;
 pub mod md;
 pub mod tbx;
 
+mod audit;
 mod coverage;
 mod extract;
 mod grade;
@@ -168,6 +169,17 @@ pub enum TermbaseCommand {
         #[arg(long)]
         out: Option<String>,
     },
+    /// 两登记册凭证审阅（四态＋维基来源排查；只报告不修改）
+    Audit {
+        #[arg(long)]
+        registry: Option<String>,
+        #[arg(long)]
+        registry2: Option<String>,
+        #[arg(long)]
+        queries: Option<String>,
+        #[arg(long)]
+        out: Option<String>,
+    },
 }
 
 pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
@@ -274,5 +286,17 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
             prescreen::run(root, pool.as_deref(), out.as_deref(), dry_run)
         }
         TermbaseCommand::Grade { pool, out } => grade::run(root, pool.as_deref(), out.as_deref()),
+        TermbaseCommand::Audit {
+            registry,
+            registry2,
+            queries,
+            out,
+        } => audit::run(
+            root,
+            registry.as_deref(),
+            registry2.as_deref(),
+            queries.as_deref(),
+            out.as_deref(),
+        ),
     }
 }
