@@ -1,1 +1,1 @@
-# 波菲利 Porphyry (Eyjólfur Emilsson)
+# 波菲利 Porphyry (Riccardo Chiaradonna、Eyjólfur Emilsson)

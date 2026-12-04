@@ -254,7 +254,7 @@
   * \*知情同意——见知情同意 Informed Consent — see informed consent
   * [伦理学和政治哲学中的自主权 Autonomy in Moral and Political Philosophy (John Christman)](a/autonomy-moral.md)
   * [个人自主权 Personal Autonomy (Sarah Buss、Andrea Westlund)](p/personal-autonomy.md)
-* \*伊本·鲁世德——见伊本·鲁世德） Averroes — see Ibn Rushd \[Averroes\]
+* \*阿威罗伊——见伊本·鲁世德（阿威罗伊） Averroes — see Ibn Rushd \[Averroes\]
   * \*自然哲学——见伊本·鲁世德的自然哲学 natural philosophy — see Ibn Rushd’s Natural Philosophy
 * \*所罗门·伊本·盖比鲁勒——见所罗门·伊本·盖比鲁勒（阿维斯布隆） Avicebron — see Solomon Ibn Gabirol \[Avicebron\]
 * \*阿维森纳——见伊本·西那（阿维森纳） Avicenna — see Ibn Sina \[Avicenna\]
@@ -1365,7 +1365,7 @@
   * \*健康和不平等——见生物医学伦理学：正义、不平等和健康 inequality and health — see Justice, Inequality, and Health
   * [代际正义 Intergenerational Justice (Lukas Meyer)](j/justice-intergenerational.md)
   * [全球分配正义 International Distributive Justice (Michael Blake、Patrick Taylor Smith)](i/international-justice.md)
-  * [应报正义 Retributive Justice (Alec Walen)](j/justice-retributive.md)
+  * [应报正义 Retributive Justice (Leora Dahan-Katz、Alec Walen)](j/justice-retributive.md)
   * \*领土——见领土权利与领土正义 territorial — see Territorial Rights and Territorial Justice
   * [转型正义 Transitional Justice (Nir Eisikovits)](j/justice-transitional.md)
   * [作为美德的正义 Justice as a Virtue (Mark LeBar)](j/justice-virtue.md)
@@ -2082,7 +2082,7 @@
 * \*群体遗传学——见遗传学：群体遗传学 population genetics — see genetics: population
 * \*色情 pornography
   * [色情与审查 Pornography and Censorship (Caroline West)](p/pornography-censorship.md)
-* [波菲利 Porphyry (Eyjólfur Emilsson)](p/porphyry.md)
+* [波菲利 Porphyry (Riccardo Chiaradonna、Eyjólfur Emilsson)](p/porphyry.md)
 * [吉安巴蒂斯塔·德拉·波尔塔 Giambattista della Porta (Sergius Kodera)](d/della-porta.md)
 * [《波尔·罗亚尔逻辑》（《逻辑或思维的艺术》） Port Royal Logic (Alan Nelson、Jill Buroker)](p/port-royal-logic.md)
 * [可能性主义与实在主义辩论 The Possibilism-Actualism Debate (Christopher Menzel)](p/possibilism-actualism.md)
@@ -2417,7 +2417,7 @@
 * [自我欺骗 Self-Deception (Ian Deweese-Boyd)](s/self-deception.md)
 * [自卫 Self-Defense (Helen Frowe、Jonathan Parry)](s/self-defense.md)
 * [认识论上的自我怀疑 Epistemic Self-Doubt (Sherrilyn Roush)](e/epistemic-self-doubt.md)
-* [自我认识 Self-Knowledge (Brie Gertler)](s/self-knowledge.md)
+* [自我认识 Self-Knowledge (Brie Gertler、Matt Duncan)](s/self-knowledge.md)
   * \*外在主义——见外在主义：外在主义与自我认识 Externalism and Self-Knowledge — see externalism: and self-knowledge
 * [自我定位信念 Self-Locating Beliefs (Andy Egan、Michael G. Titelbaum)](s/self-locating-beliefs.md)
 * [自我指涉 Self-Reference and Paradox (Thomas Bolander)](s/self-reference.md)

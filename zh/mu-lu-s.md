@@ -222,7 +222,7 @@ outline: [1, 6]
 ###### 奠基与学派
 
 * [普罗提诺 Plotinus (Paul Kalligas)](p/plotinus.md)
-* [波菲利 Porphyry (Eyjólfur Emilsson)](p/porphyry.md)
+* [波菲利 Porphyry (Riccardo Chiaradonna、Eyjólfur Emilsson)](p/porphyry.md)
 * [杨布里科斯 Iamblichus (Riccardo Chiaradonna、Adrien Lecerf)](i/iamblichus.md)
 
 ##### 雅典学派
@@ -2861,7 +2861,7 @@ outline: [1, 6]
 ##### 记忆与自我认识
 
 * [记忆 Memory (Kourken Michaelian、John Sutton)](m/memory.md)
-* [自我认识 Self-Knowledge (Brie Gertler)](s/self-knowledge.md)
+* [自我认识 Self-Knowledge (Brie Gertler、Matt Duncan)](s/self-knowledge.md)
 
 #### 心理内容
 
@@ -4007,7 +4007,7 @@ outline: [1, 6]
 #### 惩罚
 
 * [法律惩罚 Legal Punishment (Zachary Hoskins、Antony Duff)](l/legal-punishment.md)
-* [应报正义 Retributive Justice (Alec Walen)](j/justice-retributive.md)
+* [应报正义 Retributive Justice (Leora Dahan-Katz、Alec Walen)](j/justice-retributive.md)
 
 #### 自卫
 

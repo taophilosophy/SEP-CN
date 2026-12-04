@@ -1341,7 +1341,7 @@
   * inequality and health — see Justice, Inequality, and Health
   * [Intergenerational Justice (Lukas Meyer)](j/justice-intergenerational.md)
   * [International Distributive Justice (Michael Blake, Patrick Taylor Smith)](i/international-justice.md)
-  * [Retributive Justice (Alec Walen)](j/justice-retributive.md)
+  * [Retributive Justice (Leora Dahan-Katz, Alec Walen)](j/justice-retributive.md)
   * territorial — see Territorial Rights and Territorial Justice
   * [Transitional Justice (Nir Eisikovits)](j/justice-transitional.md)
   * [Justice as a Virtue (Mark LeBar)](j/justice-virtue.md)
@@ -2052,7 +2052,7 @@
 * population genetics — see genetics: population
 * pornography
   * [Pornography and Censorship (Caroline West)](p/pornography-censorship.md)
-* [Porphyry (Eyjólfur Emilsson)](p/porphyry.md)
+* [Porphyry (Riccardo Chiaradonna, Eyjólfur Emilsson)](p/porphyry.md)
 * [Giambattista della Porta (Sergius Kodera)](d/della-porta.md)
 * [Port Royal Logic (Alan Nelson, Jill Buroker)](p/port-royal-logic.md)
 * [The Possibilism-Actualism Debate (Christopher Menzel)](p/possibilism-actualism.md)
@@ -2384,7 +2384,7 @@
 * [Self-Deception (Ian Deweese-Boyd)](s/self-deception.md)
 * [Self-Defense (Helen Frowe, Jonathan Parry)](s/self-defense.md)
 * [Epistemic Self-Doubt (Sherrilyn Roush)](e/epistemic-self-doubt.md)
-* [Self-Knowledge (Brie Gertler)](s/self-knowledge.md)
+* [Self-Knowledge (Brie Gertler, Matt Duncan)](s/self-knowledge.md)
   * Externalism and Self-Knowledge — see externalism: and self-knowledge
 * [Self-Locating Beliefs (Andy Egan, Michael G. Titelbaum)](s/self-locating-beliefs.md)
 * [Self-Reference and Paradox (Thomas Bolander)](s/self-reference.md)
