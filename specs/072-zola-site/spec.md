@@ -164,5 +164,16 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
 - **GitBook 兼容**：`README.md` → section 首页，`SUMMARY.md` 只作顺序来源，`assets/` → 静态目录；不引入非 GitBook 约定。
 - **版面修订**：删除页顶横幅；作者取 `baseline/entries.json` 的 `authors`，按“名 姓”显示；日期按语言本地化（`Sep 15, 2023` → `2023年9月15日`）；SHA-256 移到文末 colophon；新增“在 GitHub 编辑此页”（`extra.edit_base` + `extra.source`）；顶栏品牌改为“斯坦福哲学百科全书”。
 - **资源归属**：MathJax（1.8 MB）、LXGW WenKai Screen（97 子集，5.1 MB）、littlefoot 进入主题 `static/`；内容仓 `public/` 只留 favicon/logo。
-- **门禁**：CI 增加 `zola check --skip-external-links`；本地 4,332 页 / 59 sections，0 错误，18.5 s。
+- **门禁**：CI 增加 `zola check --skip-external-links`；本地首轮 4,332 页 / 59 sections，0 错误，18.5 s。
 - **未做**：Pagefind 按语言并行——CLI 无分语言并行参数，索引仍为单次全量（约 110–160 s）。如需缩短，只能按 `--glob` 分片后合并，收益不抵复杂度。
+
+## 2026-12-04 版面修订（第二轮）
+
+用户裁定：正文主体 75%；顶栏品牌居左侧 TOC、语言与夜间模式居右侧 TOC；搜索栏位置与行为对齐 VitePress；正文底部补上一条／下一条与 GitHub 编辑位置；`译自 SEP 英文原文` 指向本站英文词条；`最后更新` 改“翻译项目最后更新”；作者、译自、首发、实质修订置顶排序；逐项列出未复刻行为。
+
+- **宽度**：沿用 037 的 `min(75vw, 1200px)` 与 `layout-max-width: 100%`；1500px 以下左右栏收窄 224/200px；≤960px 满宽。1920 起命中 1200px 封顶，1280 时正文 960＝75vw。
+- **顶栏**：三栏栅格与正文同宽；搜索按钮起于左栏末端＋10% 主栏宽；右侧语言／深浅色／GitHub 居右栏中线；搜索按钮与弹窗按 VitePress 形态重写。
+- **题区与文末**：`entry-meta` 按“作者 → 译自（本站英文词条）→ 首发 → 实质修订”排列；`doc-footer` 对齐 `VPDocFooter`，编辑此页在左、翻译项目最后更新在右；上一篇／下一篇用 Zola 官方 `page.lower`／`page.higher`。
+- **搜索**：Pagefind `lang` 过滤、分区页卡片清单 `data-pagefind-ignore`、结果 ↑↓/Home/End/Enter、查询保持、桌面 900px／移动整屏。
+- **验收**：4,333 页构建 20.6–37.2 s；`zola check` 0 错误；Pagefind 2,465 页有正文可索引／752,975 词／2 个语言 filter 值／164–173 s；11 个视口无横向溢出；搜索中英文隔离与键盘导航实测通过。
+- **未复刻清单**：见 `results/layout-vitepress-parity-2026-12-04.md` §4（侧栏折叠、移动端页内 TOC、导航下拉、front matter 开关、容器／Badge、代码块增强、外链图标、回到顶部、OG meta、SPA 导航等）。
