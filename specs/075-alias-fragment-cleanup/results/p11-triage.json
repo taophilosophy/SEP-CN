@@ -1,0 +1,4368 @@
+{
+ "snapshot": "html\\_catalog\\20261128T014744Z-contents.html",
+ "counts": {
+  "A_upstream": 202,
+  "B_index_title": 134,
+  "E_selfref": 20,
+  "D_variant": 122,
+  "F_split_paren": 6
+ },
+ "rows": [
+  {
+   "line": 29,
+   "zh_index": "偶然属性",
+   "zh_target": "本质属性与偶然属性",
+   "left": "accidental properties",
+   "right": "essential vs. accidental properties",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 31,
+   "zh_index": "共同",
+   "zh_target": "能动性：共享能动性",
+   "left": "joint",
+   "right": "Shared Agency",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 34,
+   "zh_index": "行动者相关与行动者中立的理由",
+   "zh_target": "行动的原因：行动者中立与行动者相关",
+   "left": "agent-relative vs. agent-neutral reasons",
+   "right": "reasons for action: agent-neutral vs. agent-relative",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 35,
+   "zh_index": "行动的内因与外因",
+   "zh_target": "行动的原因：行动的原因：内在与外在",
+   "left": "internal vs. external reasons for action",
+   "right": "reasons for action: internal vs. external",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 38,
+   "zh_index": "现实主义",
+   "zh_target": "可能性主义与实在主义辩论",
+   "left": "actualism",
+   "right": "The Possibilism-Actualism Debate",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 44,
+   "zh_index": "罗马的吉尔斯",
+   "zh_target": "罗马的吉尔斯",
+   "left": "Aegidius Romanus",
+   "right": "Giles of Rome",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 45,
+   "zh_index": "埃奈西德谟",
+   "zh_target": "怀疑论：古代怀疑论",
+   "left": "Aenesidemus",
+   "right": "Ancient Skepticism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 51,
+   "zh_index": "门罗·C.比厄斯利的美学",
+   "zh_target": "门罗·C.比厄斯利：比厄斯利的美学",
+   "left": "Beardsley",
+   "right": "Beardsley’s Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 53,
+   "zh_index": "中国哲学中的美学：绘画与书法",
+   "zh_target": "中国哲学中的美学：绘画与书法",
+   "left": "Chinese Philosophy, painting and calligraphy",
+   "right": "Aesthetics in Chinese Philosophy: Painting and Calligraphy",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 55,
+   "zh_index": "柯林武德",
+   "zh_target": "罗宾·乔治·柯林武德：柯林武德的美学",
+   "left": "Collingwood",
+   "right": "Collingwood’s Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 56,
+   "zh_index": "克罗齐",
+   "zh_target": "贝内德托·克罗齐：克罗齐的美学",
+   "left": "Croce",
+   "right": "Croce’s Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 57,
+   "zh_index": "文化挪用",
+   "zh_target": "文化遗产伦理",
+   "left": "cultural appropriation",
+   "right": "The Ethics of Cultural Heritage",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 58,
+   "zh_index": "艺术的定义",
+   "zh_target": "艺术的定义",
+   "left": "definition of art",
+   "right": "The Definition of Art",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 59,
+   "zh_index": "杜威",
+   "zh_target": "约翰·杜威：杜威的美学",
+   "left": "Dewey",
+   "right": "Dewey’s Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 62,
+   "zh_index": "女性主义",
+   "zh_target": "女性主义哲学介入：女性主义美学",
+   "left": "feminist",
+   "right": "Feminist Aesthetics",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 64,
+   "zh_index": "伽达默尔",
+   "zh_target": "汉斯-格奥尔格·伽达默尔：伽达默尔的美学",
+   "left": "Gadamer",
+   "right": "Gadamer’s Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 66,
+   "zh_index": "古德曼",
+   "zh_target": "纳尔逊·古德曼：古德曼的美学",
+   "left": "Goodman",
+   "right": "Goodman’s Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 67,
+   "zh_index": "黑格尔",
+   "zh_target": "格奥尔格·威廉·弗里德里希·黑格尔：黑格尔的美学",
+   "left": "Hegel",
+   "right": "Hegel’s Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 68,
+   "zh_index": "海德格尔",
+   "zh_target": "马丁·海德格尔：海德格尔的美学",
+   "left": "Heidegger",
+   "right": "Heidegger’s Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 69,
+   "zh_index": "休谟",
+   "zh_target": "大卫·休谟：休谟的美学",
+   "left": "Hume",
+   "right": "Hume’s Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 71,
+   "zh_index": "日本",
+   "zh_target": "日本哲学：日本美学",
+   "left": "Japanese",
+   "right": "Japanese Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 72,
+   "zh_index": "尼采",
+   "zh_target": "尼采的美学",
+   "left": "Nietzsche",
+   "right": "Nietzsche’s Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 75,
+   "zh_index": "叔本华",
+   "zh_target": "阿图尔·叔本华：叔本华的美学",
+   "left": "Schopenhauer",
+   "right": "Schopenhauer’s Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 76,
+   "zh_index": "维特根斯坦",
+   "zh_target": "路德维希·维特根斯坦：维特根斯坦的美学",
+   "left": "Wittgenstein",
+   "right": "Wittgenstein’s Aesthetics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 79,
+   "zh_index": "美学价值",
+   "zh_target": "美学的概念",
+   "left": "aesthetic value",
+   "right": "The Concept of the Aesthetic",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 89,
+   "zh_index": "科学哲学中的基于主体的模型",
+   "zh_target": "科学哲学中基于主体的模型",
+   "left": "agent-based modeling in philosophy of science",
+   "right": "Agent-Based Modeling in the Philosophy of Science",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 90,
+   "zh_index": "不可知论与无神论",
+   "zh_target": "无神论和不可知论",
+   "left": "agnosticism and atheism",
+   "right": "atheism and agnosticism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 91,
+   "zh_index": "阿格里帕",
+   "zh_target": "怀疑论：古代怀疑论",
+   "left": "Agrippa",
+   "right": "Ancient Skepticism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 95,
+   "zh_index": "不自制",
+   "zh_target": "意志薄弱",
+   "left": "akrasia",
+   "right": "weakness of will",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 118,
+   "zh_index": "算法公平",
+   "zh_target": "算法公平",
+   "left": "algorithmic fairness",
+   "right": "fairness: algorithmic",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 127,
+   "zh_index": "阿摩尼阿斯·萨卡斯",
+   "zh_target": "普罗提诺",
+   "left": "Ammonius Saccas",
+   "right": "Plotinus",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 136,
+   "zh_index": "阿那克萨库",
+   "zh_target": "皮浪",
+   "left": "Anaxarchus",
+   "right": "Pyrrho",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 138,
+   "zh_index": "罗得岛的安德罗尼柯",
+   "zh_target": "亚里士多德的评注者",
+   "left": "Andronicus of Rhodes",
+   "right": "Commentators on Aristotle",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 150,
+   "zh_index": "道德反实在论",
+   "zh_target": "道德反实在论",
+   "left": "anti-realism, moral",
+   "right": "moral anti-realism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 152,
+   "zh_index": "后验知识",
+   "zh_target": "先验证成与先验知识",
+   "left": "a posteriori knowledge",
+   "right": "a priori justification and knowledge",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 154,
+   "zh_index": "知觉的认识论问题",
+   "zh_target": "知觉：知觉的认识论问题",
+   "left": "epistemological problems of perception",
+   "right": "perception: epistemological problems of",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 179,
+   "zh_index": "德性",
+   "zh_target": "伦理学：古代伦理学",
+   "left": "arete",
+   "right": "Ancient Ethical Theory",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 182,
+   "zh_index": "认知效用",
+   "zh_target": "关于认知规范的认知效用论证",
+   "left": "epistemic utility",
+   "right": "epistemic utility arguments for epistemic norms",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 183,
+   "zh_index": "阿里斯提普斯",
+   "zh_target": "昔勒尼学派",
+   "left": "Aristippus",
+   "right": "The Cyrenaics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 185,
+   "zh_index": "亚里士多德的评注者",
+   "zh_target": "亚里士多德的评注者",
+   "left": "commentators on Aristotle",
+   "right": "Aristotle, commentators on",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 190,
+   "zh_index": "阿芙罗蒂西亚的亚历山大",
+   "zh_target": "阿芙罗蒂西亚的亚历山大",
+   "left": "Alexander of Aphrosias",
+   "right": "Alexander of Aphrodisias",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 195,
+   "zh_index": "菲洛波诺斯",
+   "zh_target": "菲洛波诺斯",
+   "left": "Philoponus",
+   "right": "John Philoponus",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 214,
+   "zh_index": "弗朗索瓦-马里·阿鲁埃",
+   "zh_target": "伏尔泰",
+   "left": "Arouet, François-Marie",
+   "right": "Voltaire",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 224,
+   "zh_index": "自动推理",
+   "zh_target": "推理：自动推理",
+   "left": "automated reasoning",
+   "right": "reasoning: automated",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 225,
+   "zh_index": "信念的形式化表述",
+   "zh_target": "信念的形式化表述",
+   "left": "belief representation",
+   "right": "Formal Representations of Belief",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 226,
+   "zh_index": "中文房间论证",
+   "zh_target": "中文房间论证",
+   "left": "Chinese room argument",
+   "right": "The Chinese Room Argument",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 228,
+   "zh_index": "可辩驳推理",
+   "zh_target": "推理：可辩驳推理",
+   "left": "defeasible reasoning",
+   "right": "reasoning: defeasible",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 231,
+   "zh_index": "框架问题",
+   "zh_target": "框架问题",
+   "left": "frame problem",
+   "right": "The Frame Problem",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 233,
+   "zh_index": "图灵测试",
+   "zh_target": "图灵测试",
+   "left": "Turing test",
+   "right": "The Turing Test",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 234,
+   "zh_index": "体态",
+   "zh_target": "时态与体态",
+   "left": "aspect",
+   "right": "tense and aspect",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 244,
+   "zh_index": "属性",
+   "zh_target": "属性",
+   "left": "attributes",
+   "right": "properties",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 245,
+   "zh_index": "听知觉",
+   "zh_target": "知觉：听知觉",
+   "left": "auditory perception",
+   "right": "perception: auditory",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 252,
+   "zh_index": "法律",
+   "zh_target": "法律义务和法律权威",
+   "left": "legal",
+   "right": "legal obligation and authority",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 257,
+   "zh_index": "阿威罗伊",
+   "zh_target": "伊本·鲁世德（阿威罗伊",
+   "left": "） Averroes",
+   "right": "Ibn Rushd \\[Averroes\\]",
+   "class": "F_split_paren",
+   "note": "英文段起于闭括号：切分假象，已人工核为完整题名"
+  },
+  {
+   "line": 258,
+   "zh_index": "自然哲学",
+   "zh_target": "伊本·鲁世德的自然哲学",
+   "left": "natural philosophy",
+   "right": "Ibn Rushd’s Natural Philosophy",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 259,
+   "zh_index": "所罗门·伊本·盖比鲁勒",
+   "zh_target": "所罗门·伊本·盖比鲁勒（阿维斯布隆",
+   "left": "） Avicebron",
+   "right": "Solomon Ibn Gabirol \\[Avicebron\\]",
+   "class": "F_split_paren",
+   "note": "英文段起于闭括号：切分假象，已人工核为完整题名"
+  },
+  {
+   "line": 260,
+   "zh_index": "阿维森纳",
+   "zh_target": "伊本·西那（阿维森纳",
+   "left": "） Avicenna",
+   "right": "Ibn Sina \\[Avicenna\\]",
+   "class": "F_split_paren",
+   "note": "英文段起于闭括号：切分假象，已人工核为完整题名"
+  },
+  {
+   "line": 261,
+   "zh_index": "逻辑学",
+   "zh_target": "伊本·西那（阿维森纳）的逻辑学",
+   "left": "logic",
+   "right": "Ibn Sina’s Logic",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 262,
+   "zh_index": "形而上学",
+   "zh_target": "伊本·西那（阿维森纳）的形而上学",
+   "left": "metaphysics",
+   "right": "Ibn Sina’s Metaphysics",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 263,
+   "zh_index": "自然哲学",
+   "zh_target": "伊本·西那（阿维森纳）的自然哲学",
+   "left": "natural philosophy",
+   "right": "Ibn Sina’s Natural Philosophy",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 264,
+   "zh_index": "身体意识",
+   "zh_target": "身体意识",
+   "left": "awareness, bodily",
+   "right": "bodily awareness",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 271,
+   "zh_index": "亚历山大·贝恩",
+   "zh_target": "苏格兰哲学：19 世纪苏格兰哲学",
+   "left": "Bain, Alexander",
+   "right": "Scottish Philosophy in the 19th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 279,
+   "zh_index": "詹姆斯·比蒂",
+   "zh_target": "苏格兰哲学：18 世纪苏格兰哲学",
+   "left": "Beattie, James",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 283,
+   "zh_index": "存在",
+   "zh_target": "存在",
+   "left": "being",
+   "right": "existence",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 284,
+   "zh_index": "存在与变化",
+   "zh_target": "时间",
+   "left": "being and becoming",
+   "right": "time",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 287,
+   "zh_index": "自我定位",
+   "zh_target": "自我定位信念",
+   "left": "self-locating",
+   "right": "self-locating beliefs",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 301,
+   "zh_index": "生物多样性",
+   "zh_target": "生态学：生物多样性",
+   "left": "biodiversity",
+   "right": "ecology: biodiversity",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 308,
+   "zh_index": "生物信息",
+   "zh_target": "信息：生物信息",
+   "left": "biological information",
+   "right": "information: biological",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 310,
+   "zh_index": "保育",
+   "zh_target": "保育生物学",
+   "left": "conservation",
+   "right": "conservation biology",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 311,
+   "zh_index": "发育",
+   "zh_target": "发育生物学",
+   "left": "developmental",
+   "right": "developmental biology",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 313,
+   "zh_index": "分子",
+   "zh_target": "分子生物学",
+   "left": "molecular",
+   "right": "molecular biology",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 318,
+   "zh_index": "女性主义",
+   "zh_target": "女性主义介入：女性主义生物学哲学",
+   "left": "feminist",
+   "right": "Feminist Philosophy of Biology",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 320,
+   "zh_index": "休·布莱尔",
+   "zh_target": "苏格兰哲学：18 世纪苏格兰哲学",
+   "left": "Blair, Hugh",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 325,
+   "zh_index": "身体",
+   "zh_target": "实体",
+   "left": "body",
+   "right": "substance",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 343,
+   "zh_index": "脑死亡",
+   "zh_target": "死亡：死亡的定义",
+   "left": "brain death",
+   "right": "The Definition of Death",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 344,
+   "zh_index": "缸中之脑",
+   "zh_target": "怀疑论：怀疑论和内容外在主义",
+   "left": "brains in a vat",
+   "right": "Content Externalism and Skepticism",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 350,
+   "zh_index": "托马斯·布朗",
+   "zh_target": "苏格兰哲学：19 世纪苏格兰哲学",
+   "left": "Brown, Thomas",
+   "right": "Scottish Philosophy in the 19th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 355,
+   "zh_index": "禅宗（Chan）",
+   "zh_target": "中国哲学：禅宗",
+   "left": "Chan",
+   "right": "Chan Buddhism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 357,
+   "zh_index": "韩国",
+   "zh_target": "韩国佛教",
+   "left": "Korean",
+   "right": "Korean Buddhism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 359,
+   "zh_index": "天台宗",
+   "zh_target": "中国哲学：天台宗",
+   "left": "Tiantai",
+   "right": "Tiantai Buddhism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 360,
+   "zh_index": "禅宗（Zen）",
+   "zh_target": "日本哲学：日本禅宗哲学",
+   "left": "Zen",
+   "right": "Japanese Zen Buddhist Philosophy",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 361,
+   "zh_index": "华严宗",
+   "zh_target": "中国哲学：华严宗",
+   "left": "Buddhism: Huayan",
+   "right": "Huayan Buddhism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 362,
+   "zh_index": "束理论",
+   "zh_target": "实体",
+   "left": "bundle theory",
+   "right": "substance",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 366,
+   "zh_index": "詹姆斯·伯内特（蒙博多勋爵）",
+   "zh_target": "18 世纪苏格兰哲学",
+   "left": "Burnett, James [Lord Monboddo]",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 373,
+   "zh_index": "爱德华·凯尔德",
+   "zh_target": "苏格兰哲学：19 世纪苏格兰哲学",
+   "left": "Caird, Edward",
+   "right": "Scottish Philosophy in the 19th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 374,
+   "zh_index": "卡利克勒斯",
+   "zh_target": "柏拉图：卡利克勒斯和塞拉西马柯",
+   "left": "Callicles",
+   "right": "Callicles and Thrasymachus",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 377,
+   "zh_index": "乔治·坎贝尔",
+   "zh_target": "苏格兰哲学：18 世纪苏格兰哲学",
+   "left": "Campbell, George",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 383,
+   "zh_index": "格肖姆·卡迈克尔",
+   "zh_target": "苏格兰哲学：18 世纪苏格兰哲学",
+   "left": "Carmichael, Gershom",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 387,
+   "zh_index": "决疑论",
+   "zh_target": "推理：道德推理",
+   "left": "casuistry",
+   "right": "Moral Reasoning",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 392,
+   "zh_index": "因果决定论",
+   "zh_target": "决定论：因果决定论",
+   "left": "causal determinism",
+   "right": "determinism: causal",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 402,
+   "zh_index": "心理",
+   "zh_target": "心灵因果",
+   "left": "mental",
+   "right": "mental causation",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 406,
+   "zh_index": "逆因果性",
+   "zh_target": "量子力学：量子力学中的逆因果关系",
+   "left": "retrocausality in quantum mechanics",
+   "right": "quantum mechanics: retrocausality",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 410,
+   "zh_index": "审查",
+   "zh_target": "色情：色情与审查",
+   "left": "censorship",
+   "right": "Pornography and Censorship",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 412,
+   "zh_index": "其他条件不变律",
+   "zh_target": "自然法则：其他条件不变律",
+   "left": "ceteris paribus laws",
+   "right": "laws of nature: ceteris paribus",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 428,
+   "zh_index": "嵌合体、人类与非人类",
+   "zh_target": "生物医学伦理学：人类与非人类嵌合体",
+   "left": "chimeras, human/non-human",
+   "right": "Human/Non-Human Chimeras",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 431,
+   "zh_index": "中国哲学中的伦理学",
+   "zh_target": "中国哲学：中国伦理学",
+   "left": "Chinese ethics",
+   "right": "Chinese Philosophy: ethics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 436,
+   "zh_index": "与西方哲学相比",
+   "zh_target": "比较哲学：中西哲学",
+   "left": "Compared to Western Philosophy",
+   "right": "comparative philosophy: Chinese and Western",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 439,
+   "zh_index": "道家/道教",
+   "zh_target": "道家/道教",
+   "left": "Daoism (Taoism)",
+   "right": "Daoism",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 463,
+   "zh_index": "庄子",
+   "zh_target": "庄子",
+   "left": "Zhuang Zi",
+   "right": "Zhuangzi",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 469,
+   "zh_index": "社会选择",
+   "zh_target": "社会选择理论",
+   "left": "choice, social",
+   "right": "social choice theory",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 473,
+   "zh_index": "邱奇论题",
+   "zh_target": "邱奇-图灵论题",
+   "left": "Church’s Thesis",
+   "right": "The Church-Turing Thesis",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 482,
+   "zh_index": "亚历山大的克莱门特",
+   "zh_target": "古代哲学学述",
+   "left": "Clement of Alexandria",
+   "right": "doxography of ancient philosophy",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 483,
+   "zh_index": "气候正义",
+   "zh_target": "正义：气候正义",
+   "left": "climate justice",
+   "right": "justice: climate",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 490,
+   "zh_index": "动物",
+   "zh_target": "动物：动物认知",
+   "left": "animal",
+   "right": "Animal Cognition",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 501,
+   "zh_index": "共同原因原理",
+   "zh_target": "汉斯·赖兴巴赫的共同原因原理",
+   "left": "common cause principle",
+   "right": "Reichenbach’s Common Cause Principle",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 506,
+   "zh_index": "动物",
+   "zh_target": "动物交流",
+   "left": "animal",
+   "right": "Animal Communication",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 512,
+   "zh_index": "生物医学决策中的能力",
+   "zh_target": "决策能力",
+   "left": "competence, in biomedical decision-making",
+   "right": "decision-making capacity",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 515,
+   "zh_index": "计算性",
+   "zh_target": "计算复杂性理论",
+   "left": "computational",
+   "right": "computational complexity theory",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 522,
+   "zh_index": "计算语言学",
+   "zh_target": "语言学：计算语言学",
+   "left": "computational linguistics",
+   "right": "linguistics: computational",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 524,
+   "zh_index": "心灵计算理论",
+   "zh_target": "心灵：心灵计算理论",
+   "left": "computational theory of mind",
+   "right": "The Computational Theory of Mind",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 541,
+   "zh_index": "日本",
+   "zh_target": "日本哲学：日本儒学",
+   "left": "Japanese",
+   "right": "Japanese Confucian Philosophy",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 542,
+   "zh_index": "韩国",
+   "zh_target": "韩国哲学：韩国儒学",
+   "left": "Korean",
+   "right": "Korean Confucianism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 544,
+   "zh_index": "宋明",
+   "zh_target": "中国哲学：宋明理学",
+   "left": "Song-Ming",
+   "right": "Song-Ming Confucianism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 552,
+   "zh_index": "动物",
+   "zh_target": "动物：动物意识",
+   "left": "animal",
+   "right": "Animal Consciousness",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 573,
+   "zh_index": "连续统假设",
+   "zh_target": "集合论：连续统假设",
+   "left": "continuum hypothesis",
+   "right": "The Continuum Hypothesis",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 591,
+   "zh_index": "反事实条件句",
+   "zh_target": "条件句：反事实",
+   "left": "counterfactuals",
+   "right": "conditionals: counterfactual",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 592,
+   "zh_index": "对应体理论",
+   "zh_target": "可能对象",
+   "left": "counterpart theory",
+   "right": "possible objects",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 600,
+   "zh_index": "批判种族理论",
+   "zh_target": "批判种族哲学",
+   "left": "critical race theory",
+   "right": "critical philosophy of race",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 608,
+   "zh_index": "文化演化",
+   "zh_target": "进化：文化演化",
+   "left": "cultural evolution",
+   "right": "evolution: cultural",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 625,
+   "zh_index": "从《物种起源》到《人类的由来》",
+   "zh_target": "进化：达尔文：从《物种起源》到《人类的由来",
+   "left": "》 from the Origin of Species to the Descent of Man",
+   "right": "Darwin: From the Origin of Species to the Descent of Man",
+   "class": "F_split_paren",
+   "note": "英文段起于闭括号：切分假象，已人工核为完整题名"
+  },
+  {
+   "line": 627,
+   "zh_index": "此在",
+   "zh_target": "马丁·海德格尔",
+   "left": "Dasein",
+   "right": "Martin Heidegger",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 628,
+   "zh_index": "亚伯拉罕·伊本·达乌德",
+   "zh_target": "亚伯拉罕·伊本·达乌德",
+   "left": "Daud, Abraham Ibn",
+   "right": "Abraham Ibn Daud",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 633,
+   "zh_index": "西蒙·德·波伏娃",
+   "zh_target": "西蒙娜·德·波伏娃",
+   "left": "de Beauvoir, Simone",
+   "right": "Simone de Beauvoir",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 636,
+   "zh_index": "自我",
+   "zh_target": "自我欺骗",
+   "left": "self",
+   "right": "self-deception",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 641,
+   "zh_index": "期望效用的理性选择理论",
+   "zh_target": "理性选择的规范理论：理性选择的规范理论：预期效用",
+   "left": "expected utility theories of rational choice",
+   "right": "Normative Theories of Rational Choice: Expected Utility",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 642,
+   "zh_index": "非期望效用的理性选择理论",
+   "zh_target": "理性选择的规范理论：理性选择的规范理论：预期效用的替代理论",
+   "left": "non-expected-utility theories of rational choice",
+   "right": "Normative Theories of Rational Choice: Rivals to Expected Utility",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 652,
+   "zh_index": "科学的界定",
+   "zh_target": "科学：科学与伪科学",
+   "left": "demarcation of science",
+   "right": "Science and Pseudo-Science",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 660,
+   "zh_index": "指示词",
+   "zh_target": "指代词",
+   "left": "demonstratives",
+   "right": "indexicals",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 661,
+   "zh_index": "直指",
+   "zh_target": "指称",
+   "left": "denotation",
+   "right": "reference",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 662,
+   "zh_index": "义务伦理学",
+   "zh_target": "伦理学：义务伦理学",
+   "left": "deontological ethics",
+   "right": "ethics: deontological",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 675,
+   "zh_index": "情感理论",
+   "zh_target": "情感：17 世纪和 18 世纪的情感理论",
+   "left": "theory of emotion",
+   "right": "17th and 18th Century Theories of Emotions",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 680,
+   "zh_index": "设计论证",
+   "zh_target": "目的论：上帝存在的目的论论证",
+   "left": "design, argument from",
+   "right": "teleology: teleological arguments for God’s existence",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 696,
+   "zh_index": "黑格尔的辩证法",
+   "zh_target": "格奥尔格·威廉·弗里德里希·黑格尔的辩证法",
+   "left": "dialectics, Hegel’s",
+   "right": "Hegel’s Dialectics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 704,
+   "zh_index": "第欧根尼·拉尔修",
+   "zh_target": "古代哲学学述",
+   "left": "Diogenes Laertius",
+   "right": "doxography of ancient philosophy",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 705,
+   "zh_index": "亚略巴古的狄奥尼修斯",
+   "zh_target": "伪狄奥尼修斯",
+   "left": "Dionysius the Areopagite",
+   "right": "Pseudo-Dionysius the Areopagite",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 715,
+   "zh_index": "道德动机",
+   "zh_target": "道德动机",
+   "left": "moral",
+   "right": "moral motivation",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 718,
+   "zh_index": "疾病",
+   "zh_target": "健康",
+   "left": "disease",
+   "right": "Concepts of Disease and Health",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 721,
+   "zh_index": "双重论证",
+   "zh_target": "智者",
+   "left": "Dissoi Logoi",
+   "right": "The Sophists",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 722,
+   "zh_index": "分配正义",
+   "zh_target": "正义：分配正义",
+   "left": "distributive justice",
+   "right": "justice: distributive",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 724,
+   "zh_index": "国际",
+   "zh_target": "正义：全球分配正义",
+   "left": "international",
+   "right": "International Distributive Justice",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 726,
+   "zh_index": "宗教",
+   "zh_target": "宗教多样性",
+   "left": "religious",
+   "right": "Religious Diversity (Pluralism)",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 728,
+   "zh_index": "命令论",
+   "zh_target": "神学意志主义",
+   "left": "command theory",
+   "right": "Theological Voluntarism",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 730,
+   "zh_index": "自由",
+   "zh_target": "自由：神的自由",
+   "left": "freedom",
+   "right": "Divine Freedom",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 731,
+   "zh_index": "隐藏",
+   "zh_target": "神的隐藏",
+   "left": "hiddenness",
+   "right": "hiddenness of God",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 733,
+   "zh_index": "天意",
+   "zh_target": "神意",
+   "left": "providence",
+   "right": "Divine Providence",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 734,
+   "zh_index": "启示",
+   "zh_target": "神启",
+   "left": "revelation",
+   "right": "Divine Revelation",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 735,
+   "zh_index": "单纯",
+   "zh_target": "简单性：神圣单纯性",
+   "left": "simplicity",
+   "right": "Divine Simplicity",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 737,
+   "zh_index": "婚姻和同居伴侣",
+   "zh_target": "婚姻和同居伴侣",
+   "left": "domestic partnership and marriage",
+   "right": "marriage and domestic partnership",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 751,
+   "zh_index": "詹姆斯·邓巴",
+   "zh_target": "苏格兰哲学：18 世纪苏格兰哲学",
+   "left": "Dunbar, James",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 754,
+   "zh_index": "动态认知逻辑",
+   "zh_target": "逻辑学——动态认知逻辑",
+   "left": "dynamic epistemic logic",
+   "right": "logic: dynamic epistemic",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 755,
+   "zh_index": "动态语义",
+   "zh_target": "语义：动态语义",
+   "left": "dynamic semantics",
+   "right": "semantics: dynamic",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 760,
+   "zh_index": "埃克哈特大师",
+   "zh_target": "埃克哈特大师",
+   "left": "Eckhart, Meister",
+   "right": "Meister Eckhart",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 761,
+   "zh_index": "生态遗传学",
+   "zh_target": "遗传学：生态遗传学",
+   "left": "ecological genetics",
+   "right": "genetics: ecological",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 765,
+   "zh_index": "经济民主",
+   "zh_target": "经济民主",
+   "left": "economic democracy",
+   "right": "democracy: economic",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 769,
+   "zh_index": "拉姆齐与代际福利经济学",
+   "zh_target": "弗兰克·拉姆齐：拉姆齐与代际福利经济学",
+   "left": "Ramsey and intergenerational welfare economics",
+   "right": "Ramsey, Frank: and intergenerational welfare economics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 777,
+   "zh_index": "空穴论证",
+   "zh_target": "空间与时间：空穴论证",
+   "left": "the hole argument",
+   "right": "space and time: the hole argument",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 788,
+   "zh_index": "虚构作品的回应",
+   "zh_target": "虚构：虚构作品引起的情感反应",
+   "left": "responses to fiction",
+   "right": "Emotional Responses to Fiction",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 792,
+   "zh_index": "利他主义",
+   "zh_target": "利他主义：利他主义的经验主义研究",
+   "left": "altruism",
+   "right": "Empirical Approaches to Altruism",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 793,
+   "zh_index": "道德",
+   "zh_target": "道德品质：道德品质的经验主义研究",
+   "left": "character, moral",
+   "right": "Empirical Approaches to Moral Character",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 794,
+   "zh_index": "道德责任",
+   "zh_target": "道德责任的实证进路",
+   "left": "moral responsibility",
+   "right": "Empirical Approaches to Moral Responsibility",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 795,
+   "zh_index": "规范认知心理学",
+   "zh_target": "规范认知的心理学",
+   "left": "psychology of normative cognition",
+   "right": "The Psychology of Normative Cognition",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 796,
+   "zh_index": "经验主义",
+   "zh_target": "理性主义与经验主义",
+   "left": "empiricism",
+   "right": "rationalism vs. empiricism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 798,
+   "zh_index": "构建",
+   "zh_target": "建构经验论",
+   "left": "constructive",
+   "right": "constructive empiricism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 802,
+   "zh_index": "蕴含",
+   "zh_target": "逻辑后承",
+   "left": "entailment",
+   "right": "logical consequence",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 810,
+   "zh_index": "认知基础关系",
+   "zh_target": "认知基础关系",
+   "left": "epistemic basing relation",
+   "right": "The Epistemic Basing Relation",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 813,
+   "zh_index": "认识论上的自我怀疑",
+   "zh_target": "认识论上的自我怀疑",
+   "left": "epistemic self-doubt",
+   "right": "self-doubt, epistemic",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 820,
+   "zh_index": "女性主义",
+   "zh_target": "女性主义哲学介入：女性主义认识论与科学哲学",
+   "left": "feminist",
+   "right": "Feminist Epistemology and Philosophy of Science",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 823,
+   "zh_index": "道德",
+   "zh_target": "道德认识论",
+   "left": "moral",
+   "right": "moral epistemology",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 826,
+   "zh_index": "可靠主义",
+   "zh_target": "可靠主义认识论",
+   "left": "reliabilist",
+   "right": "reliabilist epistemology",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 828,
+   "zh_index": "社会女性主义",
+   "zh_target": "女性主义哲学介入：女性主义社会认识论",
+   "left": "social feminist",
+   "right": "Feminist Social Epistemology",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 839,
+   "zh_index": "实在本质",
+   "zh_target": "约翰·洛克：约翰·洛克的实在本质",
+   "left": "essence, real",
+   "right": "Locke on Real Essence",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 840,
+   "zh_index": "本质属性",
+   "zh_target": "本质属性与偶然属性",
+   "left": "essentialism",
+   "right": "essential vs. accidental properties",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 844,
+   "zh_index": "实在主义和可能性主义",
+   "zh_target": "伦理学中的现实主义和可能性主义",
+   "left": "actualism and possibilism",
+   "right": "actualism and possibilism in ethics",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 848,
+   "zh_index": "中国",
+   "zh_target": "中国哲学：中国哲学中的伦理学",
+   "left": "Chinese",
+   "right": "Chinese Ethics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 851,
+   "zh_index": "女性主义",
+   "zh_target": "女性主义哲学介入：女性主义伦理学",
+   "left": "feminist",
+   "right": "Feminist Ethics",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 858,
+   "zh_index": "厚概念",
+   "zh_target": "厚伦理概念",
+   "left": "thick concepts",
+   "right": "thick ethical concepts",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 859,
+   "zh_index": "功利主义",
+   "zh_target": "后果主义",
+   "left": "utilitarian",
+   "right": "consequentialism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 861,
+   "zh_index": "非洲伦理学",
+   "zh_target": "非洲哲学：非洲伦理学",
+   "left": "ethics, African",
+   "right": "African Ethics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 863,
+   "zh_index": "信息技术伦理学的现象学方法",
+   "zh_target": "信息技术：信息技术伦理学的现象学方法",
+   "left": "phenomenological approaches to ethics and information technology",
+   "right": "information technology: phenomenological approaches to ethics and",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 865,
+   "zh_index": "堕胎的伦理学",
+   "zh_target": "堕胎的伦理学",
+   "left": "abortion ethics",
+   "right": "The Ethics of Abortion",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 866,
+   "zh_index": "预先指示和替代决策",
+   "zh_target": "预先指示和替代决策",
+   "left": "advance directives and substitute decision-making",
+   "right": "advance directives",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 871,
+   "zh_index": "残疾",
+   "zh_target": "残疾：残疾的定义与模型",
+   "left": "disability",
+   "right": "disability: definitions and models",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 873,
+   "zh_index": "人类卵子和精子的捐献和买卖",
+   "zh_target": "人类卵子和精子的捐献与买卖",
+   "left": "the donation and sale of human eggs and sperm",
+   "right": "donation and sale of human eggs and sperm",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 874,
+   "zh_index": "人体器官捐献",
+   "zh_target": "人体器官捐献",
+   "left": "the donation of human organs",
+   "right": "donation of human organs",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 882,
+   "zh_index": "人体器官买卖",
+   "zh_target": "人体器官买卖",
+   "left": "the sale of human organs",
+   "right": "sale of human organs",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 884,
+   "zh_index": "幸福",
+   "zh_target": "伦理学：古代伦理学",
+   "left": "eudaimonia",
+   "right": "Ancient Ethical Theory",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 891,
+   "zh_index": "科学",
+   "zh_target": "确证",
+   "left": "scientific",
+   "right": "confirmation",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 901,
+   "zh_index": "宗教的演化论进路",
+   "zh_target": "宗教的演化论进路",
+   "left": "evolutionary approaches to religion",
+   "right": "religion: evolutionary approaches",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 902,
+   "zh_index": "演化伦理学",
+   "zh_target": "道德：道德与演化生物学",
+   "left": "evolutionary ethics",
+   "right": "Morality and Evolutionary Biology",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 903,
+   "zh_index": "演化博奕论",
+   "zh_target": "博弈论：演化博奕论",
+   "left": "evolutionary game theory",
+   "right": "game theory: evolutionary",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 904,
+   "zh_index": "进化心理学",
+   "zh_target": "心理学：进化心理学",
+   "left": "evolutionary psychology",
+   "right": "psychology: evolutionary",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 907,
+   "zh_index": "美学",
+   "zh_target": "美学：存在主义美学",
+   "left": "aesthetics",
+   "right": "Existentialist Aesthetics",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 909,
+   "zh_index": "审美体验",
+   "zh_target": "审美体验",
+   "left": "experience, aesthetic",
+   "right": "aesthetic experience",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 910,
+   "zh_index": "实验法理学",
+   "zh_target": "实验法理学",
+   "left": "experimental jurisprudence",
+   "right": "jurisprudence, experimental",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 913,
+   "zh_index": "艺术与美学的实验哲学",
+   "zh_target": "艺术与美学的实验哲学",
+   "left": "experimental philosophy of art and aesthetics",
+   "right": "art and aesthetics: experimental philosophy of",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 918,
+   "zh_index": "数学",
+   "zh_target": "数学相关：数学解释",
+   "left": "mathematical",
+   "right": "Mathematical Explanation",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 919,
+   "zh_index": "形而上学",
+   "zh_target": "形而上学解释",
+   "left": "metaphysics",
+   "right": "metaphysical explanation",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 920,
+   "zh_index": "20 世纪的科学解释理论",
+   "zh_target": "20 世纪的科学解释理论",
+   "left": "scientific, 20th century theories",
+   "right": "20th Century Theories of Scientific Explanation",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 921,
+   "zh_index": "科学解释的因果方法",
+   "zh_target": "科学解释的因果方法",
+   "left": "scientific, causal",
+   "right": "Causal Approaches to Scientific Explanation",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 926,
+   "zh_index": "外在性",
+   "zh_target": "内在属性与外在属性",
+   "left": "extrinsic",
+   "right": "intrinsic vs. extrinsic properties",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 927,
+   "zh_index": "亚伯拉罕·伊本·以斯拉",
+   "zh_target": "亚伯拉罕·伊本·以斯拉",
+   "left": "Ezra, Abraham Ibn",
+   "right": "Abraham Ibn Ezra",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 984,
+   "zh_index": "亚当·弗格森",
+   "zh_target": "苏格兰哲学：18 世纪苏格兰哲学",
+   "left": "Ferguson, Adam",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 985,
+   "zh_index": "詹姆斯·弗雷德里克·费里尔",
+   "zh_target": "苏格兰哲学：19 世纪苏格兰哲学",
+   "left": "Ferrier, James",
+   "right": "Scottish Philosophy: in the 19th century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1011,
+   "zh_index": "形式认识论",
+   "zh_target": "形式认识论",
+   "left": "formal epistemology",
+   "right": "epistemology, formal",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1014,
+   "zh_index": "信念的形式化表述",
+   "zh_target": "信念的形式化表述",
+   "left": "formal representations of belief",
+   "right": "belief, formal representations of",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1015,
+   "zh_index": "形式（柏拉图）",
+   "zh_target": "柏拉图：柏拉图的中期形而上学和认识论",
+   "left": "Forms [Platonic]",
+   "right": "Plato’s Middle Period Metaphysics and Epistemology",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1018,
+   "zh_index": "四维主义",
+   "zh_target": "时间部分",
+   "left": "four dimensionalism",
+   "right": "temporal parts",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1021,
+   "zh_index": "法兰克福学派",
+   "zh_target": "批判理论",
+   "left": "Frankfurt School",
+   "right": "Critical Theory (Frankfurt School)",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1023,
+   "zh_index": "学术",
+   "zh_target": "学术自由",
+   "left": "academic",
+   "right": "academic freedom",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1027,
+   "zh_index": "积极和消极",
+   "zh_target": "自由：积极自由和消极自由",
+   "left": "positive and negative",
+   "right": "Positive and Negative Liberty",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1041,
+   "zh_index": "命题",
+   "zh_target": "命题函项",
+   "left": "propositional",
+   "right": "propositional function",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1042,
+   "zh_index": "递归",
+   "zh_target": "递归函数",
+   "left": "recursive",
+   "right": "recursive functions",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1057,
+   "zh_index": "逻辑分析",
+   "zh_target": "逻辑学：分析游戏的逻辑",
+   "left": "logics for analyzing",
+   "right": "Logics for Analyzing Games",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1083,
+   "zh_index": "亚历山大·杰拉德",
+   "zh_target": "苏格兰哲学：18 世纪苏格兰哲学",
+   "left": "Gerard, Alexander",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1088,
+   "zh_index": "证成",
+   "zh_target": "知识证成：知识证成的基础主义理论",
+   "left": "given, the",
+   "right": "Foundationalist Theories of Epistemic Justification",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1089,
+   "zh_index": "全球民主",
+   "zh_target": "民主：全球民主",
+   "left": "global democracy",
+   "right": "democracy: global",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1091,
+   "zh_index": "全球正义",
+   "zh_target": "正义：全球正义",
+   "left": "global justice",
+   "right": "justice: global",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1095,
+   "zh_index": "实用主义",
+   "zh_target": "实用主义论证与上帝信仰",
+   "left": "pragmatic",
+   "right": "pragmatic arguments and belief in God",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1097,
+   "zh_index": "宇宙论",
+   "zh_target": "宇宙论论证",
+   "left": "cosmological",
+   "right": "cosmological argument",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1098,
+   "zh_index": "笛卡尔的本体论",
+   "zh_target": "勒内·笛卡尔：笛卡尔的本体论论证",
+   "left": "Descartes’ ontological",
+   "right": "Descartes’ Ontological Argument",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1100,
+   "zh_index": "本体论",
+   "zh_target": "本体论论证",
+   "left": "ontological",
+   "right": "ontological arguments",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1101,
+   "zh_index": "目的论",
+   "zh_target": "目的论：关于上帝存在的目的论论证",
+   "left": "teleological",
+   "right": "Teleological Arguments for God’s Existence",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1109,
+   "zh_index": "公共物品",
+   "zh_target": "公共物品",
+   "left": "goods, public",
+   "right": "public goods",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1112,
+   "zh_index": "范畴",
+   "zh_target": "语法：类型语法",
+   "left": "categorial",
+   "right": "Typelogical Grammar",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1122,
+   "zh_index": "群体权利",
+   "zh_target": "权利：群体权利",
+   "left": "group rights",
+   "right": "rights: group",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1128,
+   "zh_index": "此性",
+   "zh_target": "实体",
+   "left": "haecceity",
+   "right": "substance",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1132,
+   "zh_index": "威廉·哈密顿爵士",
+   "zh_target": "苏格兰哲学：19 世纪苏格兰哲学",
+   "left": "Hamilton, William",
+   "right": "Scottish Philosophy in the 19th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1141,
+   "zh_index": "中国哲学的心",
+   "zh_target": "中国哲学：中国哲学中的心",
+   "left": "heart-mind, in Chinese Philosophy",
+   "right": "Mind (Heart-Mind) in Chinese Philosophy",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1150,
+   "zh_index": "基督教思想中的地狱与天堂",
+   "zh_target": "基督教思想中的天堂与地狱",
+   "left": "hell and heaven in Christian thought",
+   "right": "heaven and hell in Christian thought",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1164,
+   "zh_index": "与弗雷格的争议",
+   "zh_target": "戈特洛布·弗雷格：弗雷格-希尔伯特争论",
+   "left": "controversy with Frege",
+   "right": "The Frege-Hilbert Controversy",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1166,
+   "zh_index": "希庇亚斯",
+   "zh_target": "智者",
+   "left": "Hippias",
+   "right": "The Sophists",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1171,
+   "zh_index": "情感学说",
+   "zh_target": "情感：17 世纪和 18 世纪的情感理论",
+   "left": "theory of emotion",
+   "right": "17th and 18th Century Theories of Emotions",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1175,
+   "zh_index": "亨利·霍姆",
+   "zh_target": "苏格兰哲学：18 世纪苏格兰哲学",
+   "left": "Home, Henry [Lord Kames]",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1183,
+   "zh_index": "公民",
+   "zh_target": "公民人文主义",
+   "left": "civic",
+   "right": "civic humanism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1185,
+   "zh_index": "人权",
+   "zh_target": "权利：人权",
+   "left": "human rights",
+   "right": "rights: human",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1186,
+   "zh_index": "人体试验",
+   "zh_target": "生物医学伦理学：临床研究伦理",
+   "left": "human test subjects",
+   "right": "The Ethics of Clinical Research",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1197,
+   "zh_index": "情感理论",
+   "zh_target": "情感：17 世纪和 18 世纪的情感理论",
+   "left": "theory of emotion",
+   "right": "17th and 18th Century Theories of Emotions",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1198,
+   "zh_index": "谦卑",
+   "zh_target": "谦逊与谦卑",
+   "left": "humility",
+   "right": "modesty and humility",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1201,
+   "zh_index": "弗兰西斯·哈奇森",
+   "zh_target": "苏格兰哲学：18 世纪苏格兰哲学",
+   "left": "Hutcheson, Francis",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1203,
+   "zh_index": "情感理论",
+   "zh_target": "情绪：17 世纪和 18 世纪的情绪理论",
+   "left": "theory of emotion",
+   "right": "17th and 18th Century Theories of Emotions",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1204,
+   "zh_index": "混合逻辑",
+   "zh_target": "混合逻辑",
+   "left": "hybrid logic",
+   "right": "logic: hybrid",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1214,
+   "zh_index": "闪-托夫·伊本·法拉奎拉",
+   "zh_target": "闪-托夫·伊本·法拉奎拉",
+   "left": "Ibn Falaquera, Shem Tov",
+   "right": "Shem Tov Ibn Falaquera",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 1224,
+   "zh_index": "撒母耳·伊本·提波安",
+   "zh_target": "撒母耳·伊本·提本",
+   "left": "Ibn Tibbon, Samuel",
+   "right": "Samuel Ibn Tibbon",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1229,
+   "zh_index": "人格同一性",
+   "zh_target": "人格同一性",
+   "left": "personal",
+   "right": "personal identity",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1233,
+   "zh_index": "心灵同一理论",
+   "zh_target": "心脑同一论",
+   "left": "identity theory of mind",
+   "right": "The Mind/Brain Identity Theory",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1238,
+   "zh_index": "心理意象",
+   "zh_target": "心理意象",
+   "left": "imagery, mental",
+   "right": "mental imagery",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1241,
+   "zh_index": "模仿游戏",
+   "zh_target": "图灵测试",
+   "left": "imitation game",
+   "right": "The Turing Test",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1243,
+   "zh_index": "永生",
+   "zh_target": "来世",
+   "left": "immortality",
+   "right": "afterlife",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1249,
+   "zh_index": "内隐偏见",
+   "zh_target": "内隐偏见",
+   "left": "implicit bias",
+   "right": "bias, implicit",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1254,
+   "zh_index": "价值不可共量",
+   "zh_target": "价值：不可通约性价值",
+   "left": "incomparable values",
+   "right": "Incommensurable Values",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1269,
+   "zh_index": "生物学个体",
+   "zh_target": "生物学个体",
+   "left": "individuals, biological",
+   "right": "biological individuals",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1272,
+   "zh_index": "归纳逻辑",
+   "zh_target": "逻辑学：归纳逻辑",
+   "left": "inductive logic",
+   "right": "logic: inductive",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1273,
+   "zh_index": "不平等",
+   "zh_target": "平等",
+   "left": "inequality",
+   "right": "equality",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1274,
+   "zh_index": "惯性系统",
+   "zh_target": "空间和时间：空间与时间：惯性参考系",
+   "left": "inertial systems",
+   "right": "space and time: inertial frames",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1275,
+   "zh_index": "推断至最佳解释",
+   "zh_target": "溯因",
+   "left": "inference to the best explanation",
+   "right": "abduction",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1277,
+   "zh_index": "无限小",
+   "zh_target": "连续性与无穷小",
+   "left": "infinitesimals",
+   "right": "continuity and infinitesimals",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1279,
+   "zh_index": "非形式逻辑",
+   "zh_target": "逻辑学：非形式逻辑",
+   "left": "informal logic",
+   "right": "logic: informal",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1293,
+   "zh_index": "内在性",
+   "zh_target": "实体",
+   "left": "inherence",
+   "right": "substance",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1303,
+   "zh_index": "工具理性",
+   "zh_target": "理性：工具理性",
+   "left": "instrumental rationality",
+   "right": "rationality: instrumental",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1314,
+   "zh_index": "互联网研究伦理",
+   "zh_target": "互联网研究伦理",
+   "left": "internet research ethics",
+   "right": "ethics: internet research",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1319,
+   "zh_index": "伦理学",
+   "zh_target": "道德直觉主义",
+   "left": "ethics",
+   "right": "Intuitionism in Ethics",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1321,
+   "zh_index": "直觉主义逻辑",
+   "zh_target": "逻辑学：直觉主义逻辑",
+   "left": "intuitionistic logic",
+   "right": "logic: intuitionistic",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1323,
+   "zh_index": "直觉类型论",
+   "zh_target": "类型论：直觉主义逻辑",
+   "left": "intuitionistic type theory",
+   "right": "type theory: intuitionistic",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1324,
+   "zh_index": "感质倒转",
+   "zh_target": "感质：感质倒转",
+   "left": "inverted qualia",
+   "right": "qualia: inverted",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1352,
+   "zh_index": "美学",
+   "zh_target": "美学：审美判断",
+   "left": "aesthetic",
+   "right": "Aesthetic Judgment",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1353,
+   "zh_index": "信念合并与判断聚合",
+   "zh_target": "信念合并与判断聚合",
+   "left": "judgment aggregation and belief merging",
+   "right": "belief merging and judgment aggregation",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1363,
+   "zh_index": "经济学",
+   "zh_target": "规范经济学与经济正义",
+   "left": "economic",
+   "right": "Normative Economics and Economic Justice",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1365,
+   "zh_index": "健康和不平等",
+   "zh_target": "生物医学伦理学：正义、不平等和健康",
+   "left": "inequality and health",
+   "right": "Justice, Inequality, and Health",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1369,
+   "zh_index": "领土",
+   "zh_target": "领土权利与领土正义",
+   "left": "territorial",
+   "right": "Territorial Rights and Territorial Justice",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1373,
+   "zh_index": "先验",
+   "zh_target": "先验论证与知识",
+   "left": "a priori",
+   "right": "a priori justification and knowledge",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1377,
+   "zh_index": "可靠主义",
+   "zh_target": "可靠主义认识论",
+   "left": "reliabilism",
+   "right": "reliabilist epistemology",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1406,
+   "zh_index": "杀害或让其死亡",
+   "zh_target": "造成伤害与允许伤害",
+   "left": "killing vs. letting die",
+   "right": "doing vs. allowing harm",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1412,
+   "zh_index": "自我",
+   "zh_target": "自我认识",
+   "left": "self-",
+   "right": "self-knowledge",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1415,
+   "zh_index": "科亨-施佩克尔定理（KS 定理）",
+   "zh_target": "量子力学：科亨-施佩克尔定理（KS 定理",
+   "left": "） Kochen-Specker theorem",
+   "right": "The Kochen-Specker Theorem",
+   "class": "F_split_paren",
+   "note": "英文段起于闭括号：切分假象，已人工核为完整题名"
+  },
+  {
+   "line": 1416,
+   "zh_index": "日本国学",
+   "zh_target": "日本哲学：日本国学",
+   "left": "Kokugaku (Native Japan Studies) School",
+   "right": "The Kokugaku (Native Japan Studies) School",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1436,
+   "zh_index": "大基数和确定性",
+   "zh_target": "集合论：大基数和确定性",
+   "left": "large cardinals and determinacy",
+   "right": "set theory: large cardinals and determinacy",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1439,
+   "zh_index": "生命伦理学",
+   "zh_target": "拉丁美洲的生命伦理学",
+   "left": "bioethics",
+   "right": "Bioethics in Latin America",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1440,
+   "zh_index": "认识论",
+   "zh_target": "认识论：拉丁美洲的认识论",
+   "left": "epistemology",
+   "right": "Epistemology in Latin America",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1441,
+   "zh_index": "女性主义",
+   "zh_target": "女性主义哲学方法：拉丁美洲女性主义",
+   "left": "feminism",
+   "right": "Latin American Feminism",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1442,
+   "zh_index": "自由主义",
+   "zh_target": "自由主义：拉丁美洲的自由主义",
+   "left": "liberalism",
+   "right": "Liberalism in Latin America",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1444,
+   "zh_index": "生物学哲学",
+   "zh_target": "生物学哲学：拉丁美洲的生物学哲学",
+   "left": "philosophy of biology",
+   "right": "Philosophy of Biology in Latin America",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1445,
+   "zh_index": "科学哲学",
+   "zh_target": "科学哲学：拉丁美洲的科学哲学",
+   "left": "philosophy of science",
+   "right": "Philosophy of Science in Latin America",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1446,
+   "zh_index": "怀疑论",
+   "zh_target": "怀疑论：拉丁美洲的怀疑论",
+   "left": "skepticism",
+   "right": "Skepticism in Latin America",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1456,
+   "zh_index": "道德学习",
+   "zh_target": "道德学习",
+   "left": "learning, moral",
+   "right": "moral learning",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1464,
+   "zh_index": "法律实证主义",
+   "zh_target": "法律的本质：法律实证主义",
+   "left": "legal positivism",
+   "right": "nature of law: legal positivism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1466,
+   "zh_index": "法律惩罚",
+   "zh_target": "法律惩罚",
+   "left": "legal punishment",
+   "right": "punishment, legal",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1483,
+   "zh_index": "莱昂·埃布里奥",
+   "zh_target": "犹大·莱昂·阿布拉瓦内尔",
+   "left": "Leone Ebreo",
+   "right": "Judah Abrabanel",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1493,
+   "zh_index": "自由女性主义",
+   "zh_target": "女性主义哲学介入：自由主义女性主义",
+   "left": "liberal feminism",
+   "right": "feminist philosophy, interventions: liberal feminism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1502,
+   "zh_index": "生活世界",
+   "zh_target": "埃德蒙德·胡塞尔",
+   "left": "lifeworld",
+   "right": "Edmund Husserl",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1504,
+   "zh_index": "线性逻辑",
+   "zh_target": "逻辑学：线性逻辑",
+   "left": "linear logic",
+   "right": "logic: linear",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1509,
+   "zh_index": "生前遗嘱",
+   "zh_target": "预先指示和替代决策",
+   "left": "living wills",
+   "right": "Advance Directives and Substitute Decision-Making",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1552,
+   "zh_index": "基于逻辑的人工智能",
+   "zh_target": "人工智能：基于逻辑的人工智能",
+   "left": "logic-based artificial intelligence",
+   "right": "artificial intelligence: logic-based",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1576,
+   "zh_index": "证明论",
+   "zh_target": "证明论：证明论的发展",
+   "left": "proof theory",
+   "right": "The Development of Proof Theory",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1577,
+   "zh_index": "早期集合论",
+   "zh_target": "集合论：集合论的早期发展",
+   "left": "set theory, early",
+   "right": "The Early Development of Set Theory",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1580,
+   "zh_index": "维特根斯坦",
+   "zh_target": "路德维希·维特根斯坦：维特根斯坦的逻辑原子主义",
+   "left": "Wittgenstein’s",
+   "right": "Wittgenstein’s Logical Atomism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1582,
+   "zh_index": "代数命题逻辑",
+   "zh_target": "逻辑学：代数命题逻辑",
+   "left": "algebraic propositional logic",
+   "right": "logic: algebraic propositional",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1585,
+   "zh_index": "逻辑经验主义",
+   "zh_target": "经验主义：逻辑经验主义",
+   "left": "logical empiricism",
+   "right": "empiricism: logical",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1618,
+   "zh_index": "情感理论",
+   "zh_target": "情绪：17 和 18 世纪的情感理论",
+   "left": "theory of emotion",
+   "right": "17th and 18th Century Theories of Emotions",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1639,
+   "zh_index": "质能等价",
+   "zh_target": "质能等价",
+   "left": "mass/energy equivalence",
+   "right": "The Equivalence of Mass and Energy",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1644,
+   "zh_index": "唯物主义",
+   "zh_target": "物理主义",
+   "left": "materialism",
+   "right": "physicalism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1648,
+   "zh_index": "风格",
+   "zh_target": "风格：数学风格",
+   "left": "style",
+   "right": "Mathematical Style",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1656,
+   "zh_index": "希尔伯特纲领",
+   "zh_target": "大卫·希尔伯特：希尔伯特纲领",
+   "left": "Hilbert’s program",
+   "right": "Hilbert, David: program in the foundations of mathematics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1662,
+   "zh_index": "康德",
+   "zh_target": "伊曼努尔·康德：康德的数学哲学",
+   "left": "Kant",
+   "right": "Kant’s Philosophy of Mathematics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1667,
+   "zh_index": "维特根斯坦",
+   "zh_target": "路德维希·维特根斯坦：维特根斯坦的数学哲学",
+   "left": "Wittgenstein",
+   "right": "Wittgenstein’s Philosophy of Mathematics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1675,
+   "zh_index": "把人作为手段",
+   "zh_target": "把人当作手段",
+   "left": "means, treating persons as",
+   "right": "treating persons as means",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1680,
+   "zh_index": "中国中医哲学",
+   "zh_target": "中国哲学：中国哲学与中医",
+   "left": "medicine: Chinese philosophy",
+   "right": "Chinese Philosophy and Chinese Medicine",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1683,
+   "zh_index": "政治",
+   "zh_target": "政治哲学：中世纪政治哲学",
+   "left": "political",
+   "right": "Medieval Political Philosophy",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1685,
+   "zh_index": "类比",
+   "zh_target": "中世纪的类比理论",
+   "left": "analogy",
+   "right": "Medieval Theories of Analogy",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1686,
+   "zh_index": "范畴",
+   "zh_target": "中世纪的范畴理论",
+   "left": "categories",
+   "right": "Medieval Theories of the Categories",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1687,
+   "zh_index": "因果",
+   "zh_target": "中世纪的因果理论",
+   "left": "causation",
+   "right": "Medieval Theories of Causation",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1688,
+   "zh_index": "良心",
+   "zh_target": "中世纪的良心理论",
+   "left": "conscience",
+   "right": "Medieval Theories of Conscience",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1689,
+   "zh_index": "结果",
+   "zh_target": "中世纪结果理论",
+   "left": "consequence",
+   "right": "Medieval Theories of Consequence",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1690,
+   "zh_index": "证明",
+   "zh_target": "中世纪的证明理论",
+   "left": "demonstration",
+   "right": "Medieval Theories of Demonstration",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1691,
+   "zh_index": "情感",
+   "zh_target": "情感：中世纪情感理论",
+   "left": "emotion",
+   "right": "Medieval Theories of the Emotions",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1692,
+   "zh_index": "未来偶然性",
+   "zh_target": "未来偶然事件：中世纪的未来偶然性理论",
+   "left": "future contingents",
+   "right": "Medieval Theories of Future Contingents",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1693,
+   "zh_index": "此性",
+   "zh_target": "此性：中世纪的此性理论",
+   "left": "haecceity",
+   "right": "Medieval Theories of Haecceity",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1694,
+   "zh_index": "心理表征",
+   "zh_target": "心理表征：中世纪哲学中的心理表征",
+   "left": "mental representation",
+   "right": "Mental Representation in Medieval Philosophy",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1695,
+   "zh_index": "模态",
+   "zh_target": "模态：中世纪的模态理论",
+   "left": "modality",
+   "right": "Medieval Theories of Modality",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1696,
+   "zh_index": "义务",
+   "zh_target": "中世纪的义务理论",
+   "left": "obligationes",
+   "right": "Medieval Theories of Obligationes",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1697,
+   "zh_index": "实践理性",
+   "zh_target": "中世纪的实践理性",
+   "left": "practical reason",
+   "right": "Medieval Theories of Practical Reason",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1698,
+   "zh_index": "词项属性",
+   "zh_target": "词项：中世纪词项属性理论",
+   "left": "properties of terms",
+   "right": "Medieval Theories: Properties of Terms",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1699,
+   "zh_index": "关系",
+   "zh_target": "关系：中世纪关系理论",
+   "left": "relations",
+   "right": "Medieval Theories of Relations",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1700,
+   "zh_index": "单称词项",
+   "zh_target": "单称词项：中世纪的单称词项理论",
+   "left": "singular terms",
+   "right": "Medieval Theories of Singular Terms",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1701,
+   "zh_index": "三段论",
+   "zh_target": "三段论：中世纪的三段论理论",
+   "left": "syllogism",
+   "right": "Medieval Theories of the Syllogism",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1702,
+   "zh_index": "超越",
+   "zh_target": "中世纪的超越理论",
+   "left": "transcendentals",
+   "right": "Medieval Theories of Transcendentals",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1717,
+   "zh_index": "精神疾病",
+   "zh_target": "精神障碍（精神疾病",
+   "left": "）mental illness",
+   "right": "Mental Disorder (Illness)",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1737,
+   "zh_index": "墨西哥存在主义",
+   "zh_target": "墨西哥存在主义",
+   "left": "Mexican existentialism",
+   "right": "existentialism: Mexican",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 1752,
+   "zh_index": "模态认识论",
+   "zh_target": "模态：模态认识论",
+   "left": "modal epistemology",
+   "right": "The Epistemology of Modality",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1759,
+   "zh_index": "模态虚构主义",
+   "zh_target": "虚构主义：模态虚构主义",
+   "left": "modal fictionalism",
+   "right": "fictionalism: modal",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1765,
+   "zh_index": "模态逻辑",
+   "zh_target": "逻辑学：模态逻辑",
+   "left": "modal logic",
+   "right": "logic: modal",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1766,
+   "zh_index": "现代起源",
+   "zh_target": "逻辑史：现代模态逻辑的起源",
+   "left": "modern origins",
+   "right": "Modern Origins of Modal Logic",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1767,
+   "zh_index": "多模态逻辑的哲学方向",
+   "zh_target": "多模态逻辑的哲学方向",
+   "left": "philosophical aspects of multi-modal logic",
+   "right": "multi-modal logic, philosophical aspects of",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1780,
+   "zh_index": "异常",
+   "zh_target": "变异一元论",
+   "left": "anomalous",
+   "right": "anomalous monism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1781,
+   "zh_index": "中立",
+   "zh_target": "中立一元论",
+   "left": "neutral",
+   "right": "neutral monism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1791,
+   "zh_index": "道德品质",
+   "zh_target": "道德品质",
+   "left": "moral character",
+   "right": "character, moral",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1793,
+   "zh_index": "道德认知主义与非认知主义",
+   "zh_target": "道德认知主义与非认知主义",
+   "left": "moral cognitivism vs. non-cognitivism",
+   "right": "cognitivism vs. non-cognitivism, moral",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1800,
+   "zh_index": "道德普遍主义",
+   "zh_target": "道德普遍主义：道德特殊主义与道德普遍主义",
+   "left": "moral generalism",
+   "right": "Moral Particularism and Moral Generalism",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1806,
+   "zh_index": "道德运气",
+   "zh_target": "运气：道德运气",
+   "left": "moral luck",
+   "right": "luck: moral",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1808,
+   "zh_index": "道德实在论",
+   "zh_target": "道德实在论",
+   "left": "moral",
+   "right": "moral realism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1809,
+   "zh_index": "道德自然主义",
+   "zh_target": "自然主义：道德自然主义",
+   "left": "moral naturalism",
+   "right": "naturalism: moral",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1813,
+   "zh_index": "道德现象学",
+   "zh_target": "现象学：道德现象学",
+   "left": "moral phenomenology",
+   "right": "phenomenology: moral",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1817,
+   "zh_index": "道德怀疑论",
+   "zh_target": "道德怀疑论",
+   "left": "moral",
+   "right": "moral skepticism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1818,
+   "zh_index": "道德推理",
+   "zh_target": "推理：道德推理",
+   "left": "moral reasoning",
+   "right": "reasoning: moral",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1826,
+   "zh_index": "道德",
+   "zh_target": "道德分歧",
+   "left": "moral",
+   "right": "moral disagreement",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1834,
+   "zh_index": "道德",
+   "zh_target": "道德动机",
+   "left": "moral",
+   "right": "moral motivation",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1845,
+   "zh_index": "柏拉图的秘所思",
+   "zh_target": "柏拉图：柏拉图的秘所思",
+   "left": "myths, Plato’s",
+   "right": "Plato’s Myths",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1852,
+   "zh_index": "日本国学",
+   "zh_target": "日本哲学：日本国学",
+   "left": "Native Japan Studies (Kokugaku) School",
+   "right": "The Kokugaku (Native Japan Studies) School",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1861,
+   "zh_index": "自然语言本体论",
+   "zh_target": "自然语言本体论",
+   "left": "natural language ontology",
+   "right": "ontology, natural language",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1863,
+   "zh_index": "伦理学传统",
+   "zh_target": "伦理学：伦理学中的自然法传统",
+   "left": "tradition in ethics",
+   "right": "The Natural Law Tradition in Ethics",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1873,
+   "zh_index": "新正理派",
+   "zh_target": "早期现代印度的分析哲学",
+   "left": "Navya-Nyāya",
+   "right": "Analytic Philosophy in Early Modern India",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1893,
+   "zh_index": "库萨的尼古拉",
+   "zh_target": "库萨的尼古拉",
+   "left": "Nicolas of Cusa",
+   "right": "Cusanus, Nicolaus \\[Nicolas of Cusa\\]",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 1899,
+   "zh_index": "意向对象",
+   "zh_target": "埃德蒙德·胡塞尔",
+   "left": "noema",
+   "right": "Edmund Husserl",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1903,
+   "zh_index": "道德非自然主义",
+   "zh_target": "道德非自然主义",
+   "left": "non-naturalism, moral",
+   "right": "moral non-naturalism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1904,
+   "zh_index": "非概念性内容",
+   "zh_target": "非概念性心智内容",
+   "left": "nonconceptual content",
+   "right": "Nonconceptual Mental Content",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1911,
+   "zh_index": "动物",
+   "zh_target": "动物规范性",
+   "left": "animal",
+   "right": "Animal Normativity",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1912,
+   "zh_index": "逻辑",
+   "zh_target": "逻辑的规范性地位",
+   "left": "logic",
+   "right": "The Normative Status of Logic",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1913,
+   "zh_index": "意义",
+   "zh_target": "意义：意义和内容的规范性",
+   "left": "meaning",
+   "right": "The Normativity of Meaning and Content",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1914,
+   "zh_index": "元伦理学",
+   "zh_target": "元伦理学的规范性",
+   "left": "metaethics",
+   "right": "Normativity in Metaethics",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 1915,
+   "zh_index": "合作规范",
+   "zh_target": "社会规范",
+   "left": "norms of cooperation",
+   "right": "social norms",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1928,
+   "zh_index": "科学",
+   "zh_target": "科学客观性",
+   "left": "scientific",
+   "right": "scientific objectivity",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1930,
+   "zh_index": "法律",
+   "zh_target": "法律义务和法律权威",
+   "left": "legal",
+   "right": "legal obligation and authority",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1944,
+   "zh_index": "本体论依赖",
+   "zh_target": "本体论依赖",
+   "left": "ontological dependence",
+   "right": "dependence, ontological",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1947,
+   "zh_index": "社会",
+   "zh_target": "社会本体论",
+   "left": "social",
+   "right": "social ontology",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1968,
+   "zh_index": "柯里",
+   "zh_target": "柯里悖论",
+   "left": "Curry’s",
+   "right": "Curry’s paradox",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1974,
+   "zh_index": "圣彼得堡悖论",
+   "zh_target": "圣彼得堡悖论",
+   "left": "St. Petersburg paradox",
+   "right": "The St. Petersburg Paradox",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 1976,
+   "zh_index": "芝诺悖论",
+   "zh_target": "爱利亚的芝诺：芝诺悖论",
+   "left": "Zeno’s paradoxes",
+   "right": "Zeno of Elea: Zeno’s paradoxes",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 1978,
+   "zh_index": "认知",
+   "zh_target": "认知悖论",
+   "left": "epistemic",
+   "right": "epistemic paradoxes",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1982,
+   "zh_index": "部分/整体",
+   "zh_target": "分体论",
+   "left": "part/whole",
+   "right": "mereology",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 1995,
+   "zh_index": "基于行动的感知理论",
+   "zh_target": "基于行动的知觉理论",
+   "left": "action-based theories",
+   "right": "action-based theories of perception",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2002,
+   "zh_index": "知觉学习",
+   "zh_target": "知觉学习",
+   "left": "perceptual learning",
+   "right": "learning, perceptual",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2005,
+   "zh_index": "持存",
+   "zh_target": "时间部分",
+   "left": "persistence",
+   "right": "temporal parts",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2012,
+   "zh_index": "人格",
+   "zh_target": "人格同一性",
+   "left": "persons",
+   "right": "personal identity",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2013,
+   "zh_index": "将人作为手段",
+   "zh_target": "把人当作手段",
+   "left": "persons, treating as means",
+   "right": "treating persons as means",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2016,
+   "zh_index": "现象意向性",
+   "zh_target": "意向性：现象意向性",
+   "left": "phenomenal intentionality",
+   "right": "intentionality: phenomenal",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2031,
+   "zh_index": "辩证学家斐洛",
+   "zh_target": "辩证学派",
+   "left": "Philo the Dialectician",
+   "right": "Dialectical School",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2038,
+   "zh_index": "量子场论",
+   "zh_target": "量子理论：量子场论",
+   "left": "quantum field theory",
+   "right": "quantum theory: quantum field theory",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2041,
+   "zh_index": "自然与习俗",
+   "zh_target": "智者",
+   "left": "physis and nomos",
+   "right": "The Sophists",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2066,
+   "zh_index": "宗教",
+   "zh_target": "宗教多样性",
+   "left": "religious",
+   "right": "Religious Diversity (Pluralism)",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2067,
+   "zh_index": "形式的多样性",
+   "zh_target": "最著名的一对",
+   "left": "plurality of forms",
+   "right": "binarium famosissimum",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2071,
+   "zh_index": "以撒·波尔卡尔",
+   "zh_target": "以撒·波尔卡尔",
+   "left": "Polgar, Isaac",
+   "right": "Isaac Polqar",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 2078,
+   "zh_index": "政治理论与宗教",
+   "zh_target": "宗教：宗教与政治理论",
+   "left": "political theory and religion",
+   "right": "Religion and Political Theory",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2082,
+   "zh_index": "群体遗传学",
+   "zh_target": "遗传学：群体遗传学",
+   "left": "population genetics",
+   "right": "genetics: population",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2093,
+   "zh_index": "刺激贫乏论",
+   "zh_target": "先天：先天与语言",
+   "left": "poverty of the stimulus argument",
+   "right": "Innateness and Language",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2103,
+   "zh_index": "低阶谓词演算",
+   "zh_target": "逻辑学：经典逻辑",
+   "left": "predicate calculus",
+   "right": "Classical Logic",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2105,
+   "zh_index": "预测主义",
+   "zh_target": "预测与迁就",
+   "left": "predictivism",
+   "right": "prediction versus accommodation",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2107,
+   "zh_index": "逻辑",
+   "zh_target": "偏好逻辑",
+   "left": "logic",
+   "right": "Preference Logic",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2109,
+   "zh_index": "产前检测与产前筛查",
+   "zh_target": "优生学",
+   "left": "prenatal testing and screening",
+   "right": "eugenics",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2125,
+   "zh_index": "医学",
+   "zh_target": "生物医学伦理学：隐私与医疗",
+   "left": "Privacy and Medicine",
+   "right": "ethics, biomedical: privacy and medicine",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2128,
+   "zh_index": "不确定概率",
+   "zh_target": "非精确概率",
+   "left": "probabilities, indeterminate",
+   "right": "Imprecise Probabilities",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2131,
+   "zh_index": "概率与逻辑",
+   "zh_target": "逻辑学：逻辑与概率",
+   "left": "probability and logic",
+   "right": "Logic and Probability",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2135,
+   "zh_index": "生育",
+   "zh_target": "为人父母和生育",
+   "left": "procreation",
+   "right": "parenthood and procreation",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2136,
+   "zh_index": "普罗狄科",
+   "zh_target": "智者",
+   "left": "Prodicus",
+   "right": "The Sophists",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2142,
+   "zh_index": "涌现",
+   "zh_target": "涌现属性",
+   "left": "emergent",
+   "right": "emergent properties",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2143,
+   "zh_index": "本质与偶然",
+   "zh_target": "本质属性与偶然属性",
+   "left": "essential vs. accidental",
+   "right": "essential vs. accidental properties",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2151,
+   "zh_index": "命题逻辑",
+   "zh_target": "逻辑学：命题逻辑",
+   "left": "propositional logic",
+   "right": "logic: propositional",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2159,
+   "zh_index": "灵魂",
+   "zh_target": "古代灵魂理论",
+   "left": "psyche",
+   "right": "Ancient Theories of Soul",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2173,
+   "zh_index": "皮浪主义",
+   "zh_target": "怀疑论：古代怀疑论",
+   "left": "Pyrrhonism",
+   "right": "Ancient Skepticism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2179,
+   "zh_index": "清代哲学",
+   "zh_target": "中国哲学：清代哲学",
+   "left": "Qing philosophy",
+   "right": "Chinese Philosophy: Qing philosophy",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2203,
+   "zh_index": "测量问题",
+   "zh_target": "量子理论：量子理论的哲学问题",
+   "left": "the measurement problem",
+   "right": "Philosophical Issues in Quantum Theory",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2213,
+   "zh_index": "不可或缺性论证",
+   "zh_target": "数学哲学：数学哲学中的不可或缺性论证",
+   "left": "indispensability argument",
+   "right": "Indispensability Arguments in the Philosophy of Mathematics",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2228,
+   "zh_index": "随机性与概率",
+   "zh_target": "概率：机会与随机性",
+   "left": "versus chance",
+   "right": "Chance versus Randomness",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2235,
+   "zh_index": "贝叶斯主义",
+   "zh_target": "认识论：贝叶斯认识论",
+   "left": "Bayesian",
+   "right": "Bayesian Epistemology",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2236,
+   "zh_index": "有限性",
+   "zh_target": "有限理性",
+   "left": "bounded",
+   "right": "bounded rationality",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2237,
+   "zh_index": "博弈论的认识论基础",
+   "zh_target": "博弈论：博弈论的认识论基础",
+   "left": "epistemic foundations of game theory",
+   "right": "game theory: epistemic foundations of",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2245,
+   "zh_index": "道德",
+   "zh_target": "道德实在论",
+   "left": "moral",
+   "right": "moral realism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2246,
+   "zh_index": "国际关系中的政治现实主义",
+   "zh_target": "政治现实主义：国际关系中的政治现实主义",
+   "left": "political, in international relations",
+   "right": "Political Realism in International Relations",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2247,
+   "zh_index": "结构实在论",
+   "zh_target": "结构实在论",
+   "left": "structural",
+   "right": "structural realism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2249,
+   "zh_index": "理性与宗教承诺",
+   "zh_target": "理性与宗教承诺",
+   "left": "reason and religious commitment",
+   "right": "religious commitment and reason",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2252,
+   "zh_index": "类比",
+   "zh_target": "类比与类比推理",
+   "left": "by analogy",
+   "right": "analogy and analogical reasoning",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2281,
+   "zh_index": "道德",
+   "zh_target": "道德相对主义",
+   "left": "moral",
+   "right": "moral relativism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2290,
+   "zh_index": "自然",
+   "zh_target": "自然神学与自然宗教",
+   "left": "natural",
+   "right": "Natural Theology and Natural Religion",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2302,
+   "zh_index": "科学表征",
+   "zh_target": "科学表征",
+   "left": "representation, scientific",
+   "right": "scientific representation",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2306,
+   "zh_index": "想象性抗拒",
+   "zh_target": "想象性抗拒",
+   "left": "resistance, imaginative",
+   "right": "imaginative resistance",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2310,
+   "zh_index": "应报正义",
+   "zh_target": "正义：应报正义",
+   "left": "retributive justice",
+   "right": "justice: retributive",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2319,
+   "zh_index": "公民",
+   "zh_target": "公民权利",
+   "left": "civil",
+   "right": "civil rights",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2322,
+   "zh_index": "法律",
+   "zh_target": "法律权利",
+   "left": "legal",
+   "right": "legal rights",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2326,
+   "zh_index": "德性伦理学",
+   "zh_target": "伦理学：德性伦理学",
+   "left": "virtue ethics",
+   "right": "ethics: virtue",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2329,
+   "zh_index": "角色义务",
+   "zh_target": "义务：特殊义务",
+   "left": "role obligations",
+   "right": "obligations: special",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2336,
+   "zh_index": "理查德·劳特利（理查德·西尔万）",
+   "zh_target": "理查德·西尔万（理查德·劳特利",
+   "left": "） Routley [Sylvan], Richard",
+   "right": "Richard Sylvan \\[Routley\\]",
+   "class": "F_split_paren",
+   "note": "英文段起于闭括号：切分假象，已人工核为完整题名"
+  },
+  {
+   "line": 2338,
+   "zh_index": "理查德·鲁弗斯",
+   "zh_target": "诡辩家理查德",
+   "left": "Rufus, Richard",
+   "right": "Richard the Sophister",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2340,
+   "zh_index": "规则后果主义",
+   "zh_target": "结果主义：规则后果主义",
+   "left": "rule consequentialism",
+   "right": "consequentialism: rule",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2343,
+   "zh_index": "逻辑原子主义",
+   "zh_target": "逻辑原子主义：罗素的逻辑原子主义",
+   "left": "logical atomism",
+   "right": "Russell’s Logical Atomism",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2360,
+   "zh_index": "怀疑论",
+   "zh_target": "怀疑论",
+   "left": "scepticism",
+   "right": "skepticism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2392,
+   "zh_index": "科学",
+   "zh_target": "科学实在论",
+   "left": "scientific",
+   "right": "scientific realism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2393,
+   "zh_index": "科学",
+   "zh_target": "科学实在论",
+   "left": "scientific",
+   "right": "scientific realism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2405,
+   "zh_index": "约翰内斯·司各特·爱留根纳",
+   "zh_target": "约翰内斯·司各特·爱留根纳",
+   "left": "Scottus [Scotus] Eriugena [Erigena], John",
+   "right": "John Scottus Eriugena",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 2406,
+   "zh_index": "约翰·邓·司各脱",
+   "zh_target": "约翰·邓·司各脱",
+   "left": "Scotus, John Duns",
+   "right": "John Duns Scotus",
+   "class": "E_selfref",
+   "note": "索引词与目标题同指（递归自指别名）"
+  },
+  {
+   "line": 2408,
+   "zh_index": "搜索引擎伦理",
+   "zh_target": "伦理学：搜索引擎伦理",
+   "left": "search engines and ethics",
+   "right": "ethics: search engines and",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2409,
+   "zh_index": "雷蒙·塞邦",
+   "zh_target": "米歇尔·德·蒙田",
+   "left": "Sebond, Raymond",
+   "right": "Michel de Montaigne",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2411,
+   "zh_index": "早期现代哲学中的第一性质和第二性质",
+   "zh_target": "早期现代哲学中的第一性质和第二性质",
+   "left": "secondary qualities, in early modern philosophy",
+   "right": "primary and secondary qualities in early modern philosophy",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2413,
+   "zh_index": "女性主义对自我的观点",
+   "zh_target": "女性主义哲学主题：女性主义对自我的观点",
+   "left": "feminist perspectives on the",
+   "right": "Feminist Perspectives on the Self",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2414,
+   "zh_index": "认识",
+   "zh_target": "自我认识",
+   "left": "knowledge",
+   "right": "self-knowledge",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2424,
+   "zh_index": "自尊",
+   "zh_target": "尊重",
+   "left": "self-respect",
+   "right": "respect",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2426,
+   "zh_index": "语义整体论",
+   "zh_target": "意义整体论",
+   "left": "semantic holism",
+   "right": "meaning holism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2438,
+   "zh_index": "感性理论",
+   "zh_target": "恰当态度的价值理论",
+   "left": "sensibility theory",
+   "right": "fitting attitude theories of value",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2439,
+   "zh_index": "道德情感主义",
+   "zh_target": "道德情感主义",
+   "left": "sentimentalism, moral",
+   "right": "moral sentimentalism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2475,
+   "zh_index": "道德",
+   "zh_target": "道德怀疑论",
+   "left": "moral",
+   "right": "moral skepticism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2476,
+   "zh_index": "斯科伦悖论",
+   "zh_target": "悖论：斯科伦悖论",
+   "left": "Skolem’s paradox",
+   "right": "paradox: Skolem’s",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2477,
+   "zh_index": "亚当·斯密",
+   "zh_target": "苏格兰哲学：18 世纪苏格兰哲学",
+   "left": "Smith, Adam",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2481,
+   "zh_index": "动物",
+   "zh_target": "动物社会认知",
+   "left": "animal",
+   "right": "Animal Social Cognition",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2484,
+   "zh_index": "社会契约论",
+   "zh_target": "自利契约论",
+   "left": "social contract",
+   "right": "contractarianism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2486,
+   "zh_index": "社会认识论",
+   "zh_target": "认识论：社会认识论",
+   "left": "social epistemology",
+   "right": "epistemology: social",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2516,
+   "zh_index": "内部言语",
+   "zh_target": "内部言语",
+   "left": "inner",
+   "right": "inner speech",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2541,
+   "zh_index": "杜格尔·斯图尔特",
+   "zh_target": "苏格兰哲学：18 世纪苏格兰哲学",
+   "left": "Stewart, Dugald",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2556,
+   "zh_index": "子结构逻辑",
+   "zh_target": "子结构逻辑",
+   "left": "substructural logics",
+   "right": "logic: substructural",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2562,
+   "zh_index": "预先指示和替代决策",
+   "zh_target": "预先指示和替代决策",
+   "left": "surrogate decision-making for incompetent individuals",
+   "right": "advance directives",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2568,
+   "zh_index": "对称性与对称性破缺",
+   "zh_target": "物理学：对称性与对称性破缺",
+   "left": "symmetry and symmetry breaking",
+   "right": "physics: symmetry and symmetry breaking",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2569,
+   "zh_index": "综合",
+   "zh_target": "分析/综合的区别",
+   "left": "synthetic",
+   "right": "The Analytic/Synthetic Distinction",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2579,
+   "zh_index": "技术",
+   "zh_target": "科学和技术",
+   "left": "techne",
+   "right": "episteme and techne",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2584,
+   "zh_index": "心理内容的目的论",
+   "zh_target": "心理内容：心理内容的目的论",
+   "left": "teleological theories of mental content",
+   "right": "mental content: teleological theories of",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2586,
+   "zh_index": "时间意识",
+   "zh_target": "意识：时间意识",
+   "left": "temporal consciousness",
+   "right": "consciousness: temporal",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2595,
+   "zh_index": "审美证言",
+   "zh_target": "审美证言",
+   "left": "testimony, aesthetic",
+   "right": "aesthetic testimony",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2602,
+   "zh_index": "过程",
+   "zh_target": "过程神学",
+   "left": "process",
+   "right": "process theism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2603,
+   "zh_index": "怀疑论",
+   "zh_target": "怀疑论式有神论",
+   "left": "skeptical",
+   "right": "skeptical theism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2614,
+   "zh_index": "塞拉西马柯",
+   "zh_target": "柏拉图：卡利克勒斯和塞拉西马柯",
+   "left": "Thrasymachus",
+   "right": "Callicles and Thrasymachus",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2618,
+   "zh_index": "现代物理学中的存在与变化",
+   "zh_target": "时间与空间：现代物理学中的存在与变化",
+   "left": "being and becoming in modern physics",
+   "right": "space and time: being and becoming in modern physics",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2619,
+   "zh_index": "分支",
+   "zh_target": "分支时间",
+   "left": "branching",
+   "right": "branching time",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2631,
+   "zh_index": "康德",
+   "zh_target": "伊曼努尔·康德：康德的先验论证",
+   "left": "Kant",
+   "right": "Kant’s Transcendental Arguments",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2638,
+   "zh_index": "跨界同一性",
+   "zh_target": "同一性：跨界同一性",
+   "left": "transworld identity",
+   "right": "identity: transworld",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2653,
+   "zh_index": "塔尔斯基的真之定义",
+   "zh_target": "阿尔弗莱德·塔尔斯基：塔尔斯基的真之定义",
+   "left": "Tarski’s theory of truth",
+   "right": "Tarski’s Truth Definitions",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2661,
+   "zh_index": "乔治·特恩布尔",
+   "zh_target": "苏格兰哲学：18 世纪苏格兰哲学",
+   "left": "Turnbull, George",
+   "right": "Scottish Philosophy in the 18th Century",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2668,
+   "zh_index": "建构主义",
+   "zh_target": "类型论：直觉主义类型论",
+   "left": "constructive",
+   "right": "Intuitionistic Type Theory",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2679,
+   "zh_index": "自然选择的单位与层次",
+   "zh_target": "自然选择：选择的单位与层次",
+   "left": "units and levels of natural selection",
+   "right": "Units and Levels of Selection",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2680,
+   "zh_index": "统一科学",
+   "zh_target": "科学：统一科学",
+   "left": "unity of science",
+   "right": "The Unity of Science",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2681,
+   "zh_index": "普遍的形质论",
+   "zh_target": "最著名的一对",
+   "left": "universal hylomorphism",
+   "right": "binarium famosissimum",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2682,
+   "zh_index": "普遍性",
+   "zh_target": "属性",
+   "left": "universals",
+   "right": "properties",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2684,
+   "zh_index": "功利主义",
+   "zh_target": "后果主义",
+   "left": "utilitarianism",
+   "right": "consequentialism",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2686,
+   "zh_index": "规则",
+   "zh_target": "后果主义：规则后果主义",
+   "left": "rule",
+   "right": "Rule Consequentialism",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2691,
+   "zh_index": "组合的模糊性",
+   "zh_target": "多的难题",
+   "left": "vagueness of composition",
+   "right": "The Problem of the Many",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2693,
+   "zh_index": "有效性",
+   "zh_target": "逻辑真理",
+   "left": "validity",
+   "right": "logical truth",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2698,
+   "zh_index": "知识",
+   "zh_target": "知识的价值",
+   "left": "knowledge",
+   "right": "The Value of Knowledge",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  },
+  {
+   "line": 2703,
+   "zh_index": "无知之幕",
+   "zh_target": "原初状态",
+   "left": "veil of ignorance",
+   "right": "original position",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2704,
+   "zh_index": "内涵及物动词",
+   "zh_target": "内涵及物动词",
+   "left": "verbs, intensional transitive",
+   "right": "intensional transitive verbs",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2705,
+   "zh_index": "逼真性",
+   "zh_target": "似真性",
+   "left": "verisimilitude",
+   "right": "truthlikeness",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2710,
+   "zh_index": "德性伦理学",
+   "zh_target": "德性伦理学",
+   "left": "virtue ethics",
+   "right": "ethics: virtue",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2715,
+   "zh_index": "意志",
+   "zh_target": "自由意志",
+   "left": "volition",
+   "right": "free will",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2717,
+   "zh_index": "信念自愿论",
+   "zh_target": "信念自愿论",
+   "left": "voluntarism, doxastic",
+   "right": "doxastic voluntarism",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2733,
+   "zh_index": "福利经济学",
+   "zh_target": "规范经济学与经济正义",
+   "left": "welfare economics",
+   "right": "Normative Economics and Economic Justice",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2734,
+   "zh_index": "拉姆齐与代际",
+   "zh_target": "弗兰克·拉姆齐：拉姆齐的代际福利经济学",
+   "left": "intergenerational, and Ramsey",
+   "right": "Ramsey and Intergenerational Welfare Economics",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2739,
+   "zh_index": "本杰明·惠科特",
+   "zh_target": "剑桥柏拉图学派",
+   "left": "Whichcote, Benjamin",
+   "right": "The Cambridge Platonists",
+   "class": "D_variant",
+   "note": "左段两源皆无（旧索引词或异体）"
+  },
+  {
+   "line": 2757,
+   "zh_index": "词义",
+   "zh_target": "意义：词义",
+   "left": "word meaning",
+   "right": "meaning: of words",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2761,
+   "zh_index": "不可能",
+   "zh_target": "不可能世界",
+   "left": "impossible",
+   "right": "impossible worlds",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2762,
+   "zh_index": "可能",
+   "zh_target": "可能世界",
+   "left": "possible",
+   "right": "possible worlds",
+   "class": "A_upstream",
+   "note": "上游 contents 逐字对应"
+  },
+  {
+   "line": 2784,
+   "zh_index": "公理化集合论",
+   "zh_target": "策梅洛的公理化集合论",
+   "left": "axiomatization of set theory",
+   "right": "Zermelo’s Axiomatization of Set Theory",
+   "class": "B_index_title",
+   "note": "左段上游索引项；右段改题名"
+  }
+ ]
+}
