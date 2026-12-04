@@ -29,6 +29,23 @@
 
 本轮未做：任何迁移、写库、删 Python、CI 变更、27 波执行；只做卡、映射、销号与补遗分析。
 
+## 2026-12-04 — 十项待裁裁定
+
+用户逐项裁定（详见 `specs/076-073-supplement/results/rulings-2026-12-04.md`）：
+
+- DC-1 **A**：扩 TBX profile v2，`quotation` 类型，≤200 条，另立 ADR。
+- DC-2 **C**：`baseline/citations/` 正本＋`specs/060` q1-cite 只读镜像。
+- DC-3 **12 词**。
+- T050 **B**：人名条目无概念层，profile 登记例外；4,935 条占位串不改。
+- P11 **A**：新谓词硬门 0 命中＋旧 P11 影子一个发布周期。
+- shared **A**：归属包含包（goedel／set-theory），引用包只留跨包链接。
+- bundle **C**：`baseline/catalog.json` 正本＋`baseline/bundles.json` 只读投影。
+- 任务账 **A**：兼容层＋全量回填 1,873 件＋验证后移除 `zh_doc`。
+- TBD-00 **销项**：确认无此需求。
+- EP-05／EP-06 **保持阻塞**：不填假数，外部输入到位再评。
+
+以上裁定已写入 073 spec §6、任务书对应任务与 076 补遗；执行前仍须按批批准开工／写库／release／ADR。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准；H1 P11 判据 ADR 批准。

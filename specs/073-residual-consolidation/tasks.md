@@ -36,11 +36,11 @@
 - [ ] A4.3 T066 连续 4 周净构复验（4 份记录）
 - [ ] A4.4 T067 `sep clean` mtime 保留期筛选
 - [ ] A5.1 T063 账外 77 件补登（0 未判；不动 `html/`）
-- [ ] A5.2 T064 catalog `bundle`（≥3 试金石；G1–G5）
+- [ ] A5.2 T064 catalog `bundle` 正本＋`baseline/bundles.json` 投影（≥3 试金石；G1–G5）
 - [ ] A5.3 T065 包内全量发现（axiom-choice／logic-preference 试金石）
 - [ ] A5.4 T066 点号文件保真扩面（I2／I3；1 反例）
 - [ ] A5.5 T067 compare `supplement-changed`（3 用例；shared 归属）
-- [ ] A5.6 T068 任务账 `zh_docs`／`scope_files`（兼容层先行）
+- [ ] A5.6 T068 任务账 `zh_docs`／`scope_files`（兼容＋全量回填＋移除 `zh_doc`）
 - [ ] A5.7 T069 抽取扩源＋`from_supplement`＋任意 `<slug>.<base>`（I 组硬条件）
 
 ## B 069 TBX 收口（5）
@@ -77,8 +77,8 @@
 
 ## F 非英文引文（3）
 
-- [ ] F1 T056 Q 层台账 314（待 DC-2）
-- [ ] F2 T057 Q-T 层 ≤200（待 DC-1／DC-3；扩 profile 另立 ADR）
+- [ ] F1 T056 Q 层台账 314（DC-2 已裁 C：`baseline/citations/` 正本＋060 镜像）
+- [ ] F2 T057 Q-T 层 ≤200（DC-1 已裁 A：profile v2 `quotation`；DC-3=12 词；另立 ADR）
 - [ ] F3 T058 交叠检查＋`citation-overlap` 门
 
 ## G 补充材料重评（2）
@@ -90,7 +90,7 @@
 
 > H0 已完成：484 条分诊、五类闭合、L257 修复；证据 `results/p11-*`、`bin/p11_triage.py`。H0 不计入本组待执行数。
 
-- [ ] H1 B1 P11 判据改判＋ADR（新谓词；旧 484 逐条 class；禁机械替换）
+- [ ] H1 B1 P11 判据改判＋ADR（已裁 A：新硬门＋旧影子一周期；旧 484 逐条 class；禁机械替换）
 - [ ] H2 B2 E 类 20 条逐条核（保留／删除有依据）
 - [ ] H3 B3 D 类 122 条对照上游（不可接受者补全）
 - [ ] H4 P11 收口（`triage --check` 484；`check_summary` 硬 0；075 销号；索引更新）
@@ -131,7 +131,7 @@
 - [ ] I29 T047 新增人名登记（终态 ≥767；禁 GND 批量）
 - [ ] I30 T048 13 族混指拆键
 - [ ] I31 T049 别名归并复核
-- [ ] I32 T050 人名占位串治理（待裁 A／B；建议 B）
+- [ ] I32 T050 人名占位串治理（已裁 B：记例外；profile 登记；4,935 条不改）
 - [ ] I33 T052 L2 人名差集（8,325 条；不建行）
 - [ ] I34 回传 `results/az-handback.md`（八项）
 
@@ -142,7 +142,7 @@
 - [ ] Z3 070-T062 070 收口（064／069／070 清零或标阻塞；074／075 无残留）
 - [ ] Z4 071-T059 全量回归（anchor／concept／relation／citation 四专项；等 I）
 - [ ] Z5 071-T060 27 波台账汇总（`az-summary.md`；等 I）
-- [ ] Z6 071-T061 changelog／ADR（DC-1 若采纳；P11 ADR 同步）
+- [ ] Z6 071-T061 changelog／ADR（DC-1 已裁 A；P11 ADR 同步）
 - [ ] Z7 073 全量复核与结束补遗（独立复算；`073-final-audit.md`）
 - [ ] Z8 最终提交推送（`git log origin/main..main` 为空）
 

@@ -11,11 +11,12 @@
 - [x] S7 补遗项同步：A0 写锁、I0 前置、H1 P11 ADR、H4 收口、Z7 复算、076 本卡
 - [x] S8 索引与门禁：`specs/README.md` 重生成；`doc-shape`／`doc-size`／`layout` 绿
 - [x] S9 提交推送：只提交本次相关文件；`git log origin/main..main` 为空
+- [x] S10 记录十项裁定：073 spec §6、`results/rulings-2026-12-04.md`
 
 ## 计数
 
 | 项 | 数量 |
 | ---- | ----: |
-| 补遗任务 | 9 |
-| 已完成 | 9 |
+| 补遗任务 | 10 |
+| 已完成 | 10 |
 | 剩余 | 0 |

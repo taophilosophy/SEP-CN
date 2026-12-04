@@ -147,16 +147,16 @@
 | ID | 源 | 任务 | 验收 |
 | ---- | ---- | ---- | ---- |
 | A5.1 | T063 | 账外 77 件补登：逐件定性（闭包补抓／上游残留／脚本误判），补 `files[]` 或 `orphan_retained` | `results/supplement-ledger-gap.tsv`；77 件 0 未判；不动 `html/` |
-| A5.2 | T064 | `catalog.json` 增 `bundle`：包内文件名＋sha256 有序清单；1.1.1 落账；1.1.2 三向差集 | ≥3 件试金石（单 supplement／多 supplement／shared）；G1–G5 对账；`bundle` 落点经评审 |
+| A5.2 | T064 | `baseline/catalog.json` 增 `bundle` 为唯一正本（ADR-0112 决策 5）；自动生成 `baseline/bundles.json` 只读投影；1.1.1 落账；1.1.2 三向差集 | ≥3 件试金石（单 supplement／多 supplement／shared）；G1–G5 对账；正本与投影一致（可重生成、空 diff） |
 | A5.3 | T065 | 1.2.1 发现口径改包内全量：`index` 直链 ∪ `notes` 引用 ∪ 包内已有 ∪ 闭包；补抓回登 `files[]` | `axiom-choice/choice-and-type-theory.html`、`logic-preference/figdesc.html` 两件试金石；chain／cross／shared 不漏 |
 | A5.4 | T066 | 1.2.3 保真扩面：点号文件纳入 `check_yuanwen_fidelity`，映射 `html/<slug>/<base>.html → en/<letter>/<slug>.<base>.md` | I2／I3 沿用；≥3 回归（body／chain／shared）；1 件失配反例会红 |
-| A5.5 | T067 | 1.3.1 `compare` 增 `supplement-changed`：主件 sha 未变时按 `bundle` 次级页 sha 判定；shared 只由归属包建账 | ≥3 例（主文变＋补充变／仅补充变／仅共享件变）；`results/supplement-compare-cases.md` |
-| A5.6 | T068 | 任务账扩 `zh_docs`／`scope_files`：主文在首，`scope_files` 为原子内 en 清单；`zh_doc` 兼容；完成判据改“全部 `zh_docs` 非骨架” | 兼容层先行；`task_ops` 与 `specs/001` CLI 契约同步；回归绿 |
+| A5.5 | T067 | 1.3.1 `compare` 增 `supplement-changed`：主件 sha 未变时按 `bundle` 次级页 sha 判定；shared 只由归属包建账（`goedel/incompleteness-hilbert.html`→`goedel`；`set-theory/basic-set-theory.html`→`set-theory`） | ≥3 例（主文变＋补充变／仅补充变／仅共享件变）；`results/supplement-compare-cases.md` |
+| A5.6 | T068 | 任务账扩 `zh_docs`／`scope_files`：先兼容层（旧任务可读、`zh_doc` 保留），全量回填 1,873 件，验证后移除 `zh_doc`；主文在首，`scope_files` 为原子内 en 清单 | 兼容层先行；全量回填无缺；`task_ops` 与 `specs/001` CLI 分步切换；回归绿；旧字段可回退 |
 | A5.7 | T069 | 抽取扩源：`term_harvest`／人名抽取输入扩为原子全量（含点号）；波次 TSV 增 `from_supplement`；首现锚点支持任意 `<slug>.<base>`；主文优先、补充副锚 | 主文与 supplement 并见时锚点正确；`check_terms` 泛化＋单测；不改变既有终态 |
 
 - **依赖**：A5.2→A5.3→A5.5→A5.6；A5.4 与 A5.3 可并行；A5.7 是 I 组硬条件；A5.1 先出清单再分批写。
 - **证据**：`results/a5-*`、`results/supplement-ledger-gap.tsv`、`results/supplement-compare-cases.md`、回归日志。
-- **注意**：`bundle` 落点（`catalog.json` vs `baseline/bundles.json`）待评审；shared 2 件归属句待用户确认；不得手改 `html/`。
+- **注意**：`bundle` 落点已裁 C（`baseline/catalog.json` 正本＋`baseline/bundles.json` 投影）；shared 2 件已裁 A（归属包含包）；不得手改 `html/`。
 
 ## 2 B 组：069 TBX 收口
 
@@ -352,20 +352,20 @@
 
 ### 073-F1 Q 层台账（源 T056）
 
-- **状态**：待裁（DC-2）；未裁前只做只读准备。
-- **目标**：从 `cite_audit` 的 314 条非英文片段导入；逐条补 `origin_lang`／可得性／承载形态；台账落点按 DC-2。
-- **任务**：建 schema（id／slug／原文／语种／origin_lang／可得性／承载形态／译文／凭证日期）；导入 314 条；与 `check_quotes`／`cite_audit` 同 hash。
-- **验收**：314 条 0 未判；台账与引文审计可对账；不建第二套真相。
-- **证据**：`baseline/citations/` 或 DC-2 指定落点、导入日志。
-- **依赖**：DC-2；E3。
+- **状态**：已裁（DC-2 选 C）；可执行。
+- **目标**：从 `cite_audit` 的 314 条非英文片段导入；逐条补 `origin_lang`／可得性／承载形态；正本落 `baseline/citations/`，自动生成 `specs/060` q1-cite 只读镜像。
+- **任务**：建 schema（id／slug／原文／语种／origin_lang／可得性／承载形态／译文／凭证日期）；导入 314 条；写生成器产出 060 镜像；与 `check_quotes`／`cite_audit` 同 hash。
+- **验收**：314 条 0 未判；正本与镜像一致（镜像可重生成、空 diff）；台账与引文审计可对账；不建第二套真相。
+- **证据**：`baseline/citations/`、`specs/060` 镜像、导入日志。
+- **依赖**：DC-2（已裁）；E3。
 
 ### 073-F2 Q-T 层判定（源 T057）
 
-- **状态**：待裁（DC-1、DC-3）；未裁前不实施。
-- **目标**：按 §3.2 七条硬约束筛 ≤200 条候选，逐条审定；若 DC-1 选 A，扩 profile 并另立 ADR。
-- **任务**：候选筛选＋逐条审定＋profile 扩（若 A）＋`check_terms` 跳过 `quotation` 括注核验。
-- **验收**：≤200 条；每条有 definition／subjectField／context／status=candidate；不进入正文首现括注规则。
-- **证据**：`results/f2-*`、TBX profile、ADR。
+- **状态**：已裁（DC-1 选 A，DC-3 选 12 词）；ADR 批准后执行。
+- **目标**：按 §3.2 七条硬约束筛 ≤200 条候选，逐条审定；扩 `profileVersion=2` 新增 `quotation` 类型，另立 ADR；词数阈值 12。
+- **任务**：候选筛选（≤12 词／权威工具书独立条目／本库 ≥2 件同形引用）＋逐条审定＋profile v2＋schema／序列化／检查器同步＋`check_terms` 跳过 `quotation` 括注核验。
+- **验收**：ADR accepted；≤200 条；每条有 definition／subjectField／context／status=candidate；12 词阈值；不进入正文首现括注规则。
+- **证据**：`results/f2-*`、TBX profile v2、ADR。
 - **依赖**：DC-1／DC-3；F1。
 
 ### 073-F3 交叠检查与 citation-overlap 门（源 T058＋T010b）
@@ -402,11 +402,11 @@
 
 ### 073-H1 P11 判据改判与 ADR（源 075-B1）
 
-- **状态**：待执行；改判据须先出 ADR，未批前不改 `recheck.py`。
+- **状态**：已裁（P11 选 A：新硬门＋旧影子）；ADR 批准后执行。
 - **目标**：旧谓词把“左段＝条目标题”套在“左段＝索引词”的现行形态上，属判据与语料形态错配；新谓词为“左段 ∈ 上游索引项 ∪ baseline 标题；右段 ∈ baseline 标题 ∪ 上游目标；二者皆不满足 → 残段”。
-- **任务**：出 ADR 草案（含旧 484 条逐条 class 归属、为何不是 484 行数据同时出错）；经用户批准后改 `recheck.py` P11 为 `P11a_upstream_or_title`（0 命中）＋`P11b_orphan_left`（残段，0 命中）；保留 `check_summary.alias_fragments` 功能词首尾判据；不得机械替换。
-- **验收**：ADR accepted；新谓词全库 0 命中；旧谓词 484 条逐条有 class；`recheck.py` 可一行回退；无“把告警改没”的批量替换。
-- **证据**：ADR、`results/h1-*`、`recheck.py` diff、旧新谓词对拍。
+- **任务**：出 ADR 草案（含旧 484 条逐条 class 归属、为何不是 484 行数据同时出错）；经用户批准后改 `recheck.py` P11 为 `P11a_upstream_or_title`（0 命中）＋`P11b_orphan_left`（残段，0 命中）；旧 P11 保留一个发布周期（至下一 release tag 且 ≥30 天）作非阻断影子报告，确认无新残段后撤除；保留 `check_summary.alias_fragments` 功能词首尾判据；不得机械替换。
+- **验收**：ADR accepted；新谓词全库 0 命中；旧谓词 484 条逐条有 class；影子报告一周期无新增残段；`recheck.py` 可一行回退；无“把告警改没”的批量替换。
+- **证据**：ADR、`results/h1-*`、`recheck.py` diff、旧新谓词对拍、影子报告。
 - **依赖**：H0 证据；A3.4（CI 面）。
 
 ### 073-H2 E 类 20 条（源 075-B2）
@@ -467,7 +467,7 @@
 - **I29 新增人名登记（源 T047）**：折叠键差集；A／B／C；籍属／生卒“填／终态”；禁 GND 批量；终态 ≥767。
 - **I30 13 族混指拆键（源 T048）**：Leland／Cosimo／Crates／Nicholas V／Philip II／Pythodorus／Radcliff／Sotion／Vacca／Wimsatt／Sherman／Hippolytus／Marcella；逐族消歧备注；不并条。
 - **I31 别名归并复核（源 T049）**：多值 `；` 与术语别名链交叉核；防同名不同人误并。
-- **I32 人名占位串治理（源 T050）**：A 补写／B 记例外；建议 B；**待裁前不改 4,935 条**。
+- **I32 人名占位串治理（源 T050）**：**已裁 B（记例外）**：人名条目无概念层，profile 显式登记；4,935 条占位串不改，检查器加例外；不写伪概念定义。
 - **I33 L2 人名差集（源 T052）**：8,325 条与 persons 折叠键求差；`results/pool-l2.tsv`；不建行、不动终态。
 - **验收**：I29 新增全登记、终态不降；I30 13 族逐族结论；I31 多值 alias 0 未判；I32 有裁定或阻塞记录；I33 8,325 条 0 未分。
 - **依赖**：I1–I27（I33 可先做）。
@@ -501,7 +501,7 @@
 ### 073-Z3 070 收口（源 070-T062）
 
 - **状态**：未开始。
-- **目标**：064／069 剩余清零或标注阻塞（G13／G14／G26／G28／G29／G31／G32／G33、形态门、状态同步）；070 未完成项逐条列原因；TBD-00 与 EP-05／EP-06 阻塞记录；提交推送，工作树干净。
+- **目标**：064／069 剩余清零或标注阻塞（G13／G14／G26／G28／G29／G31／G32／G33、形态门、状态同步）；070 未完成项逐条列原因；TBD-00 已销项（2026-12-04 用户确认无此需求）；EP-05／EP-06 保持阻塞并记录外部输入缺口；提交推送，工作树干净。
 - **验收**：064／069／070／074／075 无未解释残留；`git log origin/main..main` 为空；工作树干净。
 - **证据**：`results/z3-*`、`git status`、`git log`。
 - **依赖**：Z1、Z2；B（069）、C（064）、H（075）。
