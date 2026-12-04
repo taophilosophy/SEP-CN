@@ -29,6 +29,7 @@ fn jobs() -> Vec<Job> {
             crate::checks::catalog_network::run(root, true)
         }),
         ("taskfile", |root| crate::checks::taskfile::run(root, true)),
+        ("term-anchor", |root| crate::checks::term_anchor::run(root, 2.0)),
     ]
 }
 
@@ -89,6 +90,11 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
             "term-concepts",
             "术语概念层（ADR-0084 D5=B）",
             "state/sep check term-concepts",
+        ),
+        (
+            "term-anchor",
+            "锚点零命中率（073-A1.9）",
+            "state/sep check term-anchor --threshold 2.0",
         ),
         ("unittest", "管线单元测试", "python -m unittest discover -s tools/tests"),
     ]

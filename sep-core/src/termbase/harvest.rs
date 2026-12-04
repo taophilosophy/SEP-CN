@@ -1,0 +1,845 @@
+//! 多语种术语／人名候选提取（`tools/term_harvest.py` 的 Rust 主实现，073-A2.7／A5.7）。
+//!
+//! 路线与 Python 版一致：斜体／引语／-ism／高频短语／人名序列／阿位专名／主题词／
+//! 非拉丁文字／罗马化外语重分类。`termhood_ok` 守卫沿用 `crate::term_hood`。
+//! 输入为 `en/` 全量（含点号次级页）；缓存按 `<letter>.<slug>[.<base>].json` 落盘。
+//! 默认只读（不写候选池）；`--write` 才写回。
+#![allow(clippy::collapsible_if)]
+
+use crate::term_hood::{NONASCII_LATIN_RE, WORD_RE, termhood_ok};
+use crate::termbase::fold::{norm_key, norm_key_quote};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, Envelope};
+use fancy_regex::Regex as FancyRegex;
+use regex::Regex;
+use serde_json::{Map, Value, json};
+use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
+use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
+
+const PHRASE_MIN_FREQ: u64 = 20;
+const OTHER_MIN_FREQ: u64 = 2;
+const CACHE_REL: &str = "specs/008-terminology-campaign/results/harvest-cache";
+const POOL_REL: &str = "tasks/term-pool.json";
+
+static QUOTED_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new("\u{201c}([^\u{201c}\u{201d}]{2,80})\u{201d}").unwrap());
+static ITALIC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*([^*\n]{2,80})\*").unwrap());
+static ISM_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
+    // Python `\b` 的 word 含 Nd/No/Nl 与下划线；组合符不算。复刻其边界。
+    let w = r"[\p{L}\p{Nl}\p{No}\p{Nd}_]";
+    FancyRegex::new(&format!(r"(?i)(?<!{w})([A-Za-z][A-Za-z'\-]{{4,}}isms?)(?!{w})")).unwrap()
+});
+static CAP_PAIR_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
+    // Python `\b` 的词字符＝字母数字（组合符不算）；用 lookaround 复刻，避免组合符边界差异。
+    let w = r"[\p{L}\p{Nl}\p{No}]";
+    let b = r"[\p{L}\p{Nl}\p{No}\p{Nd}_]";
+    let up = "A-Z\\u{00c0}-\\u{024f}\\u{1e00}-\\u{1eff}\\u{02be}\\u{02bf}";
+    FancyRegex::new(&format!(r"(?<!{b})([{up}]{w}{{2,}})\s+([{up}]{w}{{2,}})(?!{b})")).unwrap()
+});
+static GERMAN_SUFFIX_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)(heit|keit|ung|schaft|tät|isch|lichkeit|smus)$").unwrap());
+static SCRIPT_ROUTES: LazyLock<Vec<(&'static str, Regex)>> = LazyLock::new(|| {
+    vec![
+        (
+            "arabic",
+            Regex::new(
+                r"[\u{0600}-\u{06FF}\u{0750}-\u{077F}\u{08A0}-\u{08FF}\u{FB50}-\u{FDFF}\u{FE70}-\u{FEFF}]+(?:[\s\u{060C}\u{061B}][\u{0600}-\u{06FF}\u{0750}-\u{077F}\u{08A0}-\u{08FF}\u{FB50}-\u{FDFF}\u{FE70}-\u{FEFF}]+)*",
+            )
+            .unwrap(),
+        ),
+        (
+            "greek",
+            Regex::new(
+                r"[\u{0370}-\u{03FF}\u{1F00}-\u{1FFF}]+(?:[\s\u{00B7},][\u{0370}-\u{03FF}\u{1F00}-\u{1FFF}]+)*",
+            )
+            .unwrap(),
+        ),
+        (
+            "hebrew",
+            Regex::new(r"[\u{0590}-\u{05FF}]+(?:\s[\u{0590}-\u{05FF}]+)*").unwrap(),
+        ),
+        (
+            "cyrillic",
+            Regex::new(r"[\u{0400}-\u{04FF}]+(?:\s[\u{0400}-\u{04FF}]+)*").unwrap(),
+        ),
+        (
+            "devanagari",
+            Regex::new(r"[\u{0900}-\u{097F}]+(?:\s[\u{0900}-\u{097F}]+)*").unwrap(),
+        ),
+        (
+            "cjk",
+            Regex::new(
+                r"[\u{4E00}-\u{9FFF}\u{3400}-\u{4DBF}]+(?:[\u{3001}\u{00B7}]?[\u{4E00}-\u{9FFF}\u{3400}-\u{4DBF}]+)*",
+            )
+            .unwrap(),
+        ),
+    ]
+});
+static ARAB_NAME_RE: LazyLock<FancyRegex> = LazyLock::new(|| {
+    let up = "A-Z\\u{00c0}-\\u{024f}\\u{1e00}-\\u{1eff}\\u{02be}\\u{02bf}";
+    let w = r"[\p{L}\p{Nl}\p{No}]";
+    let b = r"[\p{L}\p{Nl}\p{No}\p{Nd}_]";
+    let part = format!(
+        r"(?:[{up}]{w}*(?:-{w}+)*|(?:al|ad|as|at|an|ar|az|adh)-{w}*|ibn|bin|b\.(?=\s)|abu|ab\u{{016B}}|abd|umm|dhu|dh\u{{016B}})"
+    );
+    FancyRegex::new(&format!(
+        r"(?<!{b})(?:{part})(?:[\s\u{{2019}}](?:{part}))+(?<={w})(?!{b})"
+    ))
+    .unwrap()
+});
+static ARAB_PARTICLES: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?i)^(?:(?:al|ad|as|at|an|ar|az|adh)-|ibn|bin|b\.|abu|abū|abd|umm|dhu|dhū)").unwrap()
+});
+static TAIL_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"\n## (?:References|Bibliography|Academic Tools|Other Internet Resources|Related Entries)[^\n]*\n")
+        .unwrap()
+});
+static FENCE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)```.*?```").unwrap());
+static MATH_DISPLAY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)\$\$.*?\$\$").unwrap());
+static MATH_INLINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$[^$\n]*\$").unwrap());
+static MATH_PAREN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)\\\(.*?\\\)").unwrap());
+static MATH_BRACKET_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)\\\[.*?\\\]").unwrap());
+static SLASH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s*/\s*").unwrap());
+static YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(19|20)\d\d").unwrap());
+static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(#{1,2})\s+(.+?)\s*$").unwrap());
+static SECTION_NO_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\d+(\.\d+)*\.?\s*").unwrap());
+static TAIL_PAREN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s*[(\[][^)\]]*[)\]]\s*$").unwrap());
+static TOPIC_SPLIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[:：;；—–]").unwrap());
+
+use unicode_casefold::UnicodeCaseFold;
+
+fn set(words: &'static str) -> HashSet<&'static str> {
+    words.split_whitespace().collect()
+}
+
+fn lines_set(text: &'static str) -> HashSet<&'static str> {
+    text.lines().map(str::trim).filter(|s| !s.is_empty()).collect()
+}
+
+fn fold_low(s: &str) -> String {
+    s.case_fold().collect()
+}
+
+static STOPWORDS: LazyLock<HashSet<&'static str>> = LazyLock::new(|| {
+    set("the a an and or of to in on for with as by at from is are was
+were be been being that this these those it its their his her our your not no
+nor but if then than so such can could may might must shall should will would
+do does did done have has had having we they he she i you one two three first
+second new other more most same own only very just also into over under about
+between among through during before after above below up down out off again
+further once all any both each few some what which who whom when where why how
+there here whose which while because until against although though yet both
+either neither whether rather quite even ever never always often sometimes
+stanford encyclopedia philosophy press stanfordedu entry preview pdf version
+substantive revision original publication academic tools friends pdfs Sep
+sep society look references key doi isbn issn eds ed trans pp vol cited
+available online internet philosophy ontology project inpho enhanced
+bibliography google scholar crossref wikipedia wikimedia url http https www
+edu archives acprof oso doi langle rangle begin end align varnothing mathbb
+vdash forall exists frac sqrt textbf subsection appendix preprint scholar
+oxford cambridge routledge princeton chicago dordrecht kluwer springer brill
+blackwell clarendon wiley elsevier hackett university press handbook companion
+edition translated translation issn furthermore moreover however therefore
+hence thus namely perhaps possibly importantly consider suppose see section
+criticism criticisms mechanisms different ways kinds sorts thing things
+united")
+});
+
+static ISM_STOP: LazyLock<HashSet<&'static str>> = LazyLock::new(|| {
+    set(
+        "organism organisms criticism criticisms mechanisms mechanism syllogism syllogisms witticism witticisms anachronism anachronisms neologism neologisms paradoxism",
+    )
+});
+
+static FOREIGN_LEXICON: LazyLock<HashSet<&'static str>> = LazyLock::new(|| {
+    lines_set(
+        "dasein
+lebenswelt
+weltanschauung
+aufhebung
+aufheben
+bildung
+geist
+wissenschaft
+urteil
+erlebnis
+einfuhlung
+einfühlung
+geltung
+anschauung
+begriff
+vorstellung
+ding an sich
+polis
+logos
+nous
+pathos
+ethos
+doxa
+paideia
+phronesis
+eudaimonia
+aretê
+arete
+techne
+episteme
+dharma
+karma
+nirvana
+dao
+qi
+ren
+xiao
+tian
+wu-wei
+atman
+ātman
+sunyata",
+    )
+});
+
+static TOPIC_GENERIC: LazyLock<HashSet<&'static str>> = LazyLock::new(|| {
+    lines_set(
+        "introduction
+references
+bibliography
+conclusion
+further reading
+academic tools
+other internet resources
+related entries
+appendix
+appendices
+summary
+notes
+acknowledgments
+primary literature
+secondary literature
+glossary
+see also
+historical dictionary
+reading",
+    )
+});
+
+fn script_types() -> &'static HashSet<&'static str> {
+    static TYPES: LazyLock<HashSet<&'static str>> = LazyLock::new(|| {
+        ["arabic", "greek", "hebrew", "cyrillic", "devanagari", "cjk"]
+            .into_iter()
+            .collect()
+    });
+    &TYPES
+}
+
+fn min_freq(typ: &str) -> u64 {
+    match typ {
+        "phrase" => PHRASE_MIN_FREQ,
+        "quoted" => 3,
+        "person" => 5,
+        "topic" => 1,
+        "greek" | "hebrew" | "cyrillic" | "devanagari" | "cjk" => 1,
+        _ => OTHER_MIN_FREQ,
+    }
+}
+
+pub struct HarvestArgs {
+    pub letter: Option<String>,
+    pub refresh: bool,
+    pub corpus: Option<String>,
+    pub pool: Option<String>,
+    pub cache: Option<String>,
+    pub docs: Vec<String>,
+    pub write: bool,
+}
+
+#[derive(Default)]
+struct Extraction {
+    counts: BTreeMap<String, u64>,
+    forms: BTreeMap<String, String>,
+    types: BTreeMap<String, String>,
+}
+
+fn fail(msg: impl Into<String>) -> Envelope {
+    Envelope::new("termbase.harvest", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("harvest", msg)])
+}
+
+pub fn run(root: &Path, args: &HarvestArgs) -> Envelope {
+    let corpus = args
+        .corpus
+        .as_ref()
+        .map(|p| root.join(p))
+        .unwrap_or_else(|| root.join("en"));
+    if !corpus.is_dir() {
+        return fail(format!("语料目录缺失: {}", corpus.display()));
+    }
+    let cache_dir = args
+        .cache
+        .as_ref()
+        .map(|p| root.join(p))
+        .unwrap_or_else(|| root.join(CACHE_REL));
+    let pool_path = args
+        .pool
+        .as_ref()
+        .map(|p| root.join(p))
+        .unwrap_or_else(|| root.join(POOL_REL));
+
+    let registered = load_registered_keys(root);
+    let mut pool = if pool_path.exists() {
+        std::fs::read_to_string(&pool_path)
+            .ok()
+            .and_then(|t| serde_json::from_str::<Value>(&t).ok())
+            .unwrap_or_else(|| json!({"meta": {}, "candidates": []}))
+    } else {
+        json!({"meta": {}, "candidates": []})
+    };
+    let old_candidates = pool
+        .get("candidates")
+        .and_then(Value::as_array)
+        .cloned()
+        .unwrap_or_default();
+
+    let docs = collect_docs(&corpus, args.letter.as_deref(), &args.docs);
+    if docs.is_empty() {
+        return fail("未找到可抽取的 en/*.md".to_string());
+    }
+    if let Err(e) = std::fs::create_dir_all(&cache_dir) {
+        return fail(format!("无法创建缓存目录 {}: {e}", cache_dir.display()));
+    }
+
+    let mut per_run: BTreeMap<String, u64> = BTreeMap::new();
+    let mut run_types: HashMap<String, String> = HashMap::new();
+    let mut run_forms: HashMap<String, String> = HashMap::new();
+    let mut run_sources: BTreeMap<String, Vec<String>> = BTreeMap::new();
+    let mut supplement_files = 0usize;
+    let mut written_cache = 0usize;
+
+    for (rel, path) in &docs {
+        let cache_name = format!("{}.json", rel.trim_end_matches(".md").replace('/', "."));
+        let cache_path = cache_dir.join(&cache_name);
+        let extraction = if !args.refresh && cache_path.exists() {
+            load_cache(&cache_path)
+        } else {
+            let ex = match extract_slug(path) {
+                Ok(v) => v,
+                Err(e) => {
+                    return fail(format!("读取 {} 失败: {e}", path.display()));
+                }
+            };
+            if let Err(e) = write_cache(&cache_path, &ex) {
+                return fail(format!("写缓存 {} 失败: {e}", cache_path.display()));
+            }
+            written_cache += 1;
+            ex
+        };
+        let stem = rel.trim_end_matches(".md").replace('/', ".");
+        if rel
+            .split('/')
+            .next_back()
+            .is_some_and(|f| f.trim_end_matches(".md").split('.').count() >= 2)
+        {
+            supplement_files += 1;
+        }
+        for (key, freq) in &extraction.counts {
+            *per_run.entry(key.clone()).or_default() += *freq;
+            run_types
+                .entry(key.clone())
+                .or_insert_with(|| extraction.types.get(key).cloned().unwrap_or_else(|| "phrase".into()));
+            run_forms
+                .entry(key.clone())
+                .or_insert_with(|| extraction.forms.get(key).cloned().unwrap_or_else(|| key.clone()));
+            run_sources.entry(key.clone()).or_default().push(stem.clone());
+        }
+    }
+
+    // 候选池更新（语义同 Python：旧池是裁定账本，未被本轮触达的条目保留）。
+    let mut known: HashMap<String, usize> = HashMap::new();
+    for (i, c) in old_candidates.iter().enumerate() {
+        if let Some(en) = c.get("en").and_then(Value::as_str) {
+            if !en.contains('/') {
+                known.insert(norm_key(en), i);
+            }
+        }
+    }
+    let mut updated = old_candidates.clone();
+    let mut touched: HashSet<String> = HashSet::new();
+    let mut new_hits = 0usize;
+    let mut run_keys: BTreeSet<String> = BTreeSet::new();
+    for (key, freq) in &per_run {
+        run_keys.insert(key.clone());
+        let typ = run_types.get(key).cloned().unwrap_or_else(|| "phrase".into());
+        let (idx, is_new) = match known.get(key) {
+            Some(i) => (*i, false),
+            None => {
+                if norm_key_quote(key).is_empty() || registered.contains(&norm_key_quote(key)) {
+                    continue;
+                }
+                if *freq < min_freq(&typ) {
+                    continue;
+                }
+                new_hits += 1;
+                (updated.len(), true)
+            }
+        };
+        if is_new {
+            let mut obj = Map::new();
+            obj.insert(
+                "en".into(),
+                json!(run_forms.get(key).cloned().unwrap_or_else(|| key.clone())),
+            );
+            obj.insert("freq".into(), json!(*freq));
+            obj.insert("type".into(), json!(typ));
+            obj.insert("suggest".into(), json!(""));
+            obj.insert("status".into(), json!("new"));
+            obj.insert("sources".into(), json!([]));
+            updated.push(Value::Object(obj));
+        }
+        let entry = &mut updated[idx];
+        if let Some(obj) = entry.as_object_mut() {
+            let freq_now = if args.letter.is_some() {
+                obj.get("freq").and_then(Value::as_u64).unwrap_or(0).max(*freq)
+            } else {
+                *freq
+            };
+            obj.insert("freq".into(), json!(freq_now));
+            obj.insert("type".into(), json!(typ));
+            obj.insert(
+                "en".into(),
+                json!(run_forms.get(key).cloned().unwrap_or_else(|| key.clone())),
+            );
+            let sources: Vec<Value> = run_sources
+                .get(key)
+                .map(|v| v.iter().cloned().map(Value::String).collect())
+                .unwrap_or_default();
+            obj.insert("sources".into(), Value::Array(sources));
+        }
+        touched.insert(key.clone());
+    }
+    // 保留旧池中未被本轮触达的条目（含带斜线键）。
+    for (i, c) in old_candidates.iter().enumerate() {
+        if updated.get(i).map(|u| u == c).unwrap_or(false) {
+            continue;
+        }
+        if let Some(en) = c.get("en").and_then(Value::as_str) {
+            if !run_keys.contains(&norm_key(en)) {
+                updated.push(c.clone());
+            }
+        } else {
+            updated.push(c.clone());
+        }
+    }
+    updated.sort_by(|a, b| {
+        let af = a.get("freq").and_then(Value::as_u64).unwrap_or(0);
+        let bf = b.get("freq").and_then(Value::as_u64).unwrap_or(0);
+        bf.cmp(&af)
+    });
+
+    let meta = json!({
+        "generated_at": crate::task::now_iso()[..10].to_string(),
+        "script": "sep termbase harvest",
+        "corpus": "en/ 全量（含点号次级页）",
+        "scope": args.letter.clone().unwrap_or_else(|| "all".into()),
+        "files_processed": docs.len(),
+        "candidates": updated.len(),
+        "new_this_run": new_hits,
+    });
+    if let Some(obj) = pool.as_object_mut() {
+        obj.insert("candidates".into(), Value::Array(updated.clone()));
+        obj.insert("meta".into(), meta.clone());
+    }
+    let mut pool_written = Value::Null;
+    if args.write {
+        if let Err(e) = write_json_atomic(&pool_path, &pool) {
+            return fail(format!("写候选池 {} 失败: {e}", pool_path.display()));
+        }
+        pool_written = json!(
+            pool_path
+                .strip_prefix(root)
+                .unwrap_or(&pool_path)
+                .to_string_lossy()
+                .replace('\\', "/")
+        );
+    }
+
+    Envelope::new("termbase.harvest", EXIT_OK).with_data(json!({
+        "files_processed": docs.len(),
+        "supplement_files": supplement_files,
+        "cache_written": written_cache,
+        "new_this_run": new_hits,
+        "candidates": updated.len(),
+        "touched_keys": touched.len(),
+        "pool_written": pool_written,
+        "meta": meta,
+    }))
+}
+
+fn collect_docs(corpus: &Path, letter: Option<&str>, docs: &[String]) -> Vec<(String, PathBuf)> {
+    if !docs.is_empty() {
+        let mut out = Vec::new();
+        for d in docs {
+            let p = PathBuf::from(d);
+            let p = if p.is_absolute() {
+                p
+            } else {
+                corpus.join(d.trim_start_matches("en/"))
+            };
+            if p.is_file() {
+                let rel = p
+                    .strip_prefix(corpus)
+                    .unwrap_or(&p)
+                    .to_string_lossy()
+                    .replace('\\', "/");
+                out.push((rel, p));
+            }
+        }
+        out.sort();
+        return out;
+    }
+    let mut out = Vec::new();
+    walk(corpus, corpus, letter, &mut out);
+    out.sort();
+    out
+}
+
+fn walk(root: &Path, dir: &Path, letter: Option<&str>, out: &mut Vec<(String, PathBuf)>) {
+    let Ok(rd) = std::fs::read_dir(dir) else {
+        return;
+    };
+    let mut entries: Vec<PathBuf> = rd.filter_map(Result::ok).map(|e| e.path()).collect();
+    entries.sort();
+    for p in entries {
+        if p.is_dir() {
+            walk(root, &p, letter, out);
+            continue;
+        }
+        if p.extension().is_none_or(|x| x != "md") {
+            continue;
+        }
+        let rel = p.strip_prefix(root).unwrap_or(&p).to_string_lossy().replace('\\', "/");
+        let top = rel.split('/').next().unwrap_or("");
+        if top == "assets" || top == "ASSETS" || rel == "SUMMARY.md" {
+            continue;
+        }
+        if let Some(l) = letter {
+            if !top.eq_ignore_ascii_case(l) {
+                continue;
+            }
+        }
+        out.push((rel, p));
+    }
+}
+
+fn load_cache(path: &Path) -> Extraction {
+    let Ok(text) = std::fs::read_to_string(path) else {
+        return Extraction::default();
+    };
+    let Ok(v) = serde_json::from_str::<Value>(&text) else {
+        return Extraction::default();
+    };
+    let mut ex = Extraction::default();
+    if let Some(m) = v.get("counts").and_then(Value::as_object) {
+        for (k, n) in m {
+            if let Some(n) = n.as_u64() {
+                ex.counts.insert(k.clone(), n);
+            }
+        }
+    }
+    if let Some(m) = v.get("forms").and_then(Value::as_object) {
+        for (k, s) in m {
+            if let Some(s) = s.as_str() {
+                ex.forms.insert(k.clone(), s.to_string());
+            }
+        }
+    }
+    if let Some(m) = v.get("types").and_then(Value::as_object) {
+        for (k, s) in m {
+            if let Some(s) = s.as_str() {
+                ex.types.insert(k.clone(), s.to_string());
+            }
+        }
+    }
+    ex
+}
+
+fn write_cache(path: &Path, ex: &Extraction) -> std::io::Result<()> {
+    let v = json!({
+        "counts": ex.counts,
+        "forms": ex.forms,
+        "types": ex.types,
+    });
+    let text = serde_json::to_string(&v).map_err(std::io::Error::other)?;
+    if let Some(parent) = path.parent() {
+        std::fs::create_dir_all(parent)?;
+    }
+    std::fs::write(path, format!("{text}\n"))
+}
+
+fn write_json_atomic(path: &Path, v: &Value) -> std::io::Result<()> {
+    let text = serde_json::to_string_pretty(v).map_err(std::io::Error::other)?;
+    let tmp = path.with_extension("tmp");
+    if let Some(parent) = path.parent() {
+        std::fs::create_dir_all(parent)?;
+    }
+    std::fs::write(&tmp, format!("{text}\n"))?;
+    std::fs::rename(tmp, path)
+}
+
+fn load_registered_keys(root: &Path) -> HashSet<String> {
+    let mut keys = HashSet::new();
+    for rel in ["zh/shu-yu-biao.md", "zh/ren-ming-biao.md"] {
+        let rows = crate::checks::terms::registry_rows(&root.join(rel));
+        for row in rows {
+            keys.insert(norm_key_quote(&row.term));
+            for part in SLASH_RE.split(&row.term) {
+                if !part.trim().is_empty() {
+                    keys.insert(norm_key_quote(part));
+                }
+            }
+        }
+    }
+    let pool_path = root.join(POOL_REL);
+    if let Ok(text) = std::fs::read_to_string(pool_path) {
+        if let Ok(v) = serde_json::from_str::<Value>(&text) {
+            if let Some(cands) = v.get("candidates").and_then(Value::as_array) {
+                for c in cands {
+                    if let Some(en) = c.get("en").and_then(Value::as_str) {
+                        for part in SLASH_RE.split(en) {
+                            if !part.trim().is_empty() {
+                                keys.insert(norm_key_quote(part));
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    keys
+}
+
+fn clean_phrase(text: &str) -> String {
+    let text = text.trim().trim_matches(|c: char| ".,;:!?".contains(c));
+    if text.is_empty() || text.chars().any(|c| "=<>()[]{}$\\|/数字".contains(c)) {
+        return String::new();
+    }
+    let words: Vec<&str> = WORD_RE.find_iter(text).map(|m| m.as_str()).collect();
+    if words.is_empty() || words.len() > 4 {
+        return String::new();
+    }
+    let low: Vec<String> = words.iter().map(|w| fold_low(w)).collect();
+    if low.iter().any(|w| STOPWORDS.contains(w.as_str())) && low.len() > 1 && STOPWORDS.contains(low[0].as_str()) {
+        return String::new();
+    }
+    if low.iter().all(|w| STOPWORDS.contains(w.as_str())) {
+        return String::new();
+    }
+    if low.iter().any(|w| w.chars().count() < 2) {
+        return String::new();
+    }
+    words.join(" ")
+}
+
+fn clean_topic(text: &str) -> String {
+    let mut words: Vec<&str> = WORD_RE
+        .find_iter(text.trim().trim_matches(|c: char| ".,;:!?".contains(c)))
+        .map(|m| m.as_str())
+        .collect();
+    if words.is_empty() || words.len() > 4 {
+        return String::new();
+    }
+    while words.first().is_some_and(|w| STOPWORDS.contains(fold_low(w).as_str())) {
+        words.remove(0);
+    }
+    while words.last().is_some_and(|w| STOPWORDS.contains(fold_low(w).as_str())) {
+        words.pop();
+    }
+    if words.is_empty() || words.iter().any(|w| w.chars().count() < 2) {
+        return String::new();
+    }
+    words.join(" ")
+}
+
+fn split_sentences(para: &str) -> Vec<&str> {
+    let marks: HashSet<char> = ['.', '!', '?', ':', '；', ';'].into_iter().collect();
+    let mut out = Vec::new();
+    let mut start = 0usize;
+    let chars: Vec<(usize, char)> = para.char_indices().collect();
+    let mut i = 0usize;
+    while i < chars.len() {
+        let (byte, ch) = chars[i];
+        if marks.contains(&ch) {
+            // 跳过后随空白，作为切点。
+            let mut j = i + 1;
+            while j < chars.len() && chars[j].1.is_whitespace() {
+                j += 1;
+            }
+            if j > i + 1 {
+                let end = if j < chars.len() { chars[j].0 } else { para.len() };
+                out.push(&para[start..end]);
+                start = end;
+                i = j;
+                continue;
+            }
+        }
+        let _ = byte;
+        i += 1;
+    }
+    if start < para.len() {
+        out.push(&para[start..]);
+    }
+    out
+}
+
+fn add(ex: &mut Extraction, raw: &str, mut typ: &'static str) {
+    let key = norm_key(raw);
+    if key.is_empty() || key.chars().count() > 60 {
+        return;
+    }
+    let key_for_lex = key.clone();
+    if matches!(typ, "italic" | "quoted" | "phrase")
+        && (NONASCII_LATIN_RE.is_match(raw)
+            || GERMAN_SUFFIX_RE.is_match(raw)
+            || FOREIGN_LEXICON.contains(key_for_lex.as_str()))
+    {
+        typ = "foreign";
+    }
+    if !termhood_ok(raw, typ) {
+        return;
+    }
+    *ex.counts.entry(key.clone()).or_default() += 1;
+    ex.forms.entry(key.clone()).or_insert_with(|| raw.trim().to_string());
+    let prev = ex.types.get(&key).cloned();
+    let new_type = match prev.as_deref() {
+        Some("arabic") => "arabic".to_string(),
+        _ if typ == "arabic" => "arabic".to_string(),
+        Some(p) if script_types().contains(p) => p.to_string(),
+        _ if script_types().contains(typ) => typ.to_string(),
+        Some(p) if p != typ => {
+            if p == "person" || typ == "person" {
+                "person".to_string()
+            } else {
+                p.to_string()
+            }
+        }
+        Some(p) => p.to_string(),
+        None => typ.to_string(),
+    };
+    ex.types.insert(key, new_type);
+}
+
+fn extract_slug(path: &Path) -> Result<Extraction, String> {
+    let mut text = std::fs::read_to_string(path).map_err(|e| e.to_string())?;
+    text = FENCE_RE.replace_all(&text, " ").to_string();
+    text = MATH_DISPLAY_RE.replace_all(&text, " ").to_string();
+    text = MATH_INLINE_RE.replace_all(&text, " ").to_string();
+    text = MATH_PAREN_RE.replace_all(&text, " ").to_string();
+    text = MATH_BRACKET_RE.replace_all(&text, " ").to_string();
+    text = match TAIL_RE.find(&text) {
+        Some(m) => text[..m.start()].to_string(),
+        None => text,
+    };
+    let body = text
+        .split('\n')
+        .filter(|ln| !(ln.starts_with('#') || ln.starts_with('>') || ln.starts_with('|') || ln.starts_with('!')))
+        .collect::<Vec<_>>()
+        .join("\n");
+
+    let mut ex = Extraction::default();
+    for m in ITALIC_RE.captures_iter(&body) {
+        let c = clean_phrase(&m[1]);
+        if !c.is_empty() && !YEAR_RE.is_match(&c) {
+            add(&mut ex, &c, "italic");
+        }
+    }
+    for m in QUOTED_RE.captures_iter(&body) {
+        let c = clean_phrase(&m[1]);
+        if !c.is_empty() {
+            add(&mut ex, &c, "quoted");
+        }
+    }
+    for m in ISM_RE.captures_iter(&body).flatten() {
+        if !ISM_STOP.contains(fold_low(&m[1]).as_str()) {
+            add(&mut ex, &m[1], "ism");
+        }
+    }
+    for m in CAP_PAIR_RE.captures_iter(&body).flatten() {
+        let pair = format!("{} {}", &m[1], &m[2]);
+        if !STOPWORDS.contains(fold_low(&m[1]).as_str()) {
+            add(&mut ex, &pair, "person");
+        }
+    }
+    for m in ARAB_NAME_RE.find_iter(&body).flatten() {
+        let seq = m.as_str().trim();
+        let toks: Vec<&str> = seq.split(['\u{2019}', ' ']).filter(|t| !t.is_empty()).collect();
+        if toks.iter().any(|t| ARAB_PARTICLES.is_match(t)) {
+            add(&mut ex, seq, "arabic");
+        }
+    }
+    for para in body.split('\n') {
+        for sent in split_sentences(para) {
+            let words: Vec<&str> = WORD_RE.find_iter(sent).map(|m| m.as_str()).collect();
+            let low: Vec<String> = words.iter().map(|w| fold_low(w)).collect();
+            let n = words.len();
+            for i in 0..n {
+                if STOPWORDS.contains(low[i].as_str()) || words[i].chars().count() < 3 {
+                    continue;
+                }
+                for j in [i + 1, i + 2] {
+                    if j >= n || STOPWORDS.contains(low[j].as_str()) || words[j].chars().count() < 3 {
+                        break;
+                    }
+                    add(&mut ex, &words[i..=j].join(" "), "phrase");
+                }
+            }
+        }
+    }
+    for line in text.split('\n') {
+        let Some(m) = HEADING_RE.captures(line) else {
+            continue;
+        };
+        let mut h = SECTION_NO_RE.replace(&m[2], "").to_string();
+        h = TAIL_PAREN_RE.replace(&h, "").to_string();
+        for seg in TOPIC_SPLIT_RE.split(&h) {
+            let c = clean_topic(seg);
+            if !c.is_empty() && !TOPIC_GENERIC.contains(fold_low(&c).as_str()) {
+                add(&mut ex, &c, "topic");
+            }
+        }
+    }
+    for (typ, rx) in SCRIPT_ROUTES.iter() {
+        for m in rx.find_iter(&body) {
+            let seq = m.as_str().trim();
+            if seq.chars().count() < 2 && *typ != "cjk" {
+                continue;
+            }
+            add(&mut ex, seq, typ);
+        }
+    }
+    Ok(ex)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn clean_phrase_keeps_terms_and_rejects_sentences() {
+        assert_eq!(clean_phrase("natural kind"), "natural kind");
+        assert_eq!(clean_phrase("the argument is valid"), "");
+        assert_eq!(clean_phrase("of theory"), "");
+    }
+
+    #[test]
+    fn sentence_split_respects_boundaries() {
+        let s = "First sentence. Second sentence; third";
+        let v = split_sentences(s);
+        assert_eq!(v.len(), 3);
+        assert_eq!(v[0].trim(), "First sentence.");
+    }
+
+    #[test]
+    fn supplement_name_is_recognized() {
+        assert_eq!(
+            "a/abduction.peirce.md".trim_end_matches(".md").replace('/', "."),
+            "a.abduction.peirce"
+        );
+    }
+}

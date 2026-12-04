@@ -1,0 +1,12 @@
+{
+  "since": "2026-12-04",
+  "strict": true,
+  "missing": [
+    [
+      "a1gate-11",
+      "2026-12-04"
+    ]
+  ],
+  "missing_count": 1
+}
+EXIT=1

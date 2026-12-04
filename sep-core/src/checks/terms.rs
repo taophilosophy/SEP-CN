@@ -27,7 +27,8 @@ static MAIN_SPLIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[；;（(]
 static FIRST_PATH_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^([a-z])/([A-Za-z0-9][A-Za-z0-9_.-]*)$").unwrap());
 static PAREN_REF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[（(]([A-Za-z0-9][A-Za-z0-9_.-]*)[）)]").unwrap());
-static SUPPLEMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(.+)\.supplement$").unwrap());
+static SUPPLEMENT_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^([a-z0-9][a-z0-9-]*)\.([A-Za-z0-9][A-Za-z0-9_.-]*)$").unwrap());
 
 const HEADER_WORDS: [&str; 17] = [
     "原文",
@@ -433,7 +434,9 @@ fn first_targets(fs: &str) -> Vec<String> {
 
 fn first_exists(root: &Path, reference: &str) -> bool {
     if let Some(c) = SUPPLEMENT_RE.captures(reference) {
-        return root.join("html").join(&c[1]).join("supplement.html").is_file();
+        let pkg = root.join("html").join(&c[1]);
+        // 任意 <slug>.<base> 锚点；legacy `supplement.html` 保留兼容。
+        return pkg.join(format!("{}.html", &c[2])).is_file() || pkg.join("supplement.html").is_file();
     }
     root.join("html").join(reference).is_dir()
 }
@@ -596,7 +599,13 @@ fn write_reports(root: &Path, report: &Report) {
     write_report(&root.join(TERM_FIRST_REPORT), &dangling);
 }
 
-pub fn run(root: &Path, registry: Option<&str>, registry2: Option<&str>) -> Envelope {
+pub fn run(
+    root: &Path,
+    registry: Option<&str>,
+    registry2: Option<&str>,
+    docs: &[String],
+    ledger: Option<&str>,
+) -> Envelope {
     let reg_path = match registry {
         Some(p) => root.join(p),
         None => root.join("zh").join("shu-yu-biao.md"),
@@ -658,6 +667,9 @@ pub fn run(root: &Path, registry: Option<&str>, registry2: Option<&str>) -> Enve
             reg_rows = rows.clone();
         }
     }
+    if !docs.is_empty() {
+        return run_docs(root, &reg_rows, docs, ledger);
+    }
     // ADR-0088 审定／标准库引用配对与库名如实（告警级；索引缺失即跳过）。
     audit_pairs(root, &reg_rows, &mut report);
     write_reports(root, &report);
@@ -675,4 +687,138 @@ pub fn run(root: &Path, registry: Option<&str>, registry2: Option<&str>) -> Enve
         )]);
     }
     envelope
+}
+
+fn run_docs(root: &Path, rows: &[Row], docs: &[String], ledger: Option<&str>) -> Envelope {
+    use crate::termbase::coverage::translations;
+    let mut misses = 0usize;
+    let mut ripples = 0usize;
+    let mut warnings: Vec<Diagnostic> = Vec::new();
+    let mut ledger_rows: Vec<serde_json::Value> = Vec::new();
+    let mut body_cache: HashMap<std::path::PathBuf, String> = HashMap::new();
+    for row in rows {
+        let slugs: Vec<String> = row
+            .first
+            .split(|c| "（()）/,、".contains(c))
+            .map(str::trim)
+            .filter(|s| s.chars().count() > 1 && s.chars().all(|c| c.is_ascii_alphanumeric() || c == '-'))
+            .map(str::to_string)
+            .collect();
+        if slugs.is_empty() {
+            continue;
+        }
+        for d in docs {
+            let matched = slugs
+                .iter()
+                .any(|s| d.ends_with(&format!("{s}.md")) || d.contains(&format!("/{s}/")));
+            if !matched {
+                continue;
+            }
+            let path = if Path::new(d).is_absolute() {
+                std::path::PathBuf::from(d)
+            } else {
+                let p = root.join(d);
+                if p.is_file() { p } else { root.join("zh").join(d) }
+            };
+            let body = body_cache
+                .entry(path.clone())
+                .or_insert_with(|| std::fs::read_to_string(&path).unwrap_or_default())
+                .clone();
+            let vs = translations(&row.trans);
+            let head = row.trans.split('（').next().unwrap_or("").trim().to_string();
+            let mut found: Vec<String> = vs
+                .iter()
+                .filter(|v| !v.is_empty() && body.contains(v.as_str()))
+                .cloned()
+                .collect();
+            found.sort();
+            if found.is_empty() {
+                misses += 1;
+                let mut variants: Vec<String> = vs.iter().cloned().collect();
+                variants.sort();
+                let msg = format!(
+                    "正文缺登记译法（告警）: {} 的「{}」未见于 {}",
+                    row.term,
+                    variants.join("／"),
+                    d
+                );
+                warnings.push(Diagnostic::warn("TERM_DOC_MISS", msg));
+                ledger_rows.push(json!({
+                    "doc": d,
+                    "term": row.term,
+                    "trans": row.trans,
+                    "variants": variants,
+                    "head": head,
+                    "state": "missing",
+                }));
+            } else if row.trans.contains("亦作") && !head.is_empty() && vs.contains(&head) && !found.contains(&head) {
+                ripples += 1;
+                warnings.push(Diagnostic::warn(
+                    "TERM_DOC_RIPPLE",
+                    format!(
+                        "正文主译待对齐（涟漪）: {} 于 {} 用「{}」，主译「{}」未落地",
+                        row.term,
+                        d,
+                        found.join("／"),
+                        head
+                    ),
+                ));
+                ledger_rows.push(json!({
+                    "doc": d,
+                    "term": row.term,
+                    "trans": row.trans,
+                    "variants": found,
+                    "head": head,
+                    "state": "ripple",
+                }));
+            }
+        }
+    }
+    let mut ledger_path = serde_json::Value::Null;
+    if let Some(p) = ledger {
+        let path = if Path::new(p).is_absolute() {
+            std::path::PathBuf::from(p)
+        } else {
+            root.join(p)
+        };
+        if let Some(parent) = path.parent() {
+            let _ = std::fs::create_dir_all(parent);
+        }
+        let body = json!({"docs": docs, "rows": ledger_rows});
+        if std::fs::write(
+            &path,
+            format!("{}\n", serde_json::to_string_pretty(&body).unwrap_or_default()),
+        )
+        .is_ok()
+        {
+            ledger_path = json!(p);
+        }
+    }
+    Envelope::new("check.terms.docs", EXIT_OK)
+        .with_warnings(warnings)
+        .with_data(json!({
+            "docs": docs.len(),
+            "misses": misses,
+            "ripples": ripples,
+            "note": "定点核销仅告警，恒 0",
+            "ledger": ledger_path,
+        }))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn supplement_anchor_accepts_any_base() {
+        let c = SUPPLEMENT_RE.captures("abduction.peirce").unwrap();
+        assert_eq!(&c[1], "abduction");
+        assert_eq!(&c[2], "peirce");
+        let c = SUPPLEMENT_RE.captures("goedel.incompleteness-hilbert").unwrap();
+        assert_eq!(&c[1], "goedel");
+        assert_eq!(&c[2], "incompleteness-hilbert");
+        assert!(SUPPLEMENT_RE.is_match("logic-preference.figdesc"));
+        assert!(SUPPLEMENT_RE.is_match("legacy.supplement"));
+        assert!(!SUPPLEMENT_RE.is_match("abduction"));
+    }
 }

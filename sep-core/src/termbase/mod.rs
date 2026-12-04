@@ -4,11 +4,13 @@ pub mod fold;
 pub mod md;
 pub mod tbx;
 
+mod analysis;
 mod audit;
-mod coverage;
+pub(crate) mod coverage;
 mod extract;
 mod flow;
 mod grade;
+mod harvest;
 mod prescreen;
 mod relations;
 mod render;
@@ -154,6 +156,57 @@ pub enum TermbaseCommand {
         docs: Vec<String>,
         #[arg(long)]
         out: Option<String>,
+        /// 全量词条（含存根与点号次级页），不做 >10 非空行过滤
+        #[arg(long)]
+        all: bool,
+        /// 以分节 TSV 写出（需 --out）
+        #[arg(long)]
+        tsv: bool,
+    },
+    /// 锚点重建：en/ 全文反查无有效首现的术语（只报告）
+    Anchors {
+        /// 锚点表输出（默认 results/anchor-map.tsv）
+        #[arg(long)]
+        out_map: Option<String>,
+        /// 零命中表输出（默认 results/anchor-none.tsv）
+        #[arg(long)]
+        out_none: Option<String>,
+        /// 附带 JSON 输出
+        #[arg(long = "json-out")]
+        json_out: Option<String>,
+    },
+    /// 域聚类：以主锚点在 zh/mu-lu-s.md 的二级分区赋初域（只报告）
+    Domains {
+        /// 锚点表输入（默认 specs/073-residual-consolidation/results/anchor-map.tsv）
+        #[arg(long = "anchor-map")]
+        anchor_map: Option<String>,
+        /// 域草稿输出（默认 results/domain-draft.tsv）
+        #[arg(long)]
+        out: Option<String>,
+    },
+    /// 多语种候选提取与缓存（term_harvest 的 Rust 主实现；默认不写池）
+    Harvest {
+        /// 只跑一个字母批次
+        #[arg(long)]
+        letter: Option<String>,
+        /// 忽略缓存重提
+        #[arg(long)]
+        refresh: bool,
+        /// 语料目录（默认 en/）
+        #[arg(long)]
+        corpus: Option<String>,
+        /// 候选池路径（默认 tasks/term-pool.json）
+        #[arg(long)]
+        pool: Option<String>,
+        /// 缓存目录（默认 specs/008.../harvest-cache）
+        #[arg(long)]
+        cache: Option<String>,
+        /// 只抽取指定 en 文件（相对 en/ 或仓库根）
+        #[arg(long)]
+        docs: Vec<String>,
+        /// 写回候选池（默认干跑）
+        #[arg(long)]
+        write: bool,
     },
     /// 候选池自动预筛（默认实写，`--dry-run` 只报告）
     Prescreen {
@@ -309,11 +362,55 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
         TermbaseCommand::Render { kind, check } => render::run(root, &kind, check),
         TermbaseCommand::CheckMd { kind } => render::check_md(root, &kind),
         TermbaseCommand::Coverage { docs } => coverage::run(root, &docs),
-        TermbaseCommand::Relations { docs, out } => relations::run(root, &docs, out.as_deref()),
+        TermbaseCommand::Relations { docs, out, all, tsv } => relations::run(root, &docs, out.as_deref(), all, tsv),
+        TermbaseCommand::Anchors {
+            out_map,
+            out_none,
+            json_out,
+        } => analysis::anchors(
+            root,
+            &analysis::AnchorArgs {
+                out_map: out_map
+                    .as_deref()
+                    .unwrap_or("specs/073-residual-consolidation/results/anchor-map.tsv"),
+                out_none: out_none
+                    .as_deref()
+                    .unwrap_or("specs/073-residual-consolidation/results/anchor-none.tsv"),
+                json_out: json_out.as_deref(),
+            },
+        ),
+        TermbaseCommand::Domains { anchor_map, out } => analysis::domains(
+            root,
+            anchor_map
+                .as_deref()
+                .unwrap_or("specs/073-residual-consolidation/results/anchor-map.tsv"),
+            out.as_deref()
+                .unwrap_or("specs/073-residual-consolidation/results/domain-draft.tsv"),
+        ),
         TermbaseCommand::Prescreen { pool, out, dry_run } => {
             prescreen::run(root, pool.as_deref(), out.as_deref(), dry_run)
         }
         TermbaseCommand::Grade { pool, out } => grade::run(root, pool.as_deref(), out.as_deref()),
+        TermbaseCommand::Harvest {
+            letter,
+            refresh,
+            corpus,
+            pool,
+            cache,
+            docs,
+            write,
+        } => harvest::run(
+            root,
+            &harvest::HarvestArgs {
+                letter,
+                refresh,
+                corpus,
+                pool,
+                cache,
+                docs,
+                write,
+            },
+        ),
         TermbaseCommand::Audit {
             registry,
             registry2,

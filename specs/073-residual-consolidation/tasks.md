@@ -7,23 +7,23 @@
 ## A 必要前提与 I 组交付门（36）
 
 - [ ] A0 I 组开工门（7 条全绿＋用户签“可开工”；证据 `results/handoff-gate-074.md`）
-- [ ] A1.1 T001 路径与表头修复（Rust 主＋Python oracle；3 回归）
-- [ ] A1.2 T002 `--all` 模式（1,889 件；分节 TSV）
-- [ ] A1.3 T003 依据档位复算（9,244 行；对账 1,446）
-- [ ] A1.4 T004 审定采信率复算（1,622 行；三态；比 18.6%）
-- [ ] A1.5 T005 锚点重建（3,290 反查＋1,626 剥壳；`anchor-map.tsv`／`anchor-none.tsv`）
-- [ ] A1.6 T006 域聚类（36 个二级分区；`domain-draft.tsv`）
-- [ ] A1.7 T007 强制门实战（10 条＋1 反例退出 1）
-- [ ] A1.8 T008 波次台账骨架（27 个 TSV）
-- [ ] A1.9 T010a `term-anchor` 门接线（阈值实测）
-- [ ] A1.10 `subjectField` 受控表（36 个二级分区；`tools/data/subject-fields.json`；I 组只取表内值）
+- [x] A1.1 T001 路径与表头修复（Rust 主＋Python oracle；3 回归；证据 `results/a1-1-1-2-report.md`）
+- [x] A1.2 T002 `--all` 模式（1,889 件；分节 TSV；`results/a1-relations-all.tsv`）
+- [x] A1.3 T003 依据档位复算（9,244 行；对账 1,446；`results/a1-3-4-report.md`）
+- [x] A1.4 T004 审定采信率复算（1,622 行；三态；比 18.6%；`results/a1-adoption-2026-12-04.tsv`）
+- [x] A1.5 T005 锚点重建（3,593 反查＋1,828 剥壳；`results/anchor-map.tsv`／`anchor-none.tsv`；`a1-5-6-report.md`）
+- [x] A1.6 T006 域聚类（36 个二级分区；`results/domain-draft.tsv`；`a1-5-6-report.md`）
+- [x] A1.7 T007 强制门实战（10 条＋1 反例退出 1；`results/a1-7-gate-live.md`）
+- [x] A1.8 T008 波次台账骨架（27 个 TSV；1,873 行；`results/a1-8-wave-ledger.md`）
+- [x] A1.9 T010a `term-anchor` 门接线（阈值 2.0%；`results/a1-9-report.md`）
+- [x] A1.10 `subjectField` 受控表（36 个二级分区；`tools/data/subject-fields.json`；`results/a1-10-subject-fields.md`）
 - [ ] A2.1 T039 共享库四 partial（axis／common／naming／register）
 - [ ] A2.2 T031 fetch／fetch_all 残项＋apply-add＋drift `--assembly`＋删 Python
 - [ ] A2.3 T032 entries.json 更新＋删 Python
 - [ ] A2.4 T033 辅助链删 Python（parity 先行）
 - [ ] A2.5 T034 task_ops 残项（create flags／find_zh_doc／term `--docs`／错误码）
 - [ ] A2.6 T035 check_all 9→25
-- [ ] A2.7 T036 term_harvest 五路引擎＋缓存（I 组硬条件）
+- [x] A2.7 T036 term_harvest 五路引擎＋缓存（I 组硬条件；全库 parity 2,420/2,420；`results/a2-7-report.md`）
 - [ ] A2.8 T037 术语在线四件（ADR-0113 留项，不计完成）
 - [ ] A2.9 T038 mandatory_backfill／indep_review 等残项
 - [ ] A3.0 T068 伞任务：Tier A＋B Python 计数 0＋tools.md 同步
@@ -36,12 +36,12 @@
 - [ ] A4.3 T066 连续 4 周净构复验（4 份记录）
 - [ ] A4.4 T067 `sep clean` mtime 保留期筛选
 - [ ] A5.1 T063 账外 77 件补登（0 未判；不动 `html/`）
-- [ ] A5.2 T064 catalog `bundle` 正本＋`baseline/bundles.json` 投影（≥3 试金石；G1–G5）
-- [ ] A5.3 T065 包内全量发现（axiom-choice／logic-preference 试金石）
-- [ ] A5.4 T066 点号文件保真扩面（I2／I3；1 反例）
+- [x] A5.2 T064 catalog `bundle` 正本＋`baseline/bundles.json` 投影（≥3 试金石；G1–G5；`results/a5-2-report.md`）
+- [x] A5.3 T065 包内全量发现（axiom-choice／logic-preference 试金石；`results/a5-3-report.md`）
+- [x] A5.4 T066 点号文件保真扩面（I2／I3；1 反例；`results/a5-4-report.md`）
 - [ ] A5.5 T067 compare `supplement-changed`（3 用例；shared 归属）
 - [ ] A5.6 T068 任务账 `zh_docs`／`scope_files`（兼容＋全量回填＋移除 `zh_doc`）
-- [ ] A5.7 T069 抽取扩源＋`from_supplement`＋任意 `<slug>.<base>`（I 组硬条件）
+- [x] A5.7 T069 抽取扩源＋`from_supplement`＋任意 `<slug>.<base>`（I 组硬条件；`results/a5-7-report.md`）
 
 ## B 069 TBX 收口（5）
 

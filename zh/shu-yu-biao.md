@@ -13,6 +13,8 @@
 
 ## A
 
+| 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
+| --- | --- | --- | --- | --- | --- |
 | AI art | — | AI 艺术 | digital-art | 学界惯例（艺术哲学通行（人工智能艺术））；凭证 2026-11-28 | 2026-11-28 |
 | Ajari | 阿闍梨 | 阿阇梨 | kokugaku-school | 真言宗汉语传统（高僧位阶）；学界通行 | 2026-11-28 |
 | Amaterasu | 天照 | 天照大神 | kokugaku-school | 学界通行；日本神话太阳神 | 2026-11-28 |
@@ -111,8 +113,6 @@
 | video game | — | 电子游戏 | digital-art | 学界惯例（游戏研究通行（videogame 同义拼写））；凭证 2026-11-28 | 2026-11-28 |
 | virtual player | — | 虚拟玩家 | digital-art | 学界惯例（游戏研究通行）；凭证 2026-11-28 | 2026-11-28 |
 | world (modal logic) | — | 世界 | logic-dynamic | 学界惯例（模态逻辑义；与《世界》Le Monde 分列，撞形豁免 2026-11-27：同形异义）；凭证 2026-11-27 | 2026-11-27 |
-| 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
-| --- | --- | --- | --- | --- | --- |
 | A Discourse Concerning the Love of God | — | 《论上帝之爱》 | 语料回收（specs/058 全库提取） | 本库译名（达玛里斯·玛莎姆著，1696；语料 9 处一致）（2026-11-24 语料核对，凭证 works-batch28-2026-11-24.md） | 2026-11-24 |
 | a fortiori argument | — | 当然论证（a fortiori） | ibn-taymiyya | 首译（qiyās al-awlā 之英译；与类比、三段论对举）；FLAG 裁定 2026-11-21（联网凭证）：法律论证与逻辑文献通行 argumentum a fortiori＝当然论证／当然解释；伊斯兰法源 qiyās al-awlā 义在依据列另注 | 2026-11-21 |
 | A Modern Elementary Logic | — | 《逻辑学现代基础》 | 首译（stebbing） | 斯泰宾著作（1943）；书名体例译；凭证 2026-11-09 | 2026-11-09 |

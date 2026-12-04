@@ -38,41 +38,89 @@ fn main_forms(trans: &str) -> Vec<String> {
         .collect()
 }
 
+fn parse_table(text: &str, label: &'static str) -> Vec<TableEntry> {
+    let mut out = Vec::new();
+    for (i, ln) in text.split('\n').enumerate() {
+        if !ln.starts_with("| ") || ln.contains("----") {
+            continue;
+        }
+        let cells: Vec<String> = ln
+            .trim()
+            .trim_matches('|')
+            .split('|')
+            .map(|c| c.trim().to_string())
+            .collect();
+        let first = cells.first().cloned().unwrap_or_default();
+        if cells.len() < 2
+            || first.is_empty()
+            || ["键", "原文", "term", "key"]
+                .iter()
+                .any(|w| w.case_fold().eq(first.case_fold()))
+            || first.chars().all(|c| ":-— ".contains(c))
+        {
+            continue;
+        }
+        // 与 Python 审计同口径：第二列（术语表为原文、人名表为别名）。
+        let trans = cells[1].clone();
+        out.push(TableEntry {
+            table: label,
+            line: i + 1,
+            forms: main_forms(&trans),
+            term: first,
+            trans,
+        });
+    }
+    out
+}
+
 fn load_tables(root: &Path) -> Vec<TableEntry> {
     let mut out = Vec::new();
     for (rel, label) in [("zh/shu-yu-biao.md", "术语"), ("zh/ren-ming-biao.md", "人名")] {
         let Ok(text) = std::fs::read_to_string(root.join(rel)) else {
             continue;
         };
-        for (i, ln) in text.split('\n').enumerate() {
-            if !ln.starts_with("| ") || ln.contains("----") {
-                continue;
-            }
-            let cells: Vec<String> = ln
-                .trim()
-                .trim_matches('|')
-                .split('|')
-                .map(|c| c.trim().to_string())
-                .collect();
-            let first = cells.first().cloned().unwrap_or_default();
-            if cells.len() < 2
-                || first.is_empty()
-                || ["原文", "term"].iter().any(|w| w.case_fold().eq(first.case_fold()))
-                || first.chars().all(|c| ":-— ".contains(c))
-            {
-                continue;
-            }
-            let trans = cells[1].clone();
-            out.push(TableEntry {
-                table: label,
-                line: i + 1,
-                forms: main_forms(&trans),
-                term: first,
-                trans,
-            });
-        }
+        out.extend(parse_table(&text, label));
     }
     out
+}
+
+/// 全量词条清单（含存根与点号次级页），不做 `>10 非空行` 过滤。
+pub(crate) fn all_docs(root: &Path) -> Vec<String> {
+    let zh = root.join("zh");
+    let Ok(rd) = std::fs::read_dir(&zh) else {
+        return Vec::new();
+    };
+    let mut dirs: Vec<std::path::PathBuf> = rd
+        .filter_map(Result::ok)
+        .map(|e| e.path())
+        .filter(|p| {
+            p.is_dir()
+                && p.file_name().is_some_and(|n| {
+                    let s = n.to_string_lossy();
+                    s.chars().count() == 1
+                        && s.chars()
+                            .next()
+                            .is_some_and(|c| c.is_ascii_lowercase() || c.is_ascii_digit())
+                })
+        })
+        .collect();
+    dirs.sort();
+    let mut docs = Vec::new();
+    for d in dirs {
+        let Ok(rd) = std::fs::read_dir(&d) else {
+            continue;
+        };
+        let mut files: Vec<std::path::PathBuf> = rd
+            .filter_map(Result::ok)
+            .map(|e| e.path())
+            .filter(|p| p.extension().is_some_and(|x| x == "md"))
+            .collect();
+        files.sort();
+        for p in files {
+            docs.push(p.strip_prefix(root).unwrap_or(&p).to_string_lossy().replace('\\', "/"));
+        }
+    }
+    docs
 }
 
 fn doc_letter_slug(doc: &str) -> (String, String) {
@@ -89,9 +137,22 @@ fn doc_letter_slug(doc: &str) -> (String, String) {
     (letter, slug)
 }
 
-pub fn run(root: &Path, docs: &[String], out: Option<&str>) -> Envelope {
+fn tsv_cell(s: &str) -> String {
+    let s = s.replace(['\t', '\n', '\r'], " ");
+    if s.chars().count() > 2000 {
+        format!(
+            "{}…(+{})",
+            s.chars().take(2000).collect::<String>(),
+            s.chars().count() - 2000
+        )
+    } else {
+        s
+    }
+}
+
+pub fn run(root: &Path, docs: &[String], out: Option<&str>, all: bool, tsv: bool) -> Envelope {
     let targets: Vec<String> = if docs.is_empty() {
-        nonstub_docs(root)
+        if all { all_docs(root) } else { nonstub_docs(root) }
     } else {
         docs.to_vec()
     };
@@ -102,6 +163,18 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>) -> Envelope {
         targets.len(),
         tables.len()
     )];
+    let mut tsv_rows: Vec<[String; 7]> = Vec::new();
+    let mut push_tsv = |section: &str, key: &str, table: &str, line: &str, target: &str, forms: &str, detail: &str| {
+        tsv_rows.push([
+            section.to_string(),
+            tsv_cell(key),
+            table.to_string(),
+            line.to_string(),
+            tsv_cell(target),
+            tsv_cell(forms),
+            tsv_cell(detail),
+        ]);
+    };
     // ① 重名：中文主形 → 多登记键
     let mut zh_index: std::collections::BTreeMap<String, Vec<&TableEntry>> = std::collections::BTreeMap::new();
     for e in &tables {
@@ -119,6 +192,7 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>) -> Envelope {
             .collect::<Vec<_>>()
             .join("；");
         rep.push(format!("  「{f}」← {keys}"));
+        push_tsv("collision", f, "", "", &es.len().to_string(), "", &keys);
     }
     // ② 别名
     let slash_rows: Vec<&TableEntry> = tables.iter().filter(|e| e.term.contains('/')).collect();
@@ -136,6 +210,20 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>) -> Envelope {
             e.forms.first().cloned().unwrap_or_default()
         ));
     }
+    for e in &slash_rows {
+        push_tsv(
+            "alias",
+            &e.term,
+            e.table,
+            &e.line.to_string(),
+            &e.forms.first().cloned().unwrap_or_default(),
+            &e.trans,
+            "归并行",
+        );
+    }
+    for e in &ye_zuo {
+        push_tsv("alias", &e.term, e.table, &e.line.to_string(), "", &e.trans, "亦作链");
+    }
     // ③ 一词多义
     let poly: Vec<&TableEntry> = tables.iter().filter(|e| e.forms.len() >= 2).collect();
     rep.push(String::new());
@@ -146,10 +234,31 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>) -> Envelope {
     for e in poly.iter().take(25) {
         rep.push(format!("  {}[{}] = {}", e.term, e.table, e.forms.join("；")));
     }
+    for e in &poly {
+        push_tsv(
+            "polysemy",
+            &e.term,
+            e.table,
+            &e.line.to_string(),
+            &e.forms.join("；"),
+            &e.trans,
+            "",
+        );
+    }
     // ④ 匿名
     rep.push(String::new());
     rep.push("## ④ 匿名（译文使用而登记册未收录，freq≥2）".to_string());
+    let mut reg_keys: HashSet<String> = HashSet::new();
+    for e in &tables {
+        reg_keys.insert(norm_key(&e.term));
+        for part in KEY_SLASH_RE.split(&e.term) {
+            if !part.trim().is_empty() {
+                reg_keys.insert(norm_key(part));
+            }
+        }
+    }
     let mut anon_total = 0usize;
+    let mut cache_hits = 0usize;
     let mut docs_sorted = targets.clone();
     docs_sorted.sort();
     for doc in &docs_sorted {
@@ -161,15 +270,7 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>) -> Envelope {
         let Ok(cache) = serde_json::from_str::<Value>(&text) else {
             continue;
         };
-        let mut reg_keys: HashSet<String> = HashSet::new();
-        for e in &tables {
-            reg_keys.insert(norm_key(&e.term));
-            for part in KEY_SLASH_RE.split(&e.term) {
-                if !part.trim().is_empty() {
-                    reg_keys.insert(norm_key(part));
-                }
-            }
-        }
+        cache_hits += 1;
         let mut cands: Vec<(u64, String, String)> = Vec::new();
         if let Some(counts) = cache.get("counts").and_then(Value::as_object) {
             for (k, cnt) in counts {
@@ -208,6 +309,17 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>) -> Envelope {
                 rep.push(format!("    {cnt}× [{typ}] {form}"));
             }
         }
+        for (cnt, form, typ) in &cands {
+            push_tsv(
+                "anonymous",
+                &form.case_fold().collect::<String>(),
+                "",
+                "",
+                doc,
+                &format!("{cnt}"),
+                typ,
+            );
+        }
     }
     rep.push(format!("  匿名合计：{anon_total} 个（低频尾部随词条翻译核定）"));
     let report = rep.join("\n");
@@ -218,7 +330,14 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>) -> Envelope {
         } else {
             root.join(p)
         };
-        if std::fs::write(&path, format!("{report}\n")).is_ok() {
+        let body = if tsv {
+            let mut lines = vec!["section\tkey\ttable\tline\ttarget\tforms\tdetail".to_string()];
+            lines.extend(tsv_rows.iter().map(|r| r.join("\t")));
+            format!("{}\n", lines.join("\n"))
+        } else {
+            format!("{report}\n")
+        };
+        if std::fs::write(&path, body).is_ok() {
             out_path = json!(p);
         }
     }
@@ -226,7 +345,12 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>) -> Envelope {
         "docs": targets.len(),
         "rows": tables.len(),
         "collisions": collisions.len(),
+        "aliases": slash_rows.len() + ye_zuo.len(),
+        "polysemy": poly.len(),
         "anonymous": anon_total,
+        "cache_hits": cache_hits,
+        "all": all,
+        "tsv_rows": tsv_rows.len(),
         "out": out_path,
         "report": report,
     }))
@@ -247,5 +371,56 @@ mod tests {
     #[test]
     fn slash_and_also_detection() {
         assert!(ALSO_RE.is_match("亦作“构成主义”"));
+    }
+
+    #[test]
+    fn table_header_is_not_a_row() {
+        let text = "\
+| 键 | 原文 | 译法 | 首现 | 依据 | 日期 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| AI art | — | AI 艺术 | digital-art | 学界惯例 | 2026-11-28 |
+";
+        let rows = parse_table(text, "术语");
+        assert_eq!(rows.len(), 1);
+        assert_eq!(rows[0].term, "AI art");
+        assert_eq!(rows[0].line, 3);
+    }
+
+    #[test]
+    fn person_header_is_not_a_row() {
+        let text = "\
+| 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现（slug 或书目） | 依据 | 裁定日期 |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Abelard, Peter | — | 阿伯拉尔 | 法兰西 | 1079–1142 | abelard | 学界通行 | 2026-11-01 |
+";
+        let rows = parse_table(text, "人名");
+        assert_eq!(rows.len(), 1);
+        assert_eq!(rows[0].term, "Abelard, Peter");
+    }
+
+    #[test]
+    fn all_docs_follows_zh_layout_not_root_legacy() {
+        let base = std::env::temp_dir().join(format!("sep-a1-path-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&base);
+        std::fs::create_dir_all(base.join("zh/a")).unwrap();
+        std::fs::create_dir_all(base.join("a")).unwrap();
+        std::fs::write(base.join("zh/a/x.md"), "# x\n").unwrap();
+        std::fs::write(base.join("a/legacy.md"), "# legacy\n").unwrap();
+        let docs = all_docs(&base);
+        assert!(docs.contains(&"zh/a/x.md".to_string()));
+        assert!(!docs.iter().any(|d| d == "a/legacy.md"));
+        let _ = std::fs::remove_dir_all(&base);
+    }
+
+    #[test]
+    fn alias_row_keeps_all_forms() {
+        let text = "\
+| 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现（slug 或书目） | 依据 | 裁定日期 |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Abelard, Peter | 阿伯拉尔／彼得·阿伯拉尔 | 阿伯拉尔 | 法兰西 | 1079–1142 | abelard | 学界通行 | 2026-11-01 |
+";
+        let rows = parse_table(text, "人名");
+        assert_eq!(rows.len(), 1);
+        assert_eq!(rows[0].forms, vec!["阿伯拉尔", "彼得·阿伯拉尔"]);
     }
 }

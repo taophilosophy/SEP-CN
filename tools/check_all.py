@@ -73,6 +73,7 @@ GATES = [
     ("规范标准表同步", "standards-table", ["tools/standards_table.py", "--check"]),
     ("流程 v2 校验", "v2-checks", ["tools/check_v2.py"]),
     ("术语概念层（ADR-0084 D5=B，2026-12-01 起新登记）", "term-concepts", ["tools/check_term_concepts.py"]),
+    ("锚点零命中率（073-A1.9；阈值 2.0%）", "term-anchor", ["tools/check_term_anchor.py", "--threshold", "2.0"]),
 ]
 UNIT_TESTS = ("管线单元测试", "unittest", ["-m", "unittest", "discover", "-s", "tools/tests"])
 OPTIONAL = [

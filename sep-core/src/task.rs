@@ -482,7 +482,10 @@ fn axis_gate(ctx: &Ctx, step: &str, zh: &str) -> Result<(), String> {
 }
 
 fn term_gate(ctx: &Ctx) -> Result<(), String> {
-    gate_ok(checks::terms::run(&ctx.root, None, None), "术语一致性（s2.4 校次）")
+    gate_ok(
+        checks::terms::run(&ctx.root, None, None, &[], None),
+        "术语一致性（s2.4 校次）",
+    )
 }
 
 fn style_gate(ctx: &Ctx, zh: &str) -> Result<(), String> {

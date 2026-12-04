@@ -15,6 +15,7 @@ use std::path::{Path, PathBuf};
 pub mod assembly;
 mod axis;
 mod campaign;
+mod catalog_bundle;
 mod catalog_snapshot;
 mod checks;
 mod compare;
@@ -468,6 +469,18 @@ pub enum CatalogCommand {
         #[arg(long = "residual-out")]
         residual_out: Option<String>,
     },
+    /// catalog `bundle`：包内文件＋sha256 有序清单（默认干跑；--write 写正本与投影）
+    Bundle {
+        /// 写回 catalog.json 并生成 baseline/bundles.json 投影（须全量）
+        #[arg(long)]
+        write: bool,
+        /// 只比对现有 bundle 与盘面（有差异退出 1）
+        #[arg(long)]
+        check: bool,
+        /// 限定 slug（只读；可与 --check 连用）
+        #[arg(long = "slug")]
+        slug: Vec<String>,
+    },
     /// SUMMARY 全量对比 → catalog-verdict.json
     SummaryReport,
     /// 新增词条桩：SUMMARY 插入＋建桩＋baseline＋转换
@@ -724,6 +737,11 @@ pub enum CheckCommand {
         #[arg(long)]
         manifest: Option<String>,
     },
+    /// 锚点零命中率门禁（073-A1.9；默认阈值 2.0%）
+    TermAnchor {
+        #[arg(long)]
+        threshold: Option<f64>,
+    },
     /// 反欧化语言质量预检（告警级；`--strict` 升硬；T068 自 check_prose.py 迁移）
     Prose {
         #[arg(num_args = 1..)]
@@ -828,6 +846,12 @@ pub enum CheckCommand {
         registry: Option<String>,
         #[arg(long)]
         registry2: Option<String>,
+        /// 定点核销：登记册“首现”驱动的正文核对（仅告警，恒 0）
+        #[arg(long)]
+        docs: Vec<String>,
+        /// 定点核销判读台账（JSON，可选）
+        #[arg(long)]
+        ledger: Option<String>,
     },
     V2,
     EnSource {
@@ -1156,6 +1180,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         },
         Command::Catalog { command } => match command {
             CatalogCommand::Snapshot { snap, write } => catalog_snapshot::snapshot(root, snap.as_deref(), write),
+            CatalogCommand::Bundle { write, check, slug } => catalog_bundle::run(root, write, check, &slug),
             CatalogCommand::Rebuild {
                 snap,
                 build,
@@ -1255,6 +1280,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     CheckCommand::TermPool { pool, manifest } => {
                         checks::term_pool::run(root, pool.as_deref(), manifest.as_deref())
                     }
+                    CheckCommand::TermAnchor { threshold } => checks::term_anchor::run(root, threshold.unwrap_or(2.0)),
                     CheckCommand::Prose { paths, strict } => checks::prose::run(root, &paths, strict),
                     CheckCommand::TablesImages { yuanwen, corpus, gate } => {
                         checks::tables_images::run(root, yuanwen, corpus.as_deref(), gate)
@@ -1312,9 +1338,18 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                         since,
                         strict,
                     } => checks::term_concepts::run(root, registry.as_deref(), concepts.as_deref(), &since, strict),
-                    CheckCommand::Terms { registry, registry2 } => {
-                        checks::terms::run(root, registry.as_deref(), registry2.as_deref())
-                    }
+                    CheckCommand::Terms {
+                        registry,
+                        registry2,
+                        docs,
+                        ledger,
+                    } => checks::terms::run(
+                        root,
+                        registry.as_deref(),
+                        registry2.as_deref(),
+                        &docs,
+                        ledger.as_deref(),
+                    ),
                     CheckCommand::V2 => checks::v2::run(root),
                     CheckCommand::EnSource {
                         all,

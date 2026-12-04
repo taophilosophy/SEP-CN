@@ -46,6 +46,25 @@
 
 以上裁定已写入 073 spec §6、任务书对应任务与 076 补遗；执行前仍须按批批准开工／写库／release／ADR。
 
+## 2026-12-05 — 073-A0 硬条件落地
+
+用户指令：达成任务书 073-A0。本轮完成 A0 的前置 1–3 与条件 4–6，条件 7 待用户签“可开工”。
+
+1. **A1.1／A1.2**：Rust `termbase relations`／`coverage` 路径与表头修复；① 重名 28→27（表头污染消除）、② 511 归并、③ 52 多义；`relations --all --tsv` 覆盖 1,889 件（主件 1,873＋点号 16），分节 TSV 321,079 行。证据 `results/a1-1-1-2-report.md`。
+2. **A1.3／A1.4**：四档 1,760／270／5,375／1,839＝9,244；审定档子类 positive 888／denial 735／std_only 137；1,622 行三态 pair 842／en-only 6／cn-only 57／tw-only 13／none 704，采信率 51.91%（正称 888 子集 94.71%）；058 的 1,446 行逐条对账。证据 `results/a1-3-4-report.md`。
+3. **A1.5／A1.6**：锚点重建 valid 3,747／parsed 1,828／rebuild_hit 3,593／zero_hit 76；五样本全命中（主锚点 learning-formal／sartre／heidegger／erasmus／dewey）；域聚类 9,244 行，8,940 有域、304 未定。证据 `results/a1-5-6-report.md`。
+4. **A1.7**：修复 `terms.tpl.md` A 节表头错位（生产 `check term-concepts` 假绿），重渲染 `zh/shu-yu-biao.md`；临时树 10 条新登记全过、缺概念行反例退出 1；生产门真实解析。证据 `results/a1-7-gate-live.md`。
+5. **A1.8／A1.10**：27 个波次 TSV 共 1,873 行；`tools/data/subject-fields.json` 5 个一级域／36 个二级分区／36 个 flat 键，36/36 校验绿。证据 `results/a1-8-wave-ledger.md`、`a1-10-subject-fields.md`。
+6. **A1.9**：`term-anchor` 门接线（Rust＋Python 临时入口），阈值 2.0%，实测 76/9,244＝0.82% 绿；0.5% 阈值红演练退出 1；`check_all` 26 项全绿。证据 `results/a1-9-report.md`。
+7. **A2.7**：`term_harvest` 多语种提取引擎迁 Rust（`sep termbase harvest`，含点号 545 件）；全库 parity **2,420/2,420 文件、counts／forms／types 深度相等、0 差异**；`check terms --docs` 定点与 Python 13/13 一致；`termhood_ok` 280 例夹具全等。证据 `results/a2-7-report.md`。
+8. **A5.2**：`catalog.json` 增 `bundle`（1,873 项、0 缺包）；`baseline/bundles.json` 投影；二次写入 SHA 全等；G1–G5 全绿。证据 `results/a5-2-report.md`。
+9. **A5.3／A5.4**：包内全量发现（两件试金石、chain／cross／shared／orphan 回归）；点号文件保真扩面（`check fidelity` 2,418 件、issue 0；1 反例会红）。证据 `results/a5-3-report.md`、`a5-4-report.md`。
+10. **A5.7**：抽取扩源含点号 545 件；任意 `<slug>.<base>` 锚点泛化＋单测；主文优先、补充副锚。证据 `results/a5-7-report.md`。
+11. **Rust 质量**：`cargo test --locked` 328 passed；`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 绿。
+12. **写冲突**：本轮子代理只写 073 results／bin；无 TBX／池／正文写库；主树仅 `terms.tpl.md` 与其渲染产物改动。
+
+未做：I 组 27 波、A2 其余项、A3 删 Python、A4、A5.1／A5.5／A5.6、B–Z 组；条件 7 用户批准待签。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准；H1 P11 判据 ADR 批准。

@@ -8,6 +8,7 @@ use crate::{Diagnostic, EXIT_OK, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
+use std::collections::{BTreeSet, HashSet, VecDeque};
 use std::fs;
 use std::path::{Component, Path, PathBuf};
 use std::sync::LazyLock;
@@ -235,6 +236,108 @@ pub fn entry_base(slug: &str, archive_edition: Option<&str>) -> String {
     }
 }
 
+/// 包内全量发现结果（ADR-0112 决策 4：index 直链 ∪ notes 引用 ∪ 包内已有 ∪ 闭包）。
+///
+/// 只读本地盘面，不联网。`manifest` 是抓取/账目应覆盖的并集（含尚未落盘的
+/// 引用件）；`missing` 是引用已出现但盘面缺的补抓候选；四个来源分列便于回归
+/// 断言 chain／cross／shared 不被漏掉。
+#[derive(Debug, Clone, Default, PartialEq, Eq)]
+pub struct PackageDiscovery {
+    pub slug: String,
+    pub existing: Vec<String>,
+    pub direct: Vec<String>,
+    pub notes: Vec<String>,
+    pub closure: Vec<String>,
+    pub referenced: Vec<String>,
+    pub missing: Vec<String>,
+    pub manifest: Vec<String>,
+}
+
+fn walk_package_files(dir: &Path, prefix: &Path, out: &mut Vec<String>) {
+    let Ok(entries) = fs::read_dir(dir) else {
+        return;
+    };
+    for entry in entries.flatten() {
+        let Ok(ft) = entry.file_type() else {
+            continue;
+        };
+        let rel = prefix.join(entry.file_name());
+        if ft.is_dir() {
+            walk_package_files(&entry.path(), &rel, out);
+        } else if ft.is_file() {
+            out.push(rel.to_string_lossy().replace('\\', "/"));
+        }
+    }
+}
+
+/// 包内全量发现：先枚举盘面（含图片/脚本/次级页），再对全部现有 HTML 页做
+/// 引用抽取并迭代到不动点（闭包），最后与盘面取并集。`index.html` 与
+/// `notes.html` 的引用分列，其余页面的引用归 `closure`。
+pub fn discover_package(root: &Path, slug: &str) -> PackageDiscovery {
+    let dir = root.join("html").join(slug);
+    let mut existing = Vec::new();
+    if dir.is_dir() {
+        walk_package_files(&dir, Path::new(""), &mut existing);
+    }
+    existing.sort();
+    existing.dedup();
+    let existing_set: HashSet<String> = existing.iter().cloned().collect();
+
+    let mut direct: BTreeSet<String> = BTreeSet::new();
+    let mut notes: BTreeSet<String> = BTreeSet::new();
+    let mut closure: BTreeSet<String> = BTreeSet::new();
+    let mut referenced: BTreeSet<String> = BTreeSet::new();
+    let mut queue: VecDeque<String> = existing
+        .iter()
+        .filter(|name| name.ends_with(".html"))
+        .cloned()
+        .collect();
+    let mut scanned: HashSet<String> = HashSet::new();
+    while let Some(name) = queue.pop_front() {
+        if !name.ends_with(".html") || !existing_set.contains(&name) || !scanned.insert(name.clone()) {
+            continue;
+        }
+        let Ok(raw) = fs::read(dir.join(&name)) else {
+            continue;
+        };
+        let text = String::from_utf8_lossy(&raw);
+        if !parser::looks_like_html_page(&text) {
+            continue;
+        }
+        for r in parser::package_asset_refs(&text) {
+            referenced.insert(r.clone());
+            if name == "index.html" {
+                direct.insert(r.clone());
+            } else if name == "notes.html" {
+                notes.insert(r.clone());
+            } else {
+                closure.insert(r.clone());
+            }
+            if existing_set.contains(&r) && r.ends_with(".html") {
+                queue.push_back(r);
+            }
+        }
+    }
+
+    let missing: Vec<String> = referenced
+        .iter()
+        .filter(|r| !existing_set.contains(*r))
+        .cloned()
+        .collect();
+    let mut manifest: BTreeSet<String> = existing.iter().cloned().collect();
+    manifest.extend(referenced.iter().cloned());
+    PackageDiscovery {
+        slug: slug.to_string(),
+        existing,
+        direct: direct.into_iter().collect(),
+        notes: notes.into_iter().collect(),
+        closure: closure.into_iter().collect(),
+        referenced: referenced.into_iter().collect(),
+        missing,
+        manifest: manifest.into_iter().collect(),
+    }
+}
+
 pub fn fetch_one(
     root: &Path,
     state: &Mutex<BaselineState>,
@@ -338,13 +441,21 @@ pub fn fetch_one(
             missing.push(json!({"expected": "notes.html", "http_status": st}));
         }
     }
-    for supp in entry
+    // 抓取清单＝index 直链 ∪ notes 引用 ∪ 包内已有 ∪ 闭包（ADR-0112 决策 4）。
+    // 直链照旧无条件抓（`--force` 语义不变）；notes/闭包引用的缺件在直链抓完后
+    // 逐轮发现并补抓，直到不动点，抓回件一并落 `files[]`（kind=supplement），
+    // 消除“闭包补抓不回登”。
+    let direct_supplements: Vec<String> = entry
         .get("supplements")
         .and_then(|x| x.as_array())
         .cloned()
         .unwrap_or_default()
-    {
-        let name = supp.as_str().unwrap_or("").to_string();
+        .into_iter()
+        .filter_map(|v| v.as_str().map(|s| s.to_string()))
+        .collect();
+    let mut attempted: HashSet<String> = direct_supplements.iter().cloned().collect();
+    attempted.insert("notes.html".to_string());
+    for name in direct_supplements {
         let (st, body) = http::get(root, &format!("{base}{name}"), None, 3).unwrap_or((0, Vec::new()));
         if st == 200 {
             if let Some(f) = save(&name, &body, "supplement") {
@@ -352,6 +463,26 @@ pub fn fetch_one(
             }
         } else {
             missing.push(json!({"expected": name, "http_status": st}));
+        }
+    }
+    for _ in 0..64 {
+        let pending: Vec<String> = discover_package(root, slug)
+            .missing
+            .into_iter()
+            .filter(|name| name.ends_with(".html") && attempted.insert(name.clone()))
+            .collect();
+        if pending.is_empty() {
+            break;
+        }
+        for name in pending {
+            let (st, body) = http::get(root, &format!("{base}{name}"), None, 3).unwrap_or((0, Vec::new()));
+            if st == 200 {
+                if let Some(f) = save(&name, &body, "supplement") {
+                    files.push(f);
+                }
+            } else {
+                missing.push(json!({"expected": name, "http_status": st}));
+            }
         }
     }
     for img in entry
@@ -470,4 +601,137 @@ pub fn fetch_slugs(root: &Path, slugs: &[String], force: bool, archive_edition: 
         envelope = envelope.with_errors(vec![Diagnostic::error("E_FETCH", "抓取失败")]);
     }
     envelope
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn repo_root() -> PathBuf {
+        Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .expect("sep-core 应有仓库父目录")
+            .to_path_buf()
+    }
+
+    fn assert_has(list: &[String], item: &str, label: &str) {
+        assert!(list.iter().any(|x| x == item), "{label} 缺 {item}；实得 {list:?}");
+    }
+
+    /// A5.3 试金石：两件直链次级页（旧 parser 直链解析为 0）。
+    #[test]
+    fn discover_package_finds_direct_link_goldens() {
+        let root = repo_root();
+        let axiom = discover_package(&root, "axiom-choice");
+        assert_has(&axiom.manifest, "choice-and-type-theory.html", "axiom-choice manifest");
+        assert_has(&axiom.direct, "choice-and-type-theory.html", "axiom-choice index 直链");
+
+        let logic = discover_package(&root, "logic-preference");
+        assert_has(&logic.manifest, "figdesc.html", "logic-preference manifest");
+        assert_has(&logic.direct, "figdesc.html", "logic-preference index 直链");
+    }
+
+    /// A5.3：chain 两类——notes 引用与闭包引用都不得漏。
+    #[test]
+    fn discover_package_keeps_chain_files() {
+        let root = repo_root();
+        let evil = discover_package(&root, "evil");
+        assert_has(&evil.manifest, "alternate.html", "evil chain（notes）");
+        assert_has(&evil.notes, "alternate.html", "evil notes 引用");
+
+        let cond = discover_package(&root, "logic-conditionals");
+        assert_has(&cond.manifest, "supplement.html", "logic-conditionals chain（notes）");
+        assert_has(&cond.notes, "supplement.html", "logic-conditionals notes 引用");
+
+        let mohism = discover_package(&root, "mohism");
+        assert_has(&mohism.manifest, "triads.html", "mohism chain（闭包）");
+        assert_has(&mohism.closure, "triads.html", "mohism 闭包引用");
+
+        let nonwell = discover_package(&root, "nonwellfounded-set-theory");
+        assert_has(
+            &nonwell.manifest,
+            "measurable-spaces.html",
+            "nonwellfounded chain（闭包）",
+        );
+        assert_has(&nonwell.closure, "measurable-spaces.html", "nonwellfounded 闭包引用");
+    }
+
+    /// A5.3：cross（无任何包内入边）与 shared（多外部包引用）靠“包内已有”
+    /// 与直链覆盖；orphan 也不得从清单消失。
+    #[test]
+    fn discover_package_keeps_cross_shared_and_orphan() {
+        let root = repo_root();
+        let idiolects = discover_package(&root, "idiolects");
+        assert_has(&idiolects.manifest, "appendix.html", "idiolects cross（仅外部入边）");
+        assert_has(&idiolects.existing, "appendix.html", "idiolects 包内已有");
+
+        for (slug, file) in [
+            ("set-theory", "basic-set-theory.html"),
+            ("goedel", "incompleteness-hilbert.html"),
+        ] {
+            let d = discover_package(&root, slug);
+            assert_has(&d.manifest, file, &format!("{slug} shared"));
+            assert_has(&d.direct, file, &format!("{slug} shared 直链"));
+        }
+
+        let orphan = discover_package(&root, "aristotle-de-motu");
+        assert_has(&orphan.manifest, "figdesc.html", "orphan 保留");
+        assert_has(&orphan.existing, "figdesc.html", "orphan 包内已有");
+    }
+
+    struct TempRoot(PathBuf);
+
+    impl TempRoot {
+        fn new(tag: &str) -> Self {
+            let nanos = std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .map(|d| d.as_nanos())
+                .unwrap_or(0);
+            let path = std::env::temp_dir().join(format!("sep-discovery-{tag}-{}-{nanos}", std::process::id()));
+            fs::create_dir_all(&path).expect("建临时根");
+            Self(path)
+        }
+    }
+
+    impl Drop for TempRoot {
+        fn drop(&mut self) {
+            let _ = fs::remove_dir_all(&self.0);
+        }
+    }
+
+    fn write_text(path: &Path, text: &str) {
+        if let Some(parent) = path.parent() {
+            fs::create_dir_all(parent).expect("建父目录");
+        }
+        fs::write(path, text).expect("写文件");
+    }
+
+    /// 闭包补抓：index → a.html → b.html（缺），notes → n.html（缺）。
+    #[test]
+    fn discover_package_computes_missing_closure() {
+        let tmp = TempRoot::new("closure");
+        let dir = tmp.0.join("html").join("pkg");
+        write_text(
+            &dir.join("index.html"),
+            r#"<!DOCTYPE html><html><body><a href="a.html">a</a></body></html>"#,
+        );
+        write_text(
+            &dir.join("notes.html"),
+            r#"<!DOCTYPE html><html><body><a href="n.html">n</a></body></html>"#,
+        );
+        write_text(
+            &dir.join("a.html"),
+            r#"<!DOCTYPE html><html><body><a href="b.html">b</a></body></html>"#,
+        );
+        let d = discover_package(&tmp.0, "pkg");
+        assert_has(&d.existing, "a.html", "existing");
+        assert_has(&d.direct, "a.html", "direct");
+        assert_has(&d.notes, "n.html", "notes");
+        assert_has(&d.closure, "b.html", "closure");
+        assert_has(&d.missing, "b.html", "missing closure");
+        assert_has(&d.missing, "n.html", "missing notes");
+        assert_has(&d.manifest, "a.html", "manifest existing");
+        assert_has(&d.manifest, "b.html", "manifest closure");
+        assert_has(&d.manifest, "n.html", "manifest notes");
+    }
 }

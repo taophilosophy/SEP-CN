@@ -5,7 +5,7 @@ use std::sync::LazyLock;
 use regex::Regex;
 use unicode_casefold::UnicodeCaseFold;
 use unicode_normalization::UnicodeNormalization;
-use unicode_normalization::char::is_combining_mark;
+use unicode_normalization::char::canonical_combining_class;
 
 static WS: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").expect("空白正则"));
 
@@ -27,7 +27,7 @@ fn normalize(text: &str, strip_star: bool, quotes: bool) -> String {
     }
     let s = if strip_star { s.trim().to_string() } else { s };
     let s: String = s.nfd().collect();
-    let s: String = s.chars().filter(|ch| !is_combining_mark(*ch)).collect();
+    let s: String = s.chars().filter(|ch| canonical_combining_class(*ch) == 0).collect();
     let s = WS.replace_all(&s, " ").to_string();
     let s = if strip_star { s } else { s.trim().to_string() };
     s.case_fold().collect()

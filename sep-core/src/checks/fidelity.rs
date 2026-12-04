@@ -11,7 +11,7 @@ use regex::Regex;
 use serde::Serialize;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 use std::fs;
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
@@ -79,6 +79,9 @@ static FOOT_DEF_PREFIX_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[
 static FOOT_MARK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[^\]]+\]").unwrap());
 static REF_WORD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\bReferences\b").unwrap());
 static REF_WORD_LOWER_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\breferences\b").unwrap());
+static NOTE_HREF_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)href="notes\.html#([A-Za-z0-9_-]+)""#).unwrap());
+static NOTE_DEF_KEY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^\[\^([^\]]+)\]:").unwrap());
 
 const TITLE_ANNOT: [&str; 3] = ["（引用注释）", "（原文脚注，引自主文）", "（原文脚注）"];
 
@@ -143,7 +146,35 @@ fn load_baseline(root: &Path) -> HashMap<String, Value> {
         .unwrap_or_default()
 }
 
-fn iter_entries(root: &Path, only: Option<&str>, letter: Option<&str>, limit: Option<usize>) -> Vec<(String, PathBuf)> {
+/// 一个受检对象：主文（`en/<letter>/<slug>.md`）或点号补充材料
+/// （`en/<letter>/<slug>.<base>.md`）。`key` 是全库唯一显示名（主文＝slug，
+/// 补充材料＝`<slug>.<base>`）。
+#[derive(Debug, Clone)]
+struct EntryRef {
+    key: String,
+    slug: String,
+    base: Option<String>,
+    relpath: PathBuf,
+}
+
+impl EntryRef {
+    fn source_path(&self, root: &Path) -> PathBuf {
+        let base = root.join("html").join(&self.slug);
+        match &self.base {
+            Some(b) => base.join(format!("{b}.html")),
+            None => base.join("index.html"),
+        }
+    }
+
+    fn md_name(&self) -> String {
+        match &self.base {
+            Some(b) => format!("{}.{}.md", self.slug, b),
+            None => format!("{}.md", self.slug),
+        }
+    }
+}
+
+fn iter_entries(root: &Path, only: Option<&str>, letter: Option<&str>, limit: Option<usize>) -> Vec<EntryRef> {
     let mut out = Vec::new();
     let en = root.join("en");
     let Ok(entries) = fs::read_dir(&en) else {
@@ -170,11 +201,26 @@ fn iter_entries(root: &Path, only: Option<&str>, letter: Option<&str>, limit: Op
             .collect();
         names.sort();
         for name in names {
-            let slug = name.trim_end_matches(".md").to_string();
-            if slug.contains('.') || only.is_some_and(|o| o != slug) {
+            let stem = name.trim_end_matches(".md");
+            let entry = match stem.split_once('.') {
+                Some((slug, base)) if !slug.is_empty() && !base.is_empty() => EntryRef {
+                    key: stem.to_string(),
+                    slug: slug.to_string(),
+                    base: Some(base.to_string()),
+                    relpath: dir_path.join(&name),
+                },
+                Some(_) => continue,
+                None => EntryRef {
+                    key: stem.to_string(),
+                    slug: stem.to_string(),
+                    base: None,
+                    relpath: dir_path.join(&name),
+                },
+            };
+            if only.is_some_and(|o| o != entry.key) {
                 continue;
             }
-            out.push((slug.clone(), dir_path.join(&name)));
+            out.push(entry);
             if limit.is_some_and(|n| out.len() >= n) {
                 return out;
             }
@@ -577,31 +623,176 @@ fn multiset_diff(a: &str, b: &str) -> Option<(usize, usize, String, String, Stri
     ))
 }
 
+/// I2-lite（点号件）：登记面沿用父词条的 `yuanwen.supplements`，源钉沿用
+/// `files[].sha256`（`html/<slug>/<base>.html`）。补充材料暂无独立的 md sha 登记，
+/// md 侧的手改由 I3（`--deep`）文字流判据兜底，不新造字段。
+fn check_supplement_pins(entry: &EntryRef, root: &Path, baseline: &HashMap<String, Value>) -> Vec<Issue> {
+    let Some(rec) = baseline.get(&entry.slug) else {
+        return vec![Issue {
+            slug: entry.key.clone(),
+            rule: "no-baseline",
+            detail: format!("基线无父词条记录 {}", entry.slug),
+        }];
+    };
+    let yw = rec.get("yuanwen").cloned().unwrap_or(Value::Null);
+    if !yw.is_object() || yw.as_object().is_none_or(|o| o.is_empty()) {
+        return vec![Issue {
+            slug: entry.key.clone(),
+            rule: "no-baseline",
+            detail: format!("基线无父词条 yuanwen 转换记录 {}", entry.slug),
+        }];
+    }
+    let md_name = entry.md_name();
+    let registered = yw
+        .get("supplements")
+        .and_then(|v| v.as_array())
+        .is_some_and(|items| items.iter().any(|x| x.as_str() == Some(md_name.as_str())));
+    if !registered {
+        return vec![Issue {
+            slug: entry.key.clone(),
+            rule: "no-baseline",
+            detail: format!("基线 yuanwen.supplements 未登记 {md_name}"),
+        }];
+    }
+    let mut issues = Vec::new();
+    let base = entry.base.as_deref().unwrap_or_default();
+    let src_rel = format!("html/{}/{base}.html", entry.slug);
+    let src_sha = rec
+        .get("files")
+        .and_then(|v| v.as_array())
+        .and_then(|items| {
+            items
+                .iter()
+                .find(|f| f.get("path").and_then(|p| p.as_str()) == Some(src_rel.as_str()))
+        })
+        .and_then(|f| f.get("sha256"))
+        .and_then(|s| s.as_str())
+        .unwrap_or_default()
+        .to_string();
+    let src_path = entry.source_path(root);
+    if src_path.exists() && !src_sha.is_empty() {
+        if let Some(got) = sha256_file(&src_path) {
+            if got != src_sha {
+                issues.push(Issue {
+                    slug: entry.key.clone(),
+                    rule: "source-drift",
+                    detail: format!(
+                        "html {base}.html sha256 {} ≠ 登记 {}（源变未重转）",
+                        &got[..12.min(got.len())],
+                        &src_sha[..12.min(src_sha.len())]
+                    ),
+                });
+            }
+        }
+    }
+    issues
+}
+
+/// 补充材料的源流：`html/<slug>/<base>.html` 正文 + 长 alt；转换器若把主文
+/// notes.html 的脚注定义追加到 md 尾部（`[^note-…]`），这里按同一口径把对应
+/// 定义体并入源流，避免把合法的“Notes 归位”误判为丢字。
+fn supplement_html_text(root: &Path, entry: &EntryRef) -> Option<(String, MathStats)> {
+    let base = entry.base.as_deref()?;
+    let path = root.join("html").join(&entry.slug).join(format!("{base}.html"));
+    let raw = read_text(&path)?;
+    let (region_start, region_end) = match (HEAD_RE.find(&raw), TAIL_RE.find(&raw)) {
+        (Some(m), Some(e)) => (m.end(), e.start()),
+        _ => (0, raw.len()),
+    };
+    let region = if region_start <= region_end {
+        COMMENT_RE.replace_all(&raw[region_start..region_end], " ").to_string()
+    } else {
+        String::new()
+    };
+    let alts: Vec<String> = ALT_RE
+        .captures_iter(&region)
+        .filter_map(|c| {
+            let a = unescape(&c[1]);
+            (a.chars().count() >= ALT_MIN).then_some(a)
+        })
+        .collect();
+    let (mut text, mut stats) = stream_from_text(&raw);
+    if !alts.is_empty() {
+        text.push('\n');
+        text.push_str(&alts.join("\n"));
+    }
+    let notes_path = root.join("html").join(&entry.slug).join("notes.html");
+    if let Some(notes_raw) = read_text(&notes_path) {
+        let visible = COMMENT_RE.replace_all(&raw, " ");
+        let mut wanted: HashSet<String> = HashSet::new();
+        for c in NOTE_HREF_RE.captures_iter(&visible) {
+            let frag = &c[1];
+            wanted.insert(if frag.starts_with("note-") {
+                frag.to_string()
+            } else {
+                format!("note-{frag}")
+            });
+        }
+        if !wanted.is_empty() {
+            let defs = crate::yuanwen::notes::convert_notes(&notes_raw, &entry.slug);
+            let selected: Vec<String> = defs
+                .into_iter()
+                .filter(|d| {
+                    NOTE_DEF_KEY_RE
+                        .captures(d)
+                        .and_then(|c| c.get(1))
+                        .is_some_and(|m| wanted.contains(m.as_str()))
+                })
+                .collect();
+            if !selected.is_empty() {
+                // 转换器在追加脚注定义前固定写一节题
+                // `## Notes（原文脚注，引自主文）`；整块按 md 规范化，使定义体内
+                // 的整行强调不被 AUTHOR_LINE_RE 误当作者行（note-33 判例）。
+                let block = format!("\n## Notes（原文脚注，引自主文）\n\n{}", selected.join("\n\n"));
+                let (norm, ns) = md_text(&block);
+                text.push('\n');
+                text.push_str(&norm);
+                stats.spans += ns.spans;
+                stats.oversize += ns.oversize;
+                stats.unclosed += ns.unclosed;
+            }
+        }
+    }
+    Some((text, stats))
+}
+
+fn source_html_text(root: &Path, entry: &EntryRef) -> Option<(String, MathStats)> {
+    match &entry.base {
+        Some(_) => supplement_html_text(root, entry),
+        None => html_text(root, &entry.slug),
+    }
+}
+
 fn check_entry(
     root: &Path,
-    slug: &str,
-    relpath: &Path,
+    entry: &EntryRef,
     baseline: &HashMap<String, Value>,
     deep: bool,
 ) -> (Vec<Issue>, bool, bool) {
-    let mut issues = check_pins(slug, relpath, baseline);
-    // 源钉核对：html/<slug>/index.html
-    if let Some(rec) = baseline.get(slug) {
-        if let Some(yw) = rec.get("yuanwen") {
-            let src_sha = yw.get("source_sha256").and_then(|v| v.as_str()).unwrap_or_default();
-            let src_path = root.join("html").join(slug).join("index.html");
-            if src_path.exists() && !src_sha.is_empty() {
-                if let Some(got) = sha256_file(&src_path) {
-                    if got != src_sha {
-                        issues.push(Issue {
-                            slug: slug.to_string(),
-                            rule: "source-drift",
-                            detail: format!(
-                                "html index.html sha256 {} ≠ 登记 {}（源变未重转）",
-                                &got[..12.min(got.len())],
-                                &src_sha[..12.min(src_sha.len())]
-                            ),
-                        });
+    let mut issues = if entry.base.is_some() {
+        check_supplement_pins(entry, root, baseline)
+    } else {
+        check_pins(&entry.key, &entry.relpath, baseline)
+    };
+    // 主文源钉核对：html/<slug>/index.html（补充材料源钉见 check_supplement_pins）
+    if entry.base.is_none() {
+        if let Some(rec) = baseline.get(&entry.key) {
+            if let Some(yw) = rec.get("yuanwen") {
+                let src_sha = yw.get("source_sha256").and_then(|v| v.as_str()).unwrap_or_default();
+                let src_path = root.join("html").join(&entry.key).join("index.html");
+                if src_path.exists() && !src_sha.is_empty() {
+                    if let Some(got) = sha256_file(&src_path) {
+                        if got != src_sha {
+                            issues.push(Issue {
+                                slug: entry.key.clone(),
+                                rule: "source-drift",
+                                detail: format!(
+                                    "html index.html sha256 {} ≠ 登记 {}（源变未重转）",
+                                    &got[..12.min(got.len())],
+                                    &src_sha[..12.min(src_sha.len())]
+                                ),
+                            });
+                        }
                     }
                 }
             }
@@ -610,10 +801,10 @@ fn check_entry(
     if !deep {
         return (issues, false, false);
     }
-    let Some((a, st_a)) = html_text(root, slug) else {
+    let Some((a, st_a)) = source_html_text(root, entry) else {
         return (issues, false, false);
     };
-    let Some(raw) = read_text(relpath) else {
+    let Some(raw) = read_text(&entry.relpath) else {
         return (issues, false, false);
     };
     let (b, st_b) = md_text(&raw);
@@ -623,13 +814,13 @@ fn check_entry(
         let dd = digit_count(&a) - digit_count(&b);
         if !asym {
             issues.push(Issue {
-                slug: slug.to_string(),
+                slug: entry.key.clone(),
                 rule: "text-stream-diff",
                 detail: format!("缺 {n_missing} 字母「{missing}」；多 {n_extra}「{extra}」；数字差 {dd:+}（软信号）"),
             });
         } else {
             issues.push(Issue {
-                slug: slug.to_string(),
+                slug: entry.key.clone(),
                 rule: "math-asymmetric-diff",
                 detail: format!(
                     "跨度 html {}(超{}/缺{}) / md {}(超{}/缺{}) 不对称；字母差 缺{} 多{}（判据不适用，审计档）",
@@ -660,20 +851,20 @@ pub fn run(
     let baseline = load_baseline(root);
     let entries = iter_entries(root, slug, letter, limit);
     if dump {
-        let Some(slug) = slug else {
+        if slug.is_none() {
             return Envelope::new("check.fidelity", 2)
                 .with_errors(vec![Diagnostic::error("E_INPUT", "--dump 需配 --slug")]);
-        };
-        let Some((a, sa)) = html_text(root, slug) else {
-            return Envelope::new("check.fidelity", 2).with_errors(vec![Diagnostic::error("E_INPUT", "html 侧缺失")]);
-        };
-        let Some((_slug, relpath)) = entries.first() else {
+        }
+        let Some(entry) = entries.first() else {
             return Envelope::new("check.fidelity", 2).with_errors(vec![Diagnostic::error("E_INPUT", "en 侧缺失")]);
         };
-        let b = read_text(relpath).map(|raw| md_text(&raw).0).unwrap_or_default();
+        let Some((a, sa)) = source_html_text(root, entry) else {
+            return Envelope::new("check.fidelity", 2).with_errors(vec![Diagnostic::error("E_INPUT", "html 侧缺失")]);
+        };
+        let b = read_text(&entry.relpath).map(|raw| md_text(&raw).0).unwrap_or_default();
         return Envelope::new("check.fidelity", EXIT_OK).with_data(json!({
             "dump": true,
-            "slug": slug,
+            "slug": entry.key,
             "a": a,
             "b": b,
             "sa": [sa.spans, sa.oversize, sa.unclosed],
@@ -681,7 +872,7 @@ pub fn run(
     }
     let results: Vec<(Vec<Issue>, bool, bool)> = entries
         .par_iter()
-        .map(|(slug, relpath)| check_entry(root, slug, relpath, &baseline, deep))
+        .map(|entry| check_entry(root, entry, &baseline, deep))
         .collect();
     let mut issues = Vec::new();
     let mut deep_checked = 0usize;
@@ -720,6 +911,21 @@ pub fn run(
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::io::Write;
+
+    fn repo_root() -> PathBuf {
+        Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .expect("sep-core 应有仓库父目录")
+            .to_path_buf()
+    }
+
+    fn check_one(root: &Path, key: &str, deep: bool) -> (Vec<Issue>, bool, bool) {
+        let entries = iter_entries(root, Some(key), None, None);
+        assert_eq!(entries.len(), 1, "应恰好枚举到 {key}：{entries:?}");
+        let baseline = load_baseline(root);
+        check_entry(root, &entries[0], &baseline, deep)
+    }
 
     #[test]
     fn math_spans_are_balanced_on_simple_cases() {
@@ -731,5 +937,127 @@ mod tests {
     #[test]
     fn tokens_alias_references() {
         assert_eq!(tokens("References Bibliography"), vec!["bibliography"; 2]);
+    }
+
+    #[test]
+    fn iter_entries_includes_dotted_supplements() {
+        let entries = iter_entries(&repo_root(), Some("abduction.peirce"), None, None);
+        assert_eq!(entries.len(), 1);
+        let entry = &entries[0];
+        assert_eq!(entry.slug, "abduction");
+        assert_eq!(entry.base.as_deref(), Some("peirce"));
+        assert_eq!(entry.md_name(), "abduction.peirce.md");
+        assert!(entry.source_path(&repo_root()).is_file());
+    }
+
+    /// A5.4 回归：body（本包 index 直链）。
+    #[test]
+    fn supplement_body_regression_is_clean() {
+        let root = repo_root();
+        let (issues, deep_done, _) = check_one(&root, "abduction.peirce", true);
+        assert!(deep_done, "body 件应完成 I3 深判");
+        assert!(issues.is_empty(), "abduction.peirce 不应有保真问题：{issues:?}");
+    }
+
+    /// A5.4 回归：chain（仅被 notes.html 引用）。
+    #[test]
+    fn supplement_chain_regression_is_clean() {
+        let root = repo_root();
+        let (issues, deep_done, _) = check_one(&root, "evil.alternate", true);
+        assert!(deep_done, "chain 件应完成 I3 深判");
+        assert!(issues.is_empty(), "evil.alternate 不应有保真问题：{issues:?}");
+    }
+
+    /// A5.4 回归：shared（两件均归包含包；数学跨度不对称属既有审计档，
+    /// 但不得出现 text-stream-diff）。
+    #[test]
+    fn supplement_shared_regression_is_checked() {
+        let root = repo_root();
+        for key in ["goedel.incompleteness-hilbert", "set-theory.basic-set-theory"] {
+            let (issues, deep_done, _) = check_one(&root, key, true);
+            assert!(deep_done, "{key} 应完成 I3 深判");
+            assert!(
+                issues.iter().all(|i| i.rule != "text-stream-diff"),
+                "{key} 不应有文字流差异：{issues:?}"
+            );
+            assert!(
+                issues.iter().all(|i| i.rule == "math-asymmetric-diff"),
+                "{key} 的告警只能是既有数学审计档：{issues:?}"
+            );
+        }
+    }
+
+    struct TempRoot(PathBuf);
+
+    impl TempRoot {
+        fn new(tag: &str) -> Self {
+            let nanos = std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .map(|d| d.as_nanos())
+                .unwrap_or(0);
+            let path = std::env::temp_dir().join(format!("sep-fidelity-{tag}-{}-{nanos}", std::process::id()));
+            fs::create_dir_all(&path).expect("建临时根");
+            Self(path)
+        }
+    }
+
+    impl Drop for TempRoot {
+        fn drop(&mut self) {
+            let _ = fs::remove_dir_all(&self.0);
+        }
+    }
+
+    fn write_text(path: &Path, text: &str) {
+        if let Some(parent) = path.parent() {
+            fs::create_dir_all(parent).expect("建父目录");
+        }
+        let mut f = fs::File::create(path).expect("写文件");
+        f.write_all(text.as_bytes()).expect("写内容");
+    }
+
+    /// A5.4 反例：点号文件 md 与源文字流不一致，`--gate --deep` 必须红。
+    #[test]
+    fn supplement_mismatch_turns_red() {
+        let tmp = TempRoot::new("mismatch");
+        let root = &tmp.0;
+        let html = "<!-- BEGIN ARTICLE HTML --><p>Alpha beta gamma.</p><!-- END ARTICLE HTML -->";
+        write_text(&root.join("html").join("pkg").join("s1.html"), html);
+        let md = "Alpha beta delta.";
+        write_text(&root.join("en").join("t").join("pkg.s1.md"), md);
+        let src_sha = sha256_file(&root.join("html").join("pkg").join("s1.html")).expect("源 sha");
+        let baseline = json!({
+            "schema": "sep-cn-baseline/1",
+            "entries": [{
+                "slug": "pkg",
+                "files": [{
+                    "path": "html/pkg/s1.html",
+                    "sha256": src_sha,
+                    "bytes": html.len(),
+                    "kind": "supplement"
+                }],
+                "yuanwen": {
+                    "md": "en/t/pkg.md",
+                    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+                    "supplements": ["pkg.s1.md"]
+                }
+            }]
+        });
+        write_text(
+            &root.join("baseline").join("entries.json"),
+            &serde_json::to_string_pretty(&baseline).expect("序列化基线"),
+        );
+        let env = run(root, Some("pkg.s1"), None, None, true, true, false);
+        assert_ne!(env.exit_code, EXIT_OK, "失配反例应被 --gate --deep 拦住");
+        let data = env.data.as_object().expect("报告对象");
+        assert_eq!(data.get("checked").and_then(|v| v.as_u64()), Some(1));
+        assert_eq!(data.get("deep_checked").and_then(|v| v.as_u64()), Some(1));
+        let issues = data.get("issues").and_then(|v| v.as_array()).expect("issues");
+        assert!(
+            issues
+                .iter()
+                .any(|i| i.get("rule").and_then(|r| r.as_str()) == Some("text-stream-diff")),
+            "应报 text-stream-diff：{issues:?}"
+        );
     }
 }
