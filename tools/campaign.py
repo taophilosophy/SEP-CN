@@ -62,7 +62,7 @@ def batch_of(slug):
 def batch_counts(letter):
     """从仓库实时推导批次计数（账本不存计数，零漂移）。"""
     slugs = []
-    for line in open(repo_path("SUMMARY.md"), encoding="utf-8"):
+    for line in open(repo_path("zh", "SUMMARY.md"), encoding="utf-8"):
         m = re.match(r"^\s*\* \[(.+)\]\(([a-z0-9]/[A-Za-z0-9][A-Za-z0-9.\-]*)\.md\)$", line.rstrip("\n"))
         if not m:
             continue
@@ -229,7 +229,7 @@ def batch_slugs(letter):
     """批次词条清单（SUMMARY 实时推导，单一事实源）。"""
     pat = re.compile(r"^(\s*)\* \[(.+)\]\(([a-z0-9]/[A-Za-z0-9][A-Za-z0-9.\-]*)\.md\)$")
     out = []
-    for line in open(repo_path("SUMMARY.md"), encoding="utf-8"):
+    for line in open(repo_path("zh", "SUMMARY.md"), encoding="utf-8"):
         m = pat.match(line.rstrip("\n"))
         if not m:
             continue

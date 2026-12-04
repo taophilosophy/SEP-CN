@@ -14,6 +14,7 @@ use std::path::{Path, PathBuf};
 
 pub mod assembly;
 mod axis;
+mod campaign;
 mod catalog_snapshot;
 mod checks;
 mod compare;
@@ -263,6 +264,11 @@ pub enum Command {
         /// 输出路径（默认 zh/PROGRESS.md）
         #[arg(long)]
         out: Option<String>,
+    },
+    /// 批次调度与全局统计（specs/005）
+    Campaign {
+        #[command(subcommand)]
+        command: campaign::CampaignCommand,
     },
     /// ISO 5060 人工抽样计划（T038）
     QaSample {
@@ -1094,6 +1100,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
         }
         Command::Stage { slug, all, node } => stage_of::run(root, slug.as_deref(), all, node.as_deref()),
         Command::Progress { out } => progress::run(root, out.as_deref()),
+        Command::Campaign { command } => campaign::run(root, command),
         Command::QaSample {
             doc,
             min_ratio,

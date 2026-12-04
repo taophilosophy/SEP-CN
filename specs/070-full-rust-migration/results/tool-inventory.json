@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 7,
-   "missing": 10,
-   "ported": 84
+   "missing": 9,
+   "ported": 85
   },
   "batch": {
    "T041": 1,
@@ -86,9 +86,9 @@
    "purpose": "全局统计表与批次调度（specs/005 parallel-design，2026-10-27 用户指令）。",
    "chain": "ops",
    "batch": "T038",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "批次调度统计"
+   "notes": "批次调度统计；2026-12-04：`sep campaign init|status|claim|release|advance|next|slugs` 已迁；迁移中发现并修正 Python 根级 SUMMARY.md 路径失效（ADR-0009 后应读 zh/SUMMARY.md，原 status 直接崩溃）；临时树 19 步对拍计数／退出码全等，账本时间戳归一后逐字节相等"
   },
   {
    "path": "tools/catalog_drift.py",

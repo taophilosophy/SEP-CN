@@ -1,0 +1,505 @@
+//! 全局统计表与批次调度（自 `tools/campaign.py` 迁移，T038／specs/005）。
+//!
+//! 账本 `specs/005-translation-campaign/ledger.json` 只存意图与认领
+//! （phase／claimed_by／at／note），计数从仓库实时推导——账本与事实零漂移。
+
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
+use regex::Regex;
+use serde::Serialize;
+use serde_json::{Map, Value, json};
+use std::collections::HashSet;
+use std::path::{Path, PathBuf};
+use std::sync::LazyLock;
+use std::time::{SystemTime, UNIX_EPOCH};
+
+const PHASES: [&str; 6] = ["pending", "intake", "fetch", "convert", "translate", "done"];
+const BATCHES: [&str; 27] = [
+    "1", "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v",
+    "w", "x", "y", "z",
+];
+const STALE_DAYS: i64 = 7;
+
+static ENTRY_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^\s*\* \[(.+)\]\(([a-z0-9]/[A-Za-z0-9][A-Za-z0-9.\-]*)\.md\)$").unwrap());
+static BATCH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[a-z0-9]$").unwrap());
+
+#[derive(Debug, Clone, Serialize)]
+pub struct Counts {
+    total: usize,
+    baseline: usize,
+    yuanwen: usize,
+    done: usize,
+}
+
+#[derive(Debug, Clone, clap::Subcommand)]
+pub enum CampaignCommand {
+    /// 建／补账本（幂等，不覆盖已有认领）
+    Init,
+    /// 全局统计表（计数实时推导）
+    Status {
+        #[arg(long)]
+        batch: Option<String>,
+    },
+    /// 认领批次
+    Claim {
+        batch: String,
+        #[arg(long)]
+        session: Option<String>,
+        #[arg(long)]
+        force: bool,
+    },
+    /// 释放认领
+    Release { batch: String },
+    /// 推进阶段（只进不退）
+    Advance {
+        batch: String,
+        phase: String,
+        #[arg(long)]
+        note: Option<String>,
+    },
+    /// 建议下一批次（可选阶段过滤）
+    Next { phase: Option<String> },
+    /// 批次词条清单（SUMMARY 实时推导）
+    Slugs { batch: String },
+}
+
+fn ledger_path(root: &Path) -> PathBuf {
+    root.join("specs/005-translation-campaign/ledger.json")
+}
+
+fn load_ledger(path: &Path) -> Result<Value, String> {
+    if !path.is_file() {
+        return Ok(json!({"version": 1, "batches": {}}));
+    }
+    let text = std::fs::read_to_string(path).map_err(|e| format!("{}: {e}", path.display()))?;
+    serde_json::from_str(&text).map_err(|e| format!("{}: {e}", path.display()))
+}
+
+fn to_indent1<T: Serialize>(v: &T) -> String {
+    let mut buf = Vec::new();
+    let fmt = serde_json::ser::PrettyFormatter::with_indent(b" ");
+    let mut ser = serde_json::Serializer::with_formatter(&mut buf, fmt);
+    v.serialize(&mut ser).expect("serialize");
+    String::from_utf8(buf).expect("utf8")
+}
+
+fn save_ledger(path: &Path, d: &mut Value) -> Result<(), String> {
+    d["updated_at"] = Value::String(crate::task::now_iso());
+    if let Some(parent) = path.parent() {
+        std::fs::create_dir_all(parent).map_err(|e| format!("{}: {e}", parent.display()))?;
+    }
+    let text = format!("{}\n", to_indent1(d));
+    std::fs::write(path, text).map_err(|e| format!("{}: {e}", path.display()))
+}
+
+fn batches_mut(d: &mut Value) -> &mut Map<String, Value> {
+    if !d.get("batches").is_some_and(Value::is_object) {
+        d["batches"] = json!({});
+    }
+    d["batches"].as_object_mut().expect("batches object")
+}
+
+fn batch_of(slug: &str) -> String {
+    let Some(c) = slug.chars().next() else {
+        return "1".to_string();
+    };
+    let c = c.to_lowercase().next().unwrap_or(c);
+    if c.is_alphabetic() || c.is_numeric() {
+        c.to_string()
+    } else {
+        "1".to_string()
+    }
+}
+
+fn summary_entries(root: &Path) -> Result<Vec<(String, String)>, String> {
+    let p = root.join("zh/SUMMARY.md");
+    let text = std::fs::read_to_string(&p).map_err(|e| format!("{}: {e}", p.display()))?;
+    let mut out = Vec::new();
+    for line in text.lines() {
+        let Some(m) = ENTRY_RE.captures(line) else { continue };
+        let title = m[1].to_string();
+        let path = m[2].to_string();
+        if title.contains("— see") || title.contains("——见") {
+            continue;
+        }
+        let slug = path.split('/').nth(1).unwrap_or("").to_string();
+        out.push((slug, title));
+    }
+    Ok(out)
+}
+
+fn baseline_slugs(root: &Path) -> Result<HashSet<String>, String> {
+    let p = root.join("baseline/entries.json");
+    let text = std::fs::read_to_string(&p).map_err(|e| format!("{}: {e}", p.display()))?;
+    let v: Value = serde_json::from_str(&text).map_err(|e| format!("{}: {e}", p.display()))?;
+    Ok(v["entries"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .filter_map(|e| e["slug"].as_str().map(str::to_string))
+        .collect())
+}
+
+fn batch_counts(root: &Path, letter: &str, entries: &[(String, String)], base: &HashSet<String>) -> Counts {
+    let mut total = 0;
+    let mut baseline = 0;
+    let mut yuanwen = 0;
+    let mut done = 0;
+    for (slug, _title) in entries {
+        if batch_of(slug) != letter {
+            continue;
+        }
+        total += 1;
+        if base.contains(slug) {
+            baseline += 1;
+        }
+        if root.join("en").join(letter).join(format!("{slug}.md")).is_file() {
+            yuanwen += 1;
+        }
+        let tp = root.join("tasks").join(letter).join(format!("{slug}.json"));
+        if tp.is_file()
+            && let Ok(text) = std::fs::read_to_string(&tp)
+            && let Ok(v) = serde_json::from_str::<Value>(&text)
+            && v.get("state").and_then(Value::as_str) == Some("done")
+        {
+            done += 1;
+        }
+    }
+    Counts {
+        total,
+        baseline,
+        yuanwen,
+        done,
+    }
+}
+
+fn days_from_civil(y: i64, m: i64, d: i64) -> i64 {
+    let y = if m <= 2 { y - 1 } else { y };
+    let era = if y >= 0 { y } else { y - 399 } / 400;
+    let yoe = y - era * 400;
+    let mp = (m + 9) % 12;
+    let doy = (153 * mp + 2) / 5 + d - 1;
+    let doe = yoe * 365 + yoe / 4 - yoe / 100 + doy;
+    era * 146_097 + doe - 719_468
+}
+
+fn parse_iso_seconds(s: &str) -> Option<i64> {
+    let base = s.strip_suffix('Z').or_else(|| s.strip_suffix("+00:00")).unwrap_or(s);
+    let (date, time) = base.split_once('T')?;
+    let mut dp = date.split('-');
+    let y: i64 = dp.next()?.parse().ok()?;
+    let m: i64 = dp.next()?.parse().ok()?;
+    let d: i64 = dp.next()?.parse().ok()?;
+    let mut tp = time.split(':');
+    let hh: i64 = tp.next()?.parse().ok()?;
+    let mm: i64 = tp.next()?.parse().ok()?;
+    let ss: i64 = tp.next()?.parse().ok()?;
+    Some(days_from_civil(y, m, d) * 86_400 + hh * 3_600 + mm * 60 + ss)
+}
+
+fn now_seconds() -> i64 {
+    SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .map(|d| d.as_secs() as i64)
+        .unwrap_or(0)
+}
+
+fn rel(root: &Path, p: &Path) -> String {
+    p.strip_prefix(root).unwrap_or(p).to_string_lossy().replace('\\', "/")
+}
+
+fn err(command: &str, code: i32, msg: String) -> Envelope {
+    Envelope::new(command, code).with_errors(vec![Diagnostic::error("E_CAMPAIGN", msg)])
+}
+
+fn error_json(command: &str, code: i32, msg: String) -> Envelope {
+    Envelope::new(command, code)
+        .with_data(json!({"error": msg}))
+        .with_errors(vec![Diagnostic::error("E_CAMPAIGN", "见 data.error")])
+}
+
+pub fn run(root: &Path, command: CampaignCommand) -> Envelope {
+    let path = ledger_path(root);
+    match command {
+        CampaignCommand::Init => {
+            let mut d = match load_ledger(&path) {
+                Ok(v) => v,
+                Err(e) => return err("campaign.init", EXIT_DATA_ERROR, e),
+            };
+            let mut added = 0;
+            {
+                let batches = batches_mut(&mut d);
+                for b in BATCHES {
+                    if !batches.contains_key(b) {
+                        batches.insert(
+                            b.to_string(),
+                            json!({"phase": "pending", "claimed_by": null, "claimed_at": null, "note": ""}),
+                        );
+                        added += 1;
+                    }
+                }
+            }
+            if let Err(e) = save_ledger(&path, &mut d) {
+                return err("campaign.init", EXIT_DATA_ERROR, e);
+            }
+            Envelope::new("campaign.init", EXIT_OK).with_data(json!({
+                "batches": BATCHES.len(),
+                "added": added,
+                "ledger": rel(root, &path),
+            }))
+        }
+        CampaignCommand::Status { batch } => {
+            let d = match load_ledger(&path) {
+                Ok(v) => v,
+                Err(e) => return err("campaign.status", EXIT_DATA_ERROR, e),
+            };
+            let entries = match summary_entries(root) {
+                Ok(v) => v,
+                Err(e) => return err("campaign.status", EXIT_INPUT_MISSING, e),
+            };
+            let base = match baseline_slugs(root) {
+                Ok(v) => v,
+                Err(e) => return err("campaign.status", EXIT_INPUT_MISSING, e),
+            };
+            let keys: Vec<String> = match batch {
+                Some(b) => vec![b],
+                None => {
+                    let present: Vec<String> = BATCHES
+                        .iter()
+                        .filter(|b| d["batches"].get(**b).is_some())
+                        .map(|b| b.to_string())
+                        .collect();
+                    if present.is_empty() {
+                        BATCHES.iter().map(|b| b.to_string()).collect()
+                    } else {
+                        present
+                    }
+                }
+            };
+            let mut rows = Vec::new();
+            let mut total_all = 0usize;
+            let mut done_all = 0usize;
+            for b in &keys {
+                let meta = d["batches"].get(b).cloned().unwrap_or(json!({}));
+                let c = batch_counts(root, b, &entries, &base);
+                total_all += c.total;
+                done_all += c.done;
+                rows.push(json!({
+                    "batch": b,
+                    "phase": meta.get("phase").and_then(Value::as_str).unwrap_or("pending"),
+                    "total": c.total,
+                    "baseline": c.baseline,
+                    "yuanwen": c.yuanwen,
+                    "done": c.done,
+                    "claimed_by": meta.get("claimed_by").cloned().unwrap_or(Value::Null),
+                    "claimed_at": meta.get("claimed_at").cloned().unwrap_or(Value::Null),
+                }));
+            }
+            let pct = if total_all > 0 {
+                100.0 * done_all as f64 / total_all as f64
+            } else {
+                0.0
+            };
+            Envelope::new("campaign.status", EXIT_OK).with_data(json!({
+                "rows": rows,
+                "batches": keys.len(),
+                "total": total_all,
+                "done": done_all,
+                "pct": format!("{pct:.1}"),
+            }))
+        }
+        CampaignCommand::Claim { batch, session, force } => {
+            if !BATCH_RE.is_match(&batch) {
+                return error_json("campaign.claim", 2, "批次必须是 1 或 a–z".to_string());
+            }
+            let mut d = match load_ledger(&path) {
+                Ok(v) => v,
+                Err(e) => return err("campaign.claim", EXIT_DATA_ERROR, e),
+            };
+            let (blocked, next_phase, claimed_by, claimed_at) = {
+                let batches = batches_mut(&mut d);
+                let meta = batches
+                    .entry(batch.clone())
+                    .or_insert_with(|| json!({"phase": "pending", "claimed_by": null, "claimed_at": null, "note": ""}));
+                let claimed = meta.get("claimed_by").and_then(Value::as_str).map(str::to_string);
+                let at = meta.get("claimed_at").and_then(Value::as_str).map(str::to_string);
+                let stale = at
+                    .as_deref()
+                    .and_then(parse_iso_seconds)
+                    .is_none_or(|t| now_seconds() - t < STALE_DAYS * 86_400);
+                if claimed.is_some() && !force && stale {
+                    return error_json(
+                        "campaign.claim",
+                        EXIT_VIOLATION,
+                        format!(
+                            "批次已认领 by {}（{}）；抢占用 --force",
+                            claimed.unwrap_or_default(),
+                            at.unwrap_or_default()
+                        ),
+                    );
+                }
+                meta["claimed_by"] = json!(session.clone().unwrap_or_else(|| "anonymous".to_string()));
+                meta["claimed_at"] = json!(crate::task::now_iso());
+                (
+                    false,
+                    meta.get("phase")
+                        .and_then(Value::as_str)
+                        .unwrap_or("pending")
+                        .to_string(),
+                    meta["claimed_by"].clone(),
+                    meta["claimed_at"].clone(),
+                )
+            };
+            debug_assert!(!blocked);
+            if let Err(e) = save_ledger(&path, &mut d) {
+                return err("campaign.claim", EXIT_DATA_ERROR, e);
+            }
+            Envelope::new("campaign.claim", EXIT_OK).with_data(json!({
+                "claimed": batch,
+                "session": claimed_by,
+                "claimed_at": claimed_at,
+                "next_phase": next_phase,
+            }))
+        }
+        CampaignCommand::Release { batch } => {
+            let mut d = match load_ledger(&path) {
+                Ok(v) => v,
+                Err(e) => return err("campaign.release", EXIT_DATA_ERROR, e),
+            };
+            {
+                let batches = batches_mut(&mut d);
+                let Some(meta) = batches.get_mut(&batch) else {
+                    return error_json("campaign.release", EXIT_VIOLATION, "批次未认领".to_string());
+                };
+                if meta.get("claimed_by").and_then(Value::as_str).is_none() {
+                    return error_json("campaign.release", EXIT_VIOLATION, "批次未认领".to_string());
+                }
+                meta["claimed_by"] = Value::Null;
+                meta["claimed_at"] = Value::Null;
+            }
+            if let Err(e) = save_ledger(&path, &mut d) {
+                return err("campaign.release", EXIT_DATA_ERROR, e);
+            }
+            Envelope::new("campaign.release", EXIT_OK).with_data(json!({"released": batch}))
+        }
+        CampaignCommand::Advance { batch, phase, note } => {
+            if !PHASES.contains(&phase.as_str()) {
+                return error_json("campaign.advance", 2, format!("phase 必须是 {}", PHASES.join("/")));
+            }
+            let mut d = match load_ledger(&path) {
+                Ok(v) => v,
+                Err(e) => return err("campaign.advance", EXIT_DATA_ERROR, e),
+            };
+            let note_out;
+            {
+                let batches = batches_mut(&mut d);
+                let meta = batches
+                    .entry(batch.clone())
+                    .or_insert_with(|| json!({"phase": "pending", "claimed_by": null, "claimed_at": null, "note": ""}));
+                let cur_phase = meta.get("phase").and_then(Value::as_str).unwrap_or("pending");
+                let cur = PHASES.iter().position(|p| *p == cur_phase).unwrap_or(0);
+                let new = PHASES.iter().position(|p| *p == phase).unwrap_or(0);
+                if new < cur {
+                    return error_json(
+                        "campaign.advance",
+                        EXIT_VIOLATION,
+                        format!("阶段只能前进：当前 {cur_phase}"),
+                    );
+                }
+                meta["phase"] = json!(phase);
+                let existing = meta.get("note").and_then(Value::as_str).unwrap_or("").to_string();
+                let n = note.filter(|n| !n.is_empty()).unwrap_or(existing);
+                meta["note"] = json!(n);
+                meta["advanced_at"] = json!(crate::task::now_iso());
+                note_out = n;
+            }
+            if let Err(e) = save_ledger(&path, &mut d) {
+                return err("campaign.advance", EXIT_DATA_ERROR, e);
+            }
+            Envelope::new("campaign.advance", EXIT_OK).with_data(json!({
+                "batch": batch,
+                "phase": phase,
+                "note": note_out,
+            }))
+        }
+        CampaignCommand::Next { phase } => {
+            let d = match load_ledger(&path) {
+                Ok(v) => v,
+                Err(e) => return err("campaign.next", EXIT_DATA_ERROR, e),
+            };
+            let entries = match summary_entries(root) {
+                Ok(v) => v,
+                Err(e) => return err("campaign.next", EXIT_INPUT_MISSING, e),
+            };
+            let base = match baseline_slugs(root) {
+                Ok(v) => v,
+                Err(e) => return err("campaign.next", EXIT_INPUT_MISSING, e),
+            };
+            let want = phase.filter(|p| PHASES.contains(&p.as_str()));
+            for b in BATCHES {
+                let meta = d["batches"].get(b).cloned().unwrap_or(json!({}));
+                if meta.get("claimed_by").and_then(Value::as_str).is_some() {
+                    continue;
+                }
+                if meta.get("phase").and_then(Value::as_str) == Some("done") {
+                    continue;
+                }
+                let c = batch_counts(root, b, &entries, &base);
+                if c.done >= c.total && c.total > 0 {
+                    continue;
+                }
+                if let Some(w) = &want {
+                    let cur = meta.get("phase").and_then(Value::as_str).unwrap_or("pending");
+                    if PHASES.iter().position(|p| *p == cur) != PHASES.iter().position(|p| *p == w.as_str()) {
+                        continue;
+                    }
+                }
+                return Envelope::new("campaign.next", EXIT_OK).with_data(json!({
+                    "batch": b,
+                    "phase": meta.get("phase").and_then(Value::as_str).unwrap_or("pending"),
+                    "counts": c,
+                    "tool": "见 specs/005/parallel-design.md 阶段-工具表",
+                }));
+            }
+            Envelope::new("campaign.next", EXIT_OK).with_data(json!({"note": "无可建议批次（全部完成或已认领）"}))
+        }
+        CampaignCommand::Slugs { batch } => {
+            if !BATCH_RE.is_match(&batch) {
+                return error_json("campaign.slugs", 2, "批次必须是 1 或 a–z".to_string());
+            }
+            let entries = match summary_entries(root) {
+                Ok(v) => v,
+                Err(e) => return err("campaign.slugs", EXIT_INPUT_MISSING, e),
+            };
+            let slugs: Vec<String> = entries
+                .into_iter()
+                .filter(|(slug, _)| batch_of(slug) == batch)
+                .map(|(slug, _)| slug)
+                .collect();
+            Envelope::new("campaign.slugs", EXIT_OK).with_data(json!({
+                "batch": batch,
+                "slugs": slugs,
+                "count": slugs.len(),
+            }))
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn batch_of_letters_digits_other() {
+        assert_eq!(batch_of("abduction"), "a");
+        assert_eq!(batch_of("18thGerman-preKant"), "1");
+        assert_eq!(batch_of("—dash"), "1");
+    }
+
+    #[test]
+    fn iso_roundtrip_epoch() {
+        assert_eq!(parse_iso_seconds("1970-01-01T00:00:00Z"), Some(0));
+        assert_eq!(parse_iso_seconds("2026-11-29T12:00:00Z"), Some(1_795_953_600));
+        assert_eq!(parse_iso_seconds("bogus"), None);
+    }
+}
