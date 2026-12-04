@@ -1,0 +1,183 @@
+{
+ "schema": "sep-spec-audit/1",
+ "spec": "specs/071-az-term-person-sweep/spec.md",
+ "checked": 25,
+ "failed": 0,
+ "rows": [
+  {
+   "item": "键长分布求和",
+   "spec": 9244,
+   "actual": 9244,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "依据分层四档求和",
+   "spec": 9244,
+   "actual": 9244,
+   "ok": true,
+   "detail": "行数 4"
+  },
+  {
+   "item": "首现锚点五行求和",
+   "spec": 9244,
+   "actual": 9244,
+   "ok": true,
+   "detail": "行数 5"
+  },
+  {
+   "item": "波次表 27 项求和",
+   "spec": 1873,
+   "actual": 1873,
+   "ok": true,
+   "detail": "项数 27"
+  },
+  {
+   "item": "池状态四项求和",
+   "spec": 71936,
+   "actual": 71936,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "池分层 L1–L5 求和",
+   "spec": 57099,
+   "actual": 57099,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "L5 旧值残留（5,292）",
+   "spec": 0,
+   "actual": 0,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "zh 主件",
+   "spec": 1873,
+   "actual": 1873,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "zh 点号",
+   "spec": 16,
+   "actual": 16,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "en 主件",
+   "spec": 1873,
+   "actual": 1873,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "en 点号",
+   "spec": 545,
+   "actual": 545,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "html 词条包",
+   "spec": 1873,
+   "actual": 1873,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "terms.tbx 概念条目",
+   "spec": 9244,
+   "actual": 9244,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "persons.tbx 条目",
+   "spec": 4935,
+   "actual": 4935,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "池 total",
+   "spec": 71936,
+   "actual": 71936,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "池 new",
+   "spec": 57099,
+   "actual": 57099,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "池 rejected",
+   "spec": 12078,
+   "actual": 12078,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "池 published",
+   "spec": 2738,
+   "actual": 2738,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "池 other",
+   "spec": 21,
+   "actual": 21,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "Python 测试",
+   "spec": 973,
+   "actual": 973,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "Rust 测试",
+   "spec": 309,
+   "actual": 309,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "mu-lu-s 二级分区",
+   "spec": 36,
+   "actual": 36,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "ADR 引用文件缺失",
+   "spec": 0,
+   "actual": 0,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "任务号 40–71 缺号",
+   "spec": 0,
+   "actual": 0,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "item": "任务定义数",
+   "spec": 42,
+   "actual": 42,
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
