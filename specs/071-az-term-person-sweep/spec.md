@@ -1,9 +1,10 @@
 # 071 — AZ 全量遍历：术语／人名登记收口与概念层生成
 
 - 编号：`specs/071-az-term-person-sweep`；立项日期：2026-12-02
-- **状态**：rev 1，**待用户批准，未批准前不实施任何写库动作**
+- **状态**：rev 2（2026-12-04），**任务书修订已获用户指令批准并落纸；写库动作仍按批次另行批准**
+- **版本史**：rev 1（2026-12-02，术语／人名登记收口）→ rev 2（2026-12-04，依用户指令增 W8：supplement 并入词条原子单位、术语人名抽取扩源、既有译件重评；决策见 ADR-0112）
 - 承办：主会话（ADR-0034 主代理单干）
-- 上位：宪法 III（单一事实源）、VI（体例即契约）；`rules/01`、`02`、`03`、`07`、`09`、`10`；ADR-0012、0013、0020、0022、0036、0079、0084（D5=B）、0086、0087、0088、0089、0090、0091、0094、0103、0106
+- 上位：宪法 III（单一事实源）、VI（体例即契约）；`rules/01`、`02`、`03`、`07`、`09`、`10`；ADR-0012、0013、0020、0022、0036、0079、0084（D5=B）、0086、0087、0088、0089、0090、0091、0094、0103、0106、**0112**
 - 前置依赖：`specs/070-full-rust-migration` 的 T020–T026（`sep termbase` 写回通道）；`specs/069-tbx-standardization` T007（概念层 0 行为既有事实，已确认）
 - 与 070 的边界：070 管**载体与工程**（TBX 序列化、Rust 化、缓存）；071 管**登记内容**（概念行、一词多义、重名、缺漏）。同仓串行提交，禁并行会话共树写同一批文件。
 - 编号说明：`specs/` 现最新为 070，071 未占用（实测 2026-12-02）。
@@ -18,6 +19,7 @@
 4. **一词多义与重名裁定**：把“同一键多概念”（概念分裂）与“多键撞同一中文主形”（撞形）分开处置，前者分行立概念，后者按 ISO 860 四出口留痕。
 5. **缺漏补登记**：术语与人名的缺项各按既定终态口径收口——术语补登记，人名**终态化而非补全**（767 条终态豁免、review 池 237 条 B 档留空为既有裁定，不得翻案重来）。
 6. **非英文引文分层**：把“非英文引用句段”从术语库中分离，按 §3 的三层方案处置，并提请用户裁定 3 个决策点。
+7. **supplement 原子化**（rev 2 增）：把正文与包内全部次级页（supplement／appendix／figdesc／proofs 等）绑定为一个原子条目，术语与人名抽取源由主文扩到原子全量；1.1、1.2、1.3、2.1–2.3、3.x、4.x 按 ADR-0112 覆盖，既有 11 件译件逐件重评。
 
 ### 0.2 非目标
 
@@ -27,6 +29,7 @@
 - 不新增术语库之外的“语料库”；不把整段引文塞进 TBX `<term>`。
 - 不改 `html/`（ADR-0062 冻结）；不手改 `zh/shu-yu-biao.md`／`zh/ren-ming-biao.md`／`baseline/term-concepts.md`（三者均为装配产物，ADR-0106）。
 - 不代 070 做 TBX 序列化变更；若不扩 profile，Q-T 层（§3.3）自动降级为 Q 层。
+- 不批量补译 529 件缺件（rev 2）：本任务只建原子范围、工具与重评结论；补译随词条重译按原子自然覆盖，已译 4 件优先，单独立项另批。
 
 ### 0.3 验收判据
 
@@ -39,6 +42,9 @@
 | 重名 | 28 组逐组处置（预计 27 组真撞形＋1 组表头污染），每组留规范句；`term_relations` ① 项 0 未判 |
 | 人名 | 新增人名全部登记且籍属／生卒按 ADR-0091 走“填／终态”二选一；终态豁免数不得低于 767 |
 | 引文 | 非英文引文 100% 有归属层（T／Q-T／Q）；`cite_audit` 与术语库无交叠 |
+| supplement 原子化 | 545 件次级页全部有归属判定（body／chain／cross／shared／orphan 五类，0 未判）；2 件 shared 有归属包裁定句；77 件账外全部补登或登记缺省 |
+| 术语人名扩源 | 波次 TSV 含 `from_supplement` 列；抽取值与主文来源可分离复核；36 件非直链次级页（chain 12／cross 17／shared 2／orphan 5）中，除 orphan 5 外均进抽取与翻译清单，不因未直链而漏抽 |
+| 既有译件重评 | 11 件逐件出结论：4 件按原子补齐（1 件已成篇签完成、2 件占位待译、1 件 figdesc 定性），7 件确认无次级页并签“无 supplement”；0 件以“没看见”代结论 |
 | 门禁 | `check_all` 全绿；`check_terms --docs` 对 11 件已译词条 0 硬错误 |
 
 ## 1 现状基线（2026-12-02 实测）
@@ -52,7 +58,7 @@
 | 占位母词条（`*` 前缀） | 179 | 不建任务 |
 | `zh/` 下有正文的词条 | **11** | 其余 1,862 件仅 H1 骨架 |
 | `zh/` 分节目录 | 27（`1`＋`a`–`z`） | `1/` 1 件、`z/` 6 件、`a/` 161 件 |
-| `zh/` 译文文件总数 | 1,889 | 含 2 件补充材料子页 |
+| `zh/` 译文文件总数 | 1,889 | 主件 1,873＋点号 16（2026-12-04；成篇 6／仅 H1 10） |
 | `en/` 英文源 | 2,372 件（含 `*.supplement.md`） | 抽取主源 |
 | `html/` 镜像目录 | 1,877 | 抽取副源（原始页） |
 
@@ -143,6 +149,41 @@
 | 配对缺口 | 旧豁免表下 3,008 条审定断言只有 13 条进判定；精确短语表后有 38 条 | 豁免只认精确短语；待判文本只取依据列；多形译法拆开 |
 | 假 0 | 概念层检查器当前“0 条缺概念行”是因为 2026-12-01 后**新登记 0 条**，不是合规证明 | 强制门必须由真实新登记验证（T007） |
 | 悬空首现 | `xxx 首译`／`首现（slug）` 两类写法未被旧检查覆盖 | 锚点归一后重跑 `term-dangling-first` |
+
+### 1.9 supplement 基线（2026-12-04 实测，rev 2 增）
+
+评估脚本 `bin/supplement_crosswalk.py`（只读，三件试金石自检：`abduction/peirce.html` 为本包直链、`set-theory` 次级页被本包引用、全库存在 cross 边）；产物 `results/supplement-crosswalk.{json,md}`。
+
+| 类 | 件数 | 判据 | 原子化处置 |
+| ---- | ---- | ---- | ---- |
+| body | 509 | 被本包 `index.html` 直接引用 | 正常原子成员 |
+| chain | 12 | 仅被本包 `notes.html` 或其他次级页引用 | 仍属原子，必须进抓取与翻译清单 |
+| cross | 17 | 被单个外部词条包引用 | 归属本包；引用包保留跨包链接，不复制、不建账 |
+| shared | 2 | 被 ≥2 个外部词条包引用 | 归属包唯一建账；引用包不重复建账 |
+| orphan | 5 | 无任何入边 | `orphan_retained`，留包不删、不入翻译范围 |
+| namesake | 20 | 基名与 catalog 正式 slug 相同 | 按包归属，不并条、不改名 |
+| unledgered | 77 | 盘上有、`files[]` 未登记 | 补登钉账，不动 `html/` |
+
+两件 shared 与引用方：
+
+| 归属包 | 文件 | 外部引用方 |
+| ---- | ---- | ---- |
+| `goedel` | `incompleteness-hilbert.html` | `goedel-incompleteness`、`hilbert-program` |
+| `set-theory` | `basic-set-theory.html` | `set-theory-constructive`、`social-procedures` |
+
+中文侧（`zh/`）：16 个点号文件（成篇 6／仅 H1 10），缺 529 件；已译 11 件中 4 件带次级页（`japanese-aesthetics` 6 件成篇、`imprecise-probabilities` 2 件占位、`axiom-choice` 缺 1 件、`logic-preference` 缺 `figdesc`），7 件包内无次级页。
+
+**五处流程缺口**（代码级核验，处置见 ADR-0112 决策 5–9）：
+
+| 缺口 | 位置 | 现状 |
+| ---- | ---- | ---- |
+| 目录不可见 | 1.1 `fetch_catalog.py` | 只解析 `contents.html`，次级页增删不进四差集 |
+| 发现不全 | 1.2.1 `parser.parse_entry` | 只扫 `index.html` 直链；chain 件靠闭包补抓，且补抓后不回登 `files[]` |
+| 转换无判据 | 1.2.3 `check_yuanwen_fidelity` | 显式排除带点文件，`convert_supplement` 无回归门禁 |
+| 建账盲区 | 1.3.1 `compare.py` | 仅以 `kind=main` 判变更；主文未变、次级页变时 `changed:false` |
+| 任务无范围 | 任务 JSON／`rules/04` | 仅单一 `zh_doc`，“范围含补充材料”无载体 |
+
+**结论**：shared 仅 2 件且有明确归属包，原子化不产生不可判定的归属冲突；namesake 属同名不同物，不构成并条理由。因此按 ADR-0112 采“原子化＋阶段扩面”，例外五类逐条落规则，不做逐页建条。
 
 ## 2 判断（先定性，再定动作）
 
@@ -250,7 +291,7 @@ ADR-0079 实测：SEP 成句引文 34,450 片段中确定非英文 314（0.91%�
 
 每波固定六步，产物落 `results/az/<节>/`：
 
-1. **源侧抽取**：`en/<letter>/*.md` 逐件跑 `term_harvest`（含 `termhood_ok` 守卫）＋人名序列抽取＋非拉丁文字行抽取；`html/` 对照首现括注。
+1. **源侧抽取**：`en/<letter>/*.md` 与同目录 `<slug>.<base>.md`（原子全量，T069 生效后）逐件跑 `term_harvest`（含 `termhood_ok` 守卫）＋人名序列抽取＋非拉丁文字行抽取；`html/` 对照首现括注；抽取行标 `from_supplement` 真／假。
 2. **三源对账**：候选 ↔ TBX（已登记？）↔ `term-pool`（已裁定？）；四态：已登记／池内未裁／池内已驳／全新。
 3. **逐条裁定**：A 档（教科书级）直裁；B 档（存疑）联网查证后裁；C 档挂起或驳回。**逐条人工给译法，清单即裁定记录**（`rules/03` 批量登记条）。
 4. **概念行生成**：本波触达的每条术语（含既有 9,244 条中锚定在本波词条的）写 `definition`＋`subjectField`＋`relatedConcept`，规格见 §6。
@@ -294,6 +335,21 @@ ADR-0079 实测：SEP 成句引文 34,450 片段中确定非英文 314（0.91%�
 - **T060** 27 波台账汇总 `results/az-summary.md`：每节抽取数／新增数／概念行数／缺口数／未判数。
 - **T061** changelog 与 ADR：若 DC-1 采纳，立 ADR-0108（TBX 扩 quotation 类型）；本任务全过程记 `execution-log.md`。
 
+### W8 supplement 原子化与既有译件重评（rev 2 增，ADR-0112）
+
+前置：T062 已跑完（§1.9 数据即其产物）。W8 与 W1 的关系：T064–T069 是工具与账目改造，须在对应波次抽取前完成；T070 独立于波次；T071 收口。
+
+- **T062** 交叉评估固化：`bin/supplement_crosswalk.py` ＋ `results/supplement-crosswalk.{json,md}` 入库；三件试金石（body／chain／shared 各一）写进 `execution-log.md`；脚本只读，不改 `html/`。
+- **T063** 账外 77 件补登：逐件定性（闭包补抓／上游残留／脚本误判），补 `files[]` 钉账或登记 `orphan_retained`；产出 `results/supplement-ledger-gap.tsv`；**不动 `html/`**，不重建补丁。
+- **T064** `catalog.json` 增 `bundle`：字段＝包内文件名＋sha256 有序清单；1.1.1 落账、1.1.2 增“目录条目↔bundle↔盘面”三向差集；旧字段语义不变；产出迁移脚本与回归（≥3 件：单 supplement／多 supplement／shared）。与 `specs/054` 的 G1–G5 对账，不新立阶段号。
+- **T065** 1.2.1 发现口径改包内全量：抓取清单＝`index` 直链 ∪ `notes` 引用 ∪ 包内已有 ∪ 闭包；补抓件同步回登 `files[]`；以 `axiom-choice/choice-and-type-theory.html`、`logic-preference/figdesc.html` 两件为试金石（二者当前 parser 解析为 0 而盘上有）。
+- **T066** 1.2.3 保真扩面：`check_yuanwen_fidelity` 纳入点号文件，映射 `html/<slug>/<base>.html → en/<letter>/<slug>.<base>.md`；判据沿用 I2／I3，不新造不变量；回归样本 ≥3（body／chain／shared 各一）；先造 1 件失配反例验证会红。
+- **T067** 1.3.1 `compare` 增 `supplement-changed` 分支：主件 sha 未变时按 `bundle` 次级页 sha 差异判定；命中者出清单，建账走 `reopen --clear` 或 `--upstream-sync` 由人工选；shared 只由归属包建账；产出 `results/supplement-compare-cases.md`（≥3 例，含“主文变＋补充变”“仅补充变”“仅共享件变”）。
+- **T068** 任务账扩 `zh_docs`／`scope_files`：`zh_docs` 数组主文在首，`scope_files` 为原子内 en 清单；`zh_doc` 保留兼容；完成判据改为“全部 `zh_docs` 非骨架”；先出兼容层（旧任务可读），再改 `task_ops` 与 `specs/001` CLI 契约（契约修订另附变更说明）。
+- **T069** 术语人名抽取扩源：`term_harvest`／人名抽取的输入由 `en/<letter>/*.md` 扩为原子全量（含点号）；波次 TSV 增 `from_supplement` 列；首现锚点支持任意 `<slug>.<base>`（现 `check_terms` 只认 `.supplement` 后缀，须泛化并补单测）；同一术语主文与 supplement 并见时，锚点主文优先、补充来源记副锚；不改变既有终态裁定。
+- **T070** 既有译件重评：11 件逐件出结论（`results/supplement-recheck.md`）——`japanese-aesthetics` 6 件成篇，签原子完成；`imprecise-probabilities` 2 件仅 H1，列入待译；`axiom-choice` 缺 `choice-and-type-theory`，列入待译；`logic-preference` 的 `figdesc` 判“随主文图注”或“补译”，二选一并留理由；其余 7 件经包内清单确认无次级页，各签“无 supplement”。**不以“没看见”代确认**。
+- **T071** 全量回归与收口：`check_all` 全绿；`check_yuanwen_fidelity`（含点号）0 issue；`compare` 三分支用例通过；77 件账外清零或全部登记缺省；产出 `results/w8-summary.md`（原子数、覆盖、缺口、重评结论、未决项）。
+
 ## 5 波次与规模
 
 | 波 | 节 | 词条数 | 波 | 节 | 词条数 |
@@ -313,7 +369,7 @@ ADR-0079 实测：SEP 成句引文 34,450 片段中确定非英文 314（0.91%�
 | W1-13 | `l` | 108 | W1-27 | `z` | 6 |
 | W1-14 | `m` | 100 | — | 合计 | 1,889 |
 
-（各节数为 `zh/<节>/*.md` 实测；`n`＝57 未逐一列出者以 `ls zh/*/ | wc -l` 复核。）
+（各节数为 `zh/<节>/*.md` 实测；`n`＝57 未逐一列出者以 `ls zh/*/ | wc -l` 复核。计数单位为**词条原子**：原子内次级页随件处理，不单独计行、不单独设波。）
 
 顺序：`a`→`c`→`p`→`s`→`b`→`d`→`e`→`l`→`m`→`r`→`f`→`t`→其余。理由：大节先做，早暴露判据问题；`1`／`q`／`x`／`y`／`z` 小节并入相邻波收尾。
 
@@ -416,9 +472,11 @@ ADR-0079 实测：SEP 成句引文 34,450 片段中确定非英文 314（0.91%�
 | 关系 | `term_relations --all` | ①②③ 0 未判 |
 | 落地 | `term_coverage`（11 件已译） | 缺口逐条三出口 |
 | 引文交叠 | `check_all` 的 `citation-overlap` | 0 命中 |
+| 补充材料保真 | `check_yuanwen_fidelity`（T066 后含点号文件） | 0 issue |
+| 原子覆盖 | `bin/supplement_crosswalk.py` ＋ `bundle` 三向差集 | 545 件五类判定 0 未判；shared 有归属句 |
 | 全量 | `check_all` | 全绿 |
 
-回归套件：`tools/tests/` 现有 702 项须保持全绿；新增用例不少于 12 项（路径漂移 3、表头污染 1、锚点反查 2、分行键 2、撞形留痕 2、引文交叠 2）。
+回归套件：`tools/tests/` 现有 702 项须保持全绿；新增用例不少于 18 项（路径漂移 3、表头污染 1、锚点反查 2、分行键 2、撞形留痕 2、引文交叠 2、补充材料映射 3、compare 三分支 3）。
 
 ## 11 风险与回退
 
@@ -431,6 +489,9 @@ ADR-0079 实测：SEP 成句引文 34,450 片段中确定非英文 314（0.91%�
 | 人名回填复发 | 见“补全率”压力 | 明文禁 GND 批量；终态数只增不减 |
 | 引文污染术语库 | 整段入 `term` | 三层判据机检；`quotation` 条目须有 definition |
 | 与 070 抢文件 | 同改 `termbase/*.tbx` | 071 的写库排在 070 T020–T026 之后；冲突即停 |
+| shared 件重复译 | 引用包各自补译同一英文页 | 只由归属包建账；任务生成时校验 `bundle` 归属，引用包只留跨包链接 |
+| 账外补登批量变更 | 77 件一次性补钉 | 先出清单与定性，再分批写；与 `divergence.py verify` 对账，防把本地改动当上游字节 |
+| chain 件漏抓 | 只按 `index` 直链生成清单 | 清单改为包内全量（T065）；以 `axiom-choice`、`logic-preference` 为试金石 |
 
 回退：每波 manifest 可逆（`formerId`＋旧行保留）；TBX 序列化变更走 070；引文台账独立目录，删除不影响术语库。
 
@@ -441,3 +502,7 @@ ADR-0079 实测：SEP 成句引文 34,450 片段中确定非英文 314（0.91%�
 - 070 T020–T026 完成时间未定；本任务 W1 的入库步骤以其为门。
 - `subjectField` 二级受控表尚未建立（`tools/data/subject-fields.json` 待建），T006 只产一级域草稿。
 - 1,873 件中 641 别名／179 占位母词条是否纳入遍历口径，需确认：本任务按“引用面遍历”（只核其指向，不单独建行）处理。
+- **T070 的 `figdesc` 定性**（随主文图注／补译）待裁；未定前该件不计完成、也不计缺件。
+- **shared 2 件的归属裁定句**按 ADR-0112 规则由 T067 出具体文本，须经用户确认后入 `results/supplement-crosswalk.md`。
+- **`bundle` 落点**：入 `catalog.json` 正本或旁挂 `baseline/bundles.json`，T064 评审时定；两案都须过 `specs/054` 的 G1–G5。
+- **任务账契约**：`zh_docs`／`scope_files` 与 `specs/001` CLI、`task_ops` 的同步时间待排；兼容层先行。
