@@ -10,6 +10,7 @@
 | `tokio` | 1.54 | 异步运行时与并发 I/O | MIT | `async-std`／`smol` | 仅用 multi-thread、fs、process、time |
 | `rayon` | 1.12 | 数据并行 | MIT OR Apache-2.0 | 手写线程池 | 保持输出顺序 |
 | `regex` | 1.13 | 线性正则 | MIT OR Apache-2.0 | `fancy-regex` | 热路径优先 |
+| `roxmltree` | =0.21.2 | 只读 XML 解析（TBX 校验／往返） | MIT OR Apache-2.0 | 手写子集解析器／`quick-xml` | 精确钉版；无 unsafe、无传递依赖；仅 `termbase tbx` 使用 |
 | `serde` | 1.0 | 序列化 derive | MIT OR Apache-2.0 | 手写序列化 | 统一 JSON 输出 |
 | `serde_json` | 1.0 | JSON 读写 | MIT OR Apache-2.0 | `simd-json` | `preserve_order` 保证字段顺序 |
 | `sha2` | 0.10 | SHA-256 | MIT OR Apache-2.0 | `ring` | 证据与钉校验 |

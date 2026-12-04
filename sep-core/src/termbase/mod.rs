@@ -12,6 +12,7 @@ mod grade;
 mod prescreen;
 mod relations;
 mod render;
+mod tbx_export;
 mod write;
 
 use std::path::Path;
@@ -188,6 +189,25 @@ pub enum TermbaseCommand {
         #[arg(long = "dry-run")]
         dry_run: bool,
     },
+    /// 术语表导出／校验／迁移样本（TBX-Core；ADR-0086／ADR-0094）
+    Tbx {
+        #[arg(long)]
+        registry: Option<String>,
+        #[arg(long)]
+        concepts: Option<String>,
+        #[arg(long)]
+        names: Option<String>,
+        #[arg(long)]
+        out: Option<String>,
+        #[arg(long)]
+        check: Option<String>,
+        #[arg(long = "sample-out")]
+        sample_out: Option<String>,
+        #[arg(long = "sample-views")]
+        sample_views: Option<String>,
+        #[arg(long = "sample-n", default_value_t = 5)]
+        sample_n: usize,
+    },
 }
 
 pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
@@ -307,5 +327,25 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
             out.as_deref(),
         ),
         TermbaseCommand::Flow { spec, dry_run } => flow::run(root, spec.as_deref(), dry_run),
+        TermbaseCommand::Tbx {
+            registry,
+            concepts,
+            names,
+            out,
+            check,
+            sample_out,
+            sample_views,
+            sample_n,
+        } => tbx_export::run(
+            root,
+            registry.as_deref(),
+            concepts.as_deref(),
+            names.as_deref(),
+            out.as_deref(),
+            check.as_deref(),
+            sample_out.as_deref(),
+            sample_views.as_deref(),
+            sample_n,
+        ),
     }
 }
