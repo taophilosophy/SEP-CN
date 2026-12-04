@@ -14,11 +14,38 @@ sys.dont_write_bytecode = True
 
 ALIAS = re.compile(r'^\s*\* \\\*')
 SEE = '— see'
+# rules/01 条目行判据：作者栏并列姓名用顿号，禁逗号／分号／&／and
+AUTHOR_SEP = re.compile(r'\band\b|&|;|,|，|；')
+
+
+def author_field(line):
+    """条目行行末配平括号组（作者栏）；无作者栏（前件页）返回 None。
+
+    从末尾向前配平，兼容嵌套括注：(Rineke (L.C.) Verbrugge)。
+    """
+    m = re.match(r'^\s*\* \[(.*)\]\([^)]*\)\s*$', line)
+    if not m:
+        return None
+    t = m.group(1).rstrip()
+    if not t.endswith(')'):
+        return None
+    depth = 0
+    for i in range(len(t) - 1, -1, -1):
+        if t[i] == ')':
+            depth += 1
+        elif t[i] == '(':
+            depth -= 1
+            if depth == 0:
+                return t[i + 1:-1]
+    return None
 
 
 def find_root():
+    """仓库根：含 `zh/SUMMARY.md` 与 `baseline/` 者（2026-12-04 修：原判据找根层
+    `SUMMARY.md`，zh/ 迁移后该文件不在根层，谓词长期无法启动，等于无机检）。"""
     d = os.path.dirname(os.path.abspath(__file__))
-    while not os.path.exists(os.path.join(d, 'SUMMARY.md')):
+    while not (os.path.isfile(os.path.join(d, 'zh', 'SUMMARY.md'))
+               and os.path.isdir(os.path.join(d, 'baseline'))):
         parent = os.path.dirname(d)
         if parent == d:
             raise RuntimeError('仓库根未找到（自 %s 向上）' % __file__)
@@ -31,7 +58,7 @@ def main():
     files = ['SUMMARY.md', 'mu-lu-s.md']
     data = {}
     for f in files:
-        with io.open(os.path.join(root, f), encoding='utf-8', newline='') as fh:
+        with io.open(os.path.join(root, 'zh', f), encoding='utf-8', newline='') as fh:
             data[f] = fh.read().split('\n')
 
     res = {}
@@ -95,9 +122,22 @@ def main():
         i for i, l in enumerate(data['mu-lu-s.md'], 1)
         if re.match(r'^#{1,6} .*[0-9][\u2013\u2014\u2015][0-9]', l)]
 
+    # ---- P13：作者栏并列分隔符（rules/01 条目行「必须顿号」，2026-12-04 补位） ----
+    # 谓词：条目行行末配平括号组（作者栏）内出现 `and`／`&`／半角或全角逗号分号即违例。
+    # 前件页（无作者栏）天然不合谓词，不计；别名行与分组行不在 entry_lines。
+    bad_author = []
+    for f, i, l in entry_lines:
+        a = author_field(l)
+        if a is None:
+            continue
+        if AUTHOR_SEP.search(a):
+            bad_author.append({'file': f, 'line': i, 'author': a})
+    res['P13_author_separator'] = len(bad_author)
+    res['P13_samples'] = bad_author[:10]
+
     zero_keys = ['P1_U2027', 'P2_html_entity', 'P3_jian_leading_space', 'P4_colon_jian',
                  'P5_colon_space_after_jian', 'P6_group_en_first', 'P7_mulu_en_dash_heading',
-                 'P8_alias_missing_zh_link']
+                 'P8_alias_missing_zh_link', 'P13_author_separator']
     ok = all(res[k] == 0 for k in zero_keys)
     print(json.dumps(res, ensure_ascii=False, indent=1))
     print('VERDICT: %s' % ('PASS' if ok else 'FAIL'))
