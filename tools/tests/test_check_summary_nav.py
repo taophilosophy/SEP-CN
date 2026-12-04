@@ -57,7 +57,7 @@ class NavRowTest(unittest.TestCase):
         )
         r = run(self.root)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
-        self.assertIn("nav groups (linkless, ADR-0057): 1", r.stdout)
+        self.assertIn("nav rows (linkless, ADR-0057): 1", r.stdout)
         self.assertIn("empty nav groups (无子条目的分组行): 0", r.stdout)
         self.assertIn("HARD ERRORS: 0", r.stdout)
 

@@ -45,3 +45,11 @@
 * 修复：重放完成后原子提交 6e701789b 恢复新结构＋mulu-map 同步重建，已推送，G1–G4 全绿；对 00ee29e44 的净增量＝kochen-specker 一行移位。
 * 归因（rules/08 §10 四元组）：共树并行会话高频提交（s23/s24/s25 间隔约 6 分钟）＋本会话 checkout 带路径参数（暂存区污染面暴露给并行提交）。防线：共用工作树禁 `git checkout <commit> -- <path>`／任何按路径的版本还原——重放类操作一律走临时 worktree（`git worktree add`）或先把输入物复制到 spec bin/results 副本；与 [[sep-cn-parallel-session-hazards]] 现有危害族同源，已补录记忆。
 * 门禁现状：本线两域（mulu_s 五项、catalog-net G1–G4）全绿；`check_all` 17 项中 `管线单元测试` 一项红，系并行会话 specs/053 线在途未提交的 `tools/yuanwen.py` 转换器改动所致（test_em_with_trailing_star_escaped），非本线领域，由其线收口。
+
+## 2026-12-04 追加：目录计数口径收口（错位归本 spec 项）
+
+* 用户指令：SUMMARY 行数与目录主件数不一致（行含 641 别名），本轮不改目录域，波次以目录主件为口径并已在 071 §5 注明；**错位归 `check_summary`／本 spec，但现在立刻纠正**。
+* 实测（三分账）：条目行 1,889＝主件 1,873＋前件页 16；导航行 820＝别名 641＋占位母行 179；列表行 2,709；文件行 2,788（`split('\n')` 含尾空串）。
+* 纠正：`tools/check_summary.py` 首三行改三分账标签（`linked entries`／`nav rows`／`list rows`），JSON schema 与退出码不动（Rust 端口＋黄金案例 canonical-json 对拍，加字段属跨端变更，另案）；口径、表格与四件套登记入 `spec.md` 追加节。
+* 复核：磁盘 `zh/<a–z0–9>/*.md` 非点号主件 1,873 与 SUMMARY 主件集合双向差集 0；`recheck.py` 复算 `N_entries`／`N_alias`／`N_group` 与三分账一致。
+* 附带更正：071 与 071 execution-log 的「重复指向」表述作废——ADR-0060 后别名行无链接，实测重复指向 0；已改为「别名 641＋占位母行 179」并标注收口。

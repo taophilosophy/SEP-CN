@@ -198,8 +198,22 @@ if SYNC:
         print("  RESIDUAL %s\n    SUMMARY: %s\n    H1     : %s" % (p, want, have))
     sys.exit(1 if resid else 0)
 
-print("total entries: %d" % len(entries))
-print("nav groups (linkless, ADR-0057): %d" % len(navs))
+# 计数口径（2026-12-04 用户裁定，specs/055 §「目录计数口径」）：SUMMARY 有三个互不
+# 可替的口径——① 条目行（带链接，含前件页）；② 目录主件（词条，路径首段为 a–z／0–9
+# 且非别名、非占位母行；与 tools/progress.py 的 formal 同一判据）；③ 导航行（别名行
+# 与占位母行，均无链接）。**文件行数或条目行数不得当作词条数引用**。
+ENTRY_TOP = set("abcdefghijklmnopqrstuvwxyz0123456789")
+main_entries = [e for e in entries if e[1].split("/")[0] in ENTRY_TOP and not is_alias(e[0])]
+front_pages = len(entries) - len(main_entries)
+alias_rows = [n for n in navs if "— see" in n[2] or "——见" in n[2]]
+group_rows = len(navs) - len(alias_rows)
+
+print("linked entries: %d（目录主件 %d ＋ 前件页 %d）" % (len(entries), len(main_entries), front_pages))
+print("nav rows (linkless, ADR-0057): %d（别名 %d ＋ 占位母行 %d）" % (len(navs), len(alias_rows), group_rows))
+with open(SUMMARY, encoding="utf-8") as _f:
+    _file_lines = len(_f.read().split("\n"))
+print("list rows: %d（文件行 %d；词条数一律取目录主件，取条目行或文件行即口径错位）"
+      % (len(entries) + len(navs), _file_lines))
 
 if HEADERS_ONLY:
     print("H1 mismatch: %d" % len(mismatch))
