@@ -8,9 +8,9 @@
   "golden": 2,
   "tests": 81,
   "rust": {
-   "retire": 11,
+   "retire": 13,
    "partial": 7,
-   "missing": 9,
+   "missing": 7,
    "ported": 85
   },
   "batch": {
@@ -59,9 +59,9 @@
    "purpose": "T065 基准：`sep check --all` 与等效 Python 门禁集的 P50／P95／峰值内存。",
    "chain": "ops",
    "batch": "T038",
-   "rust": "missing",
+   "rust": "retire",
    "deps": [],
-   "notes": "性能基准"
+   "notes": "性能基准；retire（2026-12-04）：一次性 T065 基准已产 `results/t065-bench.json`，对照半 PY_GATES 随 T041 删除后失对象；Windows ctypes 绑定；后续用 CI 时长与体积报告（见 `results/t068-retire-oneoff.md`）"
   },
   {
    "path": "tools/biblio_audit.py",
@@ -697,9 +697,9 @@
    "purpose": "tasks.state 迁移：旧状态名 → identifier 派生状态（ADR-0080）。",
    "chain": "1.3",
    "batch": "T034",
-   "rust": "missing",
+   "rust": "retire",
    "deps": [],
-   "notes": "旧状态名迁移"
+   "notes": "旧状态名迁移；retire（2026-12-04）：一次性迁移已完成（报告 `specs/060-*/results/state-migration.json`），干跑 1873 件待迁移 0；稳态由 naming.json 别名与读侧归一承接（见 `results/t068-retire-oneoff.md`）"
   },
   {
    "path": "tools/naming_lib.py",
