@@ -41,16 +41,26 @@ def author_field(line):
 
 
 def find_root():
-    """仓库根：含 `zh/SUMMARY.md` 与 `baseline/` 者（2026-12-04 修：原判据找根层
-    `SUMMARY.md`，zh/ 迁移后该文件不在根层，谓词长期无法启动，等于无机检）。"""
+    """仓库根判定（2026-12-04 修）：须同时具备 `zh/SUMMARY.md`、`zh/mu-lu-s.md`、
+    `baseline/`、`rules/` 四项，才算根层——单看一个文件会把任意含 `zh/` 的临时目录
+    误认成仓库根。原判据找根层 `SUMMARY.md`，zh/ 迁移后根层无此文件，谓词自迁移起
+    无法启动，等于无机检。"""
+    need = (os.path.join('zh', 'SUMMARY.md'), os.path.join('zh', 'mu-lu-s.md'))
     d = os.path.dirname(os.path.abspath(__file__))
-    while not (os.path.isfile(os.path.join(d, 'zh', 'SUMMARY.md'))
-               and os.path.isdir(os.path.join(d, 'baseline'))):
+    while not (all(os.path.isfile(os.path.join(d, p)) for p in need)
+               and os.path.isdir(os.path.join(d, 'baseline'))
+               and os.path.isdir(os.path.join(d, 'rules'))):
         parent = os.path.dirname(d)
         if parent == d:
             raise RuntimeError('仓库根未找到（自 %s 向上）' % __file__)
         d = parent
     return d
+
+
+def root_strays(root):
+    """根层残留检查：`SUMMARY.md`／`mu-lu-s.md` 只应存在于 `zh/`；根层出现同名件，
+    说明迁移未清净或有人把副本写到根层——本工具只读 `zh/`，根层残留会被静默忽略。"""
+    return [f for f in ('SUMMARY.md', 'mu-lu-s.md') if os.path.exists(os.path.join(root, f))]
 
 
 def main():
@@ -135,9 +145,14 @@ def main():
     res['P13_author_separator'] = len(bad_author)
     res['P13_samples'] = bad_author[:10]
 
+    # ---- P14：根层残留（SUMMARY.md／mu-lu-s.md 只应在 zh/，2026-12-04 补位） ----
+    strays = root_strays(root)
+    res['P14_root_stray'] = len(strays)
+    res['P14_samples'] = strays
+
     zero_keys = ['P1_U2027', 'P2_html_entity', 'P3_jian_leading_space', 'P4_colon_jian',
                  'P5_colon_space_after_jian', 'P6_group_en_first', 'P7_mulu_en_dash_heading',
-                 'P8_alias_missing_zh_link', 'P13_author_separator']
+                 'P8_alias_missing_zh_link', 'P13_author_separator', 'P14_root_stray']
     ok = all(res[k] == 0 for k in zero_keys)
     print(json.dumps(res, ensure_ascii=False, indent=1))
     print('VERDICT: %s' % ('PASS' if ok else 'FAIL'))
