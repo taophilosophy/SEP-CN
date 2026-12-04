@@ -10,8 +10,8 @@
   "rust": {
    "retire": 11,
    "partial": 7,
-   "missing": 12,
-   "ported": 82
+   "missing": 11,
+   "ported": 83
   },
   "batch": {
    "T041": 1,
@@ -944,9 +944,9 @@
    "purpose": "术语落册统一流水线（specs/008 常态流程优化，2026-11-01）。",
    "chain": "term",
    "batch": "T036",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [],
-   "notes": "落册流水线"
+   "notes": "落册流水线；2026-12-04：`sep termbase flow --spec [--dry-run]` 已迁；临时树对拍两登记册与池三文件逐字节相等（插入 5／跳过 1／published 3、同主形告警）；缺锚点 exit 1 不写盘、干跑不写与 Python 同"
   },
   {
    "path": "tools/term_grade.py",

@@ -7,6 +7,7 @@ pub mod tbx;
 mod audit;
 mod coverage;
 mod extract;
+mod flow;
 mod grade;
 mod prescreen;
 mod relations;
@@ -180,6 +181,13 @@ pub enum TermbaseCommand {
         #[arg(long)]
         out: Option<String>,
     },
+    /// rowspec 落册流水线（登记册插入＋池 publish；锚点缺失不写盘）
+    Flow {
+        #[arg(long)]
+        spec: Option<String>,
+        #[arg(long = "dry-run")]
+        dry_run: bool,
+    },
 }
 
 pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
@@ -298,5 +306,6 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
             queries.as_deref(),
             out.as_deref(),
         ),
+        TermbaseCommand::Flow { spec, dry_run } => flow::run(root, spec.as_deref(), dry_run),
     }
 }
