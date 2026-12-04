@@ -23,6 +23,6 @@
 
 ## 2026-12-04 — 十项待裁裁定
 
-用户逐项裁定：DC-1 A（扩 profile）、DC-2 C（正本＋镜像）、DC-3 12 词、T050 B（记例外）、P11 A（新硬门＋旧影子）、shared A（归属包含包）、bundle C（catalog 正本＋bundles 投影）、任务账 A（兼容＋全量回填＋移除）、TBD-00 销项、EP-05／EP-06 保持阻塞。
+用户逐项裁定：DC-1 A（扩 profile）、DC-2 C（正本＋镜像）、DC-3 12 词、T050 B（记例外）、P11 A（新硬门＋旧影子）、shared A（归属包含包）、bundle C（catalog 正本＋bundles 投影）、任务账 A（兼容＋全量回填＋移除）、TBD-00 销项、EP-05／EP-06 注销。
 
 逐项理由见 `results/rulings-2026-12-04.md`；已同步 073 spec §6、任务书对应任务、tasks.md。

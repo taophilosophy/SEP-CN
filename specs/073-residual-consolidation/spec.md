@@ -266,7 +266,7 @@
 | `bundle` 落点 | catalog 正本或旁挂 | **C 正本＋投影**：`baseline/catalog.json` 的 `bundle` 为唯一正本（ADR-0112 决策 5）；自动生成 `baseline/bundles.json` 只读投影供消费与 diff | 073-A5.2；投影不手改；G1–G5 对账 |
 | 任务账契约 | `zh_docs`／`scope_files` 同步 | **A 兼容＋全量回填＋移除**：先兼容层（旧任务可读、`zh_doc` 保留），全量回填 1,873 件，验证后移除 `zh_doc` | 073-A5.6；`task_ops` 与 `specs/001` CLI 分步切换，可回退 |
 | TBD-00 | 070 遗留“另外加1” | **销项**：确认无此需求，关闭 TBD-00 | 073-Z3；不再作为开放项 |
-| EP-05／EP-06 | QE 分流与 PE 工时 | **保持阻塞**：EP-05 保留方案与样本冻结，EP-06 保留字段与 schema；不填假数、不以估算冒充实测 | 073-Z1／Z3；外部输入到位再评 |
+| EP-05／EP-06 | QE 分流与 PE 工时 | **注销**：用户 2026-12-04 决定不再执行；保留历史阻塞记录与 schema，不作为 070／073 欠账；不再设 30 天决策点 | 073-Z3 记录注销；`rules/metrics-baseline.json` 同步 |
 
 > 裁定依据与“为何这些是不计成本最佳选项”见 `specs/076-073-supplement/results/rulings-2026-12-04.md`。
 
