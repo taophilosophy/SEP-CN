@@ -1,0 +1,72 @@
+# W3 收口（073-D7）
+
+- 日期：2026-12-06
+- 范围：D1 多义／D3 撞形／D5 译法变体／D6 别名四份清单与 `rules/03` 撞形判例表双向核对；术语四跑
+- 结论：**0 未判**；判例表 27/27 双向一致；当前 ① 25 组全部有判例；四跑全绿
+- 状态：完成
+
+## 1 三份清单
+
+| 清单 | 行数 | 结论分布 |
+| ---- | ----: | ---- |
+| D1 多义行（`pool-d1.tsv`） | 52 | 并键 52（V 12／P 20／N 20）；分行 0；删行 0 |
+| D3 撞形（`d3-collisions.tsv`） | 27 | 豁免 8；处置 17；残余并键 2；改定 0 |
+| D5 译法变体（`d5-variants.tsv`） | 251 | 豁免 135；处置 98；既有组 12；改定候选 3；误报 3 |
+| D6 无原文归并行（`d6-judgments.tsv`） | 336 | 不补 336；补 0 |
+
+## 2 双向核对（`bin/d7_check.py`）
+
+```text
+判例表 27 行；D3 清单 27 行；当前 ① 25 组
+D1 52 行；D5 251 行；D6 336 行
+OK: 判例表双向一致；三清单 0 未判；当前撞形组全部有判例
+```
+
+- 判例表 27 行与 D3 清单 27 行编号／撞形／出口逐行一致；判例表无清单外新增。
+- 当前 `termbase relations --all` ① 为 25 组，全部落在判例表；差额 2 组即 D3 已并键的 Sittlichkeit、Mīmāṃsā。
+- D1／D5／D6 三份清单逐行有结论，无空项；三者的“判例”落在各自 TSV（D1／D6 不属撞形，不入 `rules/03` 判例表）。
+
+## 3 术语四跑
+
+| 检查 | 结果 |
+| ---- | ---- |
+| `sep check terms` | ok，hard 0（非英语缺原文为提醒级） |
+| `sep check term-concepts --strict` | ok，missing 0（补 Ethical Life／Mīmāṃsā 两行概念后转绿） |
+| `sep termbase relations --all` | rows 14,220；① 25／② 511／③ 52 |
+| `sep termbase coverage` | ok（gaps 报告，退出 0） |
+| `termbase check --kind terms/persons --idempotent` | ok，idempotent true |
+| `termbase render --kind terms/persons --check` | up_to_date true |
+| `termbase check-md --kind terms/persons` | ok |
+
+## 4 本组写库总账
+
+| 动作 | 数量 | 证据 |
+| ---- | ----: | ---- |
+| D2 全角键→半角（rename） | 4 | persons.tbx formerId；`d2-format.md` |
+| D3 规范句（source_ref） | 22 条（21 键，三词组 2 条） | TBX 依据列；`d3-report.md` |
+| D3 并键（merge） | 2 组 | `audit.jsonl`；formerId |
+| D1／D5／D6 写库 | 0 | 分析型任务，结论落 TSV |
+| 概念行补登 | 2 | `baseline/term-concepts.md` |
+
+误写与还原：D3 首轮误用 `--field source`（写原文列）覆盖 21 行，已 `git checkout` 还原后改用 `source_ref` 重做；教训写入 `d3-report.md` §6。
+
+## 5 留项（不阻塞 D7，交 Z／后续）
+
+1. **改定候选 3**：专家知识、严谨性、《宗义摩尼鬘》——同概念主形不一致或疑书名误置；须逐条回源＋凭证，走译法变更流程。
+2. **`persons.tpl.md` 42 行字面数据行**不在 `persons.tbx`（D2 §6 发现）；绕过 TBX 单一事实源，建议 Z7 单列并另立小卡迁入。
+3. **John Collins 疑同人重复登记**（`Collins, John` 两行）；D5 只标“须回源核”，未并。
+4. **5 组旧依据句较泛**（1／2／4／6／16）：结论一致但措辞为“同形异语／同概念异形”；未批量改写，留 Z7 复评。
+5. **首现锚点可疑**：`stare decisis / ratio decidendi` 首现记 reasoning-analogy（逻辑学域），实际法哲学；D1 已记，未改锚点。
+6. **`term` 键曾被表头过滤误杀**：Rust／Python 已修并增单测；D4 报告 §6.1 记录。
+
+## 6 复跑命令
+
+```bash
+python specs/073-residual-consolidation/bin/d_group_data.py
+python specs/073-residual-consolidation/bin/d1_judge.py
+python specs/073-residual-consolidation/bin/d3_judge.py
+python specs/073-residual-consolidation/bin/d3_rules_table.py
+python specs/073-residual-consolidation/bin/d5_variants.py
+python specs/073-residual-consolidation/bin/d6_judge.py
+python specs/073-residual-consolidation/bin/d7_check.py
+```

@@ -31,7 +31,12 @@ def keys_of(path):
         if not ln.startswith("| ") or "----" in ln:
             continue
         cells = [c.strip() for c in ln.strip().strip("|").split("|")]
-        if len(cells) < 2 or not cells[0] or cells[0] in ("键", "原文", "term", "key"):
+        legacy_header = (
+            cells[0].casefold() in ("原文", "term", "key")
+            and len(cells) > 2
+            and cells[2].casefold() in ("译法", "译文", "translation")
+        )
+        if len(cells) < 2 or not cells[0] or cells[0].casefold() == "键" or legacy_header:
             continue
         if set(cells[0]) <= set(":-— "):
             continue

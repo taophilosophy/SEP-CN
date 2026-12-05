@@ -51,11 +51,20 @@ fn parse_table(text: &str, label: &'static str) -> Vec<TableEntry> {
             .map(|c| c.trim().to_string())
             .collect();
         let first = cells.first().cloned().unwrap_or_default();
+        // 只过滤真表头：`键`（现行两表）或旧式 `原文/term/key + 译法` 组合。
+        // 不得单凭首列等于 term/原文/key 过滤——`term`（词项）是合法登记键。
+        let legacy_header = ["原文", "term", "key"]
+            .iter()
+            .any(|w| w.case_fold().eq(first.case_fold()))
+            && cells.get(2).is_some_and(|c| {
+                ["译法", "译文", "translation"]
+                    .iter()
+                    .any(|w| w.case_fold().eq(c.case_fold()))
+            });
         if cells.len() < 2
             || first.is_empty()
-            || ["键", "原文", "term", "key"]
-                .iter()
-                .any(|w| w.case_fold().eq(first.case_fold()))
+            || first.case_fold().eq("键".case_fold())
+            || legacy_header
             || first.chars().all(|c| ":-— ".contains(c))
         {
             continue;
@@ -384,6 +393,18 @@ mod tests {
         assert_eq!(rows.len(), 1);
         assert_eq!(rows[0].term, "AI art");
         assert_eq!(rows[0].line, 3);
+    }
+
+    #[test]
+    fn term_key_is_not_a_header() {
+        let text = "\
+| 键 | 原文 | 译法 | 首现 | 依据 | 日期 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| term | — | 词项 | william-jevons | 学界通行 | 2026-11-07 |
+";
+        let rows = parse_table(text, "术语");
+        assert_eq!(rows.len(), 1, "合法键 term 不得被表头过滤误杀");
+        assert_eq!(rows[0].term, "term");
     }
 
     #[test]

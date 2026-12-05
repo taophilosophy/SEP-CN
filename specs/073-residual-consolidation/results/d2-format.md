@@ -25,7 +25,7 @@ D1 判 52 行全部并键、0 分行，故本批 **无新分行键**。D2 的“
 
 | 项 | 数 |
 | ---- | ----: |
-| 带括注键总数 | 330（半角 326＋全角 4） |
+| 带括注键总数 | 326（半角 322＋全角 4） |
 | 全角括注（违规） | 4 |
 | 限定语 >8 字（历史遗留） | 168 |
 
@@ -57,7 +57,7 @@ python specs/073-residual-consolidation/bin/d2_check_keys.py \
 输出（退出码 0）：
 
 ```text
-keys=14221 half=326 full=0 legacy_long_qualifier=168
+keys=14220 half=326 full=0 legacy_long_qualifier=168
 new=4 bad=0
   formerId Gautama(正理): p-8face88395af7521
   formerId Hipparchus(毕达哥拉斯派): p-bede218c07b827f6
