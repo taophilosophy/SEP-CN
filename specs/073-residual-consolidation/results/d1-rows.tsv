@@ -1,0 +1,53 @@
+表	行	键	原文/别名	译法	首现	域	日期	id	section	order	依据
+术语	711	autexousion	autexousion / autoexousy	自主能力（autexousion）	cambridge-platonists 补登	西方哲学史.近代哲学	2026-11-21	t-377f15d40f95d834	A	693	普罗提诺术语（库德沃斯与莫尔取用）；凭证 2026-11-09；FLAG 裁定 2026-11-21：原文列补录同文异形：SEP 同段并用 autexousion（普罗提诺系）与 autoexousy（摩尔用语）
+术语	775	ʿamalī / naẓarī	عملی／نظری	应用的／理论的（法拉比数学之分）	arabic-islamic-phil-math	哲学传统.伊斯兰哲学	2026-11-08	t-301693210a449456	A	757	译名裁定（practical/theoretical）
+术语	1082	Cārvāka / Lokāyata	चार्वाक / लोकायत	顺世论	jayaraasi	哲学传统.印度哲学	2026-11-07	t-077dcc681f7abb72	C	1054	印度哲学史学界通行（唯物论派；音译“遮卢婆迦”较少用）；与既有 anumāna/pratyakṣa 因明系译名并行
+术语	1218	Chunqiu	春秋 / Spring and Autumn Annals	《春秋》	术语会话种子（ADR-0011）		2026-10-28	t-9443acfe98e78ad0	C	1190	学界通行学名；别名为 058 语料英译形（2026-11-24 核对，凭证 works-batch13-2026-11-24.md）
+术语	1287	clinamen (swerve)	clinamen / παρέγκλισις	偏斜	epicurus	西方哲学史.古代哲学	2026-11-12	t-e779b2380dc80657	C	1259	学界通行（原子偏斜；卢克莱修作 clinamen）
+术语	1734	correct / incorrect conventional	yang dag pa’i kun rdzob / log pa’i kun rdzob	正世俗／倒世俗	epistemology-language-tibetan	哲学传统.中国哲学	2026-11-21	t-db62505ef8c83d61	C	1706	中观学通行；FLAG 裁定 2026-11-21：回读 epistemology-language-tibetan 原文：“correct conventional”与“incorrect conventional”系藏文中观二谛正世俗／倒世俗之英译，键未截断；原文列补藏语转写
+术语	2014	definiens / definiendum / definitional basis	definiens / definiendum	能表（定义项）／所表（被定义项）／表基（定义基处）	epistemology-language-tibetan	哲学传统.中国哲学	2026-11-04	t-a63f26db1ee004ab	D	1981	学界惯例；藏传量论通行（mtshon byed/mtshon bya/mtshon gzhi）
+术语	2667	esse essentiae / esse in effectu	esse essentiae / esse in effectu	本质之存在／效果中的存在	首现（simon-faversham）	西方哲学史.中世纪哲学	2026-11-08	t-c4dacae041afdb50	E	2629	学界中世纪形而上学（保留拉丁）；凭证 2026-11-08
+术语	3619	hongaku / honkyō	本学 / 本教	本学/本教（大国隆正）	kokugaku-school	哲学传统.日本哲学	2026-11-04	t-8e6781e750dd69d9	H	3566	主会话直译收口 c54a7fa4；凭证 2026-11-04
+术语	3691	hwalgu/sagu	活句 / 死句	活句/死句	korean-buddhism	哲学传统.韩国哲学	2026-11-05	t-8886274e85bff00e	H	3638	禅林古语（话头两类）
+术语	3847	incipit/desinit	incipit/desinit	开始存在／停止存在	语料回收（marsilius-inghen 首译）	西方哲学史.中世纪哲学	2026-11-06	t-071a9de15b62b9c4	I	3789	学界惯例；中世纪逻辑研究通行译法；凭证 2026-11-06
+术语	4480	latitudo / longitudo	latitudo / longitudo	纬度／经度（强度／延展）	nicole-oresme	西方哲学史.中世纪哲学	2026-11-08	t-651120054babcb86	L	4407	奥雷斯姆构形论术语（坐标轴名，正文随文释为强度与延展）；凭证 2026-11-08
+术语	4591	Liji	禮記 / Book of Rites	《礼记》	han-dynasty	哲学传统.中国哲学	2026-11-10	t-1b68949ffa622fac	L	4518	学界通行学名；别名为 058 语料英译形（2026-11-24 核对，凭证 works-batch13-2026-11-24.md）
+术语	4625	Liu yi / Liu jing	六藝/六經	六艺/六经	chinese-phil-science	哲学传统.中国哲学	2026-11-07	t-129414f22e6c3f37	L	4552	学界通行；凭证 2026-11-07；审定名词库（termonline-all·中国古代史名词 2.366，2022）作“六艺”，与本行前半一致；“六经”为并列表述（凭证 termonline-b7-2026-11-24.tsv）
+术语	5075	Mīmāṃsā / Pūrva Mīmāṃsā	मीमांसा / पूर्वमीमांसा	弥曼差／前弥曼差	kumaarila	哲学传统.印度哲学	2026-11-05	t-906342d16677610d	M	4997	印度哲学史学界通行（汉译佛典传统译名）
+术语	5194	monē / proodos / epistrophē	μονή / πρόοδος / ἐπιστροφή	静驻／流出／回返	john-italos	西方哲学史.中世纪哲学	2026-11-26	t-47e761672b34e0d9	M	5116	新柏拉图主义三重运动通行译法（普罗提诺）；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条）
+术语	5958	paradeigma / homoiotes	παράδειγμα / ὁμοιότης	例证论证（paradeigma）／例似论证（homoiotes）	reasoning-analogy	科学、逻辑与数学.逻辑学与逻辑哲学	2026-11-05	t-26bcf0db89f3aa94	P	5865	学界惯例（《修辞学》paradeigma 通译例证；homoiotes 按构词）
+术语	6232	physiologos / physiologoi	φυσιολόγος / φυσιολόγοι	论自然者（前苏格拉底自然哲学家）	alcmaeon	西方哲学史.古代哲学	2026-10-26	t-ad8763e72bd6370c	P	6139	知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核查无（termonline-all 浏览器通道 2026-10-29）
+术语	6380	potentia dei absoluta / ordinata	potentia dei absoluta / ordinata	上帝绝对能力/有序能力	kilvington	西方哲学史.中世纪哲学	2026-11-04	t-6f3c58973b43ba5d	P	6287	主会话直译收口 de6bb4b1；凭证 2026-11-04
+术语	6447	praxis / theôria / lexis	πρᾶξις / θεωρία / λέξις	讲授次第／要义通观／文辞疏解（首现各括注原文）	olympiodorus	西方哲学史.古代哲学	2026-11-08	t-85726c48da6bab31	P	6354	亚历山大里亚注疏体三分的描述性译法（术语学界无统一汉译，Viano/Tarrant 英译作 class/overview/close reading）；凭证 2026-11-08
+术语	6898	radical evil	radix / Hang zum Bösen	根本恶（亦作“根本的恶”）	evil-kinds-origins	价值理论.元伦理学	2026-11-12	t-6714837a2df0f023	R	6795	学界惯例；康德术语通行汉译（亦作“根本的恶”）
+术语	7291	śabda / āgama	शब्द / आगम	声量／圣典量	jayaraasi	哲学传统.印度哲学	2026-11-07	t-9f49f0aef73aaa59	S	7183	因明“声量”与“圣言量”传统译名
+术语	7420	scientia necessaria / ad utrumlibet	scientia necessaria / ad utrumlibet	必然知识/两可知识	kilvington	西方哲学史.中世纪哲学	2026-11-04	t-6b7792d05dd14583	S	7312	主会话直译收口 de6bb4b1；凭证 2026-11-04
+术语	7692	significatum totale / significatum adaequatum	significatum totale / significatum adaequatum	总体意谓／充分意谓	nicole-oresme	西方哲学史.中世纪哲学	2026-11-08	t-82001d0dc9ea6f14	S	7584	学界惯例；中世纪语义学通行译法（与 total significate 总意谓同族）；凭证 2026-11-08
+术语	7873	sophisma/sophismata	sophisma/sophismata	诡辩题	kilvington	西方哲学史.中世纪哲学	2026-11-21	t-1c5cf69029ef21f6	S	7765	主会话直译收口 de6bb4b1；凭证 2026-11-04；旧键“sophismata”并入（2026-11-21 逐行研判；旧键首现：obligationes 首译）
+术语	8001	stare decisis / ratio decidendi	stare decisis / ratio decidendi	遵循先例（stare decisis）／判决理由（ratio decidendi）	reasoning-analogy	科学、逻辑与数学.逻辑学与逻辑哲学	2026-11-05	t-b93ba8426e269b31	S	7893	学界通行（法学术语，保留拉丁）
+术语	8277	syncategorematica / synsemantica	syncategorematica / synsemantica	非范畴词／伴语义词（保留拉丁，首现括注）	reism	科学、逻辑与数学.逻辑学与逻辑哲学	2026-11-04	t-500b63ae9e0a425c	S	8169	沿用本册 syncategorematic word=非范畴词；synsemantica 按构词括注
+术语	8858	ulūhiyya / ilāhiyya	ألوهية / إلهية	神性	ibn-taymiyya	哲学传统.伊斯兰哲学	2026-11-26	t-b5e37785f15a559f	U	8740	首译（伊本·泰米叶 tawḥīd 三分术语）；同形异义：伊斯兰神学“神性”（伊本·泰米叶术语），与 divine nature（基督教通用语）分属两传统，按条分立（2026-11-24 复核，凭证 term-dup-triage-2026-11-24.md）；撞形豁免 2026-11-26：同形异义（基督教 divine nature 与伊斯兰 ulūhiyya/ilāhiyya），不合并
+术语	8940	universal-man	homo communis / homo universalis	共相之人	首译（sharpe）	西方哲学史.中世纪哲学	2026-11-09	t-b31b6fd2f995f17e	U	8822	学界惯例；中世纪共相学说文献通行（威克里夫—牛津实在论；与“个体的人”对举）；凭证 2026-11-09
+术语	9041	velle / nolle / non-velle	velle / nolle / non-velle	意愿/不意愿/不愿	kilvington	西方哲学史.中世纪哲学	2026-11-04	t-c2b860acb1e4a070	V	8918	主会话直译收口 de6bb4b1；凭证 2026-11-04
+术语	9167	wahmī / mawhūm	وهمي／موهوم	估量性的／被想象物（estimative/imagined；估量性科学）	arabic-islamic-phil-math	哲学传统.伊斯兰哲学	2026-11-08	t-bab05757c5340bd4	W	9039	译名裁定（estimative 直译）
+术语	9293	xing er shang / xing er xia	形而上／形而下	形而上／形而下（above forms／within forms）	zhu-xi 首译	哲学传统.中国哲学	2026-11-15	t-fe2db330cda3183d	X	9160	学界通行（《系辞》定名；汉字回译）；凭证 2026-11-15
+人名	323	ʿAbd al-Laṭīf al-Baghdādī	عبداللطيف البغدادي；Abd al-Latif（简形）	阿卜杜勒·拉蒂夫·巴格达迪	巴格达／伊斯兰哲学		theology-aristotle；语料回收（全目录）	p-5a4e4f91b7562fc6	A	309	1162–1231
+人名	495	Bhāviveka	Bhāvaviveka / Bhavyaviveka	清辨	古印度／中观派（自续派）		gorampa；语料回收（全目录）	p-9a38b9c83d864230	B	476	约500–578
+人名	990	Cordemoy, Géraud de / Géraud de Cordemoy	Géraud de Cordemoy；Cordemoy	热罗·德·科尔德穆瓦	法国／史学		语料回收（全目录）；leibniz-mind；descartes-works	p-f0865e5933210e2a	C	966	1626–1684
+人名	1079	Daniel Stoljar	斯图嘉 / 斯图加	丹尼尔·斯图尔加	澳大利亚		语料回收（全目录）	p-aa5ccc3d0f0d2407	D	1050	1967–
+人名	1092	Dashtakī, Ghiyāth al-Dīn Manṣur	Ghiyāth al-Dīn Dashtakī；Ghiyat-al-Din Dashtaki	吉亚斯丁·曼苏尔·达什塔基	波斯（设拉子）		arabic-islamic-mysticism；theology-aristotle	p-a7e8acc359abe4e1	D	1063	1462–1541
+人名	1352	Ernest Lepore	利珀尔 / 勒坡	厄尼·莱波雷	美国		语料回收（全目录）	p-6822300fc17d65df	E	1318	1950–
+人名	1503	Frances Kamm	弗朗西丝·默纳·卡姆 / F.M.卡姆	弗朗西丝·卡姆	美国		语料回收（全目录）；ethics-deontological	p-353c1c5e2bee0215	F	1464	—
+人名	2164	Ibn al-Haytham / Alhazen	Ibn al-Haytham / Alhazen	伊本·海赛姆（阿尔哈增）	阿拉伯		arabic-islamic-* 集群	p-168f7a6cb06fd404	I	2110	965–1039
+人名	2168	Ibn Gabirol / Solomon ibn Gabirol / Avicebron	Ibn Gabirol / Solomon ibn Gabirol / Avicebron	伊本·盖比鲁勒（所罗门·伊本·盖比鲁勒；拉丁通行名阿维斯布隆）	西班牙（马拉加）／犹太新柏拉图主义		arabic-islamic-* 集群；israeli	p-1acaf009d1648fbb	I	2114	c. 1021–c. 1058
+人名	2174	Ibn Rushd / Averroes	Ibn Rushd / Averroes	伊本·鲁世德（阿威罗伊）	西班牙／医学		arabic-islamic-* 集群	p-a162008ca971bb28	I	2120	1126–1198
+人名	2720	Leśniewski, Stanisław / Stanisław Leśniewski	Stanisław Leśniewski / 勒希涅夫斯基	斯坦尼斯瓦夫·莱斯涅夫斯基	波兰		lesniewski；lvov-warsaw；reism	p-3053df63d027e820	L	2651	1886–1939
+人名	3369	Novalis	Novalis / Friedrich von Hardenberg	诺瓦利斯	德国		schlegel	p-d190db8ffe540cd4	N	3290	1772–1801
+人名	3759	Qummī, Qāḍī Saʿīd	Saʿīd al-Qummī；Saʿīd Qummī	卡迪·赛义德·库米	波斯（库姆）		arabic-islamic-mysticism；theology-aristotle	p-44a9a788234c4440	Q	3665	1640–1696
+人名	3773	Rae Langton	兰腾 / 蓝腾	雷·兰顿	澳大利亚／英国		语料回收（全目录）	p-59400994e5a1b562	R	3674	1961–
+人名	4177	Shīrāzī, Quṭb al-Dīn	قطب الدين الشيرازي；古特布丁·设拉子（旧译）；库特卜丁·设拉子（旧形）	库特布丁·设拉子	波斯		arabic-islamic-mysticism；copernicus	p-061391412ee6c1ca	S	4074	1236–1311
+人名	4382	Stump, Eleonore	伊莲诺·斯特普 / 埃莱奥诺·斯坦普	埃利奥诺·斯顿普	美国		omnipresence	p-e2c9c76bab3dbc5c	S	4279	1947–
+人名	4657	van Norden, B.W.	万百安 / Bryan Van Norden	万百安	美国		zhu-xi	p-eded2da83804b526	V	4538	—
+人名	4689	Vidyānandin	विद्यानन्दिन् / Vidyānanda Pātrakesarisvāmin / विद्यानन्द	毗提耶难陀	古印度／耆那教		jaina-philosophy；jayaraasi	p-d869aca6723dd196	V	4571	约 9 世纪（约 850）
+人名	5085	al-Farghānī	الفرغاني；阿尔-法尔加尼（旧形）	法尔加尼	中亚（法拉干）／天文学		copernicus				c. 798–c. 870
+人名	5086	al-Battānī	البتاني；阿尔-巴塔尼（旧形）	巴塔尼	美索不达米亚（哈兰）／天文学		copernicus				c. 858–929

@@ -1,0 +1,81 @@
+类型	组	撞形	成员数	备注	表	行	键	原文/别名	译法	首现	域	日期	id	section	order	依据
+group	1	Erlebnis	2									
+member	1	Erlebnis	2		术语	2646	Erlebnis	Erlebnis	体验（狄尔泰/伽达默尔语境；亦作“亲历体验”）	gadamer-aesthetics	西方哲学史.现代哲学	2026-11-21	t-88c6b8ace14ee573	E	2608	学界惯例（伽达默尔《真理与方法》通行）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并
+member	1	Erlebnis	2		术语	4628	lived experience	Erlebnis	体验（亦作“生命体验”）	dilthey 首译	西方哲学史.现代哲学	2026-11-21	t-c7b3e9a39005bb1f	L	4555	学界通行（狄尔泰 Erlebnis；与“经验”Erfahrung 分用）；凭证 2026-11-09；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并
+group	2	Evidenz	2									
+member	2	Evidenz	2		术语	2738	evidence (Evidenz)	Evidenz	明证性（亦作“自明性”）	brentano-judgement 首译	西方哲学史.现代哲学	2026-11-21	t-67849f3510d7ca98	E	2700	学界惯例；布伦塔诺/现象学通行译法（亦作自明性，本词条取明证性）；凭证 2026-11-09；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并
+member	2	Evidenz	2		术语	2751	evidentness	Evidenz	明证性	dilthey 首译	西方哲学史.现代哲学	2026-11-21	t-e3f60f56ec032f7b	E	2713	学界惯例；现象学传统通行译名（知识之客观必然性所当定位者）；凭证 2026-11-11；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并
+group	3	Gehalt	2									
+member	3	Gehalt	2		术语	3236	Gehalt	Gehalt	内涵	landmann-kalischer	西方哲学史.现代哲学	2026-11-21	t-719aed92d0a8fe80	G	3188	学界惯例；艺术理论通行（作品内容义；与 form 形式相对）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并
+member	3	Gehalt	2		术语	3828	import	Gehalt	意蕴（阿多诺美学语境；与 Hegel Gehalt 意蕴一脉）	adorno	西方哲学史.现代哲学	2026-11-10	t-d942f64886578d87	I	3770	学界通行汉译（黑格尔/阿多诺美学中译通行）；凭证 2026-11-10
+group	4	Geschichtlichkeit	2									
+member	4	Geschichtlichkeit	2		术语	3323	Geschichtlichkeit	Geschichtlichkeit	历史性	yorck 首译	西方哲学史.现代哲学	2026-11-21	t-92a52022f5e1d921	G	3275	学界通行汉译（历史哲学与诠释学通行；约克为该词较早哲学使用者）；凭证 2026-11-11；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并
+member	4	Geschichtlichkeit	2		术语	3582	historicity	Geschichtlichkeit	历史性	yorck 首译	西方哲学史.现代哲学	2026-11-21	t-d162b869d725d469	H	3529	学界通行汉译（与德文键 Geschichtlichkeit 同词互指）；凭证 2026-11-11；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并
+group	5	Sittlichkeit	2									
+member	5	Sittlichkeit	2		术语	2698	Ethical Life	Sittlichkeit	伦理生活	hegel-social-political	西方哲学史.近代哲学	2026-11-21	t-f125e2cbbf4c784c	E	2660	学界通行汉译（Sittlichkeit；亦作“伦理”）；删亦作“伦理”（与他行主译撞形，2026-11-21 撞形处置）
+member	5	Sittlichkeit	2		术语	7738	Sittlichkeit	Sittlichkeit	伦理（黑格尔语境；亦作“伦理生活”）	语料回收		2026-11-26	t-2a7f92763e8c0ce5	S	7630	学界惯例（黑格尔译本通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“伦理”（ethics，阿尔茨海默病名词））；旧记“审定库精确查无”（凭证 2026-10-31）经 2026-11-26 界面复核作废
+group	6	Vergeschichtlichung	2									
+member	6	Vergeschichtlichung	2		术语	3583	historicization	Vergeschichtlichung	历史化	yorck 首译	西方哲学史.现代哲学	2026-11-21	t-6d0722ef662a5fce	H	3530	学界通行（历史哲学语境）；凭证 2026-11-11；撞形豁免 2026-11-21：德语 Vergeschichtlichung 同概念异语，不合并
+member	6	Vergeschichtlichung	2		术语	9046	Vergeschichtlichung	Vergeschichtlichung	历史化	yorck 首译	西方哲学史.现代哲学	2026-11-21	t-5697926da6700a22	V	8923	B 档（与英文键 historicization 同词互指）；凭证 2026-11-11；撞形豁免 2026-11-21：德语 Vergeschichtlichung 同概念异语，不合并
+group	7	dictum	2									
+member	7	dictum	2		术语	2157	dictum	dictum	所述	buridan 首译	西方哲学史.中世纪哲学	2026-11-08	t-ec4ea1443cd03ad5	D	2124	学界通行译名（中世纪逻辑与哲学研究文献）；凭证 2026-11-08
+member	7	dictum	2		术语	2158	dictum (Abelard)	dictum	所言（阿伯拉尔）	首现（abelard）	西方哲学史.中世纪哲学	2026-10-29	t-97ca8ca5bd98e435	D	2125	学界惯例（语言哲学与中世纪哲学文献通行译法）；termonline-standard 查无直接对应，凭证 2026-10-29
+group	8	sophisma	2									
+member	8	sophisma	2		术语	7872	sophism(sophisma)	sophisma	诡辩句	richard-sophister	西方哲学史.中世纪哲学	2026-11-21	t-e8f3ca0dd5c61103	S	7764	SUMMARY 既有 sophismata=诡辩 的单数派生；学界惯例（中世纪逻辑）；旧键“sophisma-sentence”并入（2026-11-21 逐行研判；旧键首现：peter-spain）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 sophism（sophisma）
+member	8	sophisma	2		术语	7873	sophisma/sophismata	sophisma/sophismata	诡辩题	kilvington	西方哲学史.中世纪哲学	2026-11-21	t-1c5cf69029ef21f6	S	7765	主会话直译收口 de6bb4b1；凭证 2026-11-04；旧键“sophismata”并入（2026-11-21 逐行研判；旧键首现：obligationes 首译）
+group	9	θεωρία	2									
+member	9	θεωρία	2		术语	6447	praxis / theôria / lexis	πρᾶξις / θεωρία / λέξις	讲授次第／要义通观／文辞疏解（首现各括注原文）	olympiodorus	西方哲学史.古代哲学	2026-11-08	t-85726c48da6bab31	P	6354	亚历山大里亚注疏体三分的描述性译法（术语学界无统一汉译，Viano/Tarrant 英译作 class/overview/close reading）；凭证 2026-11-08
+member	9	θεωρία	2		术语	8557	theōria	θεωρία	静观（亦作“沉思”）	语料回收		2026-11-26	t-2f6cbefd5bdf02fa	T	8444	学界惯例（希腊哲学术语）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条）
+group	10	πρόοδος	2									
+member	10	πρόοδος	2		术语	5194	monē / proodos / epistrophē	μονή / πρόοδος / ἐπιστροφή	静驻／流出／回返	john-italos	西方哲学史.中世纪哲学	2026-11-26	t-47e761672b34e0d9	M	5116	新柏拉图主义三重运动通行译法（普罗提诺）；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条）
+member	10	πρόοδος	2		术语	6637	prohodos	πρόοδος	流溢（进程）	neoplatonism	西方哲学史.古代哲学	2026-11-21	t-c99847b693539958	P	6544	学界惯例；新柏拉图主义研究通行（与 epistrophe 对举）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并
+group	11	अधर्म	2									
+member	11	अधर्म	2		术语	256	adharma	अधर्म	非功德	early-modern-india	哲学传统.印度哲学	2026-11-21	t-f4a1dcd30704a1a3	A	238	同上对举（demerit）；凭证 2026-11-11；旧键“adharma(胜论业报义)”并入（2026-11-21 撞形残余并键）
+member	11	अधर्म	2		术语	257	adharma(静止媒介)	अधर्म	静止之媒介	jaina-philosophy	哲学传统.印度哲学	2026-11-21	t-5bdf877343c47334	A	239	耆那教实体义（同上）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 adharma（静止媒介）
+group	12	अभाव	2									
+member	12	अभाव	2		术语	132	abhāva	अभाव	无体量	jayaraasi	哲学传统.印度哲学	2026-11-07	t-7823b589bfec21a3	A	114	因明传统译名（依缺席之否定证）
+member	12	अभाव	2		术语	133	abhāva(胜论句义)	अभाव	非存在（无）	early-modern-india 首译	哲学传统.印度哲学	2026-11-21	t-f1d4b1b9d908fe76	A	115	胜论第七句义义译（玄奘句义通例；与 jayaraasi abhāva=无体量〔因明否定证义〕同键多义分工）；凭证 2026-11-10；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 abhāva（胜论句义）；撞形豁免 2026-11-21：与阿拉伯语 al-lays 同概念异语（非存在），不合并
+group	13	कर्म	2									
+member	13	कर्म	2		术语	4320	karma	कर्म	业	语料回收（specs/050 候选池）		2026-11-26	t-6d4b9ee62028b809	K	4252	其他术语库“中华思想文化术语传播工程”作“业”（Karma，哲学；非审定公布库，2026-11-26 界面复核）；审定公布库无；原文列取证：wisdomlib（Monier-Williams／佛学辞典聚合）条目页显式配对 https://www.wisdomlib.org/definition/karma（2026-11-20 查）；旧键“karma(佛教业报义)”并入（2026-11-21 撞形残余并键；旧键首现：yogacara 首译）
+member	13	कर्म	2		术语	4321	karma(胜论句义)	कर्म	运动（业）	early-modern-india	哲学传统.印度哲学	2026-11-21	t-f9aa85a8e1d686cb	K	4253	胜论第三句义传统译“业”（《胜宗十句义论》），此处指运动/动作，随文括注；与佛教业报义同键多义分工；凭证 2026-11-10；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 karma（胜论句义）；撞形豁免 2026-11-21：胜论句义 karma＝运动，与希腊 kinêsis 同概念异语，不合并
+group	14	गुण	2									
+member	14	गुण	2		术语	3435	guṇa	गुण	性质（德）	early-modern-india 首译	哲学传统.印度哲学	2026-11-21	t-625360c8aec205c8	G	3387	胜论句义传统译“德”（玄奘《胜宗十句义论》），正文取“性质”便于通读；认识论另义见 guṇa（认识论善德义）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并
+member	14	गुण	2		术语	3436	guṇa(认识论善德义)	गुण	善德	early-modern-india	哲学传统.印度哲学	2026-11-21	t-85d17f5ca161f51e	G	3388	新正理因果认识论义译（truth-conducive factor；与 doṣa 过失对举）；凭证 2026-11-10；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 guṇa（认识论善德义）
+group	15	धर्म	3									
+member	15	धर्म	3		术语	2124	dharma / dharmas	धर्म	法（佛教语境；亦作“达摩”）	语料回收		2026-11-26	t-17259d7e9473ac99	D	2091	学界惯例（佛典译语）；审定库无佛学“法”条目（精确匹配命中的“法”为档案学 fa、“法律”为放射医学；“达摩” 0 条；2026-11-26 界面复核）；异形键 dharmas 并入（2026-11-25）
+member	15	धर्म	3		术语	2125	dharma(胜论性质)	धर्म	功德	early-modern-india	哲学传统.印度哲学	2026-11-21	t-cdcd28628ebea327	D	2092	胜论八种自我所依性质之一（merit；与 adharma 非功德对举）；凭证 2026-11-11；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 dharma（胜论性质）
+member	15	धर्म	3		术语	2126	dharma(运动媒介)	धर्म	运动之媒介	jaina-philosophy	哲学传统.印度哲学	2026-11-21	t-280cb07e66242857	D	2093	耆那教实体义（勿与“法”相混；随文括注原词）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 dharma（运动媒介）
+group	16	पुद्गल	2									
+member	16	पुद्गल	2		术语	6764	pudgala(佛教补特伽罗义)	पुद्गल	补特伽罗（人我）	yogacara 首译	哲学传统.印度哲学	2026-11-21	t-abbaa52e19207ff9	P	6671	汉传佛典千年通行音译；2026-11-13 键加括注消同键异义并补原文；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 pudgala（佛教补特伽罗义）；撞形豁免 2026-11-21：同语异义：佛教补特伽罗与耆那教物质，键已加括注分列，不合并
+member	16	पुद्गल	2		术语	6765	pudgala(耆那教物质义)	पुद्गल	补特伽罗（耆那教物质）	jaina-philosophy	哲学传统.印度哲学	2026-11-21	t-f99496cf09371350	P	6672	耆那教“物质”义（勿与佛教补特伽罗“人我”相混；随文括注原词）；2026-11-13 键加括注消同键异义；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 pudgala（耆那教物质义）；撞形改定 2026-11-21：耆那教物质实体音译；质料归 matter；撞形豁免 2026-11-21：同语异义：耆那教物质与佛教补特伽罗（人我），键已加括注分列，不合并
+group	17	प्रत्यक्ष	2									
+member	17	प्रत्यक्ष	2		术语	6442	pratyakṣa	प्रत्यक्ष	现量（印度量论）	语料回收		2026-11-26	t-c215899818eb37f8	P	6349	学界惯例（印度量论通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条）；审定库精确查无（凭证 2026-10-31）
+member	17	प्रत्यक्ष	2		术语	6443	pratyakṣa(感官知觉义)	प्रत्यक्ष	知觉（现量）	jayaraasi	哲学传统.印度哲学	2026-11-21	t-bbf47a02356787bf	P	6350	j/jayaraasi 体例：作量目/认知凭据者作“现量”，作感官知觉活动者作“知觉”，随文括注原词；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 pratyakṣa（感官知觉义）；撞形豁免 2026-11-21：与 perception 同概念异语（现量），不合并
+group	18	प्रमाण	2									
+member	18	प्रमाण	2		术语	6428	pramāṇa	प्रमाण	量（认识手段）	gelukpa	哲学传统.中国哲学	2026-11-21	t-4318bf5f06dae398	P	6335	学界惯例；因明学通行译名；撞形改定 2026-11-21：量论归 pramāṇavāda；pramāṇa 取量；撞形豁免 2026-11-21：梵语量（认识手段）与阿拉伯语 maqādīr／quantity 同形异语，不合并
+member	18	प्रमाण	2		术语	6429	pramāṇa(认知凭据义)	प्रमाण	认知凭据	jayaraasi	哲学传统.印度哲学	2026-11-21	t-4ee892c172662f28	P	6336	因明学“量”之散文义；j/jayaraasi 全文作“认知凭据”并括注“量”，与表内 pramāṇa=量论（学科义）分工；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 pramāṇa（认知凭据义）
+group	19	मीमांसा	2									
+member	19	मीमांसा	2		术语	5074	Mīmāṃsā	मीमांसा	弥曼差（亦作“弥曼沙”）	语料回收		2026-11-26	t-2af2aecfef71be96	M	4996	学界惯例（印度哲学派名）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条）；审定库精确查无（凭证 2026-10-31）
+member	19	मीमांसा	2		术语	5075	Mīmāṃsā / Pūrva Mīmāṃsā	मीमांसा / पूर्वमीमांसा	弥曼差／前弥曼差	kumaarila	哲学传统.印度哲学	2026-11-05	t-906342d16677610d	M	4997	印度哲学史学界通行（汉译佛典传统译名）
+group	20	शब्द	2									
+member	20	शब्द	2		术语	7290	śabda	शब्द	证言（亦作“声量/圣言量”）	early-modern-india	哲学传统.印度哲学	2026-11-21	t-3629d709f1f13396	S	7182	因明传统译名（testimony；亦作“圣言量”）；凭证 2026-11-10；正文取“证言”（testimony，全库通行），因明旧译“声量”备查（校 2026-11-11）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；FLAG 裁定 2026-11-21：认识论义证言（testimony）与 śabda／āgama＝声量 量论义分行，维持（维持现译）
+member	20	शब्द	2		术语	7291	śabda / āgama	शब्द / आगम	声量／圣典量	jayaraasi	哲学传统.印度哲学	2026-11-07	t-9f49f0aef73aaa59	S	7183	因明“声量”与“圣言量”传统译名
+group	21	ἐπιστροφή	2									
+member	21	ἐπιστροφή	2		术语	2617	epistrophe	ἐπιστροφή	回返	neoplatonism	西方哲学史.古代哲学	2026-11-21	t-6f27f272dae2d0c0	E	2579	学界惯例；新柏拉图主义研究通行（与 prohodos 对举）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并
+member	21	ἐπιστροφή	2		术语	5194	monē / proodos / epistrophē	μονή / πρόοδος / ἐπιστροφή	静驻／流出／回返	john-italos	西方哲学史.中世纪哲学	2026-11-26	t-47e761672b34e0d9	M	5116	新柏拉图主义三重运动通行译法（普罗提诺）；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条）
+group	22	—	12214	检测口径把无原文行并入 —，非真撞形								
+group	23	六藝	2									
+member	23	六藝	2		术语	4625	Liu yi / Liu jing	六藝/六經	六艺/六经	chinese-phil-science	哲学传统.中国哲学	2026-11-07	t-129414f22e6c3f37	L	4552	学界通行；凭证 2026-11-07；审定名词库（termonline-all·中国古代史名词 2.366，2022）作“六艺”，与本行前半一致；“六经”为并列表述（凭证 termonline-b7-2026-11-24.tsv）
+member	23	六藝	2		术语	7750	Six Arts	六藝	六艺	japanese-aesthetics	哲学传统.日本哲学	2026-11-28	t-bc353ca178625791	S	7642	学界惯例（中国先秦教育术语，学界通行）；凭证 2026-11-28
+group	24	名主	2									
+member	24	名主	2		术语	5386	myōshu	名主	名主	kokugaku-school	哲学传统.日本哲学	2026-11-28	t-3ee53b46170ca393	M	5308	日本近世村政；学界通行
+member	24	名主	2		术语	5411	nanushi	名主	村长	kokugaku-school	哲学传统.日本哲学	2026-11-28	t-3f942e2444e9ef1c	N	5328	日本近世村政（源文括注 village headman）；学界通行
+group	25	道	2									
+member	25	道	2		术语	1879	Dao	道	道	语料回收（中文哲学词条群）		2026-10-30	t-b1d428b0d91802b8	D	1846	学界惯例（拼音与汉字对应）；审定命中为跨学科同名不采（凭证 2026-10-30）
+member	25	道	2		术语	5054	michi	道	道（古道）	kokugaku-school	哲学传统.日本哲学	2026-11-28	t-f40cff51cfdaf5ee	M	4976	学界通行；日本思想语境
+group	26	金閣寺	2									
+member	26	金閣寺	2		术语	4363	Kinkakuji	金閣寺	金阁寺	japanese-aesthetics	哲学传统.日本哲学	2026-11-28	t-fef204dc2e9365d4	K	4295	学界惯例（京都寺院通行汉名）；凭证 2026-11-28
+member	26	金閣寺	2		术语	8529	The Temple of the Golden Pavilion	金閣寺（三島由紀夫）	《金阁寺》	japanese-aesthetics	哲学传统.日本哲学	2026-11-28	t-36b47a21ee109b3a	T	8416	学界惯例（三岛由纪夫小说，通行汉译书名）；凭证 2026-11-28
+group	27	鬼神	2									
+member	27	鬼神	2		术语	3428	gui-shen	鬼神	鬼神（ghosts and spirits 鬼神）	zhu-xi 首译	哲学传统.中国哲学	2026-11-21	t-0ac178ffe871ec86	G	3380	学界通行；汉字回译；凭证 2026-11-15；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并
+member	27	鬼神	2		术语	4366	kishin	鬼神	鬼神（平田学派：有意志与力量的灵）	kokugaku-school	哲学传统.日本哲学	2026-11-21	t-0fbb2a25f42cc532	K	4298	主会话直译收口 c54a7fa4；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并

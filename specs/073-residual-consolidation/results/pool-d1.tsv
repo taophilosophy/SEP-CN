@@ -1,0 +1,53 @@
+序号	表	行	键	原文/别名	译法	首现	域	子类	语境证	域证	译法证	结论	动作	备注
+1	术语	711	autexousion	autexousion / autoexousy	自主能力（autexousion）	cambridge-platonists 补登	西方哲学史.近代哲学	V	同首现 cambridge-platonists（SEP 同段并用 autexousion 与 autoexousy）	同域：西方哲学史.近代哲学	同一译法“自主能力”，括注主形	并键	维持（已合并，无写库）	原文列二形为同文异形，非二义
+2	术语	775	ʿamalī / naẓarī	عملی／نظری	应用的／理论的（法拉比数学之分）	arabic-islamic-phil-math	哲学传统.伊斯兰哲学	P	同首现 arabic-islamic-phil-math（法拉比数学二分）	同域：哲学传统.伊斯兰哲学	译法并列“应用的／理论的”	并键	维持（已合并，无写库）	成对对举，按语境分流
+3	术语	1082	Cārvāka / Lokāyata	चार्वाक / लोकायत	顺世论	jayaraasi	哲学传统.印度哲学	V	同首现 jayaraasi（同一学派二名）	同域：哲学传统.印度哲学	同一译法“顺世论”	并键	维持（已合并，无写库）	Cārvāka 与 Lokāyata 为同一唯物论派异名
+4	术语	1218	Chunqiu	春秋 / Spring and Autumn Annals	《春秋》	术语会话种子（ADR-0011）		V	术语会话种子＋058 语料（汉名与英译别称）	域未定（首现为语料／种子）	同一译法《春秋》	并键	维持（已合并，无写库）	Spring and Autumn Annals 为英译别称，非第二义
+5	术语	1287	clinamen (swerve)	clinamen / παρέγκλισις	偏斜	epicurus	西方哲学史.古代哲学	V	同首现 epicurus（拉丁 clinamen／希腊 παρέγκλισις 同指）	同域：西方哲学史.古代哲学	同一译法“偏斜”	并键	维持（已合并，无写库）	同概念异语
+6	术语	1734	correct / incorrect conventional	yang dag pa’i kun rdzob / log pa’i kun rdzob	正世俗／倒世俗	epistemology-language-tibetan	哲学传统.中国哲学	P	同首现 epistemology-language-tibetan（藏传中观二谛一对）	同域：哲学传统.中国哲学	译法并列“正世俗／倒世俗”	并键	维持（已合并，无写库）	成对术语；042 既有 FLAG 裁定维持
+7	术语	2014	definiens / definiendum / definitional basis	definiens / definiendum	能表（定义项）／所表（被定义项）／表基（定义基处）	epistemology-language-tibetan	哲学传统.中国哲学	P	同首现 epistemology-language-tibetan（藏传量论三项成套）	同域：哲学传统.中国哲学	译法并列“能表／所表／表基”	并键	维持（已合并，无写库）	原文列仅二形（表基无藏文转写），键三项为成套登记
+8	术语	2667	esse essentiae / esse in effectu	esse essentiae / esse in effectu	本质之存在／效果中的存在	首现（simon-faversham）	西方哲学史.中世纪哲学	P	同首现 simon-faversham（阿维森纳本质／效果存在对举）	同域：西方哲学史.中世纪哲学	译法并列“本质之存在／效果中的存在”	并键	维持（已合并，无写库）	同域对举
+9	术语	3619	hongaku / honkyō	本学 / 本教	本学/本教（大国隆正）	kokugaku-school	哲学传统.日本哲学	P	同首现 kokugaku-school（大国隆正本学／本教二概念）	同域：哲学传统.日本哲学	译法并列“本学/本教”	并键	维持（已合并，无写库）	同域对举
+10	术语	3691	hwalgu/sagu	活句 / 死句	活句/死句	korean-buddhism	哲学传统.韩国哲学	P	同首现 korean-buddhism（禅林话头活句／死句一对）	同域：哲学传统.韩国哲学	译法并列“活句/死句”	并键	维持（已合并，无写库）	成对术语
+11	术语	3847	incipit/desinit	incipit/desinit	开始存在／停止存在	语料回收（marsilius-inghen 首译）	西方哲学史.中世纪哲学	P	语料回收（marsilius-inghen 首译；中世纪逻辑起止一对）	同域：西方哲学史.中世纪哲学	译法并列“开始存在／停止存在”	并键	维持（已合并，无写库）	同域对举
+12	术语	4480	latitudo / longitudo	latitudo / longitudo	纬度／经度（强度／延展）	nicole-oresme	西方哲学史.中世纪哲学	P	同首现 nicole-oresme（奥雷斯姆坐标二轴）	同域：西方哲学史.中世纪哲学	译法并列“纬度／经度（强度／延展）”	并键	维持（已合并，无写库）	成对术语
+13	术语	4591	Liji	禮記 / Book of Rites	《礼记》	han-dynasty	哲学传统.中国哲学	V	同首现 han-dynasty（汉名与英译别称）	同域：哲学传统.中国哲学	同一译法《礼记》	并键	维持（已合并，无写库）	Book of Rites 为英译别称
+14	术语	4625	Liu yi / Liu jing	六藝/六經	六艺/六经	chinese-phil-science	哲学传统.中国哲学	P	同首现 chinese-phil-science（六艺／六经并称）	同域：哲学传统.中国哲学	译法并列“六艺/六经”	并键	维持（已合并，无写库）	缺域证（同域），按 7.1 并键；两名为并称而非全同，D3 组 23 另判与 Six Arts 关系
+15	术语	5075	Mīmāṃsā / Pūrva Mīmāṃsā	मीमांसा / पूर्वमीमांसा	弥曼差／前弥曼差	kumaarila	哲学传统.印度哲学	V	同首现 kumaarila（Mīmāṃsā 与 Pūrva Mīmāṃsā 同派全称/简称）	同域：哲学传统.印度哲学	译法并列“弥曼差／前弥曼差”	并键	维持（已合并，无写库）	D3 组 19：重复行 Mīmāṃsā（L5074）并入本行
+16	术语	5194	monē / proodos / epistrophē	μονή / πρόοδος / ἐπιστροφή	静驻／流出／回返	john-italos	西方哲学史.中世纪哲学	P	同首现 john-italos（新柏拉图三重运动成套）	同域：西方哲学史.中世纪哲学	译法并列“静驻／流出／回返”	并键	维持（已合并，无写库）	成套术语；与单词条 epistrophe／prohodos 并存见 D3
+17	术语	5958	paradeigma / homoiotes	παράδειγμα / ὁμοιότης	例证论证（paradeigma）／例似论证（homoiotes）	reasoning-analogy	科学、逻辑与数学.逻辑学与逻辑哲学	P	同首现 reasoning-analogy（亚里士多德修辞二论证对举）	同域：科学、逻辑与数学.逻辑学与逻辑哲学	译法并列“例证论证／例似论证”	并键	维持（已合并，无写库）	同域对举
+18	术语	6232	physiologos / physiologoi	φυσιολόγος / φυσιολόγοι	论自然者（前苏格拉底自然哲学家）	alcmaeon	西方哲学史.古代哲学	V	同首现 alcmaeon（单数／复数同指）	同域：西方哲学史.古代哲学	同一译法“论自然者”	并键	维持（已合并，无写库）	单复数异形
+19	术语	6380	potentia dei absoluta / ordinata	potentia dei absoluta / ordinata	上帝绝对能力/有序能力	kilvington	西方哲学史.中世纪哲学	P	同首现 kilvington（上帝绝对／有序能力对举）	同域：西方哲学史.中世纪哲学	译法并列“绝对能力/有序能力”	并键	维持（已合并，无写库）	同域对举
+20	术语	6447	praxis / theôria / lexis	πρᾶξις / θεωρία / λέξις	讲授次第／要义通观／文辞疏解（首现各括注原文）	olympiodorus	西方哲学史.古代哲学	P	同首现 olympiodorus（亚历山大里亚注疏体三分）	同域：西方哲学史.古代哲学	译法并列三项	并键	维持（已合并，无写库）	成套术语；与 praxis／theōria 单词条并存见 D3 组 9／10
+21	术语	6898	radical evil	radix / Hang zum Bösen	根本恶（亦作“根本的恶”）	evil-kinds-origins	价值理论.元伦理学	V	同首现 evil-kinds-origins（同段并见 Hang zum Bösen 与 radix）	同域：价值理论.元伦理学	同一译法“根本恶”（亦作“根本的恶”）	并键	维持（已合并，无写库）	radix 为词根注记、Hang zum Bösen 为倾向表述，均非第二义；propensity to evil 单列与否留 Z 复评
+22	术语	7291	śabda / āgama	शब्द / आगम	声量／圣典量	jayaraasi	哲学传统.印度哲学	P	同首现 jayaraasi（声量／圣典量对举）	同域：哲学传统.印度哲学	译法并列“声量／圣典量”	并键	维持（已合并，无写库）	与 śabda（L7290）单词条并存见 D3 组 20
+23	术语	7420	scientia necessaria / ad utrumlibet	scientia necessaria / ad utrumlibet	必然知识/两可知识	kilvington	西方哲学史.中世纪哲学	P	同首现 kilvington（必然／两可知识对举）	同域：西方哲学史.中世纪哲学	译法并列“必然知识/两可知识”	并键	维持（已合并，无写库）	同域对举
+24	术语	7692	significatum totale / significatum adaequatum	significatum totale / significatum adaequatum	总体意谓／充分意谓	nicole-oresme	西方哲学史.中世纪哲学	P	同首现 nicole-oresme（总体／充分意谓对举）	同域：西方哲学史.中世纪哲学	译法并列“总体意谓／充分意谓”	并键	维持（已合并，无写库）	同域对举
+25	术语	7873	sophisma/sophismata	sophisma/sophismata	诡辩题	kilvington	西方哲学史.中世纪哲学	V	同首现 kilvington（sophisma／sophismata 单复数）	同域：西方哲学史.中世纪哲学	同一译法“诡辩题”	并键	维持（已合并，无写库）	与 sophism(sophisma) 并存见 D3 组 8
+26	术语	8001	stare decisis / ratio decidendi	stare decisis / ratio decidendi	遵循先例（stare decisis）／判决理由（ratio decidendi）	reasoning-analogy	科学、逻辑与数学.逻辑学与逻辑哲学	P	同首现 reasoning-analogy（判例法二概念对举）	同域：科学、逻辑与数学.逻辑学与逻辑哲学（首现锚点）	译法并列“遵循先例／判决理由”	并键	维持（已合并，无写库）	实际属法哲学；首现锚点可疑，记 D7 留项
+27	术语	8277	syncategorematica / synsemantica	syncategorematica / synsemantica	非范畴词／伴语义词（保留拉丁，首现括注）	reism	科学、逻辑与数学.逻辑学与逻辑哲学	V	同首现 reism（拉丁／希腊化二名）	同域：科学、逻辑与数学.逻辑学与逻辑哲学	译法并列“非范畴词／伴语义词”	并键	维持（已合并，无写库）	同概念异名
+28	术语	8858	ulūhiyya / ilāhiyya	ألوهية / إلهية	神性	ibn-taymiyya	哲学传统.伊斯兰哲学	V	同首现 ibn-taymiyya（阿拉伯语二形同指神性）	同域：哲学传统.伊斯兰哲学	同一译法“神性”	并键	维持（已合并，无写库）	042 既有撞形豁免（与 divine nature）
+29	术语	8940	universal-man	homo communis / homo universalis	共相之人	首译（sharpe）	西方哲学史.中世纪哲学	V	同首现 sharpe（拉丁二形同指共相之人）	同域：西方哲学史.中世纪哲学	同一译法“共相之人”	并键	维持（已合并，无写库）	同概念异形
+30	术语	9041	velle / nolle / non-velle	velle / nolle / non-velle	意愿/不意愿/不愿	kilvington	西方哲学史.中世纪哲学	P	同首现 kilvington（意志三态成套）	同域：西方哲学史.中世纪哲学	译法并列“意愿/不意愿/不愿”	并键	维持（已合并，无写库）	成套术语
+31	术语	9167	wahmī / mawhūm	وهمي／موهوم	估量性的／被想象物（estimative/imagined；估量性科学）	arabic-islamic-phil-math	哲学传统.伊斯兰哲学	P	同首现 arabic-islamic-phil-math（估量性／被想象物对举）	同域：哲学传统.伊斯兰哲学	译法并列“估量性的／被想象物”	并键	维持（已合并，无写库）	同域对举
+32	术语	9293	xing er shang / xing er xia	形而上／形而下	形而上／形而下（above forms／within forms）	zhu-xi 首译	哲学传统.中国哲学	P	同首现 zhu-xi（形上／形下对举）	同域：哲学传统.中国哲学	译法并列“形而上／形而下”	并键	维持（已合并，无写库）	成对术语
+33	人名	323	ʿAbd al-Laṭīf al-Baghdādī	عبداللطيف البغدادي；Abd al-Latif（简形）	阿卜杜勒·拉蒂夫·巴格达迪	巴格达／伊斯兰哲学		N	同一人物（首现：巴格达／伊斯兰哲学）	人名表（T050 已裁 B：人名无概念层）	同一译名，拉丁简形为别名	并键	维持（已合并，无写库）	阿拉伯本名＋拉丁简形
+34	人名	495	Bhāviveka	Bhāvaviveka / Bhavyaviveka	清辨	古印度／中观派（自续派）		N	同一人物（古印度／中观派）	人名表（T050 已裁 B）	同一译名“清辨”	并键	维持（已合并，无写库）	梵文拼写变体
+35	人名	990	Cordemoy, Géraud de / Géraud de Cordemoy	Géraud de Cordemoy；Cordemoy	热罗·德·科尔德穆瓦	法国／史学		N	同一人物（法国／史学）	人名表（T050 已裁 B）	同一译名	并键	维持（已合并，无写库）	姓名倒序二形
+36	人名	1079	Daniel Stoljar	斯图嘉 / 斯图加	丹尼尔·斯图尔加	澳大利亚		N	同一人物（澳大利亚）	人名表（T050 已裁 B）	同一译名“丹尼尔·斯图尔加”	并键	维持（已合并，无写库）	别名二形为旧译异写
+37	人名	1092	Dashtakī, Ghiyāth al-Dīn Manṣur	Ghiyāth al-Dīn Dashtakī；Ghiyat-al-Din Dashtaki	吉亚斯丁·曼苏尔·达什塔基	波斯（设拉子）		N	同一人物（波斯／设拉子）	人名表（T050 已裁 B）	同一译名	并键	维持（已合并，无写库）	转写变体
+38	人名	1352	Ernest Lepore	利珀尔 / 勒坡	厄尼·莱波雷	美国		N	同一人物（美国）	人名表（T050 已裁 B）	同一译名“厄尼·莱波雷”	并键	维持（已合并，无写库）	别名二形为旧译异写
+39	人名	1503	Frances Kamm	弗朗西丝·默纳·卡姆 / F.M.卡姆	弗朗西丝·卡姆	美国		N	同一人物（美国）	人名表（T050 已裁 B）	同一译名“弗朗西丝·卡姆”，简名为别名	并键	维持（已合并，无写库）	全名＋简名
+40	人名	2164	Ibn al-Haytham / Alhazen	Ibn al-Haytham / Alhazen	伊本·海赛姆（阿尔哈增）	阿拉伯		N	同一人物（阿拉伯）	人名表（T050 已裁 B）	同一译名“伊本·海赛姆（阿尔哈增）”	并键	维持（已合并，无写库）	本名＋拉丁通行名
+41	人名	2168	Ibn Gabirol / Solomon ibn Gabirol / Avicebron	Ibn Gabirol / Solomon ibn Gabirol / Avicebron	伊本·盖比鲁勒（所罗门·伊本·盖比鲁勒；拉丁通行名阿维斯布隆）	西班牙（马拉加）／犹太新柏拉图主义		N	同一人物（西班牙／犹太新柏拉图主义）	人名表（T050 已裁 B）	同一译名，括注拉丁通行名	并键	维持（已合并，无写库）	本名＋全名＋拉丁名
+42	人名	2174	Ibn Rushd / Averroes	Ibn Rushd / Averroes	伊本·鲁世德（阿威罗伊）	西班牙／医学		N	同一人物（西班牙／医学）	人名表（T050 已裁 B）	同一译名“伊本·鲁世德（阿威罗伊）”	并键	维持（已合并，无写库）	本名＋拉丁通行名
+43	人名	2720	Leśniewski, Stanisław / Stanisław Leśniewski	Stanisław Leśniewski / 勒希涅夫斯基	斯坦尼斯瓦夫·莱斯涅夫斯基	波兰		N	同一人物（波兰）	人名表（T050 已裁 B）	同一译名“斯坦尼斯瓦夫·莱斯涅夫斯基”	并键	维持（已合并，无写库）	姓名倒序二形
+44	人名	3369	Novalis	Novalis / Friedrich von Hardenberg	诺瓦利斯	德国		N	同一人物（德国）	人名表（T050 已裁 B）	同一译名“诺瓦利斯”	并键	维持（已合并，无写库）	笔名＋本名
+45	人名	3759	Qummī, Qāḍī Saʿīd	Saʿīd al-Qummī；Saʿīd Qummī	卡迪·赛义德·库米	波斯（库姆）		N	同一人物（波斯／库姆）	人名表（T050 已裁 B）	同一译名“卡迪·赛义德·库米”	并键	维持（已合并，无写库）	转写变体
+46	人名	3773	Rae Langton	兰腾 / 蓝腾	雷·兰顿	澳大利亚／英国		N	同一人物（澳大利亚／英国）	人名表（T050 已裁 B）	同一译名“雷·兰顿”	并键	维持（已合并，无写库）	别名二形为旧译异写
+47	人名	4178	Shīrāzī, Quṭb al-Dīn	قطب الدين الشيرازي；古特布丁·设拉子（旧译）；库特卜丁·设拉子（旧形）	库特布丁·设拉子	波斯		N	同一人物（波斯）	人名表（T050 已裁 B）	同一译名“库特布丁·设拉子”	并键	维持（已合并，无写库）	阿拉伯本名＋旧译／旧形
+48	人名	4383	Stump, Eleonore	伊莲诺·斯特普 / 埃莱奥诺·斯坦普	埃利奥诺·斯顿普	美国		N	同一人物（美国）	人名表（T050 已裁 B）	同一译名“埃利奥诺·斯顿普”	并键	维持（已合并，无写库）	别名二形为旧译异写
+49	人名	4657	van Norden, B.W.	万百安 / Bryan Van Norden	万百安	美国		N	同一人物（美国）	人名表（T050 已裁 B）	同一译名“万百安”	并键	维持（已合并，无写库）	汉名＋英文名
+50	人名	4690	Vidyānandin	विद्यानन्दिन् / Vidyānanda Pātrakesarisvāmin / विद्यानन्द	毗提耶难陀	古印度／耆那教		N	同一人物（古印度／耆那教）	人名表（T050 已裁 B）	同一译名“毗提耶难陀”	并键	维持（已合并，无写库）	梵文三名同指
+51	人名	5085	al-Farghānī	الفرغاني；阿尔-法尔加尼（旧形）	法尔加尼	中亚（法拉干）／天文学		N	同一人物（中亚／天文学）	人名表（T050 已裁 B）	同一译名“法尔加尼”	并键	维持（已合并，无写库）	阿拉伯本名＋旧形
+52	人名	5086	al-Battānī	البتاني；阿尔-巴塔尼（旧形）	巴塔尼	美索不达米亚（哈兰）／天文学		N	同一人物（美索不达米亚／天文学）	人名表（T050 已裁 B）	同一译法“巴塔尼”	并键	维持（已合并，无写库）	阿拉伯本名＋旧形

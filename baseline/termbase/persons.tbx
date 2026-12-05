@@ -26650,13 +26650,14 @@
         <langSec xml:lang="en"><termSec><term>Gauss, Carl Friedrich</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>卡尔·弗里德里希·高斯</term></termSec></langSec>
       </conceptEntry>
-      <conceptEntry id="p-8face88395af7521">
-        <descrip type="key">Gautama（正理）</descrip>
+      <conceptEntry id="p-d3231eb7f821b144">
+        <descrip type="key">Gautama(正理)</descrip>
+        <descrip type="formerId">p-8face88395af7521</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
         <descrip type="source">梵音自拟（《逻辑经》作者；与悉达多·乔达摩、因陀罗菩提·乔答摩分立）</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-08</descrip>
+        <descrip type="date">2026-12-05</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">ren-ming</descrip>
         <descrip type="section">G</descrip>
@@ -33281,13 +33282,14 @@
         <langSec xml:lang="en"><termSec><term>Hintikka, Jaakko</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>欣蒂卡（亦作 Hintikka；芬兰逻辑学家）</term></termSec></langSec>
       </conceptEntry>
-      <conceptEntry id="p-bede218c07b827f6">
-        <descrip type="key">Hipparchus（毕达哥拉斯派）</descrip>
+      <conceptEntry id="p-522cf1e5f4aef04c">
+        <descrip type="key">Hipparchus(毕达哥拉斯派)</descrip>
+        <descrip type="formerId">p-bede218c07b827f6</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
         <descrip type="source">本词条首译（吕西斯书信受信人；与天文学家希帕恰斯 Hipparchus of Nicaea 异人分立）；凭证 2026-11-12</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-12</descrip>
+        <descrip type="date">2026-12-05</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">ren-ming</descrip>
         <descrip type="section">H</descrip>
@@ -65859,13 +65861,14 @@
         <langSec xml:lang="en"><termSec><term>Salwicki, Andrzej</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>Andrzej Salwicki（无通行汉名，保留英文原名）</term></termSec></langSec>
       </conceptEntry>
-      <conceptEntry id="p-cd74d35a56ae33d1">
-        <descrip type="key">Samantabhadra（耆那）</descrip>
+      <conceptEntry id="p-e0dd90987abd2957">
+        <descrip type="key">Samantabhadra(耆那)</descrip>
+        <descrip type="formerId">p-cd74d35a56ae33d1</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
         <descrip type="source">梵音自拟；与佛教“普贤”别，故不取普贤；生卒据 SEP 原文 en/jaina-philosophy 括注：原文括注 530–590 CE（Digambara 作者）（2026-11-22 回读，凭证 en-harvest-2026-11-22.tsv）。籍属查证 2026-11-22：耆那教论师</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-22</descrip>
+        <descrip type="date">2026-12-05</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">ren-ming</descrip>
         <descrip type="section">S</descrip>
@@ -76647,13 +76650,14 @@
         <langSec xml:lang="en"><termSec><term>Vanini, Giulio Cesare</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>尤利奥·切萨雷·瓦尼尼</term></termSec></langSec>
       </conceptEntry>
-      <conceptEntry id="p-a66a97d2e6968e8a">
-        <descrip type="key">Vardhamāna（新正理）</descrip>
+      <conceptEntry id="p-a89ca0a15c63f022">
+        <descrip type="key">Vardhamāna(新正理)</descrip>
+        <descrip type="formerId">p-a66a97d2e6968e8a</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
         <descrip type="source">梵音自拟（《真理思择摩尼》疏家；与耆那祖师同名 Vardhamāna 分立）；凭证 2026-11-10</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-10</descrip>
+        <descrip type="date">2026-12-05</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">ren-ming</descrip>
         <descrip type="section">V</descrip>
