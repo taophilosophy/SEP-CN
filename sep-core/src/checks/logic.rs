@@ -301,6 +301,8 @@ fn gate(root: &Path, slug: &str, rows: &[Value]) -> Vec<String> {
     probs
 }
 
+type ScannedDoc = (String, Vec<Value>, Vec<Value>, String, usize);
+
 pub fn run(
     root: &Path,
     paths: Option<&[String]>,
@@ -313,7 +315,8 @@ pub fn run(
     if targets.is_empty() && paths.is_some() {
         return Envelope::new("audit.logic", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
-    let scanned: Vec<(String, Vec<Value>, Vec<Value>, String)> = targets
+    let fp_list = super::false_positives::List::load(root);
+    let scanned: Vec<ScannedDoc> = targets
         .par_iter()
         .map(|p| {
             let rel = p
@@ -323,13 +326,27 @@ pub fn run(
             let text = axis::read_doc(p).unwrap_or_default();
             let slug = axis::slug_of(p);
             let rows = skeleton(&slug, &text);
-            let cand = candidates(root, &slug, &text);
-            (slug, rows, cand, rel)
+            let mut cand = candidates(root, &slug, &text);
+            let before = cand.len();
+            cand.retain(|c| {
+                let rule = c.get("rule").and_then(Value::as_str).unwrap_or("");
+                let hay = format!(
+                    "{} {} {}",
+                    c.get("op").and_then(Value::as_str).unwrap_or(""),
+                    c.get("en").and_then(Value::as_str).unwrap_or(""),
+                    c.get("zh").and_then(Value::as_str).unwrap_or("")
+                );
+                !fp_list.suppress("logic", rule, &hay, "")
+            });
+            let suppressed = before - cand.len();
+            (slug, rows, cand, rel, suppressed)
         })
         .collect();
     let mut files = Vec::new();
     let mut problems = Vec::new();
-    for (slug, rows, cand, rel) in scanned {
+    let mut fp_suppressed = 0usize;
+    for (slug, rows, cand, rel, suppressed) in scanned {
+        fp_suppressed += suppressed;
         if init {
             let dir = root.join("state").join("axis");
             let _ = fs::create_dir_all(&dir);
@@ -368,7 +385,9 @@ pub fn run(
             let _ = fs::write(root.join(out), text + "\n");
         }
     }
-    let mut envelope = Envelope::new("audit.logic", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut payload = serde_json::to_value(&report).unwrap_or(json!({}));
+    payload["false_positive_list"] = fp_list.summary(fp_suppressed);
+    let mut envelope = Envelope::new("audit.logic", exit).with_data(payload);
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_LOGIC",

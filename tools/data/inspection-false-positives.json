@@ -1,0 +1,40 @@
+{
+  "schema": "inspection-false-positives/v1",
+  "version": 1,
+  "updated": "2026-12-05",
+  "note": "四器（logic／register／measure／punct）共用。变更须改 version 与 updated，并在条目上留 date／reason；不得只写“已知误报”散记。",
+  "entries": [
+    {
+      "detector": "logic",
+      "rule": "L-3/4/5/6",
+      "scope": "detail",
+      "pattern": "\\b(each|all|some)\\b",
+      "reason": "each／all／some 作普通英文限定词而非逻辑算子（064 G31；t186-review §G2 的 28／30 误报）",
+      "date": "2026-12-05"
+    },
+    {
+      "detector": "register",
+      "rule": "R-d",
+      "scope": "detail",
+      "pattern": "是[^，。；]{0,8}以",
+      "reason": "“是＋以……”为现代汉语常见结构，非文言判据命中（064 G31；t188-review I2）",
+      "date": "2026-12-05"
+    },
+    {
+      "detector": "measure",
+      "rule": "M-6",
+      "scope": "line",
+      "pattern": "(公元前|公元|BCE|BC|AD|CE)[^。；]*[0-9][^。；]{0,20}[-–—~～][^。；]{0,20}[0-9]",
+      "reason": "跨纪元／跨域数值范围连接号混用属正常语境（064 G31；t189-review M-6）",
+      "date": "2026-12-05"
+    },
+    {
+      "detector": "punct",
+      "rule": "P-13",
+      "scope": "line",
+      "pattern": "(pp?\\.|页)[^。；]{0,12}[0-9]+[[:space:]]*[–—-][[:space:]]*[0-9]+",
+      "reason": "页码范围用 en dash 属排版惯例，非数值范围（064 G31；t190-review P-13）",
+      "date": "2026-12-05"
+    }
+  ]
+}

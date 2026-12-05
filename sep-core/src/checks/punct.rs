@@ -428,6 +428,8 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
         return Envelope::new("audit.punct", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
     let rules = load_rules(root);
+    let fp_list = super::false_positives::List::load(root);
+    let mut fp_suppressed = 0usize;
     let mut files = Vec::new();
     let mut problems = Vec::new();
     for p in targets {
@@ -438,6 +440,13 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
         let text = axis::read_doc(&p).unwrap_or_default();
         let slug = axis::slug_of(&p);
         let mut data = scan_text(&text, &slug, &rules);
+        let lines: Vec<&str> = text.lines().collect();
+        let before = data.issues.len();
+        data.issues.retain(|it| {
+            let line_text = it.line.checked_sub(1).and_then(|i| lines.get(i)).copied().unwrap_or("");
+            !fp_list.suppress("punct", it.rule, &it.detail, line_text)
+        });
+        fp_suppressed += before - data.issues.len();
         if init {
             merge(root, &mut data);
             let dir = root.join("state").join("axis");
@@ -478,7 +487,9 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
             let _ = fs::write(root.join(out), text + "\n");
         }
     }
-    let mut envelope = Envelope::new("audit.punct", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut payload = serde_json::to_value(&report).unwrap_or(json!({}));
+    payload["false_positive_list"] = fp_list.summary(fp_suppressed);
+    let mut envelope = Envelope::new("audit.punct", exit).with_data(payload);
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_PUNCT",

@@ -117,6 +117,35 @@ pub enum TermbaseCommand {
         #[arg(long)]
         date: String,
     },
+    /// 未用撤回：置 deprecated 并保留原行；逐键写审计日志（可重复 --key）
+    Withdraw {
+        #[arg(long, default_value = "terms")]
+        kind: String,
+        /// 要撤回的键，可重复
+        #[arg(long = "key", required = true)]
+        keys: Vec<String>,
+        #[arg(long)]
+        date: String,
+        #[arg(long)]
+        reason: String,
+        #[arg(long = "dry-run")]
+        dry_run: bool,
+    },
+    /// 并键：from 并入 to 后删除 from 行，旧 id 入 to 的 formerId；写审计日志
+    Merge {
+        #[arg(long, default_value = "terms")]
+        kind: String,
+        #[arg(long = "from")]
+        from: String,
+        #[arg(long = "to")]
+        to: String,
+        #[arg(long)]
+        date: String,
+        #[arg(long)]
+        reason: String,
+        #[arg(long = "dry-run")]
+        dry_run: bool,
+    },
     /// 查询（只读全文解析；--exists 仅判存在）
     Query {
         #[arg(long, default_value = "terms")]
@@ -339,6 +368,21 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
             new_key,
             date,
         } => write::rename(root, &kind, &old_key, &new_key, &date),
+        TermbaseCommand::Withdraw {
+            kind,
+            keys,
+            date,
+            reason,
+            dry_run,
+        } => write::withdraw(root, &kind, &keys, &date, &reason, dry_run),
+        TermbaseCommand::Merge {
+            kind,
+            from,
+            to,
+            date,
+            reason,
+            dry_run,
+        } => write::merge(root, &kind, &from, &to, &date, &reason, dry_run),
         TermbaseCommand::Query {
             kind,
             key,

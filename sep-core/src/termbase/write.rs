@@ -441,6 +441,218 @@ pub fn rename(root: &Path, kind_name: &str, old_key: &str, new_key: &str, date: 
     }
 }
 
+/// 生命周期审计日志：与 TBX 同目录、逐行 JSON、只追加。
+fn audit_path(root: &Path) -> PathBuf {
+    root.join("baseline/termbase/audit.jsonl")
+}
+
+fn now_unix() -> u64 {
+    std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .map(|d| d.as_secs())
+        .unwrap_or(0)
+}
+
+fn actor() -> String {
+    std::env::var("USERNAME")
+        .or_else(|_| std::env::var("USER"))
+        .unwrap_or_else(|_| "unknown".to_string())
+}
+
+fn audit_append(root: &Path, entry: &Value) -> Result<(), String> {
+    use std::io::Write;
+    let path = audit_path(root);
+    let line = serde_json::to_string(entry).map_err(|e| e.to_string())?;
+    let mut f = fs::OpenOptions::new()
+        .create(true)
+        .append(true)
+        .open(&path)
+        .map_err(|e| format!("{}: {e}", path.display()))?;
+    writeln!(f, "{line}").map_err(|e| format!("{}: {e}", path.display()))
+}
+
+/// T018 `sep termbase withdraw`：未用撤回，置 deprecated 并保留原行；逐键写审计日志。
+pub fn withdraw(root: &Path, kind_name: &str, keys: &[String], date: &str, reason: &str, dry_run: bool) -> Envelope {
+    let kind = match resolve_kind(kind_name) {
+        Ok(k) => k,
+        Err(e) => return e,
+    };
+    if keys.is_empty() {
+        return reject("termbase withdraw", vec!["至少给一个 --key".to_string()]);
+    }
+    if !date_ok(date) {
+        return reject("termbase withdraw", vec![format!("date 须 YYYY-MM-DD：{date}")]);
+    }
+    if reason.trim().is_empty() {
+        return reject("termbase withdraw", vec!["撤回须 --reason".to_string()]);
+    }
+    let mut parsed = match load(root, kind) {
+        Ok(p) => p,
+        Err(e) => return e,
+    };
+    let mut missing_keys = Vec::new();
+    for key in keys {
+        if find_index(&parsed.records, key).is_none() {
+            missing_keys.push(key.clone());
+        }
+    }
+    if !missing_keys.is_empty() {
+        return reject(
+            "termbase withdraw",
+            vec![format!("未找到 key（全部拒绝，未写盘）：{}", missing_keys.join("、"))],
+        );
+    }
+    let mut changed = Vec::new();
+    let mut skipped = Vec::new();
+    for key in keys {
+        let idx = find_index(&parsed.records, key).expect("已校验存在");
+        if parsed.records[idx].status == "deprecated" {
+            skipped.push(key.clone());
+            continue;
+        }
+        if !dry_run {
+            parsed.records[idx].status = "deprecated".to_string();
+            parsed.records[idx].date = date.to_string();
+        }
+        changed.push(key.clone());
+    }
+    if dry_run {
+        return ok(
+            "termbase withdraw",
+            json!({"kind": kind_name, "dry_run": true, "changed": changed, "skipped": skipped, "message": "干跑，未写 TBX 与审计"}),
+        );
+    }
+    match save(root, kind, &mut parsed.records) {
+        Ok(_) => match check_after(root, kind) {
+            Ok(chk) => {
+                let mut audit_errors = Vec::new();
+                for key in &changed {
+                    let entry = json!({
+                        "at": now_unix(),
+                        "action": "withdraw",
+                        "kind": kind_name,
+                        "key": key,
+                        "status": "deprecated",
+                        "date": date,
+                        "reason": reason,
+                        "actor": actor(),
+                    });
+                    if let Err(e) = audit_append(root, &entry) {
+                        audit_errors.push(e);
+                    }
+                }
+                ok(
+                    "termbase withdraw",
+                    json!({"kind": kind_name, "changed": changed, "skipped": skipped, "check": chk,
+                           "audit": rel_audit(root), "audit_errors": audit_errors}),
+                )
+            }
+            Err(e) => e,
+        },
+        Err(e) => e,
+    }
+}
+
+fn rel_audit(root: &Path) -> String {
+    let path = audit_path(root);
+    path.strip_prefix(root)
+        .unwrap_or(&path)
+        .to_string_lossy()
+        .replace('\\', "/")
+}
+
+/// T018 `sep termbase merge`：并键，from 行并入 to 行后删除；旧 id 入 to 的 formerId。
+pub fn merge(root: &Path, kind_name: &str, from: &str, to: &str, date: &str, reason: &str, dry_run: bool) -> Envelope {
+    let kind = match resolve_kind(kind_name) {
+        Ok(k) => k,
+        Err(e) => return e,
+    };
+    if from.trim().is_empty() || to.trim().is_empty() {
+        return reject("termbase merge", vec!["--from 与 --to 均不可为空".to_string()]);
+    }
+    if from == to {
+        return reject("termbase merge", vec!["--from 与 --to 相同，拒绝自并".to_string()]);
+    }
+    if !date_ok(date) {
+        return reject("termbase merge", vec![format!("date 须 YYYY-MM-DD：{date}")]);
+    }
+    if reason.trim().is_empty() {
+        return reject("termbase merge", vec!["并键须 --reason".to_string()]);
+    }
+    let mut parsed = match load(root, kind) {
+        Ok(p) => p,
+        Err(e) => return e,
+    };
+    let Some(from_idx) = find_index(&parsed.records, from) else {
+        return reject("termbase merge", vec![format!("未找到 from key：{from}")]);
+    };
+    let Some(to_idx) = find_index(&parsed.records, to) else {
+        return reject("termbase merge", vec![format!("未找到 to key：{to}")]);
+    };
+    let from_id = parsed.records[from_idx].id.clone();
+    let from_alias = if parsed.records[from_idx].alias.is_empty() {
+        from.to_string()
+    } else {
+        parsed.records[from_idx].alias.clone()
+    };
+    let old_former = parsed.records[to_idx].former_id.clone();
+    let new_former = if old_former.is_empty() {
+        from_id.clone()
+    } else if old_former.split(',').any(|x| x == from_id) {
+        old_former.clone()
+    } else {
+        format!("{old_former},{from_id}")
+    };
+    if !dry_run {
+        let to_rec = &mut parsed.records[to_idx];
+        to_rec.former_id = new_former.clone();
+        if !to_rec.alias.split('；').any(|x| x == from_alias.as_str()) {
+            to_rec.alias = if to_rec.alias.is_empty() {
+                from_alias.clone()
+            } else {
+                format!("{}；{}", to_rec.alias, from_alias)
+            };
+        }
+        to_rec.date = date.to_string();
+        let remove_idx = find_index(&parsed.records, from).expect("from 仍在");
+        parsed.records.remove(remove_idx);
+    }
+    if dry_run {
+        return ok(
+            "termbase merge",
+            json!({"kind": kind_name, "dry_run": true, "from": from, "to": to,
+                   "former_id": new_former, "alias_added": from_alias, "message": "干跑，未写 TBX 与审计"}),
+        );
+    }
+    match save(root, kind, &mut parsed.records) {
+        Ok(_) => match check_after(root, kind) {
+            Ok(chk) => {
+                let entry = json!({
+                    "at": now_unix(),
+                    "action": "merge",
+                    "kind": kind_name,
+                    "from": from,
+                    "to": to,
+                    "formerId": new_former,
+                    "aliasAdded": from_alias,
+                    "date": date,
+                    "reason": reason,
+                    "actor": actor(),
+                });
+                let audit_error = audit_append(root, &entry).err();
+                ok(
+                    "termbase merge",
+                    json!({"kind": kind_name, "from": from, "to": to, "former_id": new_former,
+                           "alias_added": from_alias, "check": chk, "audit": rel_audit(root),
+                           "audit_error": audit_error}),
+                )
+            }
+            Err(e) => e,
+        },
+        Err(e) => e,
+    }
+}
+
 pub struct QueryArgs<'a> {
     pub kind: &'a str,
     pub key: Option<&'a str>,
@@ -700,6 +912,68 @@ mod tests {
         let e = rename(&root, "terms", "此在", "存在", "2026-12-02");
         assert_ne!(e.exit_code, EXIT_OK);
         assert!(failed(&e).contains("撞形不合并"));
+    }
+
+    #[test]
+    fn withdraw_deprecates_and_audits() {
+        let root = setup("withdraw");
+        let keys = vec!["此在".to_string()];
+        let e = withdraw(&root, "terms", &keys, "2026-12-05", "登记未用", false);
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        let p = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
+        assert_eq!(p.records.len(), 1);
+        assert_eq!(p.records[0].status, "deprecated");
+        let audit = fs::read_to_string(root.join("baseline/termbase/audit.jsonl")).expect("audit");
+        assert!(audit.contains("\"action\":\"withdraw\""), "{audit}");
+        assert!(audit.contains("此在"), "{audit}");
+    }
+
+    #[test]
+    fn withdraw_rejects_missing_key_without_writing() {
+        let root = setup("withdraw-missing");
+        let keys = vec!["此在".to_string(), "不存在".to_string()];
+        let e = withdraw(&root, "terms", &keys, "2026-12-05", "登记未用", false);
+        assert_ne!(e.exit_code, EXIT_OK);
+        assert!(!root.join("baseline/termbase/audit.jsonl").exists());
+        let p = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
+        assert_eq!(p.records[0].status, "current");
+    }
+
+    #[test]
+    fn merge_moves_former_id_and_removes_row() {
+        let root = setup("merge");
+        let e = add(&root, &base_args("terms", "存在"));
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        let from_id = tbx::id_for(Kind::Terms, "此在");
+        let e = merge(&root, "terms", "此在", "存在", "2026-12-05", "同概念异拼写", false);
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        let p = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
+        assert_eq!(p.records.len(), 1);
+        assert_eq!(p.records[0].key, "存在");
+        assert_eq!(p.records[0].former_id, from_id);
+        assert!(p.records[0].alias.contains("此在"), "alias={}", p.records[0].alias);
+        let audit = fs::read_to_string(root.join("baseline/termbase/audit.jsonl")).expect("audit");
+        assert!(audit.contains("\"action\":\"merge\""), "{audit}");
+    }
+
+    #[test]
+    fn merge_rejects_self_merge() {
+        let root = setup("merge-self");
+        let e = merge(&root, "terms", "此在", "此在", "2026-12-05", "x", false);
+        assert_ne!(e.exit_code, EXIT_OK);
+    }
+
+    #[test]
+    fn merge_dry_run_leaves_tbx_and_audit_untouched() {
+        let root = setup("merge-dry");
+        let e = add(&root, &base_args("terms", "存在"));
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        let before = fs::read_to_string(root.join("baseline/termbase/terms.tbx")).expect("read");
+        let e = merge(&root, "terms", "此在", "存在", "2026-12-05", "x", true);
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        let after = fs::read_to_string(root.join("baseline/termbase/terms.tbx")).expect("read");
+        assert_eq!(before, after);
+        assert!(!root.join("baseline/termbase/audit.jsonl").exists());
     }
 
     #[test]

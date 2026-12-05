@@ -7,4 +7,5 @@
 * **页面范围**：构建器只暂存 `zh/`、`en/`、根 `README.md` 与 `public/`；`rules/`、`specs/`、`tools/`、`tasks/` 等治理目录天然不进站点。新增内容目录时须确认构建器会暂存，新增治理目录无需再补 `srcExclude`。
 * **静态源**：`public/` 只放站点自有静态物（`favicon.ico`、`logo.svg`），构建器复制到 `static/` 后由 Zola 发布。MathJax、中文字体、littlefoot 等主题级资源归 `taophilosophy/zola-sep` 的 `static/`，不在本仓复制。
 * **URL**：`/zh/…`、`/en/…`，词条为目录式 URL（如 `/zh/a/abduction/`）；旧 `.html` 不迁移（072 裁定）。
+* **部署前渲染残留扫描（073-C1／G29）**：壳仓 `deploy.yml` 的 build job 在 `bun run build` 与 `bun run check` 之后跑 `cargo run --locked -p sep-core -- check render-artifacts --dir "$GITHUB_WORKSPACE/public"`；裸 `**`、字面 `[^`、`](` 残留、`@@M` 哨兵命中即红，失败不进 Pages 产物。原 `render-artifact-audit.yml` 已按 ADR-0107 废除，不恢复。
 * **回滚点**：VitePress 最后状态见 tag `vitepress-final-2026-12-03`；`.vitepress/` 已删除，不再恢复为日常构建路径。

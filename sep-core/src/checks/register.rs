@@ -249,7 +249,8 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
         return Envelope::new("audit.register", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
     let lex = load_lexicon(root);
-    let scanned: Vec<(String, String, Vec<Value>)> = targets
+    let fp_list = super::false_positives::List::load(root);
+    let scanned: Vec<(String, String, Vec<Value>, usize)> = targets
         .par_iter()
         .map(|p| {
             let rel = p
@@ -258,7 +259,17 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
                 .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
             let text = axis::read_doc(p).unwrap_or_default();
             let slug = axis::slug_of(p);
-            let (sections, issues) = scan_text(&text, &slug, &lex);
+            let (sections, mut issues) = scan_text(&text, &slug, &lex);
+            let lines: Vec<&str> = text.lines().collect();
+            let before = issues.len();
+            issues.retain(|it| {
+                let rule = it.get("rule").and_then(Value::as_str).unwrap_or("");
+                let detail = it.get("detail").and_then(Value::as_str).unwrap_or("");
+                let line = it.get("line").and_then(Value::as_u64).unwrap_or(0) as usize;
+                let line_text = line.checked_sub(1).and_then(|i| lines.get(i)).copied().unwrap_or("");
+                !fp_list.suppress("register", rule, detail, line_text)
+            });
+            let suppressed = before - issues.len();
             let mut data =
                 json!({"schema": "register-report/v1", "slug": slug, "sections": sections, "issues": issues});
             if init {
@@ -269,12 +280,14 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
                     let _ = fs::write(report_path(root, &slug), text + "\n");
                 }
             }
-            (slug, rel, vec![data])
+            (slug, rel, vec![data], suppressed)
         })
         .collect();
     let mut files = Vec::new();
     let mut problems = Vec::new();
-    for (slug, rel, datas) in scanned {
+    let mut fp_suppressed = 0usize;
+    for (slug, rel, datas, suppressed) in scanned {
+        fp_suppressed += suppressed;
         let data = &datas[0];
         if gate_flag {
             for x in gate(root, &slug) {
@@ -314,8 +327,9 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
             let _ = fs::write(root.join(out), text + "\n");
         }
     }
-    let mut envelope =
-        Envelope::new("audit.register", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
+    let mut payload = serde_json::to_value(&report).unwrap_or(json!({}));
+    payload["false_positive_list"] = fp_list.summary(fp_suppressed);
+    let mut envelope = Envelope::new("audit.register", exit).with_data(payload);
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(
             "E_REGISTER",
