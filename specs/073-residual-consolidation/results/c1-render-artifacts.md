@@ -40,7 +40,7 @@ sep --root <repo> check render-artifacts --dir <tmp>/dist --json
 ## 3 rules/05 登记
 
 - `rules/05/site.md`：新增“部署前渲染残留扫描（073-C1／G29）”条款，写明命令、硬门语义、不恢复旧工作流。
-- `rules/05/tools.md`：`check_render_artifacts.py` 行标注“已迁 `sep check render-artifacts`（073-C1，2026-12-05）；部署前接线见 site.md”，保留至 T041 删除 Python。
+- `rules/05/tools.md`：`check_render_artifacts.py` 行标注“已迁 `sep check render-artifacts`（073-C1，2026-12-05）；部署前接线见 site.md”，保留至 T041 删除 Python。该行与 A2.1 的 tools.md 改动同文件，随 61f5dbd95（073-A2.1）入库。
 
 ## 4 验收对照
 
@@ -48,7 +48,7 @@ sep --root <repo> check render-artifacts --dir <tmp>/dist --json
 | ---- | ---- |
 | 工作流接线 | 壳仓 `deploy.yml` build job 新增一步（见 §1）；YAML 解析通过（jobs：sync／nothing／build／deploy） |
 | 一次实跑工件 | 本地干净／残留两例（见 §2） |
-| `rules/05` 有登记 | site.md＋tools.md（见 §3） |
+| `rules/05` 有登记 | site.md（2896b90ae）＋tools.md（61f5dbd95）均已入库 |
 | 不恢复已删工作流 | 未新增／未恢复 `render-artifact-audit.yml` |
 
 ## 5 留项与风险
