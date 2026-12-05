@@ -49,7 +49,7 @@
 - [x] B1 T022 WP-03 残项（T028；render 字节／幂等／check-md；2026-12-05 删 Python 版，证据 `results/b1-baseline-2026-12-05.md`）
 - [x] B2 T023 WP-04（069 T031–T037，7 项；写入器清零／站点验证；证据 `069 results/m4/wp04.md`）
 - [x] B3 T024 WP-05（069 T041–T050，10 项；三次 parity／回退演练／CI termbase 作业；证据 `069 results/m7/wp05.md`、ADR-0117）
-- [ ] B4 T025 WP-07（069 T081–T105，25 项；标准／追溯／并发／零 unsafe／Merkle）——**14 完成／1 部分／2 不适用／1 待裁／7 代码项阻塞**，见 `069 results/m8/b4-report.md`
+- [ ] B4 T025 WP-07（069 T081–T105，25 项；标准／追溯／并发／零 unsafe／Merkle）——**22 完成／1 部分（T091 RNG 对账缺校验器）／2 不适用**；T098 已裁分支合并（ADR-0119）；见 `069 results/m8/b4-report.md`、`t090-t103-report.md`
 - [ ] B5 T026 069 收口（T051–T053，3 项）——**3 项已执行**（`069 results/m9/wp06.md`）；复跑 3 红归因并行会话，待其落定复跑转绿后再判完成
 
 ## C 064 残项（3）

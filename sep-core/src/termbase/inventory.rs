@@ -59,10 +59,10 @@ pub fn run(root: &Path, inventory: bool, limits: bool) -> Envelope {
     if let Ok(rd) = std::fs::read_dir(&dir) {
         for entry in rd.flatten() {
             let p = entry.path();
-            if p.extension().and_then(|s| s.to_str()) == Some("tbx") {
-                if let Some(name) = p.file_name().and_then(|s| s.to_str()) {
-                    actual.push(name.to_string());
-                }
+            if p.extension().and_then(|s| s.to_str()) == Some("tbx")
+                && let Some(name) = p.file_name().and_then(|s| s.to_str())
+            {
+                actual.push(name.to_string());
             }
         }
     }

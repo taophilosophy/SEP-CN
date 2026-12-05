@@ -11,24 +11,25 @@ use crate::{Diagnostic, Envelope, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, 
 use super::extract;
 use super::render;
 
-fn kind_file(kind_name: &str) -> Result<&'static str, Envelope> {
+fn kind_file(kind_name: &str) -> Option<&'static str> {
     match kind_name {
-        "terms" => Ok("terms.tbx"),
-        "persons" => Ok("persons.tbx"),
-        "quotations" => Ok("quotations.tbx"),
-        other => Err(Envelope::new("termbase repair", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error(
-                "E_KIND",
-                format!("--kind 只接受 terms／persons／quotations，收到 {other}"),
-            ),
-        ])),
+        "terms" => Some("terms.tbx"),
+        "persons" => Some("persons.tbx"),
+        "quotations" => Some("quotations.tbx"),
+        _ => None,
     }
 }
 
+fn kind_error(kind_name: &str) -> Envelope {
+    Envelope::new("termbase repair", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+        "E_KIND",
+        format!("--kind 只接受 terms／persons／quotations，收到 {kind_name}"),
+    )])
+}
+
 pub fn repair(root: &Path, kind_name: &str, dry_run: bool) -> Envelope {
-    let file = match kind_file(kind_name) {
-        Ok(f) => f,
-        Err(e) => return e,
+    let Some(file) = kind_file(kind_name) else {
+        return kind_error(kind_name);
     };
     let rel = format!("baseline/termbase/{file}");
     let path = root.join(&rel);
@@ -88,9 +89,8 @@ pub fn repair(root: &Path, kind_name: &str, dry_run: bool) -> Envelope {
 }
 
 pub fn rebuild(root: &Path, kind_name: &str, dry_run: bool) -> Envelope {
-    let file = match kind_file(kind_name) {
-        Ok(f) => f,
-        Err(e) => return e,
+    let Some(file) = kind_file(kind_name) else {
+        return kind_error(kind_name);
     };
     let rel = format!("baseline/termbase/{file}");
     let path = root.join(&rel);

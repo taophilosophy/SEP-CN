@@ -1,0 +1,314 @@
+//! Merkle manifest（069 T099／T102／FR-34、FR-35）：判据的定位层，不是判据本身。
+//!
+//! 固定规则：路径仓库相对、`/` 分隔、按 UTF-8 字节序排序；叶子＝sha256(文件字节)；
+//! 父节点＝sha256(左哈希‖右哈希)（定长 32 字节直接拼接）；奇节点不下沉不复制、直接提升并记
+//! `promoted`；流式 64 KiB 读取；按文件并行、结果按路径归并；不依赖任何数据库。
+
+use std::fs;
+use std::io::Read;
+use std::path::{Path, PathBuf};
+
+use rayon::prelude::*;
+use serde_json::json;
+use sha2::{Digest, Sha256};
+
+use crate::{Diagnostic, Envelope, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
+
+pub const SCHEMA: &str = "sep-cn-merkle/1";
+
+#[derive(Debug, clap::Subcommand)]
+pub enum MerkleCommand {
+    /// 生成 Merkle manifest（tree／flat／set）
+    Build {
+        /// 相对仓库根的目录（可多次）
+        #[arg(long)]
+        dir: Vec<String>,
+        /// tree（完整树）／flat（扁平清单根）／set（集合摘要）
+        #[arg(long, default_value = "tree")]
+        form: String,
+        /// 输出 manifest（相对仓库根；缺省只输出摘要）
+        #[arg(long)]
+        out: Option<String>,
+    },
+    /// 依 manifest 复算并定位首个分歧
+    Verify {
+        /// manifest 路径（相对仓库根）
+        #[arg(long)]
+        manifest: String,
+    },
+}
+
+pub fn sha256_file(path: &Path) -> std::io::Result<(String, u64)> {
+    let mut f = fs::File::open(path)?;
+    let mut h = Sha256::new();
+    let mut buf = [0u8; 64 * 1024];
+    let mut total = 0u64;
+    loop {
+        let n = f.read(&mut buf)?;
+        if n == 0 {
+            break;
+        }
+        h.update(&buf[..n]);
+        total += n as u64;
+    }
+    Ok((format!("{:x}", h.finalize()), total))
+}
+
+fn collect(root: &Path, dirs: &[String]) -> Result<Vec<(String, PathBuf)>, String> {
+    let mut files = Vec::new();
+    for d in dirs {
+        if d.contains("..") {
+            return Err(format!("--dir 不得含 ..：{d}"));
+        }
+        let base = root.join(d);
+        if !base.is_dir() {
+            return Err(format!("缺目录：{}", base.display()));
+        }
+        walk(&base, root, &mut files)?;
+    }
+    files.sort_by(|a, b| a.0.as_bytes().cmp(b.0.as_bytes()));
+    Ok(files)
+}
+
+fn walk(dir: &Path, root: &Path, out: &mut Vec<(String, PathBuf)>) -> Result<(), String> {
+    let mut entries: Vec<_> = fs::read_dir(dir)
+        .map_err(|e| format!("{}: {e}", dir.display()))?
+        .flatten()
+        .collect();
+    entries.sort_by_key(|e| e.file_name());
+    for e in entries {
+        let p = e.path();
+        let ft = e.file_type().map_err(|x| x.to_string())?;
+        if ft.is_symlink() {
+            continue;
+        }
+        if ft.is_dir() {
+            walk(&p, root, out)?;
+        } else if ft.is_file() {
+            let rel = p
+                .strip_prefix(root)
+                .map_err(|x| x.to_string())?
+                .to_string_lossy()
+                .replace('\\', "/");
+            out.push((rel, p));
+        }
+    }
+    Ok(())
+}
+
+fn hex32(s: &str) -> Vec<u8> {
+    let bytes = s.as_bytes();
+    let mut out = Vec::with_capacity(bytes.len() / 2);
+    let mut i = 0;
+    while i + 1 < bytes.len() {
+        let part = std::str::from_utf8(&bytes[i..i + 2]).unwrap_or("00");
+        out.push(u8::from_str_radix(part, 16).unwrap_or(0));
+        i += 2;
+    }
+    out
+}
+
+/// 路径按 UTF-8 字节序排序（T102 固定规则 1；供 build 与测试共用）。
+pub fn sorted_rows(mut rows: Vec<(String, String, u64)>) -> Vec<(String, String, u64)> {
+    rows.sort_by(|a, b| a.0.as_bytes().cmp(b.0.as_bytes()));
+    rows
+}
+
+/// 树根：输入为已按路径排序的叶子哈希；返回 (root, promoted)。
+pub fn tree_root(hashes: &[String]) -> (String, Vec<String>) {
+    let mut promoted = Vec::new();
+    if hashes.is_empty() {
+        return (format!("{:x}", Sha256::digest(b"")), promoted);
+    }
+    let mut level: Vec<String> = hashes.to_vec();
+    while level.len() > 1 {
+        let mut next = Vec::with_capacity(level.len().div_ceil(2));
+        let mut i = 0;
+        while i < level.len() {
+            if i + 1 < level.len() {
+                let mut h = Sha256::new();
+                h.update(hex32(&level[i]));
+                h.update(hex32(&level[i + 1]));
+                next.push(format!("{:x}", h.finalize()));
+                i += 2;
+            } else {
+                promoted.push(level[i].clone());
+                next.push(level[i].clone());
+                i += 1;
+            }
+        }
+        level = next;
+    }
+    (level[0].clone(), promoted)
+}
+
+fn flat_root(rows: &[(String, String, u64)]) -> String {
+    let mut h = Sha256::new();
+    for (path, sha, bytes) in rows {
+        h.update(format!("{path}\t{sha}\t{bytes}\n").as_bytes());
+    }
+    format!("{:x}", h.finalize())
+}
+
+fn set_root(rows: &[(String, String, u64)]) -> String {
+    let mut h = Sha256::new();
+    for (path, sha, _bytes) in rows {
+        h.update(format!("{path}\t{sha}\n").as_bytes());
+    }
+    format!("{:x}", h.finalize())
+}
+
+pub fn build(root: &Path, dirs: &[String], form: &str, out: Option<&str>) -> Envelope {
+    if !matches!(form, "tree" | "flat" | "set") {
+        return Envelope::new("merkle build", EXIT_INPUT_MISSING).with_errors(vec![
+            Diagnostic::error("E_FORM", format!("--form 只接受 tree／flat／set，收到 {form}")),
+        ]);
+    }
+    let files = match collect(root, dirs) {
+        Ok(v) => v,
+        Err(e) => {
+            return Envelope::new("merkle build", EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_INPUT_MISSING", e)])
+        }
+    };
+    let rows: Vec<(String, String, u64)> = files
+        .par_iter()
+        .map(|(rel, p)| match sha256_file(p) {
+            Ok((sha, bytes)) => (rel.clone(), sha, bytes),
+            Err(e) => (rel.clone(), format!("ERR:{e}"), 0),
+        })
+        .collect();
+    if rows.iter().any(|(_, sha, _)| sha.starts_with("ERR:")) {
+        let bad: Vec<String> = rows
+            .iter()
+            .filter(|(_, sha, _)| sha.starts_with("ERR:"))
+            .map(|(p, _, _)| p.clone())
+            .collect();
+        return Envelope::new("merkle build", EXIT_DATA_ERROR).with_errors(vec![
+            Diagnostic::error("E_READ", format!("读取失败：{bad:?}")),
+        ]);
+    }
+    let hashes: Vec<String> = rows.iter().map(|(_, sha, _)| sha.clone()).collect();
+    let (root_hash, promoted) = match form {
+        "tree" => {
+            let (r, p) = tree_root(&hashes);
+            (r, p)
+        }
+        "flat" => (flat_root(&rows), Vec::new()),
+        _ => (set_root(&rows), Vec::new()),
+    };
+    let manifest = json!({
+        "schema": SCHEMA,
+        "form": form,
+        "root": root_hash,
+        "count": rows.len(),
+        "promoted": promoted,
+        "files": rows.iter().map(|(p, sha, bytes)| json!({
+            "path": p, "sha256": sha, "bytes": bytes
+        })).collect::<Vec<_>>(),
+    });
+    let mut written = String::new();
+    if let Some(o) = out {
+        if o.contains("..") {
+            return Envelope::new("merkle build", EXIT_INPUT_MISSING).with_errors(vec![
+                Diagnostic::error("E_PATH", "--out 不得含 .."),
+            ]);
+        }
+        let dest = root.join(o);
+        if !dest.starts_with(root) {
+            return Envelope::new("merkle build", EXIT_INPUT_MISSING).with_errors(vec![
+                Diagnostic::error("E_PATH", "--out 越出仓库根"),
+            ]);
+        }
+        if let Some(parent) = dest.parent() {
+            let _ = fs::create_dir_all(parent);
+        }
+        let text = serde_json::to_string_pretty(&manifest).unwrap_or_default() + "\n";
+        if let Err(e) = fs::write(&dest, text) {
+            return Envelope::new("merkle build", EXIT_DATA_ERROR).with_errors(vec![
+                Diagnostic::error("E_WRITE", format!("写入 {} 失败：{e}", dest.display())),
+            ]);
+        }
+        written = o.to_string();
+    }
+    let mut env = Envelope::new("merkle build", EXIT_OK).with_data(json!({
+        "form": form,
+        "root": root_hash,
+        "count": rows.len(),
+        "promoted": manifest["promoted"],
+        "written": written,
+    }));
+    env.data["files"] = manifest["files"].clone();
+    env
+}
+
+pub fn verify(root: &Path, manifest_path: &str) -> Envelope {
+    if manifest_path.contains("..") {
+        return Envelope::new("merkle verify", EXIT_INPUT_MISSING).with_errors(vec![
+            Diagnostic::error("E_PATH", "--manifest 不得含 .."),
+        ]);
+    }
+    let path = root.join(manifest_path);
+    let text = match fs::read_to_string(&path) {
+        Ok(t) => t,
+        Err(e) => {
+            return Envelope::new("merkle verify", EXIT_INPUT_MISSING).with_errors(vec![
+                Diagnostic::error("E_INPUT_MISSING", format!("读 {} 失败：{e}", path.display())),
+            ])
+        }
+    };
+    let v: serde_json::Value = match serde_json::from_str(&text) {
+        Ok(v) => v,
+        Err(e) => {
+            return Envelope::new("merkle verify", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_MANIFEST", format!("manifest 解析失败：{e}"))])
+        }
+    };
+    let form = v["form"].as_str().unwrap_or("tree");
+    let files = v["files"].as_array().cloned().unwrap_or_default();
+    let mut rows: Vec<(String, String, u64)> = Vec::new();
+    let mut first_diff: Option<String> = None;
+    for f in &files {
+        let p = f["path"].as_str().unwrap_or("");
+        let want = f["sha256"].as_str().unwrap_or("");
+        let want_bytes = f["bytes"].as_u64().unwrap_or(0);
+        let fp = root.join(p);
+        match sha256_file(&fp) {
+            Ok((sha, bytes)) => {
+                if first_diff.is_none() && (sha != want || bytes != want_bytes) {
+                    first_diff = Some(p.to_string());
+                }
+                rows.push((p.to_string(), sha, bytes));
+            }
+            Err(_) => {
+                if first_diff.is_none() {
+                    first_diff = Some(p.to_string());
+                }
+                rows.push((p.to_string(), String::new(), 0));
+            }
+        }
+    }
+    let hashes: Vec<String> = rows.iter().map(|(_, s, _)| s.clone()).collect();
+    let (root_hash, _) = match form {
+        "tree" => tree_root(&hashes),
+        "flat" => (flat_root(&rows), Vec::new()),
+        _ => (set_root(&rows), Vec::new()),
+    };
+    let root_ok = v["root"].as_str() == Some(root_hash.as_str());
+    let ok = root_ok && first_diff.is_none();
+    let exit = if ok { EXIT_OK } else { EXIT_VIOLATION };
+    let mut env = Envelope::new("merkle verify", exit).with_data(json!({
+        "root_ok": root_ok,
+        "first_diff": first_diff,
+        "count": rows.len(),
+        "root": root_hash,
+        "expected_root": v["root"].clone(),
+    }));
+    if !ok {
+        env = env.with_errors(vec![Diagnostic::error(
+            "E_MERKLE",
+            format!("首个分歧：{}", first_diff.unwrap_or_default()),
+        )]);
+    }
+    env
+}

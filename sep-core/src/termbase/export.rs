@@ -154,22 +154,20 @@ pub fn run(root: &Path, kind_name: &str, style: &str, out: Option<&str>, check: 
         return env;
     }
 
-    if !check {
-        if let Some(o) = out {
-            if o.contains("..") {
-                errors.push(Diagnostic::error("E_PATH", "--out 不得含 .."));
+    if let Some(o) = out {
+        if o.contains("..") {
+            errors.push(Diagnostic::error("E_PATH", "--out 不得含 .."));
+        } else {
+            let dest = root.join(o);
+            if !dest.starts_with(root) {
+                errors.push(Diagnostic::error("E_PATH", "--out 越出仓库根"));
             } else {
-                let dest = root.join(o);
-                if !dest.starts_with(root) {
-                    errors.push(Diagnostic::error("E_PATH", "--out 越出仓库根"));
-                } else {
-                    match std::fs::write(&dest, &text) {
-                        Ok(()) => written = o.to_string(),
-                        Err(e) => errors.push(Diagnostic::error(
-                            "E_DATA_ERROR",
-                            format!("写入 {} 失败：{e}", dest.display()),
-                        )),
-                    }
+                match std::fs::write(&dest, &text) {
+                    Ok(()) => written = o.to_string(),
+                    Err(e) => errors.push(Diagnostic::error(
+                        "E_DATA_ERROR",
+                        format!("写入 {} 失败：{e}", dest.display()),
+                    )),
                 }
             }
         }
