@@ -36,7 +36,7 @@
 - [ ] A4.2 T065 release 首跑（SPDX 3.0.1＋attestation＋SHA256SUMS）
 - [ ] A4.3 T066 连续 4 周净构复验（4 份记录）
 - [ ] A4.4 T067 `sep clean` mtime 保留期筛选
-- [ ] A5.1 T063 账外 77 件补登（0 未判；不动 `html/`）
+- [x] A5.1 T063 账外 77 件补登（77／77 已在 `files[]`、sha 一致；闭包 72／上游残留 5；0 未判；`results/a5-1-report.md`）
 - [x] A5.2 T064 catalog `bundle` 正本＋`baseline/bundles.json` 投影（≥3 试金石；G1–G5；`results/a5-2-report.md`）
 - [x] A5.3 T065 包内全量发现（axiom-choice／logic-preference 试金石；`results/a5-3-report.md`）
 - [x] A5.4 T066 点号文件保真扩面（I2／I3；1 反例；`results/a5-4-report.md`）
