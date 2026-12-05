@@ -22,7 +22,7 @@
 - [ ] A2.3 T032 entries.json 更新＋删 Python
 - [ ] A2.4 T033 辅助链删 Python（parity 先行）
 - [ ] A2.5 T034 task_ops 残项（create flags／find_zh_doc／term `--docs`／错误码）
-- [ ] A2.6 T035 check_all 9→25
+- [x] A2.6 T035 check_all 26 门编排（`--all` 与 `--list-gates` 逐键相等；26/26 绿；`results/a2-6-report.md`）
 - [x] A2.7 T036 term_harvest 五路引擎＋缓存（I 组硬条件；全库 parity 2,420/2,420；`results/a2-7-report.md`）
 - [ ] A2.8 T037 术语在线四件（ADR-0113 留项，不计完成）
 - [ ] A2.9 T038 mandatory_backfill／indep_review 等残项
@@ -151,7 +151,7 @@
 
 | 组 | 单元 | 已完成 | 剩余 |
 | ---- | ----: | ----: | ----: |
-| A | 36 | 16 | 20 |
+| A | 36 | 17 | 19 |
 | B | 5 | 0 | 5 |
 | C | 3 | 0 | 3 |
 | D | 7 | 0 | 7 |
@@ -161,6 +161,6 @@
 | H | 4 | 0 | 4 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 108 | 18 | 90 |
+| 合计 | 108 | 19 | 89 |
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

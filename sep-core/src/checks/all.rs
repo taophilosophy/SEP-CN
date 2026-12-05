@@ -1,11 +1,12 @@
-//! `sep check --all`：并行编排已迁移判据（064 T065）。
+//! `sep check --all`：并行编排全部门禁（073-A2.6）。
 //!
-//! 分工判断：八项判据都是「遍历文件 + 解析文本」的 CPU／页缓存混合负载，没有
+//! 分工判断：各判据都是「遍历文件 + 解析文本」的 CPU／页缓存混合负载，没有
 //! 网络等待，故用 rayon 工作窃取线程池；tokio 留给 R5 抓取（真正的 I/O 并发）。
 //! 结果按固定作业表顺序收集，避免线程完成顺序影响输出。
 //!
-//! 范围只含 `check` 子命令；`clean` 是清理动词（且会全盘遍历工具缓存），
-//! 仍由 `sep clean --check --strict` 单独执行，不并入本编排。
+//! 作业表键集合必须与 [`gates`] 完全一致（单测断言）；`clean` 是清理动词，
+//! 本编排按 `--check --strict` 干跑等价接入。`unittest` 在 T041 删除 Python
+//! 前仍是过渡门，以子进程执行；A3.4 移除本作业与 `gates()` 对应项。
 
 use rayon::prelude::*;
 use serde_json::json;
@@ -16,20 +17,83 @@ use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
 
 type Job = (&'static str, fn(&Path) -> Envelope);
 
+fn divergence_job(root: &Path) -> Envelope {
+    let (data, failures) = crate::checks::divergence::verify(root, false);
+    let code = if failures > 0 { EXIT_VIOLATION } else { EXIT_OK };
+    Envelope::new("check.divergence", code).with_data(data)
+}
+
+/// 过渡门：T041 删除 `tools/*.py` 后本作业随 unittest 门一并移除。
+fn unittest_job(root: &Path) -> Envelope {
+    let output = std::process::Command::new("python")
+        .args(["-m", "unittest", "discover", "-s", "tools/tests"])
+        .current_dir(root)
+        .output();
+    match output {
+        Ok(out) => {
+            let ok = out.status.success();
+            let tail = |buf: &[u8]| {
+                let text = String::from_utf8_lossy(buf);
+                let chars: Vec<char> = text.chars().collect();
+                let start = chars.len().saturating_sub(2000);
+                chars[start..].iter().collect::<String>()
+            };
+            let code = if ok { EXIT_OK } else { EXIT_VIOLATION };
+            Envelope::new("check.unittest", code).with_data(json!({
+                "status": out.status.code(),
+                "stdout_tail": tail(&out.stdout),
+                "stderr_tail": tail(&out.stderr),
+            }))
+        }
+        Err(err) => Envelope::new("check.unittest", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error("E_PYTHON", format!("无法启动 python：{err}"))]),
+    }
+}
+
 fn jobs() -> Vec<Job> {
     vec![
-        ("doc-size", |root| crate::checks::doc_size::run(root)),
-        ("junk", |root| crate::checks::junk::run(root)),
-        ("quotes", |root| crate::checks::quotes::run(root)),
-        ("stages", |root| crate::checks::stages::run(root)),
-        ("catalog", |root| crate::checks::catalog::run(root)),
-        ("pairs", |root| crate::checks::pairs::run(root, true, true, &[])),
         ("summary", |root| crate::checks::summary::run(root)),
-        ("catalog-network", |root| {
+        ("layout", |root| crate::checks::layout::run(root)),
+        ("doc-shape", |root| crate::checks::doc_shape::run(root)),
+        ("stages", |root| crate::checks::stages::run(root)),
+        ("mulu", |root| crate::checks::mulu::run(root)),
+        ("docsize", |root| crate::checks::doc_size::run(root)),
+        ("junk", |root| crate::checks::junk::run(root)),
+        ("clean", |root| crate::checks::clean::run(root, true, true, false)),
+        ("images", |root| crate::checks::images::run(root, true, None)),
+        ("terms", |root| {
+            crate::checks::terms::run(root, None, None, &[], None)
+        }),
+        ("quotes", |root| crate::checks::quotes::run(root)),
+        ("academic", |root| {
+            crate::checks::academic::run(root, None, false)
+        }),
+        ("mathzh", |root| crate::checks::math_zh::run(root, &[], true)),
+        ("divergence", divergence_job),
+        ("fidelity", |root| {
+            crate::checks::fidelity::run(root, None, None, None, false, true, false)
+        }),
+        ("en-integrity", |root| {
+            crate::checks::en_integrity::run(root, true, &[])
+        }),
+        ("en-patches", |root| {
+            crate::yuanwen::patches::check(root, None, None, true, true, false)
+        }),
+        ("style", |root| crate::checks::pairs::run(root, true, true, &[])),
+        ("ledger", |root| crate::checks::taskfile::run(root, true)),
+        ("catalog-net", |root| {
             crate::checks::catalog_network::run(root, true)
         }),
-        ("taskfile", |root| crate::checks::taskfile::run(root, true)),
+        ("standards", |root| crate::checks::standards::run(root)),
+        ("standards-table", |root| {
+            crate::checks::standards_table::run(root, false)
+        }),
+        ("v2-checks", |root| crate::checks::v2::run(root)),
+        ("term-concepts", |root| {
+            crate::checks::term_concepts::run(root, None, None, "2026-12-01", false)
+        }),
         ("term-anchor", |root| crate::checks::term_anchor::run(root, 2.0)),
+        ("unittest", unittest_job),
     ]
 }
 
@@ -172,5 +236,36 @@ pub fn run(root: &Path, full: bool) -> Envelope {
         )])
     } else {
         envelope
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn sorted_keys<'a>(pairs: impl Iterator<Item = &'a str>) -> Vec<&'a str> {
+        let mut keys: Vec<&str> = pairs.collect();
+        keys.sort_unstable();
+        keys
+    }
+
+    #[test]
+    fn jobs_match_gates_exactly() {
+        // 073-A2.6 验收：`--all` 作业表与 `--list-gates` 键集合一致。
+        let job_keys = sorted_keys(jobs().iter().map(|(name, _)| *name));
+        let gate_keys = sorted_keys(gates().iter().map(|(key, _, _)| *key));
+        assert_eq!(job_keys, gate_keys);
+    }
+
+    #[test]
+    fn keys_are_unique() {
+        let job_keys = sorted_keys(jobs().iter().map(|(name, _)| *name));
+        let mut deduped = job_keys.clone();
+        deduped.dedup();
+        assert_eq!(job_keys.len(), deduped.len(), "作业表键重复");
+        let gate_keys = sorted_keys(gates().iter().map(|(key, _, _)| *key));
+        let mut deduped = gate_keys.clone();
+        deduped.dedup();
+        assert_eq!(gate_keys.len(), deduped.len(), "门禁清单键重复");
     }
 }
