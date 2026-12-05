@@ -1,0 +1,21 @@
+line	zh_index	zh_target	left	right	old_class	new_class	L	R	decision	reason
+44	罗马的吉尔斯	罗马的吉尔斯	Aegidius Romanus	Giles of Rome	E_selfref	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+53	中国哲学中的美学：绘画与书法	中国哲学中的美学：绘画与书法	Chinese Philosophy, painting and calligraphy	Aesthetics in Chinese Philosophy: Painting and Calligraphy	E_selfref	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+185	亚里士多德的评注者	亚里士多德的评注者	commentators on Aristotle	Aristotle, commentators on	E_selfref	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+190	阿芙罗蒂西亚的亚历山大	阿芙罗蒂西亚的亚历山大	Alexander of Aphrosias	Alexander of Aphrodisias	E_selfref	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+195	菲洛波诺斯	菲洛波诺斯	Philoponus	John Philoponus	E_selfref	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+226	中文房间论证	中文房间论证	Chinese room argument	The Chinese Room Argument	E_selfref	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+233	图灵测试	图灵测试	Turing test	The Turing Test	E_selfref	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+439	道家/道教	道家/道教	Daoism (Taoism)	Daoism	E_selfref	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+463	庄子	庄子	Zhuang Zi	Zhuangzi	E_selfref	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+628	亚伯拉罕·伊本·达乌德	亚伯拉罕·伊本·达乌德	Daud, Abraham Ibn	Abraham Ibn Daud	E_selfref	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+760	埃克哈特大师	埃克哈特大师	Eckhart, Meister	Meister Eckhart	E_selfref	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+865	堕胎的伦理学	堕胎的伦理学	abortion ethics	The Ethics of Abortion	E_selfref	E_selfref	ok	ok	retain	上游索引项 abortion, ethics of 的倒装变体；变体登记
+927	亚伯拉罕·伊本·以斯拉	亚伯拉罕·伊本·以斯拉	Ezra, Abraham Ibn	Abraham Ibn Ezra	E_selfref	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1214	闪-托夫·伊本·法拉奎拉	闪-托夫·伊本·法拉奎拉	Ibn Falaquera, Shem Tov	Shem Tov Ibn Falaquera	E_selfref	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1737	墨西哥存在主义	墨西哥存在主义	Mexican existentialism	existentialism: Mexican	E_selfref	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1893	库萨的尼古拉	库萨的尼古拉	Nicolas of Cusa	Cusanus, Nicolaus \[Nicolas of Cusa\]	E_selfref	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1974	圣彼得堡悖论	圣彼得堡悖论	St. Petersburg paradox	The St. Petersburg Paradox	E_selfref	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2071	以撒·波尔卡尔	以撒·波尔卡尔	Polgar, Isaac	Isaac Polqar	E_selfref	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2405	约翰内斯·司各特·爱留根纳	约翰内斯·司各特·爱留根纳	Scottus [Scotus] Eriugena [Erigena], John	John Scottus Eriugena	E_selfref	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2406	约翰·邓·司各脱	约翰·邓·司各脱	Scotus, John Duns	John Duns Scotus	E_selfref	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分

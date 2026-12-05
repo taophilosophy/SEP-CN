@@ -1,0 +1,485 @@
+line	old_class	new_class	left	right	zh_index	zh_target	L	R	orphan
+29	A_upstream	A_upstream	accidental properties	essential vs. accidental properties	偶然属性	本质属性与偶然属性	ok	ok	ok
+31	B_index_title	B_index_title	joint	Shared Agency	共同	能动性：共享能动性	ok	ok	ok
+34	A_upstream	A_upstream	agent-relative vs. agent-neutral reasons	reasons for action: agent-neutral vs. agent-relative	行动者相关与行动者中立的理由	行动的原因：行动者中立与行动者相关	ok	ok	ok
+35	A_upstream	A_upstream	internal vs. external reasons for action	reasons for action: internal vs. external	行动的内因与外因	行动的原因：行动的原因：内在与外在	ok	ok	ok
+38	B_index_title	B_index_title	actualism	The Possibilism-Actualism Debate	现实主义	可能性主义与实在主义辩论	ok	ok	ok
+44	E_selfref	A_upstream	Aegidius Romanus	Giles of Rome	罗马的吉尔斯	罗马的吉尔斯	ok	ok	ok
+45	D_variant	B_index_title	Aenesidemus	Ancient Skepticism	埃奈西德谟	怀疑论：古代怀疑论	ok	ok	ok
+51	D_variant	B_index_title	Beardsley	Beardsley’s Aesthetics	门罗·C.比厄斯利的美学	门罗·C.比厄斯利：比厄斯利的美学	ok	ok	ok
+53	E_selfref	B_index_title	Chinese Philosophy, painting and calligraphy	Aesthetics in Chinese Philosophy: Painting and Calligraphy	中国哲学中的美学：绘画与书法	中国哲学中的美学：绘画与书法	ok	ok	ok
+55	D_variant	B_index_title	Collingwood	Collingwood’s Aesthetics	柯林武德	罗宾·乔治·柯林武德：柯林武德的美学	ok	ok	ok
+56	D_variant	D_variant	Croce	Croce’s Aesthetics	克罗齐	贝内德托·克罗齐：克罗齐的美学	ok	ok	ok
+57	B_index_title	B_index_title	cultural appropriation	The Ethics of Cultural Heritage	文化挪用	文化遗产伦理	ok	ok	ok
+58	B_index_title	B_index_title	definition of art	The Definition of Art	艺术的定义	艺术的定义	ok	ok	ok
+59	D_variant	B_index_title	Dewey	Dewey’s Aesthetics	杜威	约翰·杜威：杜威的美学	ok	ok	ok
+62	B_index_title	B_index_title	feminist	Feminist Aesthetics	女性主义	女性主义哲学介入：女性主义美学	ok	ok	ok
+64	D_variant	B_index_title	Gadamer	Gadamer’s Aesthetics	伽达默尔	汉斯-格奥尔格·伽达默尔：伽达默尔的美学	ok	ok	ok
+66	D_variant	B_index_title	Goodman	Goodman’s Aesthetics	古德曼	纳尔逊·古德曼：古德曼的美学	ok	ok	ok
+67	D_variant	B_index_title	Hegel	Hegel’s Aesthetics	黑格尔	格奥尔格·威廉·弗里德里希·黑格尔：黑格尔的美学	ok	ok	ok
+68	D_variant	B_index_title	Heidegger	Heidegger’s Aesthetics	海德格尔	马丁·海德格尔：海德格尔的美学	ok	ok	ok
+69	D_variant	B_index_title	Hume	Hume’s Aesthetics	休谟	大卫·休谟：休谟的美学	ok	ok	ok
+71	D_variant	B_index_title	Japanese	Japanese Aesthetics	日本	日本哲学：日本美学	ok	ok	ok
+72	D_variant	B_index_title	Nietzsche	Nietzsche’s Aesthetics	尼采	尼采的美学	ok	ok	ok
+75	D_variant	B_index_title	Schopenhauer	Schopenhauer’s Aesthetics	叔本华	阿图尔·叔本华：叔本华的美学	ok	ok	ok
+76	D_variant	B_index_title	Wittgenstein	Wittgenstein’s Aesthetics	维特根斯坦	路德维希·维特根斯坦：维特根斯坦的美学	ok	ok	ok
+79	B_index_title	B_index_title	aesthetic value	The Concept of the Aesthetic	美学价值	美学的概念	ok	ok	ok
+89	B_index_title	B_index_title	agent-based modeling in philosophy of science	Agent-Based Modeling in the Philosophy of Science	科学哲学中的基于主体的模型	科学哲学中基于主体的模型	ok	ok	ok
+90	A_upstream	A_upstream	agnosticism and atheism	atheism and agnosticism	不可知论与无神论	无神论和不可知论	ok	ok	ok
+91	D_variant	B_index_title	Agrippa	Ancient Skepticism	阿格里帕	怀疑论：古代怀疑论	ok	ok	ok
+95	D_variant	A_upstream	akrasia	weakness of will	不自制	意志薄弱	ok	ok	ok
+118	A_upstream	A_upstream	algorithmic fairness	fairness: algorithmic	算法公平	算法公平	ok	ok	ok
+127	D_variant	A_upstream	Ammonius Saccas	Plotinus	阿摩尼阿斯·萨卡斯	普罗提诺	ok	ok	ok
+136	D_variant	A_upstream	Anaxarchus	Pyrrho	阿那克萨库	皮浪	ok	ok	ok
+138	D_variant	B_index_title	Andronicus of Rhodes	Commentators on Aristotle	罗得岛的安德罗尼柯	亚里士多德的评注者	ok	ok	ok
+150	A_upstream	A_upstream	anti-realism, moral	moral anti-realism	道德反实在论	道德反实在论	ok	ok	ok
+152	D_variant	A_upstream	a posteriori knowledge	a priori justification and knowledge	后验知识	先验证成与先验知识	ok	ok	ok
+154	A_upstream	A_upstream	epistemological problems of perception	perception: epistemological problems of	知觉的认识论问题	知觉：知觉的认识论问题	ok	ok	ok
+179	D_variant	B_index_title	arete	Ancient Ethical Theory	德性	伦理学：古代伦理学	ok	ok	ok
+182	A_upstream	A_upstream	epistemic utility	epistemic utility arguments for epistemic norms	认知效用	关于认知规范的认知效用论证	ok	ok	ok
+183	D_variant	B_index_title	Aristippus	The Cyrenaics	阿里斯提普斯	昔勒尼学派	ok	ok	ok
+185	E_selfref	A_upstream	commentators on Aristotle	Aristotle, commentators on	亚里士多德的评注者	亚里士多德的评注者	ok	ok	ok
+190	E_selfref	A_upstream	Alexander of Aphrosias	Alexander of Aphrodisias	阿芙罗蒂西亚的亚历山大	阿芙罗蒂西亚的亚历山大	ok	ok	ok
+195	E_selfref	B_index_title	Philoponus	John Philoponus	菲洛波诺斯	菲洛波诺斯	ok	ok	ok
+214	D_variant	A_upstream	Arouet, François-Marie	Voltaire	弗朗索瓦-马里·阿鲁埃	伏尔泰	ok	ok	ok
+224	A_upstream	A_upstream	automated reasoning	reasoning: automated	自动推理	推理：自动推理	ok	ok	ok
+225	B_index_title	B_index_title	belief representation	Formal Representations of Belief	信念的形式化表述	信念的形式化表述	ok	ok	ok
+226	E_selfref	B_index_title	Chinese room argument	The Chinese Room Argument	中文房间论证	中文房间论证	ok	ok	ok
+228	A_upstream	A_upstream	defeasible reasoning	reasoning: defeasible	可辩驳推理	推理：可辩驳推理	ok	ok	ok
+231	B_index_title	B_index_title	frame problem	The Frame Problem	框架问题	框架问题	ok	ok	ok
+233	E_selfref	B_index_title	Turing test	The Turing Test	图灵测试	图灵测试	ok	ok	ok
+234	A_upstream	A_upstream	aspect	tense and aspect	体态	时态与体态	ok	ok	ok
+244	A_upstream	A_upstream	attributes	properties	属性	属性	ok	ok	ok
+245	A_upstream	A_upstream	auditory perception	perception: auditory	听知觉	知觉：听知觉	ok	ok	ok
+252	A_upstream	A_upstream	legal	legal obligation and authority	法律	法律义务和法律权威	ok	ok	ok
+257	F_split_paren	B_index_title	Averroes	Ibn Rushd \[Averroes\]	阿威罗伊	伊本·鲁世德（阿威罗伊	ok	ok	ok
+258	B_index_title	B_index_title	natural philosophy	Ibn Rushd’s Natural Philosophy	自然哲学	伊本·鲁世德的自然哲学	ok	ok	ok
+259	F_split_paren	B_index_title	Avicebron	Solomon Ibn Gabirol \[Avicebron\]	所罗门·伊本·盖比鲁勒	所罗门·伊本·盖比鲁勒（阿维斯布隆	ok	ok	ok
+260	F_split_paren	B_index_title	Avicenna	Ibn Sina \[Avicenna\]	阿维森纳	伊本·西那（阿维森纳	ok	ok	ok
+261	B_index_title	B_index_title	logic	Ibn Sina’s Logic	逻辑学	伊本·西那（阿维森纳）的逻辑学	ok	ok	ok
+262	B_index_title	B_index_title	metaphysics	Ibn Sina’s Metaphysics	形而上学	伊本·西那（阿维森纳）的形而上学	ok	ok	ok
+263	B_index_title	B_index_title	natural philosophy	Ibn Sina’s Natural Philosophy	自然哲学	伊本·西那（阿维森纳）的自然哲学	ok	ok	ok
+264	A_upstream	A_upstream	awareness, bodily	bodily awareness	身体意识	身体意识	ok	ok	ok
+271	D_variant	A_upstream	Bain, Alexander	Scottish Philosophy in the 19th Century	亚历山大·贝恩	苏格兰哲学：19 世纪苏格兰哲学	ok	ok	ok
+279	D_variant	A_upstream	Beattie, James	Scottish Philosophy in the 18th Century	詹姆斯·比蒂	苏格兰哲学：18 世纪苏格兰哲学	ok	ok	ok
+283	A_upstream	A_upstream	being	existence	存在	存在	ok	ok	ok
+284	D_variant	A_upstream	being and becoming	time	存在与变化	时间	ok	ok	ok
+287	A_upstream	A_upstream	self-locating	self-locating beliefs	自我定位	自我定位信念	ok	ok	ok
+301	A_upstream	A_upstream	biodiversity	ecology: biodiversity	生物多样性	生态学：生物多样性	ok	ok	ok
+308	A_upstream	A_upstream	biological information	information: biological	生物信息	信息：生物信息	ok	ok	ok
+310	A_upstream	A_upstream	conservation	conservation biology	保育	保育生物学	ok	ok	ok
+311	A_upstream	A_upstream	developmental	developmental biology	发育	发育生物学	ok	ok	ok
+313	A_upstream	A_upstream	molecular	molecular biology	分子	分子生物学	ok	ok	ok
+318	B_index_title	B_index_title	feminist	Feminist Philosophy of Biology	女性主义	女性主义介入：女性主义生物学哲学	ok	ok	ok
+320	D_variant	A_upstream	Blair, Hugh	Scottish Philosophy in the 18th Century	休·布莱尔	苏格兰哲学：18 世纪苏格兰哲学	ok	ok	ok
+325	A_upstream	A_upstream	body	substance	身体	实体	ok	ok	ok
+343	B_index_title	B_index_title	brain death	The Definition of Death	脑死亡	死亡：死亡的定义	ok	ok	ok
+344	B_index_title	B_index_title	brains in a vat	Content Externalism and Skepticism	缸中之脑	怀疑论：怀疑论和内容外在主义	ok	ok	ok
+350	D_variant	A_upstream	Brown, Thomas	Scottish Philosophy in the 19th Century	托马斯·布朗	苏格兰哲学：19 世纪苏格兰哲学	ok	ok	ok
+355	D_variant	B_index_title	Chan	Chan Buddhism	禅宗（Chan）	中国哲学：禅宗	ok	ok	ok
+357	D_variant	B_index_title	Korean	Korean Buddhism	韩国	韩国佛教	ok	ok	ok
+359	D_variant	B_index_title	Tiantai	Tiantai Buddhism	天台宗	中国哲学：天台宗	ok	ok	ok
+360	D_variant	B_index_title	Zen	Japanese Zen Buddhist Philosophy	禅宗（Zen）	日本哲学：日本禅宗哲学	ok	ok	ok
+361	D_variant	B_index_title	Buddhism: Huayan	Huayan Buddhism	华严宗	中国哲学：华严宗	ok	ok	ok
+362	A_upstream	A_upstream	bundle theory	substance	束理论	实体	ok	ok	ok
+366	D_variant	A_upstream	Burnett, James [Lord Monboddo]	Scottish Philosophy in the 18th Century	詹姆斯·伯内特（蒙博多勋爵）	18 世纪苏格兰哲学	ok	ok	ok
+373	D_variant	A_upstream	Caird, Edward	Scottish Philosophy in the 19th Century	爱德华·凯尔德	苏格兰哲学：19 世纪苏格兰哲学	ok	ok	ok
+374	D_variant	B_index_title	Callicles	Callicles and Thrasymachus	卡利克勒斯	柏拉图：卡利克勒斯和塞拉西马柯	ok	ok	ok
+377	D_variant	A_upstream	Campbell, George	Scottish Philosophy in the 18th Century	乔治·坎贝尔	苏格兰哲学：18 世纪苏格兰哲学	ok	ok	ok
+383	D_variant	A_upstream	Carmichael, Gershom	Scottish Philosophy in the 18th Century	格肖姆·卡迈克尔	苏格兰哲学：18 世纪苏格兰哲学	ok	ok	ok
+387	B_index_title	B_index_title	casuistry	Moral Reasoning	决疑论	推理：道德推理	ok	ok	ok
+392	A_upstream	A_upstream	causal determinism	determinism: causal	因果决定论	决定论：因果决定论	ok	ok	ok
+402	A_upstream	A_upstream	mental	mental causation	心理	心灵因果	ok	ok	ok
+406	A_upstream	A_upstream	retrocausality in quantum mechanics	quantum mechanics: retrocausality	逆因果性	量子力学：量子力学中的逆因果关系	ok	ok	ok
+410	B_index_title	A_upstream	censorship	Pornography and Censorship	审查	色情：色情与审查	ok	ok	ok
+412	D_variant	A_upstream	ceteris paribus laws	laws of nature: ceteris paribus	其他条件不变律	自然法则：其他条件不变律	ok	ok	ok
+428	B_index_title	B_index_title	chimeras, human/non-human	Human/Non-Human Chimeras	嵌合体、人类与非人类	生物医学伦理学：人类与非人类嵌合体	ok	ok	ok
+431	D_variant	A_upstream	Chinese ethics	Chinese Philosophy: ethics	中国哲学中的伦理学	中国哲学：中国伦理学	ok	ok	ok
+436	D_variant	A_upstream	Compared to Western Philosophy	comparative philosophy: Chinese and Western	与西方哲学相比	比较哲学：中西哲学	ok	ok	ok
+439	E_selfref	A_upstream	Daoism (Taoism)	Daoism	道家/道教	道家/道教	ok	ok	ok
+463	E_selfref	A_upstream	Zhuang Zi	Zhuangzi	庄子	庄子	ok	ok	ok
+469	A_upstream	A_upstream	choice, social	social choice theory	社会选择	社会选择理论	ok	ok	ok
+473	D_variant	B_index_title	Church’s Thesis	The Church-Turing Thesis	邱奇论题	邱奇-图灵论题	ok	ok	ok
+482	D_variant	A_upstream	Clement of Alexandria	doxography of ancient philosophy	亚历山大的克莱门特	古代哲学学述	ok	ok	ok
+483	A_upstream	A_upstream	climate justice	justice: climate	气候正义	正义：气候正义	ok	ok	ok
+490	B_index_title	A_upstream	animal	Animal Cognition	动物	动物：动物认知	ok	ok	ok
+501	B_index_title	B_index_title	common cause principle	Reichenbach’s Common Cause Principle	共同原因原理	汉斯·赖兴巴赫的共同原因原理	ok	ok	ok
+506	B_index_title	A_upstream	animal	Animal Communication	动物	动物交流	ok	ok	ok
+512	A_upstream	A_upstream	competence, in biomedical decision-making	decision-making capacity	生物医学决策中的能力	决策能力	ok	ok	ok
+515	A_upstream	A_upstream	computational	computational complexity theory	计算性	计算复杂性理论	ok	ok	ok
+522	A_upstream	A_upstream	computational linguistics	linguistics: computational	计算语言学	语言学：计算语言学	ok	ok	ok
+524	B_index_title	B_index_title	computational theory of mind	The Computational Theory of Mind	心灵计算理论	心灵：心灵计算理论	ok	ok	ok
+541	D_variant	B_index_title	Japanese	Japanese Confucian Philosophy	日本	日本哲学：日本儒学	ok	ok	ok
+542	D_variant	B_index_title	Korean	Korean Confucianism	韩国	韩国哲学：韩国儒学	ok	ok	ok
+544	D_variant	B_index_title	Song-Ming	Song-Ming Confucianism	宋明	中国哲学：宋明理学	ok	ok	ok
+552	B_index_title	A_upstream	animal	Animal Consciousness	动物	动物：动物意识	ok	ok	ok
+573	B_index_title	B_index_title	continuum hypothesis	The Continuum Hypothesis	连续统假设	集合论：连续统假设	ok	ok	ok
+591	A_upstream	A_upstream	counterfactuals	conditionals: counterfactual	反事实条件句	条件句：反事实	ok	ok	ok
+592	A_upstream	A_upstream	counterpart theory	possible objects	对应体理论	可能对象	ok	ok	ok
+600	A_upstream	A_upstream	critical race theory	critical philosophy of race	批判种族理论	批判种族哲学	ok	ok	ok
+608	A_upstream	A_upstream	cultural evolution	evolution: cultural	文化演化	进化：文化演化	ok	ok	ok
+625	F_split_paren	B_index_title	from the Origin of Species to the Descent of Man	Darwin: From the Origin of Species to the Descent of Man	从《物种起源》到《人类的由来》	进化：达尔文：从《物种起源》到《人类的由来	ok	ok	ok
+627	D_variant	B_index_title	Dasein	Martin Heidegger	此在	马丁·海德格尔	ok	ok	ok
+628	E_selfref	B_index_title	Daud, Abraham Ibn	Abraham Ibn Daud	亚伯拉罕·伊本·达乌德	亚伯拉罕·伊本·达乌德	ok	ok	ok
+633	D_variant	B_index_title	de Beauvoir, Simone	Simone de Beauvoir	西蒙·德·波伏娃	西蒙娜·德·波伏娃	ok	ok	ok
+636	A_upstream	A_upstream	self	self-deception	自我	自我欺骗	ok	ok	ok
+641	B_index_title	B_index_title	expected utility theories of rational choice	Normative Theories of Rational Choice: Expected Utility	期望效用的理性选择理论	理性选择的规范理论：理性选择的规范理论：预期效用	ok	ok	ok
+642	B_index_title	B_index_title	non-expected-utility theories of rational choice	Normative Theories of Rational Choice: Rivals to Expected Utility	非期望效用的理性选择理论	理性选择的规范理论：理性选择的规范理论：预期效用的替代理论	ok	ok	ok
+652	B_index_title	A_upstream	demarcation of science	Science and Pseudo-Science	科学的界定	科学：科学与伪科学	ok	ok	ok
+660	A_upstream	A_upstream	demonstratives	indexicals	指示词	指代词	ok	ok	ok
+661	A_upstream	A_upstream	denotation	reference	直指	指称	ok	ok	ok
+662	A_upstream	A_upstream	deontological ethics	ethics: deontological	义务伦理学	伦理学：义务伦理学	ok	ok	ok
+675	B_index_title	B_index_title	theory of emotion	17th and 18th Century Theories of Emotions	情感理论	情感：17 世纪和 18 世纪的情感理论	ok	ok	ok
+680	D_variant	A_upstream	design, argument from	teleology: teleological arguments for God’s existence	设计论证	目的论：上帝存在的目的论论证	ok	ok	ok
+696	D_variant	B_index_title	dialectics, Hegel’s	Hegel’s Dialectics	黑格尔的辩证法	格奥尔格·威廉·弗里德里希·黑格尔的辩证法	ok	ok	ok
+704	D_variant	A_upstream	Diogenes Laertius	doxography of ancient philosophy	第欧根尼·拉尔修	古代哲学学述	ok	ok	ok
+705	D_variant	A_upstream	Dionysius the Areopagite	Pseudo-Dionysius the Areopagite	亚略巴古的狄奥尼修斯	伪狄奥尼修斯	ok	ok	ok
+715	A_upstream	A_upstream	moral	moral motivation	道德动机	道德动机	ok	ok	ok
+718	B_index_title	B_index_title	disease	Concepts of Disease and Health	疾病	健康	ok	ok	ok
+721	D_variant	B_index_title	Dissoi Logoi	The Sophists	双重论证	智者	ok	ok	ok
+722	D_variant	A_upstream	distributive justice	justice: distributive	分配正义	正义：分配正义	ok	ok	ok
+724	B_index_title	B_index_title	international	International Distributive Justice	国际	正义：全球分配正义	ok	ok	ok
+726	B_index_title	B_index_title	religious	Religious Diversity (Pluralism)	宗教	宗教多样性	ok	ok	ok
+728	B_index_title	B_index_title	command theory	Theological Voluntarism	命令论	神学意志主义	ok	ok	ok
+730	B_index_title	B_index_title	freedom	Divine Freedom	自由	自由：神的自由	ok	ok	ok
+731	D_variant	A_upstream	hiddenness	hiddenness of God	隐藏	神的隐藏	ok	ok	ok
+733	B_index_title	B_index_title	providence	Divine Providence	天意	神意	ok	ok	ok
+734	B_index_title	B_index_title	revelation	Divine Revelation	启示	神启	ok	ok	ok
+735	B_index_title	B_index_title	simplicity	Divine Simplicity	单纯	简单性：神圣单纯性	ok	ok	ok
+737	A_upstream	A_upstream	domestic partnership and marriage	marriage and domestic partnership	婚姻和同居伴侣	婚姻和同居伴侣	ok	ok	ok
+751	D_variant	A_upstream	Dunbar, James	Scottish Philosophy in the 18th Century	詹姆斯·邓巴	苏格兰哲学：18 世纪苏格兰哲学	ok	ok	ok
+754	A_upstream	A_upstream	dynamic epistemic logic	logic: dynamic epistemic	动态认知逻辑	逻辑学——动态认知逻辑	ok	ok	ok
+755	A_upstream	A_upstream	dynamic semantics	semantics: dynamic	动态语义	语义：动态语义	ok	ok	ok
+760	E_selfref	A_upstream	Eckhart, Meister	Meister Eckhart	埃克哈特大师	埃克哈特大师	ok	ok	ok
+761	A_upstream	A_upstream	ecological genetics	genetics: ecological	生态遗传学	遗传学：生态遗传学	ok	ok	ok
+765	A_upstream	A_upstream	economic democracy	democracy: economic	经济民主	经济民主	ok	ok	ok
+769	D_variant	A_upstream	Ramsey and intergenerational welfare economics	Ramsey, Frank: and intergenerational welfare economics	拉姆齐与代际福利经济学	弗兰克·拉姆齐：拉姆齐与代际福利经济学	ok	ok	ok
+777	A_upstream	A_upstream	the hole argument	space and time: the hole argument	空穴论证	空间与时间：空穴论证	ok	ok	ok
+788	B_index_title	B_index_title	responses to fiction	Emotional Responses to Fiction	虚构作品的回应	虚构：虚构作品引起的情感反应	ok	ok	ok
+792	B_index_title	B_index_title	altruism	Empirical Approaches to Altruism	利他主义	利他主义：利他主义的经验主义研究	ok	ok	ok
+793	B_index_title	B_index_title	character, moral	Empirical Approaches to Moral Character	道德	道德品质：道德品质的经验主义研究	ok	ok	ok
+794	B_index_title	B_index_title	moral responsibility	Empirical Approaches to Moral Responsibility	道德责任	道德责任的实证进路	ok	ok	ok
+795	B_index_title	B_index_title	psychology of normative cognition	The Psychology of Normative Cognition	规范认知心理学	规范认知的心理学	ok	ok	ok
+796	D_variant	A_upstream	empiricism	rationalism vs. empiricism	经验主义	理性主义与经验主义	ok	ok	ok
+798	A_upstream	A_upstream	constructive	constructive empiricism	构建	建构经验论	ok	ok	ok
+802	A_upstream	A_upstream	entailment	logical consequence	蕴含	逻辑后承	ok	ok	ok
+810	B_index_title	B_index_title	epistemic basing relation	The Epistemic Basing Relation	认知基础关系	认知基础关系	ok	ok	ok
+813	A_upstream	A_upstream	epistemic self-doubt	self-doubt, epistemic	认识论上的自我怀疑	认识论上的自我怀疑	ok	ok	ok
+820	B_index_title	B_index_title	feminist	Feminist Epistemology and Philosophy of Science	女性主义	女性主义哲学介入：女性主义认识论与科学哲学	ok	ok	ok
+823	A_upstream	A_upstream	moral	moral epistemology	道德	道德认识论	ok	ok	ok
+826	A_upstream	A_upstream	reliabilist	reliabilist epistemology	可靠主义	可靠主义认识论	ok	ok	ok
+828	B_index_title	B_index_title	social feminist	Feminist Social Epistemology	社会女性主义	女性主义哲学介入：女性主义社会认识论	ok	ok	ok
+839	B_index_title	B_index_title	essence, real	Locke on Real Essence	实在本质	约翰·洛克：约翰·洛克的实在本质	ok	ok	ok
+840	A_upstream	A_upstream	essentialism	essential vs. accidental properties	本质属性	本质属性与偶然属性	ok	ok	ok
+844	A_upstream	A_upstream	actualism and possibilism	actualism and possibilism in ethics	实在主义和可能性主义	伦理学中的现实主义和可能性主义	ok	ok	ok
+848	D_variant	B_index_title	Chinese	Chinese Ethics	中国	中国哲学：中国哲学中的伦理学	ok	ok	ok
+851	B_index_title	B_index_title	feminist	Feminist Ethics	女性主义	女性主义哲学介入：女性主义伦理学	ok	ok	ok
+858	A_upstream	A_upstream	thick concepts	thick ethical concepts	厚概念	厚伦理概念	ok	ok	ok
+859	A_upstream	A_upstream	utilitarian	consequentialism	功利主义	后果主义	ok	ok	ok
+861	D_variant	B_index_title	ethics, African	African Ethics	非洲伦理学	非洲哲学：非洲伦理学	ok	ok	ok
+863	A_upstream	A_upstream	phenomenological approaches to ethics and information technology	information technology: phenomenological approaches to ethics and	信息技术伦理学的现象学方法	信息技术：信息技术伦理学的现象学方法	ok	ok	ok
+865	E_selfref	E_selfref	abortion ethics	The Ethics of Abortion	堕胎的伦理学	堕胎的伦理学	ok	ok	ok
+866	A_upstream	A_upstream	advance directives and substitute decision-making	advance directives	预先指示和替代决策	预先指示和替代决策	ok	ok	ok
+871	A_upstream	A_upstream	disability	disability: definitions and models	残疾	残疾：残疾的定义与模型	ok	ok	ok
+873	A_upstream	A_upstream	the donation and sale of human eggs and sperm	donation and sale of human eggs and sperm	人类卵子和精子的捐献和买卖	人类卵子和精子的捐献与买卖	ok	ok	ok
+874	A_upstream	A_upstream	the donation of human organs	donation of human organs	人体器官捐献	人体器官捐献	ok	ok	ok
+882	A_upstream	A_upstream	the sale of human organs	sale of human organs	人体器官买卖	人体器官买卖	ok	ok	ok
+884	D_variant	B_index_title	eudaimonia	Ancient Ethical Theory	幸福	伦理学：古代伦理学	ok	ok	ok
+891	D_variant	B_index_title	scientific	confirmation	科学	确证	ok	ok	ok
+901	A_upstream	A_upstream	evolutionary approaches to religion	religion: evolutionary approaches	宗教的演化论进路	宗教的演化论进路	ok	ok	ok
+902	B_index_title	A_upstream	evolutionary ethics	Morality and Evolutionary Biology	演化伦理学	道德：道德与演化生物学	ok	ok	ok
+903	A_upstream	A_upstream	evolutionary game theory	game theory: evolutionary	演化博奕论	博弈论：演化博奕论	ok	ok	ok
+904	A_upstream	A_upstream	evolutionary psychology	psychology: evolutionary	进化心理学	心理学：进化心理学	ok	ok	ok
+907	B_index_title	B_index_title	aesthetics	Existentialist Aesthetics	美学	美学：存在主义美学	ok	ok	ok
+909	A_upstream	A_upstream	experience, aesthetic	aesthetic experience	审美体验	审美体验	ok	ok	ok
+910	A_upstream	A_upstream	experimental jurisprudence	jurisprudence, experimental	实验法理学	实验法理学	ok	ok	ok
+913	A_upstream	A_upstream	experimental philosophy of art and aesthetics	art and aesthetics: experimental philosophy of	艺术与美学的实验哲学	艺术与美学的实验哲学	ok	ok	ok
+918	B_index_title	A_upstream	mathematical	Mathematical Explanation	数学	数学相关：数学解释	ok	ok	ok
+919	A_upstream	A_upstream	metaphysics	metaphysical explanation	形而上学	形而上学解释	ok	ok	ok
+920	B_index_title	B_index_title	scientific, 20th century theories	20th Century Theories of Scientific Explanation	20 世纪的科学解释理论	20 世纪的科学解释理论	ok	ok	ok
+921	B_index_title	B_index_title	scientific, causal	Causal Approaches to Scientific Explanation	科学解释的因果方法	科学解释的因果方法	ok	ok	ok
+926	A_upstream	A_upstream	extrinsic	intrinsic vs. extrinsic properties	外在性	内在属性与外在属性	ok	ok	ok
+927	E_selfref	B_index_title	Ezra, Abraham Ibn	Abraham Ibn Ezra	亚伯拉罕·伊本·以斯拉	亚伯拉罕·伊本·以斯拉	ok	ok	ok
+984	D_variant	A_upstream	Ferguson, Adam	Scottish Philosophy in the 18th Century	亚当·弗格森	苏格兰哲学：18 世纪苏格兰哲学	ok	ok	ok
+985	D_variant	A_upstream	Ferrier, James	Scottish Philosophy: in the 19th century	詹姆斯·弗雷德里克·费里尔	苏格兰哲学：19 世纪苏格兰哲学	ok	ok	ok
+1011	A_upstream	A_upstream	formal epistemology	epistemology, formal	形式认识论	形式认识论	ok	ok	ok
+1014	A_upstream	A_upstream	formal representations of belief	belief, formal representations of	信念的形式化表述	信念的形式化表述	ok	ok	ok
+1015	D_variant	B_index_title	Forms [Platonic]	Plato’s Middle Period Metaphysics and Epistemology	形式（柏拉图）	柏拉图：柏拉图的中期形而上学和认识论	ok	ok	ok
+1018	A_upstream	A_upstream	four dimensionalism	temporal parts	四维主义	时间部分	ok	ok	ok
+1021	D_variant	B_index_title	Frankfurt School	Critical Theory (Frankfurt School)	法兰克福学派	批判理论	ok	ok	ok
+1023	A_upstream	A_upstream	academic	academic freedom	学术	学术自由	ok	ok	ok
+1027	B_index_title	B_index_title	positive and negative	Positive and Negative Liberty	积极和消极	自由：积极自由和消极自由	ok	ok	ok
+1041	A_upstream	A_upstream	propositional	propositional function	命题	命题函项	ok	ok	ok
+1042	A_upstream	A_upstream	recursive	recursive functions	递归	递归函数	ok	ok	ok
+1057	B_index_title	B_index_title	logics for analyzing	Logics for Analyzing Games	逻辑分析	逻辑学：分析游戏的逻辑	ok	ok	ok
+1083	D_variant	A_upstream	Gerard, Alexander	Scottish Philosophy in the 18th Century	亚历山大·杰拉德	苏格兰哲学：18 世纪苏格兰哲学	ok	ok	ok
+1088	B_index_title	B_index_title	given, the	Foundationalist Theories of Epistemic Justification	证成	知识证成：知识证成的基础主义理论	ok	ok	ok
+1089	A_upstream	A_upstream	global democracy	democracy: global	全球民主	民主：全球民主	ok	ok	ok
+1091	A_upstream	A_upstream	global justice	justice: global	全球正义	正义：全球正义	ok	ok	ok
+1095	D_variant	A_upstream	pragmatic	pragmatic arguments and belief in God	实用主义	实用主义论证与上帝信仰	ok	ok	ok
+1097	A_upstream	A_upstream	cosmological	cosmological argument	宇宙论	宇宙论论证	ok	ok	ok
+1098	D_variant	B_index_title	Descartes’ ontological	Descartes’ Ontological Argument	笛卡尔的本体论	勒内·笛卡尔：笛卡尔的本体论论证	ok	ok	ok
+1100	A_upstream	A_upstream	ontological	ontological arguments	本体论	本体论论证	ok	ok	ok
+1101	B_index_title	B_index_title	teleological	Teleological Arguments for God’s Existence	目的论	目的论：关于上帝存在的目的论论证	ok	ok	ok
+1109	A_upstream	A_upstream	goods, public	public goods	公共物品	公共物品	ok	ok	ok
+1112	B_index_title	B_index_title	categorial	Typelogical Grammar	范畴	语法：类型语法	ok	ok	ok
+1122	A_upstream	A_upstream	group rights	rights: group	群体权利	权利：群体权利	ok	ok	ok
+1128	D_variant	A_upstream	haecceity	substance	此性	实体	ok	ok	ok
+1132	D_variant	A_upstream	Hamilton, William	Scottish Philosophy in the 19th Century	威廉·哈密顿爵士	苏格兰哲学：19 世纪苏格兰哲学	ok	ok	ok
+1141	D_variant	B_index_title	heart-mind, in Chinese Philosophy	Mind (Heart-Mind) in Chinese Philosophy	中国哲学的心	中国哲学：中国哲学中的心	ok	ok	ok
+1150	D_variant	A_upstream	hell and heaven in Christian thought	heaven and hell in Christian thought	基督教思想中的地狱与天堂	基督教思想中的天堂与地狱	ok	ok	ok
+1164	D_variant	B_index_title	controversy with Frege	The Frege-Hilbert Controversy	与弗雷格的争议	戈特洛布·弗雷格：弗雷格-希尔伯特争论	ok	ok	ok
+1166	D_variant	B_index_title	Hippias	The Sophists	希庇亚斯	智者	ok	ok	ok
+1171	B_index_title	B_index_title	theory of emotion	17th and 18th Century Theories of Emotions	情感学说	情感：17 世纪和 18 世纪的情感理论	ok	ok	ok
+1175	D_variant	A_upstream	Home, Henry [Lord Kames]	Scottish Philosophy in the 18th Century	亨利·霍姆	苏格兰哲学：18 世纪苏格兰哲学	ok	ok	ok
+1183	A_upstream	A_upstream	civic	civic humanism	公民	公民人文主义	ok	ok	ok
+1185	A_upstream	A_upstream	human rights	rights: human	人权	权利：人权	ok	ok	ok
+1186	B_index_title	B_index_title	human test subjects	The Ethics of Clinical Research	人体试验	生物医学伦理学：临床研究伦理	ok	ok	ok
+1197	B_index_title	B_index_title	theory of emotion	17th and 18th Century Theories of Emotions	情感理论	情感：17 世纪和 18 世纪的情感理论	ok	ok	ok
+1198	A_upstream	A_upstream	humility	modesty and humility	谦卑	谦逊与谦卑	ok	ok	ok
+1201	D_variant	A_upstream	Hutcheson, Francis	Scottish Philosophy in the 18th Century	弗兰西斯·哈奇森	苏格兰哲学：18 世纪苏格兰哲学	ok	ok	ok
+1203	B_index_title	B_index_title	theory of emotion	17th and 18th Century Theories of Emotions	情感理论	情绪：17 世纪和 18 世纪的情绪理论	ok	ok	ok
+1204	A_upstream	A_upstream	hybrid logic	logic: hybrid	混合逻辑	混合逻辑	ok	ok	ok
+1214	E_selfref	B_index_title	Ibn Falaquera, Shem Tov	Shem Tov Ibn Falaquera	闪-托夫·伊本·法拉奎拉	闪-托夫·伊本·法拉奎拉	ok	ok	ok
+1224	D_variant	B_index_title	Ibn Tibbon, Samuel	Samuel Ibn Tibbon	撒母耳·伊本·提波安	撒母耳·伊本·提本	ok	ok	ok
+1229	A_upstream	A_upstream	personal	personal identity	人格同一性	人格同一性	ok	ok	ok
+1233	B_index_title	B_index_title	identity theory of mind	The Mind/Brain Identity Theory	心灵同一理论	心脑同一论	ok	ok	ok
+1238	A_upstream	A_upstream	imagery, mental	mental imagery	心理意象	心理意象	ok	ok	ok
+1241	B_index_title	B_index_title	imitation game	The Turing Test	模仿游戏	图灵测试	ok	ok	ok
+1243	A_upstream	A_upstream	immortality	afterlife	永生	来世	ok	ok	ok
+1249	A_upstream	A_upstream	implicit bias	bias, implicit	内隐偏见	内隐偏见	ok	ok	ok
+1254	B_index_title	B_index_title	incomparable values	Incommensurable Values	价值不可共量	价值：不可通约性价值	ok	ok	ok
+1269	A_upstream	A_upstream	individuals, biological	biological individuals	生物学个体	生物学个体	ok	ok	ok
+1272	A_upstream	A_upstream	inductive logic	logic: inductive	归纳逻辑	逻辑学：归纳逻辑	ok	ok	ok
+1273	A_upstream	A_upstream	inequality	equality	不平等	平等	ok	ok	ok
+1274	A_upstream	A_upstream	inertial systems	space and time: inertial frames	惯性系统	空间和时间：空间与时间：惯性参考系	ok	ok	ok
+1275	A_upstream	A_upstream	inference to the best explanation	abduction	推断至最佳解释	溯因	ok	ok	ok
+1277	A_upstream	A_upstream	infinitesimals	continuity and infinitesimals	无限小	连续性与无穷小	ok	ok	ok
+1279	A_upstream	A_upstream	informal logic	logic: informal	非形式逻辑	逻辑学：非形式逻辑	ok	ok	ok
+1293	A_upstream	A_upstream	inherence	substance	内在性	实体	ok	ok	ok
+1303	A_upstream	A_upstream	instrumental rationality	rationality: instrumental	工具理性	理性：工具理性	ok	ok	ok
+1314	A_upstream	A_upstream	internet research ethics	ethics: internet research	互联网研究伦理	互联网研究伦理	ok	ok	ok
+1319	B_index_title	B_index_title	ethics	Intuitionism in Ethics	伦理学	道德直觉主义	ok	ok	ok
+1321	D_variant	A_upstream	intuitionistic logic	logic: intuitionistic	直觉主义逻辑	逻辑学：直觉主义逻辑	ok	ok	ok
+1323	A_upstream	A_upstream	intuitionistic type theory	type theory: intuitionistic	直觉类型论	类型论：直觉主义逻辑	ok	ok	ok
+1324	A_upstream	A_upstream	inverted qualia	qualia: inverted	感质倒转	感质：感质倒转	ok	ok	ok
+1352	B_index_title	B_index_title	aesthetic	Aesthetic Judgment	美学	美学：审美判断	ok	ok	ok
+1353	A_upstream	A_upstream	judgment aggregation and belief merging	belief merging and judgment aggregation	信念合并与判断聚合	信念合并与判断聚合	ok	ok	ok
+1363	B_index_title	B_index_title	economic	Normative Economics and Economic Justice	经济学	规范经济学与经济正义	ok	ok	ok
+1365	B_index_title	B_index_title	inequality and health	Justice, Inequality, and Health	健康和不平等	生物医学伦理学：正义、不平等和健康	ok	ok	ok
+1369	B_index_title	B_index_title	territorial	Territorial Rights and Territorial Justice	领土	领土权利与领土正义	ok	ok	ok
+1373	D_variant	A_upstream	a priori	a priori justification and knowledge	先验	先验论证与知识	ok	ok	ok
+1377	A_upstream	A_upstream	reliabilism	reliabilist epistemology	可靠主义	可靠主义认识论	ok	ok	ok
+1406	A_upstream	A_upstream	killing vs. letting die	doing vs. allowing harm	杀害或让其死亡	造成伤害与允许伤害	ok	ok	ok
+1412	A_upstream	A_upstream	self-	self-knowledge	自我	自我认识	ok	ok	ok
+1415	F_split_paren	B_index_title	Kochen-Specker theorem	The Kochen-Specker Theorem	科亨-施佩克尔定理（KS 定理）	量子力学：科亨-施佩克尔定理（KS 定理	ok	ok	ok
+1416	D_variant	B_index_title	Kokugaku (Native Japan Studies) School	The Kokugaku (Native Japan Studies) School	日本国学	日本哲学：日本国学	ok	ok	ok
+1436	A_upstream	A_upstream	large cardinals and determinacy	set theory: large cardinals and determinacy	大基数和确定性	集合论：大基数和确定性	ok	ok	ok
+1439	B_index_title	B_index_title	bioethics	Bioethics in Latin America	生命伦理学	拉丁美洲的生命伦理学	ok	ok	ok
+1440	B_index_title	A_upstream	epistemology	Epistemology in Latin America	认识论	认识论：拉丁美洲的认识论	ok	ok	ok
+1441	B_index_title	B_index_title	feminism	Latin American Feminism	女性主义	女性主义哲学方法：拉丁美洲女性主义	ok	ok	ok
+1442	B_index_title	A_upstream	liberalism	Liberalism in Latin America	自由主义	自由主义：拉丁美洲的自由主义	ok	ok	ok
+1444	B_index_title	A_upstream	philosophy of biology	Philosophy of Biology in Latin America	生物学哲学	生物学哲学：拉丁美洲的生物学哲学	ok	ok	ok
+1445	B_index_title	A_upstream	philosophy of science	Philosophy of Science in Latin America	科学哲学	科学哲学：拉丁美洲的科学哲学	ok	ok	ok
+1446	B_index_title	A_upstream	skepticism	Skepticism in Latin America	怀疑论	怀疑论：拉丁美洲的怀疑论	ok	ok	ok
+1456	A_upstream	A_upstream	learning, moral	moral learning	道德学习	道德学习	ok	ok	ok
+1464	A_upstream	A_upstream	legal positivism	nature of law: legal positivism	法律实证主义	法律的本质：法律实证主义	ok	ok	ok
+1466	A_upstream	A_upstream	legal punishment	punishment, legal	法律惩罚	法律惩罚	ok	ok	ok
+1483	D_variant	B_index_title	Leone Ebreo	Judah Abrabanel	莱昂·埃布里奥	犹大·莱昂·阿布拉瓦内尔	ok	ok	ok
+1493	A_upstream	A_upstream	liberal feminism	feminist philosophy, interventions: liberal feminism	自由女性主义	女性主义哲学介入：自由主义女性主义	ok	ok	ok
+1502	B_index_title	B_index_title	lifeworld	Edmund Husserl	生活世界	埃德蒙德·胡塞尔	ok	ok	ok
+1504	A_upstream	A_upstream	linear logic	logic: linear	线性逻辑	逻辑学：线性逻辑	ok	ok	ok
+1509	B_index_title	B_index_title	living wills	Advance Directives and Substitute Decision-Making	生前遗嘱	预先指示和替代决策	ok	ok	ok
+1552	A_upstream	A_upstream	logic-based artificial intelligence	artificial intelligence: logic-based	基于逻辑的人工智能	人工智能：基于逻辑的人工智能	ok	ok	ok
+1576	B_index_title	B_index_title	proof theory	The Development of Proof Theory	证明论	证明论：证明论的发展	ok	ok	ok
+1577	B_index_title	B_index_title	set theory, early	The Early Development of Set Theory	早期集合论	集合论：集合论的早期发展	ok	ok	ok
+1580	D_variant	B_index_title	Wittgenstein’s	Wittgenstein’s Logical Atomism	维特根斯坦	路德维希·维特根斯坦：维特根斯坦的逻辑原子主义	ok	ok	ok
+1582	A_upstream	A_upstream	algebraic propositional logic	logic: algebraic propositional	代数命题逻辑	逻辑学：代数命题逻辑	ok	ok	ok
+1585	A_upstream	A_upstream	logical empiricism	empiricism: logical	逻辑经验主义	经验主义：逻辑经验主义	ok	ok	ok
+1618	B_index_title	B_index_title	theory of emotion	17th and 18th Century Theories of Emotions	情感理论	情绪：17 和 18 世纪的情感理论	ok	ok	ok
+1639	B_index_title	B_index_title	mass/energy equivalence	The Equivalence of Mass and Energy	质能等价	质能等价	ok	ok	ok
+1644	D_variant	A_upstream	materialism	physicalism	唯物主义	物理主义	ok	ok	ok
+1648	B_index_title	B_index_title	style	Mathematical Style	风格	风格：数学风格	ok	ok	ok
+1656	D_variant	A_upstream	Hilbert’s program	Hilbert, David: program in the foundations of mathematics	希尔伯特纲领	大卫·希尔伯特：希尔伯特纲领	ok	ok	ok
+1662	D_variant	B_index_title	Kant	Kant’s Philosophy of Mathematics	康德	伊曼努尔·康德：康德的数学哲学	ok	ok	ok
+1667	D_variant	B_index_title	Wittgenstein	Wittgenstein’s Philosophy of Mathematics	维特根斯坦	路德维希·维特根斯坦：维特根斯坦的数学哲学	ok	ok	ok
+1675	A_upstream	A_upstream	means, treating persons as	treating persons as means	把人作为手段	把人当作手段	ok	ok	ok
+1680	D_variant	B_index_title	medicine: Chinese philosophy	Chinese Philosophy and Chinese Medicine	中国中医哲学	中国哲学：中国哲学与中医	ok	ok	ok
+1683	B_index_title	B_index_title	political	Medieval Political Philosophy	政治	政治哲学：中世纪政治哲学	ok	ok	ok
+1685	B_index_title	B_index_title	analogy	Medieval Theories of Analogy	类比	中世纪的类比理论	ok	ok	ok
+1686	B_index_title	B_index_title	categories	Medieval Theories of the Categories	范畴	中世纪的范畴理论	ok	ok	ok
+1687	B_index_title	B_index_title	causation	Medieval Theories of Causation	因果	中世纪的因果理论	ok	ok	ok
+1688	B_index_title	B_index_title	conscience	Medieval Theories of Conscience	良心	中世纪的良心理论	ok	ok	ok
+1689	B_index_title	B_index_title	consequence	Medieval Theories of Consequence	结果	中世纪结果理论	ok	ok	ok
+1690	B_index_title	B_index_title	demonstration	Medieval Theories of Demonstration	证明	中世纪的证明理论	ok	ok	ok
+1691	B_index_title	B_index_title	emotion	Medieval Theories of the Emotions	情感	情感：中世纪情感理论	ok	ok	ok
+1692	B_index_title	B_index_title	future contingents	Medieval Theories of Future Contingents	未来偶然性	未来偶然事件：中世纪的未来偶然性理论	ok	ok	ok
+1693	B_index_title	B_index_title	haecceity	Medieval Theories of Haecceity	此性	此性：中世纪的此性理论	ok	ok	ok
+1694	B_index_title	A_upstream	mental representation	Mental Representation in Medieval Philosophy	心理表征	心理表征：中世纪哲学中的心理表征	ok	ok	ok
+1695	B_index_title	B_index_title	modality	Medieval Theories of Modality	模态	模态：中世纪的模态理论	ok	ok	ok
+1696	D_variant	B_index_title	obligationes	Medieval Theories of Obligationes	义务	中世纪的义务理论	ok	ok	ok
+1697	B_index_title	B_index_title	practical reason	Medieval Theories of Practical Reason	实践理性	中世纪的实践理性	ok	ok	ok
+1698	B_index_title	B_index_title	properties of terms	Medieval Theories: Properties of Terms	词项属性	词项：中世纪词项属性理论	ok	ok	ok
+1699	B_index_title	B_index_title	relations	Medieval Theories of Relations	关系	关系：中世纪关系理论	ok	ok	ok
+1700	B_index_title	B_index_title	singular terms	Medieval Theories of Singular Terms	单称词项	单称词项：中世纪的单称词项理论	ok	ok	ok
+1701	B_index_title	B_index_title	syllogism	Medieval Theories of the Syllogism	三段论	三段论：中世纪的三段论理论	ok	ok	ok
+1702	B_index_title	B_index_title	transcendentals	Medieval Theories of Transcendentals	超越	中世纪的超越理论	ok	ok	ok
+1717	B_index_title	B_index_title	）mental illness	Mental Disorder (Illness)	精神疾病	精神障碍（精神疾病	ok	ok	ok
+1737	E_selfref	A_upstream	Mexican existentialism	existentialism: Mexican	墨西哥存在主义	墨西哥存在主义	ok	ok	ok
+1752	B_index_title	B_index_title	modal epistemology	The Epistemology of Modality	模态认识论	模态：模态认识论	ok	ok	ok
+1759	A_upstream	A_upstream	modal fictionalism	fictionalism: modal	模态虚构主义	虚构主义：模态虚构主义	ok	ok	ok
+1765	D_variant	A_upstream	modal logic	logic: modal	模态逻辑	逻辑学：模态逻辑	ok	ok	ok
+1766	B_index_title	B_index_title	modern origins	Modern Origins of Modal Logic	现代起源	逻辑史：现代模态逻辑的起源	ok	ok	ok
+1767	A_upstream	A_upstream	philosophical aspects of multi-modal logic	multi-modal logic, philosophical aspects of	多模态逻辑的哲学方向	多模态逻辑的哲学方向	ok	ok	ok
+1780	A_upstream	A_upstream	anomalous	anomalous monism	异常	变异一元论	ok	ok	ok
+1781	A_upstream	A_upstream	neutral	neutral monism	中立	中立一元论	ok	ok	ok
+1791	A_upstream	A_upstream	moral character	character, moral	道德品质	道德品质	ok	ok	ok
+1793	A_upstream	A_upstream	moral cognitivism vs. non-cognitivism	cognitivism vs. non-cognitivism, moral	道德认知主义与非认知主义	道德认知主义与非认知主义	ok	ok	ok
+1800	B_index_title	A_upstream	moral generalism	Moral Particularism and Moral Generalism	道德普遍主义	道德普遍主义：道德特殊主义与道德普遍主义	ok	ok	ok
+1806	A_upstream	A_upstream	moral luck	luck: moral	道德运气	运气：道德运气	ok	ok	ok
+1808	A_upstream	A_upstream	moral	moral realism	道德实在论	道德实在论	ok	ok	ok
+1809	A_upstream	A_upstream	moral naturalism	naturalism: moral	道德自然主义	自然主义：道德自然主义	ok	ok	ok
+1813	A_upstream	A_upstream	moral phenomenology	phenomenology: moral	道德现象学	现象学：道德现象学	ok	ok	ok
+1817	A_upstream	A_upstream	moral	moral skepticism	道德怀疑论	道德怀疑论	ok	ok	ok
+1818	A_upstream	A_upstream	moral reasoning	reasoning: moral	道德推理	推理：道德推理	ok	ok	ok
+1826	A_upstream	A_upstream	moral	moral disagreement	道德	道德分歧	ok	ok	ok
+1834	A_upstream	A_upstream	moral	moral motivation	道德	道德动机	ok	ok	ok
+1845	D_variant	B_index_title	myths, Plato’s	Plato’s Myths	柏拉图的秘所思	柏拉图：柏拉图的秘所思	ok	ok	ok
+1852	D_variant	B_index_title	Native Japan Studies (Kokugaku) School	The Kokugaku (Native Japan Studies) School	日本国学	日本哲学：日本国学	ok	ok	ok
+1861	A_upstream	A_upstream	natural language ontology	ontology, natural language	自然语言本体论	自然语言本体论	ok	ok	ok
+1863	B_index_title	B_index_title	tradition in ethics	The Natural Law Tradition in Ethics	伦理学传统	伦理学：伦理学中的自然法传统	ok	ok	ok
+1873	D_variant	B_index_title	Navya-Nyāya	Analytic Philosophy in Early Modern India	新正理派	早期现代印度的分析哲学	ok	ok	ok
+1893	E_selfref	B_index_title	Nicolas of Cusa	Cusanus, Nicolaus \[Nicolas of Cusa\]	库萨的尼古拉	库萨的尼古拉	ok	ok	ok
+1899	D_variant	B_index_title	noema	Edmund Husserl	意向对象	埃德蒙德·胡塞尔	ok	ok	ok
+1903	A_upstream	A_upstream	non-naturalism, moral	moral non-naturalism	道德非自然主义	道德非自然主义	ok	ok	ok
+1904	B_index_title	B_index_title	nonconceptual content	Nonconceptual Mental Content	非概念性内容	非概念性心智内容	ok	ok	ok
+1911	B_index_title	A_upstream	animal	Animal Normativity	动物	动物规范性	ok	ok	ok
+1912	B_index_title	B_index_title	logic	The Normative Status of Logic	逻辑	逻辑的规范性地位	ok	ok	ok
+1913	B_index_title	B_index_title	meaning	The Normativity of Meaning and Content	意义	意义：意义和内容的规范性	ok	ok	ok
+1914	B_index_title	B_index_title	metaethics	Normativity in Metaethics	元伦理学	元伦理学的规范性	ok	ok	ok
+1915	A_upstream	A_upstream	norms of cooperation	social norms	合作规范	社会规范	ok	ok	ok
+1928	A_upstream	A_upstream	scientific	scientific objectivity	科学	科学客观性	ok	ok	ok
+1930	A_upstream	A_upstream	legal	legal obligation and authority	法律	法律义务和法律权威	ok	ok	ok
+1944	A_upstream	A_upstream	ontological dependence	dependence, ontological	本体论依赖	本体论依赖	ok	ok	ok
+1947	A_upstream	A_upstream	social	social ontology	社会	社会本体论	ok	ok	ok
+1968	D_variant	A_upstream	Curry’s	Curry’s paradox	柯里	柯里悖论	ok	ok	ok
+1974	E_selfref	B_index_title	St. Petersburg paradox	The St. Petersburg Paradox	圣彼得堡悖论	圣彼得堡悖论	ok	ok	ok
+1976	D_variant	A_upstream	Zeno’s paradoxes	Zeno of Elea: Zeno’s paradoxes	芝诺悖论	爱利亚的芝诺：芝诺悖论	ok	ok	ok
+1978	A_upstream	A_upstream	epistemic	epistemic paradoxes	认知	认知悖论	ok	ok	ok
+1982	A_upstream	A_upstream	part/whole	mereology	部分/整体	分体论	ok	ok	ok
+1995	A_upstream	A_upstream	action-based theories	action-based theories of perception	基于行动的感知理论	基于行动的知觉理论	ok	ok	ok
+2002	A_upstream	A_upstream	perceptual learning	learning, perceptual	知觉学习	知觉学习	ok	ok	ok
+2005	A_upstream	A_upstream	persistence	temporal parts	持存	时间部分	ok	ok	ok
+2012	A_upstream	A_upstream	persons	personal identity	人格	人格同一性	ok	ok	ok
+2013	A_upstream	A_upstream	persons, treating as means	treating persons as means	将人作为手段	把人当作手段	ok	ok	ok
+2016	A_upstream	A_upstream	phenomenal intentionality	intentionality: phenomenal	现象意向性	意向性：现象意向性	ok	ok	ok
+2031	D_variant	A_upstream	Philo the Dialectician	Dialectical School	辩证学家斐洛	辩证学派	ok	ok	ok
+2038	A_upstream	A_upstream	quantum field theory	quantum theory: quantum field theory	量子场论	量子理论：量子场论	ok	ok	ok
+2041	D_variant	B_index_title	physis and nomos	The Sophists	自然与习俗	智者	ok	ok	ok
+2066	B_index_title	B_index_title	religious	Religious Diversity (Pluralism)	宗教	宗教多样性	ok	ok	ok
+2067	D_variant	A_upstream	plurality of forms	binarium famosissimum	形式的多样性	最著名的一对	ok	ok	ok
+2071	E_selfref	B_index_title	Polgar, Isaac	Isaac Polqar	以撒·波尔卡尔	以撒·波尔卡尔	ok	ok	ok
+2078	B_index_title	A_upstream	political theory and religion	Religion and Political Theory	政治理论与宗教	宗教：宗教与政治理论	ok	ok	ok
+2082	A_upstream	A_upstream	population genetics	genetics: population	群体遗传学	遗传学：群体遗传学	ok	ok	ok
+2093	B_index_title	A_upstream	poverty of the stimulus argument	Innateness and Language	刺激贫乏论	先天：先天与语言	ok	ok	ok
+2103	B_index_title	B_index_title	predicate calculus	Classical Logic	低阶谓词演算	逻辑学：经典逻辑	ok	ok	ok
+2105	A_upstream	A_upstream	predictivism	prediction versus accommodation	预测主义	预测与迁就	ok	ok	ok
+2107	B_index_title	B_index_title	logic	Preference Logic	逻辑	偏好逻辑	ok	ok	ok
+2109	A_upstream	A_upstream	prenatal testing and screening	eugenics	产前检测与产前筛查	优生学	ok	ok	ok
+2125	D_variant	D_variant	Privacy and Medicine	ethics, biomedical: privacy and medicine	医学	生物医学伦理学：隐私与医疗	ok	ok	ok
+2128	B_index_title	B_index_title	probabilities, indeterminate	Imprecise Probabilities	不确定概率	非精确概率	ok	ok	ok
+2131	B_index_title	A_upstream	probability and logic	Logic and Probability	概率与逻辑	逻辑学：逻辑与概率	ok	ok	ok
+2135	A_upstream	A_upstream	procreation	parenthood and procreation	生育	为人父母和生育	ok	ok	ok
+2136	D_variant	B_index_title	Prodicus	The Sophists	普罗狄科	智者	ok	ok	ok
+2142	A_upstream	A_upstream	emergent	emergent properties	涌现	涌现属性	ok	ok	ok
+2143	A_upstream	A_upstream	essential vs. accidental	essential vs. accidental properties	本质与偶然	本质属性与偶然属性	ok	ok	ok
+2151	A_upstream	A_upstream	propositional logic	logic: propositional	命题逻辑	逻辑学：命题逻辑	ok	ok	ok
+2159	D_variant	B_index_title	psyche	Ancient Theories of Soul	灵魂	古代灵魂理论	ok	ok	ok
+2173	D_variant	B_index_title	Pyrrhonism	Ancient Skepticism	皮浪主义	怀疑论：古代怀疑论	ok	ok	ok
+2179	D_variant	A_upstream	Qing philosophy	Chinese Philosophy: Qing philosophy	清代哲学	中国哲学：清代哲学	ok	ok	ok
+2203	B_index_title	B_index_title	the measurement problem	Philosophical Issues in Quantum Theory	测量问题	量子理论：量子理论的哲学问题	ok	ok	ok
+2213	B_index_title	B_index_title	indispensability argument	Indispensability Arguments in the Philosophy of Mathematics	不可或缺性论证	数学哲学：数学哲学中的不可或缺性论证	ok	ok	ok
+2228	B_index_title	A_upstream	versus chance	Chance versus Randomness	随机性与概率	概率：机会与随机性	ok	ok	ok
+2235	D_variant	B_index_title	Bayesian	Bayesian Epistemology	贝叶斯主义	认识论：贝叶斯认识论	ok	ok	ok
+2236	A_upstream	A_upstream	bounded	bounded rationality	有限性	有限理性	ok	ok	ok
+2237	A_upstream	A_upstream	epistemic foundations of game theory	game theory: epistemic foundations of	博弈论的认识论基础	博弈论：博弈论的认识论基础	ok	ok	ok
+2245	A_upstream	A_upstream	moral	moral realism	道德	道德实在论	ok	ok	ok
+2246	B_index_title	A_upstream	political, in international relations	Political Realism in International Relations	国际关系中的政治现实主义	政治现实主义：国际关系中的政治现实主义	ok	ok	ok
+2247	A_upstream	A_upstream	structural	structural realism	结构实在论	结构实在论	ok	ok	ok
+2249	A_upstream	A_upstream	reason and religious commitment	religious commitment and reason	理性与宗教承诺	理性与宗教承诺	ok	ok	ok
+2252	A_upstream	A_upstream	by analogy	analogy and analogical reasoning	类比	类比与类比推理	ok	ok	ok
+2281	A_upstream	A_upstream	moral	moral relativism	道德	道德相对主义	ok	ok	ok
+2290	B_index_title	B_index_title	natural	Natural Theology and Natural Religion	自然	自然神学与自然宗教	ok	ok	ok
+2302	A_upstream	A_upstream	representation, scientific	scientific representation	科学表征	科学表征	ok	ok	ok
+2306	A_upstream	A_upstream	resistance, imaginative	imaginative resistance	想象性抗拒	想象性抗拒	ok	ok	ok
+2310	A_upstream	A_upstream	retributive justice	justice: retributive	应报正义	正义：应报正义	ok	ok	ok
+2319	A_upstream	A_upstream	civil	civil rights	公民	公民权利	ok	ok	ok
+2322	A_upstream	A_upstream	legal	legal rights	法律	法律权利	ok	ok	ok
+2326	A_upstream	A_upstream	virtue ethics	ethics: virtue	德性伦理学	伦理学：德性伦理学	ok	ok	ok
+2329	A_upstream	A_upstream	role obligations	obligations: special	角色义务	义务：特殊义务	ok	ok	ok
+2336	F_split_paren	B_index_title	Routley [Sylvan], Richard	Richard Sylvan \[Routley\]	理查德·劳特利（理查德·西尔万）	理查德·西尔万（理查德·劳特利	ok	ok	ok
+2338	D_variant	A_upstream	Rufus, Richard	Richard the Sophister	理查德·鲁弗斯	诡辩家理查德	ok	ok	ok
+2340	A_upstream	A_upstream	rule consequentialism	consequentialism: rule	规则后果主义	结果主义：规则后果主义	ok	ok	ok
+2343	B_index_title	B_index_title	logical atomism	Russell’s Logical Atomism	逻辑原子主义	逻辑原子主义：罗素的逻辑原子主义	ok	ok	ok
+2360	A_upstream	A_upstream	scepticism	skepticism	怀疑论	怀疑论	ok	ok	ok
+2392	A_upstream	A_upstream	scientific	scientific realism	科学	科学实在论	ok	ok	ok
+2393	A_upstream	A_upstream	scientific	scientific realism	科学	科学实在论	ok	ok	ok
+2405	E_selfref	B_index_title	Scottus [Scotus] Eriugena [Erigena], John	John Scottus Eriugena	约翰内斯·司各特·爱留根纳	约翰内斯·司各特·爱留根纳	ok	ok	ok
+2406	E_selfref	B_index_title	Scotus, John Duns	John Duns Scotus	约翰·邓·司各脱	约翰·邓·司各脱	ok	ok	ok
+2408	A_upstream	A_upstream	search engines and ethics	ethics: search engines and	搜索引擎伦理	伦理学：搜索引擎伦理	ok	ok	ok
+2409	D_variant	B_index_title	Sebond, Raymond	Michel de Montaigne	雷蒙·塞邦	米歇尔·德·蒙田	ok	ok	ok
+2411	A_upstream	A_upstream	secondary qualities, in early modern philosophy	primary and secondary qualities in early modern philosophy	早期现代哲学中的第一性质和第二性质	早期现代哲学中的第一性质和第二性质	ok	ok	ok
+2413	B_index_title	B_index_title	feminist perspectives on the	Feminist Perspectives on the Self	女性主义对自我的观点	女性主义哲学主题：女性主义对自我的观点	ok	ok	ok
+2414	A_upstream	A_upstream	knowledge	self-knowledge	认识	自我认识	ok	ok	ok
+2424	A_upstream	A_upstream	self-respect	respect	自尊	尊重	ok	ok	ok
+2426	A_upstream	A_upstream	semantic holism	meaning holism	语义整体论	意义整体论	ok	ok	ok
+2438	A_upstream	A_upstream	sensibility theory	fitting attitude theories of value	感性理论	恰当态度的价值理论	ok	ok	ok
+2439	A_upstream	A_upstream	sentimentalism, moral	moral sentimentalism	道德情感主义	道德情感主义	ok	ok	ok
+2475	A_upstream	A_upstream	moral	moral skepticism	道德	道德怀疑论	ok	ok	ok
+2476	D_variant	A_upstream	Skolem’s paradox	paradox: Skolem’s	斯科伦悖论	悖论：斯科伦悖论	ok	ok	ok
+2477	D_variant	A_upstream	Smith, Adam	Scottish Philosophy in the 18th Century	亚当·斯密	苏格兰哲学：18 世纪苏格兰哲学	ok	ok	ok
+2481	B_index_title	A_upstream	animal	Animal Social Cognition	动物	动物社会认知	ok	ok	ok
+2484	D_variant	A_upstream	social contract	contractarianism	社会契约论	自利契约论	ok	ok	ok
+2486	A_upstream	A_upstream	social epistemology	epistemology: social	社会认识论	认识论：社会认识论	ok	ok	ok
+2516	A_upstream	A_upstream	inner	inner speech	内部言语	内部言语	ok	ok	ok
+2541	D_variant	A_upstream	Stewart, Dugald	Scottish Philosophy in the 18th Century	杜格尔·斯图尔特	苏格兰哲学：18 世纪苏格兰哲学	ok	ok	ok
+2556	A_upstream	A_upstream	substructural logics	logic: substructural	子结构逻辑	子结构逻辑	ok	ok	ok
+2562	A_upstream	A_upstream	surrogate decision-making for incompetent individuals	advance directives	预先指示和替代决策	预先指示和替代决策	ok	ok	ok
+2568	A_upstream	A_upstream	symmetry and symmetry breaking	physics: symmetry and symmetry breaking	对称性与对称性破缺	物理学：对称性与对称性破缺	ok	ok	ok
+2569	B_index_title	B_index_title	synthetic	The Analytic/Synthetic Distinction	综合	分析/综合的区别	ok	ok	ok
+2579	D_variant	A_upstream	techne	episteme and techne	技术	科学和技术	ok	ok	ok
+2584	A_upstream	A_upstream	teleological theories of mental content	mental content: teleological theories of	心理内容的目的论	心理内容：心理内容的目的论	ok	ok	ok
+2586	A_upstream	A_upstream	temporal consciousness	consciousness: temporal	时间意识	意识：时间意识	ok	ok	ok
+2595	A_upstream	A_upstream	testimony, aesthetic	aesthetic testimony	审美证言	审美证言	ok	ok	ok
+2602	A_upstream	A_upstream	process	process theism	过程	过程神学	ok	ok	ok
+2603	A_upstream	A_upstream	skeptical	skeptical theism	怀疑论	怀疑论式有神论	ok	ok	ok
+2614	D_variant	B_index_title	Thrasymachus	Callicles and Thrasymachus	塞拉西马柯	柏拉图：卡利克勒斯和塞拉西马柯	ok	ok	ok
+2618	A_upstream	A_upstream	being and becoming in modern physics	space and time: being and becoming in modern physics	现代物理学中的存在与变化	时间与空间：现代物理学中的存在与变化	ok	ok	ok
+2619	A_upstream	A_upstream	branching	branching time	分支	分支时间	ok	ok	ok
+2631	D_variant	B_index_title	Kant	Kant’s Transcendental Arguments	康德	伊曼努尔·康德：康德的先验论证	ok	ok	ok
+2638	A_upstream	A_upstream	transworld identity	identity: transworld	跨界同一性	同一性：跨界同一性	ok	ok	ok
+2653	D_variant	B_index_title	Tarski’s theory of truth	Tarski’s Truth Definitions	塔尔斯基的真之定义	阿尔弗莱德·塔尔斯基：塔尔斯基的真之定义	ok	ok	ok
+2661	D_variant	A_upstream	Turnbull, George	Scottish Philosophy in the 18th Century	乔治·特恩布尔	苏格兰哲学：18 世纪苏格兰哲学	ok	ok	ok
+2668	B_index_title	B_index_title	constructive	Intuitionistic Type Theory	建构主义	类型论：直觉主义类型论	ok	ok	ok
+2679	B_index_title	B_index_title	units and levels of natural selection	Units and Levels of Selection	自然选择的单位与层次	自然选择：选择的单位与层次	ok	ok	ok
+2680	B_index_title	B_index_title	unity of science	The Unity of Science	统一科学	科学：统一科学	ok	ok	ok
+2681	D_variant	A_upstream	universal hylomorphism	binarium famosissimum	普遍的形质论	最著名的一对	ok	ok	ok
+2682	D_variant	A_upstream	universals	properties	普遍性	属性	ok	ok	ok
+2684	D_variant	A_upstream	utilitarianism	consequentialism	功利主义	后果主义	ok	ok	ok
+2686	B_index_title	B_index_title	rule	Rule Consequentialism	规则	后果主义：规则后果主义	ok	ok	ok
+2691	B_index_title	B_index_title	vagueness of composition	The Problem of the Many	组合的模糊性	多的难题	ok	ok	ok
+2693	A_upstream	A_upstream	validity	logical truth	有效性	逻辑真理	ok	ok	ok
+2698	B_index_title	B_index_title	knowledge	The Value of Knowledge	知识	知识的价值	ok	ok	ok
+2703	A_upstream	A_upstream	veil of ignorance	original position	无知之幕	原初状态	ok	ok	ok
+2704	A_upstream	A_upstream	verbs, intensional transitive	intensional transitive verbs	内涵及物动词	内涵及物动词	ok	ok	ok
+2705	A_upstream	A_upstream	verisimilitude	truthlikeness	逼真性	似真性	ok	ok	ok
+2710	A_upstream	A_upstream	virtue ethics	ethics: virtue	德性伦理学	德性伦理学	ok	ok	ok
+2715	A_upstream	A_upstream	volition	free will	意志	自由意志	ok	ok	ok
+2717	A_upstream	A_upstream	voluntarism, doxastic	doxastic voluntarism	信念自愿论	信念自愿论	ok	ok	ok
+2733	D_variant	B_index_title	welfare economics	Normative Economics and Economic Justice	福利经济学	规范经济学与经济正义	ok	ok	ok
+2734	D_variant	B_index_title	intergenerational, and Ramsey	Ramsey and Intergenerational Welfare Economics	拉姆齐与代际	弗兰克·拉姆齐：拉姆齐的代际福利经济学	ok	ok	ok
+2739	D_variant	B_index_title	Whichcote, Benjamin	The Cambridge Platonists	本杰明·惠科特	剑桥柏拉图学派	ok	ok	ok
+2757	A_upstream	A_upstream	word meaning	meaning: of words	词义	意义：词义	ok	ok	ok
+2761	A_upstream	A_upstream	impossible	impossible worlds	不可能	不可能世界	ok	ok	ok
+2762	A_upstream	A_upstream	possible	possible worlds	可能	可能世界	ok	ok	ok
+2784	B_index_title	B_index_title	axiomatization of set theory	Zermelo’s Axiomatization of Set Theory	公理化集合论	策梅洛的公理化集合论	ok	ok	ok

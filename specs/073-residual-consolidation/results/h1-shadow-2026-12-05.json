@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-05",
+ "head": "4a51732e7",
+ "predicates": {
+  "P1_U2027": 0,
+  "P2_html_entity": 0,
+  "P3_jian_leading_space": 0,
+  "P4_colon_jian": 0,
+  "P5_colon_space_after_jian": 0,
+  "P6_group_en_first": 0,
+  "P7_mulu_en_dash_heading": 0,
+  "P8_alias_missing_zh_link": 0,
+  "N_lines_SUMMARY": 2788,
+  "N_lines_mulu": 5275,
+  "N_entries": 3772,
+  "N_alias": 638,
+  "N_group": 182,
+  "P11a_upstream_or_title": 0,
+  "P11b_orphan_left": 0,
+  "P11_legacy_shadow": 373,
+  "P11_alias_left_not_baseline_title": 373,
+  "P12_entry_u2027": 0,
+  "P12_entry_entity": 0,
+  "P12_mulu_heading_digit_dash": [
+   1618,
+   2136
+  ],
+  "P13_author_separator": 0,
+  "P14_root_stray": 0
+ },
+ "verdict": "PASS",
+ "note": "首份影子：P11a/P11b 硬门 0；旧谓词修正 norm 后影子 373（H0 原口径 484，差 111 为解析缺陷误判）"
+}

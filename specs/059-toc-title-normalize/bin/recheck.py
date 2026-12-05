@@ -16,6 +16,46 @@ ALIAS = re.compile(r'^\s*\* \\\*')
 SEE = '— see'
 # rules/01 条目行判据：作者栏并列姓名用顿号，禁逗号／分号／&／and
 AUTHOR_SEP = re.compile(r'\band\b|&|;|,|，|；')
+INLINE_TAGS = ('em', 'i', 'strong', 'b', 'span')
+
+
+def _norm(s):
+    """大小写安全归一：先 lower 再替换，否则大写首字母会被当成非字母数字删掉。"""
+    return re.sub(r'[^a-z0-9]+', ' ', s.lower()).strip()
+
+
+def _load_upstream_index(root):
+    """上游 contents 的「X — see Y」索引对：剥内联标签、容忍缺 </li>（ADR-0116）。
+
+    上游快照存在 `Averroes — see Ibn Rushd` 无闭合标签、`from the <em>Origin...` 内联
+    标签两种不规范 HTML；H0 分诊器按严格正则漏抓 30 组，新谓词按完整索引集判定。
+    """
+    import glob
+    import html as _html
+    snaps = sorted(glob.glob(os.path.join(root, 'html', '_catalog', '*-contents.html')))
+    if not snaps:
+        return set(), set()
+    text = io.open(snaps[-1], encoding='utf-8', errors='replace').read()
+    for tag in INLINE_TAGS:
+        text = text.replace('<%s>' % tag, '').replace('</%s>' % tag, '')
+    pat = re.compile(r'<li>\s*([^<]*?)\s*&mdash;\s*see\s*<a[^>]*>([^<]*)</a>')
+    lefts, rights = set(), set()
+    for m in pat.finditer(text):
+        lefts.add(_norm(_html.unescape(m.group(1)).strip()))
+        rights.add(_norm(_html.unescape(m.group(2)).strip()))
+    return lefts, rights
+
+
+def _load_p11_variants(root):
+    """P11 变体登记（ADR-0116）：逐条裁定为可接受的本地索引词／主题式右段。"""
+    path = os.path.join(root, 'baseline', 'p11-variants.tsv')
+    if not os.path.isfile(path):
+        return set()
+    got = set()
+    for raw in io.open(path, encoding='utf-8').read().split('\n')[1:]:
+        if raw.strip():
+            got.add(_norm(raw.split('\t')[0]))
+    return got
 
 
 def author_field(line):
@@ -106,23 +146,36 @@ def main():
     res['N_alias'] = len(alias_lines)
     res['N_group'] = len(group_lines)
 
-    # ---- P11：别名行英文左段 vs baseline 完整标题（门禁同口径，仅报告） ----
+    # ---- P11：别名行左段 vs 上游索引 ∪ baseline 标题（ADR-0116 新硬门＋旧影子） ----
     try:
         base = json.load(io.open(os.path.join(root, 'baseline/entries.json'), encoding='utf-8'))
         titles = {(e.get('title') or '').strip() for e in base['entries']}
-        norm = lambda s: re.sub(r'[^a-z0-9]+', ' ', s).strip().lower()
-        full = {norm(t) for t in titles if t}
-        bad = []
+        full = {_norm(t) for t in titles if t}
+        up_lefts, up_rights = _load_upstream_index(root)
+        variants = _load_p11_variants(root)
+        a_bad, b_bad, legacy = [], [], []
         for f, i, l in alias_lines:
-            left = l.split('— see', 1)[0]
+            left, right = l.split('— see', 1)
             k = max((j for j, ch in enumerate(left) if '\u4e00' <= ch <= '\u9fff'), default=-1)
             frag = left[k + 1:].strip().replace('\\*', '').strip()
-            right = l.split('— see', 1)[1]
-            if frag and norm(frag) not in full and norm(frag) != norm(right):
-                bad.append((f, i, frag))
-        res['P11_alias_left_not_baseline_title'] = len(bad)
-        res['P11_samples'] = [{'file': f, 'line': i, 'frag': x} for f, i, x in bad[:10]]
+            frag = re.sub(r'^[）)》)\s]+', '', frag)  # F 类切分假象：中文括注闭括号落入英文段首
+            nf, nr = _norm(frag), _norm(right)
+            if frag and nf not in full and nf != nr:
+                legacy.append((f, i, frag))
+            if frag and nf not in up_lefts and nf not in full and nf not in variants:
+                a_bad.append((f, i, frag))
+                if nr not in full and nr not in up_rights and nf not in variants:
+                    b_bad.append((f, i, frag))
+        res['P11a_upstream_or_title'] = len(a_bad)
+        res['P11b_orphan_left'] = len(b_bad)
+        res['P11_legacy_shadow'] = len(legacy)
+        res['P11_alias_left_not_baseline_title'] = len(legacy)  # 兼容旧键；一发布周期后随影子撤除
+        res['P11a_samples'] = [{'file': f, 'line': i, 'frag': x} for f, i, x in a_bad[:10]]
+        res['P11b_samples'] = [{'file': f, 'line': i, 'frag': x} for f, i, x in b_bad[:10]]
     except Exception as exc:  # noqa: BLE001
+        res['P11a_upstream_or_title'] = 'ERROR: %s' % exc
+        res['P11b_orphan_left'] = 'ERROR: %s' % exc
+        res['P11_legacy_shadow'] = 'ERROR: %s' % exc
         res['P11_alias_left_not_baseline_title'] = 'ERROR: %s' % exc
 
     # ---- P12：全库同类缺陷扫描（条目行／标题层，报告用） ----
@@ -152,7 +205,8 @@ def main():
 
     zero_keys = ['P1_U2027', 'P2_html_entity', 'P3_jian_leading_space', 'P4_colon_jian',
                  'P5_colon_space_after_jian', 'P6_group_en_first', 'P7_mulu_en_dash_heading',
-                 'P8_alias_missing_zh_link', 'P13_author_separator', 'P14_root_stray']
+                 'P8_alias_missing_zh_link', 'P11a_upstream_or_title', 'P11b_orphan_left',
+                 'P13_author_separator', 'P14_root_stray']
     ok = all(res[k] == 0 for k in zero_keys)
     print(json.dumps(res, ensure_ascii=False, indent=1))
     print('VERDICT: %s' % ('PASS' if ok else 'FAIL'))

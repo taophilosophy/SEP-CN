@@ -28,7 +28,7 @@
 | `check_t175.py` | T175 差异表／pilot 计划／G5／收口校验 |
 | `check_style.py` | 体例检查（引号、quote-spacing、空格、HTML/AsciiDoc 残留、italic-cjk；输出 JSON）；`--connector-scan` 连接号形态告警（connector-form，GB/T 15834 §4.13，ADR-0041，告警级不进 CI） |
 | `check_prose.py` | 语言质量预检（ADR-0020，**告警级**，不进 CI）：长句、被动、弱动词、“的”链、类名“们”、作为一个、存在着、当…的时候 八则＋时态词冗余、并列连词接动词、“成功地” 三则（2026-11-14 扩项，specs/027）反欧化模式；输出 JSON，默认退出码 0，`--strict` 升硬。**已迁 `sep check prose`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
-| `axis_lib.py` | 六轴工序共享库（ADR-0079，非 CLI）：保护域掩码（代码/公式/URL/参考文献）、散句与段落块、直引抽取、语种判定（BCP 47 映射）、目标枚举 |
+| `axis_lib.py` | 六轴工序共享库（ADR-0079，非 CLI）：保护域掩码（代码/公式/URL/参考文献）、散句与段落块、直引抽取、语种判定（BCP 47 映射）、目标枚举。**已全量迁 Rust（073-A2.1，2026-12-05）**：`axis.rs` 覆盖全部导出；仅测试 API `blank_from` 随库删除；本行保留至 T041 删除 Python |
 | `cite_audit.py` | rv-03 引文锁定（ADR-0079）：直引清单与 `state/axis/<slug>.cite.json`；`--init` 生清单、`--gate` 校 C-1/C-2/C-6/C-7、`--check-hash` 守恒核对 |
 | `logic_audit.py` | rv-04 逻辑一致性（ADR-0079）：逐句骨架 `state/axis/<slug>.logic.jsonl`＋算子配对初筛（all/some/no/not/if/unless/must/should/may）＋辖域初筛（否定×量词同句模式集合，`L-3/4 scope`，strong／partial 两级）；只产候选，人审为判（specs/067） |
 | `lean_arbitration`（按需，不计入管线） | rv-04 `unformalized` 出口的离线仲裁（specs/067 D-3）：两方读法各自形式化为命题骨架，Lean 判等价并输出分岔点；只定位分歧、不裁决，二进制不入库；`logic-skeleton.jsonl` 追加 `lean_arbitration` 字段（trigger／readings／verdict／divergence_point／evidence）；不进门禁与 CI |
@@ -37,7 +37,7 @@
 | `measure_audit.py` | rv-07 计量（ADR-0079）：单位白名单与量纲（`tools/data/units.json`）、数值-单位空格、同量单位集合、数值范围连接号；`--init` 写 `state/axis/<slug>.measure.json` |
 | `punct_audit.py` | rv-08 标点（ADR-0079）：GB/T 15834 十七种标点机检子集（条款映射 `tools/data/punct-rules.json`）；`--init` 写 `state/axis/<slug>.punct.json` |
 | `qchain.py` | 六轴编排器（ADR-0079）：依次跑 rv-03–rv-08 出工单 `state/axis/qchain-latest.json`；只编排不裁判 |
-| `check_render_artifacts.py` | 渲染产物残留物扫描（ADR-0019）：对构建产物 HTML 做文本级检查——裸 `**`（星内空格粗体永不渲染）、字面 `[^`（脚注配对失效）、`](`链接残留、数学哨兵 `@@M`；代码块/预排块内字面量豁免。分期转硬门禁（`raw[^` 待镜像脚注修复后纳入） |
+| `check_render_artifacts.py` | 渲染产物残留物扫描（ADR-0019）：对构建产物 HTML 做文本级检查——裸 `**`（星内空格粗体永不渲染）、字面 `[^`（脚注配对失效）、`](`链接残留、数学哨兵 `@@M`；代码块/预排块内字面量豁免。分期转硬门禁（`raw[^` 待镜像脚注修复后纳入）。**已迁 `sep check render-artifacts`（073-C1，2026-12-05）；部署前接线见 [site.md](site.md)**；本行保留至 T041 删除 Python |
 | `check_images.py` | 图片引用检查（rules/01 图片条款、ADR-0115 两套制）：悬空引用、大小写不符（Windows 不敏感/CI 404）、外部地址；镜像资产对账（`en/assets` 每件须在 `html/<slug>/` 有同路径对应且 sha256 一致；`html` 有而 `en` 无单列报告不硬拦）；中文引用基座须为 `../../en/assets/`；`/...` 站点绝对路径单列**告警**（非本仓相对引用，多来自抄录的上游 HTML，不入硬门）；跳过代码块与行内代码，`html/` 缺位（CI）时跳过镜像引用与对账；报告写 `state/image-report.md`（本地）或 `image-report.md`（CI 开 issue 用），无问题即清除旧报告，默认退出码 0；`--gate` 时悬空/大小写/外链/镜像缺失/镜像不一致/中文基座任一 >0 退出 1（check_all 与 CI 门禁用） |
 | `check_summary.py` | SUMMARY.md 结构审计（条目解析、缺失文件、孤儿文件、命名、重复）＋ H1 一致性硬门禁（SUMMARY 条目文字 ↔ 文件 H1，ADR-0024）＋ 别名行英文完整标题硬门禁（`alias fragment`，ADR-0024）；硬错误退出码 1；`--headers` 只查标题（CI 用），`--sync-headers` 按 SUMMARY 同步 H1（本地用，写回后跑残差门） |
 | `check_mulu_s.py` | 分类目录 ↔ SUMMARY 对应性检测（坏链、覆盖缺口、标题不一致、重复收录、空节——2026-11-22 增：整子树无条目的标题为硬错误，specs/055 空壳骨架教训）；坏链/路径错/标题不一致/空节为硬错误，退出码 1 |
@@ -51,7 +51,7 @@
 | `build_term_pair_index.py` | 预建审定条目配对索引（ADR-0088）：扫 termonline 缓存建 records＋by_key／en／cn 三映射并 gzip 落盘。**已迁 `sep registry pair-index`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
 | `term_pairing.py` | 审定引用配对判据共享实现（ADR-0088）：**已全量迁 Rust（T068，2026-12-04）**——索引构建 `sep registry pair-index`（四部全等）；分类判定（classify／needs_pairing／库名如实）已接线 `sep check terms`，五份告警清单与 Python 输出逐字节一致；本行保留至 T041 删除 Python |
 | `sep termbase tbx`（Rust） | 术语导出 TBX Core（DCT 风格）：GB/T 44227-2024（MOD ISO 30042:2019），只读 `shu-yu-biao.md`＋`baseline/term-concepts.md`、确定性排序、XML 良构；`--out` 落盘（ADR-0086 §10.6）。Python 版已于 T028（2026-12-05）删除 |
-| `register_lib.py` | 登记册共享解析/折叠库（specs/033）：键折叠三口径唯一实现——A `norm_key_quote`（引号折叠，登记册↔正文比对）、B `norm_key`（基础折叠，候选/凭证/核销）、C `fold_nfd`（azsort 节内排序内层，禁改）；行解析 `split_row`/`is_data_row`/`parse_registry*` 与 A–Z 分节 `bucket_of`；消费方（check_terms/registry_azsort/term_*）一律引用，禁再复制函数体 |
+| `register_lib.py` | 登记册共享解析/折叠库（specs/033）：键折叠三口径唯一实现——A `norm_key_quote`（引号折叠，登记册↔正文比对）、B `norm_key`（基础折叠，候选/凭证/核销）、C `fold_nfd`（azsort 节内排序内层，禁改）；行解析 `split_row`/`is_data_row`/`parse_registry*` 与 A–Z 分节 `bucket_of`；消费方（check_terms/registry_azsort/term_*）一律引用，禁再复制函数体。**已全量迁 Rust（073-A2.1，2026-12-05）**：`termbase::fold`＋`registry_azsort`＋`termbase::md` 覆盖；仅测试 API 随库删除；本行保留至 T041 删除 Python |
 | `mech_audit.py` | 机械替换回溯审计（specs/031，ADR-0048 决策 4/7）：对指定词条历次修复 commit 逐行 diff 分类 `pure`（仅标点变动）/`conn`（≤4 字小块）/`susp`（相似 0.85–0.95），**只产候选不作定性**；`--since`、`--marker`、`--out`（默认 `state/mech-audit-latest.json`） |
 | `check_math.py` | 数学保真门禁（2026-10-27 裁定）：原始 HTML 每条公式内容必须原样出现在 yuanwen 产物；占位符残留、行内 `$` 失衡为硬错误（退出码 1） |
 | `check_doc_size.py` | 单体文件大小门禁（ADR-0004）：叙事/规则/规格类 md 超 1000 行或 100KB 即退出码 1；约束性规则 `rules/0X.md` 超 300 行或 30KB 须拆 `rules/0X/` 目录（`rules/05` 为本规则 2026-11-19 拆分实例）；登记册与生成物豁免 |
@@ -63,7 +63,7 @@
 | `biblio_audit.py` | 参考文献结构盘点与中文文献定位（ADR-0011）：条目量/链接域统计；三探针（实体解码汉字/典籍专名/作者位拼音）标出需按 ADR-0011 还原的词条与条目，供 tr-03 一校与质检定位。**已迁 `sep audit biblio`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
 | `cnki_query.py` | 术语依据查询（ADR-0012 译名依据源）：知网系权威源（CNKI 翻译助手、术语在线）在线查询与缓存；2026-11-14 起为存量凭证通道，不再新增查询（rules/03） |
 | `term_audit.py` | 两登记册凭证审阅（specs/008 US-3）：四态判定＋维基来源排查。**已迁 `sep termbase audit`（T068，2026-12-04）**；14221 行四态与 Python 全等，JSON／MD 除日期行全等 |
-| `term_flow.py` | 术语落册统一流水线（specs/008）：rowspec 驱动登记册插入＋池 publish，锚点缺失不写盘。**已迁 `sep termbase flow`（T068，2026-12-04）**；登记册与池逐字节相等，缺锚点／干跑不写与 Python 同 |
+| `term_flow.py` | 术语落册统一流水线（specs/008）：rowspec 驱动登记册插入＋池 publish，锚点缺失不写盘。**已迁 `sep termbase flow`（T068，2026-12-04）**；登记册与池逐字节相等，缺锚点／干跑不写与 Python 同。**自 069 T032（2026-12-05）起归档只读：实写拒绝，仅留 `--dry-run`** |
 | `sep termbase tbx`（Rust） | 术语表 TBX 导出／校验／迁移样本（ADR-0086／ADR-0094）。**已迁 `sep termbase tbx`（T068，2026-12-04）**；导出 9244 概念逐字节相等，校验三件 TBX 与 Python JSON 全等，样本三文件逐字节相等。**Python 版已于 T028（2026-12-05）删除** |
 | `term_harvest.py` | 候选收割（specs/008 池裁定流水线）：逐篇遍历 `en/` 提取术语/人名候选。`termhood_ok` 守卫已迁 Rust（`src/term_hood.rs`，280 例夹具全等），提取引擎待迁 |
 | `check_term_pool.py` | 候选池术语性门禁（specs/050）：I1 new 非人名不得违反 termhood_ok、I2 自动预筛可追溯。**已迁 `sep check term-pool`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
@@ -85,11 +85,11 @@
 | `rebuild_dir.py` | 上游同构重建（ADR-0007 立项）：现役面＝`check` 镜像覆盖核验（rules/06 结构改动 done 判据）；`toletters` 为 ADR-0009 一次性迁移；rebuild/stubs/yuanwen 遗留废弃（specs/040 F-26） |
 | `repair_loop.py` | 断链递归修复（2026-10-27 一次性工具，留档） |
 | `term_coverage.py` / `term_relations.py` | 术语落地全覆盖核验与三表关系审计（specs/008 常态流程；只报告不修改，告警走 rules/03 三出口）。**两者均已迁（T068，2026-12-04）**：`term_coverage`→`sep termbase coverage`（按 `zh/<letter>/<slug>` 解析，修 Python 根级 `[a-z1]/` 失效；14 词条／677 缺口全等）；`term_relations`→`sep termbase relations`（75 行报告逐行全等；报告头日期取 UTC，本地 00:00–08:00 会与 Python 本地日期差一日） |
-| `term_flow.py` | 术语落册统一流水线（rowspec 驱动幂等落册，specs/008） |
+| `term_flow.py` | 术语落册统一流水线（rowspec 驱动幂等落册，specs/008）。**自 069 T032 起归档只读（仅 `--dry-run`）** |
 | `registry_azsort.py` | 登记册 A–Z 分节重排（行序守恒门＋幂等，specs/033 消费方）。**已迁 `sep registry azsort`（T068，2026-12-04）**；迁移中发现并修正 Python 侧人名册判定 bug（`basename(path) == PERSON_FILE` 恒假，会把人名表按术语表头重写）；本行保留至 T041 删除 Python |
 | `gen_en_summary.py` | 生成 GitBook 英文空间 TOC `en/SUMMARY-en.md`（ADR-0056，生成物不手改）；`--check` 只校验（已并入 `check_catalog_network.py` 的 G2 门） |
 | `en_patch_lib.py` | 补丁池唯一解析实现（目录正本三律＋C2 准入谓词＋`origin` 出处二分类，ADR-0062/0063/0085；消费方＝yuanwen.py/check_en_patches.py） |
-| `common.py` | 管线共享库（UTF-8 读写＋写后读回核验、SHA-256、SUMMARY 三级 zh_doc 匹配；非 CLI） |
+| `common.py` | 管线共享库（UTF-8 读写＋写后读回核验、SHA-256、SUMMARY 三级 zh_doc 匹配；非 CLI）。**大部分已由 Rust std／sha2／serde 承接（073-A2.1，2026-12-05）**；`find_zh_doc`／`zh_doc_from_lines` 挂 A2.5；本行保留至 T041 删除 Python |
 | `compose_from_ledger.py` | 【已废弃留档】旧布局（tasks/h/）账本拼装器（specs/040 F-25） |
 | `migrate_exec.py` | 【已废弃留档】拼音 slug 迁移执行器（ADR-0007/0008 后布局已不存在） |
 | `termonline_token.py` / `tl_browser_batch.py` / `tl_crawler.py` / `tl_jwt_crawl.py` | 术语在线通道四件（token 解密／浏览器批次／编程爬虫／JWT 直连，specs/008；2026-11-14 起不再新增查询，存量凭证）。**ADR-0113 显式留项（2026-12-04）**：JWT 会话 2026-11-27 过期，无法试金石与 parity，保留 Python；恢复会话后按三条查询复评 |

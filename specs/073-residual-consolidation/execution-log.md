@@ -105,8 +105,19 @@
 5. **覆盖／缺口**：I 组 27 波未执行，概念覆盖 9,244 未回传；A0 的 677 缺口（12 件）沿用既有证据，不重算。
 6. **结论**：G2 只签可独立部分，不收口；按任务书不把 I 未回传项写成完成。证据 `results/w8-summary.md`。
 
+## 2026-12-05 — 073-H P11 判据改判与 484 处置
+
+1. **H1 ADR-0116** accepted（依据用户 2026-12-04 裁定 P11=A：新硬门＋旧影子）；索引已加 `rules/adr/README.md`。
+2. **H0 分诊器三处解析缺陷**（本轮复算发现）：① `norm()` 先替换后 lower，大写首字母被删；② 上游 `contents.html:441` 的 `Averroes — see Ibn Rushd` 缺 `</li>`；③ `:912` 的 `from the <em>Origin of Species</em>…` 内联标签截断左段。修正后 484 条＝A_upstream 285／B_index_title 196／D_variant 2／E_selfref 1，真残段 0（H0 原分类 A202／B134／D122／E20／F6 为解析缺陷叠加，非数据错误）。
+3. **判据落地**：`recheck.py` P11 改为 `P11a_upstream_or_title`＋`P11b_orphan_left`（进 `zero_keys` 硬门），旧谓词改 `P11_legacy_shadow` 非阻断；同时修正 `norm`、上游解析（剥内联标签、容忍缺 `</li>`）与 F 类切分假象剥前导闭括号。`check_summary.alias_fragments` 未动。
+4. **变体登记** `baseline/p11-variants.tsv` 3 条：Croce（56）、abortion ethics（865）、Privacy and Medicine（2125），逐条有上游对照；登记后 P11a＝0、P11b＝0。
+5. **对拍与影子**：`results/h1-484-reclass.tsv`（484 行新旧类与 L/R）；首份影子 `results/h1-shadow-2026-12-05.json`：P11a 0／P11b 0／影子 373（H0 原口径 484；差 111 条为 norm 缺陷误判，ADR-0116 已并列记录）。
+6. **H2**：E 类 20 条全 retain（A7／B12／E1），`results/h2-p11-e-class.tsv`；**H3**：D 类 122 条全 retain（A55／B65／D2），0 条补全，`results/h3-p11-d-class.tsv`。
+7. **H4**：`p11_triage.py --check` 输出 484 且五类和 484；`check_summary` HARD ERRORS 0；`specs/075` 无残留（`rules/adr/0075-*` 为 ADR 编号，不相关）；ADR 索引与 tasks 勾选已更新。
+8. **未做**：影子观察期（至下一 release tag 且 ≥30 天）未到期，转 Z7 复核；不写“一周期无新增残段”。
+
 ## 待批
 
-- 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准；H1 P11 判据 ADR 批准。
+- 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
 - DC-1／DC-2／DC-3、T050、shared 归属句、`bundle` 落点、任务账契约仍待裁。
 - T037 术语在线四件待有效会话恢复后复评；A4.3 的 4 周净构需日历时间。

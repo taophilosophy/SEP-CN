@@ -1,6 +1,6 @@
 {
  "schema": "sep-cn-tool-inventory/1",
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
   "total": 195,
@@ -9,9 +9,9 @@
   "tests": 81,
   "rust": {
    "retire": 13,
-   "partial": 9,
+   "partial": 5,
    "missing": 5,
-   "ported": 85
+   "ported": 89
   },
   "batch": {
    "T041": 1,
@@ -41,9 +41,9 @@
    "purpose": "六轴质量工序共享库（ADR-0079；q1–q6 的共同底座，非 CLI）。",
    "chain": "shared",
    "batch": "T039",
-   "rust": "partial",
+   "rust": "ported",
    "deps": [],
-   "notes": "六轴共享库；axis.rs 已覆盖保护/分句/引号等"
+   "notes": "六轴共享库；axis.rs 已覆盖保护/分句/引号等；2026-12-05 A2.1 收口：仅测试 API（blank_from）待删（A3.1／A3.2）"
   },
   {
    "path": "tools/baseline_audit.py",
@@ -439,9 +439,9 @@
    "purpose": "管线公共设施：路径、UTF-8 无 BOM 读写、SHA-256、写后读回自校验。",
    "chain": "shared",
    "batch": "T039",
-   "rust": "partial",
+   "rust": "ported",
    "deps": [],
-   "notes": "Rust std/sha2/serde 已替代主要能力"
+   "notes": "Rust std/sha2/serde 已替代主要能力；2026-12-05 A2.1 收口：find_zh_doc／zh_doc_from_lines 挂 A2.5，其余能力覆盖无同名 API"
   },
   {
    "path": "tools/compare.py",
@@ -706,9 +706,9 @@
    "purpose": "命名登记表读取与别名解析（ADR-0080）。",
    "chain": "shared",
    "batch": "T039",
-   "rust": "partial",
+   "rust": "ported",
    "deps": [],
-   "notes": "命名登记与别名；Rust 等价：`journal::Registry`（try_identifier／normalize_state／node_of_state）、`checks::stages::validate_naming`（登记表自洽校验）、`checks::academic::step_matches`（读侧归一）。未单列 label／name／steps_table 等仅测试消费的读取 API；Python 消费方（check_pairs／task_ops 残项等）清零后删"
+   "notes": "命名登记与别名；Rust 等价：`journal::Registry`（try_identifier／normalize_state／node_of_state）、`checks::stages::validate_naming`（登记表自洽校验）、`checks::academic::step_matches`（读侧归一）。未单列 label／name／steps_table 等仅测试消费的读取 API；2026-12-05 A2.1 收口：仅测试 API 8 项待删（A3.1／A3.2）"
   },
   {
    "path": "tools/net_guard.py",
@@ -818,9 +818,9 @@
    "purpose": "登记册共享解析/折叠库（specs/033）。",
    "chain": "shared",
    "batch": "T039",
-   "rust": "partial",
+   "rust": "ported",
    "deps": [],
-   "notes": "登记册解析/折叠；Rust 等价：`termbase::fold`（norm_key_quote／norm_key／fold_nfd／bucket_of，260 例夹具）、`checks::terms::registry_rows`（split_row／is_data_row／parse_registry 投影）、`registry_azsort`（分节与守恒）。未暴露 8 列 nation／years 字段（当前无 Rust 消费方）；Python 消费方清零后删"
+   "notes": "登记册解析/折叠；Rust 等价：`termbase::fold`（norm_key_quote／norm_key／fold_nfd／bucket_of，260 例夹具）、`checks::terms::registry_rows`（split_row／is_data_row／parse_registry 投影）、`registry_azsort`（分节与守恒）。未暴露 8 列 nation／years 字段（当前无 Rust 消费方）；2026-12-05 A2.1 收口：仅测试 API 待删（A3.1／A3.2）"
   },
   {
    "path": "tools/registry_azsort.py",

@@ -1,0 +1,4 @@
+left	norm	class	line	reason	evidence	adjudged
+Croce	croce	both_orphan	56	本地短写索引词：条目正题为 Croce, Benedetto；右段 Croce's Aesthetics 为主题路径英文，对应中文目标题“贝内德托·克罗齐：克罗齐的美学”，非条目标题	上游 contents 无 Croce 索引组（仅 881 行条目 Croce, Benedetto）；baseline 标题 Benedetto Croce	2026-12-05 H3
+abortion ethics	abortion ethics	left_orphan	865	上游索引项 abortion, ethics of 的倒装变体（去逗号与尾 of）；右段 The Ethics of Abortion 为 baseline 标题	上游 1212 行 abortion, ethics of — see abortion, ethics of	2026-12-05 H2
+Privacy and Medicine	privacy and medicine	both_orphan	2125	本地主题索引词；右段 ethics, biomedical: privacy and medicine 为主题路径英文，对应中文目标题“生物医学伦理学：隐私与医疗”；上游仅有 privacy in health care and research	上游 2810 行 ethics, biomedical: privacy in health care and research；baseline 无 Privacy and Medicine 标题	2026-12-05 H3
