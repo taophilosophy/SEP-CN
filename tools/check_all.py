@@ -80,6 +80,9 @@ OPTIONAL = [
     ("基线完整性审计（本地 en/）", ["tools/baseline_audit.py"], False),
     ("英文镜像深度复核（本地 en/）", ["tools/en_integrity.py", "--all", "--quiet"], False),
     ("原始物分歧深核（git 历史）", ["tools/divergence.py", "verify", "--deep"], False),
+    # 069 T048：parity 只作本地档，不进 --list-gates／checks.yml 矩阵；无二进制显式跳过。
+    ("TBX 渲染 parity（terms，本地档）", ["termbase", "render", "--kind", "terms", "--check"], True),
+    ("TBX 渲染 parity（persons，本地档）", ["termbase", "render", "--kind", "persons", "--check"], True),
 ]
 
 # T054：本地有 sep 二进制时四项 B1 判据改调 Rust；CI 无二进制自动回退 Python。
@@ -163,8 +166,16 @@ def main(argv=None):
         print("[%s] %s" % ("OK " if rc == 0 else "FAIL", name))
 
     if args.all:
-        for name, cmd, _ in OPTIONAL:
-            rc, out = run(cmd)
+        for name, cmd, rust in OPTIONAL:
+            if rust:
+                if not os.path.isfile(SEP_BIN):
+                    print("[SKIP] %s（无 sep 二进制：先 cargo build --release）" % name)
+                    continue
+                r = subprocess.run([SEP_BIN, "--json", "--root", ".", *cmd],
+                                   cwd=ROOT, capture_output=True, text=True)
+                rc, out = r.returncode, (r.stdout + r.stderr).strip()
+            else:
+                rc, out = run(cmd)
             results.append((name, rc, out))
             print("[%s] %s" % ("OK " if rc == 0 else "WARN", name))
 

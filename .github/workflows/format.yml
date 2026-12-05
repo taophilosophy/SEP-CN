@@ -10,7 +10,8 @@ permissions:
 #   * pull_request → 只读 lint（markdownlint，权威配置根 .markdownlint-cli2.jsonc）
 #   * workflow_dispatch → 三个工具各自 --fix 并各开一条 PR，人工核 diff 后合并
 # 禁改区一律排除（见「计算限定范围」）：原文 en/、镜像 yuanwen/、登记册、SUMMARY、
-# 测试夹具、站点产物。项目裁定禁机械替换译文（rules/05），故本文凭 PR 人工复核，
+# 测试夹具、站点产物。两本登记册是 TBX 渲染产物，手改由 `sep termbase check-md`
+# parity 拦截（069 T049／ADR-0117）。项目裁定禁机械替换译文（rules/05），故本文凭 PR 人工复核，
 # 不直接推 main。
 on:
   pull_request:

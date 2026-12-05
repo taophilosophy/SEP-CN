@@ -1,0 +1,26 @@
+== drill 0: baseline 2026-12-05T13:22:51Z HEAD=d3778a43d
+88e1138b6cee75b46d0fc6f857864e504312ae3da253284aaa3b507467fef8cf *baseline/termbase/terms.tbx
+7499449621d2f3a28c1323e9dede8ed680f81dd9f7066d230f63895ac76074bd *baseline/termbase/persons.tbx
+be66a51747e9b1c32ce308946a7ba47ba0b413546c10d25917f0de15b627d4e8 *zh/shu-yu-biao.md
+500f52bc8f939ef2bb73d65462460d6040d871cd491563751ff346c93c9bd90b *zh/ren-ming-biao.md
+== drill 1: delete TBX
+88e1138b6cee75b46d0fc6f857864e504312ae3da253284aaa3b507467fef8cf *baseline/termbase/terms.tbx
+7499449621d2f3a28c1323e9dede8ed680f81dd9f7066d230f63895ac76074bd *baseline/termbase/persons.tbx
+{
+  "kind": "terms",
+  "target": "C:\\Users\\ykla\\AppData\\Local/Temp/b3-rollback-292226\\zh/shu-yu-biao.md",
+  "up_to_date": true,
+  "entries": 9244
+}
+{
+  "kind": "persons",
+  "target": "C:\\Users\\ykla\\AppData\\Local/Temp/b3-rollback-292226\\zh/ren-ming-biao.md",
+  "up_to_date": true,
+  "entries": 4935
+}
+== drill 2: revert Python-tool deletion commit 4a51732e7
+tools/check_tbx_quality.py
+tools/term_tbx.py
+tools/tests/test_tbx_quality.py
+tools/tests/test_term_tbx.py
+14:    ("tools/term_tbx.py", "--check", "baseline/termbase-sample.tbx"),

@@ -1,0 +1,8 @@
+WT=C:\Users\ykla\AppData\Local/Temp/b3-cargo-295381
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+    Checking sep-core v0.1.0 (C:\Users\ykla\AppData\Local\Temp\b3-cargo-295381\sep-core)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 34s
+
+advisories ok, bans ok, licenses ok, sources ok

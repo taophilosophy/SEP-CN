@@ -119,3 +119,47 @@ jobs:
       - name: cargo deny（直跑）
         working-directory: sep-core
         run: cargo deny --config ../deny.toml check
+
+  # 069 T047（073-B3）：登记表 TBX 作业。TBX 未入库时整组显式 skip 并打印原因。
+  termbase:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+
+      - name: 安装 Rust stable
+        run: rustup toolchain install stable --profile minimal
+
+      - name: 构建（release）
+        working-directory: sep-core
+        run: cargo build --release --locked
+
+      - name: TBX 是否入库
+        id: tbx
+        run: |
+          if [ -f baseline/termbase/terms.tbx ] && [ -f baseline/termbase/persons.tbx ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "显式 skip：baseline/termbase/terms.tbx 或 persons.tbx 未入库（069 T047）"
+          fi
+
+      - name: TBX 结构与幂等
+        if: steps.tbx.outputs.present == 'true'
+        run: |
+          ./sep-core/target/release/sep termbase check --kind terms --idempotent
+          ./sep-core/target/release/sep termbase check --kind persons --idempotent
+
+      - name: 两 MD parity
+        if: steps.tbx.outputs.present == 'true'
+        run: |
+          ./sep-core/target/release/sep termbase check-md --kind terms
+          ./sep-core/target/release/sep termbase check-md --kind persons
+
+      # G10／G11／G13：目录四方、logic-classical、补丁池＋勘误账（069 §7.4）
+      - name: 三件试金石直接比对
+        if: steps.tbx.outputs.present == 'true'
+        run: |
+          ./sep-core/target/release/sep check catalog-network --gate
+          ./sep-core/target/release/sep check fidelity --slug logic-classical --gate
+          ./sep-core/target/release/sep check en-patches --strict
