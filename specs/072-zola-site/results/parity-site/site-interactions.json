@@ -1,0 +1,72 @@
+[
+  {
+    "name": "正文外链带图标（mask-image）",
+    "ok": true,
+    "detail": "{\"mask\":\"url(\\\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M7 17 17 7M7 7h10v10'/%3E%3C/svg%3E\\\")\",\"width\":\"11px\",\"display\":\"inline\"}"
+  },
+  {
+    "name": "深度滚动后大纲高亮对应小节",
+    "ok": true,
+    "detail": "{\"heading\":\"7-宗教与后世俗主义\",\"active\":\"7-宗教与后世俗主义\",\"scrollY\":39781}"
+  },
+  {
+    "name": "当前卷分组可折叠",
+    "ok": true,
+    "detail": "{\"collapsed\":true,\"expanded\":\"false\",\"stored\":\"{\\\"/h\\\":true}\"}"
+  },
+  {
+    "name": "进入同卷另一页时该卷自动展开（VitePress 语义）",
+    "ok": true,
+    "detail": "{\"collapsed\":false,\"expanded\":\"true\",\"active\":true}"
+  },
+  {
+    "name": "搜索有结果且按语言过滤",
+    "ok": true,
+    "detail": "{\"open\":true,\"count\":20,\"firstHref\":\"/mu-lu-s/#%E6%80%BB%E8%AE%BA%E4%B8%8E%E5%88%9B%E5%A7%8B%E4%BA%BA\",\"zhOnly\":true,\"breadcrumbs\":1,\"selected\":\"true\"}"
+  },
+  {
+    "name": "结果带层级面包屑",
+    "ok": true,
+    "detail": "1"
+  },
+  {
+    "name": "详细列表显示摘录",
+    "ok": true,
+    "detail": "{\"before\":{\"count\":20,\"selectedIndex\":0,\"disabled\":false},\"startPressed\":\"false\",\"flipped\":true,\"pressed\":\"true\",\"cls\":true,\"excerptVisible\":true}"
+  },
+  {
+    "name": "方向键切换选中项",
+    "ok": true,
+    "detail": "{\"idx\":1,\"href\":\"/mu-lu-s/#%E5%AD%A6%E6%B4%BE%E4%BC%A0%E6%89%BF%E4%B8%8E%E6%99%9A%E6%9C%9F\"}"
+  },
+  {
+    "name": "回车打开选中结果",
+    "ok": true,
+    "detail": "{\"path\":\"/mu-lu-s/\",\"dialogOpen\":false}"
+  },
+  {
+    "name": "英文页搜索结果全在 /en/",
+    "ok": true,
+    "detail": "{\"count\":18,\"enOnly\":true}"
+  },
+  {
+    "name": "窄屏导航屏打开并锁滚动",
+    "ok": true,
+    "detail": "{\"hidden\":false,\"inert\":4,\"overflow\":\"hidden\"}"
+  },
+  {
+    "name": "Esc 关闭导航屏",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "窄屏抽屉打开",
+    "ok": true,
+    "detail": "{\"open\":true,\"visibility\":\"visible\"}"
+  },
+  {
+    "name": "本地导航大纲含回到顶部与条目",
+    "ok": true,
+    "detail": "{\"open\":true,\"top\":\"#\",\"label\":\"回到顶部\",\"items\":41}"
+  }
+]

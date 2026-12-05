@@ -1,0 +1,2787 @@
+[
+  {
+    "viewport": "390",
+    "page": "/h/habermas/",
+    "shot": "390-h_habermas.png",
+    "measure": {
+      "path": "/h/habermas/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 375,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 375,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 14,
+        "y": 14,
+        "w": 181,
+        "h": 36
+      },
+      "brand": {
+        "x": 46,
+        "y": 18,
+        "w": 149,
+        "h": 28
+      },
+      "search": {
+        "x": 199,
+        "y": 14,
+        "w": 36,
+        "h": 36
+      },
+      "topnav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "actions": {
+        "x": 245,
+        "y": 14,
+        "w": 116,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 64,
+        "w": 375,
+        "h": 48
+      },
+      "localNavDisplay": "block",
+      "sidebar": {
+        "x": -320,
+        "y": 64,
+        "w": 320,
+        "h": 780
+      },
+      "sidebarVisibility": "hidden",
+      "main": {
+        "x": 0,
+        "y": 112,
+        "w": 375,
+        "h": 104470
+      },
+      "doc": {
+        "x": 0,
+        "y": 112,
+        "w": 375,
+        "h": 104470
+      },
+      "entry": {
+        "x": 24,
+        "y": 144,
+        "w": 327,
+        "h": 104342
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "tocDisplay": "none",
+      "tocInner": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 104646,
+        "w": 375,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "17rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "于尔根·哈贝马斯 Jürgen Habermas",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/h/habermas/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "390",
+    "page": "/mu-lu-s/",
+    "shot": "390-mu_lu_s.png",
+    "measure": {
+      "path": "/mu-lu-s/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 375,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 375,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 14,
+        "y": 14,
+        "w": 181,
+        "h": 36
+      },
+      "brand": {
+        "x": 46,
+        "y": 18,
+        "w": 149,
+        "h": 28
+      },
+      "search": {
+        "x": 199,
+        "y": 14,
+        "w": 36,
+        "h": 36
+      },
+      "topnav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "actions": {
+        "x": 245,
+        "y": 14,
+        "w": 116,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 64,
+        "w": 375,
+        "h": 48
+      },
+      "localNavDisplay": "block",
+      "sidebar": {
+        "x": -320,
+        "y": 64,
+        "w": 320,
+        "h": 780
+      },
+      "sidebarVisibility": "hidden",
+      "main": {
+        "x": 0,
+        "y": 112,
+        "w": 375,
+        "h": 168902
+      },
+      "doc": {
+        "x": 0,
+        "y": 112,
+        "w": 375,
+        "h": 168902
+      },
+      "entry": {
+        "x": 24,
+        "y": 144,
+        "w": 327,
+        "h": 168756
+      },
+      "toc": null,
+      "tocDisplay": null,
+      "tocInner": null,
+      "footer": null,
+      "tokens": {
+        "sidebar": "17rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [
+        "分类目录"
+      ],
+      "entryBodyH1": "block",
+      "inertCount": 0,
+      "og": {
+        "title": "分类目录",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/mu-lu-s/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "390",
+    "page": "/en/a/abduction/",
+    "shot": "390-en_a_abduction.png",
+    "measure": {
+      "path": "/en/a/abduction/",
+      "lang": "en",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 375,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 375,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 14,
+        "y": 14,
+        "w": 181,
+        "h": 36
+      },
+      "brand": {
+        "x": 46,
+        "y": 18,
+        "w": 149,
+        "h": 28
+      },
+      "search": {
+        "x": 199,
+        "y": 14,
+        "w": 36,
+        "h": 36
+      },
+      "topnav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "actions": {
+        "x": 245,
+        "y": 14,
+        "w": 116,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 64,
+        "w": 375,
+        "h": 48
+      },
+      "localNavDisplay": "block",
+      "sidebar": {
+        "x": -320,
+        "y": 64,
+        "w": 320,
+        "h": 780
+      },
+      "sidebarVisibility": "hidden",
+      "main": {
+        "x": 0,
+        "y": 112,
+        "w": 375,
+        "h": 53904
+      },
+      "doc": {
+        "x": 0,
+        "y": 112,
+        "w": 375,
+        "h": 53904
+      },
+      "entry": {
+        "x": 24,
+        "y": 144,
+        "w": 327,
+        "h": 53776
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "tocDisplay": "none",
+      "tocInner": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 54080,
+        "w": 375,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "17rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "Abduction",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/en/a/abduction/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "en_US",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "768",
+    "page": "/h/habermas/",
+    "shot": "768-h_habermas.png",
+    "measure": {
+      "path": "/h/habermas/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 753,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 753,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "brand": {
+        "x": 32,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 251,
+        "y": 16,
+        "w": 36,
+        "h": 36
+      },
+      "topnav": {
+        "x": 287,
+        "y": 0,
+        "w": 270,
+        "h": 68
+      },
+      "actions": {
+        "x": 589,
+        "y": 16,
+        "w": 132,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 64,
+        "w": 753,
+        "h": 52
+      },
+      "localNavDisplay": "block",
+      "sidebar": {
+        "x": -320,
+        "y": 64,
+        "w": 320,
+        "h": 960
+      },
+      "sidebarVisibility": "hidden",
+      "main": {
+        "x": 0,
+        "y": 116,
+        "w": 753,
+        "h": 59949
+      },
+      "doc": {
+        "x": 0,
+        "y": 116,
+        "w": 753,
+        "h": 59949
+      },
+      "entry": {
+        "x": 32,
+        "y": 164,
+        "w": 689,
+        "h": 59773
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "tocDisplay": "none",
+      "tocInner": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 60129,
+        "w": 753,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "17rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "于尔根·哈贝马斯 Jürgen Habermas",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/h/habermas/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "768",
+    "page": "/mu-lu-s/",
+    "shot": "768-mu_lu_s.png",
+    "measure": {
+      "path": "/mu-lu-s/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 753,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 753,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "brand": {
+        "x": 32,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 251,
+        "y": 16,
+        "w": 36,
+        "h": 36
+      },
+      "topnav": {
+        "x": 287,
+        "y": 0,
+        "w": 270,
+        "h": 68
+      },
+      "actions": {
+        "x": 589,
+        "y": 16,
+        "w": 132,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 64,
+        "w": 753,
+        "h": 52
+      },
+      "localNavDisplay": "block",
+      "sidebar": {
+        "x": -320,
+        "y": 64,
+        "w": 320,
+        "h": 960
+      },
+      "sidebarVisibility": "hidden",
+      "main": {
+        "x": 0,
+        "y": 116,
+        "w": 753,
+        "h": 134829
+      },
+      "doc": {
+        "x": 0,
+        "y": 116,
+        "w": 753,
+        "h": 134829
+      },
+      "entry": {
+        "x": 32,
+        "y": 164,
+        "w": 689,
+        "h": 134653
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "tocDisplay": "none",
+      "tocInner": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 135009,
+        "w": 753,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "17rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [
+        "分类目录"
+      ],
+      "entryBodyH1": "block",
+      "inertCount": 0,
+      "og": {
+        "title": "分类目录",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/mu-lu-s/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "768",
+    "page": "/en/a/abduction/",
+    "shot": "768-en_a_abduction.png",
+    "measure": {
+      "path": "/en/a/abduction/",
+      "lang": "en",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 753,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 753,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 17,
+        "w": 187,
+        "h": 29
+      },
+      "brand": {
+        "x": 32,
+        "y": 17,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 251,
+        "y": 14,
+        "w": 36,
+        "h": 36
+      },
+      "topnav": {
+        "x": 287,
+        "y": 0,
+        "w": 270,
+        "h": 64
+      },
+      "actions": {
+        "x": 589,
+        "y": 14,
+        "w": 132,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 64,
+        "w": 753,
+        "h": 52
+      },
+      "localNavDisplay": "block",
+      "sidebar": {
+        "x": -320,
+        "y": 64,
+        "w": 320,
+        "h": 960
+      },
+      "sidebarVisibility": "hidden",
+      "main": {
+        "x": 0,
+        "y": 116,
+        "w": 753,
+        "h": 29306
+      },
+      "doc": {
+        "x": 0,
+        "y": 116,
+        "w": 753,
+        "h": 29306
+      },
+      "entry": {
+        "x": 32,
+        "y": 164,
+        "w": 689,
+        "h": 29130
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "tocDisplay": "none",
+      "tocInner": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 29486,
+        "w": 753,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "17rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "Abduction",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/en/a/abduction/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "en_US",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1024",
+    "page": "/h/habermas/",
+    "shot": "1024-h_habermas.png",
+    "measure": {
+      "path": "/h/habermas/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1009,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1009,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 19,
+        "w": 240,
+        "h": 29
+      },
+      "brand": {
+        "x": 58,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 304,
+        "y": 17,
+        "w": 165,
+        "h": 34
+      },
+      "topnav": {
+        "x": 469,
+        "y": 0,
+        "w": 298,
+        "h": 68
+      },
+      "actions": {
+        "x": 791,
+        "y": 16,
+        "w": 186,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 64,
+        "w": 1009,
+        "h": 52
+      },
+      "localNavDisplay": "block",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 272,
+        "h": 704
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 272,
+        "y": 116,
+        "w": 737,
+        "h": 60981
+      },
+      "doc": {
+        "x": 272,
+        "y": 116,
+        "w": 737,
+        "h": 60981
+      },
+      "entry": {
+        "x": 304,
+        "y": 164,
+        "w": 673,
+        "h": 60933
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "tocDisplay": "none",
+      "tocInner": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 61161,
+        "w": 1009,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "17rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "于尔根·哈贝马斯 Jürgen Habermas",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/h/habermas/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1024",
+    "page": "/mu-lu-s/",
+    "shot": "1024-mu_lu_s.png",
+    "measure": {
+      "path": "/mu-lu-s/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1009,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1009,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 19,
+        "w": 240,
+        "h": 29
+      },
+      "brand": {
+        "x": 58,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 304,
+        "y": 17,
+        "w": 165,
+        "h": 34
+      },
+      "topnav": {
+        "x": 469,
+        "y": 0,
+        "w": 298,
+        "h": 68
+      },
+      "actions": {
+        "x": 791,
+        "y": 16,
+        "w": 186,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 64,
+        "w": 1009,
+        "h": 52
+      },
+      "localNavDisplay": "block",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 272,
+        "h": 704
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 272,
+        "y": 116,
+        "w": 737,
+        "h": 135462
+      },
+      "doc": {
+        "x": 272,
+        "y": 116,
+        "w": 737,
+        "h": 135462
+      },
+      "entry": {
+        "x": 304,
+        "y": 164,
+        "w": 673,
+        "h": 135414
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "tocDisplay": "none",
+      "tocInner": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 135642,
+        "w": 1009,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "17rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [
+        "分类目录"
+      ],
+      "entryBodyH1": "block",
+      "inertCount": 0,
+      "og": {
+        "title": "分类目录",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/mu-lu-s/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1024",
+    "page": "/en/a/abduction/",
+    "shot": "1024-en_a_abduction.png",
+    "measure": {
+      "path": "/en/a/abduction/",
+      "lang": "en",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1009,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1009,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 17,
+        "w": 240,
+        "h": 29
+      },
+      "brand": {
+        "x": 58,
+        "y": 17,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 304,
+        "y": 15,
+        "w": 177,
+        "h": 34
+      },
+      "topnav": {
+        "x": 481,
+        "y": 0,
+        "w": 297,
+        "h": 64
+      },
+      "actions": {
+        "x": 802,
+        "y": 14,
+        "w": 175,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 64,
+        "w": 1009,
+        "h": 52
+      },
+      "localNavDisplay": "block",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 272,
+        "h": 704
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 272,
+        "y": 116,
+        "w": 737,
+        "h": 29774
+      },
+      "doc": {
+        "x": 272,
+        "y": 116,
+        "w": 737,
+        "h": 29774
+      },
+      "entry": {
+        "x": 304,
+        "y": 164,
+        "w": 673,
+        "h": 29726
+      },
+      "toc": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "tocDisplay": "none",
+      "tocInner": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "footer": {
+        "x": 0,
+        "y": 29954,
+        "w": 1009,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "17rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "Abduction",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/en/a/abduction/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "en_US",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1280",
+    "page": "/h/habermas/",
+    "shot": "1280-h_habermas.png",
+    "measure": {
+      "path": "/h/habermas/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1265,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1265,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 19,
+        "w": 256,
+        "h": 29
+      },
+      "brand": {
+        "x": 66,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 320,
+        "y": 17,
+        "w": 165,
+        "h": 34
+      },
+      "topnav": {
+        "x": 485,
+        "y": 0,
+        "w": 538,
+        "h": 68
+      },
+      "actions": {
+        "x": 1047,
+        "y": 16,
+        "w": 186,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 288,
+        "h": 736
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 288,
+        "y": 64,
+        "w": 721,
+        "h": 62306
+      },
+      "doc": {
+        "x": 288,
+        "y": 64,
+        "w": 721,
+        "h": 62306
+      },
+      "entry": {
+        "x": 320,
+        "y": 112,
+        "w": 657,
+        "h": 62258
+      },
+      "toc": {
+        "x": 1009,
+        "y": 64,
+        "w": 256,
+        "h": 62306
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 1041,
+        "y": 112,
+        "w": 224,
+        "h": 688
+      },
+      "footer": {
+        "x": 0,
+        "y": 62434,
+        "w": 1265,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "18rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "于尔根·哈贝马斯 Jürgen Habermas",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/h/habermas/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1280",
+    "page": "/mu-lu-s/",
+    "shot": "1280-mu_lu_s.png",
+    "measure": {
+      "path": "/mu-lu-s/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1265,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1265,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 19,
+        "w": 256,
+        "h": 29
+      },
+      "brand": {
+        "x": 66,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 320,
+        "y": 17,
+        "w": 165,
+        "h": 34
+      },
+      "topnav": {
+        "x": 485,
+        "y": 0,
+        "w": 538,
+        "h": 68
+      },
+      "actions": {
+        "x": 1047,
+        "y": 16,
+        "w": 186,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 288,
+        "h": 736
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 288,
+        "y": 64,
+        "w": 721,
+        "h": 136105
+      },
+      "doc": {
+        "x": 288,
+        "y": 64,
+        "w": 721,
+        "h": 136105
+      },
+      "entry": {
+        "x": 320,
+        "y": 112,
+        "w": 657,
+        "h": 136057
+      },
+      "toc": {
+        "x": 1009,
+        "y": 64,
+        "w": 256,
+        "h": 136105
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 1041,
+        "y": 112,
+        "w": 224,
+        "h": 688
+      },
+      "footer": {
+        "x": 0,
+        "y": 136233,
+        "w": 1265,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "18rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [
+        "分类目录"
+      ],
+      "entryBodyH1": "block",
+      "inertCount": 0,
+      "og": {
+        "title": "分类目录",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/mu-lu-s/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1280",
+    "page": "/en/a/abduction/",
+    "shot": "1280-en_a_abduction.png",
+    "measure": {
+      "path": "/en/a/abduction/",
+      "lang": "en",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1265,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1265,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 17,
+        "w": 256,
+        "h": 29
+      },
+      "brand": {
+        "x": 66,
+        "y": 17,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 320,
+        "y": 15,
+        "w": 177,
+        "h": 34
+      },
+      "topnav": {
+        "x": 497,
+        "y": 0,
+        "w": 537,
+        "h": 64
+      },
+      "actions": {
+        "x": 1058,
+        "y": 14,
+        "w": 175,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 288,
+        "h": 736
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 288,
+        "y": 64,
+        "w": 721,
+        "h": 30380
+      },
+      "doc": {
+        "x": 288,
+        "y": 64,
+        "w": 721,
+        "h": 30380
+      },
+      "entry": {
+        "x": 320,
+        "y": 112,
+        "w": 657,
+        "h": 30332
+      },
+      "toc": {
+        "x": 1009,
+        "y": 64,
+        "w": 256,
+        "h": 30380
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 1041,
+        "y": 112,
+        "w": 224,
+        "h": 573
+      },
+      "footer": {
+        "x": 0,
+        "y": 30508,
+        "w": 1265,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "18rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "Abduction",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/en/a/abduction/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "en_US",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1366",
+    "page": "/h/habermas/",
+    "shot": "1366-h_habermas.png",
+    "measure": {
+      "path": "/h/habermas/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1351,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1351,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 19,
+        "w": 256,
+        "h": 29
+      },
+      "brand": {
+        "x": 66,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 320,
+        "y": 17,
+        "w": 165,
+        "h": 34
+      },
+      "topnav": {
+        "x": 485,
+        "y": 0,
+        "w": 624,
+        "h": 68
+      },
+      "actions": {
+        "x": 1133,
+        "y": 16,
+        "w": 186,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 288,
+        "h": 704
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 288,
+        "y": 64,
+        "w": 807,
+        "h": 57068
+      },
+      "doc": {
+        "x": 288,
+        "y": 64,
+        "w": 807,
+        "h": 57068
+      },
+      "entry": {
+        "x": 320,
+        "y": 112,
+        "w": 743,
+        "h": 57020
+      },
+      "toc": {
+        "x": 1095,
+        "y": 64,
+        "w": 256,
+        "h": 57068
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 1127,
+        "y": 112,
+        "w": 224,
+        "h": 656
+      },
+      "footer": {
+        "x": 0,
+        "y": 57196,
+        "w": 1351,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "18rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "于尔根·哈贝马斯 Jürgen Habermas",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/h/habermas/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1366",
+    "page": "/mu-lu-s/",
+    "shot": "1366-mu_lu_s.png",
+    "measure": {
+      "path": "/mu-lu-s/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1351,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1351,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 19,
+        "w": 256,
+        "h": 29
+      },
+      "brand": {
+        "x": 66,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 320,
+        "y": 17,
+        "w": 165,
+        "h": 34
+      },
+      "topnav": {
+        "x": 485,
+        "y": 0,
+        "w": 624,
+        "h": 68
+      },
+      "actions": {
+        "x": 1133,
+        "y": 16,
+        "w": 186,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 288,
+        "h": 704
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 288,
+        "y": 64,
+        "w": 807,
+        "h": 132618
+      },
+      "doc": {
+        "x": 288,
+        "y": 64,
+        "w": 807,
+        "h": 132618
+      },
+      "entry": {
+        "x": 320,
+        "y": 112,
+        "w": 743,
+        "h": 132570
+      },
+      "toc": {
+        "x": 1095,
+        "y": 64,
+        "w": 256,
+        "h": 132618
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 1127,
+        "y": 112,
+        "w": 224,
+        "h": 656
+      },
+      "footer": {
+        "x": 0,
+        "y": 132746,
+        "w": 1351,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "18rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [
+        "分类目录"
+      ],
+      "entryBodyH1": "block",
+      "inertCount": 0,
+      "og": {
+        "title": "分类目录",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/mu-lu-s/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1366",
+    "page": "/en/a/abduction/",
+    "shot": "1366-en_a_abduction.png",
+    "measure": {
+      "path": "/en/a/abduction/",
+      "lang": "en",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1351,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1351,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 17,
+        "w": 256,
+        "h": 29
+      },
+      "brand": {
+        "x": 66,
+        "y": 17,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 320,
+        "y": 15,
+        "w": 177,
+        "h": 34
+      },
+      "topnav": {
+        "x": 497,
+        "y": 0,
+        "w": 623,
+        "h": 64
+      },
+      "actions": {
+        "x": 1144,
+        "y": 14,
+        "w": 175,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 288,
+        "h": 704
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 288,
+        "y": 64,
+        "w": 807,
+        "h": 27465
+      },
+      "doc": {
+        "x": 288,
+        "y": 64,
+        "w": 807,
+        "h": 27465
+      },
+      "entry": {
+        "x": 320,
+        "y": 112,
+        "w": 743,
+        "h": 27417
+      },
+      "toc": {
+        "x": 1095,
+        "y": 64,
+        "w": 256,
+        "h": 27465
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 1127,
+        "y": 112,
+        "w": 224,
+        "h": 573
+      },
+      "footer": {
+        "x": 0,
+        "y": 27593,
+        "w": 1351,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "18rem",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "Abduction",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/en/a/abduction/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "en_US",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1440",
+    "page": "/h/habermas/",
+    "shot": "1440-h_habermas.png",
+    "measure": {
+      "path": "/h/habermas/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1425,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1425,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 19,
+        "w": 256,
+        "h": 29
+      },
+      "brand": {
+        "x": 66,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 320,
+        "y": 17,
+        "w": 165,
+        "h": 34
+      },
+      "topnav": {
+        "x": 485,
+        "y": 0,
+        "w": 586,
+        "h": 68
+      },
+      "actions": {
+        "x": 1095,
+        "y": 16,
+        "w": 186,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 288,
+        "h": 836
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 288,
+        "y": 64,
+        "w": 881,
+        "h": 53506
+      },
+      "doc": {
+        "x": 288,
+        "y": 64,
+        "w": 881,
+        "h": 53506
+      },
+      "entry": {
+        "x": 320,
+        "y": 112,
+        "w": 817,
+        "h": 53458
+      },
+      "toc": {
+        "x": 1169,
+        "y": 64,
+        "w": 256,
+        "h": 53506
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 1201,
+        "y": 112,
+        "w": 224,
+        "h": 788
+      },
+      "footer": {
+        "x": 0,
+        "y": 53634,
+        "w": 1425,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "clamp(18rem, 15vw, 22rem)",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "于尔根·哈贝马斯 Jürgen Habermas",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/h/habermas/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1440",
+    "page": "/mu-lu-s/",
+    "shot": "1440-mu_lu_s.png",
+    "measure": {
+      "path": "/mu-lu-s/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1425,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1425,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 19,
+        "w": 256,
+        "h": 29
+      },
+      "brand": {
+        "x": 66,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 320,
+        "y": 17,
+        "w": 165,
+        "h": 34
+      },
+      "topnav": {
+        "x": 485,
+        "y": 0,
+        "w": 586,
+        "h": 68
+      },
+      "actions": {
+        "x": 1095,
+        "y": 16,
+        "w": 186,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 288,
+        "h": 836
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 288,
+        "y": 64,
+        "w": 881,
+        "h": 130791
+      },
+      "doc": {
+        "x": 288,
+        "y": 64,
+        "w": 881,
+        "h": 130791
+      },
+      "entry": {
+        "x": 320,
+        "y": 112,
+        "w": 817,
+        "h": 130743
+      },
+      "toc": {
+        "x": 1169,
+        "y": 64,
+        "w": 256,
+        "h": 130791
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 1201,
+        "y": 112,
+        "w": 224,
+        "h": 788
+      },
+      "footer": {
+        "x": 0,
+        "y": 130919,
+        "w": 1425,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "clamp(18rem, 15vw, 22rem)",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [
+        "分类目录"
+      ],
+      "entryBodyH1": "block",
+      "inertCount": 0,
+      "og": {
+        "title": "分类目录",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/mu-lu-s/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1440",
+    "page": "/en/a/abduction/",
+    "shot": "1440-en_a_abduction.png",
+    "measure": {
+      "path": "/en/a/abduction/",
+      "lang": "en",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1425,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1425,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 32,
+        "y": 17,
+        "w": 256,
+        "h": 29
+      },
+      "brand": {
+        "x": 66,
+        "y": 17,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 320,
+        "y": 15,
+        "w": 177,
+        "h": 34
+      },
+      "topnav": {
+        "x": 497,
+        "y": 0,
+        "w": 585,
+        "h": 64
+      },
+      "actions": {
+        "x": 1106,
+        "y": 14,
+        "w": 175,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 288,
+        "h": 836
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 288,
+        "y": 64,
+        "w": 881,
+        "h": 25449
+      },
+      "doc": {
+        "x": 288,
+        "y": 64,
+        "w": 881,
+        "h": 25449
+      },
+      "entry": {
+        "x": 320,
+        "y": 112,
+        "w": 817,
+        "h": 25401
+      },
+      "toc": {
+        "x": 1169,
+        "y": 64,
+        "w": 256,
+        "h": 25449
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 1201,
+        "y": 112,
+        "w": 224,
+        "h": 573
+      },
+      "footer": {
+        "x": 0,
+        "y": 25577,
+        "w": 1425,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "clamp(18rem, 15vw, 22rem)",
+        "layoutMax": "90rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "Abduction",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/en/a/abduction/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "en_US",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1920",
+    "page": "/h/habermas/",
+    "shot": "1920-h_habermas.png",
+    "measure": {
+      "path": "/h/habermas/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1905,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1905,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 105,
+        "y": 19,
+        "w": 256,
+        "h": 29
+      },
+      "brand": {
+        "x": 139,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 393,
+        "y": 17,
+        "w": 165,
+        "h": 34
+      },
+      "topnav": {
+        "x": 557,
+        "y": 0,
+        "w": 921,
+        "h": 68
+      },
+      "actions": {
+        "x": 1502,
+        "y": 16,
+        "w": 186,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 361,
+        "h": 1016
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 361,
+        "y": 64,
+        "w": 1216,
+        "h": 44999
+      },
+      "doc": {
+        "x": 361,
+        "y": 64,
+        "w": 1216,
+        "h": 44999
+      },
+      "entry": {
+        "x": 393,
+        "y": 112,
+        "w": 1088,
+        "h": 44951
+      },
+      "toc": {
+        "x": 1577,
+        "y": 64,
+        "w": 256,
+        "h": 44999
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 1609,
+        "y": 112,
+        "w": 224,
+        "h": 968
+      },
+      "footer": {
+        "x": 0,
+        "y": 45127,
+        "w": 1905,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "clamp(18rem, 15vw, 22rem)",
+        "layoutMax": "110rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "于尔根·哈贝马斯 Jürgen Habermas",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/h/habermas/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1920",
+    "page": "/mu-lu-s/",
+    "shot": "1920-mu_lu_s.png",
+    "measure": {
+      "path": "/mu-lu-s/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1905,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1905,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 105,
+        "y": 19,
+        "w": 256,
+        "h": 29
+      },
+      "brand": {
+        "x": 139,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 393,
+        "y": 17,
+        "w": 165,
+        "h": 34
+      },
+      "topnav": {
+        "x": 557,
+        "y": 0,
+        "w": 921,
+        "h": 68
+      },
+      "actions": {
+        "x": 1502,
+        "y": 16,
+        "w": 186,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 361,
+        "h": 1016
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 361,
+        "y": 64,
+        "w": 1216,
+        "h": 128831
+      },
+      "doc": {
+        "x": 361,
+        "y": 64,
+        "w": 1216,
+        "h": 128831
+      },
+      "entry": {
+        "x": 393,
+        "y": 112,
+        "w": 1088,
+        "h": 128783
+      },
+      "toc": {
+        "x": 1577,
+        "y": 64,
+        "w": 256,
+        "h": 128831
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 1609,
+        "y": 112,
+        "w": 224,
+        "h": 968
+      },
+      "footer": {
+        "x": 0,
+        "y": 128959,
+        "w": 1905,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "clamp(18rem, 15vw, 22rem)",
+        "layoutMax": "110rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [
+        "分类目录"
+      ],
+      "entryBodyH1": "block",
+      "inertCount": 0,
+      "og": {
+        "title": "分类目录",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/mu-lu-s/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "1920",
+    "page": "/en/a/abduction/",
+    "shot": "1920-en_a_abduction.png",
+    "measure": {
+      "path": "/en/a/abduction/",
+      "lang": "en",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 1905,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1905,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 105,
+        "y": 17,
+        "w": 256,
+        "h": 29
+      },
+      "brand": {
+        "x": 139,
+        "y": 17,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 393,
+        "y": 15,
+        "w": 177,
+        "h": 34
+      },
+      "topnav": {
+        "x": 570,
+        "y": 0,
+        "w": 920,
+        "h": 64
+      },
+      "actions": {
+        "x": 1513,
+        "y": 14,
+        "w": 175,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 361,
+        "h": 1016
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 361,
+        "y": 64,
+        "w": 1216,
+        "h": 20604
+      },
+      "doc": {
+        "x": 361,
+        "y": 64,
+        "w": 1216,
+        "h": 20604
+      },
+      "entry": {
+        "x": 393,
+        "y": 112,
+        "w": 1088,
+        "h": 20556
+      },
+      "toc": {
+        "x": 1577,
+        "y": 64,
+        "w": 256,
+        "h": 20604
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 1609,
+        "y": 112,
+        "w": 224,
+        "h": 573
+      },
+      "footer": {
+        "x": 0,
+        "y": 20732,
+        "w": 1905,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "clamp(18rem, 15vw, 22rem)",
+        "layoutMax": "110rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "Abduction",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/en/a/abduction/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "en_US",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "2560",
+    "page": "/h/habermas/",
+    "shot": "2560-h_habermas.png",
+    "measure": {
+      "path": "/h/habermas/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 2545,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 2545,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 265,
+        "y": 19,
+        "w": 320,
+        "h": 29
+      },
+      "brand": {
+        "x": 331,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 617,
+        "y": 17,
+        "w": 165,
+        "h": 34
+      },
+      "topnav": {
+        "x": 781,
+        "y": 0,
+        "w": 1177,
+        "h": 68
+      },
+      "actions": {
+        "x": 1982,
+        "y": 16,
+        "w": 186,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 585,
+        "h": 1376
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 585,
+        "y": 64,
+        "w": 1472,
+        "h": 44999
+      },
+      "doc": {
+        "x": 585,
+        "y": 64,
+        "w": 1472,
+        "h": 44999
+      },
+      "entry": {
+        "x": 617,
+        "y": 112,
+        "w": 1088,
+        "h": 44951
+      },
+      "toc": {
+        "x": 2057,
+        "y": 64,
+        "w": 256,
+        "h": 44999
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 2089,
+        "y": 112,
+        "w": 224,
+        "h": 1328
+      },
+      "footer": {
+        "x": 0,
+        "y": 45127,
+        "w": 2545,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "clamp(18rem, 15vw, 22rem)",
+        "layoutMax": "130rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "于尔根·哈贝马斯 Jürgen Habermas",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/h/habermas/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "2560",
+    "page": "/mu-lu-s/",
+    "shot": "2560-mu_lu_s.png",
+    "measure": {
+      "path": "/mu-lu-s/",
+      "lang": "zh",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 2545,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 2545,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 265,
+        "y": 19,
+        "w": 320,
+        "h": 29
+      },
+      "brand": {
+        "x": 331,
+        "y": 19,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 617,
+        "y": 17,
+        "w": 165,
+        "h": 34
+      },
+      "topnav": {
+        "x": 781,
+        "y": 0,
+        "w": 1177,
+        "h": 68
+      },
+      "actions": {
+        "x": 1982,
+        "y": 16,
+        "w": 186,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 585,
+        "h": 1376
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 585,
+        "y": 64,
+        "w": 1472,
+        "h": 128831
+      },
+      "doc": {
+        "x": 585,
+        "y": 64,
+        "w": 1472,
+        "h": 128831
+      },
+      "entry": {
+        "x": 617,
+        "y": 112,
+        "w": 1088,
+        "h": 128783
+      },
+      "toc": {
+        "x": 2057,
+        "y": 64,
+        "w": 256,
+        "h": 128831
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 2089,
+        "y": 112,
+        "w": 224,
+        "h": 1328
+      },
+      "footer": {
+        "x": 0,
+        "y": 128959,
+        "w": 2545,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "clamp(18rem, 15vw, 22rem)",
+        "layoutMax": "130rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [
+        "分类目录"
+      ],
+      "entryBodyH1": "block",
+      "inertCount": 0,
+      "og": {
+        "title": "分类目录",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/mu-lu-s/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "zh_CN",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  },
+  {
+    "viewport": "2560",
+    "page": "/en/a/abduction/",
+    "shot": "2560-en_a_abduction.png",
+    "measure": {
+      "path": "/en/a/abduction/",
+      "lang": "en",
+      "bodyClass": "sep-body has-sidebar has-aside",
+      "vw": 2545,
+      "overflowX": 0,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 2545,
+        "h": 64
+      },
+      "titleBox": {
+        "x": 265,
+        "y": 17,
+        "w": 320,
+        "h": 29
+      },
+      "brand": {
+        "x": 331,
+        "y": 17,
+        "w": 187,
+        "h": 29
+      },
+      "search": {
+        "x": 617,
+        "y": 15,
+        "w": 177,
+        "h": 34
+      },
+      "topnav": {
+        "x": 794,
+        "y": 0,
+        "w": 1176,
+        "h": 64
+      },
+      "actions": {
+        "x": 1993,
+        "y": 14,
+        "w": 175,
+        "h": 36
+      },
+      "localNav": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "localNavDisplay": "none",
+      "sidebar": {
+        "x": 0,
+        "y": 64,
+        "w": 585,
+        "h": 1376
+      },
+      "sidebarVisibility": "visible",
+      "main": {
+        "x": 585,
+        "y": 64,
+        "w": 1472,
+        "h": 20604
+      },
+      "doc": {
+        "x": 585,
+        "y": 64,
+        "w": 1472,
+        "h": 20604
+      },
+      "entry": {
+        "x": 617,
+        "y": 112,
+        "w": 1088,
+        "h": 20556
+      },
+      "toc": {
+        "x": 2057,
+        "y": 64,
+        "w": 256,
+        "h": 20604
+      },
+      "tocDisplay": "block",
+      "tocInner": {
+        "x": 2089,
+        "y": 112,
+        "w": 224,
+        "h": 573
+      },
+      "footer": {
+        "x": 0,
+        "y": 20732,
+        "w": 2545,
+        "h": 101
+      },
+      "tokens": {
+        "sidebar": "clamp(18rem, 15vw, 22rem)",
+        "layoutMax": "130rem",
+        "docMax": "68rem",
+        "headerH": "4rem"
+      },
+      "navActive": [],
+      "entryBodyH1": "absent",
+      "inertCount": 0,
+      "og": {
+        "title": "Abduction",
+        "type": "article",
+        "url": "http://127.0.0.1:8092/en/a/abduction/",
+        "image": "http://127.0.0.1:8092/og-cover.png",
+        "locale": "en_US",
+        "twitterCard": "summary_large_image"
+      }
+    }
+  }
+]

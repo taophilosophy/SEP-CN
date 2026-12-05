@@ -177,3 +177,14 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
 - **搜索**：Pagefind `lang` 过滤、分区页卡片清单 `data-pagefind-ignore`、结果 ↑↓/Home/End/Enter、查询保持、桌面 900px／移动整屏。
 - **验收**：4,333 页构建 20.6–37.2 s；`zola check` 0 错误；Pagefind 2,465 页有正文可索引／752,975 词／2 个语言 filter 值／164–173 s；11 个视口无横向溢出；搜索中英文隔离与键盘导航实测通过。
 - **未复刻清单**：见 `results/layout-vitepress-parity-2026-12-04.md` §4（侧栏折叠、移动端页内 TOC、导航下拉、front matter 开关、容器／Badge、代码块增强、外链图标、回到顶部、OG meta、SPA 导航等）。
+
+## 2026-12-05 版面按 FreeBSD-ask 重定与 VitePress 行为复刻
+
+用户指令：“我未裁定 1200px 封顶。按 FreeBSD-ask 存储库 `.vitepress` 文件夹中的配置来”，并“继续 1、2、3、5、6、7、9、10、11、12、15 复刻”；同时下发全局要求（复核 Zola 官方文档与最佳实践、避免 hack、回顾复核既往所有做法、学其他 Zola 文档站并复用、必须联网探索）。上节“75vw＋1200px 封顶”**就此作废**。
+
+- **宽度**：照抄 FreeBSD-ask `.vitepress/theme/custom.css` 的纯 rem 制——侧栏 17rem／≥1200px 18rem／≥1440px `clamp(18rem, 15vw, 22rem)`；正文列 `min(68rem, 100%)`；版心 90rem／≥1920px 110rem／≥2560px 130rem；右栏 ≥1280px、可见宽 14rem；≥1440px 侧栏列与版心同源推导（`(100%−版心)/2 + 侧栏宽`）。实测 1920／2560 正文 1088px＝68rem，8 档视口无横向溢出。
+- **Zola 原生优先**：`[markdown] external_links_class`（外链图标，纯 CSS mask）、`[markdown] github_alerts`（提示块）、`[extra]` 页面开关（对齐 VitePress front matter）、Tera v2 组件（`badge`／`image`／`figure`／导航／侧栏／大纲）、原生 `<details>`＋`<dialog>`＋`inert`（导航下拉、大纲下拉、导航屏）、`get_image_metadata`（图片宽高）、`data-pagefind-ignore`（标题锚点不入搜索）。仅侧栏折叠记忆与搜索弹窗保留少量 JS。
+- **行为**：侧栏分组折叠＋`sessionStorage` 记忆；窄屏本地导航条（目录按钮、本页大纲下拉、回到顶部）；导航 `items` 下拉与 <768px 导航屏；导航当前项精确高亮；搜索详细列表／“词条 › 小节”面包屑／↑↓ 与 Mac `Ctrl+P/N`；OG/Twitter meta（VitePress 本身不生成，见结果文档 §3）。
+- **既往缺陷修复**：英文页侧栏误取默认语言节（`get_section` 需带 `lang`，组件需声明 `@lang`）；分区自身页不展开子项；标题锚点 `#` 污染搜索结果；`content-visibility` 致长词条页大纲高亮错位（已移除）；删除 CSS 隐藏正文 H1 的兜底（`mu-lu-s` 分区 H1 恢复显示）；主题仓行尾归一为 LF（补 `.gitattributes`）；主题 CI 失效的演示路径修正并加 `zola check`。
+- **验收**：`zola build` 4,333 页／59 sections 27–47 s；`zola check --skip-external-links` 0 错误；Pagefind 2,465 页／705,492 词；真实站交互 14/14、演示站 15/15（CDP，脚本见 `bin/verify-*.mjs`）。证据：`results/parity-2026-12-05.md`、`results/parity-site/`、`results/parity-demo/`。
+- **未做/限制**：不解析 `:::`（需预处理器）；无隐式图注（alpha.21 亦无）；组件仅限启用内容模板的页面；词条源 YAML 开关未透传；搜索首查受大词条片段体积影响（已限并发、渐进渲染）。

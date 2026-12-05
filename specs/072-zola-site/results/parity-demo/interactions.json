@@ -1,0 +1,77 @@
+[
+  {
+    "name": "页面存在下拉分组",
+    "ok": true,
+    "detail": "{\"x\":1012,\"y\":36}"
+  },
+  {
+    "name": "悬停展开下拉",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "鼠标移出收起下拉",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "点击展开下拉",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "点击外部收起下拉",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "资料夹分组默认折叠",
+    "ok": true,
+    "detail": "{\"collapsed\":false,\"expanded\":\"true\",\"stored\":\"{\\\"/demo/extra\\\":false}\"}"
+  },
+  {
+    "name": "点击折叠并写入 sessionStorage",
+    "ok": true,
+    "detail": "{\"collapsed\":true,\"expanded\":\"false\",\"stored\":\"{\\\"/demo/extra\\\":true}\"}"
+  },
+  {
+    "name": "翻页后保持折叠状态",
+    "ok": true,
+    "detail": "{\"collapsed\":true,\"collapsible\":true}"
+  },
+  {
+    "name": "右栏大纲高亮当前小节",
+    "ok": true,
+    "detail": "#题区与元信息"
+  },
+  {
+    "name": "汉堡打开导航屏并锁滚动",
+    "ok": true,
+    "detail": "{\"hidden\":false,\"inert\":4,\"overflow\":\"hidden\",\"expanded\":\"true\"}"
+  },
+  {
+    "name": "Esc 关闭导航屏并解除 inert",
+    "ok": true,
+    "detail": "{\"hidden\":true,\"inert\":0}"
+  },
+  {
+    "name": "目录按钮打开侧栏抽屉",
+    "ok": true,
+    "detail": "{\"open\":true,\"visibility\":\"visible\",\"transform\":\"matrix(1, 0, 0, 1, 0, 0)\"}"
+  },
+  {
+    "name": "点遮罩关闭抽屉",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "本地导航大纲可展开且带回到顶部",
+    "ok": true,
+    "detail": "{\"open\":true,\"top\":\"#\",\"firstHref\":\"#三栏结构\",\"linked\":\"回到顶部\"}"
+  },
+  {
+    "name": "再次点击收起大纲",
+    "ok": true,
+    "detail": ""
+  }
+]
