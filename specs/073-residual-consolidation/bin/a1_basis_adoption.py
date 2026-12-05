@@ -60,6 +60,7 @@ OUT_TIER = os.path.join(RES, "a1-basis-tier-2026-12-04.tsv")
 OUT_RECON = os.path.join(RES, "a1-058-reconcile.tsv")
 OUT_ADOPT = os.path.join(RES, "a1-adoption-2026-12-04.tsv")
 OUT_ADOPT_POS = os.path.join(RES, "a1-adoption-positive-2026-12-04.tsv")
+OUT_ADOPT_POST = os.path.join(RES, "a1-adoption-postfirst-2026-12-04.tsv")
 
 AUDIT_INDEX_CANDIDATES = [
     os.path.join(ROOT, "state", "a1-pair-index.json.gz"),
@@ -139,29 +140,27 @@ def audit_positive(seg: str) -> bool:
     return False
 
 
-def broad_audit(seg: str) -> bool:
-    """首段“自称审定”口径（071 §1.3）：含审定／术语在线／标准库即入审定档。
+def audit_mention(seg: str) -> bool:
+    """首段是否提到“审定”（071 §1.3 口径）：含“审定”或“术语在线”。
 
-    包括“审定库无对口命中”等否认式；否认式在 subclaim 列单列为 denial，
-    不从审定档降级。
+    仅“标准库”不算审定档；这类行在 subclaim 标 std_only，并按首段其余
+    关键词回落到权威译本／学界惯例／其他。
     """
-    return ("审定" in seg) or ("术语在线" in seg) or ("标准库" in seg)
+    return ("审定" in seg) or ("术语在线" in seg)
 
 
 def subclaim_of(seg: str) -> str:
-    """审定档内子类：positive（正称）／denial（含审定但否认）／std_only（仅标准库）。"""
-    if not broad_audit(seg):
-        return "—"
-    if audit_positive(seg):
-        return "positive"
-    if "审定" in seg:
-        return "denial"
-    return "std_only"
+    """子类：positive（审定正称）／denial（审定否认）／std_only（仅标准库）。"""
+    if audit_mention(seg):
+        return "positive" if audit_positive(seg) else "denial"
+    if "标准库" in seg:
+        return "std_only"
+    return "—"
 
 
 def tier_of(source: str) -> str:
     seg = first_segment(source)
-    if broad_audit(seg):
+    if audit_mention(seg):
         return TIER_AUDIT
     if "译本" in seg:
         return TIER_TRANS
@@ -429,25 +428,78 @@ def write_adoption_tsv(path, judged):
             f.write("\t".join(clean(c) for c in cols) + "\n")
 
 
+def first_positive_segment(tp, source: str) -> str:
+    """取整条依据列中第一个含正称审定的分句（括号感知）。
+
+    postfirst 行的声明在首段之后；用“第一个正称分句”作 basis，既避开首段
+    旧否认，也避开后文其他引形。
+    """
+    for seg in tp.split_segments(source):
+        seg = seg.strip()
+        if audit_positive(seg):
+            return seg
+    return source
+
+
 def adoption(rows):
     tp, audit_path, std_path, audit_index, std_index = load_pair_index()
 
     seg_of = lambda r: first_segment(r["source"])
-    primary_rows = [r for r in rows if "审定" in seg_of(r)]
+    primary_rows = [r for r in rows if audit_mention(seg_of(r))]
     positive_rows = [r for r in rows if r["subclaim"] == "positive"]
     denial_rows = [r for r in rows if r["subclaim"] == "denial"]
-    std_only_rows = [
-        r for r in rows if "标准库" in seg_of(r) and "审定" not in seg_of(r)
-    ]
+    std_only_rows = [r for r in rows if r["subclaim"] == "std_only"]
     audit_tier_rows = [r for r in rows if r["tier"] == TIER_AUDIT]
+
+    # 首段不正称、整条依据列正称：审定声明出现在首段之后。
+    postfirst_rows = [
+        r for r in rows
+        if not audit_positive(seg_of(r)) and audit_positive(r["source"])
+    ]
+    postfirst_overlap = [
+        (r["order"], r["key"], r["target"])
+        for r in postfirst_rows
+        if audit_mention(seg_of(r))
+    ]
 
     pv, pm, pvar, pjudged, pnon = tally(tp, primary_rows, audit_index, std_index)
     ov, om, ovar, ojudged, onon = tally(tp, positive_rows, audit_index, std_index)
     dv, dm, dvar, _, dnon = tally(tp, denial_rows, audit_index, std_index)
     sv, sm, svar, _, _ = tally(tp, std_only_rows, audit_index, std_index)
 
+    # postfirst：以第一个正称分句为 basis，跑同一 oracle。
+    qv = collections.Counter()
+    qjudged = []
+    qmain = qvar = 0
+    for r in postfirst_rows:
+        basis = first_positive_segment(tp, r["source"])
+        if "标准库" in basis and "审定" not in basis:
+            verdict, hit = tp.classify_std_row(r["key"], r["target"], basis, std_index)
+        else:
+            verdict, hit = tp.classify_row(r["key"], r["target"], basis, audit_index)
+        qv[verdict] += 1
+        if verdict == "pair":
+            if tp.cn_keys(hit[0]) & main_forms(tp, r["target"]):
+                qmain += 1
+            else:
+                qvar += 1
+        qjudged.append((r, basis, verdict, hit))
+
     write_adoption_tsv(OUT_ADOPT, pjudged)
     write_adoption_tsv(OUT_ADOPT_POS, ojudged)
+    with io.open(OUT_ADOPT_POST, "w", encoding="utf-8", newline="\n") as f:
+        f.write("order\tkey\ttarget\tbasis\tverdict\thit\n")
+        for r, basis, verdict, hit in qjudged:
+            hit_text = "—" if verdict == "none" else "｜".join(clean(x) for x in hit)
+            cols = (
+                str(r["order"]),
+                r["key"],
+                r["target"],
+                basis,
+                verdict,
+                hit_text,
+            )
+            f.write("\t".join(clean(c) for c in cols) + "\n")
 
     # 正称子集的类别拆解（与旧报告同口径）。
     categories = collections.Counter()
@@ -483,13 +535,6 @@ def adoption(rows):
         r for r in denial_rows if re.search(r"无直接收录|无直接命中", seg_of(r))
     ]
 
-    # 首段之外才出现正称审定的行（敏感性说明，不进 A1.4 population）。
-    audit_positive_not_first = sum(
-        1
-        for r in rows
-        if not audit_positive(seg_of(r)) and audit_positive(r["source"])
-    )
-
     summary = {
         "tbx_entries": len(rows),
         "tier_counts": dict(collections.Counter(r["tier"] for r in rows)),
@@ -503,40 +548,43 @@ def adoption(rows):
         "contains_audit_first": len(primary_rows),
         "contains_std_only_first": len(std_only_rows),
         "audit_tier": len(audit_tier_rows),
+        "std_only_tier_counts": dict(
+            collections.Counter(r["tier"] for r in std_only_rows)
+        ),
         "primary_population": len(primary_rows),
         "primary_verdicts": dict(pv),
         "primary_pair_rate": round(pv["pair"] / len(primary_rows), 6),
         "primary_main_pairs": pm,
         "primary_variant_pairs": pvar,
         "primary_main_rate": round(pm / len(primary_rows), 6),
-        "primary_non_none": pnon,
         "positive_population": len(positive_rows),
         "positive_verdicts": dict(ov),
         "positive_pair_rate": round(ov["pair"] / len(positive_rows), 6),
         "positive_main_pairs": om,
         "positive_variant_pairs": ovar,
         "positive_main_rate": round(om / len(positive_rows), 6),
-        "positive_non_none": onon,
         "denial_population": len(denial_rows),
         "denial_verdicts": dict(dv),
         "denial_pair_rate": round(dv["pair"] / len(denial_rows), 6),
         "denial_main_pairs": dm,
         "denial_variant_pairs": dvar,
-        "denial_non_none": dnon,
         "denial_full_verdicts": dict(denial_full),
         "denial_full_pairs": denial_full_pairs,
         "std_only_population": len(std_only_rows),
         "std_only_verdicts": dict(sv),
         "std_only_pair_rate": round(sv["pair"] / len(std_only_rows), 6),
-        "full_tier_population": len(audit_tier_rows),
-        "full_tier_pair_rate": round(
-            (pv["pair"] + sv["pair"]) / len(audit_tier_rows), 6
-        ),
+        "postfirst_population": len(postfirst_rows),
+        "postfirst_overlap": postfirst_overlap,
+        "postfirst_verdicts": dict(qv),
+        "postfirst_pair_rate": round(qv["pair"] / len(postfirst_rows), 6),
+        "postfirst_main_pairs": qmain,
+        "postfirst_variant_pairs": qvar,
+        "postfirst_main_rate": round(qmain / len(postfirst_rows), 6),
         "categories": dict(categories),
         "category_verdicts": {k: dict(v) for k, v in category_verdicts.items()},
         "category_main": dict(category_main),
         "reject_rows": reject_rows,
-        "audit_positive_not_first": audit_positive_not_first,
+        "audit_positive_not_first": len(postfirst_rows),
         "b53_like_rows": len(b53),
         "index_paths": [audit_path, std_path],
     }
@@ -555,11 +603,13 @@ def main():
         raise SystemExit("出现未登记档位：%s" % (set(tier_counts) - set(TIERS)))
 
     sub_counts = collections.Counter(r["subclaim"] for r in rows)
-    if sub_counts["positive"] + sub_counts["denial"] + sub_counts["std_only"] != tier_counts[TIER_AUDIT]:
+    if sub_counts["positive"] + sub_counts["denial"] != tier_counts[TIER_AUDIT]:
         raise SystemExit(
-            "审定档子类求和与审定档不等：%s vs %d"
+            "审定档 positive＋denial 与审定档不等：%s vs %d"
             % (dict(sub_counts), tier_counts[TIER_AUDIT])
         )
+    if any(r["subclaim"] == "std_only" and r["tier"] == TIER_AUDIT for r in rows):
+        raise SystemExit("std_only 行不应留在审定档")
 
     recon_stats = reconcile_058(rows)
     summary = adoption(rows)

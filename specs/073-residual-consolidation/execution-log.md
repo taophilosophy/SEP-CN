@@ -51,7 +51,7 @@
 用户指令：达成任务书 073-A0。本轮完成 A0 的前置 1–3 与条件 4–6，条件 7 待用户签“可开工”。
 
 1. **A1.1／A1.2**：Rust `termbase relations`／`coverage` 路径与表头修复；① 重名 28→27（表头污染消除）、② 511 归并、③ 52 多义；`relations --all --tsv` 覆盖 1,889 件（主件 1,873＋点号 16），分节 TSV 321,079 行。证据 `results/a1-1-1-2-report.md`。
-2. **A1.3／A1.4**：四档 1,760／270／5,375／1,839＝9,244；审定档子类 positive 888／denial 735／std_only 137；1,622 行三态 pair 842／en-only 6／cn-only 57／tw-only 13／none 704，采信率 51.91%（正称 888 子集 94.71%）；058 的 1,446 行逐条对账。证据 `results/a1-3-4-report.md`。
+2. **A1.3／A1.4**：四档 1,622／270／5,375／1,977＝9,244；审定档子类 positive 887／denial 735／std_only 138（std_only 全部落其他）；1,622 行三态 pair 842／en-only 6／cn-only 57／tw-only 13／none 704，采信率 51.91%（正称 887 子集 94.81%；首段之后 652 子集 88.19%）；058 的 1,446 行逐条对账；071 的 83 行残差已定性（无行级证据，不硬凑）。证据 `results/a1-3-4-report.md`。
 3. **A1.5／A1.6**：锚点重建 valid 3,747／parsed 1,828／rebuild_hit 3,593／zero_hit 76；五样本全命中（主锚点 learning-formal／sartre／heidegger／erasmus／dewey）；域聚类 9,244 行，8,940 有域、304 未定。证据 `results/a1-5-6-report.md`。
 4. **A1.7**：修复 `terms.tpl.md` A 节表头错位（生产 `check term-concepts` 假绿），重渲染 `zh/shu-yu-biao.md`；临时树 10 条新登记全过、缺概念行反例退出 1；生产门真实解析。证据 `results/a1-7-gate-live.md`。
 5. **A1.8／A1.10**：27 个波次 TSV 共 1,873 行；`tools/data/subject-fields.json` 5 个一级域／36 个二级分区／36 个 flat 键，36/36 校验绿。证据 `results/a1-8-wave-ledger.md`、`a1-10-subject-fields.md`。
@@ -62,6 +62,8 @@
 10. **A5.7**：抽取扩源含点号 545 件；任意 `<slug>.<base>` 锚点泛化＋单测；主文优先、补充副锚。证据 `results/a5-7-report.md`。
 11. **Rust 质量**：`cargo test --locked` 328 passed；`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 绿。
 12. **写冲突**：本轮子代理只写 073 results／bin；无 TBX／池／正文写库；主树仅 `terms.tpl.md` 与其渲染产物改动。
+
+13. **A0 补遗收口**：coverage 677 缺口落 `results/a0-coverage-gaps.tsv`（12 件、655 术语／22 人名）；A1.3 按“审定档只收首段审定／术语在线”收敛为 1,622／270／5,375／1,977；A1.4 首段之后 652 行落 `a1-adoption-postfirst-2026-12-04.tsv`；A5.4 Python oracle 扩到 2,418 且 `--gate` issue 0，13 条 text-stream 定性为 7 判据假阳性＋6 真缺文（交 A2.3）；`check_all` 26 项全绿（release 二进制重建后）。
 
 未做：I 组 27 波、A2 其余项、A3 删 Python、A4、A5.1／A5.5／A5.6、B–Z 组；条件 7 用户批准待签。
 

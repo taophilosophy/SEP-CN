@@ -90,6 +90,9 @@ SEP_ARGS = {
     "junk": ["check", "junk"],
     "quotes": ["check", "quotes"],
     "clean": ["clean", "--check", "--strict"],
+    # T068／A5.4：Rust 门覆盖点号件（2,418）；无二进制时回退 Python（1,873）。
+    "fidelity": ["check", "fidelity", "--gate"],
+    "term-anchor": ["check", "term-anchor", "--threshold", "2.0"],
 }
 
 

@@ -384,7 +384,7 @@
 ## 2026-12-05 073-A0 交付门落地
 
 * **目标**：达成任务书 073-A0（I 组开工门）。条件 1–6 全绿，条件 7 待用户签“可开工”；证据 `specs/073-residual-consolidation/results/handoff-gate-074.md`。
-* **A1**：A1.1–A1.10 全部完成。关系审计 28→27（表头污染消除）、511 归并、52 多义；`relations --all` 覆盖 1,889 件，分节 TSV 321,079 行。四档 1,760／270／5,375／1,839＝9,244；1,622 行三态 pair 842／en-only 6／cn-only 57／tw-only 13／none 704，采信率 51.91%（正称 888 子集 94.71%）。锚点 valid 3,747／parsed 1,828／rebuild 3,593／zero 76；域聚类 9,244 行（8,940 有域／304 未定）。修复 `terms.tpl.md` A 节表头错位，生产 `check term-concepts` 不再假绿；10 条新登记全过、缺概念行反例退出 1。27 波 TSV 共 1,873 行；`subject-fields.json` 5 一级／36 二级。`term-anchor` 门接线（阈值 2.0%，实测 0.82% 绿，0.5% 红演练退出 1）。
+* **A1**：A1.1–A1.10 全部完成。关系审计 28→27（表头污染消除）、511 归并、52 多义；`relations --all` 覆盖 1,889 件，分节 TSV 321,079 行。四档 1,622／270／5,375／1,977＝9,244；1,622 行三态 pair 842／en-only 6／cn-only 57／tw-only 13／none 704，采信率 51.91%（正称 887 子集 94.81%；首段之后 652 子集 88.19%）。锚点 valid 3,747／parsed 1,828／rebuild 3,593／zero 76；域聚类 9,244 行（8,940 有域／304 未定）。修复 `terms.tpl.md` A 节表头错位，生产 `check term-concepts` 不再假绿；10 条新登记全过、缺概念行反例退出 1。27 波 TSV 共 1,873 行；`subject-fields.json` 5 一级／36 二级。`term-anchor` 门接线（阈值 2.0%，实测 0.82% 绿，0.5% 红演练退出 1）。coverage 677 缺口落账本。
 * **A2.7**：`term_harvest` 多语种提取迁 Rust（`sep termbase harvest`，含点号 545 件）；全库 parity **2,420/2,420 文件、counts／forms／types 深度相等、0 差异**；`check terms --docs` 定点与 Python 13/13 一致；`termhood_ok` 280 例夹具全等。
 * **A5**：`catalog.json` 1,873 项 `bundle`＋`bundles.json` 投影（二次写入 SHA 全等，G1–G5 绿）；包内全量发现（两件试金石）；点号文件保真扩面（`check fidelity` 2,418 件 issue 0，1 反例会红）；抽取扩源与任意 `<slug>.<base>` 锚点。
 * **质量**：`cargo test --locked` 329 passed；`cargo clippy --all-targets -D warnings -D unsafe_code` 绿；`cargo fmt --check` 绿；`cargo deny check` 绿；`check_all` 26 项全绿。

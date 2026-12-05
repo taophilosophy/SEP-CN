@@ -94,6 +94,8 @@ SUPP_LINE_RE = re.compile(r"^#\s+.*（supplement）\s*$|^>\s*（《.*》词条�
 CONV_NOTE_RE = re.compile(r"^>\s*原文参考文献已转为脚注引用.*$", re.M)
 TITLE_ANNOT = ("（引用注释）", "（原文脚注，引自主文）", "（原文脚注）")
 ALIAS = {"references": "bibliography", "bibliography": "bibliography"}
+NOTE_HREF_RE = re.compile(r'(?i)href="notes\.html#([A-Za-z0-9_-]+)"')
+NOTE_DEF_KEY_RE = re.compile(r"(?m)^\[\^([^\]]+)\]:")
 
 
 def sha256_file(path):
@@ -105,12 +107,17 @@ def sha256_file(path):
 
 
 def load_baseline():
-    data = json.load(open(repo_path("baseline", "entries.json"), encoding="utf-8"))
+    with open(repo_path("baseline", "entries.json"), encoding="utf-8") as fh:
+        data = json.load(fh)
     return {r["slug"]: r for r in data.get("entries", []) if r.get("slug")}
 
 
 def iter_entries(only=None, letter=None, limit=None):
-    """枚举 en 主件（带点补充材料子文档另档，不在此面）。"""
+    """枚举 en 受检面：主件 + 点号补充材料（A5.4 扩面）。
+
+    主件键为 slug；点号件键为 `<slug>.<base>`（文件名去 `.md`）。返回
+    `(key, relpath)`，relpath 仍为相对仓库根的 `en/<letter>/<file>.md`。
+    """
     root = repo_path("en")
     out = []
     for d in sorted(os.listdir(root)):
@@ -122,17 +129,26 @@ def iter_entries(only=None, letter=None, limit=None):
         for f in sorted(os.listdir(os.path.join(root, d))):
             if not f.endswith(".md"):
                 continue
-            slug = f[:-3]
-            if "." in slug or (only and slug != only):
+            key = f[:-3]
+            if only and key != only:
                 continue
-            out.append((slug, os.path.join("en", d, f)))
+            out.append((key, os.path.join("en", d, f)))
             if limit and len(out) >= limit:
                 return out
     return out
 
 
-def check_pins(slug, relpath, baseline):
+def split_key(key):
+    """`<slug>.<base>` → (`slug`, base)；主文 → (slug, None)。"""
+    slug, sep, base = key.partition(".")
+    return slug, (base if sep else None)
+
+
+def check_pins(key, relpath, baseline):
     issues = []
+    slug, base = split_key(key)
+    if base is not None:
+        return check_supplement_pins(key, slug, base, baseline)
     rec = baseline.get(slug)
     if not rec:
         return [{"slug": slug, "rule": "no-baseline", "detail": "基线无该件记录"}]
@@ -160,6 +176,44 @@ def check_pins(slug, relpath, baseline):
                     "rule": "source-drift",
                     "detail": "html index.html sha256 %s ≠ 登记 %s（源变未重转）"
                     % (got[:12], yw["source_sha256"][:12]),
+                }
+            )
+    return issues
+
+
+def check_supplement_pins(key, slug, base, baseline):
+    """点号件 I2-lite（与 Rust `check_supplement_pins` 同口径）。
+
+    登记面沿用父词条 `yuanwen.supplements`；源钉沿用父词条 `files[]` 中
+    `html/<slug>/<base>.html` 的 sha256。基线暂无逐补充材料的 md sha，
+    md 侧手改由 I3（`--deep`）兜底，不新造字段。
+    """
+    rec = baseline.get(slug)
+    if not rec:
+        return [{"slug": key, "rule": "no-baseline", "detail": "基线无父词条记录 %s" % slug}]
+    yw = rec.get("yuanwen") or {}
+    if not yw:
+        return [{"slug": key, "rule": "no-baseline", "detail": "基线无父词条 yuanwen 转换记录 %s" % slug}]
+    md_name = "%s.%s.md" % (slug, base)
+    if md_name not in (yw.get("supplements") or []):
+        return [{"slug": key, "rule": "no-baseline", "detail": "基线 yuanwen.supplements 未登记 %s" % md_name}]
+    issues = []
+    src_rel = "html/%s/%s.html" % (slug, base)
+    src_sha = ""
+    for f in rec.get("files", []):
+        if f.get("path") == src_rel:
+            src_sha = f.get("sha256") or ""
+            break
+    src_path = repo_path("html", slug, "%s.html" % base)
+    if os.path.exists(src_path) and src_sha:
+        got = sha256_file(src_path)
+        if got != src_sha:
+            issues.append(
+                {
+                    "slug": key,
+                    "rule": "source-drift",
+                    "detail": "html %s.html sha256 %s ≠ 登记 %s（源变未重转）"
+                    % (base, got[:12], src_sha[:12]),
                 }
             )
     return issues
@@ -253,8 +307,62 @@ def html_text(slug, apply_patches=False):
     return text, stats
 
 
+def supplement_html_text(slug, base):
+    """点号件源流：`html/<slug>/<base>.html` 正文 + 长 alt（与 Rust 同口径）。
+
+    转换器若把主文 `notes.html` 的脚注定义追加到 md 尾部（`[^note-…]`），这里按
+    `notes.html#key` 引用把对应定义体并入源流，并把固定节题
+    `## Notes（原文脚注，引自主文）` 一并按 md 侧规范化，避免把合法的
+    Notes 归位误判为丢字。返回 (text, math_stats)；源文件缺失返回 None。
+    """
+    path = repo_path("html", slug, "%s.html" % base)
+    if not os.path.exists(path):
+        return None
+    raw = read_text(path)
+    m, e = HEAD_RE.search(raw), TAIL_RE.search(raw)
+    region = raw[m.end() : e.start()] if (m and e) else raw
+    region = re.sub(r"<!--.*?-->", " ", region, flags=re.S)
+    alts = [html_lib.unescape(a) for a in re.findall(r'alt="([^"]*)"', region) if len(a) >= ALT_MIN]
+    text, stats = _stream_from_text(raw)
+    if alts:
+        text += "\n" + "\n".join(alts)
+    notes_path = repo_path("html", slug, "notes.html")
+    if os.path.exists(notes_path):
+        visible = re.sub(r"<!--.*?-->", " ", raw, flags=re.S)
+        wanted = set()
+        for mm in NOTE_HREF_RE.finditer(visible):
+            frag = mm.group(1)
+            wanted.add(frag if frag.startswith("note-") else "note-" + frag)
+        if wanted:
+            from tools.yuanwen import convert_notes
+
+            defs = convert_notes(read_text(notes_path), slug)
+            selected = []
+            for d in defs:
+                dm = NOTE_DEF_KEY_RE.match(d)
+                if dm and dm.group(1) in wanted:
+                    selected.append(d)
+            if selected:
+                block = "\n## Notes（原文脚注，引自主文）\n\n" + "\n\n".join(selected)
+                norm, ns = md_text_from_string(block)
+                text += "\n" + norm
+                stats = {k: stats[k] + ns[k] for k in stats}
+    return text, stats
+
+
+def source_html_text(key):
+    """按受检键取源流：主文走 index+notes，点号件走 `<base>.html`。"""
+    slug, base = split_key(key)
+    if base is not None:
+        return supplement_html_text(slug, base)
+    return html_text(slug)
+
+
 def md_text(path):
-    t = read_text(path)
+    return md_text_from_string(read_text(path))
+
+
+def md_text_from_string(t):
     t = SUPP_LINE_RE.sub(" ", t)
     t = CONV_NOTE_RE.sub(" ", t)
     # 作者行：仅 H1 之后、首个二级标题之前的那一行（citation_author 元数据）。
@@ -401,6 +509,59 @@ def word_diff(a, b):
     return "词元 缺[%s] 多[%s]" % (fmt(miss), fmt(extra))
 
 
+def check_entry(key, relpath, baseline, deep):
+    """单件判据（与 Rust `check_entry` 同构）：I2 钉 + 可选 I3 深判。
+
+    返回 `(issues, deep_done, math_asymmetric)`。
+    """
+    issues = check_pins(key, relpath, baseline)
+    if not deep:
+        return issues, False, False
+    ha = source_html_text(key)
+    if ha is None:
+        return issues, False, False
+    a, st_a = ha
+    b, st_b = md_text_from_string(read_text(repo_path(relpath)))
+    asym = (
+        st_a["spans"] != st_b["spans"]
+        or st_a["oversize"]
+        or st_b["oversize"]
+        or st_a["unclosed"]
+        or st_b["unclosed"]
+    )
+    d = multiset_diff(a, b)
+    if d and not asym:
+        dd = digit_count(a) - digit_count(b)
+        issues.append(
+            {
+                "slug": key,
+                "rule": "text-stream-diff",
+                "detail": "缺 %d 字母「%s」；多 %d「%s」；数字差 %+d（软信号）"
+                % (d["n_missing"], d["missing"], d["n_extra"], d["extra"], dd),
+            }
+        )
+    elif d and asym:
+        issues.append(
+            {
+                "slug": key,
+                "rule": "math-asymmetric-diff",
+                "detail": "跨度 html %d(超%d/缺%d) / md %d(超%d/缺%d) 不对称；"
+                "字母差 缺%d 多%d（判据不适用，审计档）"
+                % (
+                    st_a["spans"],
+                    st_a["oversize"],
+                    st_a["unclosed"],
+                    st_b["spans"],
+                    st_b["oversize"],
+                    st_b["unclosed"],
+                    d["n_missing"],
+                    d["n_extra"],
+                ),
+            }
+        )
+    return issues, True, asym
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--slug")
@@ -414,57 +575,13 @@ def main(argv=None):
     entries = iter_entries(args.slug, args.letter, args.limit)
     issues, deep_checked = [], 0
     n_asym = 0
-    for slug, relpath in entries:
-        issues.extend(check_pins(slug, relpath, baseline))
-        if args.deep:
-            ha = html_text(slug)
-            if ha is None:
-                continue
-            a, st_a = ha
-            b, st_b = md_text(repo_path(relpath))
+    for key, relpath in entries:
+        file_issues, deep_done, asym = check_entry(key, relpath, baseline, args.deep)
+        issues.extend(file_issues)
+        if deep_done:
             deep_checked += 1
-            # 跨度对称性（specs/039 I3 标定）：两侧 spans 不等或任一侧 oversize/
-            # unclosed ＝ 边界解析不对称，字母判据对该件不适用 → math-asymmetric
-            # 软信号单列（不混入 text-stream-diff，防工具噪声冒充内容缺陷）。
-            asym = (
-                st_a["spans"] != st_b["spans"]
-                or st_a["oversize"]
-                or st_b["oversize"]
-                or st_a["unclosed"]
-                or st_b["unclosed"]
-            )
-            d = multiset_diff(a, b)
-            if d and not asym:
-                dd = digit_count(a) - digit_count(b)
-                issues.append(
-                    {
-                        "slug": slug,
-                        "rule": "text-stream-diff",
-                        "detail": "缺 %d 字母「%s」；多 %d「%s」；数字差 %+d（软信号）"
-                        % (d["n_missing"], d["missing"], d["n_extra"], d["extra"], dd),
-                    }
-                )
-            elif d and asym:
-                issues.append(
-                    {
-                        "slug": slug,
-                        "rule": "math-asymmetric-diff",
-                        "detail": "跨度 html %d(超%d/缺%d) / md %d(超%d/缺%d) 不对称；"
-                        "字母差 缺%d 多%d（判据不适用，审计档）"
-                        % (
-                            st_a["spans"],
-                            st_a["oversize"],
-                            st_a["unclosed"],
-                            st_b["spans"],
-                            st_b["oversize"],
-                            st_b["unclosed"],
-                            d["n_missing"],
-                            d["n_extra"],
-                        ),
-                    }
-                )
-            if asym:
-                n_asym += 1
+        if asym:
+            n_asym += 1
     print(
         json.dumps(
             {

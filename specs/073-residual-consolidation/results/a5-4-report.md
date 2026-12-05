@@ -246,15 +246,57 @@ cargo test --locked
 
 说明：默认 `target/debug/sep.exe` 被并行会话占用时，全量测试使用隔离的 `CARGO_TARGET_DIR` 复跑，结果同上。
 
-## 9 Python oracle 差异说明
+## 9 Python oracle 同步（2026-12-05 补遗）
 
-- Python `tools/check_yuanwen_fidelity.py` 的 `iter_entries` 仍排除带点文件，检查面为 1,873 件主文。
-- Rust 扩面后检查 2,418 件（1,873＋545），因此 `checked`、`issues` 与 Python 输出不再逐字相等。
-- 受影响项：`tools/tests/test_rust_parity.py` 的 `test_fidelity_parity` 与 `test_fidelity_deep_parity`，以及 `tools/golden/cases/check_fidelity/expected.json`；需在 Python 入口退役或口径切换时重生成。
-- `tools/check_all.py` 的 fidelity 门当前仍调用 Python 脚本，因此该门暂未覆盖点号件；Rust 侧 `sep check fidelity --gate` 已覆盖，且默认门绿。
+- Python `tools/check_yuanwen_fidelity.py` 的 `iter_entries` 已纳入点号件，受检面从 1,873 件扩为 2,418 件。
+- `python tools/check_yuanwen_fidelity.py --gate`：`checked 2418`、`issue_total 0`、退出 0。
+- `python tools/check_yuanwen_fidelity.py --deep`：`checked 2418`、`deep_checked 2418`、`math_asymmetric 352`、`issue_total 389`；与 Rust 深判逐条比对，`slug`、`rule`、`detail` 三元组 0 差异。
+- 口径以 Rust 为准；本次 Python 与 Rust 深判一致，无需按 Rust 修正 Python 结果。
+- 仍待处理：`tools/golden/cases/check_fidelity/expected.json` 与 `tools/tests/test_rust_parity.py` 的 fidelity golden 仍是旧 1,873 件口径，需重生成后才能恢复 golden 对齐；Python oracle 本身已对齐。
+- `tools/check_all.py` 的 fidelity 门调用 Python 脚本，因此该门现已覆盖 2,418 件。
 
 ## 10 未决
 
 1. 点号件 I2 无逐件 md sha256，`md-hand-edited` 不在 I2 面；目前由 I3 深判兜底。
-2. 13 件 `text-stream-diff` 需逐件定性：转换器缺陷、上游差异或白名单缺口，另立任务处置。
-3. 全量 `cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 当前仍被并行会话的 `catalog_bundle.rs`、`termbase/harvest.rs`、`termbase/analysis.rs`、`termbase/relations.rs` 阻塞；本次改动的三个文件无 clippy 诊断。
+2. 13 件 `text-stream-diff` 已逐条初判，见 §11 与 `a5-4-text-stream-diffs.tsv`；按处置建议另立任务，不在本轮改 `en/` 或 `html/`。
+3. 全量 `cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 当前仍被并行会话的 `catalog_bundle.rs`、`termbase/harvest.rs`、`termbase/analysis.rs`、`termbase/relations.rs` 阻塞；本次改动的三个 Rust 文件无 clippy 诊断。
+
+## 11 13 件点号 `text-stream-diff` 定性（2026-12-05 补遗）
+
+清单文件：`specs/073-residual-consolidation/results/a5-4-text-stream-diffs.tsv`。
+
+| slug | 缺失字母数 | 初判 | 处置建议 |
+| ---- | ---- | ---- | ---- |
+| `artificial-intelligence.aixi` | 2 | 脚注/Notes 归位误判（marker 剥离不对称） | 判据修复，不重转 |
+| `artificial-intelligence.bayesian-nets` | 2 | 脚注/Notes 归位误判（marker 剥离不对称） | 判据修复，不重转 |
+| `critical-thinking.assessment` | 63 | 非真缺文（引用地址剥离不对称） | 判据修复，不重转 |
+| `genomics.encode-project` | 2 | 脚注/Notes 归位误判（marker 剥离不对称） | 判据修复，不重转 |
+| `heidegger.other-beginning` | 777 | 真缺文（转换器漏追加 note-107 定义） | 转换器修复 + 回炉重转 |
+| `heinrich-rickert.math` | 4546 | 真缺文（References 书目未转换） | 转换器修复 + 回炉重转 |
+| `identity-transworld.properties` | 871 | 真缺文（References 书目未转换） | 转换器修复 + 回炉重转 |
+| `justice-distributive.bib` | 3 | 非真缺文（实体标签 `<I>`/`<D>` 剥离不对称） | 判据修复，不重转 |
+| `levinas.supplements` | 728 | 脚注/Notes 归位误判（判据侧对非 marker 链接也并入定义） | 判据修复，不重转 |
+| `logic-normative.bridge-principles` | 3 | 脚注/Notes 归位误判（marker 剥离不对称） | 判据修复，不重转 |
+| `mohism.social` | 41 | 真缺文（References 条目未转换） | 转换器修复 + 回炉重转 |
+| `mohism.texts` | 39 | 真缺文（References 条目未转换） | 转换器修复 + 回炉重转 |
+| `mohism.triads` | 45 | 真缺文（References 条目未转换） | 转换器修复 + 回炉重转 |
+
+结论：
+
+- 7 件为判据侧假阳性（4 件字母数字脚注 marker、1 件裸 URL、1 件实体编码斜体标签、1 件非 marker 的 notes 链接被误并入定义），不应回炉重转，应修判据。
+- 6 件为真缺文：`heidegger.other-beginning` 漏 1 条脚注定义；`heinrich-rickert.math`、`identity-transworld.properties`、`mohism.social`、`mohism.texts`、`mohism.triads` 的 References 书目未进 md。
+- 不建议把任何一件登记为“已知基线”；全部可归入判据修复或转换器修复。
+- 本轮只做定性与清单，未改 `en/`、`html/`、转换器或 Rust。
+
+Python 侧补测：
+
+```bash
+python -m unittest tools.tests.test_yuanwen_fidelity
+# Ran 29 tests ... OK
+
+python -m unittest tools.tests.test_adr0063
+# Ran 39 tests ... OK
+```
+
+全量 `python -m unittest discover -s tools/tests`：978 tests，1 failure（`test_rust_parity.RustParityTest.test_fidelity_parity`，golden 仍登记 1,873 件），2 skipped；该失败即 §9 所述旧 golden，待重生成后恢复。
+

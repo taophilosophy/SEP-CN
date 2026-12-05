@@ -25,8 +25,8 @@ A1.1–A1.10 全部完成，逐项证据：
 | ---- | ---- | ---- |
 | A1.1 | 路径与表头修复；3 回归绿；① 28→27 | `results/a1-1-1-2-report.md` |
 | A1.2 | 1,889 件全跑；分节 TSV 321,079 行 | `results/a1-relations-all.tsv`、`a1-1-1-2-report.md` |
-| A1.3 | 四档 1,760／270／5,375／1,839＝9,244；058 1,446 行对账 | `results/a1-basis-tier-2026-12-04.tsv`、`a1-058-reconcile.tsv`、`a1-3-4-report.md` |
-| A1.4 | 1,622 行三态；pair 842／en-only 6／cn-only 57／tw-only 13／none 704；51.91%（正称 888 子集 94.71%） | `results/a1-adoption-2026-12-04.tsv`、`a1-adoption-positive-2026-12-04.tsv` |
+| A1.3 | 四档 1,622／270／5,375／1,977＝9,244；058 1,446 行对账；071 的 83 行残差已定性（无行级证据，不硬凑） | `results/a1-basis-tier-2026-12-04.tsv`、`a1-058-reconcile.tsv`、`a1-3-4-report.md` |
+| A1.4 | 1,622 行三态；pair 842／en-only 6／cn-only 57／tw-only 13／none 704；51.91%（正称 887 子集 94.81%；首段之后 652 子集 88.19%） | `results/a1-adoption-2026-12-04.tsv`、`a1-adoption-positive-2026-12-04.tsv`、`a1-adoption-postfirst-2026-12-04.tsv` |
 | A1.5 | valid 3,747／parsed 1,828／rebuild_hit 3,593／zero_hit 76；五样本全命中 | `results/anchor-map.tsv`、`anchor-none.tsv`、`a1-5-6-report.md` |
 | A1.6 | 9,244 行；8,940 有域、304 未定；36 个二级分区 | `results/domain-draft.tsv`、`a1-5-6-report.md` |
 | A1.7 | 生产模板修复后门真实解析；10 条全过、缺概念行反例退出 1 | `results/a1-7-gate-live.md`、`a1-7-live/` |
@@ -84,11 +84,11 @@ I 组写库批次**尚未**获批准；未批准只可只读试跑。
 - [ ] 用户签“可开工”：__________（日期：__________）
 - [ ] 用户批准 I 组写库批次：__________（日期：__________）
 
-## 已登记的观察项（不阻塞 A0）
+## 补遗收口（A0 前置内部）
 
-1. `termbase coverage` 677 处缺口为报告项，非硬错误；随 I 组逐波核销。
-2. A1.3 与 071 的 5,458／1,894 存在 83 行残差；071 未留生成脚本，已在 `a1-3-4-report.md` 写明逐条复核口径，未硬凑。
-3. A1.4 的 51.91% 与批 53 的 18.6% 不是同一 population；正称 888 子集为 94.71%，否认 735 子集为 0.14%，报告已分列。
-4. Python `check_yuanwen_fidelity` 仍只查 1,873 件；Rust `check fidelity` 已查 2,418 件（含点号）。`check_all` 的 fidelity 门待 A3.4 切换到 Rust 后同步。
-5. A5.3 未执行联网补抓；77 件账外补登属 A5.1。
-6. A5.4 `--deep` 暴露 13 件点号件 `text-stream-diff`（存量转换漂移），只报告未修。
+1. **coverage 677 缺口**：已落 `results/a0-coverage-gaps.tsv`（表头＋677 行，655 术语／22 人名）与 `results/a0-coverage-report.md`；分布于 12 件已译词条（14 件中 2 件零缺口），交 I0 逐波核销，不在 A0 内改译文。
+2. **A1.3 四档**：按“审定档只收首段含审定／术语在线”修订后为 1,622／270／5,375／1,977＝9,244；138 行 std_only 全部落其他／专名（其首段只有“知网系查证无收录”等 3 种形态，均不含学界／通行／译本），因此不能解释 071 的 83 行残差。071 未留行级集合／脚本，83 行无法逐条定位；已在 `a1-3-4-report.md` 写明复核路径，未硬凑。
+3. **A1.4 补遗**：主 population 1,622（pair 842／51.91%）；正称 887（pair 841／94.81%）；否认 735（pair 1／0.14%）；首段之后 652（pair 575／88.19%，主形 52.91%）入 `a1-adoption-postfirst-2026-12-04.tsv`；4 行“不采／非同概念”清单与 60 行“只写译本”清单已入报告 §5.7–§5.8。四个分母分别标注，禁止与 18.6% 混读。
+4. **A5.4 Python oracle**：`tools/check_yuanwen_fidelity.py` 已扩到点号件，`--gate` 实测 `checked=2418 issue_total=0`；`check_all` 在本地有二进制时 fidelity／term-anchor 走 Rust；golden `check_fidelity` 已更新为 2,418；Python 单测 978 通过（skip 2）。
+5. **A5.4 13 条 text-stream**：已落 `results/a5-4-text-stream-diffs.tsv` 并定性——7 条为判据假阳性（字母数字 marker／裸 URL／实体标签／非 marker notes 链接），6 条为真缺文（References 或 note 定义未转换）。前者交判据修复、后者交 A2.3 转换链回炉；`--gate` 仍 issue 0，不阻塞 A0。
+6. **A5.3 联网补抓**：A5.3 只做本地发现与测试；77 件账外补登属 A5.1，不在 A0 前置内。

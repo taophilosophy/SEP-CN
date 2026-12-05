@@ -166,6 +166,9 @@ class TestIterEntriesDirScope(unittest.TestCase):
     ``en/1/``，使数字开头词条（如 18thGerman-preKant）在 B1 全库审计里
     报 "no yuanwen md"——把"审计器看不见"误报成"产物不存在"。这是覆盖面缺陷，
     不是数据缺陷，故须以回归测试钉住枚举面。
+
+    A5.4（2026-12-05）起枚举面同时包含点号补充材料子文档；主文与点号件统一
+    以 `<slug>` / `<slug>.<base>` 为键。
     """
 
     def setUp(self):
@@ -175,7 +178,7 @@ class TestIterEntriesDirScope(unittest.TestCase):
             os.makedirs(d)
             with open(os.path.join(d, slug + ".md"), "w", encoding="utf-8", newline="\n") as fh:
                 fh.write("# t\n")
-        # 非单字符目录（容器）须跳过；点号命名是补充材料子文档，不入主件面
+        # 非单字符目录（容器）须跳过；点号命名是补充材料子文档，A5.4 起纳入受检面
         os.makedirs(os.path.join(self._dir, "en", "ab"))
         with open(os.path.join(self._dir, "en", "a", "abduction.notes.md"), "w", encoding="utf-8", newline="\n") as fh:
             fh.write("# s\n")
@@ -190,10 +193,10 @@ class TestIterEntriesDirScope(unittest.TestCase):
         slugs = {s for s, _ in cyf.iter_entries()}
         self.assertIn("18thGerman-preKant", slugs)
 
-    def test_letter_dir_enumerated_and_supplement_excluded(self):
+    def test_letter_dir_enumerated_and_supplement_included(self):
         slugs = {s for s, _ in cyf.iter_entries()}
         self.assertIn("abduction", slugs)
-        self.assertNotIn("abduction.notes", slugs)
+        self.assertIn("abduction.notes", slugs)
 
     def test_multi_char_dir_skipped(self):
         slugs = {s for s, _ in cyf.iter_entries()}
@@ -202,6 +205,83 @@ class TestIterEntriesDirScope(unittest.TestCase):
     def test_only_filter(self):
         slugs = [s for s, _ in cyf.iter_entries(only="18thGerman-preKant")]
         self.assertEqual(slugs, ["18thGerman-preKant"])
+
+    def test_only_filter_dotted(self):
+        entries = cyf.iter_entries(only="abduction.notes")
+        self.assertEqual([s for s, _ in entries], ["abduction.notes"])
+        self.assertTrue(entries[0][1].endswith("abduction.notes.md"))
+
+
+class TestSupplementFidelity(unittest.TestCase):
+    """A5.4 点号件 I2/I3 回归（真实仓库样本）。
+
+    body=abduction.peirce；chain=evil.alternate；shared=set-theory.basic-set-theory
+    与 goedel.incompleteness-hilbert。shared 件允许既有数学审计档，但不得出现
+    text-stream-diff。
+    """
+
+    def _check(self, key):
+        entries = cyf.iter_entries(only=key)
+        self.assertEqual(len(entries), 1, "应恰好枚举到 %s" % key)
+        got_key, relpath = entries[0]
+        self.assertEqual(got_key, key)
+        return cyf.check_entry(got_key, relpath, cyf.load_baseline(), True)
+
+    def test_body_chain_deep_clean(self):
+        for key in ("abduction.peirce", "evil.alternate"):
+            issues, deep_done, _ = self._check(key)
+            self.assertTrue(deep_done, "%s 应完成 I3 深判" % key)
+            self.assertEqual(issues, [], "%s 不应有保真问题：%r" % (key, issues))
+
+    def test_shared_deep_no_text_stream_diff(self):
+        for key in ("set-theory.basic-set-theory", "goedel.incompleteness-hilbert"):
+            issues, deep_done, _ = self._check(key)
+            self.assertTrue(deep_done, "%s 应完成 I3 深判" % key)
+            self.assertFalse(
+                [i for i in issues if i["rule"] == "text-stream-diff"],
+                "%s 不应有文字流差异：%r" % (key, issues),
+            )
+            self.assertTrue(
+                all(i["rule"] == "math-asymmetric-diff" for i in issues),
+                "%s 的告警只能是既有数学审计档：%r" % (key, issues),
+            )
+
+    def test_supplement_mismatch_turns_red(self):
+        tmp = tempfile.mkdtemp()
+        old_repo_path = cyf.repo_path
+        try:
+            html = "<!-- BEGIN ARTICLE HTML --><p>Alpha beta gamma.</p><!-- END ARTICLE HTML -->"
+            html_path = os.path.join(tmp, "html", "pkg", "s1.html")
+            os.makedirs(os.path.dirname(html_path))
+            with open(html_path, "w", encoding="utf-8", newline="\n") as fh:
+                fh.write(html)
+            md_path = os.path.join(tmp, "en", "t", "pkg.s1.md")
+            os.makedirs(os.path.dirname(md_path))
+            with open(md_path, "w", encoding="utf-8", newline="\n") as fh:
+                fh.write("Alpha beta delta.")
+            baseline = {
+                "pkg": {
+                    "files": [
+                        {
+                            "path": "html/pkg/s1.html",
+                            "sha256": cyf.sha256_file(html_path),
+                            "bytes": len(html.encode("utf-8")),
+                            "kind": "supplement",
+                        }
+                    ],
+                    "yuanwen": {"supplements": ["pkg.s1.md"]},
+                }
+            }
+            cyf.repo_path = lambda *parts: os.path.join(tmp, *parts)
+            issues, deep_done, _ = cyf.check_entry("pkg.s1", "en/t/pkg.s1.md", baseline, True)
+            self.assertTrue(deep_done)
+            self.assertTrue(
+                [i for i in issues if i["rule"] == "text-stream-diff"],
+                "失配反例应报 text-stream-diff：%r" % (issues,),
+            )
+        finally:
+            cyf.repo_path = old_repo_path
+            shutil.rmtree(tmp, ignore_errors=True)
 
 
 if __name__ == "__main__":
