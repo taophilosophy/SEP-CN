@@ -16,9 +16,10 @@ rowspec JSON 格式:
 否则→学界惯例（note））；date 缺省取 rowspec 顶层 "date"。
 
 用法:
-  python tools/term_flow.py --spec <rowspec.json>            # 实写
-  python tools/term_flow.py --spec <rowspec.json> --dry-run  # 干跑
-退出码: 0 完成（含跳过）；1 锚点缺失（未写盘）；2 参数错误。
+  python tools/term_flow.py --spec <rowspec.json>            # 已归档只读，拒绝实写
+  python tools/term_flow.py --spec <rowspec.json> --dry-run  # 干跑（只读比对）
+退出码: 0 完成（含跳过）；1 锚点缺失（未写盘）；2 参数错误；3 已归档只读。
+写册一律走 Rust `sep termbase flow`（069 T032，2026-12-05）。
 """
 
 import io
@@ -203,7 +204,12 @@ def main(argv=None):
         print(__doc__)
         return 2
     spec_path = argv[argv.index("--spec") + 1]
-    return apply(spec_path, "--dry-run" in argv)
+    dry = "--dry-run" in argv
+    if not dry:
+        print("term_flow.py 已归档只读（069 T032，2026-12-05）：写册走 `sep termbase flow`；"
+              "本脚本仅保留 --dry-run 供只读比对。", file=sys.stderr)
+        return 3
+    return apply(spec_path, dry)
 
 
 if __name__ == "__main__":
