@@ -3,12 +3,13 @@
 - 日期：2026-12-05
 - 结论：**条件 1–6 全绿；条件 7 待用户签“可开工”**。未签前 I 组不得写库，只可只读试跑。
 - 代码／数据基点：`628cce74a969582940a4e99d53423a9a62fdd6e1`（073-A0 前置落地提交）
+- 补遗收口提交：`dc0d39cb3`（coverage 账本、A1.3／A1.4 复核、A5.4 Python oracle）
 
 ## 基准钉
 
 | 项 | 值 |
 | ---- | ---- |
-| HEAD | `628cce74a969582940a4e99d53423a9a62fdd6e1` |
+| HEAD | `dc0d39cb3`（补遗收口；代码／数据基点为 `628cce74a`） |
 | `terms.tbx` SHA-256 | `88e1138b6cee75b46d0fc6f857864e504312ae3da253284aaa3b507467fef8cf` |
 | `persons.tbx` SHA-256 | `7499449621d2f3a28c1323e9dede8ed680f81dd9f7066d230f63895ac76074bd` |
 | `term-pool.json` SHA-256 | `0fa2aac03e0a20aebfe24703acd4a9ff1b5812d164b74f9a2e659abf5e589007` |
