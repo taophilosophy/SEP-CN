@@ -67,6 +67,15 @@ builder 静态验证：`zh/...` 的 `../../en/assets/<slug>/x` 在 `resolve_targ
 - 验证：`cargo build --locked` 通过；`cargo test --locked` 全过（含 4 项 golden）；`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 通过；`cargo deny check` 为 advisories／bans／licenses／sources 全 ok。
 - `sep check images --gate` 输出与 Python 一致：md 3132、可解析 75、悬空 0、镜像缺失／不一致／html 未镜像 0、中文基座 0。
 
+### 部署与线上验证（2026-12-05）
+
+- 壳仓 `deploy.yml` 手动拉取档触发：run `47491720868`，sync 56s、build 2m52s、deploy 13s，全绿（用户指令“立刻生效”后执行）。
+- 线上 `https://taophilosophy.github.io/` 验证：
+  - 中文页 `/j/japanese-aesthetics/` 返回 200，图片属性为 `src=/en/assets/japanese-aesthetics/ginkakuji1-thumb.jpg` 等（两套制生效）；
+  - 新 URL `/en/assets/japanese-aesthetics/ginkakuji1.jpg` 返回 200；
+  - 旧 URL `/assets/japanese-aesthetics/ginkakuji1.jpg` 返回 404（根 assets 已注销，预期）；
+  - 英文页 `/en/j/japanese-aesthetics/` 返回 200。
+
 ### 待办
 
-- T007 提交推送（提交后核对 `git log origin/main..main` 为空）。
+- 无（T007 完成，部署与线上验证通过）。
