@@ -82,6 +82,20 @@
 
 结论：I0 通过，I1–I27 可开工；写库单线程，波次 1（`c`）与其余波可并行准备。
 
+## 2026-12-05 — 073-G1 11 件既有译件重评
+
+用户指令：负责 G 组全部。本轮完成 G1，启动 G2 可独立部分。
+
+1. **名单判据**：`zh/<节>/<slug>.md` 目录主件、非点号、正文 >5 行，现查恰 11 件：habermas、action、environmental-aesthetics、logic-preference、imprecise-probabilities、axiom-choice、logic-dynamic、newton-principia、kokugaku-school、japanese-aesthetics、digital-art；与 071 §1.1“zh 下有正文 11 件”一致。
+2. **四方互核**：`catalog.bundle`（A5.2 正本）＋`en/` 点号＋`zh/` 点号＋`html/` 包目录逐件对照，不以目录“没看见”代确认。
+3. **四件处置**：japanese-aesthetics 6 个次级页 zh/en 行数全等、内容图片数全等（html `<img>` 恒多 1 为 SEP 站标），签原子完成；imprecise-probabilities 2 件 supplement 仅 H1 占位（57 字节），列待译；axiom-choice 缺 `choice-and-type-theory`，列待译；logic-preference 的 `figdesc` **裁补译**（主文图注自指“扩展说明见补充材料”，figdesc 承载图结构长描述与公式，属 bundle 原子）。
+4. **七件签注**：habermas／environmental-aesthetics／logic-dynamic／kokugaku-school／digital-art 无次级 html；action／newton-principia 的 `notes.html` 为脚注承载，en 转换并入主文 `## Notes（原文脚注）`，中文主文落地为 `## 脚注`，非独立原子。
+5. **待译登记**：4 单元（imprecise 2、axiom-choice 1、logic-preference figdesc 1），交翻译线，不在 G1 执行。
+6. **计数修正**：tasks.md 计数表此前未随勾选更新（写 0／108）；本轮按勾选实测改为 A 16／I 1／G 1，合计 18／108 完成、90 待办。
+7. **证据**：`results/supplement-recheck.md`（含复算命令）。
+
+未做：G2 及补译；G2 的 77 件账外（A5.1）、compare 补充分支（A5.5）、27 波覆盖（I）未就绪，不用“完成”表述。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准；H1 P11 判据 ADR 批准。
