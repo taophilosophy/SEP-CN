@@ -208,3 +208,10 @@ specs/008-terminology-campaign/results/harvest-cache/
 *.dSYM/
 /specs/072-zola-site/results
 /specs/072-zola-site
+
+# 073-I 波次产物跟踪策略：必交证据不被全局 *.log 吞掉；临时/中间物不入库。
+# 逐波清单见 specs/073-residual-consolidation/results/az/README.md。
+!specs/073-residual-consolidation/results/az/*/gates.log
+specs/073-residual-consolidation/results/az/**/*.tmp
+specs/073-residual-consolidation/results/az/**/tmp/
+specs/073-residual-consolidation/results/az/**/*.cache
