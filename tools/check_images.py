@@ -316,6 +316,15 @@ def main(argv=None):
     )
     args = ap.parse_args(argv)
 
+    # 报告输出同样钳制在仓库根常量内（Mimosa/S8707：--out 是 CLI 外部值）。
+    out_path = Path(args.out).resolve()
+    try:
+        out_path.relative_to(Path(ROOT).resolve())
+    except ValueError:
+        print("--out 越出仓库根：%s" % args.out, file=sys.stderr)
+        return 2
+    args.out = str(out_path)
+
     res = scan(args.root)
     hard = (
         res["dangling"]

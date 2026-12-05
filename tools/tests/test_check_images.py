@@ -120,6 +120,13 @@ class ScanTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_images.sha256(outside, self.root)
 
+    def test_out_rejects_outside_root(self):
+        """S8707：--out 也钳制在仓库根常量内，仓外拒绝。"""
+        outside = os.path.join(os.path.dirname(check_images.ROOT), "outside-report.md")
+        with redirect_stdout(io.StringIO()):
+            code = check_images.main(["--root", self.root, "--out", outside])
+        self.assertEqual(code, 2)
+
     def test_image_as_link_target_resolves(self):
         """图片作链接目标（放大图）仍按引用解析，不报悬空。"""
         self.write("zh/a/x.md", "[![small](../../en/assets/x/small.gif)](../../en/assets/x/large.gif)\n")
