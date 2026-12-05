@@ -6,6 +6,7 @@ use std::collections::HashSet;
 use std::fs;
 use std::path::{Path, PathBuf};
 use std::process::Command;
+use std::time::SystemTime;
 
 const SKIP_DIRS: [&str; 8] = [
     ".git",
@@ -195,6 +196,7 @@ struct CacheTarget {
     bytes: u64,
     budget_bytes: u64,
     over_budget: bool,
+    age_days: u32,
     retention_days: u32,
     eligible: bool,
     reason: &'static str,
@@ -214,9 +216,12 @@ struct CacheReport {
     failures: Vec<String>,
 }
 
-fn dir_usage(path: &Path) -> (usize, u64) {
+fn dir_usage(path: &Path) -> (usize, u64, Option<SystemTime>) {
     let mut files = 0usize;
     let mut bytes = 0u64;
+    // “最新活动”以文件 mtime 为准；空目录才回落到目录自身 mtime
+    // （目录 mtime 在增删时更新，新建目录即 now，会把回拨过的文件拉回）。
+    let mut newest: Option<SystemTime> = None;
     let mut stack = vec![path.to_path_buf()];
     while let Some(dir) = stack.pop() {
         let Ok(entries) = fs::read_dir(&dir) else { continue };
@@ -231,10 +236,27 @@ fn dir_usage(path: &Path) -> (usize, u64) {
             } else {
                 files += 1;
                 bytes += meta.len();
+                if let Ok(modified) = meta.modified()
+                    && newest.is_none_or(|n| modified > n)
+                {
+                    newest = Some(modified);
+                }
             }
         }
     }
-    (files, bytes)
+    if newest.is_none() {
+        newest = fs::metadata(path).ok().and_then(|m| m.modified().ok());
+    }
+    (files, bytes, newest)
+}
+
+/// 目录最新 mtime 距今的天数（时钟偏差按 0 计）。
+fn age_days(newest: Option<SystemTime>) -> u32 {
+    let Some(t) = newest else { return 0 };
+    match SystemTime::now().duration_since(t) {
+        Ok(d) => (d.as_secs() / 86_400).min(u32::MAX as u64) as u32,
+        Err(_) => 0,
+    }
 }
 
 /// 缓存清理：只处理白名单缓存目录；默认干跑，`--go` 才删除。
@@ -283,6 +305,7 @@ pub fn run_cache(
                     bytes: 0,
                     budget_bytes: budget,
                     over_budget: false,
+                    age_days: 0,
                     retention_days: retention,
                     eligible: false,
                     reason: "symlink",
@@ -300,6 +323,7 @@ pub fn run_cache(
                     bytes: 0,
                     budget_bytes: budget,
                     over_budget: false,
+                    age_days: 0,
                     retention_days: retention,
                     eligible: false,
                     reason: "outside-root",
@@ -313,12 +337,23 @@ pub fn run_cache(
                     bytes: 0,
                     budget_bytes: budget,
                     over_budget: false,
+                    age_days: 0,
                     retention_days: retention,
                     eligible: false,
                     reason: "protected",
                 });
             }
-            let (files, bytes) = dir_usage(&path);
+            let (files, bytes, newest) = dir_usage(&path);
+            let age = age_days(newest);
+            let over_retention = age >= retention;
+            let eligible = *eligible_by_flag && over_retention;
+            let reason = if !*eligible_by_flag {
+                "flag-required"
+            } else if !over_retention {
+                "retention"
+            } else {
+                "eligible"
+            };
             Some(CacheTarget {
                 path: (*rel).to_string(),
                 kind,
@@ -326,9 +361,10 @@ pub fn run_cache(
                 bytes,
                 budget_bytes: budget,
                 over_budget: bytes > budget,
+                age_days: age,
                 retention_days: retention,
-                eligible: *eligible_by_flag,
-                reason: if *eligible_by_flag { "eligible" } else { "flag-required" },
+                eligible,
+                reason,
             })
         })
         .collect();
@@ -551,6 +587,12 @@ mod tests {
         fs::remove_dir_all(&root).expect("清理 fixture 失败");
     }
 
+    fn backdate(path: &Path, days: u64) {
+        let f = fs::OpenOptions::new().write(true).open(path).expect("backdate open");
+        let t = SystemTime::now() - std::time::Duration::from_secs(days * 86_400);
+        f.set_modified(t).expect("set mtime");
+    }
+
     fn cache_fixture(tag: &str) -> PathBuf {
         let nanos = std::time::SystemTime::now()
             .duration_since(std::time::UNIX_EPOCH)
@@ -561,6 +603,9 @@ mod tests {
         fs::write(root.join("tools/__pycache__/a.pyc"), b"abc").expect("fixture pyc");
         fs::create_dir_all(root.join(".mimosa")).expect("fixture mimosa");
         fs::write(root.join(".mimosa/cache.bin"), b"12345").expect("fixture cache");
+        // 保留期 7 天：fixture 默认回拨 40 天，保证既有“可删”用例仍过。
+        backdate(&root.join("tools/__pycache__/a.pyc"), 40);
+        backdate(&root.join(".mimosa/cache.bin"), 40);
         root
     }
 
@@ -609,6 +654,37 @@ mod tests {
         assert!(!root.join(".mimosa").exists());
         let deleted = env.data["deleted"].as_array().expect("deleted");
         assert_eq!(deleted.len(), 2);
+        fs::remove_dir_all(root).expect("cleanup");
+    }
+
+    #[test]
+    fn cache_retention_blocks_fresh_targets() {
+        let root = cache_fixture("retention");
+        // 把 pycache 改回“新鲜”：age < 7 天 → 不得 eligible，--go 也不删。
+        backdate(&root.join("tools/__pycache__/a.pyc"), 0);
+        let env = run_cache(&root, false, false, false, false, false, false);
+        let targets = env.data["targets"].as_array().expect("targets");
+        let pyc = targets
+            .iter()
+            .find(|t| t["path"] == "tools/__pycache__")
+            .expect("pycache target");
+        assert_eq!(pyc["reason"], "retention");
+        assert_eq!(pyc["eligible"], false);
+        assert!(pyc["age_days"].as_u64().expect("age") < 7);
+        assert_eq!(pyc["retention_days"], 7);
+        let gone = run_cache(&root, true, false, false, false, false, false);
+        assert!(root.join("tools/__pycache__").exists());
+        assert!(gone.data["deleted"].as_array().expect("deleted").is_empty());
+        fs::remove_dir_all(root).expect("cleanup");
+    }
+
+    #[test]
+    fn cache_go_is_idempotent() {
+        let root = cache_fixture("idem");
+        run_cache(&root, true, false, false, false, false, false);
+        let again = run_cache(&root, true, false, false, false, false, false);
+        assert_eq!(again.exit_code, EXIT_OK);
+        assert!(again.data["deleted"].as_array().expect("deleted").is_empty());
         fs::remove_dir_all(root).expect("cleanup");
     }
 }

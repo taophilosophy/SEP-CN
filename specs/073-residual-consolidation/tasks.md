@@ -18,11 +18,11 @@
 - [x] A1.8 T008 波次台账骨架（27 个 TSV；1,873 行；`results/a1-8-wave-ledger.md`）
 - [x] A1.9 T010a `term-anchor` 门接线（阈值 2.0%；`results/a1-9-report.md`）
 - [x] A1.10 `subjectField` 受控表（36 个二级分区；`tools/data/subject-fields.json`；`results/a1-10-subject-fields.md`）
-- [ ] A2.1 T039 共享库四 partial（axis／common／naming／register）
-- [ ] A2.2 T031 fetch／fetch_all 残项＋apply-add＋drift `--assembly`＋删 Python
-- [ ] A2.3 T032 entries.json 更新＋删 Python
-- [ ] A2.4 T033 辅助链删 Python（parity 先行）
-- [ ] A2.5 T034 task_ops 残项（create flags／find_zh_doc／term `--docs`／错误码）
+- [x] A2.1 T039 共享库四 partial（四库转 ported；仅测试 API 清单；`results/a2-1-report.md`）
+- [x] A2.2 T031 fetch／fetch_all 残项＋apply-add＋drift `--assembly`（dry-run／resume 与 drift 全等；apply-add 演练 6/6；删 Python 归 A3.2；`results/a2-2-report.md`）
+- [x] A2.3 T032 entries.json 更新（全库 1873＋545 全等；--write 免抖动字节相同；删 Python 归 A3.2；`results/a2-3-report.md`）
+- [x] A2.4 T033 辅助链 parity 汇总（9 ported＋2 retire；三门绿；删 Python 归 A3.2；`results/a2-4-report.md`）
+- [x] A2.5 T034 task_ops 残项（spec flags／三级匹配／--docs 定点／错误码 1-2-3；e2e 7/7；`results/a2-5-report.md`）
 - [x] A2.6 T035 check_all 26 门编排（`--all` 与 `--list-gates` 逐键相等；26/26 绿；`results/a2-6-report.md`）
 - [x] A2.7 T036 term_harvest 五路引擎＋缓存（I 组硬条件；全库 parity 2,420/2,420；`results/a2-7-report.md`）
 - [ ] A2.8 T037 术语在线四件（ADR-0113 留项，不计完成）
@@ -35,7 +35,7 @@
 - [ ] A4.1 T064 `cli/*` 域拆分（lib.rs 减负；语义不变）
 - [ ] A4.2 T065 release 首跑（SPDX 3.0.1＋attestation＋SHA256SUMS）
 - [ ] A4.3 T066 连续 4 周净构复验（4 份记录）
-- [ ] A4.4 T067 `sep clean` mtime 保留期筛选
+- [x] A4.4 T067 `sep clean` mtime 保留期筛选（age／retention／eligible；--go 幂等；保护件 0 误删；`results/a4-4-report.md`）
 - [x] A5.1 T063 账外 77 件补登（77／77 已在 `files[]`、sha 一致；闭包 72／上游残留 5；0 未判；`results/a5-1-report.md`）
 - [x] A5.2 T064 catalog `bundle` 正本＋`baseline/bundles.json` 投影（≥3 试金石；G1–G5；`results/a5-2-report.md`）
 - [x] A5.3 T065 包内全量发现（axiom-choice／logic-preference 试金石；`results/a5-3-report.md`）
@@ -152,7 +152,7 @@
 
 | 组 | 单元 | 已完成 | 剩余 |
 | ---- | ----: | ----: | ----: |
-| A | 36 | 17 | 19 |
+| A | 36 | 25 | 11 |
 | B | 5 | 0 | 5 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
@@ -162,6 +162,6 @@
 | H | 4 | 4 | 0 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 108 | 36 | 72 |
+| 合计 | 108 | 44 | 64 |
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。
