@@ -24,6 +24,7 @@ use clap::Subcommand;
 use crate::Envelope;
 
 #[derive(Debug, Subcommand)]
+#[allow(clippy::large_enum_variant)]
 pub enum TermbaseCommand {
     /// 一次性把两 MD 抽取为 TBX（跑完封存；日常编辑走 add/set/render）
     Extract {
@@ -81,6 +82,17 @@ pub enum TermbaseCommand {
         nationality: Option<String>,
         #[arg(long)]
         life: Option<String>,
+        /// Q-T 条目原句全文与出处（quotations 必填）
+        #[arg(long)]
+        context: Option<String>,
+        /// 源语言标签（如 la；缺省按字符判定）
+        #[arg(long = "source-lang")]
+        source_lang: Option<String>,
+    },
+    /// profile 迁移：按当前序列化重写（仅版本升级时使用）
+    Rewrite {
+        #[arg(long, default_value = "terms")]
+        kind: String,
     },
     /// 改字段（白名单；改 status 须 --reason 与 --date；写后自动 check）
     Set {
@@ -323,6 +335,8 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
             alias,
             nationality,
             life,
+            context,
+            source_lang,
         } => write::add(
             root,
             &write::AddArgs {
@@ -341,8 +355,11 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
                 alias: alias.as_deref(),
                 nationality: nationality.as_deref(),
                 life: life.as_deref(),
+                context: context.as_deref(),
+                source_lang: source_lang.as_deref(),
             },
         ),
+        TermbaseCommand::Rewrite { kind } => write::rewrite(root, &kind),
         TermbaseCommand::Set {
             kind,
             key,

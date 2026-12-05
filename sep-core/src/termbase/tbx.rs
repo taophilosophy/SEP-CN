@@ -1,4 +1,4 @@
-//! TBX-Core 记录、id、语言标签与确定性序列化（profile v1）。
+//! TBX-Core 记录、id、语言标签与确定性序列化（profile v2）。
 
 use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
@@ -11,13 +11,19 @@ use sha2::{Digest, Sha256};
 pub const NS: &str = "urn:iso:std:iso:30042:ed-2";
 pub const PROFILE_TERM: &str = "sep-cn/term";
 pub const PROFILE_PERSON: &str = "sep-cn/person";
+/// 073-F2：Q-T 准术语层，独立文件，上限 200 条（ADR-0118）。
+pub const PROFILE_QUOTATION: &str = "sep-cn/quotation";
+/// terms／persons 字段序未变，不 bump（profile v1 §6 变更程序）。
 pub const PROFILE_VERSION: &str = "1";
+/// 新增 quotation 类型引入 profileVersion=2，仅 quotations.tbx 使用。
+pub const PROFILE_VERSION_QUOTATION: &str = "2";
 pub const SORT_PROFILE: &str = "v1";
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Kind {
     Terms,
     Persons,
+    Quotations,
 }
 
 impl Kind {
@@ -25,6 +31,7 @@ impl Kind {
         match self {
             Kind::Terms => "t-",
             Kind::Persons => "p-",
+            Kind::Quotations => "q-",
         }
     }
 
@@ -32,6 +39,7 @@ impl Kind {
         match self {
             Kind::Terms => PROFILE_TERM,
             Kind::Persons => PROFILE_PERSON,
+            Kind::Quotations => PROFILE_QUOTATION,
         }
     }
 
@@ -39,6 +47,7 @@ impl Kind {
         match self {
             Kind::Terms => "shu-yu",
             Kind::Persons => "ren-ming",
+            Kind::Quotations => "quotation",
         }
     }
 
@@ -46,6 +55,7 @@ impl Kind {
         match self {
             Kind::Terms => "terms.tbx",
             Kind::Persons => "persons.tbx",
+            Kind::Quotations => "quotations.tbx",
         }
     }
 
@@ -53,6 +63,15 @@ impl Kind {
         match self {
             Kind::Terms => "SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）",
             Kind::Persons => "SEP-CN 人名表（zh/ren-ming-biao.md）",
+            Kind::Quotations => "SEP-CN 引文层（baseline/citations/citations.json Q-T 候选）",
+        }
+    }
+
+    /// profileVersion：两表沿用 1；quotations 为 2（ADR-0118）。
+    pub fn profile_version(self) -> &'static str {
+        match self {
+            Kind::Quotations => PROFILE_VERSION_QUOTATION,
+            Kind::Terms | Kind::Persons => PROFILE_VERSION,
         }
     }
 }
@@ -61,6 +80,8 @@ impl Kind {
 pub struct Record {
     pub id: String,
     pub key: String,
+    /// Q-T 条目类型标记（profile v2：`descrip type="quotation"`）。
+    pub quotation: String,
     pub former_id: String,
     pub source: String,
     pub target: String,
@@ -89,6 +110,11 @@ impl Record {
         Self {
             id: id_for(kind, key),
             key: key.to_string(),
+            quotation: if kind == Kind::Quotations {
+                "true".to_string()
+            } else {
+                String::new()
+            },
             former_id: String::new(),
             source: source.to_string(),
             target: target.to_string(),
@@ -226,6 +252,9 @@ fn sorted(records: &[Record]) -> Vec<&Record> {
 fn descrip_lines(rec: &Record) -> Vec<(&'static str, String)> {
     let mut out: Vec<(&'static str, String)> = Vec::new();
     out.push(("key", rec.key.clone()));
+    if !rec.quotation.is_empty() {
+        out.push(("quotation", rec.quotation.clone()));
+    }
     if !rec.former_id.is_empty() {
         out.push(("formerId", rec.former_id.clone()));
     }
@@ -292,7 +321,7 @@ pub fn serialize(kind: Kind, records: &[Record], counts: &HeaderCounts) -> Strin
     out.push_str(&format!("    <descrip type=\"profile\">{}</descrip>\n", kind.profile()));
     out.push_str(&format!(
         "    <descrip type=\"profileVersion\">{}</descrip>\n",
-        PROFILE_VERSION
+        kind.profile_version()
     ));
     out.push_str(&format!(
         "    <descrip type=\"sortProfile\">{}</descrip>\n",
@@ -403,6 +432,7 @@ pub fn parse(path: &Path) -> Result<ParsedTbx, String> {
             kind = match v.as_str() {
                 PROFILE_TERM => Some(Kind::Terms),
                 PROFILE_PERSON => Some(Kind::Persons),
+                PROFILE_QUOTATION => Some(Kind::Quotations),
                 other => return Err(format!("未知 profile: {}", other)),
             };
             continue;
@@ -434,6 +464,7 @@ pub fn parse(path: &Path) -> Result<ParsedTbx, String> {
             let value = unescape(&value);
             match typ.as_str() {
                 "key" => rec.key = value,
+                "quotation" => rec.quotation = value,
                 "formerId" => rec.former_id = value,
                 "subjectField" => rec.field = value,
                 "definition" => rec.definition = value,
@@ -523,6 +554,23 @@ pub fn validate(records: &[Record], kind: Kind) -> Vec<String> {
         let expect = id_for(kind, &rec.key);
         if rec.id != expect {
             errors.push(format!("{} id 与 key 不匹配（应为 {}）", rec.id, expect));
+        }
+        if kind == Kind::Quotations {
+            if rec.status != "candidate" {
+                errors.push(format!("{} Q-T 条目 status 须 candidate", rec.id));
+            }
+            for (name, value) in [
+                ("definition", rec.definition.as_str()),
+                ("subjectField", rec.field.as_str()),
+                ("context", rec.context.as_str()),
+            ] {
+                if value.trim().is_empty() {
+                    errors.push(format!("{} Q-T 条目缺 {}", rec.id, name));
+                }
+            }
+            if rec.quotation.is_empty() {
+                errors.push(format!("{} 缺 quotation 标记", rec.id));
+            }
         }
     }
     errors

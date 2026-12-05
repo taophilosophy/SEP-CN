@@ -95,3 +95,14 @@
 1. 字段、序、id、语言标签或空值纪律变更 → 改本文件并 bump `profileVersion`／`sortProfile`。
 2. 同步 Rust 实现、金样本与 `check` 复算；未同步不得合入。
 3. 历史 TBX 不手改；需要迁移时另写 `termbase` 迁移命令并在 `results/` 留报告。
+
+## 7 profile v2：Q-T 准术语层（`quotations.tbx`，ADR-0118，2026-12-05）
+
+- 适用：`baseline/termbase/quotations.tbx`（`sep-cn/quotation`，`profileVersion=2`）。`terms.tbx`／`persons.tbx` 字段序未变，继续 `profileVersion=1`。
+- 定位：学界当作概念单位反复引用的非英文短句／套语；上限 **200** 条；`status` 只可 `candidate`（审定后转 `current`）。
+- 条目仍为 `conceptEntry`，`@id`＝`q-`＋`sha256(key)` 前 16 位，`view`=`quotation`；`descrip type="quotation">true` 为类型标记。
+- 字段序：`key` → `quotation` → `formerId` → `subjectField` → `definition` → `relatedConcept` → `source` → `context` → `status` → `date` → `owner` → `view` → `section` → `order`（空值省略）。
+- 必填：key／source（原句）／target（中文译法）／source（依据）／definition（概念内涵，禁句义直译）／subjectField（只取受控表）／context（原句全文与出处）／date／owner；status=`candidate`。
+- 不入正文首现括注（`check terms` 不扫本文件）；`render` 拒绝 quotations，`zh/shu-yu-biao.md` 不出现 Q-T 条目。
+- 与 Q 层分离：Q 台账在 `baseline/citations/citations.json`；同一片段同一 hash 不得双登记（`citation-overlap` 门）。
+

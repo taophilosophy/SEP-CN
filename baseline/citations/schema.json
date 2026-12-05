@@ -1,0 +1,51 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "sep-cn/citations/v1",
+ "title": "073-F1 Q 层引文台账",
+ "type": "object",
+ "required": ["schema", "generated_by", "scan_profile", "count", "citations"],
+ "properties": {
+  "schema": {"const": "sep-cn/citations/v1"},
+  "generated_by": {"type": "string"},
+  "scan_profile": {"type": "string"},
+  "count": {"type": "integer", "minimum": 0},
+  "citations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": ["id", "loc", "form", "carrier", "quote_lang", "origin_lang",
+                 "original", "original_status", "english", "english_source",
+                 "register_system", "anchor", "hash", "verdict", "reviewer",
+                 "disposition", "q_layer", "quote", "slug", "scope"],
+    "properties": {
+     "id": {"type": "string", "pattern": "^c-.+-[0-9]{3}$"},
+     "loc": {"type": "string"},
+     "form": {"enum": ["block", "inline", "note"]},
+     "carrier": {"enum": ["bilingual", "zh+manifest", "—"]},
+     "quote_lang": {"type": "string", "minLength": 2},
+     "origin_lang": {"type": "string", "minLength": 1},
+     "original": {"type": "string"},
+     "original_status": {"enum": ["na", "present", "verifiable", "unavailable"]},
+     "english": {"type": "string"},
+     "english_source": {"enum": ["self", "sep-inline", "sep-paraphrase", "published", "editorial", "—"]},
+     "register_system": {"type": "string"},
+     "anchor": {"type": "string"},
+     "hash": {"type": "string", "pattern": "^[0-9a-f]{16}$"},
+     "verdict": {"enum": ["pass", "fail", "waived"]},
+     "reviewer": {"type": "string"},
+     "disposition": {"enum": ["q", "q_qt", "book", "mixed", "english"]},
+     "q_layer": {"type": "boolean"},
+     "note": {"type": "string"},
+     "batch": {"type": "string"},
+     "suspect": {"type": "boolean"},
+     "slug": {"type": "string"},
+     "scope": {"enum": ["main", "supplement"]},
+     "source_file": {"type": "string"},
+     "quote": {"type": "string"},
+     "len": {"type": "integer"},
+     "words": {"type": "integer"}
+    }
+   }
+  }
+ }
+}

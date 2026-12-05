@@ -569,6 +569,7 @@ pub enum JournalCommand {
 }
 
 #[derive(Debug, Subcommand)]
+#[allow(clippy::large_enum_variant)]
 pub enum TaskCommand {
     /// 输出任务 JSON
     Show { slug: String },

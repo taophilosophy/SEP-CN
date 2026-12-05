@@ -178,6 +178,19 @@
 5. **边界**：`--bundle` 目录不存在 exit 2；多 slug 忽略 `--bundle`；无 `--bundle` 时原行为不变。
 6. **影响**：G2 的 compare 三分支项改判达成；tasks.md 勾 A5.5。
 
+## 2026-12-05/06 — 073-F 组（F1／F2／F3）
+
+用户指令：你现在负责 F 组全部。
+
+1. **F1 口径查清**：314 条可精确复现，但只在 2026-11-25 07:17 前的旧版 `nonlatin_scan.lang_of`（每提示词去重计 1 次）下成立；现行脚本按出现次数累计，同一全库跑出 2,284 条（英文被重复命中的 in／est 判成拉丁语）。两口径不可混读，报告定性登记。
+2. **F1 正本**：`baseline/citations/{citations.json,schema.json,README.md}`，314 条；语种构成与 2026-11-25 结果逐项一致（拉丁 161／德 79／希 34／法 20／汉 17／意 2／西 1），主件 290／点号件 24。逐条定性：`q` 72＋`q_qt` 2＝Q 层 74；`book` 45、`mixed` 113、`english` 82 分流 waived。060 镜像 `specs/060-six-axis-quality-gates/results/q1-cite-ledger.md` 自动生成；`citations_ledger.py check` 绿（314 条字段齐、hash 复算一致、镜像空 diff）。
+3. **F1 挂账**：Q 层 72 条 english 未补（B1 批）；不伪造原文与英文；B2 本批无对象。
+4. **F2 机制**：ADR-0118（profile v2／独立 `quotations.tbx`／上限 200／12 词／不入首现括注／不渲染两 MD）；Rust `Kind::Quotations`、`quotation` 字段、Q-T 必填校验、`add --context --source-lang`、空表初始化。`terms.tbx`／`persons.tbx` 不 bump、未动写面（并行会话正在写两表）。
+5. **F2 候选与审定**：`results/f2-candidates.tsv` 48 行（include 1／defer 2／exclude_t 9／exclude_nonprop 2／exclude_other 9／exclude_threshold 25）；`results/f2-verdicts.tsv`；入册 1 条 `adaequatio rei et intellectus`（阿奎那《论真理》q.1 a.1，联网凭证 2026-12-05），`persona est...` 与 `credo quia absurdum` 留候（均不足 2 件同形）。`sep termbase check --kind quotations --idempotent` 绿。
+6. **F3 门**：Rust `checks/citation_overlap.rs`（Q 台账 Q 层 vs 三表 key／source 完全相等；按条目去重；不比 context）＋Python 过渡 `tools/check_citation_overlap.py`；`checks/all.rs` jobs 与 gates 加第 27 门，`check_all.py` GATES／SEP_ARGS 同步。绿门 0 命中；红演练临时树把 quotations key 改为 Q 台账整句 → 1 命中退出 1（不动正本）。
+
+未做：B1 english 补入；既有 T 层命题式术语（`cogito ergo sum` 等）不迁移；Q-T 候选池仅入册 1 条，属数据事实而非配额。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

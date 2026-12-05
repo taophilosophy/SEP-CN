@@ -78,9 +78,9 @@
 
 ## F 非英文引文（3）
 
-- [ ] F1 T056 Q 层台账 314（DC-2 已裁 C：`baseline/citations/` 正本＋060 镜像）
-- [ ] F2 T057 Q-T 层 ≤200（DC-1 已裁 A：profile v2 `quotation`；DC-3=12 词；另立 ADR）
-- [ ] F3 T058 交叠检查＋`citation-overlap` 门
+- [x] F1 T056 Q 层台账 314（DC-2=C：`baseline/citations/` 正本＋060 镜像；B0 逐条定性 Q 74；`results/f1-report.md`）
+- [x] F2 T057 Q-T 层 ≤200（DC-1=A：ADR-0118／profile v2／`quotations.tbx` 入册 1；`results/f2-report.md`）
+- [x] F3 T058 交叠检查＋`citation-overlap` 门（第 27 门；绿 0／红 1；`results/f3-report.md`）
 
 ## G 补充材料重评（2）
 
@@ -157,11 +157,11 @@
 | C | 3 | 3 | 0 |
 | D | 7 | 0 | 7 |
 | E | 5 | 0 | 5 |
-| F | 3 | 0 | 3 |
+| F | 3 | 3 | 0 |
 | G | 2 | 1 | 1 |
 | H | 4 | 4 | 0 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 108 | 26 | 82 |
+| 合计 | 108 | 29 | 79 |
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

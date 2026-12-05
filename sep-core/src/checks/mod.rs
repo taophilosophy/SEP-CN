@@ -5,6 +5,7 @@ pub mod baseline_audit;
 pub mod biblio;
 pub mod catalog;
 pub mod catalog_network;
+pub mod citation_overlap;
 pub mod cite;
 pub mod clean;
 pub mod divergence;

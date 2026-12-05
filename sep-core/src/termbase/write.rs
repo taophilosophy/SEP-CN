@@ -18,10 +18,11 @@ fn resolve_kind(name: &str) -> Result<Kind, Envelope> {
     match name {
         "terms" => Ok(Kind::Terms),
         "persons" => Ok(Kind::Persons),
+        "quotations" => Ok(Kind::Quotations),
         other => Err(
             Envelope::new("termbase", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
                 "E_KIND",
-                format!("--kind 只接受 terms／persons，收到 {other}"),
+                format!("--kind 只接受 terms／persons／quotations，收到 {other}"),
             )]),
         ),
     }
@@ -33,6 +34,15 @@ fn file_of(root: &Path, kind: Kind) -> PathBuf {
 
 fn load(root: &Path, kind: Kind) -> Result<ParsedTbx, Envelope> {
     let path = file_of(root, kind);
+    if !path.exists() && kind == Kind::Quotations {
+        // quotations.tbx 首次 add 时由空表创建（两表仍要求先 extract）。
+        return Ok(ParsedTbx {
+            kind,
+            header: tbx::HeaderCounts::default(),
+            records: Vec::new(),
+            raw: String::new(),
+        });
+    }
     if !path.exists() {
         return Err(
             Envelope::new("termbase", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
@@ -186,6 +196,10 @@ pub struct AddArgs<'a> {
     pub alias: Option<&'a str>,
     pub nationality: Option<&'a str>,
     pub life: Option<&'a str>,
+    /// Q-T 条目的原句全文与出处（硬约束 3）。
+    pub context: Option<&'a str>,
+    /// 源语言标签（Q-T 拉丁语键为 la；缺省按字符判定）。
+    pub source_lang: Option<&'a str>,
 }
 
 /// T011 `sep termbase add`：六项必填，缺则字段级拒绝。
@@ -204,6 +218,17 @@ pub fn add(root: &Path, a: &AddArgs<'_>) -> Envelope {
     ]);
     if !a.date.is_empty() && !date_ok(a.date) {
         errs.push(format!("date 须 YYYY-MM-DD：{}", a.date));
+    }
+    if a.kind == "quotations" {
+        if a.definition.unwrap_or("").trim().is_empty() {
+            errs.push("quotations 必填 definition".to_string());
+        }
+        if a.field.unwrap_or("").trim().is_empty() {
+            errs.push("quotations 必填 subject-field".to_string());
+        }
+        if a.context.unwrap_or("").trim().is_empty() {
+            errs.push("quotations 必填 context".to_string());
+        }
     }
     let section = a.section.unwrap_or("");
     if !section.is_empty() && !section_ok(section) {
@@ -233,9 +258,16 @@ pub fn add(root: &Path, a: &AddArgs<'_>) -> Envelope {
     rec.definition = a.definition.unwrap_or("").to_string();
     rec.field = a.field.unwrap_or("").to_string();
     rec.relation = a.relation.unwrap_or("").to_string();
+    rec.context = a.context.unwrap_or("").to_string();
     rec.alias = a.alias.unwrap_or("").to_string();
     rec.nationality = a.nationality.unwrap_or("").to_string();
     rec.life = a.life.unwrap_or("").to_string();
+    if kind == Kind::Quotations {
+        rec.status = "candidate".to_string();
+    }
+    if let Some(lang) = a.source_lang.filter(|l| !l.is_empty()) {
+        rec.source_lang = lang.to_string();
+    }
     parsed.records.push(rec);
     match save(root, kind, &mut parsed.records) {
         Ok(_) => match check_after(root, kind) {
@@ -257,6 +289,25 @@ fn infer_section(key: &str) -> String {
         }
     }
     "#".to_string()
+}
+
+/// profile 迁移：按当前序列化重写（仅头部版本与确定性格式变化时使用）。
+pub fn rewrite(root: &Path, kind_name: &str) -> Envelope {
+    let kind = match resolve_kind(kind_name) {
+        Ok(k) => k,
+        Err(e) => return e,
+    };
+    let mut parsed = match load(root, kind) {
+        Ok(p) => p,
+        Err(e) => return e,
+    };
+    match save(root, kind, &mut parsed.records) {
+        Ok(_) => match check_after(root, kind) {
+            Ok(chk) => ok("termbase rewrite", json!({"kind": kind_name, "check": chk})),
+            Err(e) => e,
+        },
+        Err(e) => e,
+    }
 }
 
 pub struct SetArgs<'a> {

@@ -25,6 +25,8 @@ fn md_path(root: &Path, kind: Kind) -> PathBuf {
     match kind {
         Kind::Terms => root.join("zh/shu-yu-biao.md"),
         Kind::Persons => root.join("zh/ren-ming-biao.md"),
+        // quotations 不入两 MD（resolve_kind 已拒绝该 kind）。
+        Kind::Quotations => PathBuf::new(),
     }
 }
 
@@ -32,6 +34,8 @@ fn tpl_path(root: &Path, kind: Kind) -> PathBuf {
     let name = match kind {
         Kind::Terms => "terms.tpl.md",
         Kind::Persons => "persons.tpl.md",
+        // quotations 不入两 MD（resolve_kind 已拒绝该 kind）。
+        Kind::Quotations => "",
     };
     root.join("baseline/termbase").join(name)
 }

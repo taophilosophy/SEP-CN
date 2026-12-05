@@ -92,7 +92,12 @@ fn jobs() -> Vec<Job> {
         ("term-concepts", |root| {
             crate::checks::term_concepts::run(root, None, None, "2026-12-01", false)
         }),
-        ("term-anchor", |root| crate::checks::term_anchor::run(root, 2.0)),
+        ("term-anchor", |root| {
+            crate::checks::term_anchor::run(root, 2.0)
+        }),
+        ("citation-overlap", |root| {
+            crate::checks::citation_overlap::run(root)
+        }),
         ("unittest", unittest_job),
     ]
 }
@@ -159,6 +164,11 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
             "term-anchor",
             "锚点零命中率（073-A1.9）",
             "state/sep check term-anchor --threshold 2.0",
+        ),
+        (
+            "citation-overlap",
+            "Q 台账与 TBX 双登记（073-F3）",
+            "state/sep check citation-overlap",
         ),
         ("unittest", "管线单元测试", "python -m unittest discover -s tools/tests"),
     ]

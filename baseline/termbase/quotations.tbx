@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
+  <tbxHeader>
+    <fileDesc><sourceDesc><p>SEP-CN 引文层（baseline/citations/citations.json Q-T 候选）</p></sourceDesc></fileDesc>
+    <encodingDesc><p>entries=1; keys_unique=1; owner_missing=0; basis_missing=0; und_lang=0</p></encodingDesc>
+    <descrip type="profile">sep-cn/quotation</descrip>
+    <descrip type="profileVersion">2</descrip>
+    <descrip type="sortProfile">v1</descrip>
+  </tbxHeader>
+  <text>
+    <body>
+      <conceptEntry id="q-a78057b862042f58">
+        <descrip type="key">adaequatio rei et intellectus</descrip>
+        <descrip type="quotation">true</descrip>
+        <descrip type="subjectField">形而上学与认识论.认识论</descrip>
+        <descrip type="definition">指经院哲学中关于真理本质的命题：判断之真在于理智与事物的符合或相等；阿奎那《论真理》q.1 a.1 采用并使之定型。</descrip>
+        <descrip type="source">学界通行（阿奎那《论真理》q.1 a.1；中国社会科学网 2025-05-30《阿奎那〈论真理〉的真理观及其当代效应》）；凭证 2026-12-05</descrip>
+        <descrip type="context">阿奎那：Veritas est adaequatio rei et intellectus（真理即事物与理智的符合）。出处 en/t/truth-correspondence.md；另见 en/t/transcendentals-medieval.md 以术语形式出现。</descrip>
+        <descrip type="status">candidate</descrip>
+        <descrip type="date">2026-12-05</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">quotation</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">1</descrip>
+        <langSec xml:lang="la"><termSec><term>adaequatio rei et intellectus</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>真理即事物与理智的符合（相等）</term></termSec></langSec>
+      </conceptEntry>
+    </body>
+  </text>
+</tbx>

@@ -74,6 +74,7 @@ GATES = [
     ("流程 v2 校验", "v2-checks", ["tools/check_v2.py"]),
     ("术语概念层（ADR-0084 D5=B，2026-12-01 起新登记）", "term-concepts", ["tools/check_term_concepts.py"]),
     ("锚点零命中率（073-A1.9；阈值 2.0%）", "term-anchor", ["tools/check_term_anchor.py", "--threshold", "2.0"]),
+    ("Q 台账与 TBX 双登记（073-F3）", "citation-overlap", ["tools/check_citation_overlap.py"]),
 ]
 UNIT_TESTS = ("管线单元测试", "unittest", ["-m", "unittest", "discover", "-s", "tools/tests"])
 OPTIONAL = [
@@ -96,6 +97,8 @@ SEP_ARGS = {
     # T068／A5.4：Rust 门覆盖点号件（2,418）；无二进制时回退 Python（1,873）。
     "fidelity": ["check", "fidelity", "--gate"],
     "term-anchor": ["check", "term-anchor", "--threshold", "2.0"],
+    # 073-F3：Rust 门读 Q 台账与三表；无二进制时回退 tools/check_citation_overlap.py。
+    "citation-overlap": ["check", "citation-overlap"],
 }
 
 

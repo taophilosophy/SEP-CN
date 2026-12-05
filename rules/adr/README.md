@@ -149,3 +149,4 @@
 | [0115](0115-图片两套制.md) | 图片两套制（根 `assets/` 注销；`html` 原始钉＋`en/assets` 唯一派生库；zh 引用改 `../../en/assets/`；删 10 件消亡词条残件；镜像资产对账与中文基座入 `check_images`；builder 不改） | accepted |
 | [0116](0116-P11别名行判据改判.md) | P11 别名行判据改判（新硬门 P11a 左段∈上游索引∪标题∈、P11b 左右皆无着落残段；3 条变体登记；旧谓词影子一周期；修正 norm／缺 li／内联标签三处解析缺陷） | accepted |
 | [0117](0117-TBX切换公告与回退预案.md) | TBX 切换公告与回退预案（两 MD 停止手改、`sep termbase render` 唯一写者；漂移硬门；三类回退触发与动作、责任人；不设手改逃生口） | accepted |
+| [0118](0118-QT准术语层TBX-profile-v2.md) | Q-T 准术语层（独立 `quotations.tbx`、`sep-cn/quotation`／profileVersion=2、上限 200、status=candidate、12 词阈值、不入首现括注与两 MD；既有 T 层命题式术语不迁移；入册 1 条＋留候 2 条） | accepted |

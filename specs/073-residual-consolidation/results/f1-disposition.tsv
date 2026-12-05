@@ -1,0 +1,315 @@
+id	disposition	quote_lang	note
+c-aesthetics-18th-german-001	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-affirmative-action-001	english	latin	旧口径误判为外语，实为英文
+c-al-farabi-001	book	french	书名/文章标题，术语级 C-4c，不入 Q 层
+c-alexander-humboldt-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-alexander-humboldt-002	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-analogy-medieval-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-anna-julia-cooper-001	english	french	纯英文或英译，旧口径误判
+c-auriol-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-ayer-001	english	latin	旧口径误判为外语，实为英文
+c-baudrillard-001	english	latin	旧口径误判为外语，实为英文
+c-bauer-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-bauer-002	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-beauty-001	english	latin	旧口径误判为外语，实为英文
+c-benjamin-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-bessarion-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-bessarion-002	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-bohr-correspondence-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-bradley-regress-001	english	latin	旧口径误判为外语，实为英文
+c-brentano-001	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-brentano-002	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-brentano-003	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-brentano-004	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-brentano-005	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-brentano-006	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-brentano-007	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-brentano-008	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-brentano-009	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-brentano-010	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-brentano-011	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-bruno-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-buber-001	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-buridan-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-buridan-002	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-buridan-003	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-burley-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-carnap.aufbau-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-carnap-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-causation-backwards-001	english	latin	旧口径误判为外语，实为英文
+c-chinese-epistemology-001	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-chinese-metaphysics-001	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-chinese-metaphysics-002	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-chinese-mind-001	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-church-turing-001	english	latin	旧口径误判为外语，实为英文
+c-church-001	english	latin	旧口径误判为外语，实为英文
+c-clauberg-001	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-clinical-research-001	english	latin	旧口径误判为外语，实为英文
+c-collins-001	english	latin	旧口径误判为外语，实为英文
+c-concept-emotion-india-001	english	latin	旧口径误判为外语，实为英文
+c-condemnation-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-confirmation-001	english	latin	旧口径误判为外语，实为英文
+c-confucius-001	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-consciousness-17th-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-consciousness-representational-001	english	latin	旧口径误判为外语，实为英文
+c-constructivism-metaethics-001	english	latin	旧口径误判为外语，实为英文
+c-contextualism-epistemology-001	english	latin	旧口径误判为外语，实为英文
+c-contextualism-epistemology-002	english	latin	旧口径误判为外语，实为英文
+c-cosmological-argument-001	english	latin	旧口径误判为外语，实为英文
+c-cugoano-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-dai-zhen-001	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-dai-zhen-002	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-daoism-religion-001	english	italian	纯英文或英译，旧口径误判
+c-dedekind-foundations-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-derrida-001	book	french	书名/文章标题，术语级 C-4c，不入 Q 层
+c-descartes-001	english	latin	旧口径误判为外语，实为英文
+c-dewey-political-001	english	latin	旧口径误判为外语，实为英文
+c-dewey-political-002	english	latin	旧口径误判为外语，实为英文
+c-diderot-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-divine-freedom-001	english	latin	旧口径误判为外语，实为英文
+c-divine-freedom-002	english	latin	旧口径误判为外语，实为英文
+c-divine-simplicity-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-double-consciousness-001	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-dynamic-choice-001	english	latin	旧口径误判为外语，实为英文
+c-dynamic-semantics-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-early-modern-india-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-early-modern-india-002	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-ehrenfels-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-ehrenfels-002	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-embodied-cognition-001	english	latin	旧口径误判为外语，实为英文
+c-emilie-du-chatelet-001	book	french	书名/文章标题，术语级 C-4c，不入 Q 层
+c-emotions-chinese-001	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-emotions-chinese-002	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-emotions-chinese-003	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-empiricism-ancient-medieval-001	english	latin	旧口径误判为外语，实为英文
+c-empiricism-ancient-medieval-002	english	latin	旧口径误判为外语，实为英文
+c-epistemology-geometry-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-epistemology-geometry-002	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-epistemology-geometry-003	book	italian	书名/文章标题，术语级 C-4c，不入 Q 层
+c-epistemology-geometry-004	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-epistemology-geometry-005	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-equivME-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-ernst-mach-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-ernst-mach-002	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-ernst-mach-003	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-ernst-mach-004	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-eternity-001	english	latin	旧口径误判为外语，实为英文
+c-eternity-002	english	latin	旧口径误判为外语，实为英文
+c-facts-001	q_qt	german	Q 层短套语，交 F2 Q-T 候选（B0 人工判定）
+c-fechner.mises-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-feminism-rape-001	english	latin	旧口径误判为外语，实为英文
+c-feminism-rape-002	english	latin	旧口径误判为外语，实为英文
+c-feyerabend-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-feyerabend-002	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-feyerabend-003	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-ficino-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-fiction-001	english	latin	旧口径误判为外语，实为英文
+c-francis-marchia.primum-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-francis-marchia.primum-002	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-francis-marchia.primum-003	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-francis-marchia.primum-004	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-francis-marchia.primum-005	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-francis-marchia.primum-006	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-francisco-sanches-001	book	spanish	书名/文章标题，术语级 C-4c，不入 Q 层
+c-frantz-fanon-001	q	french	Q 层：整条引文为外文（B0 人工判定）
+c-friedrich-lange-001	english	latin	旧口径误判为外语，实为英文
+c-gametes-donation-sale-001	english	latin	旧口径误判为外语，实为英文
+c-gasset-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-genomics-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-goedel.documents-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-goedel-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-gomez-pereira-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-grice-001	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-hamann-001	mixed	french	英文引文夹外语术语（q1 §9），不入 Q 层
+c-heaven-hell-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-heidegger-aesthetics-001	mixed	french	英文引文夹外语术语（q1 §9），不入 Q 层
+c-heinrich-rickert-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-henry-ghent-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-henry-ghent-002	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-henry-ghent-003	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-henry-ghent-004	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-henry-ghent-005	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-henry-ghent-006	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-henry-ghent-007	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-henry-ghent-008	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-henry-ghent-009	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-henry-ghent-010	english	latin	纯英文或英译，旧口径误判
+c-henry-ghent-011	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-henry-ghent-012	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-henry-ghent-013	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-hermann-helmholtz-001	english	latin	旧口径误判为外语，实为英文
+c-hermann-helmholtz-002	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-hermann-lotze-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-hermann-lotze-002	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-histfem-condorcet-001	book	french	书名/文章标题，术语级 C-4c，不入 Q 层
+c-hope-001	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-human-genome-001	english	latin	旧口径误判为外语，实为英文
+c-ibn-bajja-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-ibn-gabirol-001	book	latin	书名/文章标题，术语级 C-4c，不入 Q 层
+c-ibn-gabirol-002	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-ibn-gabirol-003	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-ibn-gabirol-004	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-ibn-rushd-natural-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-ibn-rushd-natural-002	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-ikhwan-al-safa-001	q	french	Q 层：整条引文为外文（B0 人工判定）
+c-ikhwan-al-safa-002	english	latin	旧口径误判为外语，实为英文
+c-ikhwan-al-safa-003	q_qt	german	Q 层短套语，交 F2 Q-T 候选（B0 人工判定）
+c-ikhwan-al-safa-004	q	french	Q 层：整条引文为外文（B0 人工判定）
+c-ikhwan-al-safa-005	q	french	Q 层：整条引文为外文（B0 人工判定）
+c-ikhwan-al-safa-006	q	french	Q 层：整条引文为外文（B0 人工判定）
+c-implicature-001	english	latin	旧口径误判为外语，实为英文
+c-insolubles-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-intentionality-001	english	latin	旧口径误判为外语，实为英文
+c-intuitionistic-logic-development-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-intuitionistic-logic-development.objections-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-johann-herbart-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-kant-transcendental-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-kilvington-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-korean-buddhism-001	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-korean-philosophy-001	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-korean-philosophy-002	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-korean-philosophy-003	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-korean-philosophy-004	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-korean-philosophy-005	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-kyoto-school-001	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-lakatos-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-leibniz-exoteric-001	book	french	书名/文章标题，术语级 C-4c，不入 Q 层
+c-leibniz-logic-influence-001	book	latin	书名/文章标题，术语级 C-4c，不入 Q 层
+c-lewis-metaphysics-001	english	latin	旧口径误判为外语，实为英文
+c-life-meaning-001	english	latin	旧口径误判为外语，实为英文
+c-linguistics.whorfianism-001	english	latin	旧口径误判为外语，实为英文
+c-logic-action-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-connexive-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-deontic-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-epistemic-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-firstorder-emergence-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-free-001	english	latin	旧口径误判为外语，实为英文
+c-logic-free-002	english	latin	旧口径误判为外语，实为英文
+c-logic-infinitary-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-information-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-information-002	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-manyvalued-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-nonmonotonic-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-nonmonotonic.suppl1-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-normative-001	english	latin	旧口径误判为外语，实为英文
+c-logic-preference-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-preference-002	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-temporal-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-temporal-002	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-temporal-003	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logic-temporal-004	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logical-atomism-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-logicism-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-luther-influence-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-marcel-001	mixed	french	英文引文夹外语术语（q1 §9），不入 Q 层
+c-mathematical-style-001	q	french	Q 层：整条引文为外文（B0 人工判定）
+c-mathematical-style-002	book	french	书名/文章标题，术语级 C-4c，不入 Q 层
+c-mathematics-explanation-001	english	latin	旧口径误判为外语，实为英文
+c-medieval-categories-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-meinong.electronic-archives-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-meinong.electronic-archives-002	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-meinong.electronic-archives-003	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-meinong.electronic-archives-004	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-meinong.electronic-archives-005	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-meinong.electronic-archives-006	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-meinong.electronic-archives-007	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-meinong-001	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-meinong-002	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-meinong-003	english	latin	旧口径误判为外语，实为英文
+c-meinong-004	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-meinong-005	english	latin	旧口径误判为外语，实为英文
+c-meister-eckhart-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-meister-eckhart-002	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-meister-eckhart-003	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-mendelssohn-001	q	french	Q 层：整条引文为外文（B0 人工判定）
+c-mereology-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-meritocracy-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-monotheism-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-montessori-maria-001	book	latin	书名/文章标题，术语级 C-4c，不入 Q 层
+c-moral-character-empirical-001	english	latin	旧口径误判为外语，实为英文
+c-moral-epistemology-001	english	latin	旧口径误判为外语，实为英文
+c-moral-motivation-001	english	latin	旧口径误判为外语，实为英文
+c-negation-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-negritude-001	q	french	Q 层：整条引文为外文（B0 人工判定）
+c-negritude-002	english	latin	旧口径误判为外语，实为英文
+c-newton-principia-001	english	latin	纯英文或英译，旧口径误判
+c-occasionalism-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-occasionalism-002	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-occasionalism-003	mixed	french	英文引文夹外语术语（q1 §9），不入 Q 层
+c-olivi-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-personalism-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-phil-multimodallogic-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-pm-notation-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-postmodernism-001	english	latin	旧口径误判为外语，实为英文
+c-principia-mathematica-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-proof-theory.appendix-a-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-pseudo-science-001	english	latin	旧口径误判为外语，实为英文
+c-publicity-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-qm-relational-001	english	latin	旧口径误判为外语，实为英文
+c-qt-quantlog-001	english	latin	旧口径误判为外语，实为英文
+c-qualities-prim-sec-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-ramsey-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-ramsey-002	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-realism-theory-change-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-realism-001	english	latin	旧口径误判为外语，实为英文
+c-republicanism-001	english	latin	旧口径误判为外语，实为英文
+c-richard-sophister-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-robert-kilwardby-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-ryle.knowing-how-001	english	latin	旧口径误判为外语，实为英文
+c-ryle.knowing-how-002	english	latin	旧口径误判为外语，实为英文
+c-ryle-001	english	latin	旧口径误判为外语，实为英文
+c-schelling-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-schiller-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-schlick-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-schlick-002	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-scientific-explanation-20th-001	english	latin	旧口径误判为外语，实为英文
+c-scottus-eriugena-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-scottus-eriugena-002	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-sellars-001	english	latin	旧口径误判为外语，实为英文
+c-semiotics-medieval-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-sikh-philosophy-001	english	latin	旧口径误判为外语，实为英文
+c-simplicity-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-simplicius.commentaries-001	english	latin	旧口径误判为外语，实为英文
+c-simplicius-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-simplicius-002	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-singular-terms-medieval-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-skepticism-ancient-001	english	latin	旧口径误判为外语，实为英文
+c-spacetime-bebecome-001	english	latin	旧口径误判为外语，实为英文
+c-spacetime-convensimul-001	english	latin	旧口径误判为外语，实为英文
+c-spacetime-convensimul-002	english	latin	旧口径误判为外语，实为英文
+c-spencer-001	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-spinoza-attributes-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-spinoza-modal-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-spinoza-political-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-stein-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-strauss-leo-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-structure-scientific-theories-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-structure-scientific-theories-002	english	latin	旧口径误判为外语，实为英文
+c-susman-margarete-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-sylvan-routley-001	english	latin	旧口径误判为外语，实为英文
+c-sylvan-routley-002	english	latin	旧口径误判为外语，实为英文
+c-symmetry-breaking-001	book	french	书名/文章标题，术语级 C-4c，不入 Q 层
+c-trinity-001	english	latin	旧口径误判为外语，实为英文
+c-truth-correspondence-001	q	latin	Q 层：整条引文为外文（B0 人工判定）
+c-truth-revision-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-truth-values-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-truth-values-002	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-truth-values-003	english	latin	纯英文或英译，旧口径误判
+c-truth-values.slingshot-argument-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-twotruths-india-001	english	latin	旧口径误判为外语，实为英文
+c-twotruths-tibet-001	english	latin	旧口径误判为外语，实为英文
+c-twotruths-tibet-002	english	latin	旧口径误判为外语，实为英文
+c-vives-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-weber-001	mixed	german	英文引文夹外语术语（q1 §9），不入 Q 层
+c-weyl-001	english	latin	旧口径误判为外语，实为英文
+c-weyl-002	english	latin	旧口径误判为外语，实为英文
+c-wilhelm-humboldt-001	q	german	Q 层：整条引文为外文（B0 人工判定）
+c-wilhelm-humboldt-002	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-wilhelm-humboldt-003	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-wilhelm-humboldt-004	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-wilhelm-windelband-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层
+c-william-auvergne-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-william-auvergne-002	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
+c-wilson-001	mixed	greek	英文引文夹外语术语（q1 §9），不入 Q 层
+c-xunzi-001	mixed	cjk	英文引文夹外语术语（q1 §9），不入 Q 层
+c-zermelo-set-theory-001	book	german	书名/文章标题，术语级 C-4c，不入 Q 层

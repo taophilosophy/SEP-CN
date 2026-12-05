@@ -458,10 +458,11 @@ pub fn run_check(root: &Path, kind_name: &str, idempotent: bool) -> Envelope {
     let kind = match kind_name {
         "terms" => Kind::Terms,
         "persons" => Kind::Persons,
+        "quotations" => Kind::Quotations,
         other => {
             return Envelope::new("termbase check", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
                 "E_KIND",
-                format!("--kind 只接受 terms／persons，收到 {}", other),
+                format!("--kind 只接受 terms／persons／quotations，收到 {}", other),
             )]);
         }
     };
