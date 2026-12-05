@@ -39,7 +39,7 @@
 - G2 **不收口**：本地 check_all 需待并行会话提交 `specs/060` 在途改动后复跑（HEAD CI 已绿）；compare 三分支、概念覆盖等 A5.5／073-I；77 件账外已全部登记缺省（77 行），清零待 A5.1。按任务书“不把 073-I 未回传的项写成完成”，本文件不写“W8 完成”。
 - 复跑顺序：并行会话提交 → `python tools/check_all.py` → A5.1 补登／A5.5 → I1–I34 回传 → 更新本文件 §1、§2 并改 tasks.md G2 勾选。
 
-## 4 复算命令
+## 5 复算命令
 
 ```bash
 ./sep-core/target/release/sep.exe check fidelity          # checked 2418 / issue_total 0
