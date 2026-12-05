@@ -77,7 +77,7 @@
 - [x] T088 profile 版本化：`tbxHeader` 增 `profile`／`profileVersion`／`sortProfile` 三声明；出 `tbx-person-profile.md`；写 bump 与迁移流程（FR-27／28）。
 - [x] T089 恢复工具：`termbase repair`（git 恢复＋重校验）与 `termbase rebuild`（TBX→MD），均支持 `--dry-run`（FR-31）。（2026-12-06 完成）
 - [x] T090 测试强度：`proptest` 覆盖折叠／序列化／往返三类，每类 ≥10k 例；TBX 与 MD 各一套金样本，变更须显式接受（NFR-17／18）。（2026-12-06 完成）
-- [ ] T091 RELAX NG 非规范性模式：`schema/terms.rng`、`schema/persons.rng`；与 Rust 校验器用同一组正反例对账（V22）。（部分：`schema/terms.rng`／`persons.rng` 已出；本机无 RNG 校验器，V22 对账未执行）
+- [x] T091 RELAX NG 非规范性模式：`schema/terms.rng`、`schema/persons.rng`；与 Rust 校验器用同一组正反例对账（V22）。（2026-12-06 完成：lxml 一次性校验，2 正 3 反全一致；证据 `results/m8/t091-rng-report.md`）
 - [x] T092 标准正文采购：按 TBD-07 优先级出采购清单与预算（含 ISO 12620-2）；到货后逐条补条款号并更新 §3.4 缺口表（T086 的采购侧执行）。
 - [x] T093 版本观察与巡检：按 §3.5 观察表建 `results/standards/watch.md`，每半年巡检一次在研阶段；任一观察项达 60.60 即启动 90 天评估。
 - [x] T094 版本影响评估模板：固定“受影响需求／需改字段／迁移代价／是否立即切换”四栏；评估结论入 `results/standards/`，切换另立 ADR。

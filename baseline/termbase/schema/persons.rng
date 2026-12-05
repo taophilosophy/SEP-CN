@@ -1,14 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- SEP-CN 人名表 TBX-Core (DCT, sep-cn/person) RELAX NG 非规范性模式（069 T091／FR-32）。
      人名论域扩展见 baseline/termbase/tbx-person-profile.md；本模式只描述结构。 -->
-<grammar xmlns="http://relaxng.org/ns/structure/1.0" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes">
+<grammar xmlns="http://relaxng.org/ns/structure/1.0" ns="urn:iso:std:iso:30042:ed-2" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes">
   <start>
-    <element name="tbx" ns="urn:iso:std:iso:30042:ed-2">
+    <element name="tbx">
       <attribute name="style"><value>dct</value></attribute>
       <attribute name="type"><value>TBX-Core</value></attribute>
       <attribute name="xml:lang"><text/></attribute>
       <ref name="header"/>
-      <oneOrMore><ref name="entry"/></oneOrMore>
+      <element name="text">
+        <element name="body">
+          <oneOrMore><ref name="entry"/></oneOrMore>
+        </element>
+      </element>
     </element>
   </start>
 
@@ -66,13 +70,15 @@
   </define>
 
   <define name="entry">
-    <element name="conceptEntry" ns="urn:iso:std:iso:30042:ed-2">
+    <element name="conceptEntry">
       <attribute name="id"><data type="string"><param name="pattern">p-[0-9a-f]{16}</param></data></attribute>
       <oneOrMore><ref name="descrip"/></oneOrMore>
       <oneOrMore>
         <element name="langSec">
           <attribute name="xml:lang"><text/></attribute>
-          <element name="term"><text/></element>
+          <element name="termSec">
+            <oneOrMore><element name="term"><text/></element></oneOrMore>
+          </element>
         </element>
       </oneOrMore>
     </element>
