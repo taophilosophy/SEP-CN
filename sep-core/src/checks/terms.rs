@@ -668,7 +668,20 @@ pub fn run(
         }
     }
     if !docs.is_empty() {
-        return run_docs(root, &reg_rows, docs, ledger);
+        // 定点档仍须保留登记册自洽硬错误（与 Python `check_terms.py --docs` 同判：
+        // 硬错误退出 1，定点缺译法等只告警不拦）。
+        let mut envelope = run_docs(root, &reg_rows, docs, ledger);
+        if let Some(data) = envelope.data.as_object_mut() {
+            data.insert("hard".into(), json!(report.hard.len()));
+        }
+        if !report.hard.is_empty() {
+            envelope.exit_code = EXIT_VIOLATION;
+            envelope = envelope.with_errors(vec![Diagnostic::error(
+                "E_TERMS",
+                format!("{} 处登记册硬错误", report.hard.len()),
+            )]);
+        }
+        return envelope;
     }
     // ADR-0088 审定／标准库引用配对与库名如实（告警级；索引缺失即跳过）。
     audit_pairs(root, &reg_rows, &mut report);
@@ -800,7 +813,7 @@ fn run_docs(root: &Path, rows: &[Row], docs: &[String], ledger: Option<&str>) ->
             "docs": docs.len(),
             "misses": misses,
             "ripples": ripples,
-            "note": "定点核销仅告警，恒 0",
+            "note": "定点核销缺译法只告警；退出码由登记册自洽硬错误决定",
             "ledger": ledger_path,
         }))
 }
@@ -820,5 +833,47 @@ mod tests {
         assert!(SUPPLEMENT_RE.is_match("logic-preference.figdesc"));
         assert!(SUPPLEMENT_RE.is_match("legacy.supplement"));
         assert!(!SUPPLEMENT_RE.is_match("abduction"));
+    }
+
+    fn docs_fixture(tag: &str, table: &str, body: &str) -> std::path::PathBuf {
+        let root = std::env::temp_dir().join(format!("sep-terms-docs-{}-{tag}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("zh/aa")).unwrap();
+        std::fs::write(root.join("zh/shu-yu-biao.md"), table).unwrap();
+        std::fs::write(root.join("zh/aa/aa.md"), body).unwrap();
+        root
+    }
+
+    #[test]
+    fn docs_mode_keeps_registry_hard_errors() {
+        // 同键同译法重复 = 硬错误；定点档不得因只看单文件而放行。
+        let table = "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n\
+                     |---|---|---|---|---|---|\n\
+                     | 甲 | alpha | 甲 | aa/aa.md | 审定 | 2026-01-01 |\n\
+                     | 甲 | alpha | 甲 | aa/aa.md | 审定 | 2026-01-01 |\n";
+        let root = docs_fixture("hard", table, "# A\n\n甲\n");
+        let env = run(&root, None, None, &["zh/aa/aa.md".to_string()], None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{:?}", env.errors);
+        assert_eq!(env.data["docs"], 1);
+        assert!(env.data["hard"].as_u64().unwrap_or(0) >= 1);
+        fs_cleanup(&root);
+    }
+
+    #[test]
+    fn docs_mode_warns_without_failing() {
+        // 无硬错误：定点译法未落地只记 misses，退出码 0（与 Python `--docs` 同判）。
+        let table = "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n\
+                     |---|---|---|---|---|---|\n\
+                     | 乙 | beta | 乙 | aa/aa.md | 审定 | 2026-01-01 |\n";
+        let root = docs_fixture("warn", table, "# A\n\nalpha\n");
+        let env = run(&root, None, None, &["zh/aa/aa.md".to_string()], None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["docs"], 1);
+        assert_eq!(env.data["misses"], 1);
+        fs_cleanup(&root);
+    }
+
+    fn fs_cleanup(root: &std::path::Path) {
+        let _ = std::fs::remove_dir_all(root);
     }
 }

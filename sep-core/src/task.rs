@@ -17,6 +17,76 @@ use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::time::{SystemTime, UNIX_EPOCH};
 
+/// 任务命令错误分类（073-A2.5）：与 Python `task_ops.py` 退出码对齐。
+///
+/// Python 映射：`TaskNotFound`→1、`UsageError`→2、`PreconditionError`→3；
+/// IO／序列化等内部错误归 `Internal`（3，与 Python 未捕获异常同档）。
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum TaskErrorKind {
+    NotFound,
+    Usage,
+    Precondition,
+    Internal,
+}
+
+#[derive(Debug)]
+pub struct TaskError {
+    pub kind: TaskErrorKind,
+    pub message: String,
+}
+
+impl TaskError {
+    pub fn new(kind: TaskErrorKind, message: impl Into<String>) -> Self {
+        Self {
+            kind,
+            message: message.into(),
+        }
+    }
+
+    pub fn not_found(message: impl Into<String>) -> Self {
+        Self::new(TaskErrorKind::NotFound, message)
+    }
+
+    pub fn usage(message: impl Into<String>) -> Self {
+        Self::new(TaskErrorKind::Usage, message)
+    }
+
+    pub fn precondition(message: impl Into<String>) -> Self {
+        Self::new(TaskErrorKind::Precondition, message)
+    }
+
+    /// 与 Python main 的 `except` 分支同值。
+    pub fn exit_code(&self) -> i32 {
+        match self.kind {
+            TaskErrorKind::NotFound => 1,
+            TaskErrorKind::Usage => 2,
+            TaskErrorKind::Precondition | TaskErrorKind::Internal => 3,
+        }
+    }
+}
+
+impl std::fmt::Display for TaskError {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.write_str(&self.message)
+    }
+}
+
+impl std::error::Error for TaskError {}
+
+impl From<String> for TaskError {
+    fn from(message: String) -> Self {
+        Self::new(TaskErrorKind::Internal, message)
+    }
+}
+
+impl From<&str> for TaskError {
+    fn from(message: &str) -> Self {
+        Self::new(TaskErrorKind::Internal, message)
+    }
+}
+
+pub type TaskResult<T> = Result<T, TaskError>;
+
 pub struct Ctx {
     pub root: PathBuf,
 }
@@ -297,35 +367,41 @@ fn sha256_file(path: &Path) -> Result<String, String> {
 
 // ---------- 命令 ----------
 
-pub fn show(ctx: &Ctx, slug: &str) -> Result<Value, String> {
-    ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))
+pub fn show(ctx: &Ctx, slug: &str) -> TaskResult<Value> {
+    ctx.load_task(slug)?
+        .ok_or_else(|| TaskError::not_found(format!("任务不存在: {slug}")))
 }
 
 /// 1.3.2 置空：仅留 H1，state → cleared。
-pub fn clear(ctx: &Ctx, slug: &str) -> Result<Value, String> {
-    let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
+pub fn clear(ctx: &Ctx, slug: &str) -> TaskResult<Value> {
+    let mut task = ctx
+        .load_task(slug)?
+        .ok_or_else(|| TaskError::not_found(format!("任务不存在: {slug}")))?;
     if task.get("kind").and_then(|k| k.as_str()) != Some("retranslate") {
-        return Err("clear 仅适用于 retranslate 任务".into());
+        return Err(TaskError::precondition("clear 仅适用于 retranslate 任务"));
     }
     if task.get("state").and_then(|s| s.as_str()) != Some("pending") {
-        return Err(format!(
+        return Err(TaskError::precondition(format!(
             "clear 要求状态 pending，当前 {}",
             task.get("state").and_then(|s| s.as_str()).unwrap_or("?")
-        ));
+        )));
     }
     if let Some(b) = task.get("blockers").and_then(|x| x.as_array())
         && !b.is_empty()
     {
-        return Err(format!("任务被阻塞: {}；先 advance --unblock", Value::Array(b.clone())));
+        return Err(TaskError::precondition(format!(
+            "任务被阻塞: {}；先 advance --unblock",
+            Value::Array(b.clone())
+        )));
     }
     let (pass, report) = gate_passes(ctx, slug)?;
     if !pass {
-        return Err(format!("基线 gate 未通过: {report}"));
+        return Err(TaskError::precondition(format!("基线 gate 未通过: {report}")));
     }
     let zh = task
         .get("zh_doc")
         .and_then(|z| z.as_str())
-        .ok_or("中文文档未指定")?
+        .ok_or_else(|| TaskError::precondition("中文文档未指定"))?
         .to_string();
     let full = if Path::new(&zh).is_absolute() {
         PathBuf::from(&zh)
@@ -333,12 +409,15 @@ pub fn clear(ctx: &Ctx, slug: &str) -> Result<Value, String> {
         ctx.p(&zh)
     };
     if !full.exists() {
-        return Err(format!("中文文档缺失: {zh:?}"));
+        return Err(TaskError::precondition(format!("中文文档缺失: {zh:?}")));
     }
     let text = fs::read_to_string(&full).map_err(|e| format!("读中文文档失败: {e}"))?;
     let first = text.split('\n').next().unwrap_or("");
     if !first.starts_with("# ") {
-        return Err(format!("首行不是 H1，拒绝清空: {}", full.display()));
+        return Err(TaskError::precondition(format!(
+            "首行不是 H1，拒绝清空: {}",
+            full.display()
+        )));
     }
     let new_text = format!("{}\n", first.trim_end());
     fs::write(&full, new_text).map_err(|e| format!("写中文文档失败: {e}"))?;
@@ -354,31 +433,40 @@ pub fn clear(ctx: &Ctx, slug: &str) -> Result<Value, String> {
 }
 
 /// 1.3.1 打回 pending：质量返工或上游同步（ADR-0033/0050/0051）。
-pub fn reopen(ctx: &Ctx, slug: &str, reason: &str, actor: &str, upstream_sync: bool) -> Result<Value, String> {
-    let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
+pub fn reopen(ctx: &Ctx, slug: &str, reason: &str, actor: &str, upstream_sync: bool) -> TaskResult<Value> {
+    let mut task = ctx
+        .load_task(slug)?
+        .ok_or_else(|| TaskError::not_found(format!("任务不存在: {slug}")))?;
     if task.get("kind").and_then(|k| k.as_str()) != Some("retranslate") {
-        return Err("reopen 仅适用于 retranslate 任务".into());
+        return Err(TaskError::precondition("reopen 仅适用于 retranslate 任务"));
     }
     let state = task.get("state").and_then(|s| s.as_str()).unwrap_or("?").to_string();
     if reason.trim().is_empty() {
-        return Err("reopen 必须写明返工原因（--reason）".into());
+        return Err(TaskError::precondition("reopen 必须写明返工原因（--reason）"));
     }
     if upstream_sync {
         if matches!(state.as_str(), "pending" | "cleared" | "done") {
-            return Err(format!("reopen --upstream-sync 适用于在途状态；当前 {state}"));
+            return Err(TaskError::precondition(format!(
+                "reopen --upstream-sync 适用于在途状态；当前 {state}"
+            )));
         }
         if !is_known_state(ctx, &state)? {
-            return Err(format!("未知状态 {state}（naming.json 未登记）"));
+            return Err(TaskError::precondition(format!(
+                "未知状态 {state}（naming.json 未登记）"
+            )));
         }
     } else if state != "done" {
-        return Err(format!(
+        return Err(TaskError::precondition(format!(
             "reopen 要求状态 done，当前 {state}（在途件遇上游同步用 --upstream-sync，ADR-0051）"
-        ));
+        )));
     }
     if let Some(b) = task.get("blockers").and_then(|x| x.as_array())
         && !b.is_empty()
     {
-        return Err(format!("任务被阻塞: {}；先 advance --unblock", Value::Array(b.clone())));
+        return Err(TaskError::precondition(format!(
+            "任务被阻塞: {}；先 advance --unblock",
+            Value::Array(b.clone())
+        )));
     }
     set_state(&mut task, "pending");
     let mut step = json!({"step": "reopen", "status": "ok", "actor": actor,
@@ -481,9 +569,11 @@ fn axis_gate(ctx: &Ctx, step: &str, zh: &str) -> Result<(), String> {
     gate_ok(env, step)
 }
 
-fn term_gate(ctx: &Ctx) -> Result<(), String> {
+fn term_gate(ctx: &Ctx, zh: &str) -> Result<(), String> {
+    // `check terms --docs` 定点核销（与 Python `_term_gate` 同参），不再全库跑。
+    let docs = vec![zh.to_string()];
     gate_ok(
-        checks::terms::run(&ctx.root, None, None, &[], None),
+        checks::terms::run(&ctx.root, None, None, &docs, None),
         "术语一致性（s2.4 校次）",
     )
 }
@@ -638,13 +728,17 @@ pub fn advance(
     evidence: &str,
     unblock: bool,
     mandate: &str,
-) -> Result<Value, String> {
-    let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
+) -> TaskResult<Value> {
+    let mut task = ctx
+        .load_task(slug)?
+        .ok_or_else(|| TaskError::not_found(format!("任务不存在: {slug}")))?;
     if actor.trim().is_empty() {
-        return Err("actor 必填（写入路径追责字段）".into());
+        return Err(TaskError::usage("actor 必填（写入路径追责字段）"));
     }
     if evidence.trim().is_empty() {
-        return Err("evidence 必填（FR-017：哈希/diff/对照记录/检查输出）".into());
+        return Err(TaskError::usage(
+            "evidence 必填（FR-017：哈希/diff/对照记录/检查输出）",
+        ));
     }
     if unblock {
         task["blockers"] = json!([]);
@@ -656,35 +750,36 @@ pub fn advance(
         return Ok(task);
     }
     if task["blockers"].as_array().is_some_and(|a| !a.is_empty()) {
-        return Err("任务被阻塞；先 advance --unblock".into());
+        return Err(TaskError::precondition("任务被阻塞；先 advance --unblock"));
     }
     let reg = ctx.registry()?;
     let steps = ctx.steps()?;
     if !steps.contains_key(step) {
         let mut keys: Vec<&str> = steps.keys().map(String::as_str).collect();
         keys.sort();
-        return Err(format!("step 必须是 {}", keys.join("/")));
+        return Err(TaskError::usage(format!("step 必须是 {}", keys.join("/"))));
     }
     let step = reg.try_identifier(step).unwrap_or_else(|| step.to_string());
     let kind = task["kind"].as_str().unwrap_or("");
     let order = ctx.order()?;
     let cur = task["state"].as_str().unwrap_or("").to_string();
-    let prev = expected_prev(&order, &steps, kind, &step)?;
+    let prev = expected_prev(&order, &steps, kind, &step).map_err(TaskError::precondition)?;
     if let Some(p) = prev
         && cur != p
     {
-        return Err(format!("step {step} 要求状态 {p}，当前 {cur}（禁止跳步）"));
+        return Err(TaskError::precondition(format!(
+            "step {step} 要求状态 {p}，当前 {cur}（禁止跳步）"
+        )));
     }
     if !order.contains(&cur) {
-        return Err(format!("非法状态 {cur}"));
+        return Err(TaskError::precondition(format!("非法状态 {cur}")));
     }
     let zh = zh_doc(&task);
     if matches!(step.as_str(), "sg-01" | "sg-02" | "sg-03") {
         if step == "sg-03" && mandate.trim().is_empty() {
-            return Err(
-                "终审须用户显式指定会话（ADR-0054）：advance --step sg-03 --mandate \"<用户指定记录：何时/何范围>\"（旧短名 r3 仍可用）；未指定时不进行终审，条目停 sg-02_checked"
-                    .into(),
-            );
+            return Err(TaskError::precondition(
+                "终审须用户显式指定会话（ADR-0054）：advance --step sg-03 --mandate \"<用户指定记录：何时/何范围>\"（旧短名 r3 仍可用）；未指定时不进行终审，条目停 sg-02_checked",
+            ));
         }
         competence_gate(&task, actor)?;
     }
@@ -696,17 +791,16 @@ pub fn advance(
     if step == "rv-01"
         && let Some(z) = &zh
     {
-        term_gate(ctx)?;
+        term_gate(ctx, z)?;
         style_gate(ctx, z)?;
     }
     if step == "ex-04" {
         source_gate(ctx, slug)?;
     }
     if step == "rv-09" && !history_steps(&task, &reg).contains("ex-04") {
-        return Err(
-            "进三校前必须已有源审计记录（ex-04，原 s0，ADR-0052）：在途件先跑 sep task source-audit 补课（specs/036），新件先 advance --step ex-04"
-                .into(),
-        );
+        return Err(TaskError::precondition(
+            "进三校前必须已有源审计记录（ex-04，原 s0，ADR-0052）：在途件先跑 sep task source-audit 补课（specs/036），新件先 advance --step ex-04",
+        ));
     }
     if let Some(z) = &zh {
         axis_gate(ctx, &step, z)?;
@@ -718,14 +812,14 @@ pub fn advance(
     if step == "rv-02"
         && let Some(z) = &zh
     {
-        term_gate(ctx)?;
+        term_gate(ctx, z)?;
         style_gate(ctx, z)?;
         audit_gate(ctx, z)?;
     }
     let target = steps
         .get(&step)
         .cloned()
-        .ok_or_else(|| format!("step {step} 无目标状态"))?;
+        .ok_or_else(|| TaskError::precondition(format!("step {step} 无目标状态")))?;
     set_state(&mut task, &target);
     let mut rec = json!({"step": step, "status": "ok", "actor": actor, "at": now_iso(), "evidence": evidence});
     if step == "sg-03" {
@@ -738,8 +832,10 @@ pub fn advance(
 }
 
 /// 调度侧阻塞登记。
-pub fn block(ctx: &Ctx, slug: &str, reason: &str) -> Result<Value, String> {
-    let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
+pub fn block(ctx: &Ctx, slug: &str, reason: &str) -> TaskResult<Value> {
+    let mut task = ctx
+        .load_task(slug)?
+        .ok_or_else(|| TaskError::not_found(format!("任务不存在: {slug}")))?;
     if !task["blockers"].is_array() {
         task["blockers"] = json!([]);
     }
@@ -755,10 +851,12 @@ pub fn block(ctx: &Ctx, slug: &str, reason: &str) -> Result<Value, String> {
 }
 
 /// 受控状态回退（ADR-0043／0063）。
-pub fn revert_state(ctx: &Ctx, slug: &str, to_state: &str, reason: &str, actor: &str) -> Result<Value, String> {
+pub fn revert_state(ctx: &Ctx, slug: &str, to_state: &str, reason: &str, actor: &str) -> TaskResult<Value> {
     let reg = ctx.registry()?;
     let to_state = reg.normalize_state(to_state);
-    let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
+    let mut task = ctx
+        .load_task(slug)?
+        .ok_or_else(|| TaskError::not_found(format!("任务不存在: {slug}")))?;
     let naming: Value =
         serde_json::from_str(&fs::read_to_string(ctx.p("rules/naming.json")).map_err(|e| e.to_string())?)
             .map_err(|e| e.to_string())?;
@@ -770,35 +868,37 @@ pub fn revert_state(ctx: &Ctx, slug: &str, to_state: &str, reason: &str, actor: 
         .filter_map(|c| reg.node_to_state.get(c).cloned())
         .collect();
     if !targets.contains(&to_state) {
-        return Err(format!(
+        return Err(TaskError::precondition(format!(
             "revert-state 仅支持 --to {}（由 pipeline checkpoint 推导，ADR-0068 W5；旧状态名亦作别名接受）",
             targets.join(" 或 ")
-        ));
+        )));
     }
     if task["kind"].as_str() != Some("retranslate") {
-        return Err("revert-state 不适用于非词条任务".into());
+        return Err(TaskError::precondition("revert-state 不适用于非词条任务"));
     }
     if reason.trim().is_empty() {
-        return Err("revert-state 必须写明回退依据（--reason）".into());
+        return Err(TaskError::usage("revert-state 必须写明回退依据（--reason）"));
     }
     if actor.trim().is_empty() {
-        return Err("actor 必填（写入路径追责字段）".into());
+        return Err(TaskError::usage("actor 必填（写入路径追责字段）"));
     }
     if task["blockers"].as_array().is_some_and(|a| !a.is_empty()) {
-        return Err("任务被阻塞；先 advance --unblock".into());
+        return Err(TaskError::precondition("任务被阻塞；先 advance --unblock"));
     }
     let cur = task["state"].as_str().unwrap_or("");
     if !matches!(
         cur,
         "rv-02_checked" | "rv-09_checked" | "sg-01_checked" | "sg-02_checked" | "sg-03_checked" | "done"
     ) {
-        return Err(format!(
+        return Err(TaskError::precondition(format!(
             "revert-state 要求状态 rv-02/rv-09/sg-01/sg-02/sg-03/done，当前 {cur}（更早的任务未经回退点，按新状态机自然推进）"
-        ));
+        )));
     }
     let hist = history_steps(&task, &reg);
     if to_state == "rv-01_checked" && !hist.contains("tr-04") && !hist.contains("rv-01") {
-        return Err("该任务历史无 tr-04/rv-01 记录（原 s2/s24），无法定位 rv-01 回退点（先补链，禁跳步）".into());
+        return Err(TaskError::precondition(
+            "该任务历史无 tr-04/rv-01 记录（原 s2/s24），无法定位 rv-01 回退点（先补链，禁跳步）",
+        ));
     }
     let evidence = format!("回退到 {to_state}；依据：{reason}");
     push_step(
@@ -812,29 +912,33 @@ pub fn revert_state(ctx: &Ctx, slug: &str, to_state: &str, reason: &str, actor: 
 }
 
 /// 存量源审计补课（ADR-0052 决策 5）。
-pub fn source_audit(ctx: &Ctx, slug: &str, actor: &str, evidence: &str) -> Result<Value, String> {
+pub fn source_audit(ctx: &Ctx, slug: &str, actor: &str, evidence: &str) -> TaskResult<Value> {
     let reg = ctx.registry()?;
-    let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
+    let mut task = ctx
+        .load_task(slug)?
+        .ok_or_else(|| TaskError::not_found(format!("任务不存在: {slug}")))?;
     if task["kind"].as_str() != Some("retranslate") {
-        return Err("source-audit 不适用于非词条任务".into());
+        return Err(TaskError::precondition("source-audit 不适用于非词条任务"));
     }
     if actor.trim().is_empty() {
-        return Err("actor 必填（写入路径追责字段）".into());
+        return Err(TaskError::usage("actor 必填（写入路径追责字段）"));
     }
     if evidence.trim().is_empty() {
-        return Err("evidence 必填（FR-017）".into());
+        return Err(TaskError::usage("evidence 必填（FR-017）"));
     }
     if task["blockers"].as_array().is_some_and(|a| !a.is_empty()) {
-        return Err("任务被阻塞；先 advance --unblock".into());
+        return Err(TaskError::precondition("任务被阻塞；先 advance --unblock"));
     }
     let state = task["state"].as_str().unwrap_or("");
     if matches!(state, "pending" | "cleared") {
-        return Err(format!(
+        return Err(TaskError::precondition(format!(
             "状态 {state} 用 advance --step ex-04（旧名 s0）正常推进，source-audit 仅补在途/done 存量"
-        ));
+        )));
     }
     if history_steps(&task, &reg).contains("ex-04") {
-        return Err("任务历史已有源审计记录（ex-04，原 s0），勿重复补课".into());
+        return Err(TaskError::precondition(
+            "任务历史已有源审计记录（ex-04，原 s0），勿重复补课",
+        ));
     }
     source_gate(ctx, slug)?;
     push_step(
@@ -847,7 +951,7 @@ pub fn source_audit(ctx: &Ctx, slug: &str, actor: &str, evidence: &str) -> Resul
 }
 
 /// task_plan 只读决策面：ORDER／STEPS／expected_prev（T034 验收对拍用）。
-pub fn plan(ctx: &Ctx) -> Result<Value, String> {
+pub fn plan(ctx: &Ctx) -> TaskResult<Value> {
     let order = ctx.order()?;
     let steps = ctx.steps()?;
     let mut keys: Vec<&String> = steps.keys().collect();
@@ -874,10 +978,12 @@ pub fn competence(
     experience: &str,
     domain: &str,
     training: &str,
-) -> Result<Value, String> {
-    let mut task = ctx.load_task(slug)?.ok_or_else(|| format!("任务不存在: {slug}"))?;
+) -> TaskResult<Value> {
+    let mut task = ctx
+        .load_task(slug)?
+        .ok_or_else(|| TaskError::not_found(format!("任务不存在: {slug}")))?;
     if actor.trim().is_empty() {
-        return Err("competence 须给 --actor".into());
+        return Err(TaskError::usage("competence 须给 --actor"));
     }
     let rec = json!({
         "qualification": qualification.trim(),
@@ -891,7 +997,10 @@ pub fn competence(
         .filter(|k| rec[*k].as_str().unwrap_or("").is_empty())
         .collect();
     if !miss.is_empty() {
-        return Err(format!("competence 缺项 {}（ISO 17100 3.1.3–3.1.7）", miss.join("/")));
+        return Err(TaskError::precondition(format!(
+            "competence 缺项 {}（ISO 17100 3.1.3–3.1.7）",
+            miss.join("/")
+        )));
     }
     if !task["competences"].is_object() {
         task["competences"] = json!({});
@@ -901,8 +1010,8 @@ pub fn competence(
     Ok(task)
 }
 
-fn build_project_spec(pe_level: &str) -> Value {
-    json!({
+fn build_project_spec(pe_level: &str, overrides: &Map<String, Value>) -> Value {
+    let mut spec = json!({
         "language_pair": "en → zh-Hans",
         "content_type": "学术百科词条（SEP）",
         "audience": "中文哲学读者（研究者与研究生为主）",
@@ -919,7 +1028,18 @@ fn build_project_spec(pe_level: &str) -> Value {
         "delivery": "GitBook Markdown＋VitePress 双语站",
         "communication": "任务 evidence＋journal",
         "qualifications": "见 task.competences（ISO 17100 3.1.3–3.1.7）",
-    })
+    });
+    // `--spec-*` 覆盖：非空才覆盖默认（与 Python `_build_project_spec` 同判）。
+    for (key, value) in overrides {
+        if let Some(text) = value.as_str()
+            && !text.trim().is_empty()
+        {
+            spec[key.as_str()] = json!(text);
+        }
+    }
+    // pe_level 由 translation_mode 决定，覆盖后强制回填（Python 同序）。
+    spec["pe_level"] = json!(pe_level);
+    spec
 }
 
 fn version_pin(ctx: &Ctx, slug: &str) -> Result<Value, String> {
@@ -949,7 +1069,7 @@ fn version_pin(ctx: &Ctx, slug: &str) -> Result<Value, String> {
 }
 
 /// SUMMARY → zh 相对路径；一、二级匹配（三级英文标题匹配见 T034 余项）。
-fn find_zh_doc(ctx: &Ctx, slug: &str) -> Option<String> {
+fn find_zh_doc(ctx: &Ctx, slug: &str, title_en: Option<&str>) -> Option<String> {
     let text = fs::read_to_string(ctx.p("zh/SUMMARY.md")).ok()?;
     let esc = regex::escape(slug);
     let re = regex::Regex::new(&format!(r"\]\(([a-z0-9]/{esc}\.md)\)")).ok()?;
@@ -977,7 +1097,59 @@ fn find_zh_doc(ctx: &Ctx, slug: &str) -> Option<String> {
         }
     }
     cands.sort_by_key(String::len);
-    cands.into_iter().next()
+    if let Some(hit) = cands.into_iter().next() {
+        return Some(hit);
+    }
+    // 三级：英文标题整短语、词边界、全 SUMMARY 唯一命中（Python `common.find_zh_doc` 同判）。
+    // 单词标题不参与；多命中视为歧义返回 None。
+    let words: Vec<String> = regex::Regex::new(r"[A-Za-z]+")
+        .ok()?
+        .find_iter(title_en?)
+        .map(|m| m.as_str().to_lowercase())
+        .filter(|w| w.len() > 1)
+        .collect();
+    if words.len() < 2 {
+        return None;
+    }
+    let pattern = format!(
+        r"\b{}\b",
+        words
+            .iter()
+            .map(|w| regex::escape(w))
+            .collect::<Vec<_>>()
+            .join(r"\s+")
+    );
+    let phrase = regex::Regex::new(&pattern).ok()?;
+    let mut hits: Vec<String> = Vec::new();
+    for line in text.lines() {
+        let Some(m) = link_re.captures(line) else {
+            continue;
+        };
+        let path = &m[1];
+        let link_text = &line[..m.get(0).map_or(0, |x| x.start())];
+        if path.to_lowercase().contains("-see-") || link_text.to_lowercase().contains("-see-") {
+            continue;
+        }
+        let hay = format!("{} {}", link_text, path.replace('/', " ")).to_lowercase();
+        if phrase.is_match(&hay) {
+            hits.push(path.to_string());
+        }
+    }
+    hits.sort();
+    hits.dedup();
+    if hits.len() == 1 { hits.pop() } else { None }
+}
+
+/// 从基线取英文标题（Python `_baseline_title` 同源）。
+fn baseline_title(ctx: &Ctx, slug: &str) -> Option<String> {
+    let text = fs::read_to_string(ctx.p("baseline/entries.json")).ok()?;
+    let base: Value = serde_json::from_str(&text).ok()?;
+    base["entries"]
+        .as_array()?
+        .iter()
+        .find(|e| e["slug"].as_str() == Some(slug))
+        .and_then(|e| e["title"].as_str())
+        .map(str::to_string)
 }
 
 /// 建账（1.3.1）。kind 仅 retranslate（ADR-0068 W5）。
@@ -991,28 +1163,40 @@ pub fn create(
     pe_level: &str,
     pe_system: &str,
     pe_disclosure: &str,
-) -> Result<Value, String> {
+    spec_overrides: &Map<String, Value>,
+) -> TaskResult<Value> {
     if kind != "retranslate" {
-        return Err(
-            "kind 仅支持 retranslate（update 死序列已删，ADR-0068 W5；上游修订走 reopen --upstream-sync，ADR-0051）"
-                .into(),
-        );
+        return Err(TaskError::usage(
+            "kind 仅支持 retranslate（update 死序列已删，ADR-0068 W5；上游修订走 reopen --upstream-sync，ADR-0051）",
+        ));
     }
     if !matches!(translation_mode, "human" | "llm-pe") {
-        return Err("translation_mode 仅支持 human／llm-pe（ADR-0084 D2=B）".into());
+        return Err(TaskError::usage(
+            "translation_mode 仅支持 human／llm-pe（ADR-0084 D2=B）",
+        ));
     }
     if translation_mode == "llm-pe" && pe_system.trim().is_empty() {
-        return Err("llm-pe 任务须给 --pe-system（引擎与版本，ADR-0084 D2=B）".into());
+        return Err(TaskError::usage(
+            "llm-pe 任务须给 --pe-system（引擎与版本，ADR-0084 D2=B）",
+        ));
     }
     if ctx.load_task(slug)?.is_some() {
-        return Err(format!("任务已存在: {slug}"));
+        return Err(TaskError::precondition(format!("任务已存在: {slug}")));
     }
     let want_pe = if translation_mode == "llm-pe" {
         pe_level
     } else {
         "n/a（人工翻译）"
     };
-    let spec = build_project_spec(want_pe);
+    if let Some(v) = spec_overrides.get("pe_level").and_then(|v| v.as_str())
+        && !v.trim().is_empty()
+        && v != want_pe
+    {
+        return Err(TaskError::usage(
+            "project_spec.pe_level 须与 --pe-level／translation_mode 一致（ADR-0093）",
+        ));
+    }
+    let spec = build_project_spec(want_pe, spec_overrides);
     let mut task = json!({
         "slug": slug,
         "kind": kind,
@@ -1031,9 +1215,9 @@ pub fn create(
             "disclosure": if pe_disclosure.trim().is_empty() { "tr-02 evidence" } else { pe_disclosure },
         });
     }
-    task["version_pin"] = version_pin(ctx, slug)?;
+    task["version_pin"] = version_pin(ctx, slug).map_err(TaskError::precondition)?;
     if task["zh_doc"].is_null()
-        && let Some(z) = find_zh_doc(ctx, slug)
+        && let Some(z) = find_zh_doc(ctx, slug, baseline_title(ctx, slug).as_deref())
     {
         task["zh_doc"] = json!(format!("zh/{z}"));
     }
@@ -1109,7 +1293,7 @@ mod tests {
         task["state"] = json!("pending");
         ctx.save_task(&task).unwrap();
         let err = advance(&ctx, "a", "s1", "tester", "evidence", false, "").unwrap_err();
-        assert!(err.contains("要求状态 cleared"), "{err}");
+        assert!(err.message.contains("要求状态 cleared"), "{err}");
         task["state"] = json!("cleared");
         ctx.save_task(&task).unwrap();
         let out = advance(&ctx, "a", "s1", "tester", "evidence", false, "").unwrap();
@@ -1137,7 +1321,10 @@ mod tests {
         let root = setup("source");
         let ctx = Ctx::new(&root);
         let err = source_audit(&ctx, "a", "tester", "evidence").unwrap_err();
-        assert!(err.contains("pending/cleared") || err.contains("状态 cleared"), "{err}");
+        assert!(
+            err.message.contains("pending/cleared") || err.message.contains("状态 cleared"),
+            "{err}"
+        );
         fs::remove_dir_all(&root).ok();
     }
 
@@ -1167,14 +1354,15 @@ mod tests {
         )
         .unwrap();
         let ctx = Ctx::new(&root);
-        let out = create(&ctx, "a", "retranslate", None, "human", "full", "", "").unwrap();
+        let empty = Map::new();
+        let out = create(&ctx, "a", "retranslate", None, "human", "full", "", "", &empty).unwrap();
         assert_eq!(out["state"], "pending");
         assert_eq!(out["zh_doc"], "zh/a/a.md");
         assert_eq!(out["project_spec"]["pe_level"], "n/a（人工翻译）");
         assert_eq!(out["version_pin"]["sha256"], "abc");
         assert_eq!(out["version_pin"]["archive_edition"], "e1");
-        let err = create(&ctx, "a", "retranslate", None, "human", "full", "", "").unwrap_err();
-        assert!(err.contains("任务已存在"), "{err}");
+        let err = create(&ctx, "a", "retranslate", None, "human", "full", "", "", &empty).unwrap_err();
+        assert!(err.message.contains("任务已存在"), "{err}");
         fs::remove_dir_all(&root).ok();
     }
 }
