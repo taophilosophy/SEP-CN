@@ -81,6 +81,7 @@ def main() -> int:
     OUT.write_text(
         "\n".join(["\t".join(cols)] + ["\t".join(str(r[c]) for c in cols) for r in rows]) + "\n",
         encoding="utf-8",
+        newline="\n",
     )
     from collections import Counter
 
