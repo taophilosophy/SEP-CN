@@ -147,11 +147,11 @@
 用户指令：负责 E 组全部。本轮完成 E1–E5 机检分层、E3 长片段复核、E4 und 判定与 E1 首批人工；未写 TBX／池。
 
 1. **基线**：HEAD `7308200b1`；池 SHA-256 `0fa2aac0…`、TBX `88e1138b…`、persons `74994496…`（与 A0／I0 钉一致）；分层实测 L1 15,721＋L2 8,325＋L3 20,140＋L4 7,619＋L5 5,294＝57,099 闭合。
-2. **E1**：入队 14,054（termhood_ok 由池 I1 守卫保证 0 违例；freq≥5 或跨≥2 件）。机检 B 4,348（unclear 2,249＋term_shape 2,099）、C 9,670（lowfreq_generic 8,560＋fragment 677＋generic 228＋verbal 108＋bib 62＋struct 31＋trunc 4）、registered 15、person 16、work 5。freq≥120 的 378 条人工判：A 80／B 16／C 266／person 11／work 3／registered 2；余 4,046 条 B 档分批。证据 `results/pool-l1*.tsv`、`bin/e1_l1.py`。
+2. **E1**：入队 14,054（termhood_ok 由池 I1 守卫保证 0 违例；freq≥5 或跨≥2 件）。机检 B 4,348（unclear 2,249＋term_shape 2,099）、C 9,670（lowfreq_generic 8,560＋fragment 677＋generic 228＋verbal 108＋bib 62＋struct 31＋trunc 4）、registered 15、person 16、work 5。freq≥110 的 492 条人工判：A 103／B 29／C 341／person 12／work 5／registered 2；余 3,962 条 B 档分批。证据 `results/pool-l1*.tsv`、`bin/e1_l1.py`。
 3. **E2**：20,140 条；in_catalog 1,165（title_case 264／single_cap 701／latin_work 127／mixed 56／journal 17）、deferred 18,926、registered 49；person_like 1,142 转 I 组。入册候选带 `first_source` 正文用例；termonline 书目配对为可选补充，未作阻断。证据 `results/pool-l3.tsv`、`bin/e2_l3.py`。
 4. **E3**：7,619 条；`quoted` 无句末标点、≤4 词。102 条长片段全核＋30 条短片段抽样；转 Q 22（整句例句）、留池 7,597、0 未分；格言/祈使/残句留池不裁。证据 `results/pool-l4*.tsv`、`bin/e3_l4.py`。
 5. **E4**：5,294 条五态：registered 164／new_candidate 2,768／pool 1,970／person_like 228／work_like 164。TBX und 100 条逐条判：68 补 langSec（de 30／fr 12／bo 10／sa 4／ar 4／el 2／ko 2／la 1／es 1／it 1／pa 1）、32 留“—”（ADR-0087 终态）。证据 `results/pool-l5.tsv`、`l5-und*.tsv`、`bin/e4_l5.py`。
-6. **E5**：dry-run 57,099 闭合；triage deferred 40,040／queued 7,979／done 80／person_line 8,578／registered 228／work_line 172／q_layer 22。写池未执行：`--write` 先校验池 SHA，等 I 组／写队列协调；I33 回传后复算 L2。证据 `results/w5-summary.md`、`bin/e5_pool.py`。
+6. **E5**：dry-run 57,099 闭合；triage deferred 40,098／queued 7,895／done 103／person_line 8,579／registered 228／work_line 174／q_layer 22。写池未执行：`--write` 先校验池 SHA，等 I 组／写队列协调；I33 回传后复算 L2。证据 `results/w5-summary.md`、`bin/e5_pool.py`。
 7. **门禁**：`check_all` 26 项红 2——ST5“marks 源文件零改写”（并行会话在 `specs/060` 等的未提交 T／q 改动）与管线单元测试（5 项 Rust parity，因 `sep-core` 未提交改动）；均非 E 组改动，E 组未触 TBX／池／sep-core。
 8. **写库排队**：E4 补列 68 条＋new_candidate 判定后登记、E5 池 layer／triage 写入，均须单线程持写锁；当前 TBX／池 SHA 未漂移。
 
@@ -190,6 +190,22 @@
 6. **F3 门**：Rust `checks/citation_overlap.rs`（Q 台账 Q 层 vs 三表 key／source 完全相等；按条目去重；不比 context）＋Python 过渡 `tools/check_citation_overlap.py`；`checks/all.rs` jobs 与 gates 加第 27 门，`check_all.py` GATES／SEP_ARGS 同步。绿门 0 命中；红演练临时树把 quotations key 改为 Q 台账整句 → 1 命中退出 1（不动正本）。
 
 未做：B1 english 补入；既有 T 层命题式术语（`cogito ergo sum` 等）不迁移；Q-T 候选池仅入册 1 条，属数据事实而非配额。
+
+## 2026-12-05/06 — 073-D 组（D1–D7）
+
+用户指令：你现在负责 D 组全部。
+
+1. **D4**：Python `load_tables()` 表头过滤补 `键/key`、`nonstub_docs()` 改 `zh/<letter>` 并统一 `doc_letter_slug`；① 28→27，行数 14,249→14,222，首行词条 0→14。后续发现旧过滤把合法键 `term`（词项）当表头误杀，Rust `relations.rs` 改“只过滤 `键` 或旧式 `原文/term/key + 译法` 组合”并增单测，Python 同步；修正后行数 14,220（D3 并键后）。证据 `results/d4-header-fix.md`。
+2. **D1**：52 条多义行逐条三证定性——并键 52（V 12／P 20／N 20）、分行 0、删行 0；0 写库。证据 `results/pool-d1.tsv`、`d1-report.md`。
+3. **D2**：键形按 2026-11-21 键形归一（半角括注），4 个人名全角键 `Gautama/Hipparchus/Samantabhadra/Vardhamāna` 改半角并写 formerId；新键 4/4 合规；存量 168 个长限定语不追溯。证据 `results/d2-format.md`。
+4. **D3**：27 组逐组裁定——豁免 8／处置 17／残余并键 2／改定 0；22 条新规范句落依据列（`source_ref`），2 组并键（Sittlichkeit→Ethical Life、Mīmāṃsā→Mīmāṃsā / Pūrva Mīmāṃsā）写 formerId 与 `audit.jsonl`；① 27→25。判例表全表落 `results/d3-cases.md`，`rules/03` 保留四出口规则＋稳定指针（rules/03 受 30KB 硬限）。首轮误用 `--field source` 写原文列已还原重做，教训入报告 §6。
+5. **D5**：译法主形∪亦作形检测，251 形全部人工结论——豁免 135／处置 98／既有组 12／改定候选 3／误报 3；0 写库，不改既有 27 组。证据 `results/d5-report.md`。
+6. **D6**：336 条无原文归并行逐条判定——不补 336／补 0；口径澄清：`→ —` 是原文/别名列而非“无中文主形”，336 行均有中文译法。证据 `results/d6-report.md`。
+7. **D7**：`bin/d7_check.py` 双向核对——判例表 27/27、当前 ① 25 组全有判例、D1 52／D5 251／D6 336 均 0 未判；四跑全绿（terms、term-concepts --strict 补两行概念后转绿、relations 25/511/52、coverage）；`termbase check/render/check-md` 全绿。证据 `results/w3-summary.md`。
+8. **写库总账**：rename 4、规范句 22、merge 2、概念行 2；D1/D5/D6 0 写库。
+9. **留项**：3 个改定候选（专家知识、严谨性、《宗义摩尼鬘》）；`persons.tpl.md` 42 行字面行不在 TBX；John Collins 疑重复登记；5 组旧依据句措辞泛化；`stare decisis` 首现锚点可疑。均交 Z／后续。
+
+未做：改定落地（需逐条回源与凭证）；`persons.tpl.md` 42 行迁 TBX（另立小卡）；未改 `html/`／`en/`／`zh/` 正文。
 
 ## 待批
 
