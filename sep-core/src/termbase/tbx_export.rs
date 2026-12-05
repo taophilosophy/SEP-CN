@@ -1,4 +1,4 @@
-//! 术语表导出／校验／迁移样本（自 `tools/term_tbx.py` 迁移，T036／ADR-0086／ADR-0094）。
+//! 术语表导出／校验／迁移样本（自 Python 版迁移，T036／ADR-0086／ADR-0094；Python 版已于 T028 删除）。
 //!
 //! 源（只读，不推断）：`zh/shu-yu-biao.md`、`zh/ren-ming-biao.md`、`baseline/term-concepts.md`。
 //! TBX-Core（GB/T 44227-2024 MOD ISO 30042:2019）。

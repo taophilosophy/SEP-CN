@@ -1,4 +1,4 @@
-//! 两登记册 Markdown 表格解析（与 `tools/term_tbx.py::rows/layout_rows` 对齐）。
+//! 两登记册 Markdown 表格解析（与迁移前 Python 实现 `rows/layout_rows` 语义对齐；Python 版已于 T028 删除）。
 
 use std::fs;
 use std::path::Path;

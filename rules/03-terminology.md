@@ -86,7 +86,7 @@
 
 1. **候选**：从源文抽取候选；候选不是译法，模型只产候选。
 2. **审定**：术语员按依据档位查证并定 D1–D5；**模型不得自审、自批或直接改登记册**。
-3. **登记**：TBX-Core 条目须有定义、学科域、来源、状态、日期、负责人；`sep termbase check --kind terms|persons` 通过（WP-01 起；Python 版仅作 parity 参考，T028 后删除）。
+3. **登记**：TBX-Core 条目须有定义、学科域、来源、状态、日期、负责人；`sep termbase check --kind terms|persons` 通过（WP-01 起；Python 版已于 2026-12-05 删除，T028）。
 4. **使用**：正文首现括注原文；弃用词（`deprecated`）不得再用；r 链与 `check_terms` 校验。
 5. **变更**：状态只能 `candidate → current → deprecated`；旧行不删，记日期与依据；模型／提示变更须重跑固定样本与评分卡。
 

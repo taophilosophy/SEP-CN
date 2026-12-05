@@ -20,7 +20,6 @@
 | `divergence.py` | 原始物分歧账门禁（ADR-0045）：`verify` 三账一致（台账原始钉 ↔ 现文件 ↔ 登记；未登记的静默改 `en/` 即退出码 1，CI 经 check_all 覆盖）；`--deep` 加核 `base_commit` 的 git blob（本地，需完整历史）；`register`/`carry`（三方合并逆向补丁随迁，冲突退出码 3 转人工，`--merged` 复跑，随迁即归档新上游快照并前移钉）/`unregister`/`patch`/`list` |
 | `drift_scan.py` | 全量回源 sha 核对（ADR-0045 跟进项，一次性豁免令 2026-11-15）：1872 词条 live index.html 对原始钉只读审计；64路×10s 已验证并发配置，逐请求留痕、429/5xx 退避不变；报告落盘 specs/001 results/drift-scan-<ts>.json；不进 CI（批量任务按需跑） |
 | `task_ops.py` | 文档任务状态机（show / create / advance / clear / block / competence；状态机与闸门见 rules/04） |
-| `term_tbx.py` | TBX-Core 导出／校验／迁移样本（T172）：`--check`、`--sample-out`、`--sample-views` |
 | `check_risk_matrix.py` | 风险分级矩阵校验（T172；A／B／C、出版 full PE、Critical＝0） |
 | `check_model_registry.py` | 模型／提示登记校验（T172；provider／model／version／params／数据条款） |
 | `check_qa_scorecard.py` | ISO 5060 评分卡校验与计分（T173；`--score` 按件计分） |
@@ -51,7 +50,7 @@
 | `check_term_concepts.py` | 术语概念层校验（ADR-0084 D5=B）：2026-12-01 起新登记术语须有定义＋学科域；`--since` 改起点、`--strict` 升硬 |
 | `build_term_pair_index.py` | 预建审定条目配对索引（ADR-0088）：扫 termonline 缓存建 records＋by_key／en／cn 三映射并 gzip 落盘。**已迁 `sep registry pair-index`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
 | `term_pairing.py` | 审定引用配对判据共享实现（ADR-0088）：**已全量迁 Rust（T068，2026-12-04）**——索引构建 `sep registry pair-index`（四部全等）；分类判定（classify／needs_pairing／库名如实）已接线 `sep check terms`，五份告警清单与 Python 输出逐字节一致；本行保留至 T041 删除 Python |
-| `term_tbx.py` | 术语导出 TBX Core（DCT 风格）：GB/T 44227-2024（MOD ISO 30042:2019），只读 `shu-yu-biao.md`＋`baseline/term-concepts.md`、确定性排序、XML 良构；`--out` 落盘（ADR-0086 §10.6） |
+| `sep termbase tbx`（Rust） | 术语导出 TBX Core（DCT 风格）：GB/T 44227-2024（MOD ISO 30042:2019），只读 `shu-yu-biao.md`＋`baseline/term-concepts.md`、确定性排序、XML 良构；`--out` 落盘（ADR-0086 §10.6）。Python 版已于 T028（2026-12-05）删除 |
 | `register_lib.py` | 登记册共享解析/折叠库（specs/033）：键折叠三口径唯一实现——A `norm_key_quote`（引号折叠，登记册↔正文比对）、B `norm_key`（基础折叠，候选/凭证/核销）、C `fold_nfd`（azsort 节内排序内层，禁改）；行解析 `split_row`/`is_data_row`/`parse_registry*` 与 A–Z 分节 `bucket_of`；消费方（check_terms/registry_azsort/term_*）一律引用，禁再复制函数体 |
 | `mech_audit.py` | 机械替换回溯审计（specs/031，ADR-0048 决策 4/7）：对指定词条历次修复 commit 逐行 diff 分类 `pure`（仅标点变动）/`conn`（≤4 字小块）/`susp`（相似 0.85–0.95），**只产候选不作定性**；`--since`、`--marker`、`--out`（默认 `state/mech-audit-latest.json`） |
 | `check_math.py` | 数学保真门禁（2026-10-27 裁定）：原始 HTML 每条公式内容必须原样出现在 yuanwen 产物；占位符残留、行内 `$` 失衡为硬错误（退出码 1） |
@@ -65,7 +64,7 @@
 | `cnki_query.py` | 术语依据查询（ADR-0012 译名依据源）：知网系权威源（CNKI 翻译助手、术语在线）在线查询与缓存；2026-11-14 起为存量凭证通道，不再新增查询（rules/03） |
 | `term_audit.py` | 两登记册凭证审阅（specs/008 US-3）：四态判定＋维基来源排查。**已迁 `sep termbase audit`（T068，2026-12-04）**；14221 行四态与 Python 全等，JSON／MD 除日期行全等 |
 | `term_flow.py` | 术语落册统一流水线（specs/008）：rowspec 驱动登记册插入＋池 publish，锚点缺失不写盘。**已迁 `sep termbase flow`（T068，2026-12-04）**；登记册与池逐字节相等，缺锚点／干跑不写与 Python 同 |
-| `term_tbx.py` | 术语表 TBX 导出／校验／迁移样本（ADR-0086／ADR-0094）。**已迁 `sep termbase tbx`（T068，2026-12-04）**；导出 9244 概念逐字节相等，校验三件 TBX 与 Python JSON 全等，样本三文件逐字节相等 |
+| `sep termbase tbx`（Rust） | 术语表 TBX 导出／校验／迁移样本（ADR-0086／ADR-0094）。**已迁 `sep termbase tbx`（T068，2026-12-04）**；导出 9244 概念逐字节相等，校验三件 TBX 与 Python JSON 全等，样本三文件逐字节相等。**Python 版已于 T028（2026-12-05）删除** |
 | `term_harvest.py` | 候选收割（specs/008 池裁定流水线）：逐篇遍历 `en/` 提取术语/人名候选。`termhood_ok` 守卫已迁 Rust（`src/term_hood.rs`，280 例夹具全等），提取引擎待迁 |
 | `check_term_pool.py` | 候选池术语性门禁（specs/050）：I1 new 非人名不得违反 termhood_ok、I2 自动预筛可追溯。**已迁 `sep check term-pool`（T068，2026-12-04）**；本行保留至 T041 删除 Python |
 | `term_prescreen.py` | 候选池自动预筛（specs/050）：对 new 候选打 `rejected:自动预筛-*` 并落 manifest。**已迁 `sep termbase prescreen`（T068，2026-12-04）**；280 例分类夹具与 Python 全等，写回副本池与 manifest 全等 |
