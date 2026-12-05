@@ -78,11 +78,12 @@ def load_variants():
 
 
 def split_left(row):
-    """F 类切分假象：中文目标题含西文括注，按最后汉字切分后闭括号落在英文段首。"""
-    left = row["left"]
-    if row["class"] == "F_split_paren":
-        left = re.sub(r"^[）)》)\s]+", "", left)
-    return left
+    """切分假象：中文目标题含西文括注时，闭括号会落入英文段首；与 recheck 同口径统一剥除。
+
+    H0 只把“英文段起于闭括号”的 6 条标 F 类；1717（精神障碍（精神疾病））右段是标题，
+    被归 B 类而漏剥。判定不受影响（norm 后等价），但展示列须与 recheck 一致。
+    """
+    return re.sub(r"^[）)》)\s]+", "", row["left"])
 
 
 def classify(row, left, lefts, rights, titles, pairs):
