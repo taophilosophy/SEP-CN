@@ -96,6 +96,15 @@
 
 未做：G2 及补译；G2 的 77 件账外（A5.1）、compare 补充分支（A5.5）、27 波覆盖（I）未就绪，不用“完成”表述。
 
+## 2026-12-05 — 073-G2 W8 可独立部分
+
+1. **fidelity**：`sep check fidelity` 2,418 件（含点号）0 issue、`math_asymmetric=0`，达成。
+2. **check_all**：当前工作树 26 项 25 绿、1 红（ST5“marks 源文件零改写”，因并行会话未提交改动：`specs/059-toc-title-normalize/bin/recheck.py` 等）；HEAD `ae5f9daa3` 的 CI 矩阵一致性门 success。红项非 G 组缺陷，待并行提交后复跑。
+3. **compare 三分支**：A5.5 未执行，`sep compare` 无 supplement 分支，3 用例阻塞。
+4. **77 件账外**：A5.1 未执行，阻塞。
+5. **覆盖／缺口**：I 组 27 波未执行，概念覆盖 9,244 未回传；A0 的 677 缺口（12 件）沿用既有证据，不重算。
+6. **结论**：G2 只签可独立部分，不收口；按任务书不把 I 未回传项写成完成。证据 `results/w8-summary.md`。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准；H1 P11 判据 ADR 批准。
