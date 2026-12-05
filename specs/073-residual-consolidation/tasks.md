@@ -40,7 +40,7 @@
 - [x] A5.2 T064 catalog `bundle` 正本＋`baseline/bundles.json` 投影（≥3 试金石；G1–G5；`results/a5-2-report.md`）
 - [x] A5.3 T065 包内全量发现（axiom-choice／logic-preference 试金石；`results/a5-3-report.md`）
 - [x] A5.4 T066 点号文件保真扩面（I2／I3；1 反例；`results/a5-4-report.md`）
-- [ ] A5.5 T067 compare `supplement-changed`（3 用例；shared 归属）
+- [x] A5.5 T067 compare `supplement-changed`（3 用例＋shared 反例；`--bundle` 按 files[].kind=supplement sha 判定；`results/supplement-compare-cases.md`）
 - [ ] A5.6 T068 任务账 `zh_docs`／`scope_files`（兼容＋全量回填＋移除 `zh_doc`）
 - [x] A5.7 T069 抽取扩源＋`from_supplement`＋任意 `<slug>.<base>`（I 组硬条件；`results/a5-7-report.md`）
 

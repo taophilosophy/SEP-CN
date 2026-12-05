@@ -169,6 +169,15 @@
 
 **未闭合**：B4 的 7 代码项＋T091 对账（待 `sep-core` 落定另批）；T098 待裁（推荐分支合并）；TBD-07 采购与 CI 预算为用户动作；`rules/03` 超限（并行会话 D3 提交）需术语线拆分。
 
+## 2026-12-06 — 073-A5.5 compare supplement-changed（G 组推进）
+
+1. **实现**：`sep compare --bundle <DIR>`；主件 sha 与钉一致时按 `entries.files[].kind=supplement` 逐件比 sha；输出 `changed_kind`（main／supplement）与 `supplement_changes[]`（changed／missing／added）。
+2. **shared 归属**：`goedel/incompleteness-hilbert.html`→goedel、`set-theory/basic-set-theory.html`→set-theory；只由归属包建账，引用包不报也不误记 added。
+3. **验证**：单测 `compare::tests` 5／5（新增 shared／added 用例）；夹具四例实跑——主文＋补充变（kind=main）、仅补充变（kind=supplement、main_unchanged）、shared 归属包变、shared 引用包反例（exit 0）全部符合。证据 `results/supplement-compare-cases.md`。
+4. **验证树**：主树 `sep-core` 被并行在途写坏（citation_overlap 24 错、task 3 错），改在 `9d0d3fdd8`＋lib.rs／compare.rs 的独立 worktree 与 target 验证；代码以主树工作树为准。
+5. **边界**：`--bundle` 目录不存在 exit 2；多 slug 忽略 `--bundle`；无 `--bundle` 时原行为不变。
+6. **影响**：G2 的 compare 三分支项改判达成；tasks.md 勾 A5.5。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。

@@ -441,7 +441,103 @@ fn relpath(root: &Path, p: &Path) -> String {
     p.strip_prefix(root).unwrap_or(p).to_string_lossy().replace('\\', "/")
 }
 
-fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>) -> (Value, i32) {
+/// 多包共享次级页的归属包（ADR-0112 裁定 A）：只由归属包建账，引用包不报。
+/// 按包内文件名判定——引用包目录里出现的是同一文件名，但 `entries.files` 不登记它。
+fn shared_file_owner(name: &str) -> Option<&'static str> {
+    match name {
+        "incompleteness-hilbert.html" => Some("goedel"),
+        "basic-set-theory.html" => Some("set-theory"),
+        _ => None,
+    }
+}
+
+/// 按 `entries.files[]` 的 `kind=supplement` 与新包目录逐件比 sha256。
+/// `added` 只收 bundle 目录出现而 entries 未登记的 html（排除 index.html 与 shared 引用件）。
+fn compare_bundle(slug: &str, rec: &Value, bundle_dir: &Path) -> Vec<Value> {
+    let mut out = Vec::new();
+    let mut known: std::collections::HashSet<&str> = std::collections::HashSet::new();
+    for f in rec["files"].as_array().into_iter().flatten() {
+        let Some(rel) = f["path"].as_str() else {
+            continue;
+        };
+        known.insert(rel);
+        if f["kind"].as_str() != Some("supplement") {
+            continue;
+        }
+        let Some(name) = rel.rsplit('/').next() else {
+            continue;
+        };
+        if let Some(owner) = shared_file_owner(name)
+            && owner != slug
+        {
+            continue;
+        }
+        let old_sha = f["sha256"].as_str().unwrap_or("");
+        match std::fs::read(bundle_dir.join(name)) {
+            Ok(bytes) => {
+                let new_sha = sha256_hex(&bytes);
+                if new_sha != old_sha {
+                    out.push(json!({
+                        "path": rel,
+                        "kind": "supplement",
+                        "status": "changed",
+                        "old_sha256": old_sha,
+                        "new_sha256": new_sha,
+                    }));
+                }
+            }
+            Err(_) => out.push(json!({
+                "path": rel,
+                "kind": "supplement",
+                "status": "missing",
+                "old_sha256": old_sha,
+                "new_sha256": "",
+            })),
+        }
+    }
+    if let Ok(entries) = std::fs::read_dir(bundle_dir) {
+        let mut names: Vec<String> = entries
+            .flatten()
+            .filter_map(|e| e.file_name().to_str().map(str::to_string))
+            .filter(|n| n.ends_with(".html") && n != "index.html")
+            .collect();
+        names.sort();
+        for name in names {
+            let rel = format!("html/{slug}/{name}");
+            if known.contains(rel.as_str()) {
+                continue;
+            }
+            if let Some(owner) = shared_file_owner(&name)
+                && owner != slug
+            {
+                continue;
+            }
+            out.push(json!({
+                "path": rel,
+                "kind": "supplement",
+                "status": "added",
+                "old_sha256": "",
+                "new_sha256": sha256_file(&bundle_dir.join(&name)).unwrap_or_default(),
+            }));
+        }
+    }
+    out
+}
+
+fn compare_slug(
+    root: &Path,
+    slug: &str,
+    new_html: Option<&str>,
+    bundle_dir: Option<&Path>,
+) -> (Value, i32) {
+    if let Some(dir) = bundle_dir
+        && !dir.is_dir()
+    {
+        return (
+            json!({"slug": slug, "error": format!("bundle 目录不存在：{}", dir.display())}),
+            2,
+        );
+    }
     let Ok(text) = std::fs::read_to_string(root.join("baseline").join("entries.json")) else {
         return (json!({"slug": slug, "error": "baseline/entries.json 缺失"}), 2);
     };
@@ -481,6 +577,22 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>) -> (Value, i32)
     if let Some(pin) = &main
         && sha256_file(&tmp).as_deref() == Some(pin.as_str())
     {
+        let supplement_changes = bundle_dir
+            .map(|dir| compare_bundle(slug, rec, dir))
+            .unwrap_or_default();
+        if !supplement_changes.is_empty() {
+            return (
+                json!({
+                    "slug": slug,
+                    "changed": true,
+                    "changed_kind": "supplement",
+                    "main_unchanged": true,
+                    "compared_at": crate::summary_sync::utcnow_iso(),
+                    "supplement_changes": supplement_changes,
+                }),
+                1,
+            );
+        }
         return (
             json!({"slug": slug, "changed": false, "note": "英文源与原始网页钉一致（files[].sha256），无变更"}),
             0,
@@ -495,16 +607,22 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>) -> (Value, i32)
     let new_secs = parse_sections(&new_text);
     let mut changes = diff_sections(&old_secs, &new_secs);
     map_zh(root, &mut changes, zh_doc);
-    let changed = !changes.is_empty();
+    let supplement_changes = bundle_dir
+        .map(|dir| compare_bundle(slug, rec, dir))
+        .unwrap_or_default();
+    let main_changed = !changes.is_empty();
+    let changed = main_changed || !supplement_changes.is_empty();
     let anchors: std::collections::HashSet<&str> = changes.iter().filter_map(|c| c["anchor"].as_str()).collect();
     eprintln!("[compare] {slug}: {} 处变更", changes.len());
     let mut result = json!({
         "slug": slug,
         "changed": changed,
+        "changed_kind": if main_changed { "main" } else { "supplement" },
         "compared_at": crate::summary_sync::utcnow_iso(),
         "new_snapshot": relpath(root, &tmp),
         "sections_changed": anchors.len(),
         "changes": changes,
+        "supplement_changes": supplement_changes,
     });
     if changed {
         let outdir = root.join("specs").join("001-sep-sync-pipeline").join("compare");
@@ -517,8 +635,13 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>) -> (Value, i32)
     (result, if changed { 1 } else { 0 })
 }
 
-/// CLI 入口：`sep compare <slug>... [--html PATH]`。
-pub fn run(root: &Path, slugs: &[String], html_path: Option<&str>) -> Envelope {
+/// CLI 入口：`sep compare <slug>... [--html PATH] [--bundle DIR]`。
+pub fn run(
+    root: &Path,
+    slugs: &[String],
+    html_path: Option<&str>,
+    bundle_path: Option<&str>,
+) -> Envelope {
     if slugs.is_empty() {
         return Envelope::new("compare", EXIT_INPUT_MISSING)
             .with_errors(vec![Diagnostic::error("E_NO_SLUG", "至少给一个 slug")]);
@@ -526,8 +649,10 @@ pub fn run(root: &Path, slugs: &[String], html_path: Option<&str>) -> Envelope {
     let mut results = Vec::new();
     let mut code = EXIT_OK;
     for slug in slugs {
-        let new_html = if slugs.len() == 1 { html_path } else { None };
-        let (res, rc) = compare_slug(root, slug, new_html);
+        let single = slugs.len() == 1;
+        let new_html = if single { html_path } else { None };
+        let bundle_dir = if single { bundle_path.map(Path::new) } else { None };
+        let (res, rc) = compare_slug(root, slug, new_html, bundle_dir);
         code = code.max(rc);
         results.push(res);
     }
@@ -612,6 +737,49 @@ mod tests {
         assert!(types.contains(&"added"));
         assert!(ch.iter().any(|c| c["excerpt"] == "p1"));
         assert!(ch.iter().any(|c| c["excerpt"] == "p1x"));
+    }
+
+    #[test]
+    fn bundle_detects_supplement_change_shared_and_added() {
+        let dir = std::env::temp_dir().join(format!("sep-bundle-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        std::fs::write(dir.join("sup.html"), b"new-sup").unwrap();
+        std::fs::write(dir.join("incompleteness-hilbert.html"), b"new-shared").unwrap();
+        let rec = json!({"slug":"goedel","files":[
+            {"path":"html/goedel/index.html","sha256":"m","kind":"main"},
+            {"path":"html/goedel/sup.html","sha256":"old","kind":"supplement"},
+            {"path":"html/goedel/incompleteness-hilbert.html","sha256":"old","kind":"supplement"},
+            {"path":"html/goedel/documents.html","sha256":"x","kind":"supplement"}
+        ]});
+        let out = compare_bundle("goedel", &rec, &dir);
+        let status = |path: &str| {
+            out.iter()
+                .find(|v| v["path"].as_str() == Some(path))
+                .and_then(|v| v["status"].as_str())
+                .unwrap_or("")
+        };
+        assert_eq!(status("html/goedel/sup.html"), "changed");
+        assert_eq!(status("html/goedel/incompleteness-hilbert.html"), "changed");
+        assert_eq!(status("html/goedel/documents.html"), "missing");
+
+        let rec_ref = json!({"slug":"goedel-incompleteness","files":[
+            {"path":"html/goedel-incompleteness/sup1.html","sha256":"s1","kind":"supplement"}
+        ]});
+        let out_ref = compare_bundle("goedel-incompleteness", &rec_ref, &dir);
+        assert!(
+            !out_ref
+                .iter()
+                .any(|v| v["path"].as_str().unwrap_or("").contains("incompleteness-hilbert")),
+            "引用包不得对 shared 件建账：{out_ref:?}"
+        );
+
+        std::fs::write(dir.join("new-sup.html"), b"new").unwrap();
+        let out_add = compare_bundle("goedel-incompleteness", &rec_ref, &dir);
+        assert!(out_add.iter().any(|v| {
+            v["path"] == "html/goedel-incompleteness/new-sup.html" && v["status"] == "added"
+        }));
+        std::fs::remove_dir_all(&dir).ok();
     }
 
     #[test]

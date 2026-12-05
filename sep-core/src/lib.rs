@@ -251,6 +251,9 @@ pub enum Command {
         /// 指定新快照 HTML（跳过抓取，仅单 slug）
         #[arg(long)]
         html: Option<String>,
+        /// 指定新包目录（含 index.html 与次级页；主件未变时按 bundle sha 判定）
+        #[arg(long)]
+        bundle: Option<String>,
     },
     /// 阶段派生视图（1.3 阶段迁移）
     Stage {
@@ -588,6 +591,9 @@ pub enum TaskCommand {
         kind: String,
         #[arg(long = "zh-doc")]
         zh_doc: Option<String>,
+        /// 兼容位：Python `create --from` 解析后从未使用；保留参数名以免脚本迁移报错
+        #[arg(long = "from")]
+        from_task: Option<String>,
         #[arg(long = "translation-mode", default_value = "human")]
         translation_mode: String,
         #[arg(long = "pe-level", default_value = "full")]
@@ -596,6 +602,31 @@ pub enum TaskCommand {
         pe_system: String,
         #[arg(long = "pe-disclosure", default_value = "")]
         pe_disclosure: String,
+        /// 项目规格覆盖（ISO 11669:2024；与 Python `--spec-*` 同名同义）
+        #[arg(long = "spec-audience")]
+        spec_audience: Option<String>,
+        #[arg(long = "spec-purpose")]
+        spec_purpose: Option<String>,
+        #[arg(long = "spec-register")]
+        spec_register: Option<String>,
+        #[arg(long = "spec-basis")]
+        spec_basis: Option<String>,
+        #[arg(long = "spec-delivery")]
+        spec_delivery: Option<String>,
+        #[arg(long = "spec-qa")]
+        spec_qa: Option<String>,
+        #[arg(long = "spec-content-type")]
+        spec_content_type: Option<String>,
+        #[arg(long = "spec-subject-field")]
+        spec_subject_field: Option<String>,
+        #[arg(long = "spec-pe-level")]
+        spec_pe_level: Option<String>,
+        #[arg(long = "spec-risk-level")]
+        spec_risk_level: Option<String>,
+        #[arg(long = "spec-confidentiality")]
+        spec_confidentiality: Option<String>,
+        #[arg(long = "spec-qualifications")]
+        spec_qualifications: Option<String>,
     },
     /// task_plan 只读决策面（ORDER／STEPS／expected_prev）
     Plan,
@@ -684,6 +715,8 @@ pub enum CheckCommand {
         paths: Vec<String>,
     },
     Catalog,
+    /// Q 台账与 TBX 双登记（073-F3）
+    CitationOverlap,
     Pairs {
         #[arg(long)]
         all: bool,
@@ -1069,20 +1102,58 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     slug,
                     kind,
                     zh_doc,
+                    from_task,
                     translation_mode,
                     pe_level,
                     pe_system,
                     pe_disclosure,
-                } => task::create(
-                    &ctx,
-                    &slug,
-                    &kind,
-                    zh_doc.as_deref(),
-                    &translation_mode,
-                    &pe_level,
-                    &pe_system,
-                    &pe_disclosure,
-                ),
+                    spec_audience,
+                    spec_purpose,
+                    spec_register,
+                    spec_basis,
+                    spec_delivery,
+                    spec_qa,
+                    spec_content_type,
+                    spec_subject_field,
+                    spec_pe_level,
+                    spec_risk_level,
+                    spec_confidentiality,
+                    spec_qualifications,
+                } => {
+                    // Python `create --from` 为死参数（传给 change_file 后从未使用），
+                    // 这里只接受参数名以保证命令面兼容，不改变任务内容。
+                    let _ = from_task;
+                    let mut overrides = serde_json::Map::new();
+                    for (key, value) in [
+                        ("audience", spec_audience),
+                        ("purpose", spec_purpose),
+                        ("register", spec_register),
+                        ("terminology_basis", spec_basis),
+                        ("delivery", spec_delivery),
+                        ("qa_level", spec_qa),
+                        ("content_type", spec_content_type),
+                        ("subject_field", spec_subject_field),
+                        ("pe_level", spec_pe_level),
+                        ("risk_level", spec_risk_level),
+                        ("confidentiality", spec_confidentiality),
+                        ("qualifications", spec_qualifications),
+                    ] {
+                        if let Some(text) = value {
+                            overrides.insert(key.to_string(), serde_json::Value::String(text));
+                        }
+                    }
+                    task::create(
+                        &ctx,
+                        &slug,
+                        &kind,
+                        zh_doc.as_deref(),
+                        &translation_mode,
+                        &pe_level,
+                        &pe_system,
+                        &pe_disclosure,
+                        &overrides,
+                    )
+                }
                 TaskCommand::Clear { slug } => task::clear(&ctx, &slug),
                 TaskCommand::Reopen {
                     slug,
@@ -1119,7 +1190,8 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             };
             match out {
                 Ok(v) => Envelope::new("task", EXIT_OK).with_data(v),
-                Err(e) => Envelope::new("task", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_TASK", e)]),
+                Err(e) => Envelope::new("task", e.exit_code())
+                    .with_errors(vec![Diagnostic::error("E_TASK", e.message)]),
             }
         }
         Command::Stage { slug, all, node } => stage_of::run(root, slug.as_deref(), all, node.as_deref()),
@@ -1143,7 +1215,11 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             channels,
             report,
         } => drift_scan::run(root, limit, only.as_deref(), channels, report),
-        Command::Compare { slugs, html } => compare::run(root, &slugs, html.as_deref()),
+        Command::Compare {
+            slugs,
+            html,
+            bundle,
+        } => compare::run(root, &slugs, html.as_deref(), bundle.as_deref()),
         Command::DetectUpdates {
             new_html,
             feed,
@@ -1263,6 +1339,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     CheckCommand::FormatClosure { paths } => checks::format_closure::run(root, &paths),
                     CheckCommand::Catalog => checks::catalog::run(root),
                     CheckCommand::Pairs { all, gate, paths } => checks::pairs::run(root, all, gate, &paths),
+                    CheckCommand::CitationOverlap => checks::citation_overlap::run(root),
                     CheckCommand::Summary => checks::summary::run(root),
                     CheckCommand::Taskfile { strict } => checks::taskfile::run(root, strict),
                     CheckCommand::Fidelity {
