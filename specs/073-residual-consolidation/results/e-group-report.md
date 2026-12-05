@@ -22,8 +22,8 @@
 - 对象 15,721；入队 14,054（`termhood_ok` 由池 I1 守卫保证违例 0；freq≥5 或跨≥2 件）。
 - 机检建议：B_check 4,348（unclear 2,249＋term_shape 2,099）、C_deferred 9,670（lowfreq_generic 8,560＋fragment 677＋generic 228＋verbal 108＋bib_frag 62＋struct 31＋trunc 4）、registered 15、person_like 16、work_like 5。
 - 抽样复核：B 档含真术语（physical objects、Turing machine、propositional attitudes、definite descriptions）与泛搭配（small number、another context、well known）；C 档 generic 有误杀风险，已收窄为“泛修饰＋泛中心词”，并把 freq<50 且无术语形态者降为 `lowfreq_generic`（deferred，留池待复评），使 B 档压到任务书预期的 3,000–5,000 量级。
-- 人工复核：freq≥100 的 633 条已全部逐条判（`pool-l1-batch1/2/3/4/5/6.tsv`）：A_direct 129（如 moral principles 道德原则、Turing machine 图灵机、propositional attitudes 命题态度）、B_check 60、C_deferred 422、I_person 13、W_work 7、registered 2；累积表 `pool-l1-final.tsv`。
-- **未完成**：余 3,866 条 B 档（freq 50–99 与部分 term_shape）逐条 A/B/C 与译法，按 freq 降序分批推进（每批 300–500 条，追加 `pool-l1-final.tsv`）。
+- 人工复核：freq≥90 的 820 条已全部逐条判（`pool-l1-batch1`–`7.tsv`）：A_direct 154（如 moral principles 道德原则、Turing machine 图灵机、propositional attitudes 命题态度）、B_check 101、C_deferred 536、I_person 18、W_work 8、registered 3；累积表 `pool-l1-final.tsv`。
+- **未完成**：余 3,740 条 B 档（freq 50–89 与部分 term_shape）逐条 A/B/C 与译法，按 freq 降序分批推进（每批 200–500 条，追加 `pool-l1-final.tsv`）。
 
 ### E2 L3 书名／刊名
 
@@ -48,7 +48,7 @@
 ### E5 W5 收口
 
 - dry-run：L1 15,721／L2 8,325／L3 20,140／L4 7,619／L5 5,294＝57,099 闭合。
-- triage：deferred 40,165、queued 7,799、person_line 8,580、registered 228、work_line 176、q_layer 22、done 129。
+- triage：deferred 40,260、queued 7,673、person_line 8,585、registered 228、work_line 177、q_layer 22、done 154。
 - 池写入未执行：`e5_pool.py --write` 会先校验池 SHA 等于基线，不符即停；待 I 组回传与用户/写队列协调后执行。I33 回传 L2 实数后须按最新池复算一次。
 
 ## 3 写库排队（跨组约束）
@@ -64,7 +64,7 @@
 | 验收 | 状态 |
 | ---- | ---- |
 | E1 15,721 全有 layer 标记 | 机检可给出；待 E5 写池 |
-| E1 入队者 0 未判 | **部分**：633 条（freq≥100）已判；B 档余 3,866 条待人工逐条 |
+| E1 入队者 0 未判 | **部分**：820 条（freq≥90）已判；B 档余 3,740 条待人工逐条 |
 | E2 入册者有配对或正文用例 | 达（`first_source`）；译名待补 |
 | E2 其余 deferred | 达（18,926） |
 | E3 7,619 条 0 未分 | 达（22 Q／7,597 pool） |
@@ -76,7 +76,7 @@
 
 ## 5 剩余工作
 
-1. E1 人工裁定余 3,866 条（freq 50–99 与 term_shape；分批）：`final`＋`translation` 追加到 `pool-l1-final.tsv`，C 档降 deferred。
+1. E1 人工裁定余 3,740 条（freq 50–89 与 term_shape；分批）：`final`＋`translation` 追加到 `pool-l1-final.tsv`，C 档降 deferred。
 2. E2 入册候选 1,165 条译名；可选用 termonline 书目库抽样配对。
 3. E4 new_candidate 2,768 条人工判定；68 条补列与判定后的新登记写 TBX。
 4. E5 写池（layer／triage）与 I33 回传后复算。
