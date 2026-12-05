@@ -948,4 +948,99 @@ mod tests {
         check_ellipsis("x", 1, "中文...", &mut issues);
         assert_eq!(issues.len(), 1);
     }
+
+    // 073-A3.1：对齐 `test_check_pairs_rules.py` 的正反例（规则函数级）。
+
+    #[test]
+    fn pubinfo_form_accepts_canonical_rejects_plain() {
+        let mut ok = Vec::new();
+        check_pubinfo("x.md", 3, "> *首次发表于 2020 年 1 月 1 日。*", &mut ok);
+        assert!(ok.is_empty(), "{ok:?}");
+        let mut bad = Vec::new();
+        check_pubinfo("x.md", 3, "首次发表于 2020 年 1 月 1 日。", &mut bad);
+        assert_eq!(bad.len(), 1);
+        assert_eq!(bad[0].rule, "pubinfo-form");
+    }
+
+    #[test]
+    fn bracket_pair_accepts_balanced_rejects_reversed() {
+        let mut ok = Vec::new();
+        check_brackets("x.md", 1, "文本（含括号）与《书名》。", &mut ok);
+        assert!(ok.is_empty(), "{ok:?}");
+        let mut bad = Vec::new();
+        check_brackets("x.md", 1, "文本）含括号（。", &mut bad);
+        assert!(bad.iter().any(|i| i.rule == "bracket-pair"), "{bad:?}");
+    }
+
+    #[test]
+    fn ellipsis_six_dots_ok() {
+        let mut issues = Vec::new();
+        check_ellipsis("x.md", 1, "中文省略……完。", &mut issues);
+        assert!(issues.is_empty(), "{issues:?}");
+    }
+
+    #[test]
+    fn links_existing_ok_dangling_rejected() {
+        let root = std::env::temp_dir().join(format!("sep-pairs-links-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("d")).unwrap();
+        std::fs::write(root.join("d/ok.md"), "x").unwrap();
+        let mut ok = Vec::new();
+        check_links(&root, "d/x.md", 1, "[链接](ok.md)", &mut ok);
+        assert!(ok.is_empty(), "{ok:?}");
+        let mut bad = Vec::new();
+        check_links(&root, "d/x.md", 1, "[链接](missing.md)", &mut bad);
+        assert_eq!(bad.len(), 1);
+        assert_eq!(bad[0].rule, "dangling-link");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn authoryear_hit_ok_miss_with_en_bib_rejected() {
+        let defs = vec![("k".to_string(), "Smith, John, 2000, *Book*.".to_string())];
+        let mut ok = Vec::new();
+        check_authoryear("x.md", 1, "文本（Smith 2000）。", &mut ok, &defs, None);
+        assert!(ok.is_empty(), "{ok:?}");
+        let en = "<h2>Bibliography</h2><ul><li>Jones, Ann, 1999, *Book*.</li></ul>";
+        let mut bad = Vec::new();
+        check_authoryear("x.md", 1, "文本（Jones 1999）。", &mut bad, &defs, Some(en));
+        assert_eq!(bad.len(), 1);
+        assert_eq!(bad[0].rule, "cite-authoryear");
+    }
+
+    #[test]
+    fn bib_defs_duplicate_detected() {
+        let (ordered, dups) = extract_bib_defs("[^a]: Smith 2000.\n[^b]: Jones 2001.\n");
+        assert_eq!(ordered.len(), 2);
+        assert!(dups.is_empty());
+        let (ordered, dups) = extract_bib_defs("[^a]: Smith 2000.\n[^a]: Smith 2000.\n");
+        assert_eq!(ordered.len(), 2);
+        assert_eq!(dups, vec!["a".to_string()]);
+    }
+
+    #[test]
+    fn h1_form_accepts_author_rejects_missing() {
+        let mut ok = Vec::new();
+        check_h1_form("x.md", "# 题 Title (A. Author)\n", &mut ok, None);
+        assert!(ok.is_empty(), "{ok:?}");
+        let mut bad = Vec::new();
+        check_h1_form("x.md", "# 题 Title\n", &mut bad, None);
+        assert_eq!(bad.len(), 1);
+        assert_eq!(bad[0].rule, "h1-form");
+    }
+
+    #[test]
+    fn counts_aligned_ok_mismatch_rejected() {
+        let zh3 = "# 题\n\n## 1. 节\n\n## 2. 节\n\n## 3. 节\n";
+        // en_text 是 HTML 源（RE_EN_H23 匹配 <h2>/<h3>），与 Python 版同源。
+        let en3 = "<html><h2>1</h2><h2>2</h2><h2>3</h2></html>";
+        let mut ok = Vec::new();
+        check_counts("x.md", zh3, Some(en3), None, &mut ok);
+        assert!(ok.is_empty(), "{ok:?}");
+        let zh2 = "# 题\n\n## 1. 节\n\n## 2. 节\n";
+        let en8 = "<html><h2>1</h2><h2>2</h2><h2>3</h2><h2>4</h2><h2>5</h2><h2>6</h2><h2>7</h2><h2>8</h2></html>";
+        let mut bad = Vec::new();
+        check_counts("x.md", zh2, Some(en8), None, &mut bad);
+        assert!(bad.iter().any(|i| i.rule == "count-vs-source"), "{bad:?}");
+    }
 }

@@ -876,4 +876,50 @@ mod tests {
     fn fs_cleanup(root: &std::path::Path) {
         let _ = std::fs::remove_dir_all(root);
     }
+
+    // 073-A3.1：对齐 `test_check_terms.py` 的登记册自洽规则（函数级）。
+
+    fn row(term: &str, orig: &str, trans: &str, date: &str, line: usize) -> Row {
+        Row {
+            term: term.to_string(),
+            orig: Some(orig.to_string()),
+            trans: trans.to_string(),
+            first: "a/alpha.md".to_string(),
+            basis: "审定".to_string(),
+            date: date.to_string(),
+            line,
+        }
+    }
+
+    #[test]
+    fn deprecated_chain_broken_is_hard() {
+        let rows = vec![row("甲", "alpha", "甲（已废弃）", "2026-01-01", 3)];
+        let (errors, _) = check_registry_self(&rows);
+        assert!(errors.iter().any(|e| e.contains("废弃链断裂")), "{errors:?}");
+    }
+
+    #[test]
+    fn missing_date_is_warning_not_hard() {
+        let rows = vec![row("乙", "beta", "乙", "", 3)];
+        let (errors, warns) = check_registry_self(&rows);
+        assert!(errors.is_empty(), "{errors:?}");
+        assert!(warns.iter().any(|w| w.contains("缺裁定日期")), "{warns:?}");
+    }
+
+    #[test]
+    fn slug_in_translation_column_is_hard() {
+        let rows = vec![row("丙", "gamma", "丙；gamma", "2026-01-01", 3)];
+        let (errors, _) = check_registry_self(&rows);
+        assert!(errors.iter().any(|e| e.contains("slug")), "{errors:?}");
+    }
+
+    #[test]
+    fn duplicate_rows_are_hard() {
+        let rows = vec![
+            row("丁", "delta", "丁", "2026-01-01", 3),
+            row("丁", "delta", "丁", "2026-01-01", 4),
+        ];
+        let (errors, _) = check_registry_self(&rows);
+        assert!(errors.iter().any(|e| e.contains("重复行")), "{errors:?}");
+    }
 }
