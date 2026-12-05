@@ -34,8 +34,12 @@
 
 ## 4 C1 真实部署验证
 
-- 触发：`gh workflow run deploy.yml -R taophilosophy/taophilosophy.github.io`（默认 `sync_docs=true`，先拉 docs 最新指针再构建）。
-- 结果：见下（触发后回填运行号与结论）。
+- 首次触发：run `47538928334`（`gh workflow run deploy.yml`，默认 `sync_docs=true`）。build 的红项为“渲染残留扫描（G29；073-C1）”：全量 `public/` 6,323 页中 1,933 页有残留——`raw[^` 1,916 页／2,031 处、`literal**` 78 页／241 处、`md-link](` 31 页／150 处、`@@M` 0。deploy 被阻断。
+- 定性：不是接线错误，是门禁第一次照出长期存在的渲染链残留（`raw[^` 为主，ADR-0019 原注“待镜像脚注修复后纳入”）。
+- 用户裁定（2026-12-06）：**只拦 zh/ 产物**；en/ 镜像残留另报不改硬门。
+- 壳仓调整：`deploy.yml` 拆两步——`public/zh` 硬门；`public/en` 加 `continue-on-error: true` 仅报告。提交 `49067e7`。
+- 第二次触发：run `47552539878`。build 与 deploy 均 success；zh 硬门 1,938 页 **0 残留**；en 报告 2,446 页中 1,921 页（`literal**` 77／239、`md-link](` 30／125、`raw[^` 1,904／2,019），不阻断。
+- 结论：C1 接线与真实红/绿均已完成验证；zh 成品门当前绿，en 镜像残留转入后续渲染链修复任务。
 
 ## 5 遗留风险与不裁项
 
@@ -43,6 +47,7 @@
 - **measure 词表条目全库 0 命中**：M-6 跨纪元条目保留为判例登记，不伪造命中；若长期零命中，由后续复核决定删留。
 - **merge 不重写概念层/外部引用**：当前 `terms.tbx` 无 `relatedConcept` 字段，`baseline/term-concepts.md` 未引用实跑键；若未来概念层以键为引用，须另立任务处理。
 - **C1 部署时长**：`cargo run` 在壳仓 build job 冷编译约 5 分钟（壳仓 builder 是独立 crate，target 不共享）；deploy 超时 60 分钟，当前可接受，未加缓存。
+- **en 镜像残留待修**：最新构建 2,446 页中 1,921 页有残留（`raw[^` 1,904 页为主）。当前只报告不阻断；修复渲染链后把 en 步骤改回硬门，须另立任务（不在 C 组范围）。
 - **withdraw 不校验“未用”**：命令只执行置 deprecated，是否“未用”由调用方依据 `first_seen` 核销清单人工判定，`--reason` 必填；不代替内容裁定。
 
 ## 6 验收结论

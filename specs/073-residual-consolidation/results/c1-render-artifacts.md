@@ -51,7 +51,15 @@ sep --root <repo> check render-artifacts --dir <tmp>/dist --json
 | `rules/05` 有登记 | site.md（2896b90ae）＋tools.md（61f5dbd95）均已入库 |
 | 不恢复已删工作流 | 未新增／未恢复 `render-artifact-audit.yml` |
 
-## 5 留项与风险
+## 5 复核与真实部署（2026-12-05／06）
+
+- 首次真实触发 run `47538928334`：全量 `public/` 6,323 页中 1,933 页有残留（`raw[^` 1,916 页／2,031 处、`literal**` 78／241、`md-link](` 31／150），build 红、deploy 阻断。定性为既有渲染链残留，非接线错误。
+- 用户裁定（2026-12-06）：只拦 zh/ 产物；en/ 镜像残留另报不改硬门。
+- 壳仓调整（`49067e7`）：`public/zh` 硬门；`public/en` 加 `continue-on-error: true` 仅报告。
+- 第二次触发 run `47552539878`：build／deploy 均 success；zh 1,938 页 **0 残留**；en 2,446 页中 1,921 页报告（`literal**` 77／239、`md-link](` 30／125、`raw[^` 1,904／2,019），不阻断。
+
+## 6 留项与风险
 
 - 壳仓改动须单独提交并推送；推送后下一次构建才会实际执行该步。若壳仓 CI 的 cargo 冷编译时间不可接受，可改 `cargo run --locked`（debug，当前选择）或预算内加缓存，不在本卡先行优化。
 - 该步依赖 `docs` 子模块已包含 `sep check render-artifacts`；该命令在 2026-12-05 前已存在，历史子模块指针也可用。
+- en 镜像残留（1,921 页，`raw[^` 为主）待渲染链修复；修复后把 en 步骤改回硬门，另立任务。
