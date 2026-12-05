@@ -83,7 +83,7 @@
 2. `zh/` 引用基座改为 `../../en/assets/<slug>/`；`en/` 保持 `../assets/<slug>/`。
 3. `en/assets` 是 `html` 包内图片的字节副本：禁改写、禁行尾规范化；对账门禁硬校验同名同字节。
 4. 删除 10 个消亡词条残件；21 个回退/闲置资产保留并登记分类依据。
-5. 门禁：`check_images.py` 增镜像资产对账（集合封闭＋字节一致＋中文基座）；`check_tables_images.py` 的 `img-base` 改认 `../../en/assets/`。
+5. 门禁：`check_images.py` 增镜像资产对账（集合封闭＋字节一致＋中文基座）；`check_tables_images.py` 的 `img-base` 改认 `../../en/assets/`；`sep-core/src/checks/images.rs` 同口径同步（`sep check` 是 CI 矩阵执行者），并入既有 `images` 门禁 key，清单不变。
 6. `rules/01` 删根 `assets/` 条目与白名单描述，图片节改写为两套制；`layout.json` 删 `assets` 条目；`REUSE.toml` 删 `assets/**`。
 
 ## 3 执行步骤
@@ -130,4 +130,5 @@
 - `rules/adr/0115-图片两套制.md`
 - 11 个 zh 文件引用改写 diff（75 条）
 - 删除清单：根 `assets/` 156 件；`en/assets` 10 件
+- `tools/check_images.py`、`tools/check_tables_images.py`、`sep-core/src/checks/images.rs` 同步
 - 门禁输出与三件试金石记录（`execution-log.md`）

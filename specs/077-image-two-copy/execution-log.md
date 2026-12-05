@@ -61,6 +61,12 @@ builder 静态验证：`zh/...` 的 `../../en/assets/<slug>/x` 在 `resolve_targ
 
 （`管线单元测试` 981 项 OK、skipped 2；本轮新增／改写 4 个用例：镜像 orphan／mismatch、中文基座、旧基座拒绝。）
 
+### Rust 侧同步（收工前补）
+
+- `sep-core/src/checks/images.rs` 同步两套制：镜像对账（`asset_orphan`／`asset_mismatch`／`html_only`）、中文基座校验、报告与 gate；`sha2` 为既有依赖，未新增依赖。
+- 验证：`cargo build --locked` 通过；`cargo test --locked` 全过（含 4 项 golden）；`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 通过；`cargo deny check` 为 advisories／bans／licenses／sources 全 ok。
+- `sep check images --gate` 输出与 Python 一致：md 3132、可解析 75、悬空 0、镜像缺失／不一致／html 未镜像 0、中文基座 0。
+
 ### 待办
 
 - T007 提交推送（提交后核对 `git log origin/main..main` 为空）。

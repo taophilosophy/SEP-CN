@@ -1,12 +1,14 @@
-//! 图片引用检查（自 `tools/check_images.py` 迁移，rules/01 图片三条硬性要求）。
+//! 图片引用检查（自 `tools/check_images.py` 迁移，rules/01 图片条款、ADR-0115 两套制）。
 //!
-//! 悬空引用、大小写不符、未本地化外链、站点绝对路径、未引用资产。
-//! `--gate`：悬空／大小写／外链任一 >0 退出 1；未引用资产只告警。
+//! 悬空引用、大小写不符、未本地化外链、站点绝对路径、镜像资产对账、中文引用基座。
+//! `--gate`：悬空／大小写／外链／镜像缺失／镜像不一致／中文基座任一 >0 退出 1；
+//! `html` 有而 `en` 无的单列报告，不硬拦。
 
 use crate::{EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::json;
-use std::collections::BTreeSet;
+use sha2::{Digest, Sha256};
+use std::collections::{BTreeMap, BTreeSet};
 use std::path::{Component, Path, PathBuf};
 use std::sync::LazyLock;
 
@@ -32,6 +34,8 @@ const SKIP_DIRS: [&str; 11] = [
     "html",
 ];
 const IMG_EXT: [&str; 7] = [".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".bmp"];
+/// 中文图片引用的唯一基座（ADR-0115：根 assets 已注销，en/assets 是唯一派生库）。
+const ZH_IMG_BASE: &str = "../../en/assets/";
 
 fn walk_md(dir: &Path, out: &mut Vec<PathBuf>) {
     let Ok(rd) = std::fs::read_dir(dir) else {
@@ -49,6 +53,25 @@ fn walk_md(dir: &Path, out: &mut Vec<PathBuf>) {
                 walk_md(&p, out);
             }
         } else if p.extension().is_some_and(|x| x == "md") {
+            out.push(p);
+        }
+    }
+}
+
+fn is_img(p: &Path) -> bool {
+    let name = p.file_name().unwrap_or_default().to_string_lossy().to_lowercase();
+    IMG_EXT.iter().any(|ext| name.ends_with(ext))
+}
+
+fn walk_images(dir: &Path, out: &mut Vec<PathBuf>) {
+    let Ok(rd) = std::fs::read_dir(dir) else {
+        return;
+    };
+    for e in rd.filter_map(|e| e.ok()) {
+        let p = e.path();
+        if p.is_dir() {
+            walk_images(&p, out);
+        } else if is_img(&p) {
             out.push(p);
         }
     }
@@ -132,6 +155,75 @@ fn rel(root: &Path, p: &Path) -> String {
     p.strip_prefix(root).unwrap_or(p).to_string_lossy().replace('\\', "/")
 }
 
+fn sha256(path: &Path) -> Option<String> {
+    use std::io::Read;
+    let mut f = std::fs::File::open(path).ok()?;
+    let mut h = Sha256::new();
+    let mut buf = vec![0u8; 1 << 20];
+    loop {
+        let n = f.read(&mut buf).ok()?;
+        if n == 0 {
+            break;
+        }
+        h.update(&buf[..n]);
+    }
+    Some(format!("{:x}", h.finalize()))
+}
+
+#[derive(Default)]
+struct Mirror {
+    orphan: Vec<(String, String)>,
+    mismatch: Vec<(String, String)>,
+    html_only: Vec<(String, String)>,
+    skipped: bool,
+}
+
+/// en/assets 与 html 包内图片对账（ADR-0115）。
+fn mirror_assets(root: &Path) -> Mirror {
+    let en_root = root.join("en").join("assets");
+    let html_root = root.join("html");
+    if !en_root.is_dir() || !html_root.is_dir() {
+        return Mirror {
+            skipped: true,
+            ..Mirror::default()
+        };
+    }
+    let mut en_list = Vec::new();
+    walk_images(&en_root, &mut en_list);
+    let mut en_files: BTreeMap<String, PathBuf> = BTreeMap::new();
+    for p in &en_list {
+        en_files.insert(rel(&en_root, p), p.clone());
+    }
+    let mut m = Mirror::default();
+    for (r, full) in &en_files {
+        let html_full = html_root.join(r);
+        if !html_full.is_file() {
+            m.orphan.push((r.clone(), "html 无对应".into()));
+            continue;
+        }
+        let (a, b) = (std::fs::metadata(full).map(|x| x.len()), std::fs::metadata(&html_full).map(|x| x.len()));
+        match (a, b) {
+            (Ok(x), Ok(y)) if x != y => m.mismatch.push((r.clone(), format!("大小 {x}≠{y}"))),
+            _ => {
+                if sha256(full) != sha256(&html_full) {
+                    m.mismatch.push((r.clone(), "sha256 不一致".into()));
+                }
+            }
+        }
+    }
+    let mut html_list = Vec::new();
+    walk_images(&html_root, &mut html_list);
+    for p in &html_list {
+        let r = rel(&html_root, p);
+        let cand = r.strip_prefix("assets/").unwrap_or(&r).to_string();
+        if !en_files.contains_key(&cand) {
+            m.html_only.push((r, cand));
+        }
+    }
+    m.html_only.sort();
+    m
+}
+
 struct Report {
     md_files: usize,
     readable: usize,
@@ -139,7 +231,8 @@ struct Report {
     case: Vec<(String, String, String)>,
     remote: Vec<(String, String)>,
     absolute: Vec<(String, String)>,
-    orphans: Vec<String>,
+    zh_base_bad: Vec<(String, String)>,
+    mirror: Mirror,
 }
 
 fn scan(root: &Path) -> Report {
@@ -149,8 +242,8 @@ fn scan(root: &Path) -> Report {
     let mut case = Vec::new();
     let mut remote = Vec::new();
     let mut absolute = Vec::new();
+    let mut zh_base_bad = Vec::new();
     let mut readable = 0usize;
-    let mut referenced: BTreeSet<PathBuf> = BTreeSet::new();
     for path in &md_files {
         let Ok(text) = std::fs::read_to_string(path) else {
             continue;
@@ -161,6 +254,12 @@ fn scan(root: &Path) -> Report {
         for (r, kind) in iter_refs(text) {
             if !seen.insert(r.clone()) {
                 continue;
+            }
+            if rel_md.starts_with("zh/")
+                && !(REMOTE.is_match(&r) || r.starts_with('#') || ABS_PATH.is_match(&r))
+                && !r.starts_with(ZH_IMG_BASE)
+            {
+                zh_base_bad.push((rel_md.clone(), r.clone()));
             }
             if kind == "link" {
                 if REMOTE.is_match(&r) || r.starts_with('#') || ABS_PATH.is_match(&r) {
@@ -177,7 +276,6 @@ fn scan(root: &Path) -> Report {
             let target = norm(&path.parent().unwrap_or(root).join(clean));
             if exact_exists(&target) {
                 readable += 1;
-                referenced.insert(norm(&target));
                 continue;
             }
             let rel_target = rel(root, &target);
@@ -191,9 +289,8 @@ fn scan(root: &Path) -> Report {
             }
         }
     }
-    let mut orphans = Vec::new();
-    collect_assets(&root.join("assets"), &referenced, root, &mut orphans);
-    orphans.sort();
+    zh_base_bad.sort();
+    zh_base_bad.dedup();
     Report {
         md_files: md_files.len(),
         readable,
@@ -201,42 +298,30 @@ fn scan(root: &Path) -> Report {
         case,
         remote,
         absolute,
-        orphans,
-    }
-}
-
-fn collect_assets(dir: &Path, referenced: &BTreeSet<PathBuf>, root: &Path, out: &mut Vec<String>) {
-    let Ok(rd) = std::fs::read_dir(dir) else {
-        return;
-    };
-    for e in rd.filter_map(|e| e.ok()) {
-        let p = e.path();
-        if p.is_dir() {
-            collect_assets(&p, referenced, root, out);
-            continue;
-        }
-        let name = p.file_name().unwrap_or_default().to_string_lossy().to_lowercase();
-        if !IMG_EXT.iter().any(|ext| name.ends_with(ext)) {
-            continue;
-        }
-        if !referenced.contains(&norm(&p)) {
-            out.push(rel(root, &p));
-        }
+        zh_base_bad,
+        mirror: mirror_assets(root),
     }
 }
 
 fn render(res: &Report) -> String {
     let mut out = vec!["# 图片检查报告".to_string(), String::new()];
     out.push(format!(
-        "扫描 md {} 个；可解析本地引用 {} 条；悬空 {}、大小写不符 {}、外部地址 {}、站点绝对路径 {}、未引用资产 {}。",
+        "扫描 md {} 个；可解析本地引用 {} 条；悬空 {}、大小写不符 {}、外部地址 {}、站点绝对路径 {}；镜像资产：en 无 html 对应 {}、字节不一致 {}、html 未镜像 {}（报告）；中文基座违规 {}。",
         res.md_files,
         res.readable,
         res.dangling.len(),
         res.case.len(),
         res.remote.len(),
         res.absolute.len(),
-        res.orphans.len()
+        res.mirror.orphan.len(),
+        res.mirror.mismatch.len(),
+        res.mirror.html_only.len(),
+        res.zh_base_bad.len()
     ));
+    if res.mirror.skipped {
+        out.push(String::new());
+        out.push("镜像资产对账已跳过（en/assets 或 html 目录缺位，稀疏检出）。".into());
+    }
     if !res.dangling.is_empty() {
         out.push(String::new());
         out.push("## 悬空引用（引用的图片文件不存在）".into());
@@ -265,11 +350,32 @@ fn render(res: &Report) -> String {
             out.push(format!("| {a} | `{b}` |"));
         }
     }
-    if !res.orphans.is_empty() {
+    if !res.zh_base_bad.is_empty() {
         out.push(String::new());
-        out.push("## 未引用资产（`assets/` 下无任何引用的图片）".into());
-        for p in &res.orphans {
-            out.push(format!("* `{p}`"));
+        out.push("## 中文图片引用基座违规（应为 `../../en/assets/`，ADR-0115）".into());
+        for (a, b) in &res.zh_base_bad {
+            out.push(format!("| {a} | `{b}` |"));
+        }
+    }
+    if !res.mirror.orphan.is_empty() {
+        out.push(String::new());
+        out.push("## 镜像资产缺失 html 对应（`en/assets` 有、`html` 无）".into());
+        for (a, b) in &res.mirror.orphan {
+            out.push(format!("| `{a}` | {b} |"));
+        }
+    }
+    if !res.mirror.mismatch.is_empty() {
+        out.push(String::new());
+        out.push("## 镜像资产字节不一致（同名文件 sha256 不同）".into());
+        for (a, b) in &res.mirror.mismatch {
+            out.push(format!("| `{a}` | {b} |"));
+        }
+    }
+    if !res.mirror.html_only.is_empty() {
+        out.push(String::new());
+        out.push("## html 包内资产未镜像（报告，不硬拦）".into());
+        for (a, b) in &res.mirror.html_only {
+            out.push(format!("| `{a}` | `{b}` |"));
         }
     }
     out.join("\n").trim_end().to_string() + "\n"
@@ -277,9 +383,19 @@ fn render(res: &Report) -> String {
 
 pub fn run(root: &Path, gate: bool, out: Option<&str>) -> Envelope {
     let res = scan(root);
-    let hard = !res.dangling.is_empty() || !res.case.is_empty() || !res.remote.is_empty();
-    let hard_n = res.dangling.len() + res.case.len() + res.remote.len();
-    let total = hard_n + res.absolute.len() + res.orphans.len();
+    let hard = !res.dangling.is_empty()
+        || !res.case.is_empty()
+        || !res.remote.is_empty()
+        || !res.mirror.orphan.is_empty()
+        || !res.mirror.mismatch.is_empty()
+        || !res.zh_base_bad.is_empty();
+    let hard_n = res.dangling.len()
+        + res.case.len()
+        + res.remote.len()
+        + res.mirror.orphan.len()
+        + res.mirror.mismatch.len()
+        + res.zh_base_bad.len();
+    let total = hard_n + res.absolute.len() + res.mirror.html_only.len();
     let out_path = out
         .map(|x| root.join(x))
         .unwrap_or_else(|| root.join("state").join("image-report.md"));
@@ -300,7 +416,11 @@ pub fn run(root: &Path, gate: bool, out: Option<&str>) -> Envelope {
         "case": res.case,
         "remote": res.remote,
         "absolute": res.absolute,
-        "orphans": res.orphans,
+        "zh_base_bad": res.zh_base_bad,
+        "asset_orphan": res.mirror.orphan,
+        "asset_mismatch": res.mirror.mismatch,
+        "html_only": res.mirror.html_only,
+        "mirror_skipped": res.mirror.skipped,
         "report": out_path.to_string_lossy(),
         "report_written": written,
     }))
