@@ -206,3 +206,5 @@ specs/008-terminology-campaign/results/harvest-cache/
 *.rlib
 *.rmeta
 *.dSYM/
+/specs/072-zola-site/results
+/specs/072-zola-site
