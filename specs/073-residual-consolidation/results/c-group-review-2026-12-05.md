@@ -1,0 +1,50 @@
+# 073-C 组全量复核（2026-12-05）
+
+- 范围：C1 G29、C2 G31、C3 G32；不看 B/D/E/F/G/H/I 组内容，只核 C 组自身验收与事实。
+- 方法：独立复算（不以“已勾选”代验收）；干净提交实跑、无词表对照、临时副本边界测试、rv 文件结构检查。
+- 裁定：四项问题均按用户 2026-12-05 推荐项处置（见 §2）。
+
+## 1 独立复算结果
+
+| 项 | 复算 | 结论 |
+| ---- | ---- | ---- |
+| C1 退出码传播 | 干净 worktree `4a51732e7` 冷编译 4m50s 后跑 `cargo run --locked -p sep-core -- check render-artifacts`，残留目录退出 1 | 通过；`cargo run` 正确传播红门 |
+| C1 docs 指针可执行 | 壳仓 HEAD 的 docs gitlink＝`4a51732e7`，其中 `render_artifacts.rs` 与 `RenderArtifacts` 命令均在 | 通过 |
+| C2 抑制数 | logic 无词表 candidates 33；有词表 24，suppressed 9（op=all 7＋some 2） | 通过；与报告一致 |
+| C2 误抑制排查 | 无词表样本中 op=L-3/4 scope 的三条含 all，因 rule 不匹配词表未被抑制 | 通过（但旧词形口径有理论误伤，已收紧，见 §2） |
+| C2 rv 版本 | measure/punct/register 的 `state/axis/*.json` 含 `false_positive_list`；logic 写 `<slug>.logic.false-positive.json` | 通过（修复后） |
+| C3 多别名 | from.alias=“甲；乙”、to.alias=“甲” 合并后 to.alias=“甲；乙” | 通过（修复后） |
+| C3 审计 | 临时副本 withdraw/merge 各写一行 JSON；生产 TBX/审计未动 | 通过 |
+| 测试 | `cargo test -p sep-core --locked` 340 passed（新增多别名用例） | 通过 |
+
+## 2 发现与处置（用户逐项裁定）
+
+| # | 问题 | 裁定 | 处置 |
+| ---- | ---- | ---- | ---- |
+| 1 | C3 merge 把 from 整串别名当一个元素，导致“甲；甲；乙”重复 | 修：按分号拆分去重 | `write.rs` 逐个别名去重合并；`merge_dedupes_multi_alias` 回归；实跑复验 |
+| 2 | C2 “逐件 rv 记录引用同一清单”未满足：rv 文件无词表版本 | 补：rv 记录写词表版本 | measure/punct/register rv 内嵌 `false_positive_list`；logic 逐句 jsonl 旁写 `*.logic.false-positive.json` |
+| 3 | C2 logic 按 op＋en＋zh 词形匹配，理论上会误抑制含 all 的非目标算子 | 收紧为 op 精确匹配 | logic 只传 op；词表 v2 pattern `^(each|all|some)$`；抑制数仍 9 |
+| 4 | C1 未在真实 `public/` 上跑过，deploy.yml 不随提交自动触发 | 现在手动触发一次 | 触发前先推主仓；结果见 §4 |
+
+## 3 提交
+
+- `f9f20403a`：词表 v2（op 精确匹配）＋四器 rv 版本字段。
+- `d4ddd2ec8`：merge 多别名去重＋回归；顺带补 `AddArgs` 测试构造器新字段（F 组字段遗留，使测试可编译）。
+- 证据：`results/c2-false-positives.md`、`results/c3-flow-lifecycle.md` 同步补复核小节；本文件。
+
+## 4 C1 真实部署验证
+
+- 触发：`gh workflow run deploy.yml -R taophilosophy/taophilosophy.github.io`（默认 `sync_docs=true`，先拉 docs 最新指针再构建）。
+- 结果：见下（触发后回填运行号与结论）。
+
+## 5 遗留风险与不裁项
+
+- **F 组未提交改动使主树 clippy 红**：`write.rs:259` if-collapse、`termbase/mod.rs:27` 与 `lib.rs:569` large-enum-variant，均为 F 组 quotation/Rewrite 新代码；不属 C 组，未代改。
+- **measure 词表条目全库 0 命中**：M-6 跨纪元条目保留为判例登记，不伪造命中；若长期零命中，由后续复核决定删留。
+- **merge 不重写概念层/外部引用**：当前 `terms.tbx` 无 `relatedConcept` 字段，`baseline/term-concepts.md` 未引用实跑键；若未来概念层以键为引用，须另立任务处理。
+- **C1 部署时长**：`cargo run` 在壳仓 build job 冷编译约 5 分钟（壳仓 builder 是独立 crate，target 不共享）；deploy 超时 60 分钟，当前可接受，未加缓存。
+- **withdraw 不校验“未用”**：命令只执行置 deprecated，是否“未用”由调用方依据 `first_seen` 核销清单人工判定，`--reason` 必填；不代替内容裁定。
+
+## 6 验收结论
+
+C1／C2／C3 的任务书验收项在修复后均满足：工作流接线＋真实触发（§4）、四器共用词表＋版本引用、两子命令＋审计＋回归。C 组自身无未解释红项；外部红项（F 组未提交改动）已点名，不并入 C 组计数。

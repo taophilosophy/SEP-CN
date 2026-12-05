@@ -66,7 +66,17 @@ sep --root <tmp> termbase merge --from "Ajari" --to "AI art" --date 2026-12-05 -
 | 测试绿 | 定向 15／15、全量 339／339 |
 | T036 迁移不丢失 | 实现位于 Rust `sep termbase` 等价层；不新增 Python；旧 rowspec 语义未变 |
 
-## 5 留项
+## 5 复核修复（2026-12-05）
+
+用户裁定“按分号拆分去重”，已落地：`merge` 把 from 的 `alias` 按 `；` 拆成单个别名，逐个与 to 的现有别名（同样按 `；` 拆分）比较，只追加缺失项；审计 `aliasAdded` 与返回 `alias_added` 改为实际新增的数组。
+
+- 回归：`merge_dedupes_multi_alias`（from.alias=“甲；乙”、to.alias=“甲” → “甲；乙”）。
+- 实跑：临时副本同一场景合并后 `to.alias=甲；乙`，不再重复。
+- 全量测试：`cargo test -p sep-core --locked` 340 passed。
+
+复核报告：`results/c-group-review-2026-12-05.md`。
+
+## 6 留项
 
 - 本卡只提供工具，不代替 D2／D3／D6 的并键与别名裁定；生产库的撤回／并键须逐条有内容裁定与证据。
 - `withdraw` 目前逐键操作；批量核销清单可由调用方循环或后续扩 `--keys-file`，本卡不预造需求。
