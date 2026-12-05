@@ -330,13 +330,10 @@ pub fn run(
             let before = cand.len();
             cand.retain(|c| {
                 let rule = c.get("rule").and_then(Value::as_str).unwrap_or("");
-                let hay = format!(
-                    "{} {} {}",
-                    c.get("op").and_then(Value::as_str).unwrap_or(""),
-                    c.get("en").and_then(Value::as_str).unwrap_or(""),
-                    c.get("zh").and_then(Value::as_str).unwrap_or("")
-                );
-                !fp_list.suppress("logic", rule, &hay, "")
+                // 词表按算子字段精确匹配（each／all／some），不再扫 en／zh 文本，
+                // 避免 op=no／must 等候选因句中出现 all 被误抑制。
+                let op = c.get("op").and_then(Value::as_str).unwrap_or("");
+                !fp_list.suppress("logic", rule, op, "")
             });
             let suppressed = before - cand.len();
             (slug, rows, cand, rel, suppressed)
@@ -355,6 +352,15 @@ pub fn run(
                 for r in &rows {
                     let _ = writeln!(f, "{}", serde_json::to_string(r).unwrap_or_default());
                 }
+            }
+            // rv 旁文件：逐句 jsonl 不适合嵌 meta，版本另存同目录，供 rv 记录引用同一清单。
+            let fp = json!({
+                "schema": "false-positive-ref/v1",
+                "slug": slug,
+                "logic": fp_list.summary(suppressed),
+            });
+            if let Ok(text) = serde_json::to_string_pretty(&fp) {
+                let _ = fs::write(dir.join(format!("{slug}.logic.false-positive.json")), text + "\n");
             }
         }
         if gate_flag {

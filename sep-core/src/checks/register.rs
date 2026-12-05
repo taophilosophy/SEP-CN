@@ -272,6 +272,7 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
             let suppressed = before - issues.len();
             let mut data =
                 json!({"schema": "register-report/v1", "slug": slug, "sections": sections, "issues": issues});
+            data["false_positive_list"] = fp_list.summary(suppressed);
             if init {
                 merge(root, &slug, &mut data);
                 let dir = root.join("state").join("axis");

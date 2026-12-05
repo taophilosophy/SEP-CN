@@ -446,12 +446,15 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
             let line_text = it.line.checked_sub(1).and_then(|i| lines.get(i)).copied().unwrap_or("");
             !fp_list.suppress("punct", it.rule, &it.detail, line_text)
         });
-        fp_suppressed += before - data.issues.len();
+        let suppressed_here = before - data.issues.len();
+        fp_suppressed += suppressed_here;
         if init {
             merge(root, &mut data);
             let dir = root.join("state").join("axis");
             let _ = fs::create_dir_all(&dir);
-            if let Ok(text) = serde_json::to_string_pretty(&data) {
+            let mut payload = serde_json::to_value(&data).unwrap_or(json!({}));
+            payload["false_positive_list"] = fp_list.summary(suppressed_here);
+            if let Ok(text) = serde_json::to_string_pretty(&payload) {
                 let _ = fs::write(report_path(root, &slug), text + "\n");
             }
         }

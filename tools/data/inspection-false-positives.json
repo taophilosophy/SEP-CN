@@ -1,6 +1,6 @@
 {
   "schema": "inspection-false-positives/v1",
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-05",
   "note": "四器（logic／register／measure／punct）共用。变更须改 version 与 updated，并在条目上留 date／reason；不得只写“已知误报”散记。",
   "entries": [
@@ -8,8 +8,8 @@
       "detector": "logic",
       "rule": "L-3/4/5/6",
       "scope": "detail",
-      "pattern": "\\b(each|all|some)\\b",
-      "reason": "each／all／some 作普通英文限定词而非逻辑算子（064 G31；t186-review §G2 的 28／30 误报）",
+      "pattern": "^(each|all|some)$",
+      "reason": "each／all／some 作普通英文限定词而非逻辑算子（064 G31；t186-review §G2 的 28／30 误报）；按 op 字段精确匹配，不扫 en／zh 文本",
       "date": "2026-12-05"
     },
     {
