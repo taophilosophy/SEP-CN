@@ -122,6 +122,17 @@
 - 处置：不改写历史（多人已基于其提交继续工作）；H 组 13 件以 `61f5dbd95` 中的路径与内容为准，已与工作树逐件核对一致。本记录供 Z 组复核。
 - 教训：并行共树时 `git add` 与 `git commit` 非原子（共享 index），应改用 `git commit --only -- <paths>` 直接按工作树路径提交。
 
+## 2026-12-05 — 073-C 组完成（C1／C2／C3）
+
+用户指令：负责 C 组全部。本轮完成三项，证据见各 results 文件。
+
+1. **C1 G29**：壳仓 `deploy.yml` build job 在 `bun run build`／`bun run check` 之后加 `cargo run --locked -p sep-core -- check render-artifacts --dir "$GITHUB_WORKSPACE/public"`；本地干净 dist 退出 0、含残留 dist 退出 1（literal**／md-link](／raw[^ 三类）。`rules/05/site.md` 登记命令与硬门语义；`rules/05/tools.md` 标注已迁；不恢复 `render-artifact-audit.yml`。壳仓提交 `ef22061`。
+2. **C2 G31**：`tools/data/inspection-false-positives.json` v1（4 条：logic each／all／some、register 是＋以、measure M-6 跨纪元、punct P-13 页码）；`checks/false_positives.rs` 共用加载与匹配，四器 run 过滤并在报告 `false_positive_list` 带 version／updated／suppressed／errors。真实数据：habermas logic 9／register 6；全库 punct 4／measure 0；缺表反例 version 0、不抑制且 errors 显式。
+3. **C3 G32**：`sep termbase withdraw`（置 deprecated、保留行）与 `merge`（删 from 行、旧 id 入 to 的 formerId、from 键入别名）＋`baseline/termbase/audit.jsonl` 逐行 JSON；缺键全拒、from==to 拒、reason／date 必填、dry-run 不写。临时副本实跑：entries 9244→9243、formerId 与审计两行核对通过。
+4. **验证**：`cargo test -p sep-core --locked` 339 passed；定向 termbase::write 15、false_positives 3；`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 绿；`cargo fmt` 对本次文件已格式化（`all.rs` 为既有 rustfmt 版本漂移，未改）。
+5. **提交**：主仓 C 组路径与三份证据此前被 H 组提交 `2896b90ae` 以共享 index 吞入（见上一条竞态记录），内容已逐件核对；tasks 勾选 `c81c937b4`；壳仓 `ef22061`。
+6. **未做**：生产 TBX 的撤回／并键（须 D／Z 组内容裁定）；A3.4 未完成不影响壳仓接线；C1 的真实 `public/` 扫描等下一次壳仓构建执行。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
