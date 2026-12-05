@@ -41,7 +41,7 @@ sep termbase merge --kind terms --from "<旧键>" --to "<存续键>" --date 2026
 
 ## 4 判例表
 
-`rules/03-terminology.md` 新增“撞形判例表（073-D3，2026-12-05）”，27 行，含撞形、成员键、出口、规范句。区间以 `<!-- d3-collision-cases:start/end -->` 标记，`bin/d3_rules_table.py` 幂等重生成。
+`rules/03-terminology.md` 新增“撞形判例表（073-D3）”四出口规则与稳定指针；27 行全表落 `results/d3-cases.md`（rules/03 受 300 行／30KB 规则文件硬限，ADR-0004）。指针区间以 `<!-- d3-collision-cases:start/end -->` 标记，`bin/d3_rules_table.py` 幂等重生成两处。
 
 ## 5 门禁与前后对照
 

@@ -21,6 +21,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 RES = os.path.join(ROOT, "specs", "073-residual-consolidation", "results")
 BIN = os.path.join(ROOT, "sep-core", "target", "debug", "sep.exe")
+CASES = os.path.join(RES, "d3-cases.md")
 RULES = os.path.join(ROOT, "rules", "03-terminology.md")
 START, END = "<!-- d3-collision-cases:start -->", "<!-- d3-collision-cases:end -->"
 
@@ -30,10 +31,9 @@ def read_tsv(name):
 
 
 def table_rows():
-    text = io.open(RULES, encoding="utf-8").read()
-    block = text.split(START, 1)[1].split(END, 1)[0]
+    text = io.open(CASES, encoding="utf-8").read()
     out = []
-    for ln in block.split("\n"):
+    for ln in text.split("\n"):
         if not ln.startswith("| ") or "---" in ln or "| # |" in ln:
             continue
         cells = [c.strip() for c in ln.strip().strip("|").split("|")]
