@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """check_images 单测：悬空、大小写、外链口径、代码块豁免、镜像缺位跳过、镜像资产对账、中文基座。"""
 
+import hashlib
 import io
 import os
 import sys
@@ -106,6 +107,15 @@ class ScanTest(unittest.TestCase):
         self.write("html/x/p.png", "x")
         res = self.scan()
         self.assertEqual([r for _, r in res["zh_base_bad"]], ["../../assets/x/p.png"])
+
+    def test_sha256_rejects_outside_root(self):
+        """S8707：sha256 只接受 root 内路径，越界即拒绝（fail closed）。"""
+        self.write("a.png", "x")
+        inside = os.path.join(self.root, "a.png")
+        self.assertEqual(check_images.sha256(inside, self.root), hashlib.sha256(b"x").hexdigest())
+        outside = os.path.join(os.path.dirname(self.root), "outside.png")
+        with self.assertRaises(ValueError):
+            check_images.sha256(outside, self.root)
 
     def test_image_as_link_target_resolves(self):
         """图片作链接目标（放大图）仍按引用解析，不报悬空。"""

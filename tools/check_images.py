@@ -27,6 +27,7 @@ import hashlib
 import os
 import re
 import sys
+from pathlib import Path
 
 # 就地重配置编码：不替换 sys.stdout 对象，避免被 unittest 等宿主导入时缓冲区已关闭
 try:
@@ -65,9 +66,16 @@ IMG_EXT = (".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".bmp")
 ZH_IMG_BASE = "../../en/assets/"
 
 
-def sha256(path):
+def sha256(path, root):
+    """文件摘要；路径先 resolve 并钳制在 root 内，越界即拒绝（S8707 fail closed）。"""
+    target = Path(path).resolve()
+    base = Path(root).resolve()
+    try:
+        target.relative_to(base)
+    except ValueError:
+        raise ValueError("路径越出仓库根：%s" % path)
     h = hashlib.sha256()
-    with open(path, "rb") as f:
+    with open(target, "rb") as f:
         for chunk in iter(lambda: f.read(1 << 20), b""):
             h.update(chunk)
     return h.hexdigest()
@@ -102,7 +110,7 @@ def mirror_assets(root):
         a, b = os.path.getsize(full), os.path.getsize(html_full)
         if a != b:
             mismatch.append((rel, "大小 %d≠%d" % (a, b)))
-        elif sha256(full) != sha256(html_full):
+        elif sha256(full, root) != sha256(html_full, root):
             mismatch.append((rel, "sha256 不一致"))
     html_only = []
     for dirpath, _dirnames, filenames in os.walk(html_root):

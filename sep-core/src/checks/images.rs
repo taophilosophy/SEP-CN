@@ -201,7 +201,10 @@ fn mirror_assets(root: &Path) -> Mirror {
             m.orphan.push((r.clone(), "html 无对应".into()));
             continue;
         }
-        let (a, b) = (std::fs::metadata(full).map(|x| x.len()), std::fs::metadata(&html_full).map(|x| x.len()));
+        let (a, b) = (
+            std::fs::metadata(full).map(|x| x.len()),
+            std::fs::metadata(&html_full).map(|x| x.len()),
+        );
         match (a, b) {
             (Ok(x), Ok(y)) if x != y => m.mismatch.push((r.clone(), format!("大小 {x}≠{y}"))),
             _ => {
