@@ -56,7 +56,7 @@ def load_tables():
             if (
                 len(cells) < 2
                 or not cells[0]
-                or cells[0].casefold() in ("原文", "term")
+                or cells[0].casefold() in ("键", "原文", "term", "key")
                 or set(cells[0]) <= set(":-— ")
             ):
                 continue
@@ -73,9 +73,18 @@ def load_tables():
     return out
 
 
+def doc_letter_slug(doc):
+    """词条路径（zh/<letter>/<slug>.md 或旧式 <letter>/<slug>.md）→（letter, slug）。"""
+    parts = doc.split("/")
+    if len(parts) >= 3 and parts[0] == "zh":
+        return parts[1], parts[-1][:-3]
+    return parts[0], os.path.basename(doc)[:-3]
+
+
 def nonstub_docs():
+    """按 ADR-0009 的 zh/<letter>/<slug>.md 布局（不再扫旧根级目录）。"""
     docs = []
-    for p in sorted(glob.glob(os.path.join(ROOT, "[a-z1]", "*.md"))):
+    for p in sorted(glob.glob(os.path.join(ROOT, "zh", "[0-9a-z]", "*.md"))):
         body = [ln for ln in open(p, encoding="utf-8") if ln.strip()]
         if len(body) > 10:
             docs.append(os.path.relpath(p, ROOT).replace(os.sep, "/"))
@@ -83,8 +92,8 @@ def nonstub_docs():
 
 
 def load_en(doc):
-    slug = os.path.basename(doc)[:-3]
-    en_path = os.path.join(ROOT, "en", doc.split("/")[0], slug + ".md")
+    letter, slug = doc_letter_slug(doc)
+    en_path = os.path.join(ROOT, "en", letter, slug + ".md")
     if not os.path.exists(en_path):
         return ""
     text = open(en_path, encoding="utf-8", errors="replace").read()
@@ -149,8 +158,7 @@ def main(argv=None):
     rep.append("## ④ 匿名（译文使用而登记册未收录，freq≥2）")
     anon_total = 0
     for doc in sorted(docs):
-        slug = os.path.basename(doc)[:-3]
-        letter = doc.split("/")[0]
+        letter, slug = doc_letter_slug(doc)
         cache_p = os.path.join(CACHE, "%s.%s.json" % (letter, slug))
         if not os.path.exists(cache_p):
             continue
