@@ -7,6 +7,7 @@
 import { spawn } from 'node:child_process';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { tmpdir } from 'node:os';
 
 const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const CDP_HOST = '127.0.0.1'; // 只连本机调试端口，拒绝其他主机
@@ -26,7 +27,7 @@ const viewports = [
 ];
 
 mkdirSync(outDir, { recursive: true });
-const userDataDir = resolve(outDir, 'chrome-profile');
+const userDataDir = resolve(tmpdir(), 'sep-cdp-' + PORT);
 const chrome = spawn(CHROME, [
   '--headless=new',
   `--remote-debugging-port=${PORT}`,
