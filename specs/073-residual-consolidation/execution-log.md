@@ -155,6 +155,20 @@
 7. **门禁**：`check_all` 26 项红 2——ST5“marks 源文件零改写”（并行会话在 `specs/060` 等的未提交 T／q 改动）与管线单元测试（5 项 Rust parity，因 `sep-core` 未提交改动）；均非 E 组改动，E 组未触 TBX／池／sep-core。
 8. **写库排队**：E4 补列 68 条＋new_candidate 判定后登记、E5 池 layer／triage 写入，均须单线程持写锁；当前 TBX／池 SHA 未漂移。
 
+## 2026-12-05 — 073-B TBX 收口（B 组全部）
+
+用户指令：负责 B 组全部。完成 B1–B3、B4 文档／台账面与 B5 收口复核；B4 代码 7 项因主树 `sep-core` 并行在途不可编译另批。
+
+1. **B1／T028**：删 `tools/term_tbx.py`、`check_tbx_quality.py` 及两测试；`check_v2` 首项改 Rust `termbase tbx --check`（无二进制 fail-closed 退出 2）；`rules/03`、`rules/05/tools.md`、`rules/10` §10.6、`pyproject.toml` 同步；`git grep term_tbx` 仅剩 ADR／specs／`zh` 历史日志。证据 `results/b1-baseline-2026-12-05.md`；提交 `4a51732e7`。
+2. **B2／WP-04**：全库重盘 147 行清单（active 直接写入器仅 `term_flow.py`）；`term_flow` 实写拒绝（exit 3），仅留 `--dry-run`；读取器 7 类回归一致（check_terms／term-concepts／tables-images／term_audit）；stager 两表页表行 9,298／5,030 守恒；无新增 Python。证据 `069 results/m4/wp04.md`、`writers.tsv`。
+3. **B3／WP-05**：ADR-0117；三次 parity（提交态 persons `74994496`／工作树 `fa882171`，两态 `up_to_date`）；隔离 worktree 完成删 TBX→git 快照恢复、`git revert 4a51732e7` 恢复 Python 工具；`rust.yml` 增 termbase 作业、`check_all` OPTIONAL 增 parity 两档、`format.yml` 注释同步；红项演练 tampered exit 1／restored 0。证据 `069 results/m6`、`m7`。
+4. **B4／WP-07**：完成 T081–T086、T088、T092–T097、T100–T101、T105（14 完成＋2 不适用）；T091 schema 已出、RNG 对账缺工具（部分）；T098 待裁；T087／T089／T090／T099／T102／T103／T104 七项代码因主树 `sep-core` 在途未编译阻塞。证据 `069 results/m8/b4-report.md`、`results/standards/*`。
+5. **B5／T051–T053**：执行前四件齐；复跑 `check_all` 26 项红 3（判据登记表／`rules/03` 超 30 KB／单测 5 例），逐项归因为并行会话提交或在途改动，非 B 组；`spec_index --check` 一致；归档 m1–m9 分目录、库文件 0。证据 `069 results/m9/wp06.md`。
+6. **写库**：B 组未改 TBX／两 MD 内容；`term_flow` 归档只读；persons 工作树出现并行会话写入（`fa882171`），非本组。
+7. **提交**：`4a51732e7`（B1）、`d9a0a5b4a`（B2）、B3 批次、`756aa73c1`（B4／B5）已推送。
+
+**未闭合**：B4 的 7 代码项＋T091 对账（待 `sep-core` 落定另批）；T098 待裁（推荐分支合并）；TBD-07 采购与 CI 预算为用户动作；`rules/03` 超限（并行会话 D3 提交）需术语线拆分。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
