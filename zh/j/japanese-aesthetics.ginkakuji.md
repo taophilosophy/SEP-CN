@@ -6,10 +6,10 @@
 
 ## 银阁寺大图
 
-![银阁寺大图 1](../../assets/japanese-aesthetics/ginkakuji1.jpg)
+![银阁寺大图 1](../../en/assets/japanese-aesthetics/ginkakuji1.jpg)
 
-![银阁寺大图 2](../../assets/japanese-aesthetics/ginkakuji2.jpg)
+![银阁寺大图 2](../../en/assets/japanese-aesthetics/ginkakuji2.jpg)
 
-![银阁寺大图 3](../../assets/japanese-aesthetics/ginkakuji3.jpg)
+![银阁寺大图 3](../../en/assets/japanese-aesthetics/ginkakuji3.jpg)
 
 银阁寺照片 © 2011 Graham Parkes，经许可转载。

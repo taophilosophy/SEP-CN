@@ -6,14 +6,14 @@
 
 ## 银阁寺银阁大图
 
-![银阁寺银阁大图 1](../../assets/japanese-aesthetics/ginkakuji4.jpg)
+![银阁寺银阁大图 1](../../en/assets/japanese-aesthetics/ginkakuji4.jpg)
 
-![银阁寺银阁大图 2](../../assets/japanese-aesthetics/ginkakuji5.jpg)
+![银阁寺银阁大图 2](../../en/assets/japanese-aesthetics/ginkakuji5.jpg)
 
 ## 金阁寺金阁大图
 
-![金阁寺金阁大图 1](../../assets/japanese-aesthetics/kinkakuji1.jpg)
+![金阁寺金阁大图 1](../../en/assets/japanese-aesthetics/kinkakuji1.jpg)
 
-![金阁寺金阁大图 2](../../assets/japanese-aesthetics/kinkakuji2.jpg)
+![金阁寺金阁大图 2](../../en/assets/japanese-aesthetics/kinkakuji2.jpg)
 
 银阁寺照片 © 2011 Graham Parkes；金阁寺照片 © 2004 Susanne Riehemann。经许可转载。

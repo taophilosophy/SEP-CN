@@ -397,22 +397,6 @@
    "desc": "人名登记册（人名译法的单一事实源）"
   },
   {
-   "path": "assets",
-   "domain": "product",
-   "role": "asset",
-   "naming": "slug",
-   "lifecycle": "permanent",
-   "retention": "每件至少被引用一次；未引用即红",
-   "writer": "抓取管线",
-   "gate": [
-    "check_images"
-   ],
-   "index": null,
-   "index_exempt": true,
-   "tracked": true,
-   "desc": "词条图片（正文以 ../assets/<slug>/ 引用）"
-  },
-  {
    "path": "baseline",
    "domain": "evidence",
    "role": "record",

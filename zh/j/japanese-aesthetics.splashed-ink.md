@@ -6,6 +6,6 @@
 
 ## 雪舟《破墨山水》
 
-![雪舟《破墨山水》大图](../../assets/japanese-aesthetics/splashed-ink-landscape.jpg)
+![雪舟《破墨山水》大图](../../en/assets/japanese-aesthetics/splashed-ink-landscape.jpg)
 
 （公有领域）

@@ -6,24 +6,24 @@
 
 ## 龙安寺照片序列大图
 
-![龙安寺大图 0](../../assets/japanese-aesthetics/ryoanji0.jpg)
+![龙安寺大图 0](../../en/assets/japanese-aesthetics/ryoanji0.jpg)
 
-![龙安寺大图 1](../../assets/japanese-aesthetics/ryoanji1.jpg)
+![龙安寺大图 1](../../en/assets/japanese-aesthetics/ryoanji1.jpg)
 
-![龙安寺大图 2](../../assets/japanese-aesthetics/ryoanji2.jpg)
+![龙安寺大图 2](../../en/assets/japanese-aesthetics/ryoanji2.jpg)
 
-![龙安寺大图 3](../../assets/japanese-aesthetics/ryoanji3.jpg)
+![龙安寺大图 3](../../en/assets/japanese-aesthetics/ryoanji3.jpg)
 
-![龙安寺大图 4](../../assets/japanese-aesthetics/ryoanji4.jpg)
+![龙安寺大图 4](../../en/assets/japanese-aesthetics/ryoanji4.jpg)
 
-![龙安寺大图 5](../../assets/japanese-aesthetics/ryoanji5.jpg)
+![龙安寺大图 5](../../en/assets/japanese-aesthetics/ryoanji5.jpg)
 
-![龙安寺大图 6](../../assets/japanese-aesthetics/ryoanji6.jpg)
+![龙安寺大图 6](../../en/assets/japanese-aesthetics/ryoanji6.jpg)
 
-![龙安寺大图 7](../../assets/japanese-aesthetics/ryoanji7.jpg)
+![龙安寺大图 7](../../en/assets/japanese-aesthetics/ryoanji7.jpg)
 
-![龙安寺大图 8](../../assets/japanese-aesthetics/ryoanji8.jpg)
+![龙安寺大图 8](../../en/assets/japanese-aesthetics/ryoanji8.jpg)
 
-![龙安寺大图 9](../../assets/japanese-aesthetics/ryoanji9.jpg)
+![龙安寺大图 9](../../en/assets/japanese-aesthetics/ryoanji9.jpg)
 
 照片 © 2011 Graham Parkes，经许可转载。

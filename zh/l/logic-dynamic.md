@@ -69,9 +69,9 @@ Pratt 最初关于程序的动态逻辑是一种 **一阶** 模态逻辑。**命
 
 若 $x \in V(A)$，则称 $A$ 在 $M$ 中的状态 $x$ 处被满足，或记作 $M, x$ sat $A$。
 
-![图 1：如下文所述的模型 M = (W,R,V)](../../assets/logic-dynamic/model1.png)
+![图 1：如下文所述的模型 M = (W,R,V)](../../en/assets/logic-dynamic/model1.png)
 
-![图 2：如下文所述的模型 M' = (W',R',V')](../../assets/logic-dynamic/model2.png)
+![图 2：如下文所述的模型 M' = (W',R',V')](../../en/assets/logic-dynamic/model2.png)
 
 两个标记转移系统：$M = (W,R,V)$（左）与 $M' = (W',R',V')$（右）
 

@@ -40,7 +40,6 @@
 | `README.md` | 访客说明；不承载规则 | 是 |
 | `zh/RELEASE-NOTES.md` | 发布说明；按版本追加 | 是 |
 | `zh/PROGRESS.md` | 进度汇总（受控生成物，`tools/progress.py` 输出，不手改） | 是 |
-| `assets/` | 词条图片；每件至少被引用一次，禁外链 | 是 |
 | `public/` | 站点静态资产 | 是 |
 | `rules/` | 全局规则与 ADR（宪法为上位；ADR 只追加） | 是 |
 | `package.json`、`bun.lock` | 历史豁免：依赖与构建入口已迁构建壳（ADR-0055） | 否 |
@@ -69,7 +68,7 @@
 
 ## 根目录白名单（ADR-0023）
 
-根目录是**可枚举的契约面**：只允许登记在 `tools/check_junk.py` 的 `ROOT_ALLOW` 中的条目，四类——工具链配置（`.github/`、`.specify/`、`.zcode/` 与点文件）、顶层叙事文档（`README.md` 等访客文档）、结构目录（`zh/`、`html/`、`en/`、`rules/`、`specs/`、`tools/`、`tasks/`、`baseline/`、`assets/` 等）与构建壳历史豁免。
+根目录是**可枚举的契约面**：只允许登记在 `tools/check_junk.py` 的 `ROOT_ALLOW` 中的条目，四类——工具链配置（`.github/`、`.specify/`、`.zcode/` 与点文件）、顶层叙事文档（`README.md` 等访客文档）、结构目录（`zh/`、`html/`、`en/`、`rules/`、`specs/`、`tools/`、`tasks/`、`baseline/` 等）与构建壳历史豁免。
 
 * **新增根级条目须走 ADR**（`rules/adr/`），同时在 `ROOT_ALLOW` 登记说明；不登记即门禁红灯。
 * **散件归置唯一路径**：本地会话草稿 → `script/`；运行态与临时文件（含 `*.tmp`）→ `state/`；批次工件与入库凭证 → `specs/<NNN>-*/bin|results/`。根目录不放中间产物、一次性脚本、抓取快照、提示词工作台。
@@ -121,9 +120,9 @@ SUMMARY 与 mu-lu-s 的条目行、别名行、分组行与 mu-lu-s 标题层的
 
 ## 图片
 
-* 图片本地化：镜像侧存 `en/assets/<slug>/`（上游同名 `imageN.jpg`，ADR-0008），`en/<letter>/<slug>.md` 内写作 `../assets/<slug>/<文件名>`（相对解析到 `en/assets/`，ADR-0010）；中文词条 `zh/<letter>/<slug>.md` 写作 `../../assets/<slug>/<文件名>`（相对解析到**根级 `assets/<slug>/`**，即词条图片就地入库；ADR-0023 澄清，2026-11-07 按词条补齐；2026-11-29 复审订正：旧文“同一写法 ../assets”在 `zh/` 布局下会误解析到 `zh/assets/`）。抓取原始 HTML 一律存 `html/<slug>/`（原始网页钉，ADR-0027 起入库；**html/ 绝对冻结**——文字缺陷入全局勘误表＋中文译注、格式问题入 `baseline/en-patches/` 补丁池，ADR-0062；分歧账只承载上游真变与审计面，ADR-0045）。
-* 三条硬性要求：每个图片文件至少被一处引用（不得悬空）；引用必须能解析（不得指向缺失文件或外链）；必须本地化存放，禁止外部 URL。
-* 门禁：`python tools/check_images.py`（悬空、大小写不符、外部地址、`assets/` 未引用资产；本地报告写 `state/image-report.md`）；CI 侧为 `checks.yml` 的 `images` 矩阵作业（`--gate` 硬拦，报告入运行工件——2026-11-16 起不再单独开 issue，ADR-0061）。
+* 图片两套制（ADR-0115）：`html/<slug>/` 存原始网页钉随包图片（ADR-0027 起入库；**html/ 绝对冻结**——文字缺陷入全局勘误表＋中文译注、格式问题入 `baseline/en-patches/` 补丁池，ADR-0062；分歧账只承载上游真变与审计面，ADR-0045）；`en/assets/<slug>/` 是**唯一派生图片库**（上游同名 `imageN.jpg`，ADR-0008），为 `html` 包内图片的字节副本，禁改写、禁行尾规范化。英文词条 `en/<letter>/<slug>.md` 写作 `../assets/<slug>/<文件名>`（相对解析到 `en/assets/`，ADR-0010）；中文词条 `zh/<letter>/<slug>.md` 写作 `../../en/assets/<slug>/<文件名>`（相对解析到 `en/assets/`，ADR-0115）。根级 `assets/` 已于 2026-12-05 注销，不得重建（ADR-0115）。
+* 硬性要求：中文图片引用基座只认 `../../en/assets/`（禁 `../../assets/`）；引用必须能解析（不得指向缺失文件或外链）；必须本地化存放，禁止外部 URL。`en/assets` 的完整性以“与 `html` 包内图片集合一致、同名同字节”为准（含回退/多版本/上游闲置资产），不按“每件被引用”判定——后者随根 `assets/` 注销而废止于该品类。
+* 门禁：`python tools/check_images.py`（悬空、大小写不符、外部地址、镜像资产对账、中文基座；本地报告写 `state/image-report.md`）；`python tools/check_tables_images.py` 的 `img-base` 同口径；CI 侧为 `checks.yml` 的 `images` 矩阵作业（`--gate` 硬拦，报告入运行工件——2026-11-16 起不再单独开 issue，ADR-0061）。
 * “reprinted with permission” 图片必须在图注标明来源。
 
 ## 单体文件治理（ADR-0004）

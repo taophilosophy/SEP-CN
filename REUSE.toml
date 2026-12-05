@@ -9,7 +9,7 @@ SPDX-FileCopyrightText = "2024-2026 ykla and contributors"
 SPDX-License-Identifier = "BSD-2-Clause"
 
 [[annotations]]
-path = ["zh/**", "en/**", "html/**", "assets/**"]
+path = ["zh/**", "en/**", "html/**"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2024-2026 ykla and contributors; Stanford Encyclopedia of Philosophy"
 SPDX-License-Identifier = "CC-BY-NC-SA-4.0"

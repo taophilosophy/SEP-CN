@@ -58,7 +58,7 @@
 
 京都的银阁寺（Ginkakuji，即“银阁之寺”）有一处地方，堪称日本茶道起源地之一。银阁（15 世纪晚期）是寂之乐的谦逊纪念碑，而旁边的观月台与银沙滩（约晚 200 年）则是侘的典范。后两者构成日本特有“枯山水”庭园风格的一个不寻常版本（见下文第 7 节）。这些极为抽象的造型（竟出自 17 世纪！）最好在满月之夜从银阁二楼观赏；那时沙粒在月光下泛银，条纹宛如静止海面上的波浪。
 
-![银阁寺缩略图 1](../../assets/japanese-aesthetics/ginkakuji1-thumb.jpg) ![银阁寺缩略图 2](../../assets/japanese-aesthetics/ginkakuji2-thumb.jpg) ![银阁寺缩略图 3](../../assets/japanese-aesthetics/ginkakuji3-thumb.jpg)
+![银阁寺缩略图 1](../../en/assets/japanese-aesthetics/ginkakuji1-thumb.jpg) ![银阁寺缩略图 2](../../en/assets/japanese-aesthetics/ginkakuji2-thumb.jpg) ![银阁寺缩略图 3](../../en/assets/japanese-aesthetics/ginkakuji3-thumb.jpg)
 
 [银阁寺银沙滩与观月台的大图](japanese-aesthetics.ginkakuji.md)
 
@@ -120,7 +120,7 @@ sabi 一语常见于《万叶集》，在那里带有荒凉之意（sabireru 意
 
 寂一个更为高贵的例证，是京都银阁寺精致的银阁。尽管据说茶道就发源于此间一座浸透寂的小茶室，银阁的外观最初却打算覆以银箔，以仿效金阁寺的黄金阁（14 世纪）。银阁从未真正享有银箔覆层，却是寂的典范，也是历来最优雅的建筑之一。它与更大、更耀眼的金阁形成对照——金阁的金箔覆层赋予它一种颇为不同（且明显不寂）的美——这种对照发人深省。
 
-![银阁寺缩略图 4](../../assets/japanese-aesthetics/ginkakuji4-thumb.jpg) ![银阁寺缩略图 5](../../assets/japanese-aesthetics/ginkakuji5-thumb.jpg) ![金阁寺缩略图 1](../../assets/japanese-aesthetics/kinkakuji1-thumb.jpg) ![金阁寺缩略图 2](../../assets/japanese-aesthetics/kinkakuji2-thumb.jpg)
+![银阁寺缩略图 4](../../en/assets/japanese-aesthetics/ginkakuji4-thumb.jpg) ![银阁寺缩略图 5](../../en/assets/japanese-aesthetics/ginkakuji5-thumb.jpg) ![金阁寺缩略图 1](../../en/assets/japanese-aesthetics/kinkakuji1-thumb.jpg) ![金阁寺缩略图 2](../../en/assets/japanese-aesthetics/kinkakuji2-thumb.jpg)
 
 [银阁寺银阁与金阁寺金阁的大图](japanese-aesthetics.ginkakuji-kinkakuji.md)
 
@@ -152,7 +152,7 @@ sabi 一语常见于《万叶集》，在那里带有荒凉之意（sabireru 意
 
 雪舟是一位著名的画家、诗人、书法家与庭园设计师，精通中国所有主要风格与体裁，从花鸟画到肖像、挂轴、屏风与扇面。然而，正是他的山水画，尤其是其著名的“泼墨山水”，使他名垂不朽。这幅画为理解上文讨论的日本美学核心概念——幽玄——提供了洞见。
 
-![《破墨山水》缩略图](../../assets/japanese-aesthetics/splashed-ink-landscape-thumb.jpg)
+![《破墨山水》缩略图](../../en/assets/japanese-aesthetics/splashed-ink-landscape-thumb.jpg)
 
 [雪舟《破墨山水》](japanese-aesthetics.splashed-ink.md)
 
@@ -195,7 +195,7 @@ sabi 一语常见于《万叶集》，在那里带有荒凉之意（sabireru 意
 
 日本最具特色的庭园风格“枯山水”（karesansui），其存在归因于景观被“切断”于边界之外的自然世界。这种风格的典范是京都龙安寺的岩石庭园：十五块“山”形岩石置于苔藓床上，周围是一片长方形白色砾石的“海”。
 
-![龙安寺缩略图 0](../../assets/japanese-aesthetics/ryoanji0-thumb.jpg) ![龙安寺缩略图 1](../../assets/japanese-aesthetics/ryoanji1-thumb.jpg) ![龙安寺缩略图 2](../../assets/japanese-aesthetics/ryoanji2-thumb.jpg) ![龙安寺缩略图 3](../../assets/japanese-aesthetics/ryoanji3-thumb.jpg) ![龙安寺缩略图 4](../../assets/japanese-aesthetics/ryoanji4-thumb.jpg) ![龙安寺缩略图 5](../../assets/japanese-aesthetics/ryoanji5-thumb.jpg) ![龙安寺缩略图 6](../../assets/japanese-aesthetics/ryoanji6-thumb.jpg) ![龙安寺缩略图 7](../../assets/japanese-aesthetics/ryoanji7-thumb.jpg) ![龙安寺缩略图 8](../../assets/japanese-aesthetics/ryoanji8-thumb.jpg) ![龙安寺缩略图 9](../../assets/japanese-aesthetics/ryoanji9-thumb.jpg)
+![龙安寺缩略图 0](../../en/assets/japanese-aesthetics/ryoanji0-thumb.jpg) ![龙安寺缩略图 1](../../en/assets/japanese-aesthetics/ryoanji1-thumb.jpg) ![龙安寺缩略图 2](../../en/assets/japanese-aesthetics/ryoanji2-thumb.jpg) ![龙安寺缩略图 3](../../en/assets/japanese-aesthetics/ryoanji3-thumb.jpg) ![龙安寺缩略图 4](../../en/assets/japanese-aesthetics/ryoanji4-thumb.jpg) ![龙安寺缩略图 5](../../en/assets/japanese-aesthetics/ryoanji5-thumb.jpg) ![龙安寺缩略图 6](../../en/assets/japanese-aesthetics/ryoanji6-thumb.jpg) ![龙安寺缩略图 7](../../en/assets/japanese-aesthetics/ryoanji7-thumb.jpg) ![龙安寺缩略图 8](../../en/assets/japanese-aesthetics/ryoanji8-thumb.jpg) ![龙安寺缩略图 9](../../en/assets/japanese-aesthetics/ryoanji9-thumb.jpg)
 
 [龙安寺枯山水庭园的大图](japanese-aesthetics.ryoanji.md)
 
@@ -209,7 +209,7 @@ sabi 一语常见于《万叶集》，在那里带有荒凉之意（sabireru 意
 
 龙安寺庭园在日本电影经典之一、小津安二郎的《晚春》（1949）中短暂而重要地出现。它紧接在影片最著名的画面之一之后：一只花瓶立在榻榻米上，前方窗户投着竹影。相关场景由八个镜头组成，其中七个显示龙安寺的岩石（共十五块），它们由七次切分隔并连接。（小津几乎从不使用切以外的转场，如划像。）在园中岩石的两个镜头之后，摄影机角度反转，我们看到主人公与他的朋友——两人都是女儿的父亲——坐在木台上，两块岩石的顶部占据画面下部。两块岩石与两位父亲。切到从左侧拍摄的父亲特写，画面中没有岩石。他们身着深色西装，以经典的小津“重叠三角形”构图坐着，身体前倾朝向庭园，双臂环抱拉向胸前的膝盖，像两块岩石。他们谈论如何养育孩子，孩子随后离家过自己的生活。当他们唤起这些无常的显现时，除了偶尔点头或转头，他们一动不动。
 
-![《晚春》剧照缩略图 1](../../assets/japanese-aesthetics/LSwindow-thumb.jpg) ![《晚春》剧照缩略图 2](../../assets/japanese-aesthetics/LSgarden1-thumb.jpg) ![《晚春》剧照缩略图 3](../../assets/japanese-aesthetics/LSrocks1-thumb.jpg) ![《晚春》剧照缩略图 4](../../assets/japanese-aesthetics/LSfathers1-thumb.jpg) ![《晚春》剧照缩略图 5](../../assets/japanese-aesthetics/LSfathers2-thumb.jpg) ![《晚春》剧照缩略图 6](../../assets/japanese-aesthetics/LSrocks2-thumb.jpg) ![《晚春》剧照缩略图 7](../../assets/japanese-aesthetics/LSfathers3-thumb.jpg) ![《晚春》剧照缩略图 8](../../assets/japanese-aesthetics/LSrocks3-thumb.jpg) ![《晚春》剧照缩略图 9](../../assets/japanese-aesthetics/LSgarden2-thumb.jpg)
+![《晚春》剧照缩略图 1](../../en/assets/japanese-aesthetics/LSwindow-thumb.jpg) ![《晚春》剧照缩略图 2](../../en/assets/japanese-aesthetics/LSgarden1-thumb.jpg) ![《晚春》剧照缩略图 3](../../en/assets/japanese-aesthetics/LSrocks1-thumb.jpg) ![《晚春》剧照缩略图 4](../../en/assets/japanese-aesthetics/LSfathers1-thumb.jpg) ![《晚春》剧照缩略图 5](../../en/assets/japanese-aesthetics/LSfathers2-thumb.jpg) ![《晚春》剧照缩略图 6](../../en/assets/japanese-aesthetics/LSrocks2-thumb.jpg) ![《晚春》剧照缩略图 7](../../en/assets/japanese-aesthetics/LSfathers3-thumb.jpg) ![《晚春》剧照缩略图 8](../../en/assets/japanese-aesthetics/LSrocks3-thumb.jpg) ![《晚春》剧照缩略图 9](../../en/assets/japanese-aesthetics/LSgarden2-thumb.jpg)
 
 [《晚春》剧照序列大图](japanese-aesthetics.late-spring.md)
 
@@ -219,7 +219,7 @@ sabi 一语常见于《万叶集》，在那里带有荒凉之意（sabireru 意
 
 当火车尾部到达画面中央——声音继续，但切到从山侧拍摄的火车近景，于是火车现在沿对角线向左上方行驶。火车另一侧的房屋后面又是河口。火车汽笛响起——切到一座神社，周围松树与雕像，立在堤岸上，最左侧背景是河口。连续性由前景中一个冒烟的烟囱提供，同时火车蒸汽汽笛继续。主线已回到向右上升的水平线。六秒后，即迄今最短的场景——切到一位祖父与祖母坐在村中家中的榻榻米上，面向右侧。祖父查着时刻表说：“我们今晚六点左右经过大阪。”他们提到即将前往东京的火车之旅，这将启动影片的主要行动。
 
-![《东京物语》剧照缩略图 1](../../assets/japanese-aesthetics/TS-1-thumb.jpg) ![《东京物语》剧照缩略图 2](../../assets/japanese-aesthetics/TS-2-thumb.jpg) ![《东京物语》剧照缩略图 3](../../assets/japanese-aesthetics/TS-3-thumb.jpg) ![《东京物语》剧照缩略图 4](../../assets/japanese-aesthetics/TS-4-thumb.jpg) ![《东京物语》剧照缩略图 5](../../assets/japanese-aesthetics/TS-5-thumb.jpg) ![《东京物语》剧照缩略图 6](../../assets/japanese-aesthetics/TS-6-thumb.jpg)
+![《东京物语》剧照缩略图 1](../../en/assets/japanese-aesthetics/TS-1-thumb.jpg) ![《东京物语》剧照缩略图 2](../../en/assets/japanese-aesthetics/TS-2-thumb.jpg) ![《东京物语》剧照缩略图 3](../../en/assets/japanese-aesthetics/TS-3-thumb.jpg) ![《东京物语》剧照缩略图 4](../../en/assets/japanese-aesthetics/TS-4-thumb.jpg) ![《东京物语》剧照缩略图 5](../../en/assets/japanese-aesthetics/TS-5-thumb.jpg) ![《东京物语》剧照缩略图 6](../../en/assets/japanese-aesthetics/TS-6-thumb.jpg)
 
 [《东京物语》剧照序列大图](japanese-aesthetics.tokyo-story.md)
 

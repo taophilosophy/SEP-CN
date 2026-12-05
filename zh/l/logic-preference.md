@@ -488,13 +488,13 @@ $$\pi:=?\varphi \mid R\mid R^{<} \mid \top\mid ;\mid \cup.$$
 
 在双层框架中，考察优先动态如何映照偏好动态是很有意思的。例如，既可通过改变世界层偏好关系，也可通过修改优先基，来实现由“建议”算子引起的偏好改变。若把新命题 *A* 并行加入既有基 $\mathscr{B}$，偏好关系会按下图更新：
 
-![交换图：扩展说明见下](../../assets/logic-preference/figxy1.svg)
+![交换图：扩展说明见下](../../en/assets/logic-preference/figxy1.svg)
 
 *图 A*：把新命题 A 并行加入既有基的交换图 [图 A 的扩展说明见补充材料。]
 
 类似地，把新命题 *A* 置于优先图 $(\mathscr{B}, <)$ 顶端，对应于世界层的一次激进升级：
 
-![图：扩展说明见下](../../assets/logic-preference/figxy2.svg)
+![图：扩展说明见下](../../en/assets/logic-preference/figxy2.svg)
 
 *图 B*：把新命题 A 置于优先图顶端的交换图 [图 B 的扩展说明见补充材料。]
 

@@ -10,8 +10,8 @@
   4. table-en-prose  —— 单元格去代码/数学后 ≥4 英文词且无汉字（未译候选，
                         逐个定性：文献条目照录待括注汉译／漏译）；
   5. alt-lang        —— 图片 alt 无汉字（ADR-0037：alt 译中文；候选）；
-  6. img-base        —— 中文词条图片引用不以 `../assets/` 开头
-                        （rules/01、ADR-0037；客观违例）；
+  6. img-base        —— 中文词条图片引用不以 `../../en/assets/` 开头
+                        （rules/01、ADR-0115：en/assets 是唯一派生库；客观违例）；
   7. img-resolve     —— 图片引用解析不到本地文件（客观）。
 
 --yuanwen：扫 en/ 镜像，只查 table-cols 与 img-resolve（镜像保持源样，
@@ -153,11 +153,9 @@ def check_file(path, yuanwen=False):
                 continue
             if not CJK.search(alt):
                 issues.append((i, "alt-lang", f"alt 非中文：{alt[:40]!r}"))
-            if not src.startswith(("../assets/", "../../assets/")):
+            if not src.startswith("../../en/assets/"):
                 issues.append((i, "img-base", f"基座违规：{src}"))
-                resolved = os.path.normpath(os.path.join(base, src))
-            else:
-                resolved = os.path.normpath(os.path.join(base, src))
+            resolved = os.path.normpath(os.path.join(base, src))
             if not os.path.isfile(resolved):
                 issues.append((i, "img-resolve", f"解析不到：{src}"))
     return issues

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""check_images 单测：悬空、大小写、外链口径、代码块豁免、镜像缺位跳过、未引用资产。"""
+"""check_images 单测：悬空、大小写、外链口径、代码块豁免、镜像缺位跳过、镜像资产对账、中文基座。"""
 
 import io
 import os
@@ -84,24 +84,43 @@ class ScanTest(unittest.TestCase):
         res = self.scan()
         self.assertEqual(res["dangling"], [])
 
-    def test_unreferenced_asset(self):
-        self.write("a/x.md", "![ok](../assets/x/ok.png)\n")
-        self.write("assets/x/ok.png", "x")
-        self.write("assets/x/extra.png", "x")
+    def test_mirror_asset_orphan(self):
+        """en/assets 有而 html 无对应 → asset_orphan（ADR-0115）。"""
+        self.write("en/assets/x/ok.png", "x")
+        self.write("en/assets/x/extra.png", "x")
+        self.write("html/x/ok.png", "x")
         res = self.scan()
-        self.assertEqual(res["orphans"], ["assets/x/extra.png"])
+        self.assertEqual([r for r, _ in res["asset_orphan"]], ["x/extra.png"])
 
-    def test_image_as_link_target_counts_as_referenced(self):
-        self.write("a/x.md", "[![small](../assets/x/small.gif)](../assets/x/large.gif)\n")
-        self.write("assets/x/small.gif", "x")
-        self.write("assets/x/large.gif", "x")
+    def test_mirror_asset_mismatch(self):
+        """同名文件字节不一致 → asset_mismatch（ADR-0115）。"""
+        self.write("en/assets/x/a.svg", "<svg/>\n")
+        self.write("html/x/a.svg", "<svg> </svg>\n")
         res = self.scan()
-        self.assertEqual(res["orphans"], [])
+        self.assertEqual([r for r, _ in res["asset_mismatch"]], ["x/a.svg"])
+
+    def test_zh_base_bad(self):
+        """中文图片引用旧基座 ../../assets/ → zh_base_bad（ADR-0115）。"""
+        self.write("zh/a/x.md", "![图](../../assets/x/p.png)\n")
+        self.write("en/assets/x/p.png", "x")
+        self.write("html/x/p.png", "x")
+        res = self.scan()
+        self.assertEqual([r for _, r in res["zh_base_bad"]], ["../../assets/x/p.png"])
+
+    def test_image_as_link_target_resolves(self):
+        """图片作链接目标（放大图）仍按引用解析，不报悬空。"""
+        self.write("zh/a/x.md", "[![small](../../en/assets/x/small.gif)](../../en/assets/x/large.gif)\n")
+        self.write("en/assets/x/small.gif", "x")
+        self.write("en/assets/x/large.gif", "x")
+        self.write("html/x/small.gif", "x")
+        self.write("html/x/large.gif", "x")
+        res = self.scan()
         self.assertEqual(res["dangling"], [])
+        self.assertEqual(res["zh_base_bad"], [])
 
 
 class GateTest(unittest.TestCase):
-    """--gate 门禁模式：硬项 >0 退出 1，未引用资产只告警（默认退出码仍为 0）。"""
+    """--gate 门禁模式：硬项（含镜像对账、中文基座）>0 退出 1。"""
 
     def setUp(self):
         self._tmp = tempfile.TemporaryDirectory()
@@ -130,11 +149,11 @@ class GateTest(unittest.TestCase):
         self.write("assets/x/ok.png", "x")
         self.assertEqual(self.run_gate(), 0)
 
-    def test_gate_ignores_orphans(self):
-        self.write("a/x.md", "![m](../assets/x/ok.png)\n")
-        self.write("assets/x/ok.png", "x")
-        self.write("assets/x/extra.png", "x")
-        self.assertEqual(self.run_gate(), 0)
+    def test_gate_fails_on_asset_orphan(self):
+        self.write("en/assets/x/ok.png", "x")
+        self.write("en/assets/x/extra.png", "x")
+        self.write("html/x/ok.png", "x")
+        self.assertEqual(self.run_gate(), 1)
 
 
 if __name__ == "__main__":

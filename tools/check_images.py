@@ -1,17 +1,20 @@
 # -*- coding: utf-8 -*-
-"""图片引用检查（rules/01「图片」三条硬性要求；CI check-images 工作流的数据源）。
+"""图片引用检查（rules/01「图片」条款；CI check-images 工作流的数据源）。
 
 检查项：
   1. 悬空引用 —— md 引用的本地图片文件不存在；
   2. 大小写不符 —— 仅大小写不同的文件存在（Windows 不敏感、Linux CI 404）；
   3. 未本地化 —— 引用 http(s)/data 等外部地址；
-  4. 未引用资产 —— `assets/**` 下的图片文件无任何 md 引用（rules/01：每个图片文件至少被引用一次）。
+  4. 镜像资产对账 —— `en/assets/**` 是图片唯一派生库（ADR-0115）：每件须在 `html/<slug>/`
+     有同路径对应且 sha256 一致；`html` 有而 `en` 无的单列报告（不硬拦）；
+  5. 中文引用基座 —— `zh/**` 的图片引用须以 `../../en/assets/` 开头（ADR-0115）。
 
 口径：
   * 只扫 md（跳过代码块与行内代码里的字面量，如文档示例 `<img src="imageN.jpg">`）；
   * `html/**` ADR-0027 起入库：目录在场即照常解析镜像引用；仅当克隆缺该目录（稀疏检出）时跳过并计数（ADR-0010 镜像桥）；
+  * `html` 整目录缺位时镜像对账跳过（不假红）；
   * 只报告，不改内容；默认退出码 0（问题经报告落地，CI 由 check-images 工作流开 issue）；
-  * `--gate`：悬空／大小写／外链任一 >0 退出 1（`tools/check_all.py` 门禁用；未引用资产仍只告警）。
+  * `--gate`：悬空／大小写／外链／镜像对账硬项／中文基座任一 >0 退出 1（`tools/check_all.py` 门禁用）。
 
 用法：
     python tools/check_images.py                  # 报告写 state/image-report.md（本地，不入库）
@@ -20,6 +23,7 @@
 """
 
 import argparse
+import hashlib
 import os
 import re
 import sys
@@ -56,6 +60,61 @@ REMOTE = re.compile(r"^(https?:|data:|mailto:|ftp:|//)", re.I)
 ABS_PATH = re.compile(r"^/")
 INLINE_CODE = re.compile(r"`[^`]*`")
 IMG_EXT = (".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".bmp")
+
+# 中文图片引用的唯一基座（ADR-0115：根 assets 已注销，en/assets 是唯一派生库）
+ZH_IMG_BASE = "../../en/assets/"
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def mirror_assets(root):
+    """en/assets 与 html 包内图片对账（ADR-0115）。
+
+    返回 (orphan, mismatch, html_only, skipped)：
+      orphan    —— en/assets 有而 html 无对应，硬红；
+      mismatch  —— 同名文件 sha256 不一致，硬红；
+      html_only —— html 包内有而 en/assets 未镜像，报告不硬拦；
+      skipped   —— html 或 en/assets 缺位（稀疏检出），跳过对账。
+    """
+    en_root = os.path.join(root, "en", "assets")
+    html_root = os.path.join(root, "html")
+    if not os.path.isdir(en_root) or not os.path.isdir(html_root):
+        return [], [], [], True
+    en_files = {}
+    for dirpath, _dirnames, filenames in os.walk(en_root):
+        for fn in filenames:
+            if fn.lower().endswith(IMG_EXT):
+                full = os.path.join(dirpath, fn)
+                rel = os.path.relpath(full, en_root).replace(os.sep, "/")
+                en_files[rel] = full
+    orphan, mismatch = [], []
+    for rel, full in sorted(en_files.items()):
+        html_full = os.path.join(html_root, rel)
+        if not os.path.isfile(html_full):
+            orphan.append((rel, "html 无对应"))
+            continue
+        a, b = os.path.getsize(full), os.path.getsize(html_full)
+        if a != b:
+            mismatch.append((rel, "大小 %d≠%d" % (a, b)))
+        elif sha256(full) != sha256(html_full):
+            mismatch.append((rel, "sha256 不一致"))
+    html_only = []
+    for dirpath, _dirnames, filenames in os.walk(html_root):
+        for fn in filenames:
+            if not fn.lower().endswith(IMG_EXT):
+                continue
+            full = os.path.join(dirpath, fn)
+            rel = os.path.relpath(full, html_root).replace(os.sep, "/")
+            cand = rel[len("assets/"):] if rel.startswith("assets/") else rel
+            if cand not in en_files:
+                html_only.append((rel, cand))
+    return orphan, mismatch, sorted(html_only), False
 
 
 def iter_refs(text):
@@ -107,7 +166,7 @@ def case_hit(target):
 
 
 def scan(root):
-    dangling, case_bad, remote, absolute, readable = [], [], [], [], 0
+    dangling, case_bad, remote, absolute, zh_base_bad, readable = [], [], [], [], [], 0
     referenced = set()
     md_files = []
     for dirpath, dirnames, filenames in os.walk(root):
@@ -127,6 +186,10 @@ def scan(root):
             if ref in seen:
                 continue
             seen.add(ref)
+            if rel.startswith("zh/") and kind in ("img", "html", "link"):
+                if not (REMOTE.match(ref) or ref.startswith("#") or ABS_PATH.match(ref)):
+                    if not ref.startswith(ZH_IMG_BASE):
+                        zh_base_bad.append((rel, ref))
             if kind == "link":
                 # 图片文件作链接目标（放大图 / 译注里的外部图片链接）：
                 # 外部地址不属图片本地化范畴（外链检查归 links.yml），只核本地存在性
@@ -151,16 +214,8 @@ def scan(root):
                 case_bad.append((rel, ref, os.path.relpath(hit, root).replace(os.sep, "/")))
             else:
                 dangling.append((rel, ref))
-    # 未引用资产
-    assets_dir = os.path.join(root, "assets")
-    orphans = []
-    for dirpath, dirnames, filenames in os.walk(assets_dir):
-        for fn in filenames:
-            if not fn.lower().endswith(IMG_EXT):
-                continue
-            full = os.path.join(dirpath, fn)
-            if os.path.abspath(full) not in referenced:
-                orphans.append(os.path.relpath(full, root).replace(os.sep, "/"))
+    # 镜像资产对账（ADR-0115：根 assets 已注销，en/assets 为唯一派生库）
+    asset_orphan, asset_mismatch, html_only, mirror_skipped = mirror_assets(root)
     return {
         "md_files": len(md_files),
         "readable": readable,
@@ -168,7 +223,11 @@ def scan(root):
         "case": case_bad,
         "remote": remote,
         "absolute": absolute,
-        "orphans": sorted(orphans),
+        "zh_base_bad": sorted(set(zh_base_bad)),
+        "asset_orphan": asset_orphan,
+        "asset_mismatch": asset_mismatch,
+        "html_only": html_only,
+        "mirror_skipped": mirror_skipped,
     }
 
 
@@ -176,7 +235,8 @@ def render(res):
     out = ["# 图片检查报告", ""]
     out.append(
         "扫描 md %d 个；可解析本地引用 %d 条；悬空 %d、大小写不符 %d、外部地址 %d、"
-        "站点绝对路径 %d、未引用资产 %d。"
+        "站点绝对路径 %d；镜像资产：en 无 html 对应 %d、字节不一致 %d、html 未镜像 %d（报告）；"
+        "中文基座违规 %d。"
         % (
             res["md_files"],
             res["readable"],
@@ -184,10 +244,15 @@ def render(res):
             len(res["case"]),
             len(res["remote"]),
             len(res.get("absolute", [])),
-            len(res["orphans"]),
+            len(res.get("asset_orphan", [])),
+            len(res.get("asset_mismatch", [])),
+            len(res.get("html_only", [])),
+            len(res.get("zh_base_bad", [])),
         )
     )
     out.append("")
+    if res.get("mirror_skipped"):
+        out += ["镜像资产对账已跳过（en/assets 或 html 目录缺位，稀疏检出）。", ""]
     if res["dangling"]:
         out += ["## 悬空引用（引用的图片文件不存在）", "", "| 词条 | 引用 |", "| ---- | ---- |"]
         out += ["| %s | `%s` |" % (a, b) for a, b in res["dangling"]]
@@ -204,9 +269,26 @@ def render(res):
         out += ["## 站点绝对路径（`/...`，非本仓相对引用，告警）", "", "| 文档 | 引用 |", "| ---- | ---- |"]
         out += ["| %s | `%s` |" % (a, b) for a, b in res["absolute"]]
         out.append("")
-    if res["orphans"]:
-        out += ["## 未引用资产（`assets/` 下无任何引用的图片）", ""]
-        out += ["* `%s`" % p for p in res["orphans"]]
+    if res.get("zh_base_bad"):
+        out += [
+            "## 中文图片引用基座违规（应为 `../../en/assets/`，ADR-0115）",
+            "",
+            "| 文档 | 引用 |",
+            "| ---- | ---- |",
+        ]
+        out += ["| %s | `%s` |" % (a, b) for a, b in res["zh_base_bad"]]
+        out.append("")
+    if res.get("asset_orphan"):
+        out += ["## 镜像资产缺失 html 对应（`en/assets` 有、`html` 无）", "", "| 资产 | 说明 |", "| ---- | ---- |"]
+        out += ["| `%s` | %s |" % (a, b) for a, b in res["asset_orphan"]]
+        out.append("")
+    if res.get("asset_mismatch"):
+        out += ["## 镜像资产字节不一致（同名文件 sha256 不同）", "", "| 资产 | 说明 |", "| ---- | ---- |"]
+        out += ["| `%s` | %s |" % (a, b) for a, b in res["asset_mismatch"]]
+        out.append("")
+    if res.get("html_only"):
+        out += ["## html 包内资产未镜像（报告，不硬拦）", "", "| html 路径 | 期望 en 路径 |", "| ---- | ---- |"]
+        out += ["| `%s` | `%s` |" % (a, b) for a, b in res["html_only"]]
         out.append("")
     return "\n".join(out).rstrip() + "\n"
 
@@ -223,9 +305,27 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     res = scan(args.root)
-    total = len(res["dangling"]) + len(res["case"]) + len(res["remote"]) + len(res["absolute"]) + len(res["orphans"])
+    hard = (
+        res["dangling"]
+        or res["case"]
+        or res["remote"]
+        or res.get("asset_orphan")
+        or res.get("asset_mismatch")
+        or res.get("zh_base_bad")
+    )
+    total = (
+        len(res["dangling"])
+        + len(res["case"])
+        + len(res["remote"])
+        + len(res["absolute"])
+        + len(res.get("asset_orphan", []))
+        + len(res.get("asset_mismatch", []))
+        + len(res.get("html_only", []))
+        + len(res.get("zh_base_bad", []))
+    )
     print(
-        "图片引用检查：md %d | 可解析 %d | 悬空 %d | 大小写 %d | 外链 %d | 绝对路径 %d | 未引用资产 %d"
+        "图片引用检查：md %d | 可解析 %d | 悬空 %d | 大小写 %d | 外链 %d | 绝对路径 %d | "
+        "镜像缺失 %d | 镜像不一致 %d | html 未镜像 %d | 中文基座违规 %d"
         % (
             res["md_files"],
             res["readable"],
@@ -233,7 +333,10 @@ def main(argv=None):
             len(res["case"]),
             len(res["remote"]),
             len(res["absolute"]),
-            len(res["orphans"]),
+            len(res.get("asset_orphan", [])),
+            len(res.get("asset_mismatch", [])),
+            len(res.get("html_only", [])),
+            len(res.get("zh_base_bad", [])),
         )
     )
     if total:
@@ -245,10 +348,17 @@ def main(argv=None):
         if os.path.isfile(args.out):
             os.remove(args.out)
         print("OK：图片引用无问题")
-    if args.gate and (res["dangling"] or res["case"] or res["remote"]):
+    if args.gate and hard:
         print(
-            "GATE-FAIL：悬空 %d、大小写 %d、外链 %d（未引用资产 %d，仅告警）"
-            % (len(res["dangling"]), len(res["case"]), len(res["remote"]), len(res["orphans"]))
+            "GATE-FAIL：悬空 %d、大小写 %d、外链 %d、镜像缺失 %d、镜像不一致 %d、中文基座违规 %d"
+            % (
+                len(res["dangling"]),
+                len(res["case"]),
+                len(res["remote"]),
+                len(res.get("asset_orphan", [])),
+                len(res.get("asset_mismatch", [])),
+                len(res.get("zh_base_bad", [])),
+            )
         )
         return 1
     return 0
