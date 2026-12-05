@@ -10,5 +10,12 @@
     "pubinfo_date": "Nov 3, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "b4998bd473cd41c9496192934194405c7ec644a544242e96286410dce07054a4"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aristotle-commentators.md"
+  ],
+  "scope_files": [
+    "en/a/aristotle-commentators.md",
+    "en/a/aristotle-commentators.supplement.md"
+  ]
 }

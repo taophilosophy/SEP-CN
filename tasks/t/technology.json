@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 10, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "e7d50c40f335fe3ef39989b1402ae06dec9df218f38b6868cb06f7f003a49236"
-  }
+  },
+  "zh_docs": [
+    "zh/t/technology.md"
+  ],
+  "scope_files": [
+    "en/t/technology.md"
+  ]
 }

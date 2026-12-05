@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 2, 2022",
     "archive_edition": "Spring 2026",
     "sha256": "e63d1ae2424975b4ca73a43ecd37b89df103a3d7539b5cf3686928fa6aed09fb"
-  }
+  },
+  "zh_docs": [
+    "zh/e/eugenics.md"
+  ],
+  "scope_files": [
+    "en/e/eugenics.md"
+  ]
 }

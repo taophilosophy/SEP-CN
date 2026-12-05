@@ -16,5 +16,15 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spacetime-holearg.md"
+  ],
+  "scope_files": [
+    "en/s/spacetime-holearg.md",
+    "en/s/spacetime-holearg.active-passive.md",
+    "en/s/spacetime-holearg.gauge.md",
+    "en/s/spacetime-holearg.leibniz-equivalence.md",
+    "en/s/spacetime-holearg.leibniz_equivalence.md"
+  ]
 }

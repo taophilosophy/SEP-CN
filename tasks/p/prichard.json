@@ -27,5 +27,11 @@
     "pubinfo_date": "May 28, 2022",
     "archive_edition": "Winter 2024",
     "sha256": "2cd72d0b53808b642b4c6f2c02ad86f40d8ebf907ab839b83d0060bb647a2536"
-  }
+  },
+  "zh_docs": [
+    "zh/p/prichard.md"
+  ],
+  "scope_files": [
+    "en/p/prichard.md"
+  ]
 }

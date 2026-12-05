@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 17, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "4aa0c9658f8e79716aab1c50d4cb48b0bcbcd166a3b69b774f10579bbdc1c357"
-  }
+  },
+  "zh_docs": [
+    "zh/o/ordinary-objects.md"
+  ],
+  "scope_files": [
+    "en/o/ordinary-objects.md"
+  ]
 }

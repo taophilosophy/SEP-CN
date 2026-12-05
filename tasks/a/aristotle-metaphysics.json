@@ -10,5 +10,12 @@
     "pubinfo_date": "Jan 24, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "bf2f2809fe7995afc1b73cc03688ee17a999798404e82450eb2609082036b7c5"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aristotle-metaphysics.md"
+  ],
+  "scope_files": [
+    "en/a/aristotle-metaphysics.md",
+    "en/a/aristotle-metaphysics.supp1.md"
+  ]
 }

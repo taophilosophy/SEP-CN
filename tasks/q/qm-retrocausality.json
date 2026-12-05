@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 13, 2023",
     "archive_edition": "Fall 2026",
     "sha256": "06547deb459cf8ee9de5ae2d6e767c673ef2e8481befdcd103c849466d1bfd8d"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qm-retrocausality.md"
+  ],
+  "scope_files": [
+    "en/q/qm-retrocausality.md"
+  ]
 }

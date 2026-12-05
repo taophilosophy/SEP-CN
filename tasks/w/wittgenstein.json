@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 17, 2026",
     "archive_edition": null,
     "sha256": "2032c8c66af0b239484410723310677bc5838d033aeee385079b440ee953c4e2"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wittgenstein.md"
+  ],
+  "scope_files": [
+    "en/w/wittgenstein.md"
+  ]
 }

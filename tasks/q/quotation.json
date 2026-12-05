@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 19, 2023",
     "archive_edition": "Winter 2024",
     "sha256": "ef5807afdbcee5f70f8b7bd00c96be8db668aeef7c5303b6b991e848fd21831b"
-  }
+  },
+  "zh_docs": [
+    "zh/q/quotation.md"
+  ],
+  "scope_files": [
+    "en/q/quotation.md"
+  ]
 }

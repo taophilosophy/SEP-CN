@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 23, 2022",
     "archive_edition": "Spring 2023",
     "sha256": "bf6428dc4e4c0330ae3fddc79426176f44c570e78b64b845223595a81371dc46"
-  }
+  },
+  "zh_docs": [
+    "zh/r/reasons-agent.md"
+  ],
+  "scope_files": [
+    "en/r/reasons-agent.md"
+  ]
 }

@@ -16,5 +16,11 @@
     "from": "drafted",
     "to": "tr-02_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/p/philanthropy.md"
+  ],
+  "scope_files": [
+    "en/p/philanthropy.md"
+  ]
 }

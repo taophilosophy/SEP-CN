@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 23, 2023",
     "archive_edition": "Winter 2025",
     "sha256": "4569ac163a6e0fd2b60735af36111e41e28b6bd8f8802fb125cdf25b45364eba"
-  }
+  },
+  "zh_docs": [
+    "zh/h/holism-social.md"
+  ],
+  "scope_files": [
+    "en/h/holism-social.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 17, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "e1f21892694a345d157579c6c53f8c09a31be00d733cac7b11492a4f609671d3"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-classical.md"
+  ],
+  "scope_files": [
+    "en/l/logic-classical.md"
+  ]
 }

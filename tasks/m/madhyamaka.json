@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 18, 2023",
     "archive_edition": "Summer 2026",
     "sha256": "b2c55ed13c818d194c87123909d2d7ee68cf3336bbad2352eb117c6ff06ccd96"
-  }
+  },
+  "zh_docs": [
+    "zh/m/madhyamaka.md"
+  ],
+  "scope_files": [
+    "en/m/madhyamaka.md"
+  ]
 }

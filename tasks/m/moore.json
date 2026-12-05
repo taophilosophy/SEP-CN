@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 26, 2004",
     "archive_edition": "Summer 2010",
     "sha256": "6a214d864f985c55c7a8359632daf99d130eb48fc7e9bc82b155cdab638b096c"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moore.md"
+  ],
+  "scope_files": [
+    "en/m/moore.md"
+  ]
 }

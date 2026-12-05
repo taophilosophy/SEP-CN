@@ -27,5 +27,11 @@
     "pubinfo_date": "May 20, 2026",
     "archive_edition": null,
     "sha256": "4f8a21a738f421468d2c384413bd89c9aa163839069294ca2123859ae22c77a1"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scientific-representation.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-representation.md"
+  ]
 }

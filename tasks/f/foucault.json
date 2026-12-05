@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 21, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "1b8eca67b589f3ad27f68782a3da15bca5f4e9375cc5f47703903f4c1aef2d14"
-  }
+  },
+  "zh_docs": [
+    "zh/f/foucault.md"
+  ],
+  "scope_files": [
+    "en/f/foucault.md"
+  ]
 }

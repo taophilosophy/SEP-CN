@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 24, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "c3a95cc20529bedf9d1765f6ca304fd67037b1c0312c826d6b765f084933fef3"
-  }
+  },
+  "zh_docs": [
+    "zh/p/panentheism.md"
+  ],
+  "scope_files": [
+    "en/p/panentheism.md"
+  ]
 }

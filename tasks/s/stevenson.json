@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 2, 2021",
     "archive_edition": "Fall 2021",
     "sha256": "a0b38d3b0c33a4012e2209b9a09ae2ba9a0e20875802887abf54ffbe3603f7d9"
-  }
+  },
+  "zh_docs": [
+    "zh/s/stevenson.md"
+  ],
+  "scope_files": [
+    "en/s/stevenson.md"
+  ]
 }

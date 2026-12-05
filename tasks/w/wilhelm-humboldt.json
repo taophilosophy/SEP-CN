@@ -27,5 +27,11 @@
     "pubinfo_date": "May 24, 2022",
     "archive_edition": "Winter 2023",
     "sha256": "c97c5f4e9610855a2ff691d2fad5c27c68bf6f85672043b23b14ebeebea92676"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wilhelm-humboldt.md"
+  ],
+  "scope_files": [
+    "en/w/wilhelm-humboldt.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 20, 2026",
     "archive_edition": null,
     "sha256": "0a2d7b3dd64534dc02717cb3ac45b640c162f7ab5d89b171efe5a977bb15d9bc"
-  }
+  },
+  "zh_docs": [
+    "zh/l/locke-moral.md"
+  ],
+  "scope_files": [
+    "en/l/locke-moral.md"
+  ]
 }

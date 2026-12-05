@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 30, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "db56cb4788cad1f3707e27ec31e1cfb11758a66d493ae7401a598b6ed1577bea"
-  }
+  },
+  "zh_docs": [
+    "zh/p/paul-venice.md"
+  ],
+  "scope_files": [
+    "en/p/paul-venice.md"
+  ]
 }

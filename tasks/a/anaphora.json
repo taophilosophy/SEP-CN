@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 27, 2021",
     "archive_edition": "Winter 2021",
     "sha256": "c79b1ca9a3f22bf0449dbb83550a1faa6340b5268304b5b6eeaebf268e79d3da"
-  }
+  },
+  "zh_docs": [
+    "zh/a/anaphora.md"
+  ],
+  "scope_files": [
+    "en/a/anaphora.md"
+  ]
 }

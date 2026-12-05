@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 29, 2017",
     "archive_edition": "Summer 2024",
     "sha256": "59b6f89cf80714a3f90311581a93b50028f3a050765324ed81f10ff213654dc0"
-  }
+  },
+  "zh_docs": [
+    "zh/e/ethics-it-phenomenology.md"
+  ],
+  "scope_files": [
+    "en/e/ethics-it-phenomenology.md"
+  ]
 }

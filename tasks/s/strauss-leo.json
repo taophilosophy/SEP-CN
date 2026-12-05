@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 9, 2021",
     "archive_edition": "Summer 2021",
     "sha256": "91e8341c34da188698f767feecb7417ee5ad887888c57b8dcf740755ce6ccff5"
-  }
+  },
+  "zh_docs": [
+    "zh/s/strauss-leo.md"
+  ],
+  "scope_files": [
+    "en/s/strauss-leo.md"
+  ]
 }

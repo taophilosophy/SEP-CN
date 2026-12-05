@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 10, 2010",
     "archive_edition": "Winter 2016",
     "sha256": "bc62c39995596427eb36e2d8628a02332cfc6c4afeae372cc5cded180b2846d1"
-  }
+  },
+  "zh_docs": [
+    "zh/l/legal-reas-interpret.md"
+  ],
+  "scope_files": [
+    "en/l/legal-reas-interpret.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 10, 2022",
     "archive_edition": "Fall 2025",
     "sha256": "d6eeb453608197b86669d5141b1a04eb4a811269a46f124ca12cf43b859c7626"
-  }
+  },
+  "zh_docs": [
+    "zh/w/whitehead.md"
+  ],
+  "scope_files": [
+    "en/w/whitehead.md"
+  ]
 }

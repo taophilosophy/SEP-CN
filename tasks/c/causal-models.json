@@ -10,5 +10,14 @@
     "pubinfo_date": "Aug 7, 2018",
     "archive_edition": "Summer 2024",
     "sha256": "2601ce2f1bdc159541bab5e26012c23c932d2732f182bcfa3966e7f52463a71a"
-  }
+  },
+  "zh_docs": [
+    "zh/c/causal-models.md"
+  ],
+  "scope_files": [
+    "en/c/causal-models.md",
+    "en/c/causal-models.axiomatization.md",
+    "en/c/causal-models.do-calculus.md",
+    "en/c/causal-models.topics.md"
+  ]
 }

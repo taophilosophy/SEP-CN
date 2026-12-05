@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 7, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "f23eef7e6b762517ff1b68de017cdaf7f78f094e9457441531a3dcdfd82c6aa8"
-  }
+  },
+  "zh_docs": [
+    "zh/w/word-meaning.md"
+  ],
+  "scope_files": [
+    "en/w/word-meaning.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 20, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "c25cd0dd310b982702df0c7c937c49c488934940bf4078adb394d3e465a4fd25"
-  }
+  },
+  "zh_docs": [
+    "zh/p/physics-structuralism.md"
+  ],
+  "scope_files": [
+    "en/p/physics-structuralism.md"
+  ]
 }

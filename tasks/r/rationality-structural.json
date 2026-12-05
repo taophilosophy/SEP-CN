@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 13, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "4f699debe77b500317dddcc0b211b50fb1be213953fdfb7b31cc30e2fb49331f"
-  }
+  },
+  "zh_docs": [
+    "zh/r/rationality-structural.md"
+  ],
+  "scope_files": [
+    "en/r/rationality-structural.md"
+  ]
 }

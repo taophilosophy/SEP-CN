@@ -10,5 +10,15 @@
     "pubinfo_date": "Sep 10, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "26ba2ac52337247836066f705fd48ca06f2306852325daa3ed144c84be396313"
-  }
+  },
+  "zh_docs": [
+    "zh/g/goedel.md"
+  ],
+  "scope_files": [
+    "en/g/goedel.md",
+    "en/g/goedel.content-mathematics.md",
+    "en/g/goedel.documents.md",
+    "en/g/goedel.goedel-phenomenology.md",
+    "en/g/goedel.incompleteness-hilbert.md"
+  ]
 }

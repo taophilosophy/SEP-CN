@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 5, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "baca6e1c8b194862ad972affa9eff6a9efac71a40b206de33731cbf0509c2950"
-  }
+  },
+  "zh_docs": [
+    "zh/p/probability-medieval-renaissance.md"
+  ],
+  "scope_files": [
+    "en/p/probability-medieval-renaissance.md"
+  ]
 }

@@ -10,5 +10,19 @@
     "pubinfo_date": "Jul 2, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "65fd467336d944cd27a2d8a0a5b9e95cb255190017ac77bcf6d30b251cfaa0d3"
-  }
+  },
+  "zh_docs": [
+    "zh/c/carnap.md"
+  ],
+  "scope_files": [
+    "en/c/carnap.md",
+    "en/c/carnap.aufbau.md",
+    "en/c/carnap.carnap-quine.md",
+    "en/c/carnap.inductive-logic.md",
+    "en/c/carnap.methodology.md",
+    "en/c/carnap.reconstruct-sci-theories.md",
+    "en/c/carnap.semantics.md",
+    "en/c/carnap.syntax.md",
+    "en/c/carnap.tolerance-metaphysics.md"
+  ]
 }

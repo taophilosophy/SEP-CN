@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 24, 2025",
     "archive_edition": "Summer 2026",
     "sha256": "8f084e02644b60d14cc7a7802b4d6952dc24003484926ea0515239d5ef96e3a4"
-  }
+  },
+  "zh_docs": [
+    "zh/p/properties.md"
+  ],
+  "scope_files": [
+    "en/p/properties.md"
+  ]
 }

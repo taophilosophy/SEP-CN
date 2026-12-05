@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 22, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "7963e57a41e1d54785cb24dc883357f583f8c97acfbffc55ce1abf58b7fda612"
-  }
+  },
+  "zh_docs": [
+    "zh/c/consequentializing.md"
+  ],
+  "scope_files": [
+    "en/c/consequentializing.md"
+  ]
 }

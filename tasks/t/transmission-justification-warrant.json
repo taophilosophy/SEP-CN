@@ -27,5 +27,13 @@
     "pubinfo_date": "May 6, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "100e269d532f30f88c215de164bd8e906dc73b61363c9ca4031d8848a18ea341"
-  }
+  },
+  "zh_docs": [
+    "zh/t/transmission-justification-warrant.md"
+  ],
+  "scope_files": [
+    "en/t/transmission-justification-warrant.md",
+    "en/t/transmission-justification-warrant.formalizations.md",
+    "en/t/transmission-justification-warrant.propositional-doxastic.md"
+  ]
 }

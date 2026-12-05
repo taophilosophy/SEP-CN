@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 8, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "9bb6874d8acbc843dddb58c318a30730db7d6941caf147cbd70f5dd8495128fe"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scientific-method.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-method.md"
+  ]
 }

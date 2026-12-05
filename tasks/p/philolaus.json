@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 27, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "99f121591a62d874e5252bfbc1fb79dbfb2515ccb752a5c7d2aa6909bdab3301"
-  }
+  },
+  "zh_docs": [
+    "zh/p/philolaus.md"
+  ],
+  "scope_files": [
+    "en/p/philolaus.md"
+  ]
 }

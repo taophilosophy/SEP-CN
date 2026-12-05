@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 29, 2026",
     "archive_edition": null,
     "sha256": "5a549597b7c78fe2d5d3252f0bc4bcf0e1e48afeff6314e1f05a9dd505773169"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-manyvalued.md"
+  ],
+  "scope_files": [
+    "en/l/logic-manyvalued.md"
+  ]
 }

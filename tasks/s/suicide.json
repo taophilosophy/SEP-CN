@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 5, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "ffb97c0a27bb7b136c641641a00ab6ae8b445e711575340dc95516241a920300"
-  }
+  },
+  "zh_docs": [
+    "zh/s/suicide.md"
+  ],
+  "scope_files": [
+    "en/s/suicide.md"
+  ]
 }

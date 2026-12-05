@@ -27,5 +27,12 @@
     "pubinfo_date": "Jun 30, 2022",
     "archive_edition": null,
     "sha256": "c910f54b9fe3b04fd19ed990a13bc0428efe6329a60c61783390fba3b81ca344"
-  }
+  },
+  "zh_docs": [
+    "zh/p/phylogenetic-inference.md"
+  ],
+  "scope_files": [
+    "en/p/phylogenetic-inference.md",
+    "en/p/phylogenetic-inference.figdesc.md"
+  ]
 }

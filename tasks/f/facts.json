@@ -10,5 +10,14 @@
     "pubinfo_date": "Jan 13, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "f937d98990b98294c26fb558eb07acd3292910415cbbfe98ccad82eef918a0f2"
-  }
+  },
+  "zh_docs": [
+    "zh/f/facts.md"
+  ],
+  "scope_files": [
+    "en/f/facts.md",
+    "en/f/facts.formal-theories.md",
+    "en/f/facts.history-facts.md",
+    "en/f/facts.slingshot-argument.md"
+  ]
 }

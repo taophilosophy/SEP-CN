@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 16, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "b6a502c21fe29ce6eac966c3a3998e185273189c298d25b2cc65211327076dd5"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lacan.md"
+  ],
+  "scope_files": [
+    "en/l/lacan.md"
+  ]
 }

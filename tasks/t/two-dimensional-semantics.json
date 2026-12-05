@@ -27,5 +27,14 @@
     "pubinfo_date": "Aug 23, 2021",
     "archive_edition": "Fall 2021",
     "sha256": "38ee1b3c57272d3638927820f8b1b79b6ff32d2aa064318edf9c888377d688f0"
-  }
+  },
+  "zh_docs": [
+    "zh/t/two-dimensional-semantics.md"
+  ],
+  "scope_files": [
+    "en/t/two-dimensional-semantics.md",
+    "en/t/two-dimensional-semantics.objections-2d.md",
+    "en/t/two-dimensional-semantics.objections-meta.md",
+    "en/t/two-dimensional-semantics.supplement.md"
+  ]
 }

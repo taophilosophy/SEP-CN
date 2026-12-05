@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 13, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "3ab83785a8c935ff8a473f869e9ca201c21412519ce94507908084536e929ed4"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-ontology.md"
+  ],
+  "scope_files": [
+    "en/l/logic-ontology.md"
+  ]
 }

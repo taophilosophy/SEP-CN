@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 23, 2024",
     "archive_edition": "Summer 2025",
     "sha256": "555cb3c490d9055605b0ff32c5548b161541e184da364224fef4146df091a542"
-  }
+  },
+  "zh_docs": [
+    "zh/t/truthmakers.md"
+  ],
+  "scope_files": [
+    "en/t/truthmakers.md"
+  ]
 }

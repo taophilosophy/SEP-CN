@@ -27,5 +27,12 @@
     "pubinfo_date": "Sep 27, 2013",
     "archive_edition": "Spring 2024",
     "sha256": "cf8e36c9c47841c6db5072ed7c73f65a7dd89e3418453e01b4ace4dba9cee892"
-  }
+  },
+  "zh_docs": [
+    "zh/p/propositions-singular.md"
+  ],
+  "scope_files": [
+    "en/p/propositions-singular.md",
+    "en/p/propositions-singular.evans.md"
+  ]
 }

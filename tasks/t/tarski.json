@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 28, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "c1fabd60f4d173255108bf8714159c33084750db143f1eb354e29728e6175f4f"
-  }
+  },
+  "zh_docs": [
+    "zh/t/tarski.md"
+  ],
+  "scope_files": [
+    "en/t/tarski.md"
+  ]
 }

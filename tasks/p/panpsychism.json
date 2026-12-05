@@ -27,5 +27,12 @@
     "pubinfo_date": "May 13, 2022",
     "archive_edition": "Summer 2026",
     "sha256": "ffd67b2546ac81fbf3f2a49e2e3d93223ab8ed9aceb75345cfd671876e1fa5e0"
-  }
+  },
+  "zh_docs": [
+    "zh/p/panpsychism.md"
+  ],
+  "scope_files": [
+    "en/p/panpsychism.md",
+    "en/p/panpsychism.supplement.md"
+  ]
 }

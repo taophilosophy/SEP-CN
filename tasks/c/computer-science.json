@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 3, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "e28a06375b62261dafa474629b201298545580a0d6175f1d9382c0adadaeb271"
-  }
+  },
+  "zh_docs": [
+    "zh/c/computer-science.md"
+  ],
+  "scope_files": [
+    "en/c/computer-science.md"
+  ]
 }

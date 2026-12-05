@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 17, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "414747cccf5fc99943431af8e9795e9f3a3bd1aa078e24a2b9ab92ed9ad475d5"
-  }
+  },
+  "zh_docs": [
+    "zh/t/tsongkhapa.md"
+  ],
+  "scope_files": [
+    "en/t/tsongkhapa.md"
+  ]
 }

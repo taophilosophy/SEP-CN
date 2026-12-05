@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 13, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "0afe8ebb9ad8ab47d7ad007fd2a9993a0c3de1401b6cfcf4aac3d269c7598759"
-  }
+  },
+  "zh_docs": [
+    "zh/b/behaviorism.md"
+  ],
+  "scope_files": [
+    "en/b/behaviorism.md"
+  ]
 }

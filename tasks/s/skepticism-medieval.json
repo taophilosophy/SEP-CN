@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 9, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "be7fb152b68ffc7a6c312efad85a13bd7e9f146d4fd6bcf13b38f62c24f6ef7a"
-  }
+  },
+  "zh_docs": [
+    "zh/s/skepticism-medieval.md"
+  ],
+  "scope_files": [
+    "en/s/skepticism-medieval.md"
+  ]
 }

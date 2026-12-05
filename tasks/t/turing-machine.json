@@ -27,5 +27,12 @@
     "pubinfo_date": "May 21, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "ab533d71b77603d34e64b45959749cf1eee07a9508108e675f0de450467cb725"
-  }
+  },
+  "zh_docs": [
+    "zh/t/turing-machine.md"
+  ],
+  "scope_files": [
+    "en/t/turing-machine.md",
+    "en/t/turing-machine.figdesc.md"
+  ]
 }

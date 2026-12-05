@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 19, 2016",
     "archive_edition": "Fall 2016",
     "sha256": "b8a7b79f70fea4e4e04503fa434374a32b8d07924df81074b13b8be62998caa5"
-  }
+  },
+  "zh_docs": [
+    "zh/s/shantideva.md"
+  ],
+  "scope_files": [
+    "en/s/shantideva.md"
+  ]
 }

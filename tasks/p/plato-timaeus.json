@@ -27,5 +27,11 @@
     "pubinfo_date": "May 13, 2022",
     "archive_edition": "Fall 2023",
     "sha256": "7d72cc8246c6027355464bff68e9173168a8e48faf78e1887394c7d54f4b739b"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato-timaeus.md"
+  ],
+  "scope_files": [
+    "en/p/plato-timaeus.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 2, 2013",
     "archive_edition": null,
     "sha256": "e7de7646818ffdb39fed71272331e606e34fe8f54b5428c7c3c5fe860c026cad"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-action.md"
+  ],
+  "scope_files": [
+    "en/l/logic-action.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 30, 2022",
     "archive_edition": "Summer 2026",
     "sha256": "c73a70371671a50a9c547b1a639e9181962e52db1b04a9bfd30fdd78f42ae20c"
-  }
+  },
+  "zh_docs": [
+    "zh/l/legal-obligation.md"
+  ],
+  "scope_files": [
+    "en/l/legal-obligation.md"
+  ]
 }

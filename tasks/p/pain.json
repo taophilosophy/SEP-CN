@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 4, 2019",
     "archive_edition": "Spring 2019",
     "sha256": "81adae821ec6fcd82c79d40d63480fb51526f14180a5845bc1f7eadc1e43f399"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pain.md"
+  ],
+  "scope_files": [
+    "en/p/pain.md"
+  ]
 }

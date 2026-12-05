@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 8, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "bc7f7628bcfcdb41c7bd79f122dd46de88cb6102d10be422e83ae1dc1b061112"
-  }
+  },
+  "zh_docs": [
+    "zh/m/montaigne.md"
+  ],
+  "scope_files": [
+    "en/m/montaigne.md"
+  ]
 }

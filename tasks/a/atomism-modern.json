@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 20, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "2a9af85839d06580f2d9de445581f224f33ed17c73ee39f67fbb3dbe156cd7e3"
-  }
+  },
+  "zh_docs": [
+    "zh/a/atomism-modern.md"
+  ],
+  "scope_files": [
+    "en/a/atomism-modern.md"
+  ]
 }

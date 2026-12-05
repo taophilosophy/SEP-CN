@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 23, 2024",
     "archive_edition": "Summer 2026",
     "sha256": "2c94191909007171d702ebd8c1aa272a07e8883714496eae062cc9aea1dfe594"
-  }
+  },
+  "zh_docs": [
+    "zh/c/chinese-room.md"
+  ],
+  "scope_files": [
+    "en/c/chinese-room.md"
+  ]
 }

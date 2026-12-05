@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 8, 2015",
     "archive_edition": "Winter 2024",
     "sha256": "444b606dd0f1dad8efb47f4231791dcc1d3e7f0f59b16e75bbb2b59c75971fcf"
-  }
+  },
+  "zh_docs": [
+    "zh/j/johann-herbart.md"
+  ],
+  "scope_files": [
+    "en/j/johann-herbart.md"
+  ]
 }

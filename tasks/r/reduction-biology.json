@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 10, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "217c5f07035bc3e73df88f58d84cc2ee45feca6dfb758eb266201d3030e1a239"
-  }
+  },
+  "zh_docs": [
+    "zh/r/reduction-biology.md"
+  ],
+  "scope_files": [
+    "en/r/reduction-biology.md"
+  ]
 }

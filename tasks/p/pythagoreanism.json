@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 5, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "2c3e86bebe467290fdd39840596aa1ad419a66d1f975919e31b99cd919a40b6c"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pythagoreanism.md"
+  ],
+  "scope_files": [
+    "en/p/pythagoreanism.md"
+  ]
 }

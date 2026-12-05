@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 3, 2022",
     "archive_edition": "Fall 2025",
     "sha256": "82a65429ae1d488a92fdae13db6bf116aacd945bf5874000fa8fcf9d73f3481f"
-  }
+  },
+  "zh_docs": [
+    "zh/r/religion-science.md"
+  ],
+  "scope_files": [
+    "en/r/religion-science.md"
+  ]
 }

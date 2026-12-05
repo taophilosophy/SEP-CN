@@ -10,5 +10,12 @@
     "pubinfo_date": "Aug 23, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "eedd415c49ef57825e2d47f39d594a455fd4a3c1c2ffeea6d704721b3854c1ff"
-  }
+  },
+  "zh_docs": [
+    "zh/i/intuition.md"
+  ],
+  "scope_files": [
+    "en/i/intuition.md",
+    "en/i/intuition.supplement.md"
+  ]
 }

@@ -27,5 +27,12 @@
     "pubinfo_date": "Apr 7, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "2d0fd00933cb5493aa773b43062e6e4d95c6180e8815ef1434f126ef40b7cc6d"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pm-notation.md"
+  ],
+  "scope_files": [
+    "en/p/pm-notation.md",
+    "en/p/pm-notation.dots.md"
+  ]
 }

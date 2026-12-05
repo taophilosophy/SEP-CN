@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 17, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "8bd495afbb61d05f3477c9aa7ba8b9a35cfba0ab5eed21c388bf3506ec509523"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wang-yangming.md"
+  ],
+  "scope_files": [
+    "en/w/wang-yangming.md"
+  ]
 }

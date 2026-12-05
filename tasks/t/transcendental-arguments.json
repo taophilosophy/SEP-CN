@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 7, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "5dc026e3aa1f6174ee8a29be31db7d3345d55f18ade7fa9f2faab1ec1db5bb36"
-  }
+  },
+  "zh_docs": [
+    "zh/t/transcendental-arguments.md"
+  ],
+  "scope_files": [
+    "en/t/transcendental-arguments.md"
+  ]
 }

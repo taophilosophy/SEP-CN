@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 7, 2023",
     "archive_edition": "Summer 2026",
     "sha256": "8550fcb9dca120f5b78cf52a2859eaff7aae90d302e630b72e430f045243451e"
-  }
+  },
+  "zh_docs": [
+    "zh/d/dirty-hands.md"
+  ],
+  "scope_files": [
+    "en/d/dirty-hands.md"
+  ]
 }

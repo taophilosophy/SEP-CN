@@ -27,5 +27,11 @@
     "pubinfo_date": "May 11, 2011",
     "archive_edition": "Summer 2011",
     "sha256": "3950703d78a200cdf7083d4ef6d8216cb63b8c3f97463fe084588080e67a3000"
-  }
+  },
+  "zh_docs": [
+    "zh/s/semiotics-medieval.md"
+  ],
+  "scope_files": [
+    "en/s/semiotics-medieval.md"
+  ]
 }

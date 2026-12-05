@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 4, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "66f163566a2366247d650693424c625b7f029236dbb34941b8e69b0e97b0599d"
-  }
+  },
+  "zh_docs": [
+    "zh/c/collins.md"
+  ],
+  "scope_files": [
+    "en/c/collins.md"
+  ]
 }

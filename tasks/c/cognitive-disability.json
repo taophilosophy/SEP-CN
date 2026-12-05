@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 11, 2017",
     "archive_edition": "Spring 2026",
     "sha256": "485133bbc937414bcbb4b84becdd1cfcdee7addbdbffa76b964768167c7e265f"
-  }
+  },
+  "zh_docs": [
+    "zh/c/cognitive-disability.md"
+  ],
+  "scope_files": [
+    "en/c/cognitive-disability.md"
+  ]
 }

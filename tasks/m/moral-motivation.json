@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 7, 2016",
     "archive_edition": "Winter 2016",
     "sha256": "b21622e23a97dfbf6b13f935dfa85d1799a338366fb3ed6722cee9db277a4ca9"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-motivation.md"
+  ],
+  "scope_files": [
+    "en/m/moral-motivation.md"
+  ]
 }

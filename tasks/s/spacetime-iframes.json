@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 15, 2020",
     "archive_edition": "Winter 2020",
     "sha256": "34ead232339b2a98e1954b69ec579b59a866ae08d3ffa0294244e7c2e9c483bb"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spacetime-iframes.md"
+  ],
+  "scope_files": [
+    "en/s/spacetime-iframes.md"
+  ]
 }

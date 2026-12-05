@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 30, 2019",
     "archive_edition": "Summer 2025",
     "sha256": "659492d544aa594bbada5740003a20424426f5b4fda2af73aa3d16f0daa032ab"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scottus-eriugena.md"
+  ],
+  "scope_files": [
+    "en/s/scottus-eriugena.md"
+  ]
 }

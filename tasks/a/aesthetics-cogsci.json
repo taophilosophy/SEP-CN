@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 17, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "976d37a7e3d3a6e029d50fcc64dba22e1648963018e750016921fbc0bcaeb0c2"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aesthetics-cogsci.md"
+  ],
+  "scope_files": [
+    "en/a/aesthetics-cogsci.md"
+  ]
 }

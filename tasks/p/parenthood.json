@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 27, 2025",
     "archive_edition": "Spring 2026",
     "sha256": "e2f72685c4febfe6ee47c89b46b6b522d2a1b5b1ddc22ebe19f0683c25af5ce9"
-  }
+  },
+  "zh_docs": [
+    "zh/p/parenthood.md"
+  ],
+  "scope_files": [
+    "en/p/parenthood.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 24, 2026",
     "archive_edition": null,
     "sha256": "fae43aae08dd8f8e43e0a74d36231ab7f2ceee954550346aaaa7cd0db2ab8eb7"
-  }
+  },
+  "zh_docs": [
+    "zh/a/animal-thought.md"
+  ],
+  "scope_files": [
+    "en/a/animal-thought.md"
+  ]
 }

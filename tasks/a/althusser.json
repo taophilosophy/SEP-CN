@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 22, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "1423974b9807d0700a854fb3f4a63bffe261dd3e8fa74db3790806c909549f7f"
-  }
+  },
+  "zh_docs": [
+    "zh/a/althusser.md"
+  ],
+  "scope_files": [
+    "en/a/althusser.md"
+  ]
 }

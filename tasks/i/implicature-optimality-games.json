@@ -16,5 +16,11 @@
     "from": "s2.5_checked",
     "to": "rv-02_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/i/implicature-optimality-games.md"
+  ],
+  "scope_files": [
+    "en/i/implicature-optimality-games.md"
+  ]
 }

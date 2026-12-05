@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 16, 2021",
     "archive_edition": "Winter 2021",
     "sha256": "09d20cd6e89f285b880a9d3a81745a91cf1c58c96cdc191bad04dafac37b4b22"
-  }
+  },
+  "zh_docs": [
+    "zh/c/cosmology-theology.md"
+  ],
+  "scope_files": [
+    "en/c/cosmology-theology.md"
+  ]
 }

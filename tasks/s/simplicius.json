@@ -27,5 +27,12 @@
     "pubinfo_date": "Jun 3, 2020",
     "archive_edition": "Fall 2026",
     "sha256": "8a4b56e1d757bbe06b4533241e49bbc6c5f90e1e0bd917cf18109f2def067958"
-  }
+  },
+  "zh_docs": [
+    "zh/s/simplicius.md"
+  ],
+  "scope_files": [
+    "en/s/simplicius.md",
+    "en/s/simplicius.commentaries.md"
+  ]
 }

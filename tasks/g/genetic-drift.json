@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 13, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "da593d0579f8ca029ff0973c428b83f1cfc0d741b1cc28720a83956f85277f46"
-  }
+  },
+  "zh_docs": [
+    "zh/g/genetic-drift.md"
+  ],
+  "scope_files": [
+    "en/g/genetic-drift.md"
+  ]
 }

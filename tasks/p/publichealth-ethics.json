@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 8, 2020",
     "archive_edition": null,
     "sha256": "8f85448144859a2334b5fe5d622dcabf28e2373ea7363b851ecb0c2cdb292541"
-  }
+  },
+  "zh_docs": [
+    "zh/p/publichealth-ethics.md"
+  ],
+  "scope_files": [
+    "en/p/publichealth-ethics.md"
+  ]
 }

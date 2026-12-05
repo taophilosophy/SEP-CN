@@ -27,5 +27,12 @@
     "pubinfo_date": "Jan 15, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "5f7fd2d979ba67da9b60d71317b409bd339d233aa2dbc42f31d3a5e928093b49"
-  }
+  },
+  "zh_docs": [
+    "zh/l/literal-nonliteral-india.md"
+  ],
+  "scope_files": [
+    "en/l/literal-nonliteral-india.md",
+    "en/l/literal-nonliteral-india.supplement.md"
+  ]
 }

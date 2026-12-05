@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 3, 2021",
     "archive_edition": "Spring 2023",
     "sha256": "1186dcb27ef44bcdc37f189c695c402ba93f35f5b6eb6d13b3f61d9e7a6864d9"
-  }
+  },
+  "zh_docs": [
+    "zh/g/grounds-moral-status.md"
+  ],
+  "scope_files": [
+    "en/g/grounds-moral-status.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 5, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "4162108d7d6907be1b83e0607cea6cda59d4215e47d45c667a1570dffce847b1"
-  }
+  },
+  "zh_docs": [
+    "zh/c/callicles-thrasymachus.md"
+  ],
+  "scope_files": [
+    "en/c/callicles-thrasymachus.md"
+  ]
 }

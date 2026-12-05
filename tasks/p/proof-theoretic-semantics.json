@@ -27,5 +27,13 @@
     "pubinfo_date": "Aug 18, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "5180946fc8091603f9f8d49f89ad185f1c02f9d6909772bd8360f8470f898f3e"
-  }
+  },
+  "zh_docs": [
+    "zh/p/proof-theoretic-semantics.md"
+  ],
+  "scope_files": [
+    "en/p/proof-theoretic-semantics.md",
+    "en/p/proof-theoretic-semantics.definitional-reflection.md",
+    "en/p/proof-theoretic-semantics.examples.md"
+  ]
 }

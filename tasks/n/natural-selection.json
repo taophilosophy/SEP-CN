@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 4, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "741b405ce1196dfc1cbe1d8a681c62b9b67301a7c2afd20587a0b9dd3980eb21"
-  }
+  },
+  "zh_docs": [
+    "zh/n/natural-selection.md"
+  ],
+  "scope_files": [
+    "en/n/natural-selection.md"
+  ]
 }

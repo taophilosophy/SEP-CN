@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 30, 2026",
     "archive_edition": null,
     "sha256": "2fd03ef112a15f5036d7ca19b8be2fd1aa24899fa2bb6b48713a8317407577c1"
-  }
+  },
+  "zh_docs": [
+    "zh/l/leibniz-causation.md"
+  ],
+  "scope_files": [
+    "en/l/leibniz-causation.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 2, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "3e00b16566a09d0788ca42a32bd0b3b5d024574887ef2206b11a487feac57fe8"
-  }
+  },
+  "zh_docs": [
+    "zh/v/value-intrinsic-extrinsic.md"
+  ],
+  "scope_files": [
+    "en/v/value-intrinsic-extrinsic.md"
+  ]
 }

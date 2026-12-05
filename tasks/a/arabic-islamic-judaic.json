@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 21, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "b0ed60934887d45a0fa7af790b2e618c8d1dcd3d03a34b4e8da26848d060a9b9"
-  }
+  },
+  "zh_docs": [
+    "zh/a/arabic-islamic-judaic.md"
+  ],
+  "scope_files": [
+    "en/a/arabic-islamic-judaic.md"
+  ]
 }

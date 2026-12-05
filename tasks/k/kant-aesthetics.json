@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 15, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "08c67e29dc058dc113c5dff782d072d514be29d34f8ab023906dbcd03e65af80"
-  }
+  },
+  "zh_docs": [
+    "zh/k/kant-aesthetics.md"
+  ],
+  "scope_files": [
+    "en/k/kant-aesthetics.md"
+  ]
 }

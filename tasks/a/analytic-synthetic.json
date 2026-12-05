@@ -10,5 +10,12 @@
     "pubinfo_date": "Jun 1, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "f42311d017a3f718a877f1dfc0bd5f380d864f05c07050b267c42b2a4498f924"
-  }
+  },
+  "zh_docs": [
+    "zh/a/analytic-synthetic.md"
+  ],
+  "scope_files": [
+    "en/a/analytic-synthetic.md",
+    "en/a/analytic-synthetic.analyticity-chomsky.md"
+  ]
 }

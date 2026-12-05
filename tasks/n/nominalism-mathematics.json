@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 16, 2013",
     "archive_edition": "Fall 2020",
     "sha256": "b9ba8676fc684151c02ca5dedc669c619ef13ee80e187bd1dd07170b8c446fd9"
-  }
+  },
+  "zh_docs": [
+    "zh/n/nominalism-mathematics.md"
+  ],
+  "scope_files": [
+    "en/n/nominalism-mathematics.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 14, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "bc270d86601fd11b98183c2a47e3fe79484df80c17d7eb2aec70477b8306b2c3"
-  }
+  },
+  "zh_docs": [
+    "zh/c/common-good.md"
+  ],
+  "scope_files": [
+    "en/c/common-good.md"
+  ]
 }

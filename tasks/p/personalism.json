@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 1, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "43042b975bdba7c9a3acfd31eca20e83cad3931f5066b886c12757805050d02b"
-  }
+  },
+  "zh_docs": [
+    "zh/p/personalism.md"
+  ],
+  "scope_files": [
+    "en/p/personalism.md"
+  ]
 }

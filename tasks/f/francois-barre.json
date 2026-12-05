@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 29, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "7b017db78c1917c3f832793f6831239f6ba714f27017d938491224912efc5728"
-  }
+  },
+  "zh_docs": [
+    "zh/f/francois-barre.md"
+  ],
+  "scope_files": [
+    "en/f/francois-barre.md"
+  ]
 }

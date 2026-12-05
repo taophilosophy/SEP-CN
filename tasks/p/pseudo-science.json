@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 28, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "17f94992404f2b8ad5ed4033ee191c68025e34e2ea80aa5b348a52cf7705ffd8"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pseudo-science.md"
+  ],
+  "scope_files": [
+    "en/p/pseudo-science.md"
+  ]
 }

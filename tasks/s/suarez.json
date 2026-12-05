@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 6, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "c32842be98164c43ea571e443cf6d95b5774318d95ea1e5cdba596ae7868c99c"
-  }
+  },
+  "zh_docs": [
+    "zh/s/suarez.md"
+  ],
+  "scope_files": [
+    "en/s/suarez.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 23, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "995b8d294963c5659e8285e0db043004d132e9795889157bbd15948f5ebb039c"
-  }
+  },
+  "zh_docs": [
+    "zh/l/life.md"
+  ],
+  "scope_files": [
+    "en/l/life.md"
+  ]
 }

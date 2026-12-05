@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 24, 2024",
     "archive_edition": "Fall 2026",
     "sha256": "4400df46349b3698705cc617799f2bc83781f942f1058bdd99d9a174b31007f8"
-  }
+  },
+  "zh_docs": [
+    "zh/d/decision-causal.md"
+  ],
+  "scope_files": [
+    "en/d/decision-causal.md"
+  ]
 }

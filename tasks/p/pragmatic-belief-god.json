@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 29, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "2af6cdf16c9ee139c72f85f9791f699425a045a09df10b3b1d4a17dbdb867564"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pragmatic-belief-god.md"
+  ],
+  "scope_files": [
+    "en/p/pragmatic-belief-god.md"
+  ]
 }

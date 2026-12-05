@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 16, 2018",
     "archive_edition": "Fall 2018",
     "sha256": "2224968891ee463562112a2a077d102afe6a8c9150a4872bba15e4ad081cd875"
-  }
+  },
+  "zh_docs": [
+    "zh/b/byzantine-philosophy.md"
+  ],
+  "scope_files": [
+    "en/b/byzantine-philosophy.md"
+  ]
 }

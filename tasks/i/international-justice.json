@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 19, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "851d7f756cdf47d4571f900448dbbcfa764c7932b6b66168731a563064051f48"
-  }
+  },
+  "zh_docs": [
+    "zh/i/international-justice.md"
+  ],
+  "scope_files": [
+    "en/i/international-justice.md"
+  ]
 }

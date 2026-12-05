@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 5, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "4deb94c79c3efb0d5199db39fc7295c3a64b28c89a06acee908c7462caff86d7"
-  }
+  },
+  "zh_docs": [
+    "zh/t/truth-deflationary.md"
+  ],
+  "scope_files": [
+    "en/t/truth-deflationary.md"
+  ]
 }

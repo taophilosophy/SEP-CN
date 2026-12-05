@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 18, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "160cb912301329111026e23d520c34e2b87bb72286c98b001e05604af63ca87a"
-  }
+  },
+  "zh_docs": [
+    "zh/w/william-auvergne.md"
+  ],
+  "scope_files": [
+    "en/w/william-auvergne.md"
+  ]
 }

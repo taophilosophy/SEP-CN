@@ -10,5 +10,12 @@
     "pubinfo_date": "Jul 13, 2020",
     "archive_edition": "Spring 2025",
     "sha256": "e7401da3fe103ee4a0c1e636e7a25fa12feab730dd63499c30dc5434a3826d4a"
-  }
+  },
+  "zh_docs": [
+    "zh/a/ayn-rand.md"
+  ],
+  "scope_files": [
+    "en/a/ayn-rand.md",
+    "en/a/ayn-rand.supplement.md"
+  ]
 }

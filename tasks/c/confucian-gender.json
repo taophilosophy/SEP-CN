@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 27, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "026a9eec91ef1a503d0c0ada4bd89c83fdde84b449ddfa65b5ecbd0e3d98dcc0"
-  }
+  },
+  "zh_docs": [
+    "zh/c/confucian-gender.md"
+  ],
+  "scope_files": [
+    "en/c/confucian-gender.md"
+  ]
 }

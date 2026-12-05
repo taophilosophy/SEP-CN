@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 22, 2022",
     "archive_edition": null,
     "sha256": "f384d53c46d96735fd279c32f37cef52acfbd2e9556fa42fe00122be9a6e0147"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aristotle-logic.md"
+  ],
+  "scope_files": [
+    "en/a/aristotle-logic.md"
+  ]
 }

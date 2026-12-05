@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 11, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "d2ebeb3636c8dd48c184f1d024090b70b5a2d636bc93709fce09e22f03a61607"
-  }
+  },
+  "zh_docs": [
+    "zh/s/schiller.md"
+  ],
+  "scope_files": [
+    "en/s/schiller.md"
+  ]
 }

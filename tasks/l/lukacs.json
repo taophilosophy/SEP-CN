@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 8, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "e3ed14014ce696984ff6e7e28552bbb893f24acfe987da248d178b3dca9f38e2"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lukacs.md"
+  ],
+  "scope_files": [
+    "en/l/lukacs.md"
+  ]
 }

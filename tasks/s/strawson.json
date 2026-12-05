@@ -27,5 +27,11 @@
     "pubinfo_date": "May 4, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "350591ad14247a4122f468a3c31ba1363708bcfd194f31c355e5356cd7c5e99a"
-  }
+  },
+  "zh_docs": [
+    "zh/s/strawson.md"
+  ],
+  "scope_files": [
+    "en/s/strawson.md"
+  ]
 }

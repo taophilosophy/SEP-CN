@@ -27,5 +27,12 @@
     "pubinfo_date": "Jan 10, 2023",
     "archive_edition": "Winter 2024",
     "sha256": "c6f44a2f9697a7136b1a52d09f69b85eb8674a2a277afba4280f03f094c90431"
-  }
+  },
+  "zh_docs": [
+    "zh/s/statphys-statmech.md"
+  ],
+  "scope_files": [
+    "en/s/statphys-statmech.md",
+    "en/s/statphys-statmech.figdesc.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 10, 2018",
     "archive_edition": "Winter 2018",
     "sha256": "358bdf69ba5ee26f4d029ac23f9e5eb7ada3d314bf757f1850d6b14949870a4c"
-  }
+  },
+  "zh_docs": [
+    "zh/m/monism.md"
+  ],
+  "scope_files": [
+    "en/m/monism.md"
+  ]
 }

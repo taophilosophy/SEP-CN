@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 22, 2024",
     "archive_edition": "Winter 2025",
     "sha256": "79c55caa41d536327c6ff00082af1b576a11f964dbce231f2fdb20da255c7298"
-  }
+  },
+  "zh_docs": [
+    "zh/c/convention.md"
+  ],
+  "scope_files": [
+    "en/c/convention.md"
+  ]
 }

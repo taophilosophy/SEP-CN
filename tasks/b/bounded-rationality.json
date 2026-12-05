@@ -10,5 +10,13 @@
     "pubinfo_date": "Dec 13, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "f263e28ce9fa848c64de6f708a95677bfc191566ff10968246449de9ee31d8b3"
-  }
+  },
+  "zh_docs": [
+    "zh/b/bounded-rationality.md"
+  ],
+  "scope_files": [
+    "en/b/bounded-rationality.md",
+    "en/b/bounded-rationality.bias-variance-decomp.md",
+    "en/b/bounded-rationality.figdesc.md"
+  ]
 }

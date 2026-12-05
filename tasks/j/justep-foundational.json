@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 5, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "283d412432f4de943e5e3e2a4a4a769d44f4395510c9cb601416c95d74b87f74"
-  }
+  },
+  "zh_docs": [
+    "zh/j/justep-foundational.md"
+  ],
+  "scope_files": [
+    "en/j/justep-foundational.md"
+  ]
 }

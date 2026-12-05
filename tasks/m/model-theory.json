@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 16, 2020",
     "archive_edition": "Fall 2023",
     "sha256": "02dbca8ab79526a8b2961382fd52bdeccbe04f11c0ed50dbed25e7168a9ce26b"
-  }
+  },
+  "zh_docs": [
+    "zh/m/model-theory.md"
+  ],
+  "scope_files": [
+    "en/m/model-theory.md"
+  ]
 }

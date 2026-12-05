@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 8, 2021",
     "archive_edition": "Fall 2021",
     "sha256": "5573f5fe75087c7321d2600c5b393da29c706a4b074257830a46e6f599dfc36c"
-  }
+  },
+  "zh_docs": [
+    "zh/e/ethics-business.md"
+  ],
+  "scope_files": [
+    "en/e/ethics-business.md"
+  ]
 }

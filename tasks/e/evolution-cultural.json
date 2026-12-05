@@ -10,5 +10,11 @@
     "pubinfo_date": "May 22, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "38642b841cb003b2976b183392304c9a43062bb2c3b0d410fbddcd61ae6fbf89"
-  }
+  },
+  "zh_docs": [
+    "zh/e/evolution-cultural.md"
+  ],
+  "scope_files": [
+    "en/e/evolution-cultural.md"
+  ]
 }

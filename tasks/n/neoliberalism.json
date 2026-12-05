@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 10, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "c5edba955bd346d5122f43c5a2e4f86e1c90eec30b29d8548e3e1ebafbde0f5f"
-  }
+  },
+  "zh_docs": [
+    "zh/n/neoliberalism.md"
+  ],
+  "scope_files": [
+    "en/n/neoliberalism.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 22, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "2a8a1881e49fef6ed7dc126dddb396c8b1200f3423efc51848d682daba5f53fe"
-  }
+  },
+  "zh_docs": [
+    "zh/f/friedrich-jacobi.md"
+  ],
+  "scope_files": [
+    "en/f/friedrich-jacobi.md"
+  ]
 }

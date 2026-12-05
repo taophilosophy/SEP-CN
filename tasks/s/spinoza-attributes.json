@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 3, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "f28122ab201bebf3615fe6b45cf1c6e73c805186a90a78be8796bc9a76d629e9"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spinoza-attributes.md"
+  ],
+  "scope_files": [
+    "en/s/spinoza-attributes.md"
+  ]
 }

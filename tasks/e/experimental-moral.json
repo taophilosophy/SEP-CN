@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 29, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "cb482194897baeb043f139d5caf8f743bfa58cb10bf577c05c1fb12d476acfb7"
-  }
+  },
+  "zh_docs": [
+    "zh/e/experimental-moral.md"
+  ],
+  "scope_files": [
+    "en/e/experimental-moral.md"
+  ]
 }

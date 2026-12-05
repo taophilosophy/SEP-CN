@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 24, 2023",
     "archive_edition": "Fall 2024",
     "sha256": "59a67b350f2dfe817e307dcbb55f17383b739c73c3a38961f6208c5a32f5c8d3"
-  }
+  },
+  "zh_docs": [
+    "zh/i/ibn-rushd-natural.md"
+  ],
+  "scope_files": [
+    "en/i/ibn-rushd-natural.md"
+  ]
 }

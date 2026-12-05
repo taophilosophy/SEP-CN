@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 5, 2025",
     "archive_edition": "Spring 2026",
     "sha256": "e17e5ba684cfb79908d6798cea6e37f1824d87cc4bbe3aa12d18ba0bb5f08472"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminism-law.md"
+  ],
+  "scope_files": [
+    "en/f/feminism-law.md"
+  ]
 }

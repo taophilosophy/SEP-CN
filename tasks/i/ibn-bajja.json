@@ -10,5 +10,13 @@
     "pubinfo_date": "Oct 26, 2026",
     "archive_edition": null,
     "sha256": "15a7fcb6ec1a430cca44d33675d7de5fb73d9a430ced7ca615cf1689d8513a29"
-  }
+  },
+  "zh_docs": [
+    "zh/i/ibn-bajja.md"
+  ],
+  "scope_files": [
+    "en/i/ibn-bajja.md",
+    "en/i/ibn-bajja.aristotle-soul-arabic.md",
+    "en/i/ibn-bajja.ibn-bajja-biography.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 10, 2025",
     "archive_edition": "Summer 2026",
     "sha256": "17fe9732ccbeb1c7f57f5b79ee987ca585a6c99b1b2e9464d6aa0f92743effbe"
-  }
+  },
+  "zh_docs": [
+    "zh/r/realism-about-metaphysics.md"
+  ],
+  "scope_files": [
+    "en/r/realism-about-metaphysics.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 11, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "0418979d23e69c602a966366a8606c788b1f5eab072c190f0614db5db8a7c901"
-  }
+  },
+  "zh_docs": [
+    "zh/p/perfect-goodness.md"
+  ],
+  "scope_files": [
+    "en/p/perfect-goodness.md"
+  ]
 }

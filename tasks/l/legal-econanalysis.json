@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 7, 2022",
     "archive_edition": null,
     "sha256": "1ce5bfb202a52d47f63238bc71bebad3f08073e89f57203900c2e0cf317e6b1b"
-  }
+  },
+  "zh_docs": [
+    "zh/l/legal-econanalysis.md"
+  ],
+  "scope_files": [
+    "en/l/legal-econanalysis.md"
+  ]
 }

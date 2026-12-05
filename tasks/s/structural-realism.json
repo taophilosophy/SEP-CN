@@ -27,5 +27,11 @@
     "pubinfo_date": "May 18, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "eb0ed40b71bcc8765ca7c5b07901e6ead42c43f4754c89b1aed1e92b5209a08b"
-  }
+  },
+  "zh_docs": [
+    "zh/s/structural-realism.md"
+  ],
+  "scope_files": [
+    "en/s/structural-realism.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 2, 2026",
     "archive_edition": null,
     "sha256": "405c0df96b3cbe5e62b42ec287bc2d99024778b0d85c7bcda33f79b8b0a6b0b5"
-  }
+  },
+  "zh_docs": [
+    "zh/d/dante.md"
+  ],
+  "scope_files": [
+    "en/d/dante.md"
+  ]
 }

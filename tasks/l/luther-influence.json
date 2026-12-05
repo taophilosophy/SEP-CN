@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 16, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "b0531e17a9a6b6083fed0848551ff4d71dca74c0013660b4e36a383c04e84481"
-  }
+  },
+  "zh_docs": [
+    "zh/l/luther-influence.md"
+  ],
+  "scope_files": [
+    "en/l/luther-influence.md"
+  ]
 }

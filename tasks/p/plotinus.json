@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 25, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "9241b42ad5355cb9b9c321d9bf4ea455ba1eb5b11ee52cb255879442b3afbbc6"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plotinus.md"
+  ],
+  "scope_files": [
+    "en/p/plotinus.md"
+  ]
 }

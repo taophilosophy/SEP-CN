@@ -10,5 +10,13 @@
     "pubinfo_date": "Jan 7, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "3e6c1afde29465eabb6418e991e4d0a77146630684bf4701a66aec704b46997e"
-  }
+  },
+  "zh_docs": [
+    "zh/a/al-farabi-metaphysics.md"
+  ],
+  "scope_files": [
+    "en/a/al-farabi-metaphysics.md",
+    "en/a/al-farabi-metaphysics.reviving-sciences.md",
+    "en/a/al-farabi-metaphysics.word-being.md"
+  ]
 }

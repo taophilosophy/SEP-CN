@@ -10,5 +10,22 @@
     "pubinfo_date": "Oct 12, 2020",
     "archive_edition": "Winter 2020",
     "sha256": "cd775fbfaa8a66af7e9522624ad622b69c77d6f59fc401a519a36def562365c1"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aristotle-psychology.md"
+  ],
+  "scope_files": [
+    "en/a/aristotle-psychology.md",
+    "en/a/aristotle-psychology.active-mind.md",
+    "en/a/aristotle-psychology.imagination.md",
+    "en/a/aristotle-psychology.metaphysics-souls.md",
+    "en/a/aristotle-psychology.method.md",
+    "en/a/aristotle-psychology.perception.md",
+    "en/a/aristotle-psychology.psychic-mereology.md",
+    "en/a/aristotle-psychology.psychological-hylomorphism.md",
+    "en/a/aristotle-psychology.suppl1.md",
+    "en/a/aristotle-psychology.suppl2.md",
+    "en/a/aristotle-psychology.suppl3.md",
+    "en/a/aristotle-psychology.suppl4.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 28, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "1bd73e70617349eda9095487df3dc7629cafd25545ddf3a2188eebe7a479a65e"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-relativism.md"
+  ],
+  "scope_files": [
+    "en/m/moral-relativism.md"
+  ]
 }

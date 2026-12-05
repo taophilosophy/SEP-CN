@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 19, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "6f42ab71c57084e42ee40667a81c49a4f01534a696487ea509a65196ec33c7ba"
-  }
+  },
+  "zh_docs": [
+    "zh/s/social-norms.md"
+  ],
+  "scope_files": [
+    "en/s/social-norms.md"
+  ]
 }

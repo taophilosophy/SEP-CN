@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 24, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "3a596f26c4ff1203be365eceb143f6c20f96a91249b277fc014b2a2391ddd525"
-  }
+  },
+  "zh_docs": [
+    "zh/m/metaethics.md"
+  ],
+  "scope_files": [
+    "en/m/metaethics.md"
+  ]
 }

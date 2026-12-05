@@ -10,5 +10,13 @@
     "pubinfo_date": "Jan 31, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "3b6a69857b036c10592fc6280c634d4197356391e1e92037072c98115e6e6c17"
-  }
+  },
+  "zh_docs": [
+    "zh/h/heidegger.md"
+  ],
+  "scope_files": [
+    "en/h/heidegger.md",
+    "en/h/heidegger.language.md",
+    "en/h/heidegger.other-beginning.md"
+  ]
 }

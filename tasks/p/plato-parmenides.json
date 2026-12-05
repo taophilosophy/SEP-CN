@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 13, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "6e1e96a31c26b39f19ce70e2a54b83a749ba9bb387523e429d8ebf68377b2516"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato-parmenides.md"
+  ],
+  "scope_files": [
+    "en/p/plato-parmenides.md"
+  ]
 }

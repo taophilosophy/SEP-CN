@@ -27,5 +27,11 @@
     "pubinfo_date": "May 12, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "156115d00e904c6c51a8abf37a04f88abe740b9e43e3a2043bc6b6ed8e0ff6de"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-epistemology.md"
+  ],
+  "scope_files": [
+    "en/m/moral-epistemology.md"
+  ]
 }

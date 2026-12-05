@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 10, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "cea4959463133986ca682fbd5908048928fde5ea6b6a0110d197f54eb7b1573a"
-  }
+  },
+  "zh_docs": [
+    "zh/m/money-finance.md"
+  ],
+  "scope_files": [
+    "en/m/money-finance.md"
+  ]
 }

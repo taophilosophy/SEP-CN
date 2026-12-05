@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 13, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "9601e06d3a822a4a9310f2a78eb93aac96250101b04946b43d45b6f9d7dd1944"
-  }
+  },
+  "zh_docs": [
+    "zh/e/ethics-internet-research.md"
+  ],
+  "scope_files": [
+    "en/e/ethics-internet-research.md"
+  ]
 }

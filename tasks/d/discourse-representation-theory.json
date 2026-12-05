@@ -10,5 +10,12 @@
     "pubinfo_date": "Jul 11, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "b74fc3a5b2b35655f79bb918162fccaa271f5697c72d2b6e9a3699042953e533"
-  }
+  },
+  "zh_docs": [
+    "zh/d/discourse-representation-theory.md"
+  ],
+  "scope_files": [
+    "en/d/discourse-representation-theory.md",
+    "en/d/discourse-representation-theory.figdesc.md"
+  ]
 }

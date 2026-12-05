@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 24, 2024",
     "archive_edition": "Spring 2025",
     "sha256": "0150f3192c1dc37570314727fc436f4079743813c97b172875180cc4161421b6"
-  }
+  },
+  "zh_docs": [
+    "zh/p/platonism.md"
+  ],
+  "scope_files": [
+    "en/p/platonism.md"
+  ]
 }

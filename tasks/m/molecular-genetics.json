@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 26, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "4e4b462a99ee04e17344b314f50e588fe917fb018a1fb42ba7b83b4acdfff2aa"
-  }
+  },
+  "zh_docs": [
+    "zh/m/molecular-genetics.md"
+  ],
+  "scope_files": [
+    "en/m/molecular-genetics.md"
+  ]
 }

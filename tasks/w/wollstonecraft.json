@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 22, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "199241529131be87b35c3758b485d8a81f0292209e112b37433b2d9d51657ba8"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wollstonecraft.md"
+  ],
+  "scope_files": [
+    "en/w/wollstonecraft.md"
+  ]
 }

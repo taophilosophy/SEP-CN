@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 25, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "805abc6f7f15f36b567fb223d370ee32762e47933e6788f6965741f4b924d60d"
-  }
+  },
+  "zh_docs": [
+    "zh/l/liberalism.md"
+  ],
+  "scope_files": [
+    "en/l/liberalism.md"
+  ]
 }

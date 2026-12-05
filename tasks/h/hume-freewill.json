@@ -10,5 +10,11 @@
     "pubinfo_date": "May 27, 2020",
     "archive_edition": "Fall 2021",
     "sha256": "204ae65396510056b2b36fc808e7efaa00d7659c0ef8d4eca07592c91a461ba9"
-  }
+  },
+  "zh_docs": [
+    "zh/h/hume-freewill.md"
+  ],
+  "scope_files": [
+    "en/h/hume-freewill.md"
+  ]
 }

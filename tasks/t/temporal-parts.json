@@ -27,5 +27,11 @@
     "pubinfo_date": "May 5, 2020",
     "archive_edition": "Fall 2024",
     "sha256": "92d7510b72ccf3b8685fe24ebd4e1e4fdfc76ce515dedffd83ad7e51610c0149"
-  }
+  },
+  "zh_docs": [
+    "zh/t/temporal-parts.md"
+  ],
+  "scope_files": [
+    "en/t/temporal-parts.md"
+  ]
 }

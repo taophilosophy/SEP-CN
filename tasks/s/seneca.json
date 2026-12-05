@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 13, 2024",
     "archive_edition": "Summer 2025",
     "sha256": "35aeadd5f782f8d9e2a0db522c3dc82a97dca71679281d8b67c0397f63932477"
-  }
+  },
+  "zh_docs": [
+    "zh/s/seneca.md"
+  ],
+  "scope_files": [
+    "en/s/seneca.md"
+  ]
 }

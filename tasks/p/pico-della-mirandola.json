@@ -27,5 +27,12 @@
     "pubinfo_date": "Aug 21, 2024",
     "archive_edition": "Winter 2025",
     "sha256": "a4d98826a33f8b973df19de5795ad1b1f2088f1e5a9ed19aff8fe17e22cb062e"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pico-della-mirandola.md"
+  ],
+  "scope_files": [
+    "en/p/pico-della-mirandola.md",
+    "en/p/pico-della-mirandola.figdesc.md"
+  ]
 }

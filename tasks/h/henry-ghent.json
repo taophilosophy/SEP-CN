@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 25, 2014",
     "archive_edition": "Fall 2024",
     "sha256": "45410193cd0342dff5323419fd6144582bcb2814bbba45efd80c7705b1761e49"
-  }
+  },
+  "zh_docs": [
+    "zh/h/henry-ghent.md"
+  ],
+  "scope_files": [
+    "en/h/henry-ghent.md"
+  ]
 }

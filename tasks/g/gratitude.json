@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 26, 2019",
     "archive_edition": "Winter 2021",
     "sha256": "f7c0d58294299a02fd4283bcd20b77af73a3dfe162b764e17b0aef21e6e0de94"
-  }
+  },
+  "zh_docs": [
+    "zh/g/gratitude.md"
+  ],
+  "scope_files": [
+    "en/g/gratitude.md"
+  ]
 }

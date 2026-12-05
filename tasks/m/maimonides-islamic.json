@@ -27,5 +27,11 @@
     "pubinfo_date": "May 28, 2014",
     "archive_edition": "Spring 2016",
     "sha256": "9c28fdd251d1e1380cc525dd405964cc77405cc128eb67896fd0e8371d79e198"
-  }
+  },
+  "zh_docs": [
+    "zh/m/maimonides-islamic.md"
+  ],
+  "scope_files": [
+    "en/m/maimonides-islamic.md"
+  ]
 }

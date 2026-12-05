@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 19, 2024",
     "archive_edition": "Summer 2026",
     "sha256": "aefdabe95a0feada4e254bc9d44dcdb135894bf76edfb21b181b798a751af577"
-  }
+  },
+  "zh_docs": [
+    "zh/n/nonidentity-problem.md"
+  ],
+  "scope_files": [
+    "en/n/nonidentity-problem.md"
+  ]
 }

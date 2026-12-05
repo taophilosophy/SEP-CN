@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 10, 2021",
     "archive_edition": "Fall 2024",
     "sha256": "4f41eb58bf05b2076b19caa7e5c08a6aa028ff8d7aead3c82d0d8c3c17c36bd4"
-  }
+  },
+  "zh_docs": [
+    "zh/p/perception-justification.md"
+  ],
+  "scope_files": [
+    "en/p/perception-justification.md"
+  ]
 }

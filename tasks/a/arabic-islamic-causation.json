@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 15, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "43dc6500a8a8ce79692558fecf70244549d6aec32fb7ba210182722369dd836e"
-  }
+  },
+  "zh_docs": [
+    "zh/a/arabic-islamic-causation.md"
+  ],
+  "scope_files": [
+    "en/a/arabic-islamic-causation.md"
+  ]
 }

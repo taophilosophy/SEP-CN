@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 16, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "91f9970d314938f355698b9509ec927f26a5228f64d62b10b46a4eb0bb89fe85"
-  }
+  },
+  "zh_docs": [
+    "zh/n/names.md"
+  ],
+  "scope_files": [
+    "en/n/names.md"
+  ]
 }

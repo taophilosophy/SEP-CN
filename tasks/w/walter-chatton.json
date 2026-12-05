@@ -27,5 +27,11 @@
     "pubinfo_date": "May 18, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "e23cc371f1b697f5dab9bb7a9d28ac6a7e6e0a9c929f1d592edc8ab3ba8fc823"
-  }
+  },
+  "zh_docs": [
+    "zh/w/walter-chatton.md"
+  ],
+  "scope_files": [
+    "en/w/walter-chatton.md"
+  ]
 }

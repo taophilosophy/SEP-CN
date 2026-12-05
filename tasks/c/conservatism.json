@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 18, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "869c8a54ec29c970849114d8b9124d3ae87f96de507bb3d43df107d9cca6ecbb"
-  }
+  },
+  "zh_docs": [
+    "zh/c/conservatism.md"
+  ],
+  "scope_files": [
+    "en/c/conservatism.md"
+  ]
 }

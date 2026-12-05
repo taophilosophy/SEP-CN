@@ -27,5 +27,12 @@
     "pubinfo_date": "May 19, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "9ed885b1620d5936768d29b09a8be8ef303b46af2809dab729ba7441b6dc6b84"
-  }
+  },
+  "zh_docs": [
+    "zh/s/schleiermacher.md"
+  ],
+  "scope_files": [
+    "en/s/schleiermacher.md",
+    "en/s/schleiermacher.supplement.md"
+  ]
 }

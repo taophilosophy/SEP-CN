@@ -27,5 +27,11 @@
     "pubinfo_date": "May 29, 2020",
     "archive_edition": "Winter 2025",
     "sha256": "52698997ceb94eaa68269ad11a8e017fdd33de31085bb7a647a672b90bae8495"
-  }
+  },
+  "zh_docs": [
+    "zh/s/science-big-data.md"
+  ],
+  "scope_files": [
+    "en/s/science-big-data.md"
+  ]
 }

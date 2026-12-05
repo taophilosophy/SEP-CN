@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 8, 2026",
     "archive_edition": null,
     "sha256": "e245c6ec3f51575381c21d7d9ee1f655c9df4a9e63d0f2dea5455af8c4b47d4a"
-  }
+  },
+  "zh_docs": [
+    "zh/p/practical-reason-med.md"
+  ],
+  "scope_files": [
+    "en/p/practical-reason-med.md"
+  ]
 }

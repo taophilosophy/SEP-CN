@@ -10,5 +10,12 @@
     "pubinfo_date": "May 29, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "3a0fee1958e8f66b3592a3ffcd0201325fc176fc53272c3476a1b594d6f2b81d"
-  }
+  },
+  "zh_docs": [
+    "zh/h/heinrich-rickert.md"
+  ],
+  "scope_files": [
+    "en/h/heinrich-rickert.md",
+    "en/h/heinrich-rickert.math.md"
+  ]
 }

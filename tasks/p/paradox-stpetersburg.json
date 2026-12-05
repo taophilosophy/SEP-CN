@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 1, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "2634b6abbe4b4fdb41ce712111b3e06444e0c7145c61ab58622e11e01cea71c6"
-  }
+  },
+  "zh_docs": [
+    "zh/p/paradox-stpetersburg.md"
+  ],
+  "scope_files": [
+    "en/p/paradox-stpetersburg.md"
+  ]
 }

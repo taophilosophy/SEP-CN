@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 29, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "d7c68f4a8f10ee4a4e87f96f860562f34fddf58a3293d20e6165b15be7b53d08"
-  }
+  },
+  "zh_docs": [
+    "zh/f/findlay.md"
+  ],
+  "scope_files": [
+    "en/f/findlay.md"
+  ]
 }

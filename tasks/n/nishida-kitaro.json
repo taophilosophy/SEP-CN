@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 21, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "d935ea815bc8baa7ece1b452029569ec31cdc4c5086a5cb3abff86293fbddcc7"
-  }
+  },
+  "zh_docs": [
+    "zh/n/nishida-kitaro.md"
+  ],
+  "scope_files": [
+    "en/n/nishida-kitaro.md"
+  ]
 }

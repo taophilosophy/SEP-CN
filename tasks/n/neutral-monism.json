@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 31, 2023",
     "archive_edition": "Fall 2026",
     "sha256": "6c798fd6834b9f5ff9c1b9b68f8a82c4a729ef87b1aac3810a35d1bc2eb3b2ec"
-  }
+  },
+  "zh_docs": [
+    "zh/n/neutral-monism.md"
+  ],
+  "scope_files": [
+    "en/n/neutral-monism.md"
+  ]
 }

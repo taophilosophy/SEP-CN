@@ -10,5 +10,12 @@
     "pubinfo_date": "Apr 16, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "ae9d624dc964e7793cc49a0060e352f2775a4be4897a513ad3311f324ccc915b"
-  }
+  },
+  "zh_docs": [
+    "zh/c/compatibilism.md"
+  ],
+  "scope_files": [
+    "en/c/compatibilism.md",
+    "en/c/compatibilism.supplement.md"
+  ]
 }

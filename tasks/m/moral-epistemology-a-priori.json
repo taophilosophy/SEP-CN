@@ -27,5 +27,11 @@
     "pubinfo_date": "May 12, 2021",
     "archive_edition": "Summer 2021",
     "sha256": "2dce16028fb64e3ab281a8f3960d606cd3c4134ac5db89ddd29d77aa9b97a4f0"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-epistemology-a-priori.md"
+  ],
+  "scope_files": [
+    "en/m/moral-epistemology-a-priori.md"
+  ]
 }

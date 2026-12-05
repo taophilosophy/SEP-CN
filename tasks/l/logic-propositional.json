@@ -27,5 +27,11 @@
     "pubinfo_date": "May 18, 2023",
     "archive_edition": "Winter 2024",
     "sha256": "6d10b64cb000c43bbacb3b0c097a552c60762e2eca2413503c15db60105ca0b6"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-propositional.md"
+  ],
+  "scope_files": [
+    "en/l/logic-propositional.md"
+  ]
 }

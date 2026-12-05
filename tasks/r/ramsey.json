@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 23, 2023",
     "archive_edition": "Summer 2025",
     "sha256": "fb7b4f02f6519ecca2dbad613e7257192d7f70916b41d42de3b0e64f8a344587"
-  }
+  },
+  "zh_docs": [
+    "zh/r/ramsey.md"
+  ],
+  "scope_files": [
+    "en/r/ramsey.md"
+  ]
 }

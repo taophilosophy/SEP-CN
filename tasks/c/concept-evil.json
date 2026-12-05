@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 3, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "d28c9437865ad70b151eb5de43b326ec4483554b458f3b5cf121fb6fb6b20901"
-  }
+  },
+  "zh_docs": [
+    "zh/c/concept-evil.md"
+  ],
+  "scope_files": [
+    "en/c/concept-evil.md"
+  ]
 }

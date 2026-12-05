@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 7, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "ab8e64b9685678a0349eb490b613c8c052becae79657749889542143c697f75c"
-  }
+  },
+  "zh_docs": [
+    "zh/p/philosophy-chile.md"
+  ],
+  "scope_files": [
+    "en/p/philosophy-chile.md"
+  ]
 }

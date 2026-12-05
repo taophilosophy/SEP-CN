@@ -10,5 +10,11 @@
     "pubinfo_date": "May 21, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "4c6c2f7c539536636abfff91e29285b2d1885c5a118472c475bb544afb7caeff"
-  }
+  },
+  "zh_docs": [
+    "zh/o/omnipotence.md"
+  ],
+  "scope_files": [
+    "en/o/omnipotence.md"
+  ]
 }

@@ -16,5 +16,14 @@
     "from": "drafted",
     "to": "tr-02_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/i/intrinsic-extrinsic.md"
+  ],
+  "scope_files": [
+    "en/i/intrinsic-extrinsic.md",
+    "en/i/intrinsic-extrinsic.grounding-theories.md",
+    "en/i/intrinsic-extrinsic.non-disjunctive.md",
+    "en/i/intrinsic-extrinsic.relational-theory.md"
+  ]
 }

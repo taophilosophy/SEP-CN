@@ -10,5 +10,19 @@
     "pubinfo_date": "May 2, 2025",
     "archive_edition": "Fall 2026",
     "sha256": "a00f3b5e61d0f68fedab631ea342400be776a16a5e74d6355e388caba1fd8bec"
-  }
+  },
+  "zh_docs": [
+    "zh/i/infinity.md"
+  ],
+  "scope_files": [
+    "en/i/infinity.md",
+    "en/i/infinity.al-ghazali.md",
+    "en/i/infinity.decision-problems.md",
+    "en/i/infinity.gods-lottery.md",
+    "en/i/infinity.idealizations.md",
+    "en/i/infinity.numerosities.md",
+    "en/i/infinity.proofs.md",
+    "en/i/infinity.quadratures.md",
+    "en/i/infinity.surreal-numbers.md"
+  ]
 }

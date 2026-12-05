@@ -16,5 +16,12 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/k/korean-confucianism.md"
+  ],
+  "scope_files": [
+    "en/k/korean-confucianism.md",
+    "en/k/korean-confucianism.supplement.md"
+  ]
 }

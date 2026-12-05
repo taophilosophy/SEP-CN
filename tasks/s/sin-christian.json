@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 7, 2025",
     "archive_edition": "Spring 2026",
     "sha256": "933fa19941b1d9a2e2bf26eb023988d9b5d1f3989d878ed460ef9b4ce335acd0"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sin-christian.md"
+  ],
+  "scope_files": [
+    "en/s/sin-christian.md"
+  ]
 }

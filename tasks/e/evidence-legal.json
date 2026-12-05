@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 8, 2021",
     "archive_edition": "Winter 2021",
     "sha256": "783b91979a90a106a14c03c6891ce61f9c3e785cc20ec6ac1a10624684d85d59"
-  }
+  },
+  "zh_docs": [
+    "zh/e/evidence-legal.md"
+  ],
+  "scope_files": [
+    "en/e/evidence-legal.md"
+  ]
 }

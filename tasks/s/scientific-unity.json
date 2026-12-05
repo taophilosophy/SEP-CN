@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 9, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "59fadae1543c8a665d2c596845fa571678cb2c6128667849f98a4c90d9416c40"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scientific-unity.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-unity.md"
+  ]
 }

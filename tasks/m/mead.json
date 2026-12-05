@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 24, 2022",
     "archive_edition": "Summer 2024",
     "sha256": "9ace775a01d81c8721d380646f484c58efbd23d7c456e79c7b3854717147adaf"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mead.md"
+  ],
+  "scope_files": [
+    "en/m/mead.md"
+  ]
 }

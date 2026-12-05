@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 22, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "2ac0712528d543fc001740c0f6e1b434d8dee085e4766a813dcc0aa193cb4014"
-  }
+  },
+  "zh_docs": [
+    "zh/c/categories.md"
+  ],
+  "scope_files": [
+    "en/c/categories.md"
+  ]
 }

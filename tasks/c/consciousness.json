@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 14, 2014",
     "archive_edition": "Spring 2026",
     "sha256": "9e814583974e4f217fa4957dbea263e49385abb554a9ce1abffcfbb86038476a"
-  }
+  },
+  "zh_docs": [
+    "zh/c/consciousness.md"
+  ],
+  "scope_files": [
+    "en/c/consciousness.md"
+  ]
 }

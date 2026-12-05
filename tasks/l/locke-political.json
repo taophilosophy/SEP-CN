@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 6, 2020",
     "archive_edition": "Fall 2026",
     "sha256": "504158d6b8b5b7ceade894dcc20e932562edde8de04cd65c1278a08a822704b5"
-  }
+  },
+  "zh_docs": [
+    "zh/l/locke-political.md"
+  ],
+  "scope_files": [
+    "en/l/locke-political.md"
+  ]
 }

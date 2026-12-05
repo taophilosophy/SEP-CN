@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 16, 2020",
     "archive_edition": "Winter 2025",
     "sha256": "17f1deb44eeb1b04a59cc0d4ef20fbdcf8026f1590164713eaf8145ec584b771"
-  }
+  },
+  "zh_docs": [
+    "zh/l/laws-of-nature.md"
+  ],
+  "scope_files": [
+    "en/l/laws-of-nature.md"
+  ]
 }

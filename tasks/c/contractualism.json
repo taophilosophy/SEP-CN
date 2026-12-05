@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 20, 2018",
     "archive_edition": "Summer 2018",
     "sha256": "3dad2f114ed6a298e9d773d31485aca3b65f09722d74c19ef0c47ce6cf9aa373"
-  }
+  },
+  "zh_docs": [
+    "zh/c/contractualism.md"
+  ],
+  "scope_files": [
+    "en/c/contractualism.md"
+  ]
 }

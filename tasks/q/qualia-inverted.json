@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 29, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "b9305142eed34281b26edb5822643bc0d3cde3d524bba4feea30a26ad6fff9af"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qualia-inverted.md"
+  ],
+  "scope_files": [
+    "en/q/qualia-inverted.md"
+  ]
 }

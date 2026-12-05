@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 7, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "ddc1431c051ff46917095725b2f32d9df9b4a77c3cde197bfff3021b274b3b26"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aristotle-text.md"
+  ],
+  "scope_files": [
+    "en/a/aristotle-text.md"
+  ]
 }

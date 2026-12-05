@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 1, 2024",
     "archive_edition": "Spring 2025",
     "sha256": "041026d7ab8839d52e6f59fd16f72d8f3cb33033a86d5895ad5a886bdeca91de"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qt-nvd.md"
+  ],
+  "scope_files": [
+    "en/q/qt-nvd.md"
+  ]
 }

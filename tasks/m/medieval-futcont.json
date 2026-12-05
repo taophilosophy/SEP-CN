@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 9, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "726c3bb3038dc6127c7bf32b86d6be08080844e9362b4cdcad38133f03af4b9b"
-  }
+  },
+  "zh_docs": [
+    "zh/m/medieval-futcont.md"
+  ],
+  "scope_files": [
+    "en/m/medieval-futcont.md"
+  ]
 }

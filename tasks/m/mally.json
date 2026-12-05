@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 24, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "baed782ef0ab88d4810b8f1001a195861aef6368fee1a8f1d015889d321b4cbf"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mally.md"
+  ],
+  "scope_files": [
+    "en/m/mally.md"
+  ]
 }

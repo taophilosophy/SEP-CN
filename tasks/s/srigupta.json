@@ -10,5 +10,11 @@
     "pubinfo_date": "May 18, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "ec5c2b15440cd3848ccaf2e30796f515f7699da55d28741c39047ac657a3195d"
-  }
+  },
+  "zh_docs": [
+    "zh/s/srigupta.md"
+  ],
+  "scope_files": [
+    "en/s/srigupta.md"
+  ]
 }

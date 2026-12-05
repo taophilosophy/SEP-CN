@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 4, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "81d65abcaaba2120739441a0f24887cc8d3da8e65f9e515b4f53dc4550dc2471"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-dialogical.md"
+  ],
+  "scope_files": [
+    "en/l/logic-dialogical.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 3, 2022",
     "archive_edition": "Winter 2024",
     "sha256": "3dcc8f6e8bc50bd5f12869d35aa6bc9a382fb19caf9f3922266687b627dc5e82"
-  }
+  },
+  "zh_docs": [
+    "zh/p/personhood-india.md"
+  ],
+  "scope_files": [
+    "en/p/personhood-india.md"
+  ]
 }

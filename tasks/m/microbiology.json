@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 10, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "c11ea87549b16a9e824d43f80849b0c5e4727c733c72f36f783a8cc9d7cf21ec"
-  }
+  },
+  "zh_docs": [
+    "zh/m/microbiology.md"
+  ],
+  "scope_files": [
+    "en/m/microbiology.md"
+  ]
 }

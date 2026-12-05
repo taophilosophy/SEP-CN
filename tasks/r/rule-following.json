@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 12, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "23b37a2ea7d95baf2991d38216daf067cf2af54e3c30699830eca13df9a53ddf"
-  }
+  },
+  "zh_docs": [
+    "zh/r/rule-following.md"
+  ],
+  "scope_files": [
+    "en/r/rule-following.md"
+  ]
 }

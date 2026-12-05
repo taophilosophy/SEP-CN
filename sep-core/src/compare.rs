@@ -555,7 +555,13 @@ fn compare_slug(
             2,
         );
     };
-    let zh_doc = rec["zh_doc"].as_str().unwrap_or("");
+    // 073-A5.6 兼容：优先 zh_docs[0]，回落 zh_doc。
+    let zh_doc = rec["zh_docs"]
+        .as_array()
+        .and_then(|a| a.first())
+        .and_then(|v| v.as_str())
+        .or_else(|| rec["zh_doc"].as_str())
+        .unwrap_or("");
     let tmp = if let Some(p) = new_html {
         PathBuf::from(p)
     } else {

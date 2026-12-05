@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 22, 2023",
     "archive_edition": "Winter 2024",
     "sha256": "170f8ef135e1f5d9e471f9cbb1b882250a3ac8372da867a74ca49445d98a0713"
-  }
+  },
+  "zh_docs": [
+    "zh/r/rorty.md"
+  ],
+  "scope_files": [
+    "en/r/rorty.md"
+  ]
 }

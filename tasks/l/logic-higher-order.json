@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 31, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "bc53eac9353c3ff0a90d6871e494d22733324aac39bb5503e29fa1e0f7c4fb46"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-higher-order.md"
+  ],
+  "scope_files": [
+    "en/l/logic-higher-order.md"
+  ]
 }

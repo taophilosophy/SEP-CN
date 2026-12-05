@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 13, 2022",
     "archive_edition": "Spring 2022",
     "sha256": "ad0c01fc83135bc282170753770461893ef1208955a24101539f17d73de56532"
-  }
+  },
+  "zh_docs": [
+    "zh/c/chinese-social-political.md"
+  ],
+  "scope_files": [
+    "en/c/chinese-social-political.md"
+  ]
 }

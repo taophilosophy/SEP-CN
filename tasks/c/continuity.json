@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 16, 2022",
     "archive_edition": "Spring 2022",
     "sha256": "c1477f306f8a96bdf4307c461a43f4abf9ef04f1293c26300d11ca5df19d0a57"
-  }
+  },
+  "zh_docs": [
+    "zh/c/continuity.md"
+  ],
+  "scope_files": [
+    "en/c/continuity.md"
+  ]
 }

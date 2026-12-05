@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 25, 2021",
     "archive_edition": "Summer 2025",
     "sha256": "406f421bebc61f3e01b3d1622ddd2b1da95c04743e48dbc830789b2be7ed9576"
-  }
+  },
+  "zh_docs": [
+    "zh/e/embodied-cognition.md"
+  ],
+  "scope_files": [
+    "en/e/embodied-cognition.md"
+  ]
 }

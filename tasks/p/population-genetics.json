@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 24, 2022",
     "archive_edition": "Summer 2024",
     "sha256": "03963bcb1c60f40d9746ec18c45bd34d64516cf735da24cf772d1fad85f593ec"
-  }
+  },
+  "zh_docs": [
+    "zh/p/population-genetics.md"
+  ],
+  "scope_files": [
+    "en/p/population-genetics.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 4, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "3685ad5ba52209686761b6d527d2c5651ffb9c568a9cfd7d6e52ae791c0f6d05"
-  }
+  },
+  "zh_docs": [
+    "zh/p/personal-relationship-goods.md"
+  ],
+  "scope_files": [
+    "en/p/personal-relationship-goods.md"
+  ]
 }

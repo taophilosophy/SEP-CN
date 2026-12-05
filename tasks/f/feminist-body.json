@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 11, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "24f20b1e220173cb21c5926b10334d9ebcb9860128201142c7af4ed35f0f9be9"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminist-body.md"
+  ],
+  "scope_files": [
+    "en/f/feminist-body.md"
+  ]
 }

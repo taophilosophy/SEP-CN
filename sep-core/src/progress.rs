@@ -156,7 +156,14 @@ fn load_tasks(root: &Path) -> Tasks {
         if t["slug"].as_str().is_none() {
             continue;
         }
-        let zh_doc = t["zh_doc"].as_str().unwrap_or("").trim();
+        // 073-A5.6 兼容：优先 zh_docs[0]，回落 zh_doc。
+        let zh_doc = t["zh_docs"]
+            .as_array()
+            .and_then(|a| a.first())
+            .and_then(|v| v.as_str())
+            .or_else(|| t["zh_doc"].as_str())
+            .unwrap_or("")
+            .trim();
         if zh_doc.is_empty() || t["kind"].as_str() == Some("glossary-maintenance") {
             routine += 1;
         } else {

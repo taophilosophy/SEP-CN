@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 4, 2022",
     "archive_edition": "Fall 2025",
     "sha256": "aff5a3523194ee5eeceb8447120f61f4346e11a641c62e8590c26c9b47b6886f"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-responsibility-epistemic.md"
+  ],
+  "scope_files": [
+    "en/m/moral-responsibility-epistemic.md"
+  ]
 }

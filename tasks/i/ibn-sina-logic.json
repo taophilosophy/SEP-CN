@@ -10,5 +10,14 @@
     "pubinfo_date": "Aug 15, 2018",
     "archive_edition": "Fall 2018",
     "sha256": "5675e04388869b05effdfdcd5b8992ba1e6601a135993596eba89ec92bdc6cf8"
-  }
+  },
+  "zh_docs": [
+    "zh/i/ibn-sina-logic.md"
+  ],
+  "scope_files": [
+    "en/i/ibn-sina-logic.md",
+    "en/i/ibn-sina-logic.appendix-a.md",
+    "en/i/ibn-sina-logic.appendix-b.md",
+    "en/i/ibn-sina-logic.appendix-c.md"
+  ]
 }

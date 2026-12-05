@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 12, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "b9d28eb121017a46cbd8558bcb46060300e4973552c549abcf69368297ca3caa"
-  }
+  },
+  "zh_docs": [
+    "zh/n/normativity-metaethics.md"
+  ],
+  "scope_files": [
+    "en/n/normativity-metaethics.md"
+  ]
 }

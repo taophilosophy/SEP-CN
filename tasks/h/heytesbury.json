@@ -16,5 +16,11 @@
     "from": "drafted",
     "to": "tr-02_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/h/heytesbury.md"
+  ],
+  "scope_files": [
+    "en/h/heytesbury.md"
+  ]
 }

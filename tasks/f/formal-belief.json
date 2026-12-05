@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 13, 2020",
     "archive_edition": null,
     "sha256": "dd80702bfa5f30e6aa4827d6d4a300d8b78ebb7078796dbd7919597ee5d91323"
-  }
+  },
+  "zh_docs": [
+    "zh/f/formal-belief.md"
+  ],
+  "scope_files": [
+    "en/f/formal-belief.md"
+  ]
 }

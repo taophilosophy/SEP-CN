@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 30, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "844a65b7adebe74713552def6e123855518405becfdb7845f7743a3daebab8fd"
-  }
+  },
+  "zh_docs": [
+    "zh/s/self-locating-beliefs.md"
+  ],
+  "scope_files": [
+    "en/s/self-locating-beliefs.md"
+  ]
 }

@@ -16,5 +16,11 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/g/god-necessary-being.md"
+  ],
+  "scope_files": [
+    "en/g/god-necessary-being.md"
+  ]
 }

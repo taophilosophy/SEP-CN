@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 9, 2018",
     "archive_edition": "Fall 2026",
     "sha256": "ee3712727253d4d544160a8638b5c1870efa9de38f4ef3827d61f20e1268531f"
-  }
+  },
+  "zh_docs": [
+    "zh/c/causation-probabilistic.md"
+  ],
+  "scope_files": [
+    "en/c/causation-probabilistic.md"
+  ]
 }

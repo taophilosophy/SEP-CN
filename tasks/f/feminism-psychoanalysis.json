@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 3, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "5e23fad603db278a05a005de059e0a0503f0ccf31a9d0b99479f5ac35b417a7b"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminism-psychoanalysis.md"
+  ],
+  "scope_files": [
+    "en/f/feminism-psychoanalysis.md"
+  ]
 }

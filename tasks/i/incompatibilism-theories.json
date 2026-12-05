@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 18, 2021",
     "archive_edition": "Fall 2021",
     "sha256": "31ad3bcb209cd1d40965b803b8319a88f1b4fdb340420bef8a4edfa36b268782"
-  }
+  },
+  "zh_docs": [
+    "zh/i/incompatibilism-theories.md"
+  ],
+  "scope_files": [
+    "en/i/incompatibilism-theories.md"
+  ]
 }

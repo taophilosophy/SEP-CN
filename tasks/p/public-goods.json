@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 21, 2021",
     "archive_edition": "Fall 2021",
     "sha256": "722733301f3ff2c322ae8db2878bf3c55bdbd3fd9bdbdcaf8431e5b7aed00f43"
-  }
+  },
+  "zh_docs": [
+    "zh/p/public-goods.md"
+  ],
+  "scope_files": [
+    "en/p/public-goods.md"
+  ]
 }

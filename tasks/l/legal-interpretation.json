@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 7, 2021",
     "archive_edition": "Fall 2021",
     "sha256": "41d830d9963f8222c7e7d28798df5b7394860547e84087cf402b580a99c67046"
-  }
+  },
+  "zh_docs": [
+    "zh/l/legal-interpretation.md"
+  ],
+  "scope_files": [
+    "en/l/legal-interpretation.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 27, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "6dad88dfaa07c2ae0bde3f290cdf917f3c1bb210a5391c3cf8b48f3391ceca53"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mereology.md"
+  ],
+  "scope_files": [
+    "en/m/mereology.md"
+  ]
 }

@@ -10,5 +10,12 @@
     "pubinfo_date": "Mar 12, 2024",
     "archive_edition": null,
     "sha256": "083addfa20fa1c64ba972a4047da7bccde92682fe0aa83997998ffea7fb10eec"
-  }
+  },
+  "zh_docs": [
+    "zh/b/bruno.md"
+  ],
+  "scope_files": [
+    "en/b/bruno.md",
+    "en/b/bruno.figdesc.md"
+  ]
 }

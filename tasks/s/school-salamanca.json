@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 7, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "77c20fbe9b3646f3c3b20877f8683691ceac508b4999f76f4b2c230da0f58a04"
-  }
+  },
+  "zh_docs": [
+    "zh/s/school-salamanca.md"
+  ],
+  "scope_files": [
+    "en/s/school-salamanca.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "May 21, 2021",
     "archive_edition": "Summer 2021",
     "sha256": "cea378b885f7d7950798964af1161a0dea9650efb2f100b0563fb50e25706b43"
-  }
+  },
+  "zh_docs": [
+    "zh/r/reliabilism.md"
+  ],
+  "scope_files": [
+    "en/r/reliabilism.md"
+  ]
 }

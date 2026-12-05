@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 26, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "acddc67e1b6878079f32a284666dce5f3b7e04f71418ec423b30734039b78a74"
-  }
+  },
+  "zh_docs": [
+    "zh/a/altruism.md"
+  ],
+  "scope_files": [
+    "en/a/altruism.md"
+  ]
 }

@@ -10,5 +10,12 @@
     "pubinfo_date": "Dec 15, 2023",
     "archive_edition": "Summer 2025",
     "sha256": "12a7c70e9f516b023dd8b65d8a3896a11c16249f2a7eb74b6f03a61329a1e0a6"
-  }
+  },
+  "zh_docs": [
+    "zh/c/cellular-automata.md"
+  ],
+  "scope_files": [
+    "en/c/cellular-automata.md",
+    "en/c/cellular-automata.supplement.md"
+  ]
 }

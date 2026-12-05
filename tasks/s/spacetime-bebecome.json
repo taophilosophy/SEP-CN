@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 6, 2021",
     "archive_edition": "Fall 2024",
     "sha256": "14a1669fe7b0acf58ab34e975ab0a7f6896dad3181b7e5e74233982b22088f84"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spacetime-bebecome.md"
+  ],
+  "scope_files": [
+    "en/s/spacetime-bebecome.md"
+  ]
 }

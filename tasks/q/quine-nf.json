@@ -16,5 +16,11 @@
     "from": "s2.5_checked",
     "to": "rv-02_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/q/quine-nf.md"
+  ],
+  "scope_files": [
+    "en/q/quine-nf.md"
+  ]
 }

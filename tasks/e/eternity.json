@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 24, 2023",
     "archive_edition": "Spring 2025",
     "sha256": "6e9535756e2557b28e733d182da8a89e008c75be3dd37d2fc153beeabe7189d4"
-  }
+  },
+  "zh_docs": [
+    "zh/e/eternity.md"
+  ],
+  "scope_files": [
+    "en/e/eternity.md"
+  ]
 }

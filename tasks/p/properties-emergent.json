@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 10, 2020",
     "archive_edition": "Winter 2021",
     "sha256": "32c15ab88c558260979420cdd9afa8ba87adde879d2c1a61e7104a4de9b561d4"
-  }
+  },
+  "zh_docs": [
+    "zh/p/properties-emergent.md"
+  ],
+  "scope_files": [
+    "en/p/properties-emergent.md"
+  ]
 }

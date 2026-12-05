@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 19, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "201e908b92beee90fd2d26e556e031e3c379bb633c4c08c0534c0e96a37e9417"
-  }
+  },
+  "zh_docs": [
+    "zh/n/nationalism.md"
+  ],
+  "scope_files": [
+    "en/n/nationalism.md"
+  ]
 }

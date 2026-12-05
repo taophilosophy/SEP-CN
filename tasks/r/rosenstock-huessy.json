@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 10, 2020",
     "archive_edition": "Fall 2020",
     "sha256": "78498cf1095588594de384d292dfd1eb8435f01d132a92715e9c3f55cea33d59"
-  }
+  },
+  "zh_docs": [
+    "zh/r/rosenstock-huessy.md"
+  ],
+  "scope_files": [
+    "en/r/rosenstock-huessy.md"
+  ]
 }

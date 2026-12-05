@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 13, 2023",
     "archive_edition": "Fall 2024",
     "sha256": "ed5b943a069597f29494280850ea13ef94ab945a7cfc26726163e38650be825f"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mary-shepherd.md"
+  ],
+  "scope_files": [
+    "en/m/mary-shepherd.md"
+  ]
 }

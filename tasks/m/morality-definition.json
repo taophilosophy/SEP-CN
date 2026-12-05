@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 28, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "6e627e3377c13e3565290707b2c203e5a49bbc5422b785773451c3b78b76a8cd"
-  }
+  },
+  "zh_docs": [
+    "zh/m/morality-definition.md"
+  ],
+  "scope_files": [
+    "en/m/morality-definition.md"
+  ]
 }

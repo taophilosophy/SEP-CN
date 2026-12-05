@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 29, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "087b547d641d908f92b721a9f86962a6a3d41d4220b29c70201c06bc013848fe"
-  }
+  },
+  "zh_docs": [
+    "zh/l/loyalty.md"
+  ],
+  "scope_files": [
+    "en/l/loyalty.md"
+  ]
 }

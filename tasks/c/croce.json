@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 23, 2026",
     "archive_edition": null,
     "sha256": "9d2686498858ed78a2ec866e9e2d52a779fd16ac06a7d9a2e24210b6966e5563"
-  }
+  },
+  "zh_docs": [
+    "zh/c/croce.md"
+  ],
+  "scope_files": [
+    "en/c/croce.md"
+  ]
 }

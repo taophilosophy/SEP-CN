@@ -10,5 +10,11 @@
     "pubinfo_date": "May 22, 2021",
     "archive_edition": "Summer 2023",
     "sha256": "499f371225b67fa0fbf09ebf998f5f99d3db62db81b24177fd468d63ce648d25"
-  }
+  },
+  "zh_docs": [
+    "zh/a/ambiguity.md"
+  ],
+  "scope_files": [
+    "en/a/ambiguity.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 11, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "5b422957e64fbfacea46938914ff4f31ccc6d5223eb85a9baaec719ef2b17e81"
-  }
+  },
+  "zh_docs": [
+    "zh/c/chemistry.md"
+  ],
+  "scope_files": [
+    "en/c/chemistry.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 4, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "1998abac34366b25ed72665075f5a23878f3031160487fe60aee08772de74b29"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-power-games.md"
+  ],
+  "scope_files": [
+    "en/l/logic-power-games.md"
+  ]
 }

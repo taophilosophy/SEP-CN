@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 28, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "69386b336a1f933709a875747177462a8d4250f3b44154671ba07adefe7744d4"
-  }
+  },
+  "zh_docs": [
+    "zh/l/liberty-positive-negative.md"
+  ],
+  "scope_files": [
+    "en/l/liberty-positive-negative.md"
+  ]
 }

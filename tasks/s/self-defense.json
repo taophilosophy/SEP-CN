@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 18, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "3430b7c6665cf62c5ba8c1f13f23fb61a2f2afffd32b1c4fe33dbdeff894fc50"
-  }
+  },
+  "zh_docs": [
+    "zh/s/self-defense.md"
+  ],
+  "scope_files": [
+    "en/s/self-defense.md"
+  ]
 }

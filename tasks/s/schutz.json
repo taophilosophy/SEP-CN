@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 21, 2021",
     "archive_edition": "Fall 2023",
     "sha256": "e8f17907295bd3fbd70fd028ee1a9a0c3c5463e552f2d7e46273a0924ade55dc"
-  }
+  },
+  "zh_docs": [
+    "zh/s/schutz.md"
+  ],
+  "scope_files": [
+    "en/s/schutz.md"
+  ]
 }

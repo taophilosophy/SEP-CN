@@ -10,5 +10,15 @@
     "pubinfo_date": "Feb 7, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "18d4db933114d2c74f78f9d56394b6fe310df2253682127b83862ce9ac478084"
-  }
+  },
+  "zh_docs": [
+    "zh/f/frege-logic.md"
+  ],
+  "scope_files": [
+    "en/f/frege-logic.md",
+    "en/f/frege-logic.figdesc.md",
+    "en/f/frege-logic.supp-after.md",
+    "en/f/frege-logic.supp-begriff.md",
+    "en/f/frege-logic.supp-between.md"
+  ]
 }

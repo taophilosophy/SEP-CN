@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 20, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "00cc0e9a903456bfb59f92fa823f830c15edfc1bf7e4ffccbbd68a79e6fc58c6"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qm-everett.md"
+  ],
+  "scope_files": [
+    "en/q/qm-everett.md"
+  ]
 }

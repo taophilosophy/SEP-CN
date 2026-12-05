@@ -10,5 +10,13 @@
     "pubinfo_date": "Jul 1, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "34f2286be5248e6890e0bc284d08efea54db29042e7ccb3d77f4ae0d22cf424c"
-  }
+  },
+  "zh_docs": [
+    "zh/c/cosmological-argument.md"
+  ],
+  "scope_files": [
+    "en/c/cosmological-argument.md",
+    "en/c/cosmological-argument.argument-strong.md",
+    "en/c/cosmological-argument.complexity.md"
+  ]
 }

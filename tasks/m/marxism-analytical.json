@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 5, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "a1f6e27de3f64ff03f0e8f46553beff626c21614453ec7c9d1ff4c5771af1e33"
-  }
+  },
+  "zh_docs": [
+    "zh/m/marxism-analytical.md"
+  ],
+  "scope_files": [
+    "en/m/marxism-analytical.md"
+  ]
 }

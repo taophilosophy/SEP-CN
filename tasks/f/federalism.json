@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 2, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "b57a1f28eb147a25b897282bf52898de48748ff6b419c3a5a1d6e6344ad1e2f7"
-  }
+  },
+  "zh_docs": [
+    "zh/f/federalism.md"
+  ],
+  "scope_files": [
+    "en/f/federalism.md"
+  ]
 }

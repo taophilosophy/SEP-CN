@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 10, 2020",
     "archive_edition": "Fall 2023",
     "sha256": "8d7af8cdf1a1e64e96ddb8fc272c76cf0605f8aa3ece2ce3d53ebdf6c72fbf30"
-  }
+  },
+  "zh_docs": [
+    "zh/t/trust.md"
+  ],
+  "scope_files": [
+    "en/t/trust.md"
+  ]
 }

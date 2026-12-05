@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 22, 2020",
     "archive_edition": "Fall 2020",
     "sha256": "3de5eca7882fcd9148adfc2ae3323e5dcec05fe5f7e414bd91905960319f1b1b"
-  }
+  },
+  "zh_docs": [
+    "zh/j/james-viterbo.md"
+  ],
+  "scope_files": [
+    "en/j/james-viterbo.md"
+  ]
 }

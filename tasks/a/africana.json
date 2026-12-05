@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 29, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "3da32861b6bd7b693e5e63dbace798e9d4411adcd6e34b7d275fbf8703cd709b"
-  }
+  },
+  "zh_docs": [
+    "zh/a/africana.md"
+  ],
+  "scope_files": [
+    "en/a/africana.md"
+  ]
 }

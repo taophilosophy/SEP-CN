@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 12, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "2aac2395df13823b4cf7bb987733d13b5453918a8e58b3471e975b26291158b3"
-  }
+  },
+  "zh_docs": [
+    "zh/m/methodological-individualism.md"
+  ],
+  "scope_files": [
+    "en/m/methodological-individualism.md"
+  ]
 }

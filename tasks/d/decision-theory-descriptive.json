@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 26, 2017",
     "archive_edition": "Summer 2024",
     "sha256": "379a16645cffe1ce8ecadb0708c236addc7be96a63c31fa70b4ffa97c3f4cdb0"
-  }
+  },
+  "zh_docs": [
+    "zh/d/decision-theory-descriptive.md"
+  ],
+  "scope_files": [
+    "en/d/decision-theory-descriptive.md"
+  ]
 }

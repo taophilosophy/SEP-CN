@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 1, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "fc015e16d14c1e86ee9a3aa09375bfbb37ca1232fe6372744443963eebf869a7"
-  }
+  },
+  "zh_docs": [
+    "zh/i/information.md"
+  ],
+  "scope_files": [
+    "en/i/information.md"
+  ]
 }

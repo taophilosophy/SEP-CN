@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 25, 2022",
     "archive_edition": "Spring 2024",
     "sha256": "4918292fab615865d2e35ae505a498e5d8a1a2fd38be83617b8abfc6b8e56703"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-dilemmas.md"
+  ],
+  "scope_files": [
+    "en/m/moral-dilemmas.md"
+  ]
 }

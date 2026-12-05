@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 28, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "0147d116aee65045627f37172d3dbaacd94098a4bab42744ec913deb470c2d5e"
-  }
+  },
+  "zh_docs": [
+    "zh/c/causation-backwards.md"
+  ],
+  "scope_files": [
+    "en/c/causation-backwards.md"
+  ]
 }

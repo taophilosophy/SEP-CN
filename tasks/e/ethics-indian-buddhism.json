@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 1, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "ac89f42e6f20276667339db2b158271e4566a39e2738ec8927c68f6bda306a84"
-  }
+  },
+  "zh_docs": [
+    "zh/e/ethics-indian-buddhism.md"
+  ],
+  "scope_files": [
+    "en/e/ethics-indian-buddhism.md"
+  ]
 }

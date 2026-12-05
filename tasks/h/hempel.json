@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 16, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "a877c4df459d2bb85f7e70a32cde4309148595911fbd46b1ec961eacf76d5e93"
-  }
+  },
+  "zh_docs": [
+    "zh/h/hempel.md"
+  ],
+  "scope_files": [
+    "en/h/hempel.md"
+  ]
 }

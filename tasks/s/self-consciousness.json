@@ -27,5 +27,14 @@
     "pubinfo_date": "Jun 14, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "7ce6a963f75788260b7516dfc87d89304d29fa58342c9fabf81cfd8799b319ed"
-  }
+  },
+  "zh_docs": [
+    "zh/s/self-consciousness.md"
+  ],
+  "scope_files": [
+    "en/s/self-consciousness.md",
+    "en/s/self-consciousness.evans-on-first-person.md",
+    "en/s/self-consciousness.scepticism-indexicality.md",
+    "en/s/self-consciousness.scope-of-immunity.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 29, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "1668895f99bcb830ef0cc06b97f63370a78db7e82b6a126a43eddbb765def719"
-  }
+  },
+  "zh_docs": [
+    "zh/m/max-stirner.md"
+  ],
+  "scope_files": [
+    "en/m/max-stirner.md"
+  ]
 }

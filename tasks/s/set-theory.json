@@ -27,5 +27,13 @@
     "pubinfo_date": "Jan 31, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "71bb9abe7f4b0fc860e036e8b32c1acfb44102315d623829d0a7d196f8cb5bf8"
-  }
+  },
+  "zh_docs": [
+    "zh/s/set-theory.md"
+  ],
+  "scope_files": [
+    "en/s/set-theory.md",
+    "en/s/set-theory.ZF.md",
+    "en/s/set-theory.basic-set-theory.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 19, 2018",
     "archive_edition": "Fall 2023",
     "sha256": "4979304428164f6558e111e5ef2776f9c8ed17c29ce63a67df7b24ad0d1430c1"
-  }
+  },
+  "zh_docs": [
+    "zh/t/truth-pluralist.md"
+  ],
+  "scope_files": [
+    "en/t/truth-pluralist.md"
+  ]
 }

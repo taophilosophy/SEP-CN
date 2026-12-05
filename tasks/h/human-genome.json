@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 14, 2023",
     "archive_edition": "Fall 2025",
     "sha256": "afa51da5fcfe1943f684b9198d1a383886f42e9851acd71cf331783632579164"
-  }
+  },
+  "zh_docs": [
+    "zh/h/human-genome.md"
+  ],
+  "scope_files": [
+    "en/h/human-genome.md"
+  ]
 }

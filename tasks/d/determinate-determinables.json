@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 18, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "144de1be982f668bdf01efb3ee2292a7b0d8e34b2a20f0cbf4bff327d05a0f4a"
-  }
+  },
+  "zh_docs": [
+    "zh/d/determinate-determinables.md"
+  ],
+  "scope_files": [
+    "en/d/determinate-determinables.md"
+  ]
 }

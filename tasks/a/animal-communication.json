@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 23, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "9f3210d5a6c3895ae8c548765c86f7370dc84690bd41130ec4ddd917d5c3c6ae"
-  }
+  },
+  "zh_docs": [
+    "zh/a/animal-communication.md"
+  ],
+  "scope_files": [
+    "en/a/animal-communication.md"
+  ]
 }

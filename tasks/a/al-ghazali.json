@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 15, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "c1e72360f4dc6774e1b53843edc65f3d8a7f2a19c911617ac9a232d995198449"
-  }
+  },
+  "zh_docs": [
+    "zh/a/al-ghazali.md"
+  ],
+  "scope_files": [
+    "en/a/al-ghazali.md"
+  ]
 }

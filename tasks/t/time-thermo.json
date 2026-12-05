@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 12, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "5ee6894008e0775b757de9654dab62d29ade7bc640467c596917a09c56dcc8a0"
-  }
+  },
+  "zh_docs": [
+    "zh/t/time-thermo.md"
+  ],
+  "scope_files": [
+    "en/t/time-thermo.md"
+  ]
 }

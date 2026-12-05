@@ -27,5 +27,11 @@
     "pubinfo_date": "May 28, 2019",
     "archive_edition": "Summer 2019",
     "sha256": "90da0daf121a158faf2edd1b0194acfb423ddf71698c22f12a3cfe3d014338b4"
-  }
+  },
+  "zh_docs": [
+    "zh/n/neo-daoism.md"
+  ],
+  "scope_files": [
+    "en/n/neo-daoism.md"
+  ]
 }

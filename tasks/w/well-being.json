@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 13, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "12ef8278e8176328458298e626232acdb5643eeec2713b8dcc88ed1ea7e840f2"
-  }
+  },
+  "zh_docs": [
+    "zh/w/well-being.md"
+  ],
+  "scope_files": [
+    "en/w/well-being.md"
+  ]
 }

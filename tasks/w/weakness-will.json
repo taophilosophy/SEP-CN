@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 18, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "2f8b3b9497a1712c50e53fdced9690252640fd5dd3f772428cd2228623a6e476"
-  }
+  },
+  "zh_docs": [
+    "zh/w/weakness-will.md"
+  ],
+  "scope_files": [
+    "en/w/weakness-will.md"
+  ]
 }

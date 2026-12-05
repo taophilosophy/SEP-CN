@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 25, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "c7ab37b9d9d01657f4a6c1a8990ee86fc30d670de5b5cd8722ff51198495b6b8"
-  }
+  },
+  "zh_docs": [
+    "zh/c/connectives-logic.md"
+  ],
+  "scope_files": [
+    "en/c/connectives-logic.md"
+  ]
 }

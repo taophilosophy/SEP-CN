@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 31, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "2c2d48c6891418c46c372a780ce2e76c00bcc9716bb7603f169976d61b6ec207"
-  }
+  },
+  "zh_docs": [
+    "zh/p/popper.md"
+  ],
+  "scope_files": [
+    "en/p/popper.md"
+  ]
 }

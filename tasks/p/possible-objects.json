@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 15, 2022",
     "archive_edition": "Summer 2023",
     "sha256": "8a04899f5fa6b4627fa63290cad3abbb9e0ed187431b7cf74523d6197c60aac9"
-  }
+  },
+  "zh_docs": [
+    "zh/p/possible-objects.md"
+  ],
+  "scope_files": [
+    "en/p/possible-objects.md"
+  ]
 }

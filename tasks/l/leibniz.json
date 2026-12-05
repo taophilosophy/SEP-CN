@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 24, 2013",
     "archive_edition": "Spring 2020",
     "sha256": "29b65fd9abc63ac7c769ed0c8db1f186dc4fffa5dda1991cbae3177a9044ffd9"
-  }
+  },
+  "zh_docs": [
+    "zh/l/leibniz.md"
+  ],
+  "scope_files": [
+    "en/l/leibniz.md"
+  ]
 }

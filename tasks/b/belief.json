@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 15, 2023",
     "archive_edition": "Spring 2024",
     "sha256": "995d45e87ac44f6af075f171b4ce6c409449b0d042b5d56fee35591e8a3775c9"
-  }
+  },
+  "zh_docs": [
+    "zh/b/belief.md"
+  ],
+  "scope_files": [
+    "en/b/belief.md"
+  ]
 }

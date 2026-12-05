@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 19, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "1c5f643691ec914c482e7261884395467a651b73960d93ee44706abcbb85760c"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aristotle-biology.md"
+  ],
+  "scope_files": [
+    "en/a/aristotle-biology.md"
+  ]
 }

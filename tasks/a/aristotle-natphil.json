@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 24, 2023",
     "archive_edition": "Spring 2025",
     "sha256": "77073d1b44af807446a90b437599b3a1dd1fdca324119f3a45fc3ee4d26b5104"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aristotle-natphil.md"
+  ],
+  "scope_files": [
+    "en/a/aristotle-natphil.md"
+  ]
 }

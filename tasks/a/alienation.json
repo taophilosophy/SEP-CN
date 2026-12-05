@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 6, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "93fa7f9021b585eebf21c3e51dc293ebf1dcd831aaaa1ef088985ddba6144a61"
-  }
+  },
+  "zh_docs": [
+    "zh/a/alienation.md"
+  ],
+  "scope_files": [
+    "en/a/alienation.md"
+  ]
 }

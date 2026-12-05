@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 28, 2022",
     "archive_edition": "Spring 2022",
     "sha256": "9174c12ae6a2fc9f7a39d7961a9108208667a69cd13b1cea7e7413c58143750f"
-  }
+  },
+  "zh_docs": [
+    "zh/m/malebranche-ideas.md"
+  ],
+  "scope_files": [
+    "en/m/malebranche-ideas.md"
+  ]
 }

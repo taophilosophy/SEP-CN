@@ -16,5 +16,11 @@
     "from": "s2.5_checked",
     "to": "rv-02_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/i/ibn-sina.md"
+  ],
+  "scope_files": [
+    "en/i/ibn-sina.md"
+  ]
 }

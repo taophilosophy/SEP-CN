@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 7, 2023",
     "archive_edition": null,
     "sha256": "ffb4b6dd07cb14871f6fdfdc5bdfdb655934ee3cd723880abfb4cbff4a050bf6"
-  }
+  },
+  "zh_docs": [
+    "zh/m/modality-epistemology.md"
+  ],
+  "scope_files": [
+    "en/m/modality-epistemology.md"
+  ]
 }

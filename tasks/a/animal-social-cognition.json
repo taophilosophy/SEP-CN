@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 5, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "9813b9e27f9b82de15f263d9d0bf78b9b0eeb087fc7bc6fcdb3d7d5c61a267e0"
-  }
+  },
+  "zh_docs": [
+    "zh/a/animal-social-cognition.md"
+  ],
+  "scope_files": [
+    "en/a/animal-social-cognition.md"
+  ]
 }

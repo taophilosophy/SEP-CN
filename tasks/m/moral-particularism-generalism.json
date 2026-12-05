@@ -27,5 +27,11 @@
     "pubinfo_date": "May 1, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "669bea9749869331317f66619b18a47eabf6f435da1da6444f9603058348e475"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-particularism-generalism.md"
+  ],
+  "scope_files": [
+    "en/m/moral-particularism-generalism.md"
+  ]
 }

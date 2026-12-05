@@ -10,5 +10,12 @@
     "pubinfo_date": "Aug 19, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "ef79ba4dab514a69d38550227b37be5ffca461fd59fed462bfddfb6b70402da2"
-  }
+  },
+  "zh_docs": [
+    "zh/c/counterfactuals.md"
+  ],
+  "scope_files": [
+    "en/c/counterfactuals.md",
+    "en/c/counterfactuals.debates.md"
+  ]
 }

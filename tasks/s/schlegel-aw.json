@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 18, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "67cd04dc54aff7f030565ab12379fef81a5d0e7f636388d64231d7f8d1b82a3e"
-  }
+  },
+  "zh_docs": [
+    "zh/s/schlegel-aw.md"
+  ],
+  "scope_files": [
+    "en/s/schlegel-aw.md"
+  ]
 }

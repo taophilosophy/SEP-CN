@@ -16,5 +16,12 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/b/bayes-theorem.md"
+  ],
+  "scope_files": [
+    "en/b/bayes-theorem.md",
+    "en/b/bayes-theorem.supplement.md"
+  ]
 }

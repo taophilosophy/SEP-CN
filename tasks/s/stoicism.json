@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 20, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "9e02fb50dc79fa8a0c3c8e01070edecf994f3cec884ca765d668f91e71d3abd3"
-  }
+  },
+  "zh_docs": [
+    "zh/s/stoicism.md"
+  ],
+  "scope_files": [
+    "en/s/stoicism.md"
+  ]
 }

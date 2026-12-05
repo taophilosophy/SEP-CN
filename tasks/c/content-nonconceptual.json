@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 17, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "5d31329372c21a80002d9c679f46a009447dfa69caf48542f6ac5c920cc99d31"
-  }
+  },
+  "zh_docs": [
+    "zh/c/content-nonconceptual.md"
+  ],
+  "scope_files": [
+    "en/c/content-nonconceptual.md"
+  ]
 }

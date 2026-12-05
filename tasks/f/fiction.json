@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 12, 2019",
     "archive_edition": "Summer 2024",
     "sha256": "8165de0d57bdcfbfa87fe7fe135609bc3c2c5e79ffc28d1ae82bce607293781d"
-  }
+  },
+  "zh_docs": [
+    "zh/f/fiction.md"
+  ],
+  "scope_files": [
+    "en/f/fiction.md"
+  ]
 }

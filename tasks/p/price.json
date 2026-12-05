@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 4, 2023",
     "archive_edition": "Spring 2025",
     "sha256": "5ae85fde401a13636c7fd540e62c73e484ea20e0688d928b3bc5e344a509c9e0"
-  }
+  },
+  "zh_docs": [
+    "zh/p/price.md"
+  ],
+  "scope_files": [
+    "en/p/price.md"
+  ]
 }

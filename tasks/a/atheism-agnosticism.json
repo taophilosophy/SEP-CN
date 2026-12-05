@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 22, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "dcf828bb02f32841abd37bf35ece47cc1101b339b83a5cc85b3b593854501073"
-  }
+  },
+  "zh_docs": [
+    "zh/a/atheism-agnosticism.md"
+  ],
+  "scope_files": [
+    "en/a/atheism-agnosticism.md"
+  ]
 }

@@ -27,5 +27,15 @@
     "pubinfo_date": "Apr 24, 2018",
     "archive_edition": "Summer 2018",
     "sha256": "91d9b03662a47131898860187ad8d12b484ab0177d9fcac4900f5946d8835d4e"
-  }
+  },
+  "zh_docs": [
+    "zh/n/nonwellfounded-set-theory.md"
+  ],
+  "scope_files": [
+    "en/n/nonwellfounded-set-theory.md",
+    "en/n/nonwellfounded-set-theory.harsanyi-type-spaces.md",
+    "en/n/nonwellfounded-set-theory.measurable-spaces.md",
+    "en/n/nonwellfounded-set-theory.modeling-circularity.md",
+    "en/n/nonwellfounded-set-theory.self-similar-sets.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 11, 2026",
     "archive_edition": null,
     "sha256": "13be9d9704bf263509b07f844b8f944623a6713378f9c2cbe11065d3eb0fea8c"
-  }
+  },
+  "zh_docs": [
+    "zh/s/skepticism.md"
+  ],
+  "scope_files": [
+    "en/s/skepticism.md"
+  ]
 }

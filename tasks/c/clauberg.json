@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 9, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "9e7d69c3bce5cdf1e37d0956d5335af4d462a2d2eaf4f413eece293d671e0723"
-  }
+  },
+  "zh_docs": [
+    "zh/c/clauberg.md"
+  ],
+  "scope_files": [
+    "en/c/clauberg.md"
+  ]
 }

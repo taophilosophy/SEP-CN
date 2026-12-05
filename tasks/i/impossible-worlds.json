@@ -16,5 +16,11 @@
     "from": "drafted",
     "to": "tr-02_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/i/impossible-worlds.md"
+  ],
+  "scope_files": [
+    "en/i/impossible-worlds.md"
+  ]
 }

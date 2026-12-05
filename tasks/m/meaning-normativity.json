@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 19, 2022",
     "archive_edition": "Fall 2024",
     "sha256": "24cb761aee094c2192bf68949d6bd2066255fb8d7f09bc6f78390cd804cdb82c"
-  }
+  },
+  "zh_docs": [
+    "zh/m/meaning-normativity.md"
+  ],
+  "scope_files": [
+    "en/m/meaning-normativity.md"
+  ]
 }

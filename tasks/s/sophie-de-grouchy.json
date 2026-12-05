@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 9, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "ac919c98e28e75842cfb99910a82c1a58314828760fd2556de5cbb9111b0443c"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sophie-de-grouchy.md"
+  ],
+  "scope_files": [
+    "en/s/sophie-de-grouchy.md"
+  ]
 }

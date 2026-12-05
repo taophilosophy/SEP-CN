@@ -10,5 +10,13 @@
     "pubinfo_date": "Sep 9, 2015",
     "archive_edition": "Winter 2016",
     "sha256": "c67b7508222ffa93e1d1114de0d6b1b433e2f331b4401c20bda5a469681848da"
-  }
+  },
+  "zh_docs": [
+    "zh/a/architecture.md"
+  ],
+  "scope_files": [
+    "en/a/architecture.md",
+    "en/a/architecture.perspective.md",
+    "en/a/architecture.tradition.md"
+  ]
 }

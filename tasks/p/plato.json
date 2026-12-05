@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 24, 2026",
     "archive_edition": null,
     "sha256": "0239e463ade775946668160f08ae241d8d62f3cd1abb455969c0b969c583fb1a"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato.md"
+  ],
+  "scope_files": [
+    "en/p/plato.md"
+  ]
 }

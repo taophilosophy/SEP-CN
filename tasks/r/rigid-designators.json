@@ -10,5 +10,12 @@
     "pubinfo_date": "Feb 3, 2022",
     "archive_edition": "Summer 2026",
     "sha256": "7328a501da5619b817c36defa14c6cfe3cfeecd2392faa5547446efa84571233"
-  }
+  },
+  "zh_docs": [
+    "zh/r/rigid-designators.md"
+  ],
+  "scope_files": [
+    "en/r/rigid-designators.md",
+    "en/r/rigid-designators.StipIdTrans.md"
+  ]
 }

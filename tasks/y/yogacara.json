@@ -19,5 +19,11 @@
     "from": "drafted",
     "to": "tr-02_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/y/yogacara.md"
+  ],
+  "scope_files": [
+    "en/y/yogacara.md"
+  ]
 }

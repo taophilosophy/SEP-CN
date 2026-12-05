@@ -27,5 +27,12 @@
     "pubinfo_date": "Jun 8, 2021",
     "archive_edition": "Fall 2021",
     "sha256": "0d90b290e7e8225e3a0146765ef1be725fd74976ee9fd520599579da51eecc78"
-  }
+  },
+  "zh_docs": [
+    "zh/l/legal-probabilism.md"
+  ],
+  "scope_files": [
+    "en/l/legal-probabilism.md",
+    "en/l/legal-probabilism.figdesc.md"
+  ]
 }

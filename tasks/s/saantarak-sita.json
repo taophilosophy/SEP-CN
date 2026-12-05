@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 8, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "166f23d01a5d25eeec80af452f79cc1248bd45c2f81c4ef4bbd38dcdc492d0ce"
-  }
+  },
+  "zh_docs": [
+    "zh/s/saantarak-sita.md"
+  ],
+  "scope_files": [
+    "en/s/saantarak-sita.md"
+  ]
 }

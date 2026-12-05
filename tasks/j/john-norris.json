@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 11, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "62715f2ec010e94df54b7043b71b5452a8df7482c88cd4bd8dca9c1e35efc697"
-  }
+  },
+  "zh_docs": [
+    "zh/j/john-norris.md"
+  ],
+  "scope_files": [
+    "en/j/john-norris.md"
+  ]
 }

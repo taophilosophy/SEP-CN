@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 14, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "51e655185897fd1b5ebc7f939140808cb28486f3b00492c60fbb24e8a0af0f1d"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sufficient-reason.md"
+  ],
+  "scope_files": [
+    "en/s/sufficient-reason.md"
+  ]
 }

@@ -27,5 +27,13 @@
     "pubinfo_date": "Oct 2, 2026",
     "archive_edition": null,
     "sha256": "d67268bf542a39140a22f61f46b707d58ac67e90fd362225f0c1f84d1ff4eccb"
-  }
+  },
+  "zh_docs": [
+    "zh/p/proclus.md"
+  ],
+  "scope_files": [
+    "en/p/proclus.md",
+    "en/p/proclus.supplement1.md",
+    "en/p/proclus.supplement2.md"
+  ]
 }

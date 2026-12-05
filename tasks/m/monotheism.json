@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 30, 2018",
     "archive_edition": "Winter 2021",
     "sha256": "054c6338aa500fd891c6dd0d33f794c8ad39cee25dd63543a88fe57fda27e099"
-  }
+  },
+  "zh_docs": [
+    "zh/m/monotheism.md"
+  ],
+  "scope_files": [
+    "en/m/monotheism.md"
+  ]
 }

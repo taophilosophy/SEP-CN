@@ -16,5 +16,12 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-fuzzy.md"
+  ],
+  "scope_files": [
+    "en/l/logic-fuzzy.md",
+    "en/l/logic-fuzzy.readings-by-topic.md"
+  ]
 }

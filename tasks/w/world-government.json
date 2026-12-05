@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 5, 2021",
     "archive_edition": "Spring 2021",
     "sha256": "abe08d3b60f4bf44f1d1d2b1de12299412aadff067886f5f4243fe8d50999f81"
-  }
+  },
+  "zh_docs": [
+    "zh/w/world-government.md"
+  ],
+  "scope_files": [
+    "en/w/world-government.md"
+  ]
 }

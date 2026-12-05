@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 30, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "48f4340fa48f822def46ae5c6ef6d52e203a830dfbd8a684d0de2ee20f1873ac"
-  }
+  },
+  "zh_docs": [
+    "zh/p/paradoxes-contemporary-logic.md"
+  ],
+  "scope_files": [
+    "en/p/paradoxes-contemporary-logic.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 13, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "84ff96c1a3d87fb33cac76f0482d3a8d9aa9e5e5ed313baab65bf43cac6b5c97"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-decision-uncertainty.md"
+  ],
+  "scope_files": [
+    "en/m/moral-decision-uncertainty.md"
+  ]
 }

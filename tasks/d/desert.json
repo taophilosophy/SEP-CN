@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 22, 2020",
     "archive_edition": "Winter 2020",
     "sha256": "65545e5aab118b874c1f1e0020a11f142720289a3668bc16df5d17e47f9525cd"
-  }
+  },
+  "zh_docs": [
+    "zh/d/desert.md"
+  ],
+  "scope_files": [
+    "en/d/desert.md"
+  ]
 }

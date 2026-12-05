@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 15, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "8bd71e57a659afb00b285beb9919572168e630edae9d43b67a1d6e6109dffac1"
-  }
+  },
+  "zh_docs": [
+    "zh/t/thomas-more.md"
+  ],
+  "scope_files": [
+    "en/t/thomas-more.md"
+  ]
 }

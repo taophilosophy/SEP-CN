@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 27, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "09a3e98397387364730b02c4c4c26621ba36d1fb600e8d9f1205dda35125a900"
-  }
+  },
+  "zh_docs": [
+    "zh/t/truth.md"
+  ],
+  "scope_files": [
+    "en/t/truth.md"
+  ]
 }

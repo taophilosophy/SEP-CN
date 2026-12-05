@@ -27,5 +27,13 @@
     "pubinfo_date": "Jul 7, 2022",
     "archive_edition": "Winter 2024",
     "sha256": "da8f414c23e5d652e458dd314e1815ff074d1d71f4353a15bdc6cf62ca995460"
-  }
+  },
+  "zh_docs": [
+    "zh/l/locke.md"
+  ],
+  "scope_files": [
+    "en/l/locke.md",
+    "en/l/locke.influence.md",
+    "en/l/locke.supplement.md"
+  ]
 }

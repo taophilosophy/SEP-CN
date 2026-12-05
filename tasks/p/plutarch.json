@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 5, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "833a3e7eda3c5e173f7a74e3dab87adfd25869331467097236a311f8778bf391"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plutarch.md"
+  ],
+  "scope_files": [
+    "en/p/plutarch.md"
+  ]
 }

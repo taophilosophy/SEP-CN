@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 23, 2023",
     "archive_edition": "Spring 2024",
     "sha256": "c63ee6c96b2e582695a5fb26b39b74a65d25fc7fbfe2a468c190a12730c171c7"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-india.md"
+  ],
+  "scope_files": [
+    "en/l/logic-india.md"
+  ]
 }

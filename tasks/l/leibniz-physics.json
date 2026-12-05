@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 26, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "c884a4dca6dabb9dad60f87d27517cb65e7ac80418552cfd27bb3ae46c91ac41"
-  }
+  },
+  "zh_docs": [
+    "zh/l/leibniz-physics.md"
+  ],
+  "scope_files": [
+    "en/l/leibniz-physics.md"
+  ]
 }

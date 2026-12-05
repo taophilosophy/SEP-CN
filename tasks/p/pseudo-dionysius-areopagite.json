@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 5, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "0fc13985847a543934f32045e91dad19f16f1175cbdc07b4e66dada5e054e002"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pseudo-dionysius-areopagite.md"
+  ],
+  "scope_files": [
+    "en/p/pseudo-dionysius-areopagite.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 14, 2022",
     "archive_edition": "Fall 2026",
     "sha256": "4575d277822658ae23005e8faae5e6cbefbda702ffe9df46bb365d6abe1e75f5"
-  }
+  },
+  "zh_docs": [
+    "zh/s/social-choice.md"
+  ],
+  "scope_files": [
+    "en/s/social-choice.md"
+  ]
 }

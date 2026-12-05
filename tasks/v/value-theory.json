@@ -10,5 +10,13 @@
     "pubinfo_date": "Jul 14, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "883bdf0d39cad87213106bfc86c71540c53db35b143ae049a94432491cb57e15"
-  }
+  },
+  "zh_docs": [
+    "zh/v/value-theory.md"
+  ],
+  "scope_files": [
+    "en/v/value-theory.md",
+    "en/v/value-theory.supplement1.md",
+    "en/v/value-theory.supplement2.md"
+  ]
 }

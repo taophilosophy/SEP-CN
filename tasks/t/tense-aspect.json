@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 9, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "c89e46a8c295a84136909f67319c807a8d7bcdb4e2ca98c97a3523b9bd154149"
-  }
+  },
+  "zh_docs": [
+    "zh/t/tense-aspect.md"
+  ],
+  "scope_files": [
+    "en/t/tense-aspect.md"
+  ]
 }

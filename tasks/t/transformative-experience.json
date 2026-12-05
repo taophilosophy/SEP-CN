@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 1, 2023",
     "archive_edition": "Summer 2026",
     "sha256": "fdca6b1b318c5cc6a20798ac6491f343a83bd3f5966b1aa1a618022b656b19f1"
-  }
+  },
+  "zh_docs": [
+    "zh/t/transformative-experience.md"
+  ],
+  "scope_files": [
+    "en/t/transformative-experience.md"
+  ]
 }

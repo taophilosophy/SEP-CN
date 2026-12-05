@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 3, 2021",
     "archive_edition": "Winter 2021",
     "sha256": "42bc160eda17ef70e5f084de2a5cccb2f0e8bbaf1c3d190e3624ba4c80dabb29"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aristotle-aesthetics.md"
+  ],
+  "scope_files": [
+    "en/a/aristotle-aesthetics.md"
+  ]
 }

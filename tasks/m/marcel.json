@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 13, 2026",
     "archive_edition": null,
     "sha256": "e5c30ee19c2b559e22ab8bc74efaec887c313ff6b6feed9fdefd3af1f4f41e8a"
-  }
+  },
+  "zh_docs": [
+    "zh/m/marcel.md"
+  ],
+  "scope_files": [
+    "en/m/marcel.md"
+  ]
 }

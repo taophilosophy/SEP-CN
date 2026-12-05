@@ -10,5 +10,13 @@
     "pubinfo_date": "Jun 13, 2022",
     "archive_edition": "Summer 2024",
     "sha256": "061743111ff9a9a6ba09055320168f32cf4d939d94aed595e8f01ad158afaf4d"
-  }
+  },
+  "zh_docs": [
+    "zh/e/epistemology-bayesian.md"
+  ],
+  "scope_files": [
+    "en/e/epistemology-bayesian.md",
+    "en/e/epistemology-bayesian.figdesc.md",
+    "en/e/epistemology-bayesian.supplement.md"
+  ]
 }

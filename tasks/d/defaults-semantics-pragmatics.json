@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 30, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "a4a57c199f189fcaf9637b22abafc79900ae8757e0a809b0105d23036c5115b0"
-  }
+  },
+  "zh_docs": [
+    "zh/d/defaults-semantics-pragmatics.md"
+  ],
+  "scope_files": [
+    "en/d/defaults-semantics-pragmatics.md"
+  ]
 }

@@ -27,5 +27,16 @@
     "pubinfo_date": "Sep 3, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "63f0374094e7dfbc0071f2b1e3cbbec332e31168aa4fb02dcc2ed697477fe152"
-  }
+  },
+  "zh_docs": [
+    "zh/s/school-names.md"
+  ],
+  "scope_files": [
+    "en/s/school-names.md",
+    "en/s/school-names.disputation.md",
+    "en/s/school-names.exploits.md",
+    "en/s/school-names.life-hui-shi.md",
+    "en/s/school-names.paradoxes.md",
+    "en/s/school-names.pointing.md"
+  ]
 }

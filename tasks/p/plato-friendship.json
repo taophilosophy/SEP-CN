@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 14, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "66d07d09a2902a147b79a6eedd254ae7de5ce2606ca0b52d79eb47a24e0cf16a"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato-friendship.md"
+  ],
+  "scope_files": [
+    "en/p/plato-friendship.md"
+  ]
 }

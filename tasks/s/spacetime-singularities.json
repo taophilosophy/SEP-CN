@@ -27,5 +27,14 @@
     "pubinfo_date": "Jul 13, 2025",
     "archive_edition": null,
     "sha256": "81bd7426b3c0f1f2a04d85e0217aadb7fd79d56f8470d2ed05ab6bad3ed8ca93"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spacetime-singularities.md"
+  ],
+  "scope_files": [
+    "en/s/spacetime-singularities.md",
+    "en/s/spacetime-singularities.holes-in-spacetime.md",
+    "en/s/spacetime-singularities.lightcone.md",
+    "en/s/spacetime-singularities.non-standard-singularities.md"
+  ]
 }

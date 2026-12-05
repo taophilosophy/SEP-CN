@@ -10,5 +10,11 @@
     "pubinfo_date": "May 9, 2024",
     "archive_edition": "Winter 2025",
     "sha256": "d44aefa2eebf851f4de86565070e056ea05c8589155d83c0123e3fcec9b97277"
-  }
+  },
+  "zh_docs": [
+    "zh/d/dialetheism.md"
+  ],
+  "scope_files": [
+    "en/d/dialetheism.md"
+  ]
 }

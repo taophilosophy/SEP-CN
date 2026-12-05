@@ -10,5 +10,12 @@
     "pubinfo_date": "Nov 17, 2021",
     "archive_edition": "Spring 2023",
     "sha256": "97d480724e9756f12eaed4036883807582aac6388ae5083ada0ea0ac99d551c9"
-  }
+  },
+  "zh_docs": [
+    "zh/j/jury-theorems.md"
+  ],
+  "scope_files": [
+    "en/j/jury-theorems.md",
+    "en/j/jury-theorems.figdesc.md"
+  ]
 }

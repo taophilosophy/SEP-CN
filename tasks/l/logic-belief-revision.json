@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 29, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "bdabd1c51e9a6cdc0d57bdc9674087d31c214404b1e9af610d003df3f20b98de"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-belief-revision.md"
+  ],
+  "scope_files": [
+    "en/l/logic-belief-revision.md"
+  ]
 }

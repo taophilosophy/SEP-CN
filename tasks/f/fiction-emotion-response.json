@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 21, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "f389c69a28caeca160abafa1e46d162d4a06f178b38dfbebed5a716b63fe9e5b"
-  }
+  },
+  "zh_docs": [
+    "zh/f/fiction-emotion-response.md"
+  ],
+  "scope_files": [
+    "en/f/fiction-emotion-response.md"
+  ]
 }

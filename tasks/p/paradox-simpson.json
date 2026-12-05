@@ -27,5 +27,12 @@
     "pubinfo_date": "Jun 6, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "70f248d69c8d3259e612d7d21d2371ff852d062ce4760d19b96f4cf1fd33548d"
-  }
+  },
+  "zh_docs": [
+    "zh/p/paradox-simpson.md"
+  ],
+  "scope_files": [
+    "en/p/paradox-simpson.md",
+    "en/p/paradox-simpson.figdesc.md"
+  ]
 }

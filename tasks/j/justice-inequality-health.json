@@ -10,5 +10,12 @@
     "pubinfo_date": "Nov 1, 2021",
     "archive_edition": "Winter 2021",
     "sha256": "552079193060017dc5b93b856bfbdc48ac38a360b13928b9ba2e49dd9fcdf6b2"
-  }
+  },
+  "zh_docs": [
+    "zh/j/justice-inequality-health.md"
+  ],
+  "scope_files": [
+    "en/j/justice-inequality-health.md",
+    "en/j/justice-inequality-health.figdesc.md"
+  ]
 }

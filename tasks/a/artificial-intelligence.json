@@ -10,5 +10,16 @@
     "pubinfo_date": "Jul 12, 2018",
     "archive_edition": null,
     "sha256": "355d72e55cac07228e0e4fdcca0a1d7bcb0d84b270af42de0c17fda27883d90a"
-  }
+  },
+  "zh_docs": [
+    "zh/a/artificial-intelligence.md"
+  ],
+  "scope_files": [
+    "en/a/artificial-intelligence.md",
+    "en/a/artificial-intelligence.aixi.md",
+    "en/a/artificial-intelligence.bayesian-nets.md",
+    "en/a/artificial-intelligence.neural-nets.md",
+    "en/a/artificial-intelligence.oscar.md",
+    "en/a/artificial-intelligence.watson.md"
+  ]
 }

@@ -10,5 +10,12 @@
     "pubinfo_date": "Jan 9, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "6e6d29dec11fc2f12d4ea31faa4a492697bf3955f0763292dd4524b943e7fd8f"
-  }
+  },
+  "zh_docs": [
+    "zh/c/consciousness-higher.md"
+  ],
+  "scope_files": [
+    "en/c/consciousness-higher.md",
+    "en/c/consciousness-higher.figdesc.md"
+  ]
 }

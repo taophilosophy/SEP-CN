@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 24, 2026",
     "archive_edition": null,
     "sha256": "be68e1e5f5e73c41a67a2d61376407ded3a0203d063dc799c18ee3420a96309e"
-  }
+  },
+  "zh_docs": [
+    "zh/s/shaaban-robert-ethics.md"
+  ],
+  "scope_files": [
+    "en/s/shaaban-robert-ethics.md"
+  ]
 }

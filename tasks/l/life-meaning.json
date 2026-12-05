@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 26, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "88be355ffe3147d2a841632194aa53ebd28fa1c6878d473b7c7bb6d77dca5190"
-  }
+  },
+  "zh_docs": [
+    "zh/l/life-meaning.md"
+  ],
+  "scope_files": [
+    "en/l/life-meaning.md"
+  ]
 }

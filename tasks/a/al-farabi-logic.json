@@ -10,5 +10,11 @@
     "pubinfo_date": "May 9, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "c33f0a174c357e098bc01bbafc6c5dac00fe0e0b95d6810403d3620f3b28b10f"
-  }
+  },
+  "zh_docs": [
+    "zh/a/al-farabi-logic.md"
+  ],
+  "scope_files": [
+    "en/a/al-farabi-logic.md"
+  ]
 }

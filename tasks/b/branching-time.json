@@ -10,5 +10,12 @@
     "pubinfo_date": "Apr 7, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "80f34b80ceca75e14550039a7e92daaaa5ca962fc4d119d4c2bc071cabc6ead9"
-  }
+  },
+  "zh_docs": [
+    "zh/b/branching-time.md"
+  ],
+  "scope_files": [
+    "en/b/branching-time.md",
+    "en/b/branching-time.figdesc.md"
+  ]
 }

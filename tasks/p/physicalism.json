@@ -27,5 +27,13 @@
     "pubinfo_date": "Sep 16, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "830d9f12b87829ff2f9da8103948c678bb1341492f3116860e9d3014032bef77"
-  }
+  },
+  "zh_docs": [
+    "zh/p/physicalism.md"
+  ],
+  "scope_files": [
+    "en/p/physicalism.md",
+    "en/p/physicalism.associated.md",
+    "en/p/physicalism.supervenience.md"
+  ]
 }

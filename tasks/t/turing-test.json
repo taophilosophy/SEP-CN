@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 4, 2021",
     "archive_edition": "Winter 2021",
     "sha256": "256c528dd0d2a251f564f2df20e62c556b89159da30f00c319e37a4256b737ff"
-  }
+  },
+  "zh_docs": [
+    "zh/t/turing-test.md"
+  ],
+  "scope_files": [
+    "en/t/turing-test.md"
+  ]
 }

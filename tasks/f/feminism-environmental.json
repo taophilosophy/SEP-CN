@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 27, 2015",
     "archive_edition": "Summer 2015",
     "sha256": "b3a30a2935a733e2f46f142bdaa70eeab6c81e584a0912382600d7ed19d07702"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminism-environmental.md"
+  ],
+  "scope_files": [
+    "en/f/feminism-environmental.md"
+  ]
 }

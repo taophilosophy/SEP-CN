@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 18, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "d62e04544687c220684b73eab4ff4f691f1282a3a400238ea34e50c95528c6bc"
-  }
+  },
+  "zh_docs": [
+    "zh/m/medieval-haecceity.md"
+  ],
+  "scope_files": [
+    "en/m/medieval-haecceity.md"
+  ]
 }

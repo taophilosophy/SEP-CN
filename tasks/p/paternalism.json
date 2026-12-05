@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 9, 2020",
     "archive_edition": "Fall 2020",
     "sha256": "a2416f2d74affc0ac560666051a87bada5c0d4e70ce74a550862b9c443beab1e"
-  }
+  },
+  "zh_docs": [
+    "zh/p/paternalism.md"
+  ],
+  "scope_files": [
+    "en/p/paternalism.md"
+  ]
 }

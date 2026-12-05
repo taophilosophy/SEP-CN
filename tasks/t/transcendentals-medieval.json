@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 27, 2019",
     "archive_edition": "Fall 2019",
     "sha256": "c5652e8ae428b702af18d21d697e159d94de9e8642408982d3661c122025b05a"
-  }
+  },
+  "zh_docs": [
+    "zh/t/transcendentals-medieval.md"
+  ],
+  "scope_files": [
+    "en/t/transcendentals-medieval.md"
+  ]
 }

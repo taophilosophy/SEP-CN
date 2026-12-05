@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 21, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "d4f98254337009148764f58725cbcc862cd507c88aefd0da91653c55abf25642"
-  }
+  },
+  "zh_docs": [
+    "zh/v/voltaire.md"
+  ],
+  "scope_files": [
+    "en/v/voltaire.md"
+  ]
 }

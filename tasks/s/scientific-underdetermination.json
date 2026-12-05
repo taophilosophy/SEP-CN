@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 4, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "5405aedf69f356a70e6bd5c221a631e4e2e22174c27b691a052b342e770e3a4f"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scientific-underdetermination.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-underdetermination.md"
+  ]
 }

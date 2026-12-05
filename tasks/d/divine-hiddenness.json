@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 8, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "ef9ef49249d41b02d1c2a807acce1c5a8523d65e530346250ce205afd8076de6"
-  }
+  },
+  "zh_docs": [
+    "zh/d/divine-hiddenness.md"
+  ],
+  "scope_files": [
+    "en/d/divine-hiddenness.md"
+  ]
 }

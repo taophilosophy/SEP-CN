@@ -10,5 +10,16 @@
     "pubinfo_date": "May 16, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "8110434fe5aa1aab555eca9e7540f8fadabd65456db98b5aea641620e5245ba4"
-  }
+  },
+  "zh_docs": [
+    "zh/a/anomalous-monism.md"
+  ],
+  "scope_files": [
+    "en/a/anomalous-monism.md",
+    "en/a/anomalous-monism.a-related-views.md",
+    "en/a/anomalous-monism.b-related-issues.md",
+    "en/a/anomalous-monism.c-laws-of-nature.md",
+    "en/a/anomalous-monism.d-mental-anomalism.md",
+    "en/a/anomalous-monism.e-mental-causation-supervenience.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 8, 2021",
     "archive_edition": "Spring 2021",
     "sha256": "6a457e0fc9cf0cc474632e1d8208008575581953de36abbafd18b3c190443d9c"
-  }
+  },
+  "zh_docs": [
+    "zh/c/cognition-animal.md"
+  ],
+  "scope_files": [
+    "en/c/cognition-animal.md"
+  ]
 }

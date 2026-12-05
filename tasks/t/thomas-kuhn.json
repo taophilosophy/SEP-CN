@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 2, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "b8411c6000bfae189bf93b7f4df1a2b21d4d461601f4255c8ce2b0fa5d2548d7"
-  }
+  },
+  "zh_docs": [
+    "zh/t/thomas-kuhn.md"
+  ],
+  "scope_files": [
+    "en/t/thomas-kuhn.md"
+  ]
 }

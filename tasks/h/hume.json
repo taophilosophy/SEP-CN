@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 16, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "1f17d5878dd3f5a08b35e57aee6e31064d047777c11b1aa298b31a5017c35274"
-  }
+  },
+  "zh_docs": [
+    "zh/h/hume.md"
+  ],
+  "scope_files": [
+    "en/h/hume.md"
+  ]
 }

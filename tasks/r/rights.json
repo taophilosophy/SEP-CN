@@ -10,5 +10,12 @@
     "pubinfo_date": "Jun 7, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "46854dfe7d6c69a9827c84e4b2110106294662db2fd70e00c8633b5ee15d7fe6"
-  }
+  },
+  "zh_docs": [
+    "zh/r/rights.md"
+  ],
+  "scope_files": [
+    "en/r/rights.md",
+    "en/r/rights.figdesc.md"
+  ]
 }

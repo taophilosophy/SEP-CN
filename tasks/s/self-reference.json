@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 19, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "2a49c7914387bff837fb2d4e2c571ed538bbd10ddc4254065b56d7c2e324c874"
-  }
+  },
+  "zh_docs": [
+    "zh/s/self-reference.md"
+  ],
+  "scope_files": [
+    "en/s/self-reference.md"
+  ]
 }

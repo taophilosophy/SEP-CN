@@ -10,5 +10,11 @@
     "pubinfo_date": "May 22, 2013",
     "archive_edition": "Winter 2023",
     "sha256": "6d0d736bfcdc214f12a0fb91df7889ecac2b46502773ecd1614484dbeded32a9"
-  }
+  },
+  "zh_docs": [
+    "zh/c/continuum-hypothesis.md"
+  ],
+  "scope_files": [
+    "en/c/continuum-hypothesis.md"
+  ]
 }

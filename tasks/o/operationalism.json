@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 17, 2019",
     "archive_edition": "Fall 2021",
     "sha256": "a4491031b0669bc30dd6da104efcd6b6df3c54d4dfb2ce6a524a1977577393e4"
-  }
+  },
+  "zh_docs": [
+    "zh/o/operationalism.md"
+  ],
+  "scope_files": [
+    "en/o/operationalism.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 3, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "2fa1ab1a60c6e520ceab52a643c682f78f28a0dd2de868557c275e568c16733b"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wright.md"
+  ],
+  "scope_files": [
+    "en/w/wright.md"
+  ]
 }

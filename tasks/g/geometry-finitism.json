@@ -10,5 +10,12 @@
     "pubinfo_date": "Dec 27, 2023",
     "archive_edition": "Summer 2025",
     "sha256": "f11e59dd18e2974f91ab4b12ecb33936f6a101629c7c79956b3029b95ee05ed5"
-  }
+  },
+  "zh_docs": [
+    "zh/g/geometry-finitism.md"
+  ],
+  "scope_files": [
+    "en/g/geometry-finitism.md",
+    "en/g/geometry-finitism.supplement.md"
+  ]
 }

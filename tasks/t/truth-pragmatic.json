@@ -27,5 +27,11 @@
     "pubinfo_date": "May 22, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "136b67e403702c8abd3fb8525209378e0e2133cbc08e723f64b474421c9c9f1c"
-  }
+  },
+  "zh_docs": [
+    "zh/t/truth-pragmatic.md"
+  ],
+  "scope_files": [
+    "en/t/truth-pragmatic.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 15, 2020",
     "archive_edition": "Summer 2020",
     "sha256": "77a6ef2a009497aac7ca5121871758fc51ea912efd881a8cf410ef4c9012bfc3"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-ancient.md"
+  ],
+  "scope_files": [
+    "en/l/logic-ancient.md"
+  ]
 }

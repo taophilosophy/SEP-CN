@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 9, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "046695a717ef6de2e1c1a6c1a3aa8f4fb059c8e29145b497780d0ddfbb3d6efb"
-  }
+  },
+  "zh_docs": [
+    "zh/j/justice-global.md"
+  ],
+  "scope_files": [
+    "en/j/justice-global.md"
+  ]
 }

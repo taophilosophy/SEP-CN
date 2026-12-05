@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 27, 2018",
     "archive_edition": "Fall 2018",
     "sha256": "2a14c2ac25b5fe46d7d216cf598449b4abd0cfdd16caad87a0b5804a2d2ccbcd"
-  }
+  },
+  "zh_docs": [
+    "zh/r/reasoning-moral.md"
+  ],
+  "scope_files": [
+    "en/r/reasoning-moral.md"
+  ]
 }

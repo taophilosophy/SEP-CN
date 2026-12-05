@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 4, 2022",
     "archive_edition": "Spring 2023",
     "sha256": "5719f471e32f77b07781786663c506b2a22c762b69544cfe716ea5251fce08b8"
-  }
+  },
+  "zh_docs": [
+    "zh/p/peirce-semiotics.md"
+  ],
+  "scope_files": [
+    "en/p/peirce-semiotics.md"
+  ]
 }

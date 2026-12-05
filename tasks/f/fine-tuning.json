@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 26, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "2ad06954ba94d9eabaea40852eb2eb5f3226935e91aa7c9c6a84f755196871b3"
-  }
+  },
+  "zh_docs": [
+    "zh/f/fine-tuning.md"
+  ],
+  "scope_files": [
+    "en/f/fine-tuning.md"
+  ]
 }

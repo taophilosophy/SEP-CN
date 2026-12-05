@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 19, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "da0d699f37a3fc5edc4651766f7c0b54fb7a79a750ba5915ade8bbf5410bbc5f"
-  }
+  },
+  "zh_docs": [
+    "zh/s/simulations-science.md"
+  ],
+  "scope_files": [
+    "en/s/simulations-science.md"
+  ]
 }

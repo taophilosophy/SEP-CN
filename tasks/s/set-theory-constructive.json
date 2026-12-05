@@ -27,5 +27,13 @@
     "pubinfo_date": "Feb 22, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "323874310078e385219bb4d3845039b00d1c2a91b0402c996c2753a951ea2fd4"
-  }
+  },
+  "zh_docs": [
+    "zh/s/set-theory-constructive.md"
+  ],
+  "scope_files": [
+    "en/s/set-theory-constructive.md",
+    "en/s/set-theory-constructive.axioms-CZF-IZF.md",
+    "en/s/set-theory-constructive.incompatible-set-axs.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 13, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "bb43254959bd063d23c12725165e6afdd0c1c1878e39af8ec0f942a129c93ac2"
-  }
+  },
+  "zh_docs": [
+    "zh/b/bentham.md"
+  ],
+  "scope_files": [
+    "en/b/bentham.md"
+  ]
 }

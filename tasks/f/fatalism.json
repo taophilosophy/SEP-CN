@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 23, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "a7c7144e478abdce72ed3c1e289d31e4d19b754f8fdd3a2839f4d84e2df56d09"
-  }
+  },
+  "zh_docs": [
+    "zh/f/fatalism.md"
+  ],
+  "scope_files": [
+    "en/f/fatalism.md"
+  ]
 }

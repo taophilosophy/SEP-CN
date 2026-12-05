@@ -27,5 +27,13 @@
     "pubinfo_date": "Oct 24, 2025",
     "archive_edition": "Spring 2026",
     "sha256": "fe4acdb63dd1a79a88070b0bfa81db12f2148740df35e624850e85593888edcf"
-  }
+  },
+  "zh_docs": [
+    "zh/p/prisoner-dilemma.md"
+  ],
+  "scope_files": [
+    "en/p/prisoner-dilemma.md",
+    "en/p/prisoner-dilemma.guide.md",
+    "en/p/prisoner-dilemma.strategy-table.md"
+  ]
 }

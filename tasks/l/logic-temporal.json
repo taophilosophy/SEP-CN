@@ -27,5 +27,22 @@
     "pubinfo_date": "May 3, 2024",
     "archive_edition": "Summer 2025",
     "sha256": "6dd284a2e42f68b92280e6320f860257afbabd2f9e8086c7115bd14927298110"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-temporal.md"
+  ],
+  "scope_files": [
+    "en/l/logic-temporal.md",
+    "en/l/logic-temporal.1st-order-relational.md",
+    "en/l/logic-temporal.axiomatic-ctl.md",
+    "en/l/logic-temporal.axiomatic-fotl-constant.md",
+    "en/l/logic-temporal.axiomatic-fotl-free.md",
+    "en/l/logic-temporal.axiomatic-fotl-varying.md",
+    "en/l/logic-temporal.axiomatic-ltl.md",
+    "en/l/logic-temporal.burgess-xu.md",
+    "en/l/logic-temporal.interdefine-hs.md",
+    "en/l/logic-temporal.obtl.md",
+    "en/l/logic-temporal.pbtl.md",
+    "en/l/logic-temporal.transition-semantics.md"
+  ]
 }

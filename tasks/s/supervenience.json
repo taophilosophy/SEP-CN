@@ -27,5 +27,12 @@
     "pubinfo_date": "Dec 4, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "186fb3e329a2c42c4f69954e93e0fb18e3bbf4803776146bd363b8f70ef5583e"
-  }
+  },
+  "zh_docs": [
+    "zh/s/supervenience.md"
+  ],
+  "scope_files": [
+    "en/s/supervenience.md",
+    "en/s/supervenience.appendix.md"
+  ]
 }

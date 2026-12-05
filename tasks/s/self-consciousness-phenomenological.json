@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 19, 2023",
     "archive_edition": "Summer 2025",
     "sha256": "56382c17fe5af76a6126bc54756249ab6557d1872a9685b6da172071cdf71da6"
-  }
+  },
+  "zh_docs": [
+    "zh/s/self-consciousness-phenomenological.md"
+  ],
+  "scope_files": [
+    "en/s/self-consciousness-phenomenological.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 17, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "f069000ed0c1186166d66cf7f1e576e1f17b9e78ada77baba91a55f636fdbfda"
-  }
+  },
+  "zh_docs": [
+    "zh/j/justice-intergenerational.md"
+  ],
+  "scope_files": [
+    "en/j/justice-intergenerational.md"
+  ]
 }

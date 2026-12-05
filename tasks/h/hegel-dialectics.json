@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 2, 2020",
     "archive_edition": "Winter 2020",
     "sha256": "6387914030082c5e8e42262f413f68f970491a09eadb19247403a927d2dc0c15"
-  }
+  },
+  "zh_docs": [
+    "zh/h/hegel-dialectics.md"
+  ],
+  "scope_files": [
+    "en/h/hegel-dialectics.md"
+  ]
 }

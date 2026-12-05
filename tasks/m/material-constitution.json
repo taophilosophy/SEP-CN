@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 14, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "9241b864bbfae015b828ba784be249e1333fb04cd5272e80a86f9e39be8667cd"
-  }
+  },
+  "zh_docs": [
+    "zh/m/material-constitution.md"
+  ],
+  "scope_files": [
+    "en/m/material-constitution.md"
+  ]
 }

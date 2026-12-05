@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 10, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "fef66b3d048888ec3a75c3d1011b6fa2e7ce88d32ceb037b3de4d6c5628ac430"
-  }
+  },
+  "zh_docs": [
+    "zh/p/poincare.md"
+  ],
+  "scope_files": [
+    "en/p/poincare.md"
+  ]
 }

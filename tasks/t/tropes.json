@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 16, 2023",
     "archive_edition": "Winter 2024",
     "sha256": "5ed68169fc10a8f8efdbdf46b3f58dd4dfb42b894242e854d2c15c68e8a49fd3"
-  }
+  },
+  "zh_docs": [
+    "zh/t/tropes.md"
+  ],
+  "scope_files": [
+    "en/t/tropes.md"
+  ]
 }

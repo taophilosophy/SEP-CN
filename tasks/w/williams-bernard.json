@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 28, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "14f8fb1bd33a06f189a1a0edd81f43b8f6ead7cdba81707845742d02463338b7"
-  }
+  },
+  "zh_docs": [
+    "zh/w/williams-bernard.md"
+  ],
+  "scope_files": [
+    "en/w/williams-bernard.md"
+  ]
 }

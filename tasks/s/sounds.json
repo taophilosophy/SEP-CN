@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 10, 2020",
     "archive_edition": "Winter 2020",
     "sha256": "51343bd0423cf8c1fc77a5abcab5a8cf071f57aa5d936242bc69e784f64102f9"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sounds.md"
+  ],
+  "scope_files": [
+    "en/s/sounds.md"
+  ]
 }

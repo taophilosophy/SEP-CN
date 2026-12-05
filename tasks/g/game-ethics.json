@@ -10,5 +10,12 @@
     "pubinfo_date": "Sep 27, 2021",
     "archive_edition": "Spring 2026",
     "sha256": "447a4ba5471be99190af542e765299a0fb417eec3bf1bf2d09d0eaa6fb200ea4"
-  }
+  },
+  "zh_docs": [
+    "zh/g/game-ethics.md"
+  ],
+  "scope_files": [
+    "en/g/game-ethics.md",
+    "en/g/game-ethics.figdesc.md"
+  ]
 }

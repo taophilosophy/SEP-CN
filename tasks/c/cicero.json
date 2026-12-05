@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 14, 2022",
     "archive_edition": "Spring 2022",
     "sha256": "b5548795ba1637c4382ec9cb6ede87cc21c39b52bb73c1d9ae88580645c7a617"
-  }
+  },
+  "zh_docs": [
+    "zh/c/cicero.md"
+  ],
+  "scope_files": [
+    "en/c/cicero.md"
+  ]
 }

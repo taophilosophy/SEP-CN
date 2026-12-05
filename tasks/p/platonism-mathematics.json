@@ -27,5 +27,12 @@
     "pubinfo_date": "Mar 28, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "ea2fc45625f6346127b7fd7094d989fcb813611c18e3c025d194d2b06e18884d"
-  }
+  },
+  "zh_docs": [
+    "zh/p/platonism-mathematics.md"
+  ],
+  "scope_files": [
+    "en/p/platonism-mathematics.md",
+    "en/p/platonism-mathematics.supplement.md"
+  ]
 }

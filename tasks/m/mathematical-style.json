@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 8, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "886aedaed25ed130ec9b193d42a39cc3d98659ed213acdd05136b76fec5d9157"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mathematical-style.md"
+  ],
+  "scope_files": [
+    "en/m/mathematical-style.md"
+  ]
 }

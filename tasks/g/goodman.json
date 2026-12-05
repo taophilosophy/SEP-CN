@@ -10,5 +10,12 @@
     "pubinfo_date": "Feb 8, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "414164f6eaaad2344c99271ee5e3bd2577c136a02b559d3c9a9bb43ccd90c42d"
-  }
+  },
+  "zh_docs": [
+    "zh/g/goodman.md"
+  ],
+  "scope_files": [
+    "en/g/goodman.md",
+    "en/g/goodman.supplement.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 24, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "3821361b36eb0bccf0a7f59a87c981e1f8609942013635a2ec7118dba896785a"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logical-construction.md"
+  ],
+  "scope_files": [
+    "en/l/logical-construction.md"
+  ]
 }

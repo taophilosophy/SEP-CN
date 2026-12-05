@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 27, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "c9a5c07a091c401e2ac0b56fc6392cb7192f7582ada27a13cd99ef790446b6b5"
-  }
+  },
+  "zh_docs": [
+    "zh/c/content-narrow.md"
+  ],
+  "scope_files": [
+    "en/c/content-narrow.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 13, 2014",
     "archive_edition": "Winter 2018",
     "sha256": "587d1c4c258e38b30d0da9e23869281fcd01db608856d3e2eb4a8fee6e70c64f"
-  }
+  },
+  "zh_docs": [
+    "zh/p/proof-theory-development.md"
+  ],
+  "scope_files": [
+    "en/p/proof-theory-development.md"
+  ]
 }

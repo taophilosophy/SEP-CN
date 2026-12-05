@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 14, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "156e2ff4f504909983f0e69667a7252ce88c6cfe7cf278f68b805927c4fed7b6"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logical-pluralism.md"
+  ],
+  "scope_files": [
+    "en/l/logical-pluralism.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 19, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "5d7d80dec97fbecd0b1a17f03e4eccab40be0c4f2908af3395e4e3bc04651de1"
-  }
+  },
+  "zh_docs": [
+    "zh/j/justice.md"
+  ],
+  "scope_files": [
+    "en/j/justice.md"
+  ]
 }

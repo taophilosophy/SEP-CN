@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 13, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "28d70cb17f0fa5b2083c42b196f31a23b893ba8feab9b6fa08f1396e3874f460"
-  }
+  },
+  "zh_docs": [
+    "zh/d/definitions.md"
+  ],
+  "scope_files": [
+    "en/d/definitions.md"
+  ]
 }

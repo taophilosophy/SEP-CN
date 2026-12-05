@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 26, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "acfab23f03bc02125a6fa8de56543f253c8eefe95db6350d3220bcd91254c242"
-  }
+  },
+  "zh_docs": [
+    "zh/r/ratnakirti.md"
+  ],
+  "scope_files": [
+    "en/r/ratnakirti.md"
+  ]
 }

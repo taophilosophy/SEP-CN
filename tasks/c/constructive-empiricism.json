@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 30, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "604c6064ae7899337ab13aba403a2565c8100ce9a7695e7462243d8e5bdf8002"
-  }
+  },
+  "zh_docs": [
+    "zh/c/constructive-empiricism.md"
+  ],
+  "scope_files": [
+    "en/c/constructive-empiricism.md"
+  ]
 }

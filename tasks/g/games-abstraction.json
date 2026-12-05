@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 2, 2021",
     "archive_edition": "Spring 2021",
     "sha256": "9133d46cd2f81282363fb83083ecbf96d4c9073b9ebda1765804a6f4314e8f19"
-  }
+  },
+  "zh_docs": [
+    "zh/g/games-abstraction.md"
+  ],
+  "scope_files": [
+    "en/g/games-abstraction.md"
+  ]
 }

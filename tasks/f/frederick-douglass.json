@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 12, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "39bc6ba6a43267c7efe90be8b21b137adaa33c0ae4484d5a3a0a7a8c4aa76247"
-  }
+  },
+  "zh_docs": [
+    "zh/f/frederick-douglass.md"
+  ],
+  "scope_files": [
+    "en/f/frederick-douglass.md"
+  ]
 }

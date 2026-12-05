@@ -10,5 +10,13 @@
     "pubinfo_date": "May 4, 2022",
     "archive_edition": "Fall 2023",
     "sha256": "6f39ea71680580689bf2623e2b5f58a0ff14780c363ce7d6532db6e5e08a596f"
-  }
+  },
+  "zh_docs": [
+    "zh/i/intuitionistic-logic-development.md"
+  ],
+  "scope_files": [
+    "en/i/intuitionistic-logic-development.md",
+    "en/i/intuitionistic-logic-development.heyting-logic.md",
+    "en/i/intuitionistic-logic-development.objections.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 20, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "512e97a349fcd400550719457c233fa291aa85bce32479b70a7c08ffae98735c"
-  }
+  },
+  "zh_docs": [
+    "zh/i/ibn-rushd.md"
+  ],
+  "scope_files": [
+    "en/i/ibn-rushd.md"
+  ]
 }

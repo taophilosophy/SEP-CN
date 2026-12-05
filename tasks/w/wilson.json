@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 1, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "a58306343ce785b27cb725853406f0a97340afde0bdeaf4a6e90f26d33650054"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wilson.md"
+  ],
+  "scope_files": [
+    "en/w/wilson.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "May 20, 2022",
     "archive_edition": "Summer 2024",
     "sha256": "d24f99c0d0c3204a9c6f2114e2168bc968c123f44ed8561d310e7d03621b8867"
-  }
+  },
+  "zh_docs": [
+    "zh/p/peirce-logic.md"
+  ],
+  "scope_files": [
+    "en/p/peirce-logic.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "May 6, 2024",
     "archive_edition": "Winter 2025",
     "sha256": "4c46166493affed4a175c4464f582d623acff3b76861e3e8ff4141b71b30ca0d"
-  }
+  },
+  "zh_docs": [
+    "zh/d/darwinism.md"
+  ],
+  "scope_files": [
+    "en/d/darwinism.md"
+  ]
 }

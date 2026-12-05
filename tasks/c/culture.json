@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 2, 2020",
     "archive_edition": "Winter 2020",
     "sha256": "3714058b5a3461f80a69591ef90162252a1927c5f61e335b13fa0eea9e486ea1"
-  }
+  },
+  "zh_docs": [
+    "zh/c/culture.md"
+  ],
+  "scope_files": [
+    "en/c/culture.md"
+  ]
 }

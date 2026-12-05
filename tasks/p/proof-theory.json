@@ -27,5 +27,17 @@
     "pubinfo_date": "Feb 21, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "4f7739488e0b70b2d6c8a6a80575b45eaa89090f1305d1b6e00f6b11e8dabfc9"
-  }
+  },
+  "zh_docs": [
+    "zh/p/proof-theory.md"
+  ],
+  "scope_files": [
+    "en/p/proof-theory.md",
+    "en/p/proof-theory.appendix-a.md",
+    "en/p/proof-theory.appendix-b.md",
+    "en/p/proof-theory.appendix-c.md",
+    "en/p/proof-theory.appendix-d.md",
+    "en/p/proof-theory.appendix-e.md",
+    "en/p/proof-theory.appendix-f.md"
+  ]
 }

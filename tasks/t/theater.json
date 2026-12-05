@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 22, 2019",
     "archive_edition": "Winter 2019",
     "sha256": "1b0a2724536aa6f58374e53e761787556459c3f2d2690b59f46c26839215402c"
-  }
+  },
+  "zh_docs": [
+    "zh/t/theater.md"
+  ],
+  "scope_files": [
+    "en/t/theater.md"
+  ]
 }

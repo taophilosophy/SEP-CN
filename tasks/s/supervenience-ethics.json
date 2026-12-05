@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 2, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "86b96c1174c9c2c4ee6f4aa9b2798732d4b8d17619d86a71b2fd400c342dea68"
-  }
+  },
+  "zh_docs": [
+    "zh/s/supervenience-ethics.md"
+  ],
+  "scope_files": [
+    "en/s/supervenience-ethics.md"
+  ]
 }

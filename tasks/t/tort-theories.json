@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 15, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "5ebd2b4b2ce71d9a246b815189c0448d6f06f91ea548039d0ad884717106ce19"
-  }
+  },
+  "zh_docs": [
+    "zh/t/tort-theories.md"
+  ],
+  "scope_files": [
+    "en/t/tort-theories.md"
+  ]
 }

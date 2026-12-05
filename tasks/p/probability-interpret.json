@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 16, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "3788cf31c8bb8b62689eb4d0cb75961f83be483573863ebfe33b71cbf0d9e313"
-  }
+  },
+  "zh_docs": [
+    "zh/p/probability-interpret.md"
+  ],
+  "scope_files": [
+    "en/p/probability-interpret.md"
+  ]
 }

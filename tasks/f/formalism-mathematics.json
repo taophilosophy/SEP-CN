@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 20, 2024",
     "archive_edition": "Spring 2025",
     "sha256": "1fcf359000cb494dbcb2f561a5ca6f97b56165c1dfe27f30da6cd5dfe41f1637"
-  }
+  },
+  "zh_docs": [
+    "zh/f/formalism-mathematics.md"
+  ],
+  "scope_files": [
+    "en/f/formalism-mathematics.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 3, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "e158c2b88c9d189cff86f6b5542165544a0f9a0357674de0d4b2b9146df98f7b"
-  }
+  },
+  "zh_docs": [
+    "zh/c/common-ground-pragmatics.md"
+  ],
+  "scope_files": [
+    "en/c/common-ground-pragmatics.md"
+  ]
 }

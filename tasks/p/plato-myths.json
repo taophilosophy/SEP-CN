@@ -27,5 +27,11 @@
     "pubinfo_date": "May 24, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "85e99c8cd533057141a24cb22de679ad35ef616fc8f2509c5a0f46cbff3092e1"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato-myths.md"
+  ],
+  "scope_files": [
+    "en/p/plato-myths.md"
+  ]
 }

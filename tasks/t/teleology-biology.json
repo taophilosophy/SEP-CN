@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 6, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "9a73752458fc7665c40ca6a16092325c763279b811a05fa26b0f164ce3195006"
-  }
+  },
+  "zh_docs": [
+    "zh/t/teleology-biology.md"
+  ],
+  "scope_files": [
+    "en/t/teleology-biology.md"
+  ]
 }

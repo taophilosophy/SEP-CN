@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 3, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "560c3b554eeb4b1c2b610ee84225f6dc79f9144eae32a6b7c304f3f0105579b7"
-  }
+  },
+  "zh_docs": [
+    "zh/n/nozick-political.md"
+  ],
+  "scope_files": [
+    "en/n/nozick-political.md"
+  ]
 }

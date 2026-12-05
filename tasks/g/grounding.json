@@ -16,5 +16,11 @@
     "from": "drafted",
     "to": "tr-02_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/g/grounding.md"
+  ],
+  "scope_files": [
+    "en/g/grounding.md"
+  ]
 }

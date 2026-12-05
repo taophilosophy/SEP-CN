@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 15, 2021",
     "archive_edition": "Spring 2022",
     "sha256": "a32e96f81c251da9d3b5efc84c8417b672512120500de1a868191e1ce11c657d"
-  }
+  },
+  "zh_docs": [
+    "zh/c/christiantheology-philosophy.md"
+  ],
+  "scope_files": [
+    "en/c/christiantheology-philosophy.md"
+  ]
 }

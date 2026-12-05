@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 2, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "a40c0fc7f7e8c8fa2140900df38b9158568f54611cbb5176b6b8b78f58e11ef7"
-  }
+  },
+  "zh_docs": [
+    "zh/j/justification-public.md"
+  ],
+  "scope_files": [
+    "en/j/justification-public.md"
+  ]
 }

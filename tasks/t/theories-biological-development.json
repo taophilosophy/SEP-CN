@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 29, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "16d6323e87788749d3d8feb3dee5672dded73190d9de9c4fd46965c80b86823a"
-  }
+  },
+  "zh_docs": [
+    "zh/t/theories-biological-development.md"
+  ],
+  "scope_files": [
+    "en/t/theories-biological-development.md"
+  ]
 }

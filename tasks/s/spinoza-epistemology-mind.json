@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 22, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "07b3925609de0bacead610dc1d7f4417c5a3d5dedc9477285b2348197c55c0ee"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spinoza-epistemology-mind.md"
+  ],
+  "scope_files": [
+    "en/s/spinoza-epistemology-mind.md"
+  ]
 }

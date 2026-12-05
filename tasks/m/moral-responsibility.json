@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 3, 2024",
     "archive_edition": "Summer 2026",
     "sha256": "64ee9c99b3a78db534c4d58437d597a4e0cb9e323c1e9fcfa3f1cdfff45ab1aa"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-responsibility.md"
+  ],
+  "scope_files": [
+    "en/m/moral-responsibility.md"
+  ]
 }

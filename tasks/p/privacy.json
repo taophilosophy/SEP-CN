@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 19, 2023",
     "archive_edition": null,
     "sha256": "45dbc1bbd432796822c391876ff728282f6d2646cd4fc3e22830f7d95680dda3"
-  }
+  },
+  "zh_docs": [
+    "zh/p/privacy.md"
+  ],
+  "scope_files": [
+    "en/p/privacy.md"
+  ]
 }

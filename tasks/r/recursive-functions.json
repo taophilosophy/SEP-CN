@@ -10,5 +10,13 @@
     "pubinfo_date": "Mar 1, 2024",
     "archive_edition": "Summer 2025",
     "sha256": "5fa44199c0133e1382ef9bd1dcc0ab8e447c0ebf9b33b39a75b129d1cd27a6d7"
-  }
+  },
+  "zh_docs": [
+    "zh/r/recursive-functions.md"
+  ],
+  "scope_files": [
+    "en/r/recursive-functions.md",
+    "en/r/recursive-functions.ackermann-peter.md",
+    "en/r/recursive-functions.figdesc.md"
+  ]
 }

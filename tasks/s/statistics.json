@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 1, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "5b856ef125eea4947c9b4af1d243adae621226e9192602524c062891eb650ed8"
-  }
+  },
+  "zh_docs": [
+    "zh/s/statistics.md"
+  ],
+  "scope_files": [
+    "en/s/statistics.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 9, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "79e16f01697ea43c9d57b969b1f8e10a6d4de7a5ec8a92a19a89cdde833f8a2d"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mereology-medieval.md"
+  ],
+  "scope_files": [
+    "en/m/mereology-medieval.md"
+  ]
 }

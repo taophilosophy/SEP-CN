@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 12, 2012",
     "archive_edition": "Summer 2026",
     "sha256": "d27d500608dee5721e2dce9d86d82be69e3b6c4ce150da0ea1f4849a15a190d1"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mind-indian-buddhism.md"
+  ],
+  "scope_files": [
+    "en/m/mind-indian-buddhism.md"
+  ]
 }

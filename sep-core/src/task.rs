@@ -398,11 +398,7 @@ pub fn clear(ctx: &Ctx, slug: &str) -> TaskResult<Value> {
     if !pass {
         return Err(TaskError::precondition(format!("基线 gate 未通过: {report}")));
     }
-    let zh = task
-        .get("zh_doc")
-        .and_then(|z| z.as_str())
-        .ok_or_else(|| TaskError::precondition("中文文档未指定"))?
-        .to_string();
+    let zh = zh_doc(&task).ok_or_else(|| TaskError::precondition("中文文档未指定"))?;
     let full = if Path::new(&zh).is_absolute() {
         PathBuf::from(&zh)
     } else {
@@ -517,11 +513,20 @@ fn gate_ok(env: crate::Envelope, label: &str) -> Result<(), String> {
     Err(format!("{label}门禁未通过：{msg}"))
 }
 
+/// 中文文档路径（073-A5.6 兼容层）：优先 `zh_docs[0]`，回落旧 `zh_doc`。
 fn zh_doc(task: &Value) -> Option<String> {
-    task["zh_doc"]
-        .as_str()
-        .filter(|s| !s.trim().is_empty())
+    task["zh_docs"]
+        .as_array()
+        .and_then(|a| a.first())
+        .and_then(|v| v.as_str())
         .map(str::to_string)
+        .filter(|s| !s.trim().is_empty())
+        .or_else(|| {
+            task["zh_doc"]
+                .as_str()
+                .filter(|s| !s.trim().is_empty())
+                .map(str::to_string)
+        })
 }
 
 fn history_steps(task: &Value, reg: &Registry) -> HashSet<String> {
@@ -1221,6 +1226,11 @@ pub fn create(
     {
         task["zh_doc"] = json!(format!("zh/{z}"));
     }
+    // 073-A5.6：兼容期双写 `zh_docs`（主文在首）；`zh_doc` 待验证后移除。
+    task["zh_docs"] = match task["zh_doc"].as_str() {
+        Some(z) if !z.trim().is_empty() => json!([z]),
+        _ => json!([]),
+    };
     ctx.save_task(&task)?;
     Ok(task)
 }

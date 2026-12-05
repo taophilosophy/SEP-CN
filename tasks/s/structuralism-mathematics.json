@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 17, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "cc1ff2867465a60afd244721868a071f611245ab4648aa58fde725a7bf067759"
-  }
+  },
+  "zh_docs": [
+    "zh/s/structuralism-mathematics.md"
+  ],
+  "scope_files": [
+    "en/s/structuralism-mathematics.md"
+  ]
 }

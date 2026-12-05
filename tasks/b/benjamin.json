@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 23, 2025",
     "archive_edition": "Fall 2026",
     "sha256": "dbfebae6c02e6a77f79ea2d64be7b29b38a31c1b18ed6f8ad6b0666e16a3e7a0"
-  }
+  },
+  "zh_docs": [
+    "zh/b/benjamin.md"
+  ],
+  "scope_files": [
+    "en/b/benjamin.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "May 7, 2024",
     "archive_edition": "Fall 2026",
     "sha256": "d827869ffeffcf7712de9b9f22b3a53f0678fcef2b0b88b86d99203afe453b21"
-  }
+  },
+  "zh_docs": [
+    "zh/m/miracles.md"
+  ],
+  "scope_files": [
+    "en/m/miracles.md"
+  ]
 }

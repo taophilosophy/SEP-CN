@@ -10,5 +10,11 @@
     "pubinfo_date": "May 3, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "ef0494d40c18bd33636e946f8cecb62aab3c13324093fe91a4ba6da06106b2bf"
-  }
+  },
+  "zh_docs": [
+    "zh/r/russell-moral.md"
+  ],
+  "scope_files": [
+    "en/r/russell-moral.md"
+  ]
 }

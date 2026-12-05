@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 24, 2017",
     "archive_edition": "Fall 2026",
     "sha256": "6c61e116d9ca40cd54a56ec181cb34442f35c31d198230d87c83bfec26698733"
-  }
+  },
+  "zh_docs": [
+    "zh/m/memory.md"
+  ],
+  "scope_files": [
+    "en/m/memory.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 22, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "34d6172c14d124ddf2f9730e8807c057e2cf1639beaee66a6455828955651a8c"
-  }
+  },
+  "zh_docs": [
+    "zh/s/singular-terms-medieval.md"
+  ],
+  "scope_files": [
+    "en/s/singular-terms-medieval.md"
+  ]
 }

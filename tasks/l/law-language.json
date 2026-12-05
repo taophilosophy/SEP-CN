@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 21, 2021",
     "archive_edition": "Spring 2022",
     "sha256": "536d94434f76ebc7d8890cceaf2f73648b0292cf05e3f2d5684f46e3fbaced76"
-  }
+  },
+  "zh_docs": [
+    "zh/l/law-language.md"
+  ],
+  "scope_files": [
+    "en/l/law-language.md"
+  ]
 }

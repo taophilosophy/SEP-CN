@@ -27,5 +27,11 @@
     "pubinfo_date": "May 12, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "d1f4a23055e84e27ed2e69fe54ca78c75c512f98813225a02a59c42a0b355394"
-  }
+  },
+  "zh_docs": [
+    "zh/p/port-royal-logic.md"
+  ],
+  "scope_files": [
+    "en/p/port-royal-logic.md"
+  ]
 }

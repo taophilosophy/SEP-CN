@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 30, 2020",
     "archive_edition": "Summer 2024",
     "sha256": "7d5230900f161b53fe8f151cfdd80501c8a2500c0c67256caecabc95c282ec8a"
-  }
+  },
+  "zh_docs": [
+    "zh/j/jayaraasi.md"
+  ],
+  "scope_files": [
+    "en/j/jayaraasi.md"
+  ]
 }

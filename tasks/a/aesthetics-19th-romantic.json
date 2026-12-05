@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 14, 2016",
     "archive_edition": "Fall 2016",
     "sha256": "63e65e0d9835736f55eae98aeeaf6ba2967421f40a643bd6355bc9ece27a01cd"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aesthetics-19th-romantic.md"
+  ],
+  "scope_files": [
+    "en/a/aesthetics-19th-romantic.md"
+  ]
 }

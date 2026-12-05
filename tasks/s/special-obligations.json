@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 18, 2026",
     "archive_edition": null,
     "sha256": "5382824d48a8b2caad14ebdafc816c625fd7bb1223622a6451d7b8de748ae02b"
-  }
+  },
+  "zh_docs": [
+    "zh/s/special-obligations.md"
+  ],
+  "scope_files": [
+    "en/s/special-obligations.md"
+  ]
 }

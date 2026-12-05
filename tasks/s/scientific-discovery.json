@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 31, 2022",
     "archive_edition": "Fall 2025",
     "sha256": "e856b473228aa1c9d8c69b6df64c015eacd7ca168c99397a53cfad66f69d51a8"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scientific-discovery.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-discovery.md"
+  ]
 }

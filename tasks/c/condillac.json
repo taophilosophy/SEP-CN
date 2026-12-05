@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 21, 2017",
     "archive_edition": "Winter 2017",
     "sha256": "ddd7c9979785bdb8409e04e2a35dc979f4b2b64e3b49c015da58abee55c986ba"
-  }
+  },
+  "zh_docs": [
+    "zh/c/condillac.md"
+  ],
+  "scope_files": [
+    "en/c/condillac.md"
+  ]
 }

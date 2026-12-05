@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 14, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "d22129c728b94c412ed65ab0b584bb910e8b99670fe199c8e995f50769ee8b49"
-  }
+  },
+  "zh_docs": [
+    "zh/i/inner-speech.md"
+  ],
+  "scope_files": [
+    "en/i/inner-speech.md"
+  ]
 }

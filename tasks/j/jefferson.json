@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 28, 2025",
     "archive_edition": "Spring 2026",
     "sha256": "05118e26c7bd0b5dd2a4794896972babd11ed2e1aebd1392855893f16107d667"
-  }
+  },
+  "zh_docs": [
+    "zh/j/jefferson.md"
+  ],
+  "scope_files": [
+    "en/j/jefferson.md"
+  ]
 }

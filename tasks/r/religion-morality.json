@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 25, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "6ac3c2f827257ab3ed8c900aa5a53b558beed1ac46803c7056c86995ef2b7e39"
-  }
+  },
+  "zh_docs": [
+    "zh/r/religion-morality.md"
+  ],
+  "scope_files": [
+    "en/r/religion-morality.md"
+  ]
 }

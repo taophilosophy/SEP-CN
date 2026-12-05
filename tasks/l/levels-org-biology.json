@@ -27,5 +27,12 @@
     "pubinfo_date": "Nov 9, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "5911a78d969956c02eede343668677689f9e65e2df103bb79fe4e0933a4d90ff"
-  }
+  },
+  "zh_docs": [
+    "zh/l/levels-org-biology.md"
+  ],
+  "scope_files": [
+    "en/l/levels-org-biology.md",
+    "en/l/levels-org-biology.figdesc.md"
+  ]
 }

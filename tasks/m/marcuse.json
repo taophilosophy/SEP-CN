@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 10, 2025",
     "archive_edition": "Spring 2026",
     "sha256": "6508799cd733d91589167df5843fcdcc838f992f9758158ba156416a2cb52298"
-  }
+  },
+  "zh_docs": [
+    "zh/m/marcuse.md"
+  ],
+  "scope_files": [
+    "en/m/marcuse.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 20, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "d7adb22414d2ae9a5ab57af681ec10b06cdf0256d96166f866d5ed73b38fa929"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qm-modal.md"
+  ],
+  "scope_files": [
+    "en/q/qm-modal.md"
+  ]
 }

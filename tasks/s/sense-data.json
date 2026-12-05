@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 13, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "67948beda8010c767b26c2005df424636fc8dc66df659e549d0b0f169676b5e4"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sense-data.md"
+  ],
+  "scope_files": [
+    "en/s/sense-data.md"
+  ]
 }

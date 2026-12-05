@@ -27,5 +27,19 @@
     "pubinfo_date": "Jun 2, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "ef52c0ffb700e33fe989ee1812c7fc4fa0c2e9247b891a3b17fcc72d3f46b401"
-  }
+  },
+  "zh_docs": [
+    "zh/p/physics-experiment.md"
+  ],
+  "scope_files": [
+    "en/p/physics-experiment.md",
+    "en/p/physics-experiment.app1.md",
+    "en/p/physics-experiment.app2.md",
+    "en/p/physics-experiment.app3.md",
+    "en/p/physics-experiment.app4.md",
+    "en/p/physics-experiment.app5.md",
+    "en/p/physics-experiment.app6.md",
+    "en/p/physics-experiment.app7.md",
+    "en/p/physics-experiment.app8.md"
+  ]
 }

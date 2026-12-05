@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 9, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "dd08e0582d74f6719347fea04d4adc8b9273a65d49ee3a663c8c9530ca3b5a38"
-  }
+  },
+  "zh_docs": [
+    "zh/p/philosophy-mexico.md"
+  ],
+  "scope_files": [
+    "en/p/philosophy-mexico.md"
+  ]
 }

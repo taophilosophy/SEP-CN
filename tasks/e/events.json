@@ -10,5 +10,11 @@
     "pubinfo_date": "May 12, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "273409bb07345026b3ded6f54c5a928c4903ffc8dc01c868da06b7342bf767a8"
-  }
+  },
+  "zh_docs": [
+    "zh/e/events.md"
+  ],
+  "scope_files": [
+    "en/e/events.md"
+  ]
 }

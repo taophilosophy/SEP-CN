@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 22, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "6187426c0f3b42c5f29568d0167a6c5ca7abcc506f3eea6701f6099bbc27a399"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wittgenstein-aesthetics.md"
+  ],
+  "scope_files": [
+    "en/w/wittgenstein-aesthetics.md"
+  ]
 }

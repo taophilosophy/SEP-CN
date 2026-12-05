@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 10, 2021",
     "archive_edition": "Spring 2022",
     "sha256": "fff15a9903c123dd031d85db33e16ac418f980a65c4c7ef437baaa0cdb998e69"
-  }
+  },
+  "zh_docs": [
+    "zh/n/nietzsche-life-works.md"
+  ],
+  "scope_files": [
+    "en/n/nietzsche-life-works.md"
+  ]
 }

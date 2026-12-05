@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 22, 2024",
     "archive_edition": "Fall 2026",
     "sha256": "47fc41a344b1f5d0bb1ba82f4f0b584c95c14e695e83b209e633692b2798e7f3"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scientific-progress.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-progress.md"
+  ]
 }

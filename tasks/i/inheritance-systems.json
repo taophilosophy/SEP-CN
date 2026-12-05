@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 26, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "dd82b080a674257b95168cc7d98a031e2795635445c459b8992e2e8efcf6c23f"
-  }
+  },
+  "zh_docs": [
+    "zh/i/inheritance-systems.md"
+  ],
+  "scope_files": [
+    "en/i/inheritance-systems.md"
+  ]
 }

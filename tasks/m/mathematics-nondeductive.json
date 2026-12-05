@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 29, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "daa75f6a8995a4fdfa9b6825f6aace0c8c9795819104874fdec531f37de0f070"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mathematics-nondeductive.md"
+  ],
+  "scope_files": [
+    "en/m/mathematics-nondeductive.md"
+  ]
 }

@@ -27,5 +27,13 @@
     "pubinfo_date": "Oct 24, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "33dc45aba5316a91bef4647965823fbdca84e688bf8782a829da797235a55a64"
-  }
+  },
+  "zh_docs": [
+    "zh/o/original-position.md"
+  ],
+  "scope_files": [
+    "en/o/original-position.md",
+    "en/o/original-position.difference-principle.md",
+    "en/o/original-position.further-topics.md"
+  ]
 }

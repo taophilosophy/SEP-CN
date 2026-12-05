@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 12, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "cd81a8942ea3f0c827e60b3799c6dec27c6a174460e17aa4c54b2050781d500d"
-  }
+  },
+  "zh_docs": [
+    "zh/n/naturalism-moral.md"
+  ],
+  "scope_files": [
+    "en/n/naturalism-moral.md"
+  ]
 }

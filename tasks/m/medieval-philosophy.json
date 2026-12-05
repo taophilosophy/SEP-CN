@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 19, 2024",
     "archive_edition": "Summer 2026",
     "sha256": "28ae9f69e5447b0d05d8de768cd06994c38b9214806b6bcc89fd7b7d344e889c"
-  }
+  },
+  "zh_docs": [
+    "zh/m/medieval-philosophy.md"
+  ],
+  "scope_files": [
+    "en/m/medieval-philosophy.md"
+  ]
 }

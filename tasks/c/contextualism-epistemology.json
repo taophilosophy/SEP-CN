@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 12, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "e353817c3e29b2dcc9270b6f6f4257458e75f3441787ba47566eb849066e5d34"
-  }
+  },
+  "zh_docs": [
+    "zh/c/contextualism-epistemology.md"
+  ],
+  "scope_files": [
+    "en/c/contextualism-epistemology.md"
+  ]
 }

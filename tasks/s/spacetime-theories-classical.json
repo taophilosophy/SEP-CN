@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 19, 2021",
     "archive_edition": "Summer 2026",
     "sha256": "7ba9575d257367e2981c00c6ce06d1d3db3c0a3acf5a84d3b850d4ee304f3a21"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spacetime-theories-classical.md"
+  ],
+  "scope_files": [
+    "en/s/spacetime-theories-classical.md"
+  ]
 }

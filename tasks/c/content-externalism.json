@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 10, 2020",
     "archive_edition": "Winter 2020",
     "sha256": "59646807d1bc2d499287056dc01760864bd0aa3f6931a6a53876f2d0b36a118e"
-  }
+  },
+  "zh_docs": [
+    "zh/c/content-externalism.md"
+  ],
+  "scope_files": [
+    "en/c/content-externalism.md"
+  ]
 }

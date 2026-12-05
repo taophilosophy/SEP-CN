@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 1, 2021",
     "archive_edition": "Fall 2021",
     "sha256": "1bfb8ea3805272ea16a4c96dfa26e8136d259251ec2e5786f86ef0f57f062454"
-  }
+  },
+  "zh_docs": [
+    "zh/l/love.md"
+  ],
+  "scope_files": [
+    "en/l/love.md"
+  ]
 }

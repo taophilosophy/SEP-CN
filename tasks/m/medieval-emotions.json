@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 25, 2022",
     "archive_edition": "Fall 2023",
     "sha256": "152309060fded82579b6cb6fd2271864732cbd5c1a248d2b6c331731220d42f8"
-  }
+  },
+  "zh_docs": [
+    "zh/m/medieval-emotions.md"
+  ],
+  "scope_files": [
+    "en/m/medieval-emotions.md"
+  ]
 }

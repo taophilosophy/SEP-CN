@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 21, 2022",
     "archive_edition": "Fall 2026",
     "sha256": "18b3037849d3b434d60ddf96e685b12de11293e76863d929fe21bdee1cac13b9"
-  }
+  },
+  "zh_docs": [
+    "zh/w/weber.md"
+  ],
+  "scope_files": [
+    "en/w/weber.md"
+  ]
 }

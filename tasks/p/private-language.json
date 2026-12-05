@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 30, 2019",
     "archive_edition": "Fall 2019",
     "sha256": "b7bd19d7ac6e0cda0f5bea2f27bc82678b3fa7c25aeee4b2d4f5162ad03e5868"
-  }
+  },
+  "zh_docs": [
+    "zh/p/private-language.md"
+  ],
+  "scope_files": [
+    "en/p/private-language.md"
+  ]
 }

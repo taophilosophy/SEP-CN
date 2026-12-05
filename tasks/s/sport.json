@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 4, 2020",
     "archive_edition": "Fall 2023",
     "sha256": "674dfa44fadc5367db46adbf08d83e082398f19be5fbc75bdf635150c20b3b83"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sport.md"
+  ],
+  "scope_files": [
+    "en/s/sport.md"
+  ]
 }

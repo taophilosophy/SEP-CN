@@ -10,5 +10,28 @@
     "pubinfo_date": "Aug 5, 2023",
     "archive_edition": "Spring 2026",
     "sha256": "d7b71ddaa067defec02aaca508c5b164e6ae5e917b2d96a06d1b12778be5bfd0"
-  }
+  },
+  "zh_docs": [
+    "zh/f/frege-theorem.md"
+  ],
+  "scope_files": [
+    "en/f/frege-theorem.md",
+    "en/f/frege-theorem.Gg-Hume.md",
+    "en/f/frege-theorem.Gl-Hume.md",
+    "en/f/frege-theorem.HerOnQN.md",
+    "en/f/frege-theorem.LemPred.md",
+    "en/f/frege-theorem.PredNoRefl.md",
+    "en/f/frege-theorem.Q0.md",
+    "en/f/frege-theorem.WAfact6.md",
+    "en/f/frege-theorem.example.md",
+    "en/f/frege-theorem.proof1.md",
+    "en/f/frege-theorem.proof2.md",
+    "en/f/frege-theorem.proof3.md",
+    "en/f/frege-theorem.proof4.md",
+    "en/f/frege-theorem.proof5.md",
+    "en/f/frege-theorem.proof6.md",
+    "en/f/frege-theorem.rule-substitution.md",
+    "en/f/frege-theorem.subproof1.md",
+    "en/f/frege-theorem.subproof2.md"
+  ]
 }

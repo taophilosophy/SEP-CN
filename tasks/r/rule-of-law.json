@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 17, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "bb472338eae13055259561f1f54deee99125978ef70322011d8b3a7d9c4044b7"
-  }
+  },
+  "zh_docs": [
+    "zh/r/rule-of-law.md"
+  ],
+  "scope_files": [
+    "en/r/rule-of-law.md"
+  ]
 }

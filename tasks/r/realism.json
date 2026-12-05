@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 27, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "8a9082d60b7c4b07641fc8458cad7110c3986e47b91f7d9c39c9293fb41cc750"
-  }
+  },
+  "zh_docs": [
+    "zh/r/realism.md"
+  ],
+  "scope_files": [
+    "en/r/realism.md"
+  ]
 }

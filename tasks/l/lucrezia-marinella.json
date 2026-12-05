@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 27, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "b76c7467cd74affd6b237115219987e68ead5dcb5c6d9eac935c686e6a6a4667"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lucrezia-marinella.md"
+  ],
+  "scope_files": [
+    "en/l/lucrezia-marinella.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 28, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "6046d77617a8bdc56059d45f0da3a8958f50d2d5f6d2c0d35de9d4e4834e6880"
-  }
+  },
+  "zh_docs": [
+    "zh/p/perception-disjunctive.md"
+  ],
+  "scope_files": [
+    "en/p/perception-disjunctive.md"
+  ]
 }

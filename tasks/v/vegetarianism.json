@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 17, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "82f209878391c53c2f051fc080588e7a382a31f0781cbd09888b061fc0da1f58"
-  }
+  },
+  "zh_docs": [
+    "zh/v/vegetarianism.md"
+  ],
+  "scope_files": [
+    "en/v/vegetarianism.md"
+  ]
 }

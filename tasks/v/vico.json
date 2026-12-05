@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 15, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "899048e8f0dd7a4ddf5ae3e4a903c8ff460448a5f304065f33be3b30cdb5f7e1"
-  }
+  },
+  "zh_docs": [
+    "zh/v/vico.md"
+  ],
+  "scope_files": [
+    "en/v/vico.md"
+  ]
 }

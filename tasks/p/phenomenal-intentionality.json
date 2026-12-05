@@ -27,5 +27,11 @@
     "pubinfo_date": "May 19, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "a2065174e03c8dc6cf6f84599b0cd8a62d1b77cd7af32bd6ed443aaba12d647d"
-  }
+  },
+  "zh_docs": [
+    "zh/p/phenomenal-intentionality.md"
+  ],
+  "scope_files": [
+    "en/p/phenomenal-intentionality.md"
+  ]
 }

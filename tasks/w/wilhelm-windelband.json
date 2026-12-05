@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 13, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "0a83e7a903acca762d7231e1b103003b949f1f0b1f8940e5f76fd0facd9e36a4"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wilhelm-windelband.md"
+  ],
+  "scope_files": [
+    "en/w/wilhelm-windelband.md"
+  ]
 }

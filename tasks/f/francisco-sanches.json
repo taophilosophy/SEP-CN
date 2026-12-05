@@ -10,5 +10,11 @@
     "pubinfo_date": "May 30, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "34a38c3e9eedd58cc0dc4ddf75d5e97c60fcb0cd2170d3e99f17dcb32c0414bf"
-  }
+  },
+  "zh_docs": [
+    "zh/f/francisco-sanches.md"
+  ],
+  "scope_files": [
+    "en/f/francisco-sanches.md"
+  ]
 }

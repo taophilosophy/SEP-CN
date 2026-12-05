@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 26, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "9391a4de63c26fe6ebb839baaa94dbd052b2e8b51c5bcaf5617aa73eb8daf20b"
-  }
+  },
+  "zh_docs": [
+    "zh/v/value-incommensurable.md"
+  ],
+  "scope_files": [
+    "en/v/value-incommensurable.md"
+  ]
 }

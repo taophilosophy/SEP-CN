@@ -27,5 +27,11 @@
     "pubinfo_date": "May 11, 2022",
     "archive_edition": "Winter 2025",
     "sha256": "9dbf2a6bc2d649021aba9e25e02abf52bb3bcbefadef1e11b8caf870c04c7b15"
-  }
+  },
+  "zh_docs": [
+    "zh/s/systems-synthetic-biology.md"
+  ],
+  "scope_files": [
+    "en/s/systems-synthetic-biology.md"
+  ]
 }

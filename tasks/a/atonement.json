@@ -10,5 +10,12 @@
     "pubinfo_date": "Apr 5, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "1cd5c1509f41b1e0f181c1e7e8984770507cc0c8f03803132e6bfdf6e587ac67"
-  }
+  },
+  "zh_docs": [
+    "zh/a/atonement.md"
+  ],
+  "scope_files": [
+    "en/a/atonement.md",
+    "en/a/atonement.god-morality.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 2, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "246b0f235c0619c84166517cd49a1860f89aa3daba842de02b9f4d8206909c1b"
-  }
+  },
+  "zh_docs": [
+    "zh/e/einstein-philscience.md"
+  ],
+  "scope_files": [
+    "en/e/einstein-philscience.md"
+  ]
 }

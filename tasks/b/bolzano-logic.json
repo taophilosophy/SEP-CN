@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 15, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "195bea71539c62f3e3f5013a76040561d03a4bb09eef967212d8911a32f9723d"
-  }
+  },
+  "zh_docs": [
+    "zh/b/bolzano-logic.md"
+  ],
+  "scope_files": [
+    "en/b/bolzano-logic.md"
+  ]
 }

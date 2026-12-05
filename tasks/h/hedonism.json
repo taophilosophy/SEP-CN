@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 17, 2013",
     "archive_edition": "Winter 2019",
     "sha256": "23426559563311237e8e1f99821a618980e1ed396d427176743672f4dba35e4c"
-  }
+  },
+  "zh_docs": [
+    "zh/h/hedonism.md"
+  ],
+  "scope_files": [
+    "en/h/hedonism.md"
+  ]
 }

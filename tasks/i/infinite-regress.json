@@ -10,5 +10,12 @@
     "pubinfo_date": "Oct 26, 2026",
     "archive_edition": null,
     "sha256": "f9c96b97a3292b7d21ee9fc9e7d7e86aa19dc89d04c99b11f5b2bbba34a616c0"
-  }
+  },
+  "zh_docs": [
+    "zh/i/infinite-regress.md"
+  ],
+  "scope_files": [
+    "en/i/infinite-regress.md",
+    "en/i/infinite-regress.supplement.md"
+  ]
 }

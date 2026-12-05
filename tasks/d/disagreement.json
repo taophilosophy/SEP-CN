@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 29, 2024",
     "archive_edition": "Summer 2026",
     "sha256": "2f93f0e7578331a8ab9a0b024bbfe91a3c56ef16253df5a1f01d161ba0ab6548"
-  }
+  },
+  "zh_docs": [
+    "zh/d/disagreement.md"
+  ],
+  "scope_files": [
+    "en/d/disagreement.md"
+  ]
 }

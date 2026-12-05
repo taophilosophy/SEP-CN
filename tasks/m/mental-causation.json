@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 2, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "f1b11f7336462c6087c2aae121fc8580aa241ba06d6f0e4cc018efd7a62cad38"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mental-causation.md"
+  ],
+  "scope_files": [
+    "en/m/mental-causation.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 12, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "516d423c034073489a9c2f18c529e401bc3a4db210a36b0b5c211ba177a1c866"
-  }
+  },
+  "zh_docs": [
+    "zh/m/materialism-eliminative.md"
+  ],
+  "scope_files": [
+    "en/m/materialism-eliminative.md"
+  ]
 }

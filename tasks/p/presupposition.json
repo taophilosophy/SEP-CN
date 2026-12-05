@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 7, 2021",
     "archive_edition": "Fall 2024",
     "sha256": "a8b94ff4e11ffaa8c6e6a910f631dd5bd0814b02f88f598478369e07cb24039b"
-  }
+  },
+  "zh_docs": [
+    "zh/p/presupposition.md"
+  ],
+  "scope_files": [
+    "en/p/presupposition.md"
+  ]
 }

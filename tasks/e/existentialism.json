@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 6, 2023",
     "archive_edition": "Spring 2025",
     "sha256": "8e5c7ae154f3f254b91cc9371874e5b330cf4177a9193dc1459bb7be56b646e6"
-  }
+  },
+  "zh_docs": [
+    "zh/e/existentialism.md"
+  ],
+  "scope_files": [
+    "en/e/existentialism.md"
+  ]
 }

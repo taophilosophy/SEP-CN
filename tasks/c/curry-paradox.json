@@ -10,5 +10,12 @@
     "pubinfo_date": "Jun 20, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "305edc52c30ab6e06a539ec2a7bc85801d954e956f1c6b12dcf725b9c1f60028"
-  }
+  },
+  "zh_docs": [
+    "zh/c/curry-paradox.md"
+  ],
+  "scope_files": [
+    "en/c/curry-paradox.md",
+    "en/c/curry-paradox.supplement.md"
+  ]
 }

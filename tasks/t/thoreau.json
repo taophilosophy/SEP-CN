@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 2, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "3966df62829e36de74e9e5e96c9590283d06a261050a98aaab82d7eb80d0047c"
-  }
+  },
+  "zh_docs": [
+    "zh/t/thoreau.md"
+  ],
+  "scope_files": [
+    "en/t/thoreau.md"
+  ]
 }

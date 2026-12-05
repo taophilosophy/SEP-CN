@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 16, 2022",
     "archive_edition": "Summer 2024",
     "sha256": "256a254015a42856f7de10fada1ae7e17828310ac451d7acc6bb11b6300fc2bc"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-intuitionistic.md"
+  ],
+  "scope_files": [
+    "en/l/logic-intuitionistic.md"
+  ]
 }

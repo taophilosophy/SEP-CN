@@ -27,5 +27,14 @@
     "pubinfo_date": "Aug 16, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "899c8e76d29dce19b6327b4b85a4726ffdfb7654bd266d17c175bebc154bda60"
-  }
+  },
+  "zh_docs": [
+    "zh/p/philo.md"
+  ],
+  "scope_files": [
+    "en/p/philo.md",
+    "en/p/philo.supplement1.md",
+    "en/p/philo.supplement2.md",
+    "en/p/philo.supplement3.md"
+  ]
 }

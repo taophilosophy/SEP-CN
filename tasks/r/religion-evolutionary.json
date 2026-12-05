@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 18, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "2c9658014d4a7848aecfd9f5a7ada67580d37633e7a053745915482bb8211847"
-  }
+  },
+  "zh_docs": [
+    "zh/r/religion-evolutionary.md"
+  ],
+  "scope_files": [
+    "en/r/religion-evolutionary.md"
+  ]
 }

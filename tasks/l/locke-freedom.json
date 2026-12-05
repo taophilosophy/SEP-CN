@@ -27,5 +27,11 @@
     "pubinfo_date": "May 12, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "43dd7ff0693b332451440c827fa2464fb2384d8008aa5bd0392e99425d90f697"
-  }
+  },
+  "zh_docs": [
+    "zh/l/locke-freedom.md"
+  ],
+  "scope_files": [
+    "en/l/locke-freedom.md"
+  ]
 }

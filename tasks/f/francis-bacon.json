@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 2, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "1294f9169fbfea29b0890937f4a040ef440d61e5f044888bed36324e610720a2"
-  }
+  },
+  "zh_docs": [
+    "zh/f/francis-bacon.md"
+  ],
+  "scope_files": [
+    "en/f/francis-bacon.md"
+  ]
 }

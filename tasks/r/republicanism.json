@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 12, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "c93c8db9e63853a21288644d8d2adcf5f12b0ed16fe53c721cd4450e6f524db9"
-  }
+  },
+  "zh_docs": [
+    "zh/r/republicanism.md"
+  ],
+  "scope_files": [
+    "en/r/republicanism.md"
+  ]
 }

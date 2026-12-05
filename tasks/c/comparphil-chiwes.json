@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 5, 2024",
     "archive_edition": "Fall 2026",
     "sha256": "91cf99f51663212a97eff489ecb2c385695da3c49b9daa4278d013ddf3bfe74d"
-  }
+  },
+  "zh_docs": [
+    "zh/c/comparphil-chiwes.md"
+  ],
+  "scope_files": [
+    "en/c/comparphil-chiwes.md"
+  ]
 }

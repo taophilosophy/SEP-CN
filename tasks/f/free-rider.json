@@ -10,5 +10,12 @@
     "pubinfo_date": "Jul 4, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "8128bdca4367ff0e57ad014b3317d4afdab696d610ec5801ed11a53a181b3b1e"
-  }
+  },
+  "zh_docs": [
+    "zh/f/free-rider.md"
+  ],
+  "scope_files": [
+    "en/f/free-rider.md",
+    "en/f/free-rider.figdesc.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 20, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "c0e5e2b9ac4c5429ea92211349640221e0943232643e2d63f67dbb4c13587319"
-  }
+  },
+  "zh_docs": [
+    "zh/p/public-reason.md"
+  ],
+  "scope_files": [
+    "en/p/public-reason.md"
+  ]
 }

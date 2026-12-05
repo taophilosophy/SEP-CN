@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 24, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "f1e9a0913fd2e7c63760f51d749aa74e7396d8406873e8e40e89c19a4c91a7eb"
-  }
+  },
+  "zh_docs": [
+    "zh/n/negritude.md"
+  ],
+  "scope_files": [
+    "en/n/negritude.md"
+  ]
 }

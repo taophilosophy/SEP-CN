@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 30, 2013",
     "archive_edition": "Winter 2019",
     "sha256": "719d835ba50d22e29ebe32a481e4e423e71663e3ade31e49cce11af0d67196d2"
-  }
+  },
+  "zh_docs": [
+    "zh/t/turing.md"
+  ],
+  "scope_files": [
+    "en/t/turing.md"
+  ]
 }

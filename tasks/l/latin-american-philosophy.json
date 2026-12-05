@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 2, 2018",
     "archive_edition": "Summer 2018",
     "sha256": "19439191c5667053f92d99faf462c7f193ea7c491a8a43a3bf899df474bfacb7"
-  }
+  },
+  "zh_docs": [
+    "zh/l/latin-american-philosophy.md"
+  ],
+  "scope_files": [
+    "en/l/latin-american-philosophy.md"
+  ]
 }

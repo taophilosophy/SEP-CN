@@ -27,5 +27,11 @@
     "pubinfo_date": "May 1, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "503d44e8b1b799cbce7fb1d05447184036429af26e240f3c14b55a5d4562bd8c"
-  }
+  },
+  "zh_docs": [
+    "zh/t/types-tokens.md"
+  ],
+  "scope_files": [
+    "en/t/types-tokens.md"
+  ]
 }

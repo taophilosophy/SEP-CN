@@ -10,5 +10,12 @@
     "pubinfo_date": "Jan 23, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "68958b608d7725bd508593a76a6ac592732a62a4587ebc76aa2c843e3507728e"
-  }
+  },
+  "zh_docs": [
+    "zh/c/coercion.md"
+  ],
+  "scope_files": [
+    "en/c/coercion.md",
+    "en/c/coercion.applications.md"
+  ]
 }

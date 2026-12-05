@@ -10,5 +10,14 @@
     "pubinfo_date": "Mar 15, 2021",
     "archive_edition": "Spring 2021",
     "sha256": "1da211cd6e8eb41d226c70d5ddde66a9131fc8e564d664803629589985caa42b"
-  }
+  },
+  "zh_docs": [
+    "zh/f/formal-epistemology.md"
+  ],
+  "scope_files": [
+    "en/f/formal-epistemology.md",
+    "en/f/formal-epistemology.ow-animate.md",
+    "en/f/formal-epistemology.supplement.md",
+    "en/f/formal-epistemology.zollman.md"
+  ]
 }

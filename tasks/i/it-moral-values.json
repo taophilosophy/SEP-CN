@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 9, 2018",
     "archive_edition": "Fall 2026",
     "sha256": "691f8514e2999d0d913c5fcada78aa141ace18c3f0f71afe00a86f5bb23d8ef3"
-  }
+  },
+  "zh_docs": [
+    "zh/i/it-moral-values.md"
+  ],
+  "scope_files": [
+    "en/i/it-moral-values.md"
+  ]
 }

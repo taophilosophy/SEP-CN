@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 31, 2020",
     "archive_edition": "Spring 2021",
     "sha256": "6190ea0d1d69d1098c22389c7da1850697227c785eb2d987422e07c16d053338"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminism-liberal.md"
+  ],
+  "scope_files": [
+    "en/f/feminism-liberal.md"
+  ]
 }

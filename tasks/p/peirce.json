@@ -27,5 +27,12 @@
     "pubinfo_date": "Feb 11, 2021",
     "archive_edition": "Summer 2024",
     "sha256": "c411d3e14cea1e2b594e566f964ba6de5e9092a0fea165329f8f5fd2d413663c"
-  }
+  },
+  "zh_docs": [
+    "zh/p/peirce.md"
+  ],
+  "scope_files": [
+    "en/p/peirce.md",
+    "en/p/peirce.self-contextualization.md"
+  ]
 }

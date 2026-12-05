@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 6, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "d7c641b17e04ec5ff3b889ca91b8113db7f19592d4a9afa6defedb36a8403164"
-  }
+  },
+  "zh_docs": [
+    "zh/t/tibbon.md"
+  ],
+  "scope_files": [
+    "en/t/tibbon.md"
+  ]
 }

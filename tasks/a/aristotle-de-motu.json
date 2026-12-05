@@ -10,5 +10,12 @@
     "pubinfo_date": "Dec 3, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "a3ee393eae7583b8acf3d51a57aaf090e000a1f0f262b52b2a8a64f9ecd26756"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aristotle-de-motu.md"
+  ],
+  "scope_files": [
+    "en/a/aristotle-de-motu.md",
+    "en/a/aristotle-de-motu.figdesc.md"
+  ]
 }

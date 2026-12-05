@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 18, 2021",
     "archive_edition": "Fall 2021",
     "sha256": "eac31009e7ab3ed0cff32c714f5e9fd010ff32a08c1d1e2da91e6fc93c817bb9"
-  }
+  },
+  "zh_docs": [
+    "zh/p/perception-problem.md"
+  ],
+  "scope_files": [
+    "en/p/perception-problem.md"
+  ]
 }

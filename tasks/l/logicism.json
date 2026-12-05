@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 2, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "5a56d07dc98ce88a4fd890525d37b5caee8bb2c978a0d43defdfb53f666951d7"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logicism.md"
+  ],
+  "scope_files": [
+    "en/l/logicism.md"
+  ]
 }

@@ -27,5 +27,12 @@
     "pubinfo_date": "Jan 21, 2025",
     "archive_edition": "Spring 2026",
     "sha256": "37bec7069cf3861b45f732fb6ba6b572b274c2b1bfca45a1505f6911cc85a345"
-  }
+  },
+  "zh_docs": [
+    "zh/t/thick-ethical-concepts.md"
+  ],
+  "scope_files": [
+    "en/t/thick-ethical-concepts.md",
+    "en/t/thick-ethical-concepts.supplement.md"
+  ]
 }

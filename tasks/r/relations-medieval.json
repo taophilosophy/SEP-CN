@@ -10,5 +10,11 @@
     "pubinfo_date": "May 11, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "2125e2eb64ad12974b0807f69d769d5ab8c563f79c85a8d296b098a58f987f22"
-  }
+  },
+  "zh_docs": [
+    "zh/r/relations-medieval.md"
+  ],
+  "scope_files": [
+    "en/r/relations-medieval.md"
+  ]
 }

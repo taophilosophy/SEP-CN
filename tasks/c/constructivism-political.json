@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 6, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "362c5a98027cb53135bf90973ef267a1692ee02cdb2a285712c7084fdb03fcb2"
-  }
+  },
+  "zh_docs": [
+    "zh/c/constructivism-political.md"
+  ],
+  "scope_files": [
+    "en/c/constructivism-political.md"
+  ]
 }

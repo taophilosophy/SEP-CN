@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 23, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "fea1a3ba25c66b46c05437f164eb759ce51f2a7eb73fa06c38e974ef395e8e05"
-  }
+  },
+  "zh_docs": [
+    "zh/s/santayana.md"
+  ],
+  "scope_files": [
+    "en/s/santayana.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 7, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "c588386ddcdf2843eedccb2bb18f0cd308d9712c3af7fe09e16288e6e6406b5b"
-  }
+  },
+  "zh_docs": [
+    "zh/j/japanese-pure-land.md"
+  ],
+  "scope_files": [
+    "en/j/japanese-pure-land.md"
+  ]
 }

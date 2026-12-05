@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 3, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "a714fb3e5ccca989b16fefa1ed85c6fd666967dfa8fd26645cdbef87ffae35a2"
-  }
+  },
+  "zh_docs": [
+    "zh/r/rawls.md"
+  ],
+  "scope_files": [
+    "en/r/rawls.md"
+  ]
 }

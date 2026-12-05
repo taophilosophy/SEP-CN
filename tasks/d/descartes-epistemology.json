@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 27, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "d15f3457492086512b279ba407660cccc41ed8e4f16d236263a2ad3b2d1d7dd0"
-  }
+  },
+  "zh_docs": [
+    "zh/d/descartes-epistemology.md"
+  ],
+  "scope_files": [
+    "en/d/descartes-epistemology.md"
+  ]
 }

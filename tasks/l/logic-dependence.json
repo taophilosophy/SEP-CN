@@ -27,5 +27,11 @@
     "pubinfo_date": "May 19, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "76faf18865a43c8b41c3f18d4b9f640097f9974e3b157b2642ac4b8af104dd1a"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-dependence.md"
+  ],
+  "scope_files": [
+    "en/l/logic-dependence.md"
+  ]
 }

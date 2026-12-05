@@ -27,5 +27,11 @@
     "pubinfo_date": "May 6, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "da56114c9cc83702aaed0e31c71443e5cde25cd22b8fb69a31bb61314141712d"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato-cratylus.md"
+  ],
+  "scope_files": [
+    "en/p/plato-cratylus.md"
+  ]
 }

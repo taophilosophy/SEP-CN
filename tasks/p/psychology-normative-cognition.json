@@ -27,5 +27,12 @@
     "pubinfo_date": "Feb 17, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "4359b6eb4c709e16a33f41969378ec4fe96389bbf8af4b83c475dfd198121d2f"
-  }
+  },
+  "zh_docs": [
+    "zh/p/psychology-normative-cognition.md"
+  ],
+  "scope_files": [
+    "en/p/psychology-normative-cognition.md",
+    "en/p/psychology-normative-cognition.figdesc.md"
+  ]
 }

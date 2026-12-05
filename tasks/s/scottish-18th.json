@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 14, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "5de59c045c6fefbbc3c8a381bb6d9e6492d2f3251355fb07d58404e6f825d638"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scottish-18th.md"
+  ],
+  "scope_files": [
+    "en/s/scottish-18th.md"
+  ]
 }

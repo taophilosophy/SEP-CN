@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 30, 2020",
     "archive_edition": "Winter 2020",
     "sha256": "bbeba0145d18d9caa0505fa026512a9968522099556db405eb17cae10173e49b"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scientific-objectivity.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-objectivity.md"
+  ]
 }

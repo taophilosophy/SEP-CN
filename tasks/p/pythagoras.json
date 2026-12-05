@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 5, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "87fc663fb881e29625545c6e22f7926a469105b9a87fe621049a077999cad164"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pythagoras.md"
+  ],
+  "scope_files": [
+    "en/p/pythagoras.md"
+  ]
 }

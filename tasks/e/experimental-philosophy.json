@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 8, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "4976fe66b8d8441118ab4278c4beb0eec50a771ccd7112b80d9e8ec71b17db10"
-  }
+  },
+  "zh_docs": [
+    "zh/e/experimental-philosophy.md"
+  ],
+  "scope_files": [
+    "en/e/experimental-philosophy.md"
+  ]
 }

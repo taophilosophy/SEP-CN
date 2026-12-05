@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 24, 2016",
     "archive_edition": "Summer 2020",
     "sha256": "fe2dbe49db6c7f3e633cee29eddd90e44477cc3d9998f3b7d5f1323497831b73"
-  }
+  },
+  "zh_docs": [
+    "zh/c/closure-epistemic.md"
+  ],
+  "scope_files": [
+    "en/c/closure-epistemic.md"
+  ]
 }

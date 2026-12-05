@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 29, 2020",
     "archive_edition": "Winter 2021",
     "sha256": "6bdced3f45cab6dad3afc86a986847b03f42d2864410d46426d0535a824cf426"
-  }
+  },
+  "zh_docs": [
+    "zh/t/truth-identity.md"
+  ],
+  "scope_files": [
+    "en/t/truth-identity.md"
+  ]
 }

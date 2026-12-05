@@ -16,5 +16,16 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/k/kant-judgment.md"
+  ],
+  "scope_files": [
+    "en/k/kant-judgment.md",
+    "en/k/kant-judgment.supplement1.md",
+    "en/k/kant-judgment.supplement2.md",
+    "en/k/kant-judgment.supplement3.md",
+    "en/k/kant-judgment.supplement4.md",
+    "en/k/kant-judgment.supplement5.md"
+  ]
 }

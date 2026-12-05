@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 3, 2022",
     "archive_edition": "Fall 2026",
     "sha256": "823c83bb7c9474113e409195fdd362a7740bc19bdaafc61db33b64cb46413a93"
-  }
+  },
+  "zh_docs": [
+    "zh/p/physics-holism.md"
+  ],
+  "scope_files": [
+    "en/p/physics-holism.md"
+  ]
 }

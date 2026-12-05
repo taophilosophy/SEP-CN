@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 25, 2021",
     "archive_edition": "Fall 2023",
     "sha256": "445ca8a693e091424eeaf99881c013d04734f4280110c86110417fe376136754"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-modal-origins.md"
+  ],
+  "scope_files": [
+    "en/l/logic-modal-origins.md"
+  ]
 }

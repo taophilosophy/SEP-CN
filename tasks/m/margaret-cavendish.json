@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 8, 2022",
     "archive_edition": "Winter 2025",
     "sha256": "c37c36a89dc7b3e79688faf04cf2cc8c220cdab20468f8f02e1d6fe78faaa06f"
-  }
+  },
+  "zh_docs": [
+    "zh/m/margaret-cavendish.md"
+  ],
+  "scope_files": [
+    "en/m/margaret-cavendish.md"
+  ]
 }

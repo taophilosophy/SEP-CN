@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 5, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "18237431859cfe87878ec33a53e1be634537075e07d0b1b2b0825cd13e9b7a7a"
-  }
+  },
+  "zh_docs": [
+    "zh/m/montague-semantics.md"
+  ],
+  "scope_files": [
+    "en/m/montague-semantics.md"
+  ]
 }

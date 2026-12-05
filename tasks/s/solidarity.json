@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 25, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "ca72dad5c400a6ec237b39bc23623f47de6d09e660350ea982bf58009e79f003"
-  }
+  },
+  "zh_docs": [
+    "zh/s/solidarity.md"
+  ],
+  "scope_files": [
+    "en/s/solidarity.md"
+  ]
 }

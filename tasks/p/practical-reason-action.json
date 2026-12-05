@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 8, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "f55e1cfd56a55017bce369246fb7bd23512867a03c2004d2d1b9fa074d5658e4"
-  }
+  },
+  "zh_docs": [
+    "zh/p/practical-reason-action.md"
+  ],
+  "scope_files": [
+    "en/p/practical-reason-action.md"
+  ]
 }

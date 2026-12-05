@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 11, 2023",
     "archive_edition": "Fall 2024",
     "sha256": "3928f3d4290fcd79513f74821a2296f37c49fe4ca5228e4072b59a977b5ef430"
-  }
+  },
+  "zh_docs": [
+    "zh/c/confucianism-modern.md"
+  ],
+  "scope_files": [
+    "en/c/confucianism-modern.md"
+  ]
 }

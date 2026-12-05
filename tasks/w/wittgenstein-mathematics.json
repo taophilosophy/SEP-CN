@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 31, 2018",
     "archive_edition": "Spring 2018",
     "sha256": "d8628566fbba5dc207d53e8b64d56736f55dd3448e20147bcfbfcbe1677d4f28"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wittgenstein-mathematics.md"
+  ],
+  "scope_files": [
+    "en/w/wittgenstein-mathematics.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "May 21, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "01c086cdc8cd7bad02bddf2a84b7ff18950b109cd7f8c034ca32ed5d7cc7fd25"
-  }
+  },
+  "zh_docs": [
+    "zh/a/arabic-islamic-liar.md"
+  ],
+  "scope_files": [
+    "en/a/arabic-islamic-liar.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 24, 2025",
     "archive_edition": "Fall 2026",
     "sha256": "89eb1c97482ad9c0fb8d28bf5d1f3ef433ac275484b0cf77bf14170b7a78ed40"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scientific-knowledge-social.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-knowledge-social.md"
+  ]
 }

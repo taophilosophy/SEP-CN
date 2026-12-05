@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 28, 2022",
     "archive_edition": "Winter 2025",
     "sha256": "d57576c96c98cbbe384d9870cc805fb836fce46e5ad5180bf036ea2e1a34fd0b"
-  }
+  },
+  "zh_docs": [
+    "zh/n/natural-kinds.md"
+  ],
+  "scope_files": [
+    "en/n/natural-kinds.md"
+  ]
 }

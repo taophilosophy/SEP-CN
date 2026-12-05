@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 16, 2024",
     "archive_edition": "Fall 2026",
     "sha256": "c28c3a0532f4884e978aaa13882e41f08aaa4b10a4fe0e29a50cd080d9b25356"
-  }
+  },
+  "zh_docs": [
+    "zh/t/type-theory-church.md"
+  ],
+  "scope_files": [
+    "en/t/type-theory-church.md"
+  ]
 }

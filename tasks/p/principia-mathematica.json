@@ -27,5 +27,13 @@
     "pubinfo_date": "Mar 10, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "c5edded9600fd4b4d342f943b20fdfe7ffcacfec51563b0db9b4538f6fadf3de"
-  }
+  },
+  "zh_docs": [
+    "zh/p/principia-mathematica.md"
+  ],
+  "scope_files": [
+    "en/p/principia-mathematica.md",
+    "en/p/principia-mathematica.pm1.md",
+    "en/p/principia-mathematica.pm2.md"
+  ]
 }

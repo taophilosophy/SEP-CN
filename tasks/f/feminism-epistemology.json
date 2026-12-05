@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 1, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "8e73023b3a287fbb96aa3af5acf5c41f19f85f6e1f0d04aae02afe30de2dbd31"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminism-epistemology.md"
+  ],
+  "scope_files": [
+    "en/f/feminism-epistemology.md"
+  ]
 }

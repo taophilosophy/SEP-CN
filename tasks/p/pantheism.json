@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 17, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "3b6269cad7776efc36d473682c775b7c6c5385d3594c7475206a3504d5d85469"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pantheism.md"
+  ],
+  "scope_files": [
+    "en/p/pantheism.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 2, 2022",
     "archive_edition": "Fall 2024",
     "sha256": "1dbebf6122a261b1f6d220cd5510d5c6c75e5134009e65a6ac2e10b4ecf9b220"
-  }
+  },
+  "zh_docs": [
+    "zh/t/terrorism.md"
+  ],
+  "scope_files": [
+    "en/t/terrorism.md"
+  ]
 }

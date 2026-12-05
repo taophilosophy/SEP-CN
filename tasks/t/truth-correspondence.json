@@ -27,5 +27,11 @@
     "pubinfo_date": "May 28, 2015",
     "archive_edition": "Summer 2025",
     "sha256": "340079a783e2d55c63e71cb882b835b34ae9b5fe5029bf57669614b88cf205a8"
-  }
+  },
+  "zh_docs": [
+    "zh/t/truth-correspondence.md"
+  ],
+  "scope_files": [
+    "en/t/truth-correspondence.md"
+  ]
 }

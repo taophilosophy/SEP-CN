@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 12, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "32fc914f46337aa3704abadfcb476afe180263649e508251cf863d0fb8a775f1"
-  }
+  },
+  "zh_docs": [
+    "zh/e/egalitarianism.md"
+  ],
+  "scope_files": [
+    "en/e/egalitarianism.md"
+  ]
 }

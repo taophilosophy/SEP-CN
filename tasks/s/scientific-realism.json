@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 12, 2017",
     "archive_edition": "Winter 2025",
     "sha256": "8fd01f6851f534a8d1193e83540d2e16564111a2982b7d378630036d29ff3a8b"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scientific-realism.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-realism.md"
+  ]
 }

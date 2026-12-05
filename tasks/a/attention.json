@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 2, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "b78a4e33bf1ba6ef889a7ecea8fc8d8790038331024017486b8388591b781864"
-  }
+  },
+  "zh_docs": [
+    "zh/a/attention.md"
+  ],
+  "scope_files": [
+    "en/a/attention.md"
+  ]
 }

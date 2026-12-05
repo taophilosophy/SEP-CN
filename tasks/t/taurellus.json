@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 21, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "c74bcd5a071958f051bc20efeea80dffb4de9400fd24e9be107c1809d62c268b"
-  }
+  },
+  "zh_docs": [
+    "zh/t/taurellus.md"
+  ],
+  "scope_files": [
+    "en/t/taurellus.md"
+  ]
 }

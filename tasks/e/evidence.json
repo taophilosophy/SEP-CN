@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 28, 2014",
     "archive_edition": "Winter 2016",
     "sha256": "f0ce882e64913b337d640ecc9d2bbf37b5b18ad923bf504fed8e21067aa257b1"
-  }
+  },
+  "zh_docs": [
+    "zh/e/evidence.md"
+  ],
+  "scope_files": [
+    "en/e/evidence.md"
+  ]
 }

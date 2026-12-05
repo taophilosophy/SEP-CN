@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 27, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "cf88afb907b5b2f410088e3c4a84c0f9d6e5c1caa0221540f84bd398000d6fea"
-  }
+  },
+  "zh_docs": [
+    "zh/l/latin-american-metaphilosophy.md"
+  ],
+  "scope_files": [
+    "en/l/latin-american-metaphilosophy.md"
+  ]
 }

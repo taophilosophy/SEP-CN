@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 6, 2018",
     "archive_edition": "Fall 2021",
     "sha256": "eb88fcf62c0b0d08bbc62581c55fa6dfb496d0833e9eb71ed0e8ef1330b3b9ea"
-  }
+  },
+  "zh_docs": [
+    "zh/c/criminal-law.md"
+  ],
+  "scope_files": [
+    "en/c/criminal-law.md"
+  ]
 }

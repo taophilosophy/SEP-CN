@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 30, 2021",
     "archive_edition": "Fall 2024",
     "sha256": "bad0f9004b7af7facff439292fde1155f4524a68363a526389e4f2768bc3ada7"
-  }
+  },
+  "zh_docs": [
+    "zh/p/perception-contents.md"
+  ],
+  "scope_files": [
+    "en/p/perception-contents.md"
+  ]
 }

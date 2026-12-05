@@ -27,5 +27,11 @@
     "pubinfo_date": "May 18, 2020",
     "archive_edition": "Summer 2020",
     "sha256": "b8b3e80b442fccd5130a435056615e52f7735da2d68c5ad8bd415de728f5db6f"
-  }
+  },
+  "zh_docs": [
+    "zh/m/multiple-realizability.md"
+  ],
+  "scope_files": [
+    "en/m/multiple-realizability.md"
+  ]
 }

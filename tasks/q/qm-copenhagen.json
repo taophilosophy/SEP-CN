@@ -10,5 +10,11 @@
     "pubinfo_date": "May 31, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "574b7abda1a834b68d2935fb2fad3e300bc3283671aa9c6d9008910937458915"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qm-copenhagen.md"
+  ],
+  "scope_files": [
+    "en/q/qm-copenhagen.md"
+  ]
 }

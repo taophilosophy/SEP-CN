@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 28, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "d3ad8f9c4665e9be691e0c037ed210225b703067498f197e7437cc3d308f5973"
-  }
+  },
+  "zh_docs": [
+    "zh/p/process-theism.md"
+  ],
+  "scope_files": [
+    "en/p/process-theism.md"
+  ]
 }

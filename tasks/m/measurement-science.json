@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 7, 2020",
     "archive_edition": "Fall 2020",
     "sha256": "a7206f75a033b2530b1246632e3f6e0cafd67e3a5ceb9b4a58e1581e4f222f89"
-  }
+  },
+  "zh_docs": [
+    "zh/m/measurement-science.md"
+  ],
+  "scope_files": [
+    "en/m/measurement-science.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 27, 2023",
     "archive_edition": "Fall 2024",
     "sha256": "f0df6f3052cb22efef57ca7df0c5f623261ee5bb942e4b7a6a5956d9f26bf478"
-  }
+  },
+  "zh_docs": [
+    "zh/c/chisholm.md"
+  ],
+  "scope_files": [
+    "en/c/chisholm.md"
+  ]
 }

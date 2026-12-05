@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 13, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "28737e44c46beb6657c2072e218e6ab9512958d477636de0735f80eaa29e1f6f"
-  }
+  },
+  "zh_docs": [
+    "zh/s/self-deception.md"
+  ],
+  "scope_files": [
+    "en/s/self-deception.md"
+  ]
 }

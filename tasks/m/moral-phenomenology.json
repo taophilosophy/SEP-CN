@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 24, 2026",
     "archive_edition": null,
     "sha256": "075ef1b63df5f6b7680dc9e248175839b595ddb98fe4fc2229e2bb13a1775496"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-phenomenology.md"
+  ],
+  "scope_files": [
+    "en/m/moral-phenomenology.md"
+  ]
 }

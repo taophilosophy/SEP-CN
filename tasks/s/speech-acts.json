@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 24, 2020",
     "archive_edition": "Fall 2021",
     "sha256": "cbf3a5a46c1fcac8733dca53892725de3e644edc9217c012aff6f257866546c9"
-  }
+  },
+  "zh_docs": [
+    "zh/s/speech-acts.md"
+  ],
+  "scope_files": [
+    "en/s/speech-acts.md"
+  ]
 }

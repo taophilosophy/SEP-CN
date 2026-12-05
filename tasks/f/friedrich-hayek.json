@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 28, 2025",
     "archive_edition": "Fall 2026",
     "sha256": "467308e292de553a490b6e4b27825819dd4e928c644abd053d63e1c0a4567cef"
-  }
+  },
+  "zh_docs": [
+    "zh/f/friedrich-hayek.md"
+  ],
+  "scope_files": [
+    "en/f/friedrich-hayek.md"
+  ]
 }

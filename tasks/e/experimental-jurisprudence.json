@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 11, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "559dc70ba2db78daf228b2b9102c0bd05dc9690c6c962df2d0660469b0f75b92"
-  }
+  },
+  "zh_docs": [
+    "zh/e/experimental-jurisprudence.md"
+  ],
+  "scope_files": [
+    "en/e/experimental-jurisprudence.md"
+  ]
 }

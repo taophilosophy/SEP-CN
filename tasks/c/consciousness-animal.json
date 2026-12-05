@@ -10,5 +10,12 @@
     "pubinfo_date": "Jan 13, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "c7d9f2937e6ba0dfef3a30525f4ca6fe5b3235fdaaf88727fa4fc94fe66591e6"
-  }
+  },
+  "zh_docs": [
+    "zh/c/consciousness-animal.md"
+  ],
+  "scope_files": [
+    "en/c/consciousness-animal.md",
+    "en/c/consciousness-animal.evidence.md"
+  ]
 }

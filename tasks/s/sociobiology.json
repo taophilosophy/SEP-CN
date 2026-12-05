@@ -27,5 +27,11 @@
     "pubinfo_date": "May 12, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "1d09bd9f1f0f961569546a326bb6e9d3d90de663ad1ca32127763804ec105171"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sociobiology.md"
+  ],
+  "scope_files": [
+    "en/s/sociobiology.md"
+  ]
 }

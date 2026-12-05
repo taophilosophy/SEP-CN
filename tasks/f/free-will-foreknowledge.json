@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 17, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "80e2b2efaa561fdb6cb5bb4efce0d6781d58dba05c06beafa247db56be2e60c1"
-  }
+  },
+  "zh_docs": [
+    "zh/f/free-will-foreknowledge.md"
+  ],
+  "scope_files": [
+    "en/f/free-will-foreknowledge.md"
+  ]
 }

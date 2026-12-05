@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 22, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "8e79fc7995a4b517eb538fad6a757b31f5ec29092d243f640f6393692800eef9"
-  }
+  },
+  "zh_docs": [
+    "zh/a/autonomy-moral.md"
+  ],
+  "scope_files": [
+    "en/a/autonomy-moral.md"
+  ]
 }

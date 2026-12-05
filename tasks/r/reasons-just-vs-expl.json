@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 22, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "3a90fd4e059a14a6d0d614f1ba06dacc12d7ede743a16defdc99ba39647173b9"
-  }
+  },
+  "zh_docs": [
+    "zh/r/reasons-just-vs-expl.md"
+  ],
+  "scope_files": [
+    "en/r/reasons-just-vs-expl.md"
+  ]
 }

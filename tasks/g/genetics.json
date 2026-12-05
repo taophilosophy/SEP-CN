@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 7, 2023",
     "archive_edition": "Spring 2026",
     "sha256": "d43c85524ec30190c99781e4900a4a65e67a1ff6351855693ed4d00e8aeecbdc"
-  }
+  },
+  "zh_docs": [
+    "zh/g/genetics.md"
+  ],
+  "scope_files": [
+    "en/g/genetics.md"
+  ]
 }

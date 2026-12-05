@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 18, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "eaef34157b837511a45c36265c21fd026d73ba175d30a01c56f6a87d76cd617a"
-  }
+  },
+  "zh_docs": [
+    "zh/q/quantification.md"
+  ],
+  "scope_files": [
+    "en/q/quantification.md"
+  ]
 }

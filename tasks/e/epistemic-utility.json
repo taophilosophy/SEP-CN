@@ -10,5 +10,13 @@
     "pubinfo_date": "Oct 11, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "e70ca6e491ce193df34a0c45373af78ed265806f2b87875c7b3a9874d68f3261"
-  }
+  },
+  "zh_docs": [
+    "zh/e/epistemic-utility.md"
+  ],
+  "scope_files": [
+    "en/e/epistemic-utility.md",
+    "en/e/epistemic-utility.char-ep-ut-cred.md",
+    "en/e/epistemic-utility.maths-inacc.md"
+  ]
 }

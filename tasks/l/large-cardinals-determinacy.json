@@ -27,5 +27,11 @@
     "pubinfo_date": "May 22, 2013",
     "archive_edition": "Spring 2014",
     "sha256": "a70b273384d6934a5b50f8ae0280e650bd872abc5a828f25694f3b87a6d90479"
-  }
+  },
+  "zh_docs": [
+    "zh/l/large-cardinals-determinacy.md"
+  ],
+  "scope_files": [
+    "en/l/large-cardinals-determinacy.md"
+  ]
 }

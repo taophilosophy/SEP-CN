@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 31, 2024",
     "archive_edition": "Winter 2025",
     "sha256": "792b8ed81fad8f25f0ce2fc4be56ca85594400150a6b30b00c32666475069ccf"
-  }
+  },
+  "zh_docs": [
+    "zh/p/practical-reason.md"
+  ],
+  "scope_files": [
+    "en/p/practical-reason.md"
+  ]
 }

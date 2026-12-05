@@ -10,5 +10,12 @@
     "pubinfo_date": "Sep 26, 2017",
     "archive_edition": "Winter 2017",
     "sha256": "00643a2e1b3395ec5304129630b349170e8cf296a20bf4be710963c9ef41fa19"
-  }
+  },
+  "zh_docs": [
+    "zh/j/justice-distributive.md"
+  ],
+  "scope_files": [
+    "en/j/justice-distributive.md",
+    "en/j/justice-distributive.bib.md"
+  ]
 }

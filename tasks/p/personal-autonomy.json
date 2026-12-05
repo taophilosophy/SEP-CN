@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 15, 2018",
     "archive_edition": "Spring 2018",
     "sha256": "3cffbc2cbb1b16693cfc4d2364569c9616ec9e3df09ee6ee886c3442bd9eeba3"
-  }
+  },
+  "zh_docs": [
+    "zh/p/personal-autonomy.md"
+  ],
+  "scope_files": [
+    "en/p/personal-autonomy.md"
+  ]
 }

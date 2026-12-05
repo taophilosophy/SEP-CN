@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 11, 2022",
     "archive_edition": "Summer 2024",
     "sha256": "9c6319bf123665faf34a505ff45fd2ceb7978e2fad0dbbae039cca01c22da971"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pascal-wager.md"
+  ],
+  "scope_files": [
+    "en/p/pascal-wager.md"
+  ]
 }

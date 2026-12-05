@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 21, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "e4c8cba280ea1d9d62b1079801c141c1da1044415a6fee8154f696fb0febdbd2"
-  }
+  },
+  "zh_docs": [
+    "zh/c/consequence-medieval.md"
+  ],
+  "scope_files": [
+    "en/c/consequence-medieval.md"
+  ]
 }

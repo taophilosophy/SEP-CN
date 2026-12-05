@@ -10,5 +10,12 @@
     "pubinfo_date": "Mar 1, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "1caa5b05f646959ac66f23e55a840c7f95dfb9fd0d613aa41dcb8b2844c53711"
-  }
+  },
+  "zh_docs": [
+    "zh/b/boole.md"
+  ],
+  "scope_files": [
+    "en/b/boole.md",
+    "en/b/boole.examples.md"
+  ]
 }

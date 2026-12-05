@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 7, 2020",
     "archive_edition": "Summer 2020",
     "sha256": "3e2fc02689c2fd1102fe467f153c1bd25cdb87a6fc9b1fe1d4bc7fae60e55501"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mctaggart.md"
+  ],
+  "scope_files": [
+    "en/m/mctaggart.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 21, 2018",
     "archive_edition": "Winter 2022",
     "sha256": "d03b0d92ed89f5dbd0b414f16460a0cca232ae737ea2d1eab6520b27576fd43f"
-  }
+  },
+  "zh_docs": [
+    "zh/c/creationism.md"
+  ],
+  "scope_files": [
+    "en/c/creationism.md"
+  ]
 }

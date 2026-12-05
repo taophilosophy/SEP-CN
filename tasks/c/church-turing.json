@@ -10,5 +10,12 @@
     "pubinfo_date": "Dec 18, 2023",
     "archive_edition": "Spring 2026",
     "sha256": "92a24e88a2869ed4930b65508c0bfe95becc30f5ac579e91b9dbce0be224fbdc"
-  }
+  },
+  "zh_docs": [
+    "zh/c/church-turing.md"
+  ],
+  "scope_files": [
+    "en/c/church-turing.md",
+    "en/c/church-turing.decision-problem.md"
+  ]
 }

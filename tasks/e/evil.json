@@ -10,5 +10,13 @@
     "pubinfo_date": "Mar 3, 2015",
     "archive_edition": "Fall 2025",
     "sha256": "1e042e12854f077b908814861f7b9a9263ba3959baea3e291ffd270b6694fc65"
-  }
+  },
+  "zh_docs": [
+    "zh/e/evil.md"
+  ],
+  "scope_files": [
+    "en/e/evil.md",
+    "en/e/evil.alternate.md",
+    "en/e/evil.validity.md"
+  ]
 }

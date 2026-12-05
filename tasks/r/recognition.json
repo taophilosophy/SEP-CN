@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 27, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "fa4c0d1ed6908830945a4320e4d7cdc80c369352d2653ebee153e012a2d74a4c"
-  }
+  },
+  "zh_docs": [
+    "zh/r/recognition.md"
+  ],
+  "scope_files": [
+    "en/r/recognition.md"
+  ]
 }

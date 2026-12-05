@@ -10,5 +10,13 @@
     "pubinfo_date": "Sep 9, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "285acb257012aebd7962e0ffb12d0b599f9f81ca2a53d35ce8b75697476a184b"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sign-language-semantics.md"
+  ],
+  "scope_files": [
+    "en/s/sign-language-semantics.md",
+    "en/s/sign-language-semantics.coordination.md",
+    "en/s/sign-language-semantics.dynamic-loci.md"
+  ]
 }

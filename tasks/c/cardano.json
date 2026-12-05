@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 7, 2023",
     "archive_edition": "Winter 2025",
     "sha256": "f334262946f8fd11f5920e1192262a4dbb80139e21890607be9df698f0c1daf6"
-  }
+  },
+  "zh_docs": [
+    "zh/c/cardano.md"
+  ],
+  "scope_files": [
+    "en/c/cardano.md"
+  ]
 }

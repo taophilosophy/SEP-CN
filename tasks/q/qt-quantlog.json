@@ -10,5 +10,12 @@
     "pubinfo_date": "Aug 10, 2021",
     "archive_edition": "Summer 2024",
     "sha256": "15d0e876ddbe8bd2a130f70abdcee6aedb07ea322f9be7cab391544a0c6c095a"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qt-quantlog.md"
+  ],
+  "scope_files": [
+    "en/q/qt-quantlog.md",
+    "en/q/qt-quantlog.supplement.md"
+  ]
 }

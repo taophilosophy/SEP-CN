@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 3, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "296e25f47fa5debc0308b01d12be997f22548d9f801a8de625cf62a8484bf313"
-  }
+  },
+  "zh_docs": [
+    "zh/m/meritocracy.md"
+  ],
+  "scope_files": [
+    "en/m/meritocracy.md"
+  ]
 }

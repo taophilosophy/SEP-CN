@@ -27,5 +27,12 @@
     "pubinfo_date": "Nov 23, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "1838f1e16c13ed5cd46d7b716f124f1cce076a5aac3934b89d59331445fe4a85"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-nonmonotonic.md"
+  ],
+  "scope_files": [
+    "en/l/logic-nonmonotonic.md",
+    "en/l/logic-nonmonotonic.suppl1.md"
+  ]
 }

@@ -27,5 +27,12 @@
     "pubinfo_date": "Jul 17, 2024",
     "archive_edition": "Spring 2026",
     "sha256": "abff78a8e0d2d7f92475d72b75d72f04f894cc83df27392570f05d8ac40a4300"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-justification.md"
+  ],
+  "scope_files": [
+    "en/l/logic-justification.md",
+    "en/l/logic-justification.supplement.md"
+  ]
 }

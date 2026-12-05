@@ -16,5 +16,17 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/k/kochen-specker.md"
+  ],
+  "scope_files": [
+    "en/k/kochen-specker.md",
+    "en/k/kochen-specker.proofvc1.md",
+    "en/k/kochen-specker.proofvc2.md",
+    "en/k/kochen-specker.sfderiv.md",
+    "en/k/kochen-specker.srprfunc.md",
+    "en/k/kochen-specker.statfunc.md",
+    "en/k/kochen-specker.step1.md"
+  ]
 }

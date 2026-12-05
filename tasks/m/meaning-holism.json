@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 28, 2026",
     "archive_edition": null,
     "sha256": "5785ef27715073267ab93b73630919ca4b69145aac8679002d63daf0969a7928"
-  }
+  },
+  "zh_docs": [
+    "zh/m/meaning-holism.md"
+  ],
+  "scope_files": [
+    "en/m/meaning-holism.md"
+  ]
 }

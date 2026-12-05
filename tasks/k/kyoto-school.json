@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 14, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "0bf68b2c3e782090559d76588d53986cbd7dfe1be86289f0aad08359847795ac"
-  }
+  },
+  "zh_docs": [
+    "zh/k/kyoto-school.md"
+  ],
+  "scope_files": [
+    "en/k/kyoto-school.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 22, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "37252e5a3a7ed3c460d59e8793a63a5bf32a4108ab8b8b852e5267f8767972af"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminism-ethics.md"
+  ],
+  "scope_files": [
+    "en/f/feminism-ethics.md"
+  ]
 }

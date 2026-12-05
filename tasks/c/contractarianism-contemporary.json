@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 27, 2021",
     "archive_edition": "Spring 2024",
     "sha256": "00c1ac9c7da830903d5b1e51c481c4c64ec65836b4b674fdb8fdd336f6989fcc"
-  }
+  },
+  "zh_docs": [
+    "zh/c/contractarianism-contemporary.md"
+  ],
+  "scope_files": [
+    "en/c/contractarianism-contemporary.md"
+  ]
 }

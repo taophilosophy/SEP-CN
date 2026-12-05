@@ -10,5 +10,25 @@
     "pubinfo_date": "Jun 24, 2016",
     "archive_edition": "Winter 2016",
     "sha256": "fa21009b9c94df61d4b48f6096c545e66d91e9fcfbe117581206eae372702669"
-  }
+  },
+  "zh_docs": [
+    "zh/d/dynamic-epistemic.md"
+  ],
+  "scope_files": [
+    "en/d/dynamic-epistemic.md",
+    "en/d/dynamic-epistemic.appendix-A-kripke.md",
+    "en/d/dynamic-epistemic.appendix-B-solutions.md",
+    "en/d/dynamic-epistemic.appendix-C-relations.md",
+    "en/d/dynamic-epistemic.appendix-D-normal-ML.md",
+    "en/d/dynamic-epistemic.appendix-E-PAL.md",
+    "en/d/dynamic-epistemic.appendix-F-RCK.md",
+    "en/d/dynamic-epistemic.appendix-G-EAL.md",
+    "en/d/dynamic-epistemic.appendix-H-recursion.md",
+    "en/d/dynamic-epistemic.appendix-I-variants.md",
+    "en/d/dynamic-epistemic.appendix-J-CDL.md",
+    "en/d/dynamic-epistemic.appendix-K-evidence.md",
+    "en/d/dynamic-epistemic.appendix-L-probability.md",
+    "en/d/dynamic-epistemic.appendix-M-preferences.md",
+    "en/d/dynamic-epistemic.appendix-N-time.md"
+  ]
 }

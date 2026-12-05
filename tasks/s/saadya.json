@@ -10,5 +10,11 @@
     "pubinfo_date": "May 6, 2003",
     "archive_edition": "Fall 2008",
     "sha256": "183eb98ccde9830753f0e8ad3d378fcd4d3e9b67344e01eba8e1001b7152e587"
-  }
+  },
+  "zh_docs": [
+    "zh/s/saadya.md"
+  ],
+  "scope_files": [
+    "en/s/saadya.md"
+  ]
 }

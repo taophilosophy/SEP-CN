@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 6, 2025",
     "archive_edition": "Summer 2026",
     "sha256": "52f0395339279c834889834ce9faf95119dc8e7908e3f624670bca64637c4a4d"
-  }
+  },
+  "zh_docs": [
+    "zh/c/constructivism-metaethics.md"
+  ],
+  "scope_files": [
+    "en/c/constructivism-metaethics.md"
+  ]
 }

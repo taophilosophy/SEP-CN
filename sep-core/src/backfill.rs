@@ -182,7 +182,13 @@ fn process(
     let task = load_task(root, slug);
     let zh = task
         .as_ref()
-        .and_then(|t| t["zh_doc"].as_str())
+        .and_then(|t| {
+            t["zh_docs"]
+                .as_array()
+                .and_then(|a| a.first())
+                .and_then(|v| v.as_str())
+                .or_else(|| t["zh_doc"].as_str())
+        })
         .unwrap_or("")
         .to_string();
     let mut rec = json!({

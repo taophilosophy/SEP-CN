@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 20, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "dce9ea077cc22b54d0d37267f658a5d3fb730906e630ac5eb7461e2a18c76c8b"
-  }
+  },
+  "zh_docs": [
+    "zh/c/collingwood.md"
+  ],
+  "scope_files": [
+    "en/c/collingwood.md"
+  ]
 }

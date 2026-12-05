@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 16, 2021",
     "archive_edition": "Spring 2021",
     "sha256": "237478c288d5206376d2fcbf9e0262743e469b6bbad115bd9f79879d0a759342"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aquinas-moral-political.md"
+  ],
+  "scope_files": [
+    "en/a/aquinas-moral-political.md"
+  ]
 }

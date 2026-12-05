@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 2, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "3c1223daec264017fd457ec2cac950963239f821c40a885819b47f16e9db50f5"
-  }
+  },
+  "zh_docs": [
+    "zh/s/shaftesbury.md"
+  ],
+  "scope_files": [
+    "en/s/shaftesbury.md"
+  ]
 }

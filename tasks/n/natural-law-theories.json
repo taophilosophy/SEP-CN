@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 28, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "4980ab1cbf92b9d47ed0328387acbf8b86eae2dd0bcea8218692eb865ccc3b14"
-  }
+  },
+  "zh_docs": [
+    "zh/n/natural-law-theories.md"
+  ],
+  "scope_files": [
+    "en/n/natural-law-theories.md"
+  ]
 }

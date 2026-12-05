@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 11, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "29d4e8307b1810cf4753b6b21f29cc2f17fc232d654521f2882966abf4d842cd"
-  }
+  },
+  "zh_docs": [
+    "zh/l/legal-punishment.md"
+  ],
+  "scope_files": [
+    "en/l/legal-punishment.md"
+  ]
 }

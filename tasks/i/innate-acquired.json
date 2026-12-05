@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 17, 2022",
     "archive_edition": "Winter 2025",
     "sha256": "2bea2c4639baf0c2e0286537c6a4881986b722fe899169b4d577fa32777ce3ee"
-  }
+  },
+  "zh_docs": [
+    "zh/i/innate-acquired.md"
+  ],
+  "scope_files": [
+    "en/i/innate-acquired.md"
+  ]
 }

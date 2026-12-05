@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 27, 2022",
     "archive_edition": "Spring 2022",
     "sha256": "3be406abfee200e39f97ed4db2892b0a565c88ff61b9fb417d403a41cd46b60c"
-  }
+  },
+  "zh_docs": [
+    "zh/u/universals-medieval.md"
+  ],
+  "scope_files": [
+    "en/u/universals-medieval.md"
+  ]
 }

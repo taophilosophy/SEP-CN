@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 17, 2019",
     "archive_edition": "Fall 2023",
     "sha256": "f2e81a2de335c441c2d5a340eae65dd4689c58c5b9883059989b1fd102628f7f"
-  }
+  },
+  "zh_docs": [
+    "zh/c/concepts.md"
+  ],
+  "scope_files": [
+    "en/c/concepts.md"
+  ]
 }

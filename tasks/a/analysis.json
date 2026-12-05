@@ -10,5 +10,23 @@
     "pubinfo_date": "Jul 18, 2024",
     "archive_edition": null,
     "sha256": "af15b42aae2014badfa74f5e2096b8c6a9fe4def7e51a8a26356723b5430ef93"
-  }
+  },
+  "zh_docs": [
+    "zh/a/analysis.md"
+  ],
+  "scope_files": [
+    "en/a/analysis.md",
+    "en/a/analysis.bib1.md",
+    "en/a/analysis.bib2.md",
+    "en/a/analysis.bib3.md",
+    "en/a/analysis.bib4.md",
+    "en/a/analysis.bib5.md",
+    "en/a/analysis.bib6.md",
+    "en/a/analysis.s1.md",
+    "en/a/analysis.s2.md",
+    "en/a/analysis.s3.md",
+    "en/a/analysis.s4.md",
+    "en/a/analysis.s5.md",
+    "en/a/analysis.s6.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 28, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "0afefd8171633259e6b6c3aeb08a8936161a533c1e497d1a46608ed89342be4c"
-  }
+  },
+  "zh_docs": [
+    "zh/g/gauge-theories.md"
+  ],
+  "scope_files": [
+    "en/g/gauge-theories.md"
+  ]
 }

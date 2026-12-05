@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 10, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "cf75dd95cd2c3369b4369ed8705c8a7b867aab0757387981bc5e9e1cc7df2bf3"
-  }
+  },
+  "zh_docs": [
+    "zh/d/death-definition.md"
+  ],
+  "scope_files": [
+    "en/d/death-definition.md"
+  ]
 }

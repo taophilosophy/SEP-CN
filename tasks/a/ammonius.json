@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 10, 2017",
     "archive_edition": "Winter 2017",
     "sha256": "fb52b50b5a73937aa08b37912f553799b6201485582d3c4dba804a18577e9629"
-  }
+  },
+  "zh_docs": [
+    "zh/a/ammonius.md"
+  ],
+  "scope_files": [
+    "en/a/ammonius.md"
+  ]
 }

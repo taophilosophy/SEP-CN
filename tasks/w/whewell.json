@@ -27,5 +27,11 @@
     "pubinfo_date": "May 17, 2022",
     "archive_edition": "Winter 2023",
     "sha256": "1c1315d9e5704b09bcbddb24812cfcf7fb6fc0c243ad10935c778229b464133d"
-  }
+  },
+  "zh_docs": [
+    "zh/w/whewell.md"
+  ],
+  "scope_files": [
+    "en/w/whewell.md"
+  ]
 }

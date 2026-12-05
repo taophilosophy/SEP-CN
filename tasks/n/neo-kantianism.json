@@ -27,5 +27,14 @@
     "pubinfo_date": "May 18, 2018",
     "archive_edition": "Summer 2018",
     "sha256": "52d47ed315b4fe4512c44a9943c6cb82807eead3bee06833ac267718c2ee94c8"
-  }
+  },
+  "zh_docs": [
+    "zh/n/neo-kantianism.md"
+  ],
+  "scope_files": [
+    "en/n/neo-kantianism.md",
+    "en/n/neo-kantianism.logic.md",
+    "en/n/neo-kantianism.mathematics.md",
+    "en/n/neo-kantianism.psychology.md"
+  ]
 }

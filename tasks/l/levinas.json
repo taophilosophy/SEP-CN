@@ -27,5 +27,12 @@
     "pubinfo_date": "Sep 29, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "f53d7a62ef885de73851992e66ec1226b74206e2670ed34c7f677c9041cb5ce7"
-  }
+  },
+  "zh_docs": [
+    "zh/l/levinas.md"
+  ],
+  "scope_files": [
+    "en/l/levinas.md",
+    "en/l/levinas.supplements.md"
+  ]
 }

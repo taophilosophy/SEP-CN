@@ -27,5 +27,13 @@
     "pubinfo_date": "May 26, 2022",
     "archive_edition": "Fall 2025",
     "sha256": "66c1adbed21e237788c9c3fcb5a81c7bbb30b910e3f5b118c78dda95804daf17"
-  }
+  },
+  "zh_docs": [
+    "zh/s/socrates.md"
+  ],
+  "scope_files": [
+    "en/s/socrates.md",
+    "en/s/socrates.resources.md",
+    "en/s/socrates.socratic-problem.md"
+  ]
 }

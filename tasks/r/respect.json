@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 17, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "03b494fcc4917f6aac753f618650518170771457ce237a8d1fa9146e586a36a1"
-  }
+  },
+  "zh_docs": [
+    "zh/r/respect.md"
+  ],
+  "scope_files": [
+    "en/r/respect.md"
+  ]
 }

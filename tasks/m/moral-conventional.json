@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 8, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "bfe9ccea9f178f8a0ae186e46c2bb435673c47c9452e218f979ff3bfadf9b516"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-conventional.md"
+  ],
+  "scope_files": [
+    "en/m/moral-conventional.md"
+  ]
 }

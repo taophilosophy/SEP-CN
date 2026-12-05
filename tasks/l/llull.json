@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 24, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "4e567f3dd5a825c83ab75d238c52a73165f27bc1b176d8a04b4878c17b2a9fec"
-  }
+  },
+  "zh_docs": [
+    "zh/l/llull.md"
+  ],
+  "scope_files": [
+    "en/l/llull.md"
+  ]
 }

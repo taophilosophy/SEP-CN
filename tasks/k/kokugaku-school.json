@@ -195,5 +195,11 @@
       "domain": "学术翻译项目治理与交付验收",
       "training": "本项目宪法、rules/04 流程与 ISO 17100 角色要求（持续）"
     }
-  }
+  },
+  "zh_docs": [
+    "zh/k/kokugaku-school.md"
+  ],
+  "scope_files": [
+    "en/k/kokugaku-school.md"
+  ]
 }

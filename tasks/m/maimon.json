@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 26, 2023",
     "archive_edition": "Fall 2025",
     "sha256": "a59f0f556b64e54d1e8dfeed71786aafeb2c4afbf04f59f3248460958a33a5ac"
-  }
+  },
+  "zh_docs": [
+    "zh/m/maimon.md"
+  ],
+  "scope_files": [
+    "en/m/maimon.md"
+  ]
 }

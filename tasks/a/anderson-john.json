@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 8, 2021",
     "archive_edition": "Spring 2026",
     "sha256": "a104b5a4c4ca0ff2210bcf502550fd2dbc9d3820f751a926b149d3007430f607"
-  }
+  },
+  "zh_docs": [
+    "zh/a/anderson-john.md"
+  ],
+  "scope_files": [
+    "en/a/anderson-john.md"
+  ]
 }

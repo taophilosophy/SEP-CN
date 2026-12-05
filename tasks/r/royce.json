@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 15, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "035d9e1015fb88927e4f4ea72038928917e5db9738686a5edd9ccd82d49e0e7e"
-  }
+  },
+  "zh_docs": [
+    "zh/r/royce.md"
+  ],
+  "scope_files": [
+    "en/r/royce.md"
+  ]
 }

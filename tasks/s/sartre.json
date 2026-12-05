@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 10, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "4ed69338099e755b6aa2a0a6662c1d9dbd04b05957e4f3ac50c7b456617060e5"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sartre.md"
+  ],
+  "scope_files": [
+    "en/s/sartre.md"
+  ]
 }

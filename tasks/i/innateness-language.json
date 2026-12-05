@@ -10,5 +10,13 @@
     "pubinfo_date": "Jun 29, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "c086b3b5fd66cd9edafa310333911e0bb2165750468a756786512a73ce7a4a67"
-  }
+  },
+  "zh_docs": [
+    "zh/i/innateness-language.md"
+  ],
+  "scope_files": [
+    "en/i/innateness-language.md",
+    "en/i/innateness-language.llms.md",
+    "en/i/innateness-language.nativism.md"
+  ]
 }

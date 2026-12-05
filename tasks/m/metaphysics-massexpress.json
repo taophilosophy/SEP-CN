@@ -27,5 +27,14 @@
     "pubinfo_date": "Jul 22, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "4b8aa5189d4bf1945ae8da221869e0b3134436417e66c8a32877da5198896a93"
-  }
+  },
+  "zh_docs": [
+    "zh/m/metaphysics-massexpress.md"
+  ],
+  "scope_files": [
+    "en/m/metaphysics-massexpress.md",
+    "en/m/metaphysics-massexpress.challenges-mereological-essentialism.md",
+    "en/m/metaphysics-massexpress.non-atomicity.md",
+    "en/m/metaphysics-massexpress.sums-ordinary-objects.md"
+  ]
 }

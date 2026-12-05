@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 14, 2023",
     "archive_edition": "Spring 2026",
     "sha256": "c9d2a8ffcaf28232f68aafcc23e5cce043433824f933879cb30b515180de30f5"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminist-philosophy.md"
+  ],
+  "scope_files": [
+    "en/f/feminist-philosophy.md"
+  ]
 }

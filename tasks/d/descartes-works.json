@@ -16,5 +16,15 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/d/descartes-works.md"
+  ],
+  "scope_files": [
+    "en/d/descartes-works.md",
+    "en/d/descartes-works.history.md",
+    "en/d/descartes-works.originalaw.md",
+    "en/d/descartes-works.tenglish.md",
+    "en/d/descartes-works.tlatin.md"
+  ]
 }

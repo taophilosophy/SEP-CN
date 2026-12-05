@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 17, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "505523dac98da3f7ec20819204b23ba4567cf65d7b41ae082021712eff01a47d"
-  }
+  },
+  "zh_docs": [
+    "zh/i/impartiality.md"
+  ],
+  "scope_files": [
+    "en/i/impartiality.md"
+  ]
 }

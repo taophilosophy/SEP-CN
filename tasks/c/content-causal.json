@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 12, 2021",
     "archive_edition": "Fall 2021",
     "sha256": "8c459900ccc487f9bb7eefd7ec2e00fee83948f05a45a0f94243987a1ef3f12b"
-  }
+  },
+  "zh_docs": [
+    "zh/c/content-causal.md"
+  ],
+  "scope_files": [
+    "en/c/content-causal.md"
+  ]
 }

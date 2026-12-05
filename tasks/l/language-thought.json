@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 16, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "a3db2de915623c388e967ca3e14453a2ea9bf63775e296e7b9ce84899f76837f"
-  }
+  },
+  "zh_docs": [
+    "zh/l/language-thought.md"
+  ],
+  "scope_files": [
+    "en/l/language-thought.md"
+  ]
 }

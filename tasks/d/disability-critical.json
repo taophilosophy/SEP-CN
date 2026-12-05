@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 23, 2019",
     "archive_edition": "Winter 2019",
     "sha256": "18c952fa378fab72e9efad867460894c11ad43c1831141d22db6878dac79ad7b"
-  }
+  },
+  "zh_docs": [
+    "zh/d/disability-critical.md"
+  ],
+  "scope_files": [
+    "en/d/disability-critical.md"
+  ]
 }

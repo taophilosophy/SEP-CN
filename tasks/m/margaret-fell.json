@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 28, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "d1f7c37c65ce93dbe4c5b13a52020e8873343eee2c4fce96a88f32ee1666e666"
-  }
+  },
+  "zh_docs": [
+    "zh/m/margaret-fell.md"
+  ],
+  "scope_files": [
+    "en/m/margaret-fell.md"
+  ]
 }

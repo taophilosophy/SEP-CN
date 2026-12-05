@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 6, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "c847693a0a4d1165a202614caca571789e294edfd5ec7c73569001047015a005"
-  }
+  },
+  "zh_docs": [
+    "zh/c/cell-biology.md"
+  ],
+  "scope_files": [
+    "en/c/cell-biology.md"
+  ]
 }

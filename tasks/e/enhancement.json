@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 13, 2025",
     "archive_edition": null,
     "sha256": "cf347647c0026950f19ca0e28e29a288bd62b494ba356ab92397e1e088ca1f3f"
-  }
+  },
+  "zh_docs": [
+    "zh/e/enhancement.md"
+  ],
+  "scope_files": [
+    "en/e/enhancement.md"
+  ]
 }

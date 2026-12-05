@@ -27,5 +27,19 @@
     "pubinfo_date": "Jun 24, 2021",
     "archive_edition": "Spring 2024",
     "sha256": "6ed740e9a92ec7384d933d741a66329edb028fbaeee51397fd16b71675438cf6"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lewis-metaphysics.md"
+  ],
+  "scope_files": [
+    "en/l/lewis-metaphysics.md",
+    "en/l/lewis-metaphysics.counterpart-sem.md",
+    "en/l/lewis-metaphysics.fundamental-entities.md",
+    "en/l/lewis-metaphysics.humean-supervenience.md",
+    "en/l/lewis-metaphysics.natural-distinction.md",
+    "en/l/lewis-metaphysics.physical-magnitudes.md",
+    "en/l/lewis-metaphysics.physicalism.md",
+    "en/l/lewis-metaphysics.reduction.md",
+    "en/l/lewis-metaphysics.spacetime-points.md"
+  ]
 }

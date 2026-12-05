@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 12, 2017",
     "archive_edition": "Summer 2026",
     "sha256": "acda74fc543d308a5f3db35cd1c626f37d8787f54560d188abed63b0437b04e2"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato-ethics-politics.md"
+  ],
+  "scope_files": [
+    "en/p/plato-ethics-politics.md"
+  ]
 }

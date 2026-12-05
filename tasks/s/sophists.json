@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 10, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "c1dbf49a3bdeed9a8a8b79ed4cb7480799e0ae5793425fca181d73d5cab28ea5"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sophists.md"
+  ],
+  "scope_files": [
+    "en/s/sophists.md"
+  ]
 }

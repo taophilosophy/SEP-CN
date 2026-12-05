@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 21, 2020",
     "archive_edition": "Fall 2022",
     "sha256": "3b031d4b7d44af03136ff88292db5f0e04731035dae75ecc048b904cbe9ead20"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mental-representation.md"
+  ],
+  "scope_files": [
+    "en/m/mental-representation.md"
+  ]
 }

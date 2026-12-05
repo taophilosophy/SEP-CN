@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 18, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "a14ed62561de362884a993c76bd43794bbb473d5e23cf2c5592c3586a44b3511"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plural-quant.md"
+  ],
+  "scope_files": [
+    "en/p/plural-quant.md"
+  ]
 }

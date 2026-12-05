@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 3, 2021",
     "archive_edition": "Fall 2024",
     "sha256": "de1d2729a7965559fe3139ee9ca3902c37e52d416ea0a7814770c3b446ffb4b2"
-  }
+  },
+  "zh_docs": [
+    "zh/g/galen.md"
+  ],
+  "scope_files": [
+    "en/g/galen.md"
+  ]
 }

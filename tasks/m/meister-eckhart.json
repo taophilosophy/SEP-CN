@@ -27,5 +27,11 @@
     "pubinfo_date": "May 1, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "756d5c01e9e712c136df31b07111ca20c66a76d05d54cc114bb7f526d6e87582"
-  }
+  },
+  "zh_docs": [
+    "zh/m/meister-eckhart.md"
+  ],
+  "scope_files": [
+    "en/m/meister-eckhart.md"
+  ]
 }

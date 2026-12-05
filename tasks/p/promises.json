@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 17, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "b9635c2c0635ed93084db863a8a4688f904b4cf878f889d5b58e5706c42b8336"
-  }
+  },
+  "zh_docs": [
+    "zh/p/promises.md"
+  ],
+  "scope_files": [
+    "en/p/promises.md"
+  ]
 }

@@ -10,5 +10,13 @@
     "pubinfo_date": "Aug 12, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "4ac4dc45f55ed75a232f22b4cb25b9e1a053b1e044da37342f42aa5c43bd2063"
-  }
+  },
+  "zh_docs": [
+    "zh/b/berkeley.md"
+  ],
+  "scope_files": [
+    "en/b/berkeley.md",
+    "en/b/berkeley.activism.md",
+    "en/b/berkeley.meaning.md"
+  ]
 }

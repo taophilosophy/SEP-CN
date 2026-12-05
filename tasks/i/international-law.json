@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 18, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "a1a67a2e2d2cd15626dc6557d1393b84cf9b1ebf3d9f9af7379e190e2f137dde"
-  }
+  },
+  "zh_docs": [
+    "zh/i/international-law.md"
+  ],
+  "scope_files": [
+    "en/i/international-law.md"
+  ]
 }

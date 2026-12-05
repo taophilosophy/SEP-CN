@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 29, 2019",
     "archive_edition": "Spring 2019",
     "sha256": "b714b4c8c44203ccb3cec6ae42e1f68aa15673fbc1abc2ce2d5d4c285290ab70"
-  }
+  },
+  "zh_docs": [
+    "zh/s/stumpf.md"
+  ],
+  "scope_files": [
+    "en/s/stumpf.md"
+  ]
 }

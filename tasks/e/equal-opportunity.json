@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 3, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "1f3138ffd4029d29405a7f0892243e7c3d82e2bd8fb03ceeb4b54adfb0bac62e"
-  }
+  },
+  "zh_docs": [
+    "zh/e/equal-opportunity.md"
+  ],
+  "scope_files": [
+    "en/e/equal-opportunity.md"
+  ]
 }

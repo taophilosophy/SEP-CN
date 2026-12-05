@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 17, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "454bd27469beee340a7110ffb5afe88f8f8f4944141b1f233f82789b5984425e"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moore-moral.md"
+  ],
+  "scope_files": [
+    "en/m/moore-moral.md"
+  ]
 }

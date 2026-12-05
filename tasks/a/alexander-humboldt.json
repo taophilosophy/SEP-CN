@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 16, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "f53f40f25bdcbd05098eea4cf2a48bdf33d53657a9dc95939addb08d46d9a195"
-  }
+  },
+  "zh_docs": [
+    "zh/a/alexander-humboldt.md"
+  ],
+  "scope_files": [
+    "en/a/alexander-humboldt.md"
+  ]
 }

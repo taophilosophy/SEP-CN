@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 8, 2021",
     "archive_edition": "Summer 2022",
     "sha256": "5ee569a970aaaeaabe9f00961bb2dc0d9792ba65f71bde83dd87f614bd84fe1e"
-  }
+  },
+  "zh_docs": [
+    "zh/p/publicity.md"
+  ],
+  "scope_files": [
+    "en/p/publicity.md"
+  ]
 }

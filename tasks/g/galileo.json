@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 17, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "4a251ec9e3e9637fdeb85ef67820cf6fab9e01ad145b231842b6eb0ea2d1576e"
-  }
+  },
+  "zh_docs": [
+    "zh/g/galileo.md"
+  ],
+  "scope_files": [
+    "en/g/galileo.md"
+  ]
 }

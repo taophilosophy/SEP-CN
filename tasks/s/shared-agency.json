@@ -27,5 +27,11 @@
     "pubinfo_date": "May 1, 2017",
     "archive_edition": null,
     "sha256": "a4343fd8604165e9d9d2a753550bc5858a5971cd84dede526c0afee74513f211"
-  }
+  },
+  "zh_docs": [
+    "zh/s/shared-agency.md"
+  ],
+  "scope_files": [
+    "en/s/shared-agency.md"
+  ]
 }

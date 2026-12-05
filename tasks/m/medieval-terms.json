@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 2, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "e93c4dc570a6616862228917a343bb938af99f1656eb48e6b5f63d8619369f52"
-  }
+  },
+  "zh_docs": [
+    "zh/m/medieval-terms.md"
+  ],
+  "scope_files": [
+    "en/m/medieval-terms.md"
+  ]
 }

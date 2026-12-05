@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 29, 2017",
     "archive_edition": "Fall 2023",
     "sha256": "e15576cb4040a9903cea72ed6855aeb62671d1e2a1c83bfd913455e6d8db6311"
-  }
+  },
+  "zh_docs": [
+    "zh/e/enlightenment.md"
+  ],
+  "scope_files": [
+    "en/e/enlightenment.md"
+  ]
 }

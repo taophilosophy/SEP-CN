@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 10, 2021",
     "archive_edition": "Spring 2021",
     "sha256": "9dee7a3d14ed8a004d3588d5d1a074ae597973ff7186a1c3d6532b938d291457"
-  }
+  },
+  "zh_docs": [
+    "zh/e/emotion-Christian-tradition.md"
+  ],
+  "scope_files": [
+    "en/e/emotion-Christian-tradition.md"
+  ]
 }

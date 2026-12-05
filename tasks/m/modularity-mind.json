@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 8, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "e6a8e98404de135892786d35dde06c49d1e004ea3cf27bdf9ec2c42a82ae5772"
-  }
+  },
+  "zh_docs": [
+    "zh/m/modularity-mind.md"
+  ],
+  "scope_files": [
+    "en/m/modularity-mind.md"
+  ]
 }

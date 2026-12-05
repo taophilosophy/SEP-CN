@@ -10,5 +10,18 @@
     "pubinfo_date": "Jun 13, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "f29802a3bdf4b9a4572ff6de1f7580c7698b908b80d8a5e291d0a1224249207e"
-  }
+  },
+  "zh_docs": [
+    "zh/r/reasoning-defeasible.md"
+  ],
+  "scope_files": [
+    "en/r/reasoning-defeasible.md",
+    "en/r/reasoning-defeasible.suppl1.md",
+    "en/r/reasoning-defeasible.suppl2.md",
+    "en/r/reasoning-defeasible.suppl3.md",
+    "en/r/reasoning-defeasible.suppl4.md",
+    "en/r/reasoning-defeasible.suppl5.md",
+    "en/r/reasoning-defeasible.suppl6.md",
+    "en/r/reasoning-defeasible.suppl7.md"
+  ]
 }

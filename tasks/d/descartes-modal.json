@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 7, 2023",
     "archive_edition": "Spring 2024",
     "sha256": "20297952f1e150b89e44f33ef3e770d0be113f41a3f23e64a449376d2b386153"
-  }
+  },
+  "zh_docs": [
+    "zh/d/descartes-modal.md"
+  ],
+  "scope_files": [
+    "en/d/descartes-modal.md"
+  ]
 }

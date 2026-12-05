@@ -10,5 +10,14 @@
     "pubinfo_date": "Apr 4, 2022",
     "archive_edition": "Spring 2025",
     "sha256": "240ab8df45c59130deec3c53abb5b9b8fa115ee83c9208eb530299c24907b30c"
-  }
+  },
+  "zh_docs": [
+    "zh/c/consciousness-intentionality.md"
+  ],
+  "scope_files": [
+    "en/c/consciousness-intentionality.md",
+    "en/c/consciousness-intentionality.arguments-intentionalism.md",
+    "en/c/consciousness-intentionality.consciousness-self.md",
+    "en/c/consciousness-intentionality.phenomenology-intentionalism.md"
+  ]
 }

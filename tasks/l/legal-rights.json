@@ -27,5 +27,12 @@
     "pubinfo_date": "Jan 27, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "f0259a6240c32a5c96f2a6e34b4a377c0951a20ef6a1bde851e05a85a63582fa"
-  }
+  },
+  "zh_docs": [
+    "zh/l/legal-rights.md"
+  ],
+  "scope_files": [
+    "en/l/legal-rights.md",
+    "en/l/legal-rights.extensional-adequacy.md"
+  ]
 }

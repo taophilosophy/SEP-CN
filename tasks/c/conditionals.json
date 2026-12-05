@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 3, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "1844803edf9ceaf021960a4b3e4d087d104a14f95b02f22033b2bac2e8aa6b6c"
-  }
+  },
+  "zh_docs": [
+    "zh/c/conditionals.md"
+  ],
+  "scope_files": [
+    "en/c/conditionals.md"
+  ]
 }

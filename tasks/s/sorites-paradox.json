@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 26, 2025",
     "archive_edition": "Fall 2026",
     "sha256": "f6984ca07c4f5a1f1a2e81d26413e3a4e8d3c4a18b6ba1aa04312162c4002e53"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sorites-paradox.md"
+  ],
+  "scope_files": [
+    "en/s/sorites-paradox.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 1, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "e878870c66b609d26b15e88a2a1d339482e6440c64334ef576f3007f0ff55841"
-  }
+  },
+  "zh_docs": [
+    "zh/s/symmetry-breaking.md"
+  ],
+  "scope_files": [
+    "en/s/symmetry-breaking.md"
+  ]
 }

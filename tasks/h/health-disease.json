@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 18, 2020",
     "archive_edition": "Spring 2026",
     "sha256": "94d2161c4e6f94be3d370a14c2010d45be3f5b63e7c51cdcc7754382f6dc8466"
-  }
+  },
+  "zh_docs": [
+    "zh/h/health-disease.md"
+  ],
+  "scope_files": [
+    "en/h/health-disease.md"
+  ]
 }

@@ -27,5 +27,12 @@
     "pubinfo_date": "Jun 13, 2020",
     "archive_edition": "Summer 2026",
     "sha256": "11d3da4b3081809364851cc2e0be6ea95918c9689339cd6235484395b27fa74e"
-  }
+  },
+  "zh_docs": [
+    "zh/l/language-india.md"
+  ],
+  "scope_files": [
+    "en/l/language-india.md",
+    "en/l/language-india.chronology.md"
+  ]
 }

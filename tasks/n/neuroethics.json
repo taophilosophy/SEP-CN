@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 2, 2025",
     "archive_edition": null,
     "sha256": "1665c2f358aad45a29efd603140391bfe5ce7d80fa551986afb97fef583402dd"
-  }
+  },
+  "zh_docs": [
+    "zh/n/neuroethics.md"
+  ],
+  "scope_files": [
+    "en/n/neuroethics.md"
+  ]
 }

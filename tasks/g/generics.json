@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 4, 2022",
     "archive_edition": "Fall 2026",
     "sha256": "89cf1759c0f6e8f7dac0284988267c5c0032e921344f7f7e1906847850136ffb"
-  }
+  },
+  "zh_docs": [
+    "zh/g/generics.md"
+  ],
+  "scope_files": [
+    "en/g/generics.md"
+  ]
 }

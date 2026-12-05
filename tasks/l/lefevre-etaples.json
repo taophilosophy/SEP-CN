@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 24, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "0fbc93b7fde25b50d35e6d3eb3df7fe15909a7090bb32f20af9557b7afc1b2fe"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lefevre-etaples.md"
+  ],
+  "scope_files": [
+    "en/l/lefevre-etaples.md"
+  ]
 }

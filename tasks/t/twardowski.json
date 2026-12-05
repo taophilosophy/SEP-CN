@@ -27,5 +27,11 @@
     "pubinfo_date": "May 17, 2016",
     "archive_edition": null,
     "sha256": "1af9fe7edceccf0dd5b2e57a080124fd59c5d08290af54ff964901e9b0205773"
-  }
+  },
+  "zh_docs": [
+    "zh/t/twardowski.md"
+  ],
+  "scope_files": [
+    "en/t/twardowski.md"
+  ]
 }

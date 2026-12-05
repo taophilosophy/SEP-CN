@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 4, 2026",
     "archive_edition": null,
     "sha256": "49f592009c638a00e0bd6790d3053415a374cdb934d1fa6a0a771044bc2a9cff"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mill-moral-political.md"
+  ],
+  "scope_files": [
+    "en/m/mill-moral-political.md"
+  ]
 }

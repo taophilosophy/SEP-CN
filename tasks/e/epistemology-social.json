@@ -10,5 +10,12 @@
     "pubinfo_date": "Mar 22, 2024",
     "archive_edition": "Fall 2026",
     "sha256": "1f4ca0bb893bfee711e08fb5d2aea3d703bf2265570e208bab4aa12f5f96695e"
-  }
+  },
+  "zh_docs": [
+    "zh/e/epistemology-social.md"
+  ],
+  "scope_files": [
+    "en/e/epistemology-social.md",
+    "en/e/epistemology-social.figdesc.md"
+  ]
 }

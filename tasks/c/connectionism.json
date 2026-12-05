@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 16, 2019",
     "archive_edition": "Spring 2025",
     "sha256": "c4f66465ccd395f4109e8ac6c790ef92f8d7b346cebca48ddd9bb97bd94422b4"
-  }
+  },
+  "zh_docs": [
+    "zh/c/connectionism.md"
+  ],
+  "scope_files": [
+    "en/c/connectionism.md"
+  ]
 }

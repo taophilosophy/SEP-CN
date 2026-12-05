@@ -16,5 +16,11 @@
     "from": "s0_source_checked",
     "to": "ex-04_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/h/haecceitism.md"
+  ],
+  "scope_files": [
+    "en/h/haecceitism.md"
+  ]
 }

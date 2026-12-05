@@ -10,5 +10,17 @@
     "pubinfo_date": "Feb 24, 2022",
     "archive_edition": "Spring 2025",
     "sha256": "3647868459c94405fd59a3d93e2d68081cda1c0e520a7ee5c9f0ed0c5a297bb3"
-  }
+  },
+  "zh_docs": [
+    "zh/c/church.md"
+  ],
+  "scope_files": [
+    "en/c/church.md",
+    "en/c/church.supplementA.md",
+    "en/c/church.supplementB.md",
+    "en/c/church.supplementC.md",
+    "en/c/church.supplementD.md",
+    "en/c/church.supplementE.md",
+    "en/c/church.supplementF.md"
+  ]
 }

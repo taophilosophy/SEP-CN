@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 19, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "d194a3ead8314c2094d7b45f06970148e2952f2ddc71ff3844e7aaae549e6c1e"
-  }
+  },
+  "zh_docs": [
+    "zh/r/ramus.md"
+  ],
+  "scope_files": [
+    "en/r/ramus.md"
+  ]
 }

@@ -27,5 +27,12 @@
     "pubinfo_date": "Aug 1, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "9998349b36f48bfa85666bff8fc8b91e91a3fc192fbba5191b484acce726cbc6"
-  }
+  },
+  "zh_docs": [
+    "zh/s/skepticism-moral.md"
+  ],
+  "scope_files": [
+    "en/s/skepticism-moral.md",
+    "en/s/skepticism-moral.supplement.md"
+  ]
 }

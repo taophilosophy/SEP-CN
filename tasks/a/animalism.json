@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 23, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "acf47b101f3395ef071098200a3027dcb81a1c1e39382188234eb684302d25d2"
-  }
+  },
+  "zh_docs": [
+    "zh/a/animalism.md"
+  ],
+  "scope_files": [
+    "en/a/animalism.md"
+  ]
 }

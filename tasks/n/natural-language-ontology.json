@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 17, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "437166cc7fb1ca9b1b9321b5fef56547f8cc4e63f255d57b7837335b4140a65b"
-  }
+  },
+  "zh_docs": [
+    "zh/n/natural-language-ontology.md"
+  ],
+  "scope_files": [
+    "en/n/natural-language-ontology.md"
+  ]
 }

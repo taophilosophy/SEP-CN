@@ -27,5 +27,14 @@
     "pubinfo_date": "Aug 14, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "c9f349d83e08a4828518b9c2da092f6c0fb9b657bd581f38cf7cb5f5b10001e1"
-  }
+  },
+  "zh_docs": [
+    "zh/t/trinity.md"
+  ],
+  "scope_files": [
+    "en/t/trinity.md",
+    "en/t/trinity.judaic-islamic-trinity.md",
+    "en/t/trinity.trinity-history.md",
+    "en/t/trinity.unitarianism.md"
+  ]
 }

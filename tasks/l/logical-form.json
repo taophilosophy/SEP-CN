@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 1, 2021",
     "archive_edition": "Fall 2021",
     "sha256": "dfc47b7a57e1fe1c65bd17ec665dfbc5dafd600932f1fe9e08a22d94f297a217"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logical-form.md"
+  ],
+  "scope_files": [
+    "en/l/logical-form.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "May 6, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "9a5b2932525d1ee9ba053a6f79e08ebeae8faba86ee4cdd48e5f5ea001994960"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aesthetics-18th-german.md"
+  ],
+  "scope_files": [
+    "en/a/aesthetics-18th-german.md"
+  ]
 }

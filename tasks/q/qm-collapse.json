@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 30, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "4403377309688fafc6aebae176c97d812d14cf05377c8b5b9c944b77be2b1cbb"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qm-collapse.md"
+  ],
+  "scope_files": [
+    "en/q/qm-collapse.md"
+  ]
 }

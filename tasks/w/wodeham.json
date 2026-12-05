@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 6, 2019",
     "archive_edition": "Spring 2025",
     "sha256": "5f4780932858cc53acfeaf56806d789c6845c96b65696fa1bd16c52853330fc3"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wodeham.md"
+  ],
+  "scope_files": [
+    "en/w/wodeham.md"
+  ]
 }

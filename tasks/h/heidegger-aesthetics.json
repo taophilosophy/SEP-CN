@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 3, 2024",
     "archive_edition": "Summer 2026",
     "sha256": "09dd5873942a8bd3b66e8ebc7e6cf2e680d7cccf88b3fb202e3e9ad5e3591468"
-  }
+  },
+  "zh_docs": [
+    "zh/h/heidegger-aesthetics.md"
+  ],
+  "scope_files": [
+    "en/h/heidegger-aesthetics.md"
+  ]
 }

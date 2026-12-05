@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 27, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "fd008c44cd2128050145f1af4ddcd59a3119c59f53746c3308be6cc683059cf7"
-  }
+  },
+  "zh_docs": [
+    "zh/p/paine.md"
+  ],
+  "scope_files": [
+    "en/p/paine.md"
+  ]
 }

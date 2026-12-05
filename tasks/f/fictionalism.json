@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 6, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "ae9991fd0526ec2d6b07643017a0563534fd0860e62c74ed65dffe85350c87f5"
-  }
+  },
+  "zh_docs": [
+    "zh/f/fictionalism.md"
+  ],
+  "scope_files": [
+    "en/f/fictionalism.md"
+  ]
 }

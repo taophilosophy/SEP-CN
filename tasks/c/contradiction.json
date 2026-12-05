@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 3, 2024",
     "archive_edition": "Spring 2025",
     "sha256": "28eff7f5802cbb27193d3c349ca37302a71fcd759d1d85017aaff3bf6eec38dc"
-  }
+  },
+  "zh_docs": [
+    "zh/c/contradiction.md"
+  ],
+  "scope_files": [
+    "en/c/contradiction.md"
+  ]
 }

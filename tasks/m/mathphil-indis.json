@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 6, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "817eb49523f77a97a7204d6f2b9c03c6a3628e5cf893b2dd4221feed3734f5b8"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mathphil-indis.md"
+  ],
+  "scope_files": [
+    "en/m/mathphil-indis.md"
+  ]
 }

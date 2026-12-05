@@ -27,5 +27,12 @@
     "pubinfo_date": "Feb 5, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "3c182dc0a7d2810e12cb7478e63d40123c1457c8acdc5a364ec32ccf2cf7ba09"
-  }
+  },
+  "zh_docs": [
+    "zh/p/psychiatry.md"
+  ],
+  "scope_files": [
+    "en/p/psychiatry.md",
+    "en/p/psychiatry.psychopathology.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 21, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "fa9d8f0303c1505d8730d792ce2e10479523548ae88c1c5050311619ca85c2d8"
-  }
+  },
+  "zh_docs": [
+    "zh/p/philip-chancellor.md"
+  ],
+  "scope_files": [
+    "en/p/philip-chancellor.md"
+  ]
 }

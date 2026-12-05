@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 9, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "650d88ef3486f06012638a6eef7d33e6113cd2f95d78f01c3165686093c1c27c"
-  }
+  },
+  "zh_docs": [
+    "zh/p/providence-divine.md"
+  ],
+  "scope_files": [
+    "en/p/providence-divine.md"
+  ]
 }

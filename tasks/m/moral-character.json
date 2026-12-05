@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 15, 2019",
     "archive_edition": "Summer 2019",
     "sha256": "0d85491622effeb0fcc9c8f2e4e5c9defca610ff150fd96ec22dcf4c9913d067"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-character.md"
+  ],
+  "scope_files": [
+    "en/m/moral-character.md"
+  ]
 }

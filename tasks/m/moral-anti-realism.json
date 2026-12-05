@@ -27,5 +27,11 @@
     "pubinfo_date": "May 24, 2021",
     "archive_edition": "Summer 2026",
     "sha256": "230e1d0eedb0993ae17fb0f464619a3be703244f42ec28c506c57f988daad47a"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-anti-realism.md"
+  ],
+  "scope_files": [
+    "en/m/moral-anti-realism.md"
+  ]
 }

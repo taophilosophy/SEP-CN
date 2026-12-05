@@ -10,5 +10,13 @@
     "pubinfo_date": "Sep 24, 2015",
     "archive_edition": "Winter 2017",
     "sha256": "d916b1157b0dc53f209b49ac2fdd6955d7677fde2f950f8540e2bd32b0f291b6"
-  }
+  },
+  "zh_docs": [
+    "zh/f/francis-marchia.md"
+  ],
+  "scope_files": [
+    "en/f/francis-marchia.md",
+    "en/f/francis-marchia.primum.md",
+    "en/f/francis-marchia.secundum.md"
+  ]
 }

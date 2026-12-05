@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 5, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "554256798c13c9c5bbfb868b6f6e7530d75f9a1910ee5c768a5c5862beb4246a"
-  }
+  },
+  "zh_docs": [
+    "zh/t/teleological-arguments.md"
+  ],
+  "scope_files": [
+    "en/t/teleological-arguments.md"
+  ]
 }

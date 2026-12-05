@@ -27,5 +27,11 @@
     "pubinfo_date": "May 16, 2022",
     "archive_edition": "Summer 2026",
     "sha256": "d02edf0ec0d66f452c0aeb7d285fac159078396e6fd4ef9f59c9dab04c882a87"
-  }
+  },
+  "zh_docs": [
+    "zh/t/twotruths-india.md"
+  ],
+  "scope_files": [
+    "en/t/twotruths-india.md"
+  ]
 }

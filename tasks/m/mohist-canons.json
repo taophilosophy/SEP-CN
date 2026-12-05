@@ -27,5 +27,14 @@
     "pubinfo_date": "Sep 2, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "122fe2e1e6d9bf481e4ae8e8bfc543ff29ebf72855859e2e88dc310bdb4e9d45"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mohist-canons.md"
+  ],
+  "scope_files": [
+    "en/m/mohist-canons.md",
+    "en/m/mohist-canons.B73.md",
+    "en/m/mohist-canons.pronunciation.md",
+    "en/m/mohist-canons.texts.md"
+  ]
 }

@@ -10,5 +10,12 @@
     "pubinfo_date": "Sep 6, 2023",
     "archive_edition": "Winter 2025",
     "sha256": "1d4717746c238305aecd37276a49e06f29210f68ebb86b9fbb8dc3361cde190b"
-  }
+  },
+  "zh_docs": [
+    "zh/c/comparative-cognition.md"
+  ],
+  "scope_files": [
+    "en/c/comparative-cognition.md",
+    "en/c/comparative-cognition.figdesc.md"
+  ]
 }

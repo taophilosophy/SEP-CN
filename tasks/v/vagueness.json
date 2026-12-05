@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 16, 2022",
     "archive_edition": "Winter 2023",
     "sha256": "2e5169ab912f074f887b93207af557624b7affb9e0c00962f71dc373d338de22"
-  }
+  },
+  "zh_docs": [
+    "zh/v/vagueness.md"
+  ],
+  "scope_files": [
+    "en/v/vagueness.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 10, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "8253ee180d57ede8654008c4d410dc8837cc1679a1396511a8e829d315e1e953"
-  }
+  },
+  "zh_docs": [
+    "zh/p/propositions-structured.md"
+  ],
+  "scope_files": [
+    "en/p/propositions-structured.md"
+  ]
 }

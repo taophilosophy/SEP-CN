@@ -27,5 +27,12 @@
     "pubinfo_date": "Feb 24, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "8f6e3b0103cf59bcfe73a1fe3fdaa9e212bd1fc517bbb49a54548c129bc4503c"
-  }
+  },
+  "zh_docs": [
+    "zh/n/natural-deduction.md"
+  ],
+  "scope_files": [
+    "en/n/natural-deduction.md",
+    "en/n/natural-deduction.figdesc.md"
+  ]
 }

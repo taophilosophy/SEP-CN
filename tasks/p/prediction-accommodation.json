@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 23, 2022",
     "archive_edition": "Winter 2025",
     "sha256": "eee16dc787fe2816b93210a2b372449908816a2c1dd1f578af84b313cfd1e9a5"
-  }
+  },
+  "zh_docs": [
+    "zh/p/prediction-accommodation.md"
+  ],
+  "scope_files": [
+    "en/p/prediction-accommodation.md"
+  ]
 }

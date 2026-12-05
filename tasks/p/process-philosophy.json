@@ -27,5 +27,11 @@
     "pubinfo_date": "May 26, 2022",
     "archive_edition": "Summer 2025",
     "sha256": "519e7605061076aba2fbea4fa010d19d288f0a96d228371787e4338518be83d9"
-  }
+  },
+  "zh_docs": [
+    "zh/p/process-philosophy.md"
+  ],
+  "scope_files": [
+    "en/p/process-philosophy.md"
+  ]
 }

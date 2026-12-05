@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 6, 2023",
     "archive_edition": "Fall 2025",
     "sha256": "af660cba260d11beb1d4eb46de7bf6da5b051fcd79d90ee5098c2348e33c839b"
-  }
+  },
+  "zh_docs": [
+    "zh/q/quine.md"
+  ],
+  "scope_files": [
+    "en/q/quine.md"
+  ]
 }

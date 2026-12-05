@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 9, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "55494a59fdff58ab68a07384f72770e8455653e3647b07bbeb97927de8151b18"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scheler.md"
+  ],
+  "scope_files": [
+    "en/s/scheler.md"
+  ]
 }

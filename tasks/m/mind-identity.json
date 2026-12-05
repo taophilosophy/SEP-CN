@@ -27,5 +27,11 @@
     "pubinfo_date": "May 18, 2007",
     "archive_edition": "Winter 2022",
     "sha256": "8d0e9b9e0810b27239ac9d1b475e678dedd334fca22d5214b706226bbde4cfa2"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mind-identity.md"
+  ],
+  "scope_files": [
+    "en/m/mind-identity.md"
+  ]
 }

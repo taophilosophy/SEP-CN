@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 12, 2016",
     "archive_edition": "Fall 2023",
     "sha256": "dc703c1ea2fc93f2dcd87f49c508cbe758b4edcf5e0471e77e680e3344cebf3b"
-  }
+  },
+  "zh_docs": [
+    "zh/n/natorp.md"
+  ],
+  "scope_files": [
+    "en/n/natorp.md"
+  ]
 }

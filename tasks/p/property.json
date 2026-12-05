@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 21, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "a96a97dd3bfecb1dc6644308f53d75cd1fcc3a8951fd6a7205c286696bf54f28"
-  }
+  },
+  "zh_docs": [
+    "zh/p/property.md"
+  ],
+  "scope_files": [
+    "en/p/property.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 3, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "b6b5504f229f1aaa15b4343d3000190d6a7e7770de9f232158424c213e9e3aa6"
-  }
+  },
+  "zh_docs": [
+    "zh/s/settheory-early.md"
+  ],
+  "scope_files": [
+    "en/s/settheory-early.md"
+  ]
 }

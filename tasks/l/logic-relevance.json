@@ -16,5 +16,16 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-relevance.md"
+  ],
+  "scope_files": [
+    "en/l/logic-relevance.md",
+    "en/l/logic-relevance.logic-b-dj-dk.md",
+    "en/l/logic-relevance.logice.md",
+    "en/l/logic-relevance.logicnr.md",
+    "en/l/logic-relevance.logicr.md",
+    "en/l/logic-relevance.logics.md"
+  ]
 }

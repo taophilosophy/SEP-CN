@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 27, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "dc3c95134161f6213ddcfece8ea1961e1b3644db572875671ede2b1fc67dd547"
-  }
+  },
+  "zh_docs": [
+    "zh/s/schlick.md"
+  ],
+  "scope_files": [
+    "en/s/schlick.md"
+  ]
 }

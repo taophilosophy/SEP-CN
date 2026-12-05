@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 1, 2021",
     "archive_edition": "Spring 2023",
     "sha256": "f0df3d6d8137e5fb214a34ece62fe6056f1e4c001711319f3dba7e5636851fa4"
-  }
+  },
+  "zh_docs": [
+    "zh/t/testimony-episprob.md"
+  ],
+  "scope_files": [
+    "en/t/testimony-episprob.md"
+  ]
 }

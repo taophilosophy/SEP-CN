@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 3, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "152815bb158240690db013899695cc133d8661e7d8b3627611331549f6312072"
-  }
+  },
+  "zh_docs": [
+    "zh/l/leibniz-exoteric.md"
+  ],
+  "scope_files": [
+    "en/l/leibniz-exoteric.md"
+  ]
 }

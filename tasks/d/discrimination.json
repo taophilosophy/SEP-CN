@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 14, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "2324136055abe25842c81afe502c05f6392a9723e7721235ff69535df25aa9dc"
-  }
+  },
+  "zh_docs": [
+    "zh/d/discrimination.md"
+  ],
+  "scope_files": [
+    "en/d/discrimination.md"
+  ]
 }

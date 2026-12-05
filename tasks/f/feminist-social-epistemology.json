@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 16, 2026",
     "archive_edition": null,
     "sha256": "acf0d1013e5ed89e77f46a68844d3ed4ca55050c7290b7c6c7b3aac32c2de98b"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminist-social-epistemology.md"
+  ],
+  "scope_files": [
+    "en/f/feminist-social-epistemology.md"
+  ]
 }

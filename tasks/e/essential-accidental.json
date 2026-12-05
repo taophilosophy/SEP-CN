@@ -10,5 +10,12 @@
     "pubinfo_date": "Aug 21, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "10e1ba3d79b81b42c43938764b0de3bc5d65ab1db9d3a0f88d9e28b71c8074f5"
-  }
+  },
+  "zh_docs": [
+    "zh/e/essential-accidental.md"
+  ],
+  "scope_files": [
+    "en/e/essential-accidental.md",
+    "en/e/essential-accidental.origin-essentialism.md"
+  ]
 }

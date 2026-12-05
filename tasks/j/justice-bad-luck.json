@@ -10,5 +10,13 @@
     "pubinfo_date": "Feb 2, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "de76cdc18c4a34a759f4878966d37df4421d4a6ba3d0e6c0980abea0c2ec372d"
-  }
+  },
+  "zh_docs": [
+    "zh/j/justice-bad-luck.md"
+  ],
+  "scope_files": [
+    "en/j/justice-bad-luck.md",
+    "en/j/justice-bad-luck.supplement1.md",
+    "en/j/justice-bad-luck.supplement2.md"
+  ]
 }

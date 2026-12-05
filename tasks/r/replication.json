@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 27, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "79aa8489e6645ea8f55b066a2e7b376c15ecfadabc27b08eafea84c6f2c3b0f2"
-  }
+  },
+  "zh_docs": [
+    "zh/r/replication.md"
+  ],
+  "scope_files": [
+    "en/r/replication.md"
+  ]
 }

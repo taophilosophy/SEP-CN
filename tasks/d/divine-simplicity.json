@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 20, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "1214cf229658d974f4671d27fe13b4004dea7a2c6b2b7093fc17abc1a57f9c0b"
-  }
+  },
+  "zh_docs": [
+    "zh/d/divine-simplicity.md"
+  ],
+  "scope_files": [
+    "en/d/divine-simplicity.md"
+  ]
 }

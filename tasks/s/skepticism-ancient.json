@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 21, 2022",
     "archive_edition": "Fall 2026",
     "sha256": "8c9166341ce71c7b72e50660a15f160c175fd2b07f769690a6cc3febea8f410e"
-  }
+  },
+  "zh_docs": [
+    "zh/s/skepticism-ancient.md"
+  ],
+  "scope_files": [
+    "en/s/skepticism-ancient.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 11, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "6bc09aaf8857db6d868b0c84892af8e2c55d1ef0cf656714066036a5ef38d41a"
-  }
+  },
+  "zh_docs": [
+    "zh/j/japanese-philosophy.md"
+  ],
+  "scope_files": [
+    "en/j/japanese-philosophy.md"
+  ]
 }

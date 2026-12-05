@@ -27,5 +27,12 @@
     "pubinfo_date": "Nov 3, 2014",
     "archive_edition": "Winter 2016",
     "sha256": "fa32e49e3cc9be5247e2cdefe845203c45c9db9cb9976d9b6bd23a232d40f95a"
-  }
+  },
+  "zh_docs": [
+    "zh/o/ontological-commitment.md"
+  ],
+  "scope_files": [
+    "en/o/ontological-commitment.md",
+    "en/o/ontological-commitment.supplement.md"
+  ]
 }

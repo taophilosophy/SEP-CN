@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 19, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "aa5e9fa8934e979a621fb48565fd49385a5a5ebcf7bcea896a6de2a02647683c"
-  }
+  },
+  "zh_docs": [
+    "zh/h/hegel.md"
+  ],
+  "scope_files": [
+    "en/h/hegel.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "May 22, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "1b92a8454a19c9342d17eab0957078c84d4605510227f8a74fc372031850a555"
-  }
+  },
+  "zh_docs": [
+    "zh/t/theoretical-terms-science.md"
+  ],
+  "scope_files": [
+    "en/t/theoretical-terms-science.md"
+  ]
 }

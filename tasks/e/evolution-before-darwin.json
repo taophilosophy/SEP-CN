@@ -10,5 +10,12 @@
     "pubinfo_date": "Nov 30, 2023",
     "archive_edition": "Fall 2025",
     "sha256": "07d2ce580dd4f79db53053942a0e190664e89e17d6b1e3e39aa770c9897df997"
-  }
+  },
+  "zh_docs": [
+    "zh/e/evolution-before-darwin.md"
+  ],
+  "scope_files": [
+    "en/e/evolution-before-darwin.md",
+    "en/e/evolution-before-darwin.figdesc.md"
+  ]
 }

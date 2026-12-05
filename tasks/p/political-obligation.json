@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 15, 2021",
     "archive_edition": "Summer 2021",
     "sha256": "ea8e311fcee1908443b039889cc761bd2c950d4f432d7516dd229ef88f89ab59"
-  }
+  },
+  "zh_docs": [
+    "zh/p/political-obligation.md"
+  ],
+  "scope_files": [
+    "en/p/political-obligation.md"
+  ]
 }

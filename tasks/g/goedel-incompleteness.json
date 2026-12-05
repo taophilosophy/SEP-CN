@@ -10,5 +10,13 @@
     "pubinfo_date": "Oct 8, 2025",
     "archive_edition": "Spring 2026",
     "sha256": "1700465a3cd0f84ce892a4379ef90bc68be4e6b60143031b50d0171f030989f1"
-  }
+  },
+  "zh_docs": [
+    "zh/g/goedel-incompleteness.md"
+  ],
+  "scope_files": [
+    "en/g/goedel-incompleteness.md",
+    "en/g/goedel-incompleteness.sup1.md",
+    "en/g/goedel-incompleteness.sup2.md"
+  ]
 }

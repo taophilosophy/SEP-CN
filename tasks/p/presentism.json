@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 12, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "88cec7d7b75c592e88156dc7d48b9841ca35181c05abd7be488afe5227427d3f"
-  }
+  },
+  "zh_docs": [
+    "zh/p/presentism.md"
+  ],
+  "scope_files": [
+    "en/p/presentism.md"
+  ]
 }

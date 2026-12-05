@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 22, 2022",
     "archive_edition": "Fall 2025",
     "sha256": "1e4c1696d15c4bd6b0dcaf3086c73d251bcba86f5542b050ec3ade0bdc7eb084"
-  }
+  },
+  "zh_docs": [
+    "zh/g/gadamer.md"
+  ],
+  "scope_files": [
+    "en/g/gadamer.md"
+  ]
 }

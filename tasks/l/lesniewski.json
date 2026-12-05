@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 1, 2020",
     "archive_edition": "Fall 2020",
     "sha256": "934f544198fac14e12e44644fc52e8870901defd09b9b028cd3f04f12270afc6"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lesniewski.md"
+  ],
+  "scope_files": [
+    "en/l/lesniewski.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 5, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "f5c54171409af7b5bf8e537706f9c70f9e1227cdb2bd93648fcc3a442fc4575c"
-  }
+  },
+  "zh_docs": [
+    "zh/i/ibn-arabi.md"
+  ],
+  "scope_files": [
+    "en/i/ibn-arabi.md"
+  ]
 }

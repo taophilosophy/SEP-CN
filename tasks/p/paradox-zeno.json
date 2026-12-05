@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 6, 2024",
     "archive_edition": "Winter 2025",
     "sha256": "694684e0b9ec62d421d86c9eb2d785576b7d6096d58a59bdb225b9bad22b5637"
-  }
+  },
+  "zh_docs": [
+    "zh/p/paradox-zeno.md"
+  ],
+  "scope_files": [
+    "en/p/paradox-zeno.md"
+  ]
 }

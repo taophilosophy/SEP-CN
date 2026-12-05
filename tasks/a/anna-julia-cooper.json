@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 7, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "8914a8e28813256d92cfa3e96be0faf16c4164b2fed49c0cb1d74eff25396e7a"
-  }
+  },
+  "zh_docs": [
+    "zh/a/anna-julia-cooper.md"
+  ],
+  "scope_files": [
+    "en/a/anna-julia-cooper.md"
+  ]
 }

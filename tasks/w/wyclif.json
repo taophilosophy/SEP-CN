@@ -27,5 +27,11 @@
     "pubinfo_date": "May 6, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "6511f0360f50154adec0cc8a5695706acf7cdcfd0fd404284ab0f1ba97cfb2d9"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wyclif.md"
+  ],
+  "scope_files": [
+    "en/w/wyclif.md"
+  ]
 }

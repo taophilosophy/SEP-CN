@@ -10,5 +10,11 @@
     "pubinfo_date": "May 12, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "cd9323a4f6375f219abb145664244d459dd091db4bb2b4594eb7f6a4952a2936"
-  }
+  },
+  "zh_docs": [
+    "zh/r/reid-ethics.md"
+  ],
+  "scope_files": [
+    "en/r/reid-ethics.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 7, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "0c8c174032ecd248040d87ecae8e502170f8077ef7b2cf28cdcf548b84b71616"
-  }
+  },
+  "zh_docs": [
+    "zh/a/agent-modeling-philscience.md"
+  ],
+  "scope_files": [
+    "en/a/agent-modeling-philscience.md"
+  ]
 }

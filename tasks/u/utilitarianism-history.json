@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 31, 2025",
     "archive_edition": "Summer 2026",
     "sha256": "585da871c751a923a01a8d8fb9da9da697d072f7f70e550e7873a9ea0696ff96"
-  }
+  },
+  "zh_docs": [
+    "zh/u/utilitarianism-history.md"
+  ],
+  "scope_files": [
+    "en/u/utilitarianism-history.md"
+  ]
 }

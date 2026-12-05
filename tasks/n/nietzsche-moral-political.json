@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 5, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "993170bdf890e2efb8a0d402dc235425895482de751799d143686d81aa0961a9"
-  }
+  },
+  "zh_docs": [
+    "zh/n/nietzsche-moral-political.md"
+  ],
+  "scope_files": [
+    "en/n/nietzsche-moral-political.md"
+  ]
 }

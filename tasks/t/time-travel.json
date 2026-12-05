@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 22, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "7077b31502bf83c45c797921c124c8846c6e6215226a6e208f20949a683f0f90"
-  }
+  },
+  "zh_docs": [
+    "zh/t/time-travel.md"
+  ],
+  "scope_files": [
+    "en/t/time-travel.md"
+  ]
 }

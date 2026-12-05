@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 2, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "cc4105b10e2e351d93a73414752fb623c082c003d85f0899101488958341fa44"
-  }
+  },
+  "zh_docs": [
+    "zh/k/kant-moral.md"
+  ],
+  "scope_files": [
+    "en/k/kant-moral.md"
+  ]
 }

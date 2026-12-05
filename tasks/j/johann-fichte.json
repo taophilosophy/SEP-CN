@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 18, 2022",
     "archive_edition": "Fall 2026",
     "sha256": "68632507e6b34fd3521d218696d13ffc63fa2f2ae00d2d0ec553e4d81d3d7fc4"
-  }
+  },
+  "zh_docs": [
+    "zh/j/johann-fichte.md"
+  ],
+  "scope_files": [
+    "en/j/johann-fichte.md"
+  ]
 }

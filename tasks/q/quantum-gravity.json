@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 26, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "15e78a67a4b7f4fe81c12fc27d658c60408c016418395359f955acb0ece00ab7"
-  }
+  },
+  "zh_docs": [
+    "zh/q/quantum-gravity.md"
+  ],
+  "scope_files": [
+    "en/q/quantum-gravity.md"
+  ]
 }

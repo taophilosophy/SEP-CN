@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 28, 2020",
     "archive_edition": "Winter 2022",
     "sha256": "46334d0cbda1c567c4299efea9cf5c919e35cd57b33f916d414192b955ed5d00"
-  }
+  },
+  "zh_docs": [
+    "zh/p/prior.md"
+  ],
+  "scope_files": [
+    "en/p/prior.md"
+  ]
 }

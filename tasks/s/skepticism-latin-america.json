@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 12, 2016",
     "archive_edition": "Spring 2016",
     "sha256": "ff9633902cf05df0f443661b8b40f3bfbef621d8c92586651466d2bd1da93fd5"
-  }
+  },
+  "zh_docs": [
+    "zh/s/skepticism-latin-america.md"
+  ],
+  "scope_files": [
+    "en/s/skepticism-latin-america.md"
+  ]
 }

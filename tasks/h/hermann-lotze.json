@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 12, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "c925d48191cd595affc3dfc4add67c6a22f29b2ea4e75da6a70a6c47400281a9"
-  }
+  },
+  "zh_docs": [
+    "zh/h/hermann-lotze.md"
+  ],
+  "scope_files": [
+    "en/h/hermann-lotze.md"
+  ]
 }

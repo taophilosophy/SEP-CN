@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 28, 2023",
     "archive_edition": "Summer 2026",
     "sha256": "a88ea672fc7cbac6324332bcdabf4572d5559447ce81a39b128eb2ab6f02decd"
-  }
+  },
+  "zh_docs": [
+    "zh/t/thought-experiment.md"
+  ],
+  "scope_files": [
+    "en/t/thought-experiment.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 1, 2024",
     "archive_edition": "Winter 2025",
     "sha256": "8487549bd5833c89ec8ccebdafecd6b73a6cef289402c35d4b3702c7f5c120b4"
-  }
+  },
+  "zh_docs": [
+    "zh/c/causation-counterfactual.md"
+  ],
+  "scope_files": [
+    "en/c/causation-counterfactual.md"
+  ]
 }

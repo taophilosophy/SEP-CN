@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 19, 2021",
     "archive_edition": "Fall 2024",
     "sha256": "3b1f7d0ba721994b6357ffcf1542a3ba98e3eaee8aff24700dbfce99d2c9c071"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spacetime-theories.md"
+  ],
+  "scope_files": [
+    "en/s/spacetime-theories.md"
+  ]
 }

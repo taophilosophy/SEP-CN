@@ -27,5 +27,11 @@
     "pubinfo_date": "May 5, 2023",
     "archive_edition": "Fall 2026",
     "sha256": "5202df6a937f16ad9bdf1fda08bc874e34457889363014233a5659a07482d020"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sex-sexuality.md"
+  ],
+  "scope_files": [
+    "en/s/sex-sexuality.md"
+  ]
 }

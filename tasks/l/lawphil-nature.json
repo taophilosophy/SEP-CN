@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 29, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "fe9e5e4cef0783a23f9ab48d3fc534c08c80f72e254eb1ffaca3f824bd7ce56a"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lawphil-nature.md"
+  ],
+  "scope_files": [
+    "en/l/lawphil-nature.md"
+  ]
 }

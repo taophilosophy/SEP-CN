@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 4, 2018",
     "archive_edition": "Winter 2025",
     "sha256": "9f9285bfc19e244ab16e1a7b2e868fd3ce2d514a8e4bf896567b301ca3f8ae0d"
-  }
+  },
+  "zh_docs": [
+    "zh/e/economics.md"
+  ],
+  "scope_files": [
+    "en/e/economics.md"
+  ]
 }

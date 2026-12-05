@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 4, 2014",
     "archive_edition": "Winter 2023",
     "sha256": "1b09080d0199f825a4bad929c8e9fa886a25af83e70c9cacfcd510c6eb297eb6"
-  }
+  },
+  "zh_docs": [
+    "zh/j/justice-transitional.md"
+  ],
+  "scope_files": [
+    "en/j/justice-transitional.md"
+  ]
 }

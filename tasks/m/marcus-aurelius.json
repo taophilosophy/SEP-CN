@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 31, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "a55934778ce0bd1ad7c14b17c517537141120579ccfc67dc1272bb6ef110d872"
-  }
+  },
+  "zh_docs": [
+    "zh/m/marcus-aurelius.md"
+  ],
+  "scope_files": [
+    "en/m/marcus-aurelius.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 10, 2024",
     "archive_edition": "Summer 2025",
     "sha256": "aa14997e67884ad3e570198f40662f52253ea506acbb4dc883ff185385803d6a"
-  }
+  },
+  "zh_docs": [
+    "zh/r/reasoning-automated.md"
+  ],
+  "scope_files": [
+    "en/r/reasoning-automated.md"
+  ]
 }

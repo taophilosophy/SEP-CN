@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 18, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "70355dd48ac41c5bbc26ee20406c4703962d7d31b18c61e4345f1fb4d1fe6305"
-  }
+  },
+  "zh_docs": [
+    "zh/g/godfrey.md"
+  ],
+  "scope_files": [
+    "en/g/godfrey.md"
+  ]
 }

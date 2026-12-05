@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 6, 2016",
     "archive_edition": null,
     "sha256": "56d06d49f3d4c6dae9b323bc4d093f15ee179fae3349a399cea98d19bff35cc0"
-  }
+  },
+  "zh_docs": [
+    "zh/m/medicine.md"
+  ],
+  "scope_files": [
+    "en/m/medicine.md"
+  ]
 }

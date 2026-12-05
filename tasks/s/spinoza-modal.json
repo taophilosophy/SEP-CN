@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 6, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "d9ab82384d7e45b4b15f79ee3becc7c731040e811cb57b794276e986a4f2f489"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spinoza-modal.md"
+  ],
+  "scope_files": [
+    "en/s/spinoza-modal.md"
+  ]
 }

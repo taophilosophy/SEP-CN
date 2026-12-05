@@ -27,5 +27,13 @@
     "pubinfo_date": "Mar 6, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "39120f559d2cb0b526b49025f840f02054c6752913bfdfe848a171bcb56304e5"
-  }
+  },
+  "zh_docs": [
+    "zh/t/time-travel-phys.md"
+  ],
+  "scope_files": [
+    "en/t/time-travel-phys.md",
+    "en/t/time-travel-phys.figdesc.md",
+    "en/t/time-travel-phys.toy-models.md"
+  ]
 }

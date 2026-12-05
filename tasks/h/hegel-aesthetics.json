@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 3, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "906c594a029d27e9aaedf28f667d48d5ec061aab1ef92313f8bd2b41a7b1a38a"
-  }
+  },
+  "zh_docs": [
+    "zh/h/hegel-aesthetics.md"
+  ],
+  "scope_files": [
+    "en/h/hegel-aesthetics.md"
+  ]
 }

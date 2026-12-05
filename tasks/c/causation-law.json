@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 4, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "f7e39f545ea6596a5c8c3c1bd7bd5d3a8576a80dbe1e595be83d0b3f96fdd583"
-  }
+  },
+  "zh_docs": [
+    "zh/c/causation-law.md"
+  ],
+  "scope_files": [
+    "en/c/causation-law.md"
+  ]
 }

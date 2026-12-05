@@ -27,5 +27,13 @@
     "pubinfo_date": "Jul 3, 2021",
     "archive_edition": "Summer 2026",
     "sha256": "97aba8a06ccedb85cfaddf7ca062b46d2110d38185bfcfba602941b5bc2fe8e5"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-conditionals.md"
+  ],
+  "scope_files": [
+    "en/l/logic-conditionals.md",
+    "en/l/logic-conditionals.figdesc.md",
+    "en/l/logic-conditionals.supplement.md"
+  ]
 }

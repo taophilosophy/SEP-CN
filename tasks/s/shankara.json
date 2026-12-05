@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 4, 2021",
     "archive_edition": "Winter 2021",
     "sha256": "0f2584115a64ae1f60fe1666a25eadbdfbb034e3a2779c4ac5e41ef9709264ef"
-  }
+  },
+  "zh_docs": [
+    "zh/s/shankara.md"
+  ],
+  "scope_files": [
+    "en/s/shankara.md"
+  ]
 }

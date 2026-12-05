@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 18, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "d3cef8e34cc5ae7ac4a10d6d65aea109774b65ec3ced9ae4eef709b28d9db6f2"
-  }
+  },
+  "zh_docs": [
+    "zh/s/simone-weil.md"
+  ],
+  "scope_files": [
+    "en/s/simone-weil.md"
+  ]
 }

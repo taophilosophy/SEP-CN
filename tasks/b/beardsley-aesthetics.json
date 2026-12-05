@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 28, 2022",
     "archive_edition": "Fall 2024",
     "sha256": "8b498e949dd6e17d62f15a683472be858e7c1aa04a98a123254127e148a32756"
-  }
+  },
+  "zh_docs": [
+    "zh/b/beardsley-aesthetics.md"
+  ],
+  "scope_files": [
+    "en/b/beardsley-aesthetics.md"
+  ]
 }

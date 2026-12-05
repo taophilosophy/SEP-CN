@@ -10,5 +10,11 @@
     "pubinfo_date": "May 31, 2024",
     "archive_edition": "Fall 2026",
     "sha256": "2c1bea288be4eb0434e9711291d69760116e7b59c5cdb93c988e60784ab2eb50"
-  }
+  },
+  "zh_docs": [
+    "zh/r/rights-human.md"
+  ],
+  "scope_files": [
+    "en/r/rights-human.md"
+  ]
 }

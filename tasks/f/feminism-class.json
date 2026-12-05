@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 13, 2022",
     "archive_edition": "Summer 2025",
     "sha256": "78c6cf2e4ea1a56c3bbaaeb41ac6cad19a6abe0aaa25013b20a2c38addccf965"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminism-class.md"
+  ],
+  "scope_files": [
+    "en/f/feminism-class.md"
+  ]
 }

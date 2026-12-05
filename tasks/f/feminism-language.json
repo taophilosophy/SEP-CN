@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 4, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "d0d9dd64f20da1f2e806123d309debcf825719999213b842c02db52a8bffcc99"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminism-language.md"
+  ],
+  "scope_files": [
+    "en/f/feminism-language.md"
+  ]
 }

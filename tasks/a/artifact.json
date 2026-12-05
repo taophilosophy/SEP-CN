@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 3, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "4dd3a03569a0e9db6c35bded33af9923381a6759ebf23fb1fb5f246fe2417a15"
-  }
+  },
+  "zh_docs": [
+    "zh/a/artifact.md"
+  ],
+  "scope_files": [
+    "en/a/artifact.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 11, 2022",
     "archive_edition": "Summer 2024",
     "sha256": "e9afb103206b818faadb824a495c88bd2f3a5a406a8eea624ea036803b5e4636"
-  }
+  },
+  "zh_docs": [
+    "zh/p/polqar.md"
+  ],
+  "scope_files": [
+    "en/p/polqar.md"
+  ]
 }

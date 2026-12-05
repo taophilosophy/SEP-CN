@@ -16,5 +16,11 @@
     "from": "s0_source_checked",
     "to": "ex-04_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/t/type-theory.md"
+  ],
+  "scope_files": [
+    "en/t/type-theory.md"
+  ]
 }

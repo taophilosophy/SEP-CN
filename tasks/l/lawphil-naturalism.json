@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 23, 2021",
     "archive_edition": "Fall 2021",
     "sha256": "1910d097730178437238b0d537672d16723c3b70c9ee8a01514c087bec784c7f"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lawphil-naturalism.md"
+  ],
+  "scope_files": [
+    "en/l/lawphil-naturalism.md"
+  ]
 }

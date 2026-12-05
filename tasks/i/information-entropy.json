@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 15, 2009",
     "archive_edition": "Fall 2009",
     "sha256": "3467e4fef09de8642272f85c75775876f54d66c61a2c66dc1e3bbd908108eab2"
-  }
+  },
+  "zh_docs": [
+    "zh/i/information-entropy.md"
+  ],
+  "scope_files": [
+    "en/i/information-entropy.md"
+  ]
 }

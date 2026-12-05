@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 13, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "f2b72171298a10cf045d20136a0ab766b85006beb456968e096faee07727c996"
-  }
+  },
+  "zh_docs": [
+    "zh/n/natural-properties.md"
+  ],
+  "scope_files": [
+    "en/n/natural-properties.md"
+  ]
 }

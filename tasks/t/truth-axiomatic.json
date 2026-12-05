@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 6, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "aa95403b42a95d8e659bb44cf8010b6ef9d21fcdfbf466362d0c306569e1fcd2"
-  }
+  },
+  "zh_docs": [
+    "zh/t/truth-axiomatic.md"
+  ],
+  "scope_files": [
+    "en/t/truth-axiomatic.md"
+  ]
 }

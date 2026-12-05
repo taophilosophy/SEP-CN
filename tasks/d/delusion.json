@@ -10,5 +10,11 @@
     "pubinfo_date": "May 4, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "46fc3f0fb3af0b37fcee0638beff9103d2d8d4133033e350de5a585f861826ce"
-  }
+  },
+  "zh_docs": [
+    "zh/d/delusion.md"
+  ],
+  "scope_files": [
+    "en/d/delusion.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 8, 2021",
     "archive_edition": "Spring 2021",
     "sha256": "9993ffcaa257356bb4d7a9ac2190ddf5997aa18a821128af3f9b524e06b2ca92"
-  }
+  },
+  "zh_docs": [
+    "zh/l/law-interpretivist.md"
+  ],
+  "scope_files": [
+    "en/l/law-interpretivist.md"
+  ]
 }

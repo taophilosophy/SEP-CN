@@ -10,5 +10,26 @@
     "pubinfo_date": "Aug 5, 2022",
     "archive_edition": "Winter 2023",
     "sha256": "21b3b1606e781ae26016c6d904a1c9d6dcd9044c4d4ff906a157b7df7d9d6051"
-  }
+  },
+  "zh_docs": [
+    "zh/c/common-knowledge.md"
+  ],
+  "scope_files": [
+    "en/c/common-knowledge.md",
+    "en/c/common-knowledge.example2-1.md",
+    "en/c/common-knowledge.proof2-04.md",
+    "en/c/common-knowledge.proof2-05.md",
+    "en/c/common-knowledge.proof2-08.md",
+    "en/c/common-knowledge.proof2-11.md",
+    "en/c/common-knowledge.proof2-15.md",
+    "en/c/common-knowledge.proof2-16.md",
+    "en/c/common-knowledge.proof2-17.md",
+    "en/c/common-knowledge.proof2-18.md",
+    "en/c/common-knowledge.proof3-01.md",
+    "en/c/common-knowledge.proof3-04.md",
+    "en/c/common-knowledge.proof3-07.md",
+    "en/c/common-knowledge.proof3-11.md",
+    "en/c/common-knowledge.proof3-12.md",
+    "en/c/common-knowledge.rubinsteinsproof.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 20, 2020",
     "archive_edition": "Summer 2023",
     "sha256": "36d0d143dfedd3f0051657e6d917ef526ab092eb1ca512678b5cc748945a9160"
-  }
+  },
+  "zh_docs": [
+    "zh/a/authenticity.md"
+  ],
+  "scope_files": [
+    "en/a/authenticity.md"
+  ]
 }

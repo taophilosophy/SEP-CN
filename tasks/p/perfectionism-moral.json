@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 15, 2017",
     "archive_edition": "Fall 2021",
     "sha256": "1d3f04fe382cfe923e0c10d36035588cf48c8882b2edf104a63ed1d9e98ce4d4"
-  }
+  },
+  "zh_docs": [
+    "zh/p/perfectionism-moral.md"
+  ],
+  "scope_files": [
+    "en/p/perfectionism-moral.md"
+  ]
 }

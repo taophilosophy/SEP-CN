@@ -10,5 +10,11 @@
     "pubinfo_date": "May 26, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "550dad257308e02dab022cc2bf73fc67308164908021bed3dabd055910947e81"
-  }
+  },
+  "zh_docs": [
+    "zh/q/questions.md"
+  ],
+  "scope_files": [
+    "en/q/questions.md"
+  ]
 }

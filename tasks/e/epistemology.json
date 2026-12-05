@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 26, 2024",
     "archive_edition": "Fall 2025",
     "sha256": "76dc24f8e44b9950f07f983d12ab5e88576f6a07d6f89ec4ba7d551a09908a3d"
-  }
+  },
+  "zh_docs": [
+    "zh/e/epistemology.md"
+  ],
+  "scope_files": [
+    "en/e/epistemology.md"
+  ]
 }

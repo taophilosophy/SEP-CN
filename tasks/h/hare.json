@@ -16,5 +16,12 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/h/hare.md"
+  ],
+  "scope_files": [
+    "en/h/hare.md",
+    "en/h/hare.supplement.md"
+  ]
 }

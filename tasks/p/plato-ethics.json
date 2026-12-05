@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 1, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "33671a412b54747295e3ec0b5f7b0ec2e57d538a6f1902f3483550dcc4dda374"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato-ethics.md"
+  ],
+  "scope_files": [
+    "en/p/plato-ethics.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 4, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "bb8baa990a120e245b8613d940611aa020fe6d7c60c9f85ffe9ddc8531652f8a"
-  }
+  },
+  "zh_docs": [
+    "zh/c/consequentialism.md"
+  ],
+  "scope_files": [
+    "en/c/consequentialism.md"
+  ]
 }

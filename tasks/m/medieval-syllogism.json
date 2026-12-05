@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 26, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "e81304dfc17cd48e3f283487040a44e94d5c7f395a206193f96ad1d0d2509e63"
-  }
+  },
+  "zh_docs": [
+    "zh/m/medieval-syllogism.md"
+  ],
+  "scope_files": [
+    "en/m/medieval-syllogism.md"
+  ]
 }

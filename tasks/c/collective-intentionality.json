@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 9, 2020",
     "archive_edition": "Fall 2021",
     "sha256": "d1b8dc9756348e7266c3437efe7124f91015aa15eb8059f1e527feef002d7d2b"
-  }
+  },
+  "zh_docs": [
+    "zh/c/collective-intentionality.md"
+  ],
+  "scope_files": [
+    "en/c/collective-intentionality.md"
+  ]
 }

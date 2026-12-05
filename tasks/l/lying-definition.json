@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 25, 2015",
     "archive_edition": "Winter 2016",
     "sha256": "07b9e6f1207be60e363336b7f10980117a27b0b009404f43c5836ad7aeb6f87b"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lying-definition.md"
+  ],
+  "scope_files": [
+    "en/l/lying-definition.md"
+  ]
 }

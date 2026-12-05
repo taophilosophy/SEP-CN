@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 5, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "2a7b461a47477f95dfbb639aef07d742d93199432002a366b81e301e0cb43b30"
-  }
+  },
+  "zh_docs": [
+    "zh/p/paradox-skolem.md"
+  ],
+  "scope_files": [
+    "en/p/paradox-skolem.md"
+  ]
 }

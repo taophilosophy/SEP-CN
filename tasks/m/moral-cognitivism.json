@@ -27,5 +27,12 @@
     "pubinfo_date": "Dec 18, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "25b8b91892f7fb48bf9b07884837dc89fd119d51092f81c9183bacab8fba9ae5"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-cognitivism.md"
+  ],
+  "scope_files": [
+    "en/m/moral-cognitivism.md",
+    "en/m/moral-cognitivism.embedding-problem-responses.md"
+  ]
 }

@@ -16,5 +16,12 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lvov-warsaw.md"
+  ],
+  "scope_files": [
+    "en/l/lvov-warsaw.md",
+    "en/l/lvov-warsaw.seminar.md"
+  ]
 }

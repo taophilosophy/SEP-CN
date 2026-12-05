@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 14, 2014",
     "archive_edition": "Fall 2022",
     "sha256": "722a3b9acfcd25a6d5daf60b91738b6840e7a51801274bc6804bc79e9a658c28"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato-metaphysics.md"
+  ],
+  "scope_files": [
+    "en/p/plato-metaphysics.md"
+  ]
 }

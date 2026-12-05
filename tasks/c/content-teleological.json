@@ -10,5 +10,11 @@
     "pubinfo_date": "May 26, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "4cf3e91f80a913917366ea10d94523978071dc3226fc307250761d385e265740"
-  }
+  },
+  "zh_docs": [
+    "zh/c/content-teleological.md"
+  ],
+  "scope_files": [
+    "en/c/content-teleological.md"
+  ]
 }

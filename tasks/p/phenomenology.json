@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 16, 2013",
     "archive_edition": "Summer 2018",
     "sha256": "e23de72404e3a0f9a3f914a6cf1cc9415efd3feddaa4a32af7dbbb56862e8921"
-  }
+  },
+  "zh_docs": [
+    "zh/p/phenomenology.md"
+  ],
+  "scope_files": [
+    "en/p/phenomenology.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 28, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "e54b84bbe78acd648503d012fcfe84dc5a2918df2444dfef84db94f7d465face"
-  }
+  },
+  "zh_docs": [
+    "zh/a/al-baghdadi.md"
+  ],
+  "scope_files": [
+    "en/a/al-baghdadi.md"
+  ]
 }

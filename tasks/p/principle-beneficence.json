@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 11, 2019",
     "archive_edition": null,
     "sha256": "5241836993796a584132eb124620ee8e5647d766847beef4d7cb6e266498368a"
-  }
+  },
+  "zh_docs": [
+    "zh/p/principle-beneficence.md"
+  ],
+  "scope_files": [
+    "en/p/principle-beneficence.md"
+  ]
 }

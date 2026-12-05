@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 3, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "c5538f2bb9ac4ba6794c310089405d166ae1ff851b41b862862c97e47df89b8a"
-  }
+  },
+  "zh_docs": [
+    "zh/a/arabic-islamic-influence.md"
+  ],
+  "scope_files": [
+    "en/a/arabic-islamic-influence.md"
+  ]
 }

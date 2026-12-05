@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 18, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "2290dbb1937d41da9ef1f6c3ce5df995161dcc8bc68d4dfd2bd07854435a5b1f"
-  }
+  },
+  "zh_docs": [
+    "zh/c/conservation-biology.md"
+  ],
+  "scope_files": [
+    "en/c/conservation-biology.md"
+  ]
 }

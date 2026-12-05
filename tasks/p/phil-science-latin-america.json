@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 8, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "89eac18fc59ee184f16e9e8cd8f96543fc5584b3ab808a0a93bd82208a667db0"
-  }
+  },
+  "zh_docs": [
+    "zh/p/phil-science-latin-america.md"
+  ],
+  "scope_files": [
+    "en/p/phil-science-latin-america.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 11, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "f42e73c2adad247598595d1549834d622a935c85004f3e4c11483d49fdefddb7"
-  }
+  },
+  "zh_docs": [
+    "zh/n/naturalism-india.md"
+  ],
+  "scope_files": [
+    "en/n/naturalism-india.md"
+  ]
 }

@@ -27,5 +27,13 @@
     "pubinfo_date": "Nov 11, 2021",
     "archive_edition": "Spring 2022",
     "sha256": "841bbe1de5d0c83d7912e81f809d2b049a65a67e3f25e820acd4f5304e77f2d9"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-sentimentalism.md"
+  ],
+  "scope_files": [
+    "en/m/moral-sentimentalism.md",
+    "en/m/moral-sentimentalism.supplement1.md",
+    "en/m/moral-sentimentalism.supplement2.md"
+  ]
 }

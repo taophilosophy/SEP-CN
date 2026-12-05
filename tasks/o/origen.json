@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 21, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "4e6af0f0fe0fc302ca32ab5ad0d51ec91e48986e428581996c29cb07b5db83c8"
-  }
+  },
+  "zh_docs": [
+    "zh/o/origen.md"
+  ],
+  "scope_files": [
+    "en/o/origen.md"
+  ]
 }

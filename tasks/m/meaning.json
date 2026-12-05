@@ -27,5 +27,12 @@
     "pubinfo_date": "Jul 31, 2024",
     "archive_edition": "Winter 2025",
     "sha256": "99c52c1d81d888aa5f7faf4e0055f80f50d78e847de14d01b69f88e55c035713"
-  }
+  },
+  "zh_docs": [
+    "zh/m/meaning.md"
+  ],
+  "scope_files": [
+    "en/m/meaning.md",
+    "en/m/meaning.figdesc.md"
+  ]
 }

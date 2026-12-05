@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 13, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "0f5e3d65f9b819463bf14bd69775c451e38e7c65427a44b10d425f95ef94f640"
-  }
+  },
+  "zh_docs": [
+    "zh/a/alexander-aphrodisias.md"
+  ],
+  "scope_files": [
+    "en/a/alexander-aphrodisias.md"
+  ]
 }

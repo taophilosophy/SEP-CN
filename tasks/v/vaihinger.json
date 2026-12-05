@@ -16,5 +16,11 @@
     "from": "drafted",
     "to": "tr-02_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/v/vaihinger.md"
+  ],
+  "scope_files": [
+    "en/v/vaihinger.md"
+  ]
 }

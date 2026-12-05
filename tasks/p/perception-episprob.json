@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 14, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "b2e0079ad66b344810bfd621c7b9718e3bd43e184003cfe1f54ffa88acb4f835"
-  }
+  },
+  "zh_docs": [
+    "zh/p/perception-episprob.md"
+  ],
+  "scope_files": [
+    "en/p/perception-episprob.md"
+  ]
 }

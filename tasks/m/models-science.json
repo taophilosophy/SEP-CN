@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 2, 2025",
     "archive_edition": "Fall 2026",
     "sha256": "864347bca2e7e83bc13c07c28b6ff1abb0916fa82cbf25739fe5f3615c13617a"
-  }
+  },
+  "zh_docs": [
+    "zh/m/models-science.md"
+  ],
+  "scope_files": [
+    "en/m/models-science.md"
+  ]
 }

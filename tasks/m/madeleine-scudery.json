@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 12, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "be24579a5c5e4684aa458b0a0b4ea7442a8f3a29ee00513d26cac9df9d07d293"
-  }
+  },
+  "zh_docs": [
+    "zh/m/madeleine-scudery.md"
+  ],
+  "scope_files": [
+    "en/m/madeleine-scudery.md"
+  ]
 }

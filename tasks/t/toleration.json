@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 16, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "8688d4c09ce2f03acd93a4c150f618482f24eb865ba0c2d431248aa0a4b30aa5"
-  }
+  },
+  "zh_docs": [
+    "zh/t/toleration.md"
+  ],
+  "scope_files": [
+    "en/t/toleration.md"
+  ]
 }

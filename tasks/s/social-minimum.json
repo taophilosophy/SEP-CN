@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 7, 2021",
     "archive_edition": "Winter 2021",
     "sha256": "d4ab5208e990d19cf3de78f8a9400d407c3a5b4d7b20baefb022f5cbb0a21f22"
-  }
+  },
+  "zh_docs": [
+    "zh/s/social-minimum.md"
+  ],
+  "scope_files": [
+    "en/s/social-minimum.md"
+  ]
 }

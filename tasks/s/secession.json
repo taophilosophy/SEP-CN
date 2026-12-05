@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 10, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "32c5e1f202e7a15ca2de7eb1b0c69726f336d9d73f490405a9cbb943b6ea87eb"
-  }
+  },
+  "zh_docs": [
+    "zh/s/secession.md"
+  ],
+  "scope_files": [
+    "en/s/secession.md"
+  ]
 }

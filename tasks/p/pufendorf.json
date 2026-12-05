@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 21, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "9aa5c79328adfd35fea68afaa66a7176b16e271be4614ffd52a13cfaa7d3e554"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pufendorf.md"
+  ],
+  "scope_files": [
+    "en/p/pufendorf.md"
+  ]
 }

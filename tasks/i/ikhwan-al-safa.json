@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 29, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "24ee5d07ea8060f2bd6e36ff660cff319f25ddd675ed0ba9a53c7b45286fd9c6"
-  }
+  },
+  "zh_docs": [
+    "zh/i/ikhwan-al-safa.md"
+  ],
+  "scope_files": [
+    "en/i/ikhwan-al-safa.md"
+  ]
 }

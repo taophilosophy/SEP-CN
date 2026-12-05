@@ -10,5 +10,11 @@
     "pubinfo_date": "May 18, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "5963a912972d1fd8c24a62de81a4cdb72aa31d3fbe054806c7df4b98471be6a0"
-  }
+  },
+  "zh_docs": [
+    "zh/k/kant-leibniz.md"
+  ],
+  "scope_files": [
+    "en/k/kant-leibniz.md"
+  ]
 }

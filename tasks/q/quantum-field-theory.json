@@ -10,5 +10,12 @@
     "pubinfo_date": "Sep 9, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "b26758cc3528972bde48a4fced66e386cb2eb766e887f32601f1789ea16319a5"
-  }
+  },
+  "zh_docs": [
+    "zh/q/quantum-field-theory.md"
+  ],
+  "scope_files": [
+    "en/q/quantum-field-theory.md",
+    "en/q/quantum-field-theory.qft-history.md"
+  ]
 }

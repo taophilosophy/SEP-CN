@@ -16,5 +16,12 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/p/peter-damian.md"
+  ],
+  "scope_files": [
+    "en/p/peter-damian.md",
+    "en/p/peter-damian.supplement.md"
+  ]
 }

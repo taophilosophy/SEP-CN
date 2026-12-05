@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 12, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "8f8dfdbcb3e1d00f46e4e951246de5af536ba3d535c049e1db464ab2daee5cb5"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-animal.md"
+  ],
+  "scope_files": [
+    "en/m/moral-animal.md"
+  ]
 }

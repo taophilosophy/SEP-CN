@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 27, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "1bf2d94346aea601741e1bc57857ddbd7ff79bf0f433a7ccc8511479e5ce64f9"
-  }
+  },
+  "zh_docs": [
+    "zh/m/memory-episprob.md"
+  ],
+  "scope_files": [
+    "en/m/memory-episprob.md"
+  ]
 }

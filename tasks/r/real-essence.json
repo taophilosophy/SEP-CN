@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 1, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "ec45f1a92d137c713305674af1c6afc56bfae25fb7e5bc8fa4225484848604f7"
-  }
+  },
+  "zh_docs": [
+    "zh/r/real-essence.md"
+  ],
+  "scope_files": [
+    "en/r/real-essence.md"
+  ]
 }

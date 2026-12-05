@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 2, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "809df0427e8282c753ed43142b9dd97286c112c3acd5c1a9c6bdad451a0aa9de"
-  }
+  },
+  "zh_docs": [
+    "zh/c/culture-cogsci.md"
+  ],
+  "scope_files": [
+    "en/c/culture-cogsci.md"
+  ]
 }

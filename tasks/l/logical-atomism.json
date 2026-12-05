@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 23, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "fe27f99bfbde63282d3aba47d255aebb373f76d3a0dbc6087c81f488e473a63c"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logical-atomism.md"
+  ],
+  "scope_files": [
+    "en/l/logical-atomism.md"
+  ]
 }

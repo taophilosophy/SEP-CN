@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 20, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "a954012b4790dab9c70f92d64bb453716d200de923a78ee4ce56aa2c88f31b8a"
-  }
+  },
+  "zh_docs": [
+    "zh/r/revolution.md"
+  ],
+  "scope_files": [
+    "en/r/revolution.md"
+  ]
 }

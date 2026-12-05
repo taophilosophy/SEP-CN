@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 19, 2022",
     "archive_edition": "Fall 2023",
     "sha256": "4cf822d007f91f6cac7f56149346f7a7fd2e672ac38d347f58ffaef9f5c2e7b3"
-  }
+  },
+  "zh_docs": [
+    "zh/m/murdoch.md"
+  ],
+  "scope_files": [
+    "en/m/murdoch.md"
+  ]
 }

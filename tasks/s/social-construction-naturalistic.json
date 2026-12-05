@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 5, 2024",
     "archive_edition": "Fall 2026",
     "sha256": "ea9e4f9aa982affc4c5d7f64481e1ddd5bc55c78318b3b1b653289d247901baf"
-  }
+  },
+  "zh_docs": [
+    "zh/s/social-construction-naturalistic.md"
+  ],
+  "scope_files": [
+    "en/s/social-construction-naturalistic.md"
+  ]
 }

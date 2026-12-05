@@ -10,5 +10,12 @@
     "pubinfo_date": "Aug 18, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "8b61f174386eca2a77e0340f48cd37c205ea7786090de2f42e966e8a02323224"
-  }
+  },
+  "zh_docs": [
+    "zh/i/identity-transworld.md"
+  ],
+  "scope_files": [
+    "en/i/identity-transworld.md",
+    "en/i/identity-transworld.properties.md"
+  ]
 }

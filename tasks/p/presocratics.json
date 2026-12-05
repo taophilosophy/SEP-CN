@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 22, 2020",
     "archive_edition": "Fall 2023",
     "sha256": "e1056af3720d7b7776fadaa2262d1b27112c616eb86647bc677be214d5e95600"
-  }
+  },
+  "zh_docs": [
+    "zh/p/presocratics.md"
+  ],
+  "scope_files": [
+    "en/p/presocratics.md"
+  ]
 }

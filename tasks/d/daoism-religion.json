@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 31, 2020",
     "archive_edition": "Fall 2023",
     "sha256": "4379627fbabe9367b0760473ece03414e5378d39b2c701c129b6a6be639baf6e"
-  }
+  },
+  "zh_docs": [
+    "zh/d/daoism-religion.md"
+  ],
+  "scope_files": [
+    "en/d/daoism-religion.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 5, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "0a11747e48d3fd6d6ba12f2b17895cb29c340521ab97d9ab2e45c24d9ba8576d"
-  }
+  },
+  "zh_docs": [
+    "zh/g/generalized-quantifiers.md"
+  ],
+  "scope_files": [
+    "en/g/generalized-quantifiers.md"
+  ]
 }

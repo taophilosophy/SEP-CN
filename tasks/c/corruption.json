@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 13, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "2e5726db44b10adc4d626af9fb808c9f7321151f019169cd7d496af39defa942"
-  }
+  },
+  "zh_docs": [
+    "zh/c/corruption.md"
+  ],
+  "scope_files": [
+    "en/c/corruption.md"
+  ]
 }

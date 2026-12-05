@@ -10,5 +10,14 @@
     "pubinfo_date": "May 6, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "d213836f0a92b8c848e501f909879c206d2b6336616c022e2b3b24dab5942675"
-  }
+  },
+  "zh_docs": [
+    "zh/c/causation-mani.md"
+  ],
+  "scope_files": [
+    "en/c/causation-mani.md",
+    "en/c/causation-mani.additional-criticisms.md",
+    "en/c/causation-mani.early-agency.md",
+    "en/c/causation-mani.role-causal.md"
+  ]
 }

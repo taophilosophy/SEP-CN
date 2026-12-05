@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 25, 2018",
     "archive_edition": "Fall 2026",
     "sha256": "1496ec30482a5caad80ca87b578bf48886080a79fe185c399e6f487406128ee1"
-  }
+  },
+  "zh_docs": [
+    "zh/e/emotion.md"
+  ],
+  "scope_files": [
+    "en/e/emotion.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 28, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "df35565a99bbccba84bc737464a2d05c358cc6b1152febfba43cd5f867014247"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-informal.md"
+  ],
+  "scope_files": [
+    "en/l/logic-informal.md"
+  ]
 }

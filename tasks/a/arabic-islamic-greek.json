@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 23, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "26255f092651be698b7fd6073141f82474baef5d1f54e0feec5a32f538f0b9d7"
-  }
+  },
+  "zh_docs": [
+    "zh/a/arabic-islamic-greek.md"
+  ],
+  "scope_files": [
+    "en/a/arabic-islamic-greek.md"
+  ]
 }

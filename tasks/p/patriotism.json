@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 30, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "bcfbde8cc0d9d0714e81bad64cf416775b21011552f2bcf58b6519a92861d52a"
-  }
+  },
+  "zh_docs": [
+    "zh/p/patriotism.md"
+  ],
+  "scope_files": [
+    "en/p/patriotism.md"
+  ]
 }

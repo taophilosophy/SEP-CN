@@ -10,5 +10,11 @@
     "pubinfo_date": "May 28, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "10bec519b1c0957e329abcc535b6baa655a41a1e2ef00246eedbdeea4b779331"
-  }
+  },
+  "zh_docs": [
+    "zh/f/ficino.md"
+  ],
+  "scope_files": [
+    "en/f/ficino.md"
+  ]
 }

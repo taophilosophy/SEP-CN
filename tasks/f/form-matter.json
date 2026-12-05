@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 27, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "024fee3dd3ddd8a86ba4d1dc8a6a20deaa4b7978974b01d6958ef2d2368f250a"
-  }
+  },
+  "zh_docs": [
+    "zh/f/form-matter.md"
+  ],
+  "scope_files": [
+    "en/f/form-matter.md"
+  ]
 }

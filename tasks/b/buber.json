@@ -10,5 +10,11 @@
     "pubinfo_date": "May 12, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "8dd8c10d08ef6ed66f4d7db7f9df6f4a44a8ada0c9c56ea4b7a3c68cfb61858a"
-  }
+  },
+  "zh_docs": [
+    "zh/b/buber.md"
+  ],
+  "scope_files": [
+    "en/b/buber.md"
+  ]
 }

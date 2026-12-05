@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 27, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "4fe068b8213b82c115d5d4da105032456492df94e55627f3202c60ffe67ad043"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-theory.md"
+  ],
+  "scope_files": [
+    "en/m/moral-theory.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 15, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "f5ca7f9c883e8137215d2519ab4bbcdbcf9d74beaa2c739a5cc6a21dbdf2675b"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pyrrho.md"
+  ],
+  "scope_files": [
+    "en/p/pyrrho.md"
+  ]
 }

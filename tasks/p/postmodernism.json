@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 5, 2015",
     "archive_edition": "Spring 2015",
     "sha256": "ec33144de4a1d38839237e5f1f41e8b4094201fe46d16e2e4aa8b566cfcf63c2"
-  }
+  },
+  "zh_docs": [
+    "zh/p/postmodernism.md"
+  ],
+  "scope_files": [
+    "en/p/postmodernism.md"
+  ]
 }

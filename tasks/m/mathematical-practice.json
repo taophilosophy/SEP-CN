@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 7, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "be032b6c1a79aee73e4ce2f8e14ad337804016baef641e00bf9a2a0ea0f0479f"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mathematical-practice.md"
+  ],
+  "scope_files": [
+    "en/m/mathematical-practice.md"
+  ]
 }

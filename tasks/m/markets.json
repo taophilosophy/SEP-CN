@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 27, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "1293aec777f937906f3a40b61dbed242f6ae2b8ba28d654da52dac0bf23636d8"
-  }
+  },
+  "zh_docs": [
+    "zh/m/markets.md"
+  ],
+  "scope_files": [
+    "en/m/markets.md"
+  ]
 }

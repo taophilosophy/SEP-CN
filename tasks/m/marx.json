@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 27, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "b971162e65ec208409d52baf6763f0b59d32b3b8bfa6836e2288d6a7c04cd631"
-  }
+  },
+  "zh_docs": [
+    "zh/m/marx.md"
+  ],
+  "scope_files": [
+    "en/m/marx.md"
+  ]
 }

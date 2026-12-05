@@ -10,5 +10,11 @@
     "pubinfo_date": "May 17, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "3503119116738f58b7e191419f2397bee46b8cdba2729f52a7134a061a3cb83d"
-  }
+  },
+  "zh_docs": [
+    "zh/e/ethics-pregnancy.md"
+  ],
+  "scope_files": [
+    "en/e/ethics-pregnancy.md"
+  ]
 }

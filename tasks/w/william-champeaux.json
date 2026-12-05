@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 3, 2005",
     "archive_edition": "Winter 2012",
     "sha256": "d5d6c4886c04c1eb56498b7c6993bc51f3379ddcbf9e41f4c1d1f125a951afbc"
-  }
+  },
+  "zh_docs": [
+    "zh/w/william-champeaux.md"
+  ],
+  "scope_files": [
+    "en/w/william-champeaux.md"
+  ]
 }

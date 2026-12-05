@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 17, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "0d0c542e881985347534c2596a2ccbbfb9a4090a2d7fe7ef06c34a014663173d"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-probability.md"
+  ],
+  "scope_files": [
+    "en/l/logic-probability.md"
+  ]
 }

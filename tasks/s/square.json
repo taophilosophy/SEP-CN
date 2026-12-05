@@ -27,5 +27,11 @@
     "pubinfo_date": "May 19, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "0af557c46ec37c6cf8abc2b19db8db46265b654c292237ad6964f139053c5887"
-  }
+  },
+  "zh_docs": [
+    "zh/s/square.md"
+  ],
+  "scope_files": [
+    "en/s/square.md"
+  ]
 }

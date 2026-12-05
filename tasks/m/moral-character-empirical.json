@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 16, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "5bd2ed10548b77f5e31826dfc21c8d38d32b0250602a24f0f795faa0d9da64c8"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-character-empirical.md"
+  ],
+  "scope_files": [
+    "en/m/moral-character-empirical.md"
+  ]
 }

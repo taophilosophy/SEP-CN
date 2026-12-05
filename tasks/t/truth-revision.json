@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 6, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "5d0b866cf019f9b40366c8959bcc0e2283ceabe5527b25ab3c0fa24db0eb7043"
-  }
+  },
+  "zh_docs": [
+    "zh/t/truth-revision.md"
+  ],
+  "scope_files": [
+    "en/t/truth-revision.md"
+  ]
 }

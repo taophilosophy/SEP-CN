@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 27, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "34e8df5d3897d3aec82d4536119067b320dcdbf7e3125bb19b4dfdc2e276aaab"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mencius.md"
+  ],
+  "scope_files": [
+    "en/m/mencius.md"
+  ]
 }

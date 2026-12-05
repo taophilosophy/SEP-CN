@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 23, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "0c53525211a1147f6df377ad50a6ee032c5bf2dc85584850bce5a6affc932d35"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pomponazzi.md"
+  ],
+  "scope_files": [
+    "en/p/pomponazzi.md"
+  ]
 }

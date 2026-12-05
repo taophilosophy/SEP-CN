@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 31, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "6ce67f1c49a1aa6262e5b9b8cc5689ec46e2890128035af3043998ee6e2f0dec"
-  }
+  },
+  "zh_docs": [
+    "zh/c/cyrenaics.md"
+  ],
+  "scope_files": [
+    "en/c/cyrenaics.md"
+  ]
 }

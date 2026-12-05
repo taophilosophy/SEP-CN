@@ -27,5 +27,14 @@
     "pubinfo_date": "Mar 12, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "f821e155ec686119716ba04c59d8070114303ffdfdcdb2399530dc0932e9052f"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sextus-empiricus.md"
+  ],
+  "scope_files": [
+    "en/s/sextus-empiricus.md",
+    "en/s/sextus-empiricus.supplement1.md",
+    "en/s/sextus-empiricus.supplement2.md",
+    "en/s/sextus-empiricus.supplement3.md"
+  ]
 }

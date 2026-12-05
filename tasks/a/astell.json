@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 6, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "16e912a5f57367220b99d219f263d463b4ab343bcaecb6f20ca71caf89331b11"
-  }
+  },
+  "zh_docs": [
+    "zh/a/astell.md"
+  ],
+  "scope_files": [
+    "en/a/astell.md"
+  ]
 }

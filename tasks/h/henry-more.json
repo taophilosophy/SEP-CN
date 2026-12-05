@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 10, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "53d6d5e3e53acd24bb3cbfa71bfa999e45ba2a8744e2dde998d01324459d4b72"
-  }
+  },
+  "zh_docs": [
+    "zh/h/henry-more.md"
+  ],
+  "scope_files": [
+    "en/h/henry-more.md"
+  ]
 }

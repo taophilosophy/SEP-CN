@@ -27,5 +27,13 @@
     "pubinfo_date": "Mar 18, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "4ba92d2a173b063f762be4f03782a874d3dd0278e6ef0997d52117300a5a0eb6"
-  }
+  },
+  "zh_docs": [
+    "zh/l/location-mereology.md"
+  ],
+  "scope_files": [
+    "en/l/location-mereology.md",
+    "en/l/location-mereology.figdesc.md",
+    "en/l/location-mereology.systems-of-location.md"
+  ]
 }

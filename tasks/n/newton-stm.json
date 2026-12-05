@@ -16,5 +16,12 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/n/newton-stm.md"
+  ],
+  "scope_files": [
+    "en/n/newton-stm.md",
+    "en/n/newton-stm.scholium.md"
+  ]
 }

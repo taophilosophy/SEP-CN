@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 10, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "75e629e71c4027eab15f8ae7c46aa323ac1b35eda7f315285246581778e586df"
-  }
+  },
+  "zh_docs": [
+    "zh/e/ethics-chinese.md"
+  ],
+  "scope_files": [
+    "en/e/ethics-chinese.md"
+  ]
 }

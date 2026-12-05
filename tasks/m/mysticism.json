@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 4, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "3f1ce2bd4e8ec0b98017ac2d666ddcfdf7dc0b6a11d24a12a470d4de2ecb4b55"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mysticism.md"
+  ],
+  "scope_files": [
+    "en/m/mysticism.md"
+  ]
 }

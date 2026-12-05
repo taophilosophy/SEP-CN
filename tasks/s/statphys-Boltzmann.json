@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 10, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "7855f40657e52d6c5a9cd93a9e4ea3dc216eacfb4a9939fe4000fc9d12c476d8"
-  }
+  },
+  "zh_docs": [
+    "zh/s/statphys-Boltzmann.md"
+  ],
+  "scope_files": [
+    "en/s/statphys-Boltzmann.md"
+  ]
 }

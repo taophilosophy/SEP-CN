@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 6, 2020",
     "archive_edition": "Spring 2020",
     "sha256": "e43b61d703c777a5f37a7db20ddad7d28b03e2683d71052a1f9521035aa06111"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-psych-emp.md"
+  ],
+  "scope_files": [
+    "en/m/moral-psych-emp.md"
+  ]
 }

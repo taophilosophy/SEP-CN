@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 18, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "bbc5fe0236f978b453077a1ba0b6f7eef3505cc4ccd029f7355a3b6997bf8112"
-  }
+  },
+  "zh_docs": [
+    "zh/d/democracy.md"
+  ],
+  "scope_files": [
+    "en/d/democracy.md"
+  ]
 }

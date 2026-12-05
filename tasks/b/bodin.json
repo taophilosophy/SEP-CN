@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 30, 2018",
     "archive_edition": "Spring 2026",
     "sha256": "fa84e43061f506efbba8007e0c5f35c3cc12170223e3056f60fc5c16146a4a61"
-  }
+  },
+  "zh_docs": [
+    "zh/b/bodin.md"
+  ],
+  "scope_files": [
+    "en/b/bodin.md"
+  ]
 }

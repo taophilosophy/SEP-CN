@@ -10,5 +10,11 @@
     "pubinfo_date": "May 3, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "b65658a0a276e5d9a12094ce6a6fd41e3557a857f25d5ed600aafdd5bc4b84f2"
-  }
+  },
+  "zh_docs": [
+    "zh/e/ethics-virtue.md"
+  ],
+  "scope_files": [
+    "en/e/ethics-virtue.md"
+  ]
 }

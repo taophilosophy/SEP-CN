@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 5, 2026",
     "archive_edition": null,
     "sha256": "9420f60d4e4f55b1490649b0a327aa30fa2ba41bda6fff42fd2d264f83715604"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spencer.md"
+  ],
+  "scope_files": [
+    "en/s/spencer.md"
+  ]
 }

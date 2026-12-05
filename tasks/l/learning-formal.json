@@ -27,5 +27,13 @@
     "pubinfo_date": "Jun 3, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "e449966430e2c44f8d661694a0d66a2efba056a7f473978b5c2968c973fe01d2"
-  }
+  },
+  "zh_docs": [
+    "zh/l/learning-formal.md"
+  ],
+  "scope_files": [
+    "en/l/learning-formal.md",
+    "en/l/learning-formal.figdesc.md",
+    "en/l/learning-formal.supplement.md"
+  ]
 }

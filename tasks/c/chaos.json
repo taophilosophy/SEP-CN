@@ -10,5 +10,15 @@
     "pubinfo_date": "Oct 11, 2024",
     "archive_edition": "Winter 2025",
     "sha256": "f71368abf937771dd363f579144cf15cfc17e965f937212b40b9fed0be76a9eb"
-  }
+  },
+  "zh_docs": [
+    "zh/c/chaos.md"
+  ],
+  "scope_files": [
+    "en/c/chaos.md",
+    "en/c/chaos.chaotic-hierarchy.md",
+    "en/c/chaos.definition-trouble.md",
+    "en/c/chaos.global-lyapunov-exponents.md",
+    "en/c/chaos.quantum-chaos.md"
+  ]
 }

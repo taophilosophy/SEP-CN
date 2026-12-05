@@ -27,5 +27,13 @@
     "pubinfo_date": "Dec 26, 2023",
     "archive_edition": "Spring 2024",
     "sha256": "cea56008a7da679ae3d18e516277143aa08de8f97c01abd518448ec8654c2cfa"
-  }
+  },
+  "zh_docs": [
+    "zh/m/meinong.md"
+  ],
+  "scope_files": [
+    "en/m/meinong.md",
+    "en/m/meinong.electronic-archives.md",
+    "en/m/meinong.supplement.md"
+  ]
 }

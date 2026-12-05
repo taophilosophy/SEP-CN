@@ -27,5 +27,13 @@
     "pubinfo_date": "Dec 11, 2023",
     "archive_edition": "Fall 2026",
     "sha256": "c63c0df968f8fe5ec29806d1b6d614b80977e25081059fd2db9eaa9570735859"
-  }
+  },
+  "zh_docs": [
+    "zh/p/phil-multimodallogic.md"
+  ],
+  "scope_files": [
+    "en/p/phil-multimodallogic.md",
+    "en/p/phil-multimodallogic.appendix.md",
+    "en/p/phil-multimodallogic.figdesc.md"
+  ]
 }

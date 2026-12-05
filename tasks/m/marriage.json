@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 21, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "638d0a3113197a6ce981406f2fb4511bfc34de3cdb2049422d6b5e55b420c72a"
-  }
+  },
+  "zh_docs": [
+    "zh/m/marriage.md"
+  ],
+  "scope_files": [
+    "en/m/marriage.md"
+  ]
 }

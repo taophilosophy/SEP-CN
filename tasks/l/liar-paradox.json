@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 26, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "1bd9fafe960bb79e79009ae2fbf0337595b74022ac626ba19f13e14fc7fd40f7"
-  }
+  },
+  "zh_docs": [
+    "zh/l/liar-paradox.md"
+  ],
+  "scope_files": [
+    "en/l/liar-paradox.md"
+  ]
 }

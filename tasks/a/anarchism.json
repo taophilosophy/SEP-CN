@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 4, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "7223d880be61fef38034aba08eeb6801e1e2938dcacfe20614b45974122b5609"
-  }
+  },
+  "zh_docs": [
+    "zh/a/anarchism.md"
+  ],
+  "scope_files": [
+    "en/a/anarchism.md"
+  ]
 }

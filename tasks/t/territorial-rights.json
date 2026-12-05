@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 23, 2024",
     "archive_edition": "Fall 2026",
     "sha256": "24106c85b84abc68ef40e702f4c93cc72d1172785f75ffe291de2f5e435eed89"
-  }
+  },
+  "zh_docs": [
+    "zh/t/territorial-rights.md"
+  ],
+  "scope_files": [
+    "en/t/territorial-rights.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 10, 2023",
     "archive_edition": "Spring 2025",
     "sha256": "1638da79999d9b3ad713e47ba020c00fc290887c29b4a63d013290eabb37bcaf"
-  }
+  },
+  "zh_docs": [
+    "zh/c/chinese-mind.md"
+  ],
+  "scope_files": [
+    "en/c/chinese-mind.md"
+  ]
 }

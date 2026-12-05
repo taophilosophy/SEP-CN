@@ -16,5 +16,11 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/c/copernicus.md"
+  ],
+  "scope_files": [
+    "en/c/copernicus.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 6, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "4ad63f909121ff471109cb4111279b23355489334c7c74812685cf2155026f4c"
-  }
+  },
+  "zh_docs": [
+    "zh/f/femapproach-prag-cont.md"
+  ],
+  "scope_files": [
+    "en/f/femapproach-prag-cont.md"
+  ]
 }

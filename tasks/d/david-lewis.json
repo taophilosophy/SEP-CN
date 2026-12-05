@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 13, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "88c6a9157f95d7095aa90ef5966bd3258de0bf0d1bdbf1f539b890b9ae841be2"
-  }
+  },
+  "zh_docs": [
+    "zh/d/david-lewis.md"
+  ],
+  "scope_files": [
+    "en/d/david-lewis.md"
+  ]
 }

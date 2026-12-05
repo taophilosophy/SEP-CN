@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 22, 2024",
     "archive_edition": "Fall 2026",
     "sha256": "6655f8aa45de3c10ef0bb45f4f0d4b24a8f59025f867c59489a28159fe055695"
-  }
+  },
+  "zh_docs": [
+    "zh/p/psychologism.md"
+  ],
+  "scope_files": [
+    "en/p/psychologism.md"
+  ]
 }

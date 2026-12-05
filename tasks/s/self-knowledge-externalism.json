@@ -27,5 +27,14 @@
     "pubinfo_date": "Sep 6, 2024",
     "archive_edition": "Fall 2025",
     "sha256": "04b3c96bbb5b5b6943a9ff6e14f059a922aa1effbbbc03d974ea8ed833e4426a"
-  }
+  },
+  "zh_docs": [
+    "zh/s/self-knowledge-externalism.md"
+  ],
+  "scope_files": [
+    "en/s/self-knowledge-externalism.md",
+    "en/s/self-knowledge-externalism.supplement1.md",
+    "en/s/self-knowledge-externalism.supplement2.md",
+    "en/s/self-knowledge-externalism.supplement3.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 28, 2019",
     "archive_edition": "Winter 2019",
     "sha256": "f0700b7d0d04dff589a90e959e62aa7bc244c20922ef46c28fb5e2d68fc3c875"
-  }
+  },
+  "zh_docs": [
+    "zh/a/agency.md"
+  ],
+  "scope_files": [
+    "en/a/agency.md"
+  ]
 }

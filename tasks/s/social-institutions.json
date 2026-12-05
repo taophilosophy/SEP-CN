@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 22, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "4f89ebb48327f82a45c2c9969d47304b99ee9d90b6be61f3722bc8a35b78aacd"
-  }
+  },
+  "zh_docs": [
+    "zh/s/social-institutions.md"
+  ],
+  "scope_files": [
+    "en/s/social-institutions.md"
+  ]
 }

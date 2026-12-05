@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 31, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
-  }
+  },
+  "zh_docs": [
+    "zh/k/kant.md"
+  ],
+  "scope_files": [
+    "en/k/kant.md"
+  ]
 }

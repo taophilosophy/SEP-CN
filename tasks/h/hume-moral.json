@@ -16,5 +16,11 @@
     "from": "drafted",
     "to": "tr-02_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/h/hume-moral.md"
+  ],
+  "scope_files": [
+    "en/h/hume-moral.md"
+  ]
 }

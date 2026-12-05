@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 18, 2024",
     "archive_edition": "Summer 2026",
     "sha256": "1b11990c01742d8fe3bd5630377da377f8de8dc6a53880b184272693776c704a"
-  }
+  },
+  "zh_docs": [
+    "zh/c/computational-mind.md"
+  ],
+  "scope_files": [
+    "en/c/computational-mind.md"
+  ]
 }

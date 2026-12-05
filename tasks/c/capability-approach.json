@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 17, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "e8d2fdc6ffdf412e3c489196ade785e5cffd945eab037f97049b83047ef036eb"
-  }
+  },
+  "zh_docs": [
+    "zh/c/capability-approach.md"
+  ],
+  "scope_files": [
+    "en/c/capability-approach.md"
+  ]
 }

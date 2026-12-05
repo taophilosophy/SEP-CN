@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 5, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "b35cdaf81afec6930f94dd60bbff03bc1b9d15d59e44d5bf9a4b82eb58538e4e"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aristotelianism-renaissance.md"
+  ],
+  "scope_files": [
+    "en/a/aristotelianism-renaissance.md"
+  ]
 }

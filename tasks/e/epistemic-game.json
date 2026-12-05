@@ -10,5 +10,13 @@
     "pubinfo_date": "Jun 27, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "dace7c59c8fabb848c465945c5134879b8d6d351ca9de464cfc64334010e1e6b"
-  }
+  },
+  "zh_docs": [
+    "zh/e/epistemic-game.md"
+  ],
+  "scope_files": [
+    "en/e/epistemic-game.md",
+    "en/e/epistemic-game.figdesc.md",
+    "en/e/epistemic-game.supplement.md"
+  ]
 }

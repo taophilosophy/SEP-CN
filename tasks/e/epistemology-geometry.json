@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 26, 2025",
     "archive_edition": "Fall 2026",
     "sha256": "bdfbbc8524861615700706e8533166b1a3d0cc8f81042b5b6153ece66ed4e80b"
-  }
+  },
+  "zh_docs": [
+    "zh/e/epistemology-geometry.md"
+  ],
+  "scope_files": [
+    "en/e/epistemology-geometry.md"
+  ]
 }

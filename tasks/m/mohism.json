@@ -27,5 +27,14 @@
     "pubinfo_date": "Sep 1, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "0a282839b67c28b0a087854caa4c03d940ee2444ad7bd205a18a2bd3d6696ecc"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mohism.md"
+  ],
+  "scope_files": [
+    "en/m/mohism.md",
+    "en/m/mohism.social.md",
+    "en/m/mohism.texts.md",
+    "en/m/mohism.triads.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 16, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "52790394c8574fbe5ec2b9ddf535f6dd69b874364b3e1de725b59ff3c2059b9a"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminist-religion.md"
+  ],
+  "scope_files": [
+    "en/f/feminist-religion.md"
+  ]
 }

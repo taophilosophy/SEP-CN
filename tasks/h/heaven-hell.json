@@ -10,5 +10,11 @@
     "pubinfo_date": "May 10, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "5afd0786ad63a6f843cdd5e44d89efcc6420cdfcea881323b14505a25edf28ee"
-  }
+  },
+  "zh_docs": [
+    "zh/h/heaven-hell.md"
+  ],
+  "scope_files": [
+    "en/h/heaven-hell.md"
+  ]
 }

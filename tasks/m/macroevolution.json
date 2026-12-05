@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 12, 2025",
     "archive_edition": null,
     "sha256": "9b828f5023ee594596f6533ec230f6b0f6c247e40b8c4ebf67ea37dc2062bdb9"
-  }
+  },
+  "zh_docs": [
+    "zh/m/macroevolution.md"
+  ],
+  "scope_files": [
+    "en/m/macroevolution.md"
+  ]
 }

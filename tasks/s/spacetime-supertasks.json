@@ -27,5 +27,11 @@
     "pubinfo_date": "May 31, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "6d463824f54848efaf302b8be5e296d58cb878523d2ab381a8d0fdfd8712e614"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spacetime-supertasks.md"
+  ],
+  "scope_files": [
+    "en/s/spacetime-supertasks.md"
+  ]
 }

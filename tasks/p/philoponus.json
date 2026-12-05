@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 31, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "1f6dfc950f786a57257716ba049b99626bda8a2fcc28e569bc3e59253a43320c"
-  }
+  },
+  "zh_docs": [
+    "zh/p/philoponus.md"
+  ],
+  "scope_files": [
+    "en/p/philoponus.md"
+  ]
 }

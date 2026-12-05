@@ -27,5 +27,12 @@
     "pubinfo_date": "Jul 25, 2023",
     "archive_edition": "Fall 2026",
     "sha256": "22d3b486e9de8cdc1b1d8965f9a0af7db4b661611f4e52f56119acb756cf648a"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lambda-calculus.md"
+  ],
+  "scope_files": [
+    "en/l/lambda-calculus.md",
+    "en/l/lambda-calculus.recursive-functions.md"
+  ]
 }

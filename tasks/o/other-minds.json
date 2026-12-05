@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 19, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "fbf73019b6d87dd0fd40b1dfcf189c35f99061ef61cacb9458e8688b5238e570"
-  }
+  },
+  "zh_docs": [
+    "zh/o/other-minds.md"
+  ],
+  "scope_files": [
+    "en/o/other-minds.md"
+  ]
 }

@@ -27,5 +27,13 @@
     "pubinfo_date": "Mar 1, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "c2bb1d5e39dd829a897cf0f1ffa09d48f66181c4902f65efb035b4778db5d920"
-  }
+  },
+  "zh_docs": [
+    "zh/n/neurath.md"
+  ],
+  "scope_files": [
+    "en/n/neurath.md",
+    "en/n/neurath.political-economy.md",
+    "en/n/neurath.visual-education.md"
+  ]
 }

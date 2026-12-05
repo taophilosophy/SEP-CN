@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 24, 2020",
     "archive_edition": "Winter 2020",
     "sha256": "ef862a4709ab72e35557c6af05d1c6b6a8c790a6a2e2f2e81c5e74b0cc0e69de"
-  }
+  },
+  "zh_docs": [
+    "zh/t/theophrastus.md"
+  ],
+  "scope_files": [
+    "en/t/theophrastus.md"
+  ]
 }

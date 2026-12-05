@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 12, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "58cadfc077fc7767adc377d1558c7298cefac0c8b48665e51a4d5862faae4d07"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mental-imagery.md"
+  ],
+  "scope_files": [
+    "en/m/mental-imagery.md"
+  ]
 }

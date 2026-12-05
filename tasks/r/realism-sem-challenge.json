@@ -10,5 +10,13 @@
     "pubinfo_date": "Jul 16, 2025",
     "archive_edition": "Fall 2026",
     "sha256": "9a59ae060547d98097796c2807eb71bb1300fc0fb5327e018fc8af34806641c5"
-  }
+  },
+  "zh_docs": [
+    "zh/r/realism-sem-challenge.md"
+  ],
+  "scope_files": [
+    "en/r/realism-sem-challenge.md",
+    "en/r/realism-sem-challenge.model-theory-completeness.md",
+    "en/r/realism-sem-challenge.model-theory.md"
+  ]
 }

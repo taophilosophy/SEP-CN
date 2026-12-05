@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 3, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "d6ee35ac960824b1ad5583bfbbe92bd2d2c363c13e157ca9caaf0a8aaa399dfa"
-  }
+  },
+  "zh_docs": [
+    "zh/e/emotions-chinese.md"
+  ],
+  "scope_files": [
+    "en/e/emotions-chinese.md"
+  ]
 }

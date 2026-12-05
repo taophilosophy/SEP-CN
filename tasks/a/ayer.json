@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 14, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "801814e38db3609d08819d727e76f66a6f814019416f5bec3af2fdaf470dfe84"
-  }
+  },
+  "zh_docs": [
+    "zh/a/ayer.md"
+  ],
+  "scope_files": [
+    "en/a/ayer.md"
+  ]
 }

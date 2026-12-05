@@ -27,5 +27,12 @@
     "pubinfo_date": "Dec 19, 2022",
     "archive_edition": "Fall 2023",
     "sha256": "92c8c54bcaed7206059d0d6bd947f2696673977e3e376284126e52ff9ae5686f"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logics-for-games.md"
+  ],
+  "scope_files": [
+    "en/l/logics-for-games.md",
+    "en/l/logics-for-games.figdesc.md"
+  ]
 }

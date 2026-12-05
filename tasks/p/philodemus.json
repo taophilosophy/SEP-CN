@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 16, 2019",
     "archive_edition": "Spring 2019",
     "sha256": "6e6b042afed102128b9ef7eb50c591fed3434ffc9b9f3db82d81294efa68749c"
-  }
+  },
+  "zh_docs": [
+    "zh/p/philodemus.md"
+  ],
+  "scope_files": [
+    "en/p/philodemus.md"
+  ]
 }

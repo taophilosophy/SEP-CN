@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 31, 2024",
     "archive_edition": "Fall 2026",
     "sha256": "eb445b11b6288d897b441f05091ab8171feb3dd3c97dbe87afb794ca75747dfd"
-  }
+  },
+  "zh_docs": [
+    "zh/d/dewey.md"
+  ],
+  "scope_files": [
+    "en/d/dewey.md"
+  ]
 }

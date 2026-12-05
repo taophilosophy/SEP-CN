@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 7, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "68592d2564533ed926fe652b7c109168356e2d9a531ebcd6662882a4a5204143"
-  }
+  },
+  "zh_docs": [
+    "zh/j/japanese-zen.md"
+  ],
+  "scope_files": [
+    "en/j/japanese-zen.md"
+  ]
 }

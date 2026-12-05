@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 17, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "2e458f3b70065fbe01d86f88c72c9058f3c6566a0f3a9f4468957b93966b06b4"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qm-manyworlds.md"
+  ],
+  "scope_files": [
+    "en/q/qm-manyworlds.md"
+  ]
 }

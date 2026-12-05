@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 9, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "9387587bf51a1f286235fb9f4feaba6a3f4517a6c3786fea89140fcc14c3ab2b"
-  }
+  },
+  "zh_docs": [
+    "zh/a/austin-jl.md"
+  ],
+  "scope_files": [
+    "en/a/austin-jl.md"
+  ]
 }

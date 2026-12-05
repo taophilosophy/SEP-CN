@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 4, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "d2e150cb7dedd126fa43d0cfd4bd199d0d41fcc768ae7279df3d37659e91fedd"
-  }
+  },
+  "zh_docs": [
+    "zh/c/catharine-macaulay.md"
+  ],
+  "scope_files": [
+    "en/c/catharine-macaulay.md"
+  ]
 }

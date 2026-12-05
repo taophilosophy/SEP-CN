@@ -195,5 +195,17 @@
       "domain": "学术翻译项目治理与交付验收",
       "training": "本项目宪法、rules/04 流程与 ISO 17100 角色要求（持续）"
     }
-  }
+  },
+  "zh_docs": [
+    "zh/j/japanese-aesthetics.md"
+  ],
+  "scope_files": [
+    "en/j/japanese-aesthetics.md",
+    "en/j/japanese-aesthetics.ginkakuji-kinkakuji.md",
+    "en/j/japanese-aesthetics.ginkakuji.md",
+    "en/j/japanese-aesthetics.late-spring.md",
+    "en/j/japanese-aesthetics.ryoanji.md",
+    "en/j/japanese-aesthetics.splashed-ink.md",
+    "en/j/japanese-aesthetics.tokyo-story.md"
+  ]
 }

@@ -41,7 +41,7 @@
 - [x] A5.3 T065 包内全量发现（axiom-choice／logic-preference 试金石；`results/a5-3-report.md`）
 - [x] A5.4 T066 点号文件保真扩面（I2／I3；1 反例；`results/a5-4-report.md`）
 - [x] A5.5 T067 compare `supplement-changed`（3 用例＋shared 反例；`--bundle` 按 files[].kind=supplement sha 判定；`results/supplement-compare-cases.md`）
-- [ ] A5.6 T068 任务账 `zh_docs`／`scope_files`（兼容＋全量回填＋移除 `zh_doc`）
+- [x] A5.6 T068 任务账 `zh_docs`／`scope_files`（兼容层＋1,873 回填＋幂等；`zh_doc` 移除开关备 A3.2 后；`results/a5-6-report.md`）
 - [x] A5.7 T069 抽取扩源＋`from_supplement`＋任意 `<slug>.<base>`（I 组硬条件；`results/a5-7-report.md`）
 
 ## B 069 TBX 收口（5）
@@ -152,7 +152,7 @@
 
 | 组 | 单元 | 已完成 | 剩余 |
 | ---- | ----: | ----: | ----: |
-| A | 36 | 26 | 10 |
+| A | 36 | 27 | 9 |
 | B | 5 | 0 | 5 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
@@ -162,6 +162,6 @@
 | H | 4 | 4 | 0 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 108 | 45 | 63 |
+| 合计 | 108 | 46 | 62 |
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

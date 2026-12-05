@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 8, 2024",
     "archive_edition": "Winter 2025",
     "sha256": "7f69d302839d82c7eefb6bcedd17a7ec9d8106de466b191fa33d37be5527b747"
-  }
+  },
+  "zh_docs": [
+    "zh/t/trans.md"
+  ],
+  "scope_files": [
+    "en/t/trans.md"
+  ]
 }

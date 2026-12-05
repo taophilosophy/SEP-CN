@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 10, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "f368e809b64febefe386392e65ec1ec189d02892d2988d3ceec0090a168bf601"
-  }
+  },
+  "zh_docs": [
+    "zh/m/medieval-political.md"
+  ],
+  "scope_files": [
+    "en/m/medieval-political.md"
+  ]
 }

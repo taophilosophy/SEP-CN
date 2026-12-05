@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 22, 2004",
     "archive_edition": "Spring 2017",
     "sha256": "fe3f7956d024f78b0e7835a083fd7d201be818dbfcd7f40e3b667d90841944f6"
-  }
+  },
+  "zh_docs": [
+    "zh/p/patrizi.md"
+  ],
+  "scope_files": [
+    "en/p/patrizi.md"
+  ]
 }

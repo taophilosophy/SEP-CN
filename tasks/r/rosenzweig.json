@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 14, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "7710e17796a76d61c358d11795dd352263a089e67d224ef073e4b6c130235508"
-  }
+  },
+  "zh_docs": [
+    "zh/r/rosenzweig.md"
+  ],
+  "scope_files": [
+    "en/r/rosenzweig.md"
+  ]
 }

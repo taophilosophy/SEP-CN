@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 20, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "aa71a2996cf61c36d1b2244aa95ec43bdcc773d25495312445fccb03201e498e"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mendelssohn.md"
+  ],
+  "scope_files": [
+    "en/m/mendelssohn.md"
+  ]
 }

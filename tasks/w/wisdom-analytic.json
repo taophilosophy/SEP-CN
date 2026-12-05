@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 2, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "49db00d0489ff69fd03a7d0e7b829c054750b8832a064b86b92ca8558456e8fb"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wisdom-analytic.md"
+  ],
+  "scope_files": [
+    "en/w/wisdom-analytic.md"
+  ]
 }

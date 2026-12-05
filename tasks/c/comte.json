@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 13, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "1fad2e501ecb674cdc009beea3fa34042c1648de4f1585a68b267716795fde30"
-  }
+  },
+  "zh_docs": [
+    "zh/c/comte.md"
+  ],
+  "scope_files": [
+    "en/c/comte.md"
+  ]
 }

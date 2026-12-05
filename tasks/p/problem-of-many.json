@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 31, 2023",
     "archive_edition": "Summer 2026",
     "sha256": "311c567b8b25d67980791c73dc6001dde438b8157f0653f46462c570c5b13ad3"
-  }
+  },
+  "zh_docs": [
+    "zh/p/problem-of-many.md"
+  ],
+  "scope_files": [
+    "en/p/problem-of-many.md"
+  ]
 }

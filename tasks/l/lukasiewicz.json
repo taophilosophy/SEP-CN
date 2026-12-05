@@ -27,5 +27,12 @@
     "pubinfo_date": "Nov 4, 2021",
     "archive_edition": "Spring 2023",
     "sha256": "1b709700070007090486034cca9d51d11c94f268d40664b399ad039a20a6540b"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lukasiewicz.md"
+  ],
+  "scope_files": [
+    "en/l/lukasiewicz.md",
+    "en/l/lukasiewicz.polish-notation.md"
+  ]
 }

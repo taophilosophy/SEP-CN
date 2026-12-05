@@ -27,5 +27,13 @@
     "pubinfo_date": "Nov 23, 2026",
     "archive_edition": null,
     "sha256": "a1a9f94a45bf91abdc4e8dd59d058789f9a127f8e109b04df22134e9a31b3059"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-deontic.md"
+  ],
+  "scope_files": [
+    "en/l/logic-deontic.md",
+    "en/l/logic-deontic.figdesc.md",
+    "en/l/logic-deontic.supplement.md"
+  ]
 }

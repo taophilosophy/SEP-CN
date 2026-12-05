@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 1, 2018",
     "archive_edition": "Winter 2021",
     "sha256": "0ea0477bd6ecfecfcdb6831e7d8a0c832ec2e29bee38013c1b4fa717801f37a9"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sriharsa.md"
+  ],
+  "scope_files": [
+    "en/s/sriharsa.md"
+  ]
 }

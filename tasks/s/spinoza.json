@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 8, 2023",
     "archive_edition": "Summer 2026",
     "sha256": "bede8d577ffaf69ce394d3746a5c01224d2a5d585ea909a7dee907afab2f5bb4"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spinoza.md"
+  ],
+  "scope_files": [
+    "en/s/spinoza.md"
+  ]
 }

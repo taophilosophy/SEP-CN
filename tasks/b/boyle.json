@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 4, 2025",
     "archive_edition": "Spring 2026",
     "sha256": "0b49408849ac57d2c6f859a407b5fabc6fdd6783321e11d59d9f4acab9058ed6"
-  }
+  },
+  "zh_docs": [
+    "zh/b/boyle.md"
+  ],
+  "scope_files": [
+    "en/b/boyle.md"
+  ]
 }

@@ -10,5 +10,12 @@
     "pubinfo_date": "Nov 24, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "74b7b34a300ef0ac5f6c375f5d2f9482e02acae5cc1de6d598272a69abec111c"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminism-femhist.md"
+  ],
+  "scope_files": [
+    "en/f/feminism-femhist.md",
+    "en/f/feminism-femhist.bib.md"
+  ]
 }

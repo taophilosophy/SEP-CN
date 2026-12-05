@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 29, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "a77782a3378d1e19797c1499b8319caab3f541ea7c7cc78df5f7799eba7893f3"
-  }
+  },
+  "zh_docs": [
+    "zh/c/clarke.md"
+  ],
+  "scope_files": [
+    "en/c/clarke.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 7, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "a160d11258e479cb2f775fb2549aba8b36b707cdce1f722c0b919f8c8a1e492f"
-  }
+  },
+  "zh_docs": [
+    "zh/d/dharmakiirti.md"
+  ],
+  "scope_files": [
+    "en/d/dharmakiirti.md"
+  ]
 }

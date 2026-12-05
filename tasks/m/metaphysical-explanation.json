@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 5, 2026",
     "archive_edition": null,
     "sha256": "ffcb32defe76b0ccb498fec081817b27fc33bf336a08a4dc3227e3581b9acbc7"
-  }
+  },
+  "zh_docs": [
+    "zh/m/metaphysical-explanation.md"
+  ],
+  "scope_files": [
+    "en/m/metaphysical-explanation.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 30, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "3196b89475e90862782d6f957beab23d9d3712ea1fa0f94b1b3302bec822e8d1"
-  }
+  },
+  "zh_docs": [
+    "zh/a/art-definition.md"
+  ],
+  "scope_files": [
+    "en/a/art-definition.md"
+  ]
 }

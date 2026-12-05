@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 2, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "ef2780825d016e6871b42959b1c522ffa71b2fd7b5b6f12b67cf2b0c662a9012"
-  }
+  },
+  "zh_docs": [
+    "zh/m/malebranche.md"
+  ],
+  "scope_files": [
+    "en/m/malebranche.md"
+  ]
 }

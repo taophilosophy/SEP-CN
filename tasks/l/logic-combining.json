@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 1, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "918b9349fa5d59707e2c7e97e724fa873ce8fcd51f807627802b6881ddd52c6c"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-combining.md"
+  ],
+  "scope_files": [
+    "en/l/logic-combining.md"
+  ]
 }

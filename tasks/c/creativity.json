@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 16, 2023",
     "archive_edition": "Spring 2024",
     "sha256": "21c2bac2fba8205e998e24e298f71445c0e361a49d0ee617776baf997e42e458"
-  }
+  },
+  "zh_docs": [
+    "zh/c/creativity.md"
+  ],
+  "scope_files": [
+    "en/c/creativity.md"
+  ]
 }

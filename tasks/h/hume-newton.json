@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 21, 2020",
     "archive_edition": "Fall 2026",
     "sha256": "2aed740de28c2d35dfcbc33c36d6e779c84732861a2920f397fc645e57df8683"
-  }
+  },
+  "zh_docs": [
+    "zh/h/hume-newton.md"
+  ],
+  "scope_files": [
+    "en/h/hume-newton.md"
+  ]
 }

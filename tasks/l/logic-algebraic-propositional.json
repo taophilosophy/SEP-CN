@@ -27,5 +27,11 @@
     "pubinfo_date": "May 20, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "1b33beee91a98de260bb5ece2707c3ad36e96ae5957a6ffca0e6cdf03e8b0ac5"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-algebraic-propositional.md"
+  ],
+  "scope_files": [
+    "en/l/logic-algebraic-propositional.md"
+  ]
 }

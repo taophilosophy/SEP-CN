@@ -10,5 +10,12 @@
     "pubinfo_date": "Sep 18, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "ddecc2eb3c4baf2c82b83f768c8bab2da63e572fc5ab2af471d177b1d50f83b6"
-  }
+  },
+  "zh_docs": [
+    "zh/c/chinese-change.md"
+  ],
+  "scope_files": [
+    "en/c/chinese-change.md",
+    "en/c/chinese-change.appendix.md"
+  ]
 }

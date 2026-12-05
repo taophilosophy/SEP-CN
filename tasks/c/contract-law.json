@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 23, 2021",
     "archive_edition": "Winter 2021",
     "sha256": "72d371506ab43b1162ac9a7115eaf5db7548a3415b4ba48a547ce3e4fb9d2430"
-  }
+  },
+  "zh_docs": [
+    "zh/c/contract-law.md"
+  ],
+  "scope_files": [
+    "en/c/contract-law.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 28, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "28452a651fc9ee42efcd1aa7370832f6c157e27de5ee3fb89c34faaf20dd3a8f"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminist-science.md"
+  ],
+  "scope_files": [
+    "en/f/feminist-science.md"
+  ]
 }

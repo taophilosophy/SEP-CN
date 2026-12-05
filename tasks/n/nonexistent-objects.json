@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 7, 2022",
     "archive_edition": "Spring 2026",
     "sha256": "52734a7193a5f567d922e424f9744c58ee24642b76e9adf563b83995c8833215"
-  }
+  },
+  "zh_docs": [
+    "zh/n/nonexistent-objects.md"
+  ],
+  "scope_files": [
+    "en/n/nonexistent-objects.md"
+  ]
 }

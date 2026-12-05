@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 16, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "da5f3730bfc288cb8c2c68f0f587a2a0786299722359a133669d796dda9f6952"
-  }
+  },
+  "zh_docs": [
+    "zh/h/hyperintensionality.md"
+  ],
+  "scope_files": [
+    "en/h/hyperintensionality.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 3, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "dfb30a350ce0917a0139b399b0dfa12c01e39c9dda84c034f77017a5f7f6b0cf"
-  }
+  },
+  "zh_docs": [
+    "zh/j/japanese-confucian.md"
+  ],
+  "scope_files": [
+    "en/j/japanese-confucian.md"
+  ]
 }

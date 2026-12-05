@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 4, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "072f3cbd794f2dead2bf19121d733e6eb934b9ad1cb8ea5ea4aa8bf18e590aeb"
-  }
+  },
+  "zh_docs": [
+    "zh/p/parmenides.md"
+  ],
+  "scope_files": [
+    "en/p/parmenides.md"
+  ]
 }

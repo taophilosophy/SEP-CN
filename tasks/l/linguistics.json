@@ -27,5 +27,12 @@
     "pubinfo_date": "Oct 30, 2026",
     "archive_edition": null,
     "sha256": "c338046176035638271b802ccf9a72895ae6d4a096fa178051e0d2680a63d32e"
-  }
+  },
+  "zh_docs": [
+    "zh/l/linguistics.md"
+  ],
+  "scope_files": [
+    "en/l/linguistics.md",
+    "en/l/linguistics.whorfianism.md"
+  ]
 }

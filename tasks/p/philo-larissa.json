@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 17, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "607cd0697129114f4117c3c0644cd5849798617b07d1d577520f0befb2d9d88a"
-  }
+  },
+  "zh_docs": [
+    "zh/p/philo-larissa.md"
+  ],
+  "scope_files": [
+    "en/p/philo-larissa.md"
+  ]
 }

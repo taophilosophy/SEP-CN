@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 25, 2016",
     "archive_edition": "Summer 2020",
     "sha256": "1c36ebb22ad91d89bb6774a90907d804ab1b51c3b613815545542f7d5b0bc89b"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mill.md"
+  ],
+  "scope_files": [
+    "en/m/mill.md"
+  ]
 }

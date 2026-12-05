@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 29, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "bb25dc05fd6f4552bf9ab1b708b2378586cbf100b72b342f78410af7dad762d0"
-  }
+  },
+  "zh_docs": [
+    "zh/l/locke-personal-identity.md"
+  ],
+  "scope_files": [
+    "en/l/locke-personal-identity.md"
+  ]
 }

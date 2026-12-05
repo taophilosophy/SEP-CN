@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 22, 2024",
     "archive_edition": "Summer 2025",
     "sha256": "89ce0f54132cec1dc6a96849a45c34f9c4d04ff9d51918ff56bed8b42bc0e018"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato-aesthetics.md"
+  ],
+  "scope_files": [
+    "en/p/plato-aesthetics.md"
+  ]
 }

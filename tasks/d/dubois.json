@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 20, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "1b110aab9de1602e6c2dd5ee24e5aa3296974720877e2e671ed4335705c13c3f"
-  }
+  },
+  "zh_docs": [
+    "zh/d/dubois.md"
+  ],
+  "scope_files": [
+    "en/d/dubois.md"
+  ]
 }

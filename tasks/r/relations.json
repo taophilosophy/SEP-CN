@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 5, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "515a0bb13b0ec79f37d1bff942dbbbbf9fc86e85cda85863a950bf6b170a05b4"
-  }
+  },
+  "zh_docs": [
+    "zh/r/relations.md"
+  ],
+  "scope_files": [
+    "en/r/relations.md"
+  ]
 }

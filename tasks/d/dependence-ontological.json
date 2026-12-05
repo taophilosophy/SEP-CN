@@ -10,5 +10,11 @@
     "pubinfo_date": "May 1, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "d24f3b3e5ce3473997d7c639096980214bdfde7dfef5a3479da260c57915a9f6"
-  }
+  },
+  "zh_docs": [
+    "zh/d/dependence-ontological.md"
+  ],
+  "scope_files": [
+    "en/d/dependence-ontological.md"
+  ]
 }

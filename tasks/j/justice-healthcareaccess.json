@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 20, 2017",
     "archive_edition": "Winter 2017",
     "sha256": "66f4c6789658077f2b343c48f1ed40278a119ac05287eba2c9a5ef39adfabb40"
-  }
+  },
+  "zh_docs": [
+    "zh/j/justice-healthcareaccess.md"
+  ],
+  "scope_files": [
+    "en/j/justice-healthcareaccess.md"
+  ]
 }

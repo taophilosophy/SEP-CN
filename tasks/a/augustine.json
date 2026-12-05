@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 26, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "9e8908e82a8c1b0730373ef8cdd76858684a4b84e9fa461320c17e28634dc22d"
-  }
+  },
+  "zh_docs": [
+    "zh/a/augustine.md"
+  ],
+  "scope_files": [
+    "en/a/augustine.md"
+  ]
 }

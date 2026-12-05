@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 22, 2026",
     "archive_edition": null,
     "sha256": "32ac9b91a4b32e0cfdab1f119277e205cfa85b9e3e2363434bbd5c91a43dba22"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato-sophstate.md"
+  ],
+  "scope_files": [
+    "en/p/plato-sophstate.md"
+  ]
 }

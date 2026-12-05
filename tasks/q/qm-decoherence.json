@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 23, 2025",
     "archive_edition": "Fall 2026",
     "sha256": "b37b4f4273c4bf4078b4332408b4ecebfb2b4e84b09ac04fbb4218e4b9790688"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qm-decoherence.md"
+  ],
+  "scope_files": [
+    "en/q/qm-decoherence.md"
+  ]
 }

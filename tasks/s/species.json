@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 1, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "e7fa39eae555b2eeb9dea767a6a3420ec7cf6a649f17aa6fef498046f24a1442"
-  }
+  },
+  "zh_docs": [
+    "zh/s/species.md"
+  ],
+  "scope_files": [
+    "en/s/species.md"
+  ]
 }

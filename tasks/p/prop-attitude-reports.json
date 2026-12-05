@@ -27,5 +27,13 @@
     "pubinfo_date": "Feb 14, 2019",
     "archive_edition": "Fall 2024",
     "sha256": "7e6015c51f489274953b55038fddc726bc641190bc402c856e2b8504645a2da8"
-  }
+  },
+  "zh_docs": [
+    "zh/p/prop-attitude-reports.md"
+  ],
+  "scope_files": [
+    "en/p/prop-attitude-reports.md",
+    "en/p/prop-attitude-reports.dere.md",
+    "en/p/prop-attitude-reports.ignorance.md"
+  ]
 }

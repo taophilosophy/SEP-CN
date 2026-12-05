@@ -27,5 +27,11 @@
     "pubinfo_date": "May 28, 2022",
     "archive_edition": "Summer 2024",
     "sha256": "194c7e989719ed2f85e10d4a475acedb088dd560dd1f56046c0ea40dc2da70f2"
-  }
+  },
+  "zh_docs": [
+    "zh/t/twotruths-tibet.md"
+  ],
+  "scope_files": [
+    "en/t/twotruths-tibet.md"
+  ]
 }

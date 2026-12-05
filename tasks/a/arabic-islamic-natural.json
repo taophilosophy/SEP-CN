@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 3, 2022",
     "archive_edition": "Spring 2025",
     "sha256": "0f597f4cfbdde40cebebea036793856e127742a6706a06a92593d8aeba970c44"
-  }
+  },
+  "zh_docs": [
+    "zh/a/arabic-islamic-natural.md"
+  ],
+  "scope_files": [
+    "en/a/arabic-islamic-natural.md"
+  ]
 }

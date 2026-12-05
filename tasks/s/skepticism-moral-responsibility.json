@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 18, 2018",
     "archive_edition": "Summer 2026",
     "sha256": "459a35c33cae258ded5511b47e4875ace54590b32de07c1dabc99dfc02a82397"
-  }
+  },
+  "zh_docs": [
+    "zh/s/skepticism-moral-responsibility.md"
+  ],
+  "scope_files": [
+    "en/s/skepticism-moral-responsibility.md"
+  ]
 }

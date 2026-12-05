@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 30, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "8bfbd474c981bd1a26b770eead0a3a345b454880b6dadb4e9cc96ca115d8e077"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pragmatism.md"
+  ],
+  "scope_files": [
+    "en/p/pragmatism.md"
+  ]
 }

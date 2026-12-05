@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 2, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "b54d762835263b7d49044075c712163afe05780419366b538fce3ce39792b04f"
-  }
+  },
+  "zh_docs": [
+    "zh/r/race.md"
+  ],
+  "scope_files": [
+    "en/r/race.md"
+  ]
 }

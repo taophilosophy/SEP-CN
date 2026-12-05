@@ -27,5 +27,12 @@
     "pubinfo_date": "Sep 29, 2023",
     "archive_edition": "Fall 2024",
     "sha256": "55f7c6bbddebc0bc5d323de1f021c80bb1a7467683b33d5cc4f312a8771a7ddc"
-  }
+  },
+  "zh_docs": [
+    "zh/p/propositions.md"
+  ],
+  "scope_files": [
+    "en/p/propositions.md",
+    "en/p/propositions.multiple-relations.md"
+  ]
 }

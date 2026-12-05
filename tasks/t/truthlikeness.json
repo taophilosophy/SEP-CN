@@ -27,5 +27,16 @@
     "pubinfo_date": "Nov 21, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "978e217fcfa3df791c91b408778b7114b355d9a9e14124070f24bd2f92b1f869"
-  }
+  },
+  "zh_docs": [
+    "zh/t/truthlikeness.md"
+  ],
+  "scope_files": [
+    "en/t/truthlikeness.md",
+    "en/t/truthlikeness.compatibility-approaches.md",
+    "en/t/truthlikeness.complex-frameworks.md",
+    "en/t/truthlikeness.expected-truthlikeness.md",
+    "en/t/truthlikeness.tichy-miller.md",
+    "en/t/truthlikeness.vagueness.md"
+  ]
 }

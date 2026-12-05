@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 29, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "92561d73118a1c97addd5d65b7eaf2f765619f567ce164237ea672368e3642e5"
-  }
+  },
+  "zh_docs": [
+    "zh/s/speusippus.md"
+  ],
+  "scope_files": [
+    "en/s/speusippus.md"
+  ]
 }

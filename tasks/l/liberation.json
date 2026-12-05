@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 7, 2020",
     "archive_edition": "Winter 2020",
     "sha256": "59038ada0d50ebcb90e50fc4ff2587bef71747e0bb3550dda90ff565426990ec"
-  }
+  },
+  "zh_docs": [
+    "zh/l/liberation.md"
+  ],
+  "scope_files": [
+    "en/l/liberation.md"
+  ]
 }

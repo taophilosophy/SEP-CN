@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 7, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "f39185ce7ddda41144287f6551860fdc002217262e518d5c0d659698efe06d84"
-  }
+  },
+  "zh_docs": [
+    "zh/o/olivi.md"
+  ],
+  "scope_files": [
+    "en/o/olivi.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "May 28, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "987ac01657f3dd108413a14cebc9ff52ae550e40725faac662b8b84b2146b038"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pragmatics.md"
+  ],
+  "scope_files": [
+    "en/p/pragmatics.md"
+  ]
 }

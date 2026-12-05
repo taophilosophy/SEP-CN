@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 4, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "31ac09d95f06bd5c5b498c64f8da0825effc6f4ef2a442b050b730b00f838e37"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-provability.md"
+  ],
+  "scope_files": [
+    "en/l/logic-provability.md"
+  ]
 }

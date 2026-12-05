@@ -27,5 +27,13 @@
     "pubinfo_date": "Jul 15, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "e50d9baa60a4b1b450855d9c467e015bad0fe8fd34920a62519612e213deb59f"
-  }
+  },
+  "zh_docs": [
+    "zh/m/morality-biology.md"
+  ],
+  "scope_files": [
+    "en/m/morality-biology.md",
+    "en/m/morality-biology.evolution-altruism.md",
+    "en/m/morality-biology.natural-teleology-ethics.md"
+  ]
 }

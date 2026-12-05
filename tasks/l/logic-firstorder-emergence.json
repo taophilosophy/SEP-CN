@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 17, 2018",
     "archive_edition": "Fall 2026",
     "sha256": "d712e7ded72c73536b464de5d42b349d8bd48537aa060f7b974b3e94aa78347d"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-firstorder-emergence.md"
+  ],
+  "scope_files": [
+    "en/l/logic-firstorder-emergence.md"
+  ]
 }

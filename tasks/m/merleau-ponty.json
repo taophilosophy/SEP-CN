@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 28, 2023",
     "archive_edition": "Fall 2025",
     "sha256": "67e5c8ec54ba360a89cc37705b94b3fcb5a0b48ffc3e0d913e0f315619506643"
-  }
+  },
+  "zh_docs": [
+    "zh/m/merleau-ponty.md"
+  ],
+  "scope_files": [
+    "en/m/merleau-ponty.md"
+  ]
 }

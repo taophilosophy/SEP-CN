@@ -27,5 +27,11 @@
     "pubinfo_date": "May 16, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "7255f3da8b14d73bac1b7f675103bce1e19744f0df61ebfcdf3357e7b96f9619"
-  }
+  },
+  "zh_docs": [
+    "zh/s/simplicity.md"
+  ],
+  "scope_files": [
+    "en/s/simplicity.md"
+  ]
 }

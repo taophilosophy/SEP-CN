@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 17, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "1f6622d5e1d33ff66a38b09352db018dec3a28c611aa1dceb36aa62766d31671"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-paraconsistent.md"
+  ],
+  "scope_files": [
+    "en/l/logic-paraconsistent.md"
+  ]
 }

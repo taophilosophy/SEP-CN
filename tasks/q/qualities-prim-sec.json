@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 1, 2022",
     "archive_edition": "Winter 2025",
     "sha256": "c7f86716f9e73950325e7a67137e54e13adb30314602f074c79184f00e043a7a"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qualities-prim-sec.md"
+  ],
+  "scope_files": [
+    "en/q/qualities-prim-sec.md"
+  ]
 }

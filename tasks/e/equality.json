@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 26, 2021",
     "archive_edition": "Summer 2021",
     "sha256": "162d7a480f2011a142596df67d29171e049f22d9c1ab75ed812100f361c80ee0"
-  }
+  },
+  "zh_docs": [
+    "zh/e/equality.md"
+  ],
+  "scope_files": [
+    "en/e/equality.md"
+  ]
 }

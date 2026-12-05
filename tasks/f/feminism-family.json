@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 21, 2013",
     "archive_edition": "Summer 2017",
     "sha256": "138f446a16ebe8c704b77f80079af0da54084c1f8612093f08723af58dab9852"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminism-family.md"
+  ],
+  "scope_files": [
+    "en/f/feminism-family.md"
+  ]
 }

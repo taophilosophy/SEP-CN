@@ -27,5 +27,12 @@
     "pubinfo_date": "Apr 7, 2020",
     "archive_edition": "Fall 2021",
     "sha256": "de18fc8947d64e644323673ca4318d2f0e480edbd3caeea0d13cf57a6e3b65e7"
-  }
+  },
+  "zh_docs": [
+    "zh/p/perception-auditory.md"
+  ],
+  "scope_files": [
+    "en/p/perception-auditory.md",
+    "en/p/perception-auditory.supplement.md"
+  ]
 }

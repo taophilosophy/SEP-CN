@@ -27,5 +27,16 @@
     "pubinfo_date": "Feb 8, 2016",
     "archive_edition": "Fall 2025",
     "sha256": "0d952597f2fdc4733839c4ac4d836e73a165ca80d35de8f8b15ee080e04a353b"
-  }
+  },
+  "zh_docs": [
+    "zh/p/possible-worlds.md"
+  ],
+  "scope_files": [
+    "en/p/possible-worlds.md",
+    "en/p/possible-worlds.problems-abstractionism.md",
+    "en/p/possible-worlds.problems-combinatorialism.md",
+    "en/p/possible-worlds.problems-concretism.md",
+    "en/p/possible-worlds.semantics-abstractionist-intensionality.md",
+    "en/p/possible-worlds.semantics-extensionality.md"
+  ]
 }

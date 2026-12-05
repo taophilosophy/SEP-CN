@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 18, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "bd16bc8088dcbcac7a7bcbd0d66ecd9f07d29f6764ea3bdc1bf689f2c071a5bf"
-  }
+  },
+  "zh_docs": [
+    "zh/m/maimonides.md"
+  ],
+  "scope_files": [
+    "en/m/maimonides.md"
+  ]
 }

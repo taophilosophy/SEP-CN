@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 28, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "b776c261a5bd6a32b73c383d2419c5534f3c5be863317f6bea88ef094550dbc8"
-  }
+  },
+  "zh_docs": [
+    "zh/p/philippa-foot.md"
+  ],
+  "scope_files": [
+    "en/p/philippa-foot.md"
+  ]
 }

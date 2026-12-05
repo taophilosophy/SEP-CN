@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 16, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "06ce1d2c79b328c861f5abcffe0f5dfe5326dbb7a4b4c1cc9b305da83dc8e2e2"
-  }
+  },
+  "zh_docs": [
+    "zh/p/phenomenology-mg.md"
+  ],
+  "scope_files": [
+    "en/p/phenomenology-mg.md"
+  ]
 }

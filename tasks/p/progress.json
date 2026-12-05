@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 28, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "5d930a43196871621cbf2e36b68ecbc274c03396a9ffa1911752c3fb8f1bb703"
-  }
+  },
+  "zh_docs": [
+    "zh/p/progress.md"
+  ],
+  "scope_files": [
+    "en/p/progress.md"
+  ]
 }

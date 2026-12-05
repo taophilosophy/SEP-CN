@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 4, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "3dc6f917d70dcf3b99e42808ae201cd1968061763f4a09010df4509177fa8159"
-  }
+  },
+  "zh_docs": [
+    "zh/v/value-pluralism.md"
+  ],
+  "scope_files": [
+    "en/v/value-pluralism.md"
+  ]
 }

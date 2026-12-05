@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 29, 2022",
     "archive_edition": "Spring 2025",
     "sha256": "f6629823fb2928821e3f72791e15e101f0979a8c3e1a6c7f4be36ad66f32585b"
-  }
+  },
+  "zh_docs": [
+    "zh/g/gene.md"
+  ],
+  "scope_files": [
+    "en/g/gene.md"
+  ]
 }

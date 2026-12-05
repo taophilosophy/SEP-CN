@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 15, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "fb42465a26d85e43c8c01df820e1a2d0dc48457763281b01d528dccb7f2bcd30"
-  }
+  },
+  "zh_docs": [
+    "zh/b/burke.md"
+  ],
+  "scope_files": [
+    "en/b/burke.md"
+  ]
 }

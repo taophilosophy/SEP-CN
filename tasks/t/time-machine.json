@@ -27,5 +27,11 @@
     "pubinfo_date": "May 22, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "50beaddade5e9be7470359a3a0bfea0162e67f4e8ee668b1f9eea4ab42c34caf"
-  }
+  },
+  "zh_docs": [
+    "zh/t/time-machine.md"
+  ],
+  "scope_files": [
+    "en/t/time-machine.md"
+  ]
 }

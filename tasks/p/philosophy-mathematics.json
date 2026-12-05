@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 25, 2022",
     "archive_edition": "Summer 2026",
     "sha256": "caa3ffdf84689af96be9883c626a3e3e1c76196efbf554ad2ec993d0db9d41e8"
-  }
+  },
+  "zh_docs": [
+    "zh/p/philosophy-mathematics.md"
+  ],
+  "scope_files": [
+    "en/p/philosophy-mathematics.md"
+  ]
 }

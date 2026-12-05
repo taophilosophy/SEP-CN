@@ -10,5 +10,14 @@
     "pubinfo_date": "Mar 23, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "bc9400d60806c88c2e37602d53d5d4f1f65d3610d2c0ce1d9cfecc91045aa7a1"
-  }
+  },
+  "zh_docs": [
+    "zh/f/fictionalism-modal.md"
+  ],
+  "scope_files": [
+    "en/f/fictionalism-modal.md",
+    "en/f/fictionalism-modal.supplement1.md",
+    "en/f/fictionalism-modal.supplement2.md",
+    "en/f/fictionalism-modal.supplement3.md"
+  ]
 }

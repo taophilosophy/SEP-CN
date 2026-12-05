@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 6, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "22c014ba8c5984923f69299a7da778b1e72faa778af584bb0159b559d15b37c2"
-  }
+  },
+  "zh_docs": [
+    "zh/s/schmitt.md"
+  ],
+  "scope_files": [
+    "en/s/schmitt.md"
+  ]
 }

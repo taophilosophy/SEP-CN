@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 1, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "1c8c39586579e737cafe0be89f05055e5c566d145c89f043956e5fa3a8c31ca9"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sellars.md"
+  ],
+  "scope_files": [
+    "en/s/sellars.md"
+  ]
 }

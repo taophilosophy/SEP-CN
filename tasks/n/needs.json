@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 3, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "14a3598c43b32a444b2c5bc5af5d657cd12b2aaf97e91f780704539240b99da4"
-  }
+  },
+  "zh_docs": [
+    "zh/n/needs.md"
+  ],
+  "scope_files": [
+    "en/n/needs.md"
+  ]
 }

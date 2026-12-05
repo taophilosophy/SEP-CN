@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 19, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "c00b1cf2a7f799a8cd23743b01e872684a55de03270b3ec323a4408089a285ce"
-  }
+  },
+  "zh_docs": [
+    "zh/g/gasset.md"
+  ],
+  "scope_files": [
+    "en/g/gasset.md"
+  ]
 }

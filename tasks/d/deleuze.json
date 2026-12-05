@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 3, 2022",
     "archive_edition": "Summer 2023",
     "sha256": "c999644e65a0f74b32dc3879e261c0987fd78cc7b8fd21c633f6f21ddcfff7e2"
-  }
+  },
+  "zh_docs": [
+    "zh/d/deleuze.md"
+  ],
+  "scope_files": [
+    "en/d/deleuze.md"
+  ]
 }

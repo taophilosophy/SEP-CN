@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 8, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "dd757f04f851a8c37c6f1db73c1f6b2120c922ead8726673f7296e23d3c276ec"
-  }
+  },
+  "zh_docs": [
+    "zh/c/ceteris-paribus.md"
+  ],
+  "scope_files": [
+    "en/c/ceteris-paribus.md"
+  ]
 }

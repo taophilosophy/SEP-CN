@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 12, 2012",
     "archive_edition": "Winter 2016",
     "sha256": "5dea3b2b24c820b023a2c8e78e19c4f3edbd96ddd0277dc3f33ae84b96164a04"
-  }
+  },
+  "zh_docs": [
+    "zh/m/medieval-categories.md"
+  ],
+  "scope_files": [
+    "en/m/medieval-categories.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 1, 2017",
     "archive_edition": "Winter 2017",
     "sha256": "0a4f621a0966713b7c6f96818f31e12879591f5a9b0a4285addba0530fb94db6"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sakya-pandita.md"
+  ],
+  "scope_files": [
+    "en/s/sakya-pandita.md"
+  ]
 }

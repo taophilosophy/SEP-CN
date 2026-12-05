@@ -27,5 +27,12 @@
     "pubinfo_date": "Aug 3, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "ab047ad635feddf8cebd54e348661c99f44da1cf5c6356ff2f7067911bfc28e3"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-information.md"
+  ],
+  "scope_files": [
+    "en/l/logic-information.md",
+    "en/l/logic-information.supplement.md"
+  ]
 }

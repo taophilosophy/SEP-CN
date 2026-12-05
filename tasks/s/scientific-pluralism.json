@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 22, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "5d640d85ea9a0b57c973ca3f4b8fcdc7cff0d71cbea374f9f5a8dfcd64f2c727"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scientific-pluralism.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-pluralism.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 30, 2021",
     "archive_edition": "Fall 2023",
     "sha256": "898a384b7e713cc691fad2abf77225fe8c999db32e24da92605d5cfe4202064f"
-  }
+  },
+  "zh_docs": [
+    "zh/f/friendship.md"
+  ],
+  "scope_files": [
+    "en/f/friendship.md"
+  ]
 }

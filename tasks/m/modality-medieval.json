@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 15, 2021",
     "archive_edition": "Summer 2021",
     "sha256": "4b4cb9f3a930378a611d2f63585c17adbc2f3fa0887102bb27232bc447d7ffd6"
-  }
+  },
+  "zh_docs": [
+    "zh/m/modality-medieval.md"
+  ],
+  "scope_files": [
+    "en/m/modality-medieval.md"
+  ]
 }

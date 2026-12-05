@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 1, 2024",
     "archive_edition": null,
     "sha256": "ba1f6f09984ccfda5b3ff6a7ef2edbd667d85eb2867fe9004e00cd4b69436484"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wolff-christian.md"
+  ],
+  "scope_files": [
+    "en/w/wolff-christian.md"
+  ]
 }

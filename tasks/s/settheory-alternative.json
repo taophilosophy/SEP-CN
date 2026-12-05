@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 21, 2021",
     "archive_edition": "Winter 2025",
     "sha256": "16379340a78f2107a3f38d64ca42afe9e8a85aff3d58a12ba00dbffae16d52aa"
-  }
+  },
+  "zh_docs": [
+    "zh/s/settheory-alternative.md"
+  ],
+  "scope_files": [
+    "en/s/settheory-alternative.md"
+  ]
 }

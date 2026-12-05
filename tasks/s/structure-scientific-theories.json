@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 29, 2020",
     "archive_edition": "Winter 2025",
     "sha256": "11d9a4328d1f09907229df3c47ad357a5ab843c26bbf261e49f00d08c0d359b3"
-  }
+  },
+  "zh_docs": [
+    "zh/s/structure-scientific-theories.md"
+  ],
+  "scope_files": [
+    "en/s/structure-scientific-theories.md"
+  ]
 }

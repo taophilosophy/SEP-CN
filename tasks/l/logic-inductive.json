@@ -27,5 +27,16 @@
     "pubinfo_date": "Feb 24, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "b67de0417b9a6215d66d8d51cffbc3e3374881a1aaf91d85286e29cfbe71bef4"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-inductive.md"
+  ],
+  "scope_files": [
+    "en/l/logic-inductive.md",
+    "en/l/logic-inductive.appendix1.md",
+    "en/l/logic-inductive.appendix2.md",
+    "en/l/logic-inductive.appendix3.md",
+    "en/l/logic-inductive.appendix4.md",
+    "en/l/logic-inductive.sup-uncertain-inf.md"
+  ]
 }

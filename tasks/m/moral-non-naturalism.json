@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 14, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "689ffc2018d57f323b3dcf44ee1660ffd3ee02843d61a6372d3ab91529f0a90b"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-non-naturalism.md"
+  ],
+  "scope_files": [
+    "en/m/moral-non-naturalism.md"
+  ]
 }

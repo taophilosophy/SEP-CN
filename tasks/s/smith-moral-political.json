@@ -27,5 +27,11 @@
     "pubinfo_date": "May 29, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "d0503255a3afd33cbbd92c8f58a6330175026c7dc6d5943fbae78e6d774ea722"
-  }
+  },
+  "zh_docs": [
+    "zh/s/smith-moral-political.md"
+  ],
+  "scope_files": [
+    "en/s/smith-moral-political.md"
+  ]
 }

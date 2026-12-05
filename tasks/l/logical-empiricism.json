@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 21, 2022",
     "archive_edition": "Summer 2026",
     "sha256": "da19eb9669fa5bb47f1b2aba0f57477870ee28684ba17952663096cfca47bf05"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logical-empiricism.md"
+  ],
+  "scope_files": [
+    "en/l/logical-empiricism.md"
+  ]
 }

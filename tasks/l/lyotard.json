@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 21, 2018",
     "archive_edition": "Winter 2018",
     "sha256": "09bd399dcbeb8c2969a73d4c956147215bdb6d85418f2503ea62f23c66801282"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lyotard.md"
+  ],
+  "scope_files": [
+    "en/l/lyotard.md"
+  ]
 }

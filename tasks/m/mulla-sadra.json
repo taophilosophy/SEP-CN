@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 5, 2019",
     "archive_edition": "Spring 2021",
     "sha256": "f133c027f4ddb0ea7e96d7397a65a0c130d2d0928d08e5b42ffe991ce55246cd"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mulla-sadra.md"
+  ],
+  "scope_files": [
+    "en/m/mulla-sadra.md"
+  ]
 }

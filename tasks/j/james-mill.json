@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 16, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "d4f4db7883d5c2759f2d6acf3330a582bf759eccadd3e5661e18b9f0e16a4aa7"
-  }
+  },
+  "zh_docs": [
+    "zh/j/james-mill.md"
+  ],
+  "scope_files": [
+    "en/j/james-mill.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 5, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "c9b4a63f7c0a30803be4d311651d43be13b16a8d909875ed8228da97f0ffd6d6"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-combinatory.md"
+  ],
+  "scope_files": [
+    "en/l/logic-combinatory.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 2, 2015",
     "archive_edition": "Winter 2022",
     "sha256": "f7a3602ebfa2d65798267c48b5d596cb04088a5b5b4a839620d9807d57bdebca"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-intensional.md"
+  ],
+  "scope_files": [
+    "en/l/logic-intensional.md"
+  ]
 }

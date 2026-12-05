@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 14, 2020",
     "archive_edition": "Fall 2020",
     "sha256": "91ff0e832bf7f77b19d91a150344685454377ff4dc87789388275dae83d218f6"
-  }
+  },
+  "zh_docs": [
+    "zh/d/decision-capacity.md"
+  ],
+  "scope_files": [
+    "en/d/decision-capacity.md"
+  ]
 }

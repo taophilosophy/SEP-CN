@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 13, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "0c66f90a963ba5473db9c6661b84117327167a81c3b4f04932efd82c5296213b"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminism-objectification.md"
+  ],
+  "scope_files": [
+    "en/f/feminism-objectification.md"
+  ]
 }

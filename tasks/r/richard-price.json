@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 24, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "9d0c286c88db5b43d42ad6893b8e9c840b368655069f036a3129c5b4f21c497e"
-  }
+  },
+  "zh_docs": [
+    "zh/r/richard-price.md"
+  ],
+  "scope_files": [
+    "en/r/richard-price.md"
+  ]
 }

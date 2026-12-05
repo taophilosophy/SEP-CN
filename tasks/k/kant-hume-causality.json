@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 31, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "c43a9ce2f1197e13024dce3548a64d642dc28ea72130171a449e95871d0cedc3"
-  }
+  },
+  "zh_docs": [
+    "zh/k/kant-hume-causality.md"
+  ],
+  "scope_files": [
+    "en/k/kant-hume-causality.md"
+  ]
 }

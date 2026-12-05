@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 14, 2018",
     "archive_edition": "Fall 2023",
     "sha256": "1f02616dff6b4540f1ad266e18a56632685645eae147ef6c63733df2131dbd8c"
-  }
+  },
+  "zh_docs": [
+    "zh/s/schopenhauer-aesthetics.md"
+  ],
+  "scope_files": [
+    "en/s/schopenhauer-aesthetics.md"
+  ]
 }

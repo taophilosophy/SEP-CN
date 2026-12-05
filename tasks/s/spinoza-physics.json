@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 24, 2021",
     "archive_edition": "Summer 2024",
     "sha256": "4233872b38cbfafd254f9de60604bbe6f6aa3a725917df46c5d563c7ce9f0d01"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spinoza-physics.md"
+  ],
+  "scope_files": [
+    "en/s/spinoza-physics.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "May 8, 2024",
     "archive_edition": "Spring 2026",
     "sha256": "b0ae36126f628ae82d5c7df3841d1e18b5402a93bd0b836f7e155efdb12a9ab3"
-  }
+  },
+  "zh_docs": [
+    "zh/s/stein.md"
+  ],
+  "scope_files": [
+    "en/s/stein.md"
+  ]
 }

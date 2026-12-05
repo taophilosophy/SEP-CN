@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 21, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "d5cd5ec410adbe7a9b6284df68ef3784e6af676ded53a3d7fab73483358ad4f8"
-  }
+  },
+  "zh_docs": [
+    "zh/s/spinoza-psychological.md"
+  ],
+  "scope_files": [
+    "en/s/spinoza-psychological.md"
+  ]
 }

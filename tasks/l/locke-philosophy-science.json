@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 8, 2023",
     "archive_edition": "Fall 2025",
     "sha256": "3686c9cb598157bb50e65cd466485c6b361116cf33296e50ca14472a8c3ec155"
-  }
+  },
+  "zh_docs": [
+    "zh/l/locke-philosophy-science.md"
+  ],
+  "scope_files": [
+    "en/l/locke-philosophy-science.md"
+  ]
 }

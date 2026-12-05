@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 14, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "ec541f26979724c8e6970c5b147383831c7e9c252558a8802551f2568f6b026b"
-  }
+  },
+  "zh_docs": [
+    "zh/m/multiculturalism.md"
+  ],
+  "scope_files": [
+    "en/m/multiculturalism.md"
+  ]
 }

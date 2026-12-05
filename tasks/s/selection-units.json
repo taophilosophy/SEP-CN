@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 12, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "bbd5bb6c36a160c1f80e9c72490fe693ca860867c91aee252f6224dd28537963"
-  }
+  },
+  "zh_docs": [
+    "zh/s/selection-units.md"
+  ],
+  "scope_files": [
+    "en/s/selection-units.md"
+  ]
 }

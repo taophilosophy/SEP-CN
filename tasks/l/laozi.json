@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 22, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "72d7728e8a5e372bdac30acc3acbfebec6a70b26fc0b9b40b17bfecbe4c3defe"
-  }
+  },
+  "zh_docs": [
+    "zh/l/laozi.md"
+  ],
+  "scope_files": [
+    "en/l/laozi.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 16, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "5783db4555fabeff040ec5023f4cee76d6bbb0febcd0aa17deba2177b8c979d4"
-  }
+  },
+  "zh_docs": [
+    "zh/d/double-consciousness.md"
+  ],
+  "scope_files": [
+    "en/d/double-consciousness.md"
+  ]
 }

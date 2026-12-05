@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 6, 2023",
     "archive_edition": "Spring 2025",
     "sha256": "5d63a449cfcc698e456d3fea9d33e42a618af74b31f904c96955083a4d51dcc3"
-  }
+  },
+  "zh_docs": [
+    "zh/m/machiavelli.md"
+  ],
+  "scope_files": [
+    "en/m/machiavelli.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "May 16, 2022",
     "archive_edition": "Summer 2022",
     "sha256": "8c1c3fad4ba31b032b3f8670d01bcaba8191f4d192edd4659114bcf2446494f6"
-  }
+  },
+  "zh_docs": [
+    "zh/r/rationality-normative-nonutility.md"
+  ],
+  "scope_files": [
+    "en/r/rationality-normative-nonutility.md"
+  ]
 }

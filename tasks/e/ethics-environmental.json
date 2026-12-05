@@ -10,5 +10,13 @@
     "pubinfo_date": "Dec 3, 2021",
     "archive_edition": "Summer 2024",
     "sha256": "08e145b95e71eca21c16ee200964ab3736eb75bc574186924359fdaa7bb1e964"
-  }
+  },
+  "zh_docs": [
+    "zh/e/ethics-environmental.md"
+  ],
+  "scope_files": [
+    "en/e/ethics-environmental.md",
+    "en/e/ethics-environmental.biodiversity.md",
+    "en/e/ethics-environmental.theories-research.md"
+  ]
 }

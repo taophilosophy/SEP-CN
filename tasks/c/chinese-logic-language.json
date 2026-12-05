@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 14, 2022",
     "archive_edition": "Fall 2023",
     "sha256": "a5d530a3a5bb4143f33e7339d63f5732f29b1b44d373861d31250bdf6145c7de"
-  }
+  },
+  "zh_docs": [
+    "zh/c/chinese-logic-language.md"
+  ],
+  "scope_files": [
+    "en/c/chinese-logic-language.md"
+  ]
 }

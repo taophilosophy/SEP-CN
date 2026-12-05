@@ -10,5 +10,15 @@
     "pubinfo_date": "Mar 26, 2004",
     "archive_edition": "Fall 2019",
     "sha256": "6cc25fa1e80f4786fcef459af7549e6ef01f2575ca4cc5cd8eb565fc17daee5b"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aristotle-mathematics.md"
+  ],
+  "scope_files": [
+    "en/a/aristotle-mathematics.md",
+    "en/a/aristotle-mathematics.supplement1.md",
+    "en/a/aristotle-mathematics.supplement2.md",
+    "en/a/aristotle-mathematics.supplement3.md",
+    "en/a/aristotle-mathematics.supplement4.md"
+  ]
 }

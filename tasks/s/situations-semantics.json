@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 13, 2021",
     "archive_edition": "Fall 2023",
     "sha256": "03dc70e5f740bade535f2eff5a2387eae3f4824af40b4d0c6a0db1f11fb39682"
-  }
+  },
+  "zh_docs": [
+    "zh/s/situations-semantics.md"
+  ],
+  "scope_files": [
+    "en/s/situations-semantics.md"
+  ]
 }

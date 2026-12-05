@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 21, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "443976c99e73bdf23270bb4f0d139876e677c6b5c501e86df18cc0aadd491fba"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wilhelm-wundt.md"
+  ],
+  "scope_files": [
+    "en/w/wilhelm-wundt.md"
+  ]
 }

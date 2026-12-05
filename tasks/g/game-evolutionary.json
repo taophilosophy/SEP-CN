@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 24, 2021",
     "archive_edition": "Summer 2021",
     "sha256": "844c60d89c7b59dcec213e5d4b4a29b434b8ca3143cccff9f0b71991005f944b"
-  }
+  },
+  "zh_docs": [
+    "zh/g/game-evolutionary.md"
+  ],
+  "scope_files": [
+    "en/g/game-evolutionary.md"
+  ]
 }

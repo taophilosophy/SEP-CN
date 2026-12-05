@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 15, 2025",
     "archive_edition": null,
     "sha256": "4fece86f983a77664ceee1861262017d70542f378ba4cf6bd790b1f7bb97c609"
-  }
+  },
+  "zh_docs": [
+    "zh/b/biomedicine.md"
+  ],
+  "scope_files": [
+    "en/b/biomedicine.md"
+  ]
 }

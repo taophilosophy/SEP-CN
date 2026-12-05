@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 10, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "9fc961f27a33eae90124f43feceee1eed6bc6acba3e9f1d259f12368318d9d39"
-  }
+  },
+  "zh_docs": [
+    "zh/m/marty.md"
+  ],
+  "scope_files": [
+    "en/m/marty.md"
+  ]
 }

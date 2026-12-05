@@ -27,5 +27,13 @@
     "pubinfo_date": "Aug 25, 2022",
     "archive_edition": "Fall 2022",
     "sha256": "fc8f9a78eef57ffd101a4c47eb7a8a007fad3aed0901d8d326738bee48b5793a"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mathematics-constructive.md"
+  ],
+  "scope_files": [
+    "en/m/mathematics-constructive.md",
+    "en/m/mathematics-constructive.supplement1.md",
+    "en/m/mathematics-constructive.supplement2.md"
+  ]
 }

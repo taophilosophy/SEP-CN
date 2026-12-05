@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 15, 2015",
     "archive_edition": "Winter 2023",
     "sha256": "87073190897f84f05b0de24b90434808e63e9453777deffec0317bb9ccb24d9b"
-  }
+  },
+  "zh_docs": [
+    "zh/r/religion-politics.md"
+  ],
+  "scope_files": [
+    "en/r/religion-politics.md"
+  ]
 }

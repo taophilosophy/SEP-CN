@@ -10,5 +10,13 @@
     "pubinfo_date": "Mar 17, 2023",
     "archive_edition": "Fall 2024",
     "sha256": "9e13bf5fb452520e523e7af2d8907a9fc16abaef393fc48668a12231b3c23b23"
-  }
+  },
+  "zh_docs": [
+    "zh/c/consciousness-temporal.md"
+  ],
+  "scope_files": [
+    "en/c/consciousness-temporal.md",
+    "en/c/consciousness-temporal.figdesc.md",
+    "en/c/consciousness-temporal.specious-present.md"
+  ]
 }

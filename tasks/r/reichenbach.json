@@ -10,5 +10,12 @@
     "pubinfo_date": "Oct 31, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "6c31391ce80ad089e83e9699aa763dcf346140fdfcffef9a4c0dabf13d7f8503"
-  }
+  },
+  "zh_docs": [
+    "zh/r/reichenbach.md"
+  ],
+  "scope_files": [
+    "en/r/reichenbach.md",
+    "en/r/reichenbach.publications.md"
+  ]
 }

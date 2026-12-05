@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 7, 2010",
     "archive_edition": "Spring 2014",
     "sha256": "aa68cc3932933f1d7246c3ff495d80f007df7711887f6f5b870ab377ba26c76e"
-  }
+  },
+  "zh_docs": [
+    "zh/t/typelogical-grammar.md"
+  ],
+  "scope_files": [
+    "en/t/typelogical-grammar.md"
+  ]
 }

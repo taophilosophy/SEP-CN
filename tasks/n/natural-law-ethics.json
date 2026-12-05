@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 30, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "5f0b98a05e5d7767dd48d715993e884593b181bd41b0e6e8aa8d37f5dec12bdf"
-  }
+  },
+  "zh_docs": [
+    "zh/n/natural-law-ethics.md"
+  ],
+  "scope_files": [
+    "en/n/natural-law-ethics.md"
+  ]
 }

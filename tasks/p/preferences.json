@@ -27,5 +27,12 @@
     "pubinfo_date": "Mar 14, 2022",
     "archive_edition": "Winter 2024",
     "sha256": "f2442e390f4f12bd11160eaeac5d37ab3099d07090a10e9a1947635ee2689ca8"
-  }
+  },
+  "zh_docs": [
+    "zh/p/preferences.md"
+  ],
+  "scope_files": [
+    "en/p/preferences.md",
+    "en/p/preferences.revealed-preference.md"
+  ]
 }

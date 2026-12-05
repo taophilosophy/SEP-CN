@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 18, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "9e63842931a8b148312d7197c78c18e61bd6ccb3e196bbc1efe0613b4b09f677"
-  }
+  },
+  "zh_docs": [
+    "zh/s/skepticism-content-externalism.md"
+  ],
+  "scope_files": [
+    "en/s/skepticism-content-externalism.md"
+  ]
 }

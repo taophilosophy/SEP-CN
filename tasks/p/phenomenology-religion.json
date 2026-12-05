@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 2, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "638c8b4432b6649619d076fa7868df5fb1b8b0f25b541ff103a0c65436825743"
-  }
+  },
+  "zh_docs": [
+    "zh/p/phenomenology-religion.md"
+  ],
+  "scope_files": [
+    "en/p/phenomenology-religion.md"
+  ]
 }

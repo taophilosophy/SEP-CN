@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 3, 2022",
     "archive_edition": "Fall 2026",
     "sha256": "97fe5912dbb0de3c8bf9adade1cbf3662de80e2ab781eb9e8cccfa8d72b74b35"
-  }
+  },
+  "zh_docs": [
+    "zh/f/freewill.md"
+  ],
+  "scope_files": [
+    "en/f/freewill.md"
+  ]
 }

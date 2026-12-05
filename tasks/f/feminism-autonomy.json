@@ -10,5 +10,11 @@
     "pubinfo_date": "May 20, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "110c98018a7444e837f67437b8445a4faff4e863a0192ba5c1b4614575254162"
-  }
+  },
+  "zh_docs": [
+    "zh/f/feminism-autonomy.md"
+  ],
+  "scope_files": [
+    "en/f/feminism-autonomy.md"
+  ]
 }

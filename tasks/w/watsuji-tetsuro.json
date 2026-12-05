@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 27, 2019",
     "archive_edition": "Winter 2019",
     "sha256": "5e563bf93cb934243282c7502f4784ff65d93450ca18c445ab954ca2de897365"
-  }
+  },
+  "zh_docs": [
+    "zh/w/watsuji-tetsuro.md"
+  ],
+  "scope_files": [
+    "en/w/watsuji-tetsuro.md"
+  ]
 }

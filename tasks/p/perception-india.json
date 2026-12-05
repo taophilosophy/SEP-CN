@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 12, 2021",
     "archive_edition": "Summer 2024",
     "sha256": "1cef21d12c0c0504518d691fce47bc7186e9d6c973cc0d43eb74f830e5f12a54"
-  }
+  },
+  "zh_docs": [
+    "zh/p/perception-india.md"
+  ],
+  "scope_files": [
+    "en/p/perception-india.md"
+  ]
 }

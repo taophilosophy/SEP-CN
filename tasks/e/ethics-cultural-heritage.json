@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 22, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "ffb5e62e18143a039cf51b4802456d007d8b58d1061f58d62d17ec7e027195ab"
-  }
+  },
+  "zh_docs": [
+    "zh/e/ethics-cultural-heritage.md"
+  ],
+  "scope_files": [
+    "en/e/ethics-cultural-heritage.md"
+  ]
 }

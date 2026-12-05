@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 4, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "74dc6187259619d497d1b0e52cbc7cc7b3dbe9c97279daa5866cca5dc2b47c63"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-arguments-god.md"
+  ],
+  "scope_files": [
+    "en/m/moral-arguments-god.md"
+  ]
 }

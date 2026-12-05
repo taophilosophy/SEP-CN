@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 19, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "c3d83964761a852a83ed134c41db3e233cf407158d9f08887679ed1834331f38"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-free.md"
+  ],
+  "scope_files": [
+    "en/l/logic-free.md"
+  ]
 }

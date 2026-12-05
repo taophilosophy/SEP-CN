@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 2, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "7fe486014db6d646094393a7a18a4458737ca188f8404c375d6356014d6384ce"
-  }
+  },
+  "zh_docs": [
+    "zh/r/reverse-mathematics.md"
+  ],
+  "scope_files": [
+    "en/r/reverse-mathematics.md"
+  ]
 }

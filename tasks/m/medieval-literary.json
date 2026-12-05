@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 19, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "101414e4909f97ef6971d6259888c6f901c65f160b479cc7f8c5975c9e841c59"
-  }
+  },
+  "zh_docs": [
+    "zh/m/medieval-literary.md"
+  ],
+  "scope_files": [
+    "en/m/medieval-literary.md"
+  ]
 }

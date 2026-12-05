@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 29, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "bd206b22e2c242db03d3d3507407f1f1c9c74d0eddeb2529598ab4b854b7c72e"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qt-idind.md"
+  ],
+  "scope_files": [
+    "en/q/qt-idind.md"
+  ]
 }

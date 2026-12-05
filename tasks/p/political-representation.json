@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 5, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "89b520a63741310687c07d6a5d162e601ece29b5c0f596d01f4fb3afede25a9c"
-  }
+  },
+  "zh_docs": [
+    "zh/p/political-representation.md"
+  ],
+  "scope_files": [
+    "en/p/political-representation.md"
+  ]
 }

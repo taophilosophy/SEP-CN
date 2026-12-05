@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 21, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "25a6a93b6cd978e86a9b4b15b9a308bfa1325ddeb6915a30959ec323c578a660"
-  }
+  },
+  "zh_docs": [
+    "zh/s/susman-margarete.md"
+  ],
+  "scope_files": [
+    "en/s/susman-margarete.md"
+  ]
 }

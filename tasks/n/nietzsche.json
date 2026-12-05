@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 25, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "7cafb8205dff01ef8d716dcfcc7e3dbf4b313e5ffdf928971babe1ff2d64fb2d"
-  }
+  },
+  "zh_docs": [
+    "zh/n/nietzsche.md"
+  ],
+  "scope_files": [
+    "en/n/nietzsche.md"
+  ]
 }

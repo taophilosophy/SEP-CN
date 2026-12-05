@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 5, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "12c93fe50f893f422d3eca13031540ff38fab41d5f86c0cd488ed9c8b27c400f"
-  }
+  },
+  "zh_docs": [
+    "zh/l/liberalism-latin-america.md"
+  ],
+  "scope_files": [
+    "en/l/liberalism-latin-america.md"
+  ]
 }

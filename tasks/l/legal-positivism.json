@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 10, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "41138bd9a434272c5363541f0123fc2bf43694487a3032394cb648f821e5951c"
-  }
+  },
+  "zh_docs": [
+    "zh/l/legal-positivism.md"
+  ],
+  "scope_files": [
+    "en/l/legal-positivism.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 7, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "708fe6090434b64d5d04925f501cb37a786c7464d00954e9ec963e98ace3dd0b"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sortals.md"
+  ],
+  "scope_files": [
+    "en/s/sortals.md"
+  ]
 }

@@ -10,5 +10,12 @@
     "pubinfo_date": "Feb 5, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "7b7e55196fea73cf335a73dfa62ebb0d6f1dfe8dd333a8326c146aec611c7f0f"
-  }
+  },
+  "zh_docs": [
+    "zh/r/rationality-instrumental.md"
+  ],
+  "scope_files": [
+    "en/r/rationality-instrumental.md",
+    "en/r/rationality-instrumental.supplement.md"
+  ]
 }

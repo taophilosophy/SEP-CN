@@ -10,5 +10,11 @@
     "pubinfo_date": "May 28, 2020",
     "archive_edition": "Summer 2020",
     "sha256": "3a99c8b3bfb362d0cbd030bf45599140a623672d635ae939b853db3f9320b925"
-  }
+  },
+  "zh_docs": [
+    "zh/h/happiness.md"
+  ],
+  "scope_files": [
+    "en/h/happiness.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 18, 2022",
     "archive_edition": "Fall 2024",
     "sha256": "2ac4d2118ec57f0941c94d230787786decb3393be11812f402b47d2e5885f655"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato-ethics-shorter.md"
+  ],
+  "scope_files": [
+    "en/p/plato-ethics-shorter.md"
+  ]
 }

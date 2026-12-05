@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 22, 2017",
     "archive_edition": "Winter 2017",
     "sha256": "617708fb45de525ccb2e8cbdccb6018c98dfdff2550dc79f338a2361a96203b9"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-particularism.md"
+  ],
+  "scope_files": [
+    "en/m/moral-particularism.md"
+  ]
 }

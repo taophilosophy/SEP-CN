@@ -10,5 +10,12 @@
     "pubinfo_date": "Oct 16, 2026",
     "archive_edition": null,
     "sha256": "e4a323d7bd65006646534f7b6304a2cf7df6e433a1194cac436fcd86ffdd2067"
-  }
+  },
+  "zh_docs": [
+    "zh/e/epistemology-ai.md"
+  ],
+  "scope_files": [
+    "en/e/epistemology-ai.md",
+    "en/e/epistemology-ai.supplement.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 22, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "e50a7a023a165e3dc18bb661bc2eba86b12b33c427826cebd4d532d5614934f9"
-  }
+  },
+  "zh_docs": [
+    "zh/l/lucretius.md"
+  ],
+  "scope_files": [
+    "en/l/lucretius.md"
+  ]
 }

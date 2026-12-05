@@ -27,5 +27,11 @@
     "pubinfo_date": "May 3, 2016",
     "archive_edition": "Spring 2020",
     "sha256": "331d22e066c1ccb22e1d8a4533cbedb8ecc23198a9513645bc01310ddfc810cf"
-  }
+  },
+  "zh_docs": [
+    "zh/w/war.md"
+  ],
+  "scope_files": [
+    "en/w/war.md"
+  ]
 }

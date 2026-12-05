@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 21, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "e25bf26fa841e8b4a2bc5274d0555daf03a4309626f3fb816ee7afc398efc62e"
-  }
+  },
+  "zh_docs": [
+    "zh/a/affirmative-action.md"
+  ],
+  "scope_files": [
+    "en/a/affirmative-action.md"
+  ]
 }

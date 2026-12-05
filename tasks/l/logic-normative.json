@@ -27,5 +27,12 @@
     "pubinfo_date": "Oct 4, 2022",
     "archive_edition": "Winter 2022",
     "sha256": "a771e9a31a67b8551c1277691e410f97b240c7d709295ce6dc32cf1bc8d71611"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-normative.md"
+  ],
+  "scope_files": [
+    "en/l/logic-normative.md",
+    "en/l/logic-normative.bridge-principles.md"
+  ]
 }

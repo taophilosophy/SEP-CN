@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 23, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "49fccbc72f54f46554740b626b17dd721caaa904e375f7fa2612a93ffe2096a9"
-  }
+  },
+  "zh_docs": [
+    "zh/t/truth-primitivist.md"
+  ],
+  "scope_files": [
+    "en/t/truth-primitivist.md"
+  ]
 }

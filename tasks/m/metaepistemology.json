@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 17, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "c26b6dc1afd137df5ffc9a7ccbde32e3155b91c7ad96c1f2243d02fc136ff9dc"
-  }
+  },
+  "zh_docs": [
+    "zh/m/metaepistemology.md"
+  ],
+  "scope_files": [
+    "en/m/metaepistemology.md"
+  ]
 }

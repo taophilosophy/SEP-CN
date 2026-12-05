@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 11, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "800cfb4de44e86467f43da37dea633f291c66fa5f97684b2c6de0d446c113c74"
-  }
+  },
+  "zh_docs": [
+    "zh/f/future-contingents.md"
+  ],
+  "scope_files": [
+    "en/f/future-contingents.md"
+  ]
 }

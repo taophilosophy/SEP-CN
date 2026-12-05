@@ -27,5 +27,12 @@
     "pubinfo_date": "May 6, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "9e55253d389c9056014b242f1d306e06b3755ffe3d8603832023cf882b491e84"
-  }
+  },
+  "zh_docs": [
+    "zh/s/substance.md"
+  ],
+  "scope_files": [
+    "en/s/substance.md",
+    "en/s/substance.wiggins.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 28, 2017",
     "archive_edition": "Spring 2024",
     "sha256": "09e17d75d2360e725082ecf456514180c812a9c7e696a670351b8598037c076c"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scientific-revolutions.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-revolutions.md"
+  ]
 }

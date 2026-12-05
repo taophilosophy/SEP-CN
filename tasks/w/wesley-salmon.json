@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 6, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "e9f14b1807114a16ccd3f91df26d43ac50d064560db7ef4ce0ab444b9d5e8a35"
-  }
+  },
+  "zh_docs": [
+    "zh/w/wesley-salmon.md"
+  ],
+  "scope_files": [
+    "en/w/wesley-salmon.md"
+  ]
 }

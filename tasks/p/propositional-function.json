@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 19, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "f687cff45d9c4ea18284949a019d55ece2ff72479113e04c60fcee923a116485"
-  }
+  },
+  "zh_docs": [
+    "zh/p/propositional-function.md"
+  ],
+  "scope_files": [
+    "en/p/propositional-function.md"
+  ]
 }

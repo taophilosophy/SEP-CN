@@ -10,5 +10,11 @@
     "pubinfo_date": "May 6, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "a99f6b1b6af856f83ee9e0607786481bdfd8d34ce3348d52d5a7aca53282907e"
-  }
+  },
+  "zh_docs": [
+    "zh/e/economic-justice.md"
+  ],
+  "scope_files": [
+    "en/e/economic-justice.md"
+  ]
 }

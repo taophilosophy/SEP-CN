@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 6, 2019",
     "archive_edition": "Spring 2019",
     "sha256": "32961d9228c72169a742a640029793fe1f51353bae7fd1f5e3c930477ff22300"
-  }
+  },
+  "zh_docs": [
+    "zh/l/leibowitz-yeshayahu.md"
+  ],
+  "scope_files": [
+    "en/l/leibowitz-yeshayahu.md"
+  ]
 }

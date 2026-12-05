@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 22, 2022",
     "archive_edition": "Winter 2024",
     "sha256": "7cbac489f6601704e45a6471958d488187a359e18cff5752e6deef927e02f62c"
-  }
+  },
+  "zh_docs": [
+    "zh/i/induction-problem.md"
+  ],
+  "scope_files": [
+    "en/i/induction-problem.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "May 8, 2023",
     "archive_edition": "Fall 2026",
     "sha256": "4f40476ac8a4c632af2aa5a5e77012b8aa65739f7b0d8bb7f80491dcf3d56e49"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pacifism.md"
+  ],
+  "scope_files": [
+    "en/p/pacifism.md"
+  ]
 }

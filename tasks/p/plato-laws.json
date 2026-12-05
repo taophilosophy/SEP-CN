@@ -27,5 +27,12 @@
     "pubinfo_date": "May 15, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "e0322b6a1aaa5476451a2186d2bb2721b8b13f593bb0dcb7ea2e3cf1297e1803"
-  }
+  },
+  "zh_docs": [
+    "zh/p/plato-laws.md"
+  ],
+  "scope_files": [
+    "en/p/plato-laws.md",
+    "en/p/plato-laws.supplement.md"
+  ]
 }

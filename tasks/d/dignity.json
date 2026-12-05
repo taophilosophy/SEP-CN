@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 18, 2023",
     "archive_edition": "Spring 2023",
     "sha256": "03c666423ac64a517da7eba5bffc0bdbb6c86e68e7e58e7d9d453187e68ad05f"
-  }
+  },
+  "zh_docs": [
+    "zh/d/dignity.md"
+  ],
+  "scope_files": [
+    "en/d/dignity.md"
+  ]
 }

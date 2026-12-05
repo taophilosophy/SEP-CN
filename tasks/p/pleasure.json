@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 17, 2016",
     "archive_edition": "Winter 2016",
     "sha256": "38f36ba245ea355a5d152d10f5389ab37a52895265940ba2e41ef96c963314c0"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pleasure.md"
+  ],
+  "scope_files": [
+    "en/p/pleasure.md"
+  ]
 }

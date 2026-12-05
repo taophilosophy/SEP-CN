@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 7, 2022",
     "archive_edition": null,
     "sha256": "79dc1c82782a1d0b26be8745adeef6e91a4d237328262cbb40c35bfe66a84f5f"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aquinas.md"
+  ],
+  "scope_files": [
+    "en/a/aquinas.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "May 6, 2020",
     "archive_edition": "Summer 2024",
     "sha256": "0011d8e9cc824c481d09169a516ccecd13975c246daa8af040a510697023f5ad"
-  }
+  },
+  "zh_docs": [
+    "zh/a/apriori.md"
+  ],
+  "scope_files": [
+    "en/a/apriori.md"
+  ]
 }

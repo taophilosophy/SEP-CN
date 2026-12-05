@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 1, 2026",
     "archive_edition": null,
     "sha256": "5d9925e244f833ba966368fbe18f85bbfa05cc6a258e08dd297700ffe9eaef58"
-  }
+  },
+  "zh_docs": [
+    "zh/e/equivME.md"
+  ],
+  "scope_files": [
+    "en/e/equivME.md"
+  ]
 }

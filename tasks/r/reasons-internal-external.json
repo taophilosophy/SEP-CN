@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 18, 2017",
     "archive_edition": "Fall 2017",
     "sha256": "aefd28e4d25648d1529a005e2b9cc0e78e9b76a08a8fb1404b49525c3e38d2b0"
-  }
+  },
+  "zh_docs": [
+    "zh/r/reasons-internal-external.md"
+  ],
+  "scope_files": [
+    "en/r/reasons-internal-external.md"
+  ]
 }

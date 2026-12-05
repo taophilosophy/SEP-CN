@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 26, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "339452ea9423b1196ae0fd49c0db605293c594644ab240b0db97aadf99e5255b"
-  }
+  },
+  "zh_docs": [
+    "zh/f/fictional-entities.md"
+  ],
+  "scope_files": [
+    "en/f/fictional-entities.md"
+  ]
 }

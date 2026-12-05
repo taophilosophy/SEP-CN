@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 7, 2023",
     "archive_edition": "Fall 2025",
     "sha256": "0a59ea21edceb39e494332a31e0e15360cafd2b9d3f8fd182fed65fb0c933e04"
-  }
+  },
+  "zh_docs": [
+    "zh/l/libertarianism.md"
+  ],
+  "scope_files": [
+    "en/l/libertarianism.md"
+  ]
 }

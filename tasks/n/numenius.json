@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 1, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "dae29dbe90c115347bfe25563b18cd28a4fd5306a4fda8636fbe4472681735c7"
-  }
+  },
+  "zh_docs": [
+    "zh/n/numenius.md"
+  ],
+  "scope_files": [
+    "en/n/numenius.md"
+  ]
 }

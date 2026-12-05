@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 21, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "2df39e4d4eef4e3f2b441cbc5b2a2c8fc6ab6e9976b6017b58e751b189506d5c"
-  }
+  },
+  "zh_docs": [
+    "zh/c/consciousness-unity.md"
+  ],
+  "scope_files": [
+    "en/c/consciousness-unity.md"
+  ]
 }

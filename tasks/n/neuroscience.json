@@ -27,5 +27,14 @@
     "pubinfo_date": "Aug 6, 2019",
     "archive_edition": "Fall 2019",
     "sha256": "9a94f3b711009726ae7a4a4118a952d064fc1859ccfac28e68e0dbfa44275864"
-  }
+  },
+  "zh_docs": [
+    "zh/n/neuroscience.md"
+  ],
+  "scope_files": [
+    "en/n/neuroscience.md",
+    "en/n/neuroscience.figure1.md",
+    "en/n/neuroscience.figure2.md",
+    "en/n/neuroscience.figure3.md"
+  ]
 }

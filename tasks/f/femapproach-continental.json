@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 25, 2025",
     "archive_edition": "Fall 2025",
     "sha256": "f136be333ff92bae32102fe95488fd363273ad4710c77fe41069682a7ae1ee1c"
-  }
+  },
+  "zh_docs": [
+    "zh/f/femapproach-continental.md"
+  ],
+  "scope_files": [
+    "en/f/femapproach-continental.md"
+  ]
 }

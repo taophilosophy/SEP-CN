@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 4, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "210a2e9aa244fae2bc1d0d23f7040b81dd24435f4f5993ce350b7842ddbfbd69"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scientific-reduction.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-reduction.md"
+  ]
 }

@@ -27,5 +27,13 @@
     "pubinfo_date": "Mar 11, 2025",
     "archive_edition": "Spring 2025",
     "sha256": "df23983b68a91af05826873968c9881c094c1c234cdad9835749b97c15026f89"
-  }
+  },
+  "zh_docs": [
+    "zh/n/negation.md"
+  ],
+  "scope_files": [
+    "en/n/negation.md",
+    "en/n/negation.substructural.md",
+    "en/n/negation.unary-connective.md"
+  ]
 }

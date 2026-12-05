@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 19, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "0cdd563ba087413553eef8e48df54701da944611472a9f4006bbf58f63a8b28d"
-  }
+  },
+  "zh_docs": [
+    "zh/h/humor.md"
+  ],
+  "scope_files": [
+    "en/h/humor.md"
+  ]
 }

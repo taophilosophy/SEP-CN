@@ -27,5 +27,11 @@
     "pubinfo_date": "Apr 29, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "e42f5f5d7e89215c7dfee528737cc24928a5b745f3db20fd509de3cf460bb51f"
-  }
+  },
+  "zh_docs": [
+    "zh/s/scottish-19th.md"
+  ],
+  "scope_files": [
+    "en/s/scottish-19th.md"
+  ]
 }

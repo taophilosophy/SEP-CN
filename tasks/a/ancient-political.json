@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 22, 2023",
     "archive_edition": "Summer 2026",
     "sha256": "913375fd779c4739944bd58efb6d4c82d9422d5a237b342774571d62fd2d621b"
-  }
+  },
+  "zh_docs": [
+    "zh/a/ancient-political.md"
+  ],
+  "scope_files": [
+    "en/a/ancient-political.md"
+  ]
 }

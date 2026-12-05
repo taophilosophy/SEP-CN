@@ -10,5 +10,11 @@
     "pubinfo_date": "Jun 7, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "63e6e8d826fd0a4117782d1a67899b5150452232868a5beb96fdafe14a61fac3"
-  }
+  },
+  "zh_docs": [
+    "zh/c/communitarianism.md"
+  ],
+  "scope_files": [
+    "en/c/communitarianism.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 12, 2024",
     "archive_edition": "Summer 2024",
     "sha256": "ee314cde16c4abf1e7557c789d5c062c285b1f77e778505fae37748c675f36aa"
-  }
+  },
+  "zh_docs": [
+    "zh/t/touch.md"
+  ],
+  "scope_files": [
+    "en/t/touch.md"
+  ]
 }

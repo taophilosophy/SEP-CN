@@ -23,5 +23,11 @@
     "from": "s2.4_termchecked",
     "to": "rv-01_checked",
     "by": "ADR-0080"
-  }
+  },
+  "zh_docs": [
+    "zh/1/18thGerman-preKant.md"
+  ],
+  "scope_files": [
+    "en/1/18thGerman-preKant.md"
+  ]
 }

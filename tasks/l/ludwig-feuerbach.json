@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 20, 2023",
     "archive_edition": "Fall 2024",
     "sha256": "30e65f6dc32aae5f209abad1936a1d3117d9a33eb9c5b4e8479cb83f9968e5da"
-  }
+  },
+  "zh_docs": [
+    "zh/l/ludwig-feuerbach.md"
+  ],
+  "scope_files": [
+    "en/l/ludwig-feuerbach.md"
+  ]
 }

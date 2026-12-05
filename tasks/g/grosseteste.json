@@ -10,5 +10,11 @@
     "pubinfo_date": "Sep 23, 2024",
     "archive_edition": "Winter 2025",
     "sha256": "7de39477598f038cf97543ab10f7f9a6ee6347ca07a81c0b5f238c0ead3b4393"
-  }
+  },
+  "zh_docs": [
+    "zh/g/grosseteste.md"
+  ],
+  "scope_files": [
+    "en/g/grosseteste.md"
+  ]
 }

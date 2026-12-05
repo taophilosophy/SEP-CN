@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 22, 2015",
     "archive_edition": "Fall 2015",
     "sha256": "c1b5c08deb0cbeeab82e785ff7085d23ab27d007164b4d4d0151e32677da48ff"
-  }
+  },
+  "zh_docs": [
+    "zh/p/pascal.md"
+  ],
+  "scope_files": [
+    "en/p/pascal.md"
+  ]
 }

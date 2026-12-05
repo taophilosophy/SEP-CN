@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 30, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "d332c36a25e56b2656269566da227a7a5c20d8490c284de3c8d5606c7858041f"
-  }
+  },
+  "zh_docs": [
+    "zh/m/mally-deontic.md"
+  ],
+  "scope_files": [
+    "en/m/mally-deontic.md"
+  ]
 }

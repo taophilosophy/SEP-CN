@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 12, 2022",
     "archive_edition": "Fall 2024",
     "sha256": "cd95cba6df45fbf82d7ee6a7577c0ef1706aca9a1d768d2d9e38beacac7046ea"
-  }
+  },
+  "zh_docs": [
+    "zh/m/metaphor.md"
+  ],
+  "scope_files": [
+    "en/m/metaphor.md"
+  ]
 }

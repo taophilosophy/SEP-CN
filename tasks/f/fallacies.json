@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 30, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "45467658874e59756cafdde7e0efcaba81d7f7312ed7804b5560ac6c81db4e2f"
-  }
+  },
+  "zh_docs": [
+    "zh/f/fallacies.md"
+  ],
+  "scope_files": [
+    "en/f/fallacies.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "May 6, 2021",
     "archive_edition": "Winter 2025",
     "sha256": "e0e306d5a087b2b84033a5701fc2fb87c335d66b2e0fbd6052d03f1e6ffb4bff"
-  }
+  },
+  "zh_docs": [
+    "zh/u/understanding.md"
+  ],
+  "scope_files": [
+    "en/u/understanding.md"
+  ]
 }

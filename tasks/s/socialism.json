@@ -27,5 +27,11 @@
     "pubinfo_date": "May 25, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "912ead978a7e1b1db6ba3b9b2e4ec87aa58fbe7a844f0bbed52c29fe990c8fbe"
-  }
+  },
+  "zh_docs": [
+    "zh/s/socialism.md"
+  ],
+  "scope_files": [
+    "en/s/socialism.md"
+  ]
 }

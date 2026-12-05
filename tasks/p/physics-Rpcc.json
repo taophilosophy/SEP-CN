@@ -27,5 +27,12 @@
     "pubinfo_date": "Jan 13, 2020",
     "archive_edition": "Summer 2021",
     "sha256": "5e0f6e41804d651475732d6744dc2e1344e7f8e5648911d43ffe74a5c578b2cc"
-  }
+  },
+  "zh_docs": [
+    "zh/p/physics-Rpcc.md"
+  ],
+  "scope_files": [
+    "en/p/physics-Rpcc.md",
+    "en/p/physics-Rpcc.figdesc.md"
+  ]
 }

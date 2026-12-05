@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 17, 2026",
     "archive_edition": "Summer 2026",
     "sha256": "f355aa5c5cea0e2a7490be3df399e990b48e26bb0dca306f9730d7fc49cc8743"
-  }
+  },
+  "zh_docs": [
+    "zh/n/nicolai-hartmann.md"
+  ],
+  "scope_files": [
+    "en/n/nicolai-hartmann.md"
+  ]
 }

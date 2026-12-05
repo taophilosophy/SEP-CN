@@ -27,5 +27,11 @@
     "pubinfo_date": "Sep 23, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "fd2354259d15316ff746d271b7cd924f76b6646c2ff2882ac9066c76f9b5e176"
-  }
+  },
+  "zh_docs": [
+    "zh/t/type-theory-intuitionistic.md"
+  ],
+  "scope_files": [
+    "en/t/type-theory-intuitionistic.md"
+  ]
 }

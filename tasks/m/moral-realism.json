@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 31, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "d21ce12c3b33550a19a8aca92fff66cdb9aef73ff0128ad3dab57cb11f22b1b6"
-  }
+  },
+  "zh_docs": [
+    "zh/m/moral-realism.md"
+  ],
+  "scope_files": [
+    "en/m/moral-realism.md"
+  ]
 }

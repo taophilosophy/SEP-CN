@@ -10,5 +10,12 @@
     "pubinfo_date": "Jan 12, 2020",
     "archive_edition": "Summer 2024",
     "sha256": "694d5ae2c47a4b4ff9b58369a7115e88408749a3f81084170b718629cb8749e4"
-  }
+  },
+  "zh_docs": [
+    "zh/f/fechner.md"
+  ],
+  "scope_files": [
+    "en/f/fechner.md",
+    "en/f/fechner.mises.md"
+  ]
 }

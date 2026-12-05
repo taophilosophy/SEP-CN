@@ -27,5 +27,12 @@
     "pubinfo_date": "Jan 25, 2022",
     "archive_edition": "Winter 2024",
     "sha256": "3a4ef48d272c7ed1ebe9fca99171f757c3db4fc208b6a58844cb816cf5081fd8"
-  }
+  },
+  "zh_docs": [
+    "zh/s/self-obligations.md"
+  ],
+  "scope_files": [
+    "en/s/self-obligations.md",
+    "en/s/self-obligations.supplement.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 20, 2023",
     "archive_edition": "Summer 2024",
     "sha256": "07400dce518716d860a86138ac05a6a9b5d28075555af0082e1aa47e16482dd0"
-  }
+  },
+  "zh_docs": [
+    "zh/p/persons-means.md"
+  ],
+  "scope_files": [
+    "en/p/persons-means.md"
+  ]
 }

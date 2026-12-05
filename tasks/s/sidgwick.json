@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 2, 2023",
     "archive_edition": "Fall 2024",
     "sha256": "39083c39df154f7773fdaf74c1a878a2358aa8ecdbfa78a29a710a3d73462026"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sidgwick.md"
+  ],
+  "scope_files": [
+    "en/s/sidgwick.md"
+  ]
 }

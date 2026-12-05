@@ -10,5 +10,13 @@
     "pubinfo_date": "Jan 16, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "b070b96fe4516d96581e39300363f8d03ff70db887171bcf81ef57d13ddf1766"
-  }
+  },
+  "zh_docs": [
+    "zh/f/forgiveness.md"
+  ],
+  "scope_files": [
+    "en/f/forgiveness.md",
+    "en/f/forgiveness.history-western.md",
+    "en/f/forgiveness.science.md"
+  ]
 }

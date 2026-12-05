@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 17, 2026",
     "archive_edition": null,
     "sha256": "099c72a214ecf296b8cd189e66605d28fbb8f256c70a341e4f824ed211238f7d"
-  }
+  },
+  "zh_docs": [
+    "zh/p/privacy-health.md"
+  ],
+  "scope_files": [
+    "en/p/privacy-health.md"
+  ]
 }

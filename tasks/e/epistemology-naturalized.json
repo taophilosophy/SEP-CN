@@ -10,5 +10,11 @@
     "pubinfo_date": "Mar 16, 2020",
     "archive_edition": "Fall 2021",
     "sha256": "bd35f1134e2057e97b14a5720567134d06b8e81055b968b17143011e0c35232e"
-  }
+  },
+  "zh_docs": [
+    "zh/e/epistemology-naturalized.md"
+  ],
+  "scope_files": [
+    "en/e/epistemology-naturalized.md"
+  ]
 }

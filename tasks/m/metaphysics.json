@@ -27,5 +27,11 @@
     "pubinfo_date": "May 4, 2023",
     "archive_edition": "Summer 2026",
     "sha256": "b2d09418377c62ffaf48c5b5fe4e406ef6a605a25774d8381114c4c31d76bbc6"
-  }
+  },
+  "zh_docs": [
+    "zh/m/metaphysics.md"
+  ],
+  "scope_files": [
+    "en/m/metaphysics.md"
+  ]
 }

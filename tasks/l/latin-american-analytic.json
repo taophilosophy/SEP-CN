@@ -27,5 +27,11 @@
     "pubinfo_date": "May 24, 2023",
     "archive_edition": "Fall 2023",
     "sha256": "81b0ff24a39997f773e678054b58a54fcc76305f8c5f9db6df2e891e16028e0c"
-  }
+  },
+  "zh_docs": [
+    "zh/l/latin-american-analytic.md"
+  ],
+  "scope_files": [
+    "en/l/latin-american-analytic.md"
+  ]
 }

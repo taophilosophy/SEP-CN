@@ -27,5 +27,12 @@
     "pubinfo_date": "Jun 1, 2023",
     "archive_edition": "Summer 2023",
     "sha256": "0b6a42273fffe4090a4e1037047d46e25b2045e6450e15d0b1aef94d7306d9b4"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-connexive.md"
+  ],
+  "scope_files": [
+    "en/l/logic-connexive.md",
+    "en/l/logic-connexive.supplement.md"
+  ]
 }

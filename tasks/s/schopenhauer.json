@@ -27,5 +27,11 @@
     "pubinfo_date": "Nov 23, 2026",
     "archive_edition": null,
     "sha256": "72cdcdecddc99f50932adc7cd61bf1446e82611e81318b3b20e3ba8bde3ad2da"
-  }
+  },
+  "zh_docs": [
+    "zh/s/schopenhauer.md"
+  ],
+  "scope_files": [
+    "en/s/schopenhauer.md"
+  ]
 }

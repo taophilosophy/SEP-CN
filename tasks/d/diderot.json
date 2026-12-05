@@ -10,5 +10,12 @@
     "pubinfo_date": "Feb 2, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "eaf03ebde4421f600ab1dc18265051de3c017456ac1bd90a759c16b4f0f13984"
-  }
+  },
+  "zh_docs": [
+    "zh/d/diderot.md"
+  ],
+  "scope_files": [
+    "en/d/diderot.md",
+    "en/d/diderot.bio.md"
+  ]
 }

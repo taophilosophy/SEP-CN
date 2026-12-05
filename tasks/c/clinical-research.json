@@ -10,5 +10,11 @@
     "pubinfo_date": "Jan 14, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "80f49ebb47d1d26a9d4d5db2508f314d6fbd3982440d096b70471645dfd02735"
-  }
+  },
+  "zh_docs": [
+    "zh/c/clinical-research.md"
+  ],
+  "scope_files": [
+    "en/c/clinical-research.md"
+  ]
 }

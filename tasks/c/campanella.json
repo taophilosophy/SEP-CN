@@ -10,5 +10,11 @@
     "pubinfo_date": "Apr 17, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "0a4fddb454bedcad74ba3d9103f226edbaf08dbaab4a6eeec39e5ebe4927137d"
-  }
+  },
+  "zh_docs": [
+    "zh/c/campanella.md"
+  ],
+  "scope_files": [
+    "en/c/campanella.md"
+  ]
 }

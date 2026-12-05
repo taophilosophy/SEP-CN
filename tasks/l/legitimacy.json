@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 11, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "4cf47806e6f75d9a6cb707d07364dce37001545c3c0db0228f2e4b151f145f98"
-  }
+  },
+  "zh_docs": [
+    "zh/l/legitimacy.md"
+  ],
+  "scope_files": [
+    "en/l/legitimacy.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Oct 21, 2025",
     "archive_edition": "Winter 2025",
     "sha256": "5b827e13b7d24d194d28e8565cd2bdf7ca350cc69e0a4751763ffe03e27e21a7"
-  }
+  },
+  "zh_docs": [
+    "zh/s/syrianus.md"
+  ],
+  "scope_files": [
+    "en/s/syrianus.md"
+  ]
 }

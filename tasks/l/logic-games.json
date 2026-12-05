@@ -27,5 +27,11 @@
     "pubinfo_date": "Dec 12, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "6b3e55cb4ccd0f4e9e0d9b9a6010a4671374e29047f8cdf7c01f2c417ddcc825"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-games.md"
+  ],
+  "scope_files": [
+    "en/l/logic-games.md"
+  ]
 }

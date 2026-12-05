@@ -10,5 +10,11 @@
     "pubinfo_date": "Feb 12, 2024",
     "archive_edition": "Spring 2025",
     "sha256": "db71cc8effe2b09a2c38669730e35fcf5fa7bc1bcb9c58667d281f0f0e95598e"
-  }
+  },
+  "zh_docs": [
+    "zh/a/arendt.md"
+  ],
+  "scope_files": [
+    "en/a/arendt.md"
+  ]
 }

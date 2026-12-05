@@ -10,5 +10,11 @@
     "pubinfo_date": "May 19, 2025",
     "archive_edition": "Summer 2025",
     "sha256": "f064b38b897c474decc97c211050ef34b9c35bfab596d6749d6e8b74ab9bec44"
-  }
+  },
+  "zh_docs": [
+    "zh/v/voluntarism-theological.md"
+  ],
+  "scope_files": [
+    "en/v/voluntarism-theological.md"
+  ]
 }

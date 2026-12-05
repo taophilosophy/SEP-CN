@@ -10,5 +10,14 @@
     "pubinfo_date": "Mar 4, 2016",
     "archive_edition": "Spring 2024",
     "sha256": "9611fcb7fc36ef9481d7db626555df00578fc05fa842dea26395d30e48cd4fc5"
-  }
+  },
+  "zh_docs": [
+    "zh/k/kant-transcendental-idealism.md"
+  ],
+  "scope_files": [
+    "en/k/kant-transcendental-idealism.md",
+    "en/k/kant-transcendental-idealism.supplement1.md",
+    "en/k/kant-transcendental-idealism.supplement2.md",
+    "en/k/kant-transcendental-idealism.supplement3.md"
+  ]
 }

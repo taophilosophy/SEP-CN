@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 28, 2022",
     "archive_edition": "Spring 2023",
     "sha256": "9ce3783063abc988be8ac13f5a7ab7650117d532fe7160c399963bfad5f72b05"
-  }
+  },
+  "zh_docs": [
+    "zh/n/nothingness.md"
+  ],
+  "scope_files": [
+    "en/n/nothingness.md"
+  ]
 }

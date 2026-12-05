@@ -27,5 +27,11 @@
     "pubinfo_date": "May 1, 2019",
     "archive_edition": "Fall 2025",
     "sha256": "e31424c7ecf34a0bd0bd01307e147a9a071de1f762c541bb7d3d2db9b241cf8a"
-  }
+  },
+  "zh_docs": [
+    "zh/m/maritain.md"
+  ],
+  "scope_files": [
+    "en/m/maritain.md"
+  ]
 }

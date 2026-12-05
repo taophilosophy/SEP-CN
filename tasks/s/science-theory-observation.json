@@ -27,5 +27,11 @@
     "pubinfo_date": "Jan 12, 2026",
     "archive_edition": "Spring 2026",
     "sha256": "38a5d25d5ec90fa005e151cb2da1a563aee3e26e6515443d142d9d94b6d69900"
-  }
+  },
+  "zh_docs": [
+    "zh/s/science-theory-observation.md"
+  ],
+  "scope_files": [
+    "en/s/science-theory-observation.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Jul 2, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "410af5c5e6ebf2a30e8157d40e609701ffbb17fcb830c312fffc6c0fd7cf3901"
-  }
+  },
+  "zh_docs": [
+    "zh/s/sidney-hook.md"
+  ],
+  "scope_files": [
+    "en/s/sidney-hook.md"
+  ]
 }

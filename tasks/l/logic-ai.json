@@ -27,5 +27,11 @@
     "pubinfo_date": "Feb 27, 2024",
     "archive_edition": "Spring 2024",
     "sha256": "47a26682dd9b847b81806efff120f9a64f032311d8e49e88e88933386dd35cc7"
-  }
+  },
+  "zh_docs": [
+    "zh/l/logic-ai.md"
+  ],
+  "scope_files": [
+    "en/l/logic-ai.md"
+  ]
 }

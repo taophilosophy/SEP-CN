@@ -27,5 +27,11 @@
     "pubinfo_date": "Jun 28, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "421cae7846217faf2eb46afb2f58b1ab2149779897ec16446e665988b49f640d"
-  }
+  },
+  "zh_docs": [
+    "zh/t/torture.md"
+  ],
+  "scope_files": [
+    "en/t/torture.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 31, 2020",
     "archive_edition": "Fall 2023",
     "sha256": "f83ed86cfd8d3136df66f8d2db0df53d930fd18317dca09a9b56783808ca8337"
-  }
+  },
+  "zh_docs": [
+    "zh/n/naturalism.md"
+  ],
+  "scope_files": [
+    "en/n/naturalism.md"
+  ]
 }

@@ -27,5 +27,11 @@
     "pubinfo_date": "Aug 19, 2024",
     "archive_edition": "Fall 2024",
     "sha256": "4c191705e414cc17ec667f3ff953d29d10b20e2c7c938a504f83efe6a611d58c"
-  }
+  },
+  "zh_docs": [
+    "zh/m/michel-henry.md"
+  ],
+  "scope_files": [
+    "en/m/michel-henry.md"
+  ]
 }

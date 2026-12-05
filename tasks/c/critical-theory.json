@@ -10,5 +10,11 @@
     "pubinfo_date": "Dec 12, 2023",
     "archive_edition": "Winter 2023",
     "sha256": "1a46852754ef57aafda4975883450add17d4ad3a0d31e063ccdf1743907d6472"
-  }
+  },
+  "zh_docs": [
+    "zh/c/critical-theory.md"
+  ],
+  "scope_files": [
+    "en/c/critical-theory.md"
+  ]
 }

@@ -10,5 +10,11 @@
     "pubinfo_date": "Aug 9, 2017",
     "archive_edition": "Fall 2017",
     "sha256": "0c7016cb48c65a24a173573df11638c2103550f072c42b115bfff4c084be95df"
-  }
+  },
+  "zh_docs": [
+    "zh/g/goodman-aesthetics.md"
+  ],
+  "scope_files": [
+    "en/g/goodman-aesthetics.md"
+  ]
 }

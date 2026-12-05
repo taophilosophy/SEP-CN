@@ -10,5 +10,11 @@
     "pubinfo_date": "Nov 5, 2024",
     "archive_edition": "Winter 2024",
     "sha256": "caf74cffc168265962ae4f3b4abdf5fe6e2cafefc8fc5aa7893913ad9bbba562"
-  }
+  },
+  "zh_docs": [
+    "zh/r/religious-commitment-reason.md"
+  ],
+  "scope_files": [
+    "en/r/religious-commitment-reason.md"
+  ]
 }

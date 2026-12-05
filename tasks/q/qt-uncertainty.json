@@ -10,5 +10,11 @@
     "pubinfo_date": "Jul 12, 2016",
     "archive_edition": "Spring 2024",
     "sha256": "7c7aec363d27a88de319184f7cdecb4bc00c31f321e90d388f2c350c169b1aa4"
-  }
+  },
+  "zh_docs": [
+    "zh/q/qt-uncertainty.md"
+  ],
+  "scope_files": [
+    "en/q/qt-uncertainty.md"
+  ]
 }

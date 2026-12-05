@@ -27,5 +27,11 @@
     "pubinfo_date": "Mar 28, 2023",
     "archive_edition": "Spring 2025",
     "sha256": "e77ce88140b652fc375815453e18d3575a7268eefe50f33529230c41ac301c36"
-  }
+  },
+  "zh_docs": [
+    "zh/p/philosophy-religion.md"
+  ],
+  "scope_files": [
+    "en/p/philosophy-religion.md"
+  ]
 }

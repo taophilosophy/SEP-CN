@@ -10,5 +10,11 @@
     "pubinfo_date": "Oct 7, 2026",
     "archive_edition": null,
     "sha256": "40eddaf3200362c5763068e9c3d352e9f20d3bb3f0c18ea169dcc3b25a97d7ad"
-  }
+  },
+  "zh_docs": [
+    "zh/a/aristotle-categories.md"
+  ],
+  "scope_files": [
+    "en/a/aristotle-categories.md"
+  ]
 }

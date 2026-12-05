@@ -10,5 +10,12 @@
     "pubinfo_date": "Aug 1, 2026",
     "archive_edition": "Fall 2026",
     "sha256": "7506f3cb7dd711df8a5f2f9540f9a5565e5bea1f7c25b5025fd79796070a472a"
-  }
+  },
+  "zh_docs": [
+    "zh/f/frege.md"
+  ],
+  "scope_files": [
+    "en/f/frege.md",
+    "en/f/frege.catalog.md"
+  ]
 }
