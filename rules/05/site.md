@@ -6,6 +6,7 @@
 * **命令**（在壳仓根）：`git submodule update --init` → `bun install` → `bun run build`；本地预览 `bun run serve`（需 Zola 0.23.6 在 `PATH`）。包管理统一 bun，不使用 npm / npx（ADR-0014）。
 * **页面范围**：构建器只暂存 `zh/`、`en/`、根 `README.md` 与 `public/`；`rules/`、`specs/`、`tools/`、`tasks/` 等治理目录天然不进站点。新增内容目录时须确认构建器会暂存，新增治理目录无需再补 `srcExclude`。
 * **静态源**：`public/` 只放站点自有静态物（`favicon.ico`、`logo.svg`），构建器复制到 `static/` 后由 Zola 发布。MathJax、中文字体、littlefoot 等主题级资源归 `taophilosophy/zola-sep` 的 `static/`，不在本仓复制。
+* **阅读形态转换（构建器，不改源文件）**：`en/`、`zh/` 是工作稿；构建器暂存时剥离正文开头重复的首发／修订／作者行，英文页去掉转换器注记（`References（引用注释）`→`References`、`Notes（原文脚注）`→`Notes`、补充材料页的中文来源块），并把文末 `[^key]:` 文献定义移到 `References`／`参考文献` 标题下成表；`note-*` 真脚注保持脚注。源文件与 `html/` 冻结不受影响。
 * **URL**：`/zh/…`、`/en/…`，词条为目录式 URL（如 `/zh/a/abduction/`）；旧 `.html` 不迁移（072 裁定）。
 * **部署前渲染残留扫描（073-C1／G29）**：壳仓 `deploy.yml` 的 build job 在 `bun run build` 与 `bun run check` 之后跑 `cargo run --locked -p sep-core -- check render-artifacts --dir "$GITHUB_WORKSPACE/public"`；裸 `**`、字面 `[^`、`](` 残留、`@@M` 哨兵命中即红，失败不进 Pages 产物。原 `render-artifact-audit.yml` 已按 ADR-0107 废除，不恢复。
 * **回滚点**：VitePress 最后状态见 tag `vitepress-final-2026-12-03`；`.vitepress/` 已删除，不再恢复为日常构建路径。

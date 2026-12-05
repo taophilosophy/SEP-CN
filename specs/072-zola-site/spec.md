@@ -188,3 +188,16 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
 - **既往缺陷修复**：英文页侧栏误取默认语言节（`get_section` 需带 `lang`，组件需声明 `@lang`）；分区自身页不展开子项；标题锚点 `#` 污染搜索结果；`content-visibility` 致长词条页大纲高亮错位（已移除）；删除 CSS 隐藏正文 H1 的兜底（`mu-lu-s` 分区 H1 恢复显示）；主题仓行尾归一为 LF（补 `.gitattributes`）；主题 CI 失效的演示路径修正并加 `zola check`。
 - **验收**：`zola build` 4,325 页／58 sections 41 s（早前快照 4,333／59，差异来自内容仓在途改动）；`zola check --skip-external-links` 0 错误；Pagefind 2,456 页（zh 37／en 2,419，早前快照 2,465／705,492 词）；真实站交互 14/14、演示站 15/15（CDP，脚本见 `bin/verify-*.mjs`）。证据：`results/parity-2026-12-05.md`、`results/parity-site/`、`results/parity-demo/`。
 - **未做/限制**：不解析 `:::`（需预处理器）；无隐式图注（alpha.21 亦无）；组件仅限启用内容模板的页面；词条源 YAML 开关未透传；搜索首查受大词条片段体积影响（已限并发、渐进渲染）。
+
+## 2026-12-06 用户缺陷清单修复（主题 0.3.3＋构建器）
+
+用户逐项报告：① 移动端顶栏品牌长题截断；② 英文页首发／修订重复显示；③ 中英文题区元信息字号不一、带斜体；④ 移动端本页目录过窄；⑤ 移动端打开导航屏后顶部发白、失去色带；⑥.5 英文页 `References（引用注释）` 为中文，且文献应回到 References 下。另要求排查其他缺陷。
+
+- **题区统一（构建器）**：暂存时剥离开头的英文 `**First published …**`、中文 `> *首次发表于…*` 与英文作者斜体行；作者／译自／首发／修订只由题区渲染一次。主题把 `.sep-entry-source`、`.sep-entry-pubinfo`、`.sep-meta-label` 统一为 `0.9rem`（`1em`），去掉 `font-style: italic`。
+- **References 阅读形态（构建器）**：英文标题 `References（引用注释）`→`References`，中文 `参考文献（引用注释）`→`参考文献`；删除“原文参考文献已转为脚注引用”转换说明；文末非 `note-*` 的 `[^key]:` 定义移到标题下成悬挂缩进列表，文内对应 `[^key]` 一并移除（作者-年份仍在正文）；`note-*` 真脚注保留。英文另清 `Notes（原文脚注）`→`Notes` 与补充材料页中文来源块。源文件未改。
+- **窄屏版式（主题）**：品牌文本在 `<48rem` 允许换行（三行封顶，320px 实测完整显示“斯坦福哲学百科全书”）；本地导航条成为定位上下文，“本页目录”面板在 `<60rem` 铺满整条（390px 实测 343px，原 107px），`≥60rem` 改为右侧 20rem。
+- **导航屏色带（主题）**：`.sep-nav-screen` 背景顶部保留 `--sep-band` 4rem 色带，浅色主题下打开导航屏不再白字落纸色背景。
+- **英文界面清理**：主题按钮的 aria/title 改由 `data-label-light`／`data-label-dark` 按语言注入；脚注回链 aria 取 `body[data-footnote-back]`；新增翻译键 `theme_to_light`、`theme_to_dark`、`footnote_back`。
+- **顺带修复**：① 顶栏快捷键提示与搜索弹窗底部提示共用 `.sep-search-keys`，`48–60rem` 弹窗规则把顶栏快捷键重新显示并溢出（768px 实测）；顶栏改用 `.sep-search-shortcut`。② littlefoot 从未初始化：Zola 0.23 脚注链接是绝对 URL，选择器 `a[href^="#"]` 恒空；改为从 URL hash 取定义 id，并清掉 Zola 原生空脚注区与重复回链；1280px 实测 24 个脚注气泡生效。
+- **验收**：构建器 `cargo test` 6 项、`cargo clippy -D warnings` 绿；`zola build` 4,325 页／58 sections，`zola check --skip-external-links` 0 错误；暂存产物中英文 `References（引用注释）`、`Notes（原文脚注）`、转换说明均 0 残留，1870 个英文页有文献列表且非 `note-*` 标记 0 残留；390／768／1024／1280 与 320px 截图核对。
+- **未做**：英文页品牌仍为站点中文名（全局 `extra.brand`，本次未改）；根 404 仍为中文（Zola 单语言 404，英文用户落到根页）。
