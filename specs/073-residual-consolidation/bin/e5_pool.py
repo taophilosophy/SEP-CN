@@ -99,6 +99,7 @@ def main():
                 tri = {
                     "A_direct": "done", "B_check": "queued",
                     "C_deferred": "deferred", "I_person": "person_line",
+                    "R_registered": "registered", "W_work": "work_line",
                 }.get(l1f[en], "queued")
             else:
                 sg = l1.get(en, "")
@@ -149,6 +150,7 @@ def main():
                     tri = {
                         "A_direct": "done", "B_check": "queued",
                         "C_deferred": "deferred", "I_person": "person_line",
+                        "R_registered": "registered", "W_work": "work_line",
                     }.get(l1f[en], "queued")
                 else:
                     sg = l1.get(en, "")

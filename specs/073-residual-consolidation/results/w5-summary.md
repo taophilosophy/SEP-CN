@@ -16,13 +16,13 @@
 
 | triage | 条数 |
 | ---- | ----: |
-| deferred | 39880 |
-| done | 30 |
-| person_line | 8573 |
+| deferred | 39946 |
+| done | 56 |
+| person_line | 8577 |
 | q_layer | 22 |
-| queued | 8197 |
+| queued | 8098 |
 | registered | 228 |
-| work_line | 169 |
+| work_line | 172 |
 
 ## 闭合
 
