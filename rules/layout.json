@@ -476,20 +476,6 @@
    "desc": "项目说明页（关于、日志、编辑信息）"
   },
   {
-   "path": "zh/jian-yi-shu",
-   "domain": "evidence",
-   "role": "record",
-   "naming": "pinyin",
-   "lifecycle": "permanent",
-   "retention": "一次性交付物；不入 SUMMARY；只减不增",
-   "writer": "承办会话",
-   "gate": [],
-   "index": "zh/jian-yi-shu/index.md",
-   "tracked": true,
-   "frozen": true,
-   "desc": "一次性交付物（建议书与附录）"
-  },
-  {
    "path": "public",
    "domain": "build",
    "role": "asset",

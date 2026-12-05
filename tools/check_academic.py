@@ -84,7 +84,6 @@ EXCLUDE_DIRS = {
     "assets",
     "qian-yan",
     "fang-fa-lun",
-    "jian-yi-shu",
     "guan-yu",
 }
 EXCLUDE_FILES = {
@@ -500,7 +499,7 @@ def collect_docs(root):
         if parts and (parts[0] in EXCLUDE_DIRS or rel_dir.startswith(".")):
             dirnames[:] = []
             continue
-        # zh/ 下的中文目录：qian-yan、guan-yu、jian-yi-shu、fang-fa-lun 为项目页/交付物，
+        # zh/ 下的中文目录：qian-yan、guan-yu、fang-fa-lun 为项目页/交付物，
         # 不是 SEP 词条，沿用根级时代 EXCLUDE_DIRS 的豁免。
         if len(parts) > 1 and parts[0] == "zh" and parts[1] in EXCLUDE_DIRS:
             dirnames[:] = []

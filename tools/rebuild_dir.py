@@ -44,7 +44,7 @@ FRONT = {
     "高级工具": "guan-yu/gao-ji-gong-ju.md",
     "联系信息": "guan-yu/lian-xi-xin-xi.md",
 }
-JUNK_PREFIXES = (".zcode/", ".specify/", "tools/", "rules/", "fang-fa-lun/", "jian-yi-shu/", "specs/")
+JUNK_PREFIXES = (".zcode/", ".specify/", "tools/", "rules/", "fang-fa-lun/", "specs/")
 JUNK_FILES = {"AGENTS.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "PROGRESS.md", "SUMMARY.md", "shu-yu-biao.md"}
 
 
@@ -454,10 +454,10 @@ def cmd_flatten():
             os.rename(src, dst)
         moved += 1
 
-    # 1) 中文侧：根级 <slug>/index.md → <slug>.md（jian-yi-shu 为叙事拆分目录，不动）
+    # 1) 中文侧：根级 <slug>/index.md → <slug>.md
     for d in sorted(os.listdir(ROOT)):
         dd = os.path.join(ROOT, d)
-        if not os.path.isdir(dd) or d in ("en", "html", "jian-yi-shu", "progress"):
+        if not os.path.isdir(dd) or d in ("en", "html", "progress"):
             continue
         idx = os.path.join(dd, "index.md")
         if os.path.isfile(idx) and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9.\-]*", d):

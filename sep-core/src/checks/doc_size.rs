@@ -9,13 +9,12 @@ const LIMIT_LINES: usize = 1000;
 const LIMIT_BYTES: usize = 100 * 1024;
 const RULE_LIMIT_LINES: usize = 300;
 const RULE_LIMIT_BYTES: usize = 30 * 1024;
-const SCAN_DIRS: [&str; 7] = [
+const SCAN_DIRS: [&str; 6] = [
     "rules",
     "specs",
     "qian-yan",
     "guan-yu",
     "fang-fa-lun",
-    "jian-yi-shu",
     ".specify",
 ];
 const EXEMPT: [&str; 5] = [

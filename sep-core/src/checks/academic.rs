@@ -50,7 +50,7 @@ static YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b\d{4}[a-z]?\b"
 static ND_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"-nd(-\d+)?$").unwrap());
 static OLD_YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"1[0-9]\d\?").unwrap());
 
-const EXCLUDE_DIRS: [&str; 20] = [
+const EXCLUDE_DIRS: [&str; 19] = [
     ".git",
     ".github",
     ".specify",
@@ -70,7 +70,6 @@ const EXCLUDE_DIRS: [&str; 20] = [
     "assets",
     "qian-yan",
     "fang-fa-lun",
-    "jian-yi-shu",
 ];
 const EXCLUDE_DIRS_EXTRA: [&str; 1] = ["guan-yu"];
 const EXCLUDE_FILES: [&str; 13] = [

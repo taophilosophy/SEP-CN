@@ -1,7 +1,7 @@
 # 总执行书的公理化验证
 
 **日期**：2026-11-18｜**性质**：形式验证（可执行）｜**对象**：`rules/pipeline.json` 与 `rules/journal-schema.json`（均已于 ADR-0068 W6 转正）
-**判定器**：`bin/verify_pipeline.py`｜**机读结果**：`results/verify-report.json`｜**互认**：本 spec 为 `jian-yi-shu/zong-zhi-xing-shu.md`（总执行书）的形式验证方法，公理登记册为 `rules/axioms.json`（P1–P28）
+**判定器**：`bin/verify_pipeline.py`｜**机读结果**：`results/verify-report.json`｜**互认**：本 spec 为 `results/master-execution-plan-2026-11-18.md`（总执行书，2026-12-05 由 `zh/jian-yi-shu/zong-zhi-xing-shu.md` 归档迁入）的形式验证方法，公理登记册为 `rules/axioms.json`（P1–P28）
 
 ## 方向声明
 

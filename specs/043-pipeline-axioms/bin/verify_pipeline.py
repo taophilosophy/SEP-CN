@@ -45,7 +45,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.a
 PIPE = os.path.join(ROOT, "rules", "pipeline.json")
 SCHEMA = os.path.join(ROOT, "rules", "journal-schema.json")
 AXIOMS = os.path.join(ROOT, "rules", "axioms.json")
-PLAN = os.path.join(ROOT, "jian-yi-shu", "zong-zhi-xing-shu.md")
+PLAN = os.path.join(ROOT, "specs", "043-pipeline-axioms", "results", "master-execution-plan-2026-11-18.md")
 
 TYPES = {"pipe", "stage", "review", "format"}
 REPLAY = {"widen", "tighten", "replace"}

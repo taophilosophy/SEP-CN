@@ -103,9 +103,9 @@ class RustParityTest(unittest.TestCase):
     def test_style_parity(self):
         files = [
             "zh/guan-yu/guan-yu-sep.md",
-            "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
-            "zh/jian-yi-shu/yi-ci-da-zhong-zhi-jian-yi-shu.md",
-            "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+            "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
+            "specs/042-progress-model-v2/results/global-reset-proposal-2026-11-17.md",
+            "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
         ]
         rc, out = _rust(["check", "style", "--connector-scan", *files])
         self.assertEqual(rc, 1)

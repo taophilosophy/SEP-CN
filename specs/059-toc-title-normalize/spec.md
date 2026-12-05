@@ -2,7 +2,7 @@
 
 - 编号：specs/059；立项日期：2026-11-25；状态：**已完成**（2026-11-25 单会话：写回 26 处→J1–J6 全过→派生面联动→判据入 ADR-0078；甲类 15＋乙类 11，丙类按用户裁定不实施）
 - 承办：主会话（ADR-0034 主代理单干）
-- 上位：`jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md`（2026-11-25 建议书，本卡为其实施卡）、`rules/01`（SUMMARY／mu-lu-s 规则）、`rules/05`（批量改写纪律）、`rules/08` §9–12（卡钉基准、试金石、独立复算、返工归因）、ADR-0024／0041／0048／0057／0060／0062
+- 上位：`results/toc-title-style-proposal-2026-11-25.md`（2026-11-25 建议书，本卡为其实施卡；2026-12-05 由 `zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md` 归档迁入）、`rules/01`（SUMMARY／mu-lu-s 规则）、`rules/05`（批量改写纪律）、`rules/08` §9–12（卡钉基准、试金石、独立复算、返工归因）、ADR-0024／0041／0048／0057／0060／0062
 
 ## 1 意图复述（rules/08 §1）
 

@@ -25,7 +25,6 @@
 | `tools/` | 管线与治理脚本（Python，仅标准库） | 是 |
 | `.github/` | CI 工作流与 lint 配置 | 是 |
 | `zh/fang-fa-lun/` | **已退役**（2026-11-15 归一化折叠：活条款入 rules/03/06/07，历史版本存 `rules/reference/`；仅存退役存根 README，ADR 历史链接保留） | 是 |
-| `zh/jian-yi-shu/` | 分类目录核查建议书等一次性交付物（不入 SUMMARY） | 是 |
 | `en/` | 英文原文**转换镜像**：`en/<letter>/<slug>.md`，与 `html/` 文字一致（ADR-0009/0062）；图片存 `en/assets/<slug>/` | 是 |
 | `script/`、`state/` | 本地草稿脚本、管线本地运行态 | 否（gitignore） |
 | `.git` | 版本库本体；不可变语义由版本历史承担 | 是 |
@@ -109,7 +108,7 @@ SUMMARY 与 mu-lu-s 的条目行、别名行、分组行与 mu-lu-s 标题层的
 
 ## 文件命名
 
-* **目录命名域分区**（ADR-0067）：词条目录 `zh/<letter>/` 用 SEP slug；结构目录用英文固定词（`rules`、`specs`、`tools`、`tasks`、`baseline` 等）；`zh/qian-yan/`、`zh/guan-yu/`、`zh/jian-yi-shu/`、`zh/fang-fa-lun/` 为**已冻结的拼音命名域**——只减不增，新增目录一律英文 slug。布局登记以 `rules/layout.json` 为准，`frozen` 条目的增删须走 ADR。
+* **目录命名域分区**（ADR-0067，ADR-0114 收窄）：词条目录 `zh/<letter>/` 用 SEP slug；结构目录用英文固定词（`rules`、`specs`、`tools`、`tasks`、`baseline` 等）；`zh/qian-yan/`、`zh/guan-yu/`、`zh/fang-fa-lun/` 为**已冻结的拼音命名域**——只减不增，新增目录一律英文 slug。布局登记以 `rules/layout.json` 为准，`frozen` 条目的增删须走 ADR。原 `zh/jian-yi-shu/` 已于 2026-12-05 注销，历史建议书按承接规格拆入 `specs/<NNN>-*/results/`（英文主题-日期命名）。
 * 词条文件名一律用 SEP slug（英文，`[a-z0-9.-]`，不得含空格、中文或英文冒号，必须兼容 Windows 文件名要求；集群前缀名如 `plato-cratylus` 原样保留）。2026-10-27 起**废除拼音 slug 命名**（ADR-0005），历史拼音命名文件已随上游同构重建（ADR-0007）删除或入史。
 * 词条为**单文件形态**（ADR-0008/0009）：`zh/<letter>/<slug>.md` 承接正文（letter=slug 首字符，字母目录按 A–Z 排序），补充材料 `<slug>.<x>.md` 点号命名同目录平铺。
 * 双库镜像（ADR-0009）：每个词条在中文侧 `zh/<letter>/<slug>.md` 与英文侧 `en/<letter>/<slug>.md` 一一对应，相对路径逐字符一致；`html/<slug>/` 存原始 HTML。

@@ -115,271 +115,271 @@
    {
     "detail": "** 前缺空格: …u-s 标题层的**文字与符号形态**",
     "line": 10,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "** 后缺空格: **文字与符号形态**做标准化体检，逐…",
     "line": 10,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "引号与西文/数字之间缺半角空格: …目，中文题用“与”129 条、“和”…",
     "line": 20,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "quote-spacing"
    },
    {
     "detail": "引号与西文/数字之间缺半角空格: …129 条、“和”71 条、无连接词…",
     "line": 20,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "quote-spacing"
    },
    {
     "detail": "引号与西文/数字之间缺半角空格: …“vs.”→“与”10 条。无任何登…",
     "line": 20,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "quote-spacing"
    },
    {
     "detail": "引号与西文/数字之间缺半角空格: …d”→zh “与”129／“和”71…",
     "line": 29,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "quote-spacing"
    },
    {
     "detail": "引号与西文/数字之间缺半角空格: …与”129／“和”71／无连接词 8…",
     "line": 29,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "quote-spacing"
    },
    {
     "detail": "引号与西文/数字之间缺半角空格: …“vs.”→“与”10（均 SUMM…",
     "line": 29,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "quote-spacing"
    },
    {
     "detail": "中西文之间缺空格: …（19–20世纪） | …",
     "line": 36,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "cjk-spacing"
    },
    {
     "detail": "引号与西文/数字之间缺半角空格: … 题《》24、“”6、／16、：34…",
     "line": 38,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "quote-spacing"
    },
    {
     "detail": "引号与西文/数字之间缺半角空格: …es/README“规范性引用标准”…",
     "line": 44,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "quote-spacing"
    },
    {
     "detail": "** 前缺空格: …词／词组时，中间**宜使用中文顿号**",
     "line": 49,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "中西文之间缺空格: …的“X——见Y”体系与 m…",
     "line": 52,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "cjk-spacing"
    },
    {
     "detail": "中西文之间缺空格: … “X——见Y” 即 em…",
     "line": 59,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "cjk-spacing"
    },
    {
     "detail": "** 前缺空格: … 世纪”）；同时**建议 connector-scan 增补",
     "line": 66,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "中西文之间缺空格: …为“X——见Y”（GB/T…",
     "line": 67,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "cjk-spacing"
    },
    {
     "detail": "引号与西文/数字之间缺半角空格: …es/README“规范性引用标准”…",
     "line": 96,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "quote-spacing"
    },
    {
     "detail": "** 前缺空格: …6-11-17｜**性质**",
     "line": 3,
-    "path": "zh/jian-yi-shu/yi-ci-da-zhong-zhi-jian-yi-shu.md",
+    "path": "specs/042-progress-model-v2/results/global-reset-proposal-2026-11-17.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "** 前缺空格: …方案（不实施）｜**授权范围**",
     "line": 3,
-    "path": "zh/jian-yi-shu/yi-ci-da-zhong-zhi-jian-yi-shu.md",
+    "path": "specs/042-progress-model-v2/results/global-reset-proposal-2026-11-17.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "** 前缺空格: … 151 条属于**历史不可考**",
     "line": 36,
-    "path": "zh/jian-yi-shu/yi-ci-da-zhong-zhi-jian-yi-shu.md",
+    "path": "specs/042-progress-model-v2/results/global-reset-proposal-2026-11-17.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "** 前缺空格: …结构性开支，且它**不产生任何译文**",
     "line": 54,
-    "path": "zh/jian-yi-shu/yi-ci-da-zhong-zhi-jian-yi-shu.md",
+    "path": "specs/042-progress-model-v2/results/global-reset-proposal-2026-11-17.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "** 前缺空格: …税再交一遍。而是**换介质**",
     "line": 265,
-    "path": "zh/jian-yi-shu/yi-ci-da-zhong-zhi-jian-yi-shu.md",
+    "path": "specs/042-progress-model-v2/results/global-reset-proposal-2026-11-17.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "引号与西文/数字之间缺半角空格: …（ADR-0068“日志为事实、状态…",
     "line": 280,
-    "path": "zh/jian-yi-shu/yi-ci-da-zhong-zhi-jian-yi-shu.md",
+    "path": "specs/042-progress-model-v2/results/global-reset-proposal-2026-11-17.md",
     "rule": "quote-spacing"
    },
    {
     "detail": "** 前缺空格: …6-11-18｜**性质**",
     "line": 5,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "** 前缺空格: …行方案（待批）｜**授权**",
     "line": 5,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "非法引号字符 '\"': 这个库不缺译文，缺的是一本能回答\"做到哪了\"的账。",
     "line": 14,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': 这个库不缺译文，缺的是一本能回答\"做到哪了\"的账。",
     "line": 14,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': **9 条纯纪律公理**：P2、P5、P6、P19、P20、P21、P23、P2",
     "line": 120,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': **9 条纯纪律公理**：P2、P5、P6、P19、P20、P21、P23、P2",
     "line": 120,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "curly-quotes"
    },
    {
     "detail": "** 前缺空格: …| 三轴→双轴为**放宽**",
     "line": 145,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "** 前缺空格: …| 两轴→单轴为**放宽**",
     "line": 146,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "** 前缺空格: …项结构谓词证的是**结构性质**",
     "line": 159,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "** 前缺空格: …* | 本体系是**相对完备**",
     "line": 166,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "非法引号字符 '\"': ）：这不是 Gödel 式的\"系统内不可判定\"。Zave & Jackson 1",
     "line": 168,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': ）：这不是 Gödel 式的\"系统内不可判定\"。Zave & Jackson 1",
     "line": 168,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': ）：这不是 Gödel 式的\"系统内不可判定\"。Zave & Jackson 1",
     "line": 168,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': 表达客户全部愿望\"明确标为",
     "line": 168,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': ；Cook 1978 的范式是\"证明系统本身不贡献不完备性，缺的力量全在外部输入",
     "line": 168,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': ；Cook 1978 的范式是\"证明系统本身不贡献不完备性，缺的力量全在外部输入",
     "line": 168,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': **保障手段只能是登记纪律**：ADR 模板增加一项\"本条是否引入新的可验收要求",
     "line": 170,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "curly-quotes"
    },
    {
     "detail": "非法引号字符 '\"': \"。",
     "line": 170,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "curly-quotes"
    },
    {
     "detail": "** 前缺空格: …本执行书为**结论唯一出处**",
     "line": 176,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "** 前缺空格: …五类**可证伪性**",
     "line": 208,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "** 后缺空格: **可证伪性**证据：断链、判据…",
     "line": 208,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "bold-spacing"
    },
    {
     "detail": "引号与西文/数字之间缺半角空格: …（ADR-0068“日志为事实、状态…",
     "line": 216,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "quote-spacing"
    }
   ],
@@ -393,37 +393,37 @@
    {
     "detail": "括注生卒年区间连接号应为一字线「—」（U+2014）（GB/T 15834-2011 §4.13）: 例规范化建议书（2026-11-25）",
     "line": 1,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "connector-form"
    },
    {
     "detail": "括注生卒年区间连接号应为一字线「—」（U+2014）（GB/T 15834-2011 §4.13）: 规则（总则）》（2023-12-01 实施，全",
     "line": 52,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "connector-form"
    },
    {
     "detail": "括注生卒年区间连接号应为一字线「—」（U+2014）（GB/T 15834-2011 §4.13）: 裁定与实施结果（2026-11-25，追加）",
     "line": 104,
-    "path": "zh/jian-yi-shu/mu-lu-tiaomu-ti-li-gui-fan-jian-yi-shu.md",
+    "path": "specs/059-toc-title-normalize/results/toc-title-style-proposal-2026-11-25.md",
     "rule": "connector-form"
    },
    {
     "detail": "括注生卒年区间连接号应为一字线「—」（U+2014）（GB/T 15834-2011 §4.13）:  实跑结果（2026-11-17）：",
     "line": 18,
-    "path": "zh/jian-yi-shu/yi-ci-da-zhong-zhi-jian-yi-shu.md",
+    "path": "specs/042-progress-model-v2/results/global-reset-proposal-2026-11-17.md",
     "rule": "connector-form"
    },
    {
     "detail": "括注生卒年区间连接号应为一字线「—」（U+2014）（GB/T 15834-2011 §4.13）:  实跑（2026-11-17）：",
     "line": 24,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "connector-form"
    },
    {
     "detail": "括注生卒年区间连接号应为一字线「—」（U+2014）（GB/T 15834-2011 §4.13）: 与流程重构无关（2026-10-26 分类核查",
     "line": 187,
-    "path": "zh/jian-yi-shu/zong-zhi-xing-shu.md",
+    "path": "specs/043-pipeline-axioms/results/master-execution-plan-2026-11-18.md",
     "rule": "connector-form"
    }
   ]
