@@ -167,7 +167,18 @@
 6. **写库**：B 组未改 TBX／两 MD 内容；`term_flow` 归档只读；persons 工作树出现并行会话写入（`fa882171`），非本组。
 7. **提交**：`4a51732e7`（B1）、`d9a0a5b4a`（B2）、B3 批次、`756aa73c1`（B4／B5）已推送。
 
-**未闭合**：B4 的 7 代码项＋T091 对账（待 `sep-core` 落定另批）；T098 待裁（推荐分支合并）；TBD-07 采购与 CI 预算为用户动作；`rules/03` 超限（并行会话 D3 提交）需术语线拆分。
+**未闭合**：T091 的 RNG 对账（本机无 xmllint／jing／lxml，V22 未执行）；TBD-07 采购与 CI 预算为用户动作；`rules/03` 超限（并行会话 D3 提交）需术语线拆分。
+
+## 2026-12-06 — 073-B4 代码批（T087／T089／T090／T098／T099／T102／T103／T104）
+
+1. **前提**：主树 `sep-core` 落定可编译（`cargo check` 7.38 s），按用户批准继续 B4 代码项；`pub mod termbase` 供集成测试。
+2. **T104**：`termbase check --inventory`／`--limits`；白名单 terms／persons／quotations＋`manifest.json` 分卷分支；rogue.tbx 反例 exit 1。
+3. **T087**：`termbase export --style dca`（termEntry／langSet）；terms 9,242 条，`deterministic=true`、`field_equivalent=true`，二次导出 SHA-256 全等（`421b3360…`）。
+4. **T089**：`termbase repair`／`rebuild`；隔离 worktree 删 TBX 后 `git_ok/check_ok=true`，rebuild 输出与 HEAD MD 全等；非 dry-run 只在隔离树跑（防丢未提交写库）。
+5. **T090**：proptest 折叠／序列化／往返各 10k；发现 `ẚ` 两轮收敛边界（与 Python `register_lib` 一致），写成显式回归，未改口径。
+6. **T099／T102／T103**：`sep merkle build/verify`（tree／flat／set）；`baseline/termbase` 10 文件 root `c71d54bd…`；改单文件 `first_diff` 精确定位；三类性质测试各 10k；全量 9,675 文件／697 MB／819 ms（4 核）。
+7. **T098**：用户 2026-12-06 批准分支合并；ADR-0119 立，069 §8.4 补第 5 条。
+8. **验收**：`cargo test` 349 passed＋proptest 11 passed；clippy `-D warnings -D unsafe_code` 绿（修 3 处：折叠 if、let chain、Envelope Err 过大）；cargo deny 绿。
 
 ## 2026-12-06 — 073-A5.5 compare supplement-changed（G 组推进）
 

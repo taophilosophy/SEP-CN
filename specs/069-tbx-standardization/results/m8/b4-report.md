@@ -44,7 +44,23 @@ T087（`termbase export --style dca`）、T089（`termbase repair`／`rebuild`�
 
 **原因（不是借口，是执行面事实）**：主树 `sep-core` 在并行会话中有未提交的 `termbase/*`、`task.rs` 改动，`cargo test` 无法编译（`m7/wp05.md` §T045 已记录）；上述 7 项均需在同一 crate 新增子命令或依赖，若叠加写入会与在途改动互相破坏，且无法编译验证。按“禁止在不可编译树上叠加新功能”的纪律，本批不写代码，待并行会话落定后另批执行（仍属 073-B4，不销号）。
 
-## 5 结论
+## 5 代码批补充（2026-12-06，用户批准后）
+
+主树 `sep-core` 落定可编译后，在同一批完成 7 个代码项与 T098：
+
+| 项 | 实现 | 证据 |
+| ---- | ---- | ---- |
+| T104 | `termbase check --inventory`／`--limits`（白名单＋manifest 分卷分支；反例 exit 1） | `t104-inventory.md` |
+| T087 | `termbase export --style dca`（termEntry／langSet；deterministic＋field_equivalent；二次导出 sha256 全等） | `t087-t089-report.md` |
+| T089 | `termbase repair`／`rebuild`（git 恢复＋重校验；隔离树删 TBX 演练通过） | `t087-t089-report.md`、`t089-drill.txt` |
+| T090 | proptest 折叠／序列化／往返各 10k（4 passed，12.22 s）；发现并登记 ẚ 两轮收敛边界（与 Python 一致） | `t090-t103-report.md` |
+| T099／T102 | `sep merkle build/verify`（tree／flat／set；奇节点 promoted；改单文件定位） | `t090-t103-report.md` |
+| T103 | proptest 排序／配对／奇节点各 10k（3 passed，3.97 s）；全量 9,675 文件／697 MB／819 ms（4 核） | `t103-full-timing.txt` |
+| T098 | ADR-0119 分支合并（用户 2026-12-06 批准） | `rules/adr/0119-…md` |
+
+**最终计数**：25 项＝完成 22（含 T098）＋部分 1（T091；schema 已出、RNG 对账缺本机校验器）＋不适用 2（T086／T105）。B4 未勾选完成，仅因 T091 的 V22 对账未执行。
+
+## 6 结论
 
 - 25 项：完成 14、部分 1、阻塞待裁 1、不适用 2（T086／T105 条件任务）、未开始 7。
 - 文档与台账类已闭合（标准基线、追踪矩阵、观察表、采购、模板、灾备、无库、报告层、数量预案）；代码类未动，原因与后续批次已登记。
