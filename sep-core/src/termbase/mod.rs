@@ -11,6 +11,7 @@ mod extract;
 mod flow;
 mod grade;
 mod harvest;
+mod inventory;
 mod prescreen;
 mod relations;
 mod render;
@@ -49,6 +50,12 @@ pub enum TermbaseCommand {
         /// 同内容重序列化字节一致
         #[arg(long)]
         idempotent: bool,
+        /// 目录内 TBX 集合＝声明集合（FR-36；忽略 --kind）
+        #[arg(long)]
+        inventory: bool,
+        /// 单文件 ≤20 MB 且 ≤50,000 条，越限须批准 manifest（FR-36）
+        #[arg(long)]
+        limits: bool,
     },
     /// 新增条目（六项必填：key／原文／译法／依据／日期／owner）
     Add {
@@ -318,7 +325,18 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
             concepts.as_deref(),
             out_dir.as_deref(),
         ),
-        TermbaseCommand::Check { kind, idempotent } => extract::run_check(root, &kind, idempotent),
+        TermbaseCommand::Check {
+            kind,
+            idempotent,
+            inventory,
+            limits,
+        } => {
+            if inventory || limits {
+                inventory::run(root, inventory, limits)
+            } else {
+                extract::run_check(root, &kind, idempotent)
+            }
+        }
         TermbaseCommand::Add {
             kind,
             key,

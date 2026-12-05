@@ -150,3 +150,4 @@
 | [0116](0116-P11别名行判据改判.md) | P11 别名行判据改判（新硬门 P11a 左段∈上游索引∪标题∈、P11b 左右皆无着落残段；3 条变体登记；旧谓词影子一周期；修正 norm／缺 li／内联标签三处解析缺陷） | accepted |
 | [0117](0117-TBX切换公告与回退预案.md) | TBX 切换公告与回退预案（两 MD 停止手改、`sep termbase render` 唯一写者；漂移硬门；三类回退触发与动作、责任人；不设手改逃生口） | accepted |
 | [0118](0118-QT准术语层TBX-profile-v2.md) | Q-T 准术语层（独立 `quotations.tbx`、`sep-cn/quotation`／profileVersion=2、上限 200、status=candidate、12 词阈值、不入首现括注与两 MD；既有 T 层命题式术语不迁移；入册 1 条＋留候 2 条） | accepted |
+| [0119](0119-跨机并发写分支合并策略.md) | 跨机并发写＝分支合并（提交即推、推前 rebase、禁 force；不设跨机令牌；冲突人工合并，TBX 以 `check`／`check-md` 为判据；争议由所有者裁决） | accepted |
