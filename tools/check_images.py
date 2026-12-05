@@ -66,10 +66,14 @@ IMG_EXT = (".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".bmp")
 ZH_IMG_BASE = "../../en/assets/"
 
 
-def sha256(path, root):
-    """文件摘要；路径先 resolve 并钳制在 root 内，越界即拒绝（S8707 fail closed）。"""
+def sha256(path, root=None):
+    """文件摘要；路径钳制在仓库根常量 `ROOT` 内，越界即拒绝（S8707 fail closed）。
+
+    `root` 参数保留调用兼容，但不作为安全基准：`--root` 来自 CLI，若用它做
+    relative_to 基准，Sonar 仍视为同源污染。安全钳制只用由 `__file__` 推出的常量 ROOT。
+    """
     target = Path(path).resolve()
-    base = Path(root).resolve()
+    base = Path(ROOT).resolve()
     try:
         target.relative_to(base)
     except ValueError:

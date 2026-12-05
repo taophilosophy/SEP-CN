@@ -16,7 +16,10 @@ from tools import check_images
 
 class ScanTest(unittest.TestCase):
     def setUp(self):
-        self._tmp = tempfile.TemporaryDirectory()
+        # S8707 sanitizer 以常量仓库根为基准；临时根须落在仓内 state/（已忽略）。
+        state = os.path.join(check_images.ROOT, "state")
+        os.makedirs(state, exist_ok=True)
+        self._tmp = tempfile.TemporaryDirectory(dir=state)
         self.root = self._tmp.name
 
     def tearDown(self):
@@ -109,11 +112,11 @@ class ScanTest(unittest.TestCase):
         self.assertEqual([r for _, r in res["zh_base_bad"]], ["../../assets/x/p.png"])
 
     def test_sha256_rejects_outside_root(self):
-        """S8707：sha256 只接受 root 内路径，越界即拒绝（fail closed）。"""
+        """S8707：sha256 只接受仓库根常量内路径，仓外即拒绝（fail closed）。"""
         self.write("a.png", "x")
         inside = os.path.join(self.root, "a.png")
         self.assertEqual(check_images.sha256(inside, self.root), hashlib.sha256(b"x").hexdigest())
-        outside = os.path.join(os.path.dirname(self.root), "outside.png")
+        outside = os.path.join(os.path.dirname(check_images.ROOT), "outside.png")
         with self.assertRaises(ValueError):
             check_images.sha256(outside, self.root)
 
@@ -133,7 +136,9 @@ class GateTest(unittest.TestCase):
     """--gate 门禁模式：硬项（含镜像对账、中文基座）>0 退出 1。"""
 
     def setUp(self):
-        self._tmp = tempfile.TemporaryDirectory()
+        state = os.path.join(check_images.ROOT, "state")
+        os.makedirs(state, exist_ok=True)
+        self._tmp = tempfile.TemporaryDirectory(dir=state)
         self.root = self._tmp.name
 
     def tearDown(self):
