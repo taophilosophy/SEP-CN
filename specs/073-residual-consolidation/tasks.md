@@ -46,10 +46,10 @@
 
 ## B 069 TBX 收口（5）
 
-- [ ] B1 T022 WP-03 残项（T028；render 字节／幂等／check-md）
-- [ ] B2 T023 WP-04（069 T031–T037，7 项；写入器清零／站点验证）
-- [ ] B3 T024 WP-05（069 T041–T045，10 项；三次 parity／回退演练）
-- [ ] B4 T025 WP-07（069 T081–T105，25 项；标准／追溯／并发／零 unsafe／Merkle）
+- [x] B1 T022 WP-03 残项（T028；render 字节／幂等／check-md；2026-12-05 删 Python 版，证据 `results/b1-baseline-2026-12-05.md`）
+- [x] B2 T023 WP-04（069 T031–T037，7 项；写入器清零／站点验证；证据 `069 results/m4/wp04.md`）
+- [x] B3 T024 WP-05（069 T041–T050，10 项；三次 parity／回退演练／CI termbase 作业；证据 `069 results/m7/wp05.md`、ADR-0117）
+- [ ] B4 T025 WP-07（069 T081–T105，25 项；标准／追溯／并发／零 unsafe／Merkle）——**14 完成／1 部分／2 不适用／1 待裁／7 代码项阻塞**，见 `069 results/m8/b4-report.md`
 - [ ] B5 T026 069 收口（T051–T053，3 项）
 
 ## C 064 残项（3）

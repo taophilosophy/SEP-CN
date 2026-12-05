@@ -1,0 +1,20 @@
+id	std	title	status	published	checked	url	evidence	clause_level	source
+S01	ISO 30042:2019	术语资源管理——TBX（TermBase eXchange）	现行；第 3 版在研（CD 通过转 DIS，30.99，2026-09-09）	2019	2026-11-25	iso.org（经 GB/T 44227 采标页；直接页未取得）	A	未取得	rules/standards.json C12；069 spec §3.1
+S02	GB/T 44227-2024	术语资源管理 术语数据库交换（TBX）	现行；2025-02-01 实施；MOD 采 ISO 30042:2019	2024-07-24	2026-11-25	std.samr.gov.cn	A	未取得	rules/standards.json C13
+S03	ISO 12620-1:2022	数据类目 第 1 部分：规范	现行（2022-07）；90.92 待修订，DIS 第 2 版 2026-09-23 登记	A	未取得	—	E	未取得	069 spec §3.1（官方页未取得）
+S04	ISO 12620-2:2022	数据类目 第 2 部分：登记库（Repositories）	现行（2022）；90.92（2025-11-17）；第 2 版 CD 在研	A	未取得	—	E	未取得	069 spec §3.1（官方页未取得）
+S05	ISO 16642:2025	术语标记框架（TMF）	现行；第 3 版	2025-12-10	未取得	—	E	未取得	069 spec §3.1（官方页未取得）
+S06	ISO 26162-1:2019	术语数据库 第 1 部分：设计	现行	2019-11-12	未取得	—	E	未取得	069 spec §3.1（官方页未取得）
+S07	ISO 26162-2:2019	术语数据库 第 2 部分：软件	现行；2025-07-22 确认	2019	未取得	—	E	未取得	069 spec §3.1（官方页未取得）
+S08	ISO 26162-3:2023	术语数据库 第 3 部分：内容	现行	2023-01-09	未取得	—	E	未取得	069 spec §3.1（官方页未取得）
+S09	ISO/TS 24634:2024	TBX 中概念关系与学科域表示	现行；第 2 版	2024-10-31	未取得	—	E	未取得	069 spec §3.1（官方页未取得）
+S10	ISO/TR 24633-1:2026	TBX 配套 第 1 部分：总则	现行	2026-05-28	未取得	—	E	未取得	069 spec §3.1（官方页未取得）
+S11	ISO 704:2022	术语工作——原则与方法	现行；第 4 版	2022-07-05	2026-11-25	iso.org/standard/79077.html	A	未取得	rules/standards.json C07
+S12	ISO 1087:2019	术语工作词汇	现行；2025-07-14 确认	2019	2026-11-25	iso.org/standard/62330.html	A	未取得	rules/standards.json C08
+S13	ISO 10241-1:2011	标准中的术语条目 第 1 部分	现行；2022-03-16 确认	2011	2026-11-25	iso.org/standard/40362.html	A	未取得	rules/standards.json C09
+S14	ISO 860:2007	概念与术语协调	现行；2021-11-16 确认	2007	2026-11-25	—	E	未取得	rules/standards.json C10（官方页未取得）
+S15	ISO 15489-1:2016	记录管理——概念与原则	现行；2026-11-06 转 90.92；GB/T 26162-2021 IDT	2016	2026-11-25	iso.org/standard/62542.html	A	未取得	rules/standards.json C39；C40
+S16	ISO 13008:2022	数字记录转换与迁移过程	现行；第 2 版	2022-10-05	未取得	—	E	未取得	069 spec §3.1（官方页未取得）
+S17	ISO/IEC 25010:2023	产品质量模型	现行；第 2 版，9 特性	2023-11-15	2026-12-03	iso.org/standard/78176.html	A	未取得	rules/standards.json C70
+S18	ISO/IEC 25012:2008	数据质量模型	现行；2025 确认；15 特性	2008	未取得	—	E	未取得	069 spec §3.1（官方页未取得）
+S19	ISO/IEC/IEEE 29148:2018	需求工程	现行；2024-05-10 确认；2026-02-16 启动修订，DIS 第 3 版投票中	2018	2026-11-27	https://www.iso.org/standard/72089.html	A	未取得	rules/standards.json C50

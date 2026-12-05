@@ -1,0 +1,6 @@
+== T085 零 unsafe 2026-12-05T15:00:23Z
+-- git grep 'unsafe {' sep-core/src:
+0 命中
+-- forbid/lints:
+1:#![forbid(unsafe_code)]
+28:unsafe_code = "forbid"

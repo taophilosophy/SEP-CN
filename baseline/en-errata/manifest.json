@@ -1,0 +1,4648 @@
+{
+ "schema": "sep-cn-en-errata/1",
+ "source": "baseline/en-errata/en-errata.md",
+ "source_sha256": "7c63e59cdf02dcc68ff9c607f797b5716fbdabf9a737ed168d406462f9717b33",
+ "count": 580,
+ "entries": [
+  {
+   "errata_id": "E-1567e4c2",
+   "slug": "",
+   "section": "入表格式（第八节起）",
+   "line": 16,
+   "row_sha256": "4e014e97fec44e5dca780daa93fe14ee83961c1c52e8450c5250cef192faa47d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-71059212",
+   "slug": "",
+   "section": "入表格式（第八节起）",
+   "line": 19,
+   "row_sha256": "729cebd504f42b46e2119661cf951c7af64a40a86de519ddd6e8f718f055a790",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-0fa861ac",
+   "slug": "",
+   "section": "入表格式（第八节起）",
+   "line": 20,
+   "row_sha256": "90cc66121be455b6906d2086c0c9762a186a76f10372b76834edcdaaad7b4202",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-596663de",
+   "slug": "",
+   "section": "入表格式（第八节起）",
+   "line": 21,
+   "row_sha256": "b5e91c788a482f71c6ed3dc57635d77a89bdd129535a55455d65cf4d7ab2e7b1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d2fa256f",
+   "slug": "",
+   "section": "入表格式（第八节起）",
+   "line": 22,
+   "row_sha256": "fbe802f7c87fea3df2802147e3e20eaad2bbdeaca847ab51fd18d1a900253ed2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-eb839764",
+   "slug": "",
+   "section": "入表格式（第八节起）",
+   "line": 23,
+   "row_sha256": "9d8f2acc98e4f5f2a8b079a256b49a4fa1a57e388a6c776da40bab942f16f946",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c0ab9abb",
+   "slug": "",
+   "section": "入表格式（第八节起）",
+   "line": 24,
+   "row_sha256": "bae0d868f10d14e21dfaec721c487f9794f27e9b9077732564317d99d6dd7662",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-34a565a1",
+   "slug": "1",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 30,
+   "row_sha256": "7bf466bcc4c6fbe695f06680ca037acf47601a9f98ec67169dd80069aa1f7ebb",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-6302eb06",
+   "slug": "2",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 31,
+   "row_sha256": "4d7e9d7cd63084b607321a9d6b8afc44ad94a982bfa4649794285659e811e19b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8b432e8c",
+   "slug": "3",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 32,
+   "row_sha256": "69da4bbc6709526097f8fc224522994cb9b82f9c7c7b3574d29822316c2eca4f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1b550894",
+   "slug": "4",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 33,
+   "row_sha256": "b8887cdbe5cfb3000c02407d6084c35ddf58c1488df3d6db85f7f496abe37e6d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e460d63a",
+   "slug": "5",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 34,
+   "row_sha256": "988fc257b7639b853ef098516632133d71d1454f487b01b1e16637cafd2e6f3f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b2c2795b",
+   "slug": "6",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 35,
+   "row_sha256": "a0e704716f57046bc4b3ab426ec73e7f3053525369532f729e6fd06a9cbfbc6f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2da7c1d7",
+   "slug": "7",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 36,
+   "row_sha256": "4f22d99b6bd8116047e7ebe70ab76b49564d5ff87a7eda9cd25be3a66ec994cc",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c65362be",
+   "slug": "8",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 37,
+   "row_sha256": "6cdb72b9ce72d1ac3f6800223cef3bea493342bed639005d33d318eea71a1c3d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7daab70a",
+   "slug": "9",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 38,
+   "row_sha256": "240d19e18bbf14ed105f1467c0506e5c5ecd8e5826fe4b50094ff2452928e026",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a74d5896",
+   "slug": "10",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 39,
+   "row_sha256": "84266f26aafe627c333c650cdf8075d28375937f3ae27cea13d4c4c684594bd2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-81ec68ea",
+   "slug": "11",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 40,
+   "row_sha256": "866e97a55e286c6ddcd97eb476c1f345ee03c0a69651e2328f0f357014a28040",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-36336e64",
+   "slug": "12",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 41,
+   "row_sha256": "530cdba9c02ff628058823778d0e2c0d2db1a29f72d56f21e7a642cb1856c586",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f75e3644",
+   "slug": "13",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 42,
+   "row_sha256": "f70c167718e39ea2196f57df08abf71ca9524aec10863ac1fab0a3c39c25118d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e4a29d46",
+   "slug": "14",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 43,
+   "row_sha256": "2dfda656797b0e0a8ef6d6e3f091895481ef9182407f824428b920c5ebec390c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-042d10fb",
+   "slug": "15",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 44,
+   "row_sha256": "61f84674ad55689a42983638e10af6441e83b8041439f2906d9b5439fbeb6355",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4389259f",
+   "slug": "16",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 45,
+   "row_sha256": "b11e0ff2de8acee854c2e0f0d60a42e2e6e4d07434102a0845ac1f935464b58f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9f726534",
+   "slug": "17",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 46,
+   "row_sha256": "d6bda0bcbdb47dae2b6215f35609edbd8935d6f05dc107453551712a0b0446ff",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b763b437",
+   "slug": "18",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 47,
+   "row_sha256": "eaf725ec0f1641ac20f29193581943a3f4de7c41e98a1376323c8bcf6d4d1938",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-864a67f5",
+   "slug": "19",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 48,
+   "row_sha256": "77d0d6df1bd744bd54a0e8d39b88c2847912cfd5e0aa90f4d37eff577d37a2fd",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4c89c2a7",
+   "slug": "20",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 49,
+   "row_sha256": "5a2a27d2cd74b933fa2e44f4ac4732725c95e85ca824ae15ab61e64b8bbfbf10",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1ef942b0",
+   "slug": "21",
+   "section": "一、已改正（2026-11-14，18 处／16 文件）〔2026-11-16 已回退，存档〕",
+   "line": 50,
+   "row_sha256": "17e39bda3898da14f8641fa603beb3e203c0d86d16255acaea6adcc6759ebe53",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-62709329",
+   "slug": "alcmaeon",
+   "section": "二、待考未改",
+   "line": 58,
+   "row_sha256": "1aeeed8d01618dad72c8cbddf62aebaf228a00b680ab226dfdd55c1e403e9e82",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b4c9bb61",
+   "slug": "redistribution",
+   "section": "二、待考未改",
+   "line": 59,
+   "row_sha256": "26104d242fc8a32583e2a64776beb552c0d816d278e6952bc14eb4c65b378c2f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4d987ec8",
+   "slug": "redistribution",
+   "section": "二、待考未改",
+   "line": 60,
+   "row_sha256": "a94980a699b97e2686052e9ac4884c6cf47d4f2399776c99a34bfc3191f412a1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-42798f3d",
+   "slug": "redistribution",
+   "section": "二、待考未改",
+   "line": 61,
+   "row_sha256": "41d5dd485b7d5ca451542ebd2fc66c38e95b10ba50246950085edde4b20ead66",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-95a49935",
+   "slug": "aesthetics-18th-british",
+   "section": "二、待考未改",
+   "line": 62,
+   "row_sha256": "b98a7e2d99cc19dc3ea16009fd34c7b4a20033954d94420ec4a5f27de250295a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a891c06c",
+   "slug": "aesthetics-18th-british",
+   "section": "二、待考未改",
+   "line": 63,
+   "row_sha256": "c9ef74b5fc36cddfb4d6a5398d36d10661c3ac958a5cf9a6010a076734c6ccca",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9645a68f",
+   "slug": "langer",
+   "section": "二、待考未改",
+   "line": 64,
+   "row_sha256": "b2235432ba1b67a097d8e3338a20126d96a8df1fb502d589a2c02c9e80b94efa",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ef59e6c0",
+   "slug": "",
+   "section": "二、待考未改",
+   "line": 65,
+   "row_sha256": "28037a7ce14dde66c0dc13d45032df46ce1b5db84f0564e7a525f1fb0be95617",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-26d5ace7",
+   "slug": "agrippa-nettesheim",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 71,
+   "row_sha256": "94efd719051601161d441f6c6cd1d1ae1c024d68add3fdb263361adf665ba4a5",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9a76a561",
+   "slug": "agrippa-nettesheim",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 72,
+   "row_sha256": "87faafbc178370cf285d4d8ad1e2867362ef8eba8c48efe4eb3d89619e5f4f9c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-54ac064a",
+   "slug": "marsilius-inghen",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 73,
+   "row_sha256": "4b5a14643a873493d805fa2a97689ee33b777277f06a13ccd10309a01d4615ef",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-62a1f5c6",
+   "slug": "marsilius-inghen",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 74,
+   "row_sha256": "d3185c2f01baf95a3e1863507b88d364e13060a29a41f01f303f8442f3c81518",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-48f0e093",
+   "slug": "marsilius-inghen",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 75,
+   "row_sha256": "1ee5f0fddb2e6c676e748999d12cd71adb4e3077ac0fc5aa770c58c48f361793",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8706a64d",
+   "slug": "epistemology-evolutionary",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 76,
+   "row_sha256": "5c6698ce367e7cbd79cc6213a3619fe46684d259103bf40de56ede7d6148bcb2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-dff8d081",
+   "slug": "albert-great",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 77,
+   "row_sha256": "30cfa2f0f03e378d2c8ffa849ee61b707b2f2440ab88915d4fe924d58a472d03",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a3bbd784",
+   "slug": "envy",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 78,
+   "row_sha256": "d2a78c1a1bb749ff5234ad5fc2612f1816ebbbefb5ed59db1928a2b297dc174e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f9a69c1c",
+   "slug": "leibniz-modal",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 79,
+   "row_sha256": "ebf077b8fff1518abca8a8a1976f8b4cd8ca9208f9c9a47086e8739cefd82d9f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d075f96c",
+   "slug": "leibniz-logic-influence",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 80,
+   "row_sha256": "66b83671b20bda25ee9eded08d1a3df0cb49b0dcd4986958fbfa40c194c7f1e3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5b162b41",
+   "slug": "leibniz-logic-influence",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 81,
+   "row_sha256": "2ba9ea1824b21da90d6fe2ad3ccf95fc9db53a11f47ca20d309cf20e072f885a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a269aadd",
+   "slug": "scholz",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 82,
+   "row_sha256": "f718d5d1bad393b4fc58118e8d75315e7989fbce10e66fea6c40d20d57652bd3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-35696685",
+   "slug": "scholz",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 83,
+   "row_sha256": "1101386a915234f1feed8c421dca6ac718051d71217fe741da6a4ae0813b92bd",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a6cd10e7",
+   "slug": "academic-freedom",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 84,
+   "row_sha256": "7944ced23821a1f7902c65e69b0697956f746eedc02439f1f0318a2e0e83463a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a2586c92",
+   "slug": "academic-freedom",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 85,
+   "row_sha256": "e5746940515ba2ab24827cce8ec109115ce6e5cd0a5324336336e4b07f13d3f2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-cba87114",
+   "slug": "academic-freedom",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 86,
+   "row_sha256": "c2b125fd74842d1849c47546b83086ccec08cc706fa463d119c05e6cee7d5bad",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2330383e",
+   "slug": "action",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 87,
+   "row_sha256": "5aca1b67a8f3c4a09df3c20f19f48b6490aaae414f1ca40ed2f6ed330cd88b66",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5c9afb5c",
+   "slug": "sophismata",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 88,
+   "row_sha256": "50d563149153a0a1c95519eb4768b1255e1bd757a96e1279400e4da43e607657",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3f2b4e16",
+   "slug": "sophismata",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 89,
+   "row_sha256": "8e18d64f8e9f6cf0f27fee2d7ce30f4007db813aaab9673e6c6b5adf8471c3c2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d6e5da8a",
+   "slug": "sophismata",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 90,
+   "row_sha256": "caf3fc667ca1bb7b915244c52c1cab684eaf3c7ccd9700aa3574c386a2d6bbf9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4f845bc1",
+   "slug": "leucippus",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 91,
+   "row_sha256": "98160edd711b629df25210bd6878a1a3814ad6baf08ca38eb7e82074486dc965",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-73b37175",
+   "slug": "leucippus",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 92,
+   "row_sha256": "d7c2d1717952ccbb331819fc7efaa7361906f5f6aca44704c00ab6ccdca3faba",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-82859e71",
+   "slug": "logic-preference",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 93,
+   "row_sha256": "708dd3b4bf336744f73f97bd9be73f684aa41ea986517df093fc9939bcb29cc9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-faf6e27a",
+   "slug": "logic-preference",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 94,
+   "row_sha256": "0718ce80f013c78479b9bf52b675a68c574cc8d134dd09b0100eb80a81f06255",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-122fa1e2",
+   "slug": "logic-preference",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 95,
+   "row_sha256": "18969903d548844442a2e434ddcadf05feae0faa65716d80f8aa35dd098248e3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9129300d",
+   "slug": "lorenzo-valla",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 96,
+   "row_sha256": "db09e1bf6cb1b31a5b00c8b9e6fe456f961c1d2bf9ee57e623f8098a36f6ddde",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f9ee2747",
+   "slug": "lorenzo-valla",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 97,
+   "row_sha256": "fc5c37815bbc88a924f7a69b06e7554a8a69cc0e42811864965851b076676a56",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-514843cf",
+   "slug": "leibniz-mind",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 98,
+   "row_sha256": "c7192661c81d999de9a239e5998a19acefee0371591fc1a47af6e8942c89a4d0",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e0381417",
+   "slug": "leibniz-mind",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 99,
+   "row_sha256": "ff15b35c3e78743ab28fd0589cf59c143ee770bc1a9946971fef08a191f3a401",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4220567a",
+   "slug": "leibniz-mind",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 100,
+   "row_sha256": "d57cb3d3300159edfc34dae4bf1305d83001e659669ce0a65dd379c57e609421",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-dde2020e",
+   "slug": "publichealth-ethics",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 101,
+   "row_sha256": "f7e2f6c792632625d2ce7ab342b29638c0d552c8c3248f52598a7ca938f85bab",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d46a649e",
+   "slug": "schlegel",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 102,
+   "row_sha256": "9b3f6c68ed70c92eee73e4538df1594b4db9f173674299eb4fac4f0d82e1ef66",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a3639bb7",
+   "slug": "schlegel",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 103,
+   "row_sha256": "6d5ebb69cba0e26b959a5824c82545586f15fe8173ab7e0ca276d4d018a7ad78",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c4513736",
+   "slug": "cockburn",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 104,
+   "row_sha256": "4137eb3fa2b37a3ce9a4a0ab15682304048eb6548fa865bfd4f619cfb0ad1733",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3e5a2a11",
+   "slug": "cockburn",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 105,
+   "row_sha256": "94bec5cc29730dd491b45edadb42005f638364b72295a3327d4897d33879c211",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-79233aec",
+   "slug": "conway",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 106,
+   "row_sha256": "fe32347be737b09b1d6175cded4307f528f969add898356c453b406713bd2156",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b2442826",
+   "slug": "conway",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 107,
+   "row_sha256": "7b7bd1f40e2f01bd5e4f006ee95f3ec30b19212a7077656b1e6d4f5985b7d861",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e19dbae3",
+   "slug": "conway",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 108,
+   "row_sha256": "8a8a4ffec2b65b3398089ece4a355c0d40c3463d99190394595e4ad49adef88f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9bbfd3d4",
+   "slug": "conway",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 109,
+   "row_sha256": "232048864fbfeeb94b9d5b92edefe0a4e8a2da4ab5df70df77e8e40192422da3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-df510ffa",
+   "slug": "leibniz-ethics",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 110,
+   "row_sha256": "a60a560b04b4d17c322c28a8b113ed0f8c631a9cf1dd73c8d31e89d454839bab",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-bdf92419",
+   "slug": "locke-on-medicine",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 111,
+   "row_sha256": "1418534af5a10d116e03ce9babc241fe6e21b0ae6bc678a5581bbdb3d7a58bc4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7c1f2c9a",
+   "slug": "locke-on-medicine",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 112,
+   "row_sha256": "8d4c11a5de61c28e30e0a7a2f13387f30e7f4ff3c05ae3fff50b8d1bab0e0702",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-de4d95a7",
+   "slug": "montesquieu",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 113,
+   "row_sha256": "f2df0ec14070a5586b63bd6bfc17f270d4f46caeee8a5e73b4dd3e6a95441703",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-92e6099e",
+   "slug": "montesquieu",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 114,
+   "row_sha256": "8914c170522c7378015b9a5e3b098247899d2bc32fb44a86cc213ea6de58e429",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d7604b42",
+   "slug": "montesquieu",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 115,
+   "row_sha256": "90150a77dea3e9b788bfd27901683d644754c7c1db5d1c031bdf6b5cb283e732",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e2ec2468",
+   "slug": "modesty-humility",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 116,
+   "row_sha256": "04ca65ba6226c446a4b396df3064333c366375c3a94b4997d578d35d3ce49930",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d417d201",
+   "slug": "modesty-humility",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 117,
+   "row_sha256": "0ed85955c45220d5812adaefacbce9409149c6de2b3624fd18d9bea228342ca3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2ff52315",
+   "slug": "modesty-humility",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 118,
+   "row_sha256": "a7de8176daa90336473b3262cb22ab9d8c234e4f27cf58cabf4684522f98d9ae",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-0ca8eb75",
+   "slug": "obligationes",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 119,
+   "row_sha256": "cc4b3f81c9c706e71f5d24f0316d6a84e002e2a81bd9cf229772aad6dfb810d5",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-6eed6f12",
+   "slug": "obligationes",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 120,
+   "row_sha256": "a42ae5646c0f5c9cf2732c638fea60f81f2dd4f65451f00419889a3bc61601a9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-42d7fab1",
+   "slug": "obligationes",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 121,
+   "row_sha256": "e999116f5e2dd75374fc59a61df827b4f49d318752e322d73016eb45911c6d81",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-81b88e4b",
+   "slug": "origin-descent",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 122,
+   "row_sha256": "35b5f2c06f1d9afe5e472fe0b1c316f987f38354e758fdcd0a71bcfc69c90dcc",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-75aa341e",
+   "slug": "origin-descent",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 123,
+   "row_sha256": "22ded76857816fec4510f59a210687b262da76b964220c8aeccbc88fd7394172",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-079d9e48",
+   "slug": "oakeshott",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 124,
+   "row_sha256": "ec5e7ed0c5a44f0ded9a50dc58b2a74ae73060899135feb63dffd662e20035fe",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c2c95d7e",
+   "slug": "oakeshott",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 125,
+   "row_sha256": "c66f96364ce39774140dc580998ae6c42953c1ec2cb6361fa4eb2af31fe2cf5e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-45c8cfc6",
+   "slug": "object",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 126,
+   "row_sha256": "ec0b4bd4e33c1736d953da47f73efc35ec159c93acc9ff43524a6a78ff2c9ac6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-928ad4eb",
+   "slug": "object",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 127,
+   "row_sha256": "4321ba3e36920ccd4641a4356b7771f8c66bc0be10c7425bc3844d142da30623",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2c4a6c89",
+   "slug": "occasionalism",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 128,
+   "row_sha256": "853f1a2a66fad520da1ea99668c41fe2aa33be87c80a0a7d51dae7fa282c72df",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-58080ae0",
+   "slug": "occasionalism",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 129,
+   "row_sha256": "ac2a681bde29334dcbc70294a2f271fc9bce804ceafd48c7fe07408566f147bc",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1a66af91",
+   "slug": "erasmus",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 130,
+   "row_sha256": "21980eca89dab4773b800eb347107ac557d6551f4ae00888dc5f7415aeaad4e8",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-55d07364",
+   "slug": "erasmus",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 131,
+   "row_sha256": "6ee3a57184b4dd37b28ca563cdeda476fdf50fc224301e49bef37aef32e8fedc",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2d58e121",
+   "slug": "albo-joseph",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 132,
+   "row_sha256": "100a481fa8eb891a24d3f07fab6d05513fa28688351352027f9741971a0e3925",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-585d2611",
+   "slug": "albo-joseph",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 133,
+   "row_sha256": "e000505037e2e32120980b689f1c83119e415b0eca5d46d98db065d7282c1727",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-00608dbd",
+   "slug": "epictetus",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 134,
+   "row_sha256": "95b5d4dc067722317922f2a14ebb86543ddd7c24e83b796df07bcd11b8b3ea37",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ded883f5",
+   "slug": "epictetus",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 135,
+   "row_sha256": "90fcc306061f0b2329272496e27836517882c6e3daf7b0898436c5a6a1c5230d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-416bdc3f",
+   "slug": "epictetus",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 136,
+   "row_sha256": "a0377303870fadf26206188fa32ee8a1fc74bfa9471f07b9a6dab924b9641994",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-fef9363b",
+   "slug": "epictetus",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 137,
+   "row_sha256": "4f4d3b1c924294bde5bfd3db48b87ff2870b42f9acf95dc2210897f208568e79",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ee9aa548",
+   "slug": "ethics-deontological",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 138,
+   "row_sha256": "783ea3dfa49f0ff5acba2de0d294afcb525fce90de7c0933a79d546cf3a6bf80",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-887c5285",
+   "slug": "blame",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 139,
+   "row_sha256": "48a84f88d368a6a7c150a3904fcca1d9dfb4a6f40e1ea64fe3df0c9a883def95",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9f144b6a",
+   "slug": "egoism",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 140,
+   "row_sha256": "68ed252d76e89b3a2ddad753f4e4f3b5d07b5b9b897fb261aced8c21f4c8ffaa",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4f9c038e",
+   "slug": "",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 141,
+   "row_sha256": "ece0b9360c1439d435fc5caecac1739559907c1856ef3b517ee98b2de6940985",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-50f3166e",
+   "slug": "",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 142,
+   "row_sha256": "d6075f1bd5e82b5761ca85bc5941aea8399b3a8f467cf15c154196a1d2f80bd5",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f60bcd89",
+   "slug": "",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 143,
+   "row_sha256": "89899498e37d05bdfcc03467a8e112aa5f2ae026e1c2c0df22805c10d6c9b2d2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4551534c",
+   "slug": "",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 144,
+   "row_sha256": "8c0ecc6c8582224051aa177558d654c4b3b039a8c3a250c3fa9522d92fefccaa",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c3c72ad2",
+   "slug": "",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 145,
+   "row_sha256": "33a5e8a7409b7548d40d359ea4a637e91d40d329896fedc8487f016c854825ad",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c1b313b0",
+   "slug": "epistemology-language-tibetan",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 146,
+   "row_sha256": "7b39e940cc37edc972d61eaea986a810b509dbc61a0fc192048868376520cab2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d2d16575",
+   "slug": "epistemology-language-tibetan",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 147,
+   "row_sha256": "003c03c12fd8343df8eb5ea691440042a58de49f12948510a4d21b791049bef2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-87a7fe9b",
+   "slug": "epistemology-language-tibetan",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 148,
+   "row_sha256": "d355dafb8daeaff9517b6a2aa0486584854a9d5cf3012481697cbf93b118c3c8",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e8bf78ae",
+   "slug": "arabic-islamic-mysticism",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 149,
+   "row_sha256": "a9d194cf20adf364040e0740bd7862e6d9d87db7be10d66f19e3fd486760a5fb",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-435a3929",
+   "slug": "arabic-islamic-mysticism",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 150,
+   "row_sha256": "2179899be6564460c84243a56f6f8c9d8b49d5622be4fea1ed25802217be2289",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5faf59e3",
+   "slug": "arabic-islamic-mysticism",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 151,
+   "row_sha256": "80711634a3bf36931647d59024a2e03168a3ab32bf0968a045abec3cfef302dc",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-cfd4e507",
+   "slug": "arabic-islamic-mysticism",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 152,
+   "row_sha256": "5e47329dba476e43e78b5820b06d505dfc4af7987c3f0f835620a35f76e924b4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e17455f4",
+   "slug": "arabic-islamic-mysticism",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 153,
+   "row_sha256": "a3261c43b5c9cabedfeabaf8bab62cb03e87b68f4a73d1f0c4b0d7d9e9e90655",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-6b8c0ae7",
+   "slug": "arabic-islamic-mysticism",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 154,
+   "row_sha256": "7015311d84fa447cfd3224683a3e992bbcd39bdcb1272700a3adc42e24c430c3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-00c0727b",
+   "slug": "arabic-islamic-mysticism",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 155,
+   "row_sha256": "958bdeefd7b7fc1582d70318f7840a5357831f6ed022eb599dbf30c84f893d20",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e651171b",
+   "slug": "equal-ed-opportunity",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 156,
+   "row_sha256": "e1537692019a3780c750900176cfd304032e9fda0cf683d84ebbabc674263f44",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-43ac36af",
+   "slug": "equal-ed-opportunity",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 157,
+   "row_sha256": "c41c5da4cd57e774d22835265c23187378d58e1867cc07fa849b541d8dc824f6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f07e66f8",
+   "slug": "equal-ed-opportunity",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 158,
+   "row_sha256": "8e199cf5ab2fe8ffd9117a24f331e1fefd58af9ba51d4fd0f3de68f043026851",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-26ecac60",
+   "slug": "equal-ed-opportunity",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 159,
+   "row_sha256": "ff7da6b8fa42d8c1e9c621f605bfbc8d0d7b0f322b013052b0319c248f9c69ab",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f540b049",
+   "slug": "equal-ed-opportunity",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 160,
+   "row_sha256": "8e6af164b032998d8043c57c386e95db5d25cea7b897a0a33ddb00cb6bc932af",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9b7d90fa",
+   "slug": "equal-ed-opportunity",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 161,
+   "row_sha256": "7eced3bd6f3c3f1735b1cab75e8438b3013a7c09e5e75ef717366f5cbc2bbbb8",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-39feb9db",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 162,
+   "row_sha256": "88b1bc7094944b773859ac79504260872b67b1e0852290ce826dde5bc10d7f3d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-96c41478",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 163,
+   "row_sha256": "a72b1835caf6f1ca2d4edfe62b2a272ed9ae586abc7317e7070cab895e8957d3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f7f489fa",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 164,
+   "row_sha256": "b7cac934994d8d57c0bfd0ce68dec69bc7660a0de0176c415f57ead042c8fefc",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4538f4e3",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 165,
+   "row_sha256": "69b48d3c9766244820f7e17049df42982786a89f0a81c07afe296bcab2a85700",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-863af535",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 166,
+   "row_sha256": "30b70c033451765beab22b07567f00b5df79fa64c2302b2a0ff25ad2ce7b9111",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-159e0e21",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 167,
+   "row_sha256": "c3ab67a983869af64fbb1d4aa8c87569410301a6c9586574600bbb729affef21",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c440175b",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 168,
+   "row_sha256": "09ecc53388db7dc52b35675942a221227ba3bd0b7393ed22765b6ce4c4ce04ae",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2ebf92df",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 169,
+   "row_sha256": "563c0752ce1c22667477cb82fb65523c9e10b7cee7bf655ce8a8986c12a2b69b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a5145e93",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 170,
+   "row_sha256": "100af3d7f13ecdeb9c35c557d85a9679929cb0d6901ec110699f75eb3f071daf",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-48f5a983",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 171,
+   "row_sha256": "3bef0b3964374de3aacfdd4210015edfbde180476049f725e877d6ee60aa78f7",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8495abfb",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 172,
+   "row_sha256": "2635d86de6ed9ec26e94b94459fd59c021fd5f8ef057bb45d4fbe489aeeeea81",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-eb853305",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 173,
+   "row_sha256": "6c25b0ad82258e27db4602ea9c2963cee0fd9fba189dc90ae63839d42f8fe9f3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a0fc3e1f",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 174,
+   "row_sha256": "2eaa4b18f23c625d2c897e6dc29a19eba665c436875fb3472b0dcd31013e1808",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1a3c7070",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 175,
+   "row_sha256": "3484305bc261a831857f6fce1bb339d07cf235b4cd6df34a6e465fec72cf59a9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d189600d",
+   "slug": "emilie-du-chatelet",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 176,
+   "row_sha256": "783f2a39702477d9928a3c35076e361cd5e92bd73d37bb9c1851233b6071e17b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b940db94",
+   "slug": "gelukpa",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 177,
+   "row_sha256": "0465b7472e3d67753587c6cbbb7e5941724c4b073be72435957136146d7c931b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-be581f7e",
+   "slug": "gelukpa",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 178,
+   "row_sha256": "6a321012ef45b16d72b0d6d93d28bbc3c7e2898dc6d3d9d08dc0c5a96bf0a02a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c803ad1e",
+   "slug": "gelukpa",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 179,
+   "row_sha256": "9aa41e57ccf634a3a5c8c7cf7c6c7a5fc20325b273b777e17d251abda1dfc261",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-936492ae",
+   "slug": "emerson",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 180,
+   "row_sha256": "a6e0c66be93998a15be9779736ded335924b0884799b8028fc9a5cba90fd3b74",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a4e1850c",
+   "slug": "emerson",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 181,
+   "row_sha256": "de33ddfac8c8a6f925acf12c4b830448f82d50625b2b447af44936e24cde2608",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e55f66a3",
+   "slug": "emerson",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 182,
+   "row_sha256": "716c3045ebfba21ebf638d97b2cedcb6e1fdb1935482815934832fa4dbe21d31",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8fc7c130",
+   "slug": "emerson",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 183,
+   "row_sha256": "2960ac8cd3a8fbf007354b829aff690e4d04802c6d19e51c57d009fad3fdc06b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9c009f76",
+   "slug": "emerson",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 184,
+   "row_sha256": "e1cf773c43d9b4153478e01e47affc84180841c4bbecb28d02f5c1ea1bec78f7",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-49fc888c",
+   "slug": "emerson",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 185,
+   "row_sha256": "3eb1bc952a958111a843ab701bf431dba380d7430c5648ef24d8bc22d48853c5",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-74505073",
+   "slug": "emerson",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 186,
+   "row_sha256": "48a555a8508205e0b53084fd2b6bfba6e08e0467c39d6d97c251bb194521007d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c5e3de40",
+   "slug": "emerson",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 187,
+   "row_sha256": "04212b0811f6a9ea1463b858972fdec69969f2987e8cb13c0183fcf864fb394a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-418a86cd",
+   "slug": "antonio-rosmini",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 188,
+   "row_sha256": "aa6a1082d5849b9db85ac187522b87c489a9784f4ca0d79b8766f60e3d369e5d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1472cf54",
+   "slug": "antonio-rosmini",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 189,
+   "row_sha256": "130665627d3fafcc826275a742766016e5ca322610b4a69e9e2b3467dfeb4538",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a4d80d97",
+   "slug": "film",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 190,
+   "row_sha256": "35013fb55357fbd63446d4d229fde0653e8f051803404f6e082d3107d44ca47d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1bbba902",
+   "slug": "film",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 191,
+   "row_sha256": "69e6f68d4b26e0463510357f25d675c11d928c5a1433b4b8ac291206d990654d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-01c8ad54",
+   "slug": "film",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 192,
+   "row_sha256": "8bcc9fbdf8f722271c31868c41a458357389f787b47142cdd29e8e7a32798f39",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-23b9ea90",
+   "slug": "film",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 193,
+   "row_sha256": "dd48f6332976ce1495769abf0c9d48be8373a419d42e7a207706896e3a64682c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-0d6285fb",
+   "slug": "film",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 194,
+   "row_sha256": "9990da0fbb896aa45dbb4a47a5a84d16719e1875702e94b530e6c57128300b45",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9d7ccfbe",
+   "slug": "film",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 195,
+   "row_sha256": "60562d0501453191ca58604ab67e2a70b86578d079d7e11e81eb62be90ad854d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e7eb77f9",
+   "slug": "film",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 196,
+   "row_sha256": "3e8751c67d950503ca1b09c8d3defa6eba9f3909cb87e7f53ffae8a634503efc",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-22826be5",
+   "slug": "film",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 197,
+   "row_sha256": "276a6d099b43b50117efab5f204f34f351d99c4417a73b7b898ea8d0e88e3de7",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5fc328c5",
+   "slug": "film",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 198,
+   "row_sha256": "aef75cd9d4920b7e83843c96421e62bd27a7ba183288b195f65fcd27e2d56e46",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1ce2e29e",
+   "slug": "film",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 199,
+   "row_sha256": "ee0810ea7b42550484b2caa8a66f18104045aa1cfd38186fdad4b02e48abf0bb",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a5eb2e95",
+   "slug": "sovereignty",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 200,
+   "row_sha256": "6ab53d74d2221f7ebbba5cba3b81d235e56cfeb795555858d855435950c50c3b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c5ba97ff",
+   "slug": "sovereignty",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 201,
+   "row_sha256": "a466e13cb5607a0828060085cb8256ff483743ed1bc0b40c97fc541bba96bbbf",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c06d7f5a",
+   "slug": "sovereignty",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 202,
+   "row_sha256": "789d35a3ccbbcc82b79a2cdf675ddc99f061cf6438746359e088a110c8947aab",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-433a6787",
+   "slug": "sovereignty",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 203,
+   "row_sha256": "a5a922212653f11ae5829ea1ad161bfa3004b03a48dbcc3703ffef0acf336d66",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-93c5b482",
+   "slug": "sovereignty",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 204,
+   "row_sha256": "a588e3edc3ae2e9c98e2dfacaad04aae336618ac9d2fac0d1bd986fca21d59ba",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-eb82ecc4",
+   "slug": "sovereignty",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 205,
+   "row_sha256": "757e9a62242e6790793e325d893f8db50321241bf69f4edd7c8712683340cce7",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f409e117",
+   "slug": "sovereignty",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 206,
+   "row_sha256": "61ec220d8be8ef8d8e57d11aa4e502fa43f8d03d810dcd82a0d0ecc18024539e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a059b0f2",
+   "slug": "sovereignty",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 207,
+   "row_sha256": "f4d3489707aebc8604a4a43c38b46b575b1d56af59a59bf7e0f7b27d411dea89",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b78c65c4",
+   "slug": "sovereignty",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 208,
+   "row_sha256": "1247444221b380782278f92f44f093bf569279cbbd105c29ad1f699accd2eaf8",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-01c6ebb2",
+   "slug": "bohr-correspondence",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 209,
+   "row_sha256": "fe9cc54db99753e7297a32012f69762462cb397f8ea8877966b7c4f921804d59",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-71e7146d",
+   "slug": "bohr-correspondence",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 210,
+   "row_sha256": "a4fc4d66087f8647bd053b9b01cfc67f6bc2b17023315e828e6344e2f4fee329",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-67b54e6e",
+   "slug": "auriol",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 211,
+   "row_sha256": "6ad7026405a25460c660eb2c86296d024b3a42fa8f8b01ae4cfaca44b532c6e6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-601d5ed1",
+   "slug": "auriol",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 212,
+   "row_sha256": "774bf15953f59e0594db069178a253ab987de9eef7075e00b82d7b1825849f74",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-034c9a1a",
+   "slug": "auriol",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 213,
+   "row_sha256": "193ebed41369a3a61f937d2eaa1cbc471fc7d24bff9535bb6f037c6043805d71",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-591b90e0",
+   "slug": "auriol",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 214,
+   "row_sha256": "73537286df40b8268c672633edab30bb364f8e87c49e19f35e532ef235eec688",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ee3b3cf9",
+   "slug": "auriol",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 215,
+   "row_sha256": "e3f27b134a8411f734fe4cc7599052bdec3653d206a852877b56d6e12aae17e2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4289c793",
+   "slug": "moral-responsibility-empirical",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 216,
+   "row_sha256": "a1f9fb285bdfe8af5a523bbbb08425370b7995472be2eb1751afc9766f0f05cc",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1939f968",
+   "slug": "moral-responsibility-empirical",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 217,
+   "row_sha256": "c7d5a32400dd03fa694b8e28ad73c2650ea12ef2b5d8c0d828ff1d7636f5773c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-22b4e4f9",
+   "slug": "moral-responsibility-empirical",
+   "section": "三、2026-11-14 续批（偿还途中新增）",
+   "line": 218,
+   "row_sha256": "96fd1b9f43693c4c530c430b665fc84e2b3ff9a576efb71245d25cf020becca8",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-56ca04c1",
+   "slug": "bohr-correspondence",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 224,
+   "row_sha256": "c2198f7e9ba7fa8d17d5ec0273c0cd53e3380cb3d77bd730d424e4ce441540cd",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-6c0cb17f",
+   "slug": "bohr-correspondence",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 225,
+   "row_sha256": "a6f11c8abb49580fb49a455f6dd0a3c8d05e9391e85373052b345449858a18da",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7416fe43",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 226,
+   "row_sha256": "4b4cd9ad3d2c684ef6d254d474ec96558d619e7d116e5a103f00dc205352052a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-671c8f22",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 227,
+   "row_sha256": "57c6dbe42a93c5f8a0eb659f19f9a364f75124bba4de893bd59c3bee6246fe04",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-627a8033",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 228,
+   "row_sha256": "bc78adfc53531604a28353e1d3592e32a09b0ea4deb6ff1f1462d5356503955a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f51e6fbf",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 229,
+   "row_sha256": "9fe1419d45b63f6184937a2e4292307b713e5b8f118ab804deae51247d24eb2d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-50f53d34",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 230,
+   "row_sha256": "4ff648cea536ea32a7b7d2718fc60c2782451f7375b9224a6809f904c90bd848",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-25675f99",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 231,
+   "row_sha256": "39b84e719f982a43ef2d5a81206e3432f0e2aeee7a0cc27e9e4a0ebf4bdbc51d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7ae3bcf3",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 232,
+   "row_sha256": "74089409e9d5bc4e605bb47f3e8692ed9b8b6976a00d45d060cf17e06f791091",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-322f16de",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 233,
+   "row_sha256": "f4b80477474e5e498cf6eca5b246a254ff3b60d0467c1638985004e950390a14",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-91c68756",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 234,
+   "row_sha256": "3a3aa5dca1c6c07cfdeb4d112d4c602aef478bdaf684ba41182d36fb08191924",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-36872552",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 235,
+   "row_sha256": "7b1f7961f4c50384d3bbde24e19b47ad2dd89badd8a298aa2844f6c6e4a4e693",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-dd63846e",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 236,
+   "row_sha256": "26e949737ad86fe5ec9ce34e67d48d5c93c40101ab2b62af4da6a37178dfbb68",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-18887d58",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 237,
+   "row_sha256": "f451e8ba020240342395abf333512e77a7473ce7e538af75f2dd1155775fc9c8",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ab32de4c",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 238,
+   "row_sha256": "4fa745ed3ccdcc374fdaddf88e1ed2ace4ec90bf3e13b91693afc849d6bdba09",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-915a028b",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 239,
+   "row_sha256": "d571915770af5793b6c3589612cc323a6fdc0eafd3398c229dc507c246de5354",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-69d0ce47",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 240,
+   "row_sha256": "62c5ff63712ca2239002966698dcf04069483098071ea687277f556cc921eee3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d5bfc30a",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 241,
+   "row_sha256": "87b5b2404e5a69291cc1db69e5b4bd974235a9333441c8ee1a40bfe4bcb66f13",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-762d2788",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 242,
+   "row_sha256": "a52838d972d8431a176f4e8b0c3664430d790f96c3109b897281f23e4328c862",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7d239845",
+   "slug": "bodily-awareness",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 243,
+   "row_sha256": "85b1e1cef308e6c7a99641323b520a12f57aaa6ce0bd2d8c4fc27f0a6bfb39e1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3b69a516",
+   "slug": "social-procedures",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 244,
+   "row_sha256": "e5df137b5d891e947be790e3de3bb04e3132ce694aa00d02ddf33dd9a83caef4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-be9e36ae",
+   "slug": "social-procedures",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 245,
+   "row_sha256": "57b1a27ed4d14aa9a2a16b964f1553faf2ba9bc3a6cf88e5fb5e053f7e831f19",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f3758876",
+   "slug": "social-procedures",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 246,
+   "row_sha256": "22ca0582383f3aebdf5b325cb3f60a9637915d45e1219a163fb0be075b9b49a2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-dd46a723",
+   "slug": "social-procedures",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 247,
+   "row_sha256": "451546bfd5d28300e5b6cbc9a93a281a76284bc383a31135d10fde875c279f18",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-96621d42",
+   "slug": "social-procedures",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 248,
+   "row_sha256": "6db83800da40a3602c614b7891f4f6652f770223c3e783375d7ccb2ceff1b5e1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9e4d6316",
+   "slug": "social-procedures",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 249,
+   "row_sha256": "7446decda6e031e028ac840b952e9164c1b69b4e4ba7553bf293196ec33ef54c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-aa58f06d",
+   "slug": "bradley-moral",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 250,
+   "row_sha256": "d151a2311d9a9d6e70bb75e65d53ac0ab50b13bc6d6b2e49474fee4dec061305",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1896aa4b",
+   "slug": "bradley-moral",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 251,
+   "row_sha256": "ab4bc2f296158198fc5102972af54c9bba625949e4a0e20a611d51459de1f299",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2279b636",
+   "slug": "bradley-moral",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 252,
+   "row_sha256": "7ddd7ce244ca04c5f5f42a488478b61ba9b8b3f64dc8e55a0a7b06d3f6ea16e4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-15100617",
+   "slug": "bradley-moral",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 253,
+   "row_sha256": "721e7d6756c9cd57c97097846245b91620e62adff1bc13321390d57d5ed43a96",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-085ecc15",
+   "slug": "bradley-moral",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 254,
+   "row_sha256": "b5202f121a295b58cc0357404465c245ffc17444aeefa215cb55355fd15128ac",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-37cee575",
+   "slug": "bradley-moral",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 255,
+   "row_sha256": "a551cea6db11fc875ddf22df208d008b8939fb029ec616f7072d98f949f37db4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-33bd99e7",
+   "slug": "bradley-moral",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 256,
+   "row_sha256": "db0acf3ad73a90acda2549a23b826d4f2b22f3e01d617dd06c46e8919308b522",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e7ffee5d",
+   "slug": "arabic-islamic-phil-math",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 257,
+   "row_sha256": "eb789d7248c090c0e31ac3f62465a336ef2b4f115b9f17fbff46a937d911e7f1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5933dc67",
+   "slug": "arabic-islamic-phil-math",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 258,
+   "row_sha256": "c2e96fce22f6ed536e2c7702d2112c5627b57d34191c1b7e310c912f6bb7eddf",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c6f246da",
+   "slug": "arabic-islamic-phil-math",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 259,
+   "row_sha256": "6026c19a41489625e2226ae2cd44a2f7cea995b5d904ee399a6251951deb4b49",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b0f5e633",
+   "slug": "arabic-islamic-phil-math",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 260,
+   "row_sha256": "330ce22ad458a2032868c02404a081980786cfd4c346b93ea1bc06744c87fa75",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a010b31f",
+   "slug": "arabic-islamic-phil-math",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 261,
+   "row_sha256": "2baed3a60321d4f312bff25ec2d7f51cdec3e15c47afbd480a9826e357959c2b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-769c6955",
+   "slug": "arabic-islamic-phil-math",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 262,
+   "row_sha256": "c6f8783c42753c8eb811f51d4f8c0abbd79fa7c61a7df5cd0ff11805de6e1b3c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-11579ed2",
+   "slug": "arabic-islamic-phil-math",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 263,
+   "row_sha256": "8b5b6c23804d52d5b472e656261a53bfac76ec02495be8e0971630b4ece072c1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-94e3aa6e",
+   "slug": "arabic-islamic-phil-math",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 264,
+   "row_sha256": "180d34ad406b1c7e743370bec97e62b7de4263dabdb7f1fa2ae4c854fcf021f3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-79936fad",
+   "slug": "arabic-islamic-phil-math",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 265,
+   "row_sha256": "4a26295ba324ff26b828c2b8bc79af3061e52e08b05874bae4ba8615752de887",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-298690f4",
+   "slug": "arabic-islamic-phil-math",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 266,
+   "row_sha256": "71e95e8b05850af5798c9ee03720f79c1652c6afb49ee5d708b684d4df076383",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-14211e68",
+   "slug": "arabic-islamic-phil-math",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 267,
+   "row_sha256": "4c56ac2821ff0d9172a2e59790e1a7f1d0f0d901e409b19443040044c700772f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-83c322b3",
+   "slug": "arabic-islamic-phil-math",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 268,
+   "row_sha256": "eedc978ed1463f99ee5d14b2296f5c29d097045fc2272e0ebfb9d7b221ae1c3c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b5fc36f6",
+   "slug": "hutcheson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 269,
+   "row_sha256": "7d9f3b0822754e3310d49fc6ad9691a1fbc04c9ea2eb855c679cd5bac5c1f98a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c35b7867",
+   "slug": "hutcheson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 270,
+   "row_sha256": "160a1db5ab1538e9be4e23ecaed0ae56b4f87a2f4a8eb74465cacbbc6802e9cb",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-6c64653b",
+   "slug": "hutcheson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 271,
+   "row_sha256": "47bb1e865649cb1fd101648a4072b9bcea237de43c149dd80983d98b839b650f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a81d95c0",
+   "slug": "hutcheson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 272,
+   "row_sha256": "984de4a551a4b680df833ed857a7f9a6f69f558efbd3382fda306e3580717b53",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-6b07f60e",
+   "slug": "hutcheson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 273,
+   "row_sha256": "3e8f3cc9b015fa5df756df88de7aa9adf9b35a0d1d4b80fc94ebdeaf8e7a2937",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a724df78",
+   "slug": "hutcheson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 274,
+   "row_sha256": "4c3c617422b5d48cf3e98f1bb2edf3b345555bb89e6da3949d986ab36ee8e153",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ae0b5ee8",
+   "slug": "hutcheson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 275,
+   "row_sha256": "a9431988f35c925f93eea1bdfd4434c60d2271a30153be5f33029387b1677690",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1e52f5c8",
+   "slug": "hutcheson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 276,
+   "row_sha256": "1ed8b1e1e39cf0fa2b7abddad9f50efc22ab18afd55bdfc42e5e3f812407fce3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f7af8f58",
+   "slug": "hutcheson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 277,
+   "row_sha256": "4d134d15cd55a1b0621bcde2ca3861b70ad0822a2d1d132b6754d557b6394c2f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-63b31452",
+   "slug": "hutcheson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 278,
+   "row_sha256": "5e5659fef588d4e4849257117537bab6c9949397a0c429e5babca63789acc0fe",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ce8d470a",
+   "slug": "hutcheson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 279,
+   "row_sha256": "7475aacf7bb81bf1bd0a2c9cf6ed9e46fd634363980bbf42decd2250c0d6fd6f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-31eb4c8c",
+   "slug": "hutcheson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 280,
+   "row_sha256": "38f7b18cc608ba2a2a505e888f94d5db781650f57eab9d2fddda1dcef9c51b50",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b0f181a7",
+   "slug": "ockham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 281,
+   "row_sha256": "251cc4e7b8c9ac94bfbf2ee02b4c34002561983d685d8a8b3dee5b3d4ee6c56c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-54083e2f",
+   "slug": "ockham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 282,
+   "row_sha256": "19cb28c7b1ab9f2eeea34f3fa10839ae92a6187ae0aad79322082fdfbd07a7ec",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-657487e2",
+   "slug": "ockham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 283,
+   "row_sha256": "c9964eb1eac377c17bcfeb0e4c0953aa71960d88e77ef5c9aae1a73a5386a0a1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-134bb263",
+   "slug": "ockham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 284,
+   "row_sha256": "d7da5207221b9d3b7a0147dd8cf228bc5ec839a31b14e1950057f765ddd34446",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1b8c5ed8",
+   "slug": "ockham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 285,
+   "row_sha256": "4729690ed130d34433bf74819344b0175dad0e629c6df591b4927b385fb42a23",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-def151c3",
+   "slug": "ockham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 286,
+   "row_sha256": "93ae23c3ba8e3d7a42b94c31dfeaf43df72491238093133568dae60b035edcdd",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5d3c04bc",
+   "slug": "ockham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 287,
+   "row_sha256": "0427588d5b9ec2eaec15d3994db3aad5142f43c295b9eb8d2cd776846207dbbe",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-0e164af6",
+   "slug": "kant-hume-morality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 288,
+   "row_sha256": "52d0b0ba776f758e80aff3aa99d43c75be41d8bbcbc9d5400a3dcbe5841f6472",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-80994953",
+   "slug": "kant-hume-morality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 289,
+   "row_sha256": "c8e52553bc994e2953968f05d6b3c818352a9571790af31beeb87d50d6cc0fc3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3971f5b4",
+   "slug": "kant-hume-morality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 290,
+   "row_sha256": "2c88bbe909737cf7546aa59f41949c2a23c160650608ec3021d79b7792ac0c8b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b3812cf5",
+   "slug": "kant-hume-morality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 291,
+   "row_sha256": "7645c0ae8ab93d672096e6a431acf7090dc24bb90ecbd89e69906c7c7b789ad2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-fb069c7b",
+   "slug": "kant-hume-morality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 292,
+   "row_sha256": "c92061428b525a287110aaeb3f059bc0bad8add0f6240a82357183b05cff0dda",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b6bbae5c",
+   "slug": "kant-hume-morality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 293,
+   "row_sha256": "ed09a4704510d1d8789a47d09001f2190faa71cf34041ef733f46ed465315fe4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1ef3a7ac",
+   "slug": "kant-hume-morality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 294,
+   "row_sha256": "c086c830c1a80b008031428654fd4e08fdf0281663247a9f554dd3b111da154a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-51b01be4",
+   "slug": "kant-hume-morality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 295,
+   "row_sha256": "6614f670bfecbcb4d11845c49b2b83cb607bc81f313cb60d75c1d1bb58d1e5ec",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a15d3b49",
+   "slug": "kant-reason",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 296,
+   "row_sha256": "ebcf1643eba41f0d839b66b943882b27aba4c1917800a3802287fef5faeeaf08",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c6145756",
+   "slug": "kant-reason",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 297,
+   "row_sha256": "7c7a8144c0aafe80f65027a3440d8e716dc82039a771917071938f84abecb608",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-51afc727",
+   "slug": "kant-reason",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 298,
+   "row_sha256": "40603726df08667d0e0f689ef4d71250f86f82a5f5c4b1d93ddc226aee0a377b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-870d03c6",
+   "slug": "kant-social-political",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 299,
+   "row_sha256": "831b519621ae9005cfb90a8af79b5be687ecd5006b51ec7f467590ebb964c0e9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f20aa1c9",
+   "slug": "kant-social-political",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 300,
+   "row_sha256": "04fe10756376b2c4b4ae70e9b94f628f297da6dcf0262c4b7271a0ce430b08d2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8ad4a57d",
+   "slug": "kant-social-political",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 301,
+   "row_sha256": "d26ef6811c2cc3b80d37688f68537c115f0c9b8ce0ed2102dbd6d2b127a5ea7f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-426ccc25",
+   "slug": "kant-social-political",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 302,
+   "row_sha256": "1df776643236c98d1fcfb46c6cf7fa01e052947f6634ffeb81b0bdb00271bee9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-cc399f3c",
+   "slug": "kant-social-political",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 303,
+   "row_sha256": "8bb0e6f7c389ca321d7d6f5c2079a7edfd1f75995d8b32412ae2c0fbd20e0c79",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-0c0a2869",
+   "slug": "kant-social-political",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 304,
+   "row_sha256": "ceb6710016ff0a954e8ca17fc9893277a9632ddfd2b03a83cca5b7113bedad58",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4202269d",
+   "slug": "kant-social-political",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 305,
+   "row_sha256": "6593b1d4c2b4f807dad8af503394c79ec21731e0b49e4f1cd17d668d71ecad47",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d5e5fb04",
+   "slug": "kant-social-political",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 306,
+   "row_sha256": "ad7f095fb0b464be60ff115a3f757db4d151e88429952bd9565373e7fbc5f497",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3a273d40",
+   "slug": "knowledge-analysis",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 307,
+   "row_sha256": "936163585eebda7c3669ed21d02373ffcffb8834cf7ef276cccf24c0957098e4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-490f7a77",
+   "slug": "knowledge-analysis",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 308,
+   "row_sha256": "1c9ef35b78fc5a286028932b3e857d9a44af9c69cbe035ba666935e9c2c18154",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f102ac3e",
+   "slug": "knowledge-analysis",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 309,
+   "row_sha256": "f262f25c942ce687437e012c02f904446a0c763e7353312712cf9ce3140937b3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-218acd98",
+   "slug": "knowledge-analysis",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 310,
+   "row_sha256": "fc8ad35e1d4814e554604d47e9be5dc56d431914aa1425fbf546fdd227b82487",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d78e8eb4",
+   "slug": "knowledge-analysis",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 311,
+   "row_sha256": "47f46f66bced177bc24c25cf10f9d3654046693c5dce73d3f00994f91b7600d2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7a8008a6",
+   "slug": "knowledge-analysis",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 312,
+   "row_sha256": "c652927621d5fe4264de93c241a7c698550f8da5cd88b5a42b34ce202ab89764",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-04d64ff6",
+   "slug": "knowledge-analysis",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 313,
+   "row_sha256": "0d4567dfb3bc407feb36afdc8d5ba3612f91988e5ad850a6fd4363d4372bf0a4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5631a278",
+   "slug": "knowledge-analysis",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 314,
+   "row_sha256": "6e935fd66b3a5cfe3b865e0152a97e49b83453d0cb55c879c74d3e3bfc639d32",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-43b2f624",
+   "slug": "knowledge-analysis",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 315,
+   "row_sha256": "d4590eca0b0878b72e6e1dd1f05d67f9af41affaad0f8510714a9834a9762a70",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-751c424d",
+   "slug": "knowledge-value",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 316,
+   "row_sha256": "3f45f4ec57866d4d5ec6465be29b18168568d4af0e7e988d3d870b563abd99c6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9516747c",
+   "slug": "knowledge-value",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 317,
+   "row_sha256": "441a84f42714d3a97caf1884d299d662f1f7ae78145f6b429b2a7068a587e93a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e0167f44",
+   "slug": "knowledge-value",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 318,
+   "row_sha256": "4187d65b625c6fa1c1ffb64b91df6baae5b4dfbd7c30390b61bc519afda61e8d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-fa013a74",
+   "slug": "knowledge-value",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 319,
+   "row_sha256": "e4398da7f6b140cd27625b56c35e3c00f3d6c034c34b6bb4ce276cda0ab3875d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-090f7f14",
+   "slug": "knowledge-value",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 320,
+   "row_sha256": "2fca80afe4ff2aee1d3690d19234d55464346cf189117ec821e1239f07ed3fc9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e9df1766",
+   "slug": "knowledge-value",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 321,
+   "row_sha256": "89d0ba7e0bb5165fc71196f61e8eaa38968a8ce3d42b7ce8437555c520d49385",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3a81fafd",
+   "slug": "knowledge-value",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 322,
+   "row_sha256": "b6f552a6f45901475afc6c8eba5ce7dfdc65bbdc9f0cda89a552b46a79384739",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-bbb0fb40",
+   "slug": "knowledge-value",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 323,
+   "row_sha256": "70b2610e49ba88f449960d584db38a634ce8d446a605b519163d472153be86ca",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d00f9c01",
+   "slug": "knowledge-value",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 324,
+   "row_sha256": "bba8289217f4b887d37091e4ee2c4df06e6854ea4753a6e0c6d6f73fb7b87fc9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-da8a002d",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 325,
+   "row_sha256": "15333493194ed4e3d5aef69c4591fa1454327dbf07bf056bdf7d16a23ce6e6e9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a84c3bc7",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 326,
+   "row_sha256": "5cc50f5f16f488a5fb8c24beb766e7c3ec7d5cc6b5c7fdf7068eafa1d914ea36",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b67a8b50",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 327,
+   "row_sha256": "9b1604191db5978478ff5f9abc484e09b3afce75732171ac8b3b9c72cdd13eec",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9af05f7b",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 328,
+   "row_sha256": "115d94fd81b181ce2c43cce6529f99e0462ebeb4a90a3446a6c9b6927f4527c6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-58c0bf68",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 329,
+   "row_sha256": "c5884df58c6c4ff03df57084c1cfc040ddb2ca100ba07c757c7eb296061c659b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-86397a1c",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 330,
+   "row_sha256": "177d9104c1d484dcd3f82ab72471ff5c0f4bca0de65804c1bf6c85bd76e3cca9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f11a89c4",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 331,
+   "row_sha256": "6a1974ed6434226665784c467e24a5290b88dec576ff64652ddc71ef404a3ac7",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2b57c179",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 332,
+   "row_sha256": "cc0a30eb05945a12616a564594bb1285e4f16addcbde23e823c4b23aec5fb8fe",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2d394ff4",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 333,
+   "row_sha256": "4a0d01401f6007eb428f21a246f871f639258d7ce61eae86084c04246c64b075",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b2015804",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 334,
+   "row_sha256": "0811173599d911bde448af83f802f11d45c1d79abbd91e09c7e9012c8017b2c9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9bd927ed",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 335,
+   "row_sha256": "5513c02e2afeb1d7d0f325ef42397f3229527b51e579603c3e4d44d67c92d7eb",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-261d3704",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 336,
+   "row_sha256": "77aa34a234de3e59132cc8b0559346e4e13ce14d37159299161c66cd69dbaec7",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-95509807",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 337,
+   "row_sha256": "b23a92ff8372490d9a76ea815bea0ff975e2c99b8cdfc2319224e6e8d6d450c4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a80be7d2",
+   "slug": "aristotle-causality",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 338,
+   "row_sha256": "cc941ac739b2ab137a4a3d22e6accb072f4b2ced0887a2f77a63c3e0a0fb7d2b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e67d0558",
+   "slug": "binarium",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 339,
+   "row_sha256": "0885bf65471b831b997273bc9e4ebf90790f337b02361b272ba4d10a5a665e78",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-0876b709",
+   "slug": "binarium",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 340,
+   "row_sha256": "3f543da3e6368177ca628e49a7e499ef3fbd702777e5ac3956c84c8334d67776",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2b1aabf6",
+   "slug": "timon-phlius",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 341,
+   "row_sha256": "098f2e111385444df8a09fc463d7dd4c96dec708cc9aaaf8ea7aa96d36e13caa",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2d9b8218",
+   "slug": "truth-coherence",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 342,
+   "row_sha256": "ea84bb72326c8c0795dd6aff7ecffa8d75b55ad3b2425bea3f18fb4171765618",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c2d31ce6",
+   "slug": "bergson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 343,
+   "row_sha256": "dcc8b376790c4d7251b1a71db9dadd227424e1fdde710fc838e29b060fdfbec5",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-240ad0fc",
+   "slug": "bergson",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 344,
+   "row_sha256": "3fe097ac5c310e13857511ca98e707cb885b3e1169569e97266d6ff3f7af4336",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b8d6b8a3",
+   "slug": "olympiodorus",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 345,
+   "row_sha256": "02f8b17abb2abdab5d33629d614faa559ff8a2bdfa9f84ba31ede4304668dd80",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-bf11b0af",
+   "slug": "olympiodorus",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 346,
+   "row_sha256": "3c79df68e85d43e87ee076b3ca8d9cf31de7d01d5b8c141c673081ab0ab9c531",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e31d3f5d",
+   "slug": "olympiodorus",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 347,
+   "row_sha256": "0badef3d00c265c9bec3c41d3b6986ec21309f3402e5ee55d9759814e3e58604",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e4208b6e",
+   "slug": "peirce-benjamin",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 348,
+   "row_sha256": "41869e8f4c815335224a6c41533566d1316517c0021f7fedeaf5fa39cfac1898",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c0a7ef4e",
+   "slug": "scholem",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 349,
+   "row_sha256": "b47cd8db92d6c9af5036bca6a1041b5aa7ffdc4c9bc8594f5e2e9f50ff42747b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-097c2a58",
+   "slug": "scholem",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 350,
+   "row_sha256": "83a284e1fdb11990afd5108ded57e3fbe19d80161a0f99f425f336bf401c4ba9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-6dc436f7",
+   "slug": "scholem",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 351,
+   "row_sha256": "71a96d4e166764b7d850cedd997a18a46c220fc615bcd7ce156ace0ac98a6969",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7d797d16",
+   "slug": "environmental-aesthetics",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 352,
+   "row_sha256": "5627c2f26cd0ce4e9998014d9ebefb4a07336889cb41264cc93313228eaa92ba",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-14a129f4",
+   "slug": "environmental-aesthetics",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 353,
+   "row_sha256": "0afa44961f3b2890a0c7b05803c4f0646a92744fb3606e7d69fe7dda219e98e0",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-22f83335",
+   "slug": "environmental-aesthetics",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 354,
+   "row_sha256": "dd0c11a3fb7238e6330126b5cb335f6e6b407e8c2575d51a8df7ab763f95e941",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f97f188b",
+   "slug": "environmental-aesthetics",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 355,
+   "row_sha256": "b012d7d157b9714dcb6414bde6707a1b26ab3a5560abaad9c7110015d0fbdbd1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8c115937",
+   "slug": "environmental-aesthetics",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 356,
+   "row_sha256": "eec82dd90347eaefeb8ad53322166552eeba57af45349fbeec4998bc3d8d5420",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-708937ba",
+   "slug": "environmental-aesthetics",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 357,
+   "row_sha256": "fbc90531b4f1a9211948e549ea1aa424dd2425dac5d3944737c6f72e48698988",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a38c61d6",
+   "slug": "environmental-aesthetics",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 358,
+   "row_sha256": "3d5229e44ff724d73c838607038b87203720fbdd3f6240d87caffa9ebd86e113",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-05979147",
+   "slug": "environmental-aesthetics",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 359,
+   "row_sha256": "c8f5fb8fc5aef5c8cba1958af85f8007bef1f8bcc16821724728d13318fcab42",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c0ca2bc1",
+   "slug": "environmental-aesthetics",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 360,
+   "row_sha256": "861a9375b15e2b56727f47f819207de3d11beeb675f6922f70c1685a1d7a414a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e675e4d8",
+   "slug": "environmental-aesthetics",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 361,
+   "row_sha256": "924f77e0fe354729df9a05a537f2f51a912449908f73eff45c9543667bcf5651",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-0827d090",
+   "slug": "environmental-aesthetics",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 362,
+   "row_sha256": "4982018ed1c0571f694445de6159fd138c757f9637e877ef3f79d90969ac2953",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-bab29727",
+   "slug": "environmental-aesthetics",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 363,
+   "row_sha256": "21e20f470831e9f70ff1ea8e1df8976621fc5b5b528a27dd965acf1e4141fbcb",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9d62aaf1",
+   "slug": "bayes-theorem",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 364,
+   "row_sha256": "ea119337b94c687765f8de2ff4b5e2acecd13fd6a8a3f4ec1d20771e2299b094",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f537a6b0",
+   "slug": "bayes-theorem",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 365,
+   "row_sha256": "32914265539524cf81933bc3a2754034b107e7d386c17e58368ebc7eb9adc263",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-cdc1538c",
+   "slug": "bayes-theorem",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 366,
+   "row_sha256": "6b111d3137dfa53869d1deff78391979d4ff2c95c2edbde45229cb7f5a1d2661",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c29a7125",
+   "slug": "bayes-theorem",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 367,
+   "row_sha256": "1edd85288cc059394a7102d524a6b35e421a9d41ef2bce62ad7e7891725737f2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ca84bfc6",
+   "slug": "bayes-theorem",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 368,
+   "row_sha256": "598c1cef16499fdb293bc9b1762f77958fdafa25bd0352a32ec7b1cda334026e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7be6a924",
+   "slug": "bayes-theorem",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 369,
+   "row_sha256": "43abea2870f7c60b5a24744de2848f68b78bd60f2fec620cdd83a3729aebd88c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5e0f184c",
+   "slug": "bayes-theorem",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 370,
+   "row_sha256": "521c1e3ef72eaefb88506e009c71875f4bfab1eda7d4779505f7ffadf80dc8a9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a448d974",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 371,
+   "row_sha256": "fe8c1972f2ca0a04abc723eba61381bcf6ab27238626b3a01d726e5b1acce1dd",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-63809849",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 372,
+   "row_sha256": "36944a8c47f0163e18537acf0d6a8b99efeab382f08dd2015c5479bac9a81eac",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-32120df7",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 373,
+   "row_sha256": "6cd58ea24dcc2b6c9fe3527294538d1fc0717034a55982f43e17c48d06ee8e41",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7836358f",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 374,
+   "row_sha256": "4cd11d1666d54c1987fdfdcb064059b9e14cc2e4f327533ed83ca7b49a7303d7",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-eda37b54",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 375,
+   "row_sha256": "6ab4f2705e91968f06dd51284b3c553e6d255c97d0201dc58c9b97c37b9ad745",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-12be6b00",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 376,
+   "row_sha256": "35f2663b7495b2dc538a1b60a9ea071b6a7b662d14ad351a2e59dd722f4c2579",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1520e0bd",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 377,
+   "row_sha256": "0cf9719e9dfe7b45e42e28bc73d673489c433464b43e1db0c474707170e4f484",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-32b24656",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 378,
+   "row_sha256": "1556214d23fee91445da6ff11b9976ddc570dba0693c74e8bfa682d5c14f7359",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-42b84c15",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 379,
+   "row_sha256": "f36c728fb53e8404bd811fd73d75c68185daa88eb4ff77697e4b31fb2c8d89fa",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e0354d2d",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 380,
+   "row_sha256": "3d0c430a80c08563d5c9e6e6737990015102ed597f986717bf529b414025ff61",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ba3c3356",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 381,
+   "row_sha256": "8ebaf83afb3f747525f1d77dc9eb3d297b8ef3361f6fe33abadd31f30e7c4433",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c512eda0",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 382,
+   "row_sha256": "9f416ef7b40b7019f7b936e62b8360bd7e43b23daf83577d189fe6e3a422e62b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-50a9be92",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 383,
+   "row_sha256": "49aff650f0449db9d530b193a24c0df1b6dc6e1043340833d1b80a097b6ad092",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-603b1828",
+   "slug": "imprecise-probabilities",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 384,
+   "row_sha256": "2e945cb7c684aeef34a923cb7f69a42911e28e9302b2546f211d39ef979e4919",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4a4909a9",
+   "slug": "buridan",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 385,
+   "row_sha256": "28955dd2285b8abd297b09f7cfbb649ef9286b9de736cd37addff27e1affdf2e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-6de4eb71",
+   "slug": "buridan",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 386,
+   "row_sha256": "e79decb3ad4a11872f4920e78b305613cbca033392ce9fb6a57c774d57e26bc6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1231f512",
+   "slug": "buridan",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 387,
+   "row_sha256": "f40f59eecf00d4faaff967dd67e984e8d3ac0a7efececc75301c76525f5cf236",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-25243c30",
+   "slug": "buridan",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 388,
+   "row_sha256": "0bbcc0fb622a65128a460f28542927e3be50368ec390c6c1273ca723541818b1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ec6d6a77",
+   "slug": "buridan",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 389,
+   "row_sha256": "2b16a02446514cfc47775ee8730f894d59ae3ed1da8806809e8d5a050e6a404c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ed85522c",
+   "slug": "buridan",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 390,
+   "row_sha256": "8554b0af603d52ccd8ff5a1b07eb05660e9b4bb1f43f92febca5a8dbc71eb374",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ce610258",
+   "slug": "buridan",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 391,
+   "row_sha256": "87b3bec1d0752ca0e444524a57bb757c1cb3f1f9d553690918e4b4a21ed25df8",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f58b9f21",
+   "slug": "buridan",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 392,
+   "row_sha256": "cc3c0d22e43749365ec528cd3ecaa81703c717be9866a786f8915cd105ee8fd9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ae90b5df",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 393,
+   "row_sha256": "03adf191f440c19c1fcfe7df0750d86f7b69c6b29c75f9e9d1a1a4283ee1397b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-50381ad5",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 394,
+   "row_sha256": "320d90cebfdcc4e0800794c1d60e6ba2d9831b650aaa61b3c0bfc8a270eaccab",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-bb598160",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 395,
+   "row_sha256": "fdc28f35340bcb64834b9e8d490de33623a06347f484cd41c647652f1a636067",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-fa57b0a2",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 396,
+   "row_sha256": "a4183fe3c84b5d5d90c2d6c3b052232486e3cb4898381f7b0b072c5573ceafbb",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-52612f3d",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 397,
+   "row_sha256": "b26473c10335f0a773353fe247f37e9813191bb738aef5348b4ada35c33670f2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-31cbf1c6",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 398,
+   "row_sha256": "c8362b7179153cdfbb2d4eef59342fd80f812fdb3125c61f0c849e9b15391e99",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9932671f",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 399,
+   "row_sha256": "c5942f277fe79e29f37bbd3f31d0d2fac1941b6400600fee17ce72ca6152be1f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-87363395",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 400,
+   "row_sha256": "ac2bbc27c7485ffe8b4b590c35cb9ee434cf6e1ef16e64fa2c34134099fd2ffe",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ca501211",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 401,
+   "row_sha256": "f036ce0d6956998914e44275d55c5dfdbc98fb6e1e8d1b9898991fa31aa32b75",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-bad5c17a",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 402,
+   "row_sha256": "44e60ce885a1dbe4a165d11777538b48fde7c74d6ab0f9471a6bb1efd9bf378e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-36f1d6a5",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 403,
+   "row_sha256": "2bc9e5364c06e54bc34535fe49d2e569dad29f9e6e97a1385ec19eb9b000b987",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d81e3b09",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 404,
+   "row_sha256": "5b875b58c0dd210b4ea1ce9f43dabf06c28234dfe8fee0671f23754e3d57286e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-dcc55740",
+   "slug": "xenocrates",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 405,
+   "row_sha256": "1d3f094baae5a36bedc81ad628fdddfc80e78620ba45de66d72a1b998ea4ab80",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-858cc919",
+   "slug": "holkot",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 406,
+   "row_sha256": "544afff0e3a19f17c284f643b90dbce29aee9a3ab58f1227e38b420aa2525740",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-10135ed0",
+   "slug": "holkot",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 407,
+   "row_sha256": "2190bfc00ae3edcdfa9d32b1d5c4646d4ebca90209c91e08ca5ad06ad565034e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a01080ac",
+   "slug": "holkot",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 408,
+   "row_sha256": "464340b857562049d947b629fbd57706e373fb937c1f7611b381431fb535e6fb",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-91c249e5",
+   "slug": "holkot",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 409,
+   "row_sha256": "b039a4c8b3db5866f9e8bb00b842c705fbcdb392832aa97ac4023deba7c55b42",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-00de094e",
+   "slug": "holkot",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 410,
+   "row_sha256": "58d9b4564de0fb19c909dd2e084b97accf01d4c73bbced43fc1a7d21b88d0276",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-06d004a8",
+   "slug": "holkot",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 411,
+   "row_sha256": "15bb664daea354707e99ee040bc439eade4cea04950b535caeb31deee3fd43e6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-679bb20d",
+   "slug": "holkot",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 412,
+   "row_sha256": "fbff36d8860b3f679fcad667160643649b5748823ecd1b72b8e3f1142bfaf9b5",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-40030a69",
+   "slug": "holkot",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 413,
+   "row_sha256": "cab6391594cb81351f7ea03df31b8794af7c7194ab9945debedfa5c28ffc4ff8",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c3e568b9",
+   "slug": "holkot",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 414,
+   "row_sha256": "6d48d54d97e7c026a92ecb16e41ef691a489b29e6be16d823bc62496f3d343e1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ba93be88",
+   "slug": "holkot",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 415,
+   "row_sha256": "0071504f9cff9a89fbaae140eed1dd56f10cfa98a483d3408e644e6c49a22ec4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e56811b9",
+   "slug": "representation-medieval",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 416,
+   "row_sha256": "c7180893805e94afe93b7ce64173db926dd142a642f4d2279fdeaf7a00699185",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-dd537d9f",
+   "slug": "representation-medieval",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 417,
+   "row_sha256": "0a77a3d6b9f0f45be279c09ea9ca0e67fa401af692205890490809e6f3a8c1ba",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-40799ff6",
+   "slug": "representation-medieval",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 418,
+   "row_sha256": "14d9f4a2894732cee7f1a11d46427f330f39b009e79b630034ce2de403ad4196",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8fd93f4f",
+   "slug": "representation-medieval",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 419,
+   "row_sha256": "88163fe731ddef518178a5c91b0036facf77928f3bf45a619a2a6f36d4c840ae",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-20dbdd65",
+   "slug": "representation-medieval",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 420,
+   "row_sha256": "affaab54cad1f01992ef49b8f6aafe0f7140889f37e60b3bad07c1dceea42f71",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-48cb3e8f",
+   "slug": "necessary-sufficient",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 421,
+   "row_sha256": "64d7c7a3980568fe9755842ec3ed045175169e6fb3c68c3384cca6614301256e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3f52bf4a",
+   "slug": "necessary-sufficient",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 422,
+   "row_sha256": "389718e604ccf716caf0fef17505829315692cc669ee6d73d77711250a56a096",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-aea872ad",
+   "slug": "necessary-sufficient",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 423,
+   "row_sha256": "55393cef6fac4c2435512e434cfb921d44315f76f47eda543bc4c78f68b11a4c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-eb2f127d",
+   "slug": "necessary-sufficient",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 424,
+   "row_sha256": "8ccb8b5498e0cdb5bc07fe07e060214eaa6f4596751ec66650e6eabdb18a1b6a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ebd2b2ed",
+   "slug": "necessary-sufficient",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 425,
+   "row_sha256": "aa33070a03bab45486494073308f4e219a9ae093709908be0a860565266844fe",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3489ad6a",
+   "slug": "necessary-sufficient",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 426,
+   "row_sha256": "8adde89d2c1c002247e60ad07cc63d314f01a960a4fe5e9581b2c979c2c72bfe",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2b04a5ba",
+   "slug": "necessary-sufficient",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 427,
+   "row_sha256": "e87faecc67acbbd2882fdf6ccefbc9c3590626963a576a50654a613c24eb7c42",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f5c26f6b",
+   "slug": "cordemoy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 428,
+   "row_sha256": "6f8af2bda1bc6c331bcfe2317fade39c03611ebaeb68dddfb9fdc5e78df4c938",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d2714fc9",
+   "slug": "cordemoy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 429,
+   "row_sha256": "011c983d7267278a70cd7427c7483a50e217691308a3a5fff980805ffad0d616",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b2d45490",
+   "slug": "cordemoy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 430,
+   "row_sha256": "6d7803e534f7a8fac0dd2dc297d5b42859e145d8aa014f8b4e68d3bda0fd3311",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9f620133",
+   "slug": "cordemoy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 431,
+   "row_sha256": "74626a39feb274331395b90842d8c2be0a7c0719ebc773bf80d272c16bf56c2b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9b21d4b3",
+   "slug": "cordemoy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 432,
+   "row_sha256": "8a5e8faebea53a922c68657b5663593c85c90e5ae52527b4738da4fefeb9b3b1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ff56ff99",
+   "slug": "cordemoy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 433,
+   "row_sha256": "8fd28d2bfbc7acf4ef7468db099b0e0d2525db5a6d74fcf08c38704c94d86eac",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9391369c",
+   "slug": "cordemoy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 434,
+   "row_sha256": "5218bb0789953613b5520354f97e24102713b64d95f4690c701c34dc22612947",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-21dfc393",
+   "slug": "cordemoy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 435,
+   "row_sha256": "4f386bd2798b52c35124e9be4ada0744839a1378376fe686b58e4fb5d27e20f5",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-922a15a7",
+   "slug": "simon-faversham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 436,
+   "row_sha256": "1f93601dc2b5750304337b495f636323fded6cd6cc89c32e68b06d0873336735",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d9eb3fbd",
+   "slug": "simon-faversham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 437,
+   "row_sha256": "ff4da5e856bbfa16fabd3ca6f9acd2d3030bb0def2b70703e05ab90d2b3a243a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8b81c940",
+   "slug": "simon-faversham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 438,
+   "row_sha256": "3f1e3192c5b943808df3341414a643d890a80713aa2998a2aec9b587c487823c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-37db7800",
+   "slug": "simon-faversham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 439,
+   "row_sha256": "4947937e95c4a60330af684a9b675649c6957765a54303b0b9d37e2145252dc9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ef60253f",
+   "slug": "simon-faversham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 440,
+   "row_sha256": "36ec286cbed1cf46e8b60fcae7171ac99cfa071bfbb49ca57ccbc54151edbdeb",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-89dee725",
+   "slug": "simon-faversham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 441,
+   "row_sha256": "799d25a56be83c8b0cf1dd84be8482f4544525dd6cd8e326563333c3e3cb212f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-cf14b0d8",
+   "slug": "simon-faversham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 442,
+   "row_sha256": "f26fdafa4cabe4cd4e01f142a965367af1f5e77d2d6f702c388487d7155e6dbb",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3ed13660",
+   "slug": "simon-faversham",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 443,
+   "row_sha256": "4c5372e539278c347bdbffd826cdc4b8db993d438823d0675f7024b9873a1525",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1d44fd2b",
+   "slug": "paradox-suspense",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 444,
+   "row_sha256": "160163692f0a08a801cace355586ad81696a45ffefcd36906bcb8939b8045b42",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f0472323",
+   "slug": "paradox-suspense",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 445,
+   "row_sha256": "0f52723d1a183d0f2973d21351de1d985f0e4f4f2aba11bf725aa7647817fd0a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-896f52c1",
+   "slug": "paradox-suspense",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 446,
+   "row_sha256": "6c1c450f59bc035c39cf025fed6d85bcb3357485f17a32a2fef63a733aa0e596",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ce9d0771",
+   "slug": "paradox-suspense",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 447,
+   "row_sha256": "ced13ebe5561011970ab632d070298e39186e111bf0b2c056d473471935360d1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-09133d7e",
+   "slug": "paradox-suspense",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 448,
+   "row_sha256": "fa0ef667e23c167681f8eac9513a5ac327e98ccc77342d3a24e2fe01e7a27daa",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-12daea41",
+   "slug": "gersonides",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 449,
+   "row_sha256": "d286f7809b776a9e7a29de6ea344035a24b7b93b4bafcd52fd577b79a8609131",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-85632200",
+   "slug": "gersonides",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 450,
+   "row_sha256": "c8aa431f3d3901e021bd200575e28d8e0b17deb25fee458e14e93021b5e2a5b0",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-dd58dbe1",
+   "slug": "gersonides",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 451,
+   "row_sha256": "263531b29114c41bd2378c419c18b691246d042c66e6ddb0da78072c296d1c0e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ae9fb750",
+   "slug": "gersonides",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 452,
+   "row_sha256": "948205bab0d68bced12bdb0cc0fd99bf78b73020c03bb8008d8b13a5c2761bd1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e64e1077",
+   "slug": "gersonides",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 453,
+   "row_sha256": "6ecaa1f9421be2f2346befbb49740960180ded4c2d855f2231758eb7fab13821",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e2679e20",
+   "slug": "gersonides",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 454,
+   "row_sha256": "334799c4732397abc3fa7135dd131a82f69d7477c76cfba34417e7140eac3c08",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1ebded2e",
+   "slug": "gersonides",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 455,
+   "row_sha256": "93d8a6f799f94dced64bc0ab4e866655c8c0adaf6455617435f1f69a6055b603",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-dd894c09",
+   "slug": "gersonides",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 456,
+   "row_sha256": "fd44a4917d186220f5bb434192e379b086256523b557517d573a5f12acad39e7",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-dc0f1c79",
+   "slug": "gersonides",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 457,
+   "row_sha256": "e759df8539cad82755161a3df6b291c5e50032f25702dd3129401ca54bafc835",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b3068b76",
+   "slug": "gersonides",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 458,
+   "row_sha256": "f5287e890edbb3e2c7fd154c970218dcbc081ae284c48d0731d4848e328d350d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b4b647c4",
+   "slug": "logic-fuzzy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 459,
+   "row_sha256": "19ac315bd64e63a1a0e85bc5175784083462206ba5bc2893d0422a71d88505d6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a0b34a49",
+   "slug": "logic-fuzzy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 460,
+   "row_sha256": "12e13caa1679e016a8224ab49335fcf400462038fe501018fe50f775166bbb4c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1683788f",
+   "slug": "logic-fuzzy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 461,
+   "row_sha256": "d59886a7a44d8c4c975bac17974ed0e07fe342255bfaa346481b42fe1941a86a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ad223e66",
+   "slug": "logic-fuzzy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 462,
+   "row_sha256": "ec2b79323fa9990801e8fae9a049b2a3af5528bef8ca16b83795e0df7fa3f4e3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-6957c651",
+   "slug": "logic-fuzzy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 463,
+   "row_sha256": "5dcab1194eafe4943047c503b827e6608a524bce71eef75e30d0e1b2b6c69171",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f6cfa25c",
+   "slug": "logic-fuzzy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 464,
+   "row_sha256": "2358003223b702b6a0eb0e68aa4b586821a80a63e82a0aa8480a25872d7d3ec0",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-72e8477c",
+   "slug": "logic-fuzzy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 465,
+   "row_sha256": "2bf0bd30cb59736593a4a6f64a2ae1ad568570989891b5efdb4bd25f1690f8ab",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f0755c56",
+   "slug": "logic-fuzzy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 466,
+   "row_sha256": "c44bb7efcacc18803c978a8a85801723646efe73aa0ef5f35d7d1e7eb52ba4f3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ae551262",
+   "slug": "logic-fuzzy",
+   "section": "四、2026-11-15 补登（分歧账建账时发现未登记件）",
+   "line": 467,
+   "row_sha256": "72e0cbf200028c118805e971261b23b2d26e4c7848c6827b0a97f2950fc4f841",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2f65e9b2",
+   "slug": "zombies",
+   "section": "五、2026-11-15 续批（zombies 回炉 s2.5 增项发现）",
+   "line": 473,
+   "row_sha256": "bb691b4817cb162e7c250b7ca1fcb06c3321683cbbae83f1d2550018b1b50f75",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2207a277",
+   "slug": "xenophanes",
+   "section": "六、2026-11-15 续批（xenophanes 回炉 s0 补课发现）",
+   "line": 479,
+   "row_sha256": "081276c692cd898171026ae7d3df9c21451c08ab111742757bc85bc035aeb70b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1782ed0f",
+   "slug": "xenophanes",
+   "section": "六、2026-11-15 续批（xenophanes 回炉 s0 补课发现）",
+   "line": 480,
+   "row_sha256": "78bf96b306586f5f3b5838c6f416c89022ceda655e69139950195950241a6086",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-6dba2096",
+   "slug": "zhu-xi",
+   "section": "六、2026-11-15 续批二（zhu-xi s0 前置发现）",
+   "line": 486,
+   "row_sha256": "205b5e39b011c41ba5d04d2e7403e7e585980c3c5445435d9c995edc3022e83e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ed041b36",
+   "slug": "xenocrates",
+   "section": "六、2026-11-15 续批二（zhu-xi s0 前置发现）",
+   "line": 487,
+   "row_sha256": "cc6875f5f46e5b4dcd45f36a48e5ffc651b833344b81cb338bf9aacf3a09d077",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-85b4e207",
+   "slug": "xenocrates",
+   "section": "六、2026-11-15 续批二（zhu-xi s0 前置发现）",
+   "line": 488,
+   "row_sha256": "a9af65cc2302429ee0d64ae7ff46b42099274da9cc1d3f734a4cb3a662461606",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a7ab6be2",
+   "slug": "xenocrates",
+   "section": "六、2026-11-15 续批二（zhu-xi s0 前置发现）",
+   "line": 489,
+   "row_sha256": "4c57b23f61ec04cee2056c6e69a5ffee1e3e04aef762763a47e543efd34f6e9c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-fc9d96b2",
+   "slug": "yorck",
+   "section": "六、2026-11-15 续批二（zhu-xi s0 前置发现）",
+   "line": 490,
+   "row_sha256": "b7a11aa30f46d4e6ed50498266df14cc6a0da37530e874b49a26d162fec13cf8",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1aed3042",
+   "slug": "zhu-xi",
+   "section": "七、2026-11-16 续批三（zhu-xi r1 数字对账发现）",
+   "line": 496,
+   "row_sha256": "74f2bb90bdb018a49d6142a562250b88faa22f3efd4abd17bedbfe6059cc1182",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2adb5c29",
+   "slug": "yorck",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 506,
+   "row_sha256": "f30a0f9dee079e382d7fdf3048087338ff76c21423171cce49a4ad17f63f09c1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-44c72b9d",
+   "slug": "yorck",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 507,
+   "row_sha256": "8637d4295f84f67d8c181c3f8b44b7ba711107e6303019f050743c667a95abcb",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-fffccb04",
+   "slug": "yorck",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 508,
+   "row_sha256": "0ecd128763f1a6f16afcdc4babc3feee2927d7ece6522a6bbb89980ef7721f92",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5c3cbf45",
+   "slug": "yorck",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 509,
+   "row_sha256": "5933f959f713b5f4c283c3992d583b86ee8bb1bb255d90547841887a2f9060e1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c52e46c0",
+   "slug": "yorck",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 510,
+   "row_sha256": "15fd84443e19dfc78a1b009ce966e52cecf5923273121d0e12ded029108ff121",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-615687eb",
+   "slug": "yorck",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 511,
+   "row_sha256": "83a27e861a3d83ab45bfff8939c8e473b8eae1dc7265022850b77adc6954858a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9ee32665",
+   "slug": "yorck",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 512,
+   "row_sha256": "ae78a6c81b87f7e987ee93e7a49c705e301c49bcc6e908fe44658c3d0a421883",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5440cde8",
+   "slug": "yorck",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 513,
+   "row_sha256": "0597706750344dffd428dc969488e6f6298ca07acfe4a106b4f6bdcbbc9c5f9e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-12ab4d83",
+   "slug": "yorck",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 514,
+   "row_sha256": "ce4d22598ecbd5479a1c1918d6873c8db09f43faeadd0e4256e397987602e956",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-278d6b77",
+   "slug": "yorck",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 515,
+   "row_sha256": "f6ac6f47869ccd2c24833826c3b830b37678fbb0be435e48e46b8b02f7254b09",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3e7db9d5",
+   "slug": "yorck",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 516,
+   "row_sha256": "06b5324079c643fc57f3da0213114245de401f4dcfd044d60113b7a6121db7ff",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-403dba90",
+   "slug": "xenophanes",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 522,
+   "row_sha256": "fcdc2decabc2d56ff34164e231981b88f0dddbe150485608fd8b150ce4b3cc3d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7daf4b2d",
+   "slug": "xenophanes",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 523,
+   "row_sha256": "85d44c04c872af9a1b404fa1b400798ed9ee23de25a8191cbbcd261f06b2e55d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e201e566",
+   "slug": "xenocrates",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 524,
+   "row_sha256": "b61aaa1559b0049714bdd9fa60fbca0852d01ec3cac6123bfab9bd05802be26d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-94638c54",
+   "slug": "xenocrates",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 525,
+   "row_sha256": "29187eb1007a1583990fd498767fbcfbd460999c4036173cb17bcf8c667ec46b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-bac39ca4",
+   "slug": "xenocrates",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 526,
+   "row_sha256": "95a27f129cd7c16df331eabc9c9b9d3f20a6b9c8f37e5a2270e6be98ff50064b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-031910ab",
+   "slug": "zhu-xi",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 527,
+   "row_sha256": "746ff2198edf035e63d089e3046c365620f4c3d41f0242344b3a5c50c7a8f022",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d0203c6a",
+   "slug": "zombies",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 528,
+   "row_sha256": "efec5609005907c226ad32daf7fab1b76134c2d6bf827b80b8d4ccc1063876c1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d5ed8a21",
+   "slug": "zhu-xi",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 529,
+   "row_sha256": "1b1d76f2f0fe8b5e14b4285f377a761eb9027eea22d9c82defe67c18005b3cad",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-32926dd8",
+   "slug": "imprecise-probabilities",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 535,
+   "row_sha256": "cb343b607a79b9dafe0768cdf119ce413e83847caa56aa8d5058dedd5ee0ce88",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e2ead077",
+   "slug": "organ-donation",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 536,
+   "row_sha256": "3bf9fc7efb063c20db63665df10299d76e50d5d82c9690097d9b74654f3c19cf",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c30c71bc",
+   "slug": "film",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 537,
+   "row_sha256": "34fdda2e5ae2c70c43e742622b5340b14f0087f6c22440e2522c4255307075e0",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-feeefdda",
+   "slug": "simon-faversham",
+   "section": "八、2026-11-16 回退战役与新发现（未应用，en/ 冻结后入表）",
+   "line": 538,
+   "row_sha256": "cc4dd33daedfc2e6f121aca1fd718358d15d4fbff01dffd9d6e2e2ab367ea2b4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8113a8f0",
+   "slug": "alexander-crummell",
+   "section": "九、2026-11-16 回退补录（015 偿还线 en 同改中未逐条入表者）",
+   "line": 546,
+   "row_sha256": "d17fce2a496580deae0bad883e9e1f2b427e57f0e788413e57210cd7897e1ce5",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-59bb17f7",
+   "slug": "biology-philosophy",
+   "section": "九、2026-11-16 回退补录（015 偿还线 en 同改中未逐条入表者）",
+   "line": 547,
+   "row_sha256": "455b460f4a36fb9a4eded32b8cb941b9fbd9a6898c8ab3bf3d2a605f79fd6e3b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ac270c09",
+   "slug": "bloch",
+   "section": "九、2026-11-16 回退补录（015 偿还线 en 同改中未逐条入表者）",
+   "line": 548,
+   "row_sha256": "fd98f596aeecb4e53c8918558fa54476adf7f2551cca071173c230cd608619d2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-02fdb635",
+   "slug": "economic-democracy",
+   "section": "九、2026-11-16 回退补录（015 偿还线 en 同改中未逐条入表者）",
+   "line": 549,
+   "row_sha256": "1bb0de6eb813eba8512003b26f5843e6525e84bf6d132c88174f16cd4196e9ab",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5448f81b",
+   "slug": "elisabeth-bohemia",
+   "section": "九、2026-11-16 回退补录（015 偿还线 en 同改中未逐条入表者）",
+   "line": 550,
+   "row_sha256": "cb3929e06dfb287ee270939637d615ae7b2e3ff1a43d550438967d4a5b765769",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-82155417",
+   "slug": "erfurt",
+   "section": "九、2026-11-16 回退补录（015 偿还线 en 同改中未逐条入表者）",
+   "line": 551,
+   "row_sha256": "c425db6f6dc216a4385f6aa3ef571048f410ee2f8045be41ea545d732a0592a4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f1ffbc86",
+   "slug": "lady-masham",
+   "section": "九、2026-11-16 回退补录（015 偿还线 en 同改中未逐条入表者）",
+   "line": 552,
+   "row_sha256": "b4ea86b514283a0b059cb233701b7759686f3030b2c6c9664fd2cc3a75ceb6e8",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c45849de",
+   "slug": "lambert-auxerre",
+   "section": "九、2026-11-16 回退补录（015 偿还线 en 同改中未逐条入表者）",
+   "line": 553,
+   "row_sha256": "34e903ba7930f2a5b803d207c7330dcea9fd559beefa4c5782e370988cd71e84",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-f92b008c",
+   "slug": "landmann-kalischer",
+   "section": "九、2026-11-16 回退补录（015 偿还线 en 同改中未逐条入表者）",
+   "line": 554,
+   "row_sha256": "034f78ac9e1a6bdf6e8c10f7ab4c2ed844418a3b4a0f72ddb783b6ae74a8383c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3e3db7f8",
+   "slug": "law-ideology",
+   "section": "九、2026-11-16 回退补录（015 偿还线 en 同改中未逐条入表者）",
+   "line": 555,
+   "row_sha256": "0b525b270ca08e3ff1e7cd67fc5ccbbbe475139e1a3066473c1f66afcb168962",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-817e3e36",
+   "slug": "leibniz-evil",
+   "section": "九、2026-11-16 回退补录（015 偿还线 en 同改中未逐条入表者）",
+   "line": 556,
+   "row_sha256": "b373109834678fe69d325dfd9939eb52c5972260a47ad3877358fc6dbb1effc6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7afb21b1",
+   "slug": "spacetime-convensimul",
+   "section": "九、2026-11-16 回退补录（015 偿还线 en 同改中未逐条入表者）",
+   "line": 557,
+   "row_sha256": "daf2f414eb3d172fdce2aeca916135520219b36c8255925b5c4143a07f3c2af9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8f63c0b6",
+   "slug": "phil-bio-latin-america",
+   "section": "十、2026-11-18 B0 全库遍历新发现（specs/044 判定器，ADR-0072 决策 1）",
+   "line": 569,
+   "row_sha256": "319904fd85a11a394b8e8b0263457c6c32f348a2f44570bffc299f4f4714113e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-275b9bc4",
+   "slug": "ramsey",
+   "section": "十、2026-11-18 B0 全库遍历新发现（specs/044 判定器，ADR-0072 决策 1）",
+   "line": 570,
+   "row_sha256": "2d9faed91c468e03c6b0ebd244af6efa78c9f8375886c1e903e9aeaed918ea86",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c2fb1d81",
+   "slug": "discourse-representation-theory",
+   "section": "十、2026-11-18 B0 全库遍历新发现（specs/044 判定器，ADR-0072 决策 1）",
+   "line": 571,
+   "row_sha256": "7b577cc4ff3f2e254dcea82243255565863285f52b903b2ebcb2ba17d9293fad",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7c2b083e",
+   "slug": "common-knowledge",
+   "section": "十、2026-11-18 B0 全库遍历新发现（specs/044 判定器，ADR-0072 决策 1）",
+   "line": 572,
+   "row_sha256": "9bd37582a3e2c40e8dd24996f19492d1b3408e3f42a1b98653e9bebfe0021722",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d53965db",
+   "slug": "typelogical-grammar",
+   "section": "十、2026-11-18 B0 全库遍历新发现（specs/044 判定器，ADR-0072 决策 1）",
+   "line": 573,
+   "row_sha256": "194f501e84a17bafb1b2283306989bdc82afbef16966d189ecb12103aad2eb1f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-0e8c0786",
+   "slug": "epistemic-game",
+   "section": "十、2026-11-18 B0 全库遍历新发现（specs/044 判定器，ADR-0072 决策 1）",
+   "line": 574,
+   "row_sha256": "b4fe2df2789087c49b075aa7acb9ab82adb4f1d4e7c08944b07d0f7a3110ee30",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-574d9d3f",
+   "slug": "goedel",
+   "section": "十、2026-11-18 B0 全库遍历新发现（specs/044 判定器，ADR-0072 决策 1）",
+   "line": 575,
+   "row_sha256": "6b889ff6c9f49d715f8ef6da0a5e71fb22c1a7910f270ba56c3a988a169e7392",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9d0781d7",
+   "slug": "logic-propositional",
+   "section": "十、2026-11-18 B0 全库遍历新发现（specs/044 判定器，ADR-0072 决策 1）",
+   "line": 576,
+   "row_sha256": "06a78553e102cbf56cb7f6124d1922d8b02d46f852be101a72ce9adb03c2a433",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-db6d94e6",
+   "slug": "questions",
+   "section": "十、2026-11-18 B0 全库遍历新发现（specs/044 判定器，ADR-0072 决策 1）",
+   "line": 577,
+   "row_sha256": "ad80ce90fd5bf2c0e80b4dcc8663a40c3114f7750d0d8d6266f793c3e89c1b82",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9b1639fa",
+   "slug": "max-stirner",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 587,
+   "row_sha256": "3a5a8b40724f149a2e8be2cbd92a0520be5d49a409100331aa6a0e651985a1ff",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3e1e32d3",
+   "slug": "natphil-ren",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 588,
+   "row_sha256": "8fe1a1f2277c540fb5330667676398820bb21bed077e9b93da0f330b91ff1591",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4f16ffc9",
+   "slug": "gene",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 589,
+   "row_sha256": "f24235929b78c41db275d9f75c01b1dbb6faf3ae86ddd82d522167a94a017eb6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2cfd7c32",
+   "slug": "femapproach-pragmatism",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 590,
+   "row_sha256": "ef4abae4be8cfb5805136169e48629ef4438618b29b20d0fa03e275cdb15631b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-34817bd9",
+   "slug": "occasionalism",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 591,
+   "row_sha256": "f464cf7d5fe34e7a5e9f5d14c58b02d1c7d7df0e06c288a2d4b721d7f4439bcf",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-24fde820",
+   "slug": "federalism",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 592,
+   "row_sha256": "f28fe5fd8494874676d088045f6bb1c786b7bb6a22958ac3af0a382f75685165",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4ef3eb7c",
+   "slug": "",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 593,
+   "row_sha256": "9751891f9defd1ea371f56b559326b32154a849cb70b204e3f516dd6b807efe4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-07fffe9d",
+   "slug": "wolff-christian",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 594,
+   "row_sha256": "a9a4ed8cee1e761afd61a57aaee0ef41ec8366fd9cf6939b3c88802a5fe1fe00",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b5c7923b",
+   "slug": "semiotics-medieval",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 595,
+   "row_sha256": "b48cb664c8c0f37ab10f4320bb5c894318379b813c3b3e20c9593816ac77a566",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-976c45dd",
+   "slug": "scientific-method",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 596,
+   "row_sha256": "d5f592d325bf51321d92c422ed95292efc63613a3bb83a13160ebfbe689a39f2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-69f2e656",
+   "slug": "nicole-oresme",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 597,
+   "row_sha256": "b4b9c6fd07fa10b0bfe9831a3c55ac78ddf5bd82e2fd1321f0d79289ab92a1d3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b649fa80",
+   "slug": "latin-american-philosophy",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 598,
+   "row_sha256": "037b86087da76c5b084926b4d5a3f3030c25f4c0da916fd8422d5eb3ba294252",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-24491cfa",
+   "slug": "kokugaku-school",
+   "section": "十一、2026-11-22 生卒反查批（specs/013 人名表 × 原文逐条比对）",
+   "line": 599,
+   "row_sha256": "d75efe00578232c118a47f6785dcea4767e556cd5544b2b1038e920624a8b104",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-61683d16",
+   "slug": "aristotle-psychology",
+   "section": "十二、2026-11-25 阶段 1.2 复核新发现（specs/062；格式层入补丁池）",
+   "line": 611,
+   "row_sha256": "f84ba006490c4bf2e372277a27ffd7911ef9c48eff3f249c180390ee7a03d731",
+   "patch_id": "P-004"
+  },
+  {
+   "errata_id": "E-a0ee1c6c",
+   "slug": "augustine",
+   "section": "十二、2026-11-25 阶段 1.2 复核新发现（specs/062；格式层入补丁池）",
+   "line": 612,
+   "row_sha256": "ca3d6a2e4947ac7626b4669209f550cb63a3c56740f7a3b5aa9e13db7447f3a0",
+   "patch_id": "P-005"
+  },
+  {
+   "errata_id": "E-b279de1d",
+   "slug": "habermas",
+   "section": "十三、2026-11-27 组 A T130 新发现（habermas；用户批准入表）",
+   "line": 620,
+   "row_sha256": "d3683979cd3bd495cd361e68262383788ef938e1d6ebbb42c9151f28ae5002f0",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-cf900d58",
+   "slug": "habermas",
+   "section": "十三、2026-11-27 组 A T130 新发现（habermas；用户批准入表）",
+   "line": 621,
+   "row_sha256": "9076cbd9bacdff8bd3da651e61ff10bae352aa1d145a80f60a4c4400ba8b0f38",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-019beb08",
+   "slug": "logic-preference",
+   "section": "十四、2026-11-27 T146 logic-preference 新发现",
+   "line": 629,
+   "row_sha256": "4e57c1f94bf71de1050903a03a888667f19669636797b2fb46d463149b02e5ec",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c8e2212d",
+   "slug": "imprecise-probabilities",
+   "section": "十五、2026-11-27 T211 imprecise-probabilities 新发现",
+   "line": 637,
+   "row_sha256": "5f02ad493fc9f7c64638bcb0b3d4f75d448a9f149f5d91c9dd33f1ef8592fb63",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d73737ef",
+   "slug": "imprecise-probabilities",
+   "section": "十五、2026-11-27 T211 imprecise-probabilities 新发现",
+   "line": 638,
+   "row_sha256": "46467b711c5a85bb39c799b70cf2c8c56c7b08764f5821ca3d52833591528023",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-bef11a07",
+   "slug": "action",
+   "section": "十六、2026-11-27 T215 action 新发现（纯排版空隙类）",
+   "line": 646,
+   "row_sha256": "9fcf89f8288af445b561529756e01d5e319841f9be6d4f2fd2c932747dc1cd6d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ddbc789d",
+   "slug": "action",
+   "section": "十六、2026-11-27 T215 action 新发现（纯排版空隙类）",
+   "line": 647,
+   "row_sha256": "07af16c8042420f02a4ae558e73e608e8c5f82a15b98b1f648132f9ace2e0190",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c320b9d2",
+   "slug": "action",
+   "section": "十六、2026-11-27 T215 action 新发现（纯排版空隙类）",
+   "line": 648,
+   "row_sha256": "367395977537e43f882084047f8de708cf73b8af9ec63f902d22ae149a85520f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-36eec750",
+   "slug": "action",
+   "section": "十六、2026-11-27 T215 action 新发现（纯排版空隙类）",
+   "line": 649,
+   "row_sha256": "ea92184fdadb3b6200c2e1d4700c7d754f46b8f45b461f0dae90ea7f080dc868",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-aa66075a",
+   "slug": "action",
+   "section": "十六、2026-11-27 T215 action 新发现（纯排版空隙类）",
+   "line": 650,
+   "row_sha256": "1ae4e6227eae325c3f9ce2d04956600080842b0a13f5cc2148fb420ffe2af76a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ab8c2baf",
+   "slug": "action",
+   "section": "十六、2026-11-27 T215 action 新发现（纯排版空隙类）",
+   "line": 651,
+   "row_sha256": "2d0888481768c9bc47935e996d2aa7e74809af1c9ce2e6874c183c1780d566c2",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1e82fc7f",
+   "slug": "action",
+   "section": "十六、2026-11-27 T215 action 新发现（纯排版空隙类）",
+   "line": 652,
+   "row_sha256": "68dfcf482fed1901817d4d8124f16dd1e33884025d9a4e866b4b91ff6f183e52",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-cb2de916",
+   "slug": "action",
+   "section": "十七、2026-11-27 T218 action 一校新发现",
+   "line": 660,
+   "row_sha256": "b54e817f98f35a19326f83ff21e2a0da60470354087833da92ed4e5adc27d65e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ff31e584",
+   "slug": "action",
+   "section": "十七、2026-11-27 T218 action 一校新发现",
+   "line": 661,
+   "row_sha256": "67fd5031043d058371007b95c32340580b9d0ffcf34c4e24cf23ce5a93d3460e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-9f18d319",
+   "slug": "action",
+   "section": "十七、2026-11-27 T218 action 一校新发现",
+   "line": 662,
+   "row_sha256": "74e9189080701878f7244f5d2846b73e817ed6b881b30d086d21a95027075da1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-91a13332",
+   "slug": "action",
+   "section": "十七、2026-11-27 T218 action 一校新发现",
+   "line": 663,
+   "row_sha256": "ad27e10eb88d53e352ed8e8980dcb18853c9d4af0fef66769640ce931df947cc",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1a48c1e4",
+   "slug": "action",
+   "section": "十七、2026-11-27 T218 action 一校新发现",
+   "line": 664,
+   "row_sha256": "526ac85a6dcdbfed19f7bdf2b0e464c39e2de301f3eeeb2468db658fd28bfa52",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-0ffd0360",
+   "slug": "action",
+   "section": "十七、2026-11-27 T218 action 一校新发现",
+   "line": 665,
+   "row_sha256": "78d10b3f3bcf03aa1597020aba606a816dd433483ba4e19a0a260a15e67d8732",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a1ffbd91",
+   "slug": "action",
+   "section": "十七、2026-11-27 T218 action 一校新发现",
+   "line": 666,
+   "row_sha256": "a809a0dd723d3098dcd9e12b639339be9333594102bb243c84d7f284bcef4907",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-aa332d91",
+   "slug": "action",
+   "section": "十七、2026-11-27 T218 action 一校新发现",
+   "line": 667,
+   "row_sha256": "62cc3d511953f03b719131c27e77f9fe9ae102f90b1ffa55b6a8885779cdfa8c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a06de325",
+   "slug": "axiom-choice",
+   "section": "十八、2026-11-27 T223 axiom-choice 新发现",
+   "line": 675,
+   "row_sha256": "87c0efbc994fd821ea42b5fd7f44db3b6b2decbb170cdbeddf5521bd39064e4e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c96dbf3f",
+   "slug": "axiom-choice",
+   "section": "十八、2026-11-27 T223 axiom-choice 新发现",
+   "line": 676,
+   "row_sha256": "bc71241245e8207be6479384c49a46ba232adf929cd562c942965001d15d2035",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-786f7253",
+   "slug": "axiom-choice",
+   "section": "十八、2026-11-27 T223 axiom-choice 新发现",
+   "line": 677,
+   "row_sha256": "b8d36567f3b837599369406523f4d596bba4837bdc6fd9f6292bd8d0d8b98291",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-67d8dc1c",
+   "slug": "axiom-choice",
+   "section": "十八、2026-11-27 T223 axiom-choice 新发现",
+   "line": 678,
+   "row_sha256": "8835ebde1cec18702cb07ec516e0bad59117843d41272e7da5812984ef7ec951",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-04bd52e6",
+   "slug": "axiom-choice",
+   "section": "十八、2026-11-27 T223 axiom-choice 新发现",
+   "line": 679,
+   "row_sha256": "bd26e4e29399f6aa22d975a42015739c1374e1963e8a82a97e337b9b55ca2e2c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-0f7f29d8",
+   "slug": "axiom-choice",
+   "section": "十八、2026-11-27 T223 axiom-choice 新发现",
+   "line": 680,
+   "row_sha256": "98063e8582c2e70ed9cf27300f5bfdb1c49fbead30f9206fe7983796c6c27eb3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8030bf67",
+   "slug": "axiom-choice",
+   "section": "十八、2026-11-27 T223 axiom-choice 新发现",
+   "line": 681,
+   "row_sha256": "1c6d65d4f69771a883fdabce0810085b542e444380bd4932065e74fb867bcdf4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-86df8986",
+   "slug": "newton-principia",
+   "section": "十九、2026-11-27 T229 newton-principia 新发现",
+   "line": 689,
+   "row_sha256": "4e62194201b4303c54e6727857857d95a8abe286d73c7bd2d5a003f68a82499b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b1c4ca96",
+   "slug": "newton-principia",
+   "section": "十九、2026-11-27 T229 newton-principia 新发现",
+   "line": 690,
+   "row_sha256": "5186d36328157772e744c3e956e06f96a249a5dde78fac883503116ed4f8e33d",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b3e8bdc3",
+   "slug": "newton-principia",
+   "section": "十九、2026-11-27 T229 newton-principia 新发现",
+   "line": 691,
+   "row_sha256": "bd47de92c5cdbc03d2b0903522462743cd6cb8d55b87ad6d56c88278b8614e14",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4edebe15",
+   "slug": "newton-principia",
+   "section": "十九、2026-11-27 T229 newton-principia 新发现",
+   "line": 692,
+   "row_sha256": "a4046d68f90c255cf96ed2169009c3603e4c2bd0c9b0e6b8d1d6fae9581a17bd",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b9b39bf9",
+   "slug": "newton-principia",
+   "section": "十九、2026-11-27 T229 newton-principia 新发现",
+   "line": 693,
+   "row_sha256": "25b91c03373af9341f51faee580ad37d9d783e6687bb2d21f35da871c5392236",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2655f75c",
+   "slug": "logic-dynamic",
+   "section": "二十、2026-11-27 T235 logic-dynamic 新发现",
+   "line": 701,
+   "row_sha256": "775c0e082a7f32c2c8780719c2c0dc6da812a79a723c0491ff1bc21c444711b4",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b2b304ec",
+   "slug": "logic-dynamic",
+   "section": "二十、2026-11-27 T235 logic-dynamic 新发现",
+   "line": 702,
+   "row_sha256": "c15aa48d515cb997819281369f325000826b61097eb64af5dc37c3f1a5b1517a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-33ae49e8",
+   "slug": "logic-dynamic",
+   "section": "二十、2026-11-27 T235 logic-dynamic 新发现",
+   "line": 703,
+   "row_sha256": "77ea32cb2fc2799f933b3d1de6fc22c667312c27ea3cc83bdbd76ba04efc8f0c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a8d44209",
+   "slug": "japanese-aesthetics",
+   "section": "二十一、2026-11-28 T249 japanese-aesthetics 新发现",
+   "line": 711,
+   "row_sha256": "16ee086e1a357d2c14e8b1b0175f96053ae2edfd75974c11f9207e03c11825c6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b75c9bc5",
+   "slug": "japanese-aesthetics",
+   "section": "二十一、2026-11-28 T249 japanese-aesthetics 新发现",
+   "line": 712,
+   "row_sha256": "fb9feb563d11ac732f647286f21867c079a7c652d1842bd15b9d1ec21d44c59b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e5a8bf72",
+   "slug": "kokugaku-school",
+   "section": "二十二、2026-11-28 T252 kokugaku-school 新发现",
+   "line": 720,
+   "row_sha256": "69a346281cca7d61fb7bf0dc9cb6434c3f7045912e7f89a0588540a09bef9397",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-813f8794",
+   "slug": "kokugaku-school",
+   "section": "二十二、2026-11-28 T252 kokugaku-school 新发现",
+   "line": 721,
+   "row_sha256": "d48c055d5b66b99f23a2e44004faac43c40d010fd225c4ec06fc0db6abe23cd1",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a464a778",
+   "slug": "kokugaku-school",
+   "section": "二十二、2026-11-28 T252 kokugaku-school 新发现",
+   "line": 722,
+   "row_sha256": "63c90e5332ba7ffb7da095f95d232cef87f09f2212ad576cd05f660c5076c9ad",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5b383f88",
+   "slug": "digital-art",
+   "section": "二十三、2026-11-28 T261 digital-art 新发现",
+   "line": 730,
+   "row_sha256": "c12ebe2395d575d02b4e9bbf5ae9749824140c4cabfe30a2da2c325bbccb4670",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-dfba6ef7",
+   "slug": "digital-art",
+   "section": "二十三、2026-11-28 T261 digital-art 新发现",
+   "line": 731,
+   "row_sha256": "a2a0bb9f55385f1b261252a84e7e227ccba4c6f769955cfea01b9880edcd070b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c421b945",
+   "slug": "digital-art",
+   "section": "二十三、2026-11-28 T261 digital-art 新发现",
+   "line": 732,
+   "row_sha256": "ec988eda79740e0688a7f3c85710e4fb57bfbd4cdd108ec4c04b27674578887b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ee6a4bec",
+   "slug": "digital-art",
+   "section": "二十三、2026-11-28 T261 digital-art 新发现",
+   "line": 733,
+   "row_sha256": "c72c67d1ad9e539c67eeb0fa0bffcead14ade459e97fd1a13c61501e039bad1a",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a68b48c9",
+   "slug": "digital-art",
+   "section": "二十三、2026-11-28 T261 digital-art 新发现",
+   "line": 734,
+   "row_sha256": "ee6dd676ca1fbc15ce4ad5971218e9ce933761105c2e334b269c20748718cb61",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a62810b5",
+   "slug": "habermas",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 742,
+   "row_sha256": "10c39f8382eaacb5e3a6b11ed13f3b85301717d6eb633c1316e5ffbcca7bb347",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-bfa7068c",
+   "slug": "habermas",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 743,
+   "row_sha256": "133b6d808319a82c3717ee2e2816d857fab0677bc9564f513fce529eebad5a40",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8839bac9",
+   "slug": "habermas",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 744,
+   "row_sha256": "10e9d9c583abcdbff28ddbfdd8a30182d86abb58e3ce614341f72945903e5edd",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-41a05923",
+   "slug": "habermas",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 745,
+   "row_sha256": "ae4c2c9c5bb3e3214afa8f76dfd91bc0141718406ad7697da8f3d1c884de374c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-5eaf7a25",
+   "slug": "habermas",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 746,
+   "row_sha256": "5893177e80d1e3a36b37bee9122fe0285dc60e03d399e465d225623e0dcc960c",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d5141f61",
+   "slug": "habermas",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 747,
+   "row_sha256": "25604f114be56f60f01c81bb43ed01369756ef71316dae9f040339db8fd220ad",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d139b4ee",
+   "slug": "habermas",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 748,
+   "row_sha256": "06923d6fffbe4e3965ea3d5f4c8b00e1a3fe77708540327ef3c6b866f3ff1688",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-7b01fa1e",
+   "slug": "habermas",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 749,
+   "row_sha256": "63ac2f6ddebb812dc3865e97697c1f451ad328c37c431f8cbfa0d96082625ec3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-629f34e0",
+   "slug": "logic-preference",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 750,
+   "row_sha256": "ba16a8ec7963d08c737433e822023afbf33c1e7b9169fb80991b8cb46b290c82",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-e8963cfe",
+   "slug": "logic-preference",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 751,
+   "row_sha256": "190788d6d9bd309316ba2a3bff98ebc2409979e349d2cb789b08d375501260d6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2fe483aa",
+   "slug": "environmental-aesthetics",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 752,
+   "row_sha256": "8ef7f50694b26c92da41cb64c77de2fb4d6a30825331f4d56b65c05661d60891",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-32d8d247",
+   "slug": "environmental-aesthetics",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 753,
+   "row_sha256": "1883f9b289c9dddce9d535c765949b67f9e275a20e01d07a8a6d23859c163bc7",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-81e52f9b",
+   "slug": "environmental-aesthetics",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 754,
+   "row_sha256": "f0294b905f135aad0e63fab6d34255da57278715d0507ae144e3556a5e8fa4fa",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-2175e4b4",
+   "slug": "environmental-aesthetics",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 755,
+   "row_sha256": "3dfda280b4e37e2291b6970a1abd6bc38acdf995d595661261e468870c6b84f6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-3426834b",
+   "slug": "environmental-aesthetics",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 756,
+   "row_sha256": "2b10bc310dc40187b066937deede7ad7fc9123d656e2024be48bdc1a72a9bd89",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-782c5adc",
+   "slug": "environmental-aesthetics",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 757,
+   "row_sha256": "4f0ae05aefbff6f4a0c8d3dccbe21926994e5ea2ec728cd6887e7eed2bf7747f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-562df99c",
+   "slug": "environmental-aesthetics",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 758,
+   "row_sha256": "0f9488bcd6ffea6af1d9b399e6062b1360f8640c367161cafc8b75c1f86f9d98",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-067e89f4",
+   "slug": "environmental-aesthetics",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 759,
+   "row_sha256": "5e533bc784438455cf1f75666141abf1cf51a42fcab431e5f19d241757130148",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8239edd8",
+   "slug": "environmental-aesthetics",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 760,
+   "row_sha256": "34851c331fceeedba62b6a71c27262cb6b1c82fe26798179c09352282548987f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-70a44610",
+   "slug": "environmental-aesthetics",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 761,
+   "row_sha256": "0d8cacf626497cf4b494081988c9a094ab1dde94bff48bdbd07c4db77c314576",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-34e3056f",
+   "slug": "action",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 762,
+   "row_sha256": "6b5dc55e301332da260175032aa175339e3965c80bdfd452f628ddaaaa48652f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-b847a1e6",
+   "slug": "action",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 763,
+   "row_sha256": "d64c40ff9a4b38df96d83e498acd5f839373798d33ded8d5664fe93ccb4022a7",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-c602cea4",
+   "slug": "action",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 764,
+   "row_sha256": "a26572df482291d5460f72cf706112acc179398e36d20ddd56b50dcd787d8aa9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8653bbf1",
+   "slug": "action",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 765,
+   "row_sha256": "b5d46904352abd07445c17bef014bd4c520d0fa3c14e7c5b9fe8513d06c7e96e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-435cd9cc",
+   "slug": "axiom-choice",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 766,
+   "row_sha256": "194ea5731881fcf25ee51a4b0008fd0819147daded73743eec6493764c85e83f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-0a8a7420",
+   "slug": "axiom-choice",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 767,
+   "row_sha256": "d62aa0deffc0b2d454c0580ceb4c96a898db4203bda2ecb3f5e975bf8b8cd581",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-0aa9be1c",
+   "slug": "kokugaku-school",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 768,
+   "row_sha256": "04e4429a0e37a4760afdbf35e7266b34842bada59f198b3e93765a0123870ce3",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ec97f79c",
+   "slug": "",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 774,
+   "row_sha256": "ea9ac5fae99614002f8fe7b8d6f9ebe380e5780f5fa56de64f83dd76b6ba23c0",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-ce98dd36",
+   "slug": "",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 775,
+   "row_sha256": "6aa0f07fd5eabb7d2176a32ddf147cb79a0b594781df61a8d0b39307f2e22f3f",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-8f821056",
+   "slug": "",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 776,
+   "row_sha256": "409ac9fe2b8b0f983b6f220eb92230f46a97a7338f2becff27c802c179520467",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-272ddbf3",
+   "slug": "",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 777,
+   "row_sha256": "55d83118eda18a489e3764fc0a788c4245bda1726f9eb2b5ef9169a0d0901a1e",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-4d6c7649",
+   "slug": "",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 778,
+   "row_sha256": "4132af9a2b76f04979c89563855b8a7e0efe37e0114e626992ea9219864b8f7b",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-cf29fd66",
+   "slug": "",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 779,
+   "row_sha256": "4954f4600abd9c6e39946835b90fed7c588d4457641e0a9cf212e37e4eb651a6",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-a1b6749d",
+   "slug": "",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 785,
+   "row_sha256": "9f322854632b7c3e6585c18b4ed905d0c5e19cde4cee597a2e257dcf7ebbc315",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-45710347",
+   "slug": "",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 786,
+   "row_sha256": "147fb35f28cd2db132c797de75b21890d33468cec9835c4a6b7aa0325691aaae",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-130b639b",
+   "slug": "",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 787,
+   "row_sha256": "b79b7ad500d4c541cdef6dea66c513f27b97d6ad75019cd69c3eebc94480cb89",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-78d17bf6",
+   "slug": "",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 793,
+   "row_sha256": "537c9b28300910150a7fe9a1bc44bcf4bba496da7e7b7f987ea695276faca7c9",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-d055daff",
+   "slug": "",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 794,
+   "row_sha256": "ff62c8eeb6ab95c5165bb2b4289901eca4c3a92a19dc8094855b314fc23f8937",
+   "patch_id": null
+  },
+  {
+   "errata_id": "E-1b6953e2",
+   "slug": "",
+   "section": "二十四、2026-11-29 064 pilot 两轮移交 en 候选处置",
+   "line": 795,
+   "row_sha256": "c0f2cb82198c550b1616035a969757dbd942a8e53f54553fd91cde1f2ca57ea8",
+   "patch_id": null
+  }
+ ]
+}

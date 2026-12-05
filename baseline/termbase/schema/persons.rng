@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SEP-CN 人名表 TBX-Core (DCT, sep-cn/person) RELAX NG 非规范性模式（069 T091／FR-32）。
+     人名论域扩展见 baseline/termbase/tbx-person-profile.md；本模式只描述结构。 -->
+<grammar xmlns="http://relaxng.org/ns/structure/1.0" datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes">
+  <start>
+    <element name="tbx" ns="urn:iso:std:iso:30042:ed-2">
+      <attribute name="style"><value>dct</value></attribute>
+      <attribute name="type"><value>TBX-Core</value></attribute>
+      <attribute name="xml:lang"><text/></attribute>
+      <ref name="header"/>
+      <oneOrMore><ref name="entry"/></oneOrMore>
+    </element>
+  </start>
+
+  <define name="header">
+    <element name="tbxHeader">
+      <element name="fileDesc">
+        <element name="sourceDesc">
+          <element name="p"><text/></element>
+        </element>
+      </element>
+      <element name="encodingDesc">
+        <element name="p"><text/></element>
+      </element>
+      <element name="descrip">
+        <attribute name="type"><value>profile</value></attribute>
+        <value>sep-cn/person</value>
+      </element>
+      <element name="descrip">
+        <attribute name="type"><value>profileVersion</value></attribute>
+        <value>1</value>
+      </element>
+      <element name="descrip">
+        <attribute name="type"><value>sortProfile</value></attribute>
+        <value>v1</value>
+      </element>
+    </element>
+  </define>
+
+  <define name="descrip">
+    <element name="descrip">
+      <attribute name="type">
+        <choice>
+          <value>key</value>
+          <value>formerId</value>
+          <value>subjectField</value>
+          <value>definition</value>
+          <value>source</value>
+          <value>context</value>
+          <value>grammar</value>
+          <value>crossReference</value>
+          <value>status</value>
+          <value>date</value>
+          <value>owner</value>
+          <value>view</value>
+          <value>section</value>
+          <value>order</value>
+          <value>firstOccurrence</value>
+          <value>alias</value>
+          <value>nationality</value>
+          <value>life</value>
+        </choice>
+      </attribute>
+      <text/>
+    </element>
+  </define>
+
+  <define name="entry">
+    <element name="conceptEntry" ns="urn:iso:std:iso:30042:ed-2">
+      <attribute name="id"><data type="string"><param name="pattern">p-[0-9a-f]{16}</param></data></attribute>
+      <oneOrMore><ref name="descrip"/></oneOrMore>
+      <oneOrMore>
+        <element name="langSec">
+          <attribute name="xml:lang"><text/></attribute>
+          <element name="term"><text/></element>
+        </element>
+      </oneOrMore>
+    </element>
+  </define>
+</grammar>
