@@ -388,5 +388,6 @@
 * **A2.7**：`term_harvest` 多语种提取迁 Rust（`sep termbase harvest`，含点号 545 件）；全库 parity **2,420/2,420 文件、counts／forms／types 深度相等、0 差异**；`check terms --docs` 定点与 Python 13/13 一致；`termhood_ok` 280 例夹具全等。
 * **A5**：`catalog.json` 1,873 项 `bundle`＋`bundles.json` 投影（二次写入 SHA 全等，G1–G5 绿）；包内全量发现（两件试金石）；点号文件保真扩面（`check fidelity` 2,418 件 issue 0，1 反例会红）；抽取扩源与任意 `<slug>.<base>` 锚点。
 * **质量**：`cargo test --locked` 329 passed；`cargo clippy --all-targets -D warnings -D unsafe_code` 绿；`cargo fmt --check` 绿；`cargo deny check` 绿；`check_all` 26 项全绿。
-* **未做**：I 组 27 波、A2 其余项、A3 删 Python、A4、A5.1／A5.5／A5.6、B–Z 组；I 组写库批次待用户批准。
+* **签门**：用户 2026-12-05 签“可开工”并批准 I 组写库批次；A0 条件 1–7 全绿，I 组解锁。
+* **未做**：I 组 27 波尚未执行；A2 其余项、A3 删 Python、A4、A5.1／A5.5／A5.6、B–Z 组不在本轮。
 

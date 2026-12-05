@@ -6,7 +6,7 @@
 
 ## A 必要前提与 I 组交付门（36）
 
-- [ ] A0 I 组开工门（7 条全绿＋用户签“可开工”；证据 `results/handoff-gate-074.md`）
+- [x] A0 I 组开工门（7 条全绿＋用户签“可开工”并批准写库；证据 `results/handoff-gate-074.md`）
 - [x] A1.1 T001 路径与表头修复（Rust 主＋Python oracle；3 回归；证据 `results/a1-1-1-2-report.md`）
 - [x] A1.2 T002 `--all` 模式（1,889 件；分节 TSV；`results/a1-relations-all.tsv`）
 - [x] A1.3 T003 依据档位复算（9,244 行；对账 1,446；`results/a1-3-4-report.md`）
