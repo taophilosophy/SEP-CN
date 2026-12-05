@@ -8,13 +8,14 @@ mod analysis;
 mod audit;
 pub(crate) mod coverage;
 mod extract;
-mod flow;
-mod grade;
+mod export;
+mod flow;mod grade;
 mod harvest;
 mod inventory;
 mod prescreen;
 mod relations;
 mod render;
+mod repair;
 mod tbx_export;
 mod write;
 
@@ -56,6 +57,32 @@ pub enum TermbaseCommand {
         /// 单文件 ≤20 MB 且 ≤50,000 条，越限须批准 manifest（FR-36）
         #[arg(long)]
         limits: bool,
+    },
+    /// 导出 DCA 投影（DCT 为 canonical；确定性输出；--check 只校验不写）
+    Export {
+        #[arg(long, default_value = "terms")]
+        kind: String,
+        #[arg(long, default_value = "dca")]
+        style: String,
+        #[arg(long)]
+        out: Option<String>,
+        /// 只校验字段等价与确定性，不写文件
+        #[arg(long)]
+        check: bool,
+    },
+    /// 从 git 恢复 TBX 并重校验（FR-31；--dry-run 只报告）
+    Repair {
+        #[arg(long, default_value = "terms")]
+        kind: String,
+        #[arg(long)]
+        dry_run: bool,
+    },
+    /// 由 TBX 全量重建两 MD（FR-31；--dry-run 只报告）
+    Rebuild {
+        #[arg(long, default_value = "terms")]
+        kind: String,
+        #[arg(long)]
+        dry_run: bool,
     },
     /// 新增条目（六项必填：key／原文／译法／依据／日期／owner）
     Add {
@@ -337,6 +364,14 @@ pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
                 extract::run_check(root, &kind, idempotent)
             }
         }
+        TermbaseCommand::Export {
+            kind,
+            style,
+            out,
+            check,
+        } => export::run(root, &kind, &style, out.as_deref(), check),
+        TermbaseCommand::Repair { kind, dry_run } => repair::repair(root, &kind, dry_run),
+        TermbaseCommand::Rebuild { kind, dry_run } => repair::rebuild(root, &kind, dry_run),
         TermbaseCommand::Add {
             kind,
             key,

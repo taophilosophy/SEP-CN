@@ -237,7 +237,7 @@ pub fn counts(records: &[Record]) -> HeaderCounts {
     }
 }
 
-fn sorted(records: &[Record]) -> Vec<&Record> {
+pub(crate) fn sorted(records: &[Record]) -> Vec<&Record> {
     let mut refs: Vec<&Record> = records.iter().collect();
     refs.sort_by(|a, b| {
         a.section
@@ -249,7 +249,7 @@ fn sorted(records: &[Record]) -> Vec<&Record> {
     refs
 }
 
-fn descrip_lines(rec: &Record) -> Vec<(&'static str, String)> {
+pub(crate) fn descrip_lines(rec: &Record) -> Vec<(&'static str, String)> {
     let mut out: Vec<(&'static str, String)> = Vec::new();
     out.push(("key", rec.key.clone()));
     if !rec.quotation.is_empty() {
