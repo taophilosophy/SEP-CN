@@ -1,0 +1,101 @@
+tbx_id	key	current_lang	key_paren	assign_lang	assign_term	decision	note
+t-af4667abb7b96c93	Anti-Dühring	und		de	Anti-Dühring	add_original	德语词形（恩格斯著作）
+t-4fe9d058a3ebe9c4	Bhagavatīsūtra	und		sa	Bhagavatīsūtra	add_original	梵语 IAST 词形
+t-4b1bb31041b37b38	Bodenständigkeit	und		de	Bodenständigkeit	add_original	德语词形
+t-493bfc98d183ed4e	Collected topics(bsdus grwa)	und	bsdus grwa	bo	bsdus grwa	add_original	括注藏文 Wylie 显式配对
+t-3d9a6ae4b57c9b66	De la république	und		fr	De la république	add_original	法语书名
+t-ef70806eb43364ef	Einfühlung	und		de	Einfühlung	add_original	德语词形
+t-ed61331038f40c53	Empfindungsrealität	und		de	Empfindungsrealität	add_original	德语词形
+t-0a58715e114e4ade	Encyclopédie	und		fr	Encyclopédie	add_original	法语书名
+t-a3bf1c9bf3f2bc5c	Erfahrung-Ästhetik	und		de	Erfahrung-Ästhetik	add_original	德语词形
+t-9d8ef84f31e4641a	Erklärende Psychologie	und		de	Erklärende Psychologie	add_original	德语书名
+t-68f7b83b1c72b7dd	Erlebnis-Ästhetik	und		de	Erlebnis-Ästhetik	add_original	德语词形
+t-83180f1578b3c3aa	Gefühl	und		de	Gefühl	add_original	德语词形
+t-f639f3e7a57c24b7	Gefühl der Vergänglichkeit	und		de	Gefühl der Vergänglichkeit	add_original	德语短语
+t-4423b75e9e1457bc	Gestalt quality	und		en		keep_dash	英语短语（Gestalt 为借词），不写源语
+t-2a96145d2de45c04	God’s Existence	und		en		keep_dash	英语短语
+t-fe03d5cb6c08487e	Gödel encoding / Gödel numbering	und		en		keep_dash	英语短语
+t-a5603b7461a4736a	Gödel number	und		en		keep_dash	英语短语
+t-1e8335052fa7ef83	Gödel sentence	und		en		keep_dash	英语短语
+t-e16cdfdca3d560d9	Gödel’s theorem	und		en		keep_dash	英语短语
+t-dbcc9264a2aa7871	Kraftübertragung	und		de	Kraftübertragung	add_original	德语词形
+t-1ae20e262477f4e4	La Géométrie	und		fr	La Géométrie	add_original	法语书名
+t-1806081f12c3be7a	Le Système du Monde	und		fr	Le Système du Monde	add_original	法语书名
+t-eeb7055051259faa	Lebensbezüge	und		de	Lebensbezüge	add_original	德语词形
+t-e03aae7a387fb427	Lebensgefühl	und		de	Lebensgefühl	add_original	德语词形
+t-a05f5f90fa9a3d15	Lorik(blo rigs)	und	blo rigs	bo	blo rigs	add_original	括注藏文 Wylie 显式配对
+t-8bacb6c9ac781339	Löb’s theorem	und		en		keep_dash	英语短语
+t-6dda5823ada50bf2	Löwenheim-Skolem theorem / Löwenheim–Skolem theorem	und		en		keep_dash	英语短语
+t-662bbcc1d348198c	Müller-Lyer illusion	und		en		keep_dash	英语短语
+t-2a8849f0fd22d503	Mündigkeit	und		de	Mündigkeit	add_original	德语词形
+t-06647511db768bab	Nirmala	und				keep_dash	语言无显式配对，留 —
+t-ab3b52969b04c164	Nyāya-Vaiśeṣika	und		sa	Nyāya-Vaiśeṣika	add_original	梵语 IAST 词形
+t-bb11cfffe513aec8	Okularität	und		de	Okularität	add_original	德语词形
+t-eb79e05c4e6ff394	Pensées diverses sur la comète	und		fr	Pensées diverses sur la comète	add_original	法语书名
+t-e2eae059a382804d	Pensées philosophiques	und		fr	Pensées philosophiques	add_original	法语书名
+t-cc2746fa9163a300	Petőfi Circle	und		en		keep_dash	英语短语（匈牙利人名）
+t-13519911e9a676e7	Poincaré transformations	und		en		keep_dash	英语短语
+t-d873e1ba32dc6063	Pyrrhus and Cinéas	und		en		keep_dash	英语书名
+t-972edc0eb14dba21	Rasâ’il	und		ar	Rasâ’il	add_original	阿拉伯语转写词形
+t-1db632d5f5f09972	Religion within the Bounds of Reason Alone	und		en		keep_dash	英语书名
+t-ed2bb3a8214e8a5d	Réflexions critiques	und		fr	Réflexions critiques	add_original	法语书名
+t-e45a0f0697efc055	Sikh / sikhī	und				keep_dash	语言无显式配对，留 —
+t-b1453ecacf616c36	Sterblichkeitsgefühl	und		de	Sterblichkeitsgefühl	add_original	德语词形
+t-414d69baaaf3333e	Stände	und		de	Stände	add_original	德语词形
+t-dce2b451e8f0a492	Ständesstaat	und		de	Ständesstaat	add_original	德语词形
+t-4c87be29df5b8413	The Hermeneutics of Facticity	und		en		keep_dash	英语书名
+t-7ffe8557df59472c	The Relevance of the Beautiful	und		en		keep_dash	英语书名
+t-2818a8c8a2027fd3	Traité de l’Esprit de l’Homme	und		fr	Traité de l’Esprit de l’Homme	add_original	法语书名
+t-a4aa4bcc65d60aad	Träume eines Geistersehers	und		de	Träume eines Geistersehers	add_original	德语书名
+t-685c11b378d3ebf2	Täuschung	und		de	Täuschung	add_original	德语词形
+t-52f4ccda57b041cd	T’ong Pulgyo	und		ko	T’ong Pulgyo	add_original	韩语罗马化词形
+t-9968d3369fdd3bb3	Udasi	und				keep_dash	语言无显式配对，留 —
+t-091ed54e0fadc632	Urphänomen	und		de	Urphänomen	add_original	德语词形
+t-0900b14df2792e0e	Verräumlichung	und		de	Verräumlichung	add_original	德语词形
+t-07da49e7fe3605b6	Was heißt: sich im Denken orientiren?	und		de	Was heißt: sich im Denken orientiren?	add_original	德语书名
+t-e7ec62a60fc00216	Zusätze	und		de	Zusätze	add_original	德语词形
+t-6d0662209ac9f011	ancien régime	und		fr	ancien régime	add_original	法语短语
+t-be6e10271d3741dd	anyāpoha(gzhan sel)	und	gzhan sel	sa	anyāpoha	add_original	键为梵语 IAST；藏文括注见 key
+t-ecd1f3225edc653f	appearing object(snang yul)	und	snang yul	bo	snang yul	add_original	括注藏文 Wylie 显式配对
+t-7161c63ae6366003	banality of evil	und		en		keep_dash	英语短语
+t-9fc6668e733a944b	chuin’gong(주인공)	und	주인공	ko	주인공	add_original	括注韩文显式配对
+t-6929adae851d8522	conditional	und		en		keep_dash	英语术语
+t-db62505ef8c83d61	correct / incorrect conventional	und		en		keep_dash	英语短语
+t-4792e61f58972cff	corvée	und		fr	corvée	add_original	法语词形
+t-7834197c4d94a5be	différance	und		fr	différance	add_original	法语词形（德里达）
+t-33661ebbc08bcb2c	doubt(the tshom)	und	the tshom	bo	the tshom	add_original	括注藏文 Wylie 显式配对
+t-b43223912e932b21	essential structures (Wesenszusammenhänge)	und	Wesenszusammenhänge	de	Wesenszusammenhänge	add_original	括注德语显式配对
+t-f78fcae67d4aa998	explanation	und		en		keep_dash	英语术语
+t-50bc9f015759523e	external organization of society	und		en		keep_dash	英语短语
+t-a3a1d77494aedbd2	factive assessment(yid dpyod)	und	yid dpyod	bo	yid dpyod	add_original	括注藏文 Wylie 显式配对
+t-74a8ef98d3b6d479	falâsifa	und		ar	falâsifa	add_original	阿拉伯语转写词形
+t-d05aa25ce4113d57	fellow feeling	und		en		keep_dash	英语短语
+t-134ebca8e9326b19	gelukpa	und		bo	gelukpa	add_original	藏语转写词形
+t-5fe03bfe7f9378fb	generic word / generic object(sgra spyi / don spyi)	und	sgra spyi / don spyi	bo	sgra spyi / don spyi	add_original	括注藏文 Wylie 显式配对
+t-785adf9f80dab51b	grupo Hiperión	und		es	grupo Hiperión	add_original	西班牙语短语
+t-92600d09a490c4d1	historically-effected consciousness	und		en		keep_dash	英语短语
+t-432afd70f9f9e43c	intentional object / conceived object(zhen yul)	und	zhen yul	bo	zhen yul	add_original	括注藏文 Wylie 显式配对
+t-efc5de9319d8b1d5	janamsakhi	und		pa	janamsakhi	add_original	旁遮普语转写词形
+t-742c7990d02b730a	maqāmah	und		ar	maqāmah	add_original	阿拉伯语转写词形
+t-7f7388d05a7de63a	mañana paradox	und		en		keep_dash	英语短语（mañana 为借词）
+t-782abcb828c051cb	mistaken cognition(log shes)	und	log shes	bo	log shes	add_original	括注藏文 Wylie 显式配对
+t-1cf21e6e37d97214	naïve realism / naive realism	und		en		keep_dash	英语短语
+t-4dbd9767bbb3204f	need of being heard (Vernehmungsbedürftigkeit)	und	Vernehmungsbedürftigkeit	de	Vernehmungsbedürftigkeit	add_original	括注德语显式配对
+t-885b4eeca01d0630	per se accidents	und		la	per se accidents	add_original	拉丁语短语
+t-f83ca792d05ad9f1	polumathiê	und		el	polumathiê	add_original	希腊语转写词形
+t-40e5090b838f7060	post-knowledge cognition(bcad shes)	und	bcad shes	bo	bcad shes	add_original	括注藏文 Wylie 显式配对
+t-133a1a75fb051d79	prêstêr	und		el	prêstêr	add_original	希腊语转写词形
+t-6714837a2df0f023	radical evil	und		en		keep_dash	英语短语
+t-918fe142758b1cae	raison d’état	und		fr	raison d’état	add_original	法语短语
+t-27148a75d60c8c8e	rational love (vernünftige Liebe)	und	vernünftige Liebe	de	vernünftige Liebe	add_original	括注德语显式配对
+t-34f3bd5c5b724038	reliable cognition(tshad ma)	und	tshad ma	bo	tshad ma	add_original	括注藏文 Wylie 显式配对
+t-9d9955b29ee00eaa	salonnière	und		fr	salonnière	add_original	法语词形
+t-b5d3d61df4fca08f	simples	und		en		keep_dash	英语术语
+t-8965222c91946789	theory of deduction (Schlußlehre)	und	Schlußlehre	de	Schlußlehre	add_original	括注德语显式配对
+t-5a5b5e35772e7cd8	universal validity	und		en		keep_dash	英语术语
+t-61203d3ecee3d0a7	virtù	und		it	virtù	add_original	意大利语词形
+t-19d37a87d3a8822a	vital reason	und		en		keep_dash	英语短语
+t-7c3ceb6a6a9e03f6	Überlieferung	und		de	Überlieferung	add_original	德语词形
+t-effcca95f98af3fb	Łukasiewicz logic	und		en		keep_dash	英语短语（波兰人名）
+t-8868bbf7a35585ab	Œuvres théologiques	und		fr	Œuvres théologiques	add_original	法语书名
+t-499c84a364045589	śramana	und		sa	śramana	add_original	梵语 IAST 词形

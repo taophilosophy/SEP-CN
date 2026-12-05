@@ -1,0 +1,23 @@
+key	freq	docs	word_count	criterion	evidence
+Ducks lay eggs	29	1	3	sentence_like	lay
+Descartes thinks	18	5	2	sentence_like	thinks
+Human beings exist	10	8	3	sentence_like	exist
+John seeks unicorn	10	2	3	sentence_like	seeks
+Green’ means green	8	1	3	sentence_like	means
+Unicorns exist	7	5	2	sentence_like	exist
+Evidence justifies belief	5	2	3	sentence_like	justifies
+Hob thinks	5	1	2	sentence_like	thinks
+ticks carry Lyme disease	5	1	4	pure_fragment	
+Cups exist	4	1	2	sentence_like	exist
+God knows something	4	2	3	sentence_like	knows
+Hobbes squared the circle	4	1	4	pure_fragment	
+Michelle believes	4	1	2	sentence_like	believes
+Peter lives	4	1	2	sentence_like	lives
+Smoking causes lung cancer	4	3	4	verb_review	causes
+Water’ refers to water	4	2	4	sentence_like	refers
+truth supervenes upon being	4	2	4	pure_fragment	
+John ran	3	1	2	sentence_like	ran
+John shaved that morning	3	1	4	pure_fragment	
+John speaks French	3	1	3	sentence_like	speaks
+Statues exist	3	1	2	sentence_like	exist
+truth supervenes on being	3	3	4	pure_fragment	

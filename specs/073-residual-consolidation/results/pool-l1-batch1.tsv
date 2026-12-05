@@ -1,0 +1,57 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+important role	phrase	591	429	2	C_deferred	generic	C_deferred	
+Ibn Ezra	phrase	568	9	2	person_like	person_like	I_person	
+moral principles	phrase	516	162	2	B_check	unclear	A_direct	道德原则
+physical objects	phrase	513	207	2	B_check	unclear	A_direct	物理对象
+philosophical work	phrase	490	301	2	C_deferred	generic	C_deferred	
+Turing machine	phrase	472	38	2	B_check	term_shape	A_direct	图灵机
+physical world	phrase	472	218	2	C_deferred	generic	B_check	
+causal relations	phrase	464	187	2	B_check	unclear	A_direct	因果关系
+natural sciences	phrase	454	188	2	B_check	unclear	A_direct	自然科学
+central role	phrase	452	319	2	C_deferred	generic	C_deferred	
+morally responsible	phrase	450	96	2	B_check	unclear	C_deferred	
+true belief	phrase	448	108	2	C_deferred	generic	A_direct	真信念
+eighteenth century	phrase	429	175	2	B_check	unclear	C_deferred	
+von Neumann	phrase	426	92	2	B_check	unclear	I_person	
+certain kind	phrase	422	291	2	C_deferred	generic	C_deferred	
+moral facts	phrase	420	72	2	B_check	unclear	A_direct	道德事实
+certain way	phrase	416	259	2	C_deferred	generic	C_deferred	
+proper names	phrase	414	108	2	B_check	unclear	A_direct	专名
+human knowledge	phrase	402	184	2	C_deferred	generic	C_deferred	
+seventeenth century	phrase	402	197	2	B_check	unclear	C_deferred	
+Intrinsic properties	phrase	382	126	2	B_check	term_shape	A_direct	内在属性
+special case	phrase	379	270	2	C_deferred	generic	C_deferred	
+published Mon	phrase	377	377	2	C_deferred	bib_frag	C_deferred	
+definite descriptions	phrase	365	93	2	B_check	unclear	A_direct	限定摹状词
+ancient Greek	phrase	363	173	2	B_check	unclear	C_deferred	
+published Tue	phrase	363	363	2	C_deferred	bib_frag	C_deferred	
+van Inwagen	phrase	360	102	2	B_check	unclear	I_person	
+depends upon	phrase	356	216	2	C_deferred	verbal	C_deferred	
+published Wed	phrase	355	355	2	C_deferred	bib_frag	C_deferred	
+propositional attitudes	phrase	354	115	2	B_check	unclear	A_direct	命题态度
+best understood	phrase	352	261	2	B_check	unclear	C_deferred	
+moral properties	phrase	348	68	2	B_check	unclear	A_direct	道德属性
+various forms	phrase	344	271	2	B_check	unclear	C_deferred	
+well known	phrase	342	282	2	B_check	unclear	C_deferred	
+anything else	phrase	340	262	2	B_check	unclear	C_deferred	
+best known	phrase	338	271	2	B_check	unclear	C_deferred	
+philosophical analysis	phrase	336	158	2	B_check	unclear	C_deferred	
+philosophical literature	phrase	336	227	2	B_check	unclear	C_deferred	
+Speech act	phrase	334	77	2	B_check	term_shape	A_direct	言语行为
+van Benthem	phrase	334	57	2	B_check	unclear	I_person	
+good reasons	phrase	329	222	2	B_check	unclear	C_deferred	
+let alone	phrase	325	251	2	C_deferred	bib_frag	C_deferred	
+philosophical questions	phrase	325	212	2	B_check	unclear	C_deferred	
+wide variety	phrase	323	246	2	B_check	unclear	C_deferred	
+another person	phrase	322	163	2	C_deferred	fragment	C_deferred	
+published Fri	phrase	322	322	2	C_deferred	bib_frag	C_deferred	
+everyday life	phrase	321	171	2	B_check	unclear	C_deferred	
+depend upon	phrase	320	215	2	B_check	unclear	C_deferred	
+infinite number	phrase	320	141	2	B_check	unclear	C_deferred	
+large number	phrase	318	240	2	B_check	unclear	C_deferred	
+published Thu	phrase	315	315	2	C_deferred	bib_frag	C_deferred	
+Ibn Daud	phrase	314	5	2	person_like	person_like	I_person	
+another example	phrase	310	233	2	C_deferred	fragment	C_deferred	
+based upon	phrase	310	166	2	B_check	unclear	C_deferred	
+philosophical tradition	phrase	305	191	2	B_check	unclear	C_deferred	
+mutually exclusive	phrase	301	196	2	B_check	unclear	C_deferred	
