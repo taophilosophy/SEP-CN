@@ -154,7 +154,16 @@ const main = async () => {
       await cdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'light' }] });
       await cdp.send('Emulation.setDeviceMetricsOverride', { width: vp.width, height: vp.height, deviceScaleFactor: 1, mobile: false });
       await cdp.send('Page.navigate', { url: new URL(page, baseUrl).href });
-      await sleep(900);
+      // 等样式表真正生效（令牌读得到 68rem 再量），否则慢网下会量到浏览器默认样式
+      for (let i = 0; i < 50; i++) {
+        const ready = await cdp.send('Runtime.evaluate', {
+          expression: `getComputedStyle(document.documentElement).getPropertyValue('--sep-doc-max').trim() === '68rem' && document.documentElement.classList.contains('sep-js')`,
+          returnByValue: true
+        });
+        if (ready.result.value) break;
+        await sleep(200);
+      }
+      await sleep(250);
       await cdp.send('Emulation.setDeviceMetricsOverride', { width: vp.width, height: vp.height, deviceScaleFactor: 1, mobile: false });
       const { result } = await cdp.send('Runtime.evaluate', { expression: MEASURE, returnByValue: true });
       const shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
