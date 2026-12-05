@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=9244; keys_unique=9244; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
+    <encodingDesc><p>entries=9242; keys_unique=9242; owner_missing=0; basis_missing=0; und_lang=100</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -1400,7 +1400,7 @@
       </conceptEntry>
       <conceptEntry id="t-7823b589bfec21a3">
         <descrip type="key">abhāva</descrip>
-        <descrip type="source">因明传统译名（依缺席之否定证）</descrip>
+        <descrip type="source">因明传统译名（依缺席之否定证）；撞形处置 2026-12-05：同形异义（因明“无体量”／胜论“非存在”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-07</descrip>
         <descrip type="owner">术语员</descrip>
@@ -2914,7 +2914,7 @@
       </conceptEntry>
       <conceptEntry id="t-5bdf877343c47334">
         <descrip type="key">adharma(静止媒介)</descrip>
-        <descrip type="source">耆那教实体义（同上）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 adharma（静止媒介）</descrip>
+        <descrip type="source">耆那教实体义（同上）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 adharma（静止媒介）；撞形处置 2026-12-05：同形异义（耆那“静止之媒介”／胜论“非功德”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -25420,7 +25420,7 @@
       </conceptEntry>
       <conceptEntry id="t-280cb07e66242857">
         <descrip type="key">dharma(运动媒介)</descrip>
-        <descrip type="source">耆那教实体义（勿与“法”相混；随文括注原词）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 dharma（运动媒介）</descrip>
+        <descrip type="source">耆那教实体义（勿与“法”相混；随文括注原词）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 dharma（运动媒介）；撞形处置 2026-12-05：同形异义（佛教“法”／胜论“功德”／耆那“运动媒介”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -25813,7 +25813,7 @@
       </conceptEntry>
       <conceptEntry id="t-97ca8ca5bd98e435">
         <descrip type="key">dictum (Abelard)</descrip>
-        <descrip type="source">学界惯例（语言哲学与中世纪哲学文献通行译法）；termonline-standard 查无直接对应，凭证 2026-10-29</descrip>
+        <descrip type="source">学界惯例（语言哲学与中世纪哲学文献通行译法）；termonline-standard 查无直接对应，凭证 2026-10-29；撞形处置 2026-12-05：同形异义（dictum 中世纪逻辑“所述”／阿伯拉尔“所言”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-10-29</descrip>
         <descrip type="owner">术语员</descrip>
@@ -32291,14 +32291,16 @@
       </conceptEntry>
       <conceptEntry id="t-f125e2cbbf4c784c">
         <descrip type="key">Ethical Life</descrip>
-        <descrip type="source">学界通行汉译（Sittlichkeit；亦作“伦理”）；删亦作“伦理”（与他行主译撞形，2026-11-21 撞形处置）</descrip>
+        <descrip type="formerId">t-2a7f92763e8c0ce5</descrip>
+        <descrip type="source">学界通行汉译（Sittlichkeit；亦作“伦理”）；删亦作“伦理”（与他行主译撞形，2026-11-21 撞形处置）；撞形残余并键 2026-12-05：同概念重复登记（黑格尔 Sittlichkeit＝Ethical Life），Sittlichkeit 并入 Ethical Life，formerId 留痕</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-21</descrip>
+        <descrip type="date">2026-12-05</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">E</descrip>
         <descrip type="order">2660</descrip>
         <descrip type="firstOccurrence">hegel-social-political</descrip>
+        <descrip type="alias">Sittlichkeit</descrip>
         <langSec xml:lang="en"><termSec><term>Sittlichkeit</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>伦理生活</term></termSec></langSec>
       </conceptEntry>
@@ -41117,7 +41119,7 @@
       </conceptEntry>
       <conceptEntry id="t-85d17f5ca161f51e">
         <descrip type="key">guṇa(认识论善德义)</descrip>
-        <descrip type="source">新正理因果认识论义译（truth-conducive factor；与 doṣa 过失对举）；凭证 2026-11-10；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 guṇa（认识论善德义）</descrip>
+        <descrip type="source">新正理因果认识论义译（truth-conducive factor；与 doṣa 过失对举）；凭证 2026-11-10；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 guṇa（认识论善德义）；撞形处置 2026-12-05：同形异义（胜论“性质（德）”／新正理“善德”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -45772,7 +45774,7 @@
       </conceptEntry>
       <conceptEntry id="t-d942f64886578d87">
         <descrip type="key">import</descrip>
-        <descrip type="source">学界通行汉译（黑格尔/阿多诺美学中译通行）；凭证 2026-11-10</descrip>
+        <descrip type="source">学界通行汉译（黑格尔/阿多诺美学中译通行）；凭证 2026-11-10；撞形处置 2026-12-05：同形异义（Gehalt 作品内容义／import 意蕴义），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -51645,7 +51647,7 @@
       </conceptEntry>
       <conceptEntry id="t-f9aa85a8e1d686cb">
         <descrip type="key">karma(胜论句义)</descrip>
-        <descrip type="source">胜论第三句义传统译“业”（《胜宗十句义论》），此处指运动/动作，随文括注；与佛教业报义同键多义分工；凭证 2026-11-10；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 karma（胜论句义）；撞形豁免 2026-11-21：胜论句义 karma＝运动，与希腊 kinêsis 同概念异语，不合并</descrip>
+        <descrip type="source">胜论第三句义传统译“业”（《胜宗十句义论》），此处指运动/动作，随文括注；与佛教业报义同键多义分工；凭证 2026-11-10；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 karma（胜论句义）；撞形豁免 2026-11-21：胜论句义 karma＝运动，与希腊 kinêsis 同概念异语，不合并；撞形处置 2026-12-05：同形异义（佛教业报“业”／胜论句义“运动”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -52214,7 +52216,7 @@
       </conceptEntry>
       <conceptEntry id="t-0fbb2a25f42cc532">
         <descrip type="key">kishin</descrip>
-        <descrip type="source">主会话直译收口 c54a7fa4；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">主会话直译收口 c54a7fa4；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-05：同形异义（中国“鬼神”／平田学派“显灵”kishin），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -60468,7 +60470,7 @@
       </conceptEntry>
       <conceptEntry id="t-f40cff51cfdaf5ee">
         <descrip type="key">michi</descrip>
-        <descrip type="source">学界通行；日本思想语境</descrip>
+        <descrip type="source">学界通行；日本思想语境；撞形处置 2026-12-05：同形异义（中国哲学“道”／日本古道 michi），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -60708,29 +60710,18 @@
         <descrip type="firstOccurrence">zeno-elea</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>黍粒（悖论名；亦作“谷粒”）</term></termSec></langSec>
       </conceptEntry>
-      <conceptEntry id="t-2af2aecfef71be96">
-        <descrip type="key">Mīmāṃsā</descrip>
-        <descrip type="source">学界惯例（印度哲学派名）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条）；审定库精确查无（凭证 2026-10-31）</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-26</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">M</descrip>
-        <descrip type="order">4996</descrip>
-        <descrip type="firstOccurrence">语料回收</descrip>
-        <langSec xml:lang="sa"><termSec><term>मीमांसा</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>弥曼差（亦作“弥曼沙”）</term></termSec></langSec>
-      </conceptEntry>
       <conceptEntry id="t-906342d16677610d">
         <descrip type="key">Mīmāṃsā / Pūrva Mīmāṃsā</descrip>
-        <descrip type="source">印度哲学史学界通行（汉译佛典传统译名）</descrip>
+        <descrip type="formerId">t-2af2aecfef71be96</descrip>
+        <descrip type="source">印度哲学史学界通行（汉译佛典传统译名）；撞形残余并键 2026-12-05：同概念重复登记（Mīmāṃsā＝Mīmāṃsā / Pūrva Mīmāṃsā），并键至全称行，formerId 留痕</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-05</descrip>
+        <descrip type="date">2026-12-05</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">M</descrip>
         <descrip type="order">4997</descrip>
         <descrip type="firstOccurrence">kumaarila</descrip>
+        <descrip type="alias">Mīmāṃsā</descrip>
         <langSec xml:lang="sa"><termSec><term>मीमांसा / पूर्वमीमांसा</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>弥曼差／前弥曼差</term></termSec></langSec>
       </conceptEntry>
@@ -62173,7 +62164,7 @@
       </conceptEntry>
       <conceptEntry id="t-47e761672b34e0d9">
         <descrip type="key">monē / proodos / epistrophē</descrip>
-        <descrip type="source">新柏拉图主义三重运动通行译法（普罗提诺）；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条）</descrip>
+        <descrip type="source">新柏拉图主义三重运动通行译法（普罗提诺）；审定库无相关命中（termonline-all 凭证 2026-11-10；2026-11-26 界面精确匹配复核：0 条）；撞形豁免 2026-12-05：同概念异形（πρόοδος 单词条与三词组并存；三词组为注疏体成套术语），按条目语境引用，不合并；撞形豁免 2026-12-05：同概念异形（ἐπιστροφή 单词条与三词组并存；三词组为注疏体成套术语），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -64749,7 +64740,7 @@
       </conceptEntry>
       <conceptEntry id="t-3f942e2444e9ef1c">
         <descrip type="key">nanushi</descrip>
-        <descrip type="source">日本近世村政（源文括注 village headman）；学界通行</descrip>
+        <descrip type="source">日本近世村政（源文括注 village headman）；学界通行；撞形处置 2026-12-05：同形异读（myōshu 地方名主／nanushi 村落名主），源文分用，按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -76988,7 +76979,7 @@
       </conceptEntry>
       <conceptEntry id="t-4ee892c172662f28">
         <descrip type="key">pramāṇa(认知凭据义)</descrip>
-        <descrip type="source">因明学“量”之散文义；j/jayaraasi 全文作“认知凭据”并括注“量”，与表内 pramāṇa=量论（学科义）分工；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 pramāṇa（认知凭据义）</descrip>
+        <descrip type="source">因明学“量”之散文义；j/jayaraasi 全文作“认知凭据”并括注“量”，与表内 pramāṇa=量论（学科义）分工；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 pramāṇa（认知凭据义）；撞形处置 2026-12-05：同形异义（因明“量”／散文义“认知凭据”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -77152,7 +77143,7 @@
       </conceptEntry>
       <conceptEntry id="t-c215899818eb37f8">
         <descrip type="key">pratyakṣa</descrip>
-        <descrip type="source">学界惯例（印度量论通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条）；审定库精确查无（凭证 2026-10-31）</descrip>
+        <descrip type="source">学界惯例（印度量论通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条）；审定库精确查无（凭证 2026-10-31）；撞形处置 2026-12-05：同形异义（量论“现量”／感官知觉活动），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -81036,7 +81027,7 @@
       </conceptEntry>
       <conceptEntry id="t-abbaa52e19207ff9">
         <descrip type="key">pudgala(佛教补特伽罗义)</descrip>
-        <descrip type="source">汉传佛典千年通行音译；2026-11-13 键加括注消同键异义并补原文；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 pudgala（佛教补特伽罗义）；撞形豁免 2026-11-21：同语异义：佛教补特伽罗与耆那教物质，键已加括注分列，不合并</descrip>
+        <descrip type="source">汉传佛典千年通行音译；2026-11-13 键加括注消同键异义并补原文；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 pudgala（佛教补特伽罗义）；撞形豁免 2026-11-21：同语异义：佛教补特伽罗与耆那教物质，键已加括注分列，不合并；撞形处置 2026-12-05：同语异义（佛教补特伽罗“人我”／耆那教物质），键已加括注分列，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -87235,7 +87226,7 @@
       </conceptEntry>
       <conceptEntry id="t-9f49f0aef73aaa59">
         <descrip type="key">śabda / āgama</descrip>
-        <descrip type="source">因明“声量”与“圣言量”传统译名</descrip>
+        <descrip type="source">因明“声量”与“圣言量”传统译名；撞形处置 2026-12-05：同形异义（认识论“证言”／量论“声量·圣典量”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-07</descrip>
         <descrip type="owner">术语员</descrip>
@@ -92715,19 +92706,6 @@
         <descrip type="firstOccurrence">digital-art 首译</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>特定场域性</term></termSec></langSec>
       </conceptEntry>
-      <conceptEntry id="t-2a7f92763e8c0ce5">
-        <descrip type="key">Sittlichkeit</descrip>
-        <descrip type="source">学界惯例（黑格尔译本通行）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“伦理”（ethics，阿尔茨海默病名词））；旧记“审定库精确查无”（凭证 2026-10-31）经 2026-11-26 界面复核作废</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-26</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">S</descrip>
-        <descrip type="order">7630</descrip>
-        <descrip type="firstOccurrence">语料回收</descrip>
-        <langSec xml:lang="en"><termSec><term>Sittlichkeit</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>伦理（黑格尔语境；亦作“伦理生活”）</term></termSec></langSec>
-      </conceptEntry>
       <conceptEntry id="t-ac1b021f8682297d">
         <descrip type="key">situated implication</descrip>
         <descrip type="source">Mares 2004 术语直译；凭证 2026-11-09</descrip>
@@ -92863,7 +92841,7 @@
       </conceptEntry>
       <conceptEntry id="t-bc353ca178625791">
         <descrip type="key">Six Arts</descrip>
-        <descrip type="source">学界惯例（中国先秦教育术语，学界通行）；凭证 2026-11-28</descrip>
+        <descrip type="source">学界惯例（中国先秦教育术语，学界通行）；凭证 2026-11-28；撞形豁免 2026-12-05：同概念异语（六艺：Liu yi／Six Arts），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -94350,7 +94328,7 @@
       </conceptEntry>
       <conceptEntry id="t-1c5cf69029ef21f6">
         <descrip type="key">sophisma/sophismata</descrip>
-        <descrip type="source">主会话直译收口 de6bb4b1；凭证 2026-11-04；旧键“sophismata”并入（2026-11-21 逐行研判；旧键首现：obligationes 首译）</descrip>
+        <descrip type="source">主会话直译收口 de6bb4b1；凭证 2026-11-04；旧键“sophismata”并入（2026-11-21 逐行研判；旧键首现：obligationes 首译）；撞形处置 2026-12-05：同形异义（sophisma 诡辩句／sophismata 诡辩题，单数与题式分工），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -102268,7 +102246,7 @@
       </conceptEntry>
       <conceptEntry id="t-36b47a21ee109b3a">
         <descrip type="key">The Temple of the Golden Pavilion</descrip>
-        <descrip type="source">学界惯例（三岛由纪夫小说，通行汉译书名）；凭证 2026-11-28</descrip>
+        <descrip type="source">学界惯例（三岛由纪夫小说，通行汉译书名）；凭证 2026-11-28；撞形处置 2026-12-05：同形异指（京都金阁寺／三岛由纪夫小说《金阁寺》），原文括注已分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -102605,7 +102583,7 @@
       </conceptEntry>
       <conceptEntry id="t-2f6cbefd5bdf02fa">
         <descrip type="key">theōria</descrip>
-        <descrip type="source">学界惯例（希腊哲学术语）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条）</descrip>
+        <descrip type="source">学界惯例（希腊哲学术语）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面精确匹配复核：0 条）；撞形处置 2026-12-05：同形异义（θεωρία 静观义／注疏体“要义通观”义），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
