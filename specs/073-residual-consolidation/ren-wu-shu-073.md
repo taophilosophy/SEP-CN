@@ -467,7 +467,7 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 
 ### 073-I0 前置核验（源 074-P0）
 
-- **状态**：待执行；依赖 073-A0 七条。
+- **状态**：完成（2026-12-05）；依赖 073-A0 七条（已签）。证据 `results/az/p0-preflight.md`。
 - **任务**：读 A0 证据；重钉 HEAD／TBX SHA／persons SHA／池 SHA／en／html 快照／`rustc -V`；抽 1 件含 supplement 的样本只读试跑（抽取→三源→1 条概念行→四跑）；写 `results/az/p0-preflight.md`。
 - **验收**：A0 七条全绿；基准钉与 A0 一致或差异有解释；样本四跑可跑；写队列空；用户批准写库批次。
 - **证据**：`results/az/p0-preflight.md`、SHA、试跑日志。

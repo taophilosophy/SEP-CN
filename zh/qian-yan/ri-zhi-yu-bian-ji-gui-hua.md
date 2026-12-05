@@ -389,5 +389,6 @@
 * **A5**：`catalog.json` 1,873 项 `bundle`＋`bundles.json` 投影（二次写入 SHA 全等，G1–G5 绿）；包内全量发现（两件试金石）；点号文件保真扩面（`check fidelity` 2,418 件 issue 0，1 反例会红）；抽取扩源与任意 `<slug>.<base>` 锚点。
 * **质量**：`cargo test --locked` 329 passed；`cargo clippy --all-targets -D warnings -D unsafe_code` 绿；`cargo fmt --check` 绿；`cargo deny check` 绿；`check_all` 26 项全绿。
 * **签门**：用户 2026-12-05 签“可开工”并批准 I 组写库批次；A0 条件 1–7 全绿，I 组解锁。
+* **I0**：A0 后完成前置核验。基准钉与 A0 一致（TBX／persons／池／en／html／rustc 全同，HEAD 仅前进到签注提交）。样本 `japanese-aesthetics` 主文＋6 个 supplement：抽取 7 件、supplement 6 件；三源 2,347＝registered 70／pool_unjudged 165／pool_rejected 5／new 2,107，supplement-only 9；临时树 1 条概念行正例退出 0、删行反例退出 1；四跑 terms／term-concepts／relations --all／coverage 全 0，样本 `--docs` misses 0。证据 `specs/073-residual-consolidation/results/az/p0-preflight.md`。I1–I27 可开工。
 * **未做**：I 组 27 波尚未执行；A2 其余项、A3 删 Python、A4、A5.1／A5.5／A5.6、B–Z 组不在本轮。
 

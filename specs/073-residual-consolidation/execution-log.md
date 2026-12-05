@@ -69,6 +69,19 @@
 
 未做：I 组 27 波尚未执行；A2 其余项、A3 删 Python、A4、A5.1／A5.5／A5.6、B–Z 组不在本轮。
 
+## 2026-12-05 — I0 前置核验
+
+用户指令：先把 I0 基石跑完，再并行 AZ（含 1）。本轮完成 I0，未启动 I1–I27。
+
+1. **基准钉**：HEAD `d27f198ab`；TBX `88e1138b…`／persons `74994496…`／池 `0fa2aac0…`／en 树 `4d0c6ae8…`／html 树 `630a1a95…`／`rustc 1.100.1`；与 A0 一致，HEAD 仅前进到签注提交。
+2. **样本**：`japanese-aesthetics` 主文＋6 个 supplement；`term_harvest` 只读临时缓存，`files_processed=7`、`supplement_files=6`、`pool_written=null`。
+3. **三源**：`results/az/i0-sample-three-source.tsv`；cache_keys 2,347＝registered 70／pool_unjudged 165／pool_rejected 5／new 2,107；`from_supplement_only=9`。
+4. **概念行**：临时树加 `i0-preflight-sample` 测试登记＋概念行，`check term-concepts --strict --since 2026-12-05` 退出 0；删概念行后退出 1，missing 仅该测试键；主树未写。
+5. **四跑**：terms 0（hard 0／dangling 0）；term-concepts 0（missing 0）；relations --all 0（1,889；27／511／52；anonymous 320,489）；coverage 0（14／14,221／677 报告）；`check terms --docs zh/j/japanese-aesthetics.md` misses 0。
+6. **写队列**：无活动写锁；未写 TBX／池／正文；临时缓存与临时树均在 `%TEMP%`。
+
+结论：I0 通过，I1–I27 可开工；写库单线程，波次 1（`c`）与其余波可并行准备。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准；H1 P11 判据 ADR 批准。
