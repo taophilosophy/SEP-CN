@@ -1097,6 +1097,12 @@
           "sha256": "f6bef71294126e1b923a8b1dd9d4b042511271596f6afb699979aecafd0ac5b4",
           "bytes": 205,
           "kind": "script"
+        },
+        {
+          "path": "html/actualism-possibilism-ethics/figdesc.html",
+          "sha256": "e59378b0f234605f592691302a3ce9228ad871da00e1c13e636d9eb5ba913764",
+          "bytes": 14895,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -3975,6 +3981,12 @@
           "sha256": "9a09b6620b636136da0e11923006104dca5578c06edea734b72d454110dee1df",
           "bytes": 66736,
           "kind": "main"
+        },
+        {
+          "path": "html/albo-joseph/vita.html",
+          "sha256": "90db83fea343302925a99e981af7cc27be8e1c506cdd48ef01f9461dc50212db",
+          "bytes": 2382,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -8683,6 +8695,13 @@
           "sha256": "6506b29d2a8d684833ee013d95b2202948c2d10afd1ce4935226c3ccb85e700a",
           "bytes": 6761,
           "kind": "image"
+        },
+        {
+          "path": "html/aristotle-de-motu/figdesc.html",
+          "sha256": "eafaf83a93b11bdedd8fdeb9f2b158b47a02d66274a4541fa9c95b5da6f36de2",
+          "bytes": 13590,
+          "kind": "supplement",
+          "orphan_retained": true
         }
       ],
       "missing": [],
@@ -9608,6 +9627,27 @@
           "sha256": "db799a6ac918827bef3fb5ab80ad2b5a6a0378db60b35f04a26cf33c6bcf4ecb",
           "bytes": 22957,
           "kind": "supplement"
+        },
+        {
+          "path": "html/aristotle-psychology/suppl2.html",
+          "sha256": "2c4e7e41c3a1d3ed96d10d42c644970739e8461d0591f289fe212b8dfdcd2edf",
+          "bytes": 18294,
+          "kind": "supplement",
+          "orphan_retained": true
+        },
+        {
+          "path": "html/aristotle-psychology/suppl3.html",
+          "sha256": "d4f1702c15f50f6e9ff6b7693e78844dc65980287487ce1131bc9b5b4d60b2de",
+          "bytes": 20064,
+          "kind": "supplement",
+          "orphan_retained": true
+        },
+        {
+          "path": "html/aristotle-psychology/suppl4.html",
+          "sha256": "2ea377034a2eb36208d9a1904fd2f5a244379d4e51dba8b5be0e2c34df9cff00",
+          "bytes": 15558,
+          "kind": "supplement",
+          "orphan_retained": true
         }
       ],
       "missing": [],
@@ -11751,6 +11791,12 @@
           "sha256": "8bc239e197e866b949a5f8b3f2a8ee64ec7495cbb05d45983cdb3e63229aa7e6",
           "bytes": 771,
           "kind": "script"
+        },
+        {
+          "path": "html/axiom-choice/choice-and-type-theory.html",
+          "sha256": "dbfc963bb7595abec7776232ba0413f36481fc246993145c390ffdf3490905f7",
+          "bytes": 26063,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -12279,6 +12325,12 @@
           "sha256": "7ead0ed112a9ef238a198658086429ab8f3bc0172f5b12359a5accc8675e45e2",
           "bytes": 22501,
           "kind": "notes"
+        },
+        {
+          "path": "html/bayes-theorem/supplement.html",
+          "sha256": "1b996ae1e624ebbbce30e08c0d58a1ffc5647e102854e738939291fbaa9a1790",
+          "bytes": 41264,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -13733,6 +13785,12 @@
           "sha256": "213e51848789e62823aed3af00aa5efada3d02130cff13d5316fa9073cc1fd72",
           "bytes": 5129,
           "kind": "image"
+        },
+        {
+          "path": "html/biodiversity/figdesc.html",
+          "sha256": "a7bcea408600c39c822c480ebb4f3a6312afab3851d3d0580ace945d51d26af6",
+          "bytes": 13192,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -14208,6 +14266,12 @@
           "sha256": "0aa2e06751624a01c142550849867c7d929175269afc43d41b0a2c13486db696",
           "bytes": 36525,
           "kind": "image"
+        },
+        {
+          "path": "html/biology-individual/figdesc.html",
+          "sha256": "4f51724e526ee31f195c38d79b238ac9bdfd49a73e5a595c28ef300f79c95ec6",
+          "bytes": 23907,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -15571,6 +15635,12 @@
           "sha256": "fe22e55e096dd5d5fbacfc6d437806c6e1d408aa2e672c3612c120b59e7cef5d",
           "bytes": 199,
           "kind": "script"
+        },
+        {
+          "path": "html/bounded-rationality/figdesc.html",
+          "sha256": "2c3c980476a6f2366410b918990125a04134658e917a7651370a7358f3c81a10",
+          "bytes": 16678,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -16055,6 +16125,12 @@
           "sha256": "a45477ef47124fe5e2317b71fe7996a5735f237d417d666f6c3b5378b5ece761",
           "bytes": 122,
           "kind": "script"
+        },
+        {
+          "path": "html/branching-time/figdesc.html",
+          "sha256": "634733d11181252d16b886b887e43fb6fa20d7d66a65eeb27f9d2128b6ef5452",
+          "bytes": 24703,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -16521,6 +16597,12 @@
           "sha256": "be435e86cefd99e0ec41def004cf611873b78aa285a94040adb5d5f0df9d486e",
           "bytes": 188116,
           "kind": "image"
+        },
+        {
+          "path": "html/bruno/figdesc.html",
+          "sha256": "7842b3fd8dfea8d25509ed60a18c79021311384d5e47ddb430e1baa94ead064b",
+          "bytes": 16995,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -19207,6 +19289,12 @@
           "sha256": "8be001610170de8b2c2cac52d5957818f4853b27e167d034081e561b106fede7",
           "bytes": 241,
           "kind": "script"
+        },
+        {
+          "path": "html/causation-metaphysics/figdesc.html",
+          "sha256": "92b2d88153bdec7f0e18c6b1f1c4a515e7dd0b66016595fa1bf225497025b4f3",
+          "bytes": 22783,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -21140,6 +21228,12 @@
           "sha256": "ddecc2eb3c4baf2c82b83f768c8bab2da63e572fc5ab2af471d177b1d50f83b6",
           "bytes": 120255,
           "kind": "main"
+        },
+        {
+          "path": "html/chinese-change/appendix.html",
+          "sha256": "12abd28c30f39adbe69a3ea2d13a3708fce05773cd67a4af9422e8287a863f1a",
+          "bytes": 38267,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -24705,6 +24799,12 @@
           "sha256": "cdb162f336445dc7394e6abffd0f9d712dbfabc69586967aaf5d2e16faad86b3",
           "bytes": 185678,
           "kind": "image"
+        },
+        {
+          "path": "html/comparative-cognition/figdesc.html",
+          "sha256": "9b8006eee67cc124650c2c596183cd6c6573c68bcdb0a32ecd575d3751e8e677",
+          "bytes": 14175,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -25813,6 +25913,12 @@
           "sha256": "e46b8e5ec622893c6bcb6238bab2010d1bd3c8bcea8b2e9ebd43a1e708d314b4",
           "bytes": 22,
           "kind": "script"
+        },
+        {
+          "path": "html/computational-philosophy/figdesc.html",
+          "sha256": "684c7d390159e05676ec5849f5b2ab729b942313dc7e21f0f580b6608d92a4e0",
+          "bytes": 19588,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -27812,6 +27918,12 @@
           "sha256": "dc66ffb0ef804d9ccade0fea3dcfaf875a03dac01496121c6327d1a4e5155823",
           "bytes": 22867,
           "kind": "image"
+        },
+        {
+          "path": "html/consciousness-higher/figdesc.html",
+          "sha256": "25d28d75fb97d6f458335268b4399d5341c572eefea828d9e72daeaf44dc4b15",
+          "bytes": 13451,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -28235,6 +28347,12 @@
           "sha256": "05e7eb4a866924c542b97dd3017dc18cd01db7b98f07b99f3cb5781b007d1f8f",
           "bytes": 6275,
           "kind": "image"
+        },
+        {
+          "path": "html/consciousness-temporal/figdesc.html",
+          "sha256": "93bc6d212cd2e881e6c836ba3db1f15915d7c8cde27d2fa0a4c9ae5fdb8897db",
+          "bytes": 21868,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -35199,6 +35317,12 @@
           "sha256": "e46b8e5ec622893c6bcb6238bab2010d1bd3c8bcea8b2e9ebd43a1e708d314b4",
           "bytes": 22,
           "kind": "script"
+        },
+        {
+          "path": "html/descartes-method/figdesc.html",
+          "sha256": "315aeacc99ddae5287ac81788cd5b84dc74aee06d26f95658ddddb2a01f37637",
+          "bytes": 18432,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -35591,6 +35715,24 @@
           "sha256": "c3ce5d3e7128ad4e2c2ac4e3e43fecf7674e43434f94098d05b78d2c8190a82a",
           "bytes": 24100,
           "kind": "image"
+        },
+        {
+          "path": "html/descartes-works/originalaw.html",
+          "sha256": "99190e581331e60a6208edf4b51fd80dc64aef7f3da21c09d904ab204871d86e",
+          "bytes": 12636,
+          "kind": "supplement"
+        },
+        {
+          "path": "html/descartes-works/tenglish.html",
+          "sha256": "8b6177bf63ce4079e8ddab4475c99975d72a7e9b28b0d27b25d3ae9b9088bdce",
+          "bytes": 21669,
+          "kind": "supplement"
+        },
+        {
+          "path": "html/descartes-works/tlatin.html",
+          "sha256": "95b0f62529850ef46e479c3d573454c9dfd13abd726675e3e82d4463c6ed7cd6",
+          "bytes": 19561,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -38064,6 +38206,12 @@
           "sha256": "3bcf4eb767f96cc0ebeffece80cfdd7ff66cfec65ac7fe791a75e0014269fca4",
           "bytes": 330,
           "kind": "script"
+        },
+        {
+          "path": "html/discourse-representation-theory/figdesc.html",
+          "sha256": "f033aa675cbabad3156989d1d9897eab897b6a3b3e4e5da6aa0d6cce8a7b7639",
+          "bytes": 14708,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -40145,6 +40293,12 @@
           "sha256": "eec42445bceaf73c9317feaf80c0f656df8d91ce4071c7b033de13cd0c45ca2e",
           "bytes": 116,
           "kind": "script"
+        },
+        {
+          "path": "html/ecological-genetics/figdesc.html",
+          "sha256": "256d6214e6a4ff914c4f679c942b274a92fa4e3c7144b0d8b65a99f7461d8610",
+          "bytes": 14131,
+          "kind": "supplement"
         }
       ],
       "missing": [
@@ -42715,6 +42869,18 @@
           "sha256": "f15c1d904fda14d1545f74795178277e939afe84c6d01a0e8ca872b721dbc2ec",
           "bytes": 1051,
           "kind": "script"
+        },
+        {
+          "path": "html/epistemic-game/figdesc.html",
+          "sha256": "fd239373958af80544edc85c3450ec82d733e0d2003b894b6fd65d3857b30ced",
+          "bytes": 21339,
+          "kind": "supplement"
+        },
+        {
+          "path": "html/epistemic-game/supplement.html",
+          "sha256": "9bf1ae003153d109e8c76b58541de0485fcf0b222db8b09d2f86bd359da143f2",
+          "bytes": 22089,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -42962,6 +43128,12 @@
           "sha256": "f0ddcfd36d1a03fd9ce3655bc0f4fe8a5102ed617911b0c00abfbe7a7fd151f3",
           "bytes": 171,
           "kind": "script"
+        },
+        {
+          "path": "html/epistemic-utility/maths-inacc.html",
+          "sha256": "06754b949e98ccea6c6f5f57889f34b70f68f498c5b1f70fd6f122de809dab0a",
+          "bytes": 26803,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -43272,6 +43444,18 @@
           "sha256": "fceafd49ecfe37ec3515a4b065c2c358e765b5c4359cc3918638bb232ee3e431",
           "bytes": 328,
           "kind": "script"
+        },
+        {
+          "path": "html/epistemology-bayesian/figdesc.html",
+          "sha256": "90e7a62ebea08663fe3d8dec8dbcc92400af01dfc1463b9e5af9821b4b354124",
+          "bytes": 14600,
+          "kind": "supplement"
+        },
+        {
+          "path": "html/epistemology-bayesian/supplement.html",
+          "sha256": "9d85166b9e2316046784b96e9b04116f66e42637ab6c2a6cbe4b2d863df383a5",
+          "bytes": 36870,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -43860,6 +44044,12 @@
           "sha256": "16cc4aee7a1f5fe6e61da8b08d016f0979661e2c365d7196c0a6237db211bad0",
           "bytes": 326474,
           "kind": "image"
+        },
+        {
+          "path": "html/epistemology-social/figdesc.html",
+          "sha256": "b639ca3dc07bd6187d307cdcb4d07c64b50d2b3ae11c00dc00ba881809067730",
+          "bytes": 14997,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -44882,6 +45072,12 @@
           "sha256": "1a2fd4077ad6b56d491bcb7bacbe8ce5a3d442fc68bde7d2d863f760fd98f44a",
           "bytes": 138,
           "kind": "script"
+        },
+        {
+          "path": "html/ergodic-hierarchy/appendix.html",
+          "sha256": "3e1ea1bd4cc59162f89ab2a043aad1cfdfc6eabbbbda22d25b785205e2111df6",
+          "bytes": 37311,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -46951,6 +47147,12 @@
           "sha256": "de1523fdfb9b33e782d35b4f92b2382ece734dd1f801a6a6e2f8a820d1c276c4",
           "bytes": 168,
           "kind": "script"
+        },
+        {
+          "path": "html/evil/alternate.html",
+          "sha256": "d779546d6756ae464f790715cd32f05459a690750694d3805aa24d3c720d6eac",
+          "bytes": 15487,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -47163,6 +47365,12 @@
           "sha256": "ea3a589eccab3cd3e88f32d47a578c6ee7079fadb6522feff8962dabfe2ffd8f",
           "bytes": 95995,
           "kind": "image"
+        },
+        {
+          "path": "html/evolution-before-darwin/figdesc.html",
+          "sha256": "4960a0faf6e7cacc3f9b552efa4fdb82700705153ae7b8ee33c684909db93251",
+          "bytes": 16606,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -53220,6 +53428,12 @@
           "sha256": "2f7529b03a8edd5c98ab324748d618bb3c08c6e9e1daefe4fb4866a7a67272d0",
           "bytes": 174,
           "kind": "script"
+        },
+        {
+          "path": "html/formal-epistemology/supplement.html",
+          "sha256": "64e7bdf89d7007167afe58c1f991f35b2b3884579ca48706293ae38058f54399",
+          "bytes": 25508,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -53971,6 +54185,12 @@
           "sha256": "e46b8e5ec622893c6bcb6238bab2010d1bd3c8bcea8b2e9ebd43a1e708d314b4",
           "bytes": 22,
           "kind": "script"
+        },
+        {
+          "path": "html/free-rider/figdesc.html",
+          "sha256": "734bda9e8f74904dadd01be0fa7bb568e3c35cda498ee3f0eda9a103950a9762",
+          "bytes": 14175,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -56683,6 +56903,30 @@
           "sha256": "2f963b8b39ac0b18714c09ce393a4d8660d112739525960f2debe0a5e18e4228",
           "bytes": 547,
           "kind": "script"
+        },
+        {
+          "path": "html/frege-theorem/LemPred.html",
+          "sha256": "8aff4cec60cb380052655b3c7466945c4b5011b2227748764c9a174da58f5f3f",
+          "bytes": 15477,
+          "kind": "supplement"
+        },
+        {
+          "path": "html/frege-theorem/PredNoRefl.html",
+          "sha256": "e208960b9e9954e5856cf23150539d4129c663555c953e3ecb4f11c1c9bde504",
+          "bytes": 16342,
+          "kind": "supplement"
+        },
+        {
+          "path": "html/frege-theorem/subproof1.html",
+          "sha256": "008500e31d416283f0389251370ad0501f98b202e87b56c94560c959fc93fd3a",
+          "bytes": 14563,
+          "kind": "supplement"
+        },
+        {
+          "path": "html/frege-theorem/subproof2.html",
+          "sha256": "d26ca7ce38be963d814b6c227cc27a4ea15b3aba11a74afc5e50f2848c78e6b7",
+          "bytes": 14232,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -57834,6 +58078,12 @@
           "sha256": "da26a3a5d2deef4b6fb1ff51cb9ec08811ee9203316f086d176ce4380d00a0e2",
           "bytes": 197,
           "kind": "script"
+        },
+        {
+          "path": "html/game-ethics/figdesc.html",
+          "sha256": "628863e8d56818b8f9fb96a98784bf0b5c22f137184317d9e627660fa83d778a",
+          "bytes": 17239,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -59577,6 +59827,12 @@
           "sha256": "4e963d75e62acd833f96bca9d71758d10c91632d3cf1cfc77060456315555d1f",
           "bytes": 2696,
           "kind": "image"
+        },
+        {
+          "path": "html/geometry-19th/vita.html",
+          "sha256": "26f7ecace6a18621384e9cbfc4dd0643149569b0bd126beb5100f54fd8b56702",
+          "bytes": 48768,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -63659,6 +63915,12 @@
           "sha256": "d7837146204c9b4d192c137f2e89ef716229d005589e7d29585e16b9ba5e7898",
           "bytes": 200353,
           "kind": "main"
+        },
+        {
+          "path": "html/herder/supplement.html",
+          "sha256": "36c1318d9136c1d9c7436c698c79c4ac38d05fcea71febef0ddda11ffb81ea22",
+          "bytes": 70302,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -67972,6 +68234,13 @@
           "sha256": "04d3c0f5e922e1665df34f061042166f312a81ac00a9df033fc5c5d5f4282f3b",
           "bytes": 508,
           "kind": "image"
+        },
+        {
+          "path": "html/idiolects/appendix.html",
+          "sha256": "f4b914131a7a2206d6c1350ccc89aa012c1ab3f9b5d7e71e464e4c7886798efb",
+          "bytes": 16512,
+          "kind": "supplement",
+          "orphan_retained": true
         }
       ],
       "missing": [],
@@ -74012,6 +74281,12 @@
           "sha256": "9281583111f204231ae7e573e698aa693f7793f0b5a3b679ef3d449e15264127",
           "bytes": 137,
           "kind": "script"
+        },
+        {
+          "path": "html/jury-theorems/figdesc.html",
+          "sha256": "fe0e9545d70c7d73a631156d731671047da172f39593bb6c3b4140bcb6dd77e4",
+          "bytes": 19437,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -74763,6 +75038,12 @@
           "sha256": "424ec3f92e451e6c1476903ed38642d82cd9634c779828a321631280f202f7a2",
           "bytes": 34429,
           "kind": "image"
+        },
+        {
+          "path": "html/justice-inequality-health/figdesc.html",
+          "sha256": "5c8aece5cc3884248ccb548663f1e6e5de2a6fe038d031978f9144affeee2876",
+          "bytes": 14869,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -78698,6 +78979,12 @@
           "sha256": "51aa7c2d84fe0ee4ef406fb82a0e027208b512ebe66988debdc1da15ad7a9959",
           "bytes": 45414,
           "kind": "image"
+        },
+        {
+          "path": "html/lambert-auxerre/figdesc.html",
+          "sha256": "74e8074d771846bac2f6328c8fd2b73ffb2cb71aed3c2bfc7cea5cdad51f2d92",
+          "bytes": 12718,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -80185,6 +80472,12 @@
           "sha256": "e46b8e5ec622893c6bcb6238bab2010d1bd3c8bcea8b2e9ebd43a1e708d314b4",
           "bytes": 22,
           "kind": "script"
+        },
+        {
+          "path": "html/learning-formal/figdesc.html",
+          "sha256": "31f5d4bee995dc52e5b1283572f7173bc6fa861c0d8a04dd2c6ee3b65b9d1c31",
+          "bytes": 22663,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -80630,6 +80923,12 @@
           "sha256": "09f58fc05a54d44fd6fca801c4588a1bcf8ac0718b3934d3cf32e881fca3b298",
           "bytes": 336,
           "kind": "script"
+        },
+        {
+          "path": "html/legal-probabilism/figdesc.html",
+          "sha256": "89168e2cea051971ef346563a21195c69d7958f69c68e083b952dcc1a200adc9",
+          "bytes": 15625,
+          "kind": "supplement"
         }
       ],
       "missing": [
@@ -81978,6 +82277,12 @@
           "sha256": "26a091001daae1f4cb4eb6b74f2304963b74e3ce3e3e7a33dbe19384bf0385ca",
           "bytes": 34589,
           "kind": "image"
+        },
+        {
+          "path": "html/levels-org-biology/figdesc.html",
+          "sha256": "b53716107f9828801db356cab3f6405f24b8060310d085ff9f5b2227838bf7c9",
+          "bytes": 13824,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -82080,6 +82385,12 @@
           "sha256": "2657957d63534f8b8897c96d3887d852120518a7d049a673f0630d38837c2a0a",
           "bytes": 38775,
           "kind": "notes"
+        },
+        {
+          "path": "html/levinas/supplements.html",
+          "sha256": "cf35e0046aed729af12d2f68ccc97ed26482cfd087d464695f43fa1b595fa27a",
+          "bytes": 59453,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -83447,6 +83758,12 @@
           "sha256": "b8c265da174a13cc99fa5477075bce58eb0bc942f647497e3e96771fb670d352",
           "bytes": 318,
           "kind": "script"
+        },
+        {
+          "path": "html/location-mereology/figdesc.html",
+          "sha256": "ba4bbf7d150ce891327f96f3ec15dbe6826e72992af7f32c862204be15006f0a",
+          "bytes": 16968,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -84938,6 +85255,18 @@
           "sha256": "2291ced4ab488feea493009b2cbe5cc323cb9129b3048ec52a3ae5279696221a",
           "bytes": 489,
           "kind": "script"
+        },
+        {
+          "path": "html/logic-conditionals/figdesc.html",
+          "sha256": "c01c9383a9bfc9a956b1734159bcb91b79cf2f41416de97eac557d818e55e934",
+          "bytes": 15685,
+          "kind": "supplement"
+        },
+        {
+          "path": "html/logic-conditionals/supplement.html",
+          "sha256": "2c1c6e2ab9d5da6e7d9f62a730603f0d7e9027cee30ee9e306c4bd1a022af304",
+          "bytes": 16870,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -85259,6 +85588,18 @@
           "sha256": "027d5d9ecc9f52dee2ab4b754f4dcf0e90d1cbfb77f122b8ce44c94c3c0093ce",
           "bytes": 900,
           "kind": "script"
+        },
+        {
+          "path": "html/logic-deontic/figdesc.html",
+          "sha256": "e01a089766eb921917ca7c0363fa5fe6ea90a71dba3ec511788564dcf6b1b86b",
+          "bytes": 21033,
+          "kind": "supplement"
+        },
+        {
+          "path": "html/logic-deontic/supplement.html",
+          "sha256": "9a86783eb44f0055989a8c2a91b62f99c054f42db86e3669895fe37d5a4e31f1",
+          "bytes": 30675,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -86587,6 +86928,12 @@
           "sha256": "2506edd8e12391b729d4e1aa1124940b0789c0325fb6a4a1bd8b0e5632ddaa1d",
           "bytes": 764,
           "kind": "script"
+        },
+        {
+          "path": "html/logic-inductive/sup-uncertain-inf.html",
+          "sha256": "c745195cfb0982e4c081c7f5d66ebbb9a43db6a878854ecad81b2f09b4263793",
+          "bytes": 23999,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -88535,6 +88882,12 @@
           "sha256": "92209c10c21b7629ca2f571e1245b14c7b6e64ba73c7a75dac22b78584963696",
           "bytes": 250,
           "kind": "script"
+        },
+        {
+          "path": "html/logic-preference/figdesc.html",
+          "sha256": "f49e05f3848887ce294a9e03d1e6bb72e2aaea9c546e3ebf92f739bc476e4e4f",
+          "bytes": 14248,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -90195,6 +90548,12 @@
           "sha256": "8e6d81b2b3d901fac497c5b09227da455a1465014bb0f60c836479eaca9b7edc",
           "bytes": 254,
           "kind": "script"
+        },
+        {
+          "path": "html/logics-for-games/figdesc.html",
+          "sha256": "e4ee54b4112e99aaf40f27d289211eee37db7270fd70e541d24ffb601c1becc0",
+          "bytes": 38709,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -94098,6 +94457,12 @@
           "sha256": "187be5bdf66d1963bab7db82e2a2635cadd3bc71a3dd9e69bf00f79ed733eddd",
           "bytes": 176,
           "kind": "script"
+        },
+        {
+          "path": "html/meaning/figdesc.html",
+          "sha256": "798b9da114ae1983a15dc39a391dba5cfc2b3ab39bba6d99862d06fab3450fac",
+          "bytes": 16043,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -98413,6 +98778,12 @@
           "sha256": "1e7df6ebac4c659db61e4ae93c04ba6c86d3646f6c85e60f66e7239d9a741898",
           "bytes": 28210,
           "kind": "supplement"
+        },
+        {
+          "path": "html/mohism/triads.html",
+          "sha256": "5f09d944d95f87f8de2f7fd5b8b60f045d1adbe4265c274c5bbe38e1a254fbe8",
+          "bytes": 27494,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -102442,6 +102813,12 @@
           "sha256": "9a2f248ae005cdf472f81b0cc347c8dfd22d1a66a3e80b83424a1ba4976d9953",
           "bytes": 130,
           "kind": "script"
+        },
+        {
+          "path": "html/natural-deduction/figdesc.html",
+          "sha256": "21bebb49573e59299c44036ecb0761e1b054286f29cb8a40db3a49081d89afc5",
+          "bytes": 28955,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -104527,6 +104904,12 @@
           "sha256": "6495f7942cd703775e76e484c1fed6fcb8563826a15d3dc8b05a3c2f18040de9",
           "bytes": 12651,
           "kind": "notes"
+        },
+        {
+          "path": "html/newton-stm/scholium.html",
+          "sha256": "8bf7e290a2b8db994cec96355c1121b706d64ea6fba8e59be30e963ac0373204",
+          "bytes": 30731,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -105800,6 +106183,12 @@
           "sha256": "a46121c17aa90a8758f67f3e3f36289dd96f49c7d97ae8f0b0068a0a55e787ac",
           "bytes": 27869,
           "kind": "image"
+        },
+        {
+          "path": "html/nonwellfounded-set-theory/measurable-spaces.html",
+          "sha256": "b9d90223a4974a70f435b32cf7c14ecff24f8b131164198ee790e27b168b1ec5",
+          "bytes": 15908,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -108519,6 +108908,12 @@
           "sha256": "8ed47ad913475da4adfc0b9585decd8d6021cab543c9d6d21990fefed33fee66",
           "bytes": 251,
           "kind": "script"
+        },
+        {
+          "path": "html/paradox-simpson/figdesc.html",
+          "sha256": "ff9c3804bdc49277adf5446bb7cfb296426a05461792e4579734f1d97ca62966",
+          "bytes": 13560,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -111802,6 +112197,12 @@
           "sha256": "febcbcf764f6558b24c51a39a3362da3121de465eb9e74a7af1125faabc39366",
           "bytes": 1254,
           "kind": "script"
+        },
+        {
+          "path": "html/phil-multimodallogic/figdesc.html",
+          "sha256": "5547590544f9c4a8994e55fe2f8c83d4902bc1e72e017899f59bfc5979e9c32e",
+          "bytes": 16004,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -112792,6 +113193,12 @@
           "sha256": "e46b8e5ec622893c6bcb6238bab2010d1bd3c8bcea8b2e9ebd43a1e708d314b4",
           "bytes": 22,
           "kind": "script"
+        },
+        {
+          "path": "html/phylogenetic-inference/figdesc.html",
+          "sha256": "e0d8108b3ece65df5058b54961764350b67acc9339155b31400b5a37c79d0506",
+          "bytes": 16311,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -113029,6 +113436,12 @@
           "sha256": "53354c9840a4c46110bc7bab7d4607ce24a5bc95d8d1388279d293d2deaba938",
           "bytes": 160,
           "kind": "script"
+        },
+        {
+          "path": "html/physics-Rpcc/figdesc.html",
+          "sha256": "1eb59ca168db1c5354687ae1f526d2b0e339795d4d5f4df6e1f41416ad89f604",
+          "bytes": 15018,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -113605,6 +114018,12 @@
           "sha256": "efceac15994697948709967a5d3ef48d4f110a5594b193be3a9cc008265453f0",
           "bytes": 26614,
           "kind": "image"
+        },
+        {
+          "path": "html/pico-della-mirandola/figdesc.html",
+          "sha256": "c5ada8bb9eb08731ad4a6e13bd9ba179a9863715e3c9b5edfa167f41f063a6e3",
+          "bytes": 12853,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -116564,6 +116983,12 @@
           "sha256": "cbf22439cdc6d36e54500160ed2c0e0047801dfe8d04cf97f2e1e6b0997e0f05",
           "bytes": 121914,
           "kind": "image"
+        },
+        {
+          "path": "html/possible-worlds/problems-abstractionism.html",
+          "sha256": "5b7415e90cf9d9c8657a54d72da44c328dae9e4a41fdb3acbabdd5ee2be365c9",
+          "bytes": 17081,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -120804,6 +121229,12 @@
           "sha256": "3d78a25503105471879fdde9b86133aed6b356513da8a9656b1f99da8d583f43",
           "bytes": 14779,
           "kind": "image"
+        },
+        {
+          "path": "html/psychology-normative-cognition/figdesc.html",
+          "sha256": "cc459210efeb714a9e2568d5891d4e1bb506c23e1d62aff98926cfe5a8a874d2",
+          "bytes": 13952,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -126791,6 +127222,12 @@
           "sha256": "640f6aedecaf56c88d16b87ee4498701adad6457d83477a0c94f71b1ea2483b2",
           "bytes": 657,
           "kind": "script"
+        },
+        {
+          "path": "html/recursive-functions/figdesc.html",
+          "sha256": "8d57dae998772e362fb1a812cbfeed00600ad568b9de84c4d406098be013fae9",
+          "bytes": 15357,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -129507,6 +129944,12 @@
           "sha256": "7529c32852b4c6d4abc45284b304ab09f3fb6a68f58c8223078e9c074cd97867",
           "bytes": 111861,
           "kind": "image"
+        },
+        {
+          "path": "html/rights/figdesc.html",
+          "sha256": "7bf54926b1d35bec93dcef09fe372f924a66d8f817bb12e8eba7c062f855a497",
+          "bytes": 13323,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -132950,6 +133393,12 @@
           "sha256": "e46b8e5ec622893c6bcb6238bab2010d1bd3c8bcea8b2e9ebd43a1e708d314b4",
           "bytes": 22,
           "kind": "script"
+        },
+        {
+          "path": "html/science-mechanisms/figdesc.html",
+          "sha256": "b3fb4847d30eb12bac7451a8e2fef428ac0a759e92b76f0ab57a475c986cd05a",
+          "bytes": 15643,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -142325,6 +142774,12 @@
           "sha256": "e46b8e5ec622893c6bcb6238bab2010d1bd3c8bcea8b2e9ebd43a1e708d314b4",
           "bytes": 22,
           "kind": "script"
+        },
+        {
+          "path": "html/statphys-statmech/figdesc.html",
+          "sha256": "a9e9ef5757ee1a7e5ab7ac6b2ff6e03c4a1e546f8336793feea16a8529832f47",
+          "bytes": 14895,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -146512,6 +146967,12 @@
           "sha256": "b3a5db91e7fe25d6316900de99c827353214341a69060ea45b465a7becbc0b77",
           "bytes": 140,
           "kind": "script"
+        },
+        {
+          "path": "html/time-travel-phys/figdesc.html",
+          "sha256": "999f7bdfefa30f728fcd77349214fd0c5d273c5d913fb093dff77476ab61d4cb",
+          "bytes": 20596,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -149135,6 +149596,12 @@
           "sha256": "8385c90f8cfef7a72877b4846ec5b9a97209e6292f379fd0cb90faba4613b1f8",
           "bytes": 204,
           "kind": "script"
+        },
+        {
+          "path": "html/turing-machine/figdesc.html",
+          "sha256": "4a19e03469e7cf6029f2107d4773936bbf9074dc4811b8ac8706ead79c115d7d",
+          "bytes": 17178,
+          "kind": "supplement"
         }
       ],
       "missing": [],
@@ -154958,5 +155425,5 @@
       }
     }
   ],
-  "updated_at": "2026-11-26T21:38:45Z"
+  "updated_at": "2026-12-05T16:36:33Z"
 }
