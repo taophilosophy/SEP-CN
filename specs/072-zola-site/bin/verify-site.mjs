@@ -194,8 +194,9 @@ const main = async () => {
   await cdp.send('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Enter', windowsVirtualKeyCode: 13, nativeVirtualKeyCode: 13 });
   await cdp.send('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Enter', windowsVirtualKeyCode: 13, nativeVirtualKeyCode: 13 });
   await sleep(1200);
-  const navigated = await cdp.eval(`({ path: location.pathname, dialogOpen: document.getElementById('sep-search').open })`);
-  check('回车打开选中结果', navigated.path !== '/h/habermas/' && navigated.dialogOpen === false, JSON.stringify(navigated));
+  const navigated = await cdp.eval(`({ path: location.pathname, hash: location.hash, dialogOpen: document.getElementById('sep-search').open })`);
+  // 选中的可能是本页的某个小节（同 path、带锚点），因此看“路径或锚点变化且弹窗关闭”
+  check('回车打开选中结果', (navigated.path !== '/h/habermas/' || navigated.hash !== '') && navigated.dialogOpen === false, JSON.stringify(navigated));
 
   /* ——— 英文页搜索：结果全在 /en/ ——— */
   await goto('/en/a/abduction/');

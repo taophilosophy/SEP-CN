@@ -132,6 +132,14 @@ const main = async () => {
   })()`);
   check('翻页后保持折叠状态', memory && memory.collapsed === true, JSON.stringify(memory));
 
+  // 3b. 英文分区页的子分区卡片必须指向 /en/（section.html 的 get_section 要带 lang）
+  await goto('/en/demo/');
+  const enCards = await cdp.eval(`(() => {
+    const links = [...document.querySelectorAll('.sep-card-list a')].map((a) => a.getAttribute('href'));
+    return { count: links.length, allEn: links.length > 0 && links.every((h) => (h || '').includes('/en/')), links: links.slice(0, 4) };
+  })()`);
+  check('英文分区页子分区卡片全在 /en/', enCards.count > 0 && enCards.allEn, JSON.stringify(enCards));
+
   // 4. 右栏大纲跟随滚动
   await goto('/demo/entry/');
   await cdp.eval(`(() => { const hs = [...document.querySelectorAll('.sep-entry-body h2[id]')]; const t = hs[1]; window.scrollTo(0, t.offsetTop + t.offsetParent.offsetTop + 10); return t.id; })()`);

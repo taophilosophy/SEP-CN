@@ -40,6 +40,11 @@
     "detail": "{\"collapsed\":true,\"collapsible\":true}"
   },
   {
+    "name": "英文分区页子分区卡片全在 /en/",
+    "ok": true,
+    "detail": "{\"count\":5,\"allEn\":true,\"links\":[\"http://127.0.0.1:8091/en/demo/extra/\",\"http://127.0.0.1:8091/en/demo/entry/\",\"http://127.0.0.1:8091/en/demo/components/\",\"http://127.0.0.1:8091/en/demo/switches/\"]}"
+  },
+  {
     "name": "右栏大纲高亮当前小节",
     "ok": true,
     "detail": "#题区与元信息"

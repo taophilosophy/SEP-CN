@@ -32,7 +32,7 @@
   {
     "name": "详细列表显示摘录",
     "ok": true,
-    "detail": "{\"before\":{\"count\":20,\"selectedIndex\":0,\"disabled\":false},\"startPressed\":\"false\",\"flipped\":true,\"pressed\":\"true\",\"cls\":true,\"excerptVisible\":true}"
+    "detail": "{\"before\":{\"count\":20,\"selectedIndex\":0,\"disabled\":false},\"startPressed\":\"true\",\"flipped\":true,\"pressed\":\"false\",\"cls\":false,\"excerptVisible\":true}"
   },
   {
     "name": "方向键切换选中项",
@@ -42,12 +42,12 @@
   {
     "name": "回车打开选中结果",
     "ok": true,
-    "detail": "{\"path\":\"/mu-lu-s/\",\"dialogOpen\":false}"
+    "detail": "{\"path\":\"/mu-lu-s/\",\"hash\":\"#%E5%AD%A6%E6%B4%BE%E4%BC%A0%E6%89%BF%E4%B8%8E%E6%99%9A%E6%9C%9F\",\"dialogOpen\":false}"
   },
   {
     "name": "英文页搜索结果全在 /en/",
     "ok": true,
-    "detail": "{\"count\":18,\"enOnly\":true}"
+    "detail": "{\"count\":13,\"enOnly\":true}"
   },
   {
     "name": "窄屏导航屏打开并锁滚动",
