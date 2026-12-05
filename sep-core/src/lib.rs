@@ -30,9 +30,11 @@ mod journal;
 mod journal_migrate;
 mod journal_view;
 mod mech_audit;
+pub mod merkle;
 mod parser;
 mod patch_pool;
 mod progress;
+mod backfill;
 mod qa_sample;
 mod qchain;
 mod rebuild_catalog;
@@ -45,7 +47,7 @@ mod sync_guard;
 mod task;
 mod term_hood;
 mod term_pairing;
-mod termbase;
+pub mod termbase;
 mod yuanwen;
 
 pub const EXIT_OK: i32 = 0;
@@ -366,6 +368,11 @@ pub enum Command {
         #[command(subcommand)]
         command: termbase::TermbaseCommand,
     },
+    /// Merkle manifest（069 T099／T102：判据的定位层）
+    Merkle {
+        #[command(subcommand)]
+        command: merkle::MerkleCommand,
+    },
     /// 登记册维护（T068）
     Registry {
         #[command(subcommand)]
@@ -682,6 +689,21 @@ pub enum TaskCommand {
         domain: String,
         #[arg(long)]
         training: String,
+    },
+    /// 强制集存量回补（ADR-0075；073-A2.9）
+    Backfill {
+        #[arg(long)]
+        all: bool,
+        #[arg(long)]
+        slugs: Vec<String>,
+        #[arg(long, default_value_t = 0)]
+        limit: usize,
+        #[arg(long)]
+        apply: bool,
+        #[arg(long)]
+        recheck: bool,
+        #[arg(long, default_value_t = 6)]
+        jobs: usize,
     },
 }
 
@@ -1188,6 +1210,16 @@ pub fn run(command: Command, root: &Path) -> Envelope {
                     domain,
                     training,
                 } => task::competence(&ctx, &slug, &actor, &qualification, &experience, &domain, &training),
+                TaskCommand::Backfill {
+                    all,
+                    slugs,
+                    limit,
+                    apply,
+                    recheck,
+                    jobs,
+                } => {
+                    return backfill::run(root, all, &slugs, limit, apply, recheck, jobs);
+                }
             };
             match out {
                 Ok(v) => Envelope::new("task", EXIT_OK).with_data(v),
@@ -1298,6 +1330,12 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::Summary { write } => yuanwen::write_summary(root, write),
         },
         Command::Termbase { command } => termbase::run(root, command),
+        Command::Merkle { command } => match command {
+            merkle::MerkleCommand::Build { dir, form, out } => {
+                merkle::build(root, &dir, &form, out.as_deref())
+            }
+            merkle::MerkleCommand::Verify { manifest } => merkle::verify(root, &manifest),
+        },
         Command::Registry { command } => match command {
             RegistryCommand::Azsort {
                 paths,

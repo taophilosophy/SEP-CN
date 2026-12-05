@@ -92,6 +92,14 @@ pub fn run(root: &Path) -> Envelope {
 }
 
 /// 扫描给定相对路径；排除前缀在此统一过滤，供 `run` 与单测共用。
+/// 073-A2.9：按件扫描（回补归属用），返回 (path, line) 命中。
+pub(crate) fn scan_docs(root: &Path, rels: &[String]) -> Vec<(String, usize)> {
+    match scan_files(root, rels) {
+        Ok((hits, _)) => hits.into_iter().map(|h| (h.path, h.line)).collect(),
+        Err(_) => Vec::new(),
+    }
+}
+
 fn scan_files(root: &Path, rels: &[String]) -> Result<(Vec<Hit>, usize), (String, String)> {
     let targets: Vec<&String> = rels
         .iter()

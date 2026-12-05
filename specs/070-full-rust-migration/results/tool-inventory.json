@@ -10,8 +10,8 @@
   "rust": {
    "retire": 13,
    "partial": 5,
-   "missing": 5,
-   "ported": 89
+   "missing": 4,
+   "ported": 90
   },
   "batch": {
    "T041": 1,
@@ -659,11 +659,11 @@
    "purpose": "强制集存量回补（specs/052，ADR-0075）：按现行判据重算，据实记 pass/fail。",
    "chain": "ops",
    "batch": "T038",
-   "rust": "missing",
+   "rust": "ported",
    "deps": [
     "naming_lib"
    ],
-   "notes": "强制集回补；暂缓（2026-12-04）：依赖 check_terms 的 --docs 定点模式，该模式仍为 Python（T091 注记）；待 `sep check terms --docs` 迁完再按 Python oracle 全库 parity，不以全库检查替代定点判据"
+   "notes": "强制集回补；2026-12-06 迁 `sep task backfill`（073-A2.9）：`check terms --docs` 定点已就绪（A2.5）；目标面／三节点判据／账本 indent=1／幂等与 --recheck 均有单测；现行 journal 11 件已全部 pass，回补面闭合"
   },
   {
    "path": "tools/measure_audit.py",

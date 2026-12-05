@@ -25,7 +25,7 @@ static MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$[^$]*\$").unwr
 static LEAD_PIPE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(?:>\s?)?\|").unwrap());
 static LEAD_QUOTE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^>\s?").unwrap());
 
-const HARD_RULES: [&str; 2] = ["img-base", "img-resolve"];
+pub(crate) const HARD_RULES: [&str; 2] = ["img-base", "img-resolve"];
 const ROOT_TABLES: [&str; 3] = ["zh/ren-ming-biao.md", "zh/shu-yu-biao.md", "zh/yi-zhe-shuo-ming.md"];
 
 struct TableBlock {
@@ -135,7 +135,7 @@ fn sorted_unique(mut v: Vec<usize>) -> Vec<usize> {
     v
 }
 
-fn check_file(path: &Path, yuanwen: bool) -> Vec<(usize, &'static str, String)> {
+pub(crate) fn check_file(path: &Path, yuanwen: bool) -> Vec<(usize, &'static str, String)> {
     let Ok(text) = std::fs::read_to_string(path) else {
         return Vec::new();
     };

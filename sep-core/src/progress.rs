@@ -190,6 +190,11 @@ fn load_pipeline(root: &Path) -> Result<(BTreeSet<String>, BTreeSet<String>), St
 type Passed = BTreeMap<String, BTreeSet<String>>;
 type JournalLoad = (Passed, BTreeMap<String, usize>, HashSet<String>);
 
+/// 073-A2.9：journal 的 slug → 已 pass 节点集合（含别名的 identifier 归一）。
+pub(crate) fn passed_nodes(root: &Path) -> Result<Passed, String> {
+    Ok(load_journal(root)?.0)
+}
+
 fn load_journal(root: &Path) -> Result<JournalLoad, String> {
     let reg = Registry::load(root)?;
     let mut passed: Passed = BTreeMap::new();

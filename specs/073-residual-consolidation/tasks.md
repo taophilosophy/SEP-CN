@@ -26,7 +26,7 @@
 - [x] A2.6 T035 check_all 26 门编排（`--all` 与 `--list-gates` 逐键相等；26/26 绿；`results/a2-6-report.md`）
 - [x] A2.7 T036 term_harvest 五路引擎＋缓存（I 组硬条件；全库 parity 2,420/2,420；`results/a2-7-report.md`）
 - [ ] A2.8 T037 术语在线四件（ADR-0113 留项，不计完成）
-- [ ] A2.9 T038 mandatory_backfill／indep_review 等残项
+- [x] A2.9 T038 mandatory_backfill 迁 `sep task backfill`（幂等＋indent=1 单测；retire 清单归 A3.2；`results/a2-9-report.md`）
 - [ ] A3.0 T068 伞任务：Tier A＋B Python 计数 0＋tools.md 同步
 - [ ] A3.1 T040 77 测试文件＋2 golden runner 迁 Rust
 - [ ] A3.2 T041 删除 13 retire（含 `tools/__init__.py`）＋85 ported＋9 partial＋81 测试＋6 Tier C＋uv 链路
@@ -152,7 +152,7 @@
 
 | 组 | 单元 | 已完成 | 剩余 |
 | ---- | ----: | ----: | ----: |
-| A | 36 | 25 | 11 |
+| A | 36 | 26 | 10 |
 | B | 5 | 0 | 5 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
@@ -162,6 +162,6 @@
 | H | 4 | 4 | 0 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 108 | 44 | 64 |
+| 合计 | 108 | 45 | 63 |
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。
