@@ -71,7 +71,7 @@ cargo deny check
 | `sep audit --axis qN` | 六轴 `*_audit.py` | R7（T090–T093） | 待录 |
 | `sep assemble roundtrip`／`assemble page` | `specs/053-en-template-audit/bin/reassemble.py`／`page_assemble.py` | T056（070 W6） | 无黄金案例；parity 夹具 `state/t056-ra-fixtures`（本地）＋`cargo test assembly::reassemble` |
 | `sep golden` | `tools/golden/run_golden.py`（Rust 回放半） | 070-5（T040） | 全部 31 例 |
-| `sep termbase add`／`set`／`deprecate`／`rename`／`query`／`check`／`render`／`check-md`／`extract` | 两 MD 装配（`tools/term_tbx.py` 已删，T028） | 069 WP-01—03 | `cargo test termbase`；`sep termbase render --check` |
+| `sep termbase add`／`set`／`deprecate`／`rename`／`query`／`check`／`render`／`check-md`／`extract` | 两 MD 装配（Python 版已于 T028，2026-12-05 删除） | 069 WP-01—03 | `cargo test termbase`；`sep termbase render --check` |
 | `sep termbase coverage`／`relations`／`anchors`／`domains`／`harvest`／`prescreen`／`grade`／`audit`／`flow`／`tbx` | 同名 Python 工具（逐项已迁；Python 留档至 A3.2） | T068／073-A2.7 | `tools/golden/cases/*` |
 
 ### 黄金回放（070-5 T040）
