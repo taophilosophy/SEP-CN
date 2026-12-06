@@ -78,7 +78,7 @@
 
 ## F 非英文引文（3）
 
-- [x] F1 T056 Q 层台账 314（DC-2=C：`baseline/citations/` 正本＋060 镜像；B0 逐条定性 Q 74；`results/f1-report.md`）
+- [x] F1 T056 Q 层台账 314（DC-2=C：`baseline/citations/` 正本＋060 镜像；B0 定性 Q 75＋B1 english 全补、editorial 23 待核；`results/f1-report.md`）
 - [x] F2 T057 Q-T 层 ≤200（DC-1=A：ADR-0118／profile v2／`quotations.tbx` 入册 1；`results/f2-report.md`）
 - [x] F3 T058 交叠检查＋`citation-overlap` 门（第 27 门；绿 0／红 1；`results/f3-report.md`）
 
