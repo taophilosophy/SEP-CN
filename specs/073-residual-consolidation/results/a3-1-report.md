@@ -18,9 +18,12 @@
 | ---- | ----: | ---- |
 | `checks/pairs.rs` | 8（`pubinfo-form`、`bracket-pair`、`ellipsis-form` 六连点、`dangling-link`、`cite-authoryear`、书目重复、`h1-form`、`count-vs-source`） | `test_check_pairs_rules.py` 16 例的正反例 |
 | `checks/terms.rs` | 4（废弃链断裂、缺裁定日期告警、译法列混 slug、重复行） | `test_check_terms.py` 的登记册自洽组 |
-| 合计 | **12** | — |
+| `checks/style.rs` | 5（clean、`bold-spacing`、`no-html`、`no-text-fence`、词内撇号豁免） | `test_check_style.py` 的规则组 |
+| `checks/layout.rs` | 5（单路径／多路径／字母占位／嵌套取头／L1 未声明根项） | `test_check_layout.py` 的表单元解析组 |
+| `checks/images.rs` | 5（md／html／link 三通道提取、代码块与行内代码豁免） | `test_check_images.py` 的引用提取组 |
+| 合计 | **27** | — |
 
-验证：`cargo test --locked --lib checks::pairs` → 10 passed；`checks::terms` → 7 passed。
+验证：`cargo test --locked --lib checks::pairs` 10、`checks::terms` 7、`checks::style` 7、`checks::layout` 5、`checks::images` 5，全过。
 
 ## 3 判定口径
 

@@ -260,3 +260,46 @@ pub fn run(root: &Path) -> Envelope {
 fn err_env(msg: String) -> Envelope {
     Envelope::new("check.layout", crate::EXIT_DATA_ERROR).with_errors(vec![crate::Diagnostic::error("E_LAYOUT", msg)])
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn set(cell: &str) -> Vec<String> {
+        normalize_table_cell(cell).into_iter().collect()
+    }
+
+    // 073-A3.1：对齐 `test_check_layout.py` 的表单元解析组。
+
+    #[test]
+    fn cell_single_path() {
+        assert_eq!(set("| `zh/` |"), vec!["zh"]);
+    }
+
+    #[test]
+    fn cell_multi_path() {
+        assert_eq!(set("| `zh/`、`en/` |"), vec!["en", "zh"]);
+    }
+
+    #[test]
+    fn cell_letter_placeholder() {
+        assert_eq!(set("| `<letter>/` |"), vec!["<letter>"]);
+    }
+
+    #[test]
+    fn cell_nested_takes_head() {
+        assert_eq!(set("| `zh/a/b/` |"), vec!["zh"]);
+    }
+
+    #[test]
+    fn l1_flags_undeclared_top_level() {
+        let root = std::env::temp_dir().join(format!("sep-layout-l1-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("zh")).unwrap();
+        std::fs::create_dir_all(root.join("extra")).unwrap();
+        let declared: std::collections::BTreeSet<String> = ["zh".to_string()].into_iter().collect();
+        let bad = check_l1(&root, &declared);
+        assert_eq!(bad, vec!["extra".to_string()]);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+}

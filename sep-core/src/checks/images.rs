@@ -428,3 +428,44 @@ pub fn run(root: &Path, gate: bool, out: Option<&str>) -> Envelope {
         "report_written": written,
     }))
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    // 073-A3.1：对齐 `test_check_images.py` 的引用提取组。
+
+    #[test]
+    fn md_image_extracted() {
+        // md 图片同时会被 LINK_IMG 命中（与 Python 同），只断言 img 通道存在。
+        let refs = iter_refs("![图](../assets/a.png)");
+        assert!(
+            refs.iter().any(|(p, k)| p == "../assets/a.png" && *k == "img"),
+            "{refs:?}"
+        );
+    }
+
+    #[test]
+    fn html_img_extracted() {
+        let refs = iter_refs("<img src=\"x.png\" alt=\"x\">");
+        assert_eq!(refs, vec![("x.png".to_string(), "html")]);
+    }
+
+    #[test]
+    fn link_to_image_extracted() {
+        let refs = iter_refs("[见图](pic.svg)");
+        assert_eq!(refs, vec![("pic.svg".to_string(), "link")]);
+    }
+
+    #[test]
+    fn code_fence_ignored() {
+        let refs = iter_refs("```\n![图](a.png)\n```");
+        assert!(refs.is_empty(), "{refs:?}");
+    }
+
+    #[test]
+    fn inline_code_ignored() {
+        let refs = iter_refs("行内 `![图](a.png)` 代码。");
+        assert!(refs.is_empty(), "{refs:?}");
+    }
+}

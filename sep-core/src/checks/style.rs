@@ -684,4 +684,42 @@ mod tests {
         check_line("x", 1, "这是\"直引号\"。", &mut issues);
         assert!(issues.iter().any(|i| i.rule == "curly-quotes"));
     }
+
+    // 073-A3.1：对齐 `test_check_style.py` 的规则级正反例。
+
+    #[test]
+    fn clean_chinese_has_no_issues() {
+        let mut issues = Vec::new();
+        check_line("x", 1, "现代汉语学术书面语，术语按登记表落地。", &mut issues);
+        assert!(issues.is_empty(), "{issues:?}");
+    }
+
+    #[test]
+    fn bold_inner_spaces_flagged() {
+        // 判据是“汉字紧贴 **”（`bold-spacing`），与 Python `test_bold_spacing` 同输入。
+        let mut issues = Vec::new();
+        check_line("x", 1, "汉字**加粗**紧贴。", &mut issues);
+        assert!(issues.iter().any(|i| i.rule == "bold-spacing"), "{issues:?}");
+    }
+
+    #[test]
+    fn html_residue_flagged() {
+        let mut issues = Vec::new();
+        check_line("x", 1, "文本<b>粗</b>。", &mut issues);
+        assert!(issues.iter().any(|i| i.rule == "no-html"), "{issues:?}");
+    }
+
+    #[test]
+    fn text_fence_flagged() {
+        let mut issues = Vec::new();
+        check_line("x", 1, "```text", &mut issues);
+        assert!(issues.iter().any(|i| i.rule == "no-text-fence"), "{issues:?}");
+    }
+
+    #[test]
+    fn apostrophe_in_word_allowed() {
+        let mut issues = Vec::new();
+        check_line("x", 1, "don't 与 O’Connor。", &mut issues);
+        assert!(!issues.iter().any(|i| i.rule == "curly-quotes"), "{issues:?}");
+    }
 }
