@@ -2,7 +2,7 @@
  "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
-  "files": 1889,
+  "files": 1891,
   "gate": {
    "hard_in_scope": 0,
    "out_of_scope_warn": 0,
@@ -1461,6 +1461,18 @@
     "detail": "节标题数 zh 0 vs en 18（容差 2）",
     "line": 0,
     "path": "zh/a/art-definition.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "节标题数 zh 0 vs en 15（容差 2）",
+    "line": 0,
+    "path": "zh/a/art-ethical-value.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "书目条数 zh 0 vs en 241（容差 2）",
+    "line": 0,
+    "path": "zh/a/art-ethical-value.md",
     "rule": "count-vs-source"
    },
    {
@@ -19665,6 +19677,18 @@
     "detail": "书目条数 zh 0 vs en 55（容差 2）",
     "line": 0,
     "path": "zh/t/taurellus.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "节标题数 zh 0 vs en 13（容差 2）",
+    "line": 0,
+    "path": "zh/t/taxation.md",
+    "rule": "count-vs-source"
+   },
+   {
+    "detail": "书目条数 zh 0 vs en 154（容差 2）",
+    "line": 0,
+    "path": "zh/t/taxation.md",
     "rule": "count-vs-source"
    },
    {

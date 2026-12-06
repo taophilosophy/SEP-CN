@@ -1,6 +1,6 @@
 {
   "source": "baseline/catalog.json",
-  "catalog_fetched_at": "2026-11-28T01:47:47Z",
+  "catalog_fetched_at": "2026-12-05T23:01:05Z",
   "bundles": {
     "18thGerman-preKant": [
       {
@@ -1456,6 +1456,12 @@
       {
         "file": "notes.html",
         "sha256": "88bc8ff7d17adf1f81077e6ce77912e902c1b1d4e4f1b0c577b0e2820f189de1"
+      }
+    ],
+    "art-ethical-value": [
+      {
+        "file": "index.html",
+        "sha256": "08675d2c0f7f84df41da7dae790bdad976f7b5566bdc1b9fa1c1e7b4ca058f76"
       }
     ],
     "art-ontology-history": [
@@ -23754,6 +23760,16 @@
       {
         "file": "index.html",
         "sha256": "c74bcd5a071958f051bc20efeea80dffb4de9400fd24e9be107c1809d62c268b"
+      }
+    ],
+    "taxation": [
+      {
+        "file": "index.html",
+        "sha256": "b745b285b22ee763955695ebf1c3fa9be78fda2ee1539f09987f9d07e4c665e2"
+      },
+      {
+        "file": "notes.html",
+        "sha256": "4acacffcf2c4099dd266c2b5ae922368a07f9d388afbc165c788d6c09364a088"
       }
     ],
     "technology": [

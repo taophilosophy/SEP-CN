@@ -169,3 +169,21 @@ cron `0 1,9,17 * * *`（北京 09:00／17:00／次日 01:00）；抓 contents.ht
 
 ### 验收
 `check_catalog_network --gate` 五门全绿；`fetch_audit croce` 0 缺件；`check_all` 17 项全绿（首跑 3 红：SUMMARY↔H1 gorampa 作者失配、任务账悬空 zh-doc-missing、G2 en-SUMMARY 镜像 stale——均在本轮修复并复验）。处置路线走 specs/054 §3 单向波纹；issue #54 由下一班巡检目录四方全等时自动关闭。
+
+## 2026-12-06 issue #67 落地：art-ethical-value 与 taxation 接入（1873→1875）
+
+### 目录（catalog 层）
+巡检漂移两件（contents.html 四方巡检 + B3.2 装配全等）：`art-ethical-value`（Art and Ethical Value，A. W. Eaton、Nils-Hennes Stear，first published Dec 5 2026）、`taxation`（Taxation，Adam Kern，first published Dec 3 2026）。`fetch catalog` 落快照 `20261205T230102Z-contents.html`（main 1875／alias 652），`new_vs_baseline` added 2；`fetch entry` 两件（taxation 2 文件含 notes.html，art-ethical-value 1 文件）；`fetch audit --no-fix` 两件 complete 2/2、缺件 0。
+
+### 标题与归类裁定（联网取证）
+- `art-ethical-value → 艺术与伦理价值`：项目按 ethical＝伦理／moral＝道德分轴（与既有“厚伦理概念 Thick Ethical Concepts”一致）；中文美学文献通行“伦理价值”“伦理主义（ethicism）”。
+- `taxation → 税收`：中文政治哲学与财税文献通名（“税收正义”“税收政策”“税法的哲学基础”；Cambridge 词典 taxation＝税收制度）。条目首段明言其哲学兴趣在分配正义，故归政治哲学而非税法。
+- SUMMARY：`summary-add` 落 H1 桩；art-ethical-value 工具按锚行继承缩进误作“艺术与美学”子行，手工改回顶层（上游 contents 中该条为组外独立 `li`）；taxation 按上游顺序落 Taurellus 之后。
+- mu-lu-s：art-ethical-value 入“美学／艺术哲学／艺术总论与定义”新设“艺术与伦理”小节（与艺术定义、本体论并列）；taxation 入“政治与社会哲学／正义理论／正义总论与分配／正义与分配理论”（正义—分配正义—再分配—税收）。
+
+### 账与门禁
+`summary-report` add 2→复跑 0（mapped 1875）；`check_catalog_network --build-mulu`（1885 链接行、fixed 3393）；`rebuild --build`（exact 2520、残差池 194）→ `--check` 装配 sha256 全等（`74bce9c7…` ≡ 快照）；`catalog snapshot --write`（main 1875／alias 652）；`convert summary --write`（en/SUMMARY.md 镜像）、`check gen-en-summary`（en/SUMMARY-en.md 1875）；`catalog bundle --write` 恢复 catalog.json `bundle` 正本并重投影 bundles.json（1875，fetched_at 同步）——`fetch catalog` 重写 catalog 会丢 `bundle` 字段，本轮已复算恢复，副作用登记于此。
+任务：`task create --kind retranslate` 两件＋`task clear`（cleared；version_pin：art-ethical-value Dec 5 2026 `08675d2c…`、taxation Dec 3 2026 `b745b285…`）。
+
+### 验收
+`check catalog-network --gate` 五门全绿；`check summary／mulu／catalog／fidelity --gate`（2,420 件）绿；`check en-integrity` 两件绿；`check_all` 27 项仅余“判据登记表一致性”1 红——ST5 指并行会话在途的 `specs/060-six-axis-quality-gates/results/q1-cite-ledger.md` 未提交，非本线改动。黄金按 R4.3 录制纪律重录 9 例（catalog_drift／check_academic／check_academic_strict／check_catalog／check_fidelity／check_pairs／check_summary／fetch_all_dryrun／fetch_audit）；`sep golden --all` 28/31，余 3（logic／punct／register）为 073-C2 已登记项（`test_rust_parity` 显式 skip 注记），非本轮引入。附带修 Python `check_academic.collect_docs` 未剪 `target` 目录（`sep-core/target/doc` 的 cargo doc 产物误计 nonentry；Rust 侧本已剪枝）。issue #67 由下一班巡检四方向全等自动关闭。

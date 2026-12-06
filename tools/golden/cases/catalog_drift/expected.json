@@ -12,19 +12,19 @@
    "renamed": []
   },
   "changed": false,
-  "generated_at": "2026-11-30T19:18:49Z",
+  "generated_at": "2026-12-06T01:26:12Z",
   "local": {
    "mulu_only_upstream": [],
    "summary_only_upstream": [],
    "upstream_missing_in_mulu": [],
    "upstream_missing_in_summary": []
   },
-  "snapshot": "20261128T014744Z-contents.html",
+  "snapshot": "20261205T230102Z-contents.html",
   "suspended": [],
   "upstream": {
    "alias_rows": 652,
    "cluster_mothers": 187,
-   "items": 1873
+   "items": 1875
   }
  }
 }

@@ -392,3 +392,11 @@
 * **I0**：A0 后完成前置核验。基准钉与 A0 一致（TBX／persons／池／en／html／rustc 全同，HEAD 仅前进到签注提交）。样本 `japanese-aesthetics` 主文＋6 个 supplement：抽取 7 件、supplement 6 件；三源 2,347＝registered 70／pool_unjudged 165／pool_rejected 5／new 2,107，supplement-only 9；临时树 1 条概念行正例退出 0、删行反例退出 1；四跑 terms／term-concepts／relations --all／coverage 全 0，样本 `--docs` misses 0。证据 `specs/073-residual-consolidation/results/az/p0-preflight.md`。I1–I27 可开工。
 * **未做**：I 组 27 波尚未执行；A2 其余项、A3 删 Python、A4、A5.1／A5.5／A5.6、B–Z 组不在本轮。
 
+## 2026-12-06 issue #67 落地：两件上游新条目接入（1873→1875）
+
+* **漂移与抓取**：contents.html 巡检报新增 2——`art-ethical-value`（Art and Ethical Value，A. W. Eaton、Nils-Hennes Stear，2026-12-05 首发）与 `taxation`（Taxation，Adam Kern，2026-12-03 首发）。`sep fetch catalog` 落快照 `20261205T230102Z`（main 1875／alias 652），`fetch entry` 两件 0 缺件，`fetch audit --no-fix` 闭包 2/2。
+* **标题裁定（联网取证）**：`艺术与伦理价值`（ethical＝伦理／moral＝道德分轴，与「厚伦理概念」一致；中文美学文献通行“伦理价值”“伦理主义”）；`税收`（“税收正义”“税收政策”“税法的哲学基础”等通名；条目首段明言哲学兴趣在分配正义，归政治哲学）。
+* **目录四方**：SUMMARY 两行落位（art-ethical-value 修正为顶层行，上游为“艺术与美学”组外独立条；taxation 落 Taurellus 后）；mu-lu-s 分别入“艺术哲学／艺术总论与定义／艺术与伦理”新节与“正义理论／正义与分配理论”；mulu-map 重建 1,885 链接行；`rebuild --build` 残差池 194、装配 sha 全等（`74bce9c7…`）；official-snapshot、en/SUMMARY、en/SUMMARY-en、bundles 投影全同步。
+* **任务与门禁**：两件 `task create --kind retranslate`＋`clear`（version_pin 2026-12-05／2026-12-03）；`check catalog-network --gate` 五门全绿；fidelity 2,420 件绿；`check_all` 27 项仅 1 红（判据登记表一致性，ST5 指并行会话在途的 `specs/060` q1 台账未提交）。
+* **黄金与工具**：按录制纪律重录 9 例失效 golden；`sep golden --all` 28/31（余 3 为 073-C2 已登记项）；附带修 `tools/check_academic.py` 未剪 `target` 目录（cargo doc 产物误计 nonentry，Rust 侧本已剪枝）。详情 `specs/054-catalog-network-replay/execution-log.md`。
+

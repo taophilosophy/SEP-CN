@@ -3715,6 +3715,7 @@ outline: [1, 6]
 * [正义 Justice (David Miller)](j/justice.md)
 * [分配正义 Distributive Justice (Julian Lamont、Christi Favor)](j/justice-distributive.md)
 * [再分配 Redistribution (Christian Barry)](r/redistribution.md)
+* [税收 Taxation (Adam Kern)](t/taxation.md)
 
 ##### 平等与社会最低保障
 
@@ -4073,6 +4074,10 @@ outline: [1, 6]
 
 * [艺术的定义 The Definition of Art (Thomas Adajian)](a/art-definition.md)
 * [艺术本体论史 History of the Ontology of Art (Paisley Livingston)](a/art-ontology-history.md)
+
+##### 艺术与伦理
+
+* [艺术与伦理价值 Art and Ethical Value (A. W. Eaton、Nils-Hennes Stear)](a/art-ethical-value.md)
 
 ##### 观念艺术与创造力
 

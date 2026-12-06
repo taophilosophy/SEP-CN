@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28 01:47:44 UTC",
+ "fetched_at": "2026-12-05 23:01:02 UTC",
  "main": {
   "abduction": {
    "title": "abduction",
@@ -536,6 +536,10 @@
   "experimental-aesthetics": {
    "title": "experimental philosophy of",
    "authors": "Elzė Sigutė Mikalonytė, Ryan Doran, and Shen-yi Liao"
+  },
+  "art-ethical-value": {
+   "title": "art and ethical value",
+   "authors": "A. W. Eaton and Nils-Hennes Stear"
   },
   "artifact": {
    "title": "artifact",
@@ -6964,6 +6968,10 @@
   "taurellus": {
    "title": "Taurellus, Nicolaus",
    "authors": "Andreas Blank"
+  },
+  "taxation": {
+   "title": "taxation",
+   "authors": "Adam Kern"
   },
   "technology": {
    "title": "technology, philosophy of",

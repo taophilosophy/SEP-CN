@@ -496,7 +496,7 @@ def collect_docs(root):
     for dirpath, dirnames, filenames in os.walk(root):
         rel_dir = os.path.relpath(dirpath, root)
         parts = [] if rel_dir == "." else rel_dir.split(os.sep)
-        if parts and (parts[0] in EXCLUDE_DIRS or rel_dir.startswith(".")):
+        if parts and (parts[0] in EXCLUDE_DIRS or rel_dir.startswith(".") or "target" in parts):
             dirnames[:] = []
             continue
         # zh/ 下的中文目录：qian-yan、guan-yu、fang-fa-lun 为项目页/交付物，
