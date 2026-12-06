@@ -997,3 +997,91 @@ pub fn run(root: &Path, docs: Option<&[String]>, strict: bool) -> Envelope {
     }
     envelope
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    // 073-A3.1：复用 `tools/tests/fixtures/check_academic`（随 Python 测试退役前同源）。
+
+    fn copy_dir(src: &Path, dst: &Path) {
+        fs::create_dir_all(dst).unwrap();
+        for entry in fs::read_dir(src).unwrap().flatten() {
+            let p = entry.path();
+            let target = dst.join(entry.file_name());
+            if p.is_dir() {
+                copy_dir(&p, &target);
+            } else {
+                fs::copy(&p, &target).unwrap();
+            }
+        }
+    }
+
+    fn fixture(tag: &str) -> PathBuf {
+        let repo = Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .unwrap_or(Path::new("."));
+        let src = repo.join("tools/tests/fixtures/check_academic");
+        let root = std::env::temp_dir().join(format!("sep-academic-{}-{tag}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        copy_dir(&src, &root);
+        fs::create_dir_all(root.join("baseline")).unwrap();
+        fs::copy(root.join("baseline.json"), root.join("baseline/entries.json")).unwrap();
+        root
+    }
+
+    fn strings(env: &Envelope, key: &str) -> Vec<String> {
+        env.data[key]
+            .as_array()
+            .into_iter()
+            .flatten()
+            .filter_map(|v| v.as_str().map(str::to_string))
+            .collect()
+    }
+
+    #[test]
+    fn fixture_hard_errors_match_python() {
+        let root = fixture("hard");
+        let env = run(&root, None, false);
+        assert_eq!(env.exit_code, crate::EXIT_VIOLATION, "{:?}", env.errors);
+        let hard = strings(&env, "hard");
+        let joined = hard.join("\n");
+        for needle in [
+            "pubinfo-missing",
+            "argument/beta-li-si.md",
+            "pubinfo-mismatch",
+            "argument/epsilon-wang-wu.md",
+            "orphan-ref",
+            "orphan-def",
+            "task-pin-missing",
+            "task-evidence-missing",
+        ] {
+            assert!(joined.contains(needle), "缺 {needle}：{joined}");
+        }
+        assert!(!joined.contains("alpha-zhang-san.md"), "{joined}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn structural_warnings_not_hard() {
+        let root = fixture("warn");
+        let env = run(&root, None, false);
+        let hard = strings(&env, "hard").join("\n");
+        let warns = strings(&env, "warnings").join("\n");
+        for needle in ["biblio-missing", "scholar-tools-missing", "baseline-lookup-miss"] {
+            assert!(warns.contains(needle), "缺告警 {needle}：{warns}");
+            assert!(!hard.contains(needle), "告警被误升硬：{needle}");
+        }
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn strict_promotes_warnings() {
+        let root = fixture("strict");
+        let env = run(&root, None, true);
+        let hard = strings(&env, "hard").join("\n");
+        assert!(hard.contains("biblio-missing"), "{hard}");
+        let _ = fs::remove_dir_all(&root);
+    }
+}

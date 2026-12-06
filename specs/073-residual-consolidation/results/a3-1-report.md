@@ -26,7 +26,9 @@
 | `checks/math_zh.rs` | 8（C1／C2／C3／C5／C6／C7、clean、fenced 豁免） | `test_check_math_zh.py` 的 C1–C10 组 |
 | `task.rs` | 5（`project_spec_gate` 缺项／枚举、`pe_gate` 字段与 evidence 关键词、light_basis、`competence_gate` 四字段） | `test_task_ops.py` 的门禁函数组 |
 | `checks/pairs.rs`（第 2 批附加） | 5（点号式 ok、裸数字、跳号、尾序正典、脚注非末位） | `test_adr0063.py` 的编号与尾序组 |
-| 合计 | **56** | — |
+| `checks/academic.rs` | 3（复用 `fixtures/check_academic` 端到端：硬错误组、结构告警不升硬、strict 升硬） | `test_check_academic.py` 的核心三组 |
+| `yuanwen/patches.rs` | 3（origin 必填与值域、blank／tag／text 准入、probe_key 粘连 token 与 markup 差） | `test_en_patches_dir.py` 的 origin／准入／探针组 |
+| 合计 | **62** | — |
 
 **行为修复**：`check_heading_number` 补“非 `N. ` 的二级数字标题”分支——原 Rust 实现对裸数字（`## 1 一`）静默放过，与 Python `test_bare_number_rejected` 不一致；本轮按 Python 语义补齐并加测试。
 

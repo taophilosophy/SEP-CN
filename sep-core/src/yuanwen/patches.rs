@@ -419,4 +419,52 @@ mod tests {
         assert!(apply(&map, "x", "ctx old old".into(), "index.html").is_err());
         assert!(apply(&map, "x", "old".into(), "index.html").is_err());
     }
+
+    // 073-A3.1：对齐 `test_en_patches_dir.py` 的 origin／准入／探针组。
+
+    fn patch_text(origin: Option<&str>) -> String {
+        let head = [
+            "# id: P-1",
+            "# slug: x",
+            "# file: html/x/index.html",
+            "# expect: 1",
+            "# category: c",
+            "# source: s",
+        ];
+        let mut lines: Vec<String> = head.iter().map(|s| s.to_string()).collect();
+        if let Some(o) = origin {
+            lines.push(format!("# origin: {o}"));
+        }
+        lines.extend([
+            "--- a".to_string(),
+            "+++ b".to_string(),
+            "@@ -1 +1 @@".to_string(),
+            "-old".to_string(),
+            "+new".to_string(),
+        ]);
+        lines.join("\n") + "\n"
+    }
+
+    #[test]
+    fn origin_parsed_and_validated() {
+        assert!(parse_patch(&patch_text(Some("converter-gap")), "p.patch").is_ok());
+        assert!(parse_patch(&patch_text(None), "p.patch").is_err());
+        assert!(parse_patch(&patch_text(Some("whatever")), "p.patch").is_err());
+    }
+
+    #[test]
+    fn admission_classifies_blank_tag_text() {
+        assert_eq!(admission("a b", "a  b"), Some("blank"));
+        assert_eq!(admission("x <div>", "x </div>"), Some("tag"));
+        assert_eq!(admission("old", "new"), None);
+    }
+
+    #[test]
+    fn probe_key_glued_token_and_markup_diff() {
+        assert_eq!(
+            probe_key("b Einstein1949b c", "b Einstein 1949b c"),
+            Some("Einstein1949b".to_string())
+        );
+        assert_eq!(probe_key("x <div>", "x </div>"), None);
+    }
 }

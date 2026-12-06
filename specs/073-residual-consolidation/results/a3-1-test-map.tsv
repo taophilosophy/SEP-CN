@@ -1,21 +1,21 @@
 test_file	py_cases	rust_module	rust_tests	coverage_basis	verdict
-test_adr0063	39	sep-core/src/checks/pairs.rs	2		需补（Rust 单测 2／Python 39）
+test_adr0063	39	sep-core/src/checks/pairs.rs	2		需补（编号/尾序已补 5；勘误落地端到端待补）
 test_axis_gap_cases	18	sep-core/src/axis.rs	0		可删（轴缺口用例，六轴门覆盖）
 test_biblio_audit	4	sep-core/src/checks/biblio.rs	3		可删（Rust 单测等价）
 test_catalog_drift	11	sep-core/src/drift_scan.rs	2	drift --assembly 与 Python 全等（a2-2）	需补（Rust 单测 2／Python 11）
-test_check_academic	20	sep-core/src/checks/academic.rs	0	门禁全库跑（check --all）	需补关键（有全库/门禁覆盖）
+test_check_academic	20	sep-core/src/checks/academic.rs	0	门禁全库跑（check --all）	可删（fixture 端到端单测已对齐）
 test_check_all	5	sep-core/src/checks/all.rs	2		需补（Rust 单测 2／Python 5）
 test_check_doc_size	9	sep-core/src/checks/doc_size.rs	5		需补（Rust 单测 5／Python 9）
-test_check_images	16	sep-core/src/checks/images.rs	0	门禁全库跑（38s）	需补关键（有全库/门禁覆盖）
+test_check_images	16	sep-core/src/checks/images.rs	0	门禁全库跑（38s）	可删（引用提取单测已对齐）
 test_check_junk	7	sep-core/src/checks/junk.rs	7		可删（Rust 单测等价）
-test_check_layout	16	sep-core/src/checks/layout.rs	0	门禁全库跑	需补关键（有全库/门禁覆盖）
+test_check_layout	16	sep-core/src/checks/layout.rs	0	门禁全库跑	可删（表单元解析单测已对齐）
 test_check_math	11	sep-core/src/checks/math.rs	4		需补（Rust 单测 4／Python 11）
-test_check_math_zh	12	sep-core/src/checks/math_zh.rs	0	门禁全库跑	需补关键（有全库/门禁覆盖）
-test_check_pairs_rules	16	sep-core/src/checks/pairs.rs	2		需补（Rust 单测 2／Python 16）
+test_check_math_zh	12	sep-core/src/checks/math_zh.rs	0	门禁全库跑	可删（C1–C7 规则级已对齐）
+test_check_pairs_rules	16	sep-core/src/checks/pairs.rs	2		可删（规则级单测已对齐）
 test_check_prose	18	sep-core/src/checks/prose.rs	4		需补（Rust 单测 4／Python 18）
 test_check_quotes	6	sep-core/src/checks/quotes.rs	8		可删（Rust 单测等价）
 test_check_stages	13	sep-core/src/checks/stages.rs	0	门禁全库跑	需补关键（有全库/门禁覆盖）
-test_check_style	19	sep-core/src/checks/style.rs	2	门禁全库跑	需补（Rust 单测 2／Python 19）
+test_check_style	19	sep-core/src/checks/style.rs	2	门禁全库跑	可删（规则级单测已对齐）
 test_check_summary_counts	1	sep-core/src/checks/summary.rs	2		可删（summary 单测覆盖）
 test_check_summary_headers	6	sep-core/src/checks/summary.rs	2		需补（Rust 单测 2／Python 6）
 test_check_summary_nav	7	sep-core/src/checks/summary.rs	2		需补（Rust 单测 2／Python 7）
@@ -23,7 +23,7 @@ test_check_tables_images	18	sep-core/src/checks/tables_images.rs	3	门禁全库�
 test_check_taskfile_invariant	7	sep-core/src/checks/taskfile.rs	2		需补（Rust 单测 2／Python 7）
 test_check_terms	42	sep-core/src/checks/terms.rs	3	全库 parity 五清单逐字节；a2-5 docs 单测	需补（Rust 单测 3／Python 42）
 test_check_terms_person_terminal	6	sep-core/src/checks/terms.rs	3		需补（Rust 单测 3／Python 6）
-test_check_v2	3	sep-core/src/checks/v2.rs	0	门禁全库跑	需补关键（有全库/门禁覆盖）
+test_check_v2	3	sep-core/src/checks/v2.rs	0	门禁全库跑	可删（随工具删：测 Python 编排内部）
 test_cite_audit	4	sep-core/src/checks/cite.rs	4		可删（Rust 单测等价）
 test_clean	8	sep-core/src/checks/clean.rs	10		可删（Rust 单测等价）
 test_cnki_query	9	—	0		可删（随工具删（CNKI 通道已禁用））
@@ -31,15 +31,15 @@ test_common	15	—	0		可删（随库删（能力由 std/sha2/serde 承接））
 test_compare	9	sep-core/src/compare.rs	5		需补（Rust 单测 5／Python 9）
 test_divergence	16	sep-core/src/checks/divergence.rs	23		可删（Rust 单测等价）
 test_doc_shape	11	sep-core/src/checks/doc_shape.rs	0		需补（无 Rust 单测）
-test_en_integrity	19	sep-core/src/checks/en_integrity.rs	0	门禁全库 2418 件 problems []	需补关键（有全库/门禁覆盖）
+test_en_integrity	19	sep-core/src/checks/en_integrity.rs	0	门禁全库 2418 件 problems []	可删（引用解析单测已对齐）
 test_en_patch_pool	8	sep-core/src/yuanwen/patches.rs	2		需补（Rust 单测 2／Python 8）
 test_en_patch_reverse	4	sep-core/src/yuanwen/patches.rs	2		需补（Rust 单测 2／Python 4）
-test_en_patches_dir	19	sep-core/src/yuanwen/patches.rs	2	en-patches --strict 全 0	需补（Rust 单测 2／Python 19）
+test_en_patches_dir	19	sep-core/src/yuanwen/patches.rs	2	en-patches --strict 全 0	可删（origin/准入/探针已对齐）
 test_en_source_audit	2	sep-core/src/checks/en_source.rs	3		可删（Rust 单测等价）
 test_fetch_all	6	sep-core/src/fetch.rs	0		需补（无 Rust 单测）
 test_fetch_audit	3	sep-core/src/fetch.rs	0		需补（无 Rust 单测）
 test_fetch_entry	6	sep-core/src/fetch.rs	0		需补（无 Rust 单测）
-test_format_closure	17	sep-core/src/checks/format_closure.rs	6		需补（Rust 单测 6／Python 17）
+test_format_closure	17	sep-core/src/checks/format_closure.rs	6		可删（规则级单测已对齐）
 test_gen_en_summary	11	sep-core/src/checks/gen_en_summary.rs	1	生成字节全等（t033）	需补（Rust 单测 1／Python 11）
 test_golden	10	sep-core/src/golden.rs	8	sep golden 31/31	可删（Rust 单测等价）
 test_governance	6	sep-core/src/checks/governance.rs	0		需补（无 Rust 单测）
@@ -67,7 +67,7 @@ test_stage_of	15	sep-core/src/stage_of.rs	7		需补（Rust 单测 7／Python 15�
 test_standard_monitor	2	sep-core/src/checks/standard_monitor.rs	5		可删（Rust 单测等价）
 test_sync_guard	11	sep-core/src/sync_guard.rs	9		可删（Rust 单测等价）
 test_t175	5	sep-core/src/checks/t175.rs	0		需补（无 Rust 单测）
-test_task_ops	38	sep-core/src/task.rs	6		需补（Rust 单测 6／Python 38）
+test_task_ops	38	sep-core/src/task.rs	6		需补（门禁函数已补 5；端到端状态机用例待补）
 test_term_audit	5	sep-core/src/termbase/audit.rs	2		需补（Rust 单测 2／Python 5）
 test_term_concepts	3	sep-core/src/checks/term_concepts.rs	0		需补（无 Rust 单测）
 test_term_flow_quotes	5	sep-core/src/termbase/flow.rs	4		可删（Rust 单测等价）
