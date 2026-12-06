@@ -1292,3 +1292,44 @@ fn write_ban(root: &Path) -> Vec<String> {
     bad.truncate(9);
     bad
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    // 073-A3.1：对齐 `test_check_stages.py` 的 pipeline／naming 组。
+
+    fn repo_root() -> std::path::PathBuf {
+        Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .unwrap_or(Path::new("."))
+            .to_path_buf()
+    }
+
+    fn real_registry() -> Value {
+        let text = fs::read_to_string(repo_root().join("rules/naming.json")).unwrap();
+        serde_json::from_str(&text).unwrap()
+    }
+
+    #[test]
+    fn repo_registry_validates_empty() {
+        assert!(validate_naming(&real_registry()).is_empty(), "{:?}", validate_naming(&real_registry()));
+    }
+
+    #[test]
+    fn bad_identifier_rejected() {
+        let mut reg = real_registry();
+        reg["nodes"][0]["identifier"] = serde_json::json!("bad-id");
+        let errs = validate_naming(&reg);
+        assert!(errs.iter().any(|e| e.contains("identifier 不合规")), "{errs:?}");
+    }
+
+    #[test]
+    fn repo_pipeline_is_green() {
+        let env = run(&repo_root());
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["failed"], 0, "{}", env.data);
+        assert!(env.data["total"].as_u64().unwrap_or(0) > 0);
+    }
+}

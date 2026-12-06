@@ -14,7 +14,7 @@ test_check_math_zh	12	sep-core/src/checks/math_zh.rs	0	门禁全库跑	可删（
 test_check_pairs_rules	16	sep-core/src/checks/pairs.rs	2		可删（规则级单测已对齐）
 test_check_prose	18	sep-core/src/checks/prose.rs	4		需补（Rust 单测 4／Python 18）
 test_check_quotes	6	sep-core/src/checks/quotes.rs	8		可删（Rust 单测等价）
-test_check_stages	13	sep-core/src/checks/stages.rs	0	门禁全库跑	需补关键（有全库/门禁覆盖）
+test_check_stages	13	sep-core/src/checks/stages.rs	0	门禁全库跑	需补（pipeline/naming 已对齐；ST1–ST14 反例待补）
 test_check_style	19	sep-core/src/checks/style.rs	2	门禁全库跑	可删（规则级单测已对齐）
 test_check_summary_counts	1	sep-core/src/checks/summary.rs	2		可删（summary 单测覆盖）
 test_check_summary_headers	6	sep-core/src/checks/summary.rs	2		需补（Rust 单测 2／Python 6）
