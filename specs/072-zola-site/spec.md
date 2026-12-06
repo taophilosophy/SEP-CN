@@ -208,6 +208,6 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
 
 - **主题（zola-sep 0.4.0–0.4.1）**：站点身份改由站点根 `sep-site.toml` 经 `load_data` 读取（品牌/副标题/导航/仓库/编辑/OG，本地化表）；界面文案随主题交付 `i18n/zh.toml`、`i18n/en.toml`（各 57 键），站点可整份覆盖，`zola.toml` 不再需要 `[translations]`；品牌链接按 `lang` 回对应首页；根 404 静态列出全部配置语言；CSS/JS/MathJax/littlefoot 加 `cachebust`；深浅色只在用户切换时持久化；题区镜像/译文判断与作者分隔、版次格式入 i18n；标题去重；大纲位置计算与底部判定修正；首页 <80rem 恢复本地导航条，与分类目录起点一致。
 - **壳仓**：`zola.toml` 只留引擎与语言配置；新增 `sep-site.toml`；构建器删除 `SiteConfig` 与 `--site`（恢复纯内容职责），并修正首页标题取锚点前的问题；部署工作流 Zola 安装改 `taiki-e/install-action`（`zola@0.23.6`），全部 action 按 SHA 钉；源码/注释/`.gitignore` 清除 `VitePress`／`Vue` 字样。
-- **复核证据**：`results/theme-audit-2026-12-06.md`（假设实证、25 项实现点判定、**15 个主流 Zola 主题对照**、保留项与剩余风险）。
+- **复核证据**：`results/theme-audit-2026-12-06.md`（假设实证、25 项实现点判定、**15 个主流 Zola 主题对照（12 个源码级细读）**、采纳/不采纳清单、保留项与剩余风险）。
 - **验收**：主题演示 12 页／6 sections、`zola check` 0 错误；壳仓 `bun run build` 4,329 页／58 sections、`unresolved=0`、`zola check` 0 错误；Pagefind 2 语言／2,458 页／831,040 词／104.7–191.9 s（两次实测）；首页与分类目录起点 390/768/1024 为 144/164/164、1280/1920 为 112；英文品牌链 `/en/`；404 同时含中文“页面不存在”与英文“Page not found”；`trans(`、shortcodes、sass 文件计数均为 0；Pages 重放部署 run 47660981252 成功，线上 `verify-site.mjs` 14/14（搜索、导航、脚注、窄屏）。
 - **保留**：Pagefind（中文分词）、MathJax、littlefoot 渐进增强、双语 404（平台约束）、OG/Twitter；`NOTICE` 许可归属与 `CHANGELOG` 历史记录保留旧栈名称（非源码/注释）。

@@ -139,3 +139,47 @@
 - 缓存指纹是成熟主题的常规项（abridge 明确 `cachebust=true`）；SRI 多用于 CDN，自托管同源可省。
 - 原生搜索（elasticlunr）在英文主题占主流，但中文需要词干/分词支持；本站 Pagefind 属必要偏离，已记录理由。
 - Sass 不是必需（anemone、nodep 用原生 CSS）；本站 `compile_sass=false` 有先例。
+
+### 7.1 逐主题细读（12 个）
+
+**tabi（welpo）** — 功能：可选 JS、原生搜索、多语言、主题切换、KaTeX、可访问性。实现：`templates/base.html` 用 `load_data("i18n/<lang>.toml")`，缺失时回退 `themes/tabi/i18n/`；搜索走 Zola `build_search_index`；导航用 `get_url(path="/", lang=lang)`；主题切换在 `initializeTheme.js` 读 localStorage，不主动覆盖系统偏好。借鉴：i18n 文件覆盖链、语言感知首页链接、可选 JS 分层，均已采用。
+
+**abridge（Jieiku）** — 功能：PWA、搜索（elasticlunr/flexsearch）、KaTeX、多语言、RSS。实现：`templates/base.html` 用 `load_data("i18n/<lang>.toml")` + 主题回退；`partials/head.html` 对样式用 `get_url(..., cachebust=true)`，部分脚本用 `get_hash` 生成 SRI；配置可切换搜索库。借鉴：cachebust 已采用；SRI 主要用于 CDN，本站同源自托管，暂不引入。
+
+**duckquill（daudix）** — 功能：多语言、KaTeX、搜索、RSS、主题切换。实现：`config.toml` 中顶层与**每个** `[languages.*]` 分别 `generate_feeds=true`、`build_search_index=true`；`templates/base.html` 用 `load_data` 取 i18n；Sass。借鉴：多语言 feed 的逐语言开关已实证并写入配置注释；本站因阅读站定位仍关闭 feed。
+
+**anemone（Speyll）** — 功能：极简、多语言、RSS、少量 JS。实现：`compile_sass=false`（原生 CSS）；`templates/components.html` 的 `i18n.t` 组件；`generate_feeds=true`；404 继承 base，用当前 `lang` 取文案；`static/js/script.js` 只做主题切换与系统偏好跟随。借鉴：原生 CSS 可行；404 需处理语言（本站改为静态全语言）；主题切换不固化偏好（本站已修）。
+
+**adidoks（aaranxu）** — 功能：文档站、侧栏、原生搜索、RSS。实现：`compile_sass=true`；`build_search_index=true`；单语言 404；大量 `config.extra` 驱动；Sass 组件化。借鉴：文档侧栏可复用 section 树（本站侧栏同路）；单语言 404 不适合双语站。
+
+**even（getzola）** — 功能：极简博客、KaTeX、RSS。实现：Sass；`templates/shortcodes/katex.html` 输出 `<script type="math/tex">`，配合页面脚本渲染；无搜索/i18n。借鉴：数学可按需加载；本站正文 `skip_content_templating`，改用运行时检测 + MathJax。
+
+**terminimal（pawroman）** — 功能：无 JS、极简、RSS。实现：`compile_sass=true`；无搜索/数学/i18n；仅模板与 CSS；README 明确“Absolutely no JavaScript”。借鉴：零 JS 是可行基线；本站所有 JS 均为渐进增强，禁用后正文/导航仍可读。
+
+**serene（isunjn）** — 功能：极简博客、KaTeX、内容数据文件。实现：Sass；KaTeX 走 CDN 并带 `integrity`；`templates/_components` 用 `load_data` 读内容 TOML 与 SVG 图标。借鉴：`load_data` 可读非 i18n 数据（本站用于 `sep-site.toml`）；CDN 加 SRI 的做法留作备选。
+
+**papermod（cydave）** — 功能：博客、搜索页、RSS、taxonomy、深浅色。实现：Sass；`build_search_index=true`；`templates/search.html` 加载 elasticlunr 与 `search_index.*.js`；`config.extra` 控制。借鉴：原生搜索页是英文主题主流；中文分词不足，本站仍用 Pagefind。
+
+**radion（micahkepe）** — 功能：搜索、MathJax、RSS、taxonomy。实现：Sass；elasticlunr；`templates/partials/latex.html` 从 CDN 加载 MathJax 并带 SRI；`[search]` 配置。借鉴：MathJax 可 CDN+SRI；本站自托管避免外链与版本漂移，保留升级可控性。
+
+**zola.386（lopes）** — 功能：复古皮肤、搜索、动画。实现：Sass；`templates/index.html` 直接引用 `search_index.en.js`，把语言写死为英文；`static/js/zola386.js` 做动画。借鉴：搜索索引语言写死是反例；本站按 `<html lang>` 由 Pagefind 自动分索引。
+
+**papaya（justint）** — 功能：多语言、自动深浅色、OG、项目页。实现：`[languages.*.translations]` 原生 `trans`；`load_data` 读项目分类 JSON；Sass；`auto` 模式用 `prefers-color-scheme`。借鉴：原生 `trans` 可用，但要在站点配置复制整套文案；本站改为主题 `i18n/` 文件，站点可整份覆盖。
+
+### 7.2 采纳与不采纳清单
+
+| 做法 | 样本 | 本站处置 |
+| ---- | ---- | ---- |
+| 主题自带 i18n + `load_data` 覆盖链 | tabi、abridge、duckquill | 已采纳 |
+| 站点数据文件 `load_data`（非 i18n） | serene、papaya、tabi | 已采纳（`sep-site.toml`） |
+| 语言感知首页链接 | tabi、abridge | 已采纳 |
+| 多语言 404 静态列全语言 | tabi、abridge、anemone（部分） | 已采纳 |
+| `cachebust` 资源指纹 | abridge | 已采纳 |
+| 逐语言 `generate_feeds` | duckquill、anemone | 已实证并注释；本站关闭 feed |
+| 原生 CSS、`compile_sass=false` | anemone、nodep | 已采纳 |
+| 原生搜索 elasticlunr | tabi、abridge、papermod、radion、386 | 不采纳：中文分词不足，保留 Pagefind |
+| KaTeX（CDN 或短代码） | even、serene、kita、hermit、nodep | 不采纳：现有内容用 MathJax 宏，保留 MathJax |
+| SRI（`integrity`） | abridge、serene、radion | 暂不采纳：同源自托管 + cachebust；需要时用 `get_hash` |
+| `[languages.*.translations]` 原生 trans | papaya | 不采纳：文案要在站点配置复制，改主题 i18n 文件 |
+| 搜索页（独立页面） | papermod | 不采纳：本站用搜索弹窗，减少页面跳转 |
+| 主题切换不固化系统偏好 | tabi、anemone | 已采纳 |
