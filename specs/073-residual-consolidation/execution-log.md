@@ -226,6 +226,18 @@
 4. **G2 归因**：`check_all` 27 项红 2——`doc-size`（`rules/03` 34,121 B＞30,720 B，D3 线待拆分）、`unittest`（5 个 `test_rust_parity`，C2 的 false-positive 过滤未同步 Python oracle）；HEAD `846b81955` 的 CI 一致性门同为 failure。两项均非 G 组；W8 文档已按此更新。
 5. **未做**：不改 `entries.json`（A5.1 写回已入 `50cf00845`）、不改 `html/`、不替 C2／D3 修红。
 
+## 2026-12-06 — G 组独立部分全量复核
+
+用户指令：全量复核 G 组独立部分。逐项对事实源复算，不引用卡内结论；证据 `results/g-group-review-2026-12-06.md`。
+
+1. **G1**：名单判据重跑，字母节恰 11 件且行数／字节与报告全等；4 件处置复核——japanese 6 件 zh／en 行数与图片数全等（html +1 为站标）、imprecise 2 件仍 1 行 57B 占位、axiom-choice 缺 `choice-and-type-theory`、logic-preference 缺 `figdesc` 且主文 493／499 行自指成立；7 件签注复核——5 件无次级 html，action／newton 的 `notes.html` 并入主文（en `## Notes`／zh `## 脚注` 各 1）。0 偏差。
+2. **G2**：fidelity 复跑 2,418／0／0；77 件 `entries.files` 77／77 在位、sha／bytes 不符 0、kind 全 supplement、`orphan_retained` 5；compare 四例用 release 二进制重跑（exit 1／1／1／0，kind main／supplement／supplement／None）与报告一致。
+3. **数字校正**：`catalog.bundle` 非 index 的 html 1,233＝supplement 545＋notes **684**＋未映射 4；W8 原文“约 688 个 notes”改为 684。
+4. **新发现**：`epiphenomenalism`／`geometry-19th`／`logical-constants`／`numenius` 的 `notes.html` 在 bundle、不在 `entries.files`（不属 A5.1 的 77 件），登记交 A5.1 追加或 Z 组。
+5. **顺手修复（非 G 组）**：`t174-archive-template.json` 的 release 条目指向 `tasks/h/habermas.json`，A5.6 全量回填后 sha 过期；重算为 `1489315b…`，`check_v2` 6 项全过、`check_governance` ok。
+6. **check_all 复核时点**：27 项红 3，均非 G 组——C2 parity 5 例、ST5（`specs/060` 并行在途）、catalog-network（上游 contents 新增 `art-ethical-value`／`taxation`，1,873→1,875 待 intake）。
+7. **未做**：未补译 4 个待译单元、未替 C2 修 parity、未 intake 上游 2 词条、未改写 A5.1 台账（复核时误覆盖已恢复 HEAD）。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
