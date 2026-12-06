@@ -151,3 +151,4 @@
 | [0117](0117-TBX切换公告与回退预案.md) | TBX 切换公告与回退预案（两 MD 停止手改、`sep termbase render` 唯一写者；漂移硬门；三类回退触发与动作、责任人；不设手改逃生口） | accepted |
 | [0118](0118-QT准术语层TBX-profile-v2.md) | Q-T 准术语层（独立 `quotations.tbx`、`sep-cn/quotation`／profileVersion=2、上限 200、status=candidate、12 词阈值、不入首现括注与两 MD；既有 T 层命题式术语不迁移；入册 1 条＋留候 2 条） | accepted |
 | [0119](0119-跨机并发写分支合并策略.md) | 跨机并发写＝分支合并（提交即推、推前 rebase、禁 force；不设跨机令牌；冲突人工合并，TBX 以 `check`／`check-md` 为判据；争议由所有者裁决） | accepted |
+| [0120](0120-en-markdown千文件变动前置批准.md) | en markdown 千文件变动前置批准（一次操作／批次写入或重写 `en/**/*.md` ≥1000 件，或覆盖全部 `en/` 的重转，须先询用户并取得明确批准；不得拆批规避；批准不继承） | accepted |
