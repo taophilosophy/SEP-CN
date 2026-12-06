@@ -128,3 +128,8 @@ The space *X* has enough limits (this is where completeness enters), and the seq
 Thus *a*^{\*} is a solution to our equation, as desired. But the function *f* is actually, contracting in certain precise sense, and so by a standard metric argument, *a*^{\*} will not depend on *a*: starting the iteration at any non-empty compact set would give the same result.
 
 This follows iterative definition of the Cantor set. Let's take *a* to be [0,1] itself. Note that removing the middle-third of [0,1] is gives *f*(*a*). That is, rather than think of removal, think of shrinking the interval by one-third, putting one piece on [0,1/3] and the other on [2/3, 1] . It just so happens that these operations produce the same thing. And this coincidence persists at the second step: *f*(*f*(*a*)) consists of the four pieces [0,1/9] , [2/9, 1/3], [2/3, 7/9], and [8/9, 1]. So the iterative method is giving us the terms of the iteration sequence beginning with [0,1]. Finally, the iteration sequence *beginning with* [0,1] is a shrinking sequence of sets, and then by the way limits are calculated in *X*, the limit is exactly the intersection of the shrinking sequence.
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-sup-note-14]: 14\. Another interesting topic in this regard is the connection between *domain theory* and coalgebra. We mention this because many final coalgebras may be built with domain theoretic tools, and many of the applications of coalgebra mentioned in this entry could also be obtained via domain theory. One specific example concerns corecursion, and closer to fractals, there are interesting domain-theoretic constructions: see Hayashi (1985) and Edalat (1995).

@@ -65,3 +65,24 @@ Thomson remarked that this might be due to the smallness of $m$ or to the largen
 Thomson had shown that cathode rays behave as one would expect negatively charged material particles to behave. They deposited negative charge on an electrometer, and were deflected by both electric and magnetic fields in the appropriate direction for a negative charge. In addition the value for the mass to charge ratio was far smaller than the smallest value previously obtained, that of the hydrogen ion. If the charge were the same as that on the hydrogen ion, the mass would be far less. In addition, the cathode rays traveled farther in air than did molecules, also implying that they were smaller than an atom or molecule. Thomson concluded that these negatively charged particles were constituents of atoms. In other words, Thomson’s experiments had given us good reasons to believe in the existence of electrons.
 
 Return to Experiment in Physics
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-A7-1]: Morrison (1990) has argued that manipulability is not sufficient to establish belief in an entity. She discusses particle physics experiments in which particle beams were viewed not only as particles, but also as beams of quarks, the constituents of the particles, even though the physicists involved had no belief in the existence of quarks. Although I believe that Morrison’s argument is correct in this particular case, I do think that manipulability can, and often does, give us good reason to believe in an entity. See, for example, the discussion of the microscope in Hacking (1983).
+
+[^note-A7-2]: Millikan, for example, used the properties of electrons emitted in the photoelectric effect to measure *h*, Planck’s constant. Stern and Gerlach, as discussed below, used the properties of the electron to investigate spatial quantization, and also discovered evidence for electron spin.
+
+[^note-A7-3]: In Cartwright’s discussion of the electron track in the cloud chamber, for example, she can identify the track as an electron track rather than as a proton track only because she has made an implicit commitment to the law of ionization for charged particles, and it’s dependence on the mass and velocity of the particles.
+
+[^note-A7-4]: Thomson also demonstrated the magnetic deflection of cathode rays in a separate experiment.
+
+[^note-A7-5]: Thomson actually investigated the conductivity of the gas in the tube under varying pressure conditions. See Thomson (1897, pp. 298–300).
+
+[^note-A7-6]: I shall return to this when I discuss Thomson’s measurement of *e/m* for the electron.
+
+[^note-A7-7]: Thomson’s argument is the “duck argument.” If it looks like a duck, quacks like a duck, and waddles like a duck, then we have good reason to believe that it is a duck. One need only reconstitute the argument using “it” as cathode rays and negatively charged particles as ducks.
+
+[^note-A7-8]: Thomson actually used two different methods to determine the charge to mass ratio. The other method used the total charge carried by a beam of cathode rays in a fixed period of time, the total energy carried by the beam in that same time, and the radius of curvature of the particles in a known magnetic field. Thomson regarded the method discussed in the text as more reliable and this is the method shown in most modern physics textbooks.
+
+[^note-A7-9]: Not everything Thomson concluded is in agreement with modern views. Although he believed that the electron was a constituent of atoms, he thought that it was the primordial atom from which all atoms were constructed, similar to Prout’s view that all atoms were constructed from hydrogen atoms. He also suggested that the charge on the electron might be larger than that of the hydrogen ion.

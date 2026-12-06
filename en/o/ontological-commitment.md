@@ -562,13 +562,13 @@ Arguments for the ontological innocence of plural quantification can be found in
 
 ### Notes to the Supplement
 
-1. Counterpart theory was first presented in Lewis (1968)[^lewis-1968]. For an extended defense of the inconstancy of *de re* modality, see Lewis (1986: 248–63)[^lewis-1986].
+[^note-supp-note-1]: Counterpart theory was first presented in Lewis (1968)[^lewis-1968]. For an extended defense of the inconstancy of *de re* modality, see Lewis (1986: 248–63)[^lewis-1986].
 
-2. For this account of truthmaking for predications, see Lewis (2003)[^lewis-2003]. Lewis uses *qua*-names, such as ‘Socrates *qua* wise’, to create contexts in which Socrates is essentially wise. For discussion and critique, see Bricker (2014)[^bricker-2014].
+[^note-supp-note-2]: For this account of truthmaking for predications, see Lewis (2003)[^lewis-2003]. Lewis uses *qua*-names, such as ‘Socrates *qua* wise’, to create contexts in which Socrates is essentially wise. For discussion and critique, see Bricker (2014)[^bricker-2014].
 
-3. Armstrong apparently would not endorse this response; his central argument for states of affairs as truthmakers (Armstrong 1997: 115)[^armstrong-1997] requires that ‘*a*’ refer to the thin particular in ‘*a* is *F*’.
+[^note-supp-note-3]: Armstrong apparently would not endorse this response; his central argument for states of affairs as truthmakers (Armstrong 1997: 115)[^armstrong-1997] requires that ‘*a*’ refer to the thin particular in ‘*a* is *F*’.
 
-4. For an account of truthmaking that favors tropes over states of affairs, see Mulligan, Simons, and Smith (1984).
+[^note-supp-note-4]: For an account of truthmaking that favors tropes over states of affairs, see Mulligan, Simons, and Smith (1984).
 
 [^adams-1974]: Adams, Robert, 1974, “Theories of Actuality”, *Noûs*, 8: 211–31.
 

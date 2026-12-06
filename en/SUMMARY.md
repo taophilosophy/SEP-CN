@@ -219,6 +219,7 @@
 * [艺术的定义 The Definition of Art (Thomas Adajian)](a/art-definition.md)
 * \*艺术与美学 art and aesthetics
   * [艺术与美学的实验哲学 Experimental Philosophy of Art and Aesthetics (Elzė Sigutė Mikalonytė、Ryan Doran、Shen-yi Liao)](e/experimental-aesthetics.md)
+* [艺术与伦理价值 Art and Ethical Value (A. W. Eaton、Nils-Hennes Stear)](a/art-ethical-value.md)
 * [人造物 Artifact (Beth Preston)](a/artifact.md)
 * [人工智能 Artificial Intelligence (Selmer Bringsjord、Naveen Sundar Govindarajulu)](a/artificial-intelligence.md)
   * \*自动推理——见推理：自动推理 automated reasoning — see reasoning: automated
@@ -2576,6 +2577,7 @@
 * [阿尔弗莱德·塔尔斯基 Alfred Tarski (Mario Gómez-Torrente)](t/tarski.md)
   * [塔尔斯基的真之定义 Tarski’s Truth Definitions (Wilfrid Hodges)](t/tarski-truth.md)
 * [尼古拉斯·塔雷路斯 Nicolaus Taurellus (Andreas Blank)](t/taurellus.md)
+* [税收 Taxation (Adam Kern)](t/taxation.md)
 * \*技术——见科学和技术 techne — see episteme and techne
 * [技术哲学 Philosophy of Technology (Maarten Franssen、Ibo van de Poel、Michael Klenk、Filippo Santoni de Sio)](t/technology.md)
 * \*目的论 teleology

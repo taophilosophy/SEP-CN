@@ -29,3 +29,10 @@ We have seen here a classic case of the Duhem-Quine problem and how the physics 
 Does the fact that Dirac theory was not regarded as refuted even though experiment clearly disagreed with its predictions mean that physicists disregard negative results whenever it suits their purposes? Do physicists really tune in on existing community commitments, as some social constructivists would have it, and overlook negative evidence? The answer is no. There is no indication in this episode that the negative evidence was disregarded. The physics community examined the theory in the light of all the available experimental evidence, weighed its importance, and then made a decision. I note that even though Dirac theory remained relatively unscathed, both experimental and theoretical work continued until the problem was solved. The discrepancy was not hidden from view, nor was it ignored.
 
 Return to Experiment in Physics
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-A6-1]: Rupp’s withdrawal included a note from a psychiatrist stating that Rupp had suffered from a mental illness and could not distinguish between fantasy and reality.
+
+[^note-A6-2]: The problem with the hydrogen spectrum was not solved until the later discovery of the anomalous magnetic moment of the electron in the 1950s.

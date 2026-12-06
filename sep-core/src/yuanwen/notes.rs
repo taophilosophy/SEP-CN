@@ -14,8 +14,14 @@ use super::{protect_cross_block_math, restore_cross_block_math, strip_closed_com
 use crate::html_entities::unescape;
 use crate::parser::{HEAD_RE, TAIL_RE};
 
-static NOTE_ANCHOR_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r#"(?i)<(?:a|div|p|li|dt|dd)\b[^>]*\bid="(note-[A-Za-z0-9_-]+)"[^>]*>"#).unwrap());
+static NOTE_ANCHOR_RE: LazyLock<Regex> = LazyLock::new(|| {
+    // 定义块锚点：id/name 可为 note-*、supplement-*、*-noteN（SEP 各 supplement 变体）。
+    // 不回链（<a>）当 mark；<a> 由 NM_RE／supplement_note_link 处理。
+    Regex::new(
+        r#"(?i)<(?:div|p|li|dt|dd)\b[^>]*\b(?:id|name)="(note-[A-Za-z0-9_-]+|supplement-[A-Za-z0-9_-]+|[A-Za-z0-9]+-note[A-Za-z0-9_-]*)"[^>]*>"#,
+    )
+    .unwrap()
+});
 static NOTES_TITLE_RE: LazyLock<FancyRegex> =
     LazyLock::new(|| FancyRegex::new(r"(?is)<h[1-4][^>]*>(?:(?!</h[1-4]>).)*?</h[1-4]>").unwrap());
 static BACKLINK_RE: LazyLock<Regex> =
@@ -27,6 +33,35 @@ static NM_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(r#"(?i)^\s*<a\b[^>]*\bhref="index\.html#(note-[A-Za-z0-9_-]+)"[^>]*>\s*\d*\.?\s*</a>"#).unwrap()
 });
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
+static SUP_A_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)^\s*<a\b([^>]*)>\s*\d*\.?\s*</a>"#).unwrap());
+static ATTR_NAME_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)\bname="([^"]+)""#).unwrap());
+static ATTR_HREF_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)\bhref="([^"]+)""#).unwrap());
+static ATTR_ID_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)\bid="([^"]+)""#).unwrap());
+/// mark 段内出现 supplement 回链块的起点（`<p><a name/id=... href=...>`）。
+static SUP_START_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)<p\b[^>]*>\s*<a\b[^>]*\b(?:name|id)="[^"]+""#).unwrap());
+
+/// supplement notes.html 的回链形态：`<a name="sup1" href="正文.html#note-1">`
+/// 或 `<a id="supp4-note1" href="...">`；定义键取 name／id，不是 href 锚点。
+fn supplement_note_link(inner: &str) -> Option<(String, usize)> {
+    let caps = SUP_A_RE.captures(inner)?;
+    let whole = caps.get(0)?;
+    let attrs = caps.get(1).map_or("", |m| m.as_str());
+    let label = ATTR_NAME_RE
+        .captures(attrs)
+        .or_else(|| ATTR_ID_RE.captures(attrs))?
+        .get(1)?
+        .as_str();
+    let href = ATTR_HREF_RE.captures(attrs)?.get(1)?.as_str();
+    if href.to_ascii_lowercase().starts_with("index.html#note-") {
+        return None;
+    }
+    let key = label.strip_prefix("note-").unwrap_or(label);
+    Some((key.to_string(), whole.end()))
+}
 static NOTES_WORD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)\bnotes?\b").unwrap());
 
 fn replace_first(re: &Regex, s: &str, repl: &str) -> String {
@@ -47,6 +82,15 @@ fn notes_gap_defs(gap: &str, slug: &str) -> Vec<String> {
     let mut out = Vec::new();
     for b in extract_blocks_raw(gap) {
         if b.ty == "p" {
+            // 主件 marks 之间的 gap 也可能承载 supplement 回链（id="note-*" 与
+            // name="sup1" 混排）：仍按键生成定义，不能降级为普通正文。
+            if let Some((key, end)) = supplement_note_link(&b.inner) {
+                let body = inline_to_md(&b.inner[end..], Some(slug));
+                if !body.is_empty() {
+                    out.push(format!("[^note-{key}]: {body}"));
+                }
+                continue;
+            }
             let txt = inline_to_md(&b.inner, Some(slug));
             if !txt.is_empty() {
                 out.push(txt);
@@ -100,9 +144,19 @@ pub fn convert_notes(html: &str, slug: &str) -> Vec<String> {
             if !gap.trim().is_empty() {
                 defs.extend(notes_gap_defs(gap, slug));
             }
-            let body = render_note_inner(&article[*start..end], slug);
+            // 最后一个 mark 的 end 可能一直延伸到文末，把后续 supplement 回链块
+            // 一并吞入；按回链起点切分，尾部仍走 gap 解析。
+            let seg = &article[*start..end];
+            let (note_seg, tail_seg) = match SUP_START_RE.find(seg) {
+                Some(m) => (&seg[..m.start()], Some(&seg[m.start()..])),
+                None => (seg, None),
+            };
+            let body = render_note_inner(note_seg, slug);
             if !body.is_empty() {
                 defs.push(format!("[^note-{}]: {body}", key.strip_prefix("note-").unwrap_or(key)));
+            }
+            if let Some(tail) = tail_seg {
+                defs.extend(notes_gap_defs(tail, slug));
             }
             pos = end;
         }
@@ -126,6 +180,9 @@ pub fn convert_notes(html: &str, slug: &str) -> Vec<String> {
                     let key = caps.get(1).map_or("", |m| m.as_str());
                     let body = inline_to_md(&inner[nm.end()..], Some(slug));
                     defs.push(format!("[^note-{}]: {body}", key.strip_prefix("note-").unwrap_or(key)));
+                } else if let Some((key, end)) = supplement_note_link(inner) {
+                    let body = inline_to_md(&inner[end..], Some(slug));
+                    defs.push(format!("[^note-{key}]: {body}"));
                 } else {
                     let txt = inline_to_md(inner, Some(slug));
                     if !txt.is_empty() {
@@ -170,6 +227,55 @@ mod tests {
         assert_eq!(defs.len(), 1, "{defs:?}");
         assert!(defs[0].starts_with("[^note-complex]: "), "{defs:?}");
         assert!(defs[0].contains("doctrinal complex"), "{defs:?}");
+    }
+
+    #[test]
+    fn supplement_named_anchor_form_is_parsed() {
+        // supplement notes.html：href 指正文 #note-N，name 是引用键（sup1）。
+        let html = r#"<!-- BEGIN ARTICLE HTML --><p>
+ <a href="choice-and-type-theory.html#note-1" name="sup1">1.</a>
+ Dependent types were actually first studied in the late 1960s.</p><!-- END ARTICLE HTML -->"#;
+        let defs = convert_notes(html, "x");
+        assert_eq!(defs.len(), 1, "{defs:?}");
+        assert!(defs[0].starts_with("[^note-sup1]: "), "{defs:?}");
+        assert!(defs[0].contains("Dependent types"), "{defs:?}");
+    }
+
+    #[test]
+    fn div_name_and_supplement_id_marks() {
+        let html = r#"<!-- BEGIN ARTICLE HTML --><div name="note-1"><p>a</p></div><div id="supplement-4"><p>b</p></div><!-- END ARTICLE HTML -->"#;
+        let defs = convert_notes(html, "x");
+        assert!(defs.iter().any(|d| d.starts_with("[^note-1]: ")), "{defs:?}");
+        assert!(defs.iter().any(|d| d.starts_with("[^note-supplement-4]: ")), "{defs:?}");
+    }
+
+    #[test]
+    fn anchor_id_supplement_link() {
+        let html = r#"<!-- BEGIN ARTICLE HTML --><div id="note-1"><p>main</p></div><p>
+<a href="content-mathematics.html#note-supp4-1" id="supp4-note1">1.</a> Godel note.</p><!-- END ARTICLE HTML -->"#;
+        let defs = convert_notes(html, "x");
+        assert!(
+            defs.iter().any(|d| d.starts_with("[^note-supp4-note1]: ")),
+            "{defs:?}"
+        );
+    }
+
+    #[test]
+    fn sup_href_variant() {
+        let html = r#"<!-- BEGIN ARTICLE HTML --><p>
+ <a href="supplement.html#supnote-1" name="sup1">1</a> geometry note.</p><!-- END ARTICLE HTML -->"#;
+        let defs = convert_notes(html, "x");
+        assert!(defs.iter().any(|d| d.starts_with("[^note-sup1]: ")), "{defs:?}");
+    }
+
+    #[test]
+    fn gap_supplement_links_become_defs() {
+        // 主件 id="note-*" marks 与 supplement name= 回链混排：后者在 gap 里也要成定义。
+        let html = r#"<!-- BEGIN ARTICLE HTML --><div id="note-1"><p>main</p></div><p>
+ <a name="A2-1" href="app2.html#note-A2-1">1.</a> Appendix note.</p><!-- END ARTICLE HTML -->"#;
+        let defs = convert_notes(html, "x");
+        assert!(defs.iter().any(|d| d.starts_with("[^note-1]: ")), "{defs:?}");
+        assert!(defs.iter().any(|d| d.starts_with("[^note-A2-1]: ")), "{defs:?}");
     }
 
     #[test]

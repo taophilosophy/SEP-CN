@@ -156,3 +156,8 @@ Furthermore, here is how this derivation is realized in $\mathsf{LP}$.
 6. $\neg x :( R \wedge \neg [ c \cdot x ]: R)$ (from 3 and 5 in Boolean logic)
 
 Note that Constant Specification in line 2 is self-referential.
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-supp-note-8]: 8\. Kleene himself denied any connection of his realizability with the BHK interpretation.

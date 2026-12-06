@@ -29,3 +29,8 @@ $$ E(u_1 (A) \mid T_1 = t) = 0 $$
 since Lizzi knows that $\omega_2$ is the case. So Lizzi’s unique best action is $A$. Similarly, one can show that $A$ is Joanna’s best reply if $T_2 = t$. So by induction, $(A,A)$ is the unique Nash equilibrium of the game for every $t \ge 0$.
 
 Return to Coordination and Common $p$-Belief
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-rubinsteinsproof-1]: If this does not look immediately obvious, consider that either

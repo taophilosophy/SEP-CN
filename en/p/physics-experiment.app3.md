@@ -37,3 +37,10 @@ This result was sufficiently credible that Keith Burnett, an atomic physicist at
 A theoretical prediction had been confirmed after 70 years.
 
 Return to Experiment in Physics
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-A3-1]: Bose’s paper had originally been rejected by the *Philosophical Magazine*. He then sent it, in English, to Einstein with a request that if Einstein thought the paper merited publication that he would arrange for publication in the *Zeitschrift fur Physik*. Einstein personally translated the paper and submitted it to the *Zeitschrift fur Physik*, adding a translator’s note, “In my opinion, Bose’s derivation of the Planck formula constitutes an important advance. The method used here also yields the quantum theory of the ideal gas, as I shall discuss elsewhere in more detail” (Pais 1982, p. 423). This discussion appeared in Einstein’s own papers of 1924 and 1925. For details see Pais (1982, Ch. 23).
+
+[^note-A3-2]: One difficulty with using rubidium is that at very low temperatures rubidium should be a solid. (In fact, rubidium is a solid at room temperature). Wieman, Cornell and their collaborators avoided this difficulty by creating a system that does not reach a true equilibrium. The vapor sample created equilibrates to a thermal distribution as a spin polarized gas, but takes a very long time to reach its true equilibrium state as a solid. At the low temperatures and density of the experiment the rubidium remains as a metastable super-saturated vapor for a long time.

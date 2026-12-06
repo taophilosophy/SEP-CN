@@ -57,3 +57,20 @@ The Rustad-Ruby result, along with several others, established that the Gamow-Te
 **(b) Epilogue**. It would be nice to report that such a simple, satisfying story, with its happy ending was the last word. It wasn’t. Work continued on angular correlation experiments and the happy agreement was soon destroyed (Franklin 1990, Chapter 3). Things became more complex with the discovery of parity nonconservation in the weak interactions, including *β*-decay. Sudarshan and Marshak (1958) and Feynman and Gell-Mann (1958) showed that only a $V-A$ interaction was compatible with parity nonconservation. If there was to be a single interaction describing all the weak interactions then there was a serious conflict between this work and the Rustad-Ruby result. This led Wu and Schwarzschild (1958) to reexamine and reanalyze the Rustad-Ruby experiment. They found, by calculation and by constructing a physical analogue of the gas system, that a considerable fraction of the helium gas (approximately 12%) was not in the decay volume. This changed the result for the angular correlation considerably and cast doubt on the Rustad-Ruby result.[^note-A8-7] The ⁶He angular correlation experiment was redone, correcting the problem with the gas target, and the new result is shown in Figure 20 (Hermannsfeldt et al. 1958). It clearly favors A, the axial vector interaction. Once again, physics was both fallible and corrigible. This new result on $\ce{^{6}He}$ combined with the discovery of parity nonconservation established that the form of the weak interaction was $V-A$.
 
 Return to Experiment in Physics
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-A8-1]: The conservation of momentum also requires that the electron and proton have equal and opposite momenta, for a neutron decay at rest. They will be emitted in opposite directions.
+
+[^note-A8-2]: Pauli’s suggestion was first made in a December 4, 1930 letter to the radioactive group at a regional meeting in Tuebingen.
+
+[^note-A8-3]: With a three-body decay the electron and the proton also didn’t have to come off back to back. This observation was not made until the late 1930s. Assigning the neutrino a spin, intrinsic angular momentum, of $h/4$ also preserved the law of conservation of angular momentum.
+
+[^note-A8-4]: The actual history is more complex. For a time, an alternative theory of decay, proposed by Konopinski and Uhlenbeck (1935) was better supported by the experimental evidence than was Fermi’s theory. It was subsequently shown that both the experimental results and the theoretical calculations were wrong and that Fermi’s theory was, in fact, supported by the evidence. For details see (Franklin 1990).
+
+[^note-A8-5]: Allowed transitions are those for which both the electron and neutrino wavefunctions could be considered constant over nuclear dimensions. Forbidden transitions are those that included higher order terms in the perturbation series expansion of the matrix element.
+
+[^note-A8-6]: I have been unable to find a published reference to this measurement. It is cited as a private communication in the literature.
+
+[^note-A8-7]: In a post-deadline paper presented at the January 1958 meeting of the American Physical Society, Rustad and Ruby suggested that their earlier result might be wrong. There are no abstracts of post-deadline papers, but the talk was cited in the literature. Ruby remembers the tone of the paper as *mea culpa* (private communication).

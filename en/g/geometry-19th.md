@@ -152,7 +152,7 @@ I thank John Norton for the illustrations and for ideas leading to a better pres
 
 ### Notes to the Supplementary Document
 
-1 The informal characterization of *n*-manifolds in the supplement is not altogether accurate and may cover some far-fetched monsters that we do not wish to cover with this concept. For readers who have a smattering of topology the following characterization is preferable.
+[^note-sup1]: The informal characterization of *n*-manifolds in the supplement is not altogether accurate and may cover some far-fetched monsters that we do not wish to cover with this concept. For readers who have a smattering of topology the following characterization is preferable.
 
 > (a) Let **M** be a set of points. Pick a collection of partially overlapping subsets of **M**, or *patches,* such that every point of **M** lies in at least one patch.
 >

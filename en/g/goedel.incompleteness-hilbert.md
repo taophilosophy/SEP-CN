@@ -27,3 +27,8 @@ Intensional adequacy aside, from other perspectives it would appear that the Hil
 We end this consideration of the Second Incompleteness Theorem by noting that there are semantic proofs of consistency of course. In this connection a simple semantic proof of the Second Incompleteness Theorem, which Kripke attributes to Kuratowski, might be worth mentioning. The Kuratowski argument is the following: Set theory cannot prove that set theory is consistent in the strong sense that some $V_{\alpha}$ is a model of set theory. For suppose it does. Then there is *α* such that $V_{\alpha}$ is a model of set theory. Hence there is also in $V_{\alpha}$ some $\beta \lt \alpha$ such that $V_{\beta}$ is a model of set theory. Continuing in this way we get an infinite descending sequence of ordinals, a contradiction. See Kripke 2009.
 
 For further discussion, see the entry on Hilbert’s Program.
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-supp1-note1]: For example, Bezboruah and Sheperdson proved (1976) the second incompleteness theorem for $Q$ (essentially induction free arithmetic), and Wilkie & Paris proved (1987) that even the much stronger theory $I\Delta_0 +$ *exp* does not prove its standard formulation of $Q$’s consistency. But neither of these consistency statements can be said to be intensionally correct. And therefore it is not clear that the second theorem holds in its general form for $Q$. In fact, $Q$ is such a weak theory, it is not clear that a semantically contentful statement of consistency can be formulated for $Q$ at all.

@@ -77,3 +77,20 @@ $$ \tag{2} [C_{f \in J^I} \prod_{i \in I} M_{if(i)}] $$
 Under the propositions-as-monotypes interpretation *AC* would be construed as asserting the existence of an isomorphism between (1) and (2).
 
 Now it is readily seen that to give an element of (1) amounts to no more than affirming that, for every $i\in I$, $\cup_{j\in J} M_{ij}$ is nonempty. But to give an element of (2) amounts to specifying maps $f\in J^I$ and $g$ with domain $I$ such that ${\forall i\inn I}\ g(i)\in M_{if(i)}$. It follows that to assert the existence of an isomorphism between (1) and (2), that is, to assert *AC* under the propositions-as-monotypes interpretation, is tantamount to asserting *AC* in the form (\*\*), which in turn yields **ACL** and so the Law of Excluded Middle. This is in sharp contrast with *AC* under the propositions-as-types interpretation, where, as we have seen, its assertion is automatically correct and so has no nonconstructive consequences.
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-sup1]: Dependent types were actually first studied in the late 1960s by de Bruijn and his colleagues at the University of Eindhoven in connection with the AUTOMATH project. CDTT has been employed as a basis for various computational devices employed for the verification of mathematical theories and of software and hardware systems in computer science.
+
+[^note-sup2]: Analogous constructive versions of set theory, incorporating choice principles, have been developed by Peter Aczel. See Aczel 1978, 1982, 2005 and Aczel & Rathjen 2001.
+
+[^note-sup3]: This idea was advanced by Curry and Feys 1958 and later by Howard 1980. As the *Curry-Howard correspondence* it has come to play an important role in theoretical computer science.
+
+[^note-sup4]: For a complete specification of the operations and rules of DCTT, see Chapter 10 of Jacobs 1999 or Gambino & Aczel 2005.
+
+[^note-sup5]: See §4.
+
+[^note-sup6]: It is interesting to note that Ramsey 1926 also asserted the tautological character of *AC* but for quite different reasons. Like Zermelo, Ramsey construed—and accepted the truth of—*AC* as asserting the objective existence of choice functions, given extensionally and so independently of the manner in which they might be described. But the intensional nature of constructive mathematics, and, in particular, of **CDTT**, decrees that nothing is given completely independently of its description. This leads to a strong construal of the quantifiers which, as we have observed, essentially trivializes *AC* by rendering the antecedent of the implication constituting it essentially equivalent to the consequent. It is remarkable that *AC* can be considered tautological both from an extensional and from an intensional point of view.
+
+[^note-sup7]: While in classical set theory each singleton in this sense is either empty or a one-element set, in intuitionistic set theory there are many additional “intermediate” sets qualifying as singletons.

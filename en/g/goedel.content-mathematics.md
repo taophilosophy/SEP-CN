@@ -31,3 +31,10 @@ As to the first assertion there is a weak sense in which Gödel agrees with it, 
 > But now it turns out that for proving the consistency of mathematics an intuition of the same power is needed as for deducing the truth of the mathematical axioms, at least in some interpretation. In particular the *abstract* mathematical concepts, such as “infinite set,” “function,” etc., cannot be proved consistent without again using abstract concepts, i.e., such as are not merely ascertainable properties or relations of finite combinations of symbols. So, while it was the primary purpose of the syntactical conception to justify the use of these problematic concepts by interpreting them syntactically, it turns out that quite on the contrary, abstract concepts are necessary in order to justify the syntactical rules (as admissible or consistent)…the fact is that, in whatever manner syntactical rules are formulated, the power and usefulness of the mathematics resulting is proportional to the power of the mathematical intuition necessary for their proof of admissibility. This phenomenon might be called “the non-eliminability of the content of mathematics by the syntactical interpretation.”
 
 Gödel makes two further observations: first, one can avoid the above difficulty by founding consistency on empirical induction. This is not a solution he advocates here, though as time passed, he would now and then note the usefulness of inductive methods in a particular context.[^note-supp4-note2] His second observation is that empirical applicability is not needed; it is clearly unrelated to the weaker question of the consistency of the rules.
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-supp4-note1]: Gödel readily drew philosophical conclusions from the First Incompleteness Theorem. He he seems to have been slower in applying the Second Theorem.
+
+[^note-supp4-note2]: Regarding the acceptability of inductive methods Gödel remarks in the Gibbs lecture, for example, that, if one is a realist about mathematical objects then inductive methods become not less but more acceptable. See p. 313 of Gödel 1995.

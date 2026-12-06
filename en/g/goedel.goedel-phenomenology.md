@@ -23,3 +23,8 @@ Gödel’s conversion to phenomenology seems to have been a genuine intellectual
 That the lecture was undelivered does not say very much about Gödel’s commitment to it, as the writing of undelivered or unsubmitted manuscripts was typical of Gödel’s philosophical activity from about the 1950s. On the other hand, “The Modern Development of the Foundations of Mathematics in Light of Philosophy” was not included in either of the two lists found in the Nachlass entitled “Was Ich publizieren könnte”.
 
 For further discussion of Gödel and phenomenology see Gödel’s conversations with Wang and Toledo 2011. See also Tieszen 1992, Tieszen 2006, Føllesdahl 1995 and the introduction and first chapter of Tragesser 1977.
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-supp3-note1]: Gödel is very much following Husserl here. The matter is discussed in some detail in pp. 443-446 of van Atten and Kennedy 2003.

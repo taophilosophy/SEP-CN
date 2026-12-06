@@ -204,6 +204,7 @@
 * [The Definition of Art (Thomas Adajian)](a/art-definition.md)
 * art and aesthetics
   * [Experimental Philosophy of Art and Aesthetics (Elzė Sigutė Mikalonytė, Ryan Doran, Shen-yi Liao)](e/experimental-aesthetics.md)
+* [Art and Ethical Value (A. W. Eaton, Nils-Hennes Stear)](a/art-ethical-value.md)
 * [Artifact (Beth Preston)](a/artifact.md)
 * [Artificial Intelligence (Selmer Bringsjord, Naveen Sundar Govindarajulu)](a/artificial-intelligence.md)
   * automated reasoning — see reasoning: automated
@@ -2542,6 +2543,7 @@
 * [Alfred Tarski (Mario Gómez-Torrente)](t/tarski.md)
   * [Tarski’s Truth Definitions (Wilfrid Hodges)](t/tarski-truth.md)
 * [Nicolaus Taurellus (Andreas Blank)](t/taurellus.md)
+* [Taxation (Adam Kern)](t/taxation.md)
 * techne — see episteme and techne
 * [Philosophy of Technology (Maarten Franssen, Ibo van de Poel, Michael Klenk, Filippo Santoni de Sio)](t/technology.md)
 * teleology

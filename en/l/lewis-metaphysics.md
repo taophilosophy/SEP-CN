@@ -279,21 +279,21 @@ Many thanks to Phillip Bricker for extraordinarily acute and helpful comments on
 
 ### Notes to the [Supplement on Reduction](lewis-metaphysics.reduction.md)
 
-10. Together, perhaps, with a “totality” fact to the effect that these are *all* the pixels.
+[^note-10]: Together, perhaps, with a “totality” fact to the effect that these are *all* the pixels.
 
-11. Though, in an earlier version of this essay, I managed to completely overlook it, its obviousness notwithstanding. Thanks to Phillip Bricker for pointing it out to me.
+[^note-11]: Though, in an earlier version of this essay, I managed to completely overlook it, its obviousness notwithstanding. Thanks to Phillip Bricker for pointing it out to me.
 
 ### Notes to the [Supplement on Physicalism](lewis-metaphysics.physicalism.md)
 
-12. Lewis provides various reasons for thinking that physicalism involves more than this; we won’t go into them.
+[^note-12]: Lewis provides various reasons for thinking that physicalism involves more than this; we won’t go into them.
 
 ### Notes to the [Supplement on Humean Supervenience](lewis-metaphysics.humean-supervenience.md)
 
-13. For how *could* you view them as base-level, without already believing in multiply-located particulars—hence, without already abandoning spacetime monism?
+[^note-13]: For how *could* you view them as base-level, without already believing in multiply-located particulars—hence, without already abandoning spacetime monism?
 
 ### Notes to the [Supplement on Physical Magnitudes](lewis-metaphysics.physical-magnitudes.md)
 
-14. Along with many others: e.g., Maudlin considers magnitudes whose values are represented by fiber bundles.
+[^note-14]: Along with many others: e.g., Maudlin considers magnitudes whose values are represented by fiber bundles.
 
 [^lewis-metaphysics-1966]: 1966, “An Argument for the Identity Theory”, *Journal of Philosophy*, 63: 17–25; reprinted with additional material in Lewis 1983a: 99–107.
 

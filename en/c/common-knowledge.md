@@ -948,7 +948,7 @@ To avoid this, we need a second property, said $\Delta$-*growth*, stating that i
 
 ### Notes to Rubinstein’s Proof
 
-1\. If this does not look immediately obvious, consider that either
+[^note-rubinsteinsproof-1]: If this does not look immediately obvious, consider that either
 
 $E = [T_2 = t] =$ my (Lizzi’s) $t$ᵗʰ confirmation was lost,
 

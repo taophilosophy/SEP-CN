@@ -29,3 +29,10 @@ What was the difference between the episodes of parity nonconservation and CP vi
 The discovery of CP violation called for a theoretical explanation, a call that is still unanswered.
 
 Return to Experiment in Physics
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-A2-1]: I surveyed eighty such theoretical papers. Sixty accepted the Princeton result as evidence for either CP violation or apparent CP violation. Even those that offered alternative explanations of the result were not necessarily indications that the authors did not accept CP violation. One should distinguish between interesting speculations and serious suggestions. The latter are characterized by a commitment to their truth. I note that T.D. Lee was author, or co-author, of three of these theoretical papers. Two offered alternative explanations of the Princeton result and one proposed a model that *avoided* CP violation. Lee was not seriously committed to the truth of any of them. Bell and Perring, authors of one of the alternatives, remarked, “Before a more mundane explanation is found *it is amusing to speculate* that it might be a local effect due to the dysymmetry of the environment, namely the local preponderance of matter over antimatter” (Bell and Perring 1964, p. 348, emphasis added).
+
+[^note-A2-2]: In the modus tollens if $h$ entails $e$ then “not $e$” entails not $h$. Duhem and Quine pointed out that it is really $h$ and $b$, where $b$ is background knowledge and auxiliary hypotheses, that entails $e$. Thus “not $e$” entails “$h$” or “$b$” and one doesn’t know where to place the blame.

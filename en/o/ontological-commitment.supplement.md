@@ -17,3 +17,14 @@ Let us see how this plays out with respect to Armstrong's states-of-affairs onto
 There is, however, a way that a states-of-affairs theorist can uphold the intuition that ‘the ball is red’ is ontologically committed to the ball. Call this the fourth response. Rather than interpret ‘the ball is red’ as a predication of redness to a thin particular, we can instead take ‘the ball’ to refer to the thick particular—a complex state of affairs—and interpret ‘the ball is red’ as asserting that this thick particular includes redness as a constituent. Since, according to Armstrong, a state of affairs has its constituent universals essentially, it follows that the ball—the thick particular—is a truthmaker for ‘the ball is red’. Thus, on the truthmaker criterion for ontological commitment to particulars, ‘the ball is red’ is ontologically committed to the ball. Intuition needn't be sacrificed.[^note-supp-note-3]
 
 If a truthmaker theorist holds that *tropes*, rather than *states-of-affairs*, are the truthmakers for inessential predications, a version of the fourth response carries over. The ball is now identified with a bundle of co-located tropes: the ball's particular redness, its shape, its mass, and so on. If we interpret ‘the ball is red’ as asserting that the ball-bundle includes a red trope, and we take the ball-bundle to have its constituent tropes essentially, then the ball turns out to be an ontological commitment of ‘the ball is red’. Trope theorists, therefore, have a ready response to the problem of inessential predication.[^note-supp-note-4]
+
+
+## Notes（原文脚注，引自主文）
+
+[^note-supp-note-1]: Counterpart theory was first presented in Lewis (1968). For an extended defense of the inconstancy of *de re* modality, see Lewis (1986: 248–63).
+
+[^note-supp-note-2]: For this account of truthmaking for predications, see Lewis (2003). Lewis uses *qua*-names, such as ‘Socrates *qua* wise’, to create contexts in which Socrates is essentially wise. For discussion and critique, see Bricker (2014).
+
+[^note-supp-note-3]: Armstrong apparently would not endorse this response; his central argument for states of affairs as truthmakers (Armstrong 1997: 115) requires that ‘*a*’ refer to the thin particular in ‘*a* is *F*’.
+
+[^note-supp-note-4]: For an account of truthmaking that favors tropes over states of affairs, see Mulligan, Simons, and Smith (1984).
