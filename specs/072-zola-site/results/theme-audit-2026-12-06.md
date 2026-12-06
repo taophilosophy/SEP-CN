@@ -103,6 +103,7 @@
 | 404 | `public/404.html` 同时含“页面不存在”与“Page not found”，首页链接 `/` 与 `/en/` |
 | 资源指纹 | `components.css?h=…`、`theme.js?h=…`、`sep-littlefoot` meta 带 `?h=…` |
 | 文案 | `trans(` 0 处；`templates/shortcodes` 0 个；`*.scss/*.sass` 0 个；i18n 各 57 键 |
+| Pages | `deploy.yml` 重放 run 47660981252 成功；线上品牌/404/指纹核对通过；`verify-site.mjs` 14/14 |
 
 ## 6 剩余风险与未做
 
