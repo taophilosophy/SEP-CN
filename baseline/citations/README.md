@@ -39,8 +39,8 @@
 | 批 | 对象 | 状态 |
 | ---- | ---- | ---- |
 | B0 | 314 条逐条定性（disposition／origin_lang／original_status／carrier） | 完成 2026-12-05 |
-| B1 | 希腊、拉丁、德、法 Q 层：补英文或原文（`sep-inline`／`sep-paraphrase`／`published`；末位 `editorial` 标 `to_verify`） | 待做（74 条） |
-| B2 | 阿拉伯、梵、巴利、藏、汉、日：转写与原文 | 待做（本批 Q 层无此类整句） |
-| B3 | 收口：`verifiable` 未给原文＝0、`unavailable` 有说明、镜像空 diff | 待做 |
+| B1 | 希腊、拉丁、德、法 Q 层：补英文或原文（`sep-inline`／`sep-paraphrase`／`published`；末位 `editorial` 标 `to_verify`） | 完成 2026-12-06：75／75 pass（sep-inline 41、sep-paraphrase 9、published 2、editorial 23 待核实） |
+| B2 | 阿拉伯、梵、巴利、藏、汉、日：转写与原文 | 本批 Q 层无此类整句 |
+| B3 | 收口：`verifiable` 未给原文＝0、`unavailable` 有说明、镜像空 diff | 待做：editorial 23 条 `to_verify` 逐条核；`verifiable` 原文未给者挂账 |
 
 判定明细见 `specs/073-residual-consolidation/results/f1-disposition.tsv`。

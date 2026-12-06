@@ -51,7 +51,8 @@
 
 ## 4 遗留与边界
 
-- **B1 挂账**：Q 层 74 条 `english` 未补，`verdict=fail`；须回源摘录，禁止伪造（q1 C-4b）。
+- **B1 已完成（2026-12-06）**：Q 层 74 条 english 全部补齐，`pass 75／fail 0`；来源 sep-inline 41、sep-paraphrase 9、published 2（KJV）、editorial 23（全部 `to_verify`，未冒充上游）。
+- **B3 待做**：23 条 editorial 逐条核实通行译本或原文版本；`verifiable` 未给原文者挂账。
 - **既有 T 层命题式术语不迁移**（`cogito ergo sum`、`esse est percipi` 等），ADR-0118 决策 6。
 - **Q-T 留候 2 条**（`persona est...`、`credo quia absurdum`）待第二件同形或用户特批。
 - **form／loc 刷新属自动字段**：将来 `en/` 更新后重跑 `build` 会刷新；人工字段（origin_lang／english／verdict 等）保留。

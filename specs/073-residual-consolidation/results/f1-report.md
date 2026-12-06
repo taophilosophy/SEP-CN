@@ -26,7 +26,7 @@
 
 - Q 层 75 条：`present`（引文即原文，上游已给原文）75；`carrier=—`（本库尚无中文译文承载）；`register_system` 按 q1 §7 映射。
 - 希腊 34 条与汉 17 条**没有一条整条外文**：前者是英文句夹逻辑变量（φ／ψ／α）或术语（`Ἑν καὶ Πάν`），后者是英译夹汉字括注（`Liujing zaidao 六經載道`）。按 q1 §1 C 类／§9 分流，不计 Q。
-- `verdict`：pass 1（引文自带英文对译）、fail 74（Q 层待补 english）、waived 239。
+- `verdict`：pass 75（B1 补齐；其中 sep-inline 41、sep-paraphrase 9、published 2、editorial 23 待核实）、fail 0、waived 239。
 - 2026-12-06 全量复核修正（loc 空、english 假阳性、form、ikhwan 漏判）见 `f-group-review.md`。
 
 ## 3 交付物
@@ -45,7 +45,8 @@
 ## 4 对账与未做
 
 - **同 hash 口径**：`hash`＝引文原文（strip 后）SHA-256 前 16 位；F3 的交叠门用同一口径。`check_quotes` 是直角引号体例检查，不产引文 hash；本台账的“可对账”落在 F3 门的同片段比对。
-- **未做（挂账）**：B1 批 74 条 Q 层 english 未补（源头是 SEP 作者的英文阐释或通行英译，须逐条回源摘录；`english_source` 取 `sep-inline`／`sep-paraphrase`／`published`，末位 `editorial` 标 `to_verify`）。本轮不伪造英文、不以模型生成冒充原文（q1 C-4b）。
+- **B1 已补（2026-12-06）**：Q 层 74 条 english 全部补齐并 pass——上游逐字英译 41（sep-inline）、作者英文阐释 9（sep-paraphrase）、通行英译 2（KJV, John 21:22）、本库转译 23（editorial，全部标 `to_verify`，未冒充上游）。B2 本批无对象。
+- **B3 待做**：23 条 editorial 逐条核实（通行译本或原文版本）；`verifiable` 未给原文者挂账；镜像空 diff（现绿）。
 - **不改**：`en/`／`html/`／`zh/` 正文未动；不建第二套真相（060 镜像只读）；不把 314 条硬塞成 Q 层（如实分流 240 条 `waived`）。
 - **E3 关系**：E3（池 L4 分流）不是 F1 的实质前置——F1 的 314 条来自 `en/` 引文扫描，池侧对账待 E3 回传后补；任务书原依赖行按此解耦执行。
 
