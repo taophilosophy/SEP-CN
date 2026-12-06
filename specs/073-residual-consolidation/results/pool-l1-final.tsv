@@ -1270,3 +1270,206 @@ state power	C_deferred
 straightforward way	C_deferred	
 sufficient evidence	C_deferred	
 theory provides	C_deferred	
+Ancient philosophers	C_deferred	
+Aristotle’s Logic	W_work	
+Euclid’s Elements	W_work	
+God’s essence	C_deferred	
+Recent research	C_deferred	
+argument depends	C_deferred	
+binary relations	A_direct	二元关系
+certain contexts	C_deferred	
+classical first-order	B_check	
+common kind	C_deferred	
+conceptual resources	C_deferred	
+debate concerning	C_deferred	
+distinct objects	C_deferred	
+entailment relation	A_direct	蕴涵关系
+every moment	C_deferred	
+first-order predicate	B_check	
+fundamental properties	B_check	
+fundamental questions	C_deferred	
+logical works	C_deferred	
+material conditions	C_deferred	
+modern era	C_deferred	
+object itself	C_deferred	
+one’s belief	C_deferred	
+option luck	A_direct	选项运气
+particular set	C_deferred	
+perfectly natural properties	B_check	
+philosophical implications	C_deferred	
+physical science	B_check	
+political communities	C_deferred	
+population size	C_deferred	
+possible values	C_deferred	
+present context	C_deferred	
+relevant kind	C_deferred	
+short treatise	C_deferred	
+subject matters	C_deferred	
+theoretical entities	A_direct	理论实体
+usually understood	C_deferred	
+well suited	C_deferred	
+words like	C_deferred	
+Darwin’s theory	C_deferred	
+Mechanistic explanations	B_check	
+Pragmatic Theory	B_check	
+adequate theory	C_deferred	
+causal chains	A_direct	因果链
+central feature	C_deferred	
+cognitive significance	B_check	
+conceptual engineering	A_direct	概念工程
+contingent truths	A_direct	偶然真理
+crucial question	C_deferred	
+differential equations	B_check	
+early Greek	C_deferred	
+empirical fact	C_deferred	
+environmental factors	C_deferred	
+every aspect	C_deferred	
+everyone agrees	C_deferred	
+exact location	C_deferred	
+existential quantifiers	A_direct	存在量词
+four years	C_deferred	
+historical background	C_deferred	
+human free	C_deferred	
+human interests	C_deferred	
+intellectual cognition	B_check	
+interesting questions	C_deferred	
+non-actual possible	B_check	
+normative power	A_direct	规范权力
+ontologically dependent	B_check	
+particular attention	C_deferred	
+physical effects	B_check	
+prime number	A_direct	素数
+problems arise	C_deferred	
+proper object	C_deferred	
+public officials	C_deferred	
+published work	C_deferred	
+relies upon	C_deferred	
+revolves around	C_deferred	
+third century	C_deferred	
+welfare level	B_check	
+Another line	C_deferred	
+Locke’s account	C_deferred	
+act upon	C_deferred	
+aesthetic qualities	B_check	
+allowed him	C_deferred	
+certain beliefs	C_deferred	
+direct experience	C_deferred	
+dynamical system	B_check	
+early stages	C_deferred	
+electromagnetic field	B_check	
+epistemological issues	C_deferred	
+every point	C_deferred	
+example according	C_deferred	
+external relations	B_check	
+following sense	C_deferred	
+general definition	C_deferred	
+individual substances	A_direct	个体实体
+introduction rule	A_direct	引入规则
+intuitionistic propositional	B_check	
+know priori	C_deferred	
+lecture notes	C_deferred	
+line labeled	C_deferred	
+metaphysical commitments	B_check	
+minimal state	A_direct	最小国家
+modern sense	C_deferred	
+moral claim	C_deferred	
+philosophers working	C_deferred	
+philosophical study	C_deferred	
+physically possible	B_check	
+primitive recursive functions	A_direct	原始递归函数
+proper sense	C_deferred	
+related discussion	C_deferred	
+relevant respects	C_deferred	
+transcendental method	A_direct	先验方法
+true motion	B_check	
+universal Turing machine	A_direct	通用图灵机
+working within	C_deferred	
+Cantor’s theorem	A_direct	康托定理
+Einstein’s theory	C_deferred	
+Gogh’s painting	C_deferred	
+Kant’s conception	C_deferred	
+Lyapunov exponents	B_check	
+Newtonian physics	B_check	
+Prime Minister	C_deferred	
+Van Gogh’s painting	C_deferred	
+atomic facts	A_direct	原子事实
+best theories	C_deferred	
+briefly discuss	C_deferred	
+central claim	C_deferred	
+cognitive state	A_direct	认知状态
+composite objects	A_direct	复合对象
+deductive argument	A_direct	演绎论证
+evolutionary process	C_deferred	
+finite sets	A_direct	有限集
+first-order evidence	B_check	
+function symbols	A_direct	函数符号
+future research	C_deferred	
+global level	C_deferred	
+good human	C_deferred	
+help them	C_deferred	
+highest degree	C_deferred	
+human conduct	C_deferred	
+know anything	C_deferred	
+lively debate	C_deferred	
+mathematical statements	B_check	
+measurement outcomes	B_check	
+mental objects	B_check	
+morally obligatory	B_check	
+physical process	C_deferred	
+present moment	C_deferred	
+present state	C_deferred	
+pure experience	A_direct	纯粹经验
+questions like	C_deferred	
+sensory input	B_check	
+skeptical arguments	C_deferred	
+social arrangements	C_deferred	
+statements like	C_deferred	
+strongly suggests	C_deferred	
+theoretical work	C_deferred	
+true since	C_deferred	
+views concerning	C_deferred	
+widely recognized	C_deferred	
+without them	C_deferred	
+world including	C_deferred	
+Aristotle’s definition	C_deferred	
+Free Rider Problem	A_direct	搭便车问题
+Ibn Ezra’s	I_person	
+Language Semantics	B_check	
+Western thought	C_deferred	
+ancient Greeks	C_deferred	
+animal behavior	C_deferred	
+best response	C_deferred	
+broadest sense	C_deferred	
+causal condition	B_check	
+classical utilitarianism	A_direct	古典功利主义
+communicative intentions	A_direct	交际意图
+complex numbers	A_direct	复数
+computer program	C_deferred	
+decision problems	A_direct	判定问题
+dependence relations	A_direct	依赖关系
+divine power	C_deferred	
+economic growth	C_deferred	
+empirical observation	C_deferred	
+empirical support	C_deferred	
+enable them	C_deferred	
+ethical questions	C_deferred	
+forward looking	C_deferred	
+human souls	C_deferred	
+last decade	C_deferred	
+legal rule	B_check	
+particular situation	C_deferred	
+persistence conditions	A_direct	持存条件
+phenomenal states	A_direct	现象状态
+philosophers hold	C_deferred	
+philosophical investigation	C_deferred	
+political decisions	C_deferred	
+pure wave	C_deferred	
+purely physical	C_deferred	
+relevant properties	B_check	
+research participants	C_deferred	
+set containing	C_deferred	
+terms used	C_deferred	
+universal principles	B_check	
+usual way	C_deferred	
+without recourse	C_deferred	
+without using	C_deferred	
