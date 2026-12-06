@@ -50,7 +50,7 @@
 - [x] B2 T023 WP-04（069 T031–T037，7 项；写入器清零／站点验证；证据 `069 results/m4/wp04.md`）
 - [x] B3 T024 WP-05（069 T041–T050，10 项；三次 parity／回退演练／CI termbase 作业；证据 `069 results/m7/wp05.md`、ADR-0117）
 - [x] B4 T025 WP-07（069 T081–T105，25 项；标准／追溯／并发／零 unsafe／Merkle）——**23 完成／2 不适用（T086／T105 条件任务）**；T098 已裁分支合并（ADR-0119）；T091 V22 已对账（lxml 2 正 3 反全一致）；见 `069 results/m8/b4-report.md`、`t090-t103-report.md`、`t091-rng-report.md`
-- [ ] B5 T026 069 收口（T051–T053，3 项）——**3 项已执行**（`069 results/m9/wp06.md`）；复跑 27 门 26 绿，唯一红为 5 个 Rust parity（并行会话 audit 输出新增 `schema` 字段），待其同步后复跑转绿再判完成
+- [ ] B5 T026 069 收口（T051–T053，3 项）——**3 项已执行**（`069 results/m9/wp06.md`）；复跑 27 门 26 绿，**管线单元测试绿**（970 tests、5 skipped：2 原有＋3 项 C2 豁免；九项 parity 重跑无差异）；唯一红为 `check_stages` ST5 对并行会话未提交 T／q 源文件的检测，其提交后即绿
 
 ## C 064 残项（3）
 
