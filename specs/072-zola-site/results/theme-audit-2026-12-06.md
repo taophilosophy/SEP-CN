@@ -1,6 +1,6 @@
 # 072 主题全量复核与去 hack 记录（2026-12-06）
 
-用户要求：不计成本研读 Zola 0.23.6 源码与文档、主流 Zola 主题做法，盘点本主题全部实现点，
+用户要求：不计成本研读 Zola 0.23.6 源码与文档、主流 Zola 主题做法（至少 10 个），盘点本主题全部实现点，
 逐项判定“复用内建能力／最佳实践／hack”，实证关键假设，并按结论实施改进、回归、部署与留档。
 
 ## 0 范围与方法
@@ -113,3 +113,29 @@
 - **Pagefind**：索引耗时 104.7–191.9 s 是 CI 关键路径；暂不并行。
 - **别名页**：1,940 个 `/zh/…` 重定向页无 `<html>` 根，Pagefind 自动忽略；属 Zola 内建行为。
 - **NOTICE/CHANGELOG**：保留 VitePress 许可归属与历史记录；如需对外零提及需另行裁定。
+
+## 7 主流主题对照（15 个样本）
+
+除前文 tabi、abridge、anemone、adidoks、even、duckquill 外，另查 terminimal、serene、papermod、radion、zola.386、hermit_zola、kita、papaya、nodep；共 15 个。以下列 12 个与本主题决策直接相关的样本。
+
+| 主题 | 主要功能 | 实现方式（源码/配置） | 对本主题的借鉴 |
+| ---- | ---- | ---- | ---- |
+| **tabi**（welpo） | 可访问性、可选 JS、原生搜索、多语言、主题切换、KaTeX | `i18n/*.toml` + `load_data`（站点覆盖、主题回退）；`build_search_index=true`；`theme.toml [extra]`；Sass | i18n 随主题交付、`load_data` 覆盖链、可选 JS 分层；本站照此实现 i18n |
+| **abridge**（Jieiku） | PWA、搜索（elasticlunr/flexsearch）、KaTeX、多语言、RSS | `i18n/*.toml` + `load_data`；`get_url(..., cachebust=true)`；`get_hash` + SRI；Sass | 资源指纹与 SRI；本站已加 cachebust，SRI 留待需要 |
+| **duckquill**（daudix） | 多语言、KaTeX、搜索、RSS、主题切换 | `i18n/*.toml` + `load_data`；`build_search_index=true`；每个 `[languages.*]` 分别 `generate_feeds=true`；Sass | 多语言 feed 必须逐语言开启；本站实测一致 |
+| **anemone**（Speyll） | 极简、多语言、RSS、少量 JS | `compile_sass=false`（原生 CSS）；i18n 组件；`generate_feeds=true`；404 按 `lang` 取文案 | 原生 CSS 无需 Sass；404 单页方案需处理语言（本站改静态全语言） |
+| **adidoks**（aaranxu） | 文档站、侧栏、原生搜索、RSS | Sass；`build_search_index=true`；单语言 404；`config.extra` 驱动 | 文档侧栏/TOC 可复用原生 section 树；单语言 404 不适用于双语站 |
+| **even**（getzola） | 极简博客、KaTeX、RSS | Sass；`shortcodes/katex.html`；无搜索/i18n | 数学可用短代码按需加载；本站正文跳过 Tera，改用运行时按需 MathJax |
+| **terminimal**（pawroman） | 无 JS、极简、RSS | Sass；无搜索/数学/i18n；纯 CSS 主题 | 零 JS 是可行基线；本站 JS 均为渐进增强 |
+| **serene**（isunjn） | 极简博客、KaTeX | Sass；KaTeX CDN + `integrity`；`load_data` 读内容 TOML/SVG | CDN 资源加 SRI；`load_data` 可读非 i18n 数据（本站站点身份） |
+| **papermod**（cydave） | 博客、搜索页、RSS、taxonomy、深浅色 | Sass；`build_search_index=true`；`search.html` + elasticlunr；`config.extra` | 原生搜索页做法；中文分词不足，本站仍用 Pagefind |
+| **radion**（micahkepe） | 搜索、MathJax、RSS、taxonomy | Sass；elasticlunr；MathJax CDN + SRI；`[search]` | MathJax 可 CDN+SRI；本站自托管避免外链与版本漂移 |
+| **zola.386**（lopes） | 复古皮肤、搜索、动画 | Sass；`search_index.en.js` 硬编码英文；自有 JS 动画 | 搜索索引语言写死是反例；本站按 `<html lang>` 分索引 |
+| **papaya**（justint） | 多语言、自动深浅色、OG、项目页 | `[languages.*.translations]` 原生 `trans`；`load_data` 读项目 JSON；Sass | 原生 `trans` 可用但需在站点配置复制文案；本站改为主题 i18n 文件 |
+
+**结论**：
+- 站点身份/文案用 `load_data` 数据文件是主流做法（tabi、abridge、duckquill、serene、papaya 均有），不是本站自创。
+- 404 主流做法是“单页 + 按语言列文案”（tabi/abridge/anemone），本站采用无 JS 的静态全语言版本。
+- 缓存指纹是成熟主题的常规项（abridge 明确 `cachebust=true`）；SRI 多用于 CDN，自托管同源可省。
+- 原生搜索（elasticlunr）在英文主题占主流，但中文需要词干/分词支持；本站 Pagefind 属必要偏离，已记录理由。
+- Sass 不是必需（anemone、nodep 用原生 CSS）；本站 `compile_sass=false` 有先例。
