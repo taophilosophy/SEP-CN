@@ -1,0 +1,208 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+Attitude Reports	phrase	52	29	2	B_check	term_shape	B_check	
+Christian thinkers	phrase	52	29	2	B_check	term_shape	C_deferred	
+Copernican revolution	phrase	52	22	2	B_check	term_shape	B_check	
+Franciscan order	phrase	52	13	2	B_check	term_shape	C_deferred	
+Fundamental Ideas	phrase	52	23	2	B_check	term_shape	C_deferred	
+Roman republic	phrase	52	12	2	B_check	term_shape	C_deferred	
+absolute certainty	phrase	52	32	2	B_check	unclear	B_check	
+account according	phrase	52	50	2	B_check	unclear	C_deferred	
+actual scientific	phrase	52	33	2	B_check	unclear	C_deferred	
+axiom schemas	phrase	52	11	2	B_check	unclear	A_direct	公理模式
+axiom systems	phrase	52	35	2	B_check	unclear	A_direct	公理系统
+basic entities	phrase	52	23	2	B_check	unclear	C_deferred	
+best consequences	phrase	52	19	2	B_check	unclear	C_deferred	
+book argument	phrase	52	12	2	B_check	unclear	C_deferred	
+bring them	phrase	52	49	2	C_deferred	fragment	C_deferred	
+broader philosophical	phrase	52	42	2	B_check	unclear	C_deferred	
+classical notion	phrase	52	13	2	B_check	unclear	C_deferred	
+clear cases	phrase	52	41	2	B_check	unclear	C_deferred	
+close enough	phrase	52	40	2	B_check	unclear	C_deferred	
+coercive laws	phrase	52	8	2	B_check	unclear	B_check	
+cognitive faculty	phrase	52	31	2	B_check	unclear	A_direct	认知能力
+common feature	phrase	52	50	2	B_check	unclear	C_deferred	
+conditions necessary	phrase	52	43	2	B_check	unclear	C_deferred	
+constitutional interpretation	phrase	52	8	2	B_check	unclear	C_deferred	
+cultural context	phrase	52	49	2	B_check	unclear	C_deferred	
+cultural differences	phrase	52	44	2	B_check	unclear	C_deferred	
+data sets	phrase	52	21	2	B_check	unclear	C_deferred	
+discourse referents	phrase	52	6	2	B_check	unclear	A_direct	话语指称对象
+dynamical laws	phrase	52	26	2	B_check	unclear	A_direct	动力学定律
+educational institutions	phrase	52	31	2	B_check	unclear	C_deferred	
+empirical laws	phrase	52	27	2	B_check	unclear	A_direct	经验规律
+empirical reality	phrase	52	32	2	B_check	unclear	B_check	
+epistemic states	phrase	52	28	2	B_check	unclear	A_direct	认识状态
+equal citizens	phrase	52	34	2	B_check	unclear	C_deferred	
+essentially involves	phrase	52	39	2	B_check	unclear	C_deferred	
+ethical properties	phrase	52	4	2	B_check	unclear	A_direct	伦理属性
+every day	phrase	52	38	2	C_deferred	fragment	C_deferred	
+explanatory relevance	phrase	52	24	2	B_check	unclear	B_check	
+facial expressions	phrase	52	31	2	B_check	unclear	C_deferred	
+folk morality	phrase	52	6	2	B_check	unclear	A_direct	俗民道德
+fundamental distinction	phrase	52	48	2	B_check	unclear	C_deferred	
+generally considered	phrase	52	48	2	B_check	unclear	C_deferred	
+good arguments	phrase	52	32	2	B_check	unclear	C_deferred	
+hard work	phrase	52	35	2	B_check	unclear	C_deferred	
+highly idealized	phrase	52	38	2	B_check	unclear	C_deferred	
+historical time	phrase	52	22	2	B_check	unclear	C_deferred	
+human relationships	phrase	52	39	2	B_check	term_shape	C_deferred	
+imaginative faculty	phrase	52	12	2	B_check	unclear	A_direct	想象能力
+important example	phrase	52	47	2	B_check	unclear	C_deferred	
+independently existing	phrase	52	43	2	B_check	unclear	B_check	
+infinite divisibility	phrase	52	27	2	B_check	unclear	A_direct	无限可分性
+information states	phrase	52	17	2	B_check	unclear	A_direct	信息状态
+know nothing	phrase	52	45	2	B_check	unclear	C_deferred	
+lead them	phrase	52	49	2	C_deferred	fragment	C_deferred	
+living body	phrase	52	33	2	B_check	unclear	C_deferred	
+logic programming	phrase	52	14	2	B_check	unclear	B_check	
+logic without	phrase	52	39	2	B_check	unclear	C_deferred	
+main ideas	phrase	52	50	2	B_check	unclear	C_deferred	
+main points	phrase	52	50	2	B_check	unclear	C_deferred	
+mental entities	phrase	52	36	2	B_check	unclear	A_direct	心理实体
+modern societies	phrase	52	30	2	B_check	unclear	C_deferred	
+morally better	phrase	52	23	2	B_check	unclear	C_deferred	
+non-consequentialist theory	phrase	52	1	2	B_check	term_shape	A_direct	非后果主义理论
+ontological priority	phrase	52	33	2	B_check	unclear	A_direct	本体论优先
+paradigmatic examples	phrase	52	46	2	B_check	unclear	B_check	
+particular instances	phrase	52	47	2	B_check	unclear	C_deferred	
+past experiences	phrase	52	30	2	B_check	unclear	C_deferred	
+philosophical doctrines	phrase	52	45	2	B_check	unclear	C_deferred	
+political views	phrase	52	47	2	B_check	unclear	C_deferred	
+possible answers	phrase	52	40	2	B_check	unclear	C_deferred	
+predicate symbol	phrase	52	23	2	B_check	unclear	A_direct	谓词符号
+prima facie duties	phrase	52	19	3	B_check	unclear	A_direct	初显义务
+proof systems	phrase	52	25	2	B_check	unclear	A_direct	证明系统
+published Sun	phrase	52	52	2	C_deferred	bib_frag	C_deferred	
+qualitative character	phrase	52	20	2	B_check	unclear	A_direct	质性特征
+qualitatively identical	phrase	52	33	2	B_check	unclear	A_direct	质性同一的
+rationally permissible	phrase	52	18	2	B_check	unclear	B_check	
+related question	phrase	52	50	2	B_check	unclear	C_deferred	
+rights violations	phrase	52	28	2	B_check	unclear	C_deferred	
+scientific communities	phrase	52	24	2	B_check	unclear	C_deferred	
+sense datum	phrase	52	12	2	B_check	unclear	A_direct	感觉材料
+sexual objectification	phrase	52	10	2	B_check	unclear	B_check	
+simplest case	phrase	52	46	2	B_check	unclear	C_deferred	
+social networks	phrase	52	31	2	B_check	unclear	C_deferred	
+spatiotemporal relations	phrase	52	18	2	B_check	unclear	A_direct	时空关系
+subjective probabilities	phrase	52	28	2	B_check	unclear	A_direct	主观概率
+temporal dimension	phrase	52	25	2	B_check	unclear	B_check	
+theorem provers	phrase	52	6	2	B_check	unclear	B_check	
+theory holds	phrase	52	44	2	B_check	unclear	C_deferred	
+traces back	phrase	52	45	2	B_check	unclear	C_deferred	
+underlying structure	phrase	52	36	2	B_check	unclear	B_check	
+use language	phrase	52	45	2	B_check	unclear	C_deferred	
+virtuous activity	phrase	52	14	2	B_check	unclear	A_direct	德性活动
+white people	phrase	52	21	2	B_check	unclear	C_deferred	
+Aristotelian science	phrase	51	33	2	B_check	term_shape	B_check	
+Constructive set	phrase	51	6	2	B_check	term_shape	B_check	
+Indian philosophers	phrase	51	23	2	B_check	term_shape	C_deferred	
+Kant thought	phrase	51	25	2	B_check	term_shape	C_deferred	
+Kant’s critical	phrase	51	31	2	B_check	term_shape	C_deferred	
+Muslim philosophers	phrase	51	16	2	B_check	term_shape	C_deferred	
+Peter van	phrase	51	34	2	B_check	term_shape	I_person	
+Relationism	ism	51	14	1	B_check	term_shape	A_direct	关系论
+aesthetic values	phrase	51	28	2	B_check	unclear	B_check	
+alternative explanation	phrase	51	44	2	B_check	unclear	C_deferred	
+alternative explanations	phrase	51	36	2	B_check	unclear	C_deferred	
+amino acid	phrase	51	15	2	B_check	unclear	C_deferred	
+based solely	phrase	51	45	2	B_check	unclear	C_deferred	
+basic argument	phrase	51	20	2	C_deferred	generic	C_deferred	
+better suited	phrase	51	48	2	B_check	unclear	C_deferred	
+beyond itself	phrase	51	29	2	C_deferred	fragment	C_deferred	
+brief overview	phrase	51	48	2	B_check	unclear	C_deferred	
+certain basic	phrase	51	46	2	B_check	unclear	C_deferred	
+certain class	phrase	51	47	2	B_check	unclear	C_deferred	
+challenge posed	phrase	51	42	2	B_check	unclear	C_deferred	
+chaotic behavior	phrase	51	6	2	B_check	unclear	B_check	
+cognitive sciences	phrase	51	39	2	B_check	unclear	B_check	
+commonly thought	phrase	51	46	2	B_check	unclear	C_deferred	
+complete account	phrase	51	44	2	B_check	unclear	C_deferred	
+comprehensive account	phrase	51	45	2	B_check	unclear	C_deferred	
+comprehensive theory	phrase	51	36	2	B_check	unclear	B_check	
+computational theory	phrase	51	23	2	B_check	unclear	A_direct	计算理论
+computer programs	phrase	51	37	2	B_check	unclear	C_deferred	
+conceptual structure	phrase	51	35	2	C_deferred	generic	B_check	
+consciousness itself	phrase	51	38	2	C_deferred	fragment	C_deferred	
+created substance	phrase	51	15	2	B_check	unclear	B_check	
+creative power	phrase	51	35	2	B_check	unclear	B_check	
+critical scrutiny	phrase	51	40	2	B_check	unclear	C_deferred	
+democratic decision-making	phrase	51	23	2	B_check	term_shape	C_deferred	
+democratic states	phrase	51	21	2	B_check	unclear	C_deferred	
+divine persons	phrase	51	15	2	B_check	unclear	B_check	
+divine presence	phrase	51	17	2	B_check	unclear	C_deferred	
+effective method	phrase	51	17	2	B_check	unclear	C_deferred	
+effective way	phrase	51	45	2	B_check	unclear	C_deferred	
+embedded within	phrase	51	42	2	B_check	unclear	C_deferred	
+evaluative facts	phrase	51	9	2	B_check	unclear	A_direct	评价事实
+everyday language	phrase	51	31	2	B_check	unclear	C_deferred	
+extremely influential	phrase	51	44	2	B_check	unclear	C_deferred	
+fair share	phrase	51	32	2	B_check	unclear	C_deferred	
+false consciousness	phrase	51	21	2	B_check	term_shape	A_direct	虚假意识
+feminist standpoint theory	phrase	51	13	3	B_check	unclear	A_direct	女性主义立场论
+figures like	phrase	51	35	2	B_check	unclear	C_deferred	
+four possible	phrase	51	42	2	B_check	unclear	C_deferred	
+frequently used	phrase	51	45	2	B_check	unclear	C_deferred	
+fundamental idea	phrase	51	39	2	B_check	unclear	C_deferred	
+genuine perception	phrase	51	9	2	B_check	unclear	B_check	
+human evolution	phrase	51	31	2	B_check	unclear	C_deferred	
+human subject	phrase	51	30	2	B_check	unclear	B_check	
+infinitely large	phrase	51	26	2	B_check	unclear	C_deferred	
+intellective soul	phrase	51	22	2	B_check	unclear	A_direct	理智灵魂
+interested reader	phrase	51	43	2	B_check	unclear	C_deferred	
+intrinsic features	phrase	51	35	2	B_check	unclear	B_check	
+intuitionistic propositional logic	phrase	51	19	3	B_check	unclear	A_direct	直觉主义命题逻辑
+lack thereof	phrase	51	48	2	B_check	unclear	C_deferred	
+language used	phrase	51	44	2	B_check	unclear	C_deferred	
+law theorists	phrase	51	17	2	B_check	unclear	C_deferred	
+leave room	phrase	51	45	2	B_check	unclear	C_deferred	
+legal institutions	phrase	51	32	2	B_check	unclear	C_deferred	
+libertarian free	phrase	51	13	2	B_check	unclear	B_check	
+live well	phrase	51	25	2	B_check	unclear	C_deferred	
+logical vocabulary	phrase	51	27	2	B_check	unclear	B_check	
+main features	phrase	51	44	2	B_check	unclear	C_deferred	
+mass count	phrase	51	3	2	B_check	unclear	B_check	
+mental lives	phrase	51	34	2	B_check	unclear	C_deferred	
+modal propositions	phrase	51	21	2	B_check	unclear	A_direct	模态命题
+molecular level	phrase	51	21	2	B_check	unclear	C_deferred	
+moral deliberation	phrase	51	30	2	B_check	unclear	B_check	
+moral equality	phrase	51	25	2	B_check	unclear	A_direct	道德平等
+mutual respect	phrase	51	31	2	B_check	unclear	C_deferred	
+natural human	phrase	51	46	2	B_check	unclear	C_deferred	
+negative answer	phrase	51	44	2	B_check	unclear	C_deferred	
+nothing less	phrase	51	46	2	B_check	unclear	C_deferred	
+one’s knowledge	phrase	51	35	2	B_check	unclear	C_deferred	
+orthodox view	phrase	51	31	2	B_check	unclear	C_deferred	
+parental rights	phrase	51	9	2	B_check	unclear	C_deferred	
+particularly influential	phrase	51	45	2	B_check	unclear	C_deferred	
+place predicate	phrase	51	20	2	B_check	unclear	B_check	
+precise formulation	phrase	51	42	2	B_check	unclear	C_deferred	
+problems raised	phrase	51	46	2	B_check	unclear	C_deferred	
+productive forces	phrase	51	12	2	B_check	unclear	B_check	
+propositional variable	phrase	51	21	2	B_check	unclear	A_direct	命题变元
+pure consciousness	phrase	51	18	2	B_check	term_shape	A_direct	纯粹意识
+qualitatively indiscernible	phrase	51	7	2	B_check	unclear	A_direct	质性不可分辨的
+race gender	phrase	51	39	2	B_check	unclear	C_deferred	
+rational justification	phrase	51	35	2	B_check	unclear	A_direct	理性辩护
+relevant difference	phrase	51	33	2	B_check	unclear	C_deferred	
+relied upon	phrase	51	46	2	B_check	unclear	C_deferred	
+religious views	phrase	51	40	2	B_check	unclear	C_deferred	
+same-sex marriage	phrase	51	9	2	B_check	term_shape	C_deferred	
+sensory ideas	phrase	51	14	2	B_check	unclear	A_direct	感觉观念
+several arguments	phrase	51	50	2	C_deferred	fragment	C_deferred	
+sharp contrast	phrase	51	45	2	B_check	unclear	C_deferred	
+similar problem	phrase	51	48	2	B_check	unclear	C_deferred	
+simple argument	phrase	51	32	2	C_deferred	generic	C_deferred	
+social circumstances	phrase	51	38	2	B_check	unclear	C_deferred	
+specific moral	phrase	51	35	2	B_check	unclear	C_deferred	
+standard philosophical	phrase	51	43	2	B_check	unclear	C_deferred	
+theories like	phrase	51	46	2	B_check	unclear	C_deferred	
+third option	phrase	51	45	2	B_check	unclear	C_deferred	
+tissue damage	phrase	51	9	2	B_check	unclear	C_deferred	
+toward others	phrase	51	33	2	C_deferred	fragment	C_deferred	
+traditional accounts	phrase	51	35	2	B_check	unclear	C_deferred	
+traditional metaphysics	phrase	51	33	2	B_check	unclear	B_check	
+understood along	phrase	51	37	2	B_check	unclear	C_deferred	
+understood without	phrase	51	47	2	B_check	unclear	C_deferred	
+unified whole	phrase	51	41	2	B_check	unclear	C_deferred	
+widespread agreement	phrase	51	47	2	B_check	unclear	C_deferred	
+without necessarily	phrase	51	46	2	C_deferred	fragment	C_deferred	

@@ -147,11 +147,11 @@
 用户指令：负责 E 组全部。本轮完成 E1–E5 机检分层、E3 长片段复核、E4 und 判定与 E1 首批人工；未写 TBX／池。
 
 1. **基线**：HEAD `7308200b1`；池 SHA-256 `0fa2aac0…`、TBX `88e1138b…`、persons `74994496…`（与 A0／I0 钉一致）；分层实测 L1 15,721＋L2 8,325＋L3 20,140＋L4 7,619＋L5 5,294＝57,099 闭合。
-2. **E1**：入队 14,054（termhood_ok 由池 I1 守卫保证 0 违例；freq≥5 或跨≥2 件）。机检 B 4,348（unclear 2,249＋term_shape 2,099）、C 9,670（lowfreq_generic 8,560＋fragment 677＋generic 228＋verbal 108＋bib 62＋struct 31＋trunc 4）、registered 15、person 16、work 5。freq≥53 的 2,529 条人工判：A 451／B 415／C 1,600／person 33／work 25／registered 5；余 2,499 条 B 档分批。证据 `results/pool-l1*.tsv`、`bin/e1_l1.py`。
+2. **E1**：入队 14,054（termhood_ok 由池 I1 守卫保证 0 违例；freq≥5 或跨≥2 件）。机检 B 4,348（unclear 2,249＋term_shape 2,099）、C 9,670（lowfreq_generic 8,560＋fragment 677＋generic 228＋verbal 108＋bib 62＋struct 31＋trunc 4）、registered 15、person 16、work 5。freq≥51 的 2,736 条人工判：A 489／B 449／C 1,734／person 34／work 25／registered 5；余 2,338 条 B 档分批。证据 `results/pool-l1*.tsv`、`bin/e1_l1.py`。
 3. **E2**：20,140 条；in_catalog 1,165（title_case 264／single_cap 701／latin_work 127／mixed 56／journal 17）、deferred 18,926、registered 49；person_like 1,142 转 I 组。入册候选带 `first_source` 正文用例；termonline 书目配对为可选补充，未作阻断。证据 `results/pool-l3.tsv`、`bin/e2_l3.py`。
 4. **E3**：7,619 条；`quoted` 无句末标点、≤4 词。102 条长片段全核＋30 条短片段抽样；转 Q 22（整句例句）、留池 7,597、0 未分；格言/祈使/残句留池不裁。证据 `results/pool-l4*.tsv`、`bin/e3_l4.py`。
 5. **E4**：5,294 条五态：registered 164／new_candidate 2,768／pool 1,970／person_like 228／work_like 164。TBX und 100 条逐条判：68 补 langSec（de 30／fr 12／bo 10／sa 4／ar 4／el 2／ko 2／la 1／es 1／it 1／pa 1）、32 留“—”（ADR-0087 终态）。证据 `results/pool-l5.tsv`、`l5-und*.tsv`、`bin/e4_l5.py`。
-6. **E5**：dry-run 57,099 闭合；triage deferred 41,178／queued 6,432／done 451／person_line 8,596／registered 228／work_line 192／q_layer 22。写池未执行：`--write` 先校验池 SHA，等 I 组／写队列协调；I33 回传后复算 L2。证据 `results/w5-summary.md`、`bin/e5_pool.py`。
+6. **E5**：dry-run 57,099 闭合；triage deferred 41,300／queued 6,271／done 489／person_line 8,597／registered 228／work_line 192／q_layer 22。写池未执行：`--write` 先校验池 SHA，等 I 组／写队列协调；I33 回传后复算 L2。证据 `results/w5-summary.md`、`bin/e5_pool.py`。
 7. **门禁**：`check_all` 26 项红 2——ST5“marks 源文件零改写”（并行会话在 `specs/060` 等的未提交 T／q 改动）与管线单元测试（5 项 Rust parity，因 `sep-core` 未提交改动）；均非 E 组改动，E 组未触 TBX／池／sep-core。
 8. **写库排队**：E4 补列 68 条＋new_candidate 判定后登记、E5 池 layer／triage 写入，均须单线程持写锁；当前 TBX／池 SHA 未漂移。
 
