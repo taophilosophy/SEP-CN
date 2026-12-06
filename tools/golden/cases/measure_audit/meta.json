@@ -8,7 +8,7 @@
  ],
  "commit": "a2dba106811beddddf5b1164fae22debbc63c829",
  "compare_mode": "canonical-json",
- "dynamic_fields": [],
+ "dynamic_fields": ["false_positive_list"],
  "exit_code": 0,
  "float_tolerance": 0,
  "name": "measure_audit",
