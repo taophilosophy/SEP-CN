@@ -3,7 +3,8 @@
 
 只读。产出 specs/073-residual-consolidation/results/ 下三份工作 TSV：
   d1-rows.tsv     52 条多义行（第二列 ≥2 形）
-  d3-groups.tsv   27 组撞形（第二列同形 ↔ 多登记键）
+  d3-groups-current.tsv  当前撞形（第二列同形 ↔ 多登记键）
+  d3-groups.tsv   27 组冻结快照（D3 判例输入，不重生成）
   d6-alias.tsv    归并行中第二列为 "—" 的子集
 
 用法：python specs/073-residual-consolidation/bin/d_group_data.py
@@ -177,7 +178,7 @@ def main():
         for r in es:
             g_rows.append(["member", str(g), f, str(len(es)), ""] + meta(r))
     write_tsv(
-        os.path.join(OUT, "d3-groups.tsv"),
+        os.path.join(OUT, "d3-groups-current.tsv"),
         ["类型", "组", "撞形", "成员数", "备注"] + header,
         g_rows,
     )
@@ -188,7 +189,7 @@ def main():
 
     print(f"rows={len(rows)} poly={len(poly)} collisions={len(collisions)} alias={len(alias)} alias_na={len(alias_na)}")
     print(f"d1={os.path.join(OUT,'d1-rows.tsv')}")
-    print(f"d3={os.path.join(OUT,'d3-groups.tsv')}")
+    print(f"d3={os.path.join(OUT,'d3-groups-current.tsv')}")
     print(f"d6={os.path.join(OUT,'d6-alias.tsv')}")
 
 

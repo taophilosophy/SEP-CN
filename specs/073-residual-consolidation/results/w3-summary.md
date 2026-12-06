@@ -62,6 +62,7 @@ OK: 判例表双向一致；三清单 0 未判；当前撞形组全部有判例
 ## 6 复跑命令
 
 ```bash
+# d3-groups.tsv 为 27 组冻结快照（D3 判例输入）；d_group_data 只更新 d3-groups-current.tsv
 python specs/073-residual-consolidation/bin/d_group_data.py
 python specs/073-residual-consolidation/bin/d1_judge.py
 python specs/073-residual-consolidation/bin/d3_judge.py

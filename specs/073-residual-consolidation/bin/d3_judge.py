@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """D3 27 组撞形逐组判定。
 
-读 results/d3-groups.tsv，写 results/d3-collisions.tsv。
+读 results/d3-groups.tsv（27 组冻结快照，D3 前状态；不随并键重生成），写 results/d3-collisions.tsv。
 出口按 071 §7.3：豁免／改定／处置／残余并键。
 规范句格式：撞形{出口} YYYY-MM-DD：理由（对象），不合并（残余并键写并键去向）。
 

@@ -218,6 +218,8 @@
 
 未做：改定落地（需逐条回源与凭证）；`persons.tpl.md` 42 行迁 TBX（另立小卡）；未改 `html/`／`en/`／`zh/` 正文。
 
+**全量复核（2026-12-06）**：独立复算 D1–D7，发现并修 3 处可复现性／分类缺陷（D1 行号索引→键索引、D3 冻结快照与 current 分离、D6 拉丁／著作误标），补记并键与豁免分界；复核纪要 `results/d-group-review.md`。TBX／概念／体积／关系门全绿；`sep check --all` 的 catalog-net 直跑 `--gate` 绿（并行全跑瞬红），unittest 13 个 parity 红归并行 checks（terms parity 已转绿）。
+
 ## 2026-12-06 — 073-A5.1 复核与 G2 归因更新
 
 1. **现查**：crosswalk `unledgered` 77 件在 `entries.files[]` 全部在位（77／77），sha256／bytes 与盘上字节逐件一致，kind 全 supplement，0 缺件；闭包 72／上游残留 5、`orphan_retained` 5，与 `results/a5-1-report.md`（提交 `50cf00845`）一致。

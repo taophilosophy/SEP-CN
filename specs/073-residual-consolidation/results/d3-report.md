@@ -31,6 +31,8 @@ sep termbase merge --kind terms --from "<旧键>" --to "<存续键>" --date 2026
 
 审计日志：`baseline/termbase/audit.jsonl` 两条 `"action":"merge"`。
 
+**并键与豁免的分界（复核补记）**：同概念德／英双键，若两行译法一致，按 2026-11-21 惯例判豁免、两行并留（Erlebnis／lived experience、Geschichtlichkeit／historicity、Vergeschichtlichung／historicization）；若两行给出不同中文主形（Sittlichkeit“伦理生活”vs“伦理”、Mīmāṃsā“弥曼差”vs“弥曼差／前弥曼差”），则属同一概念双主形，判残余并键。区别在**译法是否冲突**，不在键语言。
+
 ## 3 规范句落点
 
 - **既有句逐字引用（5 组）**：1、2、4、6、16 的依据列已有 2026-11-21 句；判例表逐字引用，不改写。16 组旧句用“豁免”字样但语义为同语异义，本批另加一条“撞形处置”规范句，旧句保留。
