@@ -163,4 +163,24 @@ mod tests {
         assert!(issues.iter().any(|i| i["rule"] == "consecutive-blank"));
         assert!(issues.iter().any(|i| i["rule"] == "html-entity"));
     }
+
+    // 073-A3.1：补正例（与 `test_format_closure.py` 的 *_ok 组对齐）。
+
+    #[test]
+    fn table_with_separator_passes() {
+        let issues = check_text("| a | b |\n| --- | --- |\n| c | d |\n", "x.md");
+        assert!(!issues.iter().any(|i| i["rule"] == "table-sep"), "{issues:?}");
+    }
+
+    #[test]
+    fn escaped_entity_passes() {
+        let issues = check_text("a &amp; b\n", "x.md");
+        assert!(!issues.iter().any(|i| i["rule"] == "html-entity"), "{issues:?}");
+    }
+
+    #[test]
+    fn single_blank_and_final_newline_pass() {
+        let issues = check_text("# 题\n\n正文。\n", "x.md");
+        assert!(issues.is_empty(), "{issues:?}");
+    }
 }

@@ -21,9 +21,12 @@
 | `checks/style.rs` | 5（clean、`bold-spacing`、`no-html`、`no-text-fence`、词内撇号豁免） | `test_check_style.py` 的规则组 |
 | `checks/layout.rs` | 5（单路径／多路径／字母占位／嵌套取头／L1 未声明根项） | `test_check_layout.py` 的表单元解析组 |
 | `checks/images.rs` | 5（md／html／link 三通道提取、代码块与行内代码豁免） | `test_check_images.py` 的引用提取组 |
-| 合计 | **27** | — |
+| `checks/en_integrity.rs` | 8（相对／父级相对／外链／plato 绝对／非 entries 站点路径／mailto 豁免／路径归一／双斜杠） | `test_en_integrity.py` 的引用解析组 |
+| `checks/format_closure.rs` | 3（表有分隔行、实体转义、单空行＋末换行正例） | `test_format_closure.py` 的 `*_ok` 组 |
+| `checks/math_zh.rs` | 8（C1／C2／C3／C5／C6／C7、clean、fenced 豁免） | `test_check_math_zh.py` 的 C1–C10 组 |
+| 合计 | **46** | — |
 
-验证：`cargo test --locked --lib checks::pairs` 10、`checks::terms` 7、`checks::style` 7、`checks::layout` 5、`checks::images` 5，全过。
+验证：`cargo test --locked --lib checks::pairs` 10、`checks::terms` 7、`checks::style` 7、`checks::layout` 5、`checks::images` 5、`checks::en_integrity` 8、`checks::format_closure` 9、`checks::math_zh` 8，全过。
 
 ## 3 判定口径
 

@@ -679,3 +679,58 @@ pub fn run(root: &Path, all: bool, slugs: &[String]) -> Envelope {
     }
     envelope
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    // 073-A3.1：对齐 `test_en_integrity.py` 的引用解析组。
+
+    #[test]
+    fn relative_ref_resolves_to_entry() {
+        let got = resolve_ref("fig1.png", "abduction").unwrap();
+        assert_eq!((got.0, got.1.as_str(), got.2.as_str()), ("entry", "abduction", "fig1.png"));
+    }
+
+    #[test]
+    fn parent_relative_ref_normalizes() {
+        let got = resolve_ref("../assets/x.png", "abduction").unwrap();
+        assert_eq!((got.0, got.1.as_str(), got.2.as_str()), ("entry", "assets", "x.png"));
+    }
+
+    #[test]
+    fn external_site_ref_is_external() {
+        let got = resolve_ref("https://example.com/x?a=1#f", "abduction").unwrap();
+        assert_eq!(got.0, "external");
+        assert_eq!(got.1, "example.com");
+    }
+
+    #[test]
+    fn plato_entry_absolute_resolves() {
+        let got = resolve_ref("https://plato.stanford.edu/entries/goedel/", "abduction").unwrap();
+        assert_eq!((got.0, got.1.as_str(), got.2.as_str()), ("entry", "goedel", ""));
+    }
+
+    #[test]
+    fn absolute_non_entry_path_is_site() {
+        let got = resolve_ref("/symposia/x", "abduction").unwrap();
+        assert_eq!((got.0, got.1.as_str()), ("site", "symposia"));
+    }
+
+    #[test]
+    fn mailto_is_ignored() {
+        assert!(resolve_ref("mailto:a@b.c", "abduction").is_none());
+    }
+
+    #[test]
+    fn normalize_path_collapses_dots_and_slashes() {
+        assert_eq!(normalize_path("//a/./b/../c/"), "/a/c/");
+        assert_eq!(normalize_path("/entries/x/"), "/entries/x/");
+    }
+
+    #[test]
+    fn double_slash_entry_path_resolves() {
+        let got = resolve_ref("/entries/abduction//fig1.png", "abduction").unwrap();
+        assert_eq!((got.0, got.1.as_str(), got.2.as_str()), ("entry", "abduction", "fig1.png"));
+    }
+}

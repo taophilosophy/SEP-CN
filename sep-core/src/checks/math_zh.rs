@@ -513,3 +513,73 @@ pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
     }
     envelope
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    /// 073-A3.1：对齐 `test_check_math_zh.py` 的 C1–C10 规则码。
+    fn codes(tag: &str, text: &str) -> Vec<&'static str> {
+        let root = std::env::temp_dir().join(format!("sep-mathzh-{}-{tag}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("tools/data")).unwrap();
+        // C1 需要 SEP 宏表：从仓库复制（Python 测试同样用真实 tools/data）。
+        let repo = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap_or(Path::new("."));
+        for name in ["sep-macro-names.json", "mathjax3-macros.json"] {
+            let src = repo.join("tools/data").join(name);
+            if src.is_file() {
+                let _ = fs::copy(&src, root.join("tools/data").join(name));
+            }
+        }
+        // C1 的 SEP 宏表按词条 slug 取（`sep-macro-names.json` 的 `action` 键含 amp）。
+        fs::write(root.join("action.md"), text).unwrap();
+        let data = load_data(&root);
+        let out = check_file(&root, &root.join("action.md"), "action.md", &data)
+            .into_iter()
+            .map(|(_, rule, _)| rule)
+            .collect();
+        let _ = fs::remove_dir_all(&root);
+        out
+    }
+
+    #[test]
+    fn clean_ok() {
+        assert!(codes("clean", "正文 $x+y$ 与 $$a=b$$ 均正常。\n").is_empty());
+    }
+
+    #[test]
+    fn c1_sep_macro() {
+        assert!(codes("c1", "公式 $\\amp$。\n").contains(&"C1"));
+    }
+
+    #[test]
+    fn c2_inner_space() {
+        assert!(codes("c2", "公式 $ x $。\n").contains(&"C2"));
+    }
+
+    #[test]
+    fn c3_zero_width() {
+        assert!(codes("c3", "公式 $a\u{200b}b$。\n").contains(&"C3"));
+    }
+
+    #[test]
+    fn c5_chinese_in_math() {
+        assert!(codes("c5", "公式 $中文$。\n").contains(&"C5"));
+    }
+
+    #[test]
+    fn c6_unmatched_dollar() {
+        assert!(codes("c6", "正文 $ 未配对。\n").contains(&"C6"));
+    }
+
+    #[test]
+    fn c7_currency() {
+        assert!(codes("c7", "价格 $150,000。\n").contains(&"C7"));
+    }
+
+    #[test]
+    fn fenced_code_exempt() {
+        assert!(codes("fence", "```\n$ x $\n```\n").is_empty());
+    }
+}
