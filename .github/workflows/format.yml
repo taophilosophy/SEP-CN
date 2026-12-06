@@ -68,6 +68,27 @@ jobs:
         run: |
           xargs -r -d '\n' bunx markdownlint-cli2 --config .markdownlint-cli2.jsonc < "$RUNNER_TEMP/lint-files.txt"
 
+  # en/ 由转换器生成，禁止 --fix 直接写（ADR-0120 千文件前置批准、ADR-0062 派生保真）。
+  # 本作业只读跑同一规则面；不通过项由转换器或补丁修，不关闭 markdownlint 规则。
+  lint-en:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          fetch-depth: 0
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6  # v2
+
+      - name: markdownlint en（只读，告警级）
+        continue-on-error: true
+        run: |
+          bunx markdownlint-cli2@0.24.2 --config .markdownlint-cli2.jsonc --no-globs "en/**/*.md"
+
   fix:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
@@ -113,11 +134,27 @@ jobs:
           bun run autocorrect --config .autocorrectrc --fix $(cat "$RUNNER_TEMP/files.txt")
 
       # ---- md-padding：从 stdin 读文件清单，保留既有 ignore-words 口径 ----
+      # 2026-12-06 用户裁定：CJK/拉丁补空格前先绕过已确认的假阳性——
+      # 连续脚注、日文假名、方括号插入语、CJK 链接文本、日文引号、全角标点、
+      # 圈号、[I] 类编辑标记、逻辑角括号、转述上游错字的引号。
       - name: md-padding
         if: matrix.tool == 'md-padding'
         run: |
           if [ ! -s "$RUNNER_TEMP/files.txt" ]; then echo "限定范围内无 Markdown，跳过"; exit 0; fi
-          cat "$RUNNER_TEMP/files.txt" | bunx md-padding@1.10.0 --ignore-words='-' ':' '>' '=' '<' -f --read-files -i
+          cat "$RUNNER_TEMP/files.txt" | bunx md-padding@1.10.0 \
+            --ignore-words='-' ':' '>' '=' '<' \
+            --ignore-patterns='\[\^[^\]]+\](?:\[\^[^\]]+\])+' \
+            --ignore-patterns='[\u3040-\u30ff\u31f0-\u31ff]' \
+            --ignore-patterns='\[(?!\^)[^\]]*[\u4e00-\u9fff][^\]]*\]' \
+            --ignore-patterns='\[[^\]]*[\u4e00-\u9fff][^\]]*\]\([^)]*\)' \
+            --ignore-patterns='「[^」]*」' \
+            --ignore-patterns='[，。；：！？、（）【】《》“”‘’／［］＝]' \
+            --ignore-patterns='\[\^[^\]]+\]' \
+            --ignore-patterns='[①-⑳]' \
+            --ignore-patterns='\[[A-Za-z]\]' \
+            --ignore-patterns='⌜[^⌝]*⌝' \
+            --ignore-patterns='“[^”]*\d;\d[^”]*”' \
+            -f --read-files -i
 
       - name: 开 PR（只含 Markdown，人工核 diff 再合并）
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1  # v8

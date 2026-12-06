@@ -6,7 +6,9 @@ rules:
   # 在某些标点符号之间添加空格
   space-punctuation: 1
   # 当括号 ()、[] 邻近 CJK 时添加空格
-  space-bracket: 1
+  # 2026-12-06 用户裁定：中文正文使用全角括号，Markdown 链接/方括号插入语不额外加空格；
+  # 关闭本项，由 md-padding 的 ignore-patterns 与 check_style 管，避免把“参见[版本历史]”改成“参见 [版本历史]”
+  space-bracket: 0
   # 当反引号 `` 邻近 CJK 时添加空格
   space-backticks: 1
   # 在破折号 `-` 之间添加空格
@@ -18,11 +20,16 @@ rules:
   # 去掉全角标点附近的空格
   no-space-fullwidth: 1
   # 去掉全角引号 “”、'' 周围的空格
-  no-space-fullwidth-quote: 1
+  # 2026-12-06 用户裁定：西文/数字与全角引号之间按 rules/02 保留半角空格（如 IP “客观主义”）；
+  # 本项无法区分“作 “C.S. Pierce””与“IP “客观主义””，关闭，交 check_quotes/人工判断
+  no-space-fullwidth-quote: 0
   # 全角字母数字转换为半角
-  halfwidth-word: 1
+  # 2026-12-06 用户裁定：中文图注/引证中的全角冒号（如“图 3：”“（2008：351）”）不得被改成半角；
+  # 关闭本项，避免 autocorrect 在数字语境误判为英文标点
+  halfwidth-word: 0
   # 英文中的全角标点转换为半角
-  halfwidth-punctuation: 1
+  # 同上：中文正文保留全角标点，禁止批量转半角
+  halfwidth-punctuation: 0
   # 拼写检查
   spellcheck: 0
 

@@ -114,9 +114,12 @@
 * markdownlint（配置驱动，仓库根目录执行；包管理统一 bun，不使用 npm，见 [ADR-0014](../adr/0014-包管理统一bun弃用npm.md)）：
 
   ```sh
-  bunx markdownlint-cli2            # 按 .markdownlint-cli2.jsonc 的 globs 与规则检查
-  bunx markdownlint-cli2 --fix      # 自动修复可修复项
+  bunx markdownlint-cli2            # 按 .markdownlint-cli2.jsonc 的 globs 与规则检查（默认不含 en/）
+  bunx markdownlint-cli2 --fix      # 自动修复可修复项（禁对 en/ 使用：en 由转换器写）
+  bunx markdownlint-cli2 --config .markdownlint-cli2.jsonc --no-globs "en/**/*.md"  # en 只读复核（ADR-0121）
   ```
 
 * 纳入/豁免写在 `.markdownlint-cli2.jsonc` 的 `globs` / **`ignores`** 两键——`ignoreGlobs` 与 `overrides` 是死键（官方 README 无此键；2026-11-06 README 考据＋A/B 实测复现“静默无效”，v0.24.0 验证，排除生效时 finding 以 `!` 前缀可见）；按文件豁免用行内 `<!-- markdownlint-disable -->`。
-* 表格风格统一 **compact**（每个单元格两侧恰一个空格，空单元格恰一个空格；MD060 `aligned` 按显示宽度计量、CJK/emoji 记 2——官方 doc/md060.md，2026-11-06 全仓整改裁定口径；表格内竖线一律转义）。
+* 中英共用一套规则面（ADR-0121）：以 `.markdownlint-cli2.jsonc` 为准，官方现行规则除 `MD013`／`MD033`／`MD036`／`MD043`／`MD053` 外一律从严启用；`MD053` 关闭是因为会把 `[^脚注]` 定义误判为未使用引用定义（脚注配对由 `check_pairs`／`check_style` 管），不是为 en 放水。`MD060` 用 `compact`＋`aligned_delimiter`；`en/` 不通过项改转换器或打格式补丁，禁为 en 关规则。
+* 表格风格统一 **compact**（每个单元格两侧恰一个空格，空单元格恰一个空格）；`aligned_delimiter` 要求分隔行管道按显示宽度与表头对齐（CJK 记 2、ASCII 记 1；无冒号 W、左／右 W−1、居中 W−2 个 dash）；正文行只保持单空格（官方 doc/md060.md，2026-12-06 用户裁定）。
+* 中文另过 `md-padding`（CJK／拉丁空格；`format.yml` 带连续脚注、日文假名、方括号插入语、CJK 链接、全角标点等 ignore-patterns）与 `autocorrect`（空格与全角标点；根 `.autocorrectrc` 关闭 `space-bracket`／`halfwidth-word`／`halfwidth-punctuation`／`no-space-fullwidth-quote`，避免误改图注、引证与西文引号空格）。

@@ -81,6 +81,8 @@ G27 由 q1 §3／C-3／C-4b 闭合；G30 由 ADR-0103 关闭；G34 早已闭合�
 
 **判据**：三链的输入快照/账本可复算；Rust 与 Python 同输入输出字节或规范化 JSON 全等；删 Python 后无运行时调用。
 
+**Markdown lint 交付面（ADR-0121，2026-12-06 用户裁定）**：三链均增 `en/` 只读 markdownlint 与最小转义／HTML 纯度验收，不通过项由转换器或 `baseline/en-patches/` 格式补丁修，禁为 `en/` 关规则。1.1 的 `apply-add`／`rebuild_catalog`／`summary_sync` 重建受影响件后跑 lint；1.2 的转换器输出逐项过共同规则面（`MD003/025/041`、`MD022/031/032/058`、`MD040`、`MD047/012/009`、`MD034`、`MD049/050`、`MD060` compact＋aligned_delimiter），每项入 golden／单测；1.3 的 `compare`／`detect_updates`／`reopen`／`retranslate` 触发 `en/` 变更后跑 lint，不得静默带入下一环节。
+
 ### 2.2 全部 `tools/*.py`
 
 以 T030 产出的逐文件清单为准，按族分批（检查/审计、术语/登记、抓取/浏览器、生成器/运维、库与测试）。任何文件不得因“低频/B 级/D 级”留下；用户裁定覆盖 064 LPR-3 的例外。

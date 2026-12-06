@@ -1,57 +1,80 @@
 {
   // SEP-CN 唯一 lint 配置（2026-11-16 起；原 .github/.markdownlint.json 副本已退役，ADR-0061），
   // 另含纳入/忽略范围与按文件豁免。CI 与本地命令均以本文件为准（rules/05）。
+  // 2026-12-06 用户裁定（ADR-0121）：中英共用本规则面，从严启用官方规则；
+  // MD060 用 compact＋aligned_delimiter（分隔行按显示宽度对齐，CJK 记 2、ASCII 记 1）；
+  // MD013／MD033／MD036／MD043 显式关闭（行长／内联 HTML／以强调代标题／固定标题结构）；
+  // MD053 显式关闭：会把 [^脚注] 定义误判为未使用引用定义，脚注配对由 check_pairs／check_style 管。
+  // en/ 仍在默认 globs 外（防 --fix 直接写派生物），复核用同一规则面加 --no-globs "en/**/*.md" 只读；
+  // 不通过项由转换器或格式补丁修，禁为 en 关规则。
   "config": {
     "MD001": true,
-    "MD003": true,
+    "MD003": { "style": "atx" },
     "MD004": { "style": "asterisk" },
     "MD005": true,
-    "MD007": true,
-    "MD009": true,
-    "MD010": false,
-    "MD011": false,
-    "MD012": false,
+    "MD007": { "indent": 2 },
+    "MD009": { "br_spaces": 2, "strict": true },
+    "MD010": true,
+    "MD011": true,
+    "MD012": { "maximum": 1 },
     "MD013": false,
-    "MD014": false,
+    "MD014": true,
     "MD018": true,
     "MD019": true,
-    "MD020": false,
-    "MD021": false,
+    "MD020": true,
+    "MD021": true,
     "MD022": true,
     "MD023": true,
     "MD024": { "siblings_only": true },
     "MD025": true,
-    "MD026": { "punctuation": ".,;:" },
+    "MD026": { "punctuation": ".,;:!。，；：！" },
     "MD027": true,
-    "MD028": false,
-    "MD029": false,
+    "MD028": true,
+    "MD029": { "style": "one_or_ordered" },
     "MD030": true,
     "MD031": true,
     "MD032": true,
     "MD033": false,
-    "MD034": false,
-    "MD035": false,
+    "MD034": true,
+    "MD035": { "style": "---" },
     "MD036": false,
     "MD037": true,
     "MD038": true,
     "MD039": true,
-    "MD040": false,
+    "MD040": true,
     "MD041": true,
-    "MD042": false,
+    "MD042": true,
     "MD043": false,
-    "MD044": false,
-    "MD045": false,
-    "MD046": true,
+    // 只收项目内确定的大小写名；不放 SEP（会被 Sepänmaa／sepänmaa 子串误命中）。
+    "MD044": {
+      "code_blocks": false,
+      "names": ["Markdown", "CommonMark", "GitHub", "JavaScript", "Node.js", "Rust", "Python", "Zola", "GitBook", "LaTeX"]
+    },
+    "MD045": true,
+    "MD046": { "style": "fenced" },
     "MD047": true,
-    "MD048": true,
+    "MD048": { "style": "backtick" },
     "MD049": { "style": "asterisk" },
     "MD050": { "style": "asterisk" },
-    "MD051": false,
-    "MD052": false,
+    "MD051": true,
+    "MD052": true,
     "MD053": false,
-    "MD054": false,
-    "MD055": true,
-    "MD056": true
+    "MD054": {
+      "autolink": true,
+      "collapsed": false,
+      "full": false,
+      "inline": true,
+      "shortcut": false,
+      "url_inline": true
+    },
+    "MD055": { "style": "leading_and_trailing" },
+    "MD056": true,
+    "MD058": true,
+    "MD059": true,
+    "MD060": {
+      "style": "compact",
+      "aligned_delimiter": true
+    }
   },
   "globs": [
     "**/*.md",
@@ -64,10 +87,13 @@
     "!.github/sep-sync-report/**"
   ],
   // bun.lock 等非内容文件；SUMMARY.md 为 GitBook 目录（列表开篇/同级重名属结构设计，结构由 check_summary.py 管辖）；tools/tests/fixtures/** 为故意写坏的测试夹具。
+  // en/SUMMARY.md 与 en/SUMMARY-en.md 为转换侧生成索引，同 SUMMARY 口径豁免 MD041（非词条正文）。
   // 键名必须为 ignores（markdownlint-cli2 官方 README；ignoreGlobs 是死键静默无效——2026-11-06 A/B 实测与 README 考据，登记 rules/05）
   "ignores": [
     "bun.lock",
     "SUMMARY.md",
+    "en/SUMMARY.md",
+    "en/SUMMARY-en.md",
     "tools/tests/fixtures/**"
   ]
 }

@@ -66,6 +66,7 @@
 | 检查 | `check_all.py`（门禁清单以 `--list-gates` 为准，应全绿）；定点 `check_academic.py --docs <路径> --strict`；Rust 侧 `cargo test/clippy/deny` 与 `sep check --list-gates`；推送后 CI 为最终裁判 | `rules/05` |
 | 开源与学术 | 目标态：贡献／安全／行为准则／许可／变更日志／治理文件齐备（CHANGELOG／GOVERNANCE 由 T064 建）；标准引用按 `rules/03` 核证，条款级对标不认证，禁止“未核证即符合” | `CONTRIBUTING.md`、`.github/SECURITY.md`、`rules/10`、任务书 §2 |
 | 体例归一 | s2.4 三轴（术语＋体例＋勘误）：尾序 canonical（`脚注` 恒末位，`译者注释` 可选末节）、编号 `N.` 点号式与原文一致、H1 中英题＋作者括号、pubinfo 引块、勘误承载＝译者注释节（圈号锚点连续编号，句内括注为过渡形态）；空白类告警；判定权只读、规则所有权单表 | `rules/04`、`rules/05`、ADR-0063/0065 |
+| Markdown lint | 中英共用规则面，以 `.markdownlint-cli2.jsonc` 为准；官方现行规则除 `MD013`／`MD033`／`MD036`／`MD043`／`MD053` 外从严启用（`MD053` 与 `[^脚注]` 定义冲突）；`MD060` 用 `compact`＋`aligned_delimiter`（CJK 记 2）；中文另过 `md-padding`＋`autocorrect`；`en/` 不通过项改转换器或打补丁，禁为 en 关规则 | ADR-0121、`rules/11`、`rules/05/tools.md` |
 | 派生保真 | `yuanwen` 文字 ≡ `en`（I2 重放等值、I3 词元流等值），唯一合法偏离是格式补丁（准入谓词＋命中计数＋勘误表双向追溯）；禁手改产物 | ADR-0062/0063、`rules/05` |
 | 知难行易落实 | 批量批次开工先立卡钉基准、列作废条件；新手段先 **≥3 件**试金石＋回源定性（§10）；自报完成须独立复算；返工先归因登记，同缺口二发升级防线 | ADR-0039、`rules/08` §9–12 |
 

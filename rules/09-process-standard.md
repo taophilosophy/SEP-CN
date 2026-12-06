@@ -28,7 +28,7 @@
 | P4 术语校 rv-01 | 译者/校者 | 两登记册 | check_terms --docs 硬错误拦 | 登记册对照核验记录（ADR-0043） |
 | P5 审计 rv-02 | 校者（宜非译者） | html/、en/、译文 | check_math_zh 默认档＋check_style（O1）＋独立性机检 | 三向比对记录、密度统计、增项处置 |
 | P5.5 形态清账（rv-09 前置独立步骤） | 校者/管线会话 | 已译集合、html/ 正典形态 | `indep_review.py --scan` 该字头该类残余 0 或全登记豁免（告警级，不进 CI） | scan JSON、裁定表、manifest（ADR-0047） |
-| P6 三校 rv-09 | 译者/校者 | 译文、ADR-0041 规范清单 | check_academic --strict＋check_math_zh --strict＋check_style 0 issue＋markdownlint | 体例处置记录、规范基线筛查结论 |
+| P6 三校 rv-09 | 译者/校者 | 译文、ADR-0041 规范清单 | check_academic --strict＋check_math_zh --strict＋check_style 0 issue＋markdownlint（中英同一规则面，ADR-0121）＋中文 md-padding／autocorrect | 体例处置记录、规范基线筛查结论 |
 | P7 三审 sg-01–sg-03 | 评审线 | 前六阶段全部输出 | check_academic --strict、CI、独立性机检、competence 机检、sg-03 须用户指定终审会话（ADR-0054） | 自审/复核/验收签字、问题单 |
 | P8 收尾 done | 评审线/治理线 | sg-03 凭证 | CI 全绿 | 归档任务、PROGRESS |
 | P9 更新 update | 译者至评审线 | compare 变更清单 | 变更段同口径门禁 | 变更文件、变更段凭证 |

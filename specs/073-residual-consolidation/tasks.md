@@ -23,6 +23,9 @@
 - [x] A2.3 T032 entries.json 更新（全库 1873＋545 全等；--write 免抖动字节相同；删 Python 归 A3.2；`results/a2-3-report.md`）
 - [x] A2.4 T033 辅助链 parity 汇总（9 ported＋2 retire；三门绿；删 Python 归 A3.2；`results/a2-4-report.md`）
 - [x] A2.5 T034 task_ops 残项（spec flags／三级匹配／--docs 定点／错误码 1-2-3；e2e 7/7；`results/a2-5-report.md`）
+- [ ] A2.2b 1.1 lint 门：`apply-add`／`rebuild_catalog`／`summary_sync` 重建受影响 `en/` 件后跑只读 markdownlint（ADR-0121）
+- [ ] A2.3b 1.2 lint 门：转换器输出过共同规则面＋最小转义／HTML 纯度；golden 覆盖 MD004／MD022／MD049／MD060（ADR-0121）
+- [ ] A2.5b 1.3 lint 门：`compare`／`detect-updates`／`reopen` 触发 `en/` 变更后跑只读 markdownlint（ADR-0121）
 - [x] A2.6 T035 check_all 26 门编排（`--all` 与 `--list-gates` 逐键相等；26/26 绿；`results/a2-6-report.md`）
 - [x] A2.7 T036 term_harvest 五路引擎＋缓存（I 组硬条件；全库 parity 2,420/2,420；`results/a2-7-report.md`）
 - [ ] A2.8 T037 术语在线四件（ADR-0113 留项，不计完成）
