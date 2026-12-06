@@ -78,8 +78,8 @@ def main():
 
     # 三清单 0 未判
     d1 = read_tsv("pool-d1.tsv")
-    if len(d1) != 52 or any(not r[12] for r in d1):
-        problems.append(f"D1 应为 52 行且结论齐全，实 {len(d1)}")
+    if len(d1) != 50 or any(not r[12] for r in d1):
+        problems.append(f"D1 应为 50 行且结论齐全，实 {len(d1)}")
     d5 = read_tsv("d5-variants.tsv")
     if len(d5) != 251 or any(not r[5] for r in d5):
         problems.append(f"D5 应为 251 行且结论齐全，实 {len(d5)}")

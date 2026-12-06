@@ -60,13 +60,13 @@
 
 ## D 关系处置（7）
 
-- [x] D1 T040 52 条多义行定性（三证；52 并键／0 分行／0 删行；`results/pool-d1.tsv`、`d1-report.md`）
+- [x] D1 T040 多义行定性（真实登记 50 条；旧记 52 含 2 行代码围栏示例；50 并键／0 分行／0 删行；`results/pool-d1.tsv`、`d1-report.md`）
 - [x] D2 T041 分行键格式统一（半角 `键(限定语)`＋`formerId`；4 个全角键归一；`results/d2-format.md`）
 - [x] D3 T042 27 组真撞形逐组规范句（豁免 8／处置 17／残余并键 2；`results/d3-cases.md`、`d3-report.md`）
-- [x] D4 T043 表头污染修复＋① 项 28→27（并修 `term` 键误杀；`results/d4-header-fix.md`）
+- [x] D4 T043 表头污染修复＋① 项 28→27（并修 `term` 键误杀；2026-12-06 再修代码围栏示例计入；`results/d4-header-fix.md`）
 - [x] D5 T044 译法变体层撞形检测（251 形 0 未判，3 改定候选；`results/d5-report.md`）
-- [x] D6 T045 511 行别名补齐判定（336 行不补／补 0；`results/d6-report.md`）
-- [x] D7 T046 W3 收口（双向核对＋`w3-summary.md`；`bin/d7_check.py`）
+- [x] D6 T045 别名补齐判定（真实归并行 510 中 336 行判不补／补 0；旧记 511 含 1 行示例；`results/d6-report.md`）
+- [x] D7 T046 W3 收口（双向核对＋`w3-summary.md`；`bin/d7_check.py`；2026-12-06 第二轮复核 `results/d-group-review-2.md`）
 
 ## E 候选池分层（5）
 

@@ -17,7 +17,7 @@
 
 ## 2 D1 新键
 
-D1 判 52 行全部并键、0 分行，故本批 **无新分行键**。D2 的“新键 100% 合规”落在 4 个存量全角键的统一上。
+D1 判真实登记 50 行全部并键、0 分行（旧口径 52 含 2 行代码围栏示例），故本批 **无新分行键**。D2 的“新键 100% 合规”落在 4 个存量全角键的统一上。
 
 ## 3 存量清点与统一
 
@@ -57,7 +57,7 @@ python specs/073-residual-consolidation/bin/d2_check_keys.py \
 输出（退出码 0）：
 
 ```text
-keys=14220 half=326 full=0 legacy_long_qualifier=168
+keys=14177 half=326 full=0 legacy_long_qualifier=168
 new=4 bad=0
   formerId Gautama(正理): p-8face88395af7521
   formerId Hipparchus(毕达哥拉斯派): p-bede218c07b827f6
@@ -74,9 +74,9 @@ sep termbase check --kind persons --idempotent  → ok=true, entries=4935, idemp
 sep termbase check --kind terms   --idempotent  → ok=true, entries=9244, idempotent=true
 sep termbase render --kind persons --check      → up_to_date=true
 sep termbase render --kind terms   --check      → up_to_date=true
-sep termbase relations --all                    → 27 撞形／511 别名／52 多义（不变）
+sep termbase relations --all                    → 25 撞形／510 别名／50 多义（2026-12-06 口径；旧记 27／511／52 含并键前状态与代码围栏示例）
 ```
 
 ## 6 发现的独立问题（交 D7／Z）
 
-`baseline/termbase/persons.tpl.md` 末尾有 **42 行字面数据行**（L5082–L5123，如 `von Plato, Jan`、`Zuse, Konrad`），不在 `persons.tbx` 中；模板共有 4,935 个 `@@ROW:` 标记，恰好对应 TBX 条目，42 行是模板里的额外字面行。因此这 42 行绕过了 TBX 单一事实源（ADR-0106）。D2 不改动它们（不在本任务范围），建议 Z7 复算时单列，另立小卡迁入 TBX。
+`baseline/termbase/persons.tpl.md` 末尾有 **43 行字面数据行**（L5082–L5124，如 `von Plato, Jan`、`Zuse, Konrad`），不在 `persons.tbx` 中；模板共有 4,935 个 `@@ROW:` 标记，恰好对应 TBX 条目，43 行是模板代码围栏内的格式示例。因此这 43 行绕过了 TBX 单一事实源（ADR-0106），且 `termbase relations` 原解析器会把它们计入登记行（14,220 而非 14,177）；2026-12-06 复核已在 Rust／Python 解析器补代码围栏跳过，示例仍保留作文档。D2 不改动其内容，迁入 TBX 事项仍交 Z7／另立小卡。

@@ -40,8 +40,15 @@ fn main_forms(trans: &str) -> Vec<String> {
 
 fn parse_table(text: &str, label: &'static str) -> Vec<TableEntry> {
     let mut out = Vec::new();
+    let mut in_fence = false;
     for (i, ln) in text.split('\n').enumerate() {
-        if !ln.starts_with("| ") || ln.contains("----") {
+        let trimmed = ln.trim_start();
+        if trimmed.starts_with("```") || trimmed.starts_with("~~~") {
+            in_fence = !in_fence;
+            continue;
+        }
+        // 登记册末尾「登记格式说明」以代码围栏承载示例行；示例不是登记行。
+        if in_fence || !ln.starts_with("| ") || ln.contains("----") {
             continue;
         }
         let cells: Vec<String> = ln
@@ -443,5 +450,24 @@ mod tests {
         let rows = parse_table(text, "人名");
         assert_eq!(rows.len(), 1);
         assert_eq!(rows[0].forms, vec!["阿伯拉尔", "彼得·阿伯拉尔"]);
+    }
+
+    #[test]
+    fn fenced_format_examples_are_not_rows() {
+        let text = r#"
+| 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现（slug 或书目） | 依据 | 裁定日期 |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Abelard, Peter | — | 阿伯拉尔 | 法兰西 | 1079–1142 | abelard | 学界通行 | 2026-11-01 |
+
+## 登记格式说明
+
+```
+| al-Farghānī | الفرغاني；阿尔-法尔加尼（旧形） | 法尔加尼 | 中亚（法拉干）／天文学 | c. 798–c. 870 | copernicus | 学界通行 | 2026-11-22 |
+| al-Battānī | البتاني；阿尔-巴塔尼（旧形） | 巴塔尼 | 美索不达米亚（哈兰）／天文学 | c. 858–929 | copernicus | 学界通行 | 2026-11-22 |
+```
+"#;
+        let rows = parse_table(text, "人名");
+        assert_eq!(rows.len(), 1, "代码围栏内的格式示例不得计入登记行");
+        assert_eq!(rows[0].term, "Abelard, Peter");
     }
 }

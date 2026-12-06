@@ -9,16 +9,18 @@
 
 | 清单 | 行数 | 结论分布 |
 | ---- | ----: | ---- |
-| D1 多义行（`pool-d1.tsv`） | 52 | 并键 52（V 12／P 20／N 20）；分行 0；删行 0 |
+| D1 多义行（`pool-d1.tsv`） | 50 | 并键 50（V 12／P 20／N 18）；分行 0；删行 0 |
 | D3 撞形（`d3-collisions.tsv`） | 27 | 豁免 8；处置 17；残余并键 2；改定 0 |
 | D5 译法变体（`d5-variants.tsv`） | 251 | 豁免 135；处置 98；既有组 12；改定候选 3；误报 3 |
 | D6 无原文归并行（`d6-judgments.tsv`） | 336 | 不补 336；补 0 |
+
+> 2026-12-06 第二轮复核口径更正：D1 真实登记 50 行（旧记 52 含 2 行代码围栏示例）；D6 判定对象 336 行不变，所在归并行集合真实为 510（旧记 511 含 1 行示例）；D3／D5 不变。详见 `d-group-review-2.md`。
 
 ## 2 双向核对（`bin/d7_check.py`）
 
 ```text
 判例表 27 行；D3 清单 27 行；当前 ① 25 组
-D1 52 行；D5 251 行；D6 336 行
+D1 50 行；D5 251 行；D6 336 行
 OK: 判例表双向一致；三清单 0 未判；当前撞形组全部有判例
 ```
 
@@ -32,7 +34,7 @@ OK: 判例表双向一致；三清单 0 未判；当前撞形组全部有判例
 | ---- | ---- |
 | `sep check terms` | ok，hard 0（非英语缺原文为提醒级） |
 | `sep check term-concepts --strict` | ok，missing 0（补 Ethical Life／Mīmāṃsā 两行概念后转绿） |
-| `sep termbase relations --all` | rows 14,220；① 25／② 511／③ 52 |
+| `sep termbase relations --all` | rows 14,177；① 25／② 510／③ 50（2026-12-06 复核口径） |
 | `sep termbase coverage` | ok（gaps 报告，退出 0） |
 | `termbase check --kind terms/persons --idempotent` | ok，idempotent true |
 | `termbase render --kind terms/persons --check` | up_to_date true |
@@ -53,7 +55,7 @@ OK: 判例表双向一致；三清单 0 未判；当前撞形组全部有判例
 ## 5 留项（不阻塞 D7，交 Z／后续）
 
 1. **改定候选 3**：专家知识、严谨性、《宗义摩尼鬘》——同概念主形不一致或疑书名误置；须逐条回源＋凭证，走译法变更流程。
-2. **`persons.tpl.md` 42 行字面数据行**不在 `persons.tbx`（D2 §6 发现）；绕过 TBX 单一事实源，建议 Z7 单列并另立小卡迁入。
+2. **`persons.tpl.md` 43 行字面数据行**（L5082–L5124）不在 `persons.tbx`（D2 §6 发现；旧记 42 行）；绕过 TBX 单一事实源并污染过 `relations` 行数，解析器已补围栏跳过；建议 Z7 单列并另立小卡迁入。
 3. **John Collins 疑同人重复登记**（`Collins, John` 两行）；D5 只标“须回源核”，未并。
 4. **5 组旧依据句较泛**（1／2／4／6／16）：结论一致但措辞为“同形异语／同概念异形”；未批量改写，留 Z7 复评。
 5. **首现锚点可疑**：`stare decisis / ratio decidendi` 首现记 reasoning-analogy（逻辑学域），实际法哲学；D1 已记，未改锚点。

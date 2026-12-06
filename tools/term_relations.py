@@ -49,8 +49,14 @@ def load_tables():
     out = []
     for path, label in ((REG, "术语"), (REN, "人名")):
         lines = io.open(path, encoding="utf-8", newline="").read().split("\n")
+        in_fence = False
         for i, ln in enumerate(lines):
-            if not ln.startswith("| ") or "----" in ln:
+            trimmed = ln.lstrip()
+            if trimmed.startswith("```") or trimmed.startswith("~~~"):
+                in_fence = not in_fence
+                continue
+            # 登记册末尾「登记格式说明」的代码围栏示例行不是登记行。
+            if in_fence or not ln.startswith("| ") or "----" in ln:
                 continue
             cells = [c.strip() for c in ln.strip().strip("|").split("|")]
             legacy_header = (

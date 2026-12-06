@@ -39,8 +39,14 @@ def fold(s):
 def load_rows():
     out = []
     for path, label in (("zh/shu-yu-biao.md", "术语"), ("zh/ren-ming-biao.md", "人名")):
+        in_fence = False
         for i, ln in enumerate(io.open(os.path.join(ROOT, path), encoding="utf-8").read().split("\n")):
-            if not ln.startswith("| ") or "----" in ln:
+            trimmed = ln.lstrip()
+            if trimmed.startswith("```") or trimmed.startswith("~~~"):
+                in_fence = not in_fence
+                continue
+            # 登记格式说明的代码围栏示例行不是登记行。
+            if in_fence or not ln.startswith("| ") or "----" in ln:
                 continue
             c = [x.strip() for x in ln.strip().strip("|").split("|")]
             legacy_header = (

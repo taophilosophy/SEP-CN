@@ -33,8 +33,14 @@ def main_forms(trans):
 def load_registry(path, label):
     rows = []
     text = io.open(path, encoding="utf-8", newline="").read()
+    in_fence = False
     for i, ln in enumerate(text.split("\n")):
-        if not ln.startswith("| ") or "----" in ln:
+        trimmed = ln.lstrip()
+        if trimmed.startswith("```") or trimmed.startswith("~~~"):
+            in_fence = not in_fence
+            continue
+        # 登记格式说明的代码围栏示例行不是登记行。
+        if in_fence or not ln.startswith("| ") or "----" in ln:
             continue
         cells = [c.strip() for c in ln.strip().strip("|").split("|")]
         legacy_header = (
@@ -174,7 +180,7 @@ def main():
     for g, (f, es) in enumerate(collisions, 1):
         g_rows.append(["group", str(g), f, str(len(es)), "检测口径把无原文行并入 —，非真撞形" if f == "—" else ""] + [""] * 8)
         if f == "—":
-            continue  # 12,214 行无原文成员不展开，只记组计数
+            continue  # 12,205 行无原文成员不展开，只记组计数
         for r in es:
             g_rows.append(["member", str(g), f, str(len(es)), ""] + meta(r))
     write_tsv(

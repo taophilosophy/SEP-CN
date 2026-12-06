@@ -27,8 +27,14 @@ FULL = re.compile(r"^(.+)（([^（）]*)）$")
 
 def keys_of(path):
     out = []
+    in_fence = False
     for ln in io.open(path, encoding="utf-8"):
-        if not ln.startswith("| ") or "----" in ln:
+        trimmed = ln.lstrip()
+        if trimmed.startswith("```") or trimmed.startswith("~~~"):
+            in_fence = not in_fence
+            continue
+        # 登记格式说明的代码围栏示例行不是登记行。
+        if in_fence or not ln.startswith("| ") or "----" in ln:
             continue
         cells = [c.strip() for c in ln.strip().strip("|").split("|")]
         legacy_header = (

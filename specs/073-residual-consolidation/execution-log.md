@@ -252,6 +252,15 @@
 6. **证据**：`results/f-group-review.md`；`results/{f1-report.md,f3-report.md}` 数字已同步。
 7. **B1 补入（同日续）**：Q 层 74 条 english 全补——德语 29（inline 23／paraphrase 2／editorial 4）、法语 9（inline 3／paraphrase 1／editorial 5）、拉丁 36（inline 14／paraphrase 6／published 2／editorial 14）；终态 Q 层 75 pass、empty english 0。editorial 23 条全部 `to_verify`，不冒充上游；`citations_ledger.py check` 与镜像 SHA 仍绿。
 
+## 2026-12-06 — D 组第二轮全量复核
+
+用户指令：对于 073，全量复核 D 组任务。逐项对事实源复算，不引用卡内结论；证据 `results/d-group-review-2.md`。
+
+1. **新缺陷（已修）**：`zh/ren-ming-biao.md` 末尾“登记格式说明”代码围栏内 43 行格式示例（L5082–L5124，不在 `persons.tbx`）被 `relations` 的 Rust／Python 与 D 组四个解析器计入登记行。真实登记 14,177 行（术语 9,242＋人名 4,935）；旧口径 14,220／② 511／③ 52／D1 52／组 22 成员 12,215。已修 `relations.rs`（增围栏单测）与 `term_relations.py`、`d_group_data.py`、`d5_variants.py`、`d2_check_keys.py`；重生成 D1（50，V12／P20／N18）、D3 组 22（12,205）、D6（336，归并行 510／余 174）；D5 251 不变。
+2. **复验首轮**：F2 键索引、F3 冻结快照隔离、F4 分类修正均成立；F7 行数由 42 更正为 43。
+3. **门禁**：TBX check／render／check-md 6 项、term-concepts --strict、doc-size、terms 全绿；`relations` 14,177／25／510／50；`d7_check` 与 `d_review` 全绿；relations 单测 8 passed。`check_all` 25/27，红项 `quotes`（qian-yan 直角引号，上游同步 `c9783ea4c` 带入）与 `unittest`（3 例 fidelity／quotes／yuanwen，非 D）；clippy 因他会话未提交 `yuanwen/inline.rs` 编译错误未能完成，D 侧无新增 lint。
+4. **留项**：Z4 用修复后解析器复跑；同类 `| ` 解析路径（checks/terms、termbase/flow、tbx_export）待统一审计；F6／F7 迁 TBX 等仍留。
+
 ## 待批
 
 - 073-A 各批开工批准；073-I 写库批次批准；A4.2 release 对外发布批准。
