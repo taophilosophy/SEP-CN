@@ -365,6 +365,8 @@ pub fn serialize(kind: Kind, records: &[Record], counts: &HeaderCounts) -> Strin
 #[derive(Debug, Clone)]
 pub struct ParsedTbx {
     pub kind: Kind,
+    /// 头部 `profileVersion` 声明；check 时与 kind.profile_version() 比对。
+    pub version: String,
     pub header: HeaderCounts,
     pub records: Vec<Record>,
     pub raw: String,
@@ -406,6 +408,7 @@ fn parse_counts(line: &str) -> Option<HeaderCounts> {
 pub fn parse(path: &Path) -> Result<ParsedTbx, String> {
     let raw = fs::read_to_string(path).map_err(|e| format!("{}: {}", path.display(), e))?;
     let mut kind: Option<Kind> = None;
+    let mut version = String::new();
     let mut header: Option<HeaderCounts> = None;
     let mut records: Vec<Record> = Vec::new();
     let mut current: Option<Record> = None;
@@ -435,6 +438,10 @@ pub fn parse(path: &Path) -> Result<ParsedTbx, String> {
                 PROFILE_QUOTATION => Some(Kind::Quotations),
                 other => return Err(format!("未知 profile: {}", other)),
             };
+            continue;
+        }
+        if t.starts_with("<descrip type=\"profileVersion\">") {
+            version = between(t, ">", "</descrip>").unwrap_or_default();
             continue;
         }
         if let Some(rest) = t.strip_prefix("<conceptEntry ") {
@@ -511,6 +518,7 @@ pub fn parse(path: &Path) -> Result<ParsedTbx, String> {
     let header = header.ok_or_else(|| "缺 encodingDesc 计数摘要".to_string())?;
     Ok(ParsedTbx {
         kind,
+        version,
         header,
         records,
         raw,
@@ -520,6 +528,9 @@ pub fn parse(path: &Path) -> Result<ParsedTbx, String> {
 pub fn validate(records: &[Record], kind: Kind) -> Vec<String> {
     let date_re = Regex::new(r"^\d{4}-\d{2}-\d{2}$").expect("date regex");
     let mut errors = Vec::new();
+    if kind == Kind::Quotations && records.len() > 200 {
+        errors.push(format!("Q-T 条目 {} 超过上限 200（ADR-0118）", records.len()));
+    }
     let mut ids = BTreeSet::new();
     let mut keys = BTreeSet::new();
     for rec in records {
@@ -690,5 +701,28 @@ mod tests {
         assert_eq!(parsed.records.len(), 1);
         assert_eq!(parsed.records[0].source_ref, "ADR & <x>");
         assert_eq!(serialize(Kind::Terms, &parsed.records, &parsed.header), text);
+    }
+
+    #[test]
+    fn quotations_cap_200() {
+        let mut recs = Vec::new();
+        for i in 0..201 {
+            let mut r = Record::base(Kind::Quotations, &format!("key-{i}"), "src", "tgt");
+            r.status = "candidate".to_string();
+            r.definition = "定义".to_string();
+            r.field = "形而上学与认识论.认识论".to_string();
+            r.context = "语境".to_string();
+            r.date = "2026-12-06".to_string();
+            recs.push(r);
+        }
+        let errs = validate(&recs, Kind::Quotations);
+        assert!(errs.iter().any(|e| e.contains("上限 200")), "{errs:?}");
+    }
+
+    #[test]
+    fn profile_version_per_kind() {
+        assert_eq!(Kind::Terms.profile_version(), "1");
+        assert_eq!(Kind::Persons.profile_version(), "1");
+        assert_eq!(Kind::Quotations.profile_version(), "2");
     }
 }

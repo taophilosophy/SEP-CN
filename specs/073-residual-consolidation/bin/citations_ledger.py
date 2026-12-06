@@ -94,7 +94,7 @@ REGISTER = {
 
 # 自动字段；build 时可刷新。人工字段一律不覆盖。
 AUTO_FIELDS = ("loc", "anchor", "hash", "quote", "len", "words",
-               "quote_lang", "suspect")
+               "quote_lang", "suspect", "form")
 
 
 def sha16(s):
@@ -160,12 +160,13 @@ def h2_at(txt, pos):
 
 
 def english_in_quote(quote):
-    """引文内自带英文对译：方括号或圆括号内 ≥3 个英文词。"""
+    """引文内自带英文对译：方括号或圆括号内 ≥3 个英文词，且须有英文功能词。"""
     for pat in (BRACKET_RE, PAREN_RE):
         for m in pat.finditer(quote):
             inner = m.group(1).strip()
             words = re.findall(r"[A-Za-z][A-Za-z’'\-]+", inner)
-            if len(words) >= 3 and lang_of(inner) in (
+            stops = sum(1 for w in words if w.lower().strip("’'") in ENGLISH_STOP)
+            if len(words) >= 3 and stops >= 2 and lang_of(inner) in (
                     "none", "unclassified-latin", "latin-diacritic"):
                 return inner
     return ""
@@ -197,12 +198,41 @@ def scan():
                 pos = raw.find(s)
             line = raw.count("\n", 0, pos) + 1 if pos >= 0 else 0
             if line == 0:
-                for i, ln in enumerate(raw.splitlines(), 1):
+                off = 0
+                for i, ln in enumerate(raw.splitlines(True), 1):
                     if s[:12] in ln:
                         line = i
+                        pos = off + ln.find(s[:12])
                         break
+                    off += len(ln)
+            if line == 0:
+                # 公式／占位被替换后整串失配：前 8 词弹性空白匹配定位
+                words = s.split()
+                if words:
+                    pat = re.compile(r"\s+".join(re.escape(w) for w in words[:8]))
+                    m2 = pat.search(raw)
+                    if m2:
+                        pos = m2.start()
+                        line = raw.count("\n", 0, pos) + 1
+            if line == 0:
+                # 仍失配（公式跨断）：取最长的无占位片段定位
+                parts = [p for p in re.split(r"\s{2,}", s) if len(p.strip()) >= 20]
+                parts.sort(key=len, reverse=True)
+                for p in parts:
+                    for cand in (p, p.replace("*", "")):
+                        m3 = raw.find(cand)
+                        if m3 >= 0:
+                            pos = m3
+                            line = raw.count("\n", 0, pos) + 1
+                            break
+                    if line:
+                        break
+                if line == 0 and os.environ.get("CIT_DEBUG"):
+                    print("NOLOC %s | parts=%d | %r" % (rel, len(parts), s[:60]), file=sys.stderr)
             cursor = pos + len(s) if pos >= 0 else cursor
             slug = os.path.basename(path)[:-3]
+            first_line = raw.splitlines()[line - 1].lstrip() if line >= 1 else ""
+            form = "block" if first_line.startswith(">") else "inline"
             per_file[slug] += 1
             idx = per_file[slug]
             rows.append({
@@ -217,6 +247,7 @@ def scan():
                 "words": len(s.split()),
                 "quote_lang": lg,
                 "hash": sha16(s),
+                "form": form,
             })
     return rows
 
@@ -240,7 +271,7 @@ def initial_entry(row):
     return {
         "id": row["id"],
         "loc": row["loc"],
-        "form": "inline",
+        "form": row.get("form", "inline"),
         "carrier": "—",
         "quote_lang": lang,
         "origin_lang": lang,

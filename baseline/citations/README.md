@@ -23,7 +23,7 @@
 | `mixed` | 英文引文夹外语术语（q1 §9 随英文条登记） | `verdict=waived`，不入 Q |
 | `english` | 纯英文或英译，旧口径误判 | `verdict=waived`，不入 Q |
 
-实测（2026-12-05）：`q` 72＋`q_qt` 2＝Q 层 74；`book` 45、`mixed` 113、`english` 82。
+实测（2026-12-06 复核后）：`q` 73＋`q_qt` 2＝Q 层 75；`book` 45、`mixed` 113、`english` 81。
 
 ## 字段
 
@@ -39,7 +39,7 @@
 | 批 | 对象 | 状态 |
 | ---- | ---- | ---- |
 | B0 | 314 条逐条定性（disposition／origin_lang／original_status／carrier） | 完成 2026-12-05 |
-| B1 | 希腊、拉丁、德、法 Q 层：补英文或原文（`sep-inline`／`sep-paraphrase`／`published`；末位 `editorial` 标 `to_verify`） | 待做（72 条） |
+| B1 | 希腊、拉丁、德、法 Q 层：补英文或原文（`sep-inline`／`sep-paraphrase`／`published`；末位 `editorial` 标 `to_verify`） | 待做（74 条） |
 | B2 | 阿拉伯、梵、巴利、藏、汉、日：转写与原文 | 待做（本批 Q 层无此类整句） |
 | B3 | 收口：`verifiable` 未给原文＝0、`unavailable` 有说明、镜像空 diff | 待做 |
 

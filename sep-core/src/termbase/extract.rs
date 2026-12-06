@@ -483,6 +483,13 @@ pub fn run_check(root: &Path, kind_name: &str, idempotent: bool) -> Envelope {
     if parsed.kind != kind {
         errors.push(format!("profile 与 --kind 不符: {:?}", parsed.kind));
     }
+    if parsed.version != kind.profile_version() {
+        errors.push(format!(
+            "profileVersion 声明 {} 与 profile 规则 {} 不符",
+            parsed.version,
+            kind.profile_version()
+        ));
+    }
     let recomputed = tbx::counts(&parsed.records);
     if recomputed.entries != parsed.header.entries
         || recomputed.keys_unique != parsed.header.keys_unique

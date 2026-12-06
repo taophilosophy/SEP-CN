@@ -4,7 +4,7 @@
 
 同一片段同一 hash 不得在 Q 台账与 TBX 双登记（071-T058）。实现口径：
 
-- **对象**：Q 台账 `baseline/citations/citations.json` 中 `q_layer=true` 的 74 条引文；TBX 三表（`terms.tbx`／`persons.tbx`／`quotations.tbx`）的 `key` 与 `source`。
+- **对象**：Q 台账 `baseline/citations/citations.json` 中 `q_layer=true` 的 75 条引文；TBX 三表（`terms.tbx`／`persons.tbx`／`quotations.tbx`）的 `key` 与 `source`。
 - **比对**：两边归一化（去斜体标记、标点、弯引号、空白，统一小写）后**完全相等**才算双登记。
 - **不计 context**：Q-T 的 `context` 按 ADR-0118 承载原句全文，属语境内嵌，不是独立登记；只比 `key`／`source`。
 - **按条目去重**：同一条目的 key 与 source 同时命中只记 1 处（避免同一片段重复计数）。
@@ -26,11 +26,11 @@
 
 ```
 sep check citation-overlap
-{"q_layer": 74, "tbx_entries": 14178, "hits": 0, "details": []}
+{"q_layer": 75, "tbx_entries": 14178, "hits": 0, "details": []}
 exit 0
 ```
 
-Python 兜底同口径：`q_layer=74 tbx_items=28356 hits=0 exit=0`（Python 按 descrip 计项，Rust 按条目计）。
+Python 兜底同口径：`q_layer=75 tbx_items=28356 hits=0 exit=0`（Python 按 descrip 计项，Rust 按条目计）。
 
 ## 4 红演练（临时树，不动正本）
 
@@ -38,7 +38,7 @@ Python 兜底同口径：`q_layer=74 tbx_items=28356 hits=0 exit=0`（Python 按
 
 ```
 sep --root <temp> check citation-overlap
-{"q_layer": 74, "tbx_entries": 14178, "hits": 1, ...}
+{"q_layer": 75, "tbx_entries": 14178, "hits": 1, ...}
 exit 1
 ```
 

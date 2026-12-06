@@ -1,6 +1,6 @@
 # q1 引文台账（060 只读镜像）
 
-> 自动生成，勿手改。正本：`baseline/citations/citations.json`（SHA-256 前 16：`a72bb37c5e3333e5`）。生成器：`specs/073-residual-consolidation/bin/citations_ledger.py mirror`。
+> 自动生成，勿手改。正本：`baseline/citations/citations.json`（SHA-256 前 16：`4f5b6370cb51b8ce`）。生成器：`specs/073-residual-consolidation/bin/citations_ledger.py mirror`。
 > 口径：071-T056／q1-cite；扫描复刻 2026-11-25 07:17 前 `nonlatin_scan.py` 的判定（每个提示词去重计 1 次），314 条基线可复现。
 
 ## 汇总
@@ -8,8 +8,8 @@
 | 项 | 值 |
 | ---- | ---- |
 | 条数 | 314 |
-| 语种 | latin 161；german 79；greek 34；french 20；cjk 17；italian 2；spanish 1 |
-| 裁决 | waived 240；fail 72；pass 2 |
+| 语种 | latin 160；german 79；greek 34；french 21；cjk 17；italian 2；spanish 1 |
+| 裁决 | waived 239；fail 74；pass 1 |
 | 疑似英文误判 | 113 |
 
 ## 条目
@@ -32,13 +32,13 @@
 | c-benjamin-001 | german | na | — | waived | en/b/benjamin.md#L122 | the fulfillment of an unimproved/unelevated humanness [*die Erfüllung der ung… |
 | c-bessarion-001 | latin | present | — | fail | en/b/bessarion.md#L28 | sic volo eum manere donec veniam, quid ad te? |
 | c-bessarion-002 | latin | present | — | fail | en/b/bessarion.md#L28 | si volo eum manere donec veniam, quid ad te? |
-| c-bohr-correspondence-001 | greek | na | — | waived | en/b/bohr-correspondence.md | the transition from a stationary state   to another stationary state   is all… |
+| c-bohr-correspondence-001 | greek | na | — | waived | en/b/bohr-correspondence.md#L66 | the transition from a stationary state   to another stationary state   is all… |
 | c-bradley-regress-001 | latin | na | — | waived | en/b/bradley-regress.md#L250 | *hold their constituents together* in a non-mereological form of composition,… |
 | c-brentano-001 | german | present | — | fail | en/b/brentano.md#L39 | *Die Naturwissenschaft verlangt also keineswegs, [...] daß wir überall gleich… |
 | c-brentano-002 | german | present | — | fail | en/b/brentano.md#L41 | *Die mathematische Analyse, die auf manchem Gebiet der Naturwissenschaft das … |
 | c-brentano-003 | german | present | — | fail | en/b/brentano.md#L46 | Wenn der Versuch, den Zorn, der uns bewegt, beobachtend zu verfolgen, durch A… |
 | c-brentano-004 | german | present | — | fail | en/b/brentano.md#L58 | *daß sie nur in innerem Bewußtsein wahrgenommen werden, während bei den physi… |
-| c-brentano-005 | german | present | sep-inline | pass | en/b/brentano.md#L86 | *Jedes psychische Phänomen ist durch das charakterisiert, was die Scholastike… |
+| c-brentano-005 | german | present | — | fail | en/b/brentano.md#L86 | *Jedes psychische Phänomen ist durch das charakterisiert, was die Scholastike… |
 | c-brentano-006 | german | present | — | fail | en/b/brentano.md#L124 | Wer richtig liebt und haßt, dessen Gemüt verhält sich den Gegenständen adäqua… |
 | c-brentano-007 | german | present | — | fail | en/b/brentano.md#L129 | *Wir nennen etwas Wahr, wenn die darauf bezügliche Anerkennung richtig ist. W… |
 | c-brentano-008 | german | present | — | fail | en/b/brentano.md#L131 | *Es ist ein Gefallen von jener höheren Form die das Analogon ist von der Evid… |
@@ -58,14 +58,14 @@
 | c-chinese-metaphysics-001 | cjk | na | — | waived | en/c/chinese-metaphysics.md#L20 | What is above forms refers to the way [*dao* 道]; what is below forms refers t… |
 | c-chinese-metaphysics-002 | cjk | na | — | waived | en/c/chinese-metaphysics.md#L89 | Care overflowingly for all the myriad things; heaven and earth form one body … |
 | c-chinese-mind-001 | cjk | na | — | waived | en/c/chinese-mind.md#L220 | … if you want to affirm what they negate and negate what they affirm, nothing… |
-| c-church-turing-001 | latin | na | — | waived | en/c/church-turing.md | levers, wheels, et cetera can be arranged in several ways, called ‘ -configur… |
+| c-church-turing-001 | latin | na | — | waived | en/c/church-turing.md#L463 | levers, wheels, et cetera can be arranged in several ways, called ‘ -configur… |
 | c-church-001 | latin | na | — | waived | en/c/church.md#L339 | the language that was current in the United States, Canada and Great Britain … |
 | c-clauberg-001 | german | present | — | fail | en/c/clauberg.md#L111 | *Erfüllung des Möglichen ist eben dasjenige, was wir Würcklichkeit nennen* |
 | c-clinical-research-001 | latin | na | — | waived | en/c/clinical-research.md#L232 | as recently as 1991 eighty per cent of industry-sponsored trials were conduct… |
 | c-collins-001 | latin | na | — | waived | en/c/collins.md#L390 | free thinking not merely as non-interference, but as unlimited non-interferen… |
 | c-concept-emotion-india-001 | latin | na | — | waived | en/c/concept-emotion-india.md#L120 | why does Śāntarakṣita single out love and hatred, instead of discussing *kleś… |
 | c-condemnation-001 | latin | present | — | fail | en/c/condemnation.md#L62 | Quod si caelum staret ignis non ageret in stupam, quia nec Deus esset, |
-| c-confirmation-001 | latin | na | sep-inline | waived | en/c/confirmation.md | the absence of   [here, non-black as evidence] in a case of   [here, raven as… |
+| c-confirmation-001 | latin | na | sep-inline | waived | en/c/confirmation.md#L18 | the absence of   [here, non-black as evidence] in a case of   [here, raven as… |
 | c-confucius-001 | cjk | na | — | waived | en/c/confucius.md#L146 | Heaven gave birth to the virtue in me, so what can Huan Tui 桓魋 do to me? |
 | c-consciousness-17th-001 | latin | na | — | waived | en/c/consciousness-17th.md#L158 | he [Aquinas] admits that thoughts will be multiplied *ad infinitum* and that … |
 | c-consciousness-representational-001 | latin | na | — | waived | en/c/consciousness-representational.md#L226 | [y]et there is also some sense in which the nearest tree occupies more of you… |
@@ -88,7 +88,7 @@
 | c-divine-simplicity-001 | latin | na | — | waived | en/d/divine-simplicity.md#L160 | Human reason can see that human reason cannot comprehend the *quid est* of God. |
 | c-double-consciousness-001 | german | present | — | fail | en/d/double-consciousness.md#L198 | *Die Mulattin sind niedrig! Sie fuhlen sich niedrig!* |
 | c-dynamic-choice-001 | latin | na | — | waived | en/d/dynamic-choice.md#L120 | made up of momentary actions that relate in non-local ways that span over the… |
-| c-dynamic-semantics-001 | greek | na | — | waived | en/d/dynamic-semantics.md | assignment *β* is a result of (at most) resetting the value of the variable  … |
+| c-dynamic-semantics-001 | greek | na | — | waived | en/d/dynamic-semantics.md#L61 | assignment *β* is a result of (at most) resetting the value of the variable  … |
 | c-early-modern-india-001 | latin | na | — | waived | en/e/early-modern-india.md#L394 | non-occurrence in the loci of absence of *S* |
 | c-early-modern-india-002 | latin | na | — | waived | en/e/early-modern-india.md#L407 | non-occurrence in the loci of absence of *S* which are different from locus o… |
 | c-ehrenfels-001 | german | na | — | waived | en/e/ehrenfels.md#L118 | *Größenrelationen und Zahlen: eine psychologische Studie* |
@@ -105,7 +105,7 @@
 | c-epistemology-geometry-003 | italian | na | — | waived | en/e/epistemology-geometry.md#L253 | Saggio di interpretazione della geometria non-euclidea |
 | c-epistemology-geometry-004 | german | na | — | waived | en/e/epistemology-geometry.md#L285 | Über die tatsächlichen Grundlagen der Geometrie |
 | c-epistemology-geometry-005 | german | na | — | waived | en/e/epistemology-geometry.md#L291 | Über den Ursprung und die Bedeutung der geometrischen Axiome |
-| c-equivME-001 | german | na | — | waived | en/e/equivME.md | It is a curious incident in the history of scientific thought that Einstein’s… |
+| c-equivME-001 | german | na | — | waived | en/e/equivME.md#L337 | It is a curious incident in the history of scientific thought that Einstein’s… |
 | c-ernst-mach-001 | german | na | — | waived | en/e/ernst-mach.md#L40 | Über die Wirkung der räumlichen Vertheilung des Lichtreizes auf die Netzhaut |
 | c-ernst-mach-002 | greek | na | — | waived | en/e/ernst-mach.md#L44 | If a psychic process can be analyzed, in purely psychological terms, into a p… |
 | c-ernst-mach-003 | german | na | — | waived | en/e/ernst-mach.md#L62 | Über die Versinnlichung einiger Sätze der Mechanik |
@@ -169,7 +169,7 @@
 | c-ibn-rushd-natural-001 | latin | na | sep-inline | waived | en/i/ibn-rushd-natural.md#L52 | principle and cause by reason of which that in which it is changes [primarily… |
 | c-ibn-rushd-natural-002 | latin | na | — | waived | en/i/ibn-rushd-natural.md#L149 | it is not impossible that place is in place accidentally, *per accidens* |
 | c-ikhwan-al-safa-001 | french | present | — | fail | en/i/ikhwan-al-safa.md#L44 | La position dominante encore aujourd’hui accorde foi au témoignage d’Abū Ḥayy… |
-| c-ikhwan-al-safa-002 | latin | na | — | waived | en/i/ikhwan-al-safa.md#L62 | une avancée dans une mentalité forgée par le *terminus ad quem* prévisible d’… |
+| c-ikhwan-al-safa-002 | french | present | — | fail | en/i/ikhwan-al-safa.md#L62 | une avancée dans une mentalité forgée par le *terminus ad quem* prévisible d’… |
 | c-ikhwan-al-safa-003 | german | present | — | fail | en/i/ikhwan-al-safa.md#L86 | ein Unikum in der umfangreichen Einteilungsliteratur |
 | c-ikhwan-al-safa-004 | french | present | — | fail | en/i/ikhwan-al-safa.md#L108 | Justement, le génie des Épītres consiste, selon nous, à avoir su explorer com… |
 | c-ikhwan-al-safa-005 | french | present | — | fail | en/i/ikhwan-al-safa.md#L108 | Elle est une méta-ontologie, qui « rend à chacun ce qui lui est dū », c’est-à… |
@@ -200,8 +200,8 @@
 | c-logic-deontic-001 | greek | na | — | waived | en/l/logic-deontic.md#L646 | doing *α* and *β* (say, simultaneously) is forbidden |
 | c-logic-epistemic-001 | greek | na | — | waived | en/l/logic-epistemic.md#L58 | if *φ* is truthfully announced to everybody, then after the announcement, *ψ*… |
 | c-logic-firstorder-emergence-001 | greek | na | — | waived | en/l/logic-firstorder-emergence.md#L44 | there exists a *δ* such that for every *ε* |
-| c-logic-free-001 | latin | na | — | waived | en/l/logic-free.md | if everything in *Γ* is true and everything in   non-false, then either somet… |
-| c-logic-free-002 | latin | na | — | waived | en/l/logic-free.md | it is not the case that everything in *Γ* is true, everything in   is false, … |
+| c-logic-free-001 | latin | na | — | waived | en/l/logic-free.md#L366 | if everything in *Γ* is true and everything in   non-false, then either somet… |
+| c-logic-free-002 | latin | na | — | waived | en/l/logic-free.md#L460 | it is not the case that everything in *Γ* is true, everything in   is false, … |
 | c-logic-infinitary-001 | greek | na | — | waived | en/l/logic-infinitary.md#L488 | At the International Congress of Logic, Methodology and the Philosophy of Sci… |
 | c-logic-information-001 | greek | na | — | waived | en/l/logic-information.md#L73 | after announcement *φ*, it is the case that *ψ* |
 | c-logic-information-002 | greek | na | — | waived | en/l/logic-information.md#L436 | *there is a knowledge inference with* *σ* *after which* *φ* *holds* |
@@ -256,7 +256,7 @@
 | c-olivi-001 | latin | na | — | waived | en/o/olivi.md#L76 | personhood is the same as per se existence, governing, free, and reflexively … |
 | c-personalism-001 | latin | present | — | fail | en/p/personalism.md#L32 | persona est naturae rationalis individua substantia. |
 | c-phil-multimodallogic-001 | greek | na | — | waived | en/p/phil-multimodallogic.md#L161 | if *φ* holds, then do *α*, and otherwise do *β* |
-| c-pm-notation-001 | greek | na | — | waived | en/p/pm-notation.md | Thus   means, roughly speaking, that   goes on longer than  , just as   means… |
+| c-pm-notation-001 | greek | na | — | waived | en/p/pm-notation.md#L630 | Thus   means, roughly speaking, that   goes on longer than  , just as   means… |
 | c-postmodernism-001 | latin | na | — | waived | en/p/postmodernism.md#L90 | There cannot be a science of difference itself in its operation, as it is imp… |
 | c-principia-mathematica-001 | latin | present | — | fail | en/p/principia-mathematica.md#L235 | Exemplo de Richard non pertine ad Mathematica, sed ad linguistica |
 | c-proof-theory.appendix-a-001 | german | na | — | waived | en/p/proof-theory.appendix-a.md#L83 | On the relation between logic and arithmetic cf. Dedekind, *Was sind und was … |
@@ -300,7 +300,7 @@
 | c-spinoza-political-001 | latin | na | — | waived | en/s/spinoza-political.md#L216 | rare are the happy times when we may think what we wish and say what we think… |
 | c-stein-001 | german | na | — | waived | en/s/stein.md#L181 | put ourselves in the place (*an die Stelle von*) of the foreign subject |
 | c-strauss-leo-001 | latin | na | — | waived | en/s/strauss-leo.md#L106 | On the *querelle des anciens et des modernes*: I do not deny, but assert, tha… |
-| c-structure-scientific-theories-001 | greek | na | — | waived | en/s/structure-scientific-theories.md | ‘the mass of   is α times that of  ’ is equivalent to ‘there exists a system … |
+| c-structure-scientific-theories-001 | greek | na | — | waived | en/s/structure-scientific-theories.md#L114 | ‘the mass of   is α times that of  ’ is equivalent to ‘there exists a system … |
 | c-structure-scientific-theories-002 | latin | na | — | waived | en/s/structure-scientific-theories.md#L344 | Towards the Formal Study of Models in the Non-Formal Sciences. |
 | c-susman-margarete-001 | german | na | — | waived | en/s/susman-margarete.md#L176 | Das Frauenproblem in der gegenwärtigen Welt |
 | c-sylvan-routley-001 | latin | na | — | waived | en/s/sylvan-routley.md#L256 | non-existent objects [items] are constituted in one way or another |
@@ -308,11 +308,11 @@
 | c-symmetry-breaking-001 | french | na | — | waived | en/s/symmetry-breaking.md#L123 | Sur la symétrie dans les phénomènes physiques |
 | c-trinity-001 | latin | na | sep-inline | waived | en/t/trinity.md#L524 | It is not wholly grounded in a logical or conceptual way on any other divine … |
 | c-truth-correspondence-001 | latin | present | — | fail | en/t/truth-correspondence.md#L18 | *Veritas est adaequatio rei et intellectus* |
-| c-truth-revision-001 | greek | na | sep-inline | waived | en/t/truth-revision.md | Stability *simpliciter* requires an element [in our case a sentence] to settl… |
+| c-truth-revision-001 | greek | na | sep-inline | waived | en/t/truth-revision.md#L421 | Stability *simpliciter* requires an element [in our case a sentence] to settl… |
 | c-truth-values-001 | greek | na | — | waived | en/t/truth-values.md#L108 | There are many senses in which a thing may be said to ‘be’, but all that ‘is’… |
-| c-truth-values-002 | greek | na | — | waived | en/t/truth-values.md | objects   exemplify being a   such that *φ* if and only if   are such that *φ* |
+| c-truth-values-002 | greek | na | — | waived | en/t/truth-values.md#L122 | objects   exemplify being a   such that *φ* if and only if   are such that *φ* |
 | c-truth-values-003 | latin | na | — | waived | en/t/truth-values.md#L196 | [o]ne of the main problems in many-valued logic, at least in its initial stag… |
-| c-truth-values.slingshot-argument-001 | greek | na | — | waived | en/t/truth-values.slingshot-argument.md | the extension of expression   in case *γ*. The intension of a linguistic expr… |
+| c-truth-values.slingshot-argument-001 | greek | na | — | waived | en/t/truth-values.slingshot-argument.md#L97 | the extension of expression   in case *γ*. The intension of a linguistic expr… |
 | c-twotruths-india-001 | latin | na | — | waived | en/t/twotruths-india.md#L332 | The entities that are proclaimed by our own [Buddhist] schools and the other … |
 | c-twotruths-tibet-001 | latin | na | — | waived | en/t/twotruths-tibet.md#L49 | conforms to the non-analytical mundane practice in which what needs to be aba… |
 | c-twotruths-tibet-002 | latin | na | — | waived | en/t/twotruths-tibet.md#L55 | however, do not see any of these [fabrications], anywhere, whatsoever, and th… |

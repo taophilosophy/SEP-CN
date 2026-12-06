@@ -10,6 +10,7 @@ key 或 source 完全相等，即双登记。0 命中退出 0，任一命中退�
 属语境内嵌，不是独立登记。T068 全 Rust 化后本脚本随迁移移除。
 """
 import argparse
+import hashlib
 import html
 import json
 import os
@@ -63,6 +64,7 @@ def main():
         for name, typ, value in items:
             if value and value == quote:
                 hits.append({"id": cid, "tbx": name, "field": typ,
+                             "hash": hashlib.sha256(quote.encode("utf-8")).hexdigest()[:16],
                              "quote": quote[:120]})
     if args.json:
         print(json.dumps({"q_layer": len(q_layer), "tbx_items": len(items),

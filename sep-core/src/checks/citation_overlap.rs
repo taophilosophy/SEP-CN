@@ -11,12 +11,20 @@ use crate::termbase::tbx;
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
+use sha2::{Digest, Sha256};
 use std::path::Path;
 use std::sync::LazyLock;
 
 static PUNCT: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"[*_‘’“”".,;:!?()\[\]…—–-]"#).expect("punct regex"));
 static SPACE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").expect("space regex"));
+
+fn sha16(text: &str) -> String {
+    let mut hasher = Sha256::new();
+    hasher.update(text.as_bytes());
+    let hex = format!("{:x}", hasher.finalize());
+    hex[..16].to_string()
+}
 
 fn norm(text: &str) -> String {
     let stripped = PUNCT.replace_all(text, " ");
@@ -98,6 +106,7 @@ pub fn run(root: &Path) -> Envelope {
                     "id": id,
                     "tbx": file,
                     "field": field,
+                    "hash": sha16(quote),
                     "quote": quote.chars().take(120).collect::<String>(),
                 }));
             }

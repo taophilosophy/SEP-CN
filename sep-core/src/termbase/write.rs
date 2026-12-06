@@ -38,6 +38,7 @@ fn load(root: &Path, kind: Kind) -> Result<ParsedTbx, Envelope> {
         // quotations.tbx 首次 add 时由空表创建（两表仍要求先 extract）。
         return Ok(ParsedTbx {
             kind,
+            version: kind.profile_version().to_string(),
             header: tbx::HeaderCounts::default(),
             records: Vec::new(),
             raw: String::new(),
@@ -126,6 +127,7 @@ fn save(root: &Path, kind: Kind, records: &mut [Record]) -> Result<ParsedTbx, En
     })?;
     Ok(ParsedTbx {
         kind,
+        version: kind.profile_version().to_string(),
         header: counts,
         records: records.to_vec(),
         raw,
@@ -169,7 +171,14 @@ fn ok(name: &str, data: Value) -> Envelope {
 
 fn check_after(root: &Path, kind: Kind) -> Result<Value, Envelope> {
     let parsed = load(root, kind)?;
-    let errors = tbx::validate(&parsed.records, kind);
+    let mut errors = tbx::validate(&parsed.records, kind);
+    if parsed.version != kind.profile_version() {
+        errors.push(format!(
+            "profileVersion 声明 {} 与 profile 规则 {} 不符",
+            parsed.version,
+            kind.profile_version()
+        ));
+    }
     let recomputed = tbx::counts(&parsed.records);
     let counts_match =
         recomputed.entries == parsed.header.entries && recomputed.keys_unique == parsed.header.keys_unique;
