@@ -201,3 +201,13 @@ zh/、en/、baseline/entries.json、zh/SUMMARY.md
 - **顺带修复**：① 顶栏快捷键提示与搜索弹窗底部提示共用 `.sep-search-keys`，`48–60rem` 弹窗规则把顶栏快捷键重新显示并溢出（768px 实测）；顶栏改用 `.sep-search-shortcut`。② littlefoot 从未初始化：Zola 0.23 脚注链接是绝对 URL，选择器 `a[href^="#"]` 恒空；改为从 URL hash 取定义 id，并清掉 Zola 原生空脚注区与重复回链；1280px 实测 24 个脚注气泡生效。
 - **验收**：构建器 `cargo test` 6 项、`cargo clippy -D warnings` 绿；`zola build` 4,325 页／58 sections，`zola check --skip-external-links` 0 错误；暂存产物中英文 `References（引用注释）`、`Notes（原文脚注）`、转换说明均 0 残留，1870 个英文页有文献列表且非 `note-*` 标记 0 残留；390／768／1024／1280 与 320px 截图核对。
 - **未做**：英文页品牌仍为站点中文名（全局 `extra.brand`，本次未改）；根 404 仍为中文（Zola 单语言 404，英文用户落到根页）。
+
+## 2026-12-06 三层分离、双语 404 与主题全量复核（主题 0.4.x）
+
+用户指令：① 首页与分类目录内容起点高度不同；② 增加“原版中文目录”入口；③ 主题、Zola 配置、SEP 站点配置两两分离（高内聚低耦合）；④ 英文页顶栏品牌仍为中文；⑤ 根 404 仍为中文；⑥ 修订主题与部署 CI 的 hack，Zola 安装改用 `taiki-e/install-action`；⑦ 不计成本复核 Zola 源码/文档与主流主题，逐项判定复用内建/最佳实践/hack，实证关键假设并落改；⑧ 源码与注释不再出现旧栈名称。
+
+- **主题（zola-sep 0.4.0–0.4.1）**：站点身份改由站点根 `sep-site.toml` 经 `load_data` 读取（品牌/副标题/导航/仓库/编辑/OG，本地化表）；界面文案随主题交付 `i18n/zh.toml`、`i18n/en.toml`（各 57 键），站点可整份覆盖，`zola.toml` 不再需要 `[translations]`；品牌链接按 `lang` 回对应首页；根 404 静态列出全部配置语言；CSS/JS/MathJax/littlefoot 加 `cachebust`；深浅色只在用户切换时持久化；题区镜像/译文判断与作者分隔、版次格式入 i18n；标题去重；大纲位置计算与底部判定修正；首页 <80rem 恢复本地导航条，与分类目录起点一致。
+- **壳仓**：`zola.toml` 只留引擎与语言配置；新增 `sep-site.toml`；构建器删除 `SiteConfig` 与 `--site`（恢复纯内容职责），并修正首页标题取锚点前的问题；部署工作流 Zola 安装改 `taiki-e/install-action`（`zola@0.23.6`），全部 action 按 SHA 钉；源码/注释/`.gitignore` 清除 `VitePress`／`Vue` 字样。
+- **复核证据**：`results/theme-audit-2026-12-06.md`（假设实证、25 项实现点判定、保留项与剩余风险）。
+- **验收**：主题演示 12 页／6 sections、`zola check` 0 错误；壳仓 `bun run build` 4,329 页／58 sections、`unresolved=0`、`zola check` 0 错误；Pagefind 2 语言／2,458 页／831,040 词／104.7–191.9 s（两次实测）；首页与分类目录起点 390/768/1024 为 144/164/164、1280/1920 为 112；英文品牌链 `/en/`；404 同时含中文“页面不存在”与英文“Page not found”；`trans(`、shortcodes、sass 文件计数均为 0。
+- **保留**：Pagefind（中文分词）、MathJax、littlefoot 渐进增强、双语 404（平台约束）、OG/Twitter；`NOTICE` 许可归属与 `CHANGELOG` 历史记录保留旧栈名称（非源码/注释）。
