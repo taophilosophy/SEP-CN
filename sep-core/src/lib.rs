@@ -437,6 +437,9 @@ pub enum ConvertCommand {
         slug: String,
         #[arg(long)]
         write: bool,
+        /// 启用 ADR-0121 格式归一（默认关闭；试金石用）
+        #[arg(long)]
+        normalize: bool,
     },
     /// 全库重放：逐件与 en/ 现有镜像比对
     CheckAll,
@@ -1325,7 +1328,9 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::Render { slug } => yuanwen::render_slug(root, &slug),
             ConvertCommand::Notes { slug } => yuanwen::notes_slug(root, &slug),
             ConvertCommand::Citations { slug } => yuanwen::citations_slug(root, &slug),
-            ConvertCommand::Entry { slug, write } => yuanwen::entry_slug(root, &slug, write),
+            ConvertCommand::Entry { slug, write, normalize } => {
+                yuanwen::entry_slug(root, &slug, write, normalize)
+            }
             ConvertCommand::CheckAll => yuanwen::check_all(root),
             ConvertCommand::Summary { write } => yuanwen::write_summary(root, write),
         },

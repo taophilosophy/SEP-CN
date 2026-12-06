@@ -13,13 +13,15 @@
 | 2 | `en/n/nonwellfounded-set-theory.md` | 527 条，嵌套 HTML 表＋MD049／MD028；覆盖特殊表格与强调 |
 | 3 | `en/a/aristotle-commentators.md` | 字面尖括号（`<the Academy>`、`<Aristotle>`）与转义样本 |
 
-## 2 结果
+## 2 结果（Rust `sep convert entry --normalize`，默认关闭）
 
-| 文件 | 归一前 | 归一后 | 已消 | 残余 |
-| ---- | ----: | ----: | ----: | ---- |
-| `l/logic-dialogical.md` | 1,504 | 110 | MD004 64、MD022 1、MD060 1,329 | MD060 94、MD058 12、MD026 4（正式配置 MD026 关闭，净 106） |
-| `n/nonwellfounded-set-theory.md` | 527 | 107 | MD028 8、MD004 5、MD022 1、MD060 406 | MD060 71、MD049 36 |
-| `a/aristotle-commentators.md` | 18 | 2 | MD004 7、MD022 1、MD060 8 | MD060 2 |
+| 文件 | 归一前 | 归一后 | 残余 |
+| ---- | ----: | ----: | ---- |
+| `l/logic-dialogical.md` | 1,504 | 717 | MD060 705（空表头／colspan 特殊表格）、MD058 12 |
+| `n/nonwellfounded-set-theory.md` | 527 | 107 | MD060 71（特殊表格）、MD049 36（字面下划线／下标） |
+| `a/aristotle-commentators.md` | 18 | 2 | MD060 2（特殊表格） |
+
+说明：Python 原型曾把空表头单元格按 1 dash 硬凑，得到 `logic-dialogical` 110 条；Rust 端口选择**不硬凑空表头**，因为表头宽度 0 与“分隔行至少一个 dash”不可同时满足，硬凑只是把错误推给下一列。空表头／colspan／嵌套 HTML 应走特殊表格 HTML 分支（MD033 关闭允许），不作为普通 pipe 表强求 MD060。
 
 ## 3 关键事实
 
@@ -31,7 +33,7 @@
 
 ## 4 下一步
 
-1. 把原型的 MD004／MD022／MD028／MD009／MD012／MD047／MD060（普通表）与 compact 逻辑端口到 `sep-core` 转换器，加 `--normalize` 开关（默认关闭），只在 3 件上 `--write` 验证。
+1. Rust 端口已完成：`sep convert entry --normalize` 默认关闭，3 件 dry-run 已跑；下一步在三件副本上 `--write` 验证并更新对应 baseline（仅 3 件，经用户批准）。
 2. 特殊表格（空表头／colspan／嵌套 HTML）走 HTML 保留或转换器特殊表格分支，不用 MD060 硬凑。
 3. MD049／MD001／MD029 等 inline／结构规则进转换器对应层；每项加单测。
 4. 3 件全绿后再报批全量重转（ADR-0120）。

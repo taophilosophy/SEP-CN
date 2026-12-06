@@ -15,6 +15,7 @@ pub mod citations;
 pub mod inline;
 pub mod list;
 pub mod notes;
+pub mod normalize;
 pub mod patches;
 pub mod pycompat;
 pub mod render;
@@ -531,7 +532,7 @@ pub(crate) fn drop_duplicate_h1(md: &str) -> String {
 }
 
 /// 完整词条转换（dry-run 默认；`write=true` 写 `en/<letter>/<slug>.md`）。
-pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Envelope {
+pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md: bool) -> crate::Envelope {
     let (article, stash) = match article_and_stash(root, slug) {
         Ok(v) => v,
         Err(err) => {
@@ -700,6 +701,9 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool) -> crate::Env
     }
     md = restore_cross_block_math(&md, &stash);
     md = BLANK3_RE.replace_all(&md, "\n\n").to_string();
+    if normalize_md {
+        md = normalize::normalize_markdown(&md);
+    }
     let leak: Vec<char> = ['\x00', '\x07', '\x14', '\x15', '\x1b']
         .into_iter()
         .filter(|c| md.contains(*c))
@@ -831,7 +835,7 @@ pub fn check_all(root: &std::path::Path) -> crate::Envelope {
         let results: Vec<(String, SnapshotResult)> = chunk
             .par_iter()
             .map(|slug| {
-                let env = entry_slug(root, slug, false);
+                let env = entry_slug(root, slug, false, false);
                 let n = done.fetch_add(1, std::sync::atomic::Ordering::Relaxed) + 1;
                 if n.is_multiple_of(50) || n == slugs.len() {
                     eprintln!("[check-all] {n}/{} last={slug}", slugs.len());
