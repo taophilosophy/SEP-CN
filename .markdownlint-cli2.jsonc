@@ -4,6 +4,8 @@
   // 2026-12-06 用户裁定（ADR-0121）：中英共用本规则面，从严启用官方规则；
   // MD060 用 compact＋aligned_delimiter（分隔行按显示宽度对齐，CJK 记 2、ASCII 记 1）；
   // MD013／MD033／MD036／MD043 显式关闭（行长／内联 HTML／以强调代标题／固定标题结构）；
+  // MD024／MD026／MD044／MD045／MD059 按用户 2026-12-06 裁定关闭（重复标题／标题尾标点／大小写／图片 alt／链接文字属内容层；
+  // 上游没有描述的不强制生成，忠实镜像不改字）；
   // MD053 显式关闭：会把 [^脚注] 定义误判为未使用引用定义，脚注配对由 check_pairs／check_style 管。
   // en/ 仍在默认 globs 外（防 --fix 直接写派生物），复核用同一规则面加 --no-globs "en/**/*.md" 只读；
   // 不通过项由转换器或格式补丁修，禁为 en 关规则。
@@ -25,9 +27,9 @@
     "MD021": true,
     "MD022": true,
     "MD023": true,
-    "MD024": { "siblings_only": true },
+    "MD024": false,
     "MD025": true,
-    "MD026": { "punctuation": ".,;:!。，；：！" },
+    "MD026": false,
     "MD027": true,
     "MD028": true,
     "MD029": { "style": "one_or_ordered" },
@@ -45,12 +47,9 @@
     "MD041": true,
     "MD042": true,
     "MD043": false,
-    // 只收项目内确定的大小写名；不放 SEP（会被 Sepänmaa／sepänmaa 子串误命中）。
-    "MD044": {
-      "code_blocks": false,
-      "names": ["Markdown", "CommonMark", "GitHub", "JavaScript", "Node.js", "Rust", "Python", "Zola", "GitBook", "LaTeX"]
-    },
-    "MD045": true,
+    // 用户 2026-12-06 裁定关闭：大小写属内容层；且名单子串会误命中（如 SEP 命中 Sepänmaa）。
+    "MD044": false,
+    "MD045": false,
     "MD046": { "style": "fenced" },
     "MD047": true,
     "MD048": { "style": "backtick" },
@@ -70,7 +69,7 @@
     "MD055": { "style": "leading_and_trailing" },
     "MD056": true,
     "MD058": true,
-    "MD059": true,
+    "MD059": false,
     "MD060": {
       "style": "compact",
       "aligned_delimiter": true
