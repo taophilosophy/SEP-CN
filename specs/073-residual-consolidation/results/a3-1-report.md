@@ -24,9 +24,13 @@
 | `checks/en_integrity.rs` | 8（相对／父级相对／外链／plato 绝对／非 entries 站点路径／mailto 豁免／路径归一／双斜杠） | `test_en_integrity.py` 的引用解析组 |
 | `checks/format_closure.rs` | 3（表有分隔行、实体转义、单空行＋末换行正例） | `test_format_closure.py` 的 `*_ok` 组 |
 | `checks/math_zh.rs` | 8（C1／C2／C3／C5／C6／C7、clean、fenced 豁免） | `test_check_math_zh.py` 的 C1–C10 组 |
-| 合计 | **46** | — |
+| `task.rs` | 5（`project_spec_gate` 缺项／枚举、`pe_gate` 字段与 evidence 关键词、light_basis、`competence_gate` 四字段） | `test_task_ops.py` 的门禁函数组 |
+| `checks/pairs.rs`（第 2 批附加） | 5（点号式 ok、裸数字、跳号、尾序正典、脚注非末位） | `test_adr0063.py` 的编号与尾序组 |
+| 合计 | **56** | — |
 
-验证：`cargo test --locked --lib checks::pairs` 10、`checks::terms` 7、`checks::style` 7、`checks::layout` 5、`checks::images` 5、`checks::en_integrity` 8、`checks::format_closure` 9、`checks::math_zh` 8，全过。
+**行为修复**：`check_heading_number` 补“非 `N. ` 的二级数字标题”分支——原 Rust 实现对裸数字（`## 1 一`）静默放过，与 Python `test_bare_number_rejected` 不一致；本轮按 Python 语义补齐并加测试。
+
+验证：`cargo test --locked --lib` → 415 passed；各模块计数见上。
 
 ## 3 判定口径
 

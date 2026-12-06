@@ -10046,6 +10046,49 @@
       }
     },
     {
+      "slug": "art-ethical-value",
+      "fetched_at": "2026-12-05T23:18:20Z",
+      "source_url": "https://plato.stanford.edu/entries/art-ethical-value/",
+      "title": "Art and Ethical Value",
+      "authors": [
+        "Eaton, A. W.",
+        "Stear, Nils-Hennes"
+      ],
+      "pubinfo": {
+        "first_published": "Dec 5, 2026",
+        "substantive_revision": null
+      },
+      "in_article_markers": true,
+      "zh_doc": "zh/a/art-ethical-value.md",
+      "archinfo": {
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "new publication",
+        "history": []
+      },
+      "archive_edition": null,
+      "files": [
+        {
+          "path": "html/art-ethical-value/index.html",
+          "sha256": "08675d2c0f7f84df41da7dae790bdad976f7b5566bdc1b9fa1c1e7b4ca058f76",
+          "bytes": 202207,
+          "kind": "main"
+        }
+      ],
+      "missing": [],
+      "yuanwen": {
+        "md": "en/a/art-ethical-value.md",
+        "sha256": "9c748ac783970caa1c6983bc4db1231334a1aabfacd054aa22cfac7db7c5a5e2",
+        "source_sha256": "08675d2c0f7f84df41da7dae790bdad976f7b5566bdc1b9fa1c1e7b4ca058f76",
+        "converted_at": "2026-12-05T23:52:54Z",
+        "cite_markers": 422,
+        "cite_defs": 241,
+        "supplements": [],
+        "images": [],
+        "notes": 0
+      }
+    },
+    {
       "slug": "art-ontology-history",
       "fetched_at": "2026-11-25T03:13:47Z",
       "source_url": "https://plato.stanford.edu/entries/art-ontology-history/",
@@ -144843,6 +144886,54 @@
       }
     },
     {
+      "slug": "taxation",
+      "fetched_at": "2026-12-05T23:18:17Z",
+      "source_url": "https://plato.stanford.edu/entries/taxation/",
+      "title": "Taxation",
+      "authors": [
+        "Kern, Adam"
+      ],
+      "pubinfo": {
+        "first_published": "Dec 3, 2026",
+        "substantive_revision": null
+      },
+      "in_article_markers": true,
+      "zh_doc": "zh/t/taxation.md",
+      "archinfo": {
+        "latest_edition": null,
+        "latest_change_type": null,
+        "pending_change_type": "new publication",
+        "history": []
+      },
+      "archive_edition": null,
+      "files": [
+        {
+          "path": "html/taxation/index.html",
+          "sha256": "b745b285b22ee763955695ebf1c3fa9be78fda2ee1539f09987f9d07e4c665e2",
+          "bytes": 112359,
+          "kind": "main"
+        },
+        {
+          "path": "html/taxation/notes.html",
+          "sha256": "4acacffcf2c4099dd266c2b5ae922368a07f9d388afbc165c788d6c09364a088",
+          "bytes": 17417,
+          "kind": "notes"
+        }
+      ],
+      "missing": [],
+      "yuanwen": {
+        "md": "en/t/taxation.md",
+        "sha256": "235513098457693b64b8835e9f9fa6a7b4d78622dbe34c3e2a52a1634cda63bf",
+        "source_sha256": "b745b285b22ee763955695ebf1c3fa9be78fda2ee1539f09987f9d07e4c665e2",
+        "converted_at": "2026-12-05T23:54:37Z",
+        "cite_markers": 164,
+        "cite_defs": 154,
+        "supplements": [],
+        "images": [],
+        "notes": 16
+      }
+    },
+    {
       "slug": "technology",
       "fetched_at": "2026-10-26T20:47:50Z",
       "source_url": "https://plato.stanford.edu/entries/technology/",
@@ -155425,5 +155516,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-05T16:36:33Z"
+  "updated_at": "2026-12-06T01:59:39Z"
 }

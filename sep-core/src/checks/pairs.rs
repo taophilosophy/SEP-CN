@@ -263,6 +263,17 @@ fn check_heading_number(path: &str, text: &str, yw_text: Option<&str>, issues: &
                         title.chars().take(36).collect::<String>()
                     ),
                 });
+            } else {
+                // 裸数字（`## 1 一`）与无法解析的编号：与 Python `test_bare_number_rejected` 同判。
+                issues.push(Issue {
+                    path: path.into(),
+                    line: 0,
+                    rule: "heading-number",
+                    detail: format!(
+                        "二级标题须点号式 `N. 标题`：{}",
+                        title.chars().take(36).collect::<String>()
+                    ),
+                });
             }
         }
     }
@@ -1042,5 +1053,47 @@ mod tests {
         let mut bad = Vec::new();
         check_counts("x.md", zh2, Some(en8), None, &mut bad);
         assert!(bad.iter().any(|i| i.rule == "count-vs-source"), "{bad:?}");
+    }
+
+    // 073-A3.1：对齐 `test_adr0063.py` 的编号与尾序组。
+
+    #[test]
+    fn heading_dotted_ok() {
+        let mut issues = Vec::new();
+        check_heading_number("x.md", "## 1. 一\n\n### 1.1 子\n\n## 2. 二\n", None, &mut issues);
+        assert!(!issues.iter().any(|i| i.rule == "heading-number"), "{issues:?}");
+    }
+
+    #[test]
+    fn heading_bare_number_rejected() {
+        let mut issues = Vec::new();
+        check_heading_number("x.md", "## 1 一\n", None, &mut issues);
+        assert!(issues.iter().any(|i| i.rule == "heading-number"), "{issues:?}");
+    }
+
+    #[test]
+    fn heading_skip_rejected() {
+        let mut issues = Vec::new();
+        check_heading_number("x.md", "## 1. 一\n\n## 3. 三\n", None, &mut issues);
+        assert!(
+            issues.iter().any(|i| i.detail.contains("跳号")),
+            "{issues:?}"
+        );
+    }
+
+    #[test]
+    fn tail_order_canonical_ok() {
+        let text = "## 1. 一\n\n## 参考文献\n\n## 学术工具\n\n## 其他网络资源\n\n## 相关词条\n\n## 脚注\n";
+        let mut issues = Vec::new();
+        check_tail_order("x.md", text, &mut issues);
+        assert!(issues.is_empty(), "{issues:?}");
+    }
+
+    #[test]
+    fn tail_order_footnote_not_last_rejected() {
+        let text = "## 脚注\n\n## 参考文献\n\n## 学术工具\n\n## 其他网络资源\n\n## 相关词条\n";
+        let mut issues = Vec::new();
+        check_tail_order("x.md", text, &mut issues);
+        assert!(issues.iter().any(|i| i.rule == "tail-order"), "{issues:?}");
     }
 }

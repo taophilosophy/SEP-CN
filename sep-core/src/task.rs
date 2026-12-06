@@ -1375,4 +1375,77 @@ mod tests {
         assert!(err.message.contains("任务已存在"), "{err}");
         fs::remove_dir_all(&root).ok();
     }
+
+    // 073-A3.1：对齐 `test_task_ops.py` 的门禁函数组。
+
+    fn spec_task(pe_level: &str) -> Value {
+        json!({
+            "slug": "a",
+            "translation_mode": "human",
+            "project_spec": {
+                "language_pair": "en → zh-Hans", "content_type": "x", "audience": "a",
+                "purpose": "p", "subject_field": "s", "terminology_basis": "t",
+                "register": "r", "workflow": "w", "pe_level": pe_level, "qa_level": "q",
+                "pre_edit": "e", "risk_level": "B 中", "confidentiality": "c",
+                "delivery": "d", "communication": "m", "qualifications": "q"
+            }
+        })
+    }
+
+    #[test]
+    fn project_spec_gate_blocks_missing_field() {
+        let mut task = spec_task("n/a（人工翻译）");
+        task["project_spec"]["audience"] = json!("");
+        let err = project_spec_gate(&task).unwrap_err();
+        assert!(err.contains("缺项 audience"), "{err}");
+    }
+
+    #[test]
+    fn project_spec_gate_rejects_bad_risk_level() {
+        let mut task = spec_task("n/a（人工翻译）");
+        task["project_spec"]["risk_level"] = json!("X 未知");
+        let err = project_spec_gate(&task).unwrap_err();
+        assert!(err.contains("risk_level"), "{err}");
+    }
+
+    #[test]
+    fn pe_gate_requires_system_and_evidence_keyword() {
+        let mut task = json!({
+            "slug": "a",
+            "translation_mode": "llm-pe",
+            "pe": {"level": "full", "system": "", "disclosure": "tr-02"}
+        });
+        let err = pe_gate(&task, "evidence").unwrap_err();
+        assert!(err.contains("engine") || err.contains("引擎"), "{err}");
+        task["pe"]["system"] = json!("model-x");
+        let err = pe_gate(&task, "evidence").unwrap_err();
+        assert!(err.contains("译后编辑") || err.contains("PE"), "{err}");
+        assert!(pe_gate(&task, "译后编辑 evidence").is_ok());
+    }
+
+    #[test]
+    fn pe_gate_light_requires_basis() {
+        let task = json!({
+            "slug": "a",
+            "translation_mode": "llm-pe",
+            "pe": {"level": "light", "system": "m", "disclosure": "d"}
+        });
+        let err = pe_gate(&task, "PE evidence").unwrap_err();
+        assert!(err.contains("light_basis"), "{err}");
+    }
+
+    #[test]
+    fn competence_gate_requires_four_fields() {
+        let task = json!({
+            "slug": "a",
+            "competences": {"tester": {"qualification": "q", "experience": "", "domain": "d", "training": "t"}}
+        });
+        let err = competence_gate(&task, "tester").unwrap_err();
+        assert!(err.contains("experience"), "{err}");
+        let ok = json!({
+            "slug": "a",
+            "competences": {"tester": {"qualification": "q", "experience": "e", "domain": "d", "training": "t"}}
+        });
+        assert!(competence_gate(&ok, "tester").is_ok());
+    }
 }
