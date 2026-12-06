@@ -13,12 +13,16 @@ static CODE_PRE_RE: LazyLock<FancyRegex> =
     LazyLock::new(|| FancyRegex::new(r"(?is)<(code|pre)\b[^>]*>.*?</\1>").unwrap());
 static SCRIPT_STYLE_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?is)<script\b[^>]*>.*?</script[^>]*>|<style\b[^>]*>.*?</style[^>]*>").unwrap());
+/// 数学公式（`$…$`／`$$…$$`）：公式里的 `](`、`**` 是 LaTeX 而非 Markdown 残留。
+static MATH_RE: LazyLock<FancyRegex> =
+    LazyLock::new(|| FancyRegex::new(r"(?s)\$\$.*?\$\$|\$[^$\n]+\$").unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 
 fn text_of(path: &Path) -> String {
     let raw = std::fs::read_to_string(path).unwrap_or_default();
     let t = CODE_PRE_RE.replace_all(&raw, " ").to_string();
     let t = SCRIPT_STYLE_RE.replace_all(&t, " ").to_string();
+    let t = MATH_RE.replace_all(&t, " ").to_string();
     let t = TAG_RE.replace_all(&t, " ");
     crate::html_entities::unescape(&t)
 }
@@ -80,6 +84,19 @@ pub fn scan(root: &Path, dir: Option<&str>) -> (Value, bool) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn strips_math_before_artifact_scan() {
+        let dir = std::env::temp_dir().join(format!("sep-render-math-{}", std::process::id()));
+        let _ = std::fs::create_dir_all(&dir);
+        let f = dir.join("x.html");
+        std::fs::write(&f, "<p>$[\\lambda x](t)$ 与 $$[\\chi{!}](p)$$</p><p>真残留 ](bad)</p>").unwrap();
+        let (v, has) = scan(&dir, Some(dir.to_str().unwrap()));
+        assert!(has);
+        let kinds = &v["kinds"];
+        assert_eq!(kinds["md-link]("]["total"], 1, "{kinds}");
+        let _ = std::fs::remove_dir_all(&dir);
+    }
 
     #[test]
     fn strips_code_and_tags() {
