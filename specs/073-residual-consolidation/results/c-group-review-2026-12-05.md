@@ -41,15 +41,23 @@
 - 第二次触发：run `47552539878`。build 与 deploy 均 success；zh 硬门 1,938 页 **0 残留**；en 报告 2,446 页中 1,921 页（`literal**` 77／239、`md-link](` 30／125、`raw[^` 1,904／2,019），不阻断。
 - 结论：C1 接线与真实红/绿均已完成验证；zh 成品门当前绿，en 镜像残留转入后续渲染链修复任务。
 
-## 5 遗留风险与不裁项
+## 5 en 镜像残留治理（2026-12-06）
+
+- 第二次真实构建的 1,921 页 en 残留拆分为：字面 `[^key]` 转换器注记 1,878 页（builder 注记剥离提交 `77e2886` 晚于该次构建）、note 定义缺失 28 页、数学 `](`／`**` 误报若干。
+- 脚注解析修复（`sep-core/src/yuanwen/notes.rs`）：支持主件 `<a name href="index.html#note-…">`、supplement `<a name/id href="…">`、`div name="note-*"`、`div id="supplement-*"`、`*-noteN` 变体，以及 marks 段内 supplement 回链切分；修复后重放 40 件 en（`432bd560a`），全库 I2 fidelity 2,420 件 issue 0。
+- 扫描器精度（`checks/render_artifacts.rs`）：扫描前剔除 `$…$`／`$$…$$` 数学公式，md-link 29→8 页、literal 87→74 页（`07e2039ab`）。
+- 第五次部署 run `47602542421`（success）：zh 1,938 页 **0 残留**；en 2,446 页中 84 页——`literal**` 74／222、`md-link](` 8／17、`raw[^` 2／2。
+- 上游缺口：`logic-deontic/notes.html` 只到 note-109，正文引用 `note-110` 无定义；另一处同类。en 忠实保留悬空，登记不修。
+
+## 6 遗留风险与不裁项
 
 - **F 组未提交改动使主树 clippy 红**：`write.rs:259` if-collapse、`termbase/mod.rs:27` 与 `lib.rs:569` large-enum-variant，均为 F 组 quotation/Rewrite 新代码；不属 C 组，未代改。
 - **measure 词表条目全库 0 命中**：M-6 跨纪元条目保留为判例登记，不伪造命中；若长期零命中，由后续复核决定删留。
 - **merge 不重写概念层/外部引用**：当前 `terms.tbx` 无 `relatedConcept` 字段，`baseline/term-concepts.md` 未引用实跑键；若未来概念层以键为引用，须另立任务处理。
 - **C1 部署时长**：`cargo run` 在壳仓 build job 冷编译约 5 分钟（壳仓 builder 是独立 crate，target 不共享）；deploy 超时 60 分钟，当前可接受，未加缓存。
-- **en 镜像残留待修**：最新构建 2,446 页中 1,921 页有残留（`raw[^` 1,904 页为主）。当前只报告不阻断；修复渲染链后把 en 步骤改回硬门，须另立任务（不在 C 组范围）。
+- **en 镜像残留待修**：最新构建 2,446 页中 84 页有残留（`literal**` 74／222、`md-link](` 8／17、`raw[^` 2／2）。literal 为 CommonMark 粗体边界失败（内容以标点开头/结尾且外侧紧邻字母），需转换器成对改用 HTML 标签；md-link 为文本方括号 `[x](y)` 未转义，修复须先保护脚注与生成链接；raw[^ 为上游 notes.html 缺条。当前只报告不阻断。
 - **withdraw 不校验“未用”**：命令只执行置 deprecated，是否“未用”由调用方依据 `first_seen` 核销清单人工判定，`--reason` 必填；不代替内容裁定。
 
-## 6 验收结论
+## 7 验收结论
 
 C1／C2／C3 的任务书验收项在修复后均满足：工作流接线＋真实触发（§4）、四器共用词表＋版本引用、两子命令＋审计＋回归。C 组自身无未解释红项；外部红项（F 组未提交改动）已点名，不并入 C 组计数。

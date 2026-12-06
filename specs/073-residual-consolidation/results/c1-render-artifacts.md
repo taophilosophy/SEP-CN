@@ -57,9 +57,14 @@ sep --root <repo> check render-artifacts --dir <tmp>/dist --json
 - 用户裁定（2026-12-06）：只拦 zh/ 产物；en/ 镜像残留另报不改硬门。
 - 壳仓调整（`49067e7`）：`public/zh` 硬门；`public/en` 加 `continue-on-error: true` 仅报告。
 - 第二次触发 run `47552539878`：build／deploy 均 success；zh 1,938 页 **0 残留**；en 2,446 页中 1,921 页报告（`literal**` 77／239、`md-link](` 30／125、`raw[^` 1,904／2,019），不阻断。
+- 后续修复与复验（2026-12-06）：
+  - builder 注记剥离（壳仓 `77e2886`）使字面 `[^key]` 转换器注记不再进入产物；
+  - 转换器脚注解析修复（主仓 `432bd560a`，40 件 en 重放）使 en `raw[^` 1,904→2 页（上游 note-110 等缺条）；
+  - 扫描器数学剔除（主仓 `07e2039ab`）使 md-link 29→8 页、literal** 87→74 页；
+  - 第五次 run `47602542421`（success）：zh 0／1,938；en 84／2,446（`literal**` 74／222、`md-link](` 8／17、`raw[^` 2／2）。
 
 ## 6 留项与风险
 
 - 壳仓改动须单独提交并推送；推送后下一次构建才会实际执行该步。若壳仓 CI 的 cargo 冷编译时间不可接受，可改 `cargo run --locked`（debug，当前选择）或预算内加缓存，不在本卡先行优化。
 - 该步依赖 `docs` 子模块已包含 `sep check render-artifacts`；该命令在 2026-12-05 前已存在，历史子模块指针也可用。
-- en 镜像残留（1,921 页，`raw[^` 为主）待渲染链修复；修复后把 en 步骤改回硬门，另立任务。
+- en 镜像残留（84／2,446 页）分三类：literal** 74 页（CommonMark 粗体边界失败，需成对 HTML）、md-link 8 页（文本方括号未转义，需先保护脚注/链接）、raw[^ 2 页（上游 notes.html 缺条）。待转换器专项，不阻断；修好后把 en 步骤改回硬门。
