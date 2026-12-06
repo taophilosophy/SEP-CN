@@ -22,7 +22,9 @@ static BACKLINK_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?is)<a\b[^>]*\bhref="index\.html#[^"]*"[^>]*>\s*(?:\d+\.?|\^)?\s*</a>"#).unwrap());
 static ID_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)\bid="(note-[A-Za-z0-9_-]+)""#).unwrap());
 static NM_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r#"(?i)^\s*<a href="index\.html#(?:note-)?([A-Za-z0-9_-]+)"[^>]*>\s*\d*\.?\s*</a>"#).unwrap()
+    // 兼容两种回链：`<a href="index.html#note-1">` 与 SEP 实际的
+    // `<a name="complex" href="index.html#note-complex">`（name 在 href 前）。
+    Regex::new(r#"(?i)^\s*<a\b[^>]*\bhref="index\.html#(note-[A-Za-z0-9_-]+)"[^>]*>\s*\d*\.?\s*</a>"#).unwrap()
 });
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 static NOTES_WORD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)\bnotes?\b").unwrap());
@@ -156,6 +158,18 @@ mod tests {
         assert_eq!(defs.len(), 2, "{defs:?}");
         assert_eq!(defs[0], "[^note-1]: First note.");
         assert_eq!(defs[1], "[^note-2]: Second *note*.");
+    }
+
+    #[test]
+    fn sep_named_anchor_form_is_parsed() {
+        // SEP 实际形态：name 在 href 前，href 指向 index.html#note-<key>。
+        let html = r#"<!-- BEGIN ARTICLE HTML --><p>
+ <a name="complex" href="index.html#note-complex">1.</a>
+ The phrase &ldquo;doctrinal complex&rdquo; was used by Gilson.</p><!-- END ARTICLE HTML -->"#;
+        let defs = convert_notes(html, "x");
+        assert_eq!(defs.len(), 1, "{defs:?}");
+        assert!(defs[0].starts_with("[^note-complex]: "), "{defs:?}");
+        assert!(defs[0].contains("doctrinal complex"), "{defs:?}");
     }
 
     #[test]
