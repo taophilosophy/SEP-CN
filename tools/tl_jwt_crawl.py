@@ -19,8 +19,10 @@
 """
 
 import argparse
+import ipaddress
 import json
 import os
+import socket
 import ssl
 import sys
 import threading
@@ -29,6 +31,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
+from pathlib import Path
 
 try:
     sys.stdout.reconfigure(encoding="utf-8")
@@ -48,6 +51,23 @@ ACTIVATE = "https://api.termonline.cn/main-serve/business/tm/tmDatabase/listFron
 JWT_FILE = os.path.join(ROOT, ".secrets", "termonline-session.json")
 QD = os.path.join(ROOT, "specs", "008-terminology-campaign", "results", "queries", "termonline-all")
 STATE = os.path.join(ROOT, "script", "tmp", "tl-jwt-state.json")
+API_HOST = "api.termonline.cn"
+
+
+def _contained(path):
+    """目标路径解析后必须落在仓库根内（Mimosa 路径穿越判据）。"""
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    return target
+
+
+def _write_json(path, doc, indent=1):
+    target = _contained(path)
+    tmp = target.with_name(target.name + ".tmp")
+    with tmp.open("w", encoding="utf-8", newline="\n") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=indent)
+    os.replace(tmp, target)
 DB_NAMES = ["审定公布名词库", "海峡两岸名词对照库", "其他来源数据库", "预公布名词数据库"]
 WIKI = "维基"
 
@@ -58,9 +78,38 @@ def _ctx():
     return ssl.create_default_context()
 
 
+def _validate_url(url):
+    """SSRF 防线：仅 https＋固定主机，且解析地址必须全部为公网地址。"""
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme != "https" or parsed.hostname != API_HOST:
+        raise ValueError("unexpected URL host: %r" % url)
+    try:
+        infos = socket.getaddrinfo(parsed.hostname, parsed.port or 443, type=socket.SOCK_STREAM)
+    except socket.gaierror as exc:
+        raise ValueError("cannot resolve host: %r" % parsed.hostname) from exc
+    for info in infos:
+        ip = ipaddress.ip_address(info[4][0])
+        if not ip.is_global:
+            raise ValueError("non-public address: %s" % ip)
+    return parsed
+
+
+class _GuardedRedirect(urllib.request.HTTPRedirectHandler):
+    """重定向目标逐跳复验，禁止跨出固定主机或落到内网地址。"""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        _validate_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def _get(url, jwt, ctx, timeout=20):
+    _validate_url(url)
     req = urllib.request.Request(url, headers={"X-Access-Token": jwt, "User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
+    opener = urllib.request.build_opener(
+        urllib.request.HTTPSHandler(context=ctx),
+        _GuardedRedirect(),
+    )
+    with opener.open(req, timeout=timeout) as r:
         return json.loads(r.read().decode("utf-8"))
 
 
@@ -139,10 +188,7 @@ def write_cred(term, rec, out_dir=QD):
         "error": rec["error"],
         "raw": None,
     }
-    tmp = path + ".tmp"
-    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(doc, f, ensure_ascii=False, indent=1)
-    os.replace(tmp, path)
+    _write_json(path, doc)
     return path
 
 
@@ -300,7 +346,7 @@ def main(argv=None):
             "error": stats["err"],
             "updated": datetime.now().isoformat(timespec="seconds"),
         }
-        json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False)
+        _write_json(STATE, state, indent=None)
     print(
         "本批%s：处理 %d（ok %d / empty %d / error %d）跳过(已有) %d；用时 %.0fs；"
         "速率 %.2fs/词；%d worker；断点 next=%d"

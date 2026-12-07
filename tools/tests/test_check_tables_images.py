@@ -10,13 +10,13 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, REPO)
 
 from tools import check_tables_images as cti  # noqa: E402
+from tools.tests.contained_io import touch_bytes, write_text  # noqa: E402
 
 
 def scan(text, name="slug.md"):
     d = tempfile.mkdtemp()
     p = os.path.join(d, name)
-    with open(p, "w", encoding="utf-8", newline="\n") as f:
-        f.write(text)
+    write_text(p, text, d, newline="\n")
     return p, cti.check_file(p)
 
 
@@ -78,9 +78,8 @@ class ImageTest(unittest.TestCase):
             rel = "../assets/x.png"
             ap = os.path.normpath(os.path.join(d, rel))
             os.makedirs(os.path.dirname(ap), exist_ok=True)
-            open(ap, "wb").close()
-        with open(p, "w", encoding="utf-8", newline="\n") as f:
-            f.write(text)
+            touch_bytes(ap, os.path.dirname(d))
+        write_text(p, text, d, newline="\n")
         return cti.check_file(p)
 
     def test_alt_chinese_ok(self):

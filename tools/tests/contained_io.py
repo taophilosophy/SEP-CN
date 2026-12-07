@@ -17,3 +17,10 @@ def write_text(path, text, base, newline=None):
 
 def touch(path, base):
     write_text(path, "", base)
+
+
+def touch_bytes(path, base):
+    root = Path(base).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    target.write_bytes(b"")

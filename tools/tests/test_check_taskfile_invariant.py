@@ -11,6 +11,7 @@ import tempfile
 import unittest
 
 from tools import check_taskfile_invariant as cti
+from tools.tests.contained_io import write_text
 
 
 def _mk(root, slug, state, cjk, passes=(), kind="retranslate", zh=True):
@@ -20,18 +21,23 @@ def _mk(root, slug, state, cjk, passes=(), kind="retranslate", zh=True):
     if zh:
         p = os.path.join(root, letter, slug + ".md")
         os.makedirs(os.path.dirname(p), exist_ok=True)
-        with open(p, "w", encoding="utf-8", newline="\n") as f:
-            f.write("# 标题 Title (Author)\n\n")
-            if cjk:
-                f.write("学" * cjk + "\n")
+        text = "# 标题 Title (Author)\n\n" + ("学" * cjk + "\n" if cjk else "")
+        write_text(p, text, root, newline="\n")
     task = {"slug": slug, "state": state, "kind": kind, "zh_doc": zh_rel, "steps": []}
-    with open(os.path.join(root, "tasks", letter, slug + ".json"), "w", encoding="utf-8", newline="\n") as f:
-        json.dump(task, f, ensure_ascii=False)
+    write_text(
+        os.path.join(root, "tasks", letter, slug + ".json"),
+        json.dumps(task, ensure_ascii=False),
+        root,
+        newline="\n",
+    )
     jp = os.path.join(root, "journal", letter, slug + ".ndjson")
     os.makedirs(os.path.dirname(jp), exist_ok=True)
-    with open(jp, "w", encoding="utf-8", newline="\n") as f:
-        for n in passes:
-            f.write(json.dumps({"type": "pass", "node": n}, ensure_ascii=False) + "\n")
+    write_text(
+        jp,
+        "".join(json.dumps({"type": "pass", "node": n}, ensure_ascii=False) + "\n" for n in passes),
+        root,
+        newline="\n",
+    )
 
 
 class CheckInvariantTest(unittest.TestCase):
