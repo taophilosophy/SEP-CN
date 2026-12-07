@@ -1,4 +1,5 @@
 # Prisoner’s Dilemma
+
 **First published Thu Sep 4, 1997; substantive revision Fri Oct 24, 2025**
 
 *Kuhn, Steven*
@@ -23,10 +24,7 @@ The sections below provide a variety of more precise characterizations of the pr
 
 In its simplest form the PD is a game described by the payoff matrix:
 
-|   | $\bC$ | $\bD$ |
-| --- | --- | --- |
-| $\bC$ | $R,R$ | $S,T$ |
-| $\bD$ | $T,S$ | $P,P$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$\bC$</td> <td>$\bD$</td> </tr> <tr> <td>$\bC$</td> <td>$R,R$</td> <td>$S,T$</td> </tr> <tr> <td>$\bD$</td> <td>$T,S$</td> <td>$P,P$</td> </tr> </tbody> </table>
 
 satisfying the following chain of inequalities:
 
@@ -44,10 +42,7 @@ Then, for each player, although $\bD$ does not strictly dominate $\bC$, it still
 
 Without assuming symmetry, the PD can be represented by using subscripts $r$ and $c$ for the payoffs to Row and Column.
 
-|   | $\bC$ | $\bD$ |
-| --- | --- | --- |
-| $\bC$ | $R_r,R_c$ | $S_r,T_c$ |
-| $\bD$ | $T_r,S_c$ | $P_r,P_c$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$\bC$</td> <td>$\bD$</td> </tr> <tr> <td>$\bC$</td> <td>$R_r,R_c$</td> <td>$S_r,T_c$</td> </tr> <tr> <td>$\bD$</td> <td>$T_r,S_c$</td> <td>$P_r,P_c$</td> </tr> </tbody> </table>
 
 If we assume that the payoffs are ordered as before for each player, i.e., that $T_i \gt R_i \gt P_i \gt S_i$ when $i=r,c$, then, as before, $\bD$ is the strictly dominant move for both players, but the outcome $(\bD, \bD)$ of both players making this move is worse for each than $(\bC, \bC)$. The force of the dilemma can now also be felt under weaker conditions, however. Consider the following three pairs of inequalities:
 
@@ -85,21 +80,13 @@ RCA and G2 together imply that the utility each player gains from the cooperatio
 
 Speaking generally, one might say that a PD is a game in which a “cooperative” outcome obtainable only when every player violates rational self-interest is unanimously preferred to the “selfish” outcome obtained when every player adheres to rational self-interest. We can characterize the selfish outcome either as the result of each player pursuing its dominant (strongly dominant) strategy, or as the unique weak (strong) Nash equilibrium. In a two move game the two characterizations come to the same thing—a dominant move pair is a unique equilibrium and a unique equilibrium is a dominant move pair. As the payoff matrix below shows, however, the two notions diverge in a game with more than two moves.
 
-|   | $\bC$ | $\bD$ | $\bN$ |
-| --- | --- | --- | --- |
-| $\bC$ | $R,R$ | $S,T$ | $T,S$ |
-| $\bD$ | $T,S$ | $P,P$ | $R,S$ |
-| $\bN$ | $S,T$ | $S,R$ | $S,S$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$\bC$</td> <td>$\bD$</td> <td>$\bN$</td> </tr> <tr> <td>$\bC$</td> <td>$R,R$</td> <td>$S,T$</td> <td>$T,S$</td> </tr> <tr> <td>$\bD$</td> <td>$T,S$</td> <td>$P,P$</td> <td>$R,S$</td> </tr> <tr> <td>$\bN$</td> <td>$S,T$</td> <td>$S,R$</td> <td>$S,S$</td> </tr> </tbody> </table>
 
 Here each player can choose “cooperate,” ($\bC$) “defect” ($\bD$ ), or “neither” ($\bN$), and the payoffs are ordered as before. Defection is no longer dominant, because each player is better off choosing $\bC$ than $\bD$ when the other chooses $\bN$. Nevertheless $(\bD, \bD)$ is still the unique equilibrium. Let us label a game like this in which the selfish outcome is the unique equilibrium an *equilibrium PD*, and one in which the selfish outcome is a pair of dominant moves a *dominance PD*. As will be seen below, attempts to “solve” the PD by allowing conditional strategies can create multiple-move games that are themselves equilibrium PDs.
 
 Three-move games with a slightly different structure have received attention under the label “optional PD.” See, for example, Kitcher 2011, Kitcher 1993, Batali and Kitcher, Szabó and Hauert, Orbell and Dawes 1993, and Orbell and Dawes 1991. The first three sources take optional games also to allow players to signal willingness to *engage* (i.e., play $\bC$ or $\bD$ against) particular opponents. The simple three-move games without signaling discussed in this section are called “semi-optional” in Batali and Kitcher. $S,R,P$ and $T$ payoffs are ordered as before, but the payoff matrix now contains, in addition, an “opt-out” value, $O$, that lies between $P$ and $R$.
 
-|   | $\bC$ | $\bD$ | $\bN$ |
-| --- | --- | --- | --- |
-| $\bC$ | $R,R$ | $S,T$ | $O,O$ |
-| $\bD$ | $T,S$ | $P,P$ | $O,O$ |
-| $\bN$ | $O,O$ | $O,O$ | $O,O$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$\bC$</td> <td>$\bD$</td> <td>$\bN$</td> </tr> <tr> <td>$\bC$</td> <td>$R,R$</td> <td>$S,T$</td> <td>$O,O$</td> </tr> <tr> <td>$\bD$</td> <td>$T,S$</td> <td>$P,P$</td> <td>$O,O$</td> </tr> <tr> <td>$\bN$</td> <td>$O,O$</td> <td>$O,O$</td> <td>$O,O$</td> </tr> </tbody> </table>
 
 In this version of the game, defection is no longer a dominant move and mutual defection is no longer an equilibrium outcome. If Column cooperates, Row does best by defecting; if Column defects, Row does best by playing $\bN$; and if Column plays $\bN$, then Row does equally well by playing any move. From the outcome of mutual $\bD$ either player can benefit by unilaterally switching to $\bN$. But from the outcome of mutual $\bN$, neither party can benefit by unilaterally changing moves. So the optional PD is a weak equilibrium PD, with $\bN$ playing the role of defection. Orbell and Dawes (1991 and 1993) add the additional condition that the opt-out payoff $O$ is equal to zero. In an optional PD, a rational player will engage (i.e., play either $\bC$ or $\bD$) if and only if she expects her opponent to cooperate. For, if her opponent does cooperate, she will be guaranteed at least $R$ by engaging and exactly $O$ by not engaging, whereas if her opponent does not cooperate she will be guaranteed at most $P$ by engaging and exactly $O$ by not engaging. This feature becomes especially salient when $O$ is zero, for then the payoff for engaging is positive if and only if one’s opponent cooperates.
 
@@ -165,10 +152,7 @@ These conditions are sufficient to guarantee that each player always (strongly o
 
 Another example often used to illustrate the many-person PD is what we might call the *voter’s dilemma*, which departs from S1–S3 in a different way. A group of n supporters of a particular candidate or proposition are choosing whether to vote (C), or not (D) in a majority-wins election. To begin, we consider the case with *full information*: Supporter $i$ knows exactly how all others will vote and the threshold $t$ at which one more vote will be needed to achieve the preferred candidate’s victory. A payoff matrix reflecting $i$’s choices is given below.
 
-|   | Fewer than $t$ others vote | Exactly $t$ others vote | More than $t$ others vote |
-| --- | --- | --- | --- |
-| $\bC$ | $S$ | $R$ | $R$ |
-| $\bD$ | $P$ | $P$ | $T$ |
+<table> <tbody> <tr> <td></td> <td>Fewer than $t$ <br /> others vote</td> <td>Exactly $t$ <br /> others vote</td> <td>More than $t$ <br /> others vote</td> </tr> <tr> <td>$\bC$</td> <td>$S$</td> <td>$R$</td> <td>$R$</td> </tr> <tr> <td>$\bD$</td> <td>$P$</td> <td>$P$</td> <td>$T$</td> </tr> </tbody> </table>
 
 The temptation ($T$) for $i$ is to avoid the trouble of voting while the preferred option wins. The reward ($R$) is to vote and have the preferred option win. The punishment ($P$) is to stay home while the preferred option loses and the sucker payoff ($S$) is to vote when the preferred would have won anyway. Given that there is a cost to voting and a benefit to having the preferred option win, the payoffs are ordered in the usual way $T > R > P >S$.
 
@@ -247,10 +231,7 @@ A second one-person interpretation of the PD is suggested in Kavka, 1991. On Kav
 
 My health-conscious side, “Arnold,” orders these options in the following order: $c$, $b$, $d$, $a$. My taste-conscious side, “Eppie,” ranks them: $a$, $b$, $d$, $c$. Such inner conflict among preferences might often be resolved in ways consistent with standard views about individual choice. My overall preference ordering, for example, might be determined from a weighted average of the utilities that Arnold and Eppie assign to each of the options. It is also possible, Kavka suggests, that my inner conflicts are resolved as if they were a result of strategic interaction among rational subagents. In this case, Arnold and Eppie can each choose either to *insist* on getting their way $(\bI)$ or to *acquiesce* to a compromise $(\bA)$. The interaction between subagents can then be represented by the following payoff matrix, where Arnold plays row and Eppie plays column.
 
-|   | $\bA$ | $\bI$ |
-| --- | --- | --- |
-| $\bA$ | $b$ | $a$ |
-| $\bI$ | $c$ | $d$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$\bA$</td> <td>$\bI$</td> </tr> <tr> <td>$\bA$</td> <td>$b$</td> <td>$a$</td> </tr> <tr> <td>$\bI$</td> <td>$c$</td> <td>$d$</td> </tr> </tbody> </table>
 
 Examination of the table and preference orderings confirms that we again have an intrapersonal PD. Kavka argues that a story like this might “provide a psychologically plausible picture of how internal conflict can lead to suboptimal action.” It also undermines a standard view that choices reflect values in favor of one that they partially reflect, “the structure of inner conflict.”
 
@@ -260,10 +241,7 @@ Peterson 2015 suggests that Kavka’s analysis might allow us to reconstrue what
 
 One controversial argument that it is rational to cooperate in a PD relies on the observation that my partner in crime is likely to think and act very much like I do. (See, for example, Davis 1977 and 1985 for a sympathetic presentation of one such argument and Binmore 1994, chapters 3.4 and 3.5, for a reformulation and extended rebuttal.)[^binmore-1994][^davis-1977][^davis-1985] In the extreme case, my accomplice is an exact *replica* of me who is wired just as I am so that, of necessity, we do the same thing. It would then seem that the only two possible outcomes are where both players cooperate and where both players defect. Since the reward payoff exceeds the punishment payoff, I should cooperate. More generally, even if my accomplice is not a perfect replica, the odds of his cooperating are greater if I cooperate and the odds of his defecting are greater if I defect. When the correlation between our behaviors is sufficiently strong or the differences in payoffs is sufficiently great, my *expected* payoff (as that term is usually understood) is higher if I cooperate than if I defect. The counter argument, of course, is that my action is *causally independent* of my replica’s. Since I can’t affect what my accomplice does and since, whatever he does, my payoff is greater if I defect, I should defect. These arguments closely resemble the arguments for two positions on the *Newcomb Problem*, a puzzle popularized among philosophers in Nozick. (The extent of the resemblance is made apparent in Lewis.) The Newcomb Problem asks us to consider two boxes, one transparent and one opaque. In the transparent box we can see a thousand dollars. The opaque box may contain either a million dollars or nothing. We have two choices: take the contents of the opaque box or take the contents of both boxes. We know before choosing that a reliable predictor of our behavior has put a million dollars in the opaque box if he predicted we would take the first choice and left it empty if he predicted we would take the second. To see that each player in a PD faces a Newcomb problem, consider the following payoff matrix.
 
-|   | $\bC$ | $\bD$ |
-| --- | --- | --- |
-| $\bC$ | $m,m$ | $0,m+t$ |
-| $\bD$ | $m+t,0$ | $t,t$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$\bC$</td> <td>$\bD$</td> </tr> <tr> <td>$\bC$</td> <td>$m,m$</td> <td>$0,m+t$</td> </tr> <tr> <td>$\bD$</td> <td>$m+t,0$</td> <td>$t,t$</td> </tr> </tbody> </table>
 
 By “cooperating” (choosing the opaque box), each player ensures that the other gets a million dollars (and a thousand extra if he defects himself). By “defecting” (choosing both boxes) each player ensures that he will get thousand dollars himself (and a million more if the other cooperates). As long as $m \gt t \gt 0$, the structure of this game is an ordinary symmetric two-player, two-move PD. The arguments for “one-boxing” and “two-boxing” in a Newcomb problem are the same as the arguments for cooperating and defecting in a prisoner’s dilemma where there is positive correlation between the moves of the players. Two boxing is a *dominant* strategy: two boxes are better than one whether the first one is full or empty. On the other hand, if the predictor is reliable, the *expected* payoff for one-boxing is greater than the expected payoff for two-boxing. (See Hurley 1991 and Bermúdez 2015, however, for arguments that the two puzzles are significantly different.)[^bermúdez-2015][^hurley-1991]
 
@@ -287,10 +265,7 @@ $$\tag{SH} R \gt \{T,P\} \gt S $$
 
 The fable dramatizing the game and providing its name, gleaned from a passage in Rousseau’s *Discourse on Inequality*, concerns a hunting expedition rather than a jail cell interrogation. Two hunters look to bag a stag. Success is uncertain and, if it comes, requires the efforts of both. On the other hand, either hunter can abandon his partner and hunt hare alone with a good chance of success. A typical payoff matrix is shown below.
 
-|   | $\bC$ | $\bD$ |
-| --- | --- | --- |
-| $\bC$ | $4,4$ | $0,3$ |
-| $\bD$ | $3,0$ | $3,3$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$\bC$</td> <td>$\bD$</td> </tr> <tr> <td>$\bC$</td> <td>$4,4$</td> <td>$0,3$</td> </tr> <tr> <td>$\bD$</td> <td>$3,0$</td> <td>$3,3$</td> </tr> </tbody> </table>
 
 Here the “cooperative” move is hunting stag with one’s partner and “defection” is hunting hare by oneself. The “temptation” payoff in a stag hunt is no longer much of a temptation, but we retain the payoff terminology for ease of exposition. In this example the temptation and punishment penalties are identical, perhaps reflecting the fact that my partner’s choice of prey has no effect on my success in hare-hunting. Alternatively we could have temptation exceeding punishment, perhaps because hunting hare is more rewarding together than alone (though still less rewarding, of course, than hunting stag together), or we could have punishment exceeding temptation, perhaps because a second hare hunter represents unhelpful competition. Either way, the essence of the Stag Hunt remains. There are two equilibria, one unanimously preferred to the other. The stag hunt becomes a “dilemma” when rationality dictates that both players choose the action leading to the inferior equilibrium. It is clear that if I am certain that my partner will hunt stag I should join him and that if I am certain that he will hunt hare I should hunt hare as well. For this reason games with this structure are sometimes called games of “assurance” or “trust.” (But these should not be confused with “trust game” versions of the asynchronous PD discussed in the following section.) If I do not know what my partner will do, standard decision theory tells me to maximize expectation. Doing so, however, requires that I estimate the probability of my partner playing $\bC$ or $\bD$. If I lack information to form any such estimates, then one putative principle of rationality (“indifference”) suggests that I ought to treat all options as equally likely. By this criterion I ought to hunt hare if and only if the following condition is met:
 
@@ -322,10 +297,7 @@ Here, time flows to the right. The node marked by a square indicates Player One�
 
 The farmer’s dilemma can be represented in normal form by understanding Player One to be choosing between $\bC$ and $\bD$ and Player Two to be (simultaneously) choosing among four conditional moves: cooperate unconditionally $(\bCu)$, defect unconditionally $(\bDu)$, imitate Player One’s move $(\bI)$, and do the opposite of Player One’s move $(\bO)$. The result is a two player game with the following matrix.
 
-|   | $\bCu$ | $\bDu$ | $\bI$ | $\bO$ |
-| --- | --- | --- | --- | --- |
-| $\bC$ | $R,R$ | $S,T$ | $R,R$ | $S,T$ |
-| $\bD$ | $T,S$ | $P,P$ | $P,P$ | $T,S$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$\bCu$</td> <td>$\bDu$</td> <td>$\bI$</td> <td>$\bO$</td> </tr> <tr> <td>$\bC$</td> <td>$R,R$</td> <td>$S,T$</td> <td>$R,R$</td> <td>$S,T$</td> </tr> <tr> <td>$\bD$</td> <td>$T,S$</td> <td>$P,P$</td> <td>$P,P$</td> <td>$T,S$</td> </tr> </tbody> </table>
 
 The reader may note that this game is a (multiple-move) equilibrium PD, as defined in section 4. The sole (weak) Nash equilibrium results when Player One chooses $\bD$ and Player Two chooses $\bDu$, thereby achieving for themselves the inferior payoffs of $P$ and $P$. The game is not, however, a dominance PD. Indeed, there is no dominant move for either player. It is commonly believed that rational self-interested players will reach a Nash equilibrium even when neither player has a dominant move. If so, the farmer’s dilemma is still a dilemma.
 
@@ -429,7 +401,7 @@ Li (2007) says explicitly that the idea behind **APavlov** was to make an educat
 
 ### 14.3 Trained Strategies
 
-The literature on the PD post Axelrod contains a dizzying array of strategies and claims of superiority within classes of strategies. In 2015, in an attempt to put some order into this kind of research, and to ensure that results were easily reproducible, Vincent Knight created the Axelrod-Python repository on the code-sharing site GitHub. This is a collection of software that: includes programs implementing nearly all the strategies that had appeared in the literature; makes it very easy for users to add new strategies; and allows users to stage tournaments of fixed or indefinite length among any groups of its strategy-programs. The project is described in Knight et al (a paper with 22 coauthors, including a 15 year old who contributed several of the Library’s strategies). Links to the repository are included below. Knight’s original hope was that the repository would become a central tool for research on the iterated PD. Instead, what seems to have happened is that it has spawned a different kind of research. Entrants to the old Axelrod tournaments could guess, based on information provided and study of previous tournaments, what other strategies were likely to be submitted, and try to formulate strategies that would perform well in environments containing such strategies. With Axelrod-Python, an investigator can instead formulate a general strategy-*archetype*, with parameters that can be set by a learning algorithm as it plays against all the strategies in the repository (or a suitably large subset thereof). Harper et al report on several varieties of such strategy-archetypes. A *LookerUp* strategy learns best-responses to some finite portion of prior play. An *ANN* strategy represents the player as a simple feed-forward neural network (see Connectionism) and uses tournament play to adjust connection weights. An *FSM* strategy represents the player as a finite state automaton and learns the best PD-move and state-transition for each state. Each of these has a probabilistic counterpart that learns move-probabilities (or move-and-transition probabilities) rather than moves. Versions of these strategies trained on the Axelrod-Python library turn out to perform well in a great variety of environments consisting of subsets of that library. (See Glynatsi, Knight and Harper.) This is perhaps not unexpected, but it is not guaranteed either. For example, it is enlightening to learn that a probabilistic ANN would have done better than Tit for Tat in either of Axelrod’s tournaments. Trained strategies are rather opaque. It is not easy to calculate how one of them would act at a particular moment in a game’s history. Thus their success perhaps constitutes a final refutation of Axelrod’s advice to be clear. One can, however, track their behavior over tournament play and determine, for example, the frequency with which they reciprocate cooperation or retaliate defection. Glynatsi, Knight and Harper identify a number of such property-frequencies and look for those that characterize the strategies that do well in a great variety of environments drawn from the Axelrod-Python universe. An interesting example, that could not have been discerned from Axelrod’s few experiments, was that the strategies that do well tend to have frequencies of cooperation that match the average of those in their environment.
+The literature on the PD post Axelrod contains a dizzying array of strategies and claims of superiority within classes of strategies. In 2015, in an attempt to put some order into this kind of research, and to ensure that results were easily reproducible, Vincent Knight created the Axelrod-Python repository on the code-sharing site GitHub. This is a collection of software that: includes programs implementing nearly all the strategies that had appeared in the literature; makes it very easy for users to add new strategies; and allows users to stage tournaments of fixed or indefinite length among any groups of its strategy-programs. The project is described in Knight et al (a paper with 22 coauthors, including a 15 year old who contributed several of the Library’s strategies). Links to the repository are included below. Knight’s original hope was that the repository would become a central tool for research on the iterated PD. Instead, what seems to have happened is that it has spawned a different kind of research. Entrants to the old Axelrod tournaments could guess, based on information provided and study of previous tournaments, what other strategies were likely to be submitted, and try to formulate strategies that would perform well in environments containing such strategies. With Axelrod-Python, an investigator can instead formulate a general strategy-*archetype*, with parameters that can be set by a learning algorithm as it plays against all the strategies in the repository (or a suitably large subset thereof). Harper et al report on several varieties of such strategy-archetypes. A *LookerUp* strategy learns best-responses to some finite portion of prior play. An *ANN* strategy represents the player as a simple feed-forward neural network (see [Connectionism](../c/connectionism.md)) and uses tournament play to adjust connection weights. An *FSM* strategy represents the player as a finite state automaton and learns the best PD-move and state-transition for each state. Each of these has a probabilistic counterpart that learns move-probabilities (or move-and-transition probabilities) rather than moves. Versions of these strategies trained on the Axelrod-Python library turn out to perform well in a great variety of environments consisting of subsets of that library. (See Glynatsi, Knight and Harper.) This is perhaps not unexpected, but it is not guaranteed either. For example, it is enlightening to learn that a probabilistic ANN would have done better than Tit for Tat in either of Axelrod’s tournaments. Trained strategies are rather opaque. It is not easy to calculate how one of them would act at a particular moment in a game’s history. Thus their success perhaps constitutes a final refutation of Axelrod’s advice to be clear. One can, however, track their behavior over tournament play and determine, for example, the frequency with which they reciprocate cooperation or retaliate defection. Glynatsi, Knight and Harper identify a number of such property-frequencies and look for those that characterize the strategies that do well in a great variety of environments drawn from the Axelrod-Python universe. An interesting example, that could not have been discerned from Axelrod’s few experiments, was that the strategies that do well tend to have frequencies of cooperation that match the average of those in their environment.
 
 Although the 230 or so strategies in Knight’s repository is much larger than the sets considered by Axelrod, some caution must be exercised in interpreting the results of strategies drawn from this universe. One might imagine that users attempting to add strategies to that library are trying to find those that do well against those already there. Furthermore the criteria for admitting them are not obvious. Presumably a user who asked to add a thousand slightly different strategies that almost always cooperated (the i’th strategy defecting on only the i’th move, for example), would be denied on grounds of distorting the universe. Investigations based on such a universe would likely refute the observation that successful strategies match the rates of cooperation in their environment. “Successful” strategies are presumably those that do well in a “variety” of environments. But it is not clear how that notion is to be characterized.
 
@@ -567,12 +539,7 @@ Another noteworthy feature of the 2IPD, proved rigorously in Press and Dyson (Ap
 
 A 2IPD game between memory-one agents (and indeed any 2-player, 2-move game between memory-one agents) can be represented in a particularly perspicuous way. Let $\bO_1, \bO_2, \bO_3, \bO_4$ be the four outcomes $\bC\bC, \bC\bD, \bD\bC$ and $\bD\bD$. The memory-one strategies (as noted in the discussion of evolution above) are the strategies $\bS(p_1,p_2,p_3,p_4)$ of cooperating with probability $p_1, p_2, p_3, p_4$ after outcomes $\bO_1, \bO_2, \bO_3, \bO_4$. (If we assume that the game is repeated infinitely many times and that $0 \lt p_i \lt 1$ for $i=1,2,3,4$, the initial move can be ignored.) Let $\bS(p_1,p_2,p_3,p_4)$ and $\bS(q_1,q_2,q_3,q_4)$ be the strategies of players One and Two. (The subscripts are switched for Player Two, so that $p_2$ and $q_2$ both give the probability of cooperation after receiving the sucker payoff and $p_3$ and $q_3$ give the probability of cooperation after receiving temptation.) Let $p'_i = 1 - p_i$ and $q'_i=1 - q_i$ (for $i=1,2$) (so that $p'_i$ and $q'_i$ are odds of defection). Then we can represent the 2IPD between One and Two as a “Markov transition matrix,” that displays the odds of moving from any state to any state.
 
-|   | $\bO_1$ | $\bO_2$ | $\bO_3$ | $\bO_4$ |
-| --- | --- | --- | --- | --- |
-| $\bO_1$ | $p_1 q_1$ | $p_1 q'_1$ | $p'_1 q_1$ | $p'_1 q'_1$ |
-| $\bO_2$ | $p_2 q_3$ | $p_2 q'_3$ | $p'_2 q_3$ | $p'_2 q'_3$ |
-| $\bO_3$ | $p_3 q_2$ | $p_3 q'_2$ | $p'_3 q_2$ | $p'_3 q'_2$ |
-| $\bO_4$ | $p_4 q_4$ | $p_4 q'_4$ | $p'_4 q_4$ | $p'_4 q'_4$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$\bO_1$</td> <td>$\bO_2$</td> <td>$\bO_3$</td> <td>$\bO_4$</td> </tr> <tr> <td>$\bO_1$</td> <td>$p_1 q_1$</td> <td>$p_1 q'_1$</td> <td>$p'_1 q_1$</td> <td>$p'_1 q'_1$</td> </tr> <tr> <td>$\bO_2$</td> <td>$p_2 q_3$</td> <td>$p_2 q'_3$</td> <td>$p'_2 q_3$</td> <td>$p'_2 q'_3$</td> </tr> <tr> <td>$\bO_3$</td> <td>$p_3 q_2$</td> <td>$p_3 q'_2$</td> <td>$p'_3 q_2$</td> <td>$p'_3 q'_2$</td> </tr> <tr> <td>$\bO_4$</td> <td>$p_4 q_4$</td> <td>$p_4 q'_4$</td> <td>$p'_4 q_4$</td> <td>$p'_4 q'_4$</td> </tr> </tbody> </table>
 
 For example, the odds of moving from state $\bO_2$, where One cooperates and Two defects to state $\bO_4$ where both players defect is given in the second row and the fourth column: $p'_2 q'_3$.
 
@@ -624,31 +591,27 @@ This simple version of the haystack model has been modified in a variety of ways
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=prisoner-dilemma). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/prisoner-dilemma/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=prisoner-dilemma&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/prisoner-dilemma/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=prisoner-dilemma" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/prisoner-dilemma/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=prisoner-dilemma&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/prisoner-dilemma/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Vincent Knight’s Axelrod-Python repository on GitHub. (Repository described in Knight, et al 2016. Allows users to write strategies for the iterated prisoner’s dilemma in Python, and conduct tournaments against a multiple of others stored here. Intended to facilitate reproducible research.)[^knight-2016]
-- [Documentation](https://axelrod.readthedocs.io/en/stable/)
-- [Repository](https://github.com/Axelrod-Python)
-- [Eric Rasmusen](https://rasmusen.org/GI/reader/notes/01.Tucker.1950.htm) (Web post containing links to a few documents of historical interest, including the original mimeograph handout for A.W. Tucker’s 1950 handout introducing the story about the prisoners.)
-- [Serendip Studio](https://www.serendipstudio.org./playground/pd.html) (Interactive PD game intended for classroom teaching.)
-- [Understanding Dilemmas and Choices](http://www.prisoners-dilemma.com/) (A general information site about the prisoner’s dilemma from *Psychology Today.)*
-- Spatial IPD Pictures
-- [Dirk Helbing](https://www.researchgate.net/figure/Representative-simulation-results-for-the-spatial-prisoners-dilemma-with-payoffs-T_fig1_24035250)
-- [Olivia Jack and Dirk Brockmann](https://www.complexity-explorables.org/explorables/prisoners-kaleidoscope/)
-- [Graeme Cumming](https://www.researchgate.net/figure/Spatial-depiction-of-an-implementation-of-the-prisoners-dilemma-game-in-NetLogo_fig3_278661104)
-- [Split or Steal](https://youtu.be/QgWLQrC5Dyg?list=PLpFRxWf1dy8bY3K3hH7xhCU0u-yL-EUV2&t=270) (British Quiz show illustrating strategy considerations in playing one-shot PD.)
-- [More Interactive PD Materials from gametheory.net](http://www.gametheory.net/applets/prisoners.html).
-- Guerra-Pujol, Enrique 2013, “[The Parable of the Prisoners](http://dx.doi.org/10.2139/ssrn.2281593)” – at SSRN. doi:10.2139/ssrn.2281593.
+* Vincent Knight’s Axelrod-Python repository on GitHub. (Repository described in Knight, et al 2016. Allows users to write strategies for the iterated prisoner’s dilemma in Python, and conduct tournaments against a multiple of others stored here. Intended to facilitate reproducible research.)[^knight-2016]
+* [Documentation](https://axelrod.readthedocs.io/en/stable/)
+* [Repository](https://github.com/Axelrod-Python)
+* [Eric Rasmusen](https://rasmusen.org/GI/reader/notes/01.Tucker.1950.htm) (Web post containing links to a few documents of historical interest, including the original mimeograph handout for A.W. Tucker’s 1950 handout introducing the story about the prisoners.)
+* [Serendip Studio](https://www.serendipstudio.org./playground/pd.html) (Interactive PD game intended for classroom teaching.)
+* [Understanding Dilemmas and Choices](http://www.prisoners-dilemma.com/) (A general information site about the prisoner’s dilemma from *Psychology Today.)*
+* Spatial IPD Pictures
+* [Dirk Helbing](https://www.researchgate.net/figure/Representative-simulation-results-for-the-spatial-prisoners-dilemma-with-payoffs-T_fig1_24035250)
+* [Olivia Jack and Dirk Brockmann](https://www.complexity-explorables.org/explorables/prisoners-kaleidoscope/)
+* [Graeme Cumming](https://www.researchgate.net/figure/Spatial-depiction-of-an-implementation-of-the-prisoners-dilemma-game-in-NetLogo_fig3_278661104)
+* [Split or Steal](https://youtu.be/QgWLQrC5Dyg?list=PLpFRxWf1dy8bY3K3hH7xhCU0u-yL-EUV2&t=270) (British Quiz show illustrating strategy considerations in playing one-shot PD.)
+* [More Interactive PD Materials from gametheory.net](http://www.gametheory.net/applets/prisoners.html).
+* Guerra-Pujol, Enrique 2013, “[The Parable of the Prisoners](http://dx.doi.org/10.2139/ssrn.2281593)” – at SSRN. doi:10.2139/ssrn.2281593.
 
 ## Related Entries
 
-decision theory: causal | free rider problem | game theory | game theory: and ethics | game theory: epistemic foundations of | game theory: evolutionary
+[decision theory: causal](../d/decision-causal.md) | [free rider problem](../f/free-rider.md) | [game theory](../g/game-theory.md) | [game theory: and ethics](../g/game-ethics.md) | [game theory: epistemic foundations of](../e/epistemic-game.md) | [game theory: evolutionary](../g/game-evolutionary.md)
 
 ### Acknowledgments
 

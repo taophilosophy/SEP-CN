@@ -1,4 +1,5 @@
 # Ontological Commitment
+
 **First published Mon Nov 3, 2014**
 
 *Bricker, Phillip*
@@ -229,13 +230,13 @@ On this criterion, every theory is ontologically committed to every necessarily 
 
 Jackson (1989)[^jackson-1989] highlights the problem of irrelevant necessary existents by comparing the following two arguments:
 
-- B1. Materialism is true.
-- B2. Materialism is ontologically committed to non-actual possible worlds.
-- BC. Therefore, non-actual possible worlds exist.
+* B1. Materialism is true.
+* B2. Materialism is ontologically committed to non-actual possible worlds.
+* BC. Therefore, non-actual possible worlds exist.
 
-- C1. Modal Realism is true.
-- C2. Modal Realism is ontologically committed to non-actual possible worlds.
-- CC. Therefore, non-actual possible worlds exist.
+* C1. Modal Realism is true.
+* C2. Modal Realism is ontologically committed to non-actual possible worlds.
+* CC. Therefore, non-actual possible worlds exist.
 
 Suppose, for the sake of argument, that non-actual possible worlds necessarily exist. Then the second premises, B2 and C2, are both true on the modal entailment account. Moreover, on the modal entailment account, both of these arguments are necessarily truth preserving. It seems to follow that the conclusion that non-actual possible worlds exist can be supported *either* by arguing for B1, that modal realism is true, or by arguing for C1, that materialism is true. But, surely, an argument for materialism provides no support for the claim that possible worlds exist. Or, to turn this around, an objection to the claim that possible worlds exist does not cast doubt on materialism.
 
@@ -433,20 +434,16 @@ This claim of intertranslatability is difficult to maintain (see Hawthorne 2009)
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ontological-commitment). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ontological-commitment/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ontological-commitment&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/ontological-commitment/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ontological-commitment" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ontological-commitment/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ontological-commitment&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/ontological-commitment/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Browse papers under the category Ontological Commitment](http://philpapers.org/browse/ontological-commitment) at PhilPapers.org.
-- [Browse papers under the category Quantification and Ontology](http://philpapers.org/browse/quantification-and-ontology), at PhilPapers.org.
+* [Browse papers under the category Ontological Commitment](http://philpapers.org/browse/ontological-commitment) at PhilPapers.org.
+* [Browse papers under the category Quantification and Ontology](http://philpapers.org/browse/quantification-and-ontology), at PhilPapers.org.
 
 ## Related Entries
 
-Carnap, Rudolf | existence | Frege, Gottlob | grounding, metaphysical | logic: and ontology | logical consequence | logicism and neologicism | Meinong, Alexius | modality: varieties of | nominalism: in metaphysics | ontology | possible worlds | properties | propositions | quantifiers and quantification | Quine, Willard Van Orman | realism | states of affairs | tropes | truthmakers
+[Carnap, Rudolf](../c/carnap.md) | [existence](../e/existence.md) | [Frege, Gottlob](../f/frege.md) | [grounding, metaphysical](../g/grounding.md) | [logic: and ontology](../l/logic-ontology.md) | [logical consequence](../l/logical-consequence.md) | [logicism and neologicism](../l/logicism.md) | [Meinong, Alexius](../m/meinong.md) | [modality: varieties of](../m/modality-varieties.md) | [nominalism: in metaphysics](../n/nominalism-metaphysics.md) | ontology | [possible worlds](../p/possible-worlds.md) | [properties](../p/properties.md) | [propositions](../p/propositions.md) | [quantifiers and quantification](../q/quantification.md) | [Quine, Willard Van Orman](../q/quine.md) | [realism](../r/realism.md) | [states of affairs](../s/states-of-affairs.md) | [tropes](../t/tropes.md) | [truthmakers](../t/truthmakers.md)
 
 ## Notes（原文脚注）
 
@@ -658,7 +655,7 @@ Arguments for the ontological innocence of plural quantification can be found in
 
 [^hofweber-2005]: Hofweber, Thomas, 2005, “A Puzzle about Ontology”, *Noûs*, 39: 56–83.
 
-[^hofweber-2013]: –––, 2013, “Logic and Ontology”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2013/entries/logic-ontology/](https://plato.stanford.edu/archives/spr2013/entries/logic-ontology/)>
+[^hofweber-2013]: –––, 2013, “Logic and Ontology”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2013/entries/logic-ontology/](../l/logic-ontology.md)>
 
 [^hylton-2007]: Hylton, Peter, 2007, *Quine*, New York: Routledge.
 
@@ -690,9 +687,9 @@ Arguments for the ontological innocence of plural quantification can be found in
 
 [^lillehammer-2003]: Lillehammer, H. and G. Rodriguez-Pereyra (eds.), 2003, *Real Metaphysics: Essays in honor of D. H. Mellor*, London: Routledge.
 
-[^linnebo-2013]: Linnebo, Oystein, 2013, “Plural Quantification”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/plural-quant/](https://plato.stanford.edu/archives/spr2013/entries/plural-quant/)>.
+[^linnebo-2013]: Linnebo, Oystein, 2013, “Plural Quantification”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/plural-quant/](../p/plural-quant.md)>.
 
-[^mcbride-2013]: McBride, Fraser, 2013, “Truthmakers”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2013/entries/truthmakers/](https://plato.stanford.edu/archives/spr2013/entries/truthmakers/)>.
+[^mcbride-2013]: McBride, Fraser, 2013, “Truthmakers”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2013/entries/truthmakers/](../t/truthmakers.md)>.
 
 [^mcginn-2000]: McGinn, Colin, 2000, *Logical Properties*, Oxford: Oxford University Press.
 
@@ -702,7 +699,7 @@ Arguments for the ontological innocence of plural quantification can be found in
 
 [^mellor-2003]: Mellor, D. H., 2003, “Real Metaphysics: Replies”, in Lillehammer and Rodriguez-Pereyra 2003, 212–38.
 
-[^menzel-2013]: Menzel, Christopher, 2013, “Possible Worlds”, *Stanford Encyclopedia of Philosophy* (summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/possible-worlds/](https://plato.stanford.edu/archives/sum2014/entries/possible-worlds/)>.
+[^menzel-2013]: Menzel, Christopher, 2013, “Possible Worlds”, *Stanford Encyclopedia of Philosophy* (summer 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2014/entries/possible-worlds/](../p/possible-worlds.md)>.
 
 [^michael-2008]: Michael, Michaelis, 2008, “Implicit Ontological Commitment”, *Philosophical Studies*, 141: 143–61.
 
@@ -768,7 +765,7 @@ Arguments for the ontological innocence of plural quantification can be found in
 
 [^schaffer-2010]: –––, 2010, “The Least Discerning and Most Promiscuous Truthmaker”, *The Philosophical Quarterly*, 60 (239): 307–24.
 
-[^shapiro-2013]: Shapiro, Stewart, 2013, “Classical Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/logic-classical/](https://plato.stanford.edu/archives/win2013/entries/logic-classical/)>.
+[^shapiro-2013]: Shapiro, Stewart, 2013, “Classical Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2013/entries/logic-classical/](../l/logic-classical.md)>.
 
 [^schiffer-2003]: Schiffer, Stephen, 2003, *The Things We Mean*, Oxford: Clarendon Press.
 

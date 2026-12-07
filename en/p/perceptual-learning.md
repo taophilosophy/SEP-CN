@@ -1,4 +1,5 @@
 # Perceptual Learning
+
 **First published Wed Apr 5, 2017; substantive revision Thu Sep 19, 2024**
 
 *Connolly, Kevin, Prettyman, Adrienne*
@@ -159,7 +160,7 @@ An exception to the trend of explaining away putative cases of cognitive permeat
 
 ### 3.3 The Theory-Ladenness of Observation
 
-One traditional debate in the philosophy of science is whether scientific observation is permeated with the theory of the scientist, or *theory-laden* (see the entry on theory and observation in science). As Raftopoulos and Zeimbekis point out, when asking whether observation is theory-laden, the answer will depend in part on what it means for a subject to possess a theory (2015: 18). On their view, theories can be tacit, rather than just “having a set of beliefs and concepts” (p. 18).
+One traditional debate in the philosophy of science is whether scientific observation is permeated with the theory of the scientist, or *theory-laden* (see the entry on [theory and observation in science](../s/science-theory-observation.md)). As Raftopoulos and Zeimbekis point out, when asking whether observation is theory-laden, the answer will depend in part on what it means for a subject to possess a theory (2015: 18). On their view, theories can be tacit, rather than just “having a set of beliefs and concepts” (p. 18).
 
 Assuming that theories can be held tacitly, perceptual learning might plausibly play a role in making observation theory laden. Raftopoulos and Zeimbekis, for instance, ask us to imagine a scientist who has undergone perceptual learning in her expert domain (2015: 19). Specifically, through repeated exposure to items in her expert domain, she has developed perceptual sensitivity to certain features, in accordance with her professional needs. This includes learned attention to particular dimensions, and involves physical changes early in her visual system (p. 19). As a result, the scientist might quite literally see the world differently within her expert domain than someone from outside her expertise would see it.
 
@@ -195,19 +196,15 @@ On the other hand, perceptual learning provides the realist with a new avenue fo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=perceptual-learning). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/perceptual-learning/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=perceptual-learning&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/perceptual-learning/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=perceptual-learning" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/perceptual-learning/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=perceptual-learning&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/perceptual-learning/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Freschi, Elisa., manuscript, “[The Refutation of Any Extra-Sensory Perception in Vedānta Deśika: A Philosophical Appraisal of Seśvaramīmāṃsā ad MS 1.1.4](http://www.ikga.oeaw.ac.at/mediawiki/images/3/3e/The_refutation_of_any_extra-sensory_perc.pdf).”
+* Freschi, Elisa., manuscript, “[The Refutation of Any Extra-Sensory Perception in Vedānta Deśika: A Philosophical Appraisal of Seśvaramīmāṃsā ad MS 1.1.4](http://www.ikga.oeaw.ac.at/mediawiki/images/3/3e/The_refutation_of_any_extra-sensory_perc.pdf).”
 
 ## Related Entries
 
-innateness: and contemporary theories of cognition | mind: modularity of | perception: experience and justification | perception: the contents of | science: theory and observation in
+[innateness: and contemporary theories of cognition](../i/innateness-cognition.md) | [mind: modularity of](../m/modularity-mind.md) | [perception: experience and justification](../p/perception-justification.md) | [perception: the contents of](../p/perception-contents.md) | [science: theory and observation in](../s/science-theory-observation.md)
 
 ### Acknowledgments
 
@@ -277,7 +274,7 @@ Special thanks for their comments to Susanna Siegel, Rebecca Copenhaver, and to 
 
 [^copenhaver-2016]: –––, 2016, “Additional Perceptive Powers: Comments on Van Cleve’s Problems from Reid”, *Philosophy and Phenomenological Research*, 93(1): 218–224. doi:10.1111/phpr.12317
 
-[^cowie-2016]: Cowie, Fiona, 2016, “Innateness and Language”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/innateness-language/](https://plato.stanford.edu/archives/win2016/entries/innateness-language/)>.
+[^cowie-2016]: Cowie, Fiona, 2016, “Innateness and Language”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/innateness-language/](../i/innateness-language.md)>.
 
 [^crawford-2016]: Crawford, Kate, 2016, “Artificial Intelligence’s White Guy Problem”, *The New York Times*, June 25, 2016, p. SR11.
 
@@ -333,7 +330,7 @@ Special thanks for their comments to Susanna Siegel, Rebecca Copenhaver, and to 
 
 [^goldstone-2015]: Goldstone, Robert L. & Lisa A. Byrge, 2015, “Perceptual Learning”, in *The Oxford Handbook of the Philosophy of Perception*, Mohan Matthen (ed.), Oxford: Oxford University Press, pp. 812–832. doi:10.1093/oxfordhb/9780199600472.013.029
 
-[^griffiths-2009]: Griffiths, Paul, 2009, “The Distinction Between Innate and Acquired Characteristics”, *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), Edward N. Zalta (ed.), URL = <[http://plato.stanford.edu/archives/fall2009/entries/innate-acquired/](http://plato.stanford.edu/archives/fall2009/entries/innate-acquired/)>.
+[^griffiths-2009]: Griffiths, Paul, 2009, “The Distinction Between Innate and Acquired Characteristics”, *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), Edward N. Zalta (ed.), URL = <[http://plato.stanford.edu/archives/fall2009/entries/innate-acquired/](../i/innate-acquired.md)>.
 
 [^hagemann-2010]: Hagemann, Norbert, Jörg Schorer, Rouwen Cañal-Bruland, Simone Lotz, & Bernd Strauss, 2010, “Visual Perception in Fencing: Do the Eye Movements of Fencers Represent Their Information Pickup?” *Attention, Perception, & Psychophysics*, 72(8): 2204–2214. doi:10.3758/BF03196695
 
@@ -381,7 +378,7 @@ Special thanks for their comments to Susanna Siegel, Rebecca Copenhaver, and to 
 
 [^macpherson-2012]: Macpherson, Fiona, 2012, “Cognitive Penetration of Colour Experience: Rethinking the Issue in Light of An Indirect Mechanism”, *Philosophy and Phenomenological Research*, 84(1): 24–62. doi:10.1111/j.1933-1592.2010.00481.x
 
-[^markie-2015]: Markie, Peter, 2015, “Rationalism vs. Empiricism”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[http://plato.stanford.edu/archives/sum2015/entries/rationalism-empiricism/](http://plato.stanford.edu/archives/sum2015/entries/rationalism-empiricism/)>.
+[^markie-2015]: Markie, Peter, 2015, “Rationalism vs. Empiricism”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[http://plato.stanford.edu/archives/sum2015/entries/rationalism-empiricism/](../r/rationalism-empiricism.md)>.
 
 [^matthen-2014]: Matthen, Mohan, 2014, “How to Be Sure: Sensory Exploration and Empirical Certainty”, *Philosophy and Phenomenological Research*, 88(1): 38–69. doi:10.1111/j.1933-1592.2011.00548.x
 
@@ -437,11 +434,11 @@ Special thanks for their comments to Susanna Siegel, Rebecca Copenhaver, and to 
 
 [^reid-1785]: –––, [1785] 2002, *Essays on the Intellectual Powers of Man*, D.R. Brookes (ed.), Edinburgh: Edinburgh University Press.
 
-[^robbins-2015]: Robbins, Philip, 2015, “Modularity of Mind”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[http://plato.stanford.edu/archives/sum2015/entries/modularity-mind/](http://plato.stanford.edu/archives/sum2015/entries/modularity-mind/)>.
+[^robbins-2015]: Robbins, Philip, 2015, “Modularity of Mind”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[http://plato.stanford.edu/archives/sum2015/entries/modularity-mind/](../m/modularity-mind.md)>.
 
 [^sagi-2011]: Sagi, Dov, 2011, “Perceptual Learning in Vision Research”, *Vision Research*, 51(13): 1552–1566. doi:10.1016/j.visres.2010.10.019
 
-[^samet-2008]: Samet, Jerry, 2008, “The Historical Controversies Surrounding Innateness”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/innateness-history/](https://plato.stanford.edu/archives/fall2008/entries/innateness-history/)>.
+[^samet-2008]: Samet, Jerry, 2008, “The Historical Controversies Surrounding Innateness”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/innateness-history/](../i/innateness-history.md)>.
 
 [^schwartz-2002]: Schwartz, Sophie, Pierre Maquet, & Chris Frith, 2002, “Neural Correlates of Perceptual Learning: A Functional MRI Study of Visual Texture Discrimination”, *Proceedings of the National Academy of Sciences*, 99(26): 17137–17142. doi:10.1073/pnas.242414599
 
@@ -451,7 +448,7 @@ Special thanks for their comments to Susanna Siegel, Rebecca Copenhaver, and to 
 
 [^siegel-2012]: –––, 2012, “Cognitive Penetrability and Perceptual Justification”, *Noûs*, 46(2): 201–222. doi:10.1111/j.1468-0068.2010.00786.x
 
-[^siegel-2016]: –––, 2016, “The Contents of Perception”, *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[http://plato.stanford.edu/archives/spr2016/entries/perception-contents/](http://plato.stanford.edu/archives/spr2016/entries/perception-contents/)>.
+[^siegel-2016]: –––, 2016, “The Contents of Perception”, *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[http://plato.stanford.edu/archives/spr2016/entries/perception-contents/](../p/perception-contents.md)>.
 
 [^siegel-2017]: –––, 2017, *The Rationality of Perception*, New York: Oxford University Press.
 

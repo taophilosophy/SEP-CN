@@ -1,4 +1,5 @@
 # Peirce’s Theory of Signs
+
 **First published Fri Oct 13, 2006; substantive revision Thu Aug 4, 2022**
 
 *Atkin, Albert*
@@ -102,7 +103,7 @@ Peirce believed that the three elements, and the respective classifications they
 The rules for the permissible combinations are actually quite simple so long as we bear two things in mind. First, types of each element are classifiable as either a quality, an existential fact, or a convention. That is, across the three elements of a sign, there are three types deriving from qualities (the qualisign, the icon, and the rheme), three deriving from existential facts, (the sinsign, the index, and the dicent), and three deriving from conventions (the legisign, the symbol, and the delome). Second, the classification of the interpretant depends upon the classification of the object, which in turn depends upon the classification of the sign-vehicle. The rules that determine permissible classifications, then, are that if an element is classified as a quality, then its dependent element may only be a classified as a quality. If an element is classified as an existential fact, then its dependent element may be classified as either an existential fact, or a quality. And if an element is classified as a convention, then its dependent element may be classified as either a convention, an existential fact, or a quality. This leaves us with ten permissible combinations between a sign-vehicle, object and interpretant, and so ten possible kinds of signs. They look something like this:
 
 | *Interpretant* | *Object* | *Sign-Vehicle* | *Examples* (from CP2.254–263 1903) |
-| --- | --- | --- | --- |
+| -------------- | -------- | -------------- | ---------------------------------- |
 | Rheme | Icon | Qualisign | “A feeling of red” |
 | Rheme | Icon | Sinsign; | “An Individual Diagram” |
 | Rheme | Index | Sinsign | “A spontaneous cry” |
@@ -241,21 +242,17 @@ How far the textual evidence on the matter will prove decisive is unclear, espec
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peirce-semiotics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/peirce-semiotics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=peirce-semiotics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/peirce-semiotics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peirce-semiotics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/peirce-semiotics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=peirce-semiotics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/peirce-semiotics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Peirce Edition Project](https://peirce.iupui.edu)
-- [Arisbe: The Peirce Gateway](http://www.cspeirce.com/)
-- [Dictionary of Peirce’s Terminology](http://www.helsinki.fi/science/commens/dictionary.html)
+* [The Peirce Edition Project](https://peirce.iupui.edu)
+* [Arisbe: The Peirce Gateway](http://www.cspeirce.com/)
+* [Dictionary of Peirce’s Terminology](http://www.helsinki.fi/science/commens/dictionary.html)
 
 ## Related Entries
 
-Peirce, Charles Sanders | Peirce, Charles Sanders: logic | pragmatism | semiotics: medieval | types and tokens
+[Peirce, Charles Sanders](../p/peirce.md) | [Peirce, Charles Sanders: logic](../p/peirce-logic.md) | [pragmatism](../p/pragmatism.md) | [semiotics: medieval](../s/semiotics-medieval.md) | [types and tokens](../t/types-tokens.md)
 
 [^peirce-1883]: Peirce, C.S., 1883. *Studies in Logic, by Members of The Johns Hopkins University*. Ed. Charles S. Peirce. Boston: Little Brown.
 

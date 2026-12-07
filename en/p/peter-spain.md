@@ -1,4 +1,5 @@
 # The Logic of Peter of Spain
+
 **First published Thu Apr 12, 2001; substantive revision Thu Sep 14, 2023**
 
 *Spruyt, Joke*
@@ -113,11 +114,7 @@ A fusion of the domains of language and reality also turns up in Peter’s accou
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peter-spain). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/peter-spain/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=peter-spain&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/peter-spain/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peter-spain" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/peter-spain/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=peter-spain&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/peter-spain/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -125,7 +122,7 @@ A fusion of the domains of language and reality also turns up in Peter’s accou
 
 ## Related Entries
 
-Aristotle | Boethius, Anicius Manlius Severinus | Buridan, John [Jean] | medieval philosophy | *sophismata* [= sophisms] | terms, properties of: medieval theories of | truth
+[Aristotle](../a/aristotle.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [medieval philosophy](../m/medieval-philosophy.md) | [*sophismata* \[= sophisms\]](../s/sophismata.md) | [terms, properties of: medieval theories of](../m/medieval-terms.md) | [truth](../t/truth.md)
 
 [^petrus-1972]: *Petrus Hispanus* *Tractatus called afterwards Summule logicales.* First Critical Edition from the Manuscripts, with an Introduction by L.M. de Rijk, Assen: van Gorcum & Co., 1972.
 

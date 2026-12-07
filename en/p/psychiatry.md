@@ -1,4 +1,5 @@
 # Philosophy of Psychiatry
+
 **First published Wed Jul 28, 2010; substantive revision Wed Feb 5, 2025**
 
 *Murphy, Dominic*
@@ -249,20 +250,16 @@ The intuitive appeal of the network model relies on the idea that standard conce
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=psychiatry). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/psychiatry/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=psychiatry&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/psychiatry/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=psychiatry" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/psychiatry/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=psychiatry&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/psychiatry/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [International Network for Philosophy and Psychiatry](http://inpponline.com/)
-- [H-madness](http://historypsychiatry.wordpress.com/)
+* [International Network for Philosophy and Psychiatry](http://inpponline.com/)
+* [H-madness](http://historypsychiatry.wordpress.com/)
 
 ## Related Entries
 
-causation: and manipulability | delusion | health | mental disorder | models in science | neuroscience, philosophy of | scientific explanation: 20th century theories
+[causation: and manipulability](../c/causation-mani.md) | [delusion](../d/delusion.md) | health | [mental disorder](../m/mental-disorder.md) | [models in science](../m/models-science.md) | [neuroscience, philosophy of](../n/neuroscience.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md)
 
 [^aggarwal-2013]: Aggarwal N.K., 2013. “Cultural Psychiatry, Medical Anthropology, and the DSM-5 Field Trials,” *Medical Anthropology*, 32: 393–398
 

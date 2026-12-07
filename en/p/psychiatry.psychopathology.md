@@ -2,7 +2,7 @@
 
 > （《psychiatry》词条补充材料，源：plato.stanford.edu/entries/psychiatry/psychopathology.html）
 
-#### Supplement to Philosophy of Psychiatry
+## Supplement to Philosophy of Psychiatry
 
 ## Philosophical Psychopathology
 

@@ -296,22 +296,18 @@ Popper’s final position is that he acknowledges that it is impossible to discr
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=popper). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/popper/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=popper&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/popper/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=popper" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/popper/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=popper&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/popper/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Karl Popper Web](http://www.tkpw.net/).
-- [Open Universe of the Japan Popper Society](http://www.law.keio.ac.jp/~popper/popperindex-e.html).
-- [The Karl Popper Archives – University Library Klagenfurt, AAU](https://www.aau.at/en/university-library-klagenfurt/karl-popper-archives/)
-- [Karl Popper Foundation – Universität Klagenfurt (aau.at)](https://www.aau.at/kpf/)
+* [The Karl Popper Web](http://www.tkpw.net/).
+* [Open Universe of the Japan Popper Society](http://www.law.keio.ac.jp/~popper/popperindex-e.html).
+* [The Karl Popper Archives – University Library Klagenfurt, AAU](https://www.aau.at/en/university-library-klagenfurt/karl-popper-archives/)
+* [Karl Popper Foundation – Universität Klagenfurt (aau.at)](https://www.aau.at/kpf/)
 
 ## Related Entries
 
-confirmation | convention | Feyerabend, Paul | Hume, David | induction: problem of | Kuhn, Thomas | Lakatos, Imre | science: and pseudo-science | scientific method | scientific progress | scientific realism | truthlikeness | Vienna Circle
+[confirmation](../c/confirmation.md) | [convention](../c/convention.md) | [Feyerabend, Paul](../f/feyerabend.md) | [Hume, David](../h/hume.md) | [induction: problem of](../i/induction-problem.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [Lakatos, Imre](../l/lakatos.md) | [science: and pseudo-science](../p/pseudo-science.md) | [scientific method](../s/scientific-method.md) | [scientific progress](../s/scientific-progress.md) | [scientific realism](../s/scientific-realism.md) | [truthlikeness](../t/truthlikeness.md) | [Vienna Circle](../v/vienna-circle.md)
 
 [^popper-1928]: 1928, *Zur Methodenfrage der Denkpsychologie*, Ph.D. Dissertation, University of Vienna, unpublished.
 

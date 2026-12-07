@@ -1,4 +1,5 @@
 # Possible Objects
+
 **First published Fri Apr 15, 2005; substantive revision Tue Feb 15, 2022**
 
 *Yagisawa, Takashi*
@@ -197,21 +198,17 @@ Williamson 2013 also proposes that we should replace the possibilism-actualism d
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=possible-objects). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/possible-objects/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=possible-objects&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/possible-objects/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=possible-objects" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/possible-objects/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=possible-objects&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/possible-objects/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Modal Metaphysics](http://www.iep.utm.edu/mod-meta/), entry at *Internet Encyclopedia of Philosophy*.
-- [Possible World](https://www.britannica.com/topic/possible-world), brief entry at *Encyclopedia Britannica*.
-- [David Lewis: Modal Realism](https://web.archive.org/web/20180618162803/http://users.ox.ac.uk/~worc0337/modal.realism.html), archive of a webpage by Peter J. King.
+* [Modal Metaphysics](http://www.iep.utm.edu/mod-meta/), entry at *Internet Encyclopedia of Philosophy*.
+* [Possible World](https://www.britannica.com/topic/possible-world), brief entry at *Encyclopedia Britannica*.
+* [David Lewis: Modal Realism](https://web.archive.org/web/20180618162803/http://users.ox.ac.uk/~worc0337/modal.realism.html), archive of a webpage by Peter J. King.
 
 ## Related Entries
 
-abstract objects | essential vs. accidental properties | existence | fictionalism: modal | God: and other necessary beings | haecceitism | haecceity: medieval theories of | identity: of indiscernibles | identity: over time | identity: transworld | impossible worlds | Lewis, David | Lewis, David: metaphysics | logic: free | logic: intensional | logic: modal | Meinong, Alexius | mereology | modality: medieval theories of | modality: varieties of | names | nonexistent objects | object | ordinary objects | possibilism-actualism debate | possible worlds | rigid designators | semantics: two-dimensional | sortals | substance | temporal parts
+[abstract objects](../a/abstract-objects.md) | [essential vs. accidental properties](../e/essential-accidental.md) | [existence](../e/existence.md) | [fictionalism: modal](../f/fictionalism-modal.md) | [God: and other necessary beings](../g/god-necessary-being.md) | [haecceitism](../h/haecceitism.md) | [haecceity: medieval theories of](../m/medieval-haecceity.md) | [identity: of indiscernibles](../i/identity-indiscernible.md) | [identity: over time](../i/identity-time.md) | [identity: transworld](../i/identity-transworld.md) | [impossible worlds](../i/impossible-worlds.md) | [Lewis, David](../d/david-lewis.md) | [Lewis, David: metaphysics](../l/lewis-metaphysics.md) | [logic: free](../l/logic-free.md) | [logic: intensional](../l/logic-intensional.md) | [logic: modal](../l/logic-modal.md) | [Meinong, Alexius](../m/meinong.md) | [mereology](../m/mereology.md) | [modality: medieval theories of](../m/modality-medieval.md) | [modality: varieties of](../m/modality-varieties.md) | [names](../n/names.md) | [nonexistent objects](../n/nonexistent-objects.md) | [object](../o/object.md) | [ordinary objects](../o/ordinary-objects.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [possible worlds](../p/possible-worlds.md) | [rigid designators](../r/rigid-designators.md) | [semantics: two-dimensional](../t/two-dimensional-semantics.md) | [sortals](../s/sortals.md) | [substance](../s/substance.md) | [temporal parts](../t/temporal-parts.md)
 
 [^adams-1974]: Adams, R., 1974, “Theories of Actuality”, *Noûs*, 8: 211–31. Reprinted in Loux 1979: 190–209.
 

@@ -1,4 +1,5 @@
 # Probability in Medieval and Renaissance Philosophy
+
 **First published Mon Dec 29, 2014; substantive revision Sun Nov 5, 2023**
 
 *Schuessler, Rudolf*
@@ -196,9 +197,9 @@ Medieval and Renaissance notions of probability largely derived from the same an
 
 In any case, the notions of probability of many philosophers, from Descartes and Locke to Kant, recognizably rely on a stock of meanings with roots in Renaissance humanism and medieval scholasticism. The philosophers in question deviated notably from this stock, but so did their scholastic contemporaries. The modernization of probability therefore occurred along a broad front of schools, trends and traditions in the seventeenth century. It is instructive to relate the four medieval concepts of probability listed above to their modern successors. On the modern side, three major groups of interpretations or concepts of probability have emerged (Hájek 2011)[^hájek-2011]:
 
-- quasi-logical approaches: probability as a measure of objective evidential support;
-- degree-of-confidence or degree-of-belief approaches: probability as a measure of subjective graded belief or confidence;
-- feature-of-the-world approaches: probability as a measure for undetermined features of the world.
+* quasi-logical approaches: probability as a measure of objective evidential support;
+* degree-of-confidence or degree-of-belief approaches: probability as a measure of subjective graded belief or confidence;
+* feature-of-the-world approaches: probability as a measure for undetermined features of the world.
 
 The first category mainly contains classical and logical concepts of probability.[^note-48] Classical concepts define probability through the equal possibility of states of affairs. Logical concepts focus on evidential support for the truth of propositions. The most prominent variants of the second category are Bayesian theories of probability and mathematical representations of subjective expectation. The last category comprises frequentist and propensity interpretations of probability.[^note-49] For frequentists, probability is the limit of a relative frequency in a series of events; for the propensity view, it is an irreducible feature of the physical world.
 
@@ -216,11 +217,7 @@ Conspicuously lacking in the period from 1200–1500 is an ancestor of the “cl
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=probability-medieval-renaissance). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/probability-medieval-renaissance/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=probability-medieval-renaissance&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/probability-medieval-renaissance/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=probability-medieval-renaissance" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/probability-medieval-renaissance/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=probability-medieval-renaissance&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/probability-medieval-renaissance/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -228,7 +225,7 @@ Conspicuously lacking in the period from 1200–1500 is an ancestor of the “cl
 
 ## Related Entries
 
-Agricola, Rudolf | Aquinas, Thomas | Aristotle | Boethius, Anicius Manlius Severinus | Cicero | probability, interpretations of | syllogism: medieval theories of | Valla, Lorenzo
+Agricola, Rudolf | [Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [Cicero](../c/cicero.md) | [probability, interpretations of](../p/probability-interpret.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md) | [Valla, Lorenzo](../l/lorenzo-valla.md)
 
 ### Acknowledgments
 
@@ -452,13 +449,13 @@ See also the broad discussion in Buridan (2001)[^buridan-2001], 8.4.3.
 
 [^hacking-2006]: –––, 2006, *The Emergence of Probability*, revised edition, Cambridge: Cambridge University Press.
 
-[^hájek-2011]: Hájek, A., 2011, “Interpretations of Probability”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/probability-interpret/](https://plato.stanford.edu/archives/win2012/entries/probability-interpret/)>
+[^hájek-2011]: Hájek, A., 2011, “Interpretations of Probability”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/probability-interpret/](../p/probability-interpret.md)>
 
 [^hald-2003]: Hald, A., 2003, *A History of Probability and Statistics and Their Applications before 1750*, New York: Wiley.
 
 [^haskins-2004]: Haskins, E., 2004, “Endoxa, Epistemological Optimism, and Aristotle’s Rhetorical Project,” *Philosophy and Rhetoric*, 37: 1–20.
 
-[^huber-2016]: Huber, F., “Formal Representations of Belief”, *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/formal-belief/](https://plato.stanford.edu/archives/spr2016/entries/formal-belief/)>
+[^huber-2016]: Huber, F., “Formal Representations of Belief”, *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/formal-belief/](../f/formal-belief.md)>
 
 [^hubert-2009]: Hubert, P., 2009, *De praesumptionibus iurisprudentiae*, Rome: Gregoriana.
 

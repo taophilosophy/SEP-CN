@@ -1,4 +1,5 @@
 # Treating Persons as Means
+
 **First published Sat Apr 13, 2019; substantive revision Fri Oct 20, 2023**
 
 *Kerstein, Samuel*
@@ -159,11 +160,7 @@ In the words of one philosopher, the idea that it is wrong to treat others merel
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=persons-means). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/persons-means/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=persons-means&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/persons-means/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=persons-means" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/persons-means/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=persons-means&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/persons-means/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -171,7 +168,7 @@ In the words of one philosopher, the idea that it is wrong to treat others merel
 
 ## Related Entries
 
-coercion | ethics: deontological | exploitation | Kant, Immanuel: moral philosophy | manipulation, ethics of | moral status, grounds of | Nozick, Robert: political philosophy | respect
+[coercion](../c/coercion.md) | [ethics: deontological](../e/ethics-deontological.md) | [exploitation](../e/exploitation.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [manipulation, ethics of](../e/ethics-manipulation.md) | [moral status, grounds of](../g/grounds-moral-status.md) | [Nozick, Robert: political philosophy](../n/nozick-political.md) | [respect](../r/respect.md)
 
 ## Notes（原文脚注）
 

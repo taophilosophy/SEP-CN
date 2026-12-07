@@ -2,7 +2,7 @@
 
 > （《phil-multimodallogic》词条补充材料，源：plato.stanford.edu/entries/phil-multimodallogic/figdesc.html）
 
-#### Supplement to Philosophical Aspects of Multi-Modal Logic
+## Supplement to Philosophical Aspects of Multi-Modal Logic
 
 ## Long descriptions for some figures in Philosophical Aspects of Multi-Modal Logic
 

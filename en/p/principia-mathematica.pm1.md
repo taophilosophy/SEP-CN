@@ -2,7 +2,7 @@
 
 > （《principia-mathematica》词条补充材料，源：plato.stanford.edu/entries/principia-mathematica/pm1.html）
 
-#### Supplement to *Principia Mathematica*
+## Supplement to *Principia Mathematica*
 
 ## Title page of the first edition of *Principia Mathematica*, Volume 1 (1910)
 

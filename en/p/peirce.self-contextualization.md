@@ -2,7 +2,7 @@
 
 > （《peirce》词条补充材料，源：plato.stanford.edu/entries/peirce/self-contextualization.html）
 
-#### Supplement to Charles Sanders Peirce
+## Supplement to Charles Sanders Peirce
 
 ## Peirce's View of the Relationship Between His Own Work and German Idealism
 

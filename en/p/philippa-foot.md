@@ -1,4 +1,5 @@
 # Philippa Foot
+
 **First published Fri Aug 17, 2018; substantive revision Fri Aug 28, 2026**
 
 *Hacker-Wright, John*
@@ -239,11 +240,7 @@ Individual papers cited in the text:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philippa-foot). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/philippa-foot/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=philippa-foot&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/philippa-foot/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philippa-foot" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/philippa-foot/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=philippa-foot&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/philippa-foot/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -251,7 +248,7 @@ Individual papers cited in the text:
 
 ## Related Entries
 
-cognitivism vs. non-cognitivism, moral | consequentialism | double effect, doctrine of | ethics: deontological | ethics: virtue | Hare, Richard Mervyn | metaethics | moral realism | naturalism: moral | reasons for action: justification, motivation, explanation
+[cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [consequentialism](../c/consequentialism.md) | [double effect, doctrine of](../d/double-effect.md) | [ethics: deontological](../e/ethics-deontological.md) | [ethics: virtue](../e/ethics-virtue.md) | [Hare, Richard Mervyn](../h/hare.md) | [metaethics](../m/metaethics.md) | [moral realism](../m/moral-realism.md) | [naturalism: moral](../n/naturalism-moral.md) | [reasons for action: justification, motivation, explanation](../r/reasons-just-vs-expl.md)
 
 ### Acknowledgments
 

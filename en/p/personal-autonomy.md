@@ -1,4 +1,5 @@
 # Personal Autonomy
+
 **First published Tue May 28, 2002; substantive revision Thu Feb 15, 2018**
 
 *Buss, Sarah, Westlund, Andrea*
@@ -115,11 +116,7 @@ These last observations take us back to where we started. The political demand t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=personal-autonomy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/personal-autonomy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=personal-autonomy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/personal-autonomy/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=personal-autonomy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/personal-autonomy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=personal-autonomy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/personal-autonomy/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -127,7 +124,7 @@ These last observations take us back to where we started. The political demand t
 
 ## Related Entries
 
-action | agency | Aristotle | authority | autonomy: in moral and political philosophy | causation: the metaphysics of | compatibilism | determinism: causal | feminist philosophy, topics: perspectives on autonomy | feminist philosophy, topics: perspectives on the self | free will | Hume, David: on free will | incompatibilism: (nondeterministic) theories of free will | incompatibilism: arguments for | intention | Kant, Immanuel | Kant, Immanuel: moral philosophy | mental causation | moral motivation | moral responsibility | Plato: ethics and politics in *The Republic* | practical reason | practical reason: and the structure of actions | Reid, Thomas | Sartre, Jean-Paul | Schopenhauer, Arthur | sovereignty | weakness of will
+[action](../a/action.md) | [agency](../a/agency.md) | [Aristotle](../a/aristotle.md) | [authority](../a/authority.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [compatibilism](../c/compatibilism.md) | [determinism: causal](../d/determinism-causal.md) | [feminist philosophy, topics: perspectives on autonomy](../f/feminism-autonomy.md) | [feminist philosophy, topics: perspectives on the self](../f/feminism-self.md) | [free will](../f/freewill.md) | [Hume, David: on free will](../h/hume-freewill.md) | [incompatibilism: (nondeterministic) theories of free will](../i/incompatibilism-theories.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | [intention](../i/intention.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [mental causation](../m/mental-causation.md) | [moral motivation](../m/moral-motivation.md) | [moral responsibility](../m/moral-responsibility.md) | [Plato: ethics and politics in *The Republic*](../p/plato-ethics-politics.md) | [practical reason](../p/practical-reason.md) | [practical reason: and the structure of actions](../p/practical-reason-action.md) | [Reid, Thomas](../r/reid.md) | [Sartre, Jean-Paul](../s/sartre.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [sovereignty](../s/sovereignty.md) | [weakness of will](../w/weakness-will.md)
 
 ### Acknowledgments
 
@@ -317,7 +314,7 @@ This essential formal feature of the practical point of view is at the center of
 
 [^clarke-2003]: –––, 2003, *Libertarian Accounts of Free Will*, Oxford: Oxford University Press.
 
-[^clarke-2008]: –––, 2008, “Incompatibilist (Nondeterministic) Theories of Free Will,” in *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/incompatibilism-theories/](https://plato.stanford.edu/archives/fall2008/entries/incompatibilism-theories/)>.
+[^clarke-2008]: –––, 2008, “Incompatibilist (Nondeterministic) Theories of Free Will,” in *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/incompatibilism-theories/](../i/incompatibilism-theories.md)>.
 
 [^clarke-2014]: –––, 2014, *Omissions*, New York: Oxford University Press.
 
@@ -619,7 +616,7 @@ This essential formal feature of the practical point of view is at the center of
 
 [^o’connor-2009]: –––, 2009, “Agent-Causal Power,” in *Dispositions and Causes*, Toby Handfield (ed.), Oxford: Oxford University Press, 184–214.
 
-[^o’connor-2010]: –––, 2010, “Free Will,” *The Stanford Encyclopedia of Philosophy* (Winter 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2010/entries/freewill/](https://plato.stanford.edu/archives/win2010/entries/freewill/)>.
+[^o’connor-2010]: –––, 2010, “Free Will,” *The Stanford Encyclopedia of Philosophy* (Winter 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2010/entries/freewill/](../f/freewill.md)>.
 
 [^oshana-2015]: Oshana, M. (ed.), 2015, *Personal Autonomy and Social Oppression*, Abingdon: Routledge.
 

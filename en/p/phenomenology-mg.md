@@ -1,4 +1,5 @@
 # The Phenomenology of the Munich and Göttingen Circles
+
 **First published Mon Aug 3, 2015; substantive revision Wed Jul 16, 2025**
 
 *Salice, Alessandro*
@@ -183,11 +184,11 @@ An ontologically more parsimonious counterpart to this first position was develo
 
 Daubert’s idea is that, within a judgment, an aspect of the state of affairs is selected by the mind and conceptually framed. So, for instance, the expressions
 
-- “the chairman opens the meeting”,
-- “the chairman is opening the meeting”,
-- “the meeting is being opened by the chairman”,
-- “the opening of the meeting is being conducted by the chairman” and
-- “the chairman has opened the meeting”, (cf. Schuhmann & Smith 1987: 368)[^schuhmann-1987][^schuhmann-1987-2][^smith-1987]
+* “the chairman opens the meeting”,
+* “the chairman is opening the meeting”,
+* “the meeting is being opened by the chairman”,
+* “the opening of the meeting is being conducted by the chairman” and
+* “the chairman has opened the meeting”, (cf. Schuhmann & Smith 1987: 368)[^schuhmann-1987][^schuhmann-1987-2][^smith-1987]
 
 point at different “states of affairs as cognized” (*Kenntnisverhalte*) to which the same state of affairs pertains. The same can be said for expressions such as “*a* > *b*” and “*b* < *a*”. In the LI, Husserl employs this very same example to argue that the two sentences express different propositional meanings pointing at the same state of affairs (Hua XIX A 48). Daubert reports having discussed this example with Husserl (Schuhmann 2004c: 206 n 25)[^schuhmann-2004c], which might have inspired Husserl to replace his previous theory of the LI with his later distinction, which is analogous to Daubert’s own, between states of affairs and situations (*Sachlagen*, see Hua XXVI 97f, Husserl 1938: 285ff)[^husserl-1938].
 
@@ -209,21 +210,17 @@ Early phenomenologists constitute a philosophical tradition that, although large
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phenomenology-mg). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/phenomenology-mg/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=phenomenology-mg&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/phenomenology-mg/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phenomenology-mg" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/phenomenology-mg/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=phenomenology-mg&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/phenomenology-mg/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bavarian State Library](https://www.bsb-muenchen.de/en/) (*Bayerische Staatsbibliothek*, English pages). The site provides information about the inheritances (*Nachlässe*) of early phenomenologists.
-- [Jahrbuch für Philosophie und phänomenologische Forschung](http://www.ophen.org/series-327) (Yearbook for Philosophy and Phenomenological Research), founded in 1912 by Edmund Husserl, hosted at The Open Commons of Phenomenology.
-- [The Open Commons of Phenomenology](https://ophen.org/). The website includes a database of early phenomenologists and makes available some of their publications.
+* [Bavarian State Library](https://www.bsb-muenchen.de/en/) (*Bayerische Staatsbibliothek*, English pages). The site provides information about the inheritances (*Nachlässe*) of early phenomenologists.
+* [Jahrbuch für Philosophie und phänomenologische Forschung](http://www.ophen.org/series-327) (Yearbook for Philosophy and Phenomenological Research), founded in 1912 by Edmund Husserl, hosted at The Open Commons of Phenomenology.
+* [The Open Commons of Phenomenology](https://ophen.org/). The website includes a database of early phenomenologists and makes available some of their publications.
 
 ## Related Entries
 
-Bergson, Henri | Brentano, Franz | empathy | facts | Frege, Gottlob | Husserl, Edmund | Ingarden, Roman | intentionality | intentionality: collective | Lotze, Hermann | Marty, Anton | Meinong, Alexius | phenomenology | Reinach, Adolf | Scheler, Max | speech acts | states of affairs | Stumpf, Carl
+[Bergson, Henri](../b/bergson.md) | [Brentano, Franz](../b/brentano.md) | [empathy](../e/empathy.md) | [facts](../f/facts.md) | [Frege, Gottlob](../f/frege.md) | [Husserl, Edmund](../h/husserl.md) | [Ingarden, Roman](../i/ingarden.md) | [intentionality](../i/intentionality.md) | [intentionality: collective](../c/collective-intentionality.md) | [Lotze, Hermann](../h/hermann-lotze.md) | [Marty, Anton](../m/marty.md) | [Meinong, Alexius](../m/meinong.md) | [phenomenology](../p/phenomenology.md) | [Reinach, Adolf](../r/reinach.md) | [Scheler, Max](../s/scheler.md) | [speech acts](../s/speech-acts.md) | [states of affairs](../s/states-of-affairs.md) | [Stumpf, Carl](../s/stumpf.md)
 
 [^brunswig-1904]: Brunswig, Alfred, 1904, *Das Erklären: Sein Wesen und wissenschaftliches Recht*, Munich: Kgl. Hofbuchdruckerei Kastner & Callwey.
 
@@ -473,7 +470,7 @@ Bergson, Henri | Brentano, Franz | empathy | facts | Frege, Gottlob | Husserl, E
 
 [^kenny-2003]: Kenny, Anthony, 2003, *Action, Emotion and Will*, London, NY: Routledge.
 
-[^kusch-2007]: Kusch, Martin, 2007 [2020], “Psychologism”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/psychologism/](https://plato.stanford.edu/archives/win2011/entries/psychologism/)>.
+[^kusch-2007]: Kusch, Martin, 2007 [2020], “Psychologism”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/psychologism/](../p/psychologism.md)>.
 
 [^león-2016]: León, Felipe and Dan Zahavi, 2016, “Phenomenology of Experiential Sharing: The Contribution of Schutz and Walther”, in *The Phenomenological Approach to Social Reality*, Alessandro Salice and Hans Bernhard Schmid (eds.), Cham: Springer International Publishing, 219–234. doi:10.1007/978-3-319-27692-2_10
 

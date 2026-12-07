@@ -2,7 +2,7 @@
 
 > （《philo》词条补充材料，源：plato.stanford.edu/entries/philo/supplement2.html）
 
-#### Supplement to Philo of Alexandria
+## Supplement to Philo of Alexandria
 
 ## About the *De aeternitate* and the *De providentia*
 

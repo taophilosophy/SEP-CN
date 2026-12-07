@@ -1,4 +1,5 @@
 # Pyrrho
+
 **First published Mon Aug 5, 2002; substantive revision Thu Sep 15, 2022**
 
 *Bett, Richard*
@@ -78,15 +79,15 @@ We have seen that Pyrrho was unconcerned, or aspired to be unconcerned, about th
 There is one further, highly problematic fragment of Timon that seems to belong in the area of practical philosophy. This is a set of four lines of verse that make reference to “the nature of the divine and the good”. There is no consensus on how to translate these lines, and different translations yield very different consequences for interpretation. The first two lines can be rendered either
 
 | (A) | “For I will say, as it appears to me to be, A word of truth, having a correct standard:” |
-| --- | --- |
-| or |   |
+| --- | ---------------------------------------------------------------------------------------- |
+| or | |
 | (B) | “For I will say, as it is plain to me that it is, A word of truth, having a correct standard:” |
 
 The second two lines can be rendered either
 
 | (C) | “That the nature of the divine and the good is eternal, From which a most even-tempered life for a man is derived.” |
-| --- | --- |
-| or |   |
+| --- | ------------------------------------------------------------------------------------------------------------------- |
+| or | |
 | (D) | “That the nature of the divine and the good is at any time That from which life becomes most even-tempered for a man.” |
 
 There are numerous other disputes over the translation, but these alternatives put on display most of the central options for interpretation.
@@ -123,19 +124,15 @@ Pyrrho’s relation to the later Pyrrhonists has already been discussed. Given t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pyrrho). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pyrrho/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pyrrho&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/pyrrho/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pyrrho" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pyrrho/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pyrrho&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pyrrho/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Entry on [Ancient Greek Skepticism](https://www.iep.utm.edu/skepanci/), by Harald Thorsrud, in *The Internet Encyclopedia of Philosophy*
+* Entry on [Ancient Greek Skepticism](https://www.iep.utm.edu/skepanci/), by Harald Thorsrud, in *The Internet Encyclopedia of Philosophy*
 
 ## Related Entries
 
-ethics: ancient | Sextus Empiricus | skepticism: ancient | Timon of Phlius
+[ethics: ancient](../e/ethics-ancient.md) | [Sextus Empiricus](../s/sextus-empiricus.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [Timon of Phlius](../t/timon-phlius.md)
 
 [^decleva-1981]: Decleva Caizzi, F., 1981, *Pirrone: Testimonianze*, Naples: Bibliopolis. Complete collection of texts referring to Pyrrho, with Italian translation and commentary.
 

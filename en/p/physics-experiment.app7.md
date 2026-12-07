@@ -2,7 +2,7 @@
 
 > （《physics-experiment》词条补充材料，源：plato.stanford.edu/entries/physics-experiment/app7.html）
 
-#### Supplement to Experiment in Physics
+## Supplement to Experiment in Physics
 
 ## Appendix 7: Evidence for a New Entity: J.J. Thomson and the Electron
 
@@ -65,7 +65,6 @@ Thomson remarked that this might be due to the smallness of $m$ or to the largen
 Thomson had shown that cathode rays behave as one would expect negatively charged material particles to behave. They deposited negative charge on an electrometer, and were deflected by both electric and magnetic fields in the appropriate direction for a negative charge. In addition the value for the mass to charge ratio was far smaller than the smallest value previously obtained, that of the hydrogen ion. If the charge were the same as that on the hydrogen ion, the mass would be far less. In addition, the cathode rays traveled farther in air than did molecules, also implying that they were smaller than an atom or molecule. Thomson concluded that these negatively charged particles were constituents of atoms. In other words, Thomson’s experiments had given us good reasons to believe in the existence of electrons.
 
 Return to Experiment in Physics
-
 
 ## Notes（原文脚注，引自主文）
 

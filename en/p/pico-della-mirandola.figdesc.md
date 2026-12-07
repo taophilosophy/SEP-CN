@@ -2,7 +2,7 @@
 
 > （《pico-della-mirandola》词条补充材料，源：plato.stanford.edu/entries/pico-della-mirandola/figdesc.html）
 
-#### Supplement to Giovanni Pico della Mirandola
+## Supplement to Giovanni Pico della Mirandola
 
 ## Long description for the figure in Giovanni Pico della Mirandola
 

@@ -1,4 +1,5 @@
 # Public Reason
+
 **First published Mon May 20, 2013; substantive revision Wed Apr 20, 2022**
 
 *Quong, Jonathan*
@@ -215,20 +216,16 @@ The debate over anti-sectarianism also bears on the question of whether, and to 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=public-reason). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/public-reason/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=public-reason&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/public-reason/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=public-reason" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/public-reason/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=public-reason&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/public-reason/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Macedo, Stephen, 2010, “[Why Public Reason? Citizens’ Reasons and the Constitution of the Public Sphere](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1664085),” manuscript available at the Social Science Research Network.
-- Williams, J., 2017, [Death and Consensus Liberalism](http://www.birmingham.ac.uk/Documents/college-artslaw/ptr/philosophy/death-pi-article.pdf), manuscript available at University of Birmingham Department of Philosophy.
+* Macedo, Stephen, 2010, “[Why Public Reason? Citizens’ Reasons and the Constitution of the Public Sphere](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1664085),” manuscript available at the Social Science Research Network.
+* Williams, J., 2017, [Death and Consensus Liberalism](http://www.birmingham.ac.uk/Documents/college-artslaw/ptr/philosophy/death-pi-article.pdf), manuscript available at University of Birmingham Department of Philosophy.
 
 ## Related Entries
 
-Habermas, Jürgen | justification, political: public | liberalism | Rawls, John
+[Habermas, Jürgen](../h/habermas.md) | [justification, political: public](../j/justification-public.md) | [liberalism](../l/liberalism.md) | [Rawls, John](../r/rawls.md)
 
 ### Acknowledgments
 
@@ -466,7 +463,7 @@ Thanks to Samuel Freeman, Andrew Lister, Micah Schwartzman, Rebecca Stone, and J
 
 [^wall-2013]: –––, 2013, “Public Reason and Moral Authoritarianism,” *The Philosophical Quarterly*, 63(250): 160–169.
 
-[^wall-2021]: –––, 2021, “Perfectionism in Moral and Political Philosophy,” *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/perfectionism-moral/](https://plato.stanford.edu/archives/fall2021/entries/perfectionism-moral/)>.
+[^wall-2021]: –––, 2021, “Perfectionism in Moral and Political Philosophy,” *The Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/perfectionism-moral/](../p/perfectionism-moral.md)>.
 
 [^watson-2018]: Watson, L., and C. Hartley, 2018, *Equal Citizenship and Public Reason: A Feminist Political Liberalism*, New York: Oxford University Press.
 

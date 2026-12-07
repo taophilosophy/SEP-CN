@@ -1,4 +1,5 @@
 # Occasionalism
+
 **First published Mon Oct 20, 2008; substantive revision Thu Oct 17, 2019**
 
 *Lee, Sukjae*
@@ -266,7 +267,7 @@ Given this understanding of occasional causation, occasionalism, as we noted in 
 ### Primary Literature
 
 | *AT* | Descartes, René, 1983, *Oeuvres De Descartes*, 11 vols., ed. Charles Adam and Paul Tannery, Paris: Librairie Philosophique J. Vrin. |
-| --- | --- |
+| ---- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | *Concordia* | Molina, Luis, 1953, *Liberi arbitrii cum gratiae donis, divina praescientia, providential, praedestinatione et reprobatione concordia*, ed. Johann Rabeneck, S.J., Oña and Madrid: Soc. Edit. Sapientia. |
 | *CSM* | Descartes, René, 1988, *The Philosophical Writings Of Descartes,* 3 vols., translated by John Cottingham, Robert Stoothoff, and Dugald Murdoch, volume 3 including Anthony Kenny, Cambridge: Cambridge University Press. |
 | *De Motu* | Berkeley, George, *De Motu, or The Principle and Nature of Motion and the Cause of the Communication of Motions*, trans. A.A. Luce, in Berkeley, G. (1948–1957), *The Works of George Berkeley, Bishop of Cloyne*, eds. A.A. Luce and T.E. Jessop, London: Thomas Nelson and Sons, vol. 4: 31–52. |
@@ -285,11 +286,7 @@ Given this understanding of occasional causation, occasionalism, as we noted in 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=occasionalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/occasionalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=occasionalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/occasionalism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=occasionalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/occasionalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=occasionalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/occasionalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -297,7 +294,7 @@ Given this understanding of occasional causation, occasionalism, as we noted in 
 
 ## Related Entries
 
-al-Ghazali | Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science | Berkeley, George | causation: the metaphysics of | Cordemoy, Géraud de | creation and conservation | Leibniz, Gottfried Wilhelm: on causation | Malebranche, Nicolas
+[al-Ghazali](../a/al-ghazali.md) | [Arabic and Islamic Philosophy, disciplines in: natural philosophy and natural science](../a/arabic-islamic-natural.md) | [Berkeley, George](../b/berkeley.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [Cordemoy, Géraud de](../c/cordemoy.md) | [creation and conservation](../c/creation-conservation.md) | [Leibniz, Gottfried Wilhelm: on causation](../l/leibniz-causation.md) | [Malebranche, Nicolas](../m/malebranche.md)
 
 ## Notes（原文脚注）
 
@@ -321,7 +318,7 @@ Though the beginning of the paragraph strongly suggests that Biel was indeed an 
 
 [^note-8]: See Lisa Downing 2004.
 
-[^note-9]: See the entry on Berkeley.
+[^note-9]: See the entry on [Berkeley](../b/berkeley.md).
 
 [^note-10]: Also see Pitcher 1981. For a more general discussion on Berkeley’s views on the activity of spirits, see Adams 1973.
 
@@ -403,7 +400,7 @@ Thus, for Nadler, “occasional causation” consists in a genuine causal relati
 
 [^della-1999]: Della Rocca, Michael, 1999, “‘If a Body Meet a Body’: Descartes on Body-Body Causation” in Gennaro & Huenemann (eds.) 1999.
 
-[^downing-2004]: Downing, Lisa, 2004, “Berkeley,” *The Stanford Encyclopedia of Philosophy* (Winter 2004 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2004/entries/berkeley/](https://plato.stanford.edu/archives/win2004/entries/berkeley/)>.
+[^downing-2004]: Downing, Lisa, 2004, “Berkeley,” *The Stanford Encyclopedia of Philosophy* (Winter 2004 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2004/entries/berkeley/](../b/berkeley.md)>.
 
 [^duncan-2013]: Duncan S. & Lolordo A., 2013, *Debates in Modern Philosophy: Essential Readings and Contemporary Responses*, New York: Routledge.
 
@@ -423,7 +420,7 @@ Thus, for Nadler, “occasional causation” consists in a genuine causal relati
 
 [^gouhier-1926]: Gouhier, H., 1926, *La vocation de Malebranche*, Paris: J. Vrin.
 
-[^griffel-2007]: Griffel, Frank, 2007, “Al-Ghazālī,” *The Stanford Encyclopedia of Philosophy* (Fall 2007 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2007/entries/al-ghazali/](https://plato.stanford.edu/archives/fall2007/entries/al-ghazali/)>.
+[^griffel-2007]: Griffel, Frank, 2007, “Al-Ghazālī,” *The Stanford Encyclopedia of Philosophy* (Fall 2007 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2007/entries/al-ghazali/](../a/al-ghazali.md)>.
 
 [^hatfield-1979]: Hatfield, Gary, 1979, “Force (God) in Descartes’ Physics,” *Studies in History and Philosophy of Science*, 10: 113–140.
 

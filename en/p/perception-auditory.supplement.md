@@ -2,7 +2,7 @@
 
 > （《perception-auditory》词条补充材料，源：plato.stanford.edu/entries/perception-auditory/supplement.html）
 
-#### Supplement to Auditory Perception
+## Supplement to Auditory Perception
 
 ## Speech Perception: Empirical and Theoretical Considerations
 

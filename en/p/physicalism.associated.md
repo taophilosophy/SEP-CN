@@ -2,7 +2,7 @@
 
 > （《physicalism》词条补充材料，源：plato.stanford.edu/entries/physicalism/associated.html）
 
-#### Supplement to Physicalism
+## Supplement to Physicalism
 
 ## Physicalism and Associated Doctrines
 

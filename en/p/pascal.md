@@ -1,4 +1,5 @@
 # Blaise Pascal
+
 **First published Tue Aug 21, 2007; substantive revision Mon Jun 22, 2015**
 
 *Clarke, Desmond, Wood, William*
@@ -117,15 +118,11 @@ One could question the validity of considering the value of finite beings from t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pascal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pascal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pascal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/pascal/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pascal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pascal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pascal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/pascal/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Pensées* de Blaise Pascal](http://www.penseesdepascal.fr/index.php), electronic edition, hosted by Clermont Universite, CNRS, and BnF. Related Entries Arnauld, Antoine | Augustine of Hippo | Descartes, René | Malebranche, Nicolas | Mersenne, Marin | Montaigne, Michel de | occasionalism | Pascal’s wager
+* [*Pensées* de Blaise Pascal](http://www.penseesdepascal.fr/index.php), electronic edition, hosted by Clermont Universite, CNRS, and BnF. Related Entries [Arnauld, Antoine](../a/arnauld.md) | [Augustine of Hippo](../a/augustine.md) | [Descartes, René](../d/descartes.md) | [Malebranche, Nicolas](../m/malebranche.md) | [Mersenne, Marin](../m/mersenne.md) | [Montaigne, Michel de](../m/montaigne.md) | [occasionalism](../o/occasionalism.md) | [Pascal’s wager](../p/pascal-wager.md)
 
 [^oeuvres-1963]: *Oeuvres complètes*, L. Lafuma (ed.), Paris: Éditions du Seuil, 1963.
 

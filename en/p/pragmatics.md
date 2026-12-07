@@ -1,4 +1,5 @@
 # Pragmatics
+
 **First published Tue Nov 28, 2006; substantive revision Tue May 28, 2024**
 
 *Korta, Kepa, Perry, John*
@@ -27,10 +28,10 @@ In contrast, pragmatics involves perception and rule-following augmented by some
 
 The facts with which pragmatics deals are of various sorts, including:
 
-- Facts about the utterance, including: who the speaker is, when the utterance occurred, and where;
-- Facts about the speaker’s intentions. On the near side, what language the speaker intends to be using, what meaning she intends to be using, whom she intends to refer to with various shared names, whether a pronoun is used demonstratively or anaphorically, and the like. On the far side, what she intends to achieve by saying what she does.
-- Facts about beliefs of the speaker and those to whom she speaks, and the conversation they are engaged in; what beliefs do they share; what is the focus of the conversation, what are they talking about, etc.
-- Facts about relevant social institutions, such as promising, marriage ceremonies, courtroom procedures, and the like, which affect what a person accomplishes in or by saying what she does.
+* Facts about the utterance, including: who the speaker is, when the utterance occurred, and where;
+* Facts about the speaker’s intentions. On the near side, what language the speaker intends to be using, what meaning she intends to be using, whom she intends to refer to with various shared names, whether a pronoun is used demonstratively or anaphorically, and the like. On the far side, what she intends to achieve by saying what she does.
+* Facts about beliefs of the speaker and those to whom she speaks, and the conversation they are engaged in; what beliefs do they share; what is the focus of the conversation, what are they talking about, etc.
+* Facts about relevant social institutions, such as promising, marriage ceremonies, courtroom procedures, and the like, which affect what a person accomplishes in or by saying what she does.
 
 We will divide our discussion, somewhat arbitrarily, into the ‘Classic Pragmatics’ and ‘Contemporary pragmatics.’ The Classic Period, by our reckoning, stretches from the mid-sixties until the mid-eighties.
 
@@ -52,20 +53,20 @@ Austin’s student, John R. Searle (1969)[^searle-1969] developed speech act the
 
 Let’s return to our case of promising. According to Searle’s analysis, for an utterance by *S* to *H* to count as a promise must meet the following conditions:
 
-- The propositional content represents some future action *A* by *S*;
-- *H* prefers *S*’s doing *A* to her not doing it, and *S* believes that to be so; and it is not obvious both to *S* and *H* that *S* will do *A* in the normal course of events;
-- *S* intends to do *A*; and
-- Promising counts as the undertaking of an obligation of *S* to do *A*.
+* The propositional content represents some future action *A* by *S*;
+* *H* prefers *S*’s doing *A* to her not doing it, and *S* believes that to be so; and it is not obvious both to *S* and *H* that *S* will do *A* in the normal course of events;
+* *S* intends to do *A*; and
+* Promising counts as the undertaking of an obligation of *S* to do *A*.
 
 If someone, then, wants to make a (felicitous) promise she must meet these conventional conditions. The study of these conventional conditions for illocutionary acts, together with the study of their correct taxonomy constitutes the core of speech act theory.
 
 Based on their essential conditions, and attending to the minimal purpose or intention of the speaker in performing an illocutionary act, Searle (1975a)[^searle-1975a] proposes a taxonomy of illocutionary acts into five mutually exclusive and jointly exhaustive classes:
 
-- *Representative* or *assertive*. The speaker becomes committed to the truth of the propositional content; for example, asserting: “It’s raining.”
-- *Directive*. The speaker tries to get the hearer to act in such a way as to fulfill what is represented by the propositional content; for example, commanding: “Close the door!”
-- *Commissive*. The speaker becomes committed to act in the way represented by the propositional content; for example, promising: “I’ll finish the paper by tomorrow.”
-- *Expressive*. The speaker simply expresses the sincerity condition of the illocutionary act: “I’m glad it’s raining!”
-- *Declarative*. The speaker performs an action just representing herself as performing that action: “I name this ship the Queen Elizabeth.”
+* *Representative* or *assertive*. The speaker becomes committed to the truth of the propositional content; for example, asserting: “It’s raining.”
+* *Directive*. The speaker tries to get the hearer to act in such a way as to fulfill what is represented by the propositional content; for example, commanding: “Close the door!”
+* *Commissive*. The speaker becomes committed to act in the way represented by the propositional content; for example, promising: “I’ll finish the paper by tomorrow.”
+* *Expressive*. The speaker simply expresses the sincerity condition of the illocutionary act: “I’m glad it’s raining!”
+* *Declarative*. The speaker performs an action just representing herself as performing that action: “I name this ship the Queen Elizabeth.”
 
 Speech act theory, then, adopts a social or institutional view of linguistic meaning. This is sometimes opposed to the intentionalist view favored by Grice (1957)[^grice-1957] and Strawson (1964)[^strawson-1964], but there need be no inconsistency. (For an interesting discussion on the relationship between intentionalist and social, institutional and intersubjective views on meaning and communication by Searle, Bennett, Habermas and Appel, see part I of Lepore & Van Gulick 1991.)[^lepore-1991]
 
@@ -87,24 +88,24 @@ But, normally, *B* would have *implicated* more than this: that *C* is the sort 
 
 According to Grice, the CP is implemented, in the plans of speakers and understanding of hearers, by following ‘maxims:’
 
-- *Quantity*
-- Make your contribution as informative as is required (for the current purposes of the exchange).
-- Do not make your contribution more informative than is required.
-- *Quality*
-- (Supermaxim): Try to make your contribution one that is true.
-- (Submaxims):
-- Do not say what you believe to be false.
-- Do not say that for which you lack adequate evidence.
-- *Relation*
-- Be relevant.
-- *Manner*
-- (Supermaxim): Be perspicuous.
-- (Submaxims):
-- Avoid obscurity of expression.
-- Avoid ambiguity.
-- Be brief (avoid unnecessary prolixity).
-- Be orderly.
-- Frame whatever you say in the form most suitable for any reply that would be regarded as appropriate; or, facilitate in your form of expression the appropriate reply (added by Grice 1981/1989, 273)[^grice-1981][^grice-1989].
+* *Quantity*
+* Make your contribution as informative as is required (for the current purposes of the exchange).
+* Do not make your contribution more informative than is required.
+* *Quality*
+* (Supermaxim): Try to make your contribution one that is true.
+* (Submaxims):
+* Do not say what you believe to be false.
+* Do not say that for which you lack adequate evidence.
+* *Relation*
+* Be relevant.
+* *Manner*
+* (Supermaxim): Be perspicuous.
+* (Submaxims):
+* Avoid obscurity of expression.
+* Avoid ambiguity.
+* Be brief (avoid unnecessary prolixity).
+* Be orderly.
+* Frame whatever you say in the form most suitable for any reply that would be regarded as appropriate; or, facilitate in your form of expression the appropriate reply (added by Grice 1981/1989, 273)[^grice-1981][^grice-1989].
 
 Grice sees the principles governing conversation as derived from general principles governing human rational cooperative action. There has been much discussion about the CP and the maxims. Are all of them necessary? Do we need more? Are they normative or descriptive? What’s their exact role in the theory of implicatures: Are they principles that speakers and hearers are assumed to observe in rational communication, or simply the theorist’s tools for rational reconstruction? Does the CP require from speaker and hearer further cooperation towards a common goal beyond that of understanding and being understood? What is clear is that Grice attributes to these principles an essential role for the definition and the interpretation of conversational implicatures.
 
@@ -156,9 +157,9 @@ Grice conceived that semantic notions like word and sentence meaning were ultima
 
 So conceived, communicative intentions have these characteristic properties:
 
-- They are always oriented towards some other agent — the addressee.
-- They are overt, that is, they are intended to be recognized by the addressee.
-- Their satisfaction consists precisely in being recognized by the addressee.
+* They are always oriented towards some other agent — the addressee.
+* They are overt, that is, they are intended to be recognized by the addressee.
+* Their satisfaction consists precisely in being recognized by the addressee.
 
 These properties are already pointed out in the first version of Grice’s M-intentions:
 
@@ -190,21 +191,21 @@ The distinction between locutionary and illocutionary acts of saying also offers
 
 To go from the locutionary to the illocutionary content, if there is any, the hearer has to infer the communicative intention of the speaker, and to do that, the hearer needs more information. Among other things, the hearer will have to make use of the Communicative Presumption (CP) that they state as follows:
 
-> The mutual belief in the linguistic community *C_{L}* to the effect that whenever a member *S* says something in *L* to another member *H*, he is doing so with some recognizable illocutionary intent. (Bach and Harnish 1979, 61.)[^bach-1979]
+> The mutual belief in the linguistic community *C<sub>L</sub>* to the effect that whenever a member *S* says something in *L* to another member *H*, he is doing so with some recognizable illocutionary intent. (Bach and Harnish 1979, 61.)[^bach-1979]
 
 #### 2.3.2 The taxonomy of illocutionary acts
 
 Bach and Harnish accept most of Searle’s (1975a)[^searle-1975a] critiques of Austin’s taxonomy as well as his criteria for grouping illocutionary acts in terms of basic illocutionary intentions and expression of mental attitudes; but they make some amendments. To begin with, they discard Searle’s class of *declarative* illocutionary acts (basically covering Austin’s explicit performatives), because they take them to be basically *assertives* or *constatives* (see Searle 1989, Bach and Harnish 1992 for a further discussion of this issue)[^bach-1992][^searle-1989]. Then, the communicative illocutionary acts are (Bach and Harnish 1979, ch. 3)[^bach-1979]:
 
-- *constatives*, that express a speaker’s belief and her desire that the hearer forms a similar one.
-- *directives*, that express some attitude about a possible future action by the hearer and the intention that her utterance be taken as reason for the hearer’s action.
-- *commissives*, that express the speaker’s intention to do something and the belief that her utterance obliges her to do it.
-- *acknowledgments*, that express feelings toward the hearer (or the intention that the utterance will meet some social expectations regarding the expression of feelings).
+* *constatives*, that express a speaker’s belief and her desire that the hearer forms a similar one.
+* *directives*, that express some attitude about a possible future action by the hearer and the intention that her utterance be taken as reason for the hearer’s action.
+* *commissives*, that express the speaker’s intention to do something and the belief that her utterance obliges her to do it.
+* *acknowledgments*, that express feelings toward the hearer (or the intention that the utterance will meet some social expectations regarding the expression of feelings).
 
 Bach and Harnish make a distinction between *communicative illocutionary acts*, the category to which these four types belong, and the category of *conventional illocutionary acts*, which they take to be fundamentally different. Communicative acts are acts performed with certain communicative intentions whose recognition by the hearer is necessary for the acts to be successful. In conventional acts, on the other hand, no communicative intention need be involved. Success is a matter of convention, not intention. Conventional acts determine and produce facts of institutional nature, if performed according to conventions that do not require any communicative intention on the part of the speaker and, a fortiori, neither its recognition on the part of any hearer. Among conventional acts, Bach and Harnish (1979, ch. 6) distinguish between two classes:
 
-- *effectives*, that when produced by the appropriate person in appropriate circumstances produce a change, a new fact in an institutional context; an example might the President of the United States statement that he vetoes a piece of legislation.
-- *verdictives*, do not produce facts, but determine facts, natural or institutional, with an official, binding effect in the institutional context; an example is a jury’s verdict of guilt; it does not create the fact of guilt, but settles the issue of guilt in a binding way.
+* *effectives*, that when produced by the appropriate person in appropriate circumstances produce a change, a new fact in an institutional context; an example might the President of the United States statement that he vetoes a piece of legislation.
+* *verdictives*, do not produce facts, but determine facts, natural or institutional, with an official, binding effect in the institutional context; an example is a jury’s verdict of guilt; it does not create the fact of guilt, but settles the issue of guilt in a binding way.
 
 #### 2.3.3 The SAS
 
@@ -405,8 +406,8 @@ Consider the following exchange between A and B:
 
 It is reasonable to think that in B’s response has the following implicatures, as implicated premise and conclusion, respectively:
 
-- *Premise*: That *The Da Vinci Code* is an action movie.
-- *Conclusion*: That *B* has not seen it and, maybe, does not intend to see it.
+* *Premise*: That *The Da Vinci Code* is an action movie.
+* *Conclusion*: That *B* has not seen it and, maybe, does not intend to see it.
 
 *A* retrieves the premise that together with the content of *B*’s response allows her to deduce a conclusion that is reasonable to think *B* intends her to make, given that it seems the most relevant (the one with more cognitive positive effects — as implicatures in this case — with low processing costs).
 
@@ -454,7 +455,7 @@ Among literalists, we may distinguish between minimalists and ‘hidden indexica
 
 Cappelen and Lepore are both literalists and minimalists. They use the term ‘semantic content’ for propositions determined solely by conventions of meaning, precisification, disambiguation and reference fixing. They allow that semantic content, so conceived, is often not what ordinary speakers would identify as ‘what is said’; but they take what is said to be a pragmatic concept, and so do not see this as an objection to their scheme. The semantic content of John’s utterance above, for example, is something like the proposition “Rain is occurring,” a relatively trivial proposition, that will be true if it is raining anywhere on earth (or perhaps, anywhere in the universe). (See Cappelen and Lepore 2007 and Perry 2007.)[^cappelen-2007][^perry-2007] The triviality of John’s remark, literally interpreted, sets Kepa on the search of some relevant proposition he may have meant to convey, and this proposition, that it is raining in Palo Alto, is what satisfies our intuitive concept of ‘what is said.’ But that shows only that ‘what is said’ is basically a pragmatic concept, that shouldn’t be used to delineate true semantic content. We need to change the sign from ‘what is said’ to ‘semantic content,’ rather than move the boundary to fit the sign. On the near side of semantic content, we find only conventional meaning, disambiguation, and resolution of reference and vagueness. On the far side we find implicatures, that contribute not only what is suggested, conveyed, and the like, but even what is said, as ordinarily conceived.
 
-Those over on the Contextualist side, in contrast, see the level corresponding to Grice’s ‘what is said’ as determined not only by semantics, disambiguation and reference-fixing, but also by a number of other pragmatic processes that ‘intrude’ on the near side and enrich semantic content. Contextualists include relevance theorists and such philosophers as Recanati (2004)[^recanati-2004], Travis (1997)[^travis-1997], Korta and Perry (2006a, 2006b, 2007a, 2007b, 2008, 2011, 2013) and Neale (2004)[^neale-2004]. Contemporary contextualists do not insist on the term ‘what is said,’ but provide other criteria for the boundary between the proposition more or less directly expressed and implicatures. Recanati argues that this level — which he sometimes calls ‘what is said_{*max*}’ in contrast of the ‘what is said_{*min*}’ of minimalists — should consist of a proposition that is consciously available to the speaker and the proposition he intends to express, and that any planned implications should also be consciously accessible. Cappelen and Lepore’s proposition would not usually pass this test. In our example, John would not be consciously aware of having expressed a proposition that would be true if it was raining on Venus, nor would he at any remotely conscious level have planned for Kepa to reason from the triviality and irrelevance of the proposition that rain occurs to the one he meant to convey, that it rains at Stanford.
+Those over on the Contextualist side, in contrast, see the level corresponding to Grice’s ‘what is said’ as determined not only by semantics, disambiguation and reference-fixing, but also by a number of other pragmatic processes that ‘intrude’ on the near side and enrich semantic content. Contextualists include relevance theorists and such philosophers as Recanati (2004)[^recanati-2004], Travis (1997)[^travis-1997], Korta and Perry (2006a, 2006b, 2007a, 2007b, 2008, 2011, 2013) and Neale (2004)[^neale-2004]. Contemporary contextualists do not insist on the term ‘what is said,’ but provide other criteria for the boundary between the proposition more or less directly expressed and implicatures. Recanati argues that this level — which he sometimes calls ‘what is said<sub>*max*</sub>’ in contrast of the ‘what is said<sub>*min*</sub>’ of minimalists — should consist of a proposition that is consciously available to the speaker and the proposition he intends to express, and that any planned implications should also be consciously accessible. Cappelen and Lepore’s proposition would not usually pass this test. In our example, John would not be consciously aware of having expressed a proposition that would be true if it was raining on Venus, nor would he at any remotely conscious level have planned for Kepa to reason from the triviality and irrelevance of the proposition that rain occurs to the one he meant to convey, that it rains at Stanford.
 
 In Korta and Perry’s ‘Critical Pragmatics’ (2008, 2011, 2013; see also de Ponte et al. 2020, 2023a, 2003b)[^ponte-2020][^ponte-2023a], the concept of ‘what is said’ is replaced with two concepts. The ‘reflexive’ or ‘utterance-bound content’ and the ‘referential’ or ‘locutionary content’ of an utterance. The ‘utterance-bound content’ is its truth-conditions, as determined by the conventional meanings of the words used and modes of composition, and thus corresponds to the ‘semantically determined content.’ This content will not be the proposition expressed, but rather a set of conditions on the utterance and the proposition it expresses, with quantification over all relevant factors not determined by meaning — including factors that resolve ambiguity and reference. At this level, then, Critical Pragmatics is radically minimal. For example, an utterance *u* of “Elwood touched that woman” will be true (roughly) if and only if there is an *x* and *y* such that the speaker of *u* refers to *x* with ‘Elwood,’ refers to *y* with ‘that woman,’ and uses ‘touches’ with for some action A permitted by the conventions of English, and at some time prior to the time of *u, x A’ed y*. The condition on the utterance given to the right of the ‘if and only if’ comprise the reflexive content of the utterance. On the other hand, the referential content of *u* will be the proposition that, say, Elwood put his hands on Eloise, if the actual facts about *u* provide Elwood, Eloise as the referents and putting one’s hands on as the relevant sense of ‘touches.’ Critical Pragmatics emphasizes the speaker’s plan, a hierarchy of intentions, as the main source of the facts that supplement conventional meaning to get us from reflexive to incremental meaning.
 
@@ -514,19 +515,15 @@ Many of the definitions reproduced below contrast pragmatics with semantics.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pragmatics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pragmatics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pragmatics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/pragmatics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pragmatics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pragmatics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pragmatics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pragmatics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Rich Thomason’s BibTex Bibliographies](http://www.eecs.umich.edu/~rthomaso/bibs/index.html)
+* [Rich Thomason’s BibTex Bibliographies](http://www.eecs.umich.edu/~rthomaso/bibs/index.html)
 
 ## Related Entries
 
-action | ambiguity | assertion | Austin, John Langshaw | defaults in semantics and pragmatics | descriptions | disjunction | Grice, Paul | implicature | implicature: optimality theoretic and game theoretic approaches | indexicals | law: and language | metaphor | presupposition | promises | propositional attitude reports | quotation | reference | Reinach, Adolf | speech acts | Strawson, Peter Frederick | thick ethical concepts
+[action](../a/action.md) | [ambiguity](../a/ambiguity.md) | [assertion](../a/assertion.md) | [Austin, John Langshaw](../a/austin-jl.md) | [defaults in semantics and pragmatics](../d/defaults-semantics-pragmatics.md) | [descriptions](../d/descriptions.md) | [disjunction](../d/disjunction.md) | [Grice, Paul](../g/grice.md) | [implicature](../i/implicature.md) | [implicature: optimality theoretic and game theoretic approaches](../i/implicature-optimality-games.md) | [indexicals](../i/indexicals.md) | [law: and language](../l/law-language.md) | [metaphor](../m/metaphor.md) | [presupposition](../p/presupposition.md) | [promises](../p/promises.md) | [propositional attitude reports](../p/prop-attitude-reports.md) | [quotation](../q/quotation.md) | [reference](../r/reference.md) | [Reinach, Adolf](../r/reinach.md) | [speech acts](../s/speech-acts.md) | [Strawson, Peter Frederick](../s/strawson.md) | [thick ethical concepts](../t/thick-ethical-concepts.md)
 
 [^asher-1998]: Asher, Nicholas and Alex Lascarides, 1998, “The semantics and pragmatics of presupposition,” *Journal of Semantics*, 15: 239–299.
 

@@ -1,4 +1,5 @@
 # The Sale of Human Organs
+
 **First published Mon Oct 17, 2011; substantive revision Mon Mar 10, 2025**
 
 *Wilkinson, Stephen*
@@ -43,7 +44,7 @@ Three main positive arguments are advanced in favour of permitting organ sale.
 
 While there are many different variants under this heading, the basic claim common to all is that autonomous and competent adults have a strong presumptive right to do as they please with their own bodies (especially where this is not substantially harmful to third parties). Therefore, at least in the absence of strong reasons to do otherwise, people should be allowed to sell parts of their bodies if they so wish. Whether there are any such strong reasons is of course a moot point and the main candidate reasons are discussed in subsequent sections.
 
-Not much directly will be said about these positive arguments for permitting organ sale since they rely on more fundamental and general questions in moral and political theory that cannot be tackled within the confines of a piece on organ sale (see the entries on libertarianism, privacy in health care and research, and property and ownership). Later sections will indirectly address these arguments, though, because many of the objections to sale considered could, if successful, overturn any defeasible presumption in favour of allowing ‘self-ownership’ to prevail.
+Not much directly will be said about these positive arguments for permitting organ sale since they rely on more fundamental and general questions in moral and political theory that cannot be tackled within the confines of a piece on organ sale (see the entries on [libertarianism](../l/libertarianism.md), [privacy in health care and research](../p/privacy-health.md), and [property and ownership](../p/property.md)). Later sections will indirectly address these arguments, though, because many of the objections to sale considered could, if successful, overturn any defeasible presumption in favour of allowing ‘self-ownership’ to prevail.
 
 ### 2.2 The Saving of Lives
 
@@ -95,7 +96,7 @@ A very different style of argument against organ sale appeals to the supposed va
 2. Permitting and/or practicing organ sale would lessen the amount of altruism in the world.
 3. So we ought not to permit and/or practice organ sale.
 
-The focus here is on altruism. However, it is worth noting that somewhat similar arguments are made utilizing the concept of solidarity instead. (See the entries on the common good; collective responsibility; the donation and sale of human eggs and sperm. And Prainsack & Buyx 2017.)[^prainsack-2017]
+The focus here is on altruism. However, it is worth noting that somewhat similar arguments are made utilizing the concept of solidarity instead. (See the entries on [the common good](../c/common-good.md); [collective responsibility](../c/collective-responsibility.md); [the donation and sale of human eggs and sperm](../g/gametes-donation-sale.md). And Prainsack & Buyx 2017.)
 
 ### 4.1 Is altruism (always) a good thing?
 
@@ -213,7 +214,7 @@ So *even if* there is a quality of consent problem in these organ sale cases thi
 
 ## 6. Exploitation, Instrumentalisation, and Objectification
 
-Perhaps the most commonly discussed objection to organ sale is the claim that it is exploitative (Greasley 2014; Hughes 1998; Lawler 2011, 2014; Wilkinson 2003)[^greasley-2014][^hughes-1998][^lawler-2011][^lawler-2014][^wilkinson-2003]. Saying what exploitation amounts to is itself a complex task, however, and I will not say much here about how it should be defined (see the entry on exploitation, and Wertheimer 1996, 2008, 2011)[^wertheimer-1996][^wertheimer-2008][^wertheimer-2011][^wertheimer-2008-2]. It is, however, worth noting that, on one view, defective (or invalid) consent is a necessary condition for the occurrence of exploitation. Thus (according to this view) a transaction can only be exploitative if the putative victim of exploitation is coerced, lacking capacity, ill-informed, or manipulated (or more generally, if there is some consent-invalidating factor in play). If this view of the relationship between consent and exploitation were correct, then the discussion of exploitation could be ended here; for consent issues were dealt with in the previous section and the exploitation worry about organ sale would only be worth taking seriously inasmuch as those consent arguments discussed above were sound. However, not everyone thinks that defective consent is required for there to be exploitation and so there may be some mileage in looking independently at exploitation.
+Perhaps the most commonly discussed objection to organ sale is the claim that it is exploitative (Greasley 2014; Hughes 1998; Lawler 2011, 2014; Wilkinson 2003)[^greasley-2014][^hughes-1998][^lawler-2011][^lawler-2014][^wilkinson-2003]. Saying what exploitation amounts to is itself a complex task, however, and I will not say much here about how it should be defined (see the entry on [exploitation](../e/exploitation.md), and Wertheimer 1996, 2008, 2011). It is, however, worth noting that, on one view, defective (or invalid) consent is a necessary condition for the occurrence of exploitation. Thus (according to this view) a transaction can only be exploitative if the putative victim of exploitation is coerced, lacking capacity, ill-informed, or manipulated (or more generally, if there is some consent-invalidating factor in play). If this view of the relationship between consent and exploitation were correct, then the discussion of exploitation could be ended here; for consent issues were dealt with in the previous section and the exploitation worry about organ sale would only be worth taking seriously inasmuch as those consent arguments discussed above were sound. However, not everyone thinks that defective consent is required for there to be exploitation and so there may be some mileage in looking independently at exploitation.
 
 Similar thoughts apply to the unjust distribution of benefits and burdens. One view is that a transaction can only count as exploitative if the relevant benefits and burdens are unfairly distributed in favour of the exploiter and/or against the exploited. With this in mind, Harris (1992, 120)[^harris-1992] usefully distinguishes between two kinds of exploitation-claim. The first:
 
@@ -253,7 +254,7 @@ It is difficult to see how it could be. Although we should add two caveats. Firs
 
 Much the same goes for organ sale, or indeed (unpaid) organ donation. When we look at a person with a view to using their organs for transplantation we are of course viewing at least the organ, or possibly even the person, as a means to an end, and as a useful object. But this is not inconsistent with also respecting dignity and viewing people as ends-in-themselves provided that we take seriously their rational agency by requiring valid consent for the organ removal and by ensuring that any risk of harm is minimized and reasonable. The particular issues for organ sale (as opposed to free donation) then turn out to be those discussed at length in previous sections. Perhaps there is an increased risk that consent will be flawed in sale cases; if organ removal proceeded without proper consent then that could be a failure to respect the person. And perhaps there is an increased risk that harm will occur in sale cases; if so (and if the risk goes above a certain level) then perhaps this also would constitute a failure to respect the person. Thus the appeal to dignity, instrumentalisation, and objectification would seem merely to amplify some of the concerns aired previously about consent and harm. Furthemore, even where exploitation arguments enjoy some *prima facie* success, it does not *necessarily* follow that the practice in question is morally wrong, all things considered, or *a fortiori* that it should prevented. For, as Wertheimer puts it “we should generally permit mutually advantageous exploitation and concensual transactions, even if they are exploitative” (Wertheimer 2011, 253)[^wertheimer-2011].
 
-It should finally be noted however that there is conceptual space for a very different approach: one according to which certain types of actions are wrong even if the individuals concerned consent or want the action, and even if no one is harmed. There is not space to give a full exposition of it here. However, under such views, many of the abovementioned arguments based on consent and the lack of net harm will seem inadequate. Sandel is one contemporary writer who holds such views. He distinguishes fairness and harm arguments, like those discussed above, from ‘corruption arguments’. Corruption arguments point to a “a different set of ideals … to the moral importance of the goods at stake” (Sandel 2012, 112)[^sandel-2012]. See also, for example, the entries on deontological ethics, Gertrude Elizabeth Margaret Anscombe, natural law theories, and Philippa Foot.
+It should finally be noted however that there is conceptual space for a very different approach: one according to which certain types of actions are wrong even if the individuals concerned consent or want the action, and even if no one is harmed. There is not space to give a full exposition of it here. However, under such views, many of the abovementioned arguments based on consent and the lack of net harm will seem inadequate. Sandel is one contemporary writer who holds such views. He distinguishes fairness and harm arguments, like those discussed above, from ‘corruption arguments’. Corruption arguments point to a “a different set of ideals … to the moral importance of the goods at stake” (Sandel 2012, 112)[^sandel-2012]. See also, for example, the entries on [deontological ethics](../e/ethics-deontological.md), [Gertrude Elizabeth Margaret Anscombe](../a/anscombe.md), [natural law theories](../n/natural-law-theories.md), and [Philippa Foot](../p/philippa-foot.md).
 
 ## References（引用注释）
 
@@ -261,28 +262,24 @@ It should finally be noted however that there is conceptual space for a very dif
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=organs-sale). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/organs-sale/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=organs-sale&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/organs-sale/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=organs-sale" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/organs-sale/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=organs-sale&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/organs-sale/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The British Transplantation Society](http://www.bts.org.uk/)
-- [Declaration of Istanbul on Organ Trafficking and Transplant Tourism](https://www.declarationofistanbul.org/the-declaration) (2018).
-- [World Medical Association Statement on Organ and Tissue Donation](https://www.wma.net/policies-post/wma-statement-on-organ-and-tissue-donation/), adopted by the 63rd WMA General Assembly, Bangkok, Thailand, October 2012; revised by the 68ᵗʰ WMA General Assembly, Chicago, United States, October 2017.
-- [Organdonor.gov website (U.S.)](http://www.organdonor.gov/index.html).
-- [National Kidney Foundation](https://www.kidney.org/)
-- [UK National Health Service Blood and Transplant](https://nhsbtdbe.blob.core.windows.net/umbraco-assets-corp/16903/29799-606mv-could-i-be-a-living-kidney-donor-olc2064-web-1.pdf) (NHSBT), *Could I be a living kidney donor?*
-- [U.S. Department of Health & Human Services, Organ Procurement and Transplantation Network](https://optn.transplant.hrsa.gov/)
-- [The Transplantation Society](http://www.tts.org/)
-- [Nuffield Council on Bioethics](http://www.nuffieldbioethics.org/)
-- [United Network for Organ Sharing](https://unos.org/transplant/living-donation/)
+* [The British Transplantation Society](http://www.bts.org.uk/)
+* [Declaration of Istanbul on Organ Trafficking and Transplant Tourism](https://www.declarationofistanbul.org/the-declaration) (2018).
+* [World Medical Association Statement on Organ and Tissue Donation](https://www.wma.net/policies-post/wma-statement-on-organ-and-tissue-donation/), adopted by the 63rd WMA General Assembly, Bangkok, Thailand, October 2012; revised by the 68ᵗʰ WMA General Assembly, Chicago, United States, October 2017.
+* [Organdonor.gov website (U.S.)](http://www.organdonor.gov/index.html).
+* [National Kidney Foundation](https://www.kidney.org/)
+* [UK National Health Service Blood and Transplant](https://nhsbtdbe.blob.core.windows.net/umbraco-assets-corp/16903/29799-606mv-could-i-be-a-living-kidney-donor-olc2064-web-1.pdf) (NHSBT), *Could I be a living kidney donor?*
+* [U.S. Department of Health & Human Services, Organ Procurement and Transplantation Network](https://optn.transplant.hrsa.gov/)
+* [The Transplantation Society](http://www.tts.org/)
+* [Nuffield Council on Bioethics](http://www.nuffieldbioethics.org/)
+* [United Network for Organ Sharing](https://unos.org/transplant/living-donation/)
 
 ## Related Entries
 
-[collective responsibility](https://plato.stanford.edu/entries/collective-responsibility/) | [the common good](https://plato.stanford.edu/entries/common-good/) | [the donation and sale of human eggs and sperm](https://plato.stanford.edu/entries/gametes-donation-sale/) | beneficence, principle of | coercion | death: definition of | decision-making capacity | donation of human organs | ethics, biomedical: privacy in health care and research | exploitation | feminist philosophy, topics: perspectives on sex markets | Kant, Immanuel: moral philosophy | libertarianism | paternalism | property and ownership | respect
+[collective responsibility](../c/collective-responsibility.md) | [the common good](../c/common-good.md) | [the donation and sale of human eggs and sperm](../g/gametes-donation-sale.md) | [beneficence, principle of](../p/principle-beneficence.md) | [coercion](../c/coercion.md) | [death: definition of ](../d/death-definition.md) | [decision-making capacity](../d/decision-capacity.md) | [donation of human organs](../o/organ-donation.md) | [ethics, biomedical: privacy in health care and research](../p/privacy-health.md) | [exploitation](../e/exploitation.md) | [feminist philosophy, topics: perspectives on sex markets](../f/feminist-sex-markets.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [libertarianism](../l/libertarianism.md) | [paternalism](../p/paternalism.md) | [property and ownership](../p/property.md) | [respect](../r/respect.md)
 
 ### Acknowledgments
 
@@ -318,7 +315,7 @@ I would like to thank Dr. Nicola Williams for providing research assistance for 
 
 [^davis-2009]: Davis, F.D., 2009, “Organ Markets and The Ends of Medicine”, *Journal of Medicine and Philosophy*, 34: 586–605.
 
-[^dillon-2010]: Dillon, R.S., 2010, “Respect”, *The Stanford Encyclopedia of Philosophy*. URL=<[https://plato.stanford.edu/archives/fall2010/entries/respect/](https://plato.stanford.edu/archives/fall2010/entries/respect/)>.
+[^dillon-2010]: Dillon, R.S., 2010, “Respect”, *The Stanford Encyclopedia of Philosophy*. URL=<[https://plato.stanford.edu/archives/fall2010/entries/respect/](../r/respect.md)>.
 
 [^economist-2014]: The Economist, 2014, “Daily Chart: organ harvest”, [available online](http://www.economist.com/blogs/graphicdetail/2014/12/daily-chart-11).
 

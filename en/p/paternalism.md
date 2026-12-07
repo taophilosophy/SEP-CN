@@ -1,4 +1,5 @@
 # Paternalism
+
 **First published Wed Nov 6, 2002; substantive revision Wed Sep 9, 2020**
 
 *Dworkin, Gerald*
@@ -268,20 +269,16 @@ In conclusion it seems clear that lying interferes with something significant co
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paternalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/paternalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=paternalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/paternalism/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paternalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paternalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paternalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/paternalism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Loewenstein, George, Cindy Bryce, David Hagmann, & Sachin Rajpal, 2014, “[Warning: You Are About To Be Nudged](http://ssrn.com/abstract=2417383)”, unpublished working paper (Mar. 28, 2014), archived at SSRN
-- Wilkinson, Martin, “[Nudges manipulate, except when they don’t](http://blogs.lse.ac.uk/politicsandpolicy/nudges-manipulate-except-when-they-dont/)”, August 2013.
+* Loewenstein, George, Cindy Bryce, David Hagmann, & Sachin Rajpal, 2014, “[Warning: You Are About To Be Nudged](http://ssrn.com/abstract=2417383)”, unpublished working paper (Mar. 28, 2014), archived at SSRN
+* Wilkinson, Martin, “[Nudges manipulate, except when they don’t](http://blogs.lse.ac.uk/politicsandpolicy/nudges-manipulate-except-when-they-dont/)”, August 2013.
 
 ## Related Entries
 
-autonomy: in moral and political philosophy | autonomy: personal | beneficence, principle of | liberty: positive and negative | limits of law | Mill, John Stuart: moral and political philosophy
+[autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [autonomy: personal](../p/personal-autonomy.md) | [beneficence, principle of](../p/principle-beneficence.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [limits of law](../l/law-limits.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md)
 
 [^alexander-2010]: Alexander, Larry, 2010, “Voluntary Enslavement”, *San Diego Legal Studies Paper No. 10–042*, October 19, 2010. [[Alexander 2010 available online](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1694662)]
 

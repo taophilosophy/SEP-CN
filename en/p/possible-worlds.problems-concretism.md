@@ -2,7 +2,7 @@
 
 > （《possible-worlds》词条补充材料，源：plato.stanford.edu/entries/possible-worlds/problems-concretism.html）
 
-#### Supplement to Possible Worlds
+## Supplement to Possible Worlds
 
 ## Further Problems for Concretism
 
@@ -42,7 +42,7 @@ Lewis's liberal use of sets in his theory raises the specter of paradox, one con
 
 #### Paradox and Recombination
 
-As it stands, the principle **R** of recombination leads directly to paradox. Forrest and Armstrong 1984 suggest a particularly simple one: The worlds themselves are objects. Moreover, according to Lewis, the worlds form a set *W* and, hence, there is some number of them. Hence, by **R**, there is a distinct world **w\*** that itself contains duplicates of all the worlds. Now, let *E* be the set of electrons in **w\*** and suppose the cardinality of *E* is κ, which we can safely assume to be infinite. By **R** again, for every subset *E*′ of *E* there is a distinct world **w**_{*E*} containing duplicates of exactly those electrons and no others. Hence, there are exactly 2^{κ} such worlds. By hypothesis, there are distinct duplicates of each of those worlds in **w\*** and, hence, **w\*** must contain more electrons than, by assumption, it contains.
+As it stands, the principle **R** of recombination leads directly to paradox. Forrest and Armstrong 1984 suggest a particularly simple one: The worlds themselves are objects. Moreover, according to Lewis, the worlds form a set *W* and, hence, there is some number of them. Hence, by **R**, there is a distinct world **w\*** that itself contains duplicates of all the worlds. Now, let *E* be the set of electrons in **w\*** and suppose the cardinality of *E* is κ, which we can safely assume to be infinite. By **R** again, for every subset *E*′ of *E* there is a distinct world **w**<sub>*E*</sub> containing duplicates of exactly those electrons and no others. Hence, there are exactly 2<sup>κ</sup> such worlds. By hypothesis, there are distinct duplicates of each of those worlds in **w\*** and, hence, **w\*** must contain more electrons than, by assumption, it contains.
 
 A way out of this paradox is to deny that worlds and, hence, objects generally, form sets. Indeed, that they do not seems to follow from **R**. For **R** entails that, for any cardinal number κ, there is a world containing at least κ objects. It follows that, for any cardinal κ, there are *more than* κ objects. Hence, by some basic set theory, there is no set containing all the objects. Assuming furthermore that there is a definite cardinal number of objects in any world, it follows that there is no set of all worlds. But this appears to lead to theoretical disaster as well. For, given Lewis's definitions of intensional entities in §2.1.3, it follows that certain intuitive propositions, properties, and relations do not exist. Notably, there are no necessary propositions. For, on Lewis's account, a proposition **p** is true in **w** just in case **w** ∈ **p** and **p** is necessary just in case it is true in all worlds, that is, just in case **p** is exactly the set of all worlds. Likewise, if there is no cardinal limit on the number of counterparts any object can have (and it is difficult to see why there should be), then there is no such thing as the counterpart relation, as the number of pairs ⟨**x**,**y**⟩ such that **y** is a counterpart of **x** is simply too large to be a set. Lewis, therefore, finds himself forced to place restrictions on **R** that are arguably **ad hoc** — notably, that there is a cardinal upper bound on the number of objects that can fit into any possible physical spacetime (1986, 89–90, 101–4). Moreover, these restrictions threaten the completeness of Lewis's program, as certain intuitive modal truths are false under translation into Lewis's metaphysics, notably, the proposition that, for any number **n**, it is possible that there are **n** things. (For further discussion, see Forrest and Amstrong 1984, Lewis 1986, 89–92 and 101–104, Nolan 1986, Pruss 2001, and Sider 2009.)
 
@@ -50,8 +50,7 @@ A way out of this paradox is to deny that worlds and, hence, objects generally, 
 
 A second paradox deriving from Kaplan (1995) threatens any account — Lewis's in particular — that follows possible world semantics in defining propositions to be arbitrary sets of worlds (see Davies 1981, 262; Lewis 1986, 104–108; Bueno et al. 2014). Let **t** be a given time and consider the following thesis:
 
-| **E** |   | For every proposition **p**, it is possible that **p** is the only proposition entertained (by anyone) at **t**. |
-| --- | --- | --- |
+<table> <tr valign="baseline"> <td width="50" align="right"><b>E</b></td> <td width="10"></td> <td> For every proposition <b>p</b>, it is possible that <b>p</b> is the only proposition entertained (by anyone) at <b>t</b>. </td> </tr> </table>
 
 It follows from **E** that, for every proposition **p**, there is at least one possible world unique to **p**, a world in which that proposition alone is entertained at **t**. Hence, there have to be at least as many worlds as propositions. But if every set of worlds is a proposition, then, by Cantor's Theorem, there are *more* propositions than worlds. Contradiction.
 

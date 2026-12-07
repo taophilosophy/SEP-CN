@@ -1,4 +1,5 @@
 # Plato’s Middle Period Metaphysics and Epistemology
+
 **First published Mon Jun 9, 2003; substantive revision Mon Jul 14, 2014**
 
 *Silverman, Allan*
@@ -263,19 +264,15 @@ There is little reason to think that Plato espouses a holism of knowledge of the
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-metaphysics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plato-metaphysics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plato-metaphysics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/plato-metaphysics/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-metaphysics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-metaphysics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-metaphysics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/plato-metaphysics/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Links to Original texts of Plato's Dialogues](http://plato-dialogues.org/links.htm) (maintained by Bernard Suzanne)
+* [Links to Original texts of Plato's Dialogues](http://plato-dialogues.org/links.htm) (maintained by Bernard Suzanne)
 
 ## Related Entries
 
-Aristotle, General Topics: metaphysics | individuals and individuation | innateness: historical controversies | knowledge: by acquaintance vs. description | properties | Socrates | tropes
+[Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | individuals and individuation | [innateness: historical controversies](../i/innateness-history.md) | [knowledge: by acquaintance vs. description](../k/knowledge-acquaindescrip.md) | [properties](../p/properties.md) | [Socrates](../s/socrates.md) | [tropes](../t/tropes.md)
 
 ## Notes（原文脚注）
 

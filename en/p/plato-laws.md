@@ -1,9 +1,10 @@
 # Plato’s *Laws*
+
 **First published Fri May 15, 2026**
 
 *Bobonich, Chris, Meadows, Katherine*
 
-[*Editor’s Note: The following entry replaces and is partially based on the former entry titled [Plato on utopia](https://plato.stanford.edu/archives/spr2026/entries/plato-utopia/).*]
+[*Editor’s Note: The following entry replaces and is partially based on the former entry titled [Plato on utopia](../p/plato-utopia.md).*]
 
 The texts of all great philosophers give rise to interpretative disagreements, but the extent of disagreement in Plato interpretation is greater than in most of the other philosophers in the Western canon. This is at least in part because Plato interpreters often employ different methodologies in arriving at their accounts. There are, for example, those who work in the tradition of Leo Strauss (1975)[^strauss-1975], or Eric Voegelin (1966)[^voegelin-1966], those who give especially significant weight to the literary aspects of the dialogues (e.g., Kahn 2013)[^kahn-2013], those working in the history of ideas tradition who emphasize the *Laws*’ connections with contemporaneous literary and historical texts (e.g., Nightingale 1993, Wilburn 2021)[^nightingale-1993][^wilburn-2021], and those working in the Tübingen tradition (e.g., Gaiser 1963 [1998], Krämer 1982 [2001], and Reale 1993 [2000])[^gaiser-1963][^krämer-1982][^reale-1993].
 
@@ -23,9 +24,9 @@ On the question of chronology, two external pieces of evidence are valuable. Fir
 
 Many, although certainly not all, Plato scholars think that we can—largely by means of stylometry (that is, the quantitative study of the features of Plato’s prose)—divide the dialogues into the following three groups.[^note-2] The stylometric evidence does not, in general, allow us to order chronologically the dialogues within a given group (they are listed below in alphabetical order within each group). Such stylometric features most clearly separate the Group 3 dialogues from the rest, and relying on other evidence including that just noted for the *Laws*’ lateness, it is reasonable to see Group 3 as the latest and Group 1 as the earliest.
 
-- Group 3: *Critias*, *Laws*, *Philebus*, *Sophist*, *Statesman*, and *Timaeus*.
-- Group 2: *Parmenides*, *Phaedrus*, *Republic*, and *Theaetetus*.
-- Group 1: *Apology*, *Charmides*, *Cratylus*, *Crito*, *Euthydemus*, *Euthyphro*, *Gorgias*, *Hippias Major*, *Hippias Minor*, *Ion*, *Laches*, *Lysis*, *Menexenus*, *Meno*, *Phaedo*, *Protagoras*, and *Symposium*.
+* Group 3: *Critias*, *Laws*, *Philebus*, *Sophist*, *Statesman*, and *Timaeus*.
+* Group 2: *Parmenides*, *Phaedrus*, *Republic*, and *Theaetetus*.
+* Group 1: *Apology*, *Charmides*, *Cratylus*, *Crito*, *Euthydemus*, *Euthyphro*, *Gorgias*, *Hippias Major*, *Hippias Minor*, *Ion*, *Laches*, *Lysis*, *Menexenus*, *Meno*, *Phaedo*, *Protagoras*, and *Symposium*.
 
 Given the *Laws*’ length (it is the longest dialogue and is, roughly 20% longer than the *Republic*), it seems likely that its composition overlapped with the composition of at least some of the other Group 3 dialogues.
 
@@ -670,11 +671,7 @@ There is a final important way in which the Book 10 prelude is supposed to affec
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-laws). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plato-laws/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plato-laws&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/plato-laws/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-laws" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-laws/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-laws&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-laws/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -682,7 +679,7 @@ There is a final important way in which the Book 10 prelude is supposed to affec
 
 ## Related Entries
 
-Plato: ethics | Plato: ethics and politics in *The Republic* | Plato: middle period metaphysics and epistemology | Plato: *Timaeus* | value: intrinsic vs. extrinsic | value theory
+[Plato: ethics](../p/plato-ethics.md) | [Plato: ethics and politics in *The Republic*](../p/plato-ethics-politics.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Plato: *Timaeus*](../p/plato-timaeus.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md) | [value theory](../v/value-theory.md)
 
 ## Notes（原文脚注）
 
@@ -1251,7 +1248,7 @@ Socrates here does not say that these principles apply to all the citizens or th
 
 [^young-1994]: Young, Charles M., 1994, “Plato and Computer Dating: A Discussion of Gerard R. Ledger, *Re-Counting Plato: A Computer Analysis of Plato’s Style*, and Leonard Brandwood, *The Chronology of Plato’s Dialogues*”, in *Oxford Studies in Ancient Philosophy, Volume 12*, C. C. W. Taylor (ed.), Oxford: Oxford University Press, 227–250. doi:10.1093/oso/9780198235279.003.0010
 
-[^zimmerman-2019]: Zimmerman, Michael J. and Ben Bradley, 2019, “Intrinsic vs. Extrinsic Value”, *The Stanford Encyclopedia of Philosophy* (Spring 2019 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2019/entries/value-intrinsic-extrinsic/](https://plato.stanford.edu/archives/spr2019/entries/value-intrinsic-extrinsic/)>.
+[^zimmerman-2019]: Zimmerman, Michael J. and Ben Bradley, 2019, “Intrinsic vs. Extrinsic Value”, *The Stanford Encyclopedia of Philosophy* (Spring 2019 edition), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/spr2019/entries/value-intrinsic-extrinsic/](../v/value-intrinsic-extrinsic.md)>.
 
 [^brisson-2023]: Brisson, Luc, 2023, “Bibliographie Platonicienne 2022–2023”, *Études Platoniciennes*, 18. [doi:10.4000/etudesplatoniciennes.2910](https://doi.org/10.4000/etudesplatoniciennes.2910) [Brisson publishes comprehensive Plato bibliographies yearly. The one cited here was the most recent as of the December 2025 update.]
 

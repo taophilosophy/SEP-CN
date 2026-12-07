@@ -1,4 +1,5 @@
 # The Possibilism-Actualism Debate
+
 **First published Mon Nov 28, 2022; substantive revision Fri Jan 31, 2025**
 
 *Menzel, Christopher*
@@ -66,7 +67,7 @@ $\neg\Diamond\exists \sfx(\neg \sfA!\sfx \land \Diamond \sfA!\sfx)$
 
 For the actualist, then, the possibilist’s purported mode of contingent non-actuality, or *mere possibility*, is empty: necessarily, anything that *could have been* actual already *is* actual. Otherwise put, necessarily, there are no contingently non-actual things.[^note-5]
 
-Actualism is quite clearly the preferred common sense position here: on a first hearing, the idea that the Pope’s unborn children dwell in some shadowy corner of reality is to most ears ludicrous on its face—and defending against this common sense intuition remains arguably the central challenge facing the possibilist. But the motivations for possibilism are surprisingly strong. We have already noted what is perhaps the strongest of these: possibilism yields a straightforward, unified semantics for our modal discourse. By appealing to *possibilia*, the possibilist can provide satisfying truth conditions for otherwise semantically problematic modal statements like (2) along the lines of those for (1) that *ground* their intuitive truth in the modal properties of individuals. As we might also put it: possibilism provides *truthmakers* for such statements as (2) that actualism is apparently unable to supply. But a powerful second motivation is that possibilism falls out as a *consequence* of the most natural quantified modal logic. In particular, in that logic, (4) is an immediate logical consequence of (2). (We will spell out these motivations further in the following two sections.) These motivations in turn present a ***twofold challenge for the actualist***:
+Actualism is quite clearly the preferred common sense position here: on a first hearing, the idea that the Pope’s unborn children dwell in some shadowy corner of reality is to most ears ludicrous on its face—and defending against this common sense intuition remains arguably the central challenge facing the possibilist. But the motivations for possibilism are surprisingly strong. We have already noted what is perhaps the strongest of these: possibilism yields a straightforward, unified semantics for our modal discourse. By appealing to *possibilia*, the possibilist can provide satisfying truth conditions for otherwise semantically problematic modal statements like (2) along the lines of those for (1) that *ground* their intuitive truth in the modal properties of individuals. As we might also put it: possibilism provides [*truthmakers*](../t/truthmakers.md) for such statements as (2) that actualism is apparently unable to supply. But a powerful second motivation is that possibilism falls out as a *consequence* of the most natural quantified modal logic. In particular, in that logic, (4) is an immediate logical consequence of (2). (We will spell out these motivations further in the following two sections.) These motivations in turn present a ***twofold challenge for the actualist***:
 
 1. to provide a systematic and philosophically satisfying account of truth conditions for the likes of (2); and
 2. to develop a robust quantified modal logic that invalidates such inferences as the one from (2) to (4).
@@ -77,21 +78,21 @@ What makes the possibilism-actualism debate so interesting is that, while actual
 
 ### 2.1 Possibilism and the Bi-Modal Conception of Being
 
-To fully appreciate what is at issue in the possibilism-actualism debate, as well as its framing in those terms, it is important to see its origins—more generally, the origins of the bi-modal conception of being—in the ancient, and vexing, philosophical problem of non-existent objects. Inklings of the bi-modal conception arguably trace back to the dawn of western philosophy in the goddess’s enigmatic warning to Parmenides not to be deceived by the “unmanageable” idea “that things that are not *are*”.[^note-6] It finds clearer expression in Seneca’s description of the Stoics, for whom being included both physical objects and “incorporeals” (ἀσώματα) that “have a derivative kind of reality” (de Harven 2015: 406)[^harven-2015]:
+To fully appreciate what is at issue in the possibilism-actualism debate, as well as its framing in those terms, it is important to see its origins—more generally, the origins of the bi-modal conception of being—in the ancient, and vexing, philosophical problem of [non-existent objects](../n/nonexistent-objects.md). Inklings of the bi-modal conception arguably trace back to the dawn of western philosophy in the goddess’s enigmatic warning to [Parmenides](../p/parmenides.md) not to be deceived by the “unmanageable” idea “that things that are not *are*”.[^note-6] It finds clearer expression in Seneca’s description of the Stoics, for whom being included both physical objects and “incorporeals” (ἀσώματα) that “have a derivative kind of reality” (de Harven 2015: 406)[^harven-2015]:
 
 > The Stoics want to place above this [the existent] yet another, more primary genus…. Some Stoics consider “something” the first genus, and I shall add the reason why they do. In nature, they say, some things exist, some do not exist. But nature includes even those which do not exist—things which enter the mind, such as centaurs, giants, and whatever else falsely formed by thought takes on some image despite lacking substance. (Seneca, *Letters* 58:13–15, quoted in Long & Sedley 1987: 162; see also Caston 1999.)[^caston-1999][^long-1987]
 
-The Stoics’ motivation for their bifurcation of “nature” was clearly to explain the *intentionality* of our thought and discourse, our apparent ability to think and talk as coherently about the creatures of mythology and fiction as about ordinary physical existents. Later variations broadened the Stoics’ realm of incorporeal intentional objects to include *possibilia*. In the early medieval period, the Islamic Mutazilite theologians distinguished between *thing* (*shay*ʹ) and *existent* (*mawjūd*)) to comport with two passages of the Quʹran (16:40, 36:82) suggesting that God *commands* non-existent things into existence (Wisnovski 2003: 147). Avicenna (1926: 54-56)[^avicenna-1926] under the influence of the Mutazilates, was more explicit still that these non-existent things are *possibilia*:
+The Stoics’ motivation for their bifurcation of “nature” was clearly to explain the [*intentionality*](../i/intentionality.md) of our thought and discourse, our apparent ability to think and talk as coherently about the creatures of mythology and fiction as about ordinary physical existents. Later variations broadened the Stoics’ realm of incorporeal intentional objects to include *possibilia*. In the early medieval period, the Islamic Mutazilite theologians distinguished between *thing* (*shay*ʹ) and *existent* (*mawjūd*)) to comport with two passages of the Quʹran (16:40, 36:82) suggesting that God *commands* non-existent things into existence (Wisnovski 2003: 147). Avicenna (1926: 54-56)[^avicenna-1926] under the influence of the Mutazilates, was more explicit still that these non-existent things are *possibilia*:
 
 > It is necessary with respect to everything that came into existence that before it came into existence, it was in itself possibly existent. For if it had not been possibly existent in itself, it never would exist at all. Moreover, the possibility of its existence does not consist in the fact that an agent could produce it or that an agent has power over it. Indeed, an agent would scarcely have power over it, if the thing itself were not possible in itself.[^note-7]
 
-Similar ideas were espoused by a number of other prominent medieval philosophers including Giles of Rome, Henry of Ghent, John Duns Scotus, William of Ockham, and Francisco Suarez.[^note-8]
+Similar ideas were espoused by a number of other prominent medieval philosophers including [Giles of Rome](../g/giles.md), [Henry of Ghent](../h/henry-ghent.md), [John Duns Scotus](../d/duns-scotus.md), [William of Ockham](../o/ockham.md), and [Francisco Suarez](../s/suarez.md).[^note-8]
 
-Although the grounds of possibility and intentionality were prominent themes in the modern period,[^note-9] the idea of explaining them in terms of any sort of bifurcation of being largely receded until the early nineteenth century beginning, notably, with the remarkable work of Bernard Bolzano. Specifically, in his work on the ground of possibility, Bolzano developed a sophisticated bi-modal account of being on which everything there *is* divides into those things (*Dinge*) with *Wirklichkeit*, usually rendered “actuality” by Bolzano’s translators,[^note-10] and those with *Bestand*, typically rendered “subsistence”. Importantly, for Bolzano as well as for many of his successors, to be actual (*wirklich*) is to be part of the causal order and, hence, typically at any rate, to occupy a position in space and time—in a word (as commonly understood), to be *concrete*.[^note-11] Subsistence, by contrast, is the mode of being shared by non-concrete objects, which in particular for Bolzano included both *possibilia* and *abstracta* like numbers and propositions. Unlike *abstracta*, however, Bolzano’s *possibilia* are only *contingently* subsistent, *contingently* non-concrete, and, hence, are capable of *Wirklichkeit*:
+Although the grounds of possibility and intentionality were prominent themes in the modern period,[^note-9] the idea of explaining them in terms of any sort of bifurcation of being largely receded until the early nineteenth century beginning, notably, with the remarkable work of [Bernard Bolzano](../b/bolzano.md). Specifically, in his work on the ground of possibility, Bolzano developed a sophisticated bi-modal account of being on which everything there *is* divides into those things (*Dinge*) with *Wirklichkeit*, usually rendered “actuality” by Bolzano’s translators,[^note-10] and those with *Bestand*, typically rendered “subsistence”. Importantly, for Bolzano as well as for many of his successors, to be actual (*wirklich*) is to be part of the causal order and, hence, typically at any rate, to occupy a position in space and time—in a word (as commonly understood), to be *concrete*.[^note-11] Subsistence, by contrast, is the mode of being shared by non-concrete objects, which in particular for Bolzano included both *possibilia* and *abstracta* like numbers and propositions. Unlike *abstracta*, however, Bolzano’s *possibilia* are only *contingently* subsistent, *contingently* non-concrete, and, hence, are capable of *Wirklichkeit*:
 
 > [I]n addition to those things that have actuality (*Wirklichkeit*)…there are others that have mere possibility (*bloße Möglichkeit*), as well as those that could never make the transition to actuality, e.g., propositions and truths as such (*an sich*). (Bolzano 1837: §483, pp. 184–5)[^bolzano-1837]
 
-Motivated chiefly to provide a ground for intentionality, several decades later, Alexius Meinong (1904b [1960], 1907) famously postulated a rich class of non-existent objects to explain our apparent ability to conceive and talk about, not only creatures of myth and fiction, but impossible objects like the round square. Roughly, in Meinong’s theory, for any class of “ordinary” properties (*konstitutorische Bestimmungen*) there is an intentional object (*Gegenstand*) having *exactly* those properties.[^note-12] Presumably, then, although he did not broach the issue of possible objects directly,[^note-13] among these objects would be those having (perhaps among others) the property *being a possible child of Prevost*. However, importantly, although he broadly accepted Bolzano’s bi-modal division of being into concrete and subsistent objects,[^note-14] Meinong ascribed no variety of being whatsoever to his intentional objects, not even the subsistence (*Bestand*) enjoyed by *abstracta* like mathematical objects and propositions.[^note-15] Although strongly influenced by Meinong, the early Russell (1903)[^russell-1903] spurned the idea that intentional objects are being-less but not the objects themselves, save for *impossibilia* like the round square. Rather, he simply moved them all into the subsistent realm alongside the objects of mathematics, reserving the “world of existence” for “actual objects” in the spatio-temporal causal order (*ibid*., pp. 449–50):[^note-16]
+Motivated chiefly to provide a ground for intentionality, several decades later, [Alexius Meinong](../m/meinong.md) (1904b [1960], 1907) famously postulated a rich class of non-existent objects to explain our apparent ability to conceive and talk about, not only creatures of myth and fiction, but impossible objects like the round square. Roughly, in Meinong’s theory, for any class of “ordinary” properties (*konstitutorische Bestimmungen*) there is an intentional object (*Gegenstand*) having *exactly* those properties.[^note-12] Presumably, then, although he did not broach the issue of possible objects directly,[^note-13] among these objects would be those having (perhaps among others) the property *being a possible child of Prevost*. However, importantly, although he broadly accepted Bolzano’s bi-modal division of being into concrete and subsistent objects,[^note-14] Meinong ascribed no variety of being whatsoever to his intentional objects, not even the subsistence (*Bestand*) enjoyed by *abstracta* like mathematical objects and propositions.[^note-15] Although strongly influenced by Meinong, the early Russell (1903)[^russell-1903] spurned the idea that intentional objects are being-less but not the objects themselves, save for *impossibilia* like the round square. Rather, he simply moved them all into the subsistent realm alongside the objects of mathematics, reserving the “world of existence” for “actual objects” in the spatio-temporal causal order (*ibid*., pp. 449–50):[^note-16]
 
 > *Being* is that which belongs to…every possible object of thought….Numbers, the Homeric gods, relations, chimeras and four-dimensional spaces all have being, for if they were not entities of a kind, we could make no propositions about them. Thus being is a general attribute of everything, and to mention anything is to show that it is….*Existence*, on the contrary, is the prerogative of some only amongst beings….[T]his distinction [between being and existence] is essential, if we are ever to deny the existence of anything. For what does not exist must be something, or it would be meaningless to deny its existence; and hence we need the concept of being, as that which belongs even to the non-existent.
 
@@ -115,7 +116,7 @@ That is, more formally put once again:
 
 $\Box\forall \sfx\,\sfA!\sfx$
 
-But the most important consequence of this wholesale shift in the ontological status of *abstracta* is that it opened the door to perhaps the most prominent form of contemporary actualism—dubbed (rather tendentiously) *ersatz modal realism* by David Lewis (1986: §3.1)—on which modal phenomena are understood in terms of *abstracta* of various sorts and, hence, in terms of actually existing things only, as per **Act**\*.[^note-21] (Ersatz modal realism is discussed in more detail in §4.2 and §4.4 below and in §2.2 of the *Encyclopedia*’s entry on possible worlds.)
+But the most important consequence of this wholesale shift in the ontological status of *abstracta* is that it opened the door to perhaps the most prominent form of contemporary actualism—dubbed (rather tendentiously) *ersatz modal realism* by David Lewis (1986: §3.1)—on which modal phenomena are understood in terms of *abstracta* of various sorts and, hence, in terms of actually existing things only, as per **Act**\*.[^note-21] (Ersatz modal realism is discussed in more detail in §4.2 and §4.4 below and in §2.2 of the *Encyclopedia*’s entry on [possible worlds](../p/possible-worlds.md).)
 
 One final matter requires attention. Quine’s choice of Pegasus as his paradigmatic *possibile* in the above quote highlights the fact that even relatively modern discussions often conflate the two motivations for non-existent objects and, consequently, conflate fictional objects and *possibilia*, and this leads to an important confusion about the nature of *possibilia* that is important to avoid. It is particularly evident in another well-known Quinean passage. Returning to his own voice, in an attempt to show that possibilism is ultimately incoherent, Quine asks a series of rhetorical questions, beginning with the following:
 
@@ -133,7 +134,7 @@ Linsky and Zalta (1994: §4) do not so much question the coherence of the possib
 
 Clearly, however, even if one is skeptical of the bi-modal conception, the core of the intended debate remains: whether or not to countenance the likes of Prevost’s possible children. In response to those who do, actualists define themselves simply as those who do not. The historical trajectory sketched above explains why the debate has often come to be framed in terms of distinct modes of being—*actuality* and *mere possibility*. But this bi-modal framing is inessential: when the intended debate is kept in the foreground, “actuality”, for the actualist, is best understood simply as a placeholder for whatever it is that allegedly distinguishes the likes of us (and abstract objects such as the numbers) from the likes of Prevost’s merely possible children. Linsky and Zalta (1994: §4) and Williamson (2013: §1.2) themselves draw the distinction by re-introducing what is essentially Bolzano’s characterization of *possibilia*: unlike concrete things like us and necessarily non-concrete *abstracta* like the numbers, *possibilia* are *contingently non-concrete*. On this characterization, possibilism can take a form that clarifies the debate without any mention of modes of being and, hence, avoids the above critiques:
 
-**Poss_{C}**:
+**Poss<sub>C</sub>**:
 
 There are *possibilia*, that is, things that are not concrete but could have been
 
@@ -145,7 +146,7 @@ $\exists \sfx(\neg \sfC!\sfx \land \Diamond \sfC!\sfx)$
 
 Accordingly, actualism becomes:
 
-**Act_{C}**:
+**Act<sub>C</sub>**:
 
 There could not have been any *possibilia*, that is, any things that are not concrete but could have been
 
@@ -155,17 +156,17 @@ or, more formally:
 
 $\neg\Diamond\exists \sfx(\neg \sfC!\sfx \land \Diamond \sfC!\sfx)$
 
-So on this framing, for the possibilist, what allegedly distinguishes the likes of us (and the likes of the natural numbers) from *possibilia* in the sense of **Poss_{C}** is: *not* being contingently non-concrete. Taking this, then, to be what “actuality” signifies, with a bit of propositional logic, we have:
+So on this framing, for the possibilist, what allegedly distinguishes the likes of us (and the likes of the natural numbers) from *possibilia* in the sense of **Poss<sub>C</sub>** is: *not* being contingently non-concrete. Taking this, then, to be what “actuality” signifies, with a bit of propositional logic, we have:
 
 **A!Def**:
 
 $\sfA!\tau \eqdf \sfC!\tau \lor \Box \neg \sfC!\tau,$ for any term *τ*
 
-That is, on this framing, to be actual is to be either concrete or necessarily non-concrete; or, more simply put, it is to be either concrete or abstract. It is a straightforward exercise to show that, under this definition of actuality, **Poss_{C}** is equivalent to the original definition **Poss** and that **Act_{C}** is equivalent to the principle **Act**\* that, necessarily, everything is actual.[^note-28]
+That is, on this framing, to be actual is to be either concrete or necessarily non-concrete; or, more simply put, it is to be either concrete or abstract. It is a straightforward exercise to show that, under this definition of actuality, **Poss<sub>C</sub>** is equivalent to the original definition **Poss** and that **Act<sub>C</sub>** is equivalent to the principle **Act**\* that, necessarily, everything is actual.[^note-28]
 
-Of course, possibilists who are more inclined toward the bi-modal conception will still prefer the original framing of the debate in terms of a primitive notion of actuality as per **Poss** and **Act**. But even the most committed bi-modalist will agree that contingent non-concreteness is at least necessarily coextensive with mere possibility and, hence, its complement with actuality. So, for those skeptical of the original framing, nothing essential to the debate is lost if it is simply understood in terms of concreteness as per **Poss_{C}** and **Act_{C}**.
+Of course, possibilists who are more inclined toward the bi-modal conception will still prefer the original framing of the debate in terms of a primitive notion of actuality as per **Poss** and **Act**. But even the most committed bi-modalist will agree that contingent non-concreteness is at least necessarily coextensive with mere possibility and, hence, its complement with actuality. So, for those skeptical of the original framing, nothing essential to the debate is lost if it is simply understood in terms of concreteness as per **Poss<sub>C</sub>** and **Act<sub>C</sub>**.
 
-**Note on David Lewis**. The influential and highly original late twentieth century philosopher David Lewis also rejected bi-modalism and famously defended a view that is often characterized as a variety of possibilism. In fact, Lewis’s possibilism is orthogonal to the classical possibilism-actualism debate under discussion in this entry. See the supplemental document [Classical Possibilism and Lewisian Possibilism](possibilism-actualism.lewis.md) for details.
+**Note on David Lewis**. The influential and highly original late twentieth century philosopher [David Lewis](../d/david-lewis.md) also rejected bi-modalism and famously defended a view that is often characterized as a variety of possibilism. In fact, Lewis’s possibilism is orthogonal to the classical possibilism-actualism debate under discussion in this entry. See the supplemental document [Classical Possibilism and Lewisian Possibilism](possibilism-actualism.lewis.md) for details.
 
 ## 3. Possibilism and Possible World Semantics
 
@@ -173,16 +174,16 @@ Possibilism would almost surely not be taken as seriously as it is were it not f
 
 ### 3.1 Basic Possible World Semantics
 
-Possible world semantics is built upon Tarski’s (1936, 1944)[^tarski-1936][^tarski-1944] epochal theory of truth in the first half of the twentieth century. Tarski’s theory provided a rigorous account of the fundamental semantic connections between the languages of classical logic and non-linguistic reality that determine the truth conditions for the sentences of those languages. By generalizing Tarski’s theory to modal languages,[^note-29] possible world semantics promised an equally rigorous account of the semantic connections between those languages and *modal* reality, and thereby an equally rigorous account of modal truth conditions. It is illuminating therefore to start with an account of Tarskian semantics.
+Possible world semantics is built upon [Tarski](../t/tarski.md)’s (1936, 1944) epochal theory of truth in the first half of the twentieth century. Tarski’s theory provided a rigorous account of the fundamental semantic connections between the languages of classical logic and non-linguistic reality that determine the truth conditions for the sentences of those languages. By generalizing Tarski’s theory to modal languages,[^note-29] possible world semantics promised an equally rigorous account of the semantic connections between those languages and *modal* reality, and thereby an equally rigorous account of modal truth conditions. It is illuminating therefore to start with an account of Tarskian semantics.
 
 #### 3.1.1 Tarskian Interpretations
 
-Given a standard first-order language $\scrL$ with the truth functional operators $\neg,\,\to,$ a distinguished identity predicate $=,$ and the universal quantifier $\forall,$ a *Tarskian interpretation* $\calI$ *for* $\scrL$ specifies a nonempty set $D$—the *universe* of $\calI$—for the quantifiers of $\scrL$ to range over and assigns appropriate semantic values to the terms (i.e., the (individual) constants and variables) and predicates of $\scrL$. Specifically, to each term *τ* of $\scrL,$ $\calI$ assigns a referent $\tau^\calI \in D$ and, to each *n*-place predicate *π* of $\scrL,$ $\calI$ assigns a set $\pi^\calI \subseteq D^n$ of *n*-tuples of members of $D,$ often referred to as the *extension* of *π* in $\calI$.[^note-30] The extension $=^\calI$ assigned to the identity predicate, of course, is always stipulated to be the “real” identity relation for $D,$ i.e., the set $\lbrace\langle a,a\rangle:a \in D\rbrace$. Those assignments to the terms and predicates of $\scrL,$ in turn, completely determine the truth values of all the formulas of $\scrL$ by means of a familiar set of recursive clauses. To facilitate the quantificational clause, let $\calI[\frac{\nu}{a}]$ be the interpretation that assigns the individual $a$ to the variable *ν* and is otherwise exactly like $\calI$. This apparatus then delivers a *compositional* theory of meaning for $\scrL,$ that is, an account on which the meaning (in this case, the truth value) of a complex formula is determined by its grammatical structure and the meanings of its semantically significant parts and hence, ultimately, in the Tarskian case, by the semantic values assigned to the terms and predicates of the language:
+Given a standard first-order language $\scrL$ with the truth functional operators $\neg,\,\to,$ a distinguished identity predicate $=,$ and the universal quantifier $\forall,$ a *Tarskian interpretation* $\calI$ *for* $\scrL$ specifies a nonempty set $D$—the *universe* of $\calI$—for the quantifiers of $\scrL$ to range over and assigns appropriate semantic values to the terms (i.e., the (individual) constants and variables) and predicates of $\scrL$. Specifically, to each term *τ* of $\scrL,$ $\calI$ assigns a referent $\tau^\calI \in D$ and, to each *n*-place predicate *π* of $\scrL,$ $\calI$ assigns a set $\pi^\calI \subseteq D^n$ of *n*-tuples of members of $D,$ often referred to as the *extension* of *π* in $\calI$.[^note-30] The extension $=^\calI$ assigned to the identity predicate, of course, is always stipulated to be the “real” identity relation for $D,$ i.e., the set $\lbrace\langle a,a\rangle:a \in D\rbrace$. Those assignments to the terms and predicates of $\scrL,$ in turn, completely determine the truth values of all the formulas of $\scrL$ by means of a familiar set of recursive clauses. To facilitate the quantificational clause, let $\calI[\frac{\nu}{a}]$ be the interpretation that assigns the individual $a$ to the variable *ν* and is otherwise exactly like $\calI$. This apparatus then delivers a [*compositional*](../c/compositionality.md) theory of meaning for $\scrL,$ that is, an account on which the meaning (in this case, the truth value) of a complex formula is determined by its grammatical structure and the meanings of its semantically significant parts and hence, ultimately, in the Tarskian case, by the semantic values assigned to the terms and predicates of the language:
 
-- An atomic formula $\pi\tau_1\ldots \tau_n$ is *true in* $\calI$—*true*$^\calI$, for short—if and only if $\langle \tau_1^\calI,\ldots,\tau_n^\calI\rangle \in \pi^\calI.$
-- A negation $\neg\psi$ is true^{$\calI$} if and only if *ψ* is not true^{$\calI$}.
-- A conditional $\psi \to \theta$ is true^{$\calI$} iff *θ* is true^{$\calI$} if *ψ* is.
-- A universally quantified formula $\forall\nu\psi$ is true$^\calI$ if and only if, for all individuals $a \in D,$ *ψ* is true$^{\calI[\frac{\nu}{a}]}$.
+* An atomic formula $\pi\tau_1\ldots \tau_n$ is *true in* $\calI$—*true*$^\calI$, for short—if and only if $\langle \tau_1^\calI,\ldots,\tau_n^\calI\rangle \in \pi^\calI.$
+* A negation $\neg\psi$ is true<sup>$\calI$</sup> if and only if *ψ* is not true<sup>$\calI$</sup>.
+* A conditional $\psi \to \theta$ is true<sup>$\calI$</sup> iff *θ* is true<sup>$\calI$</sup> if *ψ* is.
+* A universally quantified formula $\forall\nu\psi$ is true$^\calI$ if and only if, for all individuals $a \in D,$ *ψ* is true$^{\calI[\frac{\nu}{a}]}$.
 
 Clauses for the other standard truth-functional operators and the existential quantifier under their usual definitions follow straightaway from these clauses. In particular, where
 
@@ -192,7 +193,7 @@ $\exists\nu\psi \eqdf \neg\forall\nu\neg\psi$
 
 it follows that:
 
-- An existentially quantified sentence $\exists\nu\psi$ is true$^\calI$ if and only if, for some individual $a \in D,$ *ψ* is true$^{\calI[\frac{\nu}{a}]}$.
+* An existentially quantified sentence $\exists\nu\psi$ is true$^\calI$ if and only if, for some individual $a \in D,$ *ψ* is true$^{\calI[\frac{\nu}{a}]}$.
 
 A set $\Sigma$ of formulas of $\scrL$ is said to be *satisfiable* if there is an interpretation for $\scrL$ in which every member of $\Sigma$ is true. A formula *φ* is *valid*, or a *logical truth*—written $\vDash\varphi$—if it is true in every interpretation for $\scrL$.
 
@@ -208,18 +209,18 @@ Intuitively, a Tarskian interpretation of an applied non-modal language represen
 
 Given an SQML interpretation $\calM,$ then, the Tarskian truth conditions above are generalized by relativizing them to worlds as follows: for any possible world $w$ of $\calM$ (the *world of evaluation*),
 
-- An atomic formula $\pi\tau_1\ldots\tau_n$ is *true at $w$ in* $\calM$—*true*$_w^\calM$, for short—if and only if $\langle \tau_1^\calM,\ldots,\tau_n^\calM\rangle \in \pi_w^\calM.$
-- A negation $\neg\psi$ is true$_w^\calM$ if and only if *ψ* is not true$_w^\calM$.
-- A conditional $\psi \to \theta$ is true$_w^\calM$ iff *θ* is true$_w^\calM$ if *ψ* is.
-- A universally quantified formula $\forall\nu\psi$ is true$_w^\calM$ if and only if, for all individuals $a \in D,$ *ψ* is true$_w^{\calM[\frac{\nu}{a}]}$.
+* An atomic formula $\pi\tau_1\ldots\tau_n$ is *true at $w$ in* $\calM$—*true*$_w^\calM$, for short—if and only if $\langle \tau_1^\calM,\ldots,\tau_n^\calM\rangle \in \pi_w^\calM.$
+* A negation $\neg\psi$ is true$_w^\calM$ if and only if *ψ* is not true$_w^\calM$.
+* A conditional $\psi \to \theta$ is true$_w^\calM$ iff *θ* is true$_w^\calM$ if *ψ* is.
+* A universally quantified formula $\forall\nu\psi$ is true$_w^\calM$ if and only if, for all individuals $a \in D,$ *ψ* is true$_w^{\calM[\frac{\nu}{a}]}$.
 
 Putting the clause for universally quantified formulas together with the clause for negated formulas and the definition **∃Def** of the existential quantifier, we have
 
-- An existentially quantified formula $\exists\nu\psi$ is true$_w^\calM$ if and only if, for some individual $a \in D,$ *ψ* is true$_w^{\calM[\frac{\nu}{a}]}$.
+* An existentially quantified formula $\exists\nu\psi$ is true$_w^\calM$ if and only if, for some individual $a \in D,$ *ψ* is true$_w^{\calM[\frac{\nu}{a}]}$.
 
 And to these, of course, is added the critical modal case that explicitly interprets the operator $\Box$ to be a quantifier over possible worlds:
 
-- A necessitation $\Box\psi$ is true$_w^\calM$ if and only if, for all worlds $u \in W,$ *ψ* is true$_u^\calM$.
+* A necessitation $\Box\psi$ is true$_w^\calM$ if and only if, for all worlds $u \in W,$ *ψ* is true$_u^\calM$.
 
 The possibility operator $\Diamond$ is defined as usual in terms of $\Box$:
 
@@ -229,7 +230,7 @@ $\Diamond\psi \eqdf \neg\Box\neg\psi$
 
 That is, intuitively, to say that a statement is possible is just to say that its negation isn’t necessary. The structural similarity between $\Diamond\textbf{Def}$ and ∃**Def** should be unsurprising given that, semantically, the necessity operator $\Box$ is literally a universal quantifier over the set of worlds. Accordingly, it follows from $\Diamond\textbf{Def}$ and the semantic clause for necessitations that
 
-- $\Diamond\psi$ is true$_w^\calM$ if and only if, for some world $u \in W,$ *ψ* is true$_u^{\calM}$.
+* $\Diamond\psi$ is true$_w^\calM$ if and only if, for some world $u \in W,$ *ψ* is true$_u^{\calM}$.
 
 We say that a formula *φ* of $\scrL_\Box$ is *true in* an SQML interpretation $\calM$ for $\scrL_\Box$ if it is true$_{w^\ast}^\calM$, i.e., true in $\calM$ at the “actual world” $w^\ast$ of $\calM$. Satisfiability and logical truth are defined exactly as they are above for classical predicate logic, albeit relative to modal languages $\scrL_\Box$ and the preceding notion of truth in an SQML interpretation; in particular, a formula *φ* of $\scrL_\Box$ is logically true if it is true in every SQML interpretation. The logic so defined is, of course, SQML.
 
@@ -248,15 +249,15 @@ Then, where $\calM$ is an intended interpretation of $\scrL_\Box,$ we can say th
 
 Ideally, a logic $\mathfrak L$ has a sound and complete proof theory, that is, an accompanying deductive system whose theorems—the formulas provable in the system—are exactly the logical truths of $\mathfrak L$.[^note-36] There is such a system for SQML—for convenience, we’ll refer to it by setting “SQML” in italics: *SQML*. (We will follow this convention for logics generally.)
 
-“SQML” is an acronym for “simplest quantified modal logic”, and it is so-called because it is a straightforward amalgam of the most popular and semantically least complicated propositional modal logic S5 and classical first-order logic (with identity)—FOL, for short.[^note-37] The deductive system *SQML*, accordingly, is an amalgam of the corresponding deductive systems *S5* and *FOL*.[^note-38] S5 builds on the foundation of classical propositional logic—PL, for short—whose deductive system *PL* takes every instance of the following schemas as its axioms and Modus Ponens as its inference rule:
+“SQML” is an acronym for “simplest quantified modal logic”, and it is so-called because it is a straightforward amalgam of the most popular and semantically least complicated propositional [modal logic](../l/logic-modal.md) S5 and [classical first-order logic](../l/logic-classical.md) (with [identity](../i/identity.md))—FOL, for short.[^note-37] The deductive system *SQML*, accordingly, is an amalgam of the corresponding deductive systems *S5* and *FOL*.[^note-38] S5 builds on the foundation of classical propositional logic—PL, for short—whose deductive system *PL* takes every instance of the following schemas as its axioms and Modus Ponens as its inference rule:
 
-- *Propositional Axiom Schemas* **P1**: $\varphi \to (\psi \to \varphi)$ **P2**: $(\varphi \to (\psi \to \theta)) \to ((\varphi \to \psi) \to (\varphi \to \theta))$ **P3**: $(\varphi \to \psi) \to ((\varphi \to \neg \psi) \to \neg \varphi)$
-- *Rule of Inference* **MP**: *ψ* follows from *φ* and $\varphi \to \psi$
+* *Propositional Axiom Schemas* **P1**: $\varphi \to (\psi \to \varphi)$ **P2**: $(\varphi \to (\psi \to \theta)) \to ((\varphi \to \psi) \to (\varphi \to \theta))$ **P3**: $(\varphi \to \psi) \to ((\varphi \to \neg \psi) \to \neg \varphi)$
+* *Rule of Inference* **MP**: *ψ* follows from *φ* and $\varphi \to \psi$
 
 On top of this foundation the system *S5* adds the rule of Necessitation and every instance of the following three schemas:
 
-- *Modal Axiom Schemas* **K**: $\Box( \varphi \to \psi) \to (\Box \varphi \to \Box \psi)$ **T**: $\Box \varphi \to \varphi$ **5**: $\Diamond \varphi \to \Box\Diamond \varphi$
-- *Rule of Inference* **Nec**: $\Box\psi$ follows from *ψ*
+* *Modal Axiom Schemas* **K**: $\Box( \varphi \to \psi) \to (\Box \varphi \to \Box \psi)$ **T**: $\Box \varphi \to \varphi$ **5**: $\Diamond \varphi \to \Box\Diamond \varphi$
+* *Rule of Inference* **Nec**: $\Box\psi$ follows from *ψ*
 
 **K** is a fundamental principle common to all the modal logics we will survey here: if a conditional is necessary, then its consequent is necessary if its antecedent is. **T** expresses that necessity implies truth, and **5** expresses that what is possible is not a mere matter of happenstance; no possibility could have turned out to be impossible; or again: what is possible in the actual world is possible in every world. The basic *normal* deductive system *K* is the result of adding (every instance of) **K** and the rule of Necessitation to *PL*; the system *T* is the result of adding all instances of **T** to *K*; and the system *S5* is the result of adding all instances of **5** to *T*.[^note-39]
 
@@ -274,27 +275,27 @@ $\varphi \to \Box\Diamond\varphi$
 
 Schemas **T**, **5**, **4**, and **B** all have common equivalent forms it is useful to note:
 
-**T**_{◊}:
+**T**<sub>◊</sub>:
 
 $\varphi \to \Diamond\varphi$
 
-**5**_{◊}:
+**5**<sub>◊</sub>:
 
 $\Diamond\Box\varphi \to \Box\varphi$
 
-**4**_{◊}:
+**4**<sub>◊</sub>:
 
 $\Diamond\Diamond \varphi \to \Diamond\varphi$
 
-**B**_{◊}:
+**B**<sub>◊</sub>:
 
 $\Diamond\Box\varphi \to \varphi$
 
 We obtain the full deductive system *SQML* by adding the quantificational and identity axioms of *FOL* and the rule of Generalization to *S5*:
 
-- *Quantificational Axiom Schemas* **Q1**: $\forall \nu ( \varphi \to \psi)\to(\forall \nu \varphi \to \forall \nu \psi)$ **Q2**: $\forall \nu \varphi \to \varphi^\nu_\tau,$ where *τ* is a term that is substitutable for *ν* in *φ* and $\varphi^\nu_\tau$ is the result of replacing every free occurrence of *ν* in *φ* with an occurrence of *τ*[^note-41] **Q3**: $ \varphi \to \forall \nu \varphi ,$ if there are no free occurrences of $ \nu $ in $ \varphi $.
-- *Identity Axiom Schemas* **Id1**: $\nu = \nu$ **Id2**: $\nu = \nu'\to (\varphi \to \varphi'),$ where $\nu'$ is substitutable for *ν* in *φ* and $\varphi'$ is the result of replacing some or all free occurrences of *ν* in *φ* with occurrences of $\nu'$
-- *Rule of Inference* **Gen**: $\forall\nu\psi$ follows from *ψ*
+* *Quantificational Axiom Schemas* **Q1**: $\forall \nu ( \varphi \to \psi)\to(\forall \nu \varphi \to \forall \nu \psi)$ **Q2**: $\forall \nu \varphi \to \varphi^\nu_\tau,$ where *τ* is a term that is substitutable for *ν* in *φ* and $\varphi^\nu_\tau$ is the result of replacing every free occurrence of *ν* in *φ* with an occurrence of *τ*[^note-41] **Q3**: $ \varphi \to \forall \nu \varphi ,$ if there are no free occurrences of $ \nu $ in $ \varphi $.
+* *Identity Axiom Schemas* **Id1**: $\nu = \nu$ **Id2**: $\nu = \nu'\to (\varphi \to \varphi'),$ where $\nu'$ is substitutable for *ν* in *φ* and $\varphi'$ is the result of replacing some or all free occurrences of *ν* in *φ* with occurrences of $\nu'$
+* *Rule of Inference* **Gen**: $\forall\nu\psi$ follows from *ψ*
 
 *Proofs and Theorems* The notions of proof and theoremhood are defined as usual; we define them generally as they will apply to each of the deductive systems discussed in this entry. Specifically, for any deductive system *S*, a *proof* in *S* is a finite sequence of formulas of the language $\scrL$ of *S*—$\scrL_\Box,$ in the case of *SQML*—such that each formula is either an axiom of *S* or follows from preceding formulas in the sequence by a rule of inference of *S*. A proof is a proof *of* the formula occurring last in the sequence. A formula *φ* of $\scrL$ is a *theorem of S*—$\vdash_{S} \varphi$—if there is a proof of it in *S*. And if *Γ* is a set of formulas of $\scrL,$ then *φ* is a *theorem of* *Γ* (*in S*)—$\Gamma \vdash_{S} \varphi$—if, for some finite subset $\{\psi_1,\ldots,\psi_n\}$ of $\Gamma,$ $\psi_1 \to (\ldots \to (\psi_n \to \varphi)\ldots)$ is a theorem of *S*.
 
@@ -366,7 +367,7 @@ Although it is a logical truth of SQML, necessitism is not analytically entailed
 
 At first sight, of course, necessitism is a shocking philosophical doctrine. For, most compellingly, the urgent intuition of our own contingency—that at one time in the past we did not exist and that at another in the not too distant future we will forever cease to be—is a central element of our lived human experience. But by necessitism, not only have we always existed and will so continue forever into the future, we—no less than God and the number 17—could not have failed to be. The possibilist, however, will respond that the worry here has badly conflated existence in the sense of *being*, in the sense of mere identity with something, and existence in the sense of *actuality*. More specifically, the worry has confused two corresponding notions of contingency, viz., contingency as the possibility of absolute non-being, i.e.,
 
-**Cont_{∃}**:
+**Cont<sub>∃</sub>**:
 
 $\textsf{Contingent}_{\boldsymbol{\exists}}(\sfx) \eqdf \Diamond\neg\exists \sfy\, \sfy=\sfx$
 
@@ -376,9 +377,9 @@ and contingency as the possibility of non-actuality, i.e.,
 
 $\textsf{Contingent}_{\sfA!}(\sfx) \eqdf \Diamond\neg \sfA!\sfx$
 
-As per SQML, says the possibilist, contingency_{∃} is a logical impossibility. However, they continue, contingency_{$\sfA!$} comports fully with our lived experience and, in fact, is all that our experience warrants: our sense of our own contingency is rooted in our possible, indeed imminent, non-actuality and, hence, in the fact that, in the not-too-distant future, we shall forever cease to be *actual*. We shall thus forever cease to be conscious, to be embodied, to love and be loved, etc.; nothing distinctive of our human existence will survive. That something identical to each of us—a mere *possibile*, a featureless point in logical space—remains at worlds and times where we are non-actual offers no existential solace. (See Williamson 2013: Ch. 1, esp section 3, 6, and 8 for related reflections on necessitism.)[^williamson-2013]
+As per SQML, says the possibilist, contingency<sub>∃</sub> is a logical impossibility. However, they continue, contingency<sub>$\sfA!$</sub> comports fully with our lived experience and, in fact, is all that our experience warrants: our sense of our own contingency is rooted in our possible, indeed imminent, non-actuality and, hence, in the fact that, in the not-too-distant future, we shall forever cease to be *actual*. We shall thus forever cease to be conscious, to be embodied, to love and be loved, etc.; nothing distinctive of our human existence will survive. That something identical to each of us—a mere *possibile*, a featureless point in logical space—remains at worlds and times where we are non-actual offers no existential solace. (See Williamson 2013: Ch. 1, esp section 3, 6, and 8 for related reflections on necessitism.)[^williamson-2013]
 
-The actualist, of course, in denying possibilism, i.e., in denying that there could be any contingently non-concrete objects, allows no daylight between being, existence, and actuality: to be is to exist and to exist to be actual. Hence, for the actualist, contingency_{∃}, the possibility of non-being, is the only concept of contingency on the table. As contingency in this sense is a logical impossibility according to SQML, the actualist clearly needs an alternative quantified modal logic tuned to their metaphysical sensibilities.
+The actualist, of course, in denying possibilism, i.e., in denying that there could be any contingently non-concrete objects, allows no daylight between being, existence, and actuality: to be is to exist and to exist to be actual. Hence, for the actualist, contingency<sub>∃</sub>, the possibility of non-being, is the only concept of contingency on the table. As contingency in this sense is a logical impossibility according to SQML, the actualist clearly needs an alternative quantified modal logic tuned to their metaphysical sensibilities.
 
 SQML thus throws the twofold challenge that possibilism presents to actualism into stark relief. The notion of an intended SQML interpretation of an applied modal language, with its single domain of actual and merely possible individuals and its recursive account of truth at a world, vividly traces the semantic dependence of complex propositions down to the individuals on which their truth values are grounded. And the corresponding deductive system *SQML* provides the possibilist with a clean, complete framework in which to represent their reasoning. In the remaining sections of this entry we will look at prominent actualist responses to the two-fold possibilist challenge.
 
@@ -392,17 +393,17 @@ Given the controversial consequences of SQML, it seems clear that actualists nee
 
 #### 4.1.1 Kripke Interpretations
 
-Just as necessitism is not analytically entailed by possibilism, its denial—i.e., that there at least could be contingent (i.e., henceforth, contingent_{∃}) beings—is not analytically entailed by actualism. An actualist could consistently maintain that, necessarily, everything is necessarily identical with something and hence in particular, given their rejection of contingent non-*concreta*, that, necessarily, every concrete thing is necessarily identical to some concrete thing—put another way, that, necessarily, if something is concrete at any time at all, it is necessarily and eternally concrete. (Spinoza might be ascribed such a view, insofar as God-or-Nature is taken to be concrete and is, ultimately, the only concrete thing.) For typical actualists, however, it is fundamental to their view that there are in fact many contingent beings, many things that could have failed to be identical with anything; reality could have altogether lacked many things that just happen to exist. A natural (if, as we’ll see, not entirely unproblematic) way of expressing this is to say that there are possible worlds where at least some things in the actual world are simply absent; more generally, it is to say that what exists—that is, for the actualist, what there *is* in the broadest sense—*varies* from world to world. This fundamental actualist intuition is at the heart of Kripke’s semantics for quantified modal languages.
+Just as necessitism is not analytically entailed by possibilism, its denial—i.e., that there at least could be contingent (i.e., henceforth, contingent<sub>∃</sub>) beings—is not analytically entailed by actualism. An actualist could consistently maintain that, necessarily, everything is necessarily identical with something and hence in particular, given their rejection of contingent non-*concreta*, that, necessarily, every concrete thing is necessarily identical to some concrete thing—put another way, that, necessarily, if something is concrete at any time at all, it is necessarily and eternally concrete. ([Spinoza](../s/spinoza-modal.md) might be ascribed such a view, insofar as [God-or-Nature](../s/spinoza.md) is taken to be concrete and is, ultimately, the only concrete thing.) For typical actualists, however, it is fundamental to their view that there are in fact many contingent beings, many things that could have failed to be identical with anything; reality could have altogether lacked many things that just happen to exist. A natural (if, as we’ll see, not entirely unproblematic) way of expressing this is to say that there are possible worlds where at least some things in the actual world are simply absent; more generally, it is to say that what exists—that is, for the actualist, what there *is* in the broadest sense—*varies* from world to world. This fundamental actualist intuition is at the heart of Kripke’s semantics for quantified modal languages.
 
 Recall that an SQML interpretation $\calM$ for a first-order modal language $\scrL_\Box$ specifies nonempty sets $D$ and $W$—the “individuals” and “worlds” of $\calM$—along with a distinguished element $w^\ast$ of $W,$ the “actual” world of the interpretation; it then assigns a denotation $\tau^\calM \in D$ to each term *τ* and an extension $\pi_w^\calM \subseteq D^n$ to each *n*-place predicate *π* at each world $w$. A *Kripke interpretation* $\calK$ of $\scrL_\Box$ is exactly like an SQML interpretation except for one modification that reflects the fundamental actualist intuition noted above, viz., the addition of a function $\textit{dom}$ that assigns to each world $w$ of $\calK$ a *subset* $D_w$ of $D$—intuitively, of course, the individuals that *exist in* $w$. No restrictions are placed on the domain of any world; any set of individuals, including the empty set, will do, although it is required that $D = \bigcup\{\textit{dom}(w):w \in W\},$ i.e., that $D$ consists of exactly the individuals that exist in some world.[^note-48]
 
 The definition of truth at a world in a Kripke interpretation $\calK$ is defined exactly as it is for an SQML interpretation $\calM$ except for the quantified clause, where the difference between Kripke interpretations and SQML interpretations just noted comes to the fore. Specifically, when a quantified formula $\forall\nu\varphi$ is evaluated at a world $w,$ the quantifier ranges only over $\textit{dom}(w),$ the set of objects in the domain of $w$. Thus, the modal clause in the definition of truth at a world is revised as follows:
 
-- A universally quantified formula $\forall\nu\psi$ is true$_w^\calK$ if and only if, for all individuals $a \in \textit{dom}(w),$ *ψ* is true$_w^{\calK[\frac{\nu}{a}]}$.
+* A universally quantified formula $\forall\nu\psi$ is true$_w^\calK$ if and only if, for all individuals $a \in \textit{dom}(w),$ *ψ* is true$_w^{\calK[\frac{\nu}{a}]}$.
 
 And, accordingly:
 
-- An existentially quantified formula $\exists\nu\psi$ is true$_w^\calK$ if and only if, for some individual $a \in \textit{dom}(w),$ *ψ* is true$_w^{\calK[\frac{\nu}{a}]}$.
+* An existentially quantified formula $\exists\nu\psi$ is true$_w^\calK$ if and only if, for some individual $a \in \textit{dom}(w),$ *ψ* is true$_w^{\calK[\frac{\nu}{a}]}$.
 
 The definitions of truth, satisfiability and logical truth are unchanged. Call the logic determined by Kripke semantics KQML.
 
@@ -435,10 +436,10 @@ As noted in §3.2, the deductive system *SQML* is sound and complete for SQML—
 Kripke’s solution is nicely illustrated by means of a (somewhat compressed) proof in *SQML* of **BF**\* (the structure of which will be shared by the proof of any non-trivial instance of **BF**):
 
 | 1. | $\forall \sfx \Box \neg \sfB\sfx \to \Box \neg \sfB\sfx$ | **Q2** |
-| --- | --- | --- |
+| -- | -------------------------------------------------------- | ------ |
 | 2. | $\Box(\forall \sfx \Box \neg \sfB\sfx \to \Box \neg \sfB\sfx)$ | 1, **Nec** |
 | 3. | $\Diamond\forall \sfx \Box \neg \sfB\sfx \to \Diamond\Box \neg \sfB\sfx$ | 2, *K*[^note-54] |
-| 4. | $\Diamond\Box \neg \sfB\sfx \to \neg \sfB\sfx$ | **B**_{◊} |
+| 4. | $\Diamond\Box \neg \sfB\sfx \to \neg \sfB\sfx$ | **B**<sub>◊</sub> |
 | 5. | $\Diamond\forall \sfx \Box \neg \sfB\sfx \to \neg \sfB\sfx$ | 3, 4, *PL* |
 | 6. | $\forall \sfx(\Diamond\forall \sfx \Box \neg \sfB\sfx \to \neg \sfB\sfx)$ | 5, **Gen** |
 | 7. | $\Diamond\forall \sfx \Box \neg \sfB\sfx \to \forall \sfx \neg \sfB\sfx$ | 6, **Q1**, **Q3**, and *PL*[^note-55] |
@@ -452,7 +453,7 @@ However, the proof cannot even get off the ground in KQML, as the universal inst
 
 Here we begin to see the logical challenge that confronts the actualist: a logically valid principle of SQML—in this case, a standard principle of classical predicate logic—is rendered invalid when we attempt to revise our modal semantics so as to accommodate actualist intuitions. The challenge is then how (or whether) to revise the principle in question, and this in turn often requires a choice between several competing possibilities, each of which may require further revisions still. Kripke himself avoids several options that might suggest themselves in light of the invalidity of **Q2** in KQML. For instance, taking a lead from Prior (1957: 33–35)[^prior-1957], an actualist might argue that terms—individual constants and variables (when they occur freely)—are directly referring expressions like proper names and demonstratives and, hence, that an accurate model theoretic representation of actualism should require that the value $\tau^\calK$ that $\calK$ assigns to an arbitrary term *τ* should be restricted to the domain of the actual world $w^\ast$ of $\calK$—one cannot, after all, refer to individuals that don’t actually exist. This modification of KQML would indeed preserve the validity of **Q2**—but at the cost of springing another logical leak: it invalidates the rule **Nec** of Necessitation, in particular, the inference from line 1 to line 2 in the *SQML* proof of **BF**\* above. For consider an interpretation $\calK$ in which the antecedent $\forall \sfx \Box \neg \sfB\sfx$ of line 1 is false at $w^\ast$ but true at some other world $u$. (Line 1, of course, is then trivially true at $w^\ast$.) Since $\forall \sfx \Box \neg \sfB\sfx$ is false at $w^\ast$, some individual $a$ in $w^\ast$ is in the extension of $\sfB$ at some world of $\calK$. We can assume without any loss of generality that $a$ is the very individual $\sfx^\calK$ that $\calK$ assigns to $\sfx$.[^note-57] Hence, the consequent $\Box\neg \sfB\sfx$ of line 1 is also false at $w^\ast$ and, indeed, at every world of $\calK$, including $u$. Since, by assumption, the antecedent of line 1 is true at $u$, line 1 itself is false at $u$ and, therefore, its necessitation, line 2, is false at every world, $w^\ast$ in particular.
 
-The most common actualist way out of this problem does not attempt to salvage **Q2** but, rather, replaces it with its free logical counterpart (see, e.g., Fine 1978, Menzel 1991)[^fine-1978][^menzel-1991]:
+The most common actualist way out of this problem does not attempt to salvage **Q2** but, rather, replaces it with its [free logical](../l/logic-free.md) counterpart (see, e.g., Fine 1978, Menzel 1991)[^fine-1978][^menzel-1991]:
 
 **FQ2**:
 
@@ -502,7 +503,7 @@ $\forall \sfx\Box(\forall \sfx \Box \neg \sfB\sfx \to \Box \neg \sfB\sfx)$
 
 That is, we would need to be able to prove an instance of
 
-**CBF_{□}**:
+**CBF<sub>□</sub>**:
 
 $\Box\forall \nu \varphi \to \forall \nu \Box \varphi$
 
@@ -510,32 +511,18 @@ But, as the label indicates, this is just an equivalent form of **CBF** and, as 
 
 The strong necessitism principle $\Box$**N** meets a similar fate. A standard proof of $\Box$**N** in SQML begins with an instance of **Q2** and proceeds as follows:
 
-| 1. | $\forall \sfy\,\neg \sfx=\sfy \to \neg \sfx=\sfx$ |   | **Q2** |
-| --- | --- | --- | --- |
-| 2. | $\sfx=\sfx \to \exists \sfy\,\sfx=\sfy$ |   | 1, *PL*, $\exists$**Def** |
-| 3. | $\Box(\sfx=\sfx \to \exists \sfy\,\sfx=\sfy)$ |   | 2, **Nec** |
-| 4. | $\Box \sfx=\sfx \to \Box\exists \sfy\,\sfx=\sfy$ |   | 3, **K**, *PL* |
-| 5. | $\Box \sfx=\sfx$ |   | **Id1**, **Nec** |
-| 6. | $\Box\exists \sfy\,\sfx=\sfy$ |   | 4, 5, **MP** |
-| 7. | $\Box\forall \sfx \Box\exists \sfy\, \sfx=\sfy$ |   | 6, **Gen**, **Nec** |
+<table> <tbody> <tr> <td class="wid15em">1.</td> <td>$\forall \sfy\,\neg \sfx=\sfy \to \neg \sfx=\sfx$</td> <td>&nbsp;</td> <td><strong>Q2</strong></td> </tr> <tr> <td>2.</td> <td>$\sfx=\sfx \to \exists \sfy\,\sfx=\sfy$</td> <td>&nbsp;</td> <td>1, <em>PL</em>, $\exists$<strong>Def</strong></td> </tr> <tr> <td>3.</td> <td>$\Box(\sfx=\sfx \to \exists \sfy\,\sfx=\sfy)$</td> <td>&nbsp;</td> <td>2, <strong>Nec</strong></td> </tr> <tr> <td>4.</td> <td>$\Box \sfx=\sfx \to \Box\exists \sfy\,\sfx=\sfy$</td> <td>&nbsp;</td> <td>3, <strong>K</strong>, <i>PL</i></td> </tr> <tr> <td>5.</td> <td>$\Box \sfx=\sfx$</td> <td>&nbsp;</td> <td><strong>Id1</strong>, <strong>Nec</strong></td> </tr> <tr> <td>6.</td> <td>$\Box\exists \sfy\,\sfx=\sfy$</td> <td>&nbsp;</td> <td>4, 5, <strong>MP</strong></td> </tr> <tr> <td>7.</td> <td>$\Box\forall \sfx \Box\exists \sfy\, \sfx=\sfy$</td> <td>&nbsp;</td> <td>6, <strong>Gen</strong>, <strong>Nec</strong></td> </tr> </tbody> </table>
 
 But with **KQ2** replacing **Q2** and the consequent inability to derive the instance $\sfx=\sfx \to \exists \sfy\,\sfx=\sfy$ in line 2 and its crucial *de re* necessitation in line 3, the best we can do is something along the following lines:
 
-| 1. | $\forall \sfx(\forall \sfy\,\neg \sfx=\sfy \to \neg \sfx=\sfx)$ |   | **KQ2** |
-| --- | --- | --- | --- |
-| 2. | $\forall \sfx(\sfx = \sfx \to \exists \sfy\,\sfx=\sfy)$ |   | 1, **Gen**, **Q1**, $\exists$**Def**, *PL*[^note-61] |
-| 3. | $\forall \sfx\,\sfx = \sfx \to \forall \sfx \exists \sfy\,\sfx=\sfy$ |   | 2, **Q1**, *PL* |
-| 4. | $\Box(\forall \sfx\,\sfx = \sfx \to \forall \sfx \exists \sfy\,\sfx=\sfy)$ |   | 3, **Nec** |
-| 5. | $\Box\forall \sfx\,\sfx = \sfx \to \Box\forall \sfx \exists \sfy\,\sfx=\sfy$ |   | 4, **K**, *PL* |
-| 6. | $\Box\forall \sfx\,\sfx = \sfx$ |   | **Id1**, **Gen**, **Nec** |
-| 7. | $\Box\forall \sfx \exists \sfy\,\sfx=\sfy$ |   | 5, 6, **MP** |
+<table> <tbody> <tr> <td class="wid15em">1.</td> <td>$\forall \sfx(\forall \sfy\,\neg \sfx=\sfy \to \neg \sfx=\sfx)$</td> <td>&nbsp;</td> <td><strong>KQ2</strong></td> </tr> <tr> <td class="wid15em">2.</td> <td>$\forall \sfx(\sfx = \sfx \to \exists \sfy\,\sfx=\sfy)$</td> <td>&nbsp;</td> <td>1, <strong>Gen</strong>, <strong>Q1</strong>, $\exists$<strong>Def</strong>, <i>PL</i><sup>[<a href="notes.html#note-61" id="ref-61">61</a>]</sup></td> </tr> <tr> <td class="wid15em">3.</td> <td>$\forall \sfx\,\sfx = \sfx \to \forall \sfx \exists \sfy\,\sfx=\sfy$</td> <td>&nbsp;</td> <td>2, <strong>Q1</strong>, <i>PL</i></td> </tr> <tr> <td class="wid15em">4.</td> <td>$\Box(\forall \sfx\,\sfx = \sfx \to \forall \sfx \exists \sfy\,\sfx=\sfy)$</td> <td>&nbsp;</td> <td>3, <strong>Nec</strong></td> </tr> <tr> <td class="wid15em">5.</td> <td>$\Box\forall \sfx\,\sfx = \sfx \to \Box\forall \sfx \exists \sfy\,\sfx=\sfy$</td> <td>&nbsp;</td> <td>4, <strong>K</strong>, <i>PL</i></td> </tr> <tr> <td class="wid15em">6.</td> <td>$\Box\forall \sfx\,\sfx = \sfx$</td> <td>&nbsp;</td> <td><strong>Id1</strong>, <strong>Gen</strong>, <strong>Nec</strong></td> </tr> <tr> <td class="wid15em">7.</td> <td>$\Box\forall \sfx \exists \sfy\,\sfx=\sfy$</td> <td>&nbsp;</td> <td>5, 6, <strong>MP</strong></td> </tr> </tbody> </table>
 
-As with the failure to derive **BF**, we would need **CBF_{□}** to swap $\Box$ and $\forall \sfx$ in order to derive $\Box$**N**. Instead, all we get in line 7 is the innocuous logical triviality that everything in a given world is identical to something *in that world*—not, as $\Box$**N** would have it, in *every* world.
+As with the failure to derive **BF**, we would need **CBF<sub>□</sub>** to swap $\Box$ and $\forall \sfx$ in order to derive $\Box$**N**. Instead, all we get in line 7 is the innocuous logical triviality that everything in a given world is identical to something *in that world*—not, as $\Box$**N** would have it, in *every* world.
 
 There is, however, further work to be done. For the lack of constants in the languages of KQML[^note-62] and the proscription on free variable occurrences in proofs requires a complete deductive system for KQML to adopt an entirely different mechanism for introducing quantifiers and modal operators into proofs. For example, the proposition $\forall \sfx(\sfF\sfx \to \sfF\sfx)$ is valid in KQML. In *SQML*, it is proved by deriving the tautology $\sfF\sfx \to \sfF\sfx$ and applying the rule of Generalization:
 
 | 1. | $\sfF\sfx \to ((\sfG\sfx \to \sfF\sfx) \to \sfF\sfx)$ | **P1** |
-| --- | --- | --- |
+| -- | ----------------------------------------------------- | ------ |
 | 2. | $(\sfF\sfx \to (\sfG\sfx \to \sfF\sfx)) \to (\sfF\sfx \to \sfF\sfx)$ | 1, **P2**, **MP** |
 | 3. | $\sfF\sfx \to (\sfG\sfx \to \sfF\sfx)$ | **P1** |
 | 4. | $\sfF\sfx \to \sfF\sfx$ | 2, 3, **MP** |
@@ -544,7 +531,7 @@ There is, however, further work to be done. For the lack of constants in the lan
 But, as axioms can’t have free variables under the Quinean conception, that proof is not available. Likewise, the *de re* validity $\forall \sfx\,\Box(\Box \sfF\sfx \to \sfF\sfx)$ is proved in *SQML* by applying the rule of Necessitation to the **T** instance $\Box \sfF\sfx \to \sfF\sfx$ and then generalizing:
 
 | 1. | $\Box \sfF\sfx \to \sfF\sfx$ | **T** |
-| --- | --- | --- |
+| -- | ---------------------------- | ----- |
 | 2. | $\Box(\Box \sfF\sfx \to \sfF\sfx)$ | 1, **Nec** |
 | 3. | $\forall \sfx\, \Box(\Box \sfF\sfx \to \sfF\sfx)$ | 2, **Gen** |
 
@@ -552,14 +539,14 @@ But again, for the same reason, this proof is also unavailable.
 
 Kripke’s solution here—once again borrowing from Quine (1951)[^quine-1951]—jettisons both **Gen** and **Nec** and cleverly incorporates the desired effects of both rules directly into his specification of the logical axioms of his deductive system—which, of course, we will call *KQML*. To express the solution clearly, say that a formula is *closed* if it contains no free variable occurrences, and define a *closure* of a formula *φ* to be any closed formula resulting from prefixing a (possibly empty) string of universal quantifiers and necessity operators, in any order, to *φ*. Then, given a language $\scrL_\Box$ without any individual constants, any *closure* of any instance of any of the following schemas is an axiom of *KQML*:
 
-- *Propositional Axiom Schema* **Taut**: $\varphi,$ where *φ* is a propositional tautology[^note-63]
-- *Modal Axiom Schemas* **K**, **T**, and **5**
-- *Quantificational Axiom Schemas* **Q1**, **KQ2**, and **Q3**
-- *Identity Schemas* **Id1**, **Id2**
+* *Propositional Axiom Schema* **Taut**: $\varphi,$ where *φ* is a propositional tautology[^note-63]
+* *Modal Axiom Schemas* **K**, **T**, and **5**
+* *Quantificational Axiom Schemas* **Q1**, **KQ2**, and **Q3**
+* *Identity Schemas* **Id1**, **Id2**
 
 Should the serious actualism constraint be enforced, we add:
 
-- *Serious Actualism Schema* **SA**: $\pi\nu_1\ldots\nu_n \to \exists \nu\,\nu = \nu_i,$ for $1 \leq i \leq n$ and where *ν* is a variable other than $\nu_i$
+* *Serious Actualism Schema* **SA**: $\pi\nu_1\ldots\nu_n \to \exists \nu\,\nu = \nu_i,$ for $1 \leq i \leq n$ and where *ν* is a variable other than $\nu_i$
 
 *KQML*’s sole rule of inference is **MP**, Modus Ponens. Accordingly, a *proof* *in KQML* is a finite sequence of formulas of $\scrL_\Box$ such that each formula in the sequence is either an axiom of *KQML* or follows from preceding formulas in the sequence by **MP**.[^note-64]
 
@@ -579,11 +566,11 @@ One of the best known responses to the possibilist challenge was developed by Al
 
 #### 4.2.1 Worlds and Essences
 
-To appreciate Plantinga’s account, note first that a challenge to actualism that we have not focused on hitherto is the nature of possible worlds themselves. The main reason for this is simply that the basic semantic argument for *possibilia* laid out in the Introduction to this entry does not assume or require them. If, however, one takes possible world semantics of some ilk seriously, so that possibility and necessity are correlated in some manner with truth at some or all possible worlds, then, insofar as *possibilia* are said to *exist in* non-actual possible worlds, such worlds are themselves reasonably classified as some variety of *possibilia* themselves, some variety of merely possible, non-existent object. Hence, because Plantinga takes possible world semantics seriously, the first task he sets for himself is to define possible worlds in an actualistically acceptable way.
+To appreciate Plantinga’s account, note first that a challenge to actualism that we have not focused on hitherto is the nature of [possible worlds](../p/possible-worlds.md) themselves. The main reason for this is simply that the basic semantic argument for *possibilia* laid out in the Introduction to this entry does not assume or require them. If, however, one takes possible world semantics of some ilk seriously, so that possibility and necessity are correlated in some manner with truth at some or all possible worlds, then, insofar as *possibilia* are said to *exist in* non-actual possible worlds, such worlds are themselves reasonably classified as some variety of *possibilia* themselves, some variety of merely possible, non-existent object. Hence, because Plantinga takes possible world semantics seriously, the first task he sets for himself is to define possible worlds in an actualistically acceptable way.
 
 Plantinga defines a possible world to be a *state of affairs* of a certain sort. A state of affairs for Plantinga is an abstract, fine-grained, proposition-like entity characteristically referred to by sentential gerunds like *the earth’s being smaller than the* *sun*.[^note-67] Some states of affairs *obtain* and others do not: *the earth’s being smaller than the sun* obtains; *seven’s being the sum of three and five* does not.[^note-68] Importantly, all states of affairs are necessary beings irrespective of whether or not they obtain. A state of affairs $s$ is *possible* if it possibly obtains; $s$ *includes* another state of affairs $s'$ if, necessarily, $s$ obtains only if $s'$ does and $s$ *excludes* $s'$ if it is not possible that both $s$ and $s'$ obtain; $s$ is *maximal* if, for any state of affairs $s',$ $s$ either includes or excludes $s'$. A *possible world*, then, is a maximal possible state of affairs; and *the actual world* is the possible world that, in fact, obtains. It is easy to show that, under those definitions, a state of affairs is a possible world just in case it possibly includes all and only the states of affairs that obtain. Since worlds are states of affairs and, for Plantinga, states of affairs are all actually existing abstract entities, their existence is consistent with actualism, as desired.
 
-The core of Plantinga’s answer to the possibilist challenge is the notion of an *(individual) essence*, an idea that traces back clearly at least to Boethius.[^note-69] Plantinga defines the *essential* properties of an object to be those properties that it couldn’t possibly have lacked without simply failing to exist altogether.[^note-70] A bit more formally put: $P$ is essential to $a$ just in case, necessarily, if $a$ exists (i.e., for an actualist like Plantinga, if something is identical to $a$), then $a$ has $P$. Intuitively, the essential properties of an object are the ones that make the object “what it is”. For example, on at least some conceptions of human persons, *being human* is essential to Prevost while *being Catholic* isn’t—there is (on these conceptions) no possible world containing Prevost in which he fails to be human but many in which he, say, becomes a Buddhist monk or is a lifelong atheist. A property is an essence of an object $a,$ then, just in case (i) it is essential to $a$ and (ii) nothing *but* $a$ could have exemplified it; and a property is an essence *simpliciter* just in case it is possibly an essence of something.
+The core of Plantinga’s answer to the possibilist challenge is the notion of an *(individual) essence*, an idea that traces back clearly at least to Boethius.[^note-69] Plantinga defines the [*essential* properties](../e/essential-accidental.md) of an object to be those properties that it couldn’t possibly have lacked without simply failing to exist altogether.[^note-70] A bit more formally put: $P$ is essential to $a$ just in case, necessarily, if $a$ exists (i.e., for an actualist like Plantinga, if something is identical to $a$), then $a$ has $P$. Intuitively, the essential properties of an object are the ones that make the object “what it is”. For example, on at least some conceptions of human persons, *being human* is essential to Prevost while *being Catholic* isn’t—there is (on these conceptions) no possible world containing Prevost in which he fails to be human but many in which he, say, becomes a Buddhist monk or is a lifelong atheist. A property is an essence of an object $a,$ then, just in case (i) it is essential to $a$ and (ii) nothing *but* $a$ could have exemplified it; and a property is an essence *simpliciter* just in case it is possibly an essence of something.
 
 A critical, and distinctive, element of Plantinga’s account is that there are many unexemplified essences, i.e., essences that are not, in fact, the essences *of* anything, specifically, those he dubs *haecceities*. Haecceities are “purely nonqualitative” properties like *being Plantinga*, or perhaps, *being identical with Plantinga*, that do no more than characterize an object $a$ as *that very thing*. Pretty clearly, haecceities are essences: Plantinga, for example, could not have existed and failed to have the property *being Plantinga* and it is not possible that anything else have that property. And, importantly, *qua* abstract property, like all essences, *being Plantinga* exists necessarily, whether exemplified or not—although, of course, had it not been exemplified, it wouldn’t have had the name “being Plantinga”, or any name at all, for that matter.
 
@@ -603,7 +590,7 @@ It is important to be clear on the fact that coexemplification at a world is pri
 
 #### 4.2.3 Modalism
 
-Plantinga’s haecceitist account illustrates an important point about most forms of actualism that is sometimes a source of confusion, namely, that most actualists are also *modalists*. That is, most actualists take the English modal operators “necessarily”, “possibly”, and the like, collectively, to be primitive and, hence, not to be definable in terms of non-modal notions. On the face of it, however, insofar as the formal operators $\Box$ and $\Diamond$ are taken to symbolize their English counterparts, defining the modal operators would appear to be exactly what possible world semantics purports to do. For, unlike the classical connectives and quantifiers, in basic possible world semantics the modal operators are not interpreted *homophonically*. That is, they are not interpreted with the very natural language operators they are intended to represent—a necessitation $\Box\psi,$ in particular, is not defined to be true in an interpretation just in case *ψ* is *necessarily* true in it. Rather, in basic possible world semantics, the necessity operator is interpreted as a restricted universal quantifier: a necessitation $\Box\psi$ is true in an interpretation $\calM$ just in case *ψ* is true at *every possible world* of $\calM$. However, whether or not that proves to be a *definition* of the necessity operator depends on what one takes a possible world to be. David Lewis famously defined possible worlds to be (typically) large, scattered concrete objects similar in kind but spatio-temporally unconnected to our own physical universe. Under such an understanding of possible worlds, possible world semantics arguably provides a genuine definition of the modal operators on which the truth conditions assigned to modal formulas do not themselves involve any modal notions.[^note-71] As it is sometimes put, such a definition is “eliminative” or “reductive”—modal notions are eliminated in the semantics in favor of quantification over (non-modal) worlds.
+Plantinga’s haecceitist account illustrates an important point about most forms of actualism that is sometimes a source of confusion, namely, that most actualists are also *modalists*. That is, most actualists take the English modal operators “necessarily”, “possibly”, and the like, collectively, to be primitive and, hence, not to be definable in terms of non-modal notions. On the face of it, however, insofar as the formal operators $\Box$ and $\Diamond$ are taken to symbolize their English counterparts, defining the modal operators would appear to be exactly what possible world semantics purports to do. For, unlike the classical connectives and quantifiers, in basic possible world semantics the modal operators are not interpreted *homophonically*. That is, they are not interpreted with the very natural language operators they are intended to represent—a necessitation $\Box\psi,$ in particular, is not defined to be true in an interpretation just in case *ψ* is *necessarily* true in it. Rather, in basic possible world semantics, the necessity operator is interpreted as a restricted universal quantifier: a necessitation $\Box\psi$ is true in an interpretation $\calM$ just in case *ψ* is true at *every possible world* of $\calM$. However, whether or not that proves to be a *definition* of the necessity operator depends on what one takes a possible world to be. [David Lewis](../d/david-lewis.md) famously [defined possible worlds](../p/possible-worlds.md) to be (typically) large, scattered concrete objects similar in kind but spatio-temporally unconnected to our own physical universe. Under such an understanding of possible worlds, possible world semantics arguably provides a genuine definition of the modal operators on which the truth conditions assigned to modal formulas do not themselves involve any modal notions.[^note-71] As it is sometimes put, such a definition is “eliminative” or “reductive”—modal notions are eliminated in the semantics in favor of quantification over (non-modal) worlds.
 
 Plantinga’s haecceitist semantics is decidedly not of this sort. Recall, in particular, that Plantinga defines a possible world to be a maximal possible state of affairs. Spelling this definition out explicitly in the truth condition for necessitations (under an intended haecceitist interpretation $\calH$) then yields:
 
@@ -693,19 +680,19 @@ By **S2** and **S3** together, then, a formula *φ* is *n*-statable if and only 
 
 Given the axioms for $\text S$ we can lay out the rest of Prior’s system $Q$. For its non-modal foundations, $Q$ takes every propositional tautology (not just its closures, as in *KQML*) to be an axiom and follows *SQML* in adopting standard classical axioms for quantification and identity. However, the non-modal fragment of the system itself is not *quite* classical. For reasons we will discuss below, it includes a modified version of *modus ponens* that renders some classical first-order validities unprovable.
 
-- *Propositional Axiom Schema* **Taut**
-- *Quantificational Axiom Schemas* **Q1**, **Q2**, and **Q3**
-- *Identity Axiom Schemas* **Id1**, **Id2**
-- *Rules of Inference* **MP**$_Q$: $\rS \tau_1\ldots\tau_n \to \psi$ follows from *φ* and $\varphi \to \psi,$ where $\tau_1, \ldots, \tau_n$ are all of the terms that are free in *φ* but not in $\psi.$ **Gen**: $\forall\nu\psi$ follows from *ψ*
+* *Propositional Axiom Schema* **Taut**
+* *Quantificational Axiom Schemas* **Q1**, **Q2**, and **Q3**
+* *Identity Axiom Schemas* **Id1**, **Id2**
+* *Rules of Inference* **MP**$_Q$: $\rS \tau_1\ldots\tau_n \to \psi$ follows from *φ* and $\varphi \to \psi,$ where $\tau_1, \ldots, \tau_n$ are all of the terms that are free in *φ* but not in $\psi.$ **Gen**: $\forall\nu\psi$ follows from *ψ*
 
 $Q$ also has its own version of **Gen**\*, which, recall, allows us to universally generalize on constants as if they were free variables:
 
-- **Gen**$\astQ$: Suppose *ψ* is a formula of $\scrL_{Q}$ that contains an individual constant *κ* of $\scrL_{Q}$ and that *ν* is a variable that is substitutable for *κ* in *ψ*. Then if *ψ* is a theorem of $Q$, so is $\forall\nu\psi^\kappa_\nu.$
+* **Gen**$\astQ$: Suppose *ψ* is a formula of $\scrL_{Q}$ that contains an individual constant *κ* of $\scrL_{Q}$ and that *ν* is a variable that is substitutable for *κ* in *ψ*. Then if *ψ* is a theorem of $Q$, so is $\forall\nu\psi^\kappa_\nu.$
 
 $Q$ preserves the classical assumption that all names denote something: for any term *τ* other than the variable $\nu,$ $\exists \nu\,\nu =\tau$ is a theorem; in the special case where *ν* is $\sfy$ and *τ* is $\sfa$:
 
 | 1. | $\forall \sfy\,\neg \sfy=\sfa \to \neg \sfa=\sfa$ | **Q2** |
-| --- | --- | --- |
+| -- | ------------------------------------------------- | ------ |
 | 2. | $\forall \sfy\,\neg \sfy=\sfa\ \to \neg \sfa=\sfa) \to ( \sfa=\sfa \to \neg\forall \sfy\,\neg \sfy=\sfa)$ | **Taut** |
 | 3. | $\sfa=\sfa \to \neg\forall \sfy\,\neg \sfy=\sfa$ | 1, 2, **MP**$_{Q}$ |
 | 4. | $\sfa=\sfa \to \exists \sfy\, \sfy=\sfa$ | 3, ∃**Def** |
@@ -715,7 +702,7 @@ $Q$ preserves the classical assumption that all names denote something: for any 
 However, because of the qualification in **MP**$_{Q}$, the intuitively weaker classical theorem that something exists—more exactly, that something is self-identical, $\exists \sfy\, \sfy=\sfy$—is *not* provable. The usual proof in classical predicate logic runs along the above lines:
 
 | 1. | $\forall \sfy\,\neg \sfy=\sfy\ \to \neg \sfa=\sfa$ | **Q2** |
-| --- | --- | --- |
+| -- | -------------------------------------------------- | ------ |
 | 2. | $(\forall \sfy\,\neg \sfy=\sfy\ \to \neg \sfa=\sfa) \to (\sfa=\sfa \to \neg\forall \sfy\,\neg \sfy=\sfy)$ | **Taut** |
 | 3. | $\sfa=\sfa \to \neg\forall \sfy\,\neg \sfy=\sfy$ | 1, 2, **MP**$_{Q}$ |
 | 4. | $\sfa=\sfa \to \exists \sfy\, \sfy=\sfy$ | 3, $\exists$**Def** |
@@ -724,17 +711,17 @@ However, because of the qualification in **MP**$_{Q}$, the intuitively weaker cl
 In classical logic, of course, $\exists \sfy\, \sfy=\sfy$ is immediate from lines 4 and 5 by **MP**. However, **MP**$_{Q}$ only yields
 
 | 6. | $\rS \sfa \to \exists \sfy\, \sfy=\sfy$ | 4, 5, **MP**$_{Q}$ |
-| --- | --- | --- |
+| -- | --------------------------------------- | ------------------ |
 
 That is, in $Q$, that something exists only follows from the self-identity of some particular object *if* that object is a necessary being, an object that exists in every possible world. We will be able to appreciate Prior’s motivations here (explained below) once *Q*’s underlying propositional modal logic is in place.
 
 $Q$’s propositional modal axiom schemas are structurally identical to those of *SQML*, but with weak necessity in place of strong necessity:[^note-80]
 
-- *Modal Axiom Schemas* **K**_{*Q*}: $\blacksquare(\varphi \to \psi ) \to (\blacksquare\varphi \to \blacksquare\psi )$ **T**_{*Q*}: $\blacksquare\varphi \to \varphi$ **5**_{*Q*}: $\Diamond \varphi \to \blacksquare\Diamond \varphi$
+* *Modal Axiom Schemas* **K**<sub>*Q*</sub>: $\blacksquare(\varphi \to \psi ) \to (\blacksquare\varphi \to \blacksquare\psi )$ **T**<sub>*Q*</sub>: $\blacksquare\varphi \to \varphi$ **5**<sub>*Q*</sub>: $\Diamond \varphi \to \blacksquare\Diamond \varphi$
 
 Likewise its rule of necessitation; because some logical truths are not *n*-statable and, hence, not true in every world—notably, singular logical truths like *Prior, if a logician, is a logician*, $\sfL\sfp \to \sfL\sfp$—we can only infer that an arbitrary logical truth is weakly necessary, false in no world:
 
-- *Rule of Inference* **Nec**$_{Q}$: $\blacksquare\psi$ follows from $\psi.$
+* *Rule of Inference* **Nec**$_{Q}$: $\blacksquare\psi$ follows from $\psi.$
 
 #### 4.3.2 $Q$, Contingency, and the Controversial Logical Truths of *SQML*
 
@@ -784,21 +771,21 @@ This sentiment also lies behind Prior’s restricted version **MP**$_{Q}$ of **M
 
 ### 4.4 Perspectivalism
 
-Despite the fact that Prior was able to provide a notion of contingency—contingency$_Q$—for his logic $Q$, it is difficult to downplay the awkwardness of the fact that the most natural expression of contingency—contingency_{∃}—is unavailable to him; it is, recall, a theorem of $Q$ that, necessarily, there are no contingent_{∃} beings—$\Box\neg\exists \sfx\, \Diamond\neg \exists \sfy\,\sfx=\sfy$. Thus, although seemingly well-motivated by his strict actualist metaphysics, the fact that Prior cannot consistently assert that he himself might not have existed, that he himself is a contingent_{∃} being, arguably throws strict actualism into doubt: as Deutsch (1990: 92–93)[^deutsch-1990] observes,
+Despite the fact that Prior was able to provide a notion of contingency—contingency$_Q$—for his logic $Q$, it is difficult to downplay the awkwardness of the fact that the most natural expression of contingency—contingency<sub>∃</sub>—is unavailable to him; it is, recall, a theorem of $Q$ that, necessarily, there are no contingent<sub>∃</sub> beings—$\Box\neg\exists \sfx\, \Diamond\neg \exists \sfy\,\sfx=\sfy$. Thus, although seemingly well-motivated by his strict actualist metaphysics, the fact that Prior cannot consistently assert that he himself might not have existed, that he himself is a contingent<sub>∃</sub> being, arguably throws strict actualism into doubt: as Deutsch (1990: 92–93)[^deutsch-1990] observes,
 
 > …surely there is a sense in which “Prior exists” might have been *false*; [but] there is no way to express this in Prior’s system.
 
-Robert Adams (1974, 1981)[^adams-1974][^adams-1981] developed an important and influential strict actualist account of possible worlds that provides an intuitive notion of modal truth on which Prior *is* a contingent_{∃} being and which, more generally, provides a strong justification for modifications that temper at least some of the more severe elements of Prior’s logic.
+Robert Adams (1974, 1981)[^adams-1974][^adams-1981] developed an important and influential strict actualist account of possible worlds that provides an intuitive notion of modal truth on which Prior *is* a contingent<sub>∃</sub> being and which, more generally, provides a strong justification for modifications that temper at least some of the more severe elements of Prior’s logic.
 
-Because of the centrality of contingency_{∃} in Adams’ account, it will be useful to introduce a distinct predicate $\sfE!$ to express the property of being identical with something:
+Because of the centrality of contingency<sub>∃</sub> in Adams’ account, it will be useful to introduce a distinct predicate $\sfE!$ to express the property of being identical with something:
 
 **DefE!**:
 
 $\sfE!\tau \eqdf \exists \nu\,\nu=\tau,$ where *τ* is any term other than *ν*
 
-The contingency_{∃} of an object $x$ is then simply expressed as $\Diamond\neg \sfE!\sfx$.
+The contingency<sub>∃</sub> of an object $x$ is then simply expressed as $\Diamond\neg \sfE!\sfx$.
 
-For actualists like Adams, of course, the property of being identical with something is necessarily coextensive with the property of existing and, hence, $\sfE!$ is often called the *existence* predicate. It is important to note the stark contrast between the existence predicate $\sfE!$ and the actuality predicate $\sfA!$. As we have seen, $\sfA!$ is a non-logical predicate introduced in the context of the possibilism-actualism debate to (purportedly) signify a distinguished non-logical property: the property (however understood) that, according to the possibilist, distinguishes the likes of us (and *abstracta* like the numbers) from *possibilia*. $\sfE!,$ by contrast, is a purely logical predicate that does not presuppose any particular metaphysical baggage—actualists and possibilists alike (at least, those that accept classical logic) will agree that, as a simple matter of logic, necessarily, everything is identical to something, $\Box\forall \sfx \sfE!\sfx.$ However, given (as argued above) that possibilists are also committed to necessitism, $\Box\forall \sfx\Box \sfE!\sfx,$ they will disagree with the typical actualist over whether or not there are any contingent_{∃} beings, i.e., over whether or not $\exists \sfx\, \Diamond\neg \sfE!\sfx.$
+For actualists like Adams, of course, the property of being identical with something is necessarily coextensive with the property of existing and, hence, $\sfE!$ is often called the *existence* predicate. It is important to note the stark contrast between the existence predicate $\sfE!$ and the actuality predicate $\sfA!$. As we have seen, $\sfA!$ is a non-logical predicate introduced in the context of the possibilism-actualism debate to (purportedly) signify a distinguished non-logical property: the property (however understood) that, according to the possibilist, distinguishes the likes of us (and *abstracta* like the numbers) from *possibilia*. $\sfE!,$ by contrast, is a purely logical predicate that does not presuppose any particular metaphysical baggage—actualists and possibilists alike (at least, those that accept classical logic) will agree that, as a simple matter of logic, necessarily, everything is identical to something, $\Box\forall \sfx \sfE!\sfx.$ However, given (as argued above) that possibilists are also committed to necessitism, $\Box\forall \sfx\Box \sfE!\sfx,$ they will disagree with the typical actualist over whether or not there are any contingent<sub>∃</sub> beings, i.e., over whether or not $\exists \sfx\, \Diamond\neg \sfE!\sfx.$
 
 #### 4.4.1 World Stories
 
@@ -818,7 +805,7 @@ Adams’ break with Prior on this point is semantic, not metaphysical. Specifica
 
 > A world story that includes no singular proposition about me … represents my possible non-existence, not by including the proposition that I do not exist but simply by omitting me. That I would not exist if all the propositions it includes … were true is not a fact internal to the world that it describes, but an observation that we make from our vantage point in the actual world, about the relation of that world story to an individual of the actual world. (1981: 22)
 
-If, therefore, we take a proposition to be possible if it is true *at*, rather than *in*, a world, since the proposition $\neg \sfE!\sfa$ that Adams doesn’t exist is true at some worlds, his non-existence is possible after all, $\Diamond\neg \sfE!\sfa,$ contrary to Prior. This change in perspective thus paves the way for a logic that is consistent with the existence of contingent_{∃} beings. Recall also that Adams is a serious actualist: to have a property is to exist. Hence, at worlds where a given object fails to exist, it has no properties. Thus, in particular, at a world $w$ where Prior fails to exist, he also fails to be a logician, that is, it is *true at* $w$ that he is not a logician, $\neg \sfL\sfp$. Hence, the conditional proposition that he is, if a logician, a logician—$\sfL\sfp \to \sfL\sfp$—is also true at $w$ and so true at *all* worlds, not just those in which he exists. It is therefore not just weakly necessary, i.e., unable to be false, $\neg\Diamond\neg(\sfL\sfp \to \sfL\sfp),$ but strongly necessary, $\Box(\sfL\sfp \to \sfL\sfp).$ By taking truth *at*, rather than *in*, a world to be our guiding semantic intuition, then, it appears that, without compromising the metaphysics of strict actualism, we can restore at least some of the familiar logical connections between (im)possibility and necessity that were lost in Prior’s $Q$ and, in particular, restore the modal status of at least some logical truths to full necessity.
+If, therefore, we take a proposition to be possible if it is true *at*, rather than *in*, a world, since the proposition $\neg \sfE!\sfa$ that Adams doesn’t exist is true at some worlds, his non-existence is possible after all, $\Diamond\neg \sfE!\sfa,$ contrary to Prior. This change in perspective thus paves the way for a logic that is consistent with the existence of contingent<sub>∃</sub> beings. Recall also that Adams is a serious actualist: to have a property is to exist. Hence, at worlds where a given object fails to exist, it has no properties. Thus, in particular, at a world $w$ where Prior fails to exist, he also fails to be a logician, that is, it is *true at* $w$ that he is not a logician, $\neg \sfL\sfp$. Hence, the conditional proposition that he is, if a logician, a logician—$\sfL\sfp \to \sfL\sfp$—is also true at $w$ and so true at *all* worlds, not just those in which he exists. It is therefore not just weakly necessary, i.e., unable to be false, $\neg\Diamond\neg(\sfL\sfp \to \sfL\sfp),$ but strongly necessary, $\Box(\sfL\sfp \to \sfL\sfp).$ By taking truth *at*, rather than *in*, a world to be our guiding semantic intuition, then, it appears that, without compromising the metaphysics of strict actualism, we can restore at least some of the familiar logical connections between (im)possibility and necessity that were lost in Prior’s $Q$ and, in particular, restore the modal status of at least some logical truths to full necessity.
 
 Two things are worth mentioning here. First, it is important to note that, while most philosophers will welcome these results, there is still a clear *choice* that is being made here. Adams has identified two intuitive notions of truth with respect to a world $w$ within a strict actualist metaphysics that, as we’ve just seen, appear to yield dramatically different logical truths. Both, however, are coherent. Prior built his logic $Q$ on the one; Adams proposes to build one on the other—at least, in part (see §4.4.4 below).
 
@@ -838,11 +825,7 @@ $\pi\tau_1\ldots\tau_n \to \sfE!\tau_i,$ for terms $\tau_1, \ldots, \tau_n$ ($1 
 
 Thus, in particular, for any property $F,$ by **GSA** and **Nec** we have that, necessarily, Adams has $F$ only if he exists: $\Box(\sfF\sfa \to \sfE!\sfa)$. The problem here is that Adams (reasonably) considers identity to be a relation; identity statements are thus simply a variety of atomic formula and, hence, it is also an instance of **GSA** that Adams is self-identical only if he exists, $\sfa=\sfa \to \sfE!\sfa$. As Adams accepts the usual laws of identity **Id1** and **Id2**, we appear to have the following simple argument to Adams’ necessary existence:
 
-| 1. | $\sfa=\sfa$ |   | **Id1** |
-| --- | --- | --- | --- |
-| 2. | $\sfa=\sfa \to \sfE!\sfa$ |   | **GSA** |
-| 3. | $\sfE!\sfa$ |   | 1, 2 **MP** |
-| 4. | $\Box \sfE!\sfa$ |   | 3 **Nec** |
+<table> <tbody> <tr> <td class="wid15em">1.</td> <td>$\sfa=\sfa$</td> <td>&nbsp;</td> <td><strong>Id1</strong></td> </tr> <tr> <td>2.</td> <td>$\sfa=\sfa \to \sfE!\sfa$</td> <td>&nbsp;</td> <td><strong>GSA</strong></td> </tr> <tr> <td>3.</td> <td>$\sfE!\sfa$</td> <td>&nbsp;</td> <td>1, 2 <strong>MP</strong></td> </tr> <tr> <td>4.</td> <td>$\Box \sfE!\sfa$</td> <td>&nbsp;</td> <td>3 <strong>Nec</strong></td> </tr> </tbody> </table>
 
 However, if identity is a relation, then, given serious actualism, one is not self-identical at worlds in which one fails to exist. This might suggest restricting necessitation to theorems provable without any instance of **Id1**, which would block not only the inference from line 3 to line 4 but also the proof of the more general necessitist principle $\Box$**N** that, necessarily, everything necessarily exists, $\Box\forall \sfx \Box\exists \sfy\, \sfy=\sfx$. However, that would still not be enough for, as we saw above, necessitism also follows immediately from the instance **CBF**\* of the converse Barcan formula, whose [proof](notes.html#note-ProofOfCBFBox) involves no instance of **Id1**.
 
@@ -854,7 +837,7 @@ $\forall\nu\varphi \to (\sfE!\tau \to \varphi^\nu_\tau),$ where *τ* is any term
 
 It is a simple exercise to show that, with only **FQ2** at one’s disposal instead of **Q2**, one can only prove that **CBF** holds (innocuously) under the assumption that everything exists necessarily, which of course the typical actualist roundly rejects:
 
-**CBF_{*A*}**:
+**CBF<sub>*A*</sub>**:
 
 $\vdash_{A} \forall \sfx \Box \sfE!\sfx \to (\exists\nu\Diamond \varphi \to \Diamond\exists\nu\varphi)$
 
@@ -878,7 +861,7 @@ and modifying necessitation accordingly:
 
 $\Box\psi$ follows from $\psi,$ so long as *ψ* is provable without any instance of **E!**$_{A}$.
 
-Given **E!**_{*A*} and a bit of propositional logic, all instances of **Q2** follow immediately from **FQ2**, and all instances of **Id1** follow from **FQ2** and $\boldsymbol{\forall}$**Id1**.[^note-91] But, because of the restriction in **Nec**\*, their necessitations do not.
+Given **E!**<sub>*A*</sub> and a bit of propositional logic, all instances of **Q2** follow immediately from **FQ2**, and all instances of **Id1** follow from **FQ2** and $\boldsymbol{\forall}$**Id1**.[^note-91] But, because of the restriction in **Nec**\*, their necessitations do not.
 
 ##### Perspectivalism and *De Re* Modality
 
@@ -916,10 +899,10 @@ Much like the instances of **Q2**, then, because $\sfE!\tau$ is an axiom of *A* 
 
 ##### Implications for Necessitation, **4**, **B**, and **5**
 
-**MSA**’s impact reverberates throughout the modal propositional base of Adams’ logic. Recall that the truth-in/truth-at distinction appeared to have restored the necessity of singular logical truths like *Prior, if a logician, is a logician*, $\sfL\sfp \to \sfL\sfp$. The addition of **MSA**, however, leads quickly to necessitism, as it becomes possible to reason to Prior’s existence, $\sfE!\sfp,$ without any instances of **E!**_{*A*}:
+**MSA**’s impact reverberates throughout the modal propositional base of Adams’ logic. Recall that the truth-in/truth-at distinction appeared to have restored the necessity of singular logical truths like *Prior, if a logician, is a logician*, $\sfL\sfp \to \sfL\sfp$. The addition of **MSA**, however, leads quickly to necessitism, as it becomes possible to reason to Prior’s existence, $\sfE!\sfp,$ without any instances of **E!**<sub>*A*</sub>:
 
 | 1. | $\sfL\sfp \to \sfL\sfp$ | *PL* |
-| --- | --- | --- |
+| -- | ----------------------- | ---- |
 | 2. | $\Box(\sfL\sfp \to \sfL\sfp)$ | 1, **Nec**\* |
 | 3. | $\Box(\sfL\sfp \to \sfL\sfp) \to \sfE!\sfp$ | **MSA** |
 | 4. | $\sfE!\sfp$ | 2,3, **MP** |
@@ -928,43 +911,43 @@ Much like the instances of **Q2**, then, because $\sfE!\tau$ is an axiom of *A* 
 
 Clearly, as Adams (1981: 30)[^adams-1981] notes, a “suitable restriction” on necessitation (beyond **Nec**\*) is called for. Adams himself does not specify, but it is clear what it must be. Singular logical truths like $\sfL\sfp \to \sfL\sfp$ are indeed true at all worlds and, hence, necessary—but only contingently so; for, by **MSA**, $\Box(\sfL\sfp \to \sfL\sfp)$ is false at Prior-free worlds. More generally, just as the equivalence of necessity and impossible falsehood only holds at a world for the propositions that exist there, the necessity of a proposition at a world will only hold for the propositions that exist there. **Nec**\* thus requires a qualification similar to $\Box\Diamond_A$’s:
 
-**Nec**_{*A*}:
+**Nec**<sub>*A*</sub>:
 
-$\sfE!\psi \to \Box\psi$ follows from $\psi,$ so long as *ψ* is provable without any instance of **E!**_{*A*}.
+$\sfE!\psi \to \Box\psi$ follows from $\psi,$ so long as *ψ* is provable without any instance of **E!**<sub>*A*</sub>.
 
 $\sfL\sfp \to \sfL\sfp$ is now still provably necessary:
 
 | 1. | $\sfL\sfp \to \sfL\sfp$ | *PL* |
-| --- | --- | --- |
-| 2. | $\sfE!\sfp \to \Box(\sfL\sfp \to \sfL\sfp)$ | 1, **Nec**_{*A*} |
-| 3. | $\sfE!\sfp$ | **E!**_{*A*} |
+| -- | ----------------------- | ---- |
+| 2. | $\sfE!\sfp \to \Box(\sfL\sfp \to \sfL\sfp)$ | 1, **Nec**<sub>*A*</sub> |
+| 3. | $\sfE!\sfp$ | **E!**<sub>*A*</sub> |
 | 4. | $\Box(\sfL\sfp \to \sfL\sfp)$ | 2, 3, **MP** |
 
-But, because $\Box(\sfL\sfp \to \sfL\sfp)$ depends essentially on **E!**_{*A*}, *its* necessitation is not provable. And if one soldiers on in an attempt to replicate the reasoning in the above proof to derive necessitism:
+But, because $\Box(\sfL\sfp \to \sfL\sfp)$ depends essentially on **E!**<sub>*A*</sub>, *its* necessitation is not provable. And if one soldiers on in an attempt to replicate the reasoning in the above proof to derive necessitism:
 
 | 5. | $\Box(\sfL\sfp \to \sfL\sfp) \to \sfE!\sfp$ | **MSA** |
-| --- | --- | --- |
+| -- | ------------------------------------------- | ------- |
 | 6. | $\sfE!\sfp$ | 4,5, **MP** |
 
-one can proceed no further, as the proof of $\sfE!\sfp$ in line 6 depends on $\sfE!\sfp$ *qua* instance of **E!**_{*A*} in line 3.
+one can proceed no further, as the proof of $\sfE!\sfp$ in line 6 depends on $\sfE!\sfp$ *qua* instance of **E!**<sub>*A*</sub> in line 3.
 
-The modal schemas **K** and **T**, with their simple modalities, are unaffected by **MSA** but not so for the schemas **4**, **B**, and **5**, all three of which involve nested modalities. The example of $\Box(\sfL\sfp \to \sfL\sfp)$ above motivating **Nec**_{*A*} has already shown that singular necessities might not themselves be necessary and, hence, serves as well to illustrate the invalidity of **4**: $\sfL\sfp \to \sfL\sfp$ is true at all possible worlds, and hence, necessary, $\Box(\sfL\sfp \to \sfL\sfp)$; but $\Box(\sfL\sfp \to \sfL\sfp)$ fails to be true at Prior-free worlds and, hence, is not itself necessary, i.e., $\neg\Box\Box(\sfL\sfp \to \sfL\sfp)$. **B**’s invalidity is illustrated by any contingent singular truth; that Prior is a logician, say, $\sfL\sfp$. By **MSA**, $\sfL\sfp$ is not possible at Prior-free worlds, and, hence, it is not necessarily possible, $\neg\Box\Diamond \sfL\sfp$. And, of course, since it is also in fact possible that Adams is a philosopher, $\Diamond \sfL\sfp,$ the same example shows that **5** is invalid.
+The modal schemas **K** and **T**, with their simple modalities, are unaffected by **MSA** but not so for the schemas **4**, **B**, and **5**, all three of which involve nested modalities. The example of $\Box(\sfL\sfp \to \sfL\sfp)$ above motivating **Nec**<sub>*A*</sub> has already shown that singular necessities might not themselves be necessary and, hence, serves as well to illustrate the invalidity of **4**: $\sfL\sfp \to \sfL\sfp$ is true at all possible worlds, and hence, necessary, $\Box(\sfL\sfp \to \sfL\sfp)$; but $\Box(\sfL\sfp \to \sfL\sfp)$ fails to be true at Prior-free worlds and, hence, is not itself necessary, i.e., $\neg\Box\Box(\sfL\sfp \to \sfL\sfp)$. **B**’s invalidity is illustrated by any contingent singular truth; that Prior is a logician, say, $\sfL\sfp$. By **MSA**, $\sfL\sfp$ is not possible at Prior-free worlds, and, hence, it is not necessarily possible, $\neg\Box\Diamond \sfL\sfp$. And, of course, since it is also in fact possible that Adams is a philosopher, $\Diamond \sfL\sfp,$ the same example shows that **5** is invalid.
 
 The natural fix for Adams, of course, is to qualify the nested modalities in each case with the condition that the proposition in question exists:[^note-93]
 
-**4**_{*A*}:
+**4**<sub>*A*</sub>:
 
 $\Box \varphi \to \Box(\sfE!\varphi \to \Box \varphi)$
 
-**B**_{*A*}:
+**B**<sub>*A*</sub>:
 
 $\varphi \to \Box(\sfE!\varphi \to \Diamond\varphi)$
 
-**5**_{*A*}:
+**5**<sub>*A*</sub>:
 
 $\Diamond\varphi \to \Box(\sfE!\varphi \to \Diamond\varphi)$
 
-As with *KQML*, only **T** and **5**_{*A*} are needed for *A*; **4**_{*A*} and **B**_{*A*} are derivable from them. And, similar to what was observed with *Q*, it is easy to show that, if one extends *A* with the thesis of necessitism by replacing **E!**_{*A*} with its necessitation,
+As with *KQML*, only **T** and **5**<sub>*A*</sub> are needed for *A*; **4**<sub>*A*</sub> and **B**<sub>*A*</sub> are derivable from them. And, similar to what was observed with *Q*, it is easy to show that, if one extends *A* with the thesis of necessitism by replacing **E!**<sub>*A*</sub> with its necessitation,
 
 **$\Box\textbf{E!}_A$:**
 
@@ -974,13 +957,13 @@ the system simply collapses into *SQML*.
 
 Summarizing, then: Adams’ distinction between truth *in* a world and truth *at* a world motivated a number of intuitive semantic principles that, when formalized, yield a “perspectivalist” modal logic *A*:
 
-- *Propositional Axiom Schemas* **P1**, **P2**, **P2**
-- *Modal Axiom Schemas* **K**, **T**, **5**_{*A*}, $\Box\Diamond_A$
-- *Serious Actualist Axiom Schemas* **GSA**, **MSA**
-- *Quantificational Axiom Schemas* **Q1**, **FQ2**, **Q3**
-- *Existence Axiom Schema* **E!**_{*A*}
-- *Identity Axiom Schemas* **∀Id1**, **Id2**
-- *Rules of Inference* **MP**, **Gen**, **Nec**_{*A*}
+* *Propositional Axiom Schemas* **P1**, **P2**, **P2**
+* *Modal Axiom Schemas* **K**, **T**, **5**<sub>*A*</sub>, $\Box\Diamond_A$
+* *Serious Actualist Axiom Schemas* **GSA**, **MSA**
+* *Quantificational Axiom Schemas* **Q1**, **FQ2**, **Q3**
+* *Existence Axiom Schema* **E!**<sub>*A*</sub>
+* *Identity Axiom Schemas* **∀Id1**, **Id2**
+* *Rules of Inference* **MP**, **Gen**, **Nec**<sub>*A*</sub>
 
 As noted, *A* restores a number of intuitively desirable logical features that were lost in Prior’s $Q$, in particular, the logical equivalence of necessity and impossible falsehood, and the necessity of singular logical truths. Within modal contexts, however, properties similar to $Q$ return, albeit in a milder form: where $Q$ requires the necessary existence of a proposition in order for it to be possible or necessary in a modal context, *A* requires only *de facto* existence. The final approach that will be examined here argues that the strict actualist needn’t even concede that much.
 
@@ -994,13 +977,13 @@ On this take, then, Adams fails to fully embrace his distinction between truth i
 
 The logical implications of maintaining this fixed perspective in the actual world are quite dramatic. First and foremost, it undermines the motivation for **MSA** entirely and, with it, the arguments against the validity of the principles $\Box\Diamond$, **4**, **B**, **5**, and the rule of necessitation **Nec**\*. All of those can therefore be embraced without the existence qualifications of $\Box\Diamond_A$, **4**$_A$, **B**$_A$, **5**$_A$, and $\textbf{Nec}_A$. Substituting the unqualified principles and the rule **Nec**\* in their place results in what might be called a *fully* perspectivalist modal logic *A*\* for the strict actualist that restores everything that was lost in Prior’s *Q*, and does so without the expressive restrictions of Kripke’s *KQML*.
 
-- *Propositional Axiom Schemas* **P1**, **P2**, **P2**
-- *Modal Axiom Schemas* **K**, **T**, **5**, $\Box\Diamond$
-- *Serious Actualist Axiom Schema* **GSA**
-- *Quantificational Axiom Schemas* **Q1**, **FQ2**, **Q3**
-- *Existence Axiom Schema* **E!**_{*A*}
-- *Identity Axiom Schemas* **∀Id1**, **Id2**
-- *Rules of Inference* **MP**, **Gen**, **Nec**\*
+* *Propositional Axiom Schemas* **P1**, **P2**, **P2**
+* *Modal Axiom Schemas* **K**, **T**, **5**, $\Box\Diamond$
+* *Serious Actualist Axiom Schema* **GSA**
+* *Quantificational Axiom Schemas* **Q1**, **FQ2**, **Q3**
+* *Existence Axiom Schema* **E!**<sub>*A*</sub>
+* *Identity Axiom Schemas* **∀Id1**, **Id2**
+* *Rules of Inference* **MP**, **Gen**, **Nec**\*
 
 *A*\* (under the name “*A*”) is proved sound and complete in Menzel 1991.
 
@@ -1010,11 +993,7 @@ The logical implications of maintaining this fixed perspective in the actual wor
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=possibilism-actualism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/possibilism-actualism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=possibilism-actualism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/possibilism-actualism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=possibilism-actualism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/possibilism-actualism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=possibilism-actualism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/possibilism-actualism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -1022,13 +1001,13 @@ The logical implications of maintaining this fixed perspective in the actual wor
 
 ## Related Entries
 
-Bolzano, Bernard | compositionality | Duns Scotus, John | essential vs. accidental properties | Giles of Rome | Henry of Ghent | identity | intentionality | Lewis, David | logic: classical | logic: free | logic: modal | material constitution | Meinong, Alexius | mereology | modality: medieval theories of | nonexistent objects | Ockham [Occam], William | Parmenides | plural quantification | possible objects | possible worlds | Prior, Arthur | Spinoza, Baruch | Spinoza, Baruch: modal metaphysics | states of affairs | Suárez, Francisco | Tarski, Alfred | truthmakers
+[Bolzano, Bernard](../b/bolzano.md) | [compositionality](../c/compositionality.md) | [Duns Scotus, John](../d/duns-scotus.md) | [essential vs. accidental properties](../e/essential-accidental.md) | [Giles of Rome](../g/giles.md) | [Henry of Ghent](../h/henry-ghent.md) | [identity](../i/identity.md) | [intentionality](../i/intentionality.md) | [Lewis, David](../d/david-lewis.md) | [logic: classical](../l/logic-classical.md) | [logic: free](../l/logic-free.md) | [logic: modal](../l/logic-modal.md) | [material constitution](../m/material-constitution.md) | [Meinong, Alexius](../m/meinong.md) | [mereology](../m/mereology.md) | [modality: medieval theories of](../m/modality-medieval.md) | [nonexistent objects](../n/nonexistent-objects.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Parmenides](../p/parmenides.md) | [plural quantification](../p/plural-quant.md) | [possible objects](../p/possible-objects.md) | [possible worlds](../p/possible-worlds.md) | [Prior, Arthur](../p/prior.md) | [Spinoza, Baruch](../s/spinoza.md) | [Spinoza, Baruch: modal metaphysics](../s/spinoza-modal.md) | [states of affairs](../s/states-of-affairs.md) | [Suárez, Francisco](../s/suarez.md) | [Tarski, Alfred](../t/tarski.md) | [truthmakers](../t/truthmakers.md)
 
 ## Notes（原文脚注）
 
 [^note-1]: In free climbing one uses ropes and other safety gear solely to prevent one from falling to one’s death in case of a slip, but never as an aid in actual climbing—and free climbing difficult routes typically involves many arrested falls along the way. All that is required for the climb to be counted as a success is that each portion of the route (however subdivided) is successfully climbed unaided. By contrast, in free soloing, one climbs without any safety gear and, hence, a successful climb must be essentially flawless—the most famous example unquestionably being [Alex Honnold](https://en.wikipedia.org/wiki/Alex_Honnold)’s ascent of the Free Rider route up El Capitan, as documented in the academy award winning movie [*Free Solo*](https://en.wikipedia.org/wiki/Free_Solo). [The Dawn Wall was successfully free climbed](https://www.nationalgeographic.com/news/2015/01/150114-climbing-yosemite-caldwell-jorgeson-capitan) by Tommy Caldwell and Kevin Jorgeson in 2015. Between them, they slipped off the wall many times on several of the most difficult pitches. Rather famously, in the most difficult pitch, Jorgeson fell eleven times over eight days before finally succeeding on what was quite likely to be his final attempt.
 
-[^note-2]: See Kripke 1972 and Forbes 1985, ch. 6, for detailed arguments. These arguments are summarized in the document “[Arguments for Origin Essentialism](https://plato.stanford.edu/entries/essential-accidental/origin-essentialism.html)”, which is a supplement to the entry on essential vs. accidental properties. Note that the idea here is simply to supply a plausible example of a true statement of the form “Possibly, something is *F*” where, intuitively, no actually existing thing could be *F*. Readers skeptical of the essentiality of ancestry can substitute an example they find more compelling.
+[^note-2]: See Kripke 1972 and Forbes 1985, ch. 6, for detailed arguments. These arguments are summarized in the document “[Arguments for Origin Essentialism](https://plato.stanford.edu/entries/essential-accidental/origin-essentialism.html)”, which is a supplement to the entry on [essential vs. accidental properties](../e/essential-accidental.md). Note that the idea here is simply to supply a plausible example of a true statement of the form “Possibly, something is *F*” where, intuitively, no actually existing thing could be *F*. Readers skeptical of the essentiality of ancestry can substitute an example they find more compelling.
 
 [^note-3]: A potential actualist move is worth addressing here. One might argue that, in fact, there is a straightforward way to account for (2) on actualist grounds. A widely-accepted contemporary metaphysical belief is that, for every set of objects, there exists the mereological sum consisting of exactly those objects. Given this, there are surely actual mereological sums of atoms that could have constituted children of Prevost. Hence, there is no need to postulate *possibilia* to provide truth conditions for the likes of (2). However, this objection misses the point. The general intuition that we are attempting to isolate with (2) is that
 
@@ -1038,7 +1017,7 @@ There could have been things other than the things that actually exist.
 
 All that the actualist move just noted succeeds in showing is that perhaps (2) doesn’t entail ($*)$. But it does not succeed in accounting for the intuition that ($*)$ is true. For suppose we accept the proposed mereological gambit, i.e., that certain mereological sums of actual atoms could have been one of Prevost’s children. Is it not still the case that there could have been *different atoms* (or quarks or whatever basic building blocks you choose) than there are in fact? Indeed, is it not logically possible that the universe could have been composed of entirely different stuff altogether? If so, then the actualist still needs to account for ($*)$.
 
-Two further problems with the mereological gambit are worth noting. First, the fundamental premise of the gambit—that any collection of atoms constitutes a further physical object—is far from uncontroversial. Second, perhaps more seriously, it seems quite clear that no instance of a physical natural kind like a human being is identical with any given mereological sum of atoms, as the two have different temporal and modal profiles. (For an in-depth discussion of the first problem see the entry on mereology, especially §4; and for the second problem see the entry on material constitution.)
+Two further problems with the mereological gambit are worth noting. First, the fundamental premise of the gambit—that any collection of atoms constitutes a further physical object—is far from uncontroversial. Second, perhaps more seriously, it seems quite clear that no instance of a physical natural kind like a human being is identical with any given mereological sum of atoms, as the two have different temporal and modal profiles. (For an in-depth discussion of the first problem see the entry on [mereology](../m/mereology.md), especially §4; and for the second problem see the entry on [material constitution](../m/material-constitution.md).)
 
 [^note-4]: The choice of “bi-modal conception” here is not meant to rule out the prospect of further modes of being of the sort detailed in McDaniel 2017. See Turner 2010 for a robust defense of McDaniel’s “ontological pluralism” and van Inwagen 2014 for a skeptical critique.
 
@@ -1158,9 +1137,9 @@ A horse’s neigh (i.e., an actual neigh emitted at a given time) might not be a
 
 [^note-29]: More accurately, possible world semantics generalizes contemporary model theory for classical logic, which, while unquestionably arising out of Tarski’s work, only first took its contemporary form in the mid-1950s, notably in Kemeny 1956a/b. See Hodges 1986.
 
-[^note-30]: We identify the 1-tuple $\langle a \rangle$ simply with $a$ so that, in the case of a 1-place predicate *π*, $\pi^\calI \subseteq D$. The account here differs from most modern accounts in that our Tarskian interpretations do not distinguish semantically between individual constants and variables; rather, given an interpretation $\calI$, both are assigned semantic values in the universe $D$ of $\calI$. More commonly, an interpretation only provides semantic values for the non-logical symbols of a language; truth in an interpretation is then defined for formulas *relative to* a given assignment of values to the variables. (See [§4 of the entry on classical logic](https://plato.stanford.edu/entries/logic-classical/#Sema) for details.) Folding variable assignments into interpretations, as we’ve done here, simplifies the definitions of truth and logical consequence considerably.
+[^note-30]: We identify the 1-tuple $\langle a \rangle$ simply with $a$ so that, in the case of a 1-place predicate *π*, $\pi^\calI \subseteq D$. The account here differs from most modern accounts in that our Tarskian interpretations do not distinguish semantically between individual constants and variables; rather, given an interpretation $\calI$, both are assigned semantic values in the universe $D$ of $\calI$. More commonly, an interpretation only provides semantic values for the non-logical symbols of a language; truth in an interpretation is then defined for formulas *relative to* a given assignment of values to the variables. (See [§4 of the entry on classical logic](../l/logic-classical.md) for details.) Folding variable assignments into interpretations, as we’ve done here, simplifies the definitions of truth and logical consequence considerably.
 
-[^note-31]: There is of course also a *proof-theoretic* conception of a logic on which a logic is a formal language together with a deductive apparatus. However, the emphasis here on truth conditions makes the semantic conception preferable for present purposes. For more on this topic, see the entry on classical logic.
+[^note-31]: There is of course also a *proof-theoretic* conception of a logic on which a logic is a formal language together with a deductive apparatus. However, the emphasis here on truth conditions makes the semantic conception preferable for present purposes. For more on this topic, see the entry on [classical logic](../l/logic-classical.md).
 
 [^note-32]: Roughly put, a natural language predicate is the result of uniformly replacing one or more occurrences of one or more names in a declarative sentence with variables or other placeholders.
 
@@ -1174,7 +1153,7 @@ A horse’s neigh (i.e., an actual neigh emitted at a given time) might not be a
 
 [^note-37]: The acronym “SQML” itself is mostly due to Linsky and Zalta (1994), although they call their logic “the simplest QML” without ever folding in the “S”. However, their system is weaker (and, in the sense below at least, less simple) than the one presented here, since their notion of an interpretation includes an accessibility relation on worlds. That addition (with corresponding changes to the modal clause in the definition of truth at a world) invalidates schemas **T** and **5** of the deductive system *SQML* presented here. Accordingly, the deductive system for their logic (in effect) replaces those schemas with the Barcan Formula (schema **BF** discussed in the following section), which is valid in their model theory (and in SQML, although it is derivable in *SQML*). Williamson (1998)[^williamson-1998] defines a system that is equivalent to the one here, which he describes as “the simplest and strongest sensible quantified modal logic” but, instead of calling it “SQML” (or “SASSQML”!), he calls it (more descriptively but rather less joyously) “LPC=S5”. (“LPC=” stands for *lower predicate calculus with identity*, another common name for what we are calling “*FOL*”.)
 
-The claim that S5 is the least complicated propositional modal logic needs a bit of qualification. As it is usually presented, S5 is in fact semantically more complicated than many weaker systems, since it has stronger conditions on the accessibility relation on worlds (see [§§7–8 of the entry on modal logic](https://plato.stanford.edu/entries/logic-modal/#ModAxiConFra)). However, it is well-known that its logical consequence relation is unchanged if conditions on accessibility are eliminated entirely, as in the presentation here (see, e.g., Hughes & Cresswell 1996: 61–2)[^hughes-1996]. So presented, S5 is in that sense simpler than any modal logic that is defined in terms of an accessibility relation.
+The claim that S5 is the least complicated propositional modal logic needs a bit of qualification. As it is usually presented, S5 is in fact semantically more complicated than many weaker systems, since it has stronger conditions on the accessibility relation on worlds (see [§§7–8 of the entry on modal logic](../l/logic-modal.md)). However, it is well-known that its logical consequence relation is unchanged if conditions on accessibility are eliminated entirely, as in the presentation here (see, e.g., Hughes & Cresswell 1996: 61–2)[^hughes-1996]. So presented, S5 is in that sense simpler than any modal logic that is defined in terms of an accessibility relation.
 
 [^note-38]: Strictly speaking, there is no such thing as *the* deductive system for a given logic, as there are always infinitely many alternatives that yield the same theorems and there are often several that are equally elegant and convenient. We will ignore this subtlety here and simply choose systems that are in wide use.
 
@@ -1183,7 +1162,7 @@ The claim that S5 is the least complicated propositional modal logic needs a bit
 [^note-40]: **B** is an immediate tautological consequence of $\textbf{T}_{\Diamond}$ and **5**. Schema **4** is demonstrated as follows:
 
 | 1. | $\Box\varphi \to \Diamond\Box\varphi$ | $\textbf{T}_{\Diamond}$ |
-| --- | --- | --- |
+| -- | ------------------------------------- | ----------------------- |
 | 2. | $\Diamond\Box\varphi \to \Box\Diamond\Box\varphi$ | **5** |
 | 3. | $\Box\varphi \to \Box\Diamond\Box\varphi$ | 1, 2, *PL* |
 | 4. | $\Diamond\Box\varphi \to \Box\varphi$ | $\textbf{5}_{\Diamond}$ |
@@ -1199,7 +1178,7 @@ The claim that S5 is the least complicated propositional modal logic needs a bit
 
 [^note-44]: An exactly parallel argument with respect to the semantics of the necessity operator $\Box$ and the universal quantifiers $\forall\nu$ can of course be given for the validity of the equivalent form of the Barcan Formula mentioned in the preceding note.
 
-[^note-45]: The *de re*/*de dicto* distinction traces back to Aristotle (see Nortmann 2002)[^nortmann-2002] and was a matter of robust discussion in the medieval period (see the entry on medieval theories of modality). There are a number of formal definitions of the distinction in the literature but for purposes here the following will do: a formula *φ* exhibits *de re* modality if there is a subformula of *φ* (which might be *φ* itself) of the form $\Box\psi$ or $\Diamond\psi$ in which there is either an individual constant or a free occurrence of a variable; otherwise, *φ* exhibits *de dicto* modality. Thus, the modality of (our formalization of) (2), $\Diamond\exists \sfx\sfB\sfx$, is *de dicto* whereas that of (4), $\exists \sfx\Diamond \sfB\sfx$, is *de re*. A rather more interesting example of *de re* modality is seen in the formula $\Box\forall \sfx(\neg \sfA!\sfx \to \Box\neg \sfA!\sfx)$ expressing, intuitively, that anything that fails to be actual in one world fails to be actual in all other worlds as well. (This is equivalent to the formula $\textbf{Act}_{\sfA !}$ expressing actualism.) Informally put, then, the difference between *de dicto* propositions and *de re* is that the latter, and only the latter, require one to consider the properties that individuals in one world exemplify in other worlds (or, for the Lewisian, the properties that *counterparts* of individuals exemplify in other worlds).
+[^note-45]: The *de re*/*de dicto* distinction traces back to Aristotle (see Nortmann 2002)[^nortmann-2002] and was a matter of robust discussion in the medieval period (see the entry on [medieval theories of modality](../m/modality-medieval.md)). There are a number of formal definitions of the distinction in the literature but for purposes here the following will do: a formula *φ* exhibits *de re* modality if there is a subformula of *φ* (which might be *φ* itself) of the form $\Box\psi$ or $\Diamond\psi$ in which there is either an individual constant or a free occurrence of a variable; otherwise, *φ* exhibits *de dicto* modality. Thus, the modality of (our formalization of) (2), $\Diamond\exists \sfx\sfB\sfx$, is *de dicto* whereas that of (4), $\exists \sfx\Diamond \sfB\sfx$, is *de re*. A rather more interesting example of *de re* modality is seen in the formula $\Box\forall \sfx(\neg \sfA!\sfx \to \Box\neg \sfA!\sfx)$ expressing, intuitively, that anything that fails to be actual in one world fails to be actual in all other worlds as well. (This is equivalent to the formula $\textbf{Act}_{\sfA !}$ expressing actualism.) Informally put, then, the difference between *de dicto* propositions and *de re* is that the latter, and only the latter, require one to consider the properties that individuals in one world exemplify in other worlds (or, for the Lewisian, the properties that *counterparts* of individuals exemplify in other worlds).
 
 [^note-46]: The detour through **CBF** to get to $\Box\textbf{N}$ was of course unnecessary—one can reason directly to $\Box\textbf{N}$ in virtue of the unrestricted range of the quantifiers at every world and the fact that every object is identical to itself at every world. And it can be proved directly in *SQML* from **Id1**, **Q2**, **Nec**, **Gen**, and **∃Def**.
 
@@ -1246,7 +1225,7 @@ is not true in $\calI$.
 [^note-54]: The well-known theorem $\Box(\varphi \to \psi) \to (\Diamond\varphi \to \Diamond\psi)$ of the basic system *K* appealed to here is proved as follows:
 
 | 1. | $(\varphi \to \psi) \to (\neg\psi \to \neg\varphi)$ | *PL* |
-| --- | --- | --- |
+| -- | --------------------------------------------------- | ---- |
 | 2. | $\Box((\varphi \to \psi) \to (\neg\psi \to \neg\varphi))$ | 1, **Nec** |
 | 3. | $\Box(\varphi \to \psi) \to \Box(\neg\psi \to \neg\varphi)$ | 2, **K**, **MP** |
 | 4. | $\Box(\neg\psi \to \neg\varphi) \to (\Box\neg\psi \to \Box\neg\varphi)$ | **K** |
@@ -1267,12 +1246,12 @@ in *FOL* when there are no free occurrences of *ν* in $\varphi.$
 [^note-58]: In particular, if one simply replaces line 1 in the SQML proof of **BF\*** with its **FQ2** counterpart, viz.,
 
 | 1*'*. | $\forall \sfx \Box \neg \sfB\sfx \to (\exists \sfy\,\sfy=\sfx \to \Box \neg \sfB\sfx)$ | **FQ2** |
-| --- | --- | --- |
+| ----- | -------------------------------------------------------------------------------------- | ------- |
 
 the first three steps in the argument become:
 
 | 1. | $\forall \sfx \Box \neg \sfB\sfx \to (\exists \sfy\,\sfx=\sfy \to \Box \neg \sfB\sfx)$ | **FQ2** |
-| --- | --- | --- |
+| -- | -------------------------------------------------------------------------------------- | ------- |
 | 2. | $\Box(\forall \sfx \Box \neg \sfB\sfx \to (\exists \sfy\,\sfx=\sfy \to \Box \neg \sfB\sfx))$ | 1, **Nec** |
 | 3. | $\Diamond\forall \sfx \Box \neg \sfB\sfx \to \Diamond(\exists \sfy\,\sfx=\sfy \to \Box \neg \sfB\sfx)$ | 2, **Nec**, **K**, **$\Diamond$Def**, and *PL* |
 
@@ -1293,7 +1272,7 @@ $$ \tag{∗∗∗} \forall \sfF\forall \sfz \forall \sfy(\forall \sfx\,\sfF\sfz\
 [^note-60]: Specifically, a typical proof of a non-trivial instance of $\textbf{CBF}_{\Box}$ in SQML has the following structure:
 
 | 1. | $\forall \nu\varphi \to \varphi$ | **Q2** |
-| --- | --- | --- |
+| -- | -------------------------------- | ------ |
 | 2. | $\Box(\forall \nu\varphi \to \varphi)$ | 1, **Nec** |
 | 3. | $\Box\forall \nu\varphi \to \Box\varphi$ | 2, **K** and **MP** |
 | 4. | $\forall\nu(\Box\forall \nu\varphi \to \Box\varphi)$ | 3, **Gen** |
@@ -1302,24 +1281,24 @@ $$ \tag{∗∗∗} \forall \sfF\forall \sfz \forall \sfy(\forall \sfx\,\sfF\sfz\
 However, when we express line 1 “properly” as per **KQ2** (assuming *ν* is the only variable occurring free in *φ*), we have
 
 | 1. | $\forall\nu(\forall \nu\varphi \to \varphi)$ | **KQ2** |
-| --- | --- | --- |
+| -- | -------------------------------------------- | ------- |
 | 2. | $\Box\forall\nu(\forall \nu\varphi \to \varphi)$ | 1, **Nec** |
 
 and the proof is stalled unless we can move to
 
 | 2\*. | $\forall\nu\Box(\forall \nu\varphi \to \varphi)$ | 2, $\textbf{CBF}_{\Box}$ (!), **MP** |
-| --- | --- | --- |
+| ---- | ------------------------------------------------ | ------------------------------------ |
 
 which, of course, requires exactly the principle we are trying to prove.
 
 [^note-61]: As the annotation suggests, given **KQ2** in place of **Q2**, the derivation of line 2 from line 1 is not entirely straightforward:
 
-| 1. | $\forall \sfx(\forall \sfy\,\neg \sfx=\sfy \to \neg \sfx=\sfx)$ |   | **KQ2** |
-| --- | --- | --- | --- |
-| 2. | $(\forall \sfy\neg \sfx=\sfy \to \neg\sfx\ = \sfx) \to (\sfx=\sfx \to \neg\forall\neg \sfx = \sfy)$ |   | *PL* |
-| 3. | $\forall\sfx[(\forall \sfy\neg \sfx=\sfy \to \neg\sfx\ = \sfx) \to (\sfx=\sfx \to \exists\sfx = \sfy)]$ |   | 2, **Gen**, $\exists$**Def** |
-| 4. | $\forall\sfx(\forall \sfy\neg \sfx=\sfy \to \neg\sfx\ = \sfx) \to \forall\sfx(\sfx=\sfx \to \exists\sfx = \sfy)$ |   | 3, **Q1**, *PL* |
-| 5. | $\forall \sfx(\sfx=\sfx \to \exists \sfy\,\sfx=\sfy)$ |   | 1, 4 **MP** |
+| 1. | $\forall \sfx(\forall \sfy\,\neg \sfx=\sfy \to \neg \sfx=\sfx)$ | | **KQ2** |
+| -- | --------------------------------------------------------------- | - | ------- |
+| 2. | $(\forall \sfy\neg \sfx=\sfy \to \neg\sfx\ = \sfx) \to (\sfx=\sfx \to \neg\forall\neg \sfx = \sfy)$ | | *PL* |
+| 3. | $\forall\sfx[(\forall \sfy\neg \sfx=\sfy \to \neg\sfx\ = \sfx) \to (\sfx=\sfx \to \exists\sfx = \sfy)]$ | | 2, **Gen**, $\exists$**Def** |
+| 4. | $\forall\sfx(\forall \sfy\neg \sfx=\sfy \to \neg\sfx\ = \sfx) \to \forall\sfx(\sfx=\sfx \to \exists\sfx = \sfy)$ | | 3, **Q1**, *PL* |
+| 5. | $\forall \sfx(\sfx=\sfx \to \exists \sfy\,\sfx=\sfy)$ | | 1, 4 **MP** |
 
 Note that line 2 here violates Quine's proscription on free variable occurrences. The approach Kripke adopts to avoid this in his axiomatic system *KQML* (described in the main entry) enables him to assert line 3 here directly as an axiom; likewise line 6 ($\Box\forall\sfx\,\sfx=\sfx$) in the proof of $\Box\forall\sfx\,\exists\sfy\,\sfx=\sfy$.
 
@@ -1345,14 +1324,14 @@ Strictly speaking, of course, the notion of a propositional tautology is essenti
 
 However, if ‘$=$’ is a predicate, then the simple necessitism principle **N** can be proved straightaway:
 
-| 1. | $\forall \sfx[\Box(\sfx = \sfx \to \exists \sfy\,\sfx = \sfy) \to (\Box \sfx = \sfx \to \Box\exists \sfy\,\sfx = \sfy)]$ |   | Closure of **K** |
-| --- | --- | --- | --- |
-| 2. | $\forall \sfx \Box(\sfx = \sfx \to \exists \sfy\,\sfx = \sfy) \to \forall \sfx (\Box \sfx = \sfx \to \Box\exists \sfy\,\sfx = \sfy)$ |   | 1, **Q1**, *PL* |
-| 3. | $\forall \sfx \Box(\sfx = \sfx \to \exists \sfy\,\sfx = \sfy)$ |   | Closure of **SA** |
-| 4. | $\forall \sfx (\Box\sfx = \sfx \to \Box\exists \sfy\,\sfx = \sfy)$ |   | 2, 3, **MP** |
-| 5. | $\forall \sfx \Box\sfx = \sfx \to \forall \sfx \Box\exists \sfy\,\sfx = \sfy$ |   | 4, **Q1**, *PL* |
-| 6. | $\forall \sfx \Box\sfx = \sfx$ |   | Closure of **Id1** |
-| 7. | $\forall \sfx \Box\exists \sfy\,\sfx = \sfy$ |   | 5, 6, **MP** |
+| 1. | $\forall \sfx[\Box(\sfx = \sfx \to \exists \sfy\,\sfx = \sfy) \to (\Box \sfx = \sfx \to \Box\exists \sfy\,\sfx = \sfy)]$ | | Closure of **K** |
+| -- | ------------------------------------------------------------------------------------------------------------------------ | - | ---------------- |
+| 2. | $\forall \sfx \Box(\sfx = \sfx \to \exists \sfy\,\sfx = \sfy) \to \forall \sfx (\Box \sfx = \sfx \to \Box\exists \sfy\,\sfx = \sfy)$ | | 1, **Q1**, *PL* |
+| 3. | $\forall \sfx \Box(\sfx = \sfx \to \exists \sfy\,\sfx = \sfy)$ | | Closure of **SA** |
+| 4. | $\forall \sfx (\Box\sfx = \sfx \to \Box\exists \sfy\,\sfx = \sfy)$ | | 2, 3, **MP** |
+| 5. | $\forall \sfx \Box\sfx = \sfx \to \forall \sfx \Box\exists \sfy\,\sfx = \sfy$ | | 4, **Q1**, *PL* |
+| 6. | $\forall \sfx \Box\sfx = \sfx$ | | Closure of **Id1** |
+| 7. | $\forall \sfx \Box\exists \sfy\,\sfx = \sfy$ | | 5, 6, **MP** |
 
 A proof of the full necessitism principle $\Box$**N** is provable with just a bit more work. See §§4.4.3-4 below and Menzel (1991)[^menzel-1991] for more on integrating serious actualism with quantified modal logic.
 
@@ -1388,7 +1367,7 @@ But this situation would be objectionable only if Plantinga intended his haeccei
 
 [^note-74]: Menzel 1990, Ray 1996, Chihara 1998, and Rayo 2012 are all attempts to show that possible world semantics can still be understood to be ontologically significant without any commitment to *possibilia*.
 
-[^note-75]: See, notably, the opening sentence of this encyclopedia’s entry on [classical logic](https://plato.stanford.edu/entries/logic-classical) dating back to its earliest version: “Typically, a *logic* consists of a formal or informal language together with a deductive system and/or a model-theoretic semantics” (Shapiro 2000 [2017])[^shapiro-2000].
+[^note-75]: See, notably, the opening sentence of this encyclopedia’s entry on [classical logic](../l/logic-classical.md) dating back to its earliest version: “Typically, a *logic* consists of a formal or informal language together with a deductive system and/or a model-theoretic semantics” (Shapiro 2000 [2017])[^shapiro-2000].
 
 [^note-76]: Correia 1999 supplies a general possible world semantics for the propositional component of *Q* and related systems and proves their soundness and completeness with respect to their corresponding semantic theory.
 
@@ -1425,7 +1404,7 @@ $\rS\varphi \to \rS\epsilon$, where *ε* is either a predicate of *φ* or a term
 [^note-81]: A derived rule of inference is basically just a convenient shortcut and hence can be added to a logical system without any increase in deductive power. In the case of $\textbf{Nec}\astQ,$ suppose we have derived *ψ* via a proof of length *n*; then we can extend the proof as follows:
 
 | 1. | [*some axiom*] | … |
-| --- | --- | --- |
+| -- | -------------- | - |
 | ⋮ | ⋮ | ⋮ |
 | $n$. | *ψ* | … |
 | $n+1$. | $\blacksquare\psi$ | $n$, $\textbf{Nec}_{Q}$ |
@@ -1437,9 +1416,9 @@ So $\textbf{Nec}\astQ$ simply allows us to move directly from line $n$ to line $
 
 [^note-82]: See the indicated lines in the proofs of **$\Box$Nec**, the **BF** instance **BF\***, and the **CBF** equivalent $\textbf{CBF}_{\Box}$:
 
-- Proof of $\Box\textbf{Nec}$ (line 5)
-- Proof of **BF\*** (line 2)
-- Proof of $\textbf{CBF}_\Box$ (line 2)
+* Proof of $\Box\textbf{Nec}$ (line 5)
+* Proof of **BF\*** (line 2)
+* Proof of $\textbf{CBF}_\Box$ (line 2)
 
 Note that, replacing **Q2** with **KQ2** in *KQML* has a similar effect—there will be no theorems of the form $\Box\varphi$ if there are any free terms in *φ*.
 
@@ -1457,7 +1436,7 @@ as the context of his observation was propositional logic. But in the context of
 
 > Some world-stories may not even contain enough to determine a world completely. I think there could be a pair of possible worlds that differed from each other only by the interchange of two individuals (or sets of individuals) that do not exist in the actual world….The only propositions that would be true in one of those worlds and false in the other are singular propositions that do not exist in the actual world. Therefore both these worlds are represented by a single world-story that does not discriminate between them.
 
-In fact, the modal situation Adams describes can be at least roughly expressed without quantifying over worlds by means of generalized actuality operators (Hodes 1984, Stephanou 2001)[^hodes-1984][^stephanou-2001] and plural quantifiers (Linnebo 2004 [2022])[^linnebo-2004]. But these mechanisms were not available to Adams at the time, so it is difficult to see how he might have understood the above passage in a way that would be actualistically acceptable. Adams does indicate that he is sensitive to the tensions here and doesn’t really think there are worlds over and above world stories, but doesn’t address the matter any further:
+In fact, the modal situation Adams describes can be at least roughly expressed without quantifying over worlds by means of generalized actuality operators (Hodes 1984, Stephanou 2001)[^hodes-1984][^stephanou-2001] and [plural quantifiers](../p/plural-quant.md) (Linnebo 2004 [2022])[^linnebo-2004]. But these mechanisms were not available to Adams at the time, so it is difficult to see how he might have understood the above passage in a way that would be actualistically acceptable. Adams does indicate that he is sensitive to the tensions here and doesn’t really think there are worlds over and above world stories, but doesn’t address the matter any further:
 
 > Out of public and private habit I shall continue to speak of “possible worlds,” but when I do, it should be understood that some of the “worlds” are types that could be further differentiated by the addition of singular propositions about individuals that do not exist in the actual world. This may be less than we wanted in the way of possible worlds, but actualist intuitions make extremely plausible the claim that it’s all there is. (1981: 21)
 
@@ -1629,7 +1608,7 @@ The right disjunct here will be false for any value of $\sfx$ in the Leibnizian 
 
 [^cottrell-2018]: Cottrell, Jonathan David, 2018, “Hume on Mental Representation and Intentionality”, *Philosophy Compass*, 13(7): e12505. doi:10.1111/phc3.12505
 
-[^cunning-2018]: Cunning, David, 2018, “Descartes’ Modal Metaphysics”, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/descartes-modal](https://plato.stanford.edu/archives/spr2018/entries/descartes-modal)>.
+[^cunning-2018]: Cunning, David, 2018, “Descartes’ Modal Metaphysics”, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/descartes-modal](../d/descartes-modal.md)>.
 
 [^curtis-2021]: Curtis, Benjamin L. and Harold W. Noonan, 2021, “Critical Note on Williamson: A Defence of the Actualism-possibilism Debate”, *The Philosophical Forum*, 52(1): 91–96. doi:10.1111/phil.12283
 
@@ -1729,7 +1708,7 @@ The right disjunct here will be false for any value of $\sfx$ in the Leibnizian 
 
 [^lewis-1990]: –––, 1990, “Noneism or Allism?”, *Mind*, 99(393): 24–31. doi:10.1093/mind/XCIX.393.24
 
-[^linnebo-2004]: Linnebo, Øystein, 2004 [2022], “Plural Quantification”, in *Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2022/entries/plural-quant/](https://plato.stanford.edu/archives/spr2022/entries/plural-quant/)>.
+[^linnebo-2004]: Linnebo, Øystein, 2004 [2022], “Plural Quantification”, in *Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2022/entries/plural-quant/](../p/plural-quant.md)>.
 
 [^linsky-1991]: Linsky, Bernard and Edward N. Zalta, 1991, “Is Lewis a Meinongian?”, *Australasian Journal of Philosophy*, 69(4): 438–453. doi:10.1080/00048409112344871
 
@@ -1857,7 +1836,7 @@ The right disjunct here will be false for any value of $\sfx$ in the Leibnizian 
 
 [^schnieder-2007]: Schnieder, Benjamin, 2007, “Mere Possibilities: A Bolzanian Approach to Non-Actual Objects”, *Journal of the History of Philosophy*, 45(4): 525–550. doi:10.1353/hph.2007.0097
 
-[^shapiro-2000]: Shapiro, Stewart, 2000 [2017], “Classical Logic” (Winter 2017 edition), in *Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/logic-classical/](https://plato.stanford.edu/archives/win2017/entries/logic-classical/)>.
+[^shapiro-2000]: Shapiro, Stewart, 2000 [2017], “Classical Logic” (Winter 2017 edition), in *Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/logic-classical/](../l/logic-classical.md)>.
 
 [^sider-2009]: Sider, Theodore, 2009, “Williamson’s Many Necessary Existents”, *Analysis*, 69(2): 250–258. doi:10.1093/analys/anp010
 

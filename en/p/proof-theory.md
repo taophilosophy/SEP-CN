@@ -1,4 +1,5 @@
 # Proof Theory
+
 **First published Mon Aug 13, 2018; substantive revision Wed Feb 21, 2024**
 
 *Rathjen, Michael, Sieg, Wilfried*
@@ -393,7 +394,7 @@ At this point we will just give a very rough description of these foundational v
 
 (c) To understand Takeuti’s finitist standpoint it is important to pinpoint the place where in a consistency proof à la Gentzen the means of **PRA** are exceeded. Gentzen’s proof employs a concrete ordering $\prec$ of type $\varepsilon_0$, it uses an assignment of ordinals to proofs and provides a reduction procedure on proofs such that any alleged proof of an inconsistency is reduced to another proof of an inconsistency which gets assigned a smaller element of the ordering. The ordering, the ordinal assignment and the reduction procedure are actually primitive recursive and the steps described so far can be carried out in a small fragment of **PRA**. The additional principle needed to infer the consistency of **PA** is the following:
 
-- (\*)There are no infinite elementary recursive sequences $\alpha_0,\alpha_1,\alpha_2,\ldots$ such that $\alpha_{n+1}\prec \alpha_n$ holds for all *n*.
+* (\*)There are no infinite elementary recursive sequences $\alpha_0,\alpha_1,\alpha_2,\ldots$ such that $\alpha_{n+1}\prec \alpha_n$ holds for all *n*.
 
 Takeuti refers to (\*) as the accessibility of $\prec$. Note that this is a weaker property than the well-foundedness of $\prec$ which refers to arbitrary sequences. There is nothing special about the case of **PA** since any ordinal analysis of a theory *T* in the literature can be made to fit this format. Thus epistemologically (\*) is the fulcrum in any such consistency proof. Takeuti’s central idea (1987, 1975) was that we can carry out *Gedankenexperimente* (thought experiments) on concretely given (elementary) sequences to arrive at the insight that (\*) obtains.[^note-16]
 
@@ -436,13 +437,13 @@ with $A_D(\vec{x},\vec{y})$ being quantifier free. Thus $A^D$ is not a formula o
 
 $$\begin{align} \tag{i} \exists \vec{x}\,\forall \vec{y} B_D(\vec{x},\vec{y})&\to \exists \vec{u}\,\forall \vec{v} C_D(\vec{u},\vec{v})\\ \tag{ii} \forall \vec{x}[\,\forall \vec{y} B_D(\vec{x},\vec{y})&\to \exists \vec{u}\,\forall \vec{v} C_D(\vec{u},\vec{v})]\\ \tag{iii} \forall \vec{x}\,\exists\vec{u}[\,\forall \vec{y} B_D(\vec{x},\vec{y})&\to \forall \vec{v} C_D(\vec{u},\vec{v})]\\ \tag{iv} \forall \vec{x}\,\exists\vec{u}\,\forall \vec{v}[\,\forall \vec{y} B_D(\vec{x},\vec{y})&\to C_D(\vec{u},\vec{v})]\\ \tag{v} \forall \vec{x}\,\exists\vec{u}\,\forall \vec{v}\,\exists \vec{y}[B_D(\vec{x},\vec{y})&\to C_D(\vec{u},\vec{v})]\\ \tag{vi} \forall \vec{x}\,\exists\vec{u}\,\exists Y\,\forall \vec{v}[B_D(\vec{x},Y(\vec{v}))&\to C_D(\vec{u},\vec{v})]\\ \tag{vii}\exists U\,\exists Z\,\forall \vec{x}\,\forall \vec{v}[B_D(\vec{x},Z(\vec{x},\vec{v}))&\to C_D(U(\vec{x}),\vec{v})]. \end{align}$$
 
-$A^D$ is then defined to be the formula in (vii). Note, however, that these equivalences are not necessarily justified constructively. Only (i) $\Leftrightarrow$ (ii) and (iii) $\Leftrightarrow$ (iv) hold constructively whereas (v) $\Leftrightarrow$ (vi) and (vi) $\Leftrightarrow$ (vii) are justified constructively only if one also accepts the axiom of choice for all finite types (AC^{*ft*}). Equivalences (ii) $\Leftrightarrow$ (iii) and (iv) $\Leftrightarrow$ (v) use a certain amount of classical logic known as the *principle of independence of premise* (IP^{*ft*}) and *Markov’s principle* (MP^{*ft*}) for all finite types, respectively. At this point $A\mapsto A^D$ is just a syntactic translation. But amazingly it gives rise to a meaningful interpretation of **HA** in *T*.
+$A^D$ is then defined to be the formula in (vii). Note, however, that these equivalences are not necessarily justified constructively. Only (i) $\Leftrightarrow$ (ii) and (iii) $\Leftrightarrow$ (iv) hold constructively whereas (v) $\Leftrightarrow$ (vi) and (vi) $\Leftrightarrow$ (vii) are justified constructively only if one also accepts the axiom of choice for all finite types (AC<sup>*ft*</sup>). Equivalences (ii) $\Leftrightarrow$ (iii) and (iv) $\Leftrightarrow$ (v) use a certain amount of classical logic known as the *principle of independence of premise* (IP<sup>*ft*</sup>) and *Markov’s principle* (MP<sup>*ft*</sup>) for all finite types, respectively. At this point $A\mapsto A^D$ is just a syntactic translation. But amazingly it gives rise to a meaningful interpretation of **HA** in *T*.
 
 Theorem 4.2 (Gödel 1958)[^gödel-1958] Suppose $\cD$ is a proof of *A* in **HA** and $A^D$ as in $(\ref{D-Form})$. Then one can effectively construct a sequence of terms $\vec t$ (from $\cD$) such that ${T}$ proves $A_D(\vec t,\vec y\,)$.
 
 If one combines the *D*-interpretation with the Kolmogorov-Gentzen-Gödel negative translation of **PA** into **HA** one also arrives at an interpretation of **PA** in ${T}$. Some interesting consequences of the latter are that the consistency of **PA** follows finitistically from the consistency of ${T}$ and that every total recursive function of **PA** is denoted by a term of ${T}$.
 
-The three principles AC^{*ft*}, IP^{*ft*} and MP^{*ft*} which figured in the *D*-translation actually characterize the *D*-translation in the sense that over the quantifier extension of ${T}$ with intuitionistic logic, called $\bHA^{\omega}$, they are equivalent to the schema
+The three principles AC<sup>*ft*</sup>, IP<sup>*ft*</sup> and MP<sup>*ft*</sup> which figured in the *D*-translation actually characterize the *D*-translation in the sense that over the quantifier extension of ${T}$ with intuitionistic logic, called $\bHA^{\omega}$, they are equivalent to the schema
 
 $$ C\leftrightarrow C^D $$
 
@@ -541,8 +542,8 @@ Theorem 5.2 For any true $\Pi^0_1$ sentence *F* a number $a_{F}\in{\cO}$ can be 
 
 At first glance Turing’s theorem seems to provide some insight into the nature of true $\Pi^0_1$-statements. That this is an “illusion” is revealed by the analysis of its simple proof which is just based on the trick of coding the truth of *F* as a member of ${\cO}$. The proof also shows that the infinitely many iterated consistency axioms $\Con (\bT_0),\Con (\bT_1),\ldots$ of $\bT_{{{\rsuc}}({\rlim}(e))}$ are irrelevant for proving *F*. As it turns out, the reason why one has to go to stage $\omega+1$ is simply that only at stage *ω* a non-standard definition of the axioms of $\bigcup_{n<\omega}\bT_n$ can be introduced. More details and other results on recursive progressions are discussed in [Appendix B](proof-theory.appendix-b.md). Here let us just mention that one has considered other progressions based on various extension procedures $\bT \mapsto \bT'$ that strengthen a given theory, notably:[^note-22]
 
-- (R2)$\bT'= \bT+\{\exists y\,\proof_\bT(y,{\Corner{F}})\to F\mid F$ closed$\}$.
-- (R3)$\bT'= \bT+\{\forall x\,\exists y\, \proof_\bT(y,{\Corner{F(\bar{x})}})\to \forall x F(x)\mid \textrm{ all } F(x)$ with at most *x* free$\}$.
+* (R2)$\bT'= \bT+\{\exists y\,\proof_\bT(y,{\Corner{F}})\to F\mid F$ closed$\}$.
+* (R3)$\bT'= \bT+\{\forall x\,\exists y\, \proof_\bT(y,{\Corner{F(\bar{x})}})\to \forall x F(x)\mid \textrm{ all } F(x)$ with at most *x* free$\}$.
 
 (R2) is called an extension by the *local reflection principle*, whereas (R3) uses the *uniform reflection principle*. Feferman obtained in 1962 an amazing result that strengthens Turing’s result in a dramatic way.
 
@@ -769,11 +770,7 @@ The translations in this paper are ours, unless we explicitly refer to an Englis
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=proof-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/proof-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=proof-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/proof-theory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=proof-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/proof-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=proof-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/proof-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -781,7 +778,7 @@ The translations in this paper are ours, unless we explicitly refer to an Englis
 
 ## Related Entries
 
-epsilon calculus | Hilbert, David: program in the foundations of mathematics | logic: linear | mathematics: constructive | proof theory: development of | reasoning: automated | semantics: proof-theoretic | set theory: constructive and intuitionistic ZF | type theory
+[epsilon calculus](../e/epsilon-calculus.md) | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [logic: linear](../l/logic-linear.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [proof theory: development of](../p/proof-theory-development.md) | [reasoning: automated](../r/reasoning-automated.md) | [semantics: proof-theoretic](../p/proof-theoretic-semantics.md) | [set theory: constructive and intuitionistic ZF](../s/set-theory-constructive.md) | [type theory](../t/type-theory.md)
 
 ### Acknowledgments
 
@@ -957,7 +954,7 @@ If we try to achieve such a reduction to logic, Hilbert says at the very end of 
 
 [^arai-2020]: –––, 2020, *Ordinal Analysis with an Introduction to Proof Theory*, Singapore: Springer. doi.org/10.1007/978-981-15-6459-8
 
-[^avigad-2007]: Avigad, Jeremy and Richard Zach, 2007, “The Epsilon Calculus”, *Stanford Encyclopedia of Philosophy* (Fall 2007), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2007/entries/epsilon-calculus/](https://plato.stanford.edu/archives/fall2007/entries/epsilon-calculus/)>
+[^avigad-2007]: Avigad, Jeremy and Richard Zach, 2007, “The Epsilon Calculus”, *Stanford Encyclopedia of Philosophy* (Fall 2007), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2007/entries/epsilon-calculus/](../e/epsilon-calculus.md)>
 
 [^awodey-2012]: Awodey, Steve, 2012, “Homotopy Type Theory and Univalent Foundations”, Slides from a talk at Carnegie Mellon, March 2012. [[ Awodey 2012 available online](https://www.andrew.cmu.edu/user/awodey/hott/CMUslides.pdf)]
 

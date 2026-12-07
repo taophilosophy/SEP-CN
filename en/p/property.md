@@ -1,4 +1,5 @@
 # Property and Ownership
+
 **First published Mon Sep 6, 2004; substantive revision Wed Jan 21, 2026**
 
 *Waldron, Jeremy, Penner, James*
@@ -19,14 +20,14 @@ Here a word must be said about property in land. Everyone, including children fr
 
 Property in defined parcels of land is very different. One might say that land is ‘possessed’, but a moment’s thought requires us to think of this as a term of art meaning occupation. A person can occupy land, alone or with others, and just as we understand the trespassory rules which give effect to the rights we have in objects, so we understand similar trespassory rules in relation to land: the obligation you have not to enter my land, damage it, and, in particular, oust me from possession and take possession yourself. But land is a very complicated object of property rights. To name just a few of its features which complicate any regime of rules in relation to land, and thus the titles people have to land:
 
-- Land is immovable; indeed the name civil law gives to parcels of land is ‘immovables’.
-- Outside Antarctica, parcels of land generally form part of a state’s territory, and its jurisdictional rules will significantly shape what title to land amounts to.
-- Rights or titles to land are extremely malleable. It is, for an example, doubtful that rights to land under feudal systems amounted to property rights at all. People were attached to the land in various capacities (serf, lord of a manor, seigneur, the king) but they did not own it.
-- The landed surface of the earth is also the human environment, each parcel related extensively to others in terms of the ecosystem of which it is a part.
-- Whilst some non-land possessables can last forever and some, such as works of art, are intentionally preserved to try to ensure this, most such things do not; they wear out, are consumed, and so on. Land lasts forever, although it can be ‘destroyed’ in the colloquial sense of being made unsuitable or dangerous for occupation or use.
-- Possessables typically have clear-cut ‘boundaries’ as part of the nature of the thing in question. Some parcels of land have natural boundaries, but most boundaries are artificial and have to be maintained.
-- Land is contiguous, in the sense that plots of land will abut each other, so that land owners have neighbors.
-- Whilst the use of some possessables requires infrastructure—think of your mobile phone—rights to land necessarily do, if only in terms of roads providing access.
+* Land is immovable; indeed the name civil law gives to parcels of land is ‘immovables’.
+* Outside Antarctica, parcels of land generally form part of a state’s territory, and its jurisdictional rules will significantly shape what title to land amounts to.
+* Rights or titles to land are extremely malleable. It is, for an example, doubtful that rights to land under feudal systems amounted to property rights at all. People were attached to the land in various capacities (serf, lord of a manor, seigneur, the king) but they did not own it.
+* The landed surface of the earth is also the human environment, each parcel related extensively to others in terms of the ecosystem of which it is a part.
+* Whilst some non-land possessables can last forever and some, such as works of art, are intentionally preserved to try to ensure this, most such things do not; they wear out, are consumed, and so on. Land lasts forever, although it can be ‘destroyed’ in the colloquial sense of being made unsuitable or dangerous for occupation or use.
+* Possessables typically have clear-cut ‘boundaries’ as part of the nature of the thing in question. Some parcels of land have natural boundaries, but most boundaries are artificial and have to be maintained.
+* Land is contiguous, in the sense that plots of land will abut each other, so that land owners have neighbors.
+* Whilst the use of some possessables requires infrastructure—think of your mobile phone—rights to land necessarily do, if only in terms of roads providing access.
 
 These multiple features ramify in a number of ways, but the most important way is this: since a parcel of land can exist forever, can be consolidated with other parcels, and has a location, relating an owner to the state, to neighbors, and to the environment, any owner’s use of land will necessarily have consequential effects for others, both in space and in time.
 
@@ -203,20 +204,16 @@ Finally, in this review of direct normative arguments about property, we should 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=property). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/property/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=property&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/property/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=property" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/property/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=property&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/property/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Right to Private Property](http://www.iep.utm.edu/p/property.htm), by Tibor Machan, in *The Internet Encyclopedia of Philosophy*
-- [Property](http://en.wikipedia.org/wiki/Property), in the *Wikipedia*
+* [The Right to Private Property](http://www.iep.utm.edu/p/property.htm), by Tibor Machan, in *The Internet Encyclopedia of Philosophy*
+* [Property](http://en.wikipedia.org/wiki/Property), in the *Wikipedia*
 
 ## Related Entries
 
-Aristotle, General Topics: political theory | consequentialism | constitutionalism | contractarianism | economics [normative] and economic justice | equality | exploitation | Hegel, Georg Wilhelm Friedrich | Hobbes, Thomas: moral and political philosophy | Hume, David: moral philosophy | justice: distributive | legal rights | liberalism | libertarianism | Locke, John: political philosophy | Marx, Karl | Mill, John Stuart: moral and political philosophy | personal identity: and ethics | Plato: ethics and politics in *The Republic* | redistribution | republicanism
+[Aristotle, General Topics: political theory](../a/aristotle-politics.md) | [consequentialism](../c/consequentialism.md) | [constitutionalism](../c/constitutionalism.md) | [contractarianism](../c/contractarianism.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [equality](../e/equality.md) | [exploitation](../e/exploitation.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [Hume, David: moral philosophy](../h/hume-moral.md) | [justice: distributive](../j/justice-distributive.md) | [legal rights](../l/legal-rights.md) | [liberalism](../l/liberalism.md) | [libertarianism](../l/libertarianism.md) | [Locke, John: political philosophy](../l/locke-political.md) | [Marx, Karl](../m/marx.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md) | [personal identity: and ethics](../i/identity-ethics.md) | [Plato: ethics and politics in *The Republic*](../p/plato-ethics-politics.md) | [redistribution](../r/redistribution.md) | [republicanism](../r/republicanism.md)
 
 ### Acknowledgments
 

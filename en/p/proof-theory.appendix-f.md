@@ -2,7 +2,7 @@
 
 > （《proof-theory》词条补充材料，源：plato.stanford.edu/entries/proof-theory/appendix-f.html）
 
-#### Supplement to Proof Theory
+## Supplement to Proof Theory
 
 ## F. Provably Computable Functions
 
@@ -38,7 +38,6 @@ Theorem F.4 The provably computable functions of $\PA+\bigcup_{\alpha\in A} \rTI
 The proof of Theorem F.4 poses, however, fascinating technical problems since the cut elimination usually takes place in infinitary calculi. A cut-free proof of a $\Sigma^0_1$ statement can still be infinite and one needs a further “collapse” into the finite to be able to impose a numerical bound on the existential quantifier. One technical tool for achieving this characterization is to embed $\PA+\bigcup_{\alpha\in A}\rTI(\lhd_{\bar{\alpha}})$ into a system of Peano arithmetic with the *ω*-rule and a *repetition rule*, Rep, which simply repeats the premise as the conclusion. The addition of the Rep rule enables one to carry out a *continuous cut elimination*, due to Mints (1978), which is a continuous operation in the usual tree topology on proof trees. A further pivotal step consists in making the *ω*-rule more constructive by assigning codes to proofs, where codes for applications of finitary rules contain codes for the proofs of the premises, and codes for applications of the *ω*-rule contain Gödel numbers for partial functions enumerating codes of the premises. The aforementioned enumerating functions can be required to be partial recursive, making the proof trees recursive, or even primitive recursive in the presence of the rule Rep which enables one to stretch recursive trees into primitive recursive ones. A variant of the characterization of Theorem F.4[^note-60] is given in Friedman & Sheard 1995, where the provably computable functions of $\PA+\bigcup_{\alpha\in A}\rTI(\lhd_{\bar{\alpha}})$ are classified as the *descent recursive functions over A.* However, there is a more recent approach which has the great advantage over the previous one that one need not bother with codes for infinite derivations. In this approach one adds an extra feature to infinite derivations by which one can exert a greater control on derivations so as to be able to directly read off numerical bounds from cut free proofs of $\Sigma_1^0$ statements. This has been carried out in Buchholz & Wainer 1987 for the special case of **PA**. In much greater generality and flexibility this approach has been developed by Weiermann (1996).
 
 Ordinal analysis can also be used to extract information about other types of provable functions and higher type functionals, for example, hyperarithmetic functions, set recursive functions and ordinal recursive functions; cf. Rathjen 2006.
-
 
 ## Notes（原文脚注，引自主文）
 

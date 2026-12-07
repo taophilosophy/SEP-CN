@@ -1,4 +1,5 @@
 # Pragmatism
+
 **First published Sat Aug 16, 2008; substantive revision Mon Sep 30, 2024**
 
 *Legg, Catherine, Hookway, Christopher*
@@ -234,21 +235,17 @@ For reasons of space, preference is given to monographs where possible.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pragmatism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pragmatism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pragmatism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/pragmatism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pragmatism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pragmatism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pragmatism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pragmatism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Pragmatism Cybrary](http://www.pragmatism.org/).
-- [Web Companion to Pragmatism](http://www.pragmatism.org/companion/).
-- [ARISBE: The Peirce Gateway](http://www.iupui.edu/~arisbe/).
+* [The Pragmatism Cybrary](http://www.pragmatism.org/).
+* [Web Companion to Pragmatism](http://www.pragmatism.org/companion/).
+* [ARISBE: The Peirce Gateway](http://www.iupui.edu/~arisbe/).
 
 ## Related Entries
 
-Addams, Jane | children, philosophy for | Dewey, John | Dewey, John: aesthetics | Dewey, John: moral philosophy | Dewey, John: political philosophy | Du Bois, W.E.B. | education, philosophy of | feminist philosophy, approaches: pragmatism | Habermas, Jürgen | Hook, Sidney | James, William | Latinx Philosophy | Lewis, Clarence Irving | Locke, Alain LeRoy | Mead, George Herbert | Peirce, Charles Sanders | Peirce, Charles Sanders: theory of signs | pragmatic arguments and belief in God | Rorty, Richard | Royce, Josiah | Santayana, George | truth: pragmatic theory of | Wright, Chauncey
+[Addams, Jane](../a/addams-jane.md) | [children, philosophy for](../c/children.md) | [Dewey, John](../d/dewey.md) | [Dewey, John: aesthetics](../d/dewey-aesthetics.md) | [Dewey, John: moral philosophy](../d/dewey-moral.md) | [Dewey, John: political philosophy](../d/dewey-political.md) | [Du Bois, W.E.B.](../d/dubois.md) | [education, philosophy of](../e/education-philosophy.md) | [feminist philosophy, approaches: pragmatism](../f/femapproach-pragmatism.md) | [Habermas, Jürgen](../h/habermas.md) | [Hook, Sidney](../s/sidney-hook.md) | [James, William](../j/james.md) | [Latinx Philosophy](../l/latinx.md) | [Lewis, Clarence Irving](../l/lewis-ci.md) | [Locke, Alain LeRoy](../a/alain-locke.md) | [Mead, George Herbert](../m/mead.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Peirce, Charles Sanders: theory of signs](../p/peirce-semiotics.md) | [pragmatic arguments and belief in God](../p/pragmatic-belief-god.md) | [Rorty, Richard](../r/rorty.md) | [Royce, Josiah](../r/royce.md) | [Santayana, George](../s/santayana.md) | [truth: pragmatic theory of](../t/truth-pragmatic.md) | [Wright, Chauncey](../w/wright.md)
 
 [^addams-1910]: Addams, J., 1910 [1990], *Twenty Years at Hull House, with Autobiographical Notes*, Urbana, IL: University of Illinois Press.
 

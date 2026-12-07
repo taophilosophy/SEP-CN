@@ -1,4 +1,5 @@
 # Philosophy of Religion
+
 **First published Mon Mar 12, 2007; substantive revision Tue Mar 28, 2023**
 
 *Taliaferro, Charles*
@@ -359,20 +360,16 @@ Anderson (1997 and 2012) seeks to question respects in which gender enters into 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philosophy-religion). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/philosophy-religion/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=philosophy-religion&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/philosophy-religion/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philosophy-religion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/philosophy-religion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=philosophy-religion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/philosophy-religion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Essays in Philosophy*](http://commons.pacificu.edu/eip/), a Biannual Journal
-- [Pew Research Center: Religion & Public Life](http://www.pewforum.org/)
+* [*Essays in Philosophy*](http://commons.pacificu.edu/eip/), a Biannual Journal
+* [Pew Research Center: Religion & Public Life](http://www.pewforum.org/)
 
 ## Related Entries
 
-afterlife | al-Farabi: philosophy of society and religion | Anselm of Canterbury [Anselm of Bec] | Aquinas, Thomas | Cavendish, Margaret Lucas | Christian theology, philosophy and | Conway, Lady Anne | Daoism: religious | divine: illumination | evil: problem of | faith | feminist philosophy, interventions: philosophy of religion | fideism | freedom: divine | free will: divine foreknowledge and | God: and other necessary beings | God: and other ultimates | heaven and hell in Christian thought | Hume, David: on religion | Kant, Immanuel: philosophy of religion | omnipotence | omniscience | ontological arguments | pragmatic arguments and belief in God | process theism | providence, divine | religion: and morality in western philosophy | religion: and political theory | religion: and science | religion: epistemology of | religion: phenomenology of | religious diversity | religious experience | religious language | theology, natural and natural religion
+[afterlife](../a/afterlife.md) | [al-Farabi: philosophy of society and religion](../a/al-farabi-soc-rel.md) | [Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Aquinas, Thomas](../a/aquinas.md) | [Cavendish, Margaret Lucas](../m/margaret-cavendish.md) | [Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [Conway, Lady Anne](../c/conway.md) | [Daoism: religious](../d/daoism-religion.md) | [divine: illumination](../i/illumination.md) | [evil: problem of](../e/evil.md) | [faith](../f/faith.md) | [feminist philosophy, interventions: philosophy of religion](../f/feminist-religion.md) | [fideism](../f/fideism.md) | [freedom: divine](../d/divine-freedom.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [God: and other necessary beings](../g/god-necessary-being.md) | [God: and other ultimates](../g/god-ultimates.md) | [heaven and hell in Christian thought](../h/heaven-hell.md) | [Hume, David: on religion](../h/hume-religion.md) | [Kant, Immanuel: philosophy of religion](../k/kant-religion.md) | [omnipotence](../o/omnipotence.md) | [omniscience](../o/omniscience.md) | [ontological arguments](../o/ontological-arguments.md) | [pragmatic arguments and belief in God](../p/pragmatic-belief-god.md) | [process theism](../p/process-theism.md) | [providence, divine](../p/providence-divine.md) | [religion: and morality in western philosophy](../r/religion-morality.md) | [religion: and political theory](../r/religion-politics.md) | [religion: and science](../r/religion-science.md) | [religion: epistemology of](../r/religion-epistemology.md) | [religion: phenomenology of](../p/phenomenology-religion.md) | [religious diversity](../r/religious-pluralism.md) | [religious experience](../r/religious-experience.md) | [religious language](../r/religious-language.md) | [theology, natural and natural religion](../n/natural-theology.md)
 
 ### Acknowledgments
 

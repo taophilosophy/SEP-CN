@@ -2,7 +2,7 @@
 
 > （《proof-theory》词条补充材料，源：plato.stanford.edu/entries/proof-theory/appendix-e.html）
 
-#### Supplement to Proof Theory
+## Supplement to Proof Theory
 
 ## E. Combinatorial Independence Results
 
@@ -108,7 +108,6 @@ Theorem E.14 (Friedman, Robertson, and Seymour 1987)
 A further independence result that ensues from ordinal analysis is due to Buchholz (1987). It concerns an extension of the hydra game of Kirby and Paris. It is shown in that paper that the assertion that Hercules has a winning strategy in this game is not provable in the theory $(\Pi^1_1-\bCA)+\BI$.
 
 It would be very desirable to also find mathematically fruitful combinatorial principles hidden in stronger representation systems such as the ones based on Mahlo cardinals and weakly compact cardinals used for analyzing Kripke-Platek set theory with a recursively Mahlo universe and with $\Pi_3$-reflection, respectively.
-
 
 ## Notes（原文脚注，引自主文）
 

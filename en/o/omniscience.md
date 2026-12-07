@@ -1,4 +1,5 @@
 # Omniscience
+
 **First published Mon Feb 1, 2010; substantive revision Sat May 10, 2025**
 
 *Wierenga, Edward*
@@ -69,7 +70,7 @@ If it is necessary that *S* will do *A*, then *S* is not free with respect to do
 
 Therefore,
 
-- (3)If God has foreknowledge that *S* will do *A*, then *S* is not free with respect to doing *A*.
+* (3)If God has foreknowledge that *S* will do *A*, then *S* is not free with respect to doing *A*.
 
 It is somewhat controversial exactly what Augustine’s own response to this argument is (in his formulation it is foreknowledge of a sinful action and not foreknowledge of human actions more generally). An influential interpretation has been given by Rowe (1964)[^rowe-1964] and criticized by Hopkins (1977)[^hopkins-1977], who both think that Augustine denies premiss (2) on the grounds that human actions may be free even if they come about by necessity. An alternative interpretation has been defended by Wierenga (1989: 60–63)[^wierenga-1989], who thinks that Augustine only explicitly argues against the conclusion of the argument. In any event, it is clearer that Augustine denies the conclusion than that he identifies a flaw in the argument. Boethius, on the other hand, accepts the argument but denies that omniscience includes foreknowledge. Instead, God’s perspective is that of *eternity*, that is, “the complete possession all at once of illimitable life”. In other words, God sees everything that ever happens all at once, so he does not, strictly speaking, know things ahead of time. (For a more recent defense of this view, see Stump and Kretzmann 1981.)[^stump-1981]
 
@@ -113,7 +114,7 @@ We have just looked at three strategies for rejecting the argument. Some theisti
 
 In recent years perhaps the most widely accepted response to the argument is to accept it but to deny that omniscience extends to knowledge of the future. Geach (1977)[^geach-1977] held that apart from “present trends and tendencies” there is no future to be known. Swinburne (1993 and 2016) holds that omniscience does not include foreknowledge of future free actions. Hoffman and Rosenkrantz (2002) give a careful account of omniscience, intentionally limiting God’s foreknowledge to truths that are “causally inevitable”, where causally inevitable events are not free actions. Indeed a recent movement within philosophy of religion, so-called Open Theism, has been developed with the explicit aim of leaving the future “open”, and thus unknown to God, precisely so as to leave room for human freedom. Hasker (1989, 2004)[^hasker-1989][^hasker-2004] has been a leading figure in this group, as have been the contributors to Pinnock (1994)[^pinnock-1994]. In a similar vein, Mawson recommends that theists who think that God is in time should say “that God suspends judgment on everything that will actually happen in the future.” Instead, on this view omniscience extends to the future only in knowledge of “the probabilities of particular futures developing” (Mawson 2019: 38–39)[^mawson-2019]. A view according to which God has at least some knowledge of the future that goes beyond Geach’s “present trends” and Hoffman and Rosenkrantz’s “causally inevitable” has been defended by Fischer (2016: 26ff.; 2022, 67ff; see Iwanicki and Karczewska 2024 for criticism)[^iwanicki-2024]. According to Fischer, *we* have true beliefs about the future, for example, what our friends will do tomorrow, and such beliefs can be formed when we are in a “knowledge-conferring situation” (roughly, what is added to justification to avoid the Gettier Problem). But God can form those kinds of beliefs, too. Furthermore, since God is omniscient and knows that he is, he knows when he has such a belief, he knows that it is true, and has evidence, namely, his omniscience, entailing that it is true (2022, 67). In this way God can even “bootstrap” his way to certainty. We saw at the outset of this essay that one of the motivations for attributing omniscience to God is to be able to develop a doctrine of divine providence. Nevertheless those who deny that God’s knowledge extends to future free actions, or extends only in a limited way, will have the difficult task of stating or accepting a doctrine of providence, if God does not know what free agents will do.
 
-For a fuller discussion of these issues, see the entries on foreknowledge and free will and medieval theories of future contingents.
+For a fuller discussion of these issues, see the entries on [foreknowledge and free will](../f/free-will-foreknowledge.md) and [medieval theories of future contingents](../m/medieval-futcont.md).
 
 ## 4. Further Difficulties for Omniscience
 
@@ -145,7 +146,7 @@ According to this definition, God can be omniscient without having the *de se* b
 
 ### 4.3 Omniscience and Knowledge *de re*
 
-Another question about omniscience is whether it is really complete knowledge unless it is extended to *de re* (see the supplement on [the *de re/de dicto* distinction](https://plato.stanford.edu/entries/prop-attitude-reports/dere.html) in the entry on propositional attitude reports) knowledge, that is, knowledge with respect to specific individuals that they have certain properties (or with respect to particular pairs of individuals that they stand in certain relations, etc.). This issue has not received much discussion in the literature, but Prior (1962)[^prior-1962] called attention to it by taking the claim that God is omniscient to entail
+Another question about omniscience is whether it is really complete knowledge unless it is extended to *de re* (see the supplement on [the *de re/de dicto* distinction](https://plato.stanford.edu/entries/prop-attitude-reports/dere.html) in the entry on [propositional attitude reports](../p/prop-attitude-reports.md)) knowledge, that is, knowledge with respect to specific individuals that they have certain properties (or with respect to particular pairs of individuals that they stand in certain relations, etc.). This issue has not received much discussion in the literature, but Prior (1962)[^prior-1962] called attention to it by taking the claim that God is omniscient to entail
 
 **(7)**
 
@@ -169,21 +170,17 @@ Another recent concern is whether it really is possible to know all truths. Grim
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=omniscience). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/omniscience/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=omniscience&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/omniscience/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=omniscience" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/omniscience/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=omniscience&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/omniscience/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Divine Omniscience](http://philpapers.org/browse/divine-omniscience), PhilPapers online research in philosophy.
-- [The Nature and Attributes of God](http://www.newadvent.org/cathen/06612a.htm), *New Advent Catholic Encyclopedia*.
-- [Divine Omniscience, Reasonable Faith](http://www.reasonablefaith.org/scholarly-articles/divine-omniscience), articles on divine omniscience by William Lane Craig.
+* [Divine Omniscience](http://philpapers.org/browse/divine-omniscience), PhilPapers online research in philosophy.
+* [The Nature and Attributes of God](http://www.newadvent.org/cathen/06612a.htm), *New Advent Catholic Encyclopedia*.
+* [Divine Omniscience, Reasonable Faith](http://www.reasonablefaith.org/scholarly-articles/divine-omniscience), articles on divine omniscience by William Lane Craig.
 
 ## Related Entries
 
-Anselm of Canterbury [Anselm of Bec] | Aquinas, Thomas | Augustine of Hippo | Boethius, Anicius Manlius Severinus | Brentano, Franz | eternity, in Christian thought | free will: divine foreknowledge and | future contingents: medieval theories of | immutability | indexicals | Ockham [Occam], William | omnipotence | prophecy | providence, divine
+[Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Aquinas, Thomas](../a/aquinas.md) | [Augustine of Hippo](../a/augustine.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [Brentano, Franz](../b/brentano.md) | [eternity, in Christian thought](../e/eternity.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [future contingents: medieval theories of](../m/medieval-futcont.md) | [immutability](../i/immutability.md) | [indexicals](../i/indexicals.md) | [Ockham \[Occam\], William](../o/ockham.md) | [omnipotence](../o/omnipotence.md) | [prophecy](../p/prophecy.md) | [providence, divine](../p/providence-divine.md)
 
 [^alston-1986]: Alston, William P., 1986, “Does God Have Beliefs?,” *Religious Studies* 22(3/4): 287–306. doi:10.1017/S0034412500018333; reprinted with additional note in *Divine Nature and Human Language: Essays in Philosophical Theology*, Ithaca, NY: Cornell University Press, 1989, pp. 178–193.
 

@@ -1,9 +1,10 @@
 # Pragmatic Arguments and Belief in God
+
 **First published Mon Aug 16, 2004; substantive revision Fri Jul 29, 2022**
 
 *Jordan, Jeff*
 
-Unlike the Cosmological Argument or the Design Argument, theistic pragmatic arguments are not arguments for the proposition that God exists; they are arguments that believing that God exists is rational. The most famous theistic pragmatic argument is Pascal’s Wager. Though we touch on this argument briefly, this entry focuses primarily on the theistic pragmatic arguments found in William James, J.S. Mill, and others. It also explores the logic of pragmatic arguments in general, and the pragmatic use of moral arguments, and arguments predicated on the idea of final meaning in life. This entry looks at an important objection to the employment of pragmatic arguments in belief formation – the objection that evidence alone should regulate belief. It also explores a few pragmatic arguments that have been offered against Theism.
+Unlike the Cosmological Argument or the Design Argument, theistic pragmatic arguments are not arguments for the proposition that God exists; they are arguments that believing that God exists is rational. The most famous theistic pragmatic argument is [Pascal’s Wager](../p/pascal-wager.md). Though we touch on this argument briefly, this entry focuses primarily on the theistic pragmatic arguments found in William James, J.S. Mill, and others. It also explores the logic of pragmatic arguments in general, and the pragmatic use of moral arguments, and arguments predicated on the idea of final meaning in life. This entry looks at an important objection to the employment of pragmatic arguments in belief formation – the objection that evidence alone should regulate belief. It also explores a few pragmatic arguments that have been offered against Theism.
 
 ## 1. Pragmatic Arguments
 
@@ -73,14 +74,14 @@ Clifford presented evidentialism as a rule of morality: “it is wrong always, e
 
 James has two main concerns in the “Will To Believe” essay. The first is to argue that Clifford’s Rule is irrational (James 1896: 28)[^james-1896]. The second is that a theistic commitment is permissible. James contends that Clifford’s Rule is but one intellectual strategy open to us. A proponent of Clifford’s Rule advises, in effect, that one should avoid error at all costs, and thereby risk the loss of certain truths. But another strategy is to seek truth by any means available, even at the risk of error. James champions the latter via the main argument of the “Will to Believe” essay. To facilitate matters eight definitions employed by James are paraphrased:
 
-- *Hypothesis*: something that may be believed.
-- *Option*: a decision between two hypotheses.
-- *Living option*: a decision between two live hypotheses.
-- *Live hypothesis*: something that is a real candidate for belief. A hypothesis is live, we might say, for a person just in case that person lacks compelling evidence disconfirming that hypothesis, and the hypothesis has an intuitive appeal for that person.
-- *Momentous option*: the option may never again present itself, or the decision cannot be easily reversed, or something of importance hangs on the choice. It is not a trivial matter.
-- *Forced option*: the decision cannot be avoided.
-- *Genuine option*: one that’s living, momentous, and forced.
-- *Intellectually open*: neither the evidence nor arguments conclusively decide the issue.
+* *Hypothesis*: something that may be believed.
+* *Option*: a decision between two hypotheses.
+* *Living option*: a decision between two live hypotheses.
+* *Live hypothesis*: something that is a real candidate for belief. A hypothesis is live, we might say, for a person just in case that person lacks compelling evidence disconfirming that hypothesis, and the hypothesis has an intuitive appeal for that person.
+* *Momentous option*: the option may never again present itself, or the decision cannot be easily reversed, or something of importance hangs on the choice. It is not a trivial matter.
+* *Forced option*: the decision cannot be avoided.
+* *Genuine option*: one that’s living, momentous, and forced.
+* *Intellectually open*: neither the evidence nor arguments conclusively decide the issue.
 
 The first main argument might be sketched as follows:
 
@@ -264,10 +265,7 @@ For all persons *S* and propositions *p* and times *t*, *S* ought to believe tha
 
 Clearly enough, pragmatic arguments run afoul of (E), since pragmatic arguments are employed either when the evidence is inconclusive, or it is conclusively adverse. Consider the latter case first. Earlier it was mentioned that Pascal’s Wager is the most famous example of a theistic pragmatic argument. Pascal in fact has not one version of the Wager in his *Pensées* (1660) but four. The third version of the Wager is what Ian Hacking (1972)[^hacking-1972] entitles the “Argument from Dominating Expectation,” and it employs the Expectation rule. We can represent it by letting *p* stand for a positive probability greater than zero and less than one-half, and letting EU stand for “expected utility,” and employing F2–F4 as finite values:
 
-|   | **God exists**    (*p*) | **~(God exists)**   (1−*p*) |   |
-| --- | --- | --- | --- |
-| **Believe** | *p*, ∞ | 1 − *p*, F2 | EU = ∞ |
-| **~(Believe)** | *p*, F3 | 1 − *p*, F4 | EU = finite value |
+<table> <tbody> <tr> <td></td> <td><strong>God exists</strong> <br /> &nbsp;&nbsp;&nbsp;(<em>p</em>)</td> <td><strong>~(God exists)</strong> <br /> &nbsp;&nbsp;(1&minus;<em>p</em>)</td> <td></td> </tr> <tr> <td><strong>Believe</strong></td> <td><em>p</em>, &infin;</td> <td>1 &minus; <em>p</em>, F2</td> <td>EU = &infin;</td> </tr> <tr> <td><strong>~(Believe)</strong></td> <td><em>p</em>, F3</td> <td>1 &minus; <em>p</em>, F4</td> <td class="nw">EU = finite value</td> </tr> </tbody> </table>
 
 No matter how unlikely it is that God exists, as long as there is some positive non-zero probability that he does, believing is one’s best bet:
 
@@ -375,11 +373,7 @@ Much of Kahane’s argument consists of comparisons between possible worlds in w
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pragmatic-belief-god). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pragmatic-belief-god/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pragmatic-belief-god&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/pragmatic-belief-god/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pragmatic-belief-god" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pragmatic-belief-god/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pragmatic-belief-god&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pragmatic-belief-god/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -387,7 +381,7 @@ Much of Kahane’s argument consists of comparisons between possible worlds in w
 
 ## Related Entries
 
-God, arguments for the existence of: moral arguments | James, William | life: meaning of | Mill, John Stuart | Pascal’s wager
+[God, arguments for the existence of: moral arguments](../m/moral-arguments-god.md) | [James, William](../j/james.md) | [life: meaning of](../l/life-meaning.md) | [Mill, John Stuart](../m/mill.md) | [Pascal’s wager](../p/pascal-wager.md)
 
 ## Notes（原文脚注）
 

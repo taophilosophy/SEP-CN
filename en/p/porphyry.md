@@ -1,4 +1,5 @@
 # Porphyry
+
 **First published Fri Feb 18, 2005; substantive revision Tue Nov 10, 2026**
 
 *Chiaradonna, Riccardo, Emilsson, Eyjólfur*
@@ -53,7 +54,7 @@ The relationship between these levels is generally described in terms of a doctr
 
 Human beings have, so to speak, one leg in each realm. Through the body and its non-rational soul (the seat of appetitive and spirited desires and of sense-perception), they belong to the sensible realm. Through their higher soul (intellect), they belong to the intelligible realm. Indeed, the true human being is to be identified with the intellect and the intelligible Human.
 
-This is Plotinus’ philosophy, which Porphyry shares in broad outline (see the entry on Plotinus). There are, however, differences in terminology, which reveal in Porphyry a scholarly bent largely absent from Plotinus. Porphyry is also generally more interested than Plotinus in reconciling Aristotle with Platonism, as emerges from his more positive attitude towards the doctrine of Aristotle’s *Categories*. What follows focuses on certain points where Porphyry diverges from Plotinus, has been taken to diverge from him, or may be seen as developing his thought further.
+This is Plotinus’ philosophy, which Porphyry shares in broad outline (see the entry on [Plotinus](../p/plotinus.md)). There are, however, differences in terminology, which reveal in Porphyry a scholarly bent largely absent from Plotinus. Porphyry is also generally more interested than Plotinus in reconciling Aristotle with Platonism, as emerges from his more positive attitude towards the doctrine of Aristotle’s *Categories*. What follows focuses on certain points where Porphyry diverges from Plotinus, has been taken to diverge from him, or may be seen as developing his thought further.
 
 ### 3.1 Religion
 
@@ -213,20 +214,16 @@ Porphyry’s works are available electronically in the original Greek in the *Th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=porphyry). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/porphyry/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=porphyry&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/porphyry/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=porphyry" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/porphyry/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=porphyry&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/porphyry/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Porphyry](https://openlibrary.org/authors/OL123673A/Porphyry), at the Open Library.
-- Emilsson, Eyjólfur, “Porphyry”, *Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/porphyry/](https://plato.stanford.edu/archives/fall2026/entries/porphyry/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=porphyry).]
+* [Porphyry](https://openlibrary.org/authors/OL123673A/Porphyry), at the Open Library.
+* Emilsson, Eyjólfur, “Porphyry”, *Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/porphyry/](../p/porphyry.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=porphyry).]
 
 ## Related Entries
 
-Alexander of Aphrodisias | Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources | Aristotle | Aristotle, commentators on | Aristotle, General Topics: categories | Augustine of Hippo | Boethius, Anicius Manlius Severinus | Iamblichus | Neoplatonism | Plato | Plotinus | Proclus | Theology of Aristotle | universals: the medieval problem of of
+[Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: Greek sources](../a/arabic-islamic-greek.md) | [Aristotle](../a/aristotle.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Aristotle, General Topics: categories](../a/aristotle-categories.md) | [Augustine of Hippo](../a/augustine.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [Iamblichus](../i/iamblichus.md) | [Neoplatonism](../n/neoplatonism.md) | [Plato](../p/plato.md) | [Plotinus](../p/plotinus.md) | [Proclus](../p/proclus.md) | [Theology of Aristotle](../t/theology-aristotle.md) | [universals: the medieval problem of](../u/universals-medieval.md) of
 
 ### Acknowledgments
 

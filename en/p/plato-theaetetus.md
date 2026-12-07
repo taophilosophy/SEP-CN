@@ -1,4 +1,5 @@
 # Plato on Knowledge in the *Theaetetus*
+
 **First published Sat May 7, 2005; substantive revision Fri Feb 7, 2025**
 
 *Chappell, Sophie-Grace, Verde, Francesco*
@@ -392,19 +393,15 @@ The bibliography also includes works not directly cited in the entry but useful 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-theaetetus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plato-theaetetus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plato-theaetetus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/plato-theaetetus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-theaetetus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-theaetetus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-theaetetus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-theaetetus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Original texts of Plato’s Dialogues](http://www.perseus.tufts.edu/cache/perscoll_Greco-Roman.html#text1) (Perseus Digital Library, Tufts University)
+* [Original texts of Plato’s Dialogues](http://www.perseus.tufts.edu/cache/perscoll_Greco-Roman.html#text1) (Perseus Digital Library, Tufts University)
 
 ## Related Entries
 
-Plato | Plato: method and metaphysics in the *Sophist* and *Statesman* | Plato: middle period metaphysics and epistemology | Platonism: in metaphysics
+[Plato](../p/plato.md) | [Plato: method and metaphysics in the *Sophist* and *Statesman*](../p/plato-sophstate.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Platonism: in metaphysics](../p/platonism.md)
 
 ### Acknowledgments
 

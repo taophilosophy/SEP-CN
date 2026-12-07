@@ -1,4 +1,5 @@
 # Plato’s *Parmenides*
+
 **First published Fri Aug 17, 2007; substantive revision Fri Mar 13, 2026**
 
 *Rickless, Samuel*
@@ -410,19 +411,15 @@ There is another way of answering the three central interpretive questions, one 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-parmenides). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plato-parmenides/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plato-parmenides&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/plato-parmenides/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-parmenides" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-parmenides/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-parmenides&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-parmenides/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Original Texts of Plato’s Dialogues ([Perseus Digital Library](http://www.perseus.tufts.edu/), Tufts University)
+* Original Texts of Plato’s Dialogues ([Perseus Digital Library](http://www.perseus.tufts.edu/), Tufts University)
 
 ## Related Entries
 
-Neoplatonism | Parmenides | Plato | Plato: method and metaphysics in the *Sophist* and *Statesman* | Plato: middle period metaphysics and epistemology | Platonism: in metaphysics | Plotinus | Porphyry | Proclus
+[Neoplatonism](../n/neoplatonism.md) | [Parmenides](../p/parmenides.md) | [Plato](../p/plato.md) | [Plato: method and metaphysics in the *Sophist* and *Statesman*](../p/plato-sophstate.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Platonism: in metaphysics](../p/platonism.md) | [Plotinus](../p/plotinus.md) | [Porphyry](../p/porphyry.md) | [Proclus](../p/proclus.md)
 
 [^abaci-2021]: Abaci, U., 2021, ‘The Greatest *Aporia* in the *Parmenides* (133b–134e) and the Reciprocity of *Pros* Relations’, *Dialogue*, 60: 169–192.
 

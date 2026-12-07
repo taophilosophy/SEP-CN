@@ -1,4 +1,5 @@
 # Henri Poincaré
+
 **First published Tue Sep 3, 2013; substantive revision Thu Sep 10, 2026**
 
 *Heinzmann, Gerhard, Stump, David*
@@ -133,12 +134,12 @@ Russell succeeded in developing a theory that respects his principle, the ramifi
 
 In 1912, the year of Poincaré’s death, L. E. J. Brouwer in his inaugural lecture at Amsterdam characterized two opposing orientations in mathematics: intuitionism (in large part French) and formalism (in large part German). The two orientations were represented by the greatest mathematicians of the antagonistic Franco-German pairing: Henri Poincaré and David Hilbert (Brouwer 1912: 124–125)[^brouwer-1912]. According to the historians, the modernists are those who at the beginning of the 20th century supported an algebraization of geometry up to and including the language of signs, while the conservative tendency finds the justification of mathematical knowledge prior to language, that is, in the intellect. The polemics of the period persist today, even though its political metaphor (conservatism/modernism) has been reversed. Since the formal axiomatic style of foundation used by the French mathematical collective, “Nicolas Bourbaki”, lost its appeal in the 1990s, it is fashionable to emphasize the intuitive aspects of mathematics. Yet, it is remarkable that Brouwer himself criticizes Poincaré’s conflation of “the language of mathematics [and] the true mathematical construction” (Brouwer 1907: 176)[^brouwer-1907]. Brouwer is quite right to emphasize that Poincaré does not separate language and mathematics. Poincaré ascribes to language—but not to logic—an essential role in mathematical reasoning. In this sense, we may say that Poincaré is, with respect to Brouwer, a semi-intuitionist who is located squarely between the two fronts of the dispute. For him, mathematical reasoning possesses and must conserve an intuitive content that defies the formal contents. In summary, the similarities and differences between Poincaré and Brouwer can be shown as follows:
 
-- Poincaré and Brouwer share the conviction that intuition is a guarantee of the certainty inherent in mathematics.
-- They share the conviction that complete induction is the “mathematical reasoning par excellence”.
-- In contrast with Poincaré, Brouwer considers intuition to be the unique basis of mathematical construction.
-- Their positions differ with respect to the relation that binds intuition and language.
-- The occurrence of paradoxes is attributed by Brouwer to the application of logical laws to a linguistic structure that can never be transformed into proper mathematics. According to Brouwer, formalism is useless; according to Poincaré, the Platonistic philosophy that accompanies it must be corrected.
-- Poincaré rejects an actual infinity; Brouwer accepts it provided that it can be confined to an intuitive construction.
+* Poincaré and Brouwer share the conviction that intuition is a guarantee of the certainty inherent in mathematics.
+* They share the conviction that complete induction is the “mathematical reasoning par excellence”.
+* In contrast with Poincaré, Brouwer considers intuition to be the unique basis of mathematical construction.
+* Their positions differ with respect to the relation that binds intuition and language.
+* The occurrence of paradoxes is attributed by Brouwer to the application of logical laws to a linguistic structure that can never be transformed into proper mathematics. According to Brouwer, formalism is useless; according to Poincaré, the Platonistic philosophy that accompanies it must be corrected.
+* Poincaré rejects an actual infinity; Brouwer accepts it provided that it can be confined to an intuitive construction.
 
 ### 3.2 Geometry: conventions, intuition and aesthetics
 
@@ -275,19 +276,15 @@ An edition of Poincaré’s correspondance is published by Springer under the ge
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=poincare). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/poincare/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=poincare&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/poincare/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=poincare" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/poincare/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=poincare&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/poincare/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Henri Poincaré Papers](https://henripoincarepapers.univ-nantes.fr/en/), Université de Nantes, includes a [complete listing of Poincaré’s works](http://ahp-poincare-biblio.univ-lorraine.fr/?t) and [Multimedia resources about Poincaré](http://henri-poincare.ahp-numerique.fr/).
+* [Henri Poincaré Papers](https://henripoincarepapers.univ-nantes.fr/en/), Université de Nantes, includes a [complete listing of Poincaré’s works](http://ahp-poincare-biblio.univ-lorraine.fr/?t) and [Multimedia resources about Poincaré](http://henri-poincare.ahp-numerique.fr/).
 
 ## Related Entries
 
-Brouwer, Luitzen Egbertus Jan | chaos | convention | Duhem, Pierre | Einstein, Albert: philosophy of science | Fleck, Ludwik | geometry: epistemology of | geometry: in the 19th century | Helmholtz, Hermann von | Hilbert, David: program in the foundations of mathematics | mathematics, philosophy of | mathematics, philosophy of: Platonism | paradoxes: and contemporary logic | physics: symmetry and symmetry breaking | Reichenbach, Hans | space and time: conventionality of simultaneity | space and time: epistemology of spacetime geometry | statistical physics: philosophy of statistical mechanics | structural realism | style: in mathematics | type theory | Wittgenstein, Ludwig: philosophy of mathematics
+[Brouwer, Luitzen Egbertus Jan](../b/brouwer.md) | [chaos](../c/chaos.md) | [convention](../c/convention.md) | [Duhem, Pierre](../d/duhem.md) | [Einstein, Albert: philosophy of science](../e/einstein-philscience.md) | [Fleck, Ludwik](../f/fleck.md) | [geometry: epistemology of](../e/epistemology-geometry.md) | [geometry: in the 19th century](../g/geometry-19th.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mathematics, philosophy of: Platonism](../p/platonism-mathematics.md) | [paradoxes: and contemporary logic](../p/paradoxes-contemporary-logic.md) | [physics: symmetry and symmetry breaking](../s/symmetry-breaking.md) | [Reichenbach, Hans](../r/reichenbach.md) | [space and time: conventionality of simultaneity](../s/spacetime-convensimul.md) | space and time: epistemology of spacetime geometry | [statistical physics: philosophy of statistical mechanics](../s/statphys-statmech.md) | [structural realism](../s/structural-realism.md) | [style: in mathematics](../m/mathematical-style.md) | [type theory](../t/type-theory.md) | [Wittgenstein, Ludwig: philosophy of mathematics](../w/wittgenstein-mathematics.md)
 
 ### Acknowledgments
 
@@ -443,7 +440,7 @@ Thanks go to Scott A. Walter and to an anonymous referee for helpful comments on
 
 [^gleizes-1912]: Gleizes, A., and J. Metzinger, 1912, *Du cubisme*, Paris: Figuière; English translation in Robert L. Herbert (ed.), *Modern Artists on Art*, Englewood Cliffs: Prentice Hall, 1964.
 
-[^glymour-2012]: Glymour, C., and F. Eberhardt, 2012, “Hans Reichenbach”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), ed. Edward N. Zalta, URL=<[https://plato.stanford.edu/archives/win2012/entries/reichenbach/](https://plato.stanford.edu/archives/win2012/entries/reichenbach/)>
+[^glymour-2012]: Glymour, C., and F. Eberhardt, 2012, “Hans Reichenbach”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), ed. Edward N. Zalta, URL=<[https://plato.stanford.edu/archives/win2012/entries/reichenbach/](../r/reichenbach.md)>
 
 [^goldberg-1967]: Goldberg, S., 1967, “Henri Poincaré and Einstein’s Theory of Relativity”, *American Journal of Physics*, 35: 934–944.
 
@@ -489,13 +486,13 @@ Thanks go to Scott A. Walter and to an anonymous referee for helpful comments on
 
 [^kronfeldner-2011]: Kronfeldner, M. E., 2011, *Darwinian Creativity and Memetics*, Durham: Acumen.
 
-[^ladyman-2009]: Ladyman, J., 2009, “Structural Realism”, *The Stanford Encyclopedia of Philosophy* (Summer 2009 Edition), ed. Edward N. Zalta, URL=<[https://plato.stanford.edu/archives/sum2009/entries/structural-realism/](https://plato.stanford.edu/archives/sum2009/entries/structural-realism/)>.
+[^ladyman-2009]: Ladyman, J., 2009, “Structural Realism”, *The Stanford Encyclopedia of Philosophy* (Summer 2009 Edition), ed. Edward N. Zalta, URL=<[https://plato.stanford.edu/archives/sum2009/entries/structural-realism/](../s/structural-realism.md)>.
 
 [^le-1901]: Le Roy, É., 1901, “Un positivisme nouveau”, *Revue de métaphysique et de morale*, 9: 138–153.
 
 [^lindemann-1904]: Lindemann, C.L.F. von, 1904, *Henri Poincaré, Wissenschaft und Hypothese: Autorisierte deutsche Ausgabe mit erläuternden Anmerkungen*, Leipzig: Teubner.
 
-[^linnebo-2011]: Linnebo, Ø., 2011, “Platonism in the Philosophy of Mathematics”, *The Stanford Encyclopedia of Philosophy* (Summer 2011 Edition), ed. Edward N. Zalta, URL=<[https://plato.stanford.edu/archives/sum2011/entries/platonism-mathematics/](https://plato.stanford.edu/archives/sum2011/entries/platonism-mathematics/)>
+[^linnebo-2011]: Linnebo, Ø., 2011, “Platonism in the Philosophy of Mathematics”, *The Stanford Encyclopedia of Philosophy* (Summer 2011 Edition), ed. Edward N. Zalta, URL=<[https://plato.stanford.edu/archives/sum2011/entries/platonism-mathematics/](../p/platonism-mathematics.md)>
 
 [^lorenzen-1955]: Lorenzen, P., 1955, *Einführung in die operative Logik und Mathematik*, Berlin, Heidelberg, New York: Springer.
 
@@ -561,7 +558,7 @@ Thanks go to Scott A. Walter and to an anonymous referee for helpful comments on
 
 [^richards-1994]: Richards, J. L., 1994, “The Philosophy of Geometry to 1900”, in I. Grattan-Guiness (ed.), *Companion Encyclopedia of the History and Philosophy of the Mathematical Sciences*, London: Routledge, pp. 913–919.
 
-[^rodych-2011]: Rodych, V., 2011, “Wittgenstein’s Philosophy of Mathematics”, *The Stanford Encyclopedia of Philosophy* (Summer 2011 Edition), ed. Edward N. Zalta, URL=<[https://plato.stanford.edu/archives/sum2011/entries/wittgenstein-mathematics/](https://plato.stanford.edu/archives/sum2011/entries/wittgenstein-mathematics/)>
+[^rodych-2011]: Rodych, V., 2011, “Wittgenstein’s Philosophy of Mathematics”, *The Stanford Encyclopedia of Philosophy* (Summer 2011 Edition), ed. Edward N. Zalta, URL=<[https://plato.stanford.edu/archives/sum2011/entries/wittgenstein-mathematics/](../w/wittgenstein-mathematics.md)>
 
 [^rollet-1999]: Rollet, L., 1999, “Autour de l’affaire Dreyfus: Henri Poincaré et l’action politique”, *Revue historique*, CCXCVIII(3): 49–101.
 
@@ -609,7 +606,7 @@ Thanks go to Scott A. Walter and to an anonymous referee for helpful comments on
 
 [^sklar-1986]: –––, 1986, *Philosophy and Spacetime Physics*, Berkeley: University of California Press.
 
-[^stanford-2009]: Stanford, K., 2009, “Underdetermination of Scientific Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2009 Edition), ed. Edward N. Zalta, URL=<[https://plato.stanford.edu/archives/win2009/entries/scientific-underdetermination/](https://plato.stanford.edu/archives/win2009/entries/scientific-underdetermination/)>
+[^stanford-2009]: Stanford, K., 2009, “Underdetermination of Scientific Theory”, *The Stanford Encyclopedia of Philosophy* (Winter 2009 Edition), ed. Edward N. Zalta, URL=<[https://plato.stanford.edu/archives/win2009/entries/scientific-underdetermination/](../s/scientific-underdetermination.md)>
 
 [^stump-1989]: Stump, D. J., 1989, “Henri Poincaré’s Philosophy of Science”, *Studies in History and Philosophy of Science*, 20(3): 335–363.
 

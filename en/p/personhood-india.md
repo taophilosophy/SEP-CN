@@ -1,4 +1,5 @@
 # Personhood in Classical Indian Philosophy
+
 **First published Mon Jan 3, 2022**
 
 *Chadha, Monima*
@@ -26,9 +27,9 @@ This picture of the self as a witnessing subject is in sharp contrast with anoth
 And again, in the Śvetāśvatara Upaniṣad, we find talk of person as an embodied soul. Chapter 5 explains the cycle of birth and rebirth of individual persons as process of soul (self) becoming embodied as a result of being entangled in the material qualities (*Guṇas*):
 
 > Only he [the person] who gets attached to the pleasurable qualities of things does work for the sake of its fruits, and enjoys the fruits of his own deeds. Though really the master of the senses, he becomes bound by *Guṇas*, and assuming various forms, wanders about the three paths as a result of his own deeds.
-
+>
 > By desire, contact, sight and delusion, the embodied soul assumes successively various forms in various places according to his deeds, just as the body grows nourished by showers of food and drink.
-
+>
 > The embodied soul chooses many forms, gross and subtle, based on the qualities belonging to himself, to the actions and to the mind. The cause of their combination is found to be still another. (ŚVU 5. 7, 10, 11)
 
 The agential conception of persons assumes the Vedic doctrine of *karma*, so it deserves to a short explication. The doctrine of *karma* has two dimensions: a moral cosmology and a psychological dimension (Phillips 1997, 329)[^phillips-1997]. According to the thesis of moral cosmology, actions have immediate as well as non-immediate consequences. The latter embody a moral dimension: good actions result in rewards, bad actions in punishments in the form of *karmic* residues which ripen and bear fruit in this lifetime or in future lifetimes. According to the psychological thesis, actions create a tendency, a disposition to repeat that act. The two dimensions together might seem to entail fatalism, bad actions result in acquisition of bad *karmic* residues and bad habits that dispose the agent to repeat the same offences with the result that the agent is doomed to inferior rebirths with no possibility of liberation from the cycle of birth and rebirth. This impression is mistaken. The individual person is free at all times to break the bad habits and perform novel good actions in accordance with duty (*dharma*) and thereby inculcate the right dispositions that incline the agent to good actions and superior births and finally liberation. There is an important caveat though, “duty has to be performed for the sake of duty alone” not because of attachment to pleasures or fruits of actions because that results in bondage of the soul to the material qualities and many different rebirths follow. The quality of the deeds, good or bad, determines the kind of embodiment (physical and psychological characteristics, caste), length of life, quality of experiences, dreams and much else that is to be endured by person while it is entrapped in the cycle of birth and rebirth. Although the soul is thought of as the controller of the senses, once it is embodied, the qualities of material form have the habit of taking over and driving individual persons on account of their attachments to sensual pleasures. And it is on account of the quality of its actions and their *karmic* fruits, in this birth, that the embodied soul is reborn in (another) new form. The only way out of suffering in the perpetual cycle of birth and rebirth is knowledge of the real nature of the individual person and its entanglement in the material world.
@@ -143,7 +144,7 @@ The psychological continuity criterion originally proposed by Locke and develope
 
 Some others though develop a different approach to the problem of personal identity which upends the debate between the supporters of animalism and psychological continuity theorists. One example of such an approach is the “characterisation” criterion that has been recently developed by Marya Schectman (2014)[^schectman-2014]. In her words, personal identity “just consists in the fact that the person before us now is viewed as, treated as, and acts as the same locus of normative concerns as the [previous] person” (Schectman 2014, 152)[^schectman-2014]. Although Schectman has only four normative concerns in mind from the above list (moral responsibility, special self-interested concern, compensation, and survival), her move ensures that these normative concerns trump any metaphysical considerations. According to Schectman, a person is, whatever it is, that is the locus of our normative concerns. Another recent view that deserves a mention in this context is the Minimalist view, defended in a series of papers by Mark Johnston (1987, 1992, 1997)[^johnston-1987][^johnston-1992][^johnston-1997]. According to Minimalism, the metaphysical “deep” facts of personal identity are irrelevant to the justification of our person-related practices and practical concerns. Our practices are grounded not on a metaphysics of persons but on our circumstances and needs. Johnston writes: “in the particular case of personal identity, minimalism implies that any metaphysical view of persons which we might have is either epiphenomenal or a redundant basis for our practice of making judgements about personal identity and organizing our practical concerns around this relation” (Johnston 1997, 150)[^johnston-1997]. The characterisation criterion and Minimalism extol the primacy of our normative practices and concerns suggesting the latter
 
-> may actually authoritatively constrain, shape, or even be immune or irrelevant to one’s theory of personal identity. This is a general methodological dispute about the proper direction of argumentation in the arena of personal identity and ethics. (from section 7 of the entry personal identity and ethics, Winter 2021 Edition)
+> may actually authoritatively constrain, shape, or even be immune or irrelevant to one’s theory of personal identity. This is a general methodological dispute about the proper direction of argumentation in the arena of personal identity and ethics. (from section 7 of the entry [personal identity and ethics](../i/identity-ethics.md), Winter 2021 Edition)
 
 This is, however, not the only dispute. The biggest problem is that we have no settled conception of persons or personal identity. I’ve discussed four different views here, and there are many more. There seems to be no clear winner.
 
@@ -159,19 +160,15 @@ It is important for us to realise that any set of norms or value system is not i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=personhood-india). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/personhood-india/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=personhood-india&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/personhood-india/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=personhood-india" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/personhood-india/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=personhood-india&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/personhood-india/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bartley, Christopher, 2014, [Review of *Free Will, Agency, and Selfhood in Indian Philosophy*, Matthew R. Dasti and Edwin F. Bryant (eds.)](https://ndpr.nd.edu/reviews/free-will-agency-and-selfhood-in-indian-philosophy/), in *Notre Dame Philosophical Reviews*.
+* Bartley, Christopher, 2014, [Review of *Free Will, Agency, and Selfhood in Indian Philosophy*, Matthew R. Dasti and Edwin F. Bryant (eds.)](https://ndpr.nd.edu/reviews/free-will-agency-and-selfhood-in-indian-philosophy/), in *Notre Dame Philosophical Reviews*.
 
 ## Related Entries
 
-Abhidharma | Buddha | Early Modern India, analytic philosophy in | Indian Philosophy (Classical): mental causation and consciousness | Madhyamaka | Nāgārjuna | personal identity | Strawson, Peter Frederick | Vasubandhu
+[Abhidharma](../a/abhidharma.md) | [Buddha](../b/buddha.md) | [Early Modern India, analytic philosophy in](../e/early-modern-india.md) | Indian Philosophy (Classical): mental causation and consciousness | [Madhyamaka](../m/madhyamaka.md) | [Nāgārjuna](../n/nagarjuna.md) | [personal identity](../i/identity-personal.md) | [Strawson, Peter Frederick](../s/strawson.md) | [Vasubandhu](../v/vasubandhu.md)
 
 [^carpenter-2015]: Carpenter, Amber, 2015. “Persons Keeping Their Karma Together,” in *The Moon Points Back: Analytic Philosophy and Asian Thought*, J. Garfield, G. Priest and K. Tanaka (eds.), New York: Oxford University Press, pp. 1–44.
 

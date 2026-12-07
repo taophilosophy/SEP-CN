@@ -1,4 +1,5 @@
 # Phenomenology
+
 **First published Sun Nov 16, 2003; substantive revision Mon Dec 16, 2013**
 
 *Smith, David Woodruff*
@@ -47,15 +48,15 @@ Conscious experience is the starting point of phenomenology, but experience shad
 
 To begin an elementary exercise in phenomenology, consider some typical experiences one might have in everyday life, characterized in the first person:
 
-- I see that fishing boat off the coast as dusk descends over the Pacific.
-- I hear that helicopter whirring overhead as it approaches the hospital.
-- I am thinking that phenomenology differs from psychology.
-- I wish that warm rain from Mexico were falling like last week.
-- I imagine a fearsome creature like that in my nightmare.
-- I intend to finish my writing by noon.
-- I walk carefully around the broken glass on the sidewalk.
-- I stroke a backhand cross-court with that certain underspin.
-- I am searching for the words to make my point in conversation.
+* I see that fishing boat off the coast as dusk descends over the Pacific.
+* I hear that helicopter whirring overhead as it approaches the hospital.
+* I am thinking that phenomenology differs from psychology.
+* I wish that warm rain from Mexico were falling like last week.
+* I imagine a fearsome creature like that in my nightmare.
+* I intend to finish my writing by noon.
+* I walk carefully around the broken glass on the sidewalk.
+* I stroke a backhand cross-court with that certain underspin.
+* I am searching for the words to make my point in conversation.
 
 Here are rudimentary characterizations of some familiar types of experience. Each sentence is a simple form of phenomenological description, articulating in everyday English the structure of the type of experience so described. The subject term “I” indicates the first-person structure of the experience: the intentionality proceeds from the subject. The verb indicates the type of intentional activity described: perception, thought, imagination, etc. Of central importance is the way that objects of awareness are presented or intended in our experiences, especially, the way we see or conceive or think about objects. The direct-object expression (“that fishing boat off the coast”) articulates the mode of presentation of the object in the experience: the content or meaning of the experience, the core of what Husserl called noema. In effect, the object-phrase expresses the noema of the act described, that is, to the extent that language has appropriate expressive power. The overall form of the given sentence articulates the basic form of intentionality in the experience: subject-act-content-object.
 
@@ -137,11 +138,11 @@ The discipline of phenomenology forms one basic field in philosophy among others
 
 Traditionally, philosophy includes at least four core fields or disciplines: ontology, epistemology, ethics, logic. Suppose phenomenology joins that list. Consider then these elementary definitions of field:
 
-- Ontology is the study of beings or their being—what is.
-- Epistemology is the study of knowledge—how we know.
-- Logic is the study of valid reasoning—how to reason.
-- Ethics is the study of right and wrong—how we should act.
-- Phenomenology is the study of our experience—how we experience.
+* Ontology is the study of beings or their being—what is.
+* Epistemology is the study of knowledge—how we know.
+* Logic is the study of valid reasoning—how to reason.
+* Ethics is the study of right and wrong—how we should act.
+* Phenomenology is the study of our experience—how we experience.
 
 The domains of study in these five fields are clearly different, and they seem to call for different methods of study.
 
@@ -224,19 +225,15 @@ But now a problems remains. Intentionality essentially involves meaning, so the 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phenomenology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/phenomenology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=phenomenology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/phenomenology/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phenomenology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/phenomenology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=phenomenology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/phenomenology/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Husserl.net](http://www.husserl.net): Open content source of Husserl’s writings and commentary.
+* [Husserl.net](http://www.husserl.net): Open content source of Husserl’s writings and commentary.
 
 ## Related Entries
 
-bodily awareness | consciousness | consciousness: and intentionality | Husserl, Edmund | intentionality | intentionality: phenomenal | meaning, theories of | Merleau-Ponty, Maurice | Reinach, Adolf | Schutz, Alfred | self-consciousness: phenomenological approaches to
+[bodily awareness](../b/bodily-awareness.md) | [consciousness](../c/consciousness.md) | [consciousness: and intentionality](../c/consciousness-intentionality.md) | [Husserl, Edmund](../h/husserl.md) | [intentionality](../i/intentionality.md) | [intentionality: phenomenal](../p/phenomenal-intentionality.md) | [meaning, theories of](../m/meaning.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [Reinach, Adolf](../r/reinach.md) | [Schutz, Alfred](../s/schutz.md) | [self-consciousness: phenomenological approaches to](../s/self-consciousness-phenomenological.md)
 
 [^brentano-1995]: Brentano, F., 1995, *Psychology from an Empirical Standpoint*, Trans. Antos C. Rancurello, D. B. Terrell, and Linda L. McAlister, London and New York: Routledge. From the German original of 1874. Brentano’s development of descriptive psychology, the forerunner of Husserlian phenomenology, including Brentano’s conception of mental phenomena as intentionally directed and his analysis of inner consciousness distinguished from inner observation.
 

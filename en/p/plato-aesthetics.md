@@ -1,4 +1,5 @@
 # Plato’s Aesthetics
+
 **First published Fri Jun 27, 2008; substantive revision Mon Jul 22, 2024**
 
 *Pappas, Nickolas*
@@ -377,21 +378,17 @@ If unification is possible for the elements of Plato’s aesthetics, that may ar
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-aesthetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plato-aesthetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plato-aesthetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/plato-aesthetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Perseus Project](https://www.perseus.tufts.edu/), Tufts University; a collection of ancient writings on line. Plato’s works in both Greek in English with any number of linguistic and scholarly tools.
-- [Maecenas: Images of Ancient Greece and Rome](http://web.archive.org/web/20170305205002/http://wings.buffalo.edu/AandL/Maecenas/), was formerly hosted at SUNY/Buffalo, now available at the Internet Archive.
-- [Plato and Aristotle on Tragedy](https://web.archive.org/web/20130509121849/http://classics.uc.edu/~johnson/tragedy/plato&aristotle.html), a fine outline of the issues that Plato and Aristotle address in speaking of tragedy; a greater focus on tragedy in particular than in the present entry.
+* [The Perseus Project](https://www.perseus.tufts.edu/), Tufts University; a collection of ancient writings on line. Plato’s works in both Greek in English with any number of linguistic and scholarly tools.
+* [Maecenas: Images of Ancient Greece and Rome](http://web.archive.org/web/20170305205002/http://wings.buffalo.edu/AandL/Maecenas/), was formerly hosted at SUNY/Buffalo, now available at the Internet Archive.
+* [Plato and Aristotle on Tragedy](https://web.archive.org/web/20130509121849/http://classics.uc.edu/~johnson/tragedy/plato&aristotle.html), a fine outline of the issues that Plato and Aristotle address in speaking of tragedy; a greater focus on tragedy in particular than in the present entry.
 
 ## Related Entries
 
-aesthetics: and the philosophy of art | Aristotle | beauty | Plato | Plato: ethics and politics in *The Republic* | Plato: middle period metaphysics and epistemology | Plato: rhetoric and poetry | Plato: shorter ethical works
+aesthetics: and the philosophy of art | [Aristotle](../a/aristotle.md) | [beauty](../b/beauty.md) | [Plato](../p/plato.md) | [Plato: ethics and politics in *The Republic*](../p/plato-ethics-politics.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Plato: rhetoric and poetry](../p/plato-rhetoric.md) | [Plato: shorter ethical works](../p/plato-ethics-shorter.md)
 
 ### Acknowledgments
 

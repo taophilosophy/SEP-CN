@@ -2,13 +2,13 @@
 
 > （《possibilism-actualism》词条补充材料，源：plato.stanford.edu/entries/possibilism-actualism/lewis.html）
 
-#### Supplement to The Possibilism-Actualism Debate
+## Supplement to The Possibilism-Actualism Debate
 
 ## Classical Possibilism and Lewisian Possibilism
 
-David Lewis is often thought of as a typical, perhaps even the quintessential, possibilist. In fact, however, Lewis’s mature theory, as laid out in his definitive account in his 1986 treatise *On the Plurality of Worlds*, is quite idiosyncratic. It is important, therefore, to contrast it with the classical variety of possibilism at issue in this article.
+[David Lewis](../d/david-lewis.md) is often thought of as a typical, perhaps even the quintessential, possibilist. In fact, however, Lewis’s mature theory, as laid out in his definitive account in his 1986 treatise *On the Plurality of Worlds*, is quite idiosyncratic. It is important, therefore, to contrast it with the classical variety of possibilism at issue in this article.
 
-A detailed account of Lewis’s theory of worlds can be found in §2.1 of the entry on possible worlds, so we will only reiterate its most characteristic theses here:
+A detailed account of Lewis’s theory of worlds can be found in [§2.1](../p/possible-worlds.md) of the entry on [possible worlds](../p/possible-worlds.md), so we will only reiterate its most characteristic theses here:
 
 1. There is a plurality (indeed, a plenitude) of worlds.
 2. Worlds are *maximal* and *connected* concrete objects. That is, (i) anything that bears any spatio-temporal relation to any part of a world, no matter how far separated in time or space they might be, is also a part of that world; and (ii) any two parts of a world bear some spatio-temporal relation to each other. It follows that worlds do not overlap; nothing is a part of more than one world.
@@ -18,7 +18,7 @@ A detailed account of Lewis’s theory of worlds can be found in §2.1 of the en
 6. Modality is not primitive. As in standard possible world semantics, modal operators are understood semantically as quantifiers over worlds, and worlds themselves, as seen above, are defined in non-modal terms.
 7. Because nothing exists in more than one Lewisian world, *ipso facto* nothing in one world has properties in another. Lewis thus accommodates the intuitive truth of *de re* modal propositions[^note-95] like *Prevost could have been a mathematician instead of a priest*, $\Diamond (\sfT\sfb \land \neg \sfP\sfb)$, by means of his doctrine of *counterparts*, where (roughly) an object $a$ in a world $w$ is a counterpart of an object $b$ if $a$ resembles $b$ more than any other object in $w$ does.[^note-96] Thus, in particular, $\Diamond (\sfT\sfb \land \neg \sfP\sfb)$ is true just in case there is a world $w$ in which some *counterpart* of Prevost is a mathematician and not a priest.
 
-As per thesis 4, Lewis roundly rejects bi-modalism (argued with particular vigor in Lewis 1990)—there is no distinguished mode of being that we in the actual world exhibit that the inhabitants of other worlds do not. Hence, if “actual” and its cognates are taken to indicate the mode of being that you and I share, as they do in the classical possibilism-actualism debate, Lewis is clearly an actualist: to be actual (in this sense) is just to be and, hence, all things in all worlds are equally actual. Hence, he will agree that there neither are nor could be things that fail to be actual (in this sense) and, hence, as per **Act**, that there neither are nor could be things that *contingently* fail to be actual. Moreover, because worlds and their inhabitants are all concrete for Lewis, there are, necessarily, no non-concrete things and, hence, *ipso facto*, necessarily, there are no *contingently* non-concrete things; that is, on Lewis’s understanding of contingency, there is no world in which something fails to be concrete but, in some other world, has a concrete counterpart. Hence, he is also an actualist in the sense of **Act_{C}** which, as noted, is independent of the bi-modal conception.[^note-97]
+As per thesis 4, Lewis roundly rejects bi-modalism (argued with particular vigor in Lewis 1990)—there is no distinguished mode of being that we in the actual world exhibit that the inhabitants of other worlds do not. Hence, if “actual” and its cognates are taken to indicate the mode of being that you and I share, as they do in the classical possibilism-actualism debate, Lewis is clearly an actualist: to be actual (in this sense) is just to be and, hence, all things in all worlds are equally actual. Hence, he will agree that there neither are nor could be things that fail to be actual (in this sense) and, hence, as per **Act**, that there neither are nor could be things that *contingently* fail to be actual. Moreover, because worlds and their inhabitants are all concrete for Lewis, there are, necessarily, no non-concrete things and, hence, *ipso facto*, necessarily, there are no *contingently* non-concrete things; that is, on Lewis’s understanding of contingency, there is no world in which something fails to be concrete but, in some other world, has a concrete counterpart. Hence, he is also an actualist in the sense of **Act<sub>C</sub>** which, as noted, is independent of the bi-modal conception.[^note-97]
 
 Unfortunately, things often get a bit murky in discussions of Lewis because, as noted in thesis 5, he does not use the word “actual” to indicate the mode of being that we enjoy (and that, according to the classical possibilist, some things do not) but, rather, to indicate *this* world and its inhabitants. And, of course, Lewis believes there are many things that are not actual in *this* sense, many things that only exist in other worlds—which things he labels *possibilia*, their existing as robustly and in the same sense as we notwithstanding. And that of course is why Lewis is often said to be a possibilist.
 
@@ -42,9 +42,9 @@ However, in an important 2006 paper, Phillip Bricker pointed out that a seemingl
 
 Bricker’s response to this “conceptually evident” observation is not to abandon Lewis’s plurality of worlds but (in effect) to supplement it with the thesis that actuality is a distinct, primitive property that exactly one world—ours, of course—possesses.[^note-98] Moreover, on Bricker’s amendment, the actual world is only *contingently* actual (2006: §IV); other worlds than ours could have been actual. The resulting thesis, which Bricker calls *Leibnizian realism*, is a fully robust form of classical possibilism in the sense of **Poss**: there are things that are contingently non-actual, i.e., things that fail to be actual but could have been. However, this is a philosophical modification only; no *formal* modifications are required. Rather, as suggested by McDaniel (2009: §2, esp. pp. 302ff), the inner quantifiers can be understood, not simply as semantically restricted, but as expressing absolute actuality, a “fundamentally different” way of being than that exhibited by things that are not, in fact, actual but only could have been.[^note-99]
 
-As Bricker agrees with Lewis that the inhabitants of all worlds are *concrete*, the Leibnizian realist appears not to be a possibilist in the sense of **Poss_{C}**: if there are no worlds in which anything is non-concrete, then there is *ipso facto* nothing that is *contingently* non-concrete.[^note-100] However, since worlds do not overlap, nothing in a non-actual world is concrete *in the actual world*; and this permits a modest modification of **Poss_{C}** that yields a clear sense on which the Leibnizian realist accepts the existence of contingently non-concrete things:
+As Bricker agrees with Lewis that the inhabitants of all worlds are *concrete*, the Leibnizian realist appears not to be a possibilist in the sense of **Poss<sub>C</sub>**: if there are no worlds in which anything is non-concrete, then there is *ipso facto* nothing that is *contingently* non-concrete.[^note-100] However, since worlds do not overlap, nothing in a non-actual world is concrete *in the actual world*; and this permits a modest modification of **Poss<sub>C</sub>** that yields a clear sense on which the Leibnizian realist accepts the existence of contingently non-concrete things:
 
-**Poss_{AC}**:
+**Poss<sub>AC</sub>**:
 
 There are *possibilia*, that is, things that are not *actually* concrete but which could have been concrete
 
@@ -61,7 +61,6 @@ Its denial in turn yields what would seem to be the only conceivable form of act
 $\neg\Sigma \sfx(\neg (\sfA!_{\exists}\sfx \land \sfC!\sfx) \land \Diamond \sfC!\sfx)$
 
 which, in effect, says that the actual world is the only possible world.[^note-101]
-
 
 ## Notes（原文脚注，引自主文）
 

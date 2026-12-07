@@ -1,4 +1,5 @@
 # The Psychology of Normative Cognition
+
 **First published Tue Aug 25, 2020; substantive revision Mon Feb 17, 2025**
 
 *Kelly, Daniel, Westra, Evan, Setman, Stephen*
@@ -183,25 +184,21 @@ Recent integrative work by philosophers along these lines has focused on specifi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=psychology-normative-cognition). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/psychology-normative-cognition/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=psychology-normative-cognition&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/psychology-normative-cognition/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=psychology-normative-cognition" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/psychology-normative-cognition/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=psychology-normative-cognition&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/psychology-normative-cognition/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Culture and the Mind](https://cultureandmind.sites.sheffield.ac.uk), UK Arts & Humanities Research Council.
-- [Culture, Cognition and Coevolution Lab](https://heb.fas.harvard.edu/culture-cognition-and-coevolution-lab/), Department of Human Evolutionary Biology, Harvard University.
-- [Tomasello Lab](https://sites.duke.edu/tomasellolabduke/), CHILD Studies group, Department of Psychology and Neuroscience, Duke University.
-- [Culture Lab](https://www.michelegelfand.com/lab/), Michele Gelfand, Social Decision and Organizational Sciences (SDOS) group, Psychology Department, University of Maryland/College Park.
-- [Moral Psychology Research Group](http://www.moralpsychology.net/).
+* [Culture and the Mind](https://cultureandmind.sites.sheffield.ac.uk), UK Arts & Humanities Research Council.
+* [Culture, Cognition and Coevolution Lab](https://heb.fas.harvard.edu/culture-cognition-and-coevolution-lab/), Department of Human Evolutionary Biology, Harvard University.
+* [Tomasello Lab](https://sites.duke.edu/tomasellolabduke/), CHILD Studies group, Department of Psychology and Neuroscience, Duke University.
+* [Culture Lab](https://www.michelegelfand.com/lab/), Michele Gelfand, Social Decision and Organizational Sciences (SDOS) group, Psychology Department, University of Maryland/College Park.
+* [Moral Psychology Research Group](http://www.moralpsychology.net/).
 
 ## Related Entries
 
-cognitive science | culture: and cognitive science | evolution | experimental moral philosophy | metaethics, normativity in | moral psychology: empirical approaches | moral realism | progress | psychology: evolutionary | social norms
+[cognitive science](../c/cognitive-science.md) | [culture: and cognitive science](../c/culture-cogsci.md) | [evolution](../e/evolution.md) | [experimental moral philosophy](../e/experimental-moral.md) | [metaethics, normativity in](../n/normativity-metaethics.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [moral realism](../m/moral-realism.md) | [progress](../p/progress.md) | [psychology: evolutionary](../e/evolutionary-psychology.md) | [social norms](../s/social-norms.md)
 
-[^alfano-2018]: Alfano, Mark, Don Loeb, and Alexandra Plakias, 2018, “Experimental Moral Philosophy”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/experimental-moral/](https://plato.stanford.edu/archives/win2018/entries/experimental-moral/)>.
+[^alfano-2018]: Alfano, Mark, Don Loeb, and Alexandra Plakias, 2018, “Experimental Moral Philosophy”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/experimental-moral/](../e/experimental-moral.md)>.
 
 [^allen-2024]: Allen, Jed, and Kristin Andrews, 2024, “How Not to Find Over-Imitation in Animals” *Human Development*, 68(2): 77–89.
 
@@ -339,7 +336,7 @@ cognitive science | culture: and cognitive science | evolution | experimental mo
 
 [^doris-2008]: Doris, John M. and Alexandra Plakias, 2008, “How to Argue About Disagreement: Evaluative Diversity and Moral Realism”, in Sinnott-Armstrong 2008: 303–332.
 
-[^doris-2020]: Doris, John, Stephen Stich, Jonathan Phillips, and Lachlan Walmsley, 2020, “Moral Psychology: Empirical Approaches”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/moral-psych-emp/](https://plato.stanford.edu/archives/spr2020/entries/moral-psych-emp/)>.
+[^doris-2020]: Doris, John, Stephen Stich, Jonathan Phillips, and Lachlan Walmsley, 2020, “Moral Psychology: Empirical Approaches”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/moral-psych-emp/](../m/moral-psych-emp.md)>.
 
 [^d’souza-2011]: D’Souza, Dean, and Annette Karmiloff-Smith, 2011, “When Modularization Fails to Occur: A Developmental Perspective”, *Cognitive Neuropsychology*, 28(3–4): 276–287.
 
@@ -535,7 +532,7 @@ cognitive science | culture: and cognitive science | evolution | experimental mo
 
 [^machery-2010]: Machery, Edouard and Ron Mallon, 2010, “Evolution of Morality”, in Doris et al. 2010: 3–46.
 
-[^machery-2022]: Machery, Edouard and Stephen Stich, “The Moral/Conventional Distinction”, *The Stanford Encyclopedia of Philosophy* (Summer 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/moral-conventional/](https://plato.stanford.edu/archives/sum2022/entries/moral-conventional/)>.
+[^machery-2022]: Machery, Edouard and Stephen Stich, “The Moral/Conventional Distinction”, *The Stanford Encyclopedia of Philosophy* (Summer 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/moral-conventional/](../m/moral-conventional.md)>.
 
 [^mack-2024]: Mack, Philip, 2024, “Probing the Unorthodox: Moderate Direct Control over Implicit Bias”, *Review of Philosophy and Psychology*, first online 12 July 2024. doi:10.1007/s13164-024-00739-8
 
@@ -643,7 +640,7 @@ cognitive science | culture: and cognitive science | evolution | experimental mo
 
 [^rehren-2024]: Rehren, Paul and Charlie Blunden, 2024, “Let’s Not Get Ahead of Ourselves: We Have No Idea If Moral Reasoning Causes Moral Progress”, *Philosophical Explorations*, 27(3): 351–369.
 
-[^rescorla-2024]: Rescorla, Michael, “The Language of Thought Hypothesis”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/language-thought/](https://plato.stanford.edu/archives/sum2024/entries/language-thought/)>.
+[^rescorla-2024]: Rescorla, Michael, “The Language of Thought Hypothesis”, *The Stanford Encyclopedia of Philosophy* (Summer 2024 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2024/entries/language-thought/](../l/language-thought.md)>.
 
 [^richerson-2013]: Richerson, Peter J., 2013, “Human Cooperation is a Complex Problem with Many Possible Solutions: Perhaps All of Them Are True!”, *Cliodynamics: The Journal of Theoretical and Mathematical History*, 4(1): 139–152.
 

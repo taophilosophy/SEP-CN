@@ -2,7 +2,7 @@
 
 > （《propositions-singular》词条补充材料，源：plato.stanford.edu/entries/propositions-singular/evans.html）
 
-#### Supplement to Singular Propositions
+## Supplement to Singular Propositions
 
 ## Evans on Frege
 

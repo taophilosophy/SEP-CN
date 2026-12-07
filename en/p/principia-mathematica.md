@@ -1,13 +1,14 @@
 # *Principia Mathematica*
+
 **First published Tue May 21, 1996; substantive revision Tue Mar 10, 2026**
 
 *Linsky, Bernard, Irvine, Andrew David*
 
-This entry briefly describes the history and significance of Alfred North Whitehead and Bertrand Russell’s monumental but little read classic of symbolic logic, *Principia Mathematica* (PM), first published in 1910–1913. The content of PM is described in a section-by-section synopsis, stated in modernized logical notation and described following the introductory notes from each of the three volumes. The original notation is presented in a companion article of this Encyclopedia, *The Notation of Principia Mathematica*. The content of PM is described so as to facilitate a comparison with Gottlob Frege’s *Basic Laws of Arithmetic*, which was subject to Russell’s Paradox. To avoid the paradox Whitehead and Russell introduced a complex system now called “the ramified theory of types”. After the introduction of a theory of sets or “classes” early in the first volume, however, the system of PM can be compared with both Frege and the early development of set theory and found to contain rival accounts, free of contradiction, but differing from the now standard theories in as yet understudied ways.
+This entry briefly describes the history and significance of Alfred North Whitehead and Bertrand Russell’s monumental but little read classic of symbolic logic, *Principia Mathematica* (PM), first published in 1910–1913. The content of PM is described in a section-by-section synopsis, stated in modernized logical notation and described following the introductory notes from each of the three volumes. The original notation is presented in a companion article of this Encyclopedia, [*The Notation of Principia Mathematica*](../p/pm-notation.md). The content of PM is described so as to facilitate a comparison with Gottlob Frege’s *Basic Laws of Arithmetic*, which was subject to Russell’s Paradox. To avoid the paradox Whitehead and Russell introduced a complex system now called “the ramified theory of types”. After the introduction of a theory of sets or “classes” early in the first volume, however, the system of PM can be compared with both Frege and the early development of set theory and found to contain rival accounts, free of contradiction, but differing from the now standard theories in as yet understudied ways.
 
 ## 1. Overview
 
-*Principia Mathematica*, the landmark work in formal logic written by Alfred North Whitehead and Bertrand Russell, was first published in three volumes in 1910, 1912 and 1913. A second edition appeared in 1925 (Volume I) and 1927 (Volumes II and III). In 1962 an abbreviated issue (containing only the first 56 chapters) appeared in paperback.
+*Principia Mathematica*, the landmark work in formal logic written by [Alfred North Whitehead](../w/whitehead.md) and [Bertrand Russell](../r/russell.md), was first published in three volumes in 1910, 1912 and 1913. A second edition appeared in 1925 (Volume I) and 1927 (Volumes II and III). In 1962 an abbreviated issue (containing only the first 56 chapters) appeared in paperback.
 
 Written as a defense of *logicism* (the thesis that mathematics is in some significant sense reducible to logic), the book was instrumental in developing and popularizing modern mathematical logic. It also served as a major impetus for research in the foundations of mathematics throughout the twentieth century. Along with Aristotle’s *Organon* and Gottlob Frege’s *Basic Laws of Arithmetic*, it remains one of the most influential books on logic ever written.
 
@@ -15,7 +16,7 @@ This entry includes a presentation of the main definitions and theorems used in 
 
 > The present work has two main objects. One of these, the proof that all pure mathematics deals exclusively with concepts definable in terms of a very small number of fundamental concepts, and that all its propositions are deducible from a very small number of fundamental logical principles, is undertaken in Parts II–VII of this work, and will be established by strict symbolic reasoning in Volume II.…The other object of this work, which occupies Part I, is the explanation of the fundamental concepts which mathematics accepts as indefinable. This is a purely philosophical task…. (1903: xv)
 
-Though Frege’s system was subject to Russell’s Paradox, subsequent examination of his system shows how much of the development of arithmetic is possible independently of the paradoxical elements of the system. In particular, recent interest in Frege’s system has led to the isolation of what is called “Frege’s theorem” in a consistent fragment of Frege’s original system, and thus to the goal of deriving arithmetic, as formalized in Peano’s postulates. See the entry Frege’s theorem and foundations for arithmetic, which presents this aspect of Frege’s system in contemporary notation.
+Though Frege’s system was subject to Russell’s Paradox, subsequent examination of his system shows how much of the development of arithmetic is possible independently of the paradoxical elements of the system. In particular, recent interest in Frege’s system has led to the isolation of what is called “Frege’s theorem” in a consistent fragment of Frege’s original system, and thus to the goal of deriving arithmetic, as formalized in Peano’s postulates. See the entry [Frege’s theorem and foundations for arithmetic](../f/frege-theorem.md), which presents this aspect of Frege’s system in contemporary notation.
 
 Russell had written *The Principles of Mathematics* (PoM), which presents the basic elements of his logicist program, before discovering Frege’s similar work in *Foundations of Arithmetic* and *Basic Laws of Arithmetic*, in June of 1902. As he describes in the Preface, Russell intended a formal presentation of his account in a “Volume II” of PoM. In 1903 he enlisted Alfred North Whitehead to join him in the writing of this second volume, but soon this turned into a new project, *Principia Mathematica*, a massive three-volume work, which was not to be published until 1910 (Volume I), 1912 (Volume II) and 1913 (Volume III).
 
@@ -33,9 +34,9 @@ Logicism is the view that (some or all of) mathematics can be reduced to (formal
 
 The logicist thesis appears to have been first advocated in the late seventeenth century by Gottfried Leibniz. Later, the idea was defended in much greater detail by Gottlob Frege. During the critical movement of the 1820s, mathematicians such as Bernard Bolzano, Niels Abel, Louis Cauchy, and Karl Weierstrass succeeded in eliminating much of the vagueness and many of the contradictions present in the mathematics of their day. By the mid- to late 1800s, William Hamilton had gone on to introduce ordered couples of reals as the first step in supplying a logical basis for the complex numbers, and Karl Weierstrass, Richard Dedekind, and Georg Cantor had all developed methods for founding the irrationals in terms of the rationals. Using work done by H.G. Grassmann and Richard Dedekind, Giuseppe Peano had then gone on to develop a theory of the rationals based on his now famous axioms for the natural numbers. By Frege’s day, it was thus generally recognized that large parts of mathematics could be derived from a relatively small set of primitive notions.
 
-Even so, it was not until 1879, when Frege developed the necessary logical apparatus, that logicism could finally be said to have become technically plausible. After another five years’ work, Frege arrived at the definitions necessary for logicising arithmetic, and during the 1890s he worked on many of the essential derivations. However, with the discovery of paradoxes such as Russell’s paradox at the turn of the century, it appeared that additional resources would need to be developed if logicism were to succeed.
+Even so, it was not until 1879, when Frege developed the necessary logical apparatus, that logicism could finally be said to have become technically plausible. After another five years’ work, Frege arrived at the definitions necessary for logicising arithmetic, and during the 1890s he worked on many of the essential derivations. However, with the discovery of paradoxes such as [Russell’s paradox](../r/russell-paradox.md) at the turn of the century, it appeared that additional resources would need to be developed if logicism were to succeed.
 
-By 1902, both Whitehead and Russell had reached this same conclusion. Both men were in the initial stages of preparing second volumes to their earlier books on related topics: Whitehead’s 1898 *A Treatise on Universal Algebra* and Russell’s 1903 *The Principles of Mathematics.* Since their research overlapped considerably, they began collaborating on what would eventually become *Principia Mathematica*. By agreement, Russell worked primarily on the philosophical parts of the project, including the book’s philosophically rich Introduction, the theory of descriptions, and the no-class theory (in which set or class terms become meaningful only when placed in well-defined contexts), all of which can still be read fruitfully even by non-specialists. The two men then collaborated on the technical derivations. As Russell writes,
+By 1902, both Whitehead and Russell had reached this same conclusion. Both men were in the initial stages of preparing second volumes to their earlier books on related topics: Whitehead’s 1898 *A Treatise on Universal Algebra* and Russell’s 1903 *The Principles of Mathematics.* Since their research overlapped considerably, they began collaborating on what would eventually become *Principia Mathematica*. By agreement, Russell worked primarily on the philosophical parts of the project, including the book’s philosophically rich Introduction, the theory of [descriptions](../d/descriptions.md), and the no-class theory (in which set or class terms become meaningful only when placed in well-defined contexts), all of which can still be read fruitfully even by non-specialists. The two men then collaborated on the technical derivations. As Russell writes,
 
 > As for the mathematical problems, Whitehead invented most of the notation, except in so far as it was taken over from Peano; I did most of the work concerned with series and Whitehead did most of the rest. But this only applies to first drafts. Every part was done three times over. When one of us had produced a first draft, he would send it to the other, who would usually modify it considerably. After which, the one who had made the first draft would put it into final form. There is hardly a line in all the three volumes which is not a joint product. (1959: 74)
 
@@ -45,7 +46,7 @@ Publication involved the enormous job of typesetting all three volumes by hand. 
 
 The initial print run of 750 copies of Volume I and 500 copies of each of Volumes II and II from Cambridge University Press had been sold by 1922 when Rudolf Carnap wrote to Russell asking for a copy. Russell responded by sending Carnap a 35-page handwritten summary of the definitions and some important theorems in the work (Linsky 2011: 14–15)[^linsky-2011]. As no plates were available for a second printing, Russell began the work of preparing a second edition, which appeared in 1925–7. The first edition was reset along with a new introduction and three appendices, and Volume II was reset as well. Volume III was reproduced by a photographic process, and so the page numbers from the first edition are the same in this volume. *Principia Mathematica* is still in print.
 
-As with many works in mathematics, the later progress of the field of symbolic logic led to numerous improvements. Work in the school of logic started by David Hilbert at Göttingen and in the Polish school of logicians led by S. Leśniewski and his most famous student, Alfred Tarski, began with correcting what they saw as defects and gaps in PM (see Kahle 2013 and Woleński 2013)[^kahle-2013][^woleński-2013]. The criticisms were immediate, begun by Chwistek (1912)[^chwistek-1912] soon after the first volume had been published. A series of important new presentations of mathematical logic, in particular Hilbert and Ackermann 1928, Hilbert and Bernays 1934, and Kleene 1952, were adopted as textbooks by successive generations of logicians. As pointed out in Urquhart 2013, this led to a slow decline in the number of references to PM in technical work in logic, as well as its gradual replacement by other texts for the Introduction to Symbolic Logic courses that soon became a staple offering of university departments of philosophy. By the 1950s PM was no longer used as a textbook, even in graduate courses. PM’s influence, then, was enormous from 1910 to 1950, with it now having the status of a recognized classic that is unfamiliar to students of logic, and even unreadable because of its superseded notation. This entry, together with the entry on the notation in *Principia Mathematica*, is intended to make the contributions of this monumental work available, and to enable further research on some of the ideas hidden in those three long volumes.
+As with many works in mathematics, the later progress of the field of symbolic logic led to numerous improvements. Work in the school of logic started by David Hilbert at Göttingen and in the Polish school of logicians led by S. Leśniewski and his most famous student, Alfred Tarski, began with correcting what they saw as defects and gaps in PM (see Kahle 2013 and Woleński 2013)[^kahle-2013][^woleński-2013]. The criticisms were immediate, begun by Chwistek (1912)[^chwistek-1912] soon after the first volume had been published. A series of important new presentations of mathematical logic, in particular Hilbert and Ackermann 1928, Hilbert and Bernays 1934, and Kleene 1952, were adopted as textbooks by successive generations of logicians. As pointed out in Urquhart 2013, this led to a slow decline in the number of references to PM in technical work in logic, as well as its gradual replacement by other texts for the Introduction to Symbolic Logic courses that soon became a staple offering of university departments of philosophy. By the 1950s PM was no longer used as a textbook, even in graduate courses. PM’s influence, then, was enormous from 1910 to 1950, with it now having the status of a recognized classic that is unfamiliar to students of logic, and even unreadable because of its superseded notation. This entry, together with the entry on [the notation in *Principia Mathematica*](../p/pm-notation.md), is intended to make the contributions of this monumental work available, and to enable further research on some of the ideas hidden in those three long volumes.
 
 ### 2.2 Significance of *Principia Mathematica*
 
@@ -59,7 +60,7 @@ This claim that the notion of “propositional function” is subject to use-men
 
 The issue with respect to defined expressions, including the “incomplete symbols” for classes and definite descriptions which are explained below, is still problematic for interpreting PM. The difficulty is that certain defined expressions, such as the notation for definite descriptions, class abstracts and even the identity symbol ‘$=$’, are not specified in the initial description of the syntax of the theory, nor are they shown to be validly used as instances of the axioms with their apparent syntax. The method of “contextual definition” used in PM is difficult to formulate rigorously and is not used in contemporary logical theories. The modern presentation of PM in this entry includes the symbols for descriptions and classes, thus differing from the completely rigorous presentations of Church (1976)[^church-1976], for example, who avoids both definite descriptions and class expressions, and takes identity as an undefined primitive.
 
-Despite these concerns about the rigor of the presentation, PM nevertheless was studied carefully by those interested in the new symbolic logic, including David Hilbert and those in his school in Göttingen (see Ewald & Sieg 2013: 3; Chwistek 1912)[^chwistek-1912][^ewald-2013]. Primarily at issue were the kinds of assumptions Whitehead and Russell needed to complete their project. Although *Principia* succeeded in providing detailed derivations of many major theorems in finite and transfinite arithmetic, set theory, and elementary measure theory, three axioms in particular were arguably non-logical in character: the axiom of infinity, the axiom of reducibility, and the “multiplicative axiom” or axiom of choice. The axiom of infinity in effect states that there exists an infinite number of objects. Arguably it makes the kind of assumption generally thought to be empirical rather than logical in nature. The multiplicative axiom, later added to Zermelo’s axioms as the axiom of choice, asserts the existence of a certain set containing one element from each member of a given set. Russell worried that without a rule guiding the choice, the existence of such a set was not guaranteed by logic alone. (See the discussion in section 4.1.2 below.) The axiom of reducibility was introduced as a means of overcoming the not completely satisfactory effects of the theory of types, the mechanism Russell and Whitehead used to restrict the notion of a well-formed expression, thereby avoiding Russell’s paradox. Although technically feasible, many critics concluded that the axiom was simply too *ad hoc* to be justified philosophically. Initially at least, Leon Chwistek (1912)[^chwistek-1912] believed that it led to a contradiction. Akihiro Kanamori sums up the sentiment of many readers:
+Despite these concerns about the rigor of the presentation, PM nevertheless was studied carefully by those interested in the new symbolic logic, including David Hilbert and those in his school in Göttingen (see Ewald & Sieg 2013: 3; Chwistek 1912)[^chwistek-1912][^ewald-2013]. Primarily at issue were the kinds of assumptions Whitehead and Russell needed to complete their project. Although *Principia* succeeded in providing detailed derivations of many major theorems in finite and transfinite arithmetic, set theory, and elementary measure theory, three axioms in particular were arguably non-logical in character: the axiom of infinity, the axiom of reducibility, and the “multiplicative axiom” or axiom of choice. The axiom of infinity in effect states that there exists an infinite number of objects. Arguably it makes the kind of assumption generally thought to be empirical rather than logical in nature. The multiplicative axiom, later added to Zermelo’s axioms as the axiom of choice, asserts the existence of a certain set containing one element from each member of a given set. Russell worried that without a rule guiding the choice, the existence of such a set was not guaranteed by logic alone. (See the discussion in section 4.1.2 below.) The axiom of reducibility was introduced as a means of overcoming the not completely satisfactory effects of the [theory of types](../t/type-theory.md), the mechanism Russell and Whitehead used to restrict the notion of a well-formed expression, thereby avoiding Russell’s paradox. Although technically feasible, many critics concluded that the axiom was simply too *ad hoc* to be justified philosophically. Initially at least, Leon Chwistek (1912)[^chwistek-1912] believed that it led to a contradiction. Akihiro Kanamori sums up the sentiment of many readers:
 
 > In traumatic reaction to his paradox Russell had built a complex system of orders and types only to collapse it with his Axiom of Reducibility, a fearful symmetry imposed by an artful dodger. (Kanamori 2009: 411)[^kanamori-2009]
 
@@ -75,7 +76,7 @@ Whitehead and Russell were also disappointed by the book’s largely indifferent
 
 Despite such concerns, PM proved to be remarkably influential in at least three ways. First, it popularized modern mathematical logic to an extent undreamt of by its authors. By using a notation more accessible than that used by Frege, Whitehead and Russell managed to convey the remarkable expressive power of modern predicate logic in a way that previous writers had been unable to achieve. Second, by exhibiting so clearly the deductive power of the new logic, Whitehead and Russell were able to show how powerful the idea of a modern formal system could be, thus opening up new work in what soon was to be called metalogic. Third, *Principia Mathematica* reaffirmed clear connections between logic and two of the main branches of traditional philosophy, namely metaphysics and epistemology, thereby initiating new and interesting work in both of these areas.
 
-As a result, not only did *Principia* introduce a wide range of philosophically rich notions (including propositional function, logical construction, and type theory), it also set the stage for the discovery of crucial metatheoretic results (including those of Kurt Gödel, Alonzo Church, Alan Turing and others). Just as importantly, it initiated a tradition of common technical work in fields as diverse as philosophy, mathematics, linguistics, economics and computer science.
+As a result, not only did *Principia* introduce a wide range of philosophically rich notions (including [propositional function](../p/propositional-function.md), [logical construction](../l/logical-construction.md), and [type theory](../t/type-theory.md)), it also set the stage for the discovery of crucial metatheoretic results (including those of Kurt Gödel, Alonzo Church, Alan Turing and others). Just as importantly, it initiated a tradition of common technical work in fields as diverse as philosophy, mathematics, linguistics, economics and computer science.
 
 Today a lack of agreement remains over the ultimate philosophical contribution of *Principia*. Some authors hold that, with the appropriate modifications, logicism remains a feasible project. Others hold that the philosophical and technical underpinnings of the project remain too weak or too confused to be of great use to the logicist. (For more detailed discussion, readers should consult Quine 1963, 1966a, 1966b; Landini 1998, 2011; Linsky 1999, 2011; Hale and Wright 2001; Burgess 2005; Hintikka 2009; and Gandon 2012.)[^burgess-2005][^gandon-2012][^hale-2001][^hintikka-2009][^landini-1998][^landini-2011][^linsky-1999][^linsky-2011][^quine-1963][^quine-1966a][^quine-1966b]
 
@@ -105,54 +106,54 @@ Together, the three volumes are divided into six parts. The commentary that foll
 
 Volume I comprises a lengthy Introduction in three sections, followed by two major Parts I (divided into Sections A–E) and II (also divided into Sections A–E). The system of ∗ numbers was designed so that theorems and definitions might be added or removed without requiring any change to other numbers. Apparently the original plan was to set aside numbers ∗1 to ∗10 for propositional logic and ∗10 to ∗15 for the theory of quantification. In the end, only ∗1 to ∗5 were needed for propositional logic, and ∗9 was added later to provide a new account of quantification later in the writing. (See Linsky 2016 and 2022.)[^linsky-2016][^linsky-2022]
 
-- Preliminary Explanations of Ideas and Notations
-- The Theory of Logical Types
-- Incomplete Symbols
-- Part I: Mathematical Logic
-- A. The Theory of Deduction ∗1–∗5
-- B. Theory of Apparent Variables ∗9–∗14
-- C. Classes and Relations ∗20–∗25
-- D. Logic of Relations ∗30–∗38
-- E. Products and Sums of Classes ∗40–∗43
-- Part II: Prolegomena to Cardinal Arithmetic
-- A. Unit Classes and Couples ∗50–∗56
-- B. Sub-Classes, Sub-Relations, and Relative Types ∗60–∗65
-- C. One-Many, Many-One and One-One Relations ∗70–∗74
-- D. Selections ∗80–∗88
-- E. Inductive Relations ∗90–∗97
+* Preliminary Explanations of Ideas and Notations
+* The Theory of Logical Types
+* Incomplete Symbols
+* Part I: Mathematical Logic
+* A. The Theory of Deduction ∗1–∗5
+* B. Theory of Apparent Variables ∗9–∗14
+* C. Classes and Relations ∗20–∗25
+* D. Logic of Relations ∗30–∗38
+* E. Products and Sums of Classes ∗40–∗43
+* Part II: Prolegomena to Cardinal Arithmetic
+* A. Unit Classes and Couples ∗50–∗56
+* B. Sub-Classes, Sub-Relations, and Relative Types ∗60–∗65
+* C. One-Many, Many-One and One-One Relations ∗70–∗74
+* D. Selections ∗80–∗88
+* E. Inductive Relations ∗90–∗97
 
 ### 3.2 Volume II
 
 Volume II begins with a preliminary section on notational conventions followed by Parts III (divided into Sections A–C), IV (divided into Sections A–D), and the first half of Part V (Sections A–C):
 
-- Prefatory Statement of Symbolic Conventions
-- Part III: Cardinal Arithmetic
-- A. Definition and Logical Properties of Cardinal Numbers ∗100–∗106
-- B. Addition, Multiplication and Exponentiation ∗110–∗117
-- C. Finite and Infinite ∗118–∗126
-- Part IV: Relation-Arithmetic
-- A. Ordinal Similarity and Relation-Numbers ∗150–∗155
-- B. Addition of Relations, and the Product of Two Relations ∗160–∗166
-- C. The Principle of First Differences, and the Multiplication and Exponentiation of Relations ∗170–∗177
-- D. Arithmetic of Relation-Numbers∗180–∗186
-- Part V: Series
-- A. General Theory of Series ∗200–∗208
-- B. On Sections, Segments, Stretches, and Derivatives ∗210–∗217
-- C. On Convergence, and the Limits of Functions ∗230–∗234
+* Prefatory Statement of Symbolic Conventions
+* Part III: Cardinal Arithmetic
+* A. Definition and Logical Properties of Cardinal Numbers ∗100–∗106
+* B. Addition, Multiplication and Exponentiation ∗110–∗117
+* C. Finite and Infinite ∗118–∗126
+* Part IV: Relation-Arithmetic
+* A. Ordinal Similarity and Relation-Numbers ∗150–∗155
+* B. Addition of Relations, and the Product of Two Relations ∗160–∗166
+* C. The Principle of First Differences, and the Multiplication and Exponentiation of Relations ∗170–∗177
+* D. Arithmetic of Relation-Numbers∗180–∗186
+* Part V: Series
+* A. General Theory of Series ∗200–∗208
+* B. On Sections, Segments, Stretches, and Derivatives ∗210–∗217
+* C. On Convergence, and the Limits of Functions ∗230–∗234
 
 ### 3.3 Volume III
 
 Volume III contains the remainder of Part V (Sections D–F) and concludes with Part VI (divided into Sections A–D):
 
-- Part V: Series (continued)
-- D. Well-Ordered Series ∗250–∗259
-- E. Finite and Infinite Series and Ordinals ∗260–∗265
-- F. Compact Series, Rational Series, and Continuous Series ∗270–∗276
-- Part VI: Quantity
-- A. Generalization of Number ∗300–∗314
-- B. Vector-Families ∗330–∗337
-- C. Measurement ∗350–∗359
-- D. Cyclic Families ∗370–∗375
+* Part V: Series (continued)
+* D. Well-Ordered Series ∗250–∗259
+* E. Finite and Infinite Series and Ordinals ∗260–∗265
+* F. Compact Series, Rational Series, and Continuous Series ∗270–∗276
+* Part VI: Quantity
+* A. Generalization of Number ∗300–∗314
+* B. Vector-Families ∗330–∗337
+* C. Measurement ∗350–∗359
+* D. Cyclic Families ∗370–∗375
 
 A fourth volume on geometry was begun but never completed (Russell 1959: 99)[^russell-1959].
 
@@ -168,7 +169,7 @@ The book is also not without some self-deprecating humour. As Blackwell points o
 
 Evidence that the humour originates more with Russell than with Whitehead is perhaps found in not dissimilar remarks that appear in Russell’s other writings. Russell’s comment when discussing the axiom of choice, to the effect that given a collection of sets, it is possible to “pick out a representative arbitrarily from each of them, as is done in a General Election” (1959: 92), is perhaps a case in point.
 
-Readers today (i.e., those who have learned logic in the last few decades of the twentieth century or later) will find the book’s notation somewhat antiquated. Readers wanting assistance are advised to consult the entry on the notation in *Principia Mathematica*. Even so, the book remains one of the great scientific documents of the twentieth century.
+Readers today (i.e., those who have learned logic in the last few decades of the twentieth century or later) will find the book’s notation somewhat antiquated. Readers wanting assistance are advised to consult the entry on the [notation in *Principia Mathematica*](../p/pm-notation.md). Even so, the book remains one of the great scientific documents of the twentieth century.
 
 ## 4. Volume I
 
@@ -188,25 +189,25 @@ The notion of truth-functional *semantics* for propositional logic, using the fa
 
 The language of propositional logic in PM consists of a vocabulary comprising:
 
-- Atomic proposition variables: *p*, *q*, *r*, $p_1$, … (There are no proposition constants.)
-- Sentential connectives. Primitive: $\lnot$ and $\lor$. Defined: $\supset$, $\amp$, $\equiv$.
-- Punctuation: $($, $)$, $[$, $]$, $\{$, $\}$, etc.
+* Atomic proposition variables: *p*, *q*, *r*, $p_1$, … (There are no proposition constants.)
+* Sentential connectives. Primitive: $\lnot$ and $\lor$. Defined: $\supset$, $\amp$, $\equiv$.
+* Punctuation: $($, $)$, $[$, $]$, $\{$, $\}$, etc.
 
 The well formed formulas (*wffs*) are defined as follows:
 
-- Atomic proposition variables are *wffs*.
-- If *A* and *B* are *wffs* then so are: $\lnot A$ and $A \lor B$
+* Atomic proposition variables are *wffs*.
+* If *A* and *B* are *wffs* then so are: $\lnot A$ and $A \lor B$
 
 The other familiar connectives are defined:
 
-- Definitions $$\begin{align} \tag*{∗1·01} {A \supset B} & \eqdf \lnot {A \lor B}\\ \tag*{∗3·01} {A \amp B} & \eqdf {\lnot(\lnot A \lor \lnot B})\\ \tag*{∗4·01}({A \equiv B} & \eqdf {(A \supset B) \amp (B \supset A)}\\ \end{align} $$
-- Axioms $$\begin{align} \tag*{Pp ∗1·2} (p \lor p ) & \supset p\\ \tag*{Pp ∗1·3} q & \supset (p \lor q )\\ \tag*{Pp ∗1·4} (p \lor q ) & \supset (q \lor p)\\ \tag*{Pp ∗1·5} [p \lor ( q \lor r )] & \supset [q \lor ( p \lor r )]\\ \tag*{Pp ∗1·6} ( q \supset r ) & \supset [ (p \lor q ) \supset (p \lor r ) ]\\ \end{align}$$
+* Definitions $$\begin{align} \tag*{∗1·01} {A \supset B} & \eqdf \lnot {A \lor B}\\ \tag*{∗3·01} {A \amp B} & \eqdf {\lnot(\lnot A \lor \lnot B})\\ \tag*{∗4·01}({A \equiv B} & \eqdf {(A \supset B) \amp (B \supset A)}\\ \end{align} $$
+* Axioms $$\begin{align} \tag*{Pp ∗1·2} (p \lor p ) & \supset p\\ \tag*{Pp ∗1·3} q & \supset (p \lor q )\\ \tag*{Pp ∗1·4} (p \lor q ) & \supset (q \lor p)\\ \tag*{Pp ∗1·5} [p \lor ( q \lor r )] & \supset [q \lor ( p \lor r )]\\ \tag*{Pp ∗1·6} ( q \supset r ) & \supset [ (p \lor q ) \supset (p \lor r ) ]\\ \end{align}$$
 
 In 1926 Paul Bernays showed that this could be reduced by one, as axiom 4 (∗1·5) can be proved from the others.
 
-- Rules of inference:
-- *Modus ponens* (∗1·1): From $\vdash A \supset B$ and $\vdash A$, derive $\vdash B$
-- *Substitution*: From $\vdash A$ derive $\vdash A'$ where $A'$ is the result of substituting some formula $B$ uniformly for any atomic proposition variable that occurs in $A$.
+* Rules of inference:
+* *Modus ponens* (∗1·1): From $\vdash A \supset B$ and $\vdash A$, derive $\vdash B$
+* *Substitution*: From $\vdash A$ derive $\vdash A'$ where $A'$ is the result of substituting some formula $B$ uniformly for any atomic proposition variable that occurs in $A$.
 
 The informal statement of a rule of substitution, stated at (PM 98), is easily seen to be a *derived rule*, in that any proof of the formula $A$ can be turned into a proof of $A'$ by making appropriate substitutions of the axioms and repeating all of the proofs leading up to $A$ with those replacements made. However, this sort of meta-theorem is not discussed in PM, where tacitly throughout instances of earlier theorems and definitional equivalents are used in proofs without remark.
 
@@ -229,9 +230,9 @@ It is interesting to note that while Ramsey is generally credited with introduci
 Ramsey introduces the distinction by pointing out that the paradoxes fall into two sorts:
 
 > … the paradoxes listed in *Principia Mathematica* fall into two fundamentally distinct groups which we will call A and B …
-
+>
 > … Group A consists of contradictions which, were no provision made against them, would occur in a logical or mathematical system itself. They involve only logical or mathematical terms such as class and number, and show that there must be something wrong with our logic or mathematics. But the contradictions of Group B are not purely logical, and cannot be stated in logical terms alone; for they all contain reference to thought, language, or symbolism, which are not formal but empirical terms.
-
+>
 > This view of the second group of contradictions is not original. For instance Peano decided that “Exemplo de Richard non pertine ad Mathematica, sed ad linguistica” and therefore dismissed it. But such an attitude is not completely satisfactory. We have contradictions involving both mathematical and linguistic ideas; the mathematician dismisses them by saying that the fault must lie in the linguistic elements, but the linguistician may equally well dismiss them for the opposite reason, and the contradictions will never be solved. The only solution that has ever been given, that in *Principia Mathematica*, definitely attributed the contradictions to bad logic, and it is up to the opponents of this view to show clearly the fault in what Peano called linguistics, but what I should prefer to call epistemology, to which these contradictions are due. (Ramsey 1925 [1931: 20–21])[^ramsey-1925]
 
 Group A paradoxes can be resolved in the simple theory of types, but those involving thought, language and symbolism, or meaning, are set aside as perhaps empirical and not logical problems.
@@ -274,22 +275,22 @@ Ramsey’s introduction of the simple theory of types was immediately influentia
 
 **Church’s (1976)[^church-1976] formulation of the logic of PM with *r-types***. The language of the higher-order quantificational logic of PM is called *ramified type theory*, and the system of types, following Church, will be called *r*-types. Note that there are two kinds of variables, but they are all assigned to an r-type. Individual variables behave as a special case of propositional function variables.
 
-- (argument) variables: $x_{\mathbf{\tau}}$, $y_{\mathbf{\tau}}$, $z_{\mathbf{\tau}}$, …for each type *τ*
-- *n*-place propositional function variables: $\phi_{\tau}^{n}, \psi_{\tau}^{n}$, …($n \geq 1$), where *τ* is a type symbol. ($R^n,S^n, \ldots$ ($n \geq 1$) for *relations in extension*.) *χ* is used for a higher-order function of functions, as in $\chi (\phi)$, and *Φ* for the next order, as in $\Phi (\chi)$
-- connectives: $\lnot$, $\lor$
-- punctuation: $($, $)$, $[$, $]$, $\{$, $\}$, etc.
-- the quantifier symbols: $\forall$ and $\exists$
-- the lambda symbol: *λ*
+* (argument) variables: $x_{\mathbf{\tau}}$, $y_{\mathbf{\tau}}$, $z_{\mathbf{\tau}}$, …for each type *τ*
+* *n*-place propositional function variables: $\phi_{\tau}^{n}, \psi_{\tau}^{n}$, …($n \geq 1$), where *τ* is a type symbol. ($R^n,S^n, \ldots$ ($n \geq 1$) for *relations in extension*.) *χ* is used for a higher-order function of functions, as in $\chi (\phi)$, and *Φ* for the next order, as in $\Phi (\chi)$
+* connectives: $\lnot$, $\lor$
+* punctuation: $($, $)$, $[$, $]$, $\{$, $\}$, etc.
+* the quantifier symbols: $\forall$ and $\exists$
+* the lambda symbol: *λ*
 
 The system of symbols for *r*-types and the assignment of *r*-types to variables for different entities (individuals and functions) is as follows:
 
-- *ι* is the *r*-type for an *individual*.
-- Where $\tau_1 , \ldots, \tau_m$ are any *r*-types, then $(\tau_1 , \ldots, \tau_m) / n$ is the *r*-type of a propositional function of *level n*; this is the *r*-type of any *m*-ary propositional function of *level* *n*, which has arguments of *r*-types $\tau_1 , \ldots, \tau_m$, respectively.
+* *ι* is the *r*-type for an *individual*.
+* Where $\tau_1 , \ldots, \tau_m$ are any *r*-types, then $(\tau_1 , \ldots, \tau_m) / n$ is the *r*-type of a propositional function of *level n*; this is the *r*-type of any *m*-ary propositional function of *level* *n*, which has arguments of *r*-types $\tau_1 , \ldots, \tau_m$, respectively.
 
 The *order* of an entity is defined as follows:
 
-- the *order* of an individual (of *r*-type *ι*) is 0
-- the *order* of a function of *r*-type $ (\tau_1, \ldots, \tau_m ) / n $ is $n+N$ where *N* is the greatest of the orders of the arguments $\tau_1 \ldots, \tau_m$
+* the *order* of an individual (of *r*-type *ι*) is 0
+* the *order* of a function of *r*-type $ (\tau_1, \ldots, \tau_m ) / n $ is $n+N$ where *N* is the greatest of the orders of the arguments $\tau_1 \ldots, \tau_m$
 
 There are no predicate or individual names in this language. There are, however complex terms for propositional functions, defined together with formulas (with the usual notion of bound and free variables):
 
@@ -297,11 +298,11 @@ Let the expressions $\phi_{\tau}$ be variables ranging over propositional functi
 
 We then can define the *well formed formulas* (wffs) and *terms* of quantificational logic as follows:
 
-- Variables (for individuals and propositional functions) are terms.
-- If $\phi_{\tau}^{n}$ is an *n*-place propositional function variable of *r*-type $(\tau_1 \ldots, \tau_n) /k$ and $x_{i} $ for $ ( 0 \leq i \leq n ) $ are terms of of *r*-types $\tau_1 \ldots, \tau_n$, respectively, then $\phi (x_1, \ldots x_n)$ is a *wff*. (The variables $x_n$ are called “argument” variables. They will include *individual variables* of *r*-type *ι*, but also variables of higher types. The variable *φ* can occur as a predicate in $\phi(x)$ and as an argument in $\Psi (\phi)$, and cannot be of type *ι* to occur in a *wff*.)
-- If *x* is a variable of type $ \tau $ and *A* is a *wff* then $\lambda x A$ is a *term* of *r*-type $(\tau)/n$ (where *n* is one more than the highest order of any bound variable in *A* and at least as high as the order of any free variable in *A*).
-- If *x* is an individual variable of type *τ* and *A* is a wff in which *x* occurs $free$ then $\forall x A$ and $\exists x A$ are wffs.
-- If *A* and *B* are wffs, then so are $\lnot A$, $A \amp B$, $A \lor B$, $A \supset B$, and $A \equiv B$. The conventional precedence ordering of connectives will allow for fewer punctuation signs to indicate scope of connectives, thus $A \lor B \supset C$ is read as $( A \lor B) \supset C$
+* Variables (for individuals and propositional functions) are terms.
+* If $\phi_{\tau}^{n}$ is an *n*-place propositional function variable of *r*-type $(\tau_1 \ldots, \tau_n) /k$ and $x_{i} $ for $ ( 0 \leq i \leq n ) $ are terms of of *r*-types $\tau_1 \ldots, \tau_n$, respectively, then $\phi (x_1, \ldots x_n)$ is a *wff*. (The variables $x_n$ are called “argument” variables. They will include *individual variables* of *r*-type *ι*, but also variables of higher types. The variable *φ* can occur as a predicate in $\phi(x)$ and as an argument in $\Psi (\phi)$, and cannot be of type *ι* to occur in a *wff*.)
+* If *x* is a variable of type $ \tau $ and *A* is a *wff* then $\lambda x A$ is a *term* of *r*-type $(\tau)/n$ (where *n* is one more than the highest order of any bound variable in *A* and at least as high as the order of any free variable in *A*).
+* If *x* is an individual variable of type *τ* and *A* is a wff in which *x* occurs $free$ then $\forall x A$ and $\exists x A$ are wffs.
+* If *A* and *B* are wffs, then so are $\lnot A$, $A \amp B$, $A \lor B$, $A \supset B$, and $A \equiv B$. The conventional precedence ordering of connectives will allow for fewer punctuation signs to indicate scope of connectives, thus $A \lor B \supset C$ is read as $( A \lor B) \supset C$
 
 The comprehension principle for a system of higher-order logic, or set theory, states which formulas express a property or set. Within a type theory this allows for what looks like an “unrestricted” comprehension principle, in that for every well formed expression *A* with a free variable, *x*, there is a property which is satisfied by precisely the entities satisfying the formula. It is the restrictions of types that block the paradoxes, as the problematic formulas “is not a member of itself” and “does not apply to itself” are ruled out by the system of types. The comprehension principle then is characterized by an infinite set of sentences of the form of:
 
@@ -331,7 +332,7 @@ The existential quantifier and the other familiar connectives $\supset$, $\amp$ 
 
 $$ \tag*{∗10·01} \exists x A \eqdf \lnot \forall x \lnot A $$
 
-- Axioms of ∗10: All instances of propositional theorems where wffs are uniformly substituted for propositional variables.
+* Axioms of ∗10: All instances of propositional theorems where wffs are uniformly substituted for propositional variables.
 
 The system of PM uses a rule of universal generalization and an axiom which amounts to a rule of instantiation.
 
@@ -369,7 +370,7 @@ $$ \tag*{Pp ∗12·1} \forall \psi \exists \phi \forall x_{\tau} [\psi (x) \equi
 
 where $\phi \bang$ is a *predicative function*.
 
-The exclamation mark “$\bang$” is used in PM to indicate *predicative functions*. In Church’s system of *r*-types this is expressed by saying that the variable *x* is of *r*-type *τ* and *φ* is of *r*-type $(\tau )/1$ and *ψ* is of *r*-type $(\tau) /n$. In other words, *φ* is of the lowest order compatible with its arguments. This notion of predicative functions is taken from the Introduction. In ∗12 Whitehead and Russell propose a narrower conception of predicative function, by which *φ* must be a *matrix*, or function in the definition of which no quantifiers at all appear. See the accompanying entry on the notation in *Principia Mathematica*.
+The exclamation mark “$\bang$” is used in PM to indicate *predicative functions*. In Church’s system of *r*-types this is expressed by saying that the variable *x* is of *r*-type *τ* and *φ* is of *r*-type $(\tau )/1$ and *ψ* is of *r*-type $(\tau) /n$. In other words, *φ* is of the lowest order compatible with its arguments. This notion of predicative functions is taken from the Introduction. In ∗12 Whitehead and Russell propose a narrower conception of predicative function, by which *φ* must be a *matrix*, or function in the definition of which no quantifiers at all appear. See the accompanying entry on [the notation in *Principia Mathematica*.](../p/pm-notation.md)
 
 It has seemed to some, beginning with Chwistek 1912 and 1922, and continuing through Copi 1950, that the axiom of reducibility is technically faulty, leading to an inconsistency, or at least redundancy, in the system of PM. Ramsey early on (1925) argued that the supposed contradiction in fact demonstrated that certain predicative functions are indefinable. Church (1976)[^church-1976] confirms this assessment, and uses the presentation of *r*-types we describe here to show rigorously the limitations on what functions are definable in the system of PM.
 
@@ -479,13 +480,13 @@ In effect the class variables can be seen as propositional function variables, r
 
 **Church’s (1974)[^church-1974] “Simple” Theory of Types**
 
-- *ι* is the *s*-type for an *individual*.
-- Where $\tau_1 \ldots, \tau_m$ are any *s*-types, then $(\tau_1 \ldots, \tau_m)$ is the *s*-type of a propositional function of a *m*-ary propositional function which has arguments of *s*-types $\tau_1 \ldots, \tau_m$, respectively.
+* *ι* is the *s*-type for an *individual*.
+* Where $\tau_1 \ldots, \tau_m$ are any *s*-types, then $(\tau_1 \ldots, \tau_m)$ is the *s*-type of a propositional function of a *m*-ary propositional function which has arguments of *s*-types $\tau_1 \ldots, \tau_m$, respectively.
 
 The *order* of an entity in the system of *s*-types is defined as follows:
 
-- the *order* of an individual (of *s*-type *ι*) is 0
-- the *order* of a function of *s*-type $ ( \tau_1 \ldots, \tau_m )$ is $n+1$ where *n* is the greatest of the order of the arguments $\tau_1 \ldots, \tau_m$
+* the *order* of an individual (of *s*-type *ι*) is 0
+* the *order* of a function of *s*-type $ ( \tau_1 \ldots, \tau_m )$ is $n+1$ where *n* is the greatest of the order of the arguments $\tau_1 \ldots, \tau_m$
 
 Church’s notion of “order” is not quite the one that is familiar from standard logic texts, in which “first-order logic” uses only bound individual variables, and “second-order logic” uses both bound individual variables and bound variables ranging over properties of individuals. In Church's system of s-types, *first*-order logic has bound variables of *s*-type 0, whereas *second*-order logic also includes bound variables of *s*-type 1. Thus, the familiar notion of ‘order’ in logic texts employs one number higher than the highest order of any of the bindable variables in the *s*-type system.
 
@@ -621,7 +622,7 @@ is the *union* of *α*.
 
 ### 4.2 Part II: Prolegomena to Cardinal Arithmetic
 
-##### The Cardinal Number 1
+#### The Cardinal Number 1
 
 $$ \tag*{∗52·01} 1 \eqdf \{ \alpha \mid \exists x ( \alpha = \{x \} ) \} $$
 
@@ -705,7 +706,7 @@ The writing of this preface delayed the publication of the second volume of PM, 
 
 ### 5.2 Part III: Cardinal Arithmetic
 
-##### Definition of cardinal numbers
+#### Definition of cardinal numbers
 
 $$ \tag*{∗100·01} \rN_c \eqdf \{ x \mid \forall y (y \in x \leftrightarrow \forall z \forall w (z,w \in y \leftrightarrow z \approx w) \} $$
 
@@ -717,7 +718,7 @@ $$\# \{x \mid \phi ( x) \} \eqdf \{ y \mid y \approx \{x \mid \phi (x) \} \}.$$
 
 ##### Hume’s Principle in PM
 
-*Hume’s principle* is described in Frege 1884 (§63) as asserting that the content of the proposition that “the number which belongs to the concept F is the same as the number which belongs to the concept G”, is equivalent to “the concept F is similar to the concept G”. In terms of classes this becomes $\alpha \approx \beta \equiv \# \alpha = \# \beta$. Hume’s principle is the focus of much of the discussion of “Neo-Logicism”, the doctrine that Frege’s construction of the numbers can be built on a consistent foundation (see the entry on Frege’s theorem).
+*Hume’s principle* is described in Frege 1884 (§63) as asserting that the content of the proposition that “the number which belongs to the concept F is the same as the number which belongs to the concept G”, is equivalent to “the concept F is similar to the concept G”. In terms of classes this becomes $\alpha \approx \beta \equiv \# \alpha = \# \beta$. Hume’s principle is the focus of much of the discussion of “Neo-Logicism”, the doctrine that Frege’s construction of the numbers can be built on a consistent foundation (see the entry on [Frege’s theorem](../f/frege-theorem.md)).
 
 Only one direction of this equivalence is provable in PM:
 
@@ -840,9 +841,9 @@ As use of the axiom of choice is explicitly indicated, and many results do not u
 
 *Relation arithmetic* is the study of the generalization of cardinal and ordinal numbers to classes of similar classes where similarity is based on an arbitrary relation. A relation *P* is similar to a relation *Q* if there is a one-to-one relation *S* (a *correlator*) relating the domain of *P* to the domain of *Q* so that if $x\relP y$ for some *x* and *y* then if $x\relS w$ and $w\relQ z$ then $z \relbS y$. The mapping *S* is an isomorphism between the relations *P* and *Q*. A *relation number* will then be a class of relations that are similar to each other. Relation arithmetic then generalizes the notions of cardinal arithmetic, such as sum and product, to arbitrary relation numbers. Russell himself expressed regret that the material in Part IV of PM was not more carefully studied by his contemporaries (Russell 1959: 86)[^russell-1959]. If a series $ \relP $ is well-ordered, then the class of relations ordinally similar to $ \relP $ will be an ordinal number. The sums of ordinal numbers are studied in Tarski 1956, but there has been little interest in the more general notion of relation arithmetic presented in these sections of PM. See Solomon 1989.
 
-##### Ordinal Similarity
+#### Ordinal Similarity
 
-- ∗151·01*P* and *Q* are *similar ordinally* $$ \eqdf \exists S [S: \Domain \; P \stackrel{1-1}{\longrightarrow} \Domain \; Q \amp P = S \circ Q \circ {\relbS} ] $$
+* ∗151·01*P* and *Q* are *similar ordinally* $$ \eqdf \exists S [S: \Domain \; P \stackrel{1-1}{\longrightarrow} \Domain \; Q \amp P = S \circ Q \circ {\relbS} ] $$
 
 *P* and *Q* are *similar ordinally*, written $P \smor Q$, just in case there is a one-to-one mapping $ \relS $ of the domain of *P* into the domain of *Q* such if $x\relP y$, $x \relS z$, and $ z \relQ w $ then $w \relbS y$.
 
@@ -878,7 +879,7 @@ For the purposes of defining rational and real numbers as relations between rela
 
 > … *α* is said to precede *β* … if we consider the two classes $\alpha - \beta$ and $\beta - \alpha$, there are members of $\alpha - \beta$ which are not preceded by any members of $\beta - \alpha$. (Vol. II, 1912: 411 and 1927: 399)
 
-- ∗170·01 $\alpha $ precedes $ \beta $ in the relation $P $ $$ \alpha P_{lc}\beta \equiv \exists x \{ x \in ( \alpha - \beta) \amp \lnot [ \exists y (y \in \beta - \alpha \amp y\relP x)] \} $$
+* ∗170·01 $\alpha $ precedes $ \beta $ in the relation $P $ $$ \alpha P_{lc}\beta \equiv \exists x \{ x \in ( \alpha - \beta) \amp \lnot [ \exists y (y \in \beta - \alpha \amp y\relP x)] \} $$
 
 The notions of the sum and product of relation numbers are defined as the relation numbers of the sum and product of the relations, with adjustments made so that the types of the relations are uniform, and the numbers contain disjoint relations, as was seen in the definition of sum for cardinal numbers in ∗110 above. If *x* and *y* are relation numbers, their sum is $x \dot{+} y$ and the product is $x \dot{\times} y$.
 
@@ -894,7 +895,7 @@ $$ \tag*{∗184·42} ( x \dot{+} \rho) \dot{\times} y = (x \dot{\times} y) \dot{
 
 A *series* (*linear ordering*) is defined as a relation that is *irreflexive* $\forall x (\lnot x\relR x)$, *transitive* $\forall x \forall y \forall z (x\relR y \amp y\relR z \supset x\relR z)$, and *connected* $\forall x \forall y (x\relR y \lor y\relR x)$. (∗204·01) (These properties are restricted to a specific domain for each relation. Thus a connected relation will hold between any two members of a given domain.) This is now called a *linear ordering* of a given set.
 
-##### Sequents
+#### Sequents
 
 > Thus sequents of *α* are its immediate successors. If *α* has a maximum, the sequents are the immediate successors of the maximum; but if *α* has no maximum, there will be no one term of *α* which is immediately succeeded by a sequent of *α*; in this case, if *α* has a single sequent, the sequent is the “upper limit” of *α*. (PM Vol. II, “Summary of ∗205”, 1912: 577 or 1927: 559)
 
@@ -908,7 +909,7 @@ In other words, the relation $R$ such as $ \pmlt $ is *Dedekindian* when every c
 
 ### 6.1 Part V: Series (continued)
 
-##### Elementary Properties of Well-Ordered Series
+#### Elementary Properties of Well-Ordered Series
 
 At ∗250·51 we find a proof that the axiom of choice follows from the well-ordering principle, that is, that every set can be well-ordered.
 
@@ -924,7 +925,7 @@ Theorem ∗256·56 demonstrates that “in higher types there are greater ordina
 
 ##### Zermelo’s Theorem
 
-- ∗258·326 Assuming the axiom of choice, every set can be well-ordered.
+* ∗258·326 Assuming the axiom of choice, every set can be well-ordered.
 
 This proof of Zermelo’s theorem follows Zermelo’s “new proof” (Zermelo 1908)[^zermelo-1908]. Together with ∗250·51 this shows that the axiom of choice is equivalent to the well-ordering principle.
 
@@ -948,7 +949,7 @@ The later portions of PM should thus be studied for a hint of how the real numbe
 
 In ∗300–∗314, positive and negative integers, ratios and real numbers are all defined. The goal of the section is to begin the study of how these numbers are used in the measurement of quantities in geometry and physics.
 
-##### Ratios
+#### Ratios
 
 $$ R n/m S \eqdf \forall x \forall y ( x\rels{R^n} y \supset x\rels{S^m}y) $$
 
@@ -1004,27 +1005,23 @@ PM ends abruptly with the proof of a theorem (∗375·32) concerning cyclic fami
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=principia-mathematica). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/principia-mathematica/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=principia-mathematica&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/principia-mathematica/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=principia-mathematica" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/principia-mathematica/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=principia-mathematica&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/principia-mathematica/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- University of Michigan Historical Math Collection:
-- [*Principia Mathematica*, first edition: Volume I](http://name.umdl.umich.edu/AAT3201.0001.001)
-- [*Principia Mathematica*, first edition: Volume II](http://name.umdl.umich.edu/AAT3201.0002.001)
-- [*Principia Mathematica*, first edition: Volume III](http://name.umdl.umich.edu/AAT3201.0003.001)
-- Internet Archive:
-- [*Principia Mathematica*, second edition: Volume I](https://archive.org/details/dli.ernet.247278/page/n3/mode/2up)
-- [*Principia Mathematica*, second edition: Volume II](https://archive.org/details/PrincipiaMathematicaVol2)
-- [*Principia Mathematica*, second edition: Volume III](https://archive.org/details/PrincipiaMathematicaVol3)
-- [*Principia Mathematica*: Whitehead and Russell](http://www.thoralf.uwaterloo.ca/htdocs/scav/principia/principia.html), Stanley Burris, University of Waterloo.
+* University of Michigan Historical Math Collection:
+* [*Principia Mathematica*, first edition: Volume I](http://name.umdl.umich.edu/AAT3201.0001.001)
+* [*Principia Mathematica*, first edition: Volume II](http://name.umdl.umich.edu/AAT3201.0002.001)
+* [*Principia Mathematica*, first edition: Volume III](http://name.umdl.umich.edu/AAT3201.0003.001)
+* Internet Archive:
+* [*Principia Mathematica*, second edition: Volume I](https://archive.org/details/dli.ernet.247278/page/n3/mode/2up)
+* [*Principia Mathematica*, second edition: Volume II](https://archive.org/details/PrincipiaMathematicaVol2)
+* [*Principia Mathematica*, second edition: Volume III](https://archive.org/details/PrincipiaMathematicaVol3)
+* [*Principia Mathematica*: Whitehead and Russell](http://www.thoralf.uwaterloo.ca/htdocs/scav/principia/principia.html), Stanley Burris, University of Waterloo.
 
 ## Related Entries
 
-Aristotle | Bolzano, Bernard | Church, Alonzo | Dedekind, Richard: contributions to the foundations of mathematics | descriptions | Frege, Gottlob | Frege, Gottlob: theorem and foundations for arithmetic | Gödel, Kurt | Leibniz, Gottfried Wilhelm | logic: classical | logical constructions | logicism and neologicism | *Principia Mathematica*: notation in | propositional function | Ramsey, Frank | Russell, Bertrand | Russell’s paradox | set theory | Turing, Alan | type theory | type theory: Church’s type theory | Whitehead, Alfred North | Wittgenstein, Ludwig
+[Aristotle](../a/aristotle.md) | [Bolzano, Bernard](../b/bolzano.md) | [Church, Alonzo](../c/church.md) | [Dedekind, Richard: contributions to the foundations of mathematics](../d/dedekind-foundations.md) | [descriptions](../d/descriptions.md) | [Frege, Gottlob](../f/frege.md) | [Frege, Gottlob: theorem and foundations for arithmetic](../f/frege-theorem.md) | [Gödel, Kurt](../g/goedel.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [logic: classical](../l/logic-classical.md) | [logical constructions](../l/logical-construction.md) | [logicism and neologicism](../l/logicism.md) | [*Principia Mathematica*: notation in](../p/pm-notation.md) | [propositional function](../p/propositional-function.md) | [Ramsey, Frank](../r/ramsey.md) | [Russell, Bertrand](../r/russell.md) | [Russell’s paradox](../r/russell-paradox.md) | [set theory](../s/set-theory.md) | [Turing, Alan](../t/turing.md) | [type theory](../t/type-theory.md) | [type theory: Church’s type theory](../t/type-theory-church.md) | [Whitehead, Alfred North](../w/whitehead.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 ### Acknowledgments
 

@@ -2,16 +2,16 @@
 
 > （《proof-theory》词条补充材料，源：plato.stanford.edu/entries/proof-theory/appendix-a.html）
 
-#### Supplement to Proof Theory
+## Supplement to Proof Theory
 
 ## A. Formal Axiomatics: Its Evolution and Incompleteness
 
 In this somewhat extended appendix, we are going to discuss the evolution of the formal axiomatic standpoint in Hilbert’s foundational thinking. To begin with we articulate in greater detail than we did in section 1 of the main article Dedekind’s way of defining abstract concepts, like that of a simply infinite system. Dedekind had seen very clearly that such a structural definition raises a fundamental issue: How can we ensure that such a definition does not contain internal contradictions?
 
-- A.1 Structural definitions
-- A.2 Consistency: no internal contradictions
-- A.3 Formal proofs
-- A.4 Gödel’s incompleteness results
+* A.1 Structural definitions
+* A.2 Consistency: no internal contradictions
+* A.3 Formal proofs
+* A.4 Gödel’s incompleteness results
 
 ### A.1 Structural definitions
 
@@ -157,7 +157,6 @@ Von Neumann was very enthusiastic about the result Gödel had found and was preo
 This sentence opens the letter. Having sketched Gödel’s arguments, Herbrand concludes the metamathematical discussion with, “Please excuse this long beginning; but all of this haunts me, and by writing about it I can exorcise it a bit”.
 
 Von Neumann communicated the outcome of his reflections to Gödel in a letter of 20 November 1930 announcing as a “new result” that the consistency of classical mathematics is unprovable. The reasoning for von Neumann’s result was articulated more sharply in a letter of 12 January 1931, which he wrote after having received the galleys of Gödel’s 1931a paper with its dramatic expansion of methods and results. Metamathematically von Neumann claimed—in contrast to Gödel’s sketch of a formal proof of the first incompleteness theorem—the equivalence of the sentence *G* with the consistency statement *cons* assuming general properties of the theorem predicate for formal theories. (That’s what Hilbert and Bernays would do in great detail and precisely in their 1939 through representability and derivability conditions.) Methodologically he argued—in opposition to Gödel’s conjecture—that intuitionist or, synonymously at the time, finitist proofs can be formally captured in elementary arithmetic or, if not there, then certainly in analysis or set theory.[^note-48]
-
 
 ## Notes（原文脚注，引自主文）
 

@@ -1,4 +1,5 @@
 # The Notation in *Principia Mathematica*
+
 **First published Thu Aug 19, 2004; substantive revision Tue Apr 7, 2026**
 
 *Linsky, Bernard*
@@ -148,7 +149,7 @@ As an exercise the reader might be inclined to formulate a rigorous algorithm fo
 In the examples below, each formula number is followed first by *Principia* notation and then its modern translation. Notice that in ∗1·5 parentheses are used for punctuation in addition to dots. (Primitive Propositions ∗1·2, ∗1·3, ∗1·4, ∗1·5, and ∗1·6 together constitute the axioms for propositional logic in PM.) Proposition ∗1·5 was shown to be redundant by Paul Bernays in 1926. It can be derived from appropriate instances of the others and the rule of modus ponens.
 
 | ∗1·3 | ${\vdash} \colon q \ldot {\supset} \ldot p \lor q \quad\Pp$ $q \supset p \lor q$ |
-| --- | --- |
+| ---- | -------------------------------------------------------------------------------- |
 | ∗1·4 | ${\vdash} \colon p \lor q \ldot {\supset} \ldot q \lor p \quad\Pp$ $p \lor q \supset q \lor p$ |
 | ∗1·5 | ${\vdash} \colon p \lor (q \lor r ) \ldot {\supset} \ldot q \lor (p \lor r ) \quad\Pp$ $p \lor (q \lor r ) \supset q \lor (p \lor r )$ |
 | ∗1·6 | ${\vdash} \colondot q \supset r \ldot {\supset} \colon p \lor q \ldot {\supset} \ldot p \lor r \quad\Pp$ $(q \supset r ) \supset(p \lor q \supset p \lor r )$ |
@@ -157,11 +158,11 @@ In the examples below, each formula number is followed first by *Principia* nota
 | ∗4·15 | ${\vdash} \colondot p \sdot q \ldot {\supset} \ldot \osim r \colon {\equiv} \colon q \sdot r \ldot {\supset} \ldot \osim p$ $[(p \amp q )\supset\osim r ] \equiv [(q \amp r )\supset\osim p ]$ |
 
 | ∗5·71 | ${\vdash} \colondot q \supset\osim r \ldot {\supset} \colon p \lor q \sdot r \ldot {\equiv} \ldot p \sdot r$ $(q \supset\osim r) \supset \{ [(p \lor q) \amp r ] \equiv (p \amp r) \}$ |
-| --- | --- |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ∗9·04 | $p \ldot {\lor} \ldot (x) \ldot \phi x \colon {=} \ldot (x) \ldot \phi x \lor p \quad\Df$ $p \lor \forall x\phi x =_\mathit{df} \forall x(\phi x \lor p)$ |
 
 | ∗9·521 | ${\vdash} \colons (\exists x) \ldot \phi x \ldot {\supset} \ldot q \colon {\supset} \colondot (\exists x) \ldot \phi x \ldot {\lor} \ldot r \colon {\supset} \ldot q \lor r$ [$(\exists x\phi x) \supset q] \supset [((\exists x\phi x) \lor r) \supset (q \lor r)$] |
-| --- | --- |
+| ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ∗10·55 | ${\vdash} \colondot (\exists x) \ldot \phi x \sdot \psi x \colon \phi x \supset_x \psi x \colon {\equiv} \colon (\exists x) \ldot \phi x \colon \phi x \supset_x \psi x$ $\exists x(\phi x \amp \psi x) \amp \forall x(\phi x \supset \psi x) \equiv \exists x\phi x \amp \forall x(\phi x \supset \psi x)$ |
 
 Notice that there are two uses of double dots ‘:’ in ∗10·55 to indicate conjunctions.
@@ -182,9 +183,9 @@ Readers should note that the explanation of types outlined below is not going to
 
 A definition of the simple types can be given as follows:
 
-- *ι* (Greek iota) is the type for an *individual*.
-- Where $\tau_1,\ldots,\tau_n$ are any types, then $\ulcorner(\tau_1,\ldots,\tau_n)\urcorner$ is the type of a propositional function whose arguments are of types $\tau_1,\ldots,\tau_n$, respectively.
-- $\ulcorner (\ ) \urcorner$ is the type of propositions.
+* *ι* (Greek iota) is the type for an *individual*.
+* Where $\tau_1,\ldots,\tau_n$ are any types, then $\ulcorner(\tau_1,\ldots,\tau_n)\urcorner$ is the type of a propositional function whose arguments are of types $\tau_1,\ldots,\tau_n$, respectively.
+* $\ulcorner (\ ) \urcorner$ is the type of propositions.
 
 Here are some intuitive ways to understand the definition of type. Suppose that “Socrates” names an individual. (We are here ignoring Russell’s considered opinion that such ordinary individuals are in fact classes of classes of sense data, and so of a much higher type.) Then the individual constant “Socrates” would be of type *ι*. A monadic propositional function which takes individuals as arguments is of type $(\iota)$. Suppose that “is mortal” is a predicate expressing a property of individuals. The function “$\hat{x}$ is mortal” will be of the type $(\iota)$. A two-place or *binary* relation between individuals is of type $(\iota,\iota)$. Thus, a relation expression like “parent of” and the function “$\hat{x}$ is a parent of $\hat{z}$” will be of type $(\iota,\iota)$.
 
@@ -200,13 +201,13 @@ is a function true of persons (i.e., individuals), and from the point of view of
 
 Church defines the r-types as follows:
 
-- *ι* (Greek iota) is the r-type for an *individual*.
-- Where $\tau_1,\ldots,\tau_m$ are any r-types and $ n $ is a positive integer, $\ulcorner(\tau_1,\ldots,\tau_m)/n\urcorner$ is an r-type; this is the r-type of a $m$-ary propositional function of *level* $n$, which has arguments of r-types $\tau_1,\ldots,\tau_m$.
+* *ι* (Greek iota) is the r-type for an *individual*.
+* Where $\tau_1,\ldots,\tau_m$ are any r-types and $ n $ is a positive integer, $\ulcorner(\tau_1,\ldots,\tau_m)/n\urcorner$ is an r-type; this is the r-type of a $m$-ary propositional function of *level* $n$, which has arguments of r-types $\tau_1,\ldots,\tau_m$.
 
 The *order* of an entity is defined as follows (here we no longer follow Church, for he defines orders for variables, i.e., expressions, instead of orders for the things the variables range over):
 
-- the order of an individual (of r-type $ \iota)$ is 0,
-- the order of a function of r-type $(\tau_1,\ldots,\tau_m)/n$ is $n+N$, where $N$ is the greatest of the order of the arguments $\tau_1,\ldots,\tau_m$.
+* the order of an individual (of r-type $ \iota)$ is 0,
+* the order of a function of r-type $(\tau_1,\ldots,\tau_m)/n$ is $n+N$, where $N$ is the greatest of the order of the arguments $\tau_1,\ldots,\tau_m$.
 
 These two definitions are supplemented with a principle which identifies the levels of particular defined functions, namely, that the level of a defined function should be one higher than the highest order entity having a name or variable that appears in the definition of that function.
 
@@ -271,7 +272,7 @@ So $y$ and *φ* are called “real” variables in ∗10·1 not only because the
 >
 > - Vocabulary:
 > - $ G^{(\iota)/1}x^{\iota} $    ($x$ is a great general)
-> - $ GG^{(( \iota )/1)/1} (F) $ =_{df} $(\forall z^{\iota}) \{ (\forall H^{(\iota)/1)} [ (\forall y^{\iota}) (G^{(\iota)/1} y \supset Hy ) \supset Hz] \supset F^{(\iota)/1} z \} $     ($F$ is a property possessed by all great generals)
+> - $ GG^{(( \iota )/1)/1} (F) $ =<sub>df</sub> $(\forall z^{\iota}) \{ (\forall H^{(\iota)/1)} [ (\forall y^{\iota}) (G^{(\iota)/1} y \supset Hy ) \supset Hz] \supset F^{(\iota)/1} z \} $     ($F$ is a property possessed by all great generals)
 > - $ B^{(\iota)/1}x $    ($x$ is brave)
 > - $ n^{\iota} $    (Napoleon)
 > - The sentence is symbolized as: $ GG^{(( \iota )/1 )/1}(B^{(\iota)/1} )\ \&\ G^{(\iota)/1 } n^{ \iota } \supset Bn $
@@ -415,12 +416,12 @@ We conclude this section by presenting a number of prominent examples from these
 For each formula number, we present the information in the following format:
 
 | PM Symbol | (Intuitive Meaning)   [Location] PM Definition Modern Version |
-| --- | --- |
+| --------- | ------------------------------------------------------------- |
 
 $\ast 22 $ *Calculus of Classes*
 
 | $\alpha \subset \beta$ | (*α* is a *subset* of *β*)    [∗22·01] $x\in \alpha \ldot {\supset_x} \ldot x\in \beta$ $\alpha \subseteq \beta$ |
-| --- | --- |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------------- |
 | $\alpha \cap \beta$ | (the *intersection* of *α* and $\beta)$    [∗22·02] $\hat{x} (x \in \alpha \sdot x \in \beta$) $\alpha \cap \beta$ |
 | $\alpha \cup \beta$ | (the *union* of *α* and *β*)    [∗22·03] $\hat{x} (x \in \alpha \lor x \in \beta$) $\alpha \cup \beta$ |
 | $-\alpha$ | (the *complement* of $\alpha)$    [∗22·04] $\hat{x} (x\osim \in \alpha$) [i.e., $\hat{x} \osim (x \in \alpha$) by ∗20·06] $\{x \mid x \not\in \alpha \}$ |
@@ -429,78 +430,78 @@ $\ast 22 $ *Calculus of Classes*
 $\ast 23 $ *Calculus of Relations*
 
 | $R \: \subset \! \! \! · \: S$ | ($R$ is a *subrelation* $S$)    [∗23·01]   $xRy \: . \supset_{x,y} \: . xSy $ $\forall x \forall y (x R y \: \supset \: x S y)$ |
-| --- | --- |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
 | $R \: \dot{\cap} \: S$ | (the *intersection* of $R$ and $S$)    [∗23·02] $\hat{x}\hat{y} (x R y \: . \: x S y)$ $\{\langle x, y \rangle &#124; Rxy \; \amp \; Sxy \}$ |
 | $ \dot{-} R $ | (the *negation* of $R$)    [∗23·04] $ \dot{-} R = \hat{x} \hat{y} \{ \sim (xRy) \} $ $\{\langle x, y \rangle &#124; \sim Rxy \}$ |
 
 $\ast 24 $ *The Existence of Classes*
 
 | $\mathrm{V}$ | (the *universal* class)    [∗ 24·01] $\hat{x} (x$ = $x)$ $\mathrm{V}$ or $\{x \mid x = x\}$ |
-| --- | --- |
+| ------------ | ------------------------------------------------------------------------------------------- |
 | $\Lambda$ | (the *empty* class)    [∗24·02] $-\mathrm{V}$ $\varnothing$ |
 | $\exists! \alpha $ | (the class $ \alpha $ *exists*)    [∗24·03] $(\exists x ). x \in \alpha $ $\exists x ( x \in \alpha )$ |
 
 $\ast 25 $ *The Existence of Relations*
 
 | $\dot{\exists}! R$ | (the relation $R$ *exists*)    [∗25·03] $(\exists x,y) .\: xRy$ $ \exists x \exists y Rxy$ |
-| --- | --- |
+| ------------------ | ------------------------------------------------------------------------------------------ |
 
 $\ast 30 $ *Descriptive Functions*
 
 | $R‘y$ | (the $R$ of $y)$ (a descriptive function)    [∗30·01] ($\atoi x)(xRy)$ $R‘y$ is the (possibly partial) function where $f_R (y) = x $ if $x$ R$ y$ and this $x$ is unique, and otherwise is undefined. |
-| --- | --- |
+| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 $\ast 31 $ *Converses of Relations*
 
 | Cnv | (the relation between a relation and its *converse*)    [∗31·01] $\hat{Q} \hat{P} \{ xQy . \equiv_{x,y} . yPx \}$ $\{ \langle Q , P \rangle \: \mid \: \forall x \forall y (Qxy \equiv Pyx) \: \} $ |
-| --- | --- |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | $\breve{R}$ | (the *converse* of $ R $ )    [∗31·02] $\hat{x} \hat{z} (zRx)$ $\{\langle x,z\rangle \mid Rzx\}$ |
 
 $\ast 32 $ *Referents and Relata of a Given Term*
 
 | $\overrightarrow{R}‘y$ | (the *R-predecessors* of $y)$    [∗32·01] $\hat{x} (xRy)$ $\{x \mid Rxy \}$ |
-| --- | --- |
+| ---------------------- | --------------------------------------------------------------------------- |
 | $\overleftarrow{R}‘x$ | (the *R-successors* of $x)$    [∗32·02] $\hat{z} (xRz)$ $\{z \mid Rxz \}$ |
 
 $\ast 33 $ *Domains and Fields of Relations*
 
 | $ \text{D} ‘R$ | (the *domain* of $R)$    [∗33·01] $\hat{x} \{ (\exists y) \sdot xRy \}$ $\{x \mid \exists y Rxy \}$ also: $\mathcal{D}` R$ |
-| --- | --- |
+| -------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | $ \backd ‘R$ | (the *converse domain* (range) of $R)$    [∗33·02] $\hat{z} \{(\exists x) \sdot xR z \}$ $\{z \mid \exists x Rxz \}$ also $\mathcal{R}`R$ |
 | $C‘R$ | (the *field* of $R)$    [∗33·03] $\hat{x} \{(\exists y): xRy \ldot {\lor} \ldot yRx\}$ $\{x \mid \exists y (Rxy \lor Ryx)\}$ also $\mathcal{F}`R$ |
 
 $\ast 34 $ *The Relative Product of Two Relations*
 
 | $R\mid S$ | (the *relative product* of $R$ and $S)$    [∗34·01] $\hat{x} \hat{z} \{(\exists y) \sdot xRy \sdot ySz \}$ $R \circ S$ or $\{\langle x,z\rangle \mid \exists y(Rxy \amp Syz)\}$ |
-| --- | --- |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 $\ast 35 $ *Limited Domains and Converse Domains*
 
 | $\alpha \upharpoonleft R$ | (the *restriction* of the domain of $R$ to $\alpha )$    [∗35·01] $\hat{x} \hat{y}[ x\in \alpha \sdot xRy]$ $\{\langle x,y \rangle \mid x \in \alpha \amp Rxy \}$ |
-| --- | --- |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | $R \restriction \beta$ | (the *restriction* of the range of $R$ to $\beta)$    [∗35·02] $\hat{x} \hat{y}[xRy \sdot y \in \beta]$ $\{\langle x,y \rangle \mid Rxy \amp y \in \beta\}$ |
 | $\alpha \uparrow \beta$ | (the relation of members of *α* to members of $\beta)$    [∗35·02]. $\hat{x} \hat{y}[x \in \alpha \sdot y \in \beta$] $\{\langle x,y\rangle \mid x \in \alpha \amp y\in \beta \}$, the *Cartesian product* of *α* and $\beta $. |
 
 $\ast 36 $ *Relations with Limited Fields*
 
 | $P \restriction \! \! \! \downharpoonright \alpha$ | (the *restriction* of $R$ to $\alpha)$    [∗36·01] $\alpha \upharpoonleft P \restriction \alpha$ $\{\langle x,y \rangle \mid x \in \alpha \amp y \in \alpha \amp Rxy \}$ |
-| --- | --- |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 
 $\ast 37 $ *Plural Descriptive Functions*
 
 | $R ‘‘\beta$ | (the terms which have the relation $R$ to members of *β*)    [∗37·01] ∗ $\hat{x} \{(\exists y) \sdot y\in \beta \sdot x Ry\}$ $\{x \mid \exists y(y\in \beta \amp Rxy)\}$ |
-| --- | --- |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | $ R_{\in}$ | (the relation of *α* to $\beta $ when *α* is the class of terms which have $R $ to members of *β*)    [∗37·02] $\hat{\alpha} \hat{\beta} ( \alpha = R ‘‘ \beta )$ $\{\langle \alpha, \beta \rangle \mid x \in \alpha \amp \exists z ( y \in z \amp z \in \beta \amp Ryz ) \}$ |
 
 $\ast 38$ *Double descriptive functions*. PM uses a metalinguistic variable “$ \venus $” that can be replaced by a any of a range of relations between individuals, classes, or relations, that are treated as *operations* on their arguments. The operation of intersection can be represented as a higher order function of its first argument. Thus $\cap \beta ` \alpha = \alpha \cap \beta$.
 
 | $\venus \: y$ | (the relation of $ x \: \venus \: y $ to $x $ for any $ x $)    [∗38·02] $\hat{u} \hat{x} ( u = x \: \venus\: y)$ $\{\langle u,x \rangle \mid u = x \: \venus \: y \}$ |
-| --- | --- |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 This notion will be used later. An example with the notion of relative product is an instance, thus:
 
 | $\mid R$ | (the relation of one power of $R$ to the next)    [∗38·02] $\hat{P}\hat{S}(P = R \mid S )$ $\{ \langle P, S \rangle \mid P = R \circ S \}$ |
-| --- | --- |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | $\alpha \: \venus_{\! \! \! ,,} \: y$ | (the class of values of $x \: \venus \: y \: $ when $x$ is an $ \alpha $)    [∗38·03] $ \venus \: y $ `` $\alpha $ $\{u \mid \exists x ( x \in \alpha \: \amp \: u = x \: \venus y \: ) \: \}$ |
 | $s ‘ \kappa$ | (the *sum* or union of the *κ*s)    [∗40·02] $\hat{x} \{ ( \exists \alpha ). \: \alpha \in \kappa \; . \; x \in \alpha \}$ $\cup \kappa$, or $\{ x \mid \exists \beta ( \beta \in \kappa \amp x \in \beta ) \}$ |
 | $\dot{s} ‘ \lambda $ | (the *sum* of the relations in *λ*)    [∗41·02] $\hat{x}\hat{y} \{ ( \exists R ). \: R \in \lambda \; . \; x R y \}$ $\{ \langle x, y \rangle \mid \exists R \: (R \in \lambda \; \amp \; Rxy ) \}$ |
@@ -510,7 +511,7 @@ This notion will be used later. An example with the notion of relative product i
 Contemporary philosophers would consider the transition to mathematics to begin with the theory of sets (or proper classes which are too large to be sets), but in PM that is also a part of Mathematical Logic. The Prolegomena to Arithmetic thus begins with the definitions in terms of logic of explicitly arithmetical notions, the cardinal numbers 1 and 2.
 
 | $I $ | (the relation of identity)    [∗50·01] $ I = \hat{x}\hat{y} (x = y) $ $\{ \langle x , y \rangle \mid x = y \}$ |
-| --- | --- |
+| ---- | -------------------------------------------------------------------------------------------------------------- |
 | $J $ | (the relation of diversity)    [∗50·02] $ I = \dot{-} I $ $\{ \langle x , y \rangle \mid x \neq y \}$ |
 | $\iota ‘ x$ | (the *unit class* of $x$) as defined by theorem    [∗51·1] from definition    [∗51·01] $\hat{y} (y = x)$ $\{ y \mid y = x \}$ (the *singleton* $x$) |
 | $\mathbf{1}$ | (the cardinal number 1)    [∗52·01] $\hat{\alpha} \{ (\exists x) \sdot \alpha = \iota‘x \}$ $\{ \alpha \mid \exists x \; ( \alpha = \{x \} ) \}$ (the class of all singletons) The variable $ x $ is typically ambiguous here, so will be a distinct number 1 for each type that $ x $ can assume. This applies to 2, as well, and all the natural numbers, as we will see below. |
@@ -520,7 +521,7 @@ Contemporary philosophers would consider the transition to mathematics to begin 
 The paperback abridged edition of *Principia Mathematica to* ∗56 only goes this far, so the remaining definitions have only been available to those with access to the full three volumes of PM. Russell did not make the decision to end the 1962 abridged version at this point, but the choice is understandable. It is here that contemporary set theory begins to look even more different from PM. Set theory follows Norbert Wiener (1914) by representing relations as sets of ordered pairs, which themselves defined as sets. (Wiener’s proposal of $ \langle x, y \rangle =_\mathit{df} \{ \{ \{x \}, \emptyset \}, \{ \{y \} \} \} $ has generally been replaced by Kuratowski’s simpler $\{ \{x \}, \{ x,y \} \}$) . The remainder of PM examines the structure of relations that lead to the mathematics of natural and real numbers, and the portion of the theory of transfinite sets that can be carried out in the theory of types. This looks very different from the development of these notions in axiomatic set theory.
 
 | $\Cl\ ` \alpha$ | (the class of *subclasses* of *α*)    [∗60·12] $\hat{\beta} (\beta \subset \alpha) \}$ $\wp{\alpha}$, the *power set* of *α*, $\{x &#124; x \subseteq \alpha\}$ |
-| --- | --- |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | $\Cl\ \ex\ ` \alpha$ | (the class of *existent subclasses* of *α*)    [∗60·13] $ \hat{\beta} (\beta \subset \alpha \; . \; \exists ! \beta ) \}$ $\{x &#124; x \subseteq \alpha \; \amp \; x \neq \emptyset\}$ |
 | $\Rl\ ` P$ | (the class of *sub relations* of $P$)    [∗61·12] $\hat{R} \{ R \subset \! \! \! \! \cdot \; P \}$ $\{ R \mid \forall x \forall y ( \langle x, y \rangle \in R \supset \langle x,y \rangle \: \in P) \}$ |
 | $\in$ | (the *relation of membership in a class*)    [∗62·01] $\hat{x} \hat{\alpha} ( x \in \alpha)$ $\{ \langle x,y \rangle \mid \: x \in y \}$ |
@@ -528,7 +529,7 @@ The paperback abridged edition of *Principia Mathematica to* ∗56 only goes thi
 $\ast 63$ *Relative Types of Classes.* The theory of types in PM allows for expressions relating classes of different types. The gap between set theory and the theory of classes in PM comes from the lack of a cumulative theory of classes of *any* type. These PM system allows definitions of relations between, say, individuals and classes of individuals. These are needed in the account of real numbers in terms of classes of classes of ratios in Volume III.
 
 | $t‘x$ | (the type of which $x$ is a member)    [∗63·01] $\iota ` x \cup - \iota ` x$ $\{ x \} \cup \{ y \mid y \not \in \{ x \} \}$ |
-| --- | --- |
+| ----- | --------------------------------------------------------------------------------------------------------------------------- |
 | $t_0‘\alpha$ | (the type in which *α* is contained)    [∗63·02] $\alpha \cup - \alpha$ $\alpha \cup \{ x \mid x \not \in \alpha \}$ |
 | $t_1‘ \kappa$ | (the type next below that in which *κ* is contained)    [∗63·03] $t_0 `s`\kappa$ $\cup \: \{ \: \cup \{ \alpha \mid \alpha \in \kappa \} \: , \: \{ \beta \mid \beta \not \in \cup \{ \alpha \mid \alpha \in \kappa \} \} \: \}$ |
 | $t_{11}‘ \alpha$ | (the type of pairs of classes of types $t_1 ‘ \alpha$)    [∗64·022] $t ‘ ( t_1 ‘ \alpha \uparrow t_1 ‘ \alpha )$ The type of a pair of classes of a given type will be the same as that of classes of those classes. This definition is in order as it stands, but would be very complex to write in contemporary notation. We leave it as an open problem for readers to devise a concise formula formulation. |
@@ -539,7 +540,7 @@ $\ast 63$ *Relative Types of Classes.* The theory of types in PM allows for expr
 $\ast 80$ *Selections*. A *selection function* for a class *κ* is a function $f$ making each element $x$ of *κ* to a member of $x$. These are denoted by $ \in_{\Delta} `\kappa$. The cardinal number of the product of two classes $\alpha X \beta$ is the cardinal number of the class of all pairs of members selected from *α* and *β*, so the guarantee that such selections exist is called the *Multiplicative Axiom* in PM. This is now known as the *Axiom of Choice*, which had been identified as an assumption used in proofs in set theory by Ernst Zermelo in 1904. In PM it is defined as asserting that if a class *κ* is a set of mutually exclusive, non-empty classes, then there exists a class $\mu$ which contains exactly one member of each element of *κ*.
 
 | $\in_{\Delta}`\kappa$ | (the *selective relations* for $\in$)    [∗80·01] $(1 \rightarrow Cls) \; \cap \; Rl` \in \; \cap \; \overleftarrow{\backd}`\kappa$ $\{ f \mid \forall \alpha (\alpha \in \kappa \supset f(\alpha) \in \alpha ) \}$ |
-| --- | --- |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | $\Cls ^2 \ \excl$ | (*class of mutually exclusive classes*)    [∗84·01] $\hat{\kappa} ( \alpha , \beta \in \kappa \; .\; \alpha \neq \beta \; . \supset_{\alpha , \beta} . \; \alpha \cap \beta = \Lambda )$ $\{ \kappa \mid \forall \alpha \forall \beta (\alpha , \beta \in \kappa \; \amp \; \alpha \neq \beta \supset \alpha \cap \beta = \emptyset)\}$ |
 | $\Cls\ \ex ^{2} \ \excl$ | (*class of mutually exclusive non-empty classes*)  [∗84·03] $\Cls^2 \; \excl \; - \overleftarrow{\in} ` \Lambda$ $\{ \kappa \mid \; \forall \alpha (\alpha \in \kappa \supset \alpha \neq \emptyset) \; \amp$ $\; \forall \alpha \forall \beta \: [ \alpha \in \kappa \: \amp \: \beta \in \kappa \supset (\alpha = \beta \vee \alpha \cap \beta = \emptyset) ] \}$ |
 | Mult ax | (the *Multiplicative Axiom*)    [∗88·03 ] $\kappa \: \epsilon \: \mathrm{Cls \; ex^2 excl} \: . \supset_{\kappa} \: : (\exists \mu) : \alpha \: \epsilon \: \kappa \: . \supset_{\alpha} . \: \mu \cap \alpha \: \epsilon \: 1$ $\forall \kappa \{ [ \; \forall \alpha (\alpha \in \kappa \supset \alpha \neq \emptyset ) \; \amp$ $\; \forall \alpha \forall \beta \: (\alpha \in \kappa \: \amp \: \beta \in \kappa \supset (\alpha = \beta \vee \alpha \cap \beta = \emptyset)) \:] \;\supset$ $\; \exists \mu \forall \alpha \exists x \: (\alpha \in \kappa \supset \mu \cap \alpha = \{x \} ) \}$ |
@@ -547,7 +548,7 @@ $\ast 80$ *Selections*. A *selection function* for a class *κ* is a function $f
 $\ast 90$ *Inductive Relations*. The concluding section of Volume I presents a generalization of the structure of the natural numbers that underlies the principle of mathematical induction.
 
 | $R_*$ | (the *ancestral* of $R)$    [∗90·01] $\hat{x} \hat{y} \{ x \in C‘ R \colon \breve{R}“\mu \subset \mu \sdot x \in \mu \ldot {\supset_{\mu}} \ldot y \in \mu \}$ $\{ \langle x, y \rangle \mid x \in \mathcal{F}`R \; \amp$ $\; \forall_{\mu} [ \forall z \forall w [( z \in \mu \; \amp \; Rzw ) \supset w \in \mu ] \supset y \in \mu ] \}$ Now written $R^*$ this follows Frege’s definition: $y$ is in all the $R$-hereditary classes that contain $x$. |
-| --- | --- |
+| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | $R_{\text{ts}}$ | (the relation between $ R $ and the series of its *powers* $ R^n$ for $n \gt 0$ , i.e., $ R (= R^1) $, $R^2$ $R^3$, etc. )    [∗91·02] $( \: \mid R)_{\ast}$ $\{ \langle P,S \rangle \mid P = R^n \: \amp \: S = R^{n+1} \} $ |
 | Pot $‘ R$ | (the *positive powers*, i.e., *Potentia*, of $R$)    [∗91·03] $\overrightarrow{R}_{\text{ts}} ‘ R$ $\{ S \: \mid \; \exists n >0 \: ( S = R^n ) \} $ |
 | $R_{\text{po}}$ | (the union of the positive powers of $R$)    [∗91·05] $\dot{s}‘ \text{Pot} ‘ R$ $ \{ \langle x, y \rangle \mid \exists S \: \exists n \gt 0 \:( S = R^n \: \amp \: Sxy ) \} $ |
@@ -560,7 +561,7 @@ $\ast 90$ *Inductive Relations*. The concluding section of Volume I presents a g
 With $\ast 100$ at the start of Volume II, *Principia Mathematica* finally begins developing the theory of cardinal numbers with the *Frege-Russell Definition* of numbers as classes of equinumerous classes.
 
 | $\mathrm{N_c}$ | (the relation between a class and its cardinal number)    [∗100·01] $\overrightarrow{\mathrm{sm}}$ $\{ \langle \alpha, \beta \rangle \mid \beta = \{ \gamma \mid \gamma \approx \alpha \} \} $ |
-| --- | --- |
+| -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | $\mathrm{NC}$ | (the *Cardinal Numbers*)    [∗100·02] $ \mathrm{D} ‘ \mathrm{N_c} $ $ \{ \alpha \mid \exists \beta ( \alpha = \{ \gamma \mid \gamma \approx \beta \} \: \}$ |
 | $\mathbf{0}$ | (the cardinal number 0)    [∗101·01] $0 = \mathrm{N_c}‘\Lambda$ $\{\varnothing\}$ The class of all classes equinumerous with the empty set is just the singleton containing the empty set. |
 | $\text{N}_0 \text{c}‘\alpha$ | ( the *homogeneous cardinal* of *α*)    [∗103·01] $\text{Nc}‘ \alpha \; \cap \; t‘\alpha$ $\{ \beta \mid \beta \approx \alpha \}$ for *β* of the same type as *α* |
@@ -575,7 +576,7 @@ $$\tag*{∗110·643} 1 +_c 1 = 2 $$
 Whitehead and Russell remark that “The above proposition is occasionally useful. It is used at least three times, in …”. This joke reminds us that the theory of natural numbers, so central to Frege’s works, appears in PM as only a special case of a general theory of cardinal and ordinal numbers and even more general classes of isomorphic structures.
 
 | $\beta \times \alpha$ | (the *product* of classes)    [∗113·02] $s` \alpha \downarrow_{\! \! \!,,} ``\beta$ $\{ \langle x , y \rangle \mid x \in \beta \; \amp \; y \in \alpha \}$ |
-| --- | --- |
+| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | $\mu \times_{\text{c}} \nu$ | (the *product* of homogenous cardinal numbers)    [∗113·03] $\hat{\xi} \{ (\exists \alpha, \beta) . \: \mu = N_0\text{c}` \alpha \: . \: \nu = N_0\text{c}` \beta \; . \; \xi \: \text{sm} \: (\alpha \times \beta)\}$ If $\mu = \bar{\bar{\alpha}} \; \amp \; \nu = \bar{\bar{\beta}}$ then $\mu \times \nu = \{ \beta \mid \beta \approx ( \alpha \times \beta) \}$ |
 | *α* exp $ \beta $ | (the *exponentiation* of classes)    [∗116·01] Prod ‘ $ \alpha \downarrow_{\! \! \! ,,} $‘‘ $ \beta $ $\{ f \mid \mathcal{D} f = \beta \; \amp \; \mathcal{R} f \subseteq \alpha \}$ |
 | $\mu^{\nu}$ | (the *exponentiation* of cardinal numbers)    [∗116·02] $\hat{\gamma} \{ (\exists \alpha, \beta) . \: \mu = N_0\text{c}` \alpha \: . \: \nu = \mathrm{N}_0\text{c}` \beta \; . \; \gamma$ sm $(\alpha$ exp $\beta)\}$ $\{ \gamma \mid \exists \alpha \exists \beta \: ( \mu = \bar{\bar{\alpha}} \; \amp \; \nu = \bar{\bar{\beta}} \; \amp \; \gamma \approx \alpha^{\beta} )\}$ |
@@ -587,32 +588,32 @@ $$\tag*{∗116·72} \text{Nc}‘\text{Cl}‘\alpha = 2^{\text{Nc}‘\alpha} $$
 Next the notion of *greater than* arbitrary cardinals, finite and infinite. The cardinal number of $ \alpha $ is greater than the cardinal number of $ \beta $ just in case there is a subset of $ \alpha $ that is equinumerous with $ \beta $, but there is no subset of $\beta $ that is equinumerous with $\alpha $. Cantor’s famous “diagonal argument” shows that cardinal number $ \aleph_c $ of the class of real numbers is greater than $ \aleph_0 $, the cardinal number of the class of natural numbers.
 
 | $\mu \gt \nu $ | (*greater than*)    [∗117·01] $ (\exists \alpha, \beta ) \: . \: \mu = \text {N}_0\text{c}` \alpha\: . \: \nu = \mathrm{N}_0\text{c}` \beta \: . \: \exists ! \: \text{Cl} ‘ \alpha \: \cap \: \text{Nc} ‘ \beta \: . \: \sim \exists ! \: \text{Cl} ‘ \beta \: \cap \: \text{Nc} ‘ \alpha $ $ \exists \delta (\delta \in \wp{\alpha} \; \amp \; \delta \in \bar{\bar{\beta}} ) \; \amp \; \sim \exists \gamma (\gamma \in \wp{\beta} \; \amp \; \gamma \in \bar{\bar{\alpha}} ) $ |
-| --- | --- |
+| -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 The more familiar result, *Cantor’s Theorem*, proves the power set of *α* is strictly larger, $2^{\bar{\bar{\alpha}}} \gt \bar{\bar{ \alpha }}$.
 
 $$\tag*{∗117·661} \mu \in \text{N}_0\text{C} \; . \: \supset \: . \; 2^{\mu} \gt \mu $$
 
 | NC induct | (the *Inductive Cardinals*)    [∗120·01] $\hat{\alpha}\{\alpha({+_c}1)_* 0\}$ $\{x \mid 0 S^* x\}$ The inductive cardinals are the “*natural numbers*”, that is, 0 and all those cardinal numbers that are related to 0 by the ancestral of the “successor relation” $S$, where $xSy$ just in case $y = x +1$. |
-| --- | --- |
+| --------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Infin ax | (the *Axiom of Infinity*)    [∗120·03] $\alpha \in \text{NC induct}\:\sdot \supset_{\alpha} \sdot \: \exists!\alpha$ $\forall \alpha (\alpha \in \{x \mid 0S^* x\} \supset \alpha \neq \varnothing)$ |
 
 The Axiom of Infinity asserts that all inductive cardinals are non-empty. (Recall that 0 = $\{ \varnothing \}$, and so 0 is not empty.) The Axiom of Infinity is not a “primitive proposition” but instead to be listed as an “hypothesis” where used, that is as the antecedent of a conditional, where the consequent will be said to depend on the axiom. Technically it is not an *axiom* of PM as [∗120·03] is a *definition*, so this is just further notation in PM!
 
 | Prog | (*Progressions*, or *ω* orderings)    [∗122·01] $(1 \rightarrow 1) \cap \hat{R} (D`R = \overleftarrow{R_{\ast}} ‘‘ B ‘R)$ $\{ R \mid R$ is isomorphic to the ancestral of a relation for which every subset of the domain has a first element. } |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 
 “By a ‘progression’ we mean a series which is like the series of the inductive cardinals in order of magnitude (assuming that all the inductive cardinals exist) *i.e.* a series whose terms can be called $1_R, 2_R, 3_R, \ldots \nu_R, \ldots $. It is not convenient to *define* a progression as a series which is ordinally similar to that of the inductive cardinals, both because this definition only applies if we assume the axiom of infinity, and because we have in any case to show that (assuming the axiom of infinity) the series of inductive cardinals has certain properties, which can be used to afford a direct definition of progressions.” (PM II, 245)
 
 | $\aleph_0$ | (the smallest of Cantor’s transfinite cardinals)    [∗123·01] $D‘‘$Prog $\bar{\bar{\omega}}$ |
-| --- | --- |
+| ---------- | -------------------------------------------------------------------------------------------- |
 
 ## 13. Relation Arithmetic (Part IV)
 
 The notion of *relation number*, is the generalization of the notion of a well-ordering to an arbitrary relation. Just as a cardinal number is defined in PM as a class of equinumerous classes, an arbitrary relation number is a class of *ordinally similar* relations.
 
 | $S^{;}Q$ | (S is a *correlator* of Q)    [∗150·01] $S \mid Q \mid \breve{S}$ $S \circ Q \circ S^{-1}$ |
-| --- | --- |
+| -------- | ------------------------------------------------------------------------------------------ |
 | $P \: \overline{\text{smor}} \: Q$ | (the class of *similarities of* between $P$ and $Q$ )    [∗151·01] $\hat{S} \{ S \in 1 \rightarrow 1 \; . \; C‘Q = \backd ‘S \; . \; P = S^{;} Q \}$ $\{ f \mid \mathcal{F} P \stackrel{1-1}{\longrightarrow} \mathcal{F} Q \; \amp \; \forall x \forall y [ (x \in \mathcal{D} f ) \supset Pxy \equiv Q f(x) f(y)]\}$ |
 | $P \;$ smor $\:Q$ | ($P$ is *ordinary similar to* $Q$ )    [∗151·02] $\{ \langle P, Q \rangle \mid \exists ! \; P \: \overline{\text{smor}} \: Q \} $ $P \cong Q$ ( $P$ is *isomorphic* to $Q$). |
 | Nr$`P$ | (the *relation number* of $P$)    [∗152·01] $\overrightarrow{\text{smor}} ‘ P$ $\{ Q \mid P \cong Q\}$ |
@@ -620,12 +621,12 @@ The notion of *relation number*, is the generalization of the notion of a well-o
 $\ast 170$ The relation of *first differences* orders classes on the basis of an ordering of their members. The method is a variation on the notion of *lexicographic ordering* of classes as in the alphabetical ordering of words in a dictionary. See Fraenkel (1968)[^fraenkel-1968]. PM uses two versions of the notion.
 
 | $P_{\text{cl}}$ | (ordering of classes by *first differences* of $P$)    [∗170·01] $\hat{\alpha}\hat{\beta} \{ \alpha, \beta \in \text{Cl}`C`P \; . \; \exists ! \; \alpha - \beta - \breve{P}`` ( \beta - \alpha ) \}$ For $\prec$ an ordering of individuals, $\alpha \prec_{\text{cl}} \beta$ is $\{ \langle \alpha , \beta \rangle \mid \alpha$ , $\beta \subseteq \mathcal{F}( \prec ) \; \amp \; \alpha \not\subseteq \beta \; \amp \; \forall x \forall y (x \in \beta \; \amp \; y \not \in \alpha \; \supset \; y \prec x )\: \} $ |
-| --- | --- |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 This is explained in the *Summary of* $\ast 170$: “*α* and *β* each pick out terms from $C`P$, and these terms have an order conferred by $P$; we suppose that the earlier terms selected by *α* and *β* are perhaps the same, but sooner or later, if $\alpha \neq \beta$, we must come to terms which belong to one but not the other. We assume that the earliest terms of this sort belong to *α*, not to *β*; in this case, *α*has to $ \beta$ the relation $P_{\text{cl}}$. That is, where *α* and *β* begin to differ, it is terms of *α* that we come to, not terms of *β*. We do not assume that there is a *first* term which belongs to *α* but not $\beta $, since this would introduce undesirable restrictions in case $P$ is not well-ordered.” (PM II, 399)
 
 | $P_{\text{lc}}$ | (*converse* ordering of classes by *first differences* of $P$)    [∗170·02] Cnv $` (\breve{P})_{\text{cl}}$ $ \{ \langle \alpha, \beta \rangle \mid \alpha \prec_{cl} \beta \} $ |
-| --- | --- |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 “Thus $\alpha P_{\text{lc}} \beta$ means, roughly speaking, that $\beta - \alpha$ goes on longer than $ \alpha - \beta$, just as $\alpha P_{\text{cl}} \beta$ means that $ \alpha - \beta$ begins sooner. This if $P$ is the relation of earlier and later in time, and *α* and *β* are the times when $A$ and $B$ respectively are out of bed, ‘$\alpha P_{\text{cl}} \beta$’ will mean that $A$ gets up earlier than $B$ and ‘$\alpha P_{\text{lc}} \beta$’ will mean that $B$ goes to bed later than $A$.” (PM II, 401)
 
@@ -634,7 +635,7 @@ This is explained in the *Summary of* $\ast 170$: “*α* and *β* each pick out
 “*Series*” in PM are *linear orderings*. Volume II concludes halfway through this part, with Volume III beginning at $\ast250$ and the theory of well-orderings. These concepts are defined in the now standard way. This section is only alien to the modern reader because of the notation.
 
 | trans $ P $ | ($P$ is *transitive* relations)    [∗201·1] $P^2 \subset \! \! \! \! \cdot \;\; P$ $\forall x \forall y \forall z (Pxy \: \amp \: Pyz \: \supset \: Pxz)$ |
-| --- | --- |
+| ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | connex P | (P is *connected*)    [∗202·1] $x \in C` P \; . \supset_x . \; \stackrel{\leftrightarrow}{P} ` x = C`P$ $\forall x \forall y [(x, y \in \mathcal{F} P ) \: \amp \: x \neq y \supset Pxy \vee Pyx ]$ |
 | Ser | (*series*)    [∗204·01] Rl $\: ‘ J \cap$ trans $\cap$ connex $\{ P \mid \; \forall x \forall y (Pxy \supset x \neq y) \; \amp \; P$ is transitive $\amp \; P$ is connected $\}$ or $P$ is a *linear ordering* |
 | sect | (*sections*)    [∗211·01] sect $ ‘ P = \hat{\alpha} ( \alpha \subset C ‘ P \:. \: P “ \alpha \subset \alpha) $ $\{ \alpha \mid \alpha \subset \mathcal{F}P \: \amp \: \forall x [ \exists y ( y \in \alpha \: \amp \: Pxy ) \supset x \in \alpha \: ] \: \} $ |
@@ -642,7 +643,7 @@ This is explained in the *Summary of* $\ast 170$: “*α* and *β* each pick out
 “The theory of the modes of separation of a series into two classes, one of which wholly precedes the other, and which together make up the whole series, is of fundamental importance. $ \ldots $ Any class which can be the first of such a pair we call a *section* of our series.” (PM II, 603)
 
 | $\varsigma ‘ P$ | (the series of *segments* of $P$)    [∗212·01] $P_{\text{lc}} \restriction \! \! \! \downharpoonright$ D$`P_{\in}$ |
-| --- | --- |
+| --------------- | ------------------------------------------------------------------------------------------------------------------ |
 
 The *Summary* of $\ast 211$ explains the definition as follows: “The members of D$ “P_{\epsilon} $ are called the *segments* of the series generated by *P*. In a series in which every sub-class has a maximum or a sequent [immediate successor (cf. $ ∗206 ) ] $, $ \text{D} “P_{\epsilon} = \overrightarrow{P}“C‘P $ $(∗211·38)$, i.e. the predecessors of a class are always the predecessors of a single term, namely the maximum of the class if it exists, or the sequent if no maximum exists. $ \ldots $ Thus in general the series of segments will be larger than the original series. For example, if our original series is of the type of the series of rationals in order of magnitude, the series of segments is of the type of the series of real numbers, i.e. the type of the continuum.” (PM II, 603)
 
@@ -651,7 +652,7 @@ The *Summary* of $\ast 211$ explains the definition as follows: “The members o
 Volume III begins with $\ast 250$ on *well-orderings*. An *ordinal number* is then defined as a class of ordinary similar well-orderings.
 
 | Bord | (*well ordered* relations - *Bene ordinata*)    [∗250·01] $\hat{P} \{$ Cl ex $‘C ‘P \subset \backd ‘ \text{min}_{P} \}$ $\{ P \mid \forall \alpha \; [ \: (\alpha \subseteq \mathcal{F}P \: \amp \: \alpha \neq \emptyset )\supset \exists x (x \in \alpha \amp \forall z (z \in \alpha \supset \sim Pzx )\: )\: ] $ |
-| --- | --- |
+| ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | $\Omega$ | (the well ordered series)    [∗250·02] Ser $\; \cap \;$ Bord $\Omega$ is the class of well ordered linear orderings. |
 | NO | (*Ordinal Numbers*)    [∗251·01] $\text{Nr}\, ``\, \Omega$ The ordinal numbers are classes of isomorphic well-ordered linear orderings. |
 
@@ -664,7 +665,7 @@ $$\tag*{∗258·32 } \mu \sim \in \: 1 \: . \; \exists ! \in_{\Delta}‘\text{Cl
 The last section of PM studies the *rational numbers* and *real* numbers. They are constructed from relations between entities, such as *being longer than*, or *being heavier than*, that might be measured with a ruler or balance scale. Contemporary *measurement theory* studies the relations among entities in order to determine which *scales*, or systems of independently characterized numbers, might be assigned to them as representing the “quantities” of various properties, such as length or weight, that they possess. Notice that the real numbers are not constructed as classes of rational numbers, but are of a uniform type as “Dedekind cuts” in a series of classes of ratios. In PM, as in contemporary mathematics, because the class (*segment*) of rational numbers $ \{ r | r^2 \leq 2 \} $ will have no rational number as a *least upper bound* , that class itself will be identified with the irrational number $ \sqrt{2}$. The rational number $ 1/2 $ is identified with its (lower) segment of rationals, $ \{ r | r \lt 1/ 2 \} $.
 
 | $U$ | (*greater than* for inductive cardinals)    [∗300·01] $(+_c 1)_{\text{po}} \; \upharpoonright \! \! \! \downharpoonright \; ( \text{NC induct } - \iota ` \Lambda)$ $\{ \langle n, m \rangle \mid \; n \gt m \}$ |
-| --- | --- |
+| --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Prm | (*relative primes*)    [∗302·01] $\hat{\rho}\hat{\sigma} \{ \rho , \sigma \: \epsilon \: \text{NC induct} \; :$ $\;\rho = \xi \times_c \tau \: . \: \sigma = \eta \times_c \tau . \supset_{\xi, \eta, \tau} . \tau = 1\}$ $r \; \text{and} \; s \; \text{are}$ *relatively prime* iff $\forall j \: \forall l \: \forall k \: [ ( r = j \times k \; \amp \; s = l \times k) \supset k = 1]$ |
 | $(\rho , \sigma) \text{Prm}_{\tau} (\mu , \nu )$ | ($\rho / \sigma \; \text{is}\; \mu / \nu$ in its *lowest terms* and *τ* is the highest common factor of $\mu \; \text{and} \; \nu$ )    [∗302·02] $\rho \: \text{Prm} \: \sigma \; . \; \tau \in \text{NC induct} - \iota ` 0 \; . \; \mu = \rho \times_{\text{c}} \tau \; . $ $\; \nu = \sigma \times_{\text{c}} \tau$ The ratio of $r/s$ is $m /n$ in its lowest terms with $k$ as its highest common factor $=_{\text{df}}$ $r$ and $s$ are relatively prime and $ m = r \times k \; \amp \; n = k \times s$ |
 | $(\rho , \sigma) \text{Prm}(\mu , \nu )$ | (the ratio $\rho / \sigma \; \text{is}\; \mu / \nu \; \text{in its}$ lowest terms)    [∗302·03] $(\exists \tau) . \: (\rho, \sigma ) \text{Prm}_{\tau} (\mu , \nu)$ The ratio of $r/s$ is $m /n$ in its lowest terms $=_{\text{df}} \exists k (\text{The ratio of}\; r/s \; \text{ is} \; m /n \text{in its lowest terms with}\; k$ as its highest common factor.) |
@@ -673,7 +674,7 @@ The last section of PM studies the *rational numbers* and *real* numbers. They a
 “A distance on a line is a one-one relation whose converse domain (and its domain too) is the whole line. If we call two such distances $R$ and $S$, we may say that they have the ratio $\mu / \nu$ if, starting from some point $x$ , *ν* repetitions of $R$ take us to the same point $y$ as we reach by $\mu \;$repetitions of $S$, *i.e.*, if $xR^{\nu} y \: . \: x S^{\mu} y$.” (PM III, 260)
 
 | Rat def | (*definite ratios*)    [∗303·05] $\hat{X} \{ (\exists \mu, \nu) . \: \mu , \nu \: \epsilon \: \text{D}`U \: \cap \; \backd `U . \: X = (\mu / \nu) \upharpoonright \!\!\! \downharpoonright \; t_{11} ` \mu \}$ The class of ratios restricted to members of a given type. Notice that the following definitions will not depend on the Axiom of Infinity. |
-| --- | --- |
+| ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | $X \lt_r Y$ | (*less than* between ratios)    [∗304·01] $( \exists \mu, \nu, \rho , \sigma).$ $\: \mu, \nu, \rho , \sigma \: \epsilon \: \text{Nc induct} \: . \sigma \neq 0 .$ $\; \mu \times_c \sigma \lt \nu \times_c \rho \: . \; X = \mu / \nu \: . \; Y = \rho / \sigma$ $X \lt Y =_{\text{df}} \exists j \: \exists k \: \exists m \: \exists n$ $\: ( j \times m \lt k \times n \; \amp \; X = j/k \; \amp \; Y = n/m )$ |
 | $H$ | (the relation *less than* between definite ratios)    [∗304·02] $\hat{X} \hat{Y} \{ X,Y \: \in \: \text{Rat def} \: . \: X \lt_r Y \}$ $\{ \langle r, s \rangle \mid \; r \: \text{is rational} \; \amp \; s \: \text{is rational} \; \amp \; r \lt s \}$ “H” is a capital *eta* “*η*”, Cantor’s symbol for rational numbers. |
 | *Θ* | (*real numbers*)    [∗310·01] $(\varsigma ‘ H ) \upharpoonright \!\!\! \downharpoonright \; ( - \iota ‘ \Lambda - \iota ‘\text{D}‘ H)$ |
@@ -690,20 +691,16 @@ This summary cites about 110 of the definitions in PM. The last eight pages (667
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pm-notation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pm-notation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pm-notation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/pm-notation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pm-notation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pm-notation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pm-notation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pm-notation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Principia Mathematica*](http://quod.lib.umich.edu/cgi/t/text/text-idx?c=umhistmath;cc=umhistmath;view=toc;idno=AAT3201.0001.001), first edition (1910–13), reproduced in the University of Michigan Historical Math Collection.
-- [Russell’s “On Denoting”](http://cscs.umich.edu/~crshalizi/Russell/denoting/), from the reprint in *Logic and Knowledge* (R. Marsh, ed., 1956) of the original article in *Mind* 1905, typed into HTML by Cosma Shalizi (Center for the Study of Complex Systems, U. Michigan)
+* [*Principia Mathematica*](http://quod.lib.umich.edu/cgi/t/text/text-idx?c=umhistmath;cc=umhistmath;view=toc;idno=AAT3201.0001.001), first edition (1910–13), reproduced in the University of Michigan Historical Math Collection.
+* [Russell’s “On Denoting”](http://cscs.umich.edu/~crshalizi/Russell/denoting/), from the reprint in *Logic and Knowledge* (R. Marsh, ed., 1956) of the original article in *Mind* 1905, typed into HTML by Cosma Shalizi (Center for the Study of Complex Systems, U. Michigan)
 
 ## Related Entries
 
-Frege, Gottlob | Frege, Gottlob: theorem and foundations for arithmetic | generalized quantifiers | measurement: in science | *Principia Mathematica* | Russell, Bertrand | schema | set theory: alternative axiomatic theories | type theory | Whitehead, Alfred North
+[Frege, Gottlob](../f/frege.md) | [Frege, Gottlob: theorem and foundations for arithmetic](../f/frege-theorem.md) | [generalized quantifiers](../g/generalized-quantifiers.md) | [measurement: in science](../m/measurement-science.md) | [*Principia Mathematica*](../p/principia-mathematica.md) | [Russell, Bertrand](../r/russell.md) | [schema](../s/schema.md) | [set theory: alternative axiomatic theories](../s/settheory-alternative.md) | [type theory](../t/type-theory.md) | [Whitehead, Alfred North](../w/whitehead.md)
 
 ### Acknowledgments
 

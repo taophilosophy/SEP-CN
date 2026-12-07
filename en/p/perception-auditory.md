@@ -1,4 +1,5 @@
 # Auditory Perception
+
 **First published Thu May 14, 2009; substantive revision Tue Apr 7, 2020**
 
 *O’Callaghan, Casey*
@@ -35,7 +36,7 @@ In the first instance, typical human perceivers hear *sounds*. It is plausible t
 
 What are sounds? Sounds traditionally have been counted with colors, smells, and tastes as *secondary*, *sensible*, or *sensory* *qualities* (see, e.g., Locke 1689/1975, Pasnau 1999, 2000, Leddington 2019)[^leddington-2019][^locke-1689][^pasnau-1999][^pasnau-2000]. However, recently it has been proposed that sounds are *individuals* to which sensible features are attributed. In particular, several philosophers have proposed that sounds are public, distally-located, event-like individuals (Casati and Dokic 1994, 2005, O’Callaghan 2007, Matthen 2010)[^casati-1994][^casati-2005][^matthen-2010][^o’callaghan-2007][^o’callaghan-2010].
 
-Four questions about audition’s objects define the debate and constrain theories of sound (see also the entry on sounds, for extensive discussion).
+Four questions about audition’s objects define the debate and constrain theories of sound (see also the entry on [sounds](../s/sounds.md), for extensive discussion).
 
 #### 2.1.1 Private or Public?
 
@@ -221,7 +222,7 @@ First, consider the phenomenological distinction between *unique* and *binary* h
 
 Consider a related issue concerning pitch. Some tones with pitch sound *simple*, while other pitched tones, such as sounds of musical instruments, auditorily appear to be *complex* and to have discernible components. However, the difference between audibly simple and audibly complex pitched tones *is* captured by the simplicity or complexity of a sound’s partials. Simple tones are sinusoids, and complex tones have multiple overtones. So, one response is to hold that the unique-binary color distinction and the simple-complex pitch distinction are disanalogous. Unlike the case of color, one might contend, no pitch that is essentially a mixture of other pitches solely occupies a distinctive place in pitch space.
 
-Second, consider *metamerism*. Some surfaces with very different reflectance characteristics match in color. Metameric pairs share no obvious objective physical property. Some philosophers argue that unless color experience fails to distinguish distinct colors, metamers preclude identifying colors with natural physical properties of surfaces (see the entry on color).
+Second, consider *metamerism*. Some surfaces with very different reflectance characteristics match in color. Metameric pairs share no obvious objective physical property. Some philosophers argue that unless color experience fails to distinguish distinct colors, metamers preclude identifying colors with natural physical properties of surfaces (see the entry on [color](../c/color.md)).
 
 Now consider the case of pitch. Are there pitch metamers? Some sounds with very different spectral frequency profiles match in pitch. A simple sinusoidal tone at a given frequency matches the pitch of each complex tone with that fundamental frequency (even those that lack a constituent at the fundamental). But, again, the case of pitch differs from the case of color. For each matching pitch, a single natural property does unify the class. The tones all share a fundamental frequency.
 
@@ -231,7 +232,7 @@ Two kinds of argument familiar from the case of color are equally pressing when 
 
 First, arguments from *intersubjective variation* transpose. Actual variations in frequency sensitivity exist among perceivers; for instance, subjects differ in which frequency they identify as middle C. If there is no principled way to legislate whose experience is veridical, pitch might be subjective or perceiver-relative. One response is that, in contrast to the case of unique red, there is an objective standard for middle C: fundamental frequency. But, whose pitch experience has the normative significance to settle the frequency of middle C?
 
-Some might wonder whether there is a pitch analog of the trouble posed by the kind of variation associated with *spectrum inversion* in the case of color (see the entry on inverted qualia). Spectral shift in pitch, sometimes dramatic, commonly occurs after cochlear implant surgery. This is not spectral inversion for pitch; but, a dramatic shift makes most of the same trouble as inversion. Not quite all the trouble, since cochlear implants preserve the pitch ordering and its direction. But, there could be a cochlear implant that switched the placement of electrodes sensitive to 100 hertz and 1000 hertz, respectively; and there could be one that reversed the entire electrode ordering. This goes some distance to grounding the conceivability of a pitch inversion that reverses the height ordering of tones.
+Some might wonder whether there is a pitch analog of the trouble posed by the kind of variation associated with *spectrum inversion* in the case of color (see the entry on [inverted qualia](../q/qualia-inverted.md)). Spectral shift in pitch, sometimes dramatic, commonly occurs after cochlear implant surgery. This is not spectral inversion for pitch; but, a dramatic shift makes most of the same trouble as inversion. Not quite all the trouble, since cochlear implants preserve the pitch ordering and its direction. But, there could be a cochlear implant that switched the placement of electrodes sensitive to 100 hertz and 1000 hertz, respectively; and there could be one that reversed the entire electrode ordering. This goes some distance to grounding the conceivability of a pitch inversion that reverses the height ordering of tones.
 
 Second, consider an argument that frequencies cannot capture the *relational structure* among the pitches. This is loosely analogous to the argument that physicalism about color fails to capture the relational structure of the hues—for instance, that red is more similar to orange than either is to green. In the case of pitch, psychoacoustics experiments show that perceived pitch does not map straightforwardly onto frequency. Though each unique pitch corresponds to a unique frequency (or small frequency range), the *relations* among apparent pitches do not match those among frequencies. In particular, equivalent pitch intervals do not correspond to equal frequency intervals. For example, the effect upon perceived pitch of a 100 hertz change in frequency varies dramatically across the frequency range. It is dramatic at low frequency and barely detectable at high frequency. Similarly, doubling frequency does not make for equivalent pitch intervals. A 1000 hertz tone must be tripled in frequency to produce the same increase in pitch as that produced by quadrupling the frequency of a 2000 hertz tone. Apparent pitch is a complex function of frequency; it is neither linear nor logarithmic (see, e.g., Hartmann 1997, ch 12, Gelfand 2004, ch 12, Zwicker and Fastl 2006, ch 5)[^gelfand-2004][^hartmann-1997][^zwicker-2006]. Pitch scales that capture the psychoacoustic data assign equal magnitudes, commonly measured in units called *mels*, to equal pitch intervals. The *mel* scale of pitch thus is an extensive or numerical pitch scale, in contrast to the intensive frequency scale for pitch. The former, but not the latter, preserves ratios among pitches.
 
@@ -251,7 +252,7 @@ It is an important question whether a physical theory of sensible features shoul
 
 ### 4.1 Musical Listening
 
-Musical listening is a topic that bears on questions about the relationship between hearing sounds and hearing sources. While the philosophy of music has its own vast literature (see the entry on the philosophy of music), musical experience has not been used as extensively to explore general philosophical questions about auditory perception. This section discusses links that are relevant to advancing philosophical work on auditory perception.
+Musical listening is a topic that bears on questions about the relationship between hearing sounds and hearing sources. While the philosophy of music has its own vast literature (see the entry on [the philosophy of music](../m/music.md)), musical experience has not been used as extensively to explore general philosophical questions about auditory perception. This section discusses links that are relevant to advancing philosophical work on auditory perception.
 
 #### 4.1.1 Acousmatic Experience
 
@@ -319,7 +320,7 @@ However, the perceptual concern for a common subject matter could be reflected a
 
 #### 4.3.3 Multimodality in Perception
 
-What hangs on this? First, it bears on questions about audition’s content. If we cannot exhaustively characterize auditory experience in terms that are modality-specific or distinctive to audition, then we might hear *as of* things we can see or experience with other senses. This is related to one puzzling question about hearing sound sources: How could you hear as of something you could see? Rather than just a claim about audition’s content that requires further explanation, we now have a story about why things like sound sources figure in the content of auditory experience. Second, all of this may bear on how to delineate what counts as auditory perception, as opposed to visual or even amodal perception. If hearing is systematically impacted by visual processes, and if it shares content and phenomenology with other sense experiences, what are the boundaries of auditory perception? Multimodal perception may bear on the question of whether there are clear and significant distinctions among the sense modalities (cf. Nudds 2003)[^nudds-2003]. Finally, multimodal perceptual experiences, illusions, and explanatory strategies may illuminate the phenomenological *unity* of experiences in different modalities, or the sense in which, for instance, an auditory experience and a visual experience of some happening comprise a single encompassing experience (see the entry on the unity of consciousness).
+What hangs on this? First, it bears on questions about audition’s content. If we cannot exhaustively characterize auditory experience in terms that are modality-specific or distinctive to audition, then we might hear *as of* things we can see or experience with other senses. This is related to one puzzling question about hearing sound sources: How could you hear as of something you could see? Rather than just a claim about audition’s content that requires further explanation, we now have a story about why things like sound sources figure in the content of auditory experience. Second, all of this may bear on how to delineate what counts as auditory perception, as opposed to visual or even amodal perception. If hearing is systematically impacted by visual processes, and if it shares content and phenomenology with other sense experiences, what are the boundaries of auditory perception? Multimodal perception may bear on the question of whether there are clear and significant distinctions among the sense modalities (cf. Nudds 2003)[^nudds-2003]. Finally, multimodal perceptual experiences, illusions, and explanatory strategies may illuminate the phenomenological *unity* of experiences in different modalities, or the sense in which, for instance, an auditory experience and a visual experience of some happening comprise a single encompassing experience (see the entry on [the unity of consciousness](../c/consciousness-unity.md)).
 
 We can ask questions about the relationships among modalities in different areas of explanatory concern. Worthwhile areas for attention include the objects, contents, and phenomenology of perception, as well as perceptual processes and their architecture. Crossmodal and multimodal considerations might shed doubt on whether vision-based theorizing alone can deliver a complete understanding of perception and its contents. This approach constitutes an important methodological advance in the philosophical study of perception (for further discussion, see O’Callaghan 2012, 2019, Matthen 2015, Stokes et al. 2015)[^matthen-2015][^o’callaghan-2012][^o’callaghan-2015][^o’callaghan-2019][^stokes-2015].
 
@@ -333,21 +334,17 @@ Considering modalities other than vision enhances our understanding of perceptio
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=perception-auditory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/perception-auditory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=perception-auditory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/perception-auditory/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=perception-auditory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/perception-auditory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=perception-auditory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/perception-auditory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Diana Deutsch’s musical illusions page](http://deutsch.ucsd.edu/psychology/pages.php?i=201)
-- [Sound-induced flash illusion](http://www.cns.atr.jp/~kmtn/soundInducedIllusoryFlash2/)
-- [McGurk effect](http://www.youtube.com/watch?v=PX9FYxadPoQ)
+* [Diana Deutsch’s musical illusions page](http://deutsch.ucsd.edu/psychology/pages.php?i=201)
+* [Sound-induced flash illusion](http://www.cns.atr.jp/~kmtn/soundInducedIllusoryFlash2/)
+* [McGurk effect](http://www.youtube.com/watch?v=PX9FYxadPoQ)
 
 ## Related Entries
 
-color | consciousness: unity of | music: philosophy of | perception: the contents of | perception: the problem of | qualia: inverted | sounds
+[color](../c/color.md) | [consciousness: unity of](../c/consciousness-unity.md) | [music: philosophy of](../m/music.md) | [perception: the contents of](../p/perception-contents.md) | [perception: the problem of](../p/perception-problem.md) | [qualia: inverted](../q/qualia-inverted.md) | [sounds](../s/sounds.md)
 
 ### Acknowledgments
 
@@ -385,7 +382,7 @@ I am very grateful to David Chalmers, Maddy Kilbride, and Shaun Nichols for exte
 
 [^casati-1994]: Casati, R. and J. Dokic, 1994, *La Philosopie du Son*, Nîmes: Chambon.
 
-[^casati-2005]: –––, 2005, “Sounds,” in *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/sounds/](https://plato.stanford.edu/archives/spr2009/entries/sounds/)>.
+[^casati-2005]: –––, 2005, “Sounds,” in *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/sounds/](../s/sounds.md)>.
 
 [^casati-2013]: Casati, R., E. Di Bona, and J. Dokic, 2013, “The Ockhamization of the event sources of sound,” *Analysis*, 73(3): 462–466.
 
@@ -405,7 +402,7 @@ I am very grateful to David Chalmers, Maddy Kilbride, and Shaun Nichols for exte
 
 [^fulkerson-2013]: Fulkerson, M., 2013, *The First Sense: A Philosophical Study of Human Touch*, Cambridge, MA: MIT Press.
 
-[^fulkerson-2016]: –––, 2016, “Touch,” in *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/touch/](https://plato.stanford.edu/archives/spr2016/entries/touch/)>.
+[^fulkerson-2016]: –––, 2016, “Touch,” in *The Stanford Encyclopedia of Philosophy* (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/touch/](../t/touch.md)>.
 
 [^fowler-1986]: Fowler, C. A., 1986, “An event approach to the study of speech perception from a direct-realist perspective,” *Journal of Phonetics*, 14: 3–28.
 

@@ -1,4 +1,5 @@
 # Postmodernism
+
 **First published Fri Sep 30, 2005; substantive revision Thu Feb 5, 2015**
 
 *Aylesworth, Gary*
@@ -137,11 +138,7 @@ Habermas's critique of postmodernism on the basis of performative contradiction 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=postmodernism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/postmodernism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=postmodernism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/postmodernism/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=postmodernism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/postmodernism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=postmodernism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/postmodernism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -149,7 +146,7 @@ Habermas's critique of postmodernism on the basis of performative contradiction 
 
 ## Related Entries
 
-Althusser, Louis | Baudrillard, Jean | Croce, Benedetto: aesthetics | deconstruction | Deleuze, Gilles | Derrida, Jacques | Enlightenment | Foucault, Michel | Freud, Sigmund | Hegel, Georg Wilhelm Friedrich | Hegel, Georg Wilhelm Friedrich: dialectics | Heidegger, Martin | Heraclitus | hermeneutics | Kant, Immanuel | Kierkegaard, Søren | Lyotard, Jean François | Marx, Karl | Nietzsche, Friedrich | Parmenides | Plato | rhetoric | speech acts | Vico, Giambattista | Wittgenstein, Ludwig
+[Althusser, Louis](../a/althusser.md) | [Baudrillard, Jean](../b/baudrillard.md) | Croce, Benedetto: aesthetics | deconstruction | [Deleuze, Gilles](../d/deleuze.md) | [Derrida, Jacques](../d/derrida.md) | [Enlightenment](../e/enlightenment.md) | [Foucault, Michel](../f/foucault.md) | Freud, Sigmund | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Hegel, Georg Wilhelm Friedrich: dialectics](../h/hegel-dialectics.md) | [Heidegger, Martin](../h/heidegger.md) | [Heraclitus](../h/heraclitus.md) | [hermeneutics](../h/hermeneutics.md) | [Kant, Immanuel](../k/kant.md) | [Kierkegaard, Søren](../k/kierkegaard.md) | [Lyotard, Jean François](../l/lyotard.md) | [Marx, Karl](../m/marx.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Parmenides](../p/parmenides.md) | [Plato](../p/plato.md) | rhetoric | [speech acts](../s/speech-acts.md) | [Vico, Giambattista](../v/vico.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 [^baudrillard-1976]: Baudrillard, Jean, 1976, *Symbolic Exchange and Death*, Ian Hamilton Grant (trans.), London: Sage Publications, 1993. (Page reference is to the 1993 translation.)
 

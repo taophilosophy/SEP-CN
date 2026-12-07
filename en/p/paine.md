@@ -1,4 +1,5 @@
 # Thomas Paine
+
 **First published Thu Jul 18, 2013; substantive revision Wed Aug 27, 2025**
 
 *Philp, Mark*
@@ -125,19 +126,15 @@ Paine was vehemently attacked in his own lifetime—if the scurrilous biography 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paine). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/paine/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=paine&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/paine/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paine" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paine/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paine&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/paine/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Facsimile PDFs of the four volume Conway edition of Paine’s works](http://oll.libertyfund.org/?option=com_staticxt&staticfile=show.php%3Ftitle=1743&Itemid=27), a libertyfund.org
+* [Facsimile PDFs of the four volume Conway edition of Paine’s works](http://oll.libertyfund.org/?option=com_staticxt&staticfile=show.php%3Ftitle=1743&Itemid=27), a libertyfund.org
 
 ## Related Entries
 
-civil rights | common good | deism | democracy | property and ownership | representation, political | republicanism | rights | social minimum [basic income] | sovereignty
+[civil rights](../c/civil-rights.md) | [common good](../c/common-good.md) | deism | [democracy](../d/democracy.md) | [property and ownership](../p/property.md) | [representation, political](../p/political-representation.md) | [republicanism](../r/republicanism.md) | [rights](../r/rights.md) | [social minimum \[basic income\]](../s/social-minimum.md) | [sovereignty](../s/sovereignty.md)
 
 [^american-nd]: American Philosophical Society, Philadelphia, Richard Gimbel Collection of Thomas Paine manuscripts
 

@@ -2,7 +2,7 @@
 
 > （《psychology-normative-cognition》词条补充材料，源：plato.stanford.edu/entries/psychology-normative-cognition/figdesc.html）
 
-#### Supplement to The Psychology of Normative Cognition
+## Supplement to The Psychology of Normative Cognition
 
 ## Long description for the figure in the Psychology of Normative Cognition
 

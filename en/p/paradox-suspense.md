@@ -1,4 +1,5 @@
 # The Paradox of Suspense
+
 **First published Mon Jul 6, 2009; substantive revision Tue Oct 26, 2021**
 
 *Smuts, Aaron*
@@ -105,11 +106,7 @@ The problems with the four theories are various, but it pays to note that a theo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paradox-suspense). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/paradox-suspense/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=paradox-suspense&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/paradox-suspense/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paradox-suspense" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paradox-suspense/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paradox-suspense&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/paradox-suspense/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -117,7 +114,7 @@ The problems with the four theories are various, but it pays to note that a theo
 
 ## Related Entries
 
-desire | emotion | film, philosophy of
+[desire](../d/desire.md) | [emotion](../e/emotion.md) | [film, philosophy of](../f/film.md)
 
 [^carroll-2001]: Carroll, Noël, 2001, “The Paradox of Suspense”, in *Beyond Aesthetics*, Cambridge: Cambridge University Press.
 

@@ -2,7 +2,7 @@
 
 > （《preferences》词条补充材料，源：plato.stanford.edu/entries/preferences/revealed-preference.html）
 
-#### Supplement to Preferences
+## Supplement to Preferences
 
 ## The Strong Axiom of Revealed Preference
 

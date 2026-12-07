@@ -1,9 +1,10 @@
 # Isaac Polqar
+
 **First published Thu Aug 10, 2017; substantive revision Fri Nov 11, 2022**
 
 *Haliva, Racheli*
 
-Isaac (Yitzḥak) Polqar was a Jewish Averroist who was active in northern Spain from the second half of the thirteenth century and the first half of the fourteenth century. Jewish Averroism refers in this context to Jewish philosophers from the thirteenth to the sixteenth century, whose worldview had two main characteristics: firstly, they adopted the philosophy of Ibn Rushd (Averroes), whom they considered the best interpreter of Aristotle. Secondly, they interpreted Judaism in light of Averroes’ Aristotelianism on the assumption that Judaism and true philosophy must always coincide. In addition to his initial goal of giving the principles of Judaism a radically naturalistic Averroistic interpretation, Polqar, in a more apologetic vein, sought to defend that interpretation from criticisms leveled against it by Christians and converts, as well as by members of his own Jewish community who held more traditional views. Polqar is best known as the main interlocutor of his former teacher, Abner of Burgos (see entry), especially after the latter converted to Christianity and used his expertise in Biblical, Talmudic, and philosophical texts to attack the faith of his birth.
+Isaac (Yitzḥak) Polqar was a Jewish Averroist who was active in northern Spain from the second half of the thirteenth century and the first half of the fourteenth century. Jewish Averroism refers in this context to Jewish philosophers from the thirteenth to the sixteenth century, whose worldview had two main characteristics: firstly, they adopted the philosophy of Ibn Rushd (Averroes), whom they considered the best interpreter of Aristotle. Secondly, they interpreted Judaism in light of Averroes’ Aristotelianism on the assumption that Judaism and true philosophy must always coincide. In addition to his initial goal of giving the principles of Judaism a radically naturalistic Averroistic interpretation, Polqar, in a more apologetic vein, sought to defend that interpretation from criticisms leveled against it by Christians and converts, as well as by members of his own Jewish community who held more traditional views. Polqar is best known as the main interlocutor of his former teacher, [Abner of Burgos](../a/abner-burgos.md) (see entry), especially after the latter converted to Christianity and used his expertise in Biblical, Talmudic, and philosophical texts to attack the faith of his birth.
 
 ## 1. Life and Works
 
@@ -171,21 +172,17 @@ Polqar’s philosophy should thus be seen as part of the Jewish Averroist school
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=polqar). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/polqar/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=polqar&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/polqar/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=polqar" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/polqar/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=polqar&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/polqar/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Lasker, Daniel, [Christian Concepts/Hebrew Terminology: Medieval Hebrew Philosophical Terminology in the Making](https://www.peshat.org/content/documents/christian-concepts-article-eng.original.pdf), talk at the PESHAT conference, Jerusalem 2011.
-- Seligsohn, Richard Gottheil, M., [Ibn Pulgar, Isaac Ben Joseph](http://www.jewishencyclopedia.com/articles/8011-ibn-pulgar-isaac-ben-joseph), brief article in the *Jewish Encyclopedia*.
-- Belasco, G., 1904, [Isaac Pugar’s “Support of the Religion”](http://www.jstor.org/stable/pdf/1450876.pdf?refreqid=excelsior%3A2abdf40be91cdc2d5cf8ced7886eae24), paper in *The Jewish Quarterly Review*, 17(1): 26–56.
+* Lasker, Daniel, [Christian Concepts/Hebrew Terminology: Medieval Hebrew Philosophical Terminology in the Making](https://www.peshat.org/content/documents/christian-concepts-article-eng.original.pdf), talk at the PESHAT conference, Jerusalem 2011.
+* Seligsohn, Richard Gottheil, M., [Ibn Pulgar, Isaac Ben Joseph](http://www.jewishencyclopedia.com/articles/8011-ibn-pulgar-isaac-ben-joseph), brief article in the *Jewish Encyclopedia*.
+* Belasco, G., 1904, [Isaac Pugar’s “Support of the Religion”](http://www.jstor.org/stable/pdf/1450876.pdf?refreqid=excelsior%3A2abdf40be91cdc2d5cf8ced7886eae24), paper in *The Jewish Quarterly Review*, 17(1): 26–56.
 
 ## Related Entries
 
-Abner of Burgos | al-Ghazali | Aristotle | free will | Ibn Rushd [Averroes] | Ibn Sina [Avicenna] | Maimonides Narboni, Moses
+[Abner of Burgos](../a/abner-burgos.md) | [al-Ghazali](../a/al-ghazali.md) | [Aristotle](../a/aristotle.md) | [free will](../f/freewill.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Maimonides](../m/maimonides.md) Narboni, Moses
 
 ## Notes（原文脚注）
 

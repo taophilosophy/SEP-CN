@@ -1,4 +1,5 @@
 # Philosophy of Biology in Latin America
+
 **First published Mon Aug 21, 2023**
 
 *Lorenzano, Pablo*
@@ -259,27 +260,23 @@ The work of Latin American philosophers of biology of the first and even second 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phil-bio-latin-america). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/phil-bio-latin-america/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=phil-bio-latin-america&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/phil-bio-latin-america/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phil-bio-latin-america" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/phil-bio-latin-america/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=phil-bio-latin-america&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/phil-bio-latin-america/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Argentine Forensic Anthropology Team](https://eaaf.org/)
-- [ABFHiB, Associação Brasileira de Filosofia e História da Biologia (Brazilian Association for Philosophy and History of Biology)](https://www.abfhib.org/)
-- [AFHIC, Asociación de Filosofía e Historia de la Ciencia del Cono Sur-Associação de Filosofía e História da Ciência no Cone Sul (Association for Philosophy and History of Science of the South Cone)](http://www.afhic.com/es/)
-- [AIFIBI, Asociación Iberoamericana de Filosofía de la Biología (Ibero-American Association for Philosophy and History of Biology)](https://aifibi.wordpress.com/)
-- [Ludus Vitalis: Revista de Filosofía de las Ciencias de la Vida](https://www.centrolombardo.edu.mx/ludus-vitalis/)
-- [Filosofia e História da Biologia](https://www.abfhib.org/revista/)
-- [Scientiae Studia. Revista Latino-Americana de Filosofia e História da Ciência](https://www.revistas.usp.br/ss)
-- [Metatheoria. Revista de Filosofía e Historia de la Ciencia/Journal of Philosophy and History of Science/Revista de Filosofia e História da Ciência](https://metatheoria.unq.edu.ar/index.php/m)
-- [Revista Colombiana de Filosofía de la Ciencia](https://revistas.unbosque.edu.co/index.php/rcfc/index)
+* [Argentine Forensic Anthropology Team](https://eaaf.org/)
+* [ABFHiB, Associação Brasileira de Filosofia e História da Biologia (Brazilian Association for Philosophy and History of Biology)](https://www.abfhib.org/)
+* [AFHIC, Asociación de Filosofía e Historia de la Ciencia del Cono Sur-Associação de Filosofía e História da Ciência no Cone Sul (Association for Philosophy and History of Science of the South Cone)](http://www.afhic.com/es/)
+* [AIFIBI, Asociación Iberoamericana de Filosofía de la Biología (Ibero-American Association for Philosophy and History of Biology)](https://aifibi.wordpress.com/)
+* [Ludus Vitalis: Revista de Filosofía de las Ciencias de la Vida](https://www.centrolombardo.edu.mx/ludus-vitalis/)
+* [Filosofia e História da Biologia](https://www.abfhib.org/revista/)
+* [Scientiae Studia. Revista Latino-Americana de Filosofia e História da Ciência](https://www.revistas.usp.br/ss)
+* [Metatheoria. Revista de Filosofía e Historia de la Ciencia/Journal of Philosophy and History of Science/Revista de Filosofia e História da Ciência](https://metatheoria.unq.edu.ar/index.php/m)
+* [Revista Colombiana de Filosofía de la Ciencia](https://revistas.unbosque.edu.co/index.php/rcfc/index)
 
 ## Related Entries
 
-adaptationism | altruism: biological | biological development: theories of | biological individuals | biology: philosophy of | Chile: philosophy in | cognitive science | Comte, Auguste | conservation biology | Darwinism | developmental biology | ecology | ecology: biodiversity | emergent properties | empiricism: logical | epistemology: in Latin America | eugenics | evolution | evolution: cultural | feminist philosophy, interventions: epistemology and philosophy of science | feminist philosophy, interventions: philosophy of biology | fitness | gene | genetics: genotype/phenotype distinction | genetics: molecular | genetics: population | heritability | homosexuality | human genome project | information: biological | Kuhn, Thomas | Lakatos, Imre | Latin American Philosophy | Latin American Philosophy: analytic philosophy in | Latin American Philosophy: metaphilosophical foundations | laws of nature | laws of nature: *ceteris paribus* | life | mechanism in science | Mexico: philosophy in | models in science | molecular biology | natural selection | natural selection: units and levels of | neuroscience, philosophy of | philosophy of science: in Latin America | physics: structuralism in | Popper, Karl | psychology: evolutionary | race | rationality: historicist theories of | reduction, scientific | replication and reproduction | scientific explanation: 20th century theories | scientific progress | scientific realism | scientific representation | scientific theories: structure of | skepticism: in Latin America | sociobiology | species | teleology: teleological notions in biology | theoretical terms in science | Vienna Circle
+[adaptationism](../a/adaptationism.md) | [altruism: biological](../a/altruism-biological.md) | [biological development: theories of](../t/theories-biological-development.md) | [biological individuals](../b/biology-individual.md) | [biology: philosophy of](../b/biology-philosophy.md) | [Chile: philosophy in](../p/philosophy-chile.md) | [cognitive science](../c/cognitive-science.md) | [Comte, Auguste](../c/comte.md) | [conservation biology](../c/conservation-biology.md) | [Darwinism](../d/darwinism.md) | [developmental biology](../b/biology-developmental.md) | [ecology](../e/ecology.md) | [ecology: biodiversity](../b/biodiversity.md) | [emergent properties](../p/properties-emergent.md) | [empiricism: logical](../l/logical-empiricism.md) | [epistemology: in Latin America](../e/epistemology-latin-america.md) | [eugenics](../e/eugenics.md) | [evolution](../e/evolution.md) | [evolution: cultural](../e/evolution-cultural.md) | [feminist philosophy, interventions: epistemology and philosophy of science](../f/feminism-epistemology.md) | [feminist philosophy, interventions: philosophy of biology](../f/feminist-philosophy-biology.md) | [fitness](../f/fitness.md) | [gene](../g/gene.md) | [genetics: genotype/phenotype distinction](../g/genotype-phenotype.md) | [genetics: molecular](../m/molecular-genetics.md) | [genetics: population](../p/population-genetics.md) | [heritability](../h/heritability.md) | [homosexuality](../h/homosexuality.md) | [human genome project](../h/human-genome.md) | [information: biological](../i/information-biological.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [Lakatos, Imre](../l/lakatos.md) | [Latin American Philosophy](../l/latin-american-philosophy.md) | [Latin American Philosophy: analytic philosophy in](../l/latin-american-analytic.md) | [Latin American Philosophy: metaphilosophical foundations](../l/latin-american-metaphilosophy.md) | [laws of nature](../l/laws-of-nature.md) | [laws of nature: *ceteris paribus*](../c/ceteris-paribus.md) | [life](../l/life.md) | [mechanism in science](../s/science-mechanisms.md) | [Mexico: philosophy in](../p/philosophy-mexico.md) | [models in science](../m/models-science.md) | [molecular biology](../m/molecular-biology.md) | [natural selection](../n/natural-selection.md) | [natural selection: units and levels of](../s/selection-units.md) | [neuroscience, philosophy of](../n/neuroscience.md) | [philosophy of science: in Latin America](../p/phil-science-latin-america.md) | [physics: structuralism in](../p/physics-structuralism.md) | [Popper, Karl](../p/popper.md) | [psychology: evolutionary](../e/evolutionary-psychology.md) | [race](../r/race.md) | [rationality: historicist theories of](../r/rationality-historicist.md) | [reduction, scientific](../s/scientific-reduction.md) | [replication and reproduction](../r/replication.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [scientific progress](../s/scientific-progress.md) | [scientific realism](../s/scientific-realism.md) | [scientific representation](../s/scientific-representation.md) | [scientific theories: structure of](../s/structure-scientific-theories.md) | [skepticism: in Latin America](../s/skepticism-latin-america.md) | [sociobiology](../s/sociobiology.md) | [species](../s/species.md) | [teleology: teleological notions in biology](../t/teleology-biology.md) | [theoretical terms in science](../t/theoretical-terms-science.md) | [Vienna Circle](../v/vienna-circle.md)
 
 [^alleva-2017]: Alleva, Karina, Díez, José Antonio and Lucía Federico, 2017, “Models, Theory Structure and Mechanisms in Biochemistry: The Case of Allosterism”, *Studies in History and Philosophy of Biological and Biomedical Sciences*, 63: 1–14. doi:10.1016/j.shpsc.2017.03.004
 
@@ -383,7 +380,7 @@ adaptationism | altruism: biological | biological development: theories of | bio
 
 [^cordero-2010]: Cordero, Alberto, 2010, “Philosophy of Science”, in *A Companion to Latin American Philosophy*, Susana Nuccetelli, Ofelia Schutte, and Otávio Bueno (eds.), Malden, MA: Wiley-Blackwell, 370–382. doi:10.1002/9781444314847.ch26
 
-[^cordero-2015]: –––, 2015 [2016], “Philosophy of Science in Latin America”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/phil-science-latin-america/](https://plato.stanford.edu/archives/win2016/entries/phil-science-latin-america/)>.
+[^cordero-2015]: –––, 2015 [2016], “Philosophy of Science in Latin America”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/phil-science-latin-america/](../p/phil-science-latin-america.md)>.
 
 [^darden-1991]: Darden, Lindley, 1991, *Theory Change in Science. Strategies from Mendelian Genetics*, Oxford: Oxford University Press.
 
@@ -455,9 +452,9 @@ adaptationism | altruism: biological | biological development: theories of | bio
 
 [^gracia-2008]: –––, 2008, *Latinos in America: Philosophy and Social Identity*, Oxford: Blackwell. doi:10.1002/9780470696484
 
-[^gracia-2013]: Gracia, Jorge and Manuel Vargas, 2013 [2018], “Latin American Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/latin-american-philosophy/](https://plato.stanford.edu/archives/sum2018/entries/latin-american-philosophy/)>.
+[^gracia-2013]: Gracia, Jorge and Manuel Vargas, 2013 [2018], “Latin American Philosophy”, *The Stanford Encyclopedia of Philosophy* (Summer 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/latin-american-philosophy/](../l/latin-american-philosophy.md)>.
 
-[^griffiths-2008]: Griffiths, Paul E., 2008 [2018], “Philosophy of Biology”, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/biology-philosophy/](https://plato.stanford.edu/archives/spr2018/entries/biology-philosophy/)>.
+[^griffiths-2008]: Griffiths, Paul E., 2008 [2018], “Philosophy of Biology”, *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/biology-philosophy/](../b/biology-philosophy.md)>.
 
 [^hanson-1962]: Hanson, Norwood Russell, 1962, “The Irrelevance of History of Science to Philosophy of Science”, *The Journal of Philosophy*, 59(21): 574–586. doi:10.2307/2023279
 
@@ -465,7 +462,7 @@ adaptationism | altruism: biological | biological development: theories of | bio
 
 [^jaksić-2015]: Jaksić, Iván (ed.), 2015, *Debating Race, Ethnicity, and Latino Identity: Jorge J. E. Gracia and His Critics*, New York: Columbia University Press.
 
-[^james-2020]: James, Michael and Adam Burgos, 2020 [2022], “Race”, *The Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2022/entries/race/](https://plato.stanford.edu/archives/spr2022/entries/race/)>.
+[^james-2020]: James, Michael and Adam Burgos, 2020 [2022], “Race”, *The Stanford Encyclopedia of Philosophy* (Spring 2022 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2022/entries/race/](../r/race.md)>.
 
 [^kent-2015]: Kent, Michael and Peter Wade, 2015, “Genetics against Race: Science, Politics and Affirmative Action in Brazil”, *Social Studies of Science*, 45(6): 816–838. doi:10.1177/0306312715610217
 
@@ -493,7 +490,7 @@ adaptationism | altruism: biological | biological development: theories of | bio
 
 [^lloyd-2006]: Lloyd, Elisabeth A., 2006, “Theories”, in *The Philosophy of Science: An Encyclopedia*, Sahotra Sarkar and Jessica Pfeiffer (eds.), New York: Routledge, pp. 91–195.
 
-[^lombardi-2020]: Lombardi, Olimpia, Alberto Cordero, and Ana Rosa Pérez Ransanz, 2020, “Philosophy of Science in Latin America”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/phil-science-latin-america/](https://plato.stanford.edu/archives/spr2020/entries/phil-science-latin-america/)>.
+[^lombardi-2020]: Lombardi, Olimpia, Alberto Cordero, and Ana Rosa Pérez Ransanz, 2020, “Philosophy of Science in Latin America”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/phil-science-latin-america/](../p/phil-science-latin-america.md)>.
 
 [^lópez-1994]: López Beltrán, Carlos, 1994, “Forging Heredity: From Metaphor to Cause, a Reification Story”, *Studies in History and Philosophy of Science Part A*, 25(2): 211–235. doi:10.1016/0039-3681(94)90028-0
 
@@ -629,7 +626,7 @@ adaptationism | altruism: biological | biological development: theories of | bio
 
 [^o’lery-2016]: –––, 2016, “Modelos y aserción empírica: el modelo de doble hélice para la concepción semántica de la ciencia”, *Metatheoria*, 7(1): 17–30. doi:10.48160/18532330me7.255
 
-[^odenbaugh-2020]: Odenbaugh, Jay and Paul E. Griffiths, 2020, “Philosophy of Biology”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/biology-philosophy/](https://plato.stanford.edu/archives/sum2020/entries/biology-philosophy/)>.
+[^odenbaugh-2020]: Odenbaugh, Jay and Paul E. Griffiths, 2020, “Philosophy of Biology”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/biology-philosophy/](../b/biology-philosophy.md)>.
 
 [^orensanz-2017]: Orensanz, Martín and Guillermo Denegri, 2017, “La helmintología según la filosofía de la ciencia de Imre Lakatos”, *Salud Colectiva*, 13(1): 139–148. doi:10.18294/sc.2017.1134
 

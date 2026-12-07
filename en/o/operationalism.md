@@ -1,4 +1,5 @@
 # Operationalism
+
 **First published Thu Jul 16, 2009; substantive revision Tue Sep 17, 2019**
 
 *Chang, Hasok*
@@ -213,11 +214,7 @@ Bridgman’s battle against his own skeptical and pessimistic conscience was a h
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=operationalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/operationalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=operationalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/operationalism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=operationalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/operationalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=operationalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/operationalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -225,7 +222,7 @@ Bridgman’s battle against his own skeptical and pessimistic conscience was a h
 
 ## Related Entries
 
-behaviorism | cosmology: methodological debates in the 1930s and 1940s | logical positivism | Neurath, Otto | science: theory and observation in | Vienna Circle
+[behaviorism](../b/behaviorism.md) | [cosmology: methodological debates in the 1930s and 1940s](../c/cosmology-30s.md) | logical positivism | [Neurath, Otto](../n/neurath.md) | [science: theory and observation in](../s/science-theory-observation.md) | [Vienna Circle](../v/vienna-circle.md)
 
 ## Notes（原文脚注）
 

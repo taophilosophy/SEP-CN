@@ -1,4 +1,5 @@
 # Personal Relationship Goods
+
 **First published Tue Sep 4, 2018; substantive revision Tue Oct 4, 2022**
 
 *Gheaus, Anca*
@@ -295,11 +296,7 @@ Some policies that have been proposed for other reasons may, as a side-effect, a
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=personal-relationship-goods). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/personal-relationship-goods/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=personal-relationship-goods&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/personal-relationship-goods/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=personal-relationship-goods" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/personal-relationship-goods/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=personal-relationship-goods&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/personal-relationship-goods/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -307,7 +304,7 @@ Some policies that have been proposed for other reasons may, as a side-effect, a
 
 ## Related Entries
 
-equality: of opportunity | ethics, biomedical: justice and access to health care | friendship | justice: distributive | love | marriage and domestic partnership | obligations: special | parenthood and procreation | recognition | rights: of children
+[equality: of opportunity](../e/equal-opportunity.md) | [ethics, biomedical: justice and access to health care](../j/justice-healthcareaccess.md) | [friendship](../f/friendship.md) | [justice: distributive](../j/justice-distributive.md) | [love](../l/love.md) | [marriage and domestic partnership](../m/marriage.md) | [obligations: special](../s/special-obligations.md) | [parenthood and procreation](../p/parenthood.md) | [recognition](../r/recognition.md) | [rights: of children](../r/rights-children.md)
 
 ### Acknowledgments
 

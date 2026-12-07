@@ -2,7 +2,7 @@
 
 > （《prisoner-dilemma》词条补充材料，源：plato.stanford.edu/entries/prisoner-dilemma/strategy-table.html）
 
-#### Supplement to Prisoner’s Dilemma
+## Supplement to Prisoner’s Dilemma
 
 ## Strategies for the Iterated Prisoner’s Dilemma
 

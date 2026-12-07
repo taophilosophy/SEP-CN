@@ -1,4 +1,5 @@
 # Private Language
+
 **First published Fri Jul 26, 1996; substantive revision Tue Jul 30, 2019**
 
 *Candlish, Stewart, Wrisley, George*
@@ -198,11 +199,7 @@ The secondary literature on this topic is enormous. The following list is highly
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=private-language). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/private-language/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=private-language&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/private-language/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=private-language" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/private-language/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=private-language&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/private-language/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -210,7 +207,7 @@ The secondary literature on this topic is enormous. The following list is highly
 
 ## Related Entries
 
-consciousness | language of thought hypothesis | other minds | Russell, Bertrand | self-knowledge | Wittgenstein, Ludwig
+[consciousness](../c/consciousness.md) | [language of thought hypothesis](../l/language-thought.md) | [other minds](../o/other-minds.md) | [Russell, Bertrand](../r/russell.md) | [self-knowledge](../s/self-knowledge.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 [^baker-1998]: Baker, G.P., 1998, ‘The private language argument’, *Language & Communication*, 18: 325–56.
 

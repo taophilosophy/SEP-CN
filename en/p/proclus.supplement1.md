@@ -2,12 +2,12 @@
 
 > （《proclus》词条补充材料，源：plato.stanford.edu/entries/proclus/supplement1.html）
 
-#### Supplement to Proclus
+## Supplement to Proclus
 
 ## Proclus’ Works (the main extant works)
 
 | [i] | Elements of Theology |
-| --- | --- |
+| --- | -------------------- |
 | [ii] | Platonic Theology |
 | [iii–v] | Tria opuscula (Latin) |
 | [iii] | Ten Problems Concerning Providence |

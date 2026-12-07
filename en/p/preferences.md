@@ -1,4 +1,5 @@
 # Preferences
+
 **First published Wed Oct 4, 2006; substantive revision Mon Mar 14, 2022**
 
 *Hansson, Sven Ove, Grüne-Yanoff, Till*
@@ -21,7 +22,7 @@ Serious engagement with preferences began in the 20th century. In the social sci
 
 Economists in the 1930s (Hicks and Allen 1934) radicalised Pareto’s idea and argued that cardinal utility should be excluded in order to expunge economics from psychological hedonism. However, their concept of preference retained psychological content: people are assumed to act purposefully and therefore to have preferences that really constitute mental evaluations, rather than being ex-post rationalisations of behaviour (Lewin 1996). Furthermore, Ramsey (1926) and later von Neumann and Morgenstern (1944) devised formal tools allowing the representation of preference magnitudes as utility functions on an interval scale. This new utility, however, was very different from the older hedonic concept: the preference concept was basic. The cardinal utility function was constructed to reflect the preference ordering, but was not completely determined by it.
 
-Psychologists also sought to move away from the old psychophysical assumptions and began seeing mental concepts like preferences with increased suspicion. Instead, they sought not only to connect and measure psychological events, but indeed replace them by the behavioural criteria with which they were hitherto connected. (See the entry on behaviorism). Again, it was an economist, Paul Samuelson, who formulated this principle most explicitly for the concept of preference. In 1938 he suggested to “start anew … dropping off the last vestiges of the utility analysis” (1938, p. 62). Preferences were supposed to be defined in terms of choice, thus eliminating reference to mental states altogether. Although this approach was highly influential at the time, economists have largely not followed Samuelson in this radical proposal (Hausman 2012)[^hausman-2012], and it might indeed be the case that Samuelson himself later changed his mind (Hands 2014). With the increasing convergence of (parts of) economics and psychology, the ordinal psychological interpretation of preferences appears to currently dominate in these disciplines. However, there is an ongoing discussion amongst philosophers whether the current concept of preference used by economists is this mental, “folk-theoretic” notion or a separate theoretical concept (Mäki 2000, Ross 2014, Thoma 2021)[^mäki-2000][^ross-2014][^thoma-2021].
+Psychologists also sought to move away from the old psychophysical assumptions and began seeing mental concepts like preferences with increased suspicion. Instead, they sought not only to connect and measure psychological events, but indeed replace them by the behavioural criteria with which they were hitherto connected. (See the entry on [behaviorism](../b/behaviorism.md)). Again, it was an economist, Paul Samuelson, who formulated this principle most explicitly for the concept of preference. In 1938 he suggested to “start anew … dropping off the last vestiges of the utility analysis” (1938, p. 62). Preferences were supposed to be defined in terms of choice, thus eliminating reference to mental states altogether. Although this approach was highly influential at the time, economists have largely not followed Samuelson in this radical proposal (Hausman 2012)[^hausman-2012], and it might indeed be the case that Samuelson himself later changed his mind (Hands 2014). With the increasing convergence of (parts of) economics and psychology, the ordinal psychological interpretation of preferences appears to currently dominate in these disciplines. However, there is an ongoing discussion amongst philosophers whether the current concept of preference used by economists is this mental, “folk-theoretic” notion or a separate theoretical concept (Mäki 2000, Ross 2014, Thoma 2021)[^mäki-2000][^ross-2014][^thoma-2021].
 
 In philosophy, the concept of preference gained increased attention in the wake of the conceptual developments in the social sciences. Because the hedonic utility notion was increasingly questioned, utilitarian philosophers sought alternative foundations for their ethical theories. Today, *preferentialism* defends satisfaction of individual preferences as the only intrinsic value bearer, and thus is a subcategory of the broad welfarist family of value theories, which identify intrinsic value with well-being. Few people defend the view that well-being is constituted by the satisfaction of *any* preference, but a number of authors defend refined versions of preferentialism (e.g. Rawls 1971, Scanlon 1998)[^rawls-1971]. Philosophers have also discussed the formal properties of preferences in *preference logic*. To this we turn in the next section.
 
@@ -99,9 +100,9 @@ A weak preference relation $\succcurlyeq$ is called *quasi-transitive* if its st
 
 Many other properties have been defined that are related to transitivity. The following three are among the most important of these:
 
-- $A\sim B \wedge B\succ C \rightarrow A\succ C \quad\text{(IP-transitivity)}$
-- $A\succ B \wedge B\sim C \rightarrow A\succ C \quad\text{(PI-transitivity)}$
-- There is no series $A_1 ,\ldots ,A_n$ of alternatives such that $A_1 \succ \ldots \succ A_n\succ A_1$ $\text{(acyclicity)}$
+* $A\sim B \wedge B\succ C \rightarrow A\succ C \quad\text{(IP-transitivity)}$
+* $A\succ B \wedge B\sim C \rightarrow A\succ C \quad\text{(PI-transitivity)}$
+* There is no series $A_1 ,\ldots ,A_n$ of alternatives such that $A_1 \succ \ldots \succ A_n\succ A_1$ $\text{(acyclicity)}$
 
 All of these are ways of weakening the transitivity of $\succcurlyeq$. Thus, if $\succcurlyeq$ satisfies transitivity then $\succ$ and $\sim$ are also transitive, and furthermore, IP-transitivity, PI-transitivity and acyclicity hold.
 
@@ -119,7 +120,7 @@ and from this follows
 
 $$ \langle R_1,G_1,B_1\rangle \succ \langle R_2,G_2,B_2\rangle \succ \langle R_3,G_3,B_3\rangle \succ \langle R_1,G_1,B_1\rangle. $$
 
-The described situation yields a preference cycle, which contradicts transitivity of strict preference. (Notice the structural similarity to Condorcet’s Paradox, see the entry on voting methods.)
+The described situation yields a preference cycle, which contradicts transitivity of strict preference. (Notice the structural similarity to Condorcet’s Paradox, see the entry on [voting methods](../v/voting-methods.md).)
 
 These and similar examples can be used to show that actual human beings may have cyclic preferences. It does not necessarily follow, however, that the same applies to the idealized *rational* agents of preference logic. Perhaps such patterns are due to irrationality or to factors, such as lack of knowledge or discrimination, that prevent actual humans from being rational. There is a strong tradition, not least in economic applications, to regard full $\succcurlyeq$-transitivity as a necessary prerequisite of rationality.
 
@@ -147,14 +148,7 @@ $$ A\succcurlyeq B \wedge B\succcurlyeq A \rightarrow A=B \text{ (antisymmetry o
 
 The categories summarized in the table below (based on Sen 1970a)[^sen-1970a] are standardly used to denominate preference relations that satisfy certain logical properties.
 
-|   | *Properties* | *Name(s)* |
-| --- | --- | --- |
-| 1. | reflexive, transitive | Preorder, Quasi-order |
-| 2. | reflexive, transitive, anti-symmetric | Partial order |
-| 3. | irreflexive, transitive | Strict partial order |
-| 4. | reflexive, transitive, complete | Total preorder, Complete quasi-ordering, Weak ordering |
-| 5. | reflexive, transitive, complete, anti-symmetric | Chain, Linear ordering, Complete ordering |
-| 6. | asymmetric, transitive, weakly connected | Strict total order, Strong ordering |
+<table> <tr> <td></td> <td><em>Properties</em></td> <td><em>Name(s)</em></td> </tr> <tr> <td>1.</td> <td>reflexive, transitive</td> <td>Preorder, Quasi-order</td> </tr> <tr> <td>2.</td> <td>reflexive, transitive, anti-symmetric</td> <td>Partial order</td> </tr> <tr> <td>3.</td> <td>irreflexive, transitive</td> <td>Strict partial order</td> </tr> <tr> <td>4.</td> <td>reflexive, transitive, complete</td> <td>Total preorder, Complete quasi-ordering, Weak ordering</td> </tr> <tr> <td>5.</td> <td>reflexive, transitive, complete, anti-symmetric</td> <td>Chain, Linear ordering, Complete ordering</td> </tr> <tr> <td>6.</td> <td>asymmetric, transitive, weakly connected</td> <td>Strict total order, Strong ordering</td> </tr> </table>
 
 ### 2.5 Combinative preferences
 
@@ -204,7 +198,7 @@ The simplest form of numerical representation stipulates the following equivalen
 
 $$ A\succ B \text{ iff } u(A)\gt u(B) \quad\text{(Ordinal representation)} $$
 
-Any function $u$ that assigns a larger number to $A$ than to $B$ will work as such a representation. Consequently, the function $u$ can be replaced with any function *u’* as long as *u’* is a *positive monotone transformation* of $u$. As this transformation property is the defining characteristic of *ordinal scales*, we call this an ordinal preference representation (See the entry on measurement in science.)
+Any function $u$ that assigns a larger number to $A$ than to $B$ will work as such a representation. Consequently, the function $u$ can be replaced with any function *u’* as long as *u’* is a *positive monotone transformation* of $u$. As this transformation property is the defining characteristic of *ordinal scales*, we call this an ordinal preference representation (See the entry on [measurement in science](../m/measurement-science.md).)
 
 A preference relation has an ordinal representation only if it satisfies both completeness and transitivity. However, even if $\mathcal{A}$ is finite, there can be complete and transitive preference relations on $\mathcal{A}$ that cannot be represented by a utility function (for a counter-example based on a lexicographic preference relation, see Debreu 1954)[^debreu-1954].[^note-2]
 
@@ -220,7 +214,7 @@ Ordinal numerical representations of preference are just a convenient tool – t
 
 Measurement scales that represent magnitudes of intervals between properties, or even magnitudes of ratios between properties, are called *cardinal* scales. Although the discussion in the social sciences often merely distinguishes between ordinal and cardinal preference measures, it is important to further distinguish between interval and ratio scales among the latter, as these require different assumptions to hold. An interval scale allows for meaningful comparisons of differences (e.g. “43°C is as much hotter than 41 °C as 29°C is hotter than 27°C”). In addition, a ratio scale also allows for meaningful comparisons of ratios (e.g. “12m is twice as long as 6m”). Although there have been some attempts to measure preferences on a ratio scale (in particular, see Kahneman and Tversky’s (1979) *Prospect Theory*, which requires a natural zero point and thus a ratio scale), most efforts have focussed on measuring preferences on an interval scale.
 
-The basic idea of interval preference measurement is to assume that acts have uncertain consequences, and that each act is equivalent to a lottery between these outcomes. An agent who expresses a preference for an act over others by choosing it thus expresses a preference for the equivalent lottery over the lotteries equivalent to other acts. The utilities of these acts are then determined as the expected utilities of the equivalent lotteries, calculated as the probability-weighted average of the lottery’s consequences. This approach was pioneered by Ramsey (1928)[^ramsey-1928] and refined by von Neumann and Morgenstern (1944); other approaches have been presented by Savage (1954/72) and Jeffrey (1965/90). There are substantial differences between these approaches and their respective assumptions. For more detail, see decision theory.
+The basic idea of interval preference measurement is to assume that acts have uncertain consequences, and that each act is equivalent to a lottery between these outcomes. An agent who expresses a preference for an act over others by choosing it thus expresses a preference for the equivalent lottery over the lotteries equivalent to other acts. The utilities of these acts are then determined as the expected utilities of the equivalent lotteries, calculated as the probability-weighted average of the lottery’s consequences. This approach was pioneered by Ramsey (1928)[^ramsey-1928] and refined by von Neumann and Morgenstern (1944); other approaches have been presented by Savage (1954/72) and Jeffrey (1965/90). There are substantial differences between these approaches and their respective assumptions. For more detail, see [decision theory](../d/decision-theory.md).
 
 ### 3.3 Alternative utility-based representations of preference
 
@@ -274,7 +268,7 @@ For *conflictual* preference vectors, i.e. vectors that are not conflict free, t
 
 *5. Modifying at least one of the conflicting preference relations.* This is what happens when people involved in negotiations or discussions approach each other’s views in ways that make their preference relations less conflicting. The Delphi method is a systematized procedure that can be used to reduce interindividual differences in preferences. On an intraindividual level, strivings for a reflective equilibrium can take the form of adjusting preference relations that concern different aspects of an issue to each other. From a psychological point of view, such changes can be described as reductions of cognitive dissonance in value issues.
 
-Voting procedures are often described as methods for aggregating or combining preferences. Such aggregation can also be performed by a benevolent planner striving to take the wishes and/or interests of all concerned persons into account. The aggregation of preferences is a major topic of social choice theory. See the entry on social choice theory.
+Voting procedures are often described as methods for aggregating or combining preferences. Such aggregation can also be performed by a benevolent planner striving to take the wishes and/or interests of all concerned persons into account. The aggregation of preferences is a major topic of social choice theory. See the entry on [social choice theory](../s/social-choice.md).
 
 ### 4.2 Total and partial preferences
 
@@ -479,11 +473,7 @@ Critics have argued against the possibility of rationally choosing such indirect
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=preferences). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/preferences/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=preferences&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/preferences/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=preferences" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/preferences/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=preferences&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/preferences/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -491,7 +481,7 @@ Critics have argued against the possibility of rationally choosing such indirect
 
 ## Related Entries
 
-behaviorism | decision theory | economics: philosophy of | economics [normative] and economic justice | measurement: in science | practical reason | social choice theory | Sorites paradox | voting: methods | well-being
+[behaviorism](../b/behaviorism.md) | [decision theory](../d/decision-theory.md) | [economics: philosophy of](../e/economics.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [measurement: in science](../m/measurement-science.md) | [practical reason](../p/practical-reason.md) | [social choice theory](../s/social-choice.md) | [Sorites paradox](../s/sorites-paradox.md) | [voting: methods](../v/voting-methods.md) | [well-being](../w/well-being.md)
 
 ## Notes（原文脚注）
 

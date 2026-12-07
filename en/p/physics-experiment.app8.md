@@ -2,7 +2,7 @@
 
 > （《physics-experiment》词条补充材料，源：plato.stanford.edu/entries/physics-experiment/app8.html）
 
-#### Supplement to Experiment in Physics
+## Supplement to Experiment in Physics
 
 ## Appendix 8: The Articulation of Theory: Weak Interactions
 
@@ -57,7 +57,6 @@ The Rustad-Ruby result, along with several others, established that the Gamow-Te
 **(b) Epilogue**. It would be nice to report that such a simple, satisfying story, with its happy ending was the last word. It wasn’t. Work continued on angular correlation experiments and the happy agreement was soon destroyed (Franklin 1990, Chapter 3). Things became more complex with the discovery of parity nonconservation in the weak interactions, including *β*-decay. Sudarshan and Marshak (1958) and Feynman and Gell-Mann (1958) showed that only a $V-A$ interaction was compatible with parity nonconservation. If there was to be a single interaction describing all the weak interactions then there was a serious conflict between this work and the Rustad-Ruby result. This led Wu and Schwarzschild (1958) to reexamine and reanalyze the Rustad-Ruby experiment. They found, by calculation and by constructing a physical analogue of the gas system, that a considerable fraction of the helium gas (approximately 12%) was not in the decay volume. This changed the result for the angular correlation considerably and cast doubt on the Rustad-Ruby result.[^note-A8-7] The ⁶He angular correlation experiment was redone, correcting the problem with the gas target, and the new result is shown in Figure 20 (Hermannsfeldt et al. 1958). It clearly favors A, the axial vector interaction. Once again, physics was both fallible and corrigible. This new result on $\ce{^{6}He}$ combined with the discovery of parity nonconservation established that the form of the weak interaction was $V-A$.
 
 Return to Experiment in Physics
-
 
 ## Notes（原文脚注，引自主文）
 

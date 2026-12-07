@@ -1,4 +1,5 @@
 # Plural Quantification
+
 **First published Wed Oct 27, 2004; substantive revision Tue Aug 18, 2026**
 
 *Linnebo, Øystein*
@@ -157,7 +158,7 @@ Both arguments are controversial. Concerning the first, it is not clear why onto
 The second of the above two arguments is also problematic. To begin with, the claim that there are no higher-level plural locutions in natural language is almost certainly false. In Icelandic, for instance, the number words have plural forms which count, not individual objects, but *pluralities* of objects that form natural groups. Here is an example:
 
 | *einn skór* | means | one shoe |
-| --- | --- | --- |
+| ----------- | ----- | -------- |
 | *einir skór* | means | one pair of shoes |
 | *tvennir skór* | means | two pairs of shoes |
 
@@ -213,7 +214,7 @@ Philosophers have attempted to rescue some ideas of Fregean logicism by using ax
 
 $$ \tag{HP} Nu.Fu = Nu\mstop Gu \leftrightarrow F\approx G $$
 
-where $F\approx G$ says there is a relation that one-to-one correlates the $F$s and the $G$s. The second-order theory with (HP) as an axiom is consistent and allows us to derive all of ordinary (second-order Peano-Dedekind) arithmetic, using some very natural definitions (see the entry on Frege’s Logic, Theorem, and Foundations for Arithmetic).
+where $F\approx G$ says there is a relation that one-to-one correlates the $F$s and the $G$s. The second-order theory with (HP) as an axiom is consistent and allows us to derive all of ordinary (second-order Peano-Dedekind) arithmetic, using some very natural definitions (see the entry on [Frege’s Logic, Theorem, and Foundations for Arithmetic](../f/frege-theorem.md)).
 
 Even more modest is Boolos’s *sub-logicism*, which rejects the idea (endorsed by both logicists and neo-logicists) that there are logical objects, but insists that Frege’s definition of the *ancestral* of a relation can be used to show, as against Kant, that at least some non-trivial mathematics is analytic (Boolos 1985b)[^boolos-1985b]. Recall that a relation $R$ stands to its ancestral $\Rarel$ as the relation *is a parent of* stands to *is an ancestor of*. (More precisely, $\Rarel$ holds between two objects $x$ and $y$ just in case $x$ and $y$ are connected through a finite sequence of objects each of which bears $R$ to its successor.) Frege gives a second-order definition of the ancestral relation $\Rarel$ by laying down that $x$ and $y$ are related by $\Rarel$ just in case $y$ has every property that is had by $x$’s $R$-successors and inherited under the $R$-relation:
 
@@ -437,21 +438,17 @@ Another possibility is that the whole controversy is ultimately just a pseudo-di
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plural-quant). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plural-quant/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plural-quant&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/plural-quant/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plural-quant" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plural-quant/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plural-quant&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plural-quant/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [PhilPapers Bibliography on Plural Quantification](http://philpapers.org/browse/plural-quantification).
+* [PhilPapers Bibliography on Plural Quantification](http://philpapers.org/browse/plural-quantification).
 
 [Please contact the author with suggestions.]
 
 ## Related Entries
 
-Frege, Gottlob | Frege, Gottlob: theorem and foundations for arithmetic | generalized quantifiers | logic: and ontology | logicism and neologicism | mereology | Russell’s paradox | set theory
+[Frege, Gottlob](../f/frege.md) | [Frege, Gottlob: theorem and foundations for arithmetic](../f/frege-theorem.md) | [generalized quantifiers](../g/generalized-quantifiers.md) | [logic: and ontology](../l/logic-ontology.md) | [logicism and neologicism](../l/logicism.md) | [mereology](../m/mereology.md) | [Russell’s paradox](../r/russell-paradox.md) | [set theory](../s/set-theory.md)
 
 ### Acknowledgments
 

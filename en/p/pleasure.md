@@ -1,11 +1,12 @@
 # Pleasure
+
 **First published Wed Nov 23, 2005; substantive revision Fri Jun 17, 2016**
 
 *Katz, Leonard D.*
 
-Pleasure, in the inclusive usages important in thought about well-being, experience, and mind, includes the affective positivity of all joy, gladness, liking, and enjoyment – all our feeling good or happy. It is often contrasted with the similarly inclusive *pain*, or suffering, of all our feeling bad.[^note-1] Nowadays “happiness” is often used similarly, which leads to confusion with older uses signifying overall good fortune or success in life that figure in self-reports of happiness and in ‘happiness studies’ of the diverse sources of these.
+Pleasure, in the inclusive usages important in thought about well-being, experience, and mind, includes the affective positivity of all joy, gladness, liking, and enjoyment – all our feeling good or happy. It is often contrasted with the similarly inclusive *pain*, or suffering, of all our feeling bad.[^note-1] Nowadays “[happiness](../h/happiness.md)” is often used similarly, which leads to confusion with older uses signifying overall good fortune or success in life that figure in self-reports of happiness and in ‘happiness studies’ of the diverse sources of these.
 
-Pleasure presents as good and attractive – itself, when it comes to our notice, and all else that appears aglow in its light. This suggests simple explanations both of why people pursue pleasure and why there are reasons to do so. That we may prefer and choose something for its pleasure suggests that there are facts about pleasure that make some such choices better than others. Philosophers, taking this suggestion further, have sometimes taken pleasure to be a *single simple (feature of) experience that makes experiences good and attractive to the extent it is present*. This *simple picture* has often been associated with more sweeping normative and psychological claims, all ambiguously called “hedonism”. These take pleasure’s goodness and attractiveness (and pain’s badness and aversiveness) to (between them) explain *all* of human value, normative practical reasons, and motivation. Pleasure and pain would, if views of *all* three kinds were true, be *the only ultimately good- and bad-making features* of human (and relevantly similar animal) life and also both *the only actual ultimate ends* and *the only justified ultimate ends* of all our voluntary pursuit and avoidance. The simple picture and related hedonistic claims and explanations were especially prominent in the psychology, economics, and philosophy of the eighteenth and nineteenth centuries but were widely rejected in the twentieth.
+Pleasure presents as good and attractive – itself, when it comes to our notice, and all else that appears aglow in its light. This suggests simple explanations both of why people pursue pleasure and why there are reasons to do so. That we may prefer and choose something for its pleasure suggests that there are facts about pleasure that make some such choices better than others. Philosophers, taking this suggestion further, have sometimes taken pleasure to be a *single simple (feature of) experience that makes experiences good and attractive to the extent it is present*. This *simple picture* has often been associated with more sweeping normative and psychological claims, all ambiguously called “[hedonism](../h/hedonism.md)”. These take pleasure’s goodness and attractiveness (and pain’s badness and aversiveness) to (between them) explain *all* of human value, normative practical reasons, and motivation. Pleasure and pain would, if views of *all* three kinds were true, be *the only ultimately good- and bad-making features* of human (and relevantly similar animal) life and also both *the only actual ultimate ends* and *the only justified ultimate ends* of all our voluntary pursuit and avoidance. The simple picture and related hedonistic claims and explanations were especially prominent in the psychology, economics, and philosophy of the eighteenth and nineteenth centuries but were widely rejected in the twentieth.
 
 Contemporary science partly restores pleasure’s importance but also suggests that pleasure’s relations to awareness and motivational attraction are more variable than many hedonists and much ordinary thinking supposed. Contemporary philosophers continue to debate what pleasure is but are only beginning to address scientific advances that are slowly filling out what age-old use of psychoactive substances to enhance mood and newer drug therapies for depression already presupposed – pleasure is a biological phenomenon.
 
@@ -187,19 +188,15 @@ This will gradually be supplemented by linked lists of suggested readings divide
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pleasure). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pleasure/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pleasure&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/pleasure/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pleasure" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pleasure/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pleasure&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/pleasure/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Kent C. Berridge, Affective Neuroscience and Biopsychology Lab, University of Michigan](http://www.lsa.umich.edu/psych/research&labs/berridge/)
+* [Kent C. Berridge, Affective Neuroscience and Biopsychology Lab, University of Michigan](http://www.lsa.umich.edu/psych/research&labs/berridge/)
 
 ## Related Entries
 
-Aristotle, General Topics: ethics | consciousness: and intentionality | consciousness: representational theories of | emotion | hedonism
+[Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [consciousness: and intentionality](../c/consciousness-intentionality.md) | [consciousness: representational theories of](../c/consciousness-representational.md) | [emotion](../e/emotion.md) | [hedonism](../h/hedonism.md)
 
 ### Acknowledgments
 
@@ -274,14 +271,14 @@ Supplementing memory by more objective methods may thus increase our confidence 
 [^note-8]: Walther von der Vogelweide, “*Elegie*”, from the middle of the second stanza. The Middle High German text of lines 21–23, 26–29 and my own verse translation, which omits line 23 to facilitate verse translation, follows. (Lines should be read across the break, which marks a caesural pause.)
 
 | swar ich zer werlte kêre | dâ ist nieman frô: |
-| --- | --- |
+| ------------------------ | ------------------ |
 | tanzen, lachen, singen | zergât mit sorgen gar: |
 | nie kristenman gesach sô | jæmerlîche schar…. |
 | uns sint unsenften brieve | her von Rôme komen, |
 | uns ist erloubet trûren | und fröide gar benomen. |
 | daz müet mich inneclîchen | (wir lebten ie viel wol!), |
 | daz ich nû für mîn lachen | weinen kiesen sol. |
-|   |   |
+| | |
 | Wherever in the world I turn | no one’s joyous there: |
 | Dancing, laughing, singing | are quite collapsed from cares… |
 | Letters without charity | for us from Rome arrive: |
@@ -433,7 +430,7 @@ Bertrand Russell, in his behaviorist-influenced 1921, also accomodates inactive 
 
 [^aydede-2000]: Aydede, Murat, 2000, “An Analysis of Pleasure Vis-à-Vis Pain”, *Philosophy and Phenomenological Research*, LXI(3): 537–70. Distinguishes affective reactions from sensory states in this discussion only of physical (bodily) pleasure, with reference especially to the 1949–1973 Anglo-American philosophical literature.
 
-[^aydede-2013]: Aydede, Murat, 2013, “Pain”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/pain/](https://plato.stanford.edu/archives/spr2013/entries/pain/)>. §§5 and 6.1 contain discussion of the distinction between pain sensation and pain affect discussed in n. 1; comprehensive pain bibliographies are linked to at that entry’s end.
+[^aydede-2013]: Aydede, Murat, 2013, “Pain”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/pain/](../p/pain.md)>. §§5 and 6.1 contain discussion of the distinction between pain sensation and pain affect discussed in n. 1; comprehensive pain bibliographies are linked to at that entry’s end.
 
 [^bain-1876]: Bain, Alexander, 1876, *The Emotions and the Will*, 3rd ed., New York: D. Appleton and Co.
 
@@ -513,7 +510,7 @@ Bertrand Russell, in his behaviorist-influenced 1921, also accomodates inactive 
 
 [^campos-2014]: Campos, Belinda and Keltner, Dacher, 2014, “Shared and Differentiating Features of the Positive Emotion Domain”, in Gruber and Moskowitz 2014, 52-71.
 
-[^caston-2003]: Caston, Victor, 2003, “Intentionality in Ancient Philosophy”, *The Stanford Encyclopedia of Philosophy (Winter 2003 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2003/entries/intentionality-ancient/](https://plato.stanford.edu/archives/win2003/entries/intentionality-ancient/)>.
+[^caston-2003]: Caston, Victor, 2003, “Intentionality in Ancient Philosophy”, *The Stanford Encyclopedia of Philosophy (Winter 2003 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2003/entries/intentionality-ancient/](../i/intentionality-ancient.md)>.
 
 [^chisholm-1986]: Chisholm, Roderick M., 1986, *Brentano on Intrinsic Value*, Cambridge: Cambridge University Press. Ch. 3, pp. 17–32, is mainly a shorter, earlier version of his 1987; the rest provides context.
 
@@ -671,7 +668,7 @@ Bertrand Russell, in his behaviorist-influenced 1921, also accomodates inactive 
 
 [^gibbard-2003]: Gibbard, Allan, 2003, *Thinking how to live*, Cambridge, Mass: Harvard University Press, 2003. Ch. 2 has an excellent treatment of Moore’s criticism of value hedonism, distinguishing his well-supported claim for a conceptual distinction between pleasure and good from his further claim that these are distinct properties.
 
-[^ginsborg-2014]: Ginsborg, Hannah, 2014, “Kant’s Aesthetics and Teleology”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/kant-aesthetics/](https://plato.stanford.edu/archives/fall2014/entries/kant-aesthetics/)>. §2.31 discusses aesthetic judgment’s relation to aesthetic pleasure and §2.33 whether, on Kant’s view of this, aesthetic pleasure is intentional. References to recent philosophical literature on these controversial questions are provided.
+[^ginsborg-2014]: Ginsborg, Hannah, 2014, “Kant’s Aesthetics and Teleology”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/kant-aesthetics/](../k/kant-aesthetics.md)>. §2.31 discusses aesthetic judgment’s relation to aesthetic pleasure and §2.33 whether, on Kant’s view of this, aesthetic pleasure is intentional. References to recent philosophical literature on these controversial questions are provided.
 
 [^glare-1968]: Glare, P.G.W. (ed.), 1968–82, Oxford Latin Dictionary, Oxford: Oxford University Press. Good on etymology, too.
 
@@ -761,7 +758,7 @@ Bertrand Russell, in his behaviorist-influenced 1921, also accomodates inactive 
 
 [^izard-1991]: Izard, Carroll E., 1991, *The Psychology of Emotions*, New York and London, Plenum.
 
-[^jacob-2014]: Jacob, Pierre, 2014, “Intentionality”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/intentionality/](https://plato.stanford.edu/archives/win2014/entries/intentionality/)>
+[^jacob-2014]: Jacob, Pierre, 2014, “Intentionality”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/intentionality/](../i/intentionality.md)>
 
 [^johnston-1999]: Johnston, Victor S., 1999, *Why We Feel: The Science of Human Emotions*, A review of some relevant science by a research psychologist written for a general audience. More daring in its interpretations and evolutionary speculation than the literature written for scientists.
 
@@ -841,7 +838,7 @@ Bertrand Russell, in his behaviorist-influenced 1921, also accomodates inactive 
 
 [^lucretius-nd]: Lucretius (Titus Lucretius Carus, 1st c. B.C.E.), *De rerum natura*. This exposition of Epicureanism in verse is available in many editions and translations.
 
-[^lycan-2015]: Lycan, William, 2015, “Representational Theories of Consciousness”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/consciousness-representational/](https://plato.stanford.edu/archives/sum2015/entries/consciousness-representational/)>.
+[^lycan-2015]: Lycan, William, 2015, “Representational Theories of Consciousness”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/consciousness-representational/](../c/consciousness-representational.md)>.
 
 [^lyons-1980]: Lyons, William, 1980, *Gilbert Ryle: An Introduction to his Philosophy*, Brighton: Harvester and Atlantic Highlands, N.J: Humanities. Chapter 11 critically discusses Ryle 1954a and 1954b but overlooks the relevant chapter in his 1949.
 
@@ -1059,7 +1056,7 @@ Bertrand Russell, in his behaviorist-influenced 1921, also accomodates inactive 
 
 [^sidgwick-1907]: Sidgwick, Henry, 1907, *Methods of Ethics*, 7th ed., London: Macmillan; 1st ed. 1874. The culminating work of the British hedonistic utilitarian tradition and one of the all-time greats of moral philosophy. Book I, ch. iv and Book II are especially relevant.
 
-[^siewert-2011]: Siewert, Charles, 2011, “Consciousness and Intentionality”, *The Stanford Encyclopedia of Philosophy* (Fall 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/consciousness-intentionality/](https://plato.stanford.edu/archives/fall2011/entries/consciousness-intentionality/)>.
+[^siewert-2011]: Siewert, Charles, 2011, “Consciousness and Intentionality”, *The Stanford Encyclopedia of Philosophy* (Fall 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/consciousness-intentionality/](../c/consciousness-intentionality.md)>.
 
 [^smith-1790]: Smith, Adam, 1790/1976, *The Theory of Moral Sentiments*, D.D. Raphael and A.L. Macfie, eds., London, Oxford University Press.
 

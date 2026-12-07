@@ -2,7 +2,7 @@
 
 > （《prisoner-dilemma》词条补充材料，源：plato.stanford.edu/entries/prisoner-dilemma/guide.html）
 
-#### Supplement to Prisoner’s Dilemma
+## Supplement to Prisoner’s Dilemma
 
 ## Stability Concepts in Evolutionary Games
 
@@ -13,7 +13,7 @@ Logical relations among concepts of stability used in discussions of the EPD and
 ($V(i,j)$ is the total payoff that $i$ gets playing against $j$.)
 
 | CS | Axelrod (“Collective Stability”) | $\forall j [V(i,i) \ge V(j,i)]$ |
-| --- | --- | --- |
+| -- | -------------------------------- | ------------------------------- |
 | MS | Maynard Smith | $\forall j[V(i,i) \gt V(j,i)$ or $(V(i,i)=V(j,i)$ & $V(i,j) \gt V(j,j))]$ |
 | BL | Boyd and Lorberbaum | $\forall j[V(i,i) \gt V(j,i)$ or $(V(i,i)=V(j,i)$ & $\forall k(V(i,k) \ge V(j,k)))]$ |
 | BS | Bendor and Swistak | $\forall j[V(i,i) \gt V(j,i)$ or $(V(i,i)=V(j,i)$ & $V(i,j) \ge V(j,j))]$ |

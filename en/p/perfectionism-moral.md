@@ -1,4 +1,5 @@
 # Perfectionism in Moral and Political Philosophy
+
 **First published Tue Feb 13, 2007; substantive revision Fri Dec 15, 2017**
 
 *Wall, Steven*
@@ -275,11 +276,7 @@ Perfectionism has a distinguished pedigree in the history of ideas, but like man
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=perfectionism-moral). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/perfectionism-moral/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=perfectionism-moral&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/perfectionism-moral/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=perfectionism-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/perfectionism-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=perfectionism-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/perfectionism-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -287,7 +284,7 @@ Perfectionism has a distinguished pedigree in the history of ideas, but like man
 
 ## Related Entries
 
-Aristotle | autonomy: in moral and political philosophy | consequentialism | doing vs. allowing harm | egalitarianism | liberalism | Nietzsche, Friedrich: moral and political philosophy | paternalism | value: pluralism | well-being
+[Aristotle](../a/aristotle.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [consequentialism](../c/consequentialism.md) | [doing vs. allowing harm](../d/doing-allowing.md) | [egalitarianism](../e/egalitarianism.md) | [liberalism](../l/liberalism.md) | [Nietzsche, Friedrich: moral and political philosophy](../n/nietzsche-moral-political.md) | [paternalism](../p/paternalism.md) | [value: pluralism](../v/value-pluralism.md) | [well-being](../w/well-being.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Structuralism in Physics
+
 **First published Sun Nov 24, 2002; substantive revision Fri Feb 20, 2026**
 
 *Schmidt, Heinz-Juergen*
@@ -9,10 +10,10 @@ Under the heading of “structuralism in physics” there are three different bu
 
 The term ‘structuralism’ is used with different meanings and therefore it seems appropriate to mention other ‘structuralisms’ and to explain how ‘structuralism in physics’ is related to them. If you check the entry ‘[structuralism (disambiguation)](https://en.wikipedia.org/w/index.php?title=Structuralism_(disambiguation)&oldid=1000753250)’ in Wikipedia, you will be informed that there is a spectrum of ‘structuralisms’ in 11 different areas, including:
 
-- linguistics [F. de Saussure (1857–1913)],
-- anthropology [C. Lévi-Strauss (1908–2009)],
-- mathematics [N. Bourbaki (1935–), collective pseudonym],
-- philosophy of science [J. D. Sneed (1938–), W. Stegmüller (1923–1991)].
+* linguistics [F. de Saussure (1857–1913)],
+* anthropology [C. Lévi-Strauss (1908–2009)],
+* mathematics [N. Bourbaki (1935–), collective pseudonym],
+* philosophy of science [J. D. Sneed (1938–), W. Stegmüller (1923–1991)].
 
 Here we have mentioned some prominent representatives in brackets. All types of structuralism share a common conviction about the rôle of structures in their respective disciplines, but at first glance they show little similarity. Nevertheless, there are connections and mutual influences between the different structuralisms. It goes beyond the scope of this entry to examine these influences in more detail. For the relations between anthropologic and mathematical structuralism see Aubin (1997)[^aubin-1997]. As mentioned, we will understand ‘structuralism in physics’ as a special case of ‘structuralism in philosophy of science’. There are close connections with mathematical structuralism, which we will discuss in more detail in the main part of this entry. To illustrate these connections here we only mention the full title of Stegmüller (1979a)[^stegmüller-1979a]: The structuralist view of theories, A possible analogue of the Bourbaki programme in physical science.
 
@@ -28,16 +29,16 @@ Right now, we are taking the interim balance that ‘Structuralism in Physics’
 
 The three programs mentioned in the preamble share the following characteristics and convictions:
 
-- A metatheory of science requires a kind of formalization different from that already employed by scientific theories themselves.
-- The structuralistic program yields a framework for the rational reconstruction of particular theories.
-- A central tool of formalization is Bourbaki’s concept of “species of structures”, as described in Bourbaki (1986)[^bourbaki-1986].
-- Among the significant features of theories to be described are:
-- Mathematical structure
-- Empirical claims of a theory
-- Function of theoretical terms
-- Rôle of approximation
-- Evolution of theories
-- Intertheoretic relations
+* A metatheory of science requires a kind of formalization different from that already employed by scientific theories themselves.
+* The structuralistic program yields a framework for the rational reconstruction of particular theories.
+* A central tool of formalization is Bourbaki’s concept of “species of structures”, as described in Bourbaki (1986)[^bourbaki-1986].
+* Among the significant features of theories to be described are:
+* Mathematical structure
+* Empirical claims of a theory
+* Function of theoretical terms
+* Rôle of approximation
+* Evolution of theories
+* Intertheoretic relations
 
 ## 3. The problem of theoretical terms
 
@@ -119,25 +120,25 @@ A more comprehensive account of the historical roots of structuralism in philoso
 
 According to Moulines, in Balzer and Moulines (1996, 12–13), the specific notions of the Sneedean program are the following. We illustrate these notions by simplified examples, inspired by Balzer *et al*. (1987), which are based on a system of $N$ classical point particles coupled by springs satisfying Hooke’s law. For a recent introduction into the basic concepts see also H. Andreas and F. Zenker (2014).
 
-- $M_p$: A class of potential models (the theory’s conceptual framework. [One potential model contains a set of particles, a set of springs together with their spring constants, the masses of the particles, as well as their positions and mutual forces as functions of time.]
-- $M$: A class of actual models (the theory’s empirical laws). [$M$ is the subclass of potential models satisfying the system’s equation of motion. ]
-- $\langle M_p,M\rangle$: A model-element (the absolutely necessary portion of a theory)
-- $M_{pp}$: A class of partial potential models (the theory’s relative non-theoretical basis). [One partial potential model contains only the particles’ positions as functions of time, since the masses and forces are considered as $T$-theoretical.]
-- $C$: A class of constraints (conditions connecting different models of one and the same theory). [The constraints say that the same particles have the same masses and the same springs have the same spring constants.]
-- $L$: A class of links (conditions connecting models of different theories). [Among the conceivable links are:
-- Links to the theory of classical spacetime
-- Links to the theory of weights and balances, where mass ratios can be measured
-- Links to theories of elasticity, where spring constants can be calculated]
-- $A$: A class of admissible blurs (degrees of approximation admitted between different models). [The functions occurring in the potential models are complemented by suitable error bars. These may depend on the intended applications, see below.]
-- $K = \langle M_p,M,M_{pp}, C,L,A\rangle$: A core (the formal-theoretical part of a theory)
-- $I$: The domain of intended applications (“pieces of the world” to be explained, predicted or technologically manipulated). [This class is open and contains, for example
-- systems of small rigid bodies, connected by coil springs or rubber bands
-- any vibrating mechanical system in the case of small amplitudes, including almost rigid bodies consisting of $N$ molecules]
-- $T = \langle K,I\rangle$: A theory-element (the smallest unit to be regarded as a theory).
-- *σ*: The specialization relation between theory-elements. [$T$ could be a specialization of similar theory-elements with more general force laws, e.g., including friction and/or time-dependent external forces. One could also imagine more abstract force laws which fix only some general properties such as “action=reaction”. $T$ in turn could be specialized to theory-elements of systems with equal masses and/or equal spring constants. ]
-- $N$: A theory-net (a set of theory-elements ordered by *σ* — the “typical” notion of a theory). [An obvious theory-net containing our example of a theory-element is CPM = “classical particle mechanics”, conceived as a network of theory-elements essentially ordered by the degree of generality of its force laws.]
-- $E$: A theory-evolution (a theory-net “moving” through historical time). [Special interesting new force laws could be discovered in the course of time, e.g., the Toda chain in 1967, as well as new applications of known laws.]
-- $H$: A theory-holon (a complex of theory-nets tied by “essential” links). [It is difficult to think of examples which are smaller than $H =$ all physical theory-nets.]
+* $M_p$: A class of potential models (the theory’s conceptual framework. [One potential model contains a set of particles, a set of springs together with their spring constants, the masses of the particles, as well as their positions and mutual forces as functions of time.]
+* $M$: A class of actual models (the theory’s empirical laws). [$M$ is the subclass of potential models satisfying the system’s equation of motion. ]
+* $\langle M_p,M\rangle$: A model-element (the absolutely necessary portion of a theory)
+* $M_{pp}$: A class of partial potential models (the theory’s relative non-theoretical basis). [One partial potential model contains only the particles’ positions as functions of time, since the masses and forces are considered as $T$-theoretical.]
+* $C$: A class of constraints (conditions connecting different models of one and the same theory). [The constraints say that the same particles have the same masses and the same springs have the same spring constants.]
+* $L$: A class of links (conditions connecting models of different theories). [Among the conceivable links are:
+* Links to the theory of classical spacetime
+* Links to the theory of weights and balances, where mass ratios can be measured
+* Links to theories of elasticity, where spring constants can be calculated]
+* $A$: A class of admissible blurs (degrees of approximation admitted between different models). [The functions occurring in the potential models are complemented by suitable error bars. These may depend on the intended applications, see below.]
+* $K = \langle M_p,M,M_{pp}, C,L,A\rangle$: A core (the formal-theoretical part of a theory)
+* $I$: The domain of intended applications (“pieces of the world” to be explained, predicted or technologically manipulated). [This class is open and contains, for example
+* systems of small rigid bodies, connected by coil springs or rubber bands
+* any vibrating mechanical system in the case of small amplitudes, including almost rigid bodies consisting of $N$ molecules]
+* $T = \langle K,I\rangle$: A theory-element (the smallest unit to be regarded as a theory).
+* *σ*: The specialization relation between theory-elements. [$T$ could be a specialization of similar theory-elements with more general force laws, e.g., including friction and/or time-dependent external forces. One could also imagine more abstract force laws which fix only some general properties such as “action=reaction”. $T$ in turn could be specialized to theory-elements of systems with equal masses and/or equal spring constants. ]
+* $N$: A theory-net (a set of theory-elements ordered by *σ* — the “typical” notion of a theory). [An obvious theory-net containing our example of a theory-element is CPM = “classical particle mechanics”, conceived as a network of theory-elements essentially ordered by the degree of generality of its force laws.]
+* $E$: A theory-evolution (a theory-net “moving” through historical time). [Special interesting new force laws could be discovered in the course of time, e.g., the Toda chain in 1967, as well as new applications of known laws.]
+* $H$: A theory-holon (a complex of theory-nets tied by “essential” links). [It is difficult to think of examples which are smaller than $H =$ all physical theory-nets.]
 
 ### 5.2 Ludwig’s program
 
@@ -167,11 +168,11 @@ One year before his death Ludwig, together with Gérald Thurler, published a rev
 
 Among the new concepts and tools developed in Ludwig/Thurler (2006) are the following:
 
-- Physical observations are first translated into sentences of an auxiliary mathematical theory containing only finite sets, and, in a second step, approximately embedded into an idealized theory. By this maneuver the authors accentuate the contrast between finite physical operations and mathematical assumptions involving infinite sets.
-- Inaccuracy sets and unsharp measurements are always considered right from the start and not introduced later as in previous versions of the Ludwig program.
-- The “basic domain” of a theory is now that part of the “application domain” where the theory is successfully applied, up to a certain degree of inaccuracy.
-- The complicated terminology concerning various kinds of hypotheses in Ludwig (1990) is radically reduced to a small number of cases including fuzzy hypotheses.
-- The problem of unsharp indirect measurements is reformulated in an elegant way which yet should be scrutinized by means of case studies.
+* Physical observations are first translated into sentences of an auxiliary mathematical theory containing only finite sets, and, in a second step, approximately embedded into an idealized theory. By this maneuver the authors accentuate the contrast between finite physical operations and mathematical assumptions involving infinite sets.
+* Inaccuracy sets and unsharp measurements are always considered right from the start and not introduced later as in previous versions of the Ludwig program.
+* The “basic domain” of a theory is now that part of the “application domain” where the theory is successfully applied, up to a certain degree of inaccuracy.
+* The complicated terminology concerning various kinds of hypotheses in Ludwig (1990) is radically reduced to a small number of cases including fuzzy hypotheses.
+* The problem of unsharp indirect measurements is reformulated in an elegant way which yet should be scrutinized by means of case studies.
 
 #### 5.2.5 Summary
 
@@ -189,9 +190,9 @@ A unique feature of Scheibe’s approach is the thorough discussion of almost al
 
 As already noted, the programs of Ludwig and Sneed have been independently developed in the 1970s, whereas Scheibe’s program, at least partially, originated from a critical review of these two programs. But this is only a coarse description. Additionally, there have been numerous mutual interactions between the three programs that influenced their later elaborations. Evidence for this interaction is provided, besides various pertinent acknowledgements in books and articles, by the following observations.
 
-- Balzer, Moulines and Sneed in their (1987) introduce the concepts of “species of structures” and “uniform structures” that play a central rôle in Ludwig (1970, 1978)[^ludwig-1970][^ludwig-1978] and are not yet contained in Sneed (1971)[^sneed-1971].
-- Vice versa, Ludwig in his (1990) added a section 9.3 on theory nets (Theorienetze) citing respective works of Balzer and Moulines.
-- In his late (2006) Ludwig on p.3 refers to the work of Scheibe “because of the many similarities”. Later on p.107 he mentions a “discussion through letters” with Scheibe. This correspondence has been secured by B. Falkenburg and is waiting for a scientific edition.
+* Balzer, Moulines and Sneed in their (1987) introduce the concepts of “species of structures” and “uniform structures” that play a central rôle in Ludwig (1970, 1978)[^ludwig-1970][^ludwig-1978] and are not yet contained in Sneed (1971)[^sneed-1971].
+* Vice versa, Ludwig in his (1990) added a section 9.3 on theory nets (Theorienetze) citing respective works of Balzer and Moulines.
+* In his late (2006) Ludwig on p.3 refers to the work of Scheibe “because of the many similarities”. Later on p.107 he mentions a “discussion through letters” with Scheibe. This correspondence has been secured by B. Falkenburg and is waiting for a scientific edition.
 
 In Scheibe 2006 (p. 331), there is also an account of Ludwig’s structuralist approach, in which he says, among other things, in connection with Hertz’s picture concept:
 
@@ -223,11 +224,7 @@ We have sketched three structuralistic programs which have been developed since 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=physics-structuralism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/physics-structuralism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=physics-structuralism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/physics-structuralism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=physics-structuralism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/physics-structuralism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=physics-structuralism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/physics-structuralism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -235,7 +232,7 @@ We have sketched three structuralistic programs which have been developed since 
 
 ## Related Entries
 
-model theory | physics: experiment in | physics: intertheory relations in | quantum mechanics | scientific realism | theoretical terms in science
+[model theory](../m/model-theory.md) | [physics: experiment in](../p/physics-experiment.md) | [physics: intertheory relations in](../p/physics-interrelate.md) | [quantum mechanics](../q/qm.md) | [scientific realism](../s/scientific-realism.md) | [theoretical terms in science](../t/theoretical-terms-science.md)
 
 ### Acknowledgments
 

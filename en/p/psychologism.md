@@ -1,4 +1,5 @@
 # Psychologism
+
 **First published Wed Mar 21, 2007; substantive revision Thu Feb 22, 2024**
 
 *Kusch, Martin*
@@ -228,7 +229,7 @@ Schlick (1910)[^schlick-1910] also challenges Husserl’s claim that laws of log
 Defenders of psychologistic renderings of logical principles and syllogistic also stood their ground. Recall that Husserl argued against Heymans as follows:
 
 | 1. If the laws of syllogistics were (hardwired) psychological laws of thought, then no human reasoner could ever deviate from these laws. |
-| --- |
+| ----------------------------------------------------------------------------------------------------------------------------------------- |
 | 2. Human reasoners commit fallacies, i.e. they deviate from the laws of syllogistics. |
 | The laws of syllogistics are not (hardwired) psychological laws of thought. |
 
@@ -336,11 +337,7 @@ Throughout the twentieth century, and at the beginning of the twenty-first centu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=psychologism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/psychologism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=psychologism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/psychologism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=psychologism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/psychologism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=psychologism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/psychologism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -348,7 +345,7 @@ Throughout the twentieth century, and at the beginning of the twenty-first centu
 
 ## Related Entries
 
-Brentano, Franz | Frege, Gottlob | Husserl, Edmund | Mill, John Stuart | Natorp, Paul | phenomenology | Wundt, Wilhelm Maximilian
+[Brentano, Franz](../b/brentano.md) | [Frege, Gottlob](../f/frege.md) | [Husserl, Edmund](../h/husserl.md) | [Mill, John Stuart](../m/mill.md) | [Natorp, Paul](../n/natorp.md) | [phenomenology](../p/phenomenology.md) | [Wundt, Wilhelm Maximilian](../w/wilhelm-wundt.md)
 
 ### Acknowledgments
 

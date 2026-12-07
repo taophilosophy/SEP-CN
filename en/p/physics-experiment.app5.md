@@ -2,7 +2,7 @@
 
 > （《physics-experiment》词条补充材料，源：plato.stanford.edu/entries/physics-experiment/app5.html）
 
-#### Supplement to Experiment in Physics
+## Supplement to Experiment in Physics
 
 ## Appendix 5: Right Experiment, Wrong Theory: The Stern-Gerlach Experiment
 

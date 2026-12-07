@@ -1,4 +1,5 @@
 # Other Minds
+
 **First published Thu May 2, 2019; substantive revision Tue Dec 19, 2023**
 
 *Avramides, Anita*
@@ -233,21 +234,17 @@ While philosophers in the West trace their lineage back to ancient Greece, it is
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=other-minds). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/other-minds/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=other-minds&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/other-minds/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=other-minds" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/other-minds/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=other-minds&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/other-minds/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Hyslop, Alec, “Other Minds,” *Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/other-minds/](https://plato.stanford.edu/archives/spr2019/entries/other-minds/)>. [This was the previous entry on Other Minds in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=other-minds).]
+* Hyslop, Alec, “Other Minds,” *Stanford Encyclopedia of Philosophy* (Spring 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/other-minds/](../o/other-minds.md)>. [This was the previous entry on Other Minds in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=other-minds).]
 
 [Please contact the author with other suggestions.]
 
 ## Related Entries
 
-analogy and analogical reasoning | animal: cognition | cognition: embodied | Dharmakīrti | empathy | epistemic closure | folk psychology: as a theory | folk psychology: as mental simulation | imagination | Malebranche, Nicolas: theory of ideas and vision in God | perception: the disjunctive theory of | private language | zombies
+[analogy and analogical reasoning](../r/reasoning-analogy.md) | [animal: cognition](../c/cognition-animal.md) | [cognition: embodied](../e/embodied-cognition.md) | [Dharmakīrti](../d/dharmakiirti.md) | [empathy](../e/empathy.md) | [epistemic closure](../c/closure-epistemic.md) | [folk psychology: as a theory](../f/folkpsych-theory.md) | [folk psychology: as mental simulation](../f/folkpsych-simulation.md) | [imagination](../i/imagination.md) | [Malebranche, Nicolas: theory of ideas and vision in God](../m/malebranche-ideas.md) | [perception: the disjunctive theory of](../p/perception-disjunctive.md) | [private language](../p/private-language.md) | [zombies](../z/zombies.md)
 
 ## Notes（原文脚注）
 
@@ -319,11 +316,11 @@ analogy and analogical reasoning | animal: cognition | cognition: embodied | Dha
 
 [^baker-1974]: Baker, G., 1974, “Criteria: A New Foundation for Semantics”, *Ratio*, original series, 16: 156–189.
 
-[^barlassina-2017]: Barlassina, Luca and Robert M. Gordon, 2017, “Folk Psychology as Mental Simulation”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/folkpsych-simulation/](https://plato.stanford.edu/archives/sum2017/entries/folkpsych-simulation/)>
+[^barlassina-2017]: Barlassina, Luca and Robert M. Gordon, 2017, “Folk Psychology as Mental Simulation”, *The Stanford Encyclopedia of Philosophy* (Summer 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2017/entries/folkpsych-simulation/](../f/folkpsych-simulation.md)>
 
 [^baron-cohen-1985]: Baron-Cohen, Simon, Alan M. Leslie, and Uta Frith, 1985, “Does the Autistic Child Have a ‘Theory of Mind’ ?”, *Cognition*, 21(1): 37–46. doi:10.1016/0010-0277(85)90022-8
 
-[^bartha-2016]: Bartha, Paul, 2016, “Analogy and Analogical Reasoning”, *The Stanford Encyclopedia of Philosophy*, (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/reasoning-analogy/](https://plato.stanford.edu/archives/win2016/entries/reasoning-analogy/)>
+[^bartha-2016]: Bartha, Paul, 2016, “Analogy and Analogical Reasoning”, *The Stanford Encyclopedia of Philosophy*, (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/reasoning-analogy/](../r/reasoning-analogy.md)>
 
 [^bennett-1971]: Bennett, Jonathan, 1971, *Locke, Berkeley, Hume: Central Themes*, Oxford: Clarendon Press.
 
@@ -473,7 +470,7 @@ analogy and analogical reasoning | animal: cognition | cognition: embodied | Dha
 
 [^locke-1689]: Locke, John, 1689, *An Essay Concerning Human Understanding*, P.H. Nidditch (ed.), Oxford: Oxford University Press, 1986.
 
-[^luper-2016]: Luper, Steven, 2016, “Epistemic Closure”, *The Stanford Encyclopedia of Philosophy*, (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/closure-epistemic/](https://plato.stanford.edu/archives/spr2016/entries/closure-epistemic/)>
+[^luper-2016]: Luper, Steven, 2016, “Epistemic Closure”, *The Stanford Encyclopedia of Philosophy*, (Spring 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/closure-epistemic/](../c/closure-epistemic.md)>
 
 [^malcolm-1954]: Malcolm, Norman, 1954 [1966], “Wittgenstein’s *Philosophical Investigations*”, *The Philosophical Review*, 63(4): 530–559. Reprinted in Pitcher 1966: 65–104. doi:10.2307/2182289
 
@@ -561,13 +558,13 @@ analogy and analogical reasoning | animal: cognition | cognition: embodied | Dha
 
 [^sorabji-1974]: Sorabji, Richard, 1974, “Body and Soul in Aristotle”, *Philosophy*, 49(187): 63–89. doi:10.1017/S0031819100047884
 
-[^soteriou-2016]: Soteriou, Matthew, 2016, “The Disjunctive Theory of Perception”, *The Stanford Encyclopedia of Philosophy*, (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/perception-disjunctive/](https://plato.stanford.edu/archives/win2016/entries/perception-disjunctive/)>
+[^soteriou-2016]: Soteriou, Matthew, 2016, “The Disjunctive Theory of Perception”, *The Stanford Encyclopedia of Philosophy*, (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/perception-disjunctive/](../p/perception-disjunctive.md)>
 
 [^stein-1917]: Stein, Edith, 1917 [1989], *Zum Problem der Einfühlung*, Halle (Saale). Translated as *On the Problem of Empathy*, Waltraut Stein (trans.), Washington DC: ICS Publications, 1989.
 
 [^steup-2005]: Steup, Matthias and Ernest Sosa (eds.), 2005, *Contemporary Debates in Epistemology*, Oxford: Blackwell Publishing.
 
-[^stueber-2018]: Stueber, Karsten, 2018, “Empathy”, *The Stanford Encyclopedia of Philosophy*, (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/empathy/](https://plato.stanford.edu/archives/spr2018/entries/empathy/)>
+[^stueber-2018]: Stueber, Karsten, 2018, “Empathy”, *The Stanford Encyclopedia of Philosophy*, (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/empathy/](../e/empathy.md)>
 
 [^stout-2010]: Stout, Rowland, 2010, “Seeing the Anger in Someone’s Face”, *Aristotelian Society Supplementary Volume*, 84(1): 29–43. doi:10.1111/j.1467-8349.2010.00184.x
 

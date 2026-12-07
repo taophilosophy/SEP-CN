@@ -2,7 +2,7 @@
 
 > （《principia-mathematica》词条补充材料，源：plato.stanford.edu/entries/principia-mathematica/pm2.html）
 
-#### Supplement to *Principia Mathematica*
+## Supplement to *Principia Mathematica*
 
 ## Cover of the first edition of *Principia Mathematica to \*56* (1962)
 

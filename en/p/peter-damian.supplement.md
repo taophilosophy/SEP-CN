@@ -2,7 +2,7 @@
 
 > （《peter-damian》词条补充材料，源：plato.stanford.edu/entries/peter-damian/supplement.html）
 
-#### Supplement to Peter Damian
+## Supplement to Peter Damian
 
 ## Mistakes in some passages in O.J. Blum’s translation (1998) of *De divina omnipotentia*
 

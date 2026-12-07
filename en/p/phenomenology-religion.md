@@ -1,4 +1,5 @@
 # Phenomenology of Religion
+
 **First published Wed Oct 1, 2008; substantive revision Wed Nov 2, 2022**
 
 *Wynn, Mark*
@@ -247,11 +248,7 @@ In sum, then, rather than giving precedence to doctrine- or practice-based accou
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phenomenology-religion). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/phenomenology-religion/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=phenomenology-religion&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/phenomenology-religion/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phenomenology-religion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/phenomenology-religion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=phenomenology-religion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/phenomenology-religion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -259,7 +256,7 @@ In sum, then, rather than giving precedence to doctrine- or practice-based accou
 
 ## Related Entries
 
-Aquinas, Thomas | architecture, philosophy of | creation and conservation | Edwards, Jonathan | emotion | emotion: in the Christian tradition | empathy | epistemology | evolution | God: and other ultimates | intentionality | James, William | Murdoch, Iris | phenomenology | Plotinus | religion: epistemology of | religious diversity | religious experience | Ryle, Gilbert | Scheler, Max
+[Aquinas, Thomas](../a/aquinas.md) | [architecture, philosophy of](../a/architecture.md) | [creation and conservation](../c/creation-conservation.md) | [Edwards, Jonathan](../e/edwards.md) | [emotion](../e/emotion.md) | [emotion: in the Christian tradition](../e/emotion-Christian-tradition.md) | [empathy](../e/empathy.md) | [epistemology](../e/epistemology.md) | [evolution](../e/evolution.md) | [God: and other ultimates](../g/god-ultimates.md) | [intentionality](../i/intentionality.md) | [James, William](../j/james.md) | [Murdoch, Iris](../m/murdoch.md) | [phenomenology](../p/phenomenology.md) | [Plotinus](../p/plotinus.md) | [religion: epistemology of](../r/religion-epistemology.md) | [religious diversity](../r/religious-pluralism.md) | [religious experience](../r/religious-experience.md) | [Ryle, Gilbert](../r/ryle.md) | [Scheler, Max](../s/scheler.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Divine Providence
+
 **First published Wed Aug 1, 2001; substantive revision Fri Dec 9, 2022**
 
 *McCann, Hugh J., Johnson, Daniel M.*
@@ -143,7 +144,7 @@ The problem of suffering is not just an intellectual challenge, but a moral one 
 
 The last few sections outlined a variety of approaches to theodicy which are compatible with theological determinism; they represent attempts to explain why God might allow evil which do not rely on the traditional free will defense. Equally prominent in the tradition’s treatment of evil, however, is the theme of mystery: an unwillingness to identify with any surety why God would allow evil. That theme is prominent in scriptural treatments of evil, such as those found in Job and Ecclesiastes. Perhaps the most plausible way to interpret the tradition’s emphasis on mystery is as a combination of what philosophers now call skeptical theism and the Moore Switch.
 
-Skeptical theism notes that the basis of the argument from evil is often, perhaps always, an inference from what is not seen, a “noseeum” inference: “I don’t see a reason God could have for allowing evil, so there isn’t one.” Sometimes inferences of that sort are good ones, as when I infer that there are no elephants in the classroom on the basis of the fact that I don’t see any. But often inferences of that sort are fallacious, as when I infer that there are no germs in the room on the basis of the fact that I don’t see any. The difference seems to be, roughly speaking, that I would expect to see any elephants if there were any, but I wouldn’t expect to see the germs. Which are God’s reasons most like, the elephants or the germs? Arguably, given the epistemic distance between God and man, his reasons would be more like the germs, and so the fact that we can’t identify a reason for God to allow evil doesn’t justify the inference that there is no such reason. Such, in outline, is the basic idea behind skeptical theism. (See Dougherty and McBrayer 2014 for debate over the view.)[^dougherty-2014]
+[Skeptical theism](../s/skeptical-theism.md) notes that the basis of the argument from evil is often, perhaps always, an inference from what is not seen, a “noseeum” inference: “I don’t see a reason God could have for allowing evil, so there isn’t one.” Sometimes inferences of that sort are good ones, as when I infer that there are no elephants in the classroom on the basis of the fact that I don’t see any. But often inferences of that sort are fallacious, as when I infer that there are no germs in the room on the basis of the fact that I don’t see any. The difference seems to be, roughly speaking, that I would expect to see any elephants if there were any, but I wouldn’t expect to see the germs. Which are God’s reasons most like, the elephants or the germs? Arguably, given the epistemic distance between God and man, his reasons would be more like the germs, and so the fact that we can’t identify a reason for God to allow evil doesn’t justify the inference that there is no such reason. Such, in outline, is the basic idea behind skeptical theism. (See Dougherty and McBrayer 2014 for debate over the view.)[^dougherty-2014]
 
 The Moore Switch (Rowe 1979)[^rowe-1979] is a related but different move. If one can know that God exists, and perhaps that Christianity or some other religion is true, on the basis of other evidence, and that evidence is sufficiently great so as to overwhelm the evidence against the existence of God provided by the existence of evil, then the problem of evil might become simply a puzzle to solve instead of a decisive reason against belief in God, even without a full explanation for evil. Particularly, if there exists a sort of direct perception of God or God’s works or properties of created things that directly imply the existence of God, then the evidence provided by such direct perception could overwhelm the evidence for the premises of an argument from evil against theism. The movement of Reformed epistemology has claimed to identify such direct perceptions or something analogous to such direct perceptions, and as such constitutes a distinct response to the problem of evil that still amounts to a kind of appeal to, or justification of, mystery with respect to God’s reasons for allowing evil (See Alston 1991 and Plantinga 2000)[^alston-1991][^plantinga-2000].
 
@@ -157,11 +158,7 @@ The hallmark of the traditional free will defense is its fastidiousness: it seek
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=providence-divine). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/providence-divine/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=providence-divine&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/providence-divine/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=providence-divine" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/providence-divine/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=providence-divine&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/providence-divine/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -169,7 +166,7 @@ The hallmark of the traditional free will defense is its fastidiousness: it seek
 
 ## Related Entries
 
-compatibilism | evil: problem of | free will | free will: divine foreknowledge and | incompatibilism: (nondeterministic) theories of free will | knowledge: analysis of | skeptical theism
+[compatibilism](../c/compatibilism.md) | [evil: problem of](../e/evil.md) | [free will](../f/freewill.md) | [free will: divine foreknowledge and](../f/free-will-foreknowledge.md) | [incompatibilism: (nondeterministic) theories of free will](../i/incompatibilism-theories.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [skeptical theism](../s/skeptical-theism.md)
 
 ## Notes（原文脚注）
 

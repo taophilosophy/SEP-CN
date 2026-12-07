@@ -2,7 +2,7 @@
 
 > （《pm-notation》词条补充材料，源：plato.stanford.edu/entries/pm-notation/dots.html）
 
-#### Supplement to The Notation in *Principia Mathematica*
+## Supplement to The Notation in *Principia Mathematica*
 
 ## The Use of Dots for Punctuation and for Conjunction in *Principia Mathematica*
 

@@ -2,7 +2,7 @@
 
 > （《proclus》词条补充材料，源：plato.stanford.edu/entries/proclus/supplement2.html）
 
-#### Supplement to Proclus
+## Supplement to Proclus
 
 ## Proclus’ Complete Works (extant, lost, and spurious)
 
@@ -16,7 +16,7 @@
 ### A. Systematic Philosophical works (extant)
 
 | [1] | Elements of Theology |
-| --- | --- |
+| --- | -------------------- |
 | [2] | Platonic Theology |
 | [3-5] | Tria opuscula |
 | [3] | Ten Problems Concerning Providence (Latin) |
@@ -28,7 +28,7 @@
 #### 1. On Plato
 
 | [6] | Commentary on the *Alcibiades* (up to 116b) |
-| --- | --- |
+| --- | ------------------------------------------- |
 | [7] | Commentary on the *Cratylus* (up to 407c) |
 | [8] | Commentary on the *Timaeus* (up to 44d) |
 | [9] | Commentary on the *Parmenides* (up to 142a) |
@@ -37,7 +37,7 @@
 ##### Lost
 
 | [11] | *Prolegomena to Plato’s Philosophy* |
-| --- | --- |
+| ---- | ----------------------------------- |
 | [12] | *Purification of the doctrines of Plato* |
 | [13] | *Commentary on the* Gorgias |
 | [14] | *Commentary on the* Phaedo |
@@ -55,19 +55,19 @@
 #### 2. On Aristotle (lost)
 
 | [25] | *Prolegomena to the study of Aristotle* (gr. sunanagnôsis) |
-| --- | --- |
+| ---- | ---------------------------------------------------------- |
 | [26]–[29] | *Commentary on Aristotle’s Organon*: On Categories, On Interpretation, On Prior and Posterior Analytics |
 
 #### 3. On Plotinus and Porphyry (lost)
 
 | [30] | (frag.) Commentary on the *Enneads* of Plotinus |
-| --- | --- |
+| ---- | ----------------------------------------------- |
 | [31] | *Commentary on Porphyry’s* Isagoge |
 
 ### C. Physics, Mathematics, and Astronomy
 
 | [32] | Elements of Physics |
-| --- | --- |
+| ---- | ------------------- |
 | [33] | Commentary on Euclid’s Elements, Book I |
 | [34] | Exposition of Astronomical Hypotheses |
 | [35] | (frag.) On the Eternity of the world, against the Christians (in 18 arguments) |
@@ -76,7 +76,7 @@
 #### Lost:
 
 | [37] | (frag.) On Place |
-| --- | --- |
+| ---- | ---------------- |
 | [38] | (frag.) Letter to Aristocles |
 | [39] | (frag.) On Light |
 | [40] | (frag.) Uranodromos |
@@ -86,7 +86,7 @@
 ### D. Theological Tradition and Theurgy (lost)
 
 | [43] | *On Orphic theology* |
-| --- | --- |
+| ---- | -------------------- |
 | [44] | (frag.) On the Chaldaean Philosophy |
 | [45] | (dub.) Commentary on pseudo-Pythagoras’ *Golden Verses* (Arabic) |
 | [46] | *On the Harmony of Orpheus, Pythagoras and Plato with the Oracles* |
@@ -102,14 +102,14 @@
 ### E. Hymns and Epigrams
 
 | [55] | Hymns |
-| --- | --- |
+| ---- | ----- |
 | [56] | (dub.) Hymn on the God (ô pantôn epekeina) |
 | [57] | Epigrams |
 
 ### F. pseudo-Proclus
 
 | [58] | Paraphrasis of the *Tetrabiblion* of Ptolemy |
-| --- | --- |
+| ---- | -------------------------------------------- |
 | [59] | Commentary on the *Tetrabiblion* of Ptolemy |
 | [60] | On the Sphere (lat. *De Sphaera*) |
 | [61] | Chrestomathia |

@@ -1,4 +1,5 @@
 # Philosophy of Science in Latin America
+
 **First published Wed Dec 2, 2015; substantive revision Fri Mar 8, 2024**
 
 *Lombardi, Olimpia, Cordero, Alberto, Pérez Ransanz, Ana Rosa*
@@ -283,7 +284,7 @@ More traditional problems related with the philosophy of logic have also been tr
 
 In the group of Florianopolis, emerged under the influence of Newton da Costa, Jonas Becker Arenhart analyzes the epistemic approach to paraconsistency (Arenhart 2021)[^arenhart-2021][^arenhart-2021-2] and discusses the idea of interpreting paraconsistency (Arenhart 2022a)[^arenhart-2022a]. Following ideas of da Costa, he also argues for the use of hypothetical models in logic (Arenhart 2022b)[^arenhart-2022b] and advocates for logical anti-exceptionalism, that is, the view that logic is not special, but it is continuous with empirical science (da Costa and Arenhart 2018; Arenhart 2022c)[^arenhart-2022c]. In turn, Arenhart and Krause (2023)[^krause-2023] critically examine the concept of quasi truth in its application to science.
 
-Although in the boundaries between logic and epistemology, the logic of belief revision and the works of Carlos Alchourrón (Alchourrón and Makinson 1981, 1982; Alchourrón 1996)[^alchourrón-1996][^alchourrón-1981] cannot be forgotten: the AGM model (Alchourrón, Gärdenfors, and Makinson 1985)[^alchourrón-1985] is still the dominant theory of belief revision (see entry logic of belief revision in this Encyclopedia). Andrés Páez (2006)[^páez-2006] uses the theory of belief revision to supply a concept of explanation embodied with pragmatic conditions. Closely related with this topic, “defeasible reasoning” was extensively studied by Gustavo Bodanza and Fernando Tohmé (2005, 2009; Bodanza, Tohmé, and Simari 2016; Bodanza, Tohmé, and Auday 2017; see also Bodanza 2002; Bodanza and Alessio 2017)[^bodanza-2002][^bodanza-2017][^bodanza-2017-2][^bodanza-2016]. More recently, Bodanza (2023)[^bodanza-2023][^bodanza-2023-2] developed a graph-theoretical tools to find properties that can be applied both to the analysis of semantic paradoxes and to the semantics of abstract defeasible argumentation, and proposes a tableaux method that enables to calculate whether arguments are accepted or rejected in accordance with the most common extension semantics for argumentation frameworks (Bodanza and Hernández-Manfredini 2023)[^bodanza-2023][^bodanza-2023-2].
+Although in the boundaries between logic and epistemology, the logic of belief revision and the works of Carlos Alchourrón (Alchourrón and Makinson 1981, 1982; Alchourrón 1996)[^alchourrón-1996][^alchourrón-1981] cannot be forgotten: the AGM model (Alchourrón, Gärdenfors, and Makinson 1985)[^alchourrón-1985] is still the dominant theory of belief revision (see entry [logic of belief revision](../l/logic-belief-revision.md) in this Encyclopedia). Andrés Páez (2006)[^páez-2006] uses the theory of belief revision to supply a concept of explanation embodied with pragmatic conditions. Closely related with this topic, “defeasible reasoning” was extensively studied by Gustavo Bodanza and Fernando Tohmé (2005, 2009; Bodanza, Tohmé, and Simari 2016; Bodanza, Tohmé, and Auday 2017; see also Bodanza 2002; Bodanza and Alessio 2017)[^bodanza-2002][^bodanza-2017][^bodanza-2017-2][^bodanza-2016]. More recently, Bodanza (2023)[^bodanza-2023][^bodanza-2023-2] developed a graph-theoretical tools to find properties that can be applied both to the analysis of semantic paradoxes and to the semantics of abstract defeasible argumentation, and proposes a tableaux method that enables to calculate whether arguments are accepted or rejected in accordance with the most common extension semantics for argumentation frameworks (Bodanza and Hernández-Manfredini 2023)[^bodanza-2023][^bodanza-2023-2].
 
 Tohmé also supplied a category-theoretic representation of abduction (Tohmé, Caterina, and Gangle 2015)[^tohmé-2015], and analyzed abduction in its application to economy (Crespo, Tohmé, and Heymann 2010; Tohmé and Crespo 2013; Thomé 2022)[^crespo-2010][^tohmé-2013]. Abductive reasoning was also the main interest of Atocha Aliseda (2003; Aliseda, Soler, and Nepomuceno 2009, 2023)[^aliseda-2023], who applied abduction to medical diagnosis (Aliseda and Leonides 2013)[^aliseda-2013], proposed a conditional logic to formalize abduction (Beirlaen and Aliseda 2014)[^beirlaen-2014], and argued for new tools to improve the logical approach to philosophy of science (Aliseda 2022)[^aliseda-2022]. She also published a book completely devoted to abduction (Aliseda 2006)[^aliseda-2006], which not only discusses conceptual and formal matters, but also pays special attention to the epistemic applications of abductive reasoning.
 
@@ -335,7 +336,7 @@ At the crossroads between philosophy of politics and political philosophy—if t
 
 Latin American themes are recurrent in the philosophy of social sciences of the region. Palti has been very active in this field: he studied the nineteenth century Latin American intellectual history in the context of the thesis of the essential contestability of concepts (2005), considered the limitations of the notion of “misplaced ideas” by means of which Roberto Schwarz analyzed the dynamics of ideas in Latin America (2006), and critically examined the radical transformation in the ways of conceiving the process leading to the break of colonial ties that linked Latin America with Spain (2009). Other authors share this interest in regional problems, such as Pablo Oyarzún (2007)[^oyarzún-2007], who focused on Latin American singularities, Gustavo Leyva (2014)[^leyva-2014], who considered how the democratic project was reformulated and radicalized in Latin America over the last decades, and Ambrosio Velasco Gómez (2015b), who proposes an original thesis about the intellectual roots of Mexican independence.
 
-When Latin American themes are considered, the so-called Philosophy of Liberation cannot be forgotten: a philosophical movement that emerged in the late sixties in Argentina and spread through Latin America in the following decades with authors such as Enrique Dussel, Leopoldo Zea, Arturo Roig, Francisco Miró Quesada, and Carlos Cullen, among many others. Nevertheless, here the topic will not be treated because a complete entry of the Encyclopedia is devoted to it (Eduardo Mendieta, philosophy of liberation).
+When Latin American themes are considered, the so-called Philosophy of Liberation cannot be forgotten: a philosophical movement that emerged in the late sixties in Argentina and spread through Latin America in the following decades with authors such as Enrique Dussel, Leopoldo Zea, Arturo Roig, Francisco Miró Quesada, and Carlos Cullen, among many others. Nevertheless, here the topic will not be treated because a complete entry of the Encyclopedia is devoted to it (Eduardo Mendieta, [philosophy of liberation](../l/liberation.md)).
 
 ### 4.7 Philosophy of Technology
 
@@ -387,22 +388,18 @@ Finally, it is worth stressing that the area has strongly progressed despite the
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phil-science-latin-america). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/phil-science-latin-america/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=phil-science-latin-america&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/phil-science-latin-america/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phil-science-latin-america" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/phil-science-latin-america/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=phil-science-latin-america&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/phil-science-latin-america/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Instituto de Investigaciones Filosóficas UNAM (IIF)](http://www.filosoficas.unam.mx/)
-- [Sociedad Argentina de Análisis Filosófico (SADAF)](https://www.sadaf.org.ar/es/)
-- [Asociación de Filosofía e Historia de la Ciencia del Cono Sur (AFHIC)](http://www.afhic.com/es/)
-- [Grupo de Filosofía de las Ciencias UBA (GFC)](http://www.filoexactas.exactas.uba.ar/index.htm)
+* [Instituto de Investigaciones Filosóficas UNAM (IIF)](http://www.filosoficas.unam.mx/)
+* [Sociedad Argentina de Análisis Filosófico (SADAF)](https://www.sadaf.org.ar/es/)
+* [Asociación de Filosofía e Historia de la Ciencia del Cono Sur (AFHIC)](http://www.afhic.com/es/)
+* [Grupo de Filosofía de las Ciencias UBA (GFC)](http://www.filoexactas.exactas.uba.ar/index.htm)
 
 ## Related Entries
 
-epistemology: in Latin America | feminist philosophy, approaches: Latin American feminism | Latin American Philosophy | Latin American Philosophy: analytic philosophy in | Latin American Philosophy: metaphilosophical foundations | liberation, philosophy of
+[epistemology: in Latin America](../e/epistemology-latin-america.md) | [feminist philosophy, approaches: Latin American feminism](../f/feminism-latin-america.md) | [Latin American Philosophy](../l/latin-american-philosophy.md) | [Latin American Philosophy: analytic philosophy in](../l/latin-american-analytic.md) | [Latin American Philosophy: metaphilosophical foundations](../l/latin-american-metaphilosophy.md) | [liberation, philosophy of](../l/liberation.md)
 
 [^abeledo-1995]: Abeledo, Horacio, 1995, “Lewis’s Causation: An Almost Fatal Example”, *Crítica: Revista Hispanoamericana de Filosofía*, 27(81): 79–100. doi:10.22201/iifs.18704905e.1995.1029
 
@@ -736,7 +733,7 @@ epistemology: in Latin America | feminist philosophy, approaches: Latin American
 
 [^carman-2012]: Carman, Christián Carlos, Alan Thorndike, and James Evans, 2012, “On the Pin-and-Slot Device of the Antikythera Mechanism, with a New Application to the Superior Planets”, *Journal for the History of Astronomy*, 43(1): 93–116. doi:10.1177/002182861204300106
 
-[^carnielli-2007]: Carnielli, Walter and Marcelo Coniglio, 2007 [2016], “Combining Logics”, in *The Stanford Encyclopedia of Philosophy*, (Winter 2016), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/logic-combining/](https://plato.stanford.edu/archives/win2016/entries/logic-combining/)>
+[^carnielli-2007]: Carnielli, Walter and Marcelo Coniglio, 2007 [2016], “Combining Logics”, in *The Stanford Encyclopedia of Philosophy*, (Winter 2016), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/logic-combining/](../l/logic-combining.md)>
 
 [^carnielli-2009]: Carnielli, Walter, Marcelo Coniglio, and Itala D’Ottaviano, 2009, “New Dimensions on Translations Between Logics”, *Logica Universalis*, 3(1): 1–18. doi:10.1007/s11787-009-0002-5
 
@@ -1112,7 +1109,7 @@ epistemology: in Latin America | feminist philosophy, approaches: Latin American
 
 [^gómez-torrente-2002]: –––, 2002, “The Problem of Logical Constants”, *Bulletin of Symbolic Logic*, 8(1): 1–37. doi:10.2178/bsl/1182353851
 
-[^gómez-torrente-2006]: –––, 2006 [2019], “Logical Truth”, in *The Stanford Encyclopedia of Philosophy*, (Spring 2019), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/logical-truth/](https://plato.stanford.edu/archives/spr2019/entries/logical-truth/)>
+[^gómez-torrente-2006]: –––, 2006 [2019], “Logical Truth”, in *The Stanford Encyclopedia of Philosophy*, (Spring 2019), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2019/entries/logical-truth/](../l/logical-truth.md)>
 
 [^gómez-torrente-2008]: –––, 2008, “Are There Model‐Theoretic Logical Truths That Are Not Logically True?”, in *New Essays on Tarski and Philosophy*, Douglas Patterson (ed.), Oxford: Oxford University Press, 340–368. doi:10.1093/acprof:oso/9780199296309.003.0013
 

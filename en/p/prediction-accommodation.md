@@ -1,4 +1,5 @@
 # Prediction versus Accommodation
+
 **First published Tue Jul 17, 2018; substantive revision Fri Sep 23, 2022**
 
 *Barnes, Eric Christian*
@@ -149,7 +150,7 @@ Deborah Mayo has argued (particularly in Mayo 1991, 1996, and 2014)[^mayo-1991][
 
 Giere (1984: 161, 163) affirms that evidence *H* was built to fit cannot support *H* because, given how *H* was built, it was destined to fit that evidence. Mayo summarizes his reasoning as follows:
 
-- (1) If *H* is use-constructed, then a successful fit is assured no matter what.
+* (1) If *H* is use-constructed, then a successful fit is assured no matter what.
 
 But Mayo notes that ‘no matter what’ can be interpreted in two ways: (a) no matter what the data are, and (b) no matter whether *H* is true or false. (1) is true when interpreted as (a), but in order to establish that accommodated evidence fails to support *H* (as Giere intends) (1) must be interpreted as (b). However, (1) is false when so interpreted. Mayo (1996: 271)[^mayo-1996] illustrates this with a simple example: let the evidence *e* be a list of SAT scores from students in a particular class. Use this evidence to compute the average score *x*, and set *h* = the mean SAT score for these students is *x*. Now of course *h* has been use-constructed from *e*. It is true that whatever mean score was computed would fit the data no matter what the data are—but hardly true that *h* would have fit the evidence no matter whether *h* was true or false. If *h* were false it would not fit the data, because the data will inevitably fit only a true hypothesis. Thus *h* has passed a maximally severe test: it is virtually impossible for *h* to fit the data if *h* is false—despite the fact that *h* is built to fit *e*.
 
@@ -181,12 +182,12 @@ A common argument for predictivism is that we should avoid inferring that a theo
 
 White (2003)[^white-2003] offers a theory of predictivism that begins with this same insight—the relevant *explanandum* is:
 
-- (ES) The theorist selected a datum-entailing theory.
+* (ES) The theorist selected a datum-entailing theory.
 
 This *explanandum* could be explained in one of two ways:
 
-- (DS)The theorist designed her theory to entail the datum.
-- (RA) The theorist’s selection of her theory was reliably aimed at the truth.
+* (DS)The theorist designed her theory to entail the datum.
+* (RA) The theorist’s selection of her theory was reliably aimed at the truth.
 
 White explains that (RA) means “roughly that the mechanisms which led to her selection of a theory gave her a good chance of arriving at the truth” (2003: 664). (Thus White analogizes the theorist to an ‘archer’ who is more or less reliable in ‘aiming’ at the truth in selecting a theory.) Then White offers a simple argument for predictivism: assuming ~DS, ES provides evidence for RA. But assuming DS, ES provides no evidence for RA. Thus, heuristic predictivism is true.
 
@@ -260,8 +261,8 @@ Insofar as the ultimate argument for realism clearly emphasizes a special role f
 
 An observational result *O* is novel for *T* if:
 
-- Independence Condition: There is a minimally adequate reconstruction of the reasoning leading to *T* that does not cite any qualitative generalization of *O*.
-- Uniqueness Condition: There is some qualitative generalization of *O* that *T* explains and predicts, and of which, at the time that *T* first does so, no alternative theory provides a viable reason to expect instances. (Leplin 1997: 77)[^leplin-1997].
+* Independence Condition: There is a minimally adequate reconstruction of the reasoning leading to *T* that does not cite any qualitative generalization of *O*.
+* Uniqueness Condition: There is some qualitative generalization of *O* that *T* explains and predicts, and of which, at the time that *T* first does so, no alternative theory provides a viable reason to expect instances. (Leplin 1997: 77)[^leplin-1997].
 
 Leplin clarifies that a ‘minimally adequate reconstruction’ of such reasoning will be a valid deduction *D* of the ‘basic identifying hypotheses’ of *T* from independently warranted background assumptions—the premises of *D* cannot be weakened or simplified while preserving *D*’s validity. Thus for Leplin what establishes whether *O* is a novel consequence of *T* is not whether *O* was actually used in the construction of *T*, but rather whether it was ‘needed’ for *T*’s construction. As with Worrall’s mature ‘essential use’ conception of novelty, what matters is whether there is a heuristic path to *T* that does not appeal to *O*, whether or not *O* was used in constructing *T*. The Uniqueness Condition helps bolster the argument for the truth of theories with true novel consequences, for if there were another theory $T'$ (incompatible with *T*) that also provides a viable explanation of *O*, the imputation of truth could not explain the novel success of both *T* and $T'$. The success of at least one would have to be due to chance, but if chance could explain one such success it could explain the other as well.
 
@@ -281,11 +282,7 @@ In response some realists have defended ‘selective realism’ which concedes t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=prediction-accommodation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/prediction-accommodation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=prediction-accommodation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/prediction-accommodation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=prediction-accommodation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/prediction-accommodation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=prediction-accommodation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/prediction-accommodation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -293,7 +290,7 @@ In response some realists have defended ‘selective realism’ which concedes t
 
 ## Related Entries
 
-confirmation | epistemology: Bayesian | Lakatos, Imre | Mill, John Stuart | Popper, Karl | realism: and theory change in science | scientific discovery | scientific explanation: 20th century theories | scientific method | scientific realism | Whewell, William
+[confirmation](../c/confirmation.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [Lakatos, Imre](../l/lakatos.md) | [Mill, John Stuart](../m/mill.md) | [Popper, Karl](../p/popper.md) | [realism: and theory change in science](../r/realism-theory-change.md) | [scientific discovery](../s/scientific-discovery.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md) | [scientific method](../s/scientific-method.md) | [scientific realism](../s/scientific-realism.md) | [Whewell, William](../w/whewell.md)
 
 ## Notes（原文脚注）
 

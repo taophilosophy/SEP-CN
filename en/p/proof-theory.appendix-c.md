@@ -2,15 +2,15 @@
 
 > （《proof-theory》词条补充材料，源：plato.stanford.edu/entries/proof-theory/appendix-c.html）
 
-#### Supplement to Proof Theory
+## Supplement to Proof Theory
 
 ## C. Bar Induction, Spector’s Result, and the Ω-rule
 
 Here we discuss the principle of bar induction, Spector’s proof and a relationship between bar induction and an infinitary proof rule devised by Buchholz.
 
-- C.1 Bar induction
-- C.2 An outline of Spector’s interpretation
-- C.3 Bar induction and Buchholz’ Ω-rule
+* C.1 Bar induction
+* C.2 An outline of Spector’s interpretation
+* C.3 Bar induction and Buchholz’ Ω-rule
 
 ### C.1 Bar induction
 
@@ -72,16 +72,15 @@ for any arithmetical formula $A(X)$ and arbitrary $\cL_2$-formula $F(u)$, where 
 
 Ever since the great successes with the *ω*-rule, which restored cut elimination in arithmetic, proof theorists were looking for stronger forms of infinitary proof rules that could bring about cut elimination for genuinely impredicative theories. Buchholz was the first who succeeded in finding such a rule. He introduced the Ω-rule in Buchholz 1977a, and extended versions of it are the central tool in Buchholz and Schütte 1988. A sequent calculus version of it was used in Rathjen and Weiermann 1993 to give a proof-theoretic bound on Kruskal’s theorem and this is the version we will briefly discuss. According to the intuitionist interpretation of an implication (called the Brouwer-Heyting-Kolmogorov (BHK) interpretation) the truth of an implication $C\to D$ is explained in terms of a construction that transforms any proof of *C* into a proof of *D*. This idea may serve as a first approach to the Ω-rule:
 
-- $(\tilde{\Omega})$If for every cut free proof[^note-54] $\cD$ of $\forall X A(X)$ we have $\cT(\cD)\vdash\Theta\Rightarrow \Xi$, then $\cT$ is considered to be a proof of $\Theta,\forall XF(X)\Rightarrow \Xi$.
+* $(\tilde{\Omega})$If for every cut free proof[^note-54] $\cD$ of $\forall X A(X)$ we have $\cT(\cD)\vdash\Theta\Rightarrow \Xi$, then $\cT$ is considered to be a proof of $\Theta,\forall XF(X)\Rightarrow \Xi$.
 
 Since any cut free proof of $\forall XA(X)$ can be transformed into a proof of $A(F)$, just by the operation $\cT$ of substituting $F(t)$ for $t\in X$ in $A(X)$, this rule allows one to prove $(\forall^2\mbox{-E})$. However, $(\tilde{\Omega})$ is just too naive an approach since this rule does not behave well with respect to cut elimination, particularly since side formulae (assumptions) are not taken into account. So the actual Ω-rule takes a rather more involved form:
 
 Definition C.3
 
-- $(\Omega)$If for all finite sets of $\Sigma^1_1$-formulae *Γ* and $\Pi^1_1$-formulae $\Delta$, every cut free proof $\cD$ of $$\Gamma\Rightarrow \Delta, \forall X A(X)$$ can be transformed into a proof $\cT(\cD)$ of $\Gamma,\Theta\Rightarrow \Delta,\Xi$, then $\cT$ is considered to be a proof of $\Theta,\forall XF(X)\Rightarrow \Xi$.
+* $(\Omega)$If for all finite sets of $\Sigma^1_1$-formulae *Γ* and $\Pi^1_1$-formulae $\Delta$, every cut free proof $\cD$ of $$\Gamma\Rightarrow \Delta, \forall X A(X)$$ can be transformed into a proof $\cT(\cD)$ of $\Gamma,\Theta\Rightarrow \Delta,\Xi$, then $\cT$ is considered to be a proof of $\Theta,\forall XF(X)\Rightarrow \Xi$.
 
 With the help of the Ω-rule one obtains an ordinal analysis of (**BI**.); see Buchholz and Schütte 1988 and Rathjen and Weiermann 1993. In view of Brouwer’s speculative justification of bar induction, it is perhaps gratifying to see that a proof-theoretic analysis of (**BI**) can be obtained via a rule that embodies transformations on infinite canonical proof trees.
-
 
 ## Notes（原文脚注，引自主文）
 

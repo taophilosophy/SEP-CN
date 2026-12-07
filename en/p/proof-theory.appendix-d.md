@@ -2,7 +2,7 @@
 
 > （《proof-theory》词条补充材料，源：plato.stanford.edu/entries/proof-theory/appendix-d.html）
 
-#### Supplement to Proof Theory
+## Supplement to Proof Theory
 
 ## D. Proof Theory of Set Theories
 
@@ -105,7 +105,6 @@ The associated infinitary proof system will have rules
 $$\tag{\(\iRef_{\Sigma(\zL_{\fE_n+\delta})}\)} \quad\quad\frac{\Gamma\Rightarrow \Delta, C(\vec{s})^{\zL_{\fE_n+\delta}}} {\Gamma \Rightarrow \Delta, (\exists z \in \zL_{\fE_n}) (\exists \vec{x} \in \zL_{\fE_n}) [\iTran(z) \land C(\vec{x})^{z}]}, $$
 
 where ${C}(\vec{x})$ is a $\Sigma$ formula, $\vec{s}$ are set terms of levels $<{\fE}_n+\delta$, and $\delta<{\fE}_{\omega}$. These rules suffice to bring about the embedding $\KP+\Sigma_1$-Separation into the infinitary proof system, but other reflection rules galore will be needed to carry out cut-elimination. For example, there will be “many” ordinals in the pertaining representation system that play the role of *δ*-$\Pi_{n+1}$-reflecting ordinals by virtue of corresponding reflection rules in the infinitary calculus. The corresponding collapsing functions also have new features. Instead of collapsing a single ordinal they will have to collapse intervals. In that way they are reminiscent of inverses of elementary embeddings, with the latter being associated with very large cardinals in classical set theory.
-
 
 ## Notes（原文脚注，引自主文）
 

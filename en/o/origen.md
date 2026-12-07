@@ -1,4 +1,5 @@
 # Origen
+
 **First published Mon Mar 10, 2014; substantive revision Tue Jul 21, 2026**
 
 *Edwards, Mark J.*
@@ -91,19 +92,15 @@ By convention Origen is a “Christian Platonist of Alexandria”. In fact, his 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=origen). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/origen/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=origen&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/origen/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=origen" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/origen/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=origen&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/origen/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Links to the Works of Origen in English, Greek and Latin](http://www.john-uebersax.com/plato/origen2.htm).
+* [Links to the Works of Origen in English, Greek and Latin](http://www.john-uebersax.com/plato/origen2.htm).
 
 ## Related Entries
 
-Aristotle, General Topics: metaphysics | Christian theology, philosophy and | cosmology: and theology | evil: problem of | God: and other ultimates | Numenius | Plato: middle period metaphysics and epistemology | Porphyry | trinity
+[Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [cosmology: and theology](../c/cosmology-theology.md) | [evil: problem of](../e/evil.md) | [God: and other ultimates](../g/god-ultimates.md) | [Numenius](../n/numenius.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Porphyry](../p/porphyry.md) | [trinity](../t/trinity.md)
 
 [^augustine-1998]: Augustine, 426, *The City of God Against the Pagans*, trans. R. W. Dyson, Cambridge: Cambridge University Press, 1998.
 

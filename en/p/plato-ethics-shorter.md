@@ -1,4 +1,5 @@
 # Plato’s Shorter Ethical Works
+
 **First published Wed Jul 6, 2005; substantive revision Sun Dec 18, 2022**
 
 Plato’s shorter ethical works show Socrates at work on topics related to virtue, which he believes we should seek for the sake of the soul as we should seek health for the body. Works in this group shows stylistic as well as philosophic affinities and are generally considered to have been written early in Plato’s career. The dialogues in this group are our main source for the philosophical style and teaching of the Platonic Socrates, who is thought by some scholars to be to a reasonable approximation of the historical figure. In this article, “Socrates” always refers to the Platonic figure in the works under discussion here. He is distinct from the Socrates of Plato’s middle works in that he treats the soul as a unity, whereas the Socrates of *Republic* 2–10 and other middle dialogues treats it as divided into two or three parts.
@@ -253,19 +254,15 @@ Socrates now renews the discussion on wisdom and courage (358d–360e). Socrates
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-ethics-shorter). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plato-ethics-shorter/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plato-ethics-shorter&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/plato-ethics-shorter/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-ethics-shorter" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-ethics-shorter/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-ethics-shorter&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-ethics-shorter/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Plato and his Dialogues](http://plato-dialogues.org/), maintained by Bernard Suzanne.
+* [Plato and his Dialogues](http://plato-dialogues.org/), maintained by Bernard Suzanne.
 
 ## Related Entries
 
-definitions | *episteme* and *techne* [= scientific knowledge and expertise] | Plato | Socrates | Sophists, The | wisdom
+[definitions](../d/definitions.md) | [*episteme* and *techne* \[= scientific knowledge and expertise\]](../e/episteme-techne.md) | [Plato](../p/plato.md) | [Socrates](../s/socrates.md) | [Sophists, The](../s/sophists.md) | wisdom
 
 [^ahbel-rappe-2012]: Ahbel-Rappe, S., 2012, “Is Socratic Ethics Egoistic?” *Classical Philology*, 107: 319–40.
 

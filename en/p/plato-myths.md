@@ -1,4 +1,5 @@
 # Plato’s Myths
+
 **First published Thu Jul 23, 2009; substantive revision Tue May 24, 2022**
 
 *Partenie, Catalin*
@@ -95,19 +96,15 @@ Plato was a celebrated figure in the Renaissance but only a few illustrations of
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-myths). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plato-myths/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plato-myths&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/plato-myths/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-myths" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-myths/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-myths&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-myths/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Last Judgments: Plato, Poetry and Myth](http://www.historyofphilosophy.net/plato-myth/), a short podcast by Peter Adamson (Philosophy, Kings College London).
+* [Last Judgments: Plato, Poetry and Myth](http://www.historyofphilosophy.net/plato-myth/), a short podcast by Peter Adamson (Philosophy, Kings College London).
 
 ## Related Entries
 
-Plato | Plato: middle period metaphysics and epistemology | Plato: rhetoric and poetry | Plato: *Timaeus* | Socrates
+[Plato](../p/plato.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Plato: rhetoric and poetry](../p/plato-rhetoric.md) | [Plato: *Timaeus*](../p/plato-timaeus.md) | [Socrates](../s/socrates.md)
 
 ### Acknowledgments
 

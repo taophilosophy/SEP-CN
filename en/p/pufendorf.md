@@ -1,9 +1,10 @@
 # Samuel Freiherr von Pufendorf
+
 **First published Wed Jul 29, 2026; substantive revision Fri Aug 21, 2026**
 
 *Seidler, Michael*
 
-[*Editor’s Note: The following entry replaces and is based on the former entry titled [Pufendorf’s Moral and Political Philosophy](https://plato.stanford.edu/archives/sum2026/entries/pufendorf-moral/).*]
+[*Editor’s Note: The following entry replaces and is based on the former entry titled [Pufendorf’s Moral and Political Philosophy](../p/pufendorf-moral.md).*]
 
 Samuel Freiherr von Pufendorf (1632–1694) was almost as unknown during most of the 19th and 20th centuries as he had been familiar during the preceding hundred years and more. His fate shows well how philosophical interests shape historical background narratives. More or less consciously, individual thinkers and the traditions they spawn frame themselves in terms of an edited past which – as in other forms of genealogy – they either appropriate, reject, revise, or ignore. Thus intellectual ancestry is always more controversial than biological inheritance, and the mere presence or absence of thinkers in particular developmental accounts is not necessarily an accurate indication of their actual historical role or importance.
 
@@ -218,7 +219,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 ### I. *Samuel Pufendorf: Gesammelte Werke*, Wilhelm Schmidt-Biggemann (ed.)
 
 | GW1 | [BW] *Briefwechsel*, 1996, D. Döring (ed.), Berlin: Akademie Verlag. [VI.1980] |
-| --- | --- |
+| --- | ------------------------------------------------------------------------------ |
 | GW2 | *De officio*, 1997, G. Hartung (ed.), Berlin: Akademie Verlag. [VII.1673; VIII.1691a] |
 | GW3 | *Elementa jurisprudentiae universalis*, 1999, T. Behme (ed.), Berlin: Akademie Verlag. [VII.1660] |
 | GW4 | *De jure naturae et gentium*, 2 vols. [4.1 and 4.2], 1998, F. Böhling (ed.), Berlin, Akademie Verlag; vol. 4.3: *Materialen und Kommentar*, Berlin: Gruyter 2014. [VII.1672, 1684, 1688a] |
@@ -230,7 +231,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 ### II. Editions, Reprints, & Translations of *Monzambano* [*De Statu Imperii Germanici*]
 
 | 1995 | *Monzambano, eines Veronesers ungescheuter offenherizger Discurs, oder gründlicher Bericht von der wahren Beschaffenheit und Zustand des Teutschen Reichs*. Geschrieben an seinen Bruder Laelium von Monzambano. Herrn zu Trezolan. … ins teutsche überssetzt durch ein ungenantes Glied der hochlöblichen Fruchtbringenden Gesellschaft [1669]; in *Staatslehre der frühen Neuzeit*, N. Hammerstein (ed.) (Series: Bibliothek der Geschichte und Politik, 16), Frankfurt/M: Deutscher Klassiker Verlag), pp. 568–931 (parallel text). [VII.1667, II.1910] |
-| --- | --- |
+| ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1994 | *Die Verfassung des Deutschen Reiches* (parallel text), H. Denzer (ed. and trans.), (Series: Bibliothek des Deutschen Staatswesens, H. Maier and M. Stolleis [eds.], Volume 4), Frankfurt/M: Insel; translation reprinted from Stuttgart: Reclam, 1976. [VII.1667, 1706; V.2007] |
 | 1910 | *Severinus de Monzambano* [Samuel von Pufendorf] *De statu Imperii Germanici*, F. Salomon (ed.), Weimar: Hermann Böhlaus Nachfolger. [VII.1667] |
 | 1877 | *Die Verfassung des deutschen Reiches von Samuel von Pufendorf*, H. Dove (trans.), Leipzig: Reclam. |
@@ -239,7 +240,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 ### III. Other Modern Editions & Translations
 
 | 2014 | *The Pufendorf Lectures: Annotations from the Teaching of Samuel Pufendorf, 1672–1674*, B. Lindberg (ed.). Stockholm: Kungl. Vitterhets historie och antikvitets akademien. [Lund U. student notes on Pufendorf’s classroom lectures over DJN and DO, in 1672–74, with an introduction and an English translation.] |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1995 | [KVS] *Kleine Vorträge und Schriften. Texte zur Geschichte, Pädagogik, Philosophie, Kirche und Völkerrecht*, D. Döring (ed.), Frankfurt/M: Klostermann. |
 | 1994 | [PW] *The Political Writings of Samuel Pufendorf*, C. L. Carr (ed.), M. J. Seidler (trans.), New York: Oxford University Press [IV.1995c, 1995e] |
 | 1991 | [Duty] *On the Duty of Man and Citizen According to Natural Law*, M. Silverthorne (trans.), J. Tully (ed.), New York: Cambridge University Press [VII.1673] |
@@ -248,7 +249,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 ### IV. Carnegie Classics Of International Law (Reprints & New Translations)
 
 | 1995a | *De officio hominis et civis juxta legem naturalem libri duo*, 2 vols., Volume 1: Text (series: The Classics of International Law, J. B. Scott [ed.], No. 10, reprint of Cantabrigiae: Hayes, 1682), Buffalo, NY: Hein; reprint of New York: Oxford University Press, 1927a. [I.1997{GW2}] |
-| --- | --- |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 1995b | *De officio hominis et civis juxta legem naturalem libri duo*, 2 vols., Volume 2: Translation, by F. G. Moore, Buffalo, NY: Hein; reprint of New York: Oxford University Press, 1927b. |
 | 1995c | *Elementorum jurisprudentiae universalis libri duo*, 2 vols., Volume 1: Text, with an Introduction by Hans Wehberg (series: The Classics of International Law, J. B. Scott [ed.], No. 15, photographic reproduction of Cantabrigiae: Hayes, 1672), Buffalo, NY: Hein; reprint of Oxford: Clarendon Press, 1931a. [I.1999{GW3}] |
 | 1995d | *Elementorum jurisprudentiae universalis libri duo*, 2 vols., Volume 2: Translation, by W. A. Oldfather, Buffalo, NY: Hein; reprint of Oxford: Clarendon Press, 1931b. [V.2009] |
@@ -258,7 +259,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 ### V. Natural Law & Enlightenment Classics (Edited Translations)
 
 | 2013 | *An Introduction to the History of the Principal Kingdoms and States of Europe*, J. Crull (trans.), M. J. Seidler (ed.), (series: Natural Law and Enlightenment Classics, K. Haakonssen [ed.]), Indianapolis: Liberty Fund. Newly revised edition of London: Gilliflower, 1695. [VII.1682] |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 2009 | *Two Books of the Elements of Universal Jurisprudence*, W. A. Oldfather (trans.), T. Behme (ed.), (series: Natural Law and Enlightenment Classics, K. Haakonssen [ed.]), Indianapolis: Liberty Fund. Revised edition of IV.1995d. |
 | 2007 | *The Present State of Germany*, E. Bohun (trans.), M. J. Seidler (ed.), (series: Natural Law and Enlightenment Classics, K. Haakonssen [ed.]), Indianapolis: Liberty Fund. Newly edited version of London: Chiswell, 1696; also reflecting Pufendorf’s second, posthumous edition by J. P. Gundling. [VII.1667, 1706] |
 | 2003 | *The Whole Duty of Man, According to the Law of Nature*, B. Tooke (trans.), I. Hunter and D. Saunders (eds.), (series: Natural Law and Enlightenment Classics, K. Haakonssen [ed.]), Indianapolis: Liberty Fund. [VIII.1735] |
@@ -268,7 +269,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 ### VI. Modern Reprints
 
 | 2005 | *Of the Law of Nature and Nations: Eight Books*, B. Kennett (trans.), … Fourth Edition, … To Which Is Now Prefixed Mr. Barbeyrac’s *Prefatory Discourse*, … done into English by Mr. [George] Carew, Hein Online Legal Classics Library; reissue of London: J. Walthoe et al., 1729. [VIII.1729]. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1998 | *Herrn Samuels Freyherrn von Pufendorf Acht Bücher vom Natur- und Völcker-Rechte*, mit Weitberühmten Jcti Johann Nicolai Hertii, Johann Barbeyrac und Anderer Hoch-Gelehrten Männer Ausserlesenen Anmerckungen Erläutert und in die Teutsche Sprache Übersetzt, 2 vols., Hildesheim: Olms; reprint of Frankfurt/M: Knoch, 1711. |
 | 1995 | *Severini de Monzambano Veronensis, De statu Imperii Germanici, ad Laelium fratrem, Dominum Trezolani, liber unus*, in *Staatslehre der frühen Neuzeit*, N. Hammerstein (ed.) (Series: Bibliothek der Geschichte und Politik, 16). Frankfurt/M: Deutscher Klassiker Verlag, pp. 568–931 (parallel text). [II.1995] |
 | 1992 | *Les devoirs de l’homme et du citoyen tels qu’ils lui sont préscrits par la loi naturelle*, J. Barbeyrac (trans.), 5th ed., Hildesheim: Olms; reprint of Amsterdam: Coup & Kuyper, 1735. |
@@ -282,7 +283,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 ### VII. Early Modern Editions
 
 | 1784 | *De rebus gestis Friderici Tertii, Electoris Brandenburgici, post primi Borussiae Regis commentariorum libri tres, complectentes annos 1688–1690. Fragmentum posthumum ex autographo auctoris editum*, E. F. de Hertzberg (ed.), Berlin: Decker. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 1744 | *De jure naturæ et gentium libri octo: cum integris commentariis virorum clarissimorum Jo. N. Hertii atque J. Barbeyraci. Accedit Eris Scandica*, G. Mascovius (ed.), Frankfurt am Main & Leipzig: Knoch. [VII.1686, I.2002{GW5}] |
 | 1716 | [Esaias Pufendorf], *Les anecdotes de Suède ou L’histoire secrète des changements arrivez dans la Suède sous le regne de Charles XI*, La Haye: Charpentier, [1680]. [VIII.1719] |
 | 1708 | *Dissertatio de foederibus inter Sueciam et Galliam in qua passim ostenditur, quam male illa a Gallis observata sint* …, The Hague: Johnson. [VII.1680, III.1995{KVS}] |
@@ -312,7 +313,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 ### VIII. Early Modern Translations
 
 | 1735 | *The Whole Duty of Man according to the Law of Nature*, A. Tooke (trans.), 5th ed., London: Gosling; newly edited as Pufendorf 2003. [V.2003] |
-| --- | --- |
+| ---- | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1729 | *Of the Law of Nature and Nations*, B. Kennett (trans.), 4th ed., to which are added all the large notes of Mr. Barbeyrac, … [and] Mr. Barbeyrac’s prefatory discourse, containing an historical and critical account of the science of morality … done into English by Mr. Carew, London: Walthoe. [VIII.1706, VI.2005] |
 | 1719 | [Esaias Pufendorf], *Memoirs of Sweden, Containing a Particular Account of the Great Change which Happened in the Government of that Kingdom, in the Reign of King Charles XI*…. / Written by a Foreign Minister Residing in Sweden at That Time, translated from the French, London: Innys. [VII.1716] |
 | 1714 | *Des Freyherrn von Pufendorff politische Betrachtung der geistlichen Monarchie des Stuhls zu Rom*, mit Anmerckungen, Christian Thomasius (ed.), Halle: Renger. [VII.1682 (c.12), 1688b; V.2013 (c.12), VI.1839] |
@@ -334,27 +335,23 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pufendorf). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pufendorf/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pufendorf&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/pufendorf/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pufendorf" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pufendorf/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pufendorf&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pufendorf/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Portrait of Samuel Pufendorf](https://upload.wikimedia.org/wikipedia/commons/1/1f/Samuel_von_Pufendorf2.jpg).
-- [NDB | ADB Deutsche Biographie](https://www.deutsche-biographie.de/sfz103778.html#ndbcontent).
-- [Zedler: *Universal-Lexicon*](https://www.zedler-lexikon.de/index.html?c=blaettern&id=266162&bandnummer=29&seitenzahl=0606&supplement=0&dateiformat=1%27%29), vol. 29, pp. 606–608.
-- [Michaud: *Biographie Universelle*](https://gallica.bnf.fr/ark:/12148/bpt6k51674f/f507.image.r=pufendorf), vol. 34, pp. 502–505.
-- [Samuel von Pufendorf](http://de.wikipedia.org/wiki/Samuel_Pufendorf), Wikipedia entry.
-- [Gallica](https://gallica.bnf.fr/), text archive of the Bibliothèque Nationale de France.
-- [Zentrales Verzeichnis Digitalisierter Drucke (ZVDD)](http://www.zvdd.de/), comprehensive directory of digitized sources in Germany since the 15th century.
-- [Natural Law 1625–1850: Database](https://naturallawdatabase.thulb.uni-jena.de/database/natlaw_76?ceid=114&no_cache=1&tx_joportal_listeneinstieg%5Bh%5D=1&tx_joportal_listeneinstieg%5Bjopaginatepage%5D=1&tx_joportal_listeneinstieg%5Bstartfrom%5D=0), an open-ended, collaborative biographical and bibliographical knowledge reservoir of early modern natural law.
-- [Natural Law and Enlightenment Series](https://about.libertyfund.org/collections/natural-law-and-enlightenment-classics/) (Online Library of Liberty), newly edited reprints of early modern natural law works in English translation.
+* [Portrait of Samuel Pufendorf](https://upload.wikimedia.org/wikipedia/commons/1/1f/Samuel_von_Pufendorf2.jpg).
+* [NDB | ADB Deutsche Biographie](https://www.deutsche-biographie.de/sfz103778.html#ndbcontent).
+* [Zedler: *Universal-Lexicon*](https://www.zedler-lexikon.de/index.html?c=blaettern&id=266162&bandnummer=29&seitenzahl=0606&supplement=0&dateiformat=1%27%29), vol. 29, pp. 606–608.
+* [Michaud: *Biographie Universelle*](https://gallica.bnf.fr/ark:/12148/bpt6k51674f/f507.image.r=pufendorf), vol. 34, pp. 502–505.
+* [Samuel von Pufendorf](http://de.wikipedia.org/wiki/Samuel_Pufendorf), Wikipedia entry.
+* [Gallica](https://gallica.bnf.fr/), text archive of the Bibliothèque Nationale de France.
+* [Zentrales Verzeichnis Digitalisierter Drucke (ZVDD)](http://www.zvdd.de/), comprehensive directory of digitized sources in Germany since the 15th century.
+* [Natural Law 1625–1850: Database](https://naturallawdatabase.thulb.uni-jena.de/database/natlaw_76?ceid=114&no_cache=1&tx_joportal_listeneinstieg%5Bh%5D=1&tx_joportal_listeneinstieg%5Bjopaginatepage%5D=1&tx_joportal_listeneinstieg%5Bstartfrom%5D=0), an open-ended, collaborative biographical and bibliographical knowledge reservoir of early modern natural law.
+* [Natural Law and Enlightenment Series](https://about.libertyfund.org/collections/natural-law-and-enlightenment-classics/) (Online Library of Liberty), newly edited reprints of early modern natural law works in English translation.
 
 ## Related Entries
 
-Bodin, Jean | contractarianism | cosmopolitanism | ethics: natural law tradition | German Philosophy: in the 18th century, prior to Kant | Grotius, Hugo | Hobbes, Thomas | Hobbes, Thomas: moral and political philosophy | legal obligation and authority | Leibniz, Gottfried Wilhelm: ethics | Locke, John: political philosophy | nature of law | political philosophy: medieval | Scottish Philosophy: in the 18th Century | sovereignty | voluntarism, theological | Wolff, Christian
+[Bodin, Jean](../b/bodin.md) | [contractarianism](../c/contractarianism.md) | [cosmopolitanism](../c/cosmopolitanism.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [German Philosophy: in the 18th century, prior to Kant](../1/18thGerman-preKant.md) | [Grotius, Hugo](../g/grotius.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [legal obligation and authority](../l/legal-obligation.md) | [Leibniz, Gottfried Wilhelm: ethics](../l/leibniz-ethics.md) | [Locke, John: political philosophy](../l/locke-political.md) | [nature of law](../l/lawphil-nature.md) | [political philosophy: medieval](../m/medieval-political.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [sovereignty](../s/sovereignty.md) | [voluntarism, theological](../v/voluntarism-theological.md) | [Wolff, Christian](../w/wolff-christian.md)
 
 [^roman-1625]: The following list is organized to facilitate usability, with bracketed Roman numerals in individual citations cross-referencing other sections of the bibliography. For a more complete and detailed list of sources, see the [Natural Law 1625–1850 Database](https://naturallawdatabase.thulb.uni-jena.de/database/natlaw_76?ceid=114&no_cache=1&tx_joportal_listeneinstieg%5Bh%5D=1&tx_joportal_listeneinstieg%5Bjopaginatepage%5D=1&tx_joportal_listeneinstieg%5Bstartfrom%5D=0).
 

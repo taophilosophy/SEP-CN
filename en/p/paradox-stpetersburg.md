@@ -1,11 +1,12 @@
 # The St. Petersburg Paradox
+
 **First published Tue Jul 30, 2019; substantive revision Tue Aug 1, 2023**
 
 *Peterson, Martin*
 
 The St. Petersburg paradox was introduced by Nicolaus Bernoulli in 1713. It continues to be a reliable source for new puzzles and insights in decision theory.
 
-The standard version of the St. Petersburg paradox is derived from the St. Petersburg game, which is played as follows: A fair coin is flipped until it comes up heads the first time. At that point the player wins $\$2^n,$ where *n* is the number of times the coin was flipped. How much should one be willing to pay for playing this game? Decision theorists advise us to apply the principle of maximizing expected value. According to this principle, the value of an uncertain prospect is the sum total obtained by multiplying the value of each possible outcome with its probability and then adding up all the terms (see the entry on normative theories of rational choice: expected utility). In the St. Petersburg game the monetary values of the outcomes and their probabilities are easy to determine. If the coin lands heads on the first flip you win \$2, if it lands heads on the second flip you win \$4, and if this happens on the third flip you win \$8, and so on. The probabilities of the outcomes are $\frac{1}{2}$, $\frac{1}{4}$, $\frac{1}{8}$,…. Therefore, the expected monetary value of the St. Petersburg game is
+The standard version of the St. Petersburg paradox is derived from the St. Petersburg game, which is played as follows: A fair coin is flipped until it comes up heads the first time. At that point the player wins $\$2^n,$ where *n* is the number of times the coin was flipped. How much should one be willing to pay for playing this game? Decision theorists advise us to apply the principle of maximizing expected value. According to this principle, the value of an uncertain prospect is the sum total obtained by multiplying the value of each possible outcome with its probability and then adding up all the terms (see the entry on [normative theories of rational choice: expected utility](../r/rationality-normative-utility.md)). In the St. Petersburg game the monetary values of the outcomes and their probabilities are easy to determine. If the coin lands heads on the first flip you win \$2, if it lands heads on the second flip you win \$4, and if this happens on the third flip you win \$8, and so on. The probabilities of the outcomes are $\frac{1}{2}$, $\frac{1}{4}$, $\frac{1}{8}$,…. Therefore, the expected monetary value of the St. Petersburg game is
 
 $$\begin{align} \frac{1}{2}\cdot 2 + \frac{1}{4}\cdot 4 + \frac{1}{8}\cdot 8 + \cdots &= 1+1+1+ \cdots \\ &= \sum_{n=1}^{\infty} \left(\frac{1}{2}\right)^n \cdot 2^n \\ &= \infty. \end{align}$$
 
@@ -103,7 +104,7 @@ If this does not convince the player, we can imagine that the central bank issue
 
 Jeffrey is probably right that “a crisp new billion billion dollar bill” would trigger some inflation, but this seems to be something we could take into account as we construct the game. All that matters is that the utilities in the payoff scheme are linear.
 
-Readers who feel unconvinced by this argument may wish to imagine a version of the St. Petersburg game in which the player is hooked up to Nozick’s Experience Machine (see section 2.3 in the entry on hedonism). By construction, this machine can produce any pleasurable experience the agent wishes. So once the coin has been flipped *n* times, the Experience Machine will generate a pleasurable experience worth $2^n$ units of utility on the player’s personal utility scale. Aumann (1977)[^aumann-1977] notes without explicitly mention the Experience Machine that:
+Readers who feel unconvinced by this argument may wish to imagine a version of the St. Petersburg game in which the player is hooked up to Nozick’s Experience Machine (see section 2.3 in the entry on [hedonism](../h/hedonism.md)). By construction, this machine can produce any pleasurable experience the agent wishes. So once the coin has been flipped *n* times, the Experience Machine will generate a pleasurable experience worth $2^n$ units of utility on the player’s personal utility scale. Aumann (1977)[^aumann-1977] notes without explicitly mention the Experience Machine that:
 
 > The payoffs need not be expressible in terms of a fixed finite number of commodities, or in terms of commodities at all […] the lottery ticket […] might be some kind of open-ended activity -- one that could lead to sensations that he has not heretofore experienced. Examples might be religious, aesthetic, or emotional experiences, like entering a monastery, climbing a mountain, or engaging in research with possibly spectacular results. (Aumann 1977: 444)[^aumann-1977]
 
@@ -111,7 +112,7 @@ A possible example of the type of experience that Aumann has in mind could be th
 
 Another type of practical worry concerns the temporal dimension of the St. Petersburg game. Brito (1975)[^brito-1975] claims that the coin flipping may simply take too long time. If each flip takes *n* seconds, we must make sure it would be *possible* to flip it sufficiently many times before the player dies. Obviously, if there exists an upper limit to how many times the coin can be flipped the expected utility would be finite too.
 
-A straightforward response to this worry is to imagine that the flipping took place yesterday and was recorded on video. The first flip occurred at 11 p.m. sharp, the second flip $\frac{60}{2}$ minutes later, the third $\frac{60}{4}$ minutes after the second, and so on. The video has not yet been made available to anyone, but as soon as the player has paid the fee for playing the game the video will be placed in the public domain. Note that the coin could in principle have been flipped infinitely many times within a single hour. (This is an example of a “supertask”; see the entry on supertasks.)
+A straightforward response to this worry is to imagine that the flipping took place yesterday and was recorded on video. The first flip occurred at 11 p.m. sharp, the second flip $\frac{60}{2}$ minutes later, the third $\frac{60}{4}$ minutes after the second, and so on. The video has not yet been made available to anyone, but as soon as the player has paid the fee for playing the game the video will be placed in the public domain. Note that the coin could in principle have been flipped infinitely many times within a single hour. (This is an example of a “supertask”; see the entry on [supertasks](../s/spacetime-supertasks.md).)
 
 It is true that this random experiment requires the coin to be flipped faster and faster. At some point we would have to spin the coin faster than the speed of light. This is not *logically impossible* although this assumption violates a contingent law of nature. If you find this problematic, we can instead imagine that someone throws a dart on the real line between 0 and 1. The probability that the dart hits the first half of the interval, $\left[0, \frac{1}{2}\right),$ is $\frac{1}{2}.$ And the probability that the dart hits the next quarter, $\left[\frac{1}{2}, \frac{3}{4}\right),$ is $\frac{1}{4}$, and so on. If “coin flips” are generated in this manner the random experiment will be over in no time at all. To steer clear of the worry that no real-world dart is infinitely sharp we can define the point at which the dart hits the real line as follows: Let *a* be the area of the dart. The point at which the dart hits the interval [0,1] is defined such that half of the area of *a* is to the right of some vertical line through *a* and the other half to the left the vertical line. The point at which the vertical line crosses the interval [0,1] is the outcome of the random experiment.
 
@@ -121,11 +122,11 @@ In the contemporary literature on the St. Petersburg paradox practical worries a
 
 Arrow (1970: 92)[^arrow-1970] suggests that the utility function of a rational agent should be “taken to be a bounded function.… since such an assumption is needed to avoid [the St. Petersburg] paradox”. Basset (1987) makes a similar point; see also Samuelson (1977)[^samuelson-1977] and McClennen (1994)[^mcclennen-1994].
 
-Arrow’s point is that utilities must be bounded to avoid the St. Petersburg paradox and that traditional axiomatic accounts of the expected utility principle guarantee this to be the case. The well-known axiomatizations proposed by Ramsey (1926)[^ramsey-1926], von Neumann and Morgenstern (1947), and Savage (1954)[^savage-1954] do, for instance, all entail that the decision maker’s utility function is bounded. (See section 2.3 in the entry on decision theory for an overview of von Neumann and Morgenstern’s axiomatization.)
+Arrow’s point is that utilities must be bounded to avoid the St. Petersburg paradox and that traditional axiomatic accounts of the expected utility principle guarantee this to be the case. The well-known axiomatizations proposed by Ramsey (1926)[^ramsey-1926], von Neumann and Morgenstern (1947), and Savage (1954)[^savage-1954] do, for instance, all entail that the decision maker’s utility function is bounded. (See [section 2.3 in the entry on decision theory](../d/decision-theory.md) for an overview of von Neumann and Morgenstern’s axiomatization.)
 
 If the utility function is bounded, then the expected utility of the St. Petersburg game will of course be finite. But why do the axioms of expected utility theory guarantee that the utility function is bounded? The crucial assumption is that rationally permissible preferences over lotteries are *continuous*. To explain the significance of this axiom it is helpful to introduce some symbols. Let $\{pA, (1-p)B\}$ be the lottery that results in *A* with probability *p* and *B* with probability $1-p$. The expression $A\preceq B$ means that the agent considers *B* to be at least as good as *A*, i.e., weakly prefers *B* to *A*. Moreover, $A\sim B$ means that *A* and *B* are equi-preferred, and $A\prec B$ means that *B* is preferred to *A*. Consider:
 
-- *The Continuity Axiom:* Suppose $A \preceq B\preceq C$. Then there is a probability $p\in [0,1]$ such that $\{pA, (1-p)C\}\sim B$.
+* *The Continuity Axiom:* Suppose $A \preceq B\preceq C$. Then there is a probability $p\in [0,1]$ such that $\{pA, (1-p)C\}\sim B$.
 
 To explain why this axiom entails that no object can have infinite value, suppose for *reductio* that *A* is a prize check worth \$1, *B* is a check worth \$2, and *C* is a prize to which the agent assigns infinite utility. The decision maker’s preference is $A\prec B\prec C$, but there is no probability *p* such that $\{pA, (1-p)C\sim B$. Whenever *p* is nonzero the decision maker will strictly prefer $\{pA, (1-p)C\}$ to *B*, and if *p* is 0 the decision maker will strictly prefer *B*. So because no object (lottery or outcome) can have infinite value, and a utility function is defined by the utilities it assigns to those objects (lotteries or outcomes), the utility function has to be bounded.
 
@@ -147,11 +148,11 @@ Another objection is that if we ignore small probabilities, then we will sometim
 
 Nicholas J. J. Smith (2014)[^smith-2014] defends a modern version of Buffon’s solution. He bases his argument on the following principle:
 
-- *Rationally negligible probabilities (RNP):* For any lottery featuring in any decision problem faced by any agent, there is an $\epsilon > 0$ such that the agent need not consider outcomes of that lottery of probability less than *ε* incoming to a fully rational decision. (Smith 2014: 472)[^smith-2014]
+* *Rationally negligible probabilities (RNP):* For any lottery featuring in any decision problem faced by any agent, there is an $\epsilon > 0$ such that the agent need not consider outcomes of that lottery of probability less than *ε* incoming to a fully rational decision. (Smith 2014: 472)[^smith-2014]
 
 Smith points out that the order of the quantifiers in RNP is crucial. The claim is that for every lottery there exists some probability threshold *ε* below which all probabilities should be ignored, but it would be a mistake to think that one and the same *ε* is applicable to every lottery. This is important because otherwise we could argue that RNP allows us to combine thousands or millions of separate events with a probability of less than $\epsilon.$ It would obviously make little sense to ignore, say, half a million one-in-a-million events. By keeping in mind that that the appropriate *ε* may vary from case to case this worry can be dismissed.
 
-Smith also points out that if we ignore probabilities less than $\epsilon,$ then we have to increase some other probabilities to ensure that all probabilities sum up to one, as required by the probability axioms (see section 1 in the entry on interpretations of probability). Smith proposes a principle for doing this in a systematic manner.
+Smith also points out that if we ignore probabilities less than $\epsilon,$ then we have to increase some other probabilities to ensure that all probabilities sum up to one, as required by the probability axioms (see [section 1 in the entry on interpretations of probability](../p/probability-interpret.md)). Smith proposes a principle for doing this in a systematic manner.
 
 However, *why* should we accept RNP? What is the *argument* for accepting this controversial principle apart from the fact that it would solve the St. Petersburg paradox? Smith’s argument goes as follows:
 
@@ -178,7 +179,7 @@ In the Petrograd game introduced by Colyvan (2008)[^colyvan-2008] the player win
 *Table 1*
 
 | *Probability* | $\frac{1}{2}$ | $\frac{1}{4}$ | $\frac{1}{8}$ | … |
-| --- | --- | --- | --- | --- |
+| ------------- | ------------- | ------------- | ------------- | - |
 | St. Petersburg | 2 | 4 | 8 | … |
 | Petrograd | $2+1$ | $4+1$ | $8+1$ | … |
 
@@ -199,7 +200,7 @@ However, Peterson (2013)[^peterson-2013] notes that REUT cannot explain why the 
 *Table 2*
 
 | *Probability* | $\frac{1}{2}$ | $\frac{1}{4}$ | $\frac{1}{8}$ | $\frac{1}{16}$ | … |
-| --- | --- | --- | --- | --- | --- |
+| ------------- | ------------- | ------------- | ------------- | -------------- | - |
 | Leningrad | 2 | 4 | $8+\textrm{SP}$ | 16 | … |
 | Leningradskij | 2 | $4+\textrm{SP}$ | 8 | 16 | … |
 
@@ -261,11 +262,7 @@ For hundreds of years, decision theorists have agreed that rational agents shoul
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paradox-stpetersburg). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/paradox-stpetersburg/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=paradox-stpetersburg&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/paradox-stpetersburg/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paradox-stpetersburg" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paradox-stpetersburg/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paradox-stpetersburg&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/paradox-stpetersburg/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -273,7 +270,7 @@ For hundreds of years, decision theorists have agreed that rational agents shoul
 
 ## Related Entries
 
-decision theory | hedonism | infinity | Pascal’s wager | probability, interpretations of | rational choice, normative: expected utility | space and time: supertasks | statistics, philosophy of
+[decision theory](../d/decision-theory.md) | [hedonism](../h/hedonism.md) | [infinity](../i/infinity.md) | [Pascal’s wager](../p/pascal-wager.md) | [probability, interpretations of](../p/probability-interpret.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md) | [space and time: supertasks](../s/spacetime-supertasks.md) | [statistics, philosophy of](../s/statistics.md)
 
 [^alexander-2011]: Alexander, J. M., 2011, “Expectations and Choiceworthiness”, *Mind*, 120(479): 803–817. doi:10.1093/mind/fzr049
 

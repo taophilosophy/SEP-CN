@@ -1,4 +1,5 @@
 # Michael Oakeshott
+
 **First published Tue Mar 8, 2016; substantive revision Thu Feb 1, 2024**
 
 *Nardin, Terry*
@@ -123,19 +124,15 @@ A different aspect of Oakeshott’s conception of historical inquiry can be brou
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=oakeshott). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/oakeshott/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=oakeshott&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/oakeshott/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=oakeshott" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/oakeshott/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=oakeshott&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/oakeshott/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Michael Oakeshott Association](https://michaeloakeshottassociation.org/)
+* [Michael Oakeshott Association](https://michaeloakeshottassociation.org/)
 
 ## Related Entries
 
-categories | history and historiography, philosophy of | idealism | nature of law | practical reason
+[categories](../c/categories.md) | [history and historiography, philosophy of](../h/history.md) | [idealism](../i/idealism.md) | [nature of law](../l/lawphil-nature.md) | [practical reason](../p/practical-reason.md)
 
 [^oakeshott-1933]: Oakeshott, M., 1933 [*EM*], *Experience and Its Modes*, Cambridge: Cambridge University Press.
 
@@ -265,7 +262,7 @@ categories | history and historiography, philosophy of | idealism | nature of la
 
 [^thompson-2019]: Thompson, M., 2019, *Michael Oakeshott and the Cambridge School on the History of Political Thought*, London: Routledge.
 
-[^wallace-2020]: Wallace, R., 2020, “Practical Reason”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), E. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/practical-reason/](https://plato.stanford.edu/archives/spr2020/entries/practical-reason/)>.
+[^wallace-2020]: Wallace, R., 2020, “Practical Reason”, *The Stanford Encyclopedia of Philosophy* (Spring 2020 Edition), E. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2020/entries/practical-reason/](../p/practical-reason.md)>.
 
 [^walzer-1987]: Walzer, M., 1987, *Interpretation and Social Criticism*, Cambridge, MA: Harvard University Press.
 

@@ -2,7 +2,7 @@
 
 > （《proof-theory》词条补充材料，源：plato.stanford.edu/entries/proof-theory/appendix-b.html）
 
-#### Supplement to Proof Theory
+## Supplement to Proof Theory
 
 ## B. Turing’s and Feferman’s Results on Recursive Progressions
 
@@ -35,7 +35,6 @@ Theorem B.2 (Feferman’s completeness theorem 1962) Let $(\bT_a)_{a\in{\cO}}$ b
 For any true arithmetical sentence *θ* there exists $a\in{\cO}$ such that $\bT_a\vdash \theta$. Moreover, $a\in{\cO}$ can be chosen such that $\left|a\right| <\omega^{\omega^{\omega+1}}$.
 
 In contrast to Turing’s result, Theorem 5.2, the proof of B.2 is rather difficult; it also utilizes a theorem from Shoenfield 1959 stating that Peano arithmetic with the recursive *ω*-rule is complete for arithmetical statements.[^note-50] However, as far as mathematical knowledge is concerned, the same circularity as in Turing’s completeness theorem obtains in Theorem B.2 in that recognizing an $a\in{\cO}$ with $\bT_a\vdash \psi$ is at least as hard as recognizing that *ψ* is true. The starting point for constructing such an $a\in{\cO}$ therefore is the truth of *ψ* and as in Turing’s theorem one proceeds to cook up *a* via an application of the primitive recursion theorem, albeit this time a very intricate one.
-
 
 ## Notes（原文脚注，引自主文）
 

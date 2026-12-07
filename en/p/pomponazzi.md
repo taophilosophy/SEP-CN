@@ -1,4 +1,5 @@
 # Pietro Pomponazzi
+
 **First published Tue Nov 7, 2017; substantive revision Thu Oct 23, 2025**
 
 *Martin, Craig*
@@ -105,22 +106,18 @@ Despite numerous negative assessments, some sixteenth-century philosophers pursu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pomponazzi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pomponazzi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pomponazzi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/pomponazzi/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pomponazzi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pomponazzi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pomponazzi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pomponazzi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Adamson, Peter, 2020, [“Of Two Minds: Pomponazzi and Nifo on the Intellect”](https://historyofphilosophy.net/pomponazzi-nifo), *History of Philosophy Without Any Gaps* (podcast).
-- Perfetti, Stefano, “Pietro Pomponazzi”, *Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/pomponazzi/](https://plato.stanford.edu/archives/fall2017/entries/pomponazzi/)>. [This was the previous entry on Pomponazzi in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pomponazzi).]
-- [Pomponazzi, Pietro](https://www.treccani.it/enciclopedia/pietro-pomponazzi_%28Dizionario-di-filosofia%29/) (2009, in Italian), in *Dizionario di filosofia*, L’Istituto della Enciclopedia Italiana.
-- [Pomponazzi, Pietro](https://www.treccani.it/enciclopedia/pietro-pomponazzi_%28Dizionario-Biografico%29/) (2015, in Italian), in *Dizionario biografico degli italiani*, L’Istituto della Enciclopedia Italiana.
+* Adamson, Peter, 2020, [“Of Two Minds: Pomponazzi and Nifo on the Intellect”](https://historyofphilosophy.net/pomponazzi-nifo), *History of Philosophy Without Any Gaps* (podcast).
+* Perfetti, Stefano, “Pietro Pomponazzi”, *Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/pomponazzi/](../p/pomponazzi.md)>. [This was the previous entry on Pomponazzi in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pomponazzi).]
+* [Pomponazzi, Pietro](https://www.treccani.it/enciclopedia/pietro-pomponazzi_%28Dizionario-di-filosofia%29/) (2009, in Italian), in *Dizionario di filosofia*, L’Istituto della Enciclopedia Italiana.
+* [Pomponazzi, Pietro](https://www.treccani.it/enciclopedia/pietro-pomponazzi_%28Dizionario-Biografico%29/) (2015, in Italian), in *Dizionario biografico degli italiani*, L’Istituto della Enciclopedia Italiana.
 
 ## Related Entries
 
-Alexander of Aphrodisias | Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West | Aristotelianism: in the Renaissance | Ficino, Marsilio | Heytesbury, William | Ibn Rushd [Averroes] | natural philosophy: in the Renaissance | Pico della Mirandola, Giovanni
+[Alexander of Aphrodisias](../a/alexander-aphrodisias.md) | [Arabic and Islamic Philosophy, historical and methodological topics in: influence of Arabic and Islamic Philosophy on the Latin West](../a/arabic-islamic-influence.md) | [Aristotelianism: in the Renaissance](../a/aristotelianism-renaissance.md) | [Ficino, Marsilio](../f/ficino.md) | [Heytesbury, William](../h/heytesbury.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [natural philosophy: in the Renaissance](../n/natphil-ren.md) | [Pico della Mirandola, Giovanni](../p/pico-della-mirandola.md)
 
 [^for-1988]: For extensive bibliographies, including lists of manuscripts and editions of university lectures and short works, see Lohr 1988; Pietro Pomponazzi, [1567] 2004; Pietro Pomponazzi, [1525] 2013: 2715–69.
 

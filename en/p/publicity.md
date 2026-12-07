@@ -1,4 +1,5 @@
 # Publicity
+
 **First published Wed Jan 12, 2005; substantive revision Mon Nov 8, 2021**
 
 *Gosseries, Axel, Parr, Tom*
@@ -333,20 +334,16 @@ Finally, we briefly presented Rawls’s uses of the idea of publicity. The varie
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=publicity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/publicity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=publicity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/publicity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=publicity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/publicity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=publicity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/publicity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Fuchs, Meredith, Barbara Elias, Daniel López, and Thomas Blanton, 2004, [The Freedom of Information Act on its 38th Birthday](http://nsarchive.gwu.edu/news/20040704/), in the National Security Archive web pages at George Washington University.
-- [Freedominfo.org](http://www.freedominfo.org/) (the online network of freedom of information advocates), maintained by Sheila Coronel (Executive Director of the Philippine Center for Investigative Journalism) and Thomas Blanton (Director of George Washington University’s National Security Archive).
+* Fuchs, Meredith, Barbara Elias, Daniel López, and Thomas Blanton, 2004, [The Freedom of Information Act on its 38th Birthday](http://nsarchive.gwu.edu/news/20040704/), in the National Security Archive web pages at George Washington University.
+* [Freedominfo.org](http://www.freedominfo.org/) (the online network of freedom of information advocates), maintained by Sheila Coronel (Executive Director of the Philippine Center for Investigative Journalism) and Thomas Blanton (Director of George Washington University’s National Security Archive).
 
 ## Related Entries
 
-consequentialism | justification, political: public | Kant, Immanuel | Plato | privacy | public reason | Sidgwick, Henry
+[consequentialism](../c/consequentialism.md) | [justification, political: public](../j/justification-public.md) | [Kant, Immanuel](../k/kant.md) | [Plato](../p/plato.md) | [privacy](../p/privacy.md) | [public reason](../p/public-reason.md) | [Sidgwick, Henry](../s/sidgwick.md)
 
 ### Acknowledgments
 
@@ -530,7 +527,7 @@ Connect this as well with Sunstein’s views on group polarization, and especial
 
 [^note-61]: Chambers (2004: 405f.) defends a two-tiered model involving a back and forth movement between, on the one hand, closed discussion that can be bargain-oriented (rather than a deliberation-oriented) but that due to an internal diversity of opinions will at least avoid the risk of relying on particularistic reasons, and on the other hand open public debate.
 
-[^note-62]: This inhibition on appealing to certain valid reasons is sometimes called *anti-perfectionism*. Anti-perfectionism is simply the denial of perfectionism, according to which “there is no fundamental principled inhibition on governments acting for any valid moral reason” (Raz 1989: 1230)[^raz-1989]. See entry on [perfectionism in moral and political philosophy](http://plato.stanford.edu/entries/perfectionism-moral/#PerPol).
+[^note-62]: This inhibition on appealing to certain valid reasons is sometimes called *anti-perfectionism*. Anti-perfectionism is simply the denial of perfectionism, according to which “there is no fundamental principled inhibition on governments acting for any valid moral reason” (Raz 1989: 1230)[^raz-1989]. See entry on [perfectionism in moral and political philosophy](../p/perfectionism-moral.md).
 
 [^note-63]: This idea has a long historical pedigree, including within the work of Rousseau, whose “fundamental question” concerns whether it is possible to reconcile the importance of protecting a citizen’s freedom with the fact that his relationship to the state is both nonvoluntary and coercive, see Cohen 1986: 274–88.
 

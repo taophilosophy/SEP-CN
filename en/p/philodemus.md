@@ -1,4 +1,5 @@
 # Philodemus
+
 **First published Wed Apr 10, 2013; substantive revision Wed Jan 16, 2019**
 
 *Blank, David*
@@ -282,33 +283,29 @@ The number of Philodemus’ philosophical books and the complexities of their pr
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philodemus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/philodemus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=philodemus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/philodemus/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philodemus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/philodemus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=philodemus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/philodemus/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Online bibliographies
 
-- [The books from Herculaneum](http://www.herculaneum.ox.ac.uk/?q=books).
-- [A bibliography for the Herculaneum Papyri](http://www.oxfordbibliographies.com/view/document/obo-9780195389661/obo-9780195389661-0170.xml?rskey=mCHvFv&result=1&q=Herculaneum+Papyri#firstMatch), including much about Philodemus and his works, by W. B. Henry.
+* [The books from Herculaneum](http://www.herculaneum.ox.ac.uk/?q=books).
+* [A bibliography for the Herculaneum Papyri](http://www.oxfordbibliographies.com/view/document/obo-9780195389661/obo-9780195389661-0170.xml?rskey=mCHvFv&result=1&q=Herculaneum+Papyri#firstMatch), including much about Philodemus and his works, by W. B. Henry.
 
 ### Online texts
 
-- [Chartes](http://www.chartes.it/index.php) is an online database of information serving as a guide to the Herculaneum papyri. It allows one to find information about the state of each numbered piece of papyrus in the Naples collection, including the identification (if any) of the work it contains, its unrolling date(s), drawings, etc., along with a photo showing its handwriting; it also gives information and links to bibliographical items publishing or mentioning each papyrus.
-- [The T(hesaurus) H(erculanensium) V(oluminum) Project](http://epikur-wuerzburg.de/aktivitaeten/thv/), hosts digitized versions of an increasing number of texts of Herculaneum papyri. Designed for those who have suggestions for emendations and interpretation of the texts, the site enters the best texts available, displayed in the columnar format of the papyrus, and allows users to suggest improvements.
+* [Chartes](http://www.chartes.it/index.php) is an online database of information serving as a guide to the Herculaneum papyri. It allows one to find information about the state of each numbered piece of papyrus in the Naples collection, including the identification (if any) of the work it contains, its unrolling date(s), drawings, etc., along with a photo showing its handwriting; it also gives information and links to bibliographical items publishing or mentioning each papyrus.
+* [The T(hesaurus) H(erculanensium) V(oluminum) Project](http://epikur-wuerzburg.de/aktivitaeten/thv/), hosts digitized versions of an increasing number of texts of Herculaneum papyri. Designed for those who have suggestions for emendations and interpretation of the texts, the site enters the best texts available, displayed in the columnar format of the papyrus, and allows users to suggest improvements.
 
 ### Informational websites
 
-- [Philodemus Translation Project](http://www.classics.ucla.edu/index.php/philodemus), a site hosted by the Classics Department of UCLA, with images and explanations of some papyri of Philodemus’ *Rhetoric*.
-- [Officina dei Papiri Ercolanesi](http://www.bnnonline.it/index.php?it/121/officina-dei-papiri-ercolanesi), ‘Marcello Gigante’, hosted by Biblioteca Nazionale di Napoli ‘Vittorio Emmanuele III’ webpages for the section of the Library in which the papyri are conserved and studied. Explanatory materials on the page [I Papiri Ercolanesi](http://www.bnnonline.it/index.php?it/165/i-papiri-ercolanesi-libri-antiquiores-in-biblioteca).
-- [Würzburger Zentrum für Epikureismusforschung](http://epikur-wuerzburg.de/), a site containing many resources for the study of ancient Epicureanism, including Philodemus and the papyri of his works.
+* [Philodemus Translation Project](http://www.classics.ucla.edu/index.php/philodemus), a site hosted by the Classics Department of UCLA, with images and explanations of some papyri of Philodemus’ *Rhetoric*.
+* [Officina dei Papiri Ercolanesi](http://www.bnnonline.it/index.php?it/121/officina-dei-papiri-ercolanesi), ‘Marcello Gigante’, hosted by Biblioteca Nazionale di Napoli ‘Vittorio Emmanuele III’ webpages for the section of the Library in which the papyri are conserved and studied. Explanatory materials on the page [I Papiri Ercolanesi](http://www.bnnonline.it/index.php?it/165/i-papiri-ercolanesi-libri-antiquiores-in-biblioteca).
+* [Würzburger Zentrum für Epikureismusforschung](http://epikur-wuerzburg.de/), a site containing many resources for the study of ancient Epicureanism, including Philodemus and the papyri of his works.
 
 ## Related Entries
 
-doxography of ancient philosophy | Epicurus | Lucretius | Sextus Empiricus
+[doxography of ancient philosophy](../d/doxography-ancient.md) | [Epicurus](../e/epicurus.md) | [Lucretius](../l/lucretius.md) | [Sextus Empiricus](../s/sextus-empiricus.md)
 
 ### Acknowledgments
 

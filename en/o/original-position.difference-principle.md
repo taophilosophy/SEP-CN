@@ -2,12 +2,12 @@
 
 > （《original-position》词条补充材料，源：plato.stanford.edu/entries/original-position/difference-principle.html）
 
-#### Supplement to Original Position
+## Supplement to Original Position
 
 ## The Argument for the Difference Principle and the Four Stage Sequence
 
-- The Argument for the Difference Principle
-- The Four Stage Sequence
+* The Argument for the Difference Principle
+* The Four Stage Sequence
 
 ### The Argument for the Difference Principle
 

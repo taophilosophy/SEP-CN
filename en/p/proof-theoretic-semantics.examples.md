@@ -2,7 +2,7 @@
 
 > （《proof-theoretic-semantics》词条补充材料，源：plato.stanford.edu/entries/proof-theoretic-semantics/examples.html）
 
-#### Supplement to Proof-Theoretic Semantics
+## Supplement to Proof-Theoretic Semantics
 
 ## Examples of Proof-theoretic Validity
 
@@ -142,7 +142,7 @@ If we argue classically, we can disregard justifications and rephrase the defini
 3. A disjunction $A\vee B$ is *S*-valid, if either *A* or *B* is *S*-valid.
 4. An implication $A \rightarrow B$ is *S* valid, if for every extension $S'$ of *S*, if *A* if $S'$-valid then *B* is $S'$-valid.
 
-This very much resembles Kripke-semantics of intuitionistic logic (see Troelstra and van Dalen, 1988, Ch. 2, and the entry on intuitionistic logic). The reference points (worlds) are atomic systems *S*, and accessibility is the extension relation between such systems. We can identify an atomic system with the set of atoms and rules derivable in it. Furthermore, we can identify rules with implications, as implications together with modus ponens behave like rules. The atomic systems *S* can thus be identified with deductively closed sets of implications. Together with the subset ordering as accessibility relation, we obtain exactly what in Kripke-style completeness proofs is known as the canonical model for implicational logic. Thus we can conclude that for implicational logic (and, in fact, for implication-conjunction logic), Prawitz’s completeness conjecture is correct, i.e., conjunction-implication logic is complete with respect to validity-based semantics.
+This very much resembles Kripke-semantics of intuitionistic logic (see Troelstra and van Dalen, 1988, Ch. 2, and the entry on i[ntuitionistic logic](../l/logic-intuitionistic.md)). The reference points (worlds) are atomic systems *S*, and accessibility is the extension relation between such systems. We can identify an atomic system with the set of atoms and rules derivable in it. Furthermore, we can identify rules with implications, as implications together with modus ponens behave like rules. The atomic systems *S* can thus be identified with deductively closed sets of implications. Together with the subset ordering as accessibility relation, we obtain exactly what in Kripke-style completeness proofs is known as the canonical model for implicational logic. Thus we can conclude that for implicational logic (and, in fact, for implication-conjunction logic), Prawitz’s completeness conjecture is correct, i.e., conjunction-implication logic is complete with respect to validity-based semantics.
 
 However, the analogy to the canonical model breaks down if we add disjunction. In this case, in Kripke-style completeness proofs one has to require saturation, saying that, if a disjunction is member of a world of the canonical model, then so is one of its disjuncts. An explicit counterexample to Prawitz’s completeness conjecture can actually be given. Piecha, de Campos Sanz and Schroeder-Heister (2015) and, under weaker conditions, Piecha and Schroeder-Heister (2019) have shown that Harrop’s rule
 

@@ -1,4 +1,5 @@
 # Privacy
+
 **First published Tue May 14, 2002; substantive revision Thu Oct 19, 2023**
 
 *Roessler, Beate, DeCew, Judith*
@@ -200,7 +201,7 @@ This idea of an intrinsic value to privacy has, however, been criticized. An exa
 
 > It is just because this instrumental analysis makes privacy so vulnerable that we feel impelled to assign to privacy some intrinsic significance. But to translate privacy to the level of an intrinsic value might seem more a way of cutting off analysis than of carrying it forward. (1970: 140)
 
-Fried thus claims that even when we say we value something no matter what, we can still ask the question, “why should this be so?” However, the distinction between intrinsic and extrinsic value is generally a widely debated philosophical topic—not only in relation to privacy. One should therefore not expect it to be settled in the domain of the philosophy of privacy (see entry on intrinsic vs. extrinsic value ).
+Fried thus claims that even when we say we value something no matter what, we can still ask the question, “why should this be so?” However, the distinction between intrinsic and extrinsic value is generally a widely debated philosophical topic—not only in relation to privacy. One should therefore not expect it to be settled in the domain of the philosophy of privacy (see entry on [intrinsic vs. extrinsic value ](../v/value-intrinsic-extrinsic.md)).
 
 #### 3.3.2 Access Simpliciter
 
@@ -264,7 +265,7 @@ Norms of informational privacy allow people to control who knows what about them
 
 Debates about informational privacy hearken back to the interpretation of the US Constitution, beginning with the essay written by Justices Warren and Brandeis. (That essay was written after what they felt was an invasion of privacy by intrusive paparazzi in 1890.) It was in that essay that, for the first time, the *right to be left alone* was described as a constitutional right to privacy, in the sense that information about a person is worthy of protection even when it involves something that occurs in public (see §1.2).
 
-This form of privacy is relevant, primarily in friendships and love relationships, and serves both as protection *of* relationships and as protection *within* relationships. In some theories of privacy, this actually constitutes the very heart of privacy in the form of “relational privacy”, which guarantees opportunities for withdrawal that are constitutive for an authentic life (Fried 1968; Rachels 1975)[^fried-1968][^rachels-1975]. For further details, see entry on privacy and information technology.
+This form of privacy is relevant, primarily in friendships and love relationships, and serves both as protection *of* relationships and as protection *within* relationships. In some theories of privacy, this actually constitutes the very heart of privacy in the form of “relational privacy”, which guarantees opportunities for withdrawal that are constitutive for an authentic life (Fried 1968; Rachels 1975)[^fried-1968][^rachels-1975]. For further details, see entry on [privacy and information technology](../i/it-privacy.md).
 
 #### 3.3.7 Local Privacy
 
@@ -388,7 +389,7 @@ The issue of the datafication of daily life and its relation to privacy has been
 
 > Internet of Things (IoT) requires pervasive collection and linkage of user data to provide personalised experiences based on potentially invasive inferences. Consistent identification of users and devices is necessary for this functionality, which poses risks to user privacy. (2018: 266)
 
-She suggests guidelines for IoT developers which guarantee the protection of privacy in accordance with the GDPR, in cases such as smart homes and data gathered by Siri and Alexa (see also entries on privacy and information technology and ethics of artificial intelligence and robotics.)
+She suggests guidelines for IoT developers which guarantee the protection of privacy in accordance with the GDPR, in cases such as smart homes and data gathered by Siri and Alexa (see also entries on [privacy and information technology](../i/it-privacy.md) and [ethics of artificial intelligence and robotics](../e/ethics-ai.md).)
 
 #### 4.7.1 The Datafication of Life: Work
 
@@ -434,7 +435,7 @@ For Kappel, it
 
 In his paper, Kappel aims at
 
-> [shedding] some light on the epistemological component of informational privacy [since] the nature of this epistemological component of privacy is only sparsely discussed. (2013: 179; see also the entry on privacy and information technology)
+> [shedding] some light on the epistemological component of informational privacy [since] the nature of this epistemological component of privacy is only sparsely discussed. (2013: 179; see also the entry on [privacy and information technology](../i/it-privacy.md))
 
 ### 4.10 Privacy, Surveillance, and Power
 
@@ -486,19 +487,15 @@ Thus, if we look back to the beginnings of informational privacy in the late nin
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=privacy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/privacy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=privacy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/privacy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=privacy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/privacy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=privacy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/privacy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Electronic Privacy Information Center (EPIC)](https://www.epic.org/)
+* [Electronic Privacy Information Center (EPIC)](https://www.epic.org/)
 
 ## Related Entries
 
-artificial intelligence: ethics of | autonomy: in moral and political philosophy | ethics, biomedical: privacy in health care and research | feminist philosophy, interventions: philosophy of law | information technology: and privacy | legal rights | liberty: positive and negative | rights | rights: human | torts, theories of the common law of | value: intrinsic vs. extrinsic
+[artificial intelligence: ethics of](../e/ethics-ai.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [ethics, biomedical: privacy in health care and research](../p/privacy-health.md) | [feminist philosophy, interventions: philosophy of law](../f/feminism-law.md) | [information technology: and privacy](../i/it-privacy.md) | [legal rights](../l/legal-rights.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [rights](../r/rights.md) | [rights: human](../r/rights-human.md) | [torts, theories of the common law of](../t/tort-theories.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md)
 
 [^allen-1988]: Allen, Anita L., 1988, *Uneasy Access: Privacy for Women in a Free Society*, (New Feminist Perspectives Series), Totowa, NJ: Rowman & Littlefield.
 

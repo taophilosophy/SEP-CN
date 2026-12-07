@@ -2,7 +2,7 @@
 
 > （《physics-experiment》词条补充材料，源：plato.stanford.edu/entries/physics-experiment/app2.html）
 
-#### Supplement to Experiment in Physics
+## Supplement to Experiment in Physics
 
 ## Appendix 2: The Discovery of CP Violation: A Persuasive Experiment
 
@@ -29,7 +29,6 @@ What was the difference between the episodes of parity nonconservation and CP vi
 The discovery of CP violation called for a theoretical explanation, a call that is still unanswered.
 
 Return to Experiment in Physics
-
 
 ## Notes（原文脚注，引自主文）
 

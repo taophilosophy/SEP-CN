@@ -1,4 +1,5 @@
 # Presupposition
+
 **First published Fri Apr 1, 2011; substantive revision Thu Jan 7, 2021**
 
 *Beaver, David I., Geurts, Bart, Denlinger, Kristie*
@@ -27,16 +28,16 @@ What makes presuppositions special? That is, to the extent that presuppositions 
 
 As regards the ubiquity of presuppositions, at least the following lexical classes and constructions are widely agreed to be presupposition triggers:
 
-- *factives* (Kiparsky and Kiparsky, 1970)[^kiparsky-1970] Berlusconi knows that he is signing the end of Berlusconism. → Berlusconi is signing the end of Berlusconism.
-- *aspectual verbs* (“stop, continue”) (Simons, 2001; Abusch, 2002; Lorenz, 1992)[^abusch-2002][^lorenz-1992][^simons-2001] China has stopped stockpiling metals. → China used to stockpile metals.
-- *temporal clauses headed by “before”, “after”, “since”, etc.* (Beaver and Condoravdi, 2003; Heinämäki, 1974)[^beaver-2003][^heinämäki-1974] The dude released this video before he went on a killing spree. → The dude went on a killing spree.
-- *manner adverbs* (Abbott, 2000)[^abbott-2000] Jamie ducked quickly behind the wall. → Jamie ducked behind the wall.
-- *sortally restricted predicates of various categories (e.g., “bachelor”)* (Thomason, 1972)[^thomason-1972] Julius is a bachelor. → Julius is an adult male.
-- *cleft sentences* (Delin, 1995; Prince, 1986)[^delin-1995][^prince-1986] It was Jesus who set me free. → Somebody set me free.
-- *quantifiers* (Roberts, 1995; Gawron, 1995; Abusch and Rooth, 2000; Cooper, 1983)[^abusch-2000][^cooper-1983][^gawron-1995][^roberts-1995] I have written to every headmaster in Rochdale. → There are headmasters in Rochdale.
-- *definite descriptions* (Strawson, 1950)[^strawson-1950] The Prime Minister of Trinidad and Tobago stood up and wagged his finger. → Trinidad and Tobago have a (unique) prime minister.
-- *names* (van der Sandt, 1992)[^sandt-1992] The author is Julius Seidensticker. → Julius Seidensticker exists.
-- *intonation (e.g., focus, contrast)* (Jackendoff, 1972; Geurts and van der Sandt, 2004; Roberts, 1998)[^geurts-2004][^jackendoff-1972][^roberts-1998] HE set me free.[^note-1] → Somebody set me free.
+* *factives* (Kiparsky and Kiparsky, 1970)[^kiparsky-1970] Berlusconi knows that he is signing the end of Berlusconism. → Berlusconi is signing the end of Berlusconism.
+* *aspectual verbs* (“stop, continue”) (Simons, 2001; Abusch, 2002; Lorenz, 1992)[^abusch-2002][^lorenz-1992][^simons-2001] China has stopped stockpiling metals. → China used to stockpile metals.
+* *temporal clauses headed by “before”, “after”, “since”, etc.* (Beaver and Condoravdi, 2003; Heinämäki, 1974)[^beaver-2003][^heinämäki-1974] The dude released this video before he went on a killing spree. → The dude went on a killing spree.
+* *manner adverbs* (Abbott, 2000)[^abbott-2000] Jamie ducked quickly behind the wall. → Jamie ducked behind the wall.
+* *sortally restricted predicates of various categories (e.g., “bachelor”)* (Thomason, 1972)[^thomason-1972] Julius is a bachelor. → Julius is an adult male.
+* *cleft sentences* (Delin, 1995; Prince, 1986)[^delin-1995][^prince-1986] It was Jesus who set me free. → Somebody set me free.
+* *quantifiers* (Roberts, 1995; Gawron, 1995; Abusch and Rooth, 2000; Cooper, 1983)[^abusch-2000][^cooper-1983][^gawron-1995][^roberts-1995] I have written to every headmaster in Rochdale. → There are headmasters in Rochdale.
+* *definite descriptions* (Strawson, 1950)[^strawson-1950] The Prime Minister of Trinidad and Tobago stood up and wagged his finger. → Trinidad and Tobago have a (unique) prime minister.
+* *names* (van der Sandt, 1992)[^sandt-1992] The author is Julius Seidensticker. → Julius Seidensticker exists.
+* *intonation (e.g., focus, contrast)* (Jackendoff, 1972; Geurts and van der Sandt, 2004; Roberts, 1998)[^geurts-2004][^jackendoff-1972][^roberts-1998] HE set me free.[^note-1] → Somebody set me free.
 
 And this is only a small sample of the words and syntactic constructions that have been classified as presupposition triggers, so even if in some cases there may be doubts about this diagnosis, it can hardly be doubted that presupposition triggers abound in everyday language. In the following sections we will discuss the behaviors which mark out presuppositions from ordinary entailments, and then introduce some of the theories that have been developed to account for those behaviors.
 
@@ -180,11 +181,7 @@ The knave stole most of the tarts—in fact, he stole them all.
 
 We can summarize the typical behavior of entailments, presuppositions, and conversational implicatures as follows:
 
-|   | Entailments | Presuppositions | Implicatures |
-| --- | --- | --- | --- |
-| Project from embeddings | no | yes | no |
-| Cancellable when embedded | — | yes | — |
-| Cancellable when unembedded | no | no | yes |
+<table> <tr> <td>&nbsp;</td> <td>Entailments</td> <td>Presuppositions</td> <td>Implicatures</td> </tr> <tr> <td>Project from embeddings</td> <td>no</td> <td>yes</td> <td>no</td> </tr> <tr> <td>Cancellable when embedded</td> <td>&mdash;</td> <td>yes</td> <td>&mdash;</td> </tr> <tr> <td>Cancellable when unembedded</td> <td>no</td> <td>no</td> <td>yes</td> </tr> </table>
 
 Because presuppositions are typically only cancellable when embedded, Gazdar (1979a, 1979b)[^gazdar-1979a][^gazdar-1979b] argues that presuppositions are usually entailed when the trigger is not embedded.
 
@@ -214,8 +211,7 @@ Weak Kleene fails as a theory of presupposition because it entails that presuppo
 
 For example, in classical logic a conjunction is bound to be false if one of its conjuncts is false, and therefore the same holds for Strong Kleene “and”. Similarly, since in classical logic a disjunction must be true if one of its disjuncts is true, the same holds for Strong Kleene “or”. We obtain the following truth tables for the main binary connectives:
 
-| Conjunction <table class="two-rules cellpad-med-dense cell-center monospace" title="Strong Kleene truth table for conjunction"> <tr> <td><span class="nw serif">&phi;&thinsp;&and;&thinsp;&psi;</span></td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>t</td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>f</td> <td>f</td> <td>f</td> <td>f</td> </tr> <tr> <td>&#10029;</td> <td>&#10029;</td> <td>f</td> <td>&#10029;</td> </tr> </table> | Disjunction <table class="two-rules cellpad-med-dense cell-center monospace" title="Strong Kleene truth table for disjunction"> <tr> <td><span class="nw serif">&phi;&thinsp;&or;&thinsp;&psi;</span></td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>t</td> <td>t</td> <td>t</td> <td>t</td> </tr> <tr> <td>f</td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>&#10029;</td> <td>t</td> <td>&#10029;</td> <td>&#10029;</td> </tr> </table> | Implication <table class="two-rules cellpad-med-dense cell-center monospace" title="Strong Kleene truth table for implication"> <tr> <td><span class="nw serif">&phi;&thinsp;&rarr;&thinsp;&psi;</span></td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>t</td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>f</td> <td>t</td> <td>t</td> <td>t</td> </tr> <tr> <td>&#10029;</td> <td>t</td> <td>&#10029;</td> <td>&#10029;</td> </tr> </table> |
-| --- | --- | --- |
+<table> <tr> <td style="width: 33%;">Conjunction <table class="two-rules cellpad-med-dense cell-center monospace" title="Strong Kleene truth table for conjunction"> <tr> <td><span class="nw serif">&phi;&thinsp;&and;&thinsp;&psi;</span></td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>t</td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>f</td> <td>f</td> <td>f</td> <td>f</td> </tr> <tr> <td>&#10029;</td> <td>&#10029;</td> <td>f</td> <td>&#10029;</td> </tr> </table> </td> <td style="width: 33%;">Disjunction <table class="two-rules cellpad-med-dense cell-center monospace" title="Strong Kleene truth table for disjunction"> <tr> <td><span class="nw serif">&phi;&thinsp;&or;&thinsp;&psi;</span></td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>t</td> <td>t</td> <td>t</td> <td>t</td> </tr> <tr> <td>f</td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>&#10029;</td> <td>t</td> <td>&#10029;</td> <td>&#10029;</td> </tr> </table> </td> <td style="width: 33%;">Implication <table class="two-rules cellpad-med-dense cell-center monospace" title="Strong Kleene truth table for implication"> <tr> <td><span class="nw serif">&phi;&thinsp;&rarr;&thinsp;&psi;</span></td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>t</td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>f</td> <td>t</td> <td>t</td> <td>t</td> </tr> <tr> <td>&#10029;</td> <td>t</td> <td>&#10029;</td> <td>&#10029;</td> </tr> </table> </td> </tr> </table>
 
 Now consider the following example:
 
@@ -483,8 +479,7 @@ For example, this procedure makes a conjunction classical if both its arguments 
 
 **Definition 10** **(Trivalent truth tables for conjunction)**
 
-| Weak Kleene <table class="two-rules cellpad-med-dense cell-center monospace" title="Weak Kleene truth table for conjunction"> <tr> <td><span class="nw serif">&phi;&thinsp;&and;&thinsp;&psi;</span></td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>t</td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>f</td> <td>f</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>&#10029;</td> <td>&#10029;</td> <td>&#10029;</td> <td>&#10029;</td> </tr> </table> | Middle Kleene/Peters <table class="two-rules cellpad-med-dense cell-center monospace" title="Middle Kleene/Peters truth table for conjunction"> <tr> <td><span class="nw serif">&phi;&thinsp;&and;&thinsp;&psi;</span></td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>t</td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>f</td> <td>f</td> <td>f</td> <td>f</td> </tr> <tr> <td>&#10029;</td> <td>&#10029;</td> <td>&#10029;</td> <td>&#10029;</td> </tr> </table> | Strong Kleene <table class="two-rules cellpad-med-dense cell-center monospace" title="Strong Kleene truth table for conjunction"> <tr> <td><span class="nw serif">&phi;&thinsp;&and;&thinsp;&psi;</span></td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>t</td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>f</td> <td>f</td> <td>f</td> <td>f</td> </tr> <tr> <td>&#10029;</td> <td>&#10029;</td> <td>f</td> <td>&#10029;</td> </tr> </table> |
-| --- | --- | --- |
+<table> <tr> <td style="width: 33%;">Weak Kleene <table class="two-rules cellpad-med-dense cell-center monospace" title="Weak Kleene truth table for conjunction"> <tr> <td><span class="nw serif">&phi;&thinsp;&and;&thinsp;&psi;</span></td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>t</td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>f</td> <td>f</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>&#10029;</td> <td>&#10029;</td> <td>&#10029;</td> <td>&#10029;</td> </tr> </table> </td> <td style="width: 33%;">Middle Kleene/Peters <table class="two-rules cellpad-med-dense cell-center monospace" title="Middle Kleene/Peters truth table for conjunction"> <tr> <td><span class="nw serif">&phi;&thinsp;&and;&thinsp;&psi;</span></td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>t</td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>f</td> <td>f</td> <td>f</td> <td>f</td> </tr> <tr> <td>&#10029;</td> <td>&#10029;</td> <td>&#10029;</td> <td>&#10029;</td> </tr> </table> </td> <td style="width: 33%;">Strong Kleene <table class="two-rules cellpad-med-dense cell-center monospace" title="Strong Kleene truth table for conjunction"> <tr> <td><span class="nw serif">&phi;&thinsp;&and;&thinsp;&psi;</span></td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>t</td> <td>t</td> <td>f</td> <td>&#10029;</td> </tr> <tr> <td>f</td> <td>f</td> <td>f</td> <td>f</td> </tr> <tr> <td>&#10029;</td> <td>&#10029;</td> <td>f</td> <td>&#10029;</td> </tr> </table> </td> </tr> </table>
 
 The equivalence between Peters’ connectives and Karttunen’s model paved the way for a more complete reformulation of the Karttunen model in Karttunen and Peters (1977; 1979)[^peters-1979], where certain types of presupposition (which Karttunen and Peters regard as conventional implicatures rather than presuppositions) are treated in a compositional grammar fragment. This fragment uses two dimensions of meaning, one for presupposition and one for assertion, and is effectively an implementation of the Peters connectives in a four-valued logic; see Krahmer (1994)[^krahmer-1994]; Krahmer (1998)[^krahmer-1998], Beaver (2001)[^beaver-2001][^beaver-2001-2], and Beaver and Krahmer (2001) for discussion, and the latter for a fragment that mirrors that of Karttunen and Peters, but allows for richer interactions between presuppositions and quantifiers.[^note-17]
 
@@ -691,7 +686,7 @@ The proviso problem is still a relevant hurdle for proponents of modern satisfac
 
 ### 5.3 Resolving and Accommodating Presuppositions in DRT
 
-In order to account for both presupposition projection facts and the parallels between presupposition and anaphora, van der Sandt proposed an accommodation-based model as an extension of Discourse Representation Theory (see the SEP entry on discourse representation theory for an introduction). Presupposed information is information that is presented as given, and in van der Sandt’s theory this means that presuppositions want to have discourse referents to bind to. However, whereas anaphoric pronouns are rarely interpretable in the absence of a suitable antecedent, the same does not hold for all presupposition-inducing expressions. For instance, a speaker may felicitously assert that he met “Fred’s sister” even if he knows full well that his audience isn’t aware that Fred has a sister. In such cases, presuppositions are generally accommodated, which is to say that the hearer accepts the information as given, and revises his representation of the context accordingly. Accommodation, thus understood, is a form of exploitation in Grice’s sense: the purpose of presuppositional expressions is to signal that this or that information is given, and if some information is new but not particularly interesting or controversial (like the fact that somebody has a sister) the speaker may choose to “get it out of the way” by presuppositional means.
+In order to account for both presupposition projection facts and the parallels between presupposition and anaphora, van der Sandt proposed an accommodation-based model as an extension of Discourse Representation Theory (see the SEP entry on [discourse representation theory](../d/discourse-representation-theory.md) for an introduction). Presupposed information is information that is presented as given, and in van der Sandt’s theory this means that presuppositions want to have discourse referents to bind to. However, whereas anaphoric pronouns are rarely interpretable in the absence of a suitable antecedent, the same does not hold for all presupposition-inducing expressions. For instance, a speaker may felicitously assert that he met “Fred’s sister” even if he knows full well that his audience isn’t aware that Fred has a sister. In such cases, presuppositions are generally accommodated, which is to say that the hearer accepts the information as given, and revises his representation of the context accordingly. Accommodation, thus understood, is a form of exploitation in Grice’s sense: the purpose of presuppositional expressions is to signal that this or that information is given, and if some information is new but not particularly interesting or controversial (like the fact that somebody has a sister) the speaker may choose to “get it out of the way” by presuppositional means.
 
 Van der Sandt’s theory incorporates the notion of accommodation as follows. Presuppositions, according van der Sandt, introduce information that prefers to be linked to discourse referents that are already available in the hearer’s representation of the discourse, and in this respect they are like pronouns. Van der Sandt in fact uses the term "binding" to refer to configurations in which presuppositions have antecedents in the Discourse Representation Structure (DRS), thus generalizing the standard notion of a bound pronoun to cases involving multiple discourse referents. However, if a suitable discourse antecedent is not available, a new one will be accommodated, and the presupposition is linked to that. Generally speaking, accommodation is not an option in the interpretation of pronouns, and one reason that has been suggested for this is that a pronoun’s descriptive content is relatively poor (see Section 5.1 for discussion). Being told that “she” is wonderful is not particularly helpful if it isn’t clear who the pronoun is meant to refer to. By contrast, if the speaker refers to “Pedro’s sister” there is more to go on, and accommodation becomes feasible. Hence, van der Sandt hypothesizes that pronouns are a special class of presuppositional expressions: while all presupposition triggers prefer to be linked to antecedents, pronouns almost always must be linked to antecedents because they are descriptively attenuated, and therefore cannot be construed by way of accommodation.
 
@@ -703,7 +698,7 @@ If Fred is protesting, then his son is protesting, too.
 
 This sentence contains the definite NP “his son”, which in its turn contains the pronoun “his”, and the focus particle “too”. Assuming the pronoun’s antecedent is “Fred”, the definite NP triggers the presupposition that Fred has a son, while the focus particle triggers the presupposition that someone other than Fred’s son is protesting. Note that in this example the presupposition triggered by the definite NP is “inherited” by the sentence as a whole, while the one triggered by “too” is not: normally speaking, an utterance of (43) would license the inference that (according to the speaker) Fred has a son, but not that someone else besides Fred’s son is protesting.
 
-Van der Sandt’s theory accounts for these observations as follows. We suppose that the grammar assigns (43) the intermediate semantic representation in (44a). Here [ u₁,…, u_{*m*}: φ₁,…,φ_{*n*}] is a simple Discourse Representation Structure in linear form, with u₁,…, u_{*m*} a list of discourse markers, and φ₁,…,φ_{*n*} a list of conditions on those markers; connectives like ⇒ are used to build up complex conditions. We assume for convenience that most interpretative problems have been cleared out of the way already, and that the only thing that remains to be done is resolve the presuppositions triggered by “his”, “his son” and “too”, which are flagged by Beaver’s (1992)[^beaver-1992] trigger symbol, ∂.
+Van der Sandt’s theory accounts for these observations as follows. We suppose that the grammar assigns (43) the intermediate semantic representation in (44a). Here [ u₁,…, u<sub>*m*</sub>: φ₁,…,φ<sub>*n*</sub>] is a simple Discourse Representation Structure in linear form, with u₁,…, u<sub>*m*</sub> a list of discourse markers, and φ₁,…,φ<sub>*n*</sub> a list of conditions on those markers; connectives like ⇒ are used to build up complex conditions. We assume for convenience that most interpretative problems have been cleared out of the way already, and that the only thing that remains to be done is resolve the presuppositions triggered by “his”, “his son” and “too”, which are flagged by Beaver’s (1992)[^beaver-1992] trigger symbol, ∂.
 
 **(44a)**
 
@@ -819,7 +814,7 @@ Barney wants to phone his sister. → Barney has a sister. → Barney believes h
 
 The puzzling thing is that (53) does not license the inference that Barney *wants* to have a sister, but rather that he believes that he has one.
 
-So, in many cases at least, a presupposition φ triggered within the scope of “*x* *V*_{*A*}…”, where *V*_{*A*} is an attitude verb, gives rise to two inferences with a candidature for presuppositional status: (a) that φ and (b) that *x* believes φ. Hence, we have three possible ways of proceeding, all of which have been defended in the literature:
+So, in many cases at least, a presupposition φ triggered within the scope of “*x* *V*<sub>*A*</sub>…”, where *V*<sub>*A*</sub> is an attitude verb, gives rise to two inferences with a candidature for presuppositional status: (a) that φ and (b) that *x* believes φ. Hence, we have three possible ways of proceeding, all of which have been defended in the literature:
 
 1. Both inferences are presuppositions (Zeevat 1992, at least for certain triggers)[^zeevat-1992].
 2. Only φ is a presupposition (Gazdar 1979a; van der Sandt 1988; Geurts 1998)[^gazdar-1979a][^geurts-1998][^sandt-1988].
@@ -831,12 +826,9 @@ The first strategy seems to require a stipulation that certain presuppositions h
 2. *Exportation* (Karttunen 1974, Heim 1992, Kay 1992)[^heim-1992][^karttunen-1974][^kay-1992] If Barney believes that he has a sister, then it may plausibly be inferred that he has a sister. Therefore, if it is presupposed that Barney believes that he has a sister, then it may plausibly be inferred that he has a sister.
 3. *Importation* (Heim 1992, Geurts 1998)[^geurts-1998][^heim-1992] If Barney has a sister, then it may plausibly be inferred that he believes that he has a sister. Therefore, if it is presupposed that Barney has a sister, then it may plausibly be inferred that he believes that he has a sister.
 
-If our presupposition theory predicts that the inferences projected from “*x* *V*_{*A*}” are of the form “*x* believes that φ”, then we can appeal to exportation to explain why φ is inferable, as well. *Vice versa*, a theory which predicts that φ is presupposed can use importation for deriving “*x* believes that φ”. So we have two options:
+If our presupposition theory predicts that the inferences projected from “*x* *V*<sub>*A*</sub>” are of the form “*x* believes that φ”, then we can appeal to exportation to explain why φ is inferable, as well. *Vice versa*, a theory which predicts that φ is presupposed can use importation for deriving “*x* believes that φ”. So we have two options:
 
-|   | *x* believes that φ | φ |
-| --- | --- | --- |
-| Option A | importation | presupposition |
-| Option B | presupposition | exportation |
+<table> <tr> <td>&nbsp;</td> <td><em>x</em> believes that &phi;</td> <td>&phi;</td> </tr> <tr> <td>Option A</td> <td>importation</td> <td>presupposition</td> </tr> <tr> <td>Option B</td> <td>presupposition</td> <td>exportation</td> </tr> </table>
 
 Which is it going to be? That’s a hard question, which raises various issues, only some of which we can mention here. First, it should be noted that, whereas for theories of the satisfaction family it is hard to *avoid* making the prediction that presuppositions projected from attitude contexts are of the form “*x* believes that φ”, DRT-style theories are more flexible, and can predict either this or that the presupposition is simply φ. In other words, satisfaction theories are more constrained (which is good), but therefore practically forced to resort to Option B.
 
@@ -902,20 +894,16 @@ With the rise of arguments for more fine-grained variability among presuppositio
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=presupposition). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/presupposition/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=presupposition&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/presupposition/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=presupposition" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/presupposition/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=presupposition&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/presupposition/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Work on presupposition at the [Semantics Archive](http://semanticsarchive.net/cgi-bin/browse.pl?search=presupposition).
-- Work on presupposition identified by [Google Scholar](http://scholar.google.com/scholar?hl=en&q=presupposition).
+* Work on presupposition at the [Semantics Archive](http://semanticsarchive.net/cgi-bin/browse.pl?search=presupposition).
+* Work on presupposition identified by [Google Scholar](http://scholar.google.com/scholar?hl=en&q=presupposition).
 
 ## Related Entries
 
-assertion | discourse representation theory | pragmatics | reference | semantics: dynamic | speech acts | Strawson, Peter Frederick
+[assertion](../a/assertion.md) | [discourse representation theory](../d/discourse-representation-theory.md) | [pragmatics](../p/pragmatics.md) | [reference](../r/reference.md) | [semantics: dynamic](../d/dynamic-semantics.md) | [speech acts](../s/speech-acts.md) | [Strawson, Peter Frederick](../s/strawson.md)
 
 ### Acknowledgments
 
@@ -931,7 +919,7 @@ The authors would like to thank Leah Velleman for initially converting the artic
 
 [^note-4]: This notion of presupposition was discussed by van Fraassen (1968)[^fraassen-1968].
 
-[^note-5]: Note that under both definitions, every tautology is a presupposition of every sentence, a carry-over of the fact that classically tautologies are consequences of every sentence. Some have argued that this is not a desirable property for entailment (and that what is needed is a notion of *relevant* entailment—see the entry on relevance logic. But it is not clear whether it is an undesirable property for logics of presupposition: to the extent that such systems model what is taken for granted by speakers, it might be seen as natural that tautologies are presupposed.
+[^note-5]: Note that under both definitions, every tautology is a presupposition of every sentence, a carry-over of the fact that classically tautologies are consequences of every sentence. Some have argued that this is not a desirable property for entailment (and that what is needed is a notion of *relevant* entailment—see the entry on [relevance logic](../l/logic-relevance.md). But it is not clear whether it is an undesirable property for logics of presupposition: to the extent that such systems model what is taken for granted by speakers, it might be seen as natural that tautologies are presupposed.
 
 [^note-6]: It is perhaps easiest to see that (13a) presupposes (13c) by considering (i), to which (13a) is equivalent since both classically, and in Strong Kleene, φ → ψ ≡ ¬ ( φ ∧ ¬ ψ ).
 

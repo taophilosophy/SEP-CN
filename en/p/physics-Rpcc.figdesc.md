@@ -2,7 +2,7 @@
 
 > （《physics-Rpcc》词条补充材料，源：plato.stanford.edu/entries/physics-Rpcc/figdesc.html）
 
-#### Supplement to Reichenbach’s Common Cause Principle
+## Supplement to Reichenbach’s Common Cause Principle
 
 ## Long descriptions for some figures in The Common Cause Principle
 

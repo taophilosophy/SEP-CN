@@ -1,4 +1,5 @@
 # Proof-Theoretic Semantics
+
 **First published Wed Dec 5, 2012; substantive revision Fri Aug 18, 2023**
 
 *Schroeder-Heister, Peter*
@@ -27,9 +28,9 @@ According to Dummett (1975)[^dummett-1975], the logical position of intuitionism
 
 Gentzen’s calculus of natural deduction and its rendering by Prawitz is the background to most approaches to proof-theoretic semantics. Natural deduction is based on at least three central ideas:
 
-- *Discharge of assumptions*: Assumptions can be “discharged” or “eliminated” in the course of a derivation, so the central notion of natural deduction is that of a derivation *depending on assumptions*.
-- *Separation*: Each primitive rule schema contains only a single logical constant.
-- *Introductions and eliminations*: The rules for logical constants come in pairs. The introduction rule(s) allow(s) one to infer a formula with the constant in question as its main operator, the elimination rule(s) permit(s) to draw consequences from such a formula.
+* *Discharge of assumptions*: Assumptions can be “discharged” or “eliminated” in the course of a derivation, so the central notion of natural deduction is that of a derivation *depending on assumptions*.
+* *Separation*: Each primitive rule schema contains only a single logical constant.
+* *Introductions and eliminations*: The rules for logical constants come in pairs. The introduction rule(s) allow(s) one to infer a formula with the constant in question as its main operator, the elimination rule(s) permit(s) to draw consequences from such a formula.
 
 In Gentzen’s natural deduction system for first-order logic derivations are written in tree form and based on the well-known rules. For example, implication has the following introduction and elimination rules
 
@@ -51,13 +52,13 @@ A simple, but very important corollary of normalization is the following: *Every
 
 For the general orientation of *proof-theoretic semantics*, see the special issue of *Synthese* edited by Kahle and Schroeder-Heister (2006)[^schroeder-heister-2006], the reader edited by Piecha and Schroeder-Heister (2016b), the textbook by Francez (2015)[^francez-2015][^francez-2015-2], and the surveys by Wansing (2000)[^wansing-2000] and by Schroeder-Heister (2016)[^schroeder-heister-2016].
 
-For the philosophical position and development of *proof theory*, see the entry on Hilbert’s program, the entry on the development of proof theory as well as Prawitz (1971)[^prawitz-1971].
+For the philosophical position and development of *proof theory*, see the entry on [Hilbert’s program](../h/hilbert-program.md), the entry on the [development of proof theory](../p/proof-theory-development.md) as well as Prawitz (1971)[^prawitz-1971].
 
-For *intuitionism*, see the entry on intuitionistic logic, the entry on intuitionism in the philosophy of mathematics and the entry on the development of intuitionistic logic.
+For *intuitionism*, see the entry on [intuitionistic logic](../l/logic-intuitionistic.md), the entry on [intuitionism in the philosophy of mathematics](../i/intuitionism.md) and the entry on the [development of intuitionistic logic](../i/intuitionistic-logic-development.md).
 
-For *anti-realism*, see the entry on challenges to metaphysical realism as well as Tennant (1987; 1997)[^tennant-1987][^tennant-1997] and Tranchini (2010; 2012a)[^tranchini-2010][^tranchini-2012a].
+For *anti-realism*, see the entry on [challenges to metaphysical realism](../r/realism-sem-challenge.md) as well as Tennant (1987; 1997)[^tennant-1987][^tennant-1997] and Tranchini (2010; 2012a)[^tranchini-2010][^tranchini-2012a].
 
-For *Gentzen-style proof-theory and the theory of natural deduction*, see the entry on natural deduction systems in logic as well as, in addition to Gentzen’s (1934/35) original presentation, Jaśkowski’s (1934)[^jaśkowski-1934] theory of suppositions, Prawitz’s (1965)[^prawitz-1965] classical monograph, Tennant (1978; 2017)[^tennant-1978][^tennant-2017], Troelstra and Schwichtenberg (2000), Negri and von Plato (2001), Mancosu, Galvan and Zach (2021), and Andrzej Indrzejczak’s entry on [natural deduction in the *Internet Encyclopedia of Philosophy*. ](https://iep.utm.edu/nat-ded/)
+For *Gentzen-style proof-theory and the theory of natural deduction*, see the entry on [natural deduction systems in logic](../n/natural-deduction.md) as well as, in addition to Gentzen’s (1934/35) original presentation, Jaśkowski’s (1934)[^jaśkowski-1934] theory of suppositions, Prawitz’s (1965)[^prawitz-1965] classical monograph, Tennant (1978; 2017)[^tennant-1978][^tennant-2017], Troelstra and Schwichtenberg (2000), Negri and von Plato (2001), Mancosu, Galvan and Zach (2021), and Andrzej Indrzejczak’s entry on [natural deduction in the *Internet Encyclopedia of Philosophy*. ](https://iep.utm.edu/nat-ded/)
 
 ## 2. Some versions of proof-theoretic semantics
 
@@ -119,7 +120,7 @@ The relationship between introduction and elimination rules is often described a
 
 *Further Reading:*
 
-For *logical connectives* in general, see the entry on sentence connectives in formal logic.
+For *logical connectives* in general, see the entry on [sentence connectives in formal logic](../c/connectives-logic.md).
 
 For *inversion principles*, see Schroeder-Heister (2007)[^schroeder-heister-2007].
 
@@ -177,7 +178,7 @@ Martin-Löf’s type theory has found its most significant mathematical applicat
 
 *Further Reading:*
 
-For the history and philosophy of *Martin-Löf*’*s type theory* see Sommaruga (2000)[^sommaruga-2000]. For *type theory* in general, for *homotopy type theory*, and for the *univalent foundations* programme, see the entry on intuitionistic type theory and the entry on type theory.
+For the history and philosophy of *Martin-Löf*’*s type theory* see Sommaruga (2000)[^sommaruga-2000]. For *type theory* in general, for *homotopy type theory*, and for the *univalent foundations* programme, see the entry on [intuitionistic type theory](../t/type-theory-intuitionistic.md) and the entry on [type theory](../t/type-theory.md).
 
 ### 2.3 Clausal definitions and definitional reasoning
 
@@ -221,7 +222,7 @@ Defining an atom by its negation is a standard example in logic programming. In 
 
 *Further Reading:*
 
-For *non-wellfoundedness* and *paradoxes* see the entry on self-reference and the entry on Russell’s paradox.
+For *non-wellfoundedness* and *paradoxes* see the entry on [self-reference](../s/self-reference.md) and the entry on [Russell’s paradox](../r/russell-paradox.md).
 
 ### 2.4 Structural characterization of logical constants
 
@@ -243,11 +244,11 @@ There are several other approaches to a uniform proof-theoretic characterization
 
 For *Popper’s theory of logical constants* see Binder et al. (2022), Piecha (2023)[^piecha-2023].
 
-For *logical constants* and their *logicality* see the entry on logical constants.
+For *logical constants* and their *logicality* see the entry on [logical constants](../l/logical-constants.md).
 
-For *linear* and *substructural logics* see the entry on linear logic, and the entry on substructural logics.
+For *linear* and *substructural logics* see the entry on [linear logic](../l/logic-linear.md), and the entry on [substructural logics](../l/logic-substructural.md).
 
-For *pluralism in logic*, see the entry on on logical pluralism.
+For *pluralism in logic*, see the entry on on [logical pluralism](../l/logical-pluralism.md).
 
 ### 2.5 Categorial proof theory
 
@@ -261,7 +262,7 @@ A philosophically highly significant general feature of categorial proof-theory 
 
 *Further Reading:*
 
-For *categorial approaches* in general see the entry on category theory and the entry on structuralism in the philosophy of mathematics.
+For *categorial approaches* in general see the entry on [category theory](../c/category-theory.md) and the entry on [structuralism in the philosophy of mathematics](../s/structuralism-mathematics.md).
 
 For *categorial proof-theoretic semantics* see Pym, Ritter, and Robinson (2023, other internet resources).
 
@@ -300,7 +301,7 @@ which is not derivable (but only admissible) in intuitionistic logic can be vali
 
 For Prawitz’s completeness conjecture see the [Supplement on Examples of Proof-theoretic Validity](proof-theoretic-semantics.examples.md).
 
-For the role of Harrop’s rule in the context of admissibility statements for intuitionistic logic, see the entry on intuitionistic logic.
+For the role of Harrop’s rule in the context of admissibility statements for intuitionistic logic, see the entry on [intuitionistic logic](../l/logic-intuitionistic.md).
 
 ## 3. Extensions and alternatives to standard proof-theoretic semantics
 
@@ -332,7 +333,7 @@ The idea that both assertion and denial conditions give meaning to a sentence an
 
 *Further Reading*
 
-For the proof-theoretic semantics of *negation and denial* see Tranchini (2012b)[^tranchini-2012b], Wansing (2001; 2017)[^wansing-2001][^wansing-2017], as well as the special issue on *assertion and denial* edited by Carrara, Chiffi and De Florio (2017) and the entry on negation, the entry on connexive logic and the entry on contradiction.
+For the proof-theoretic semantics of *negation and denial* see Tranchini (2012b)[^tranchini-2012b], Wansing (2001; 2017)[^wansing-2001][^wansing-2017], as well as the special issue on *assertion and denial* edited by Carrara, Chiffi and De Florio (2017) and the entry on [negation](../n/negation.md), the entry on [connexive logic](../l/logic-connexive.md) and the entry on [contradiction](../c/contradiction.md).
 
 For the idea of bilateralism see Rumfitt (2000)[^rumfitt-2000], Kürbis (2016; 2019)[^kürbis-2016][^kürbis-2019], Drobyshevich (2021)[^drobyshevich-2021] and the special issue on *bilateralism and proof-theoretic semantics* edited by Sara Ayhan (2023)[^ayhan-2023].
 
@@ -362,7 +363,7 @@ $$\begin{prooftree} \AxiomC{$[A\to \bot]$} \noLine\UnaryInfC{$\bot$} \UnaryInfC{
 
 In allowing to discharge $A \rightarrow \bot$ in order to infer *A*, this rule undermines the *subformula principle*. Furthermore, in containing both $\bot$ and $A \rightarrow \bot$, it refers to two different logical constants in a single rule, so there is no *separation* of logical constants any more. Finally, as an elimination rule for $\bot$ it does not follow the general pattern of introductions and eliminations. As a consequence, it destroys the *introduction form property* that every closed derivation can be reduced to one which uses an introduction rule in the last step.
 
-Classical logic fits very well with the multiple-succedent sequent calculus. There we do not need any additional principles beyond those assumed in the intuitionistic case. Just the structural feature of admitting more than one formula in the succedent suffices to obtain classical logic. As there are plausible approaches to establish a harmony between right-introduction and left-introduction in the sequent calculus (see section 3.3), classical logic appears to be perfectly justified. However, this is only convincing if reasoning is appropriately framed as a multiple-conclusion process, even though this does not correspond to our standard practice where we focus on single conclusions. One could try to develop an appropriate intuition by arguing that reasoning towards multiple conclusions delineates the area in which truth lies rather than establishing a single proposition as true. However, this intuition is hard to maintain and cannot be formally captured without serious difficulties. Philosophical approaches such as those by Shoesmith and Smiley (1978) and proof-theoretic approaches such as proof-nets (see Girard, 1987; the entry on linear logic)[^girard-1987] are attempts in this direction.
+Classical logic fits very well with the multiple-succedent sequent calculus. There we do not need any additional principles beyond those assumed in the intuitionistic case. Just the structural feature of admitting more than one formula in the succedent suffices to obtain classical logic. As there are plausible approaches to establish a harmony between right-introduction and left-introduction in the sequent calculus (see section 3.3), classical logic appears to be perfectly justified. However, this is only convincing if reasoning is appropriately framed as a multiple-conclusion process, even though this does not correspond to our standard practice where we focus on single conclusions. One could try to develop an appropriate intuition by arguing that reasoning towards multiple conclusions delineates the area in which truth lies rather than establishing a single proposition as true. However, this intuition is hard to maintain and cannot be formally captured without serious difficulties. Philosophical approaches such as those by Shoesmith and Smiley (1978) and proof-theoretic approaches such as proof-nets (see Girard, 1987; the entry on [linear logic](../l/logic-linear.md)) are attempts in this direction.
 
 A fundamental reason for the failure of the introduction form property in classical logic is the indeterminism inherent in the laws for disjunction. $A\lor B$ can be inferred from *A* as well as from *B*. Therefore, if the disjunction laws were the only way of inferring $A\lor B$, the derivability of $A\lor \neg A$, which is a key principle of classical logic, would entail that of either *A* or of $\neg A$, which is absurd. A way out of this difficulty is to abolish indeterministic disjunction and use instead its classical de Morgan equivalent $\neg(\neg A \land \neg B)$. This leads essentially to a logic without proper disjunction. In the quantifier case, there would be no proper existential quantifier either, as $\exists xA$ would be understood in the sense of $\neg \forall x\neg A$. If one is prepared to accept this restriction, then certain harmony principles can be formulated for classical logic.
 
@@ -370,7 +371,7 @@ As Karl Popper was the first to observe (see Binder et al., 2022)[^binder-2022][
 
 *Further Reading*
 
-For *classical logic* in general see the entry on classical logic.
+For *classical logic* in general see the entry on [classical logic](../l/logic-classical.md).
 
 ### 3.6 Hypothetical reasoning
 
@@ -414,7 +415,7 @@ A particularly interesting paradox from the point of view of proof-theoretic sem
 
 *Further Reading*
 
-For *Russell’s paradox in general* see the entry on Russell’s paradox.
+For *Russell’s paradox in general* see the entry on [Russell’s paradox](../r/russell-paradox.md).
 
 For the treatment of *paradoxes in proof-theoretic semantics*, including Ekman’s paradox see Tranchini (2023)[^tranchini-2023].
 
@@ -426,9 +427,9 @@ While deduction is forward-directed, passing from sentences already established 
 
 For the idea of *reductive logic* and its semantics see the monograph by David Pym and Eike Ritter (2004).
 
-For *dialogical logic* see the entry on dialogical logic as well as Thomas Piecha’s entry on [dialogical logic](https://iep.utm.edu/dial-log/) the *Internet Encyclopedia of Philosophy*.
+For *dialogical logic* see the entry on [dialogical logic](../l/logic-dialogical.md) as well as Thomas Piecha’s entry on [dialogical logic](https://iep.utm.edu/dial-log/) the *Internet Encyclopedia of Philosophy*.
 
-For game-theoretical approaches in logic see the entry on logic and games.
+For game-theoretical approaches in logic see the entry on [logic and games](../l/logic-games.md).
 
 ### 3.10 Substructural approaches
 
@@ -436,7 +437,7 @@ As soon as one treats proof-theoretic semantics in the framework of the sequent 
 
 *Further Reading*
 
-For *substructural logic* in general see the entry on substructural logics.
+For *substructural logic* in general see the entry on [substructural logics](../l/logic-substructural.md).
 
 ## 4. Conclusion and outlook
 
@@ -452,23 +453,19 @@ For contributions on a variety of aspects of proof-theoretic semantics see the r
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=proof-theoretic-semantics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/proof-theoretic-semantics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=proof-theoretic-semantics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/proof-theoretic-semantics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=proof-theoretic-semantics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/proof-theoretic-semantics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=proof-theoretic-semantics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/proof-theoretic-semantics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Gheorghiu, Alexander V., and David Pym (2022), “[Proof-Theoretic Semantics and Tactical Proof](http://www0.cs.ucl.ac.uk/staff/D.Pym/Proof_theoretic_Semantics_and_Tactical_Proof.pdf),” online manuscript, [arXiv:2301.02302](https://arxiv.org/abs/2301.02302)
-- [“Natural Deduction”](https://iep.utm.edu/nat-ded/), *The Internet Encyclopedia of Philosophy*, entry by Andrzej Indrzejczak
-- [“Dialogical Logic”](https://iep.utm.edu/dial-log/), *The Internet Encyclopedia of Philosophy*, entry by Thomas Piecha
-- Pym, David, Eike Ritter, and Edmund Robinson (2023). “[Categorical Proof-theoretic Semantics](https://doi.org/10.48550/arXiv.2302.09031),” manuscript (submitted), [arXiv:2302.09031](https://arxiv.org/abs/2302.09031) [math.LO].
-- Stafford, Will (2023). “Prawitz’s Conjecture is False; So What?” manuscript (submitted), [arXiv:2305.09310](https://arxiv.org/abs/2305.09310) [math.LO].
+* Gheorghiu, Alexander V., and David Pym (2022), “[Proof-Theoretic Semantics and Tactical Proof](http://www0.cs.ucl.ac.uk/staff/D.Pym/Proof_theoretic_Semantics_and_Tactical_Proof.pdf),” online manuscript, [arXiv:2301.02302](https://arxiv.org/abs/2301.02302)
+* [“Natural Deduction”](https://iep.utm.edu/nat-ded/), *The Internet Encyclopedia of Philosophy*, entry by Andrzej Indrzejczak
+* [“Dialogical Logic”](https://iep.utm.edu/dial-log/), *The Internet Encyclopedia of Philosophy*, entry by Thomas Piecha
+* Pym, David, Eike Ritter, and Edmund Robinson (2023). “[Categorical Proof-theoretic Semantics](https://doi.org/10.48550/arXiv.2302.09031),” manuscript (submitted), [arXiv:2302.09031](https://arxiv.org/abs/2302.09031) [math.LO].
+* Stafford, Will (2023). “Prawitz’s Conjecture is False; So What?” manuscript (submitted), [arXiv:2305.09310](https://arxiv.org/abs/2305.09310) [math.LO].
 
 ## Related Entries
 
-category theory | connectives: sentence connectives in formal logic | contradiction | Curry’s paradox | Hilbert, David: program in the foundations of mathematics | logic, history of: intuitionistic logic | logic: and games | logic: classical | logic: connexive | logic: dialogical | logic: intuitionistic | logic: linear | logic: substructural | logical constants | logical pluralism | mathematics, philosophy of: intuitionism | mathematics, philosophy of: structuralism | natural deduction systems in logic | negation | paradoxes: and contemporary logic | proof theory: development of | realism: challenges to metaphysical | Russell’s paradox | self-reference | truth: revision theory of | type theory | type theory: intuitionistic
+[category theory](../c/category-theory.md) | [connectives: sentence connectives in formal logic](../c/connectives-logic.md) | [contradiction](../c/contradiction.md) | [Curry’s paradox](../c/curry-paradox.md) | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [logic, history of: intuitionistic logic](../i/intuitionistic-logic-development.md) | [logic: and games](../l/logic-games.md) | [logic: classical](../l/logic-classical.md) | [logic: connexive](../l/logic-connexive.md) | [logic: dialogical](../l/logic-dialogical.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: linear](../l/logic-linear.md) | [logic: substructural](../l/logic-substructural.md) | [logical constants](../l/logical-constants.md) | [logical pluralism](../l/logical-pluralism.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [mathematics, philosophy of: structuralism](../s/structuralism-mathematics.md) | [natural deduction systems in logic](../n/natural-deduction.md) | [negation](../n/negation.md) | [paradoxes: and contemporary logic](../p/paradoxes-contemporary-logic.md) | [proof theory: development of](../p/proof-theory-development.md) | [realism: challenges to metaphysical](../r/realism-sem-challenge.md) | [Russell’s paradox](../r/russell-paradox.md) | [self-reference](../s/self-reference.md) | [truth: revision theory of](../t/truth-revision.md) | [type theory](../t/type-theory.md) | [type theory: intuitionistic](../t/type-theory-intuitionistic.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Paradox of Tragedy
+
 **First published Mon Jan 13, 2025**
 
 *Gilmore, Jonathan*
@@ -31,15 +32,15 @@ Although conditions 1–3 capture the structure of the puzzle, we should note th
 
 Thus, the Appreciation Condition may be that a proper appreciation of *A* elicits
 
-- a displeasing experience; or,
-- a negative appraisal of the experience; or,
-- a desire that the experience not occur.
+* a displeasing experience; or,
+* a negative appraisal of the experience; or,
+* a desire that the experience not occur.
 
 And the Response Condition may be that a proper appreciation of *A* furnishes
 
-- a pleasurable experience; or,
-- a positive appraisal of the experience; or
-- a desire that the experience occur.
+* a pleasurable experience; or,
+* a positive appraisal of the experience; or
+* a desire that the experience occur.
 
 Different formulations of the paradox may mix and match those different kinds of attitudes (e.g., pairing the unpleasantness of the experience with the desire that it occur). Yet, not all such conjunctions necessarily evince a puzzling conflict. In other words, not all such pairings lend themselves to a plausible statement of the Coordination Condition. For example, as those with substance addictions would avow, *to desire* does not entail *to positively appraise*, and so a worrying over whether there is a consistency between those attitudes of those different *kinds*, when expressed about any particular thing, can sometimes be otiose.
 
@@ -259,22 +260,18 @@ For it is plausibly the case that in order to experientially *imagine* feeling s
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paradox-of-tragedy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/paradox-of-tragedy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=paradox-of-tragedy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/paradox-of-tragedy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paradox-of-tragedy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paradox-of-tragedy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paradox-of-tragedy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/paradox-of-tragedy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [“Art and Negative Affect” by Aaron Smuts (2009) for *Philosophy Compass*](https://compass.onlinelibrary.wiley.com/doi/abs/10.1111/j.1747-9991.2008.00199.x).
-- [“Art and Painful Emotion” by Matthew Strohl (2018) for *Philosophy Compass*](https://compass.onlinelibrary.wiley.com/doi/10.1111/phc3.12558).
-- [IEP entry on Art and Emotion](https://iep.utm.edu/art-and-emotion/).
-- [PhilPapers compilation of papers on Aesthetics and Emotions](https://philpapers.org/browse/aesthetics-and-emotions).
+* [“Art and Negative Affect” by Aaron Smuts (2009) for *Philosophy Compass*](https://compass.onlinelibrary.wiley.com/doi/abs/10.1111/j.1747-9991.2008.00199.x).
+* [“Art and Painful Emotion” by Matthew Strohl (2018) for *Philosophy Compass*](https://compass.onlinelibrary.wiley.com/doi/10.1111/phc3.12558).
+* [IEP entry on Art and Emotion](https://iep.utm.edu/art-and-emotion/).
+* [PhilPapers compilation of papers on Aesthetics and Emotions](https://philpapers.org/browse/aesthetics-and-emotions).
 
 ## Related Entries
 
-aesthetic experience | aesthetics: and cognitive science | emotion | fiction: emotional responses to | hedonism | Hume, David | imagination | pain | pleasure
+[aesthetic experience](../a/aesthetic-experience.md) | [aesthetics: and cognitive science](../a/aesthetics-cogsci.md) | [emotion](../e/emotion.md) | [fiction: emotional responses to](../f/fiction-emotion-response.md) | [hedonism](../h/hedonism.md) | [Hume, David](../h/hume.md) | [imagination](../i/imagination.md) | [pain](../p/pain.md) | [pleasure](../p/pleasure.md)
 
 ## Notes（原文脚注）
 

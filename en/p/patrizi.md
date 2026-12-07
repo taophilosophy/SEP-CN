@@ -1,4 +1,5 @@
 # Francesco Patrizi
+
 **First published Mon Nov 22, 2004**
 
 *Purnell, Fred*
@@ -79,20 +80,16 @@ In sum, then, given the innovative, retrospective, Platonic and Aristotelian/ant
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=patrizi). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/patrizi/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=patrizi&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/patrizi/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=patrizi" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/patrizi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=patrizi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/patrizi/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Francesco Patrizi e l'aristotelismo padovano](http://www.istrianet.org/istria/illustri/patrizi/aristotelismo.htm), (in Italian), by F. Bottin (Universita' degli Studi di Padova)
-- [Francesco Patrizi – Frane Petrić](http://www.istrianet.org/istria/illustri/patrizi/bio-eng.htm), by Marisa Ciceran.
+* [Francesco Patrizi e l'aristotelismo padovano](http://www.istrianet.org/istria/illustri/patrizi/aristotelismo.htm), (in Italian), by F. Bottin (Universita' degli Studi di Padova)
+* [Francesco Patrizi – Frane Petrić](http://www.istrianet.org/istria/illustri/patrizi/bio-eng.htm), by Marisa Ciceran.
 
 ## Related Entries
 
-Bruno, Giordano | Ficino, Marsilio | Telesio, Bernardino
+[Bruno, Giordano](../b/bruno.md) | [Ficino, Marsilio](../f/ficino.md) | [Telesio, Bernardino](../t/telesio.md)
 
 [^aguzzi-barbagli-1961]: Aguzzi-Barbagli, D., (ed.), 1961-1971, F. Patrizi, *Della Poetica*, 3 vols., Florence: Istituto nazionale di studi sul rinascimento.
 

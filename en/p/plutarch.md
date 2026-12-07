@@ -1,4 +1,5 @@
 # Plutarch
+
 **First published Tue Sep 7, 2010; substantive revision Thu Dec 5, 2024**
 
 *Karamanolis, George*
@@ -175,19 +176,15 @@ Stobaeus
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plutarch). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plutarch/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plutarch&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/plutarch/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plutarch" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plutarch/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plutarch&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plutarch/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Ploutarchos: The Scholarly Journal of the International Plutarch Society](http://ancientworldonline.blogspot.com/2020/05/open-access-journal-ploutarchos.html).
+* [Ploutarchos: The Scholarly Journal of the International Plutarch Society](http://ancientworldonline.blogspot.com/2020/05/open-access-journal-ploutarchos.html).
 
 ## Related Entries
 
-Antiochus of Ascalon | Arcesilaus | Carneades | Numenius | Philo of Larissa | Plato | Pythagoreanism | skepticism
+[Antiochus of Ascalon](../a/antiochus-ascalon.md) | [Arcesilaus](../a/arcesilaus.md) | [Carneades](../c/carneades.md) | [Numenius](../n/numenius.md) | [Philo of Larissa](../p/philo-larissa.md) | [Plato](../p/plato.md) | [Pythagoreanism](../p/pythagoreanism.md) | [skepticism](../s/skepticism.md)
 
 [^bastianini-1995]: Bastianini, G. and D. Sedley, Commentarium in Platonis “Theaetetum”, in *Corpus dei papyri filosofici greci e latini. Testo e lessico nei papyri di cultura greca e Latina*, Parte III: Commentari, Firenze 1995, 227–562.
 
@@ -361,7 +358,7 @@ Antiochus of Ascalon | Arcesilaus | Carneades | Numenius | Philo of Larissa | Pl
 
 [^karamanolis-2006]: Karamanolis, G., 2006, *Plato and Aristotle in Agreement? Platonists on Aristotle from Antiochus to Porphyry*, Oxford: Oxford University Press.
 
-[^karamanolis-2009]: –––, 2009, “Numenius”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/numenius/](https://plato.stanford.edu/archives/spr2014/entries/numenius/)>.
+[^karamanolis-2009]: –––, 2009, “Numenius”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/numenius/](../n/numenius.md)>.
 
 [^kechagia-2011]: Kechagia, E., 2011, *Plutarch Against Colotes. A Lesson in History of Philosophy*, Oxford: Oxford University Press.
 

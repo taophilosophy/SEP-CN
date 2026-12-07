@@ -1,4 +1,5 @@
 # Prioritarianism as a Theory of Value
+
 **First published Mon Mar 24, 2025**
 
 *Adler, Matthew, Holtug, Nils*
@@ -75,16 +76,9 @@ To illustrate, assume a population of four individuals. Let a list of four numbe
 
 Table 1 states how the various betterness rankings fare with respect to these three axioms.
 
-|   | *Pigou-Dalton* | *Separability* | *Continuity* |
-| --- | --- | --- | --- |
-| Utilitarianism | No | Yes | Yes |
-| Prioritarianism | Yes | Yes | Yes |
-| Generalized-Gini | Yes | No | Yes |
-| Leximin | Yes | Yes | No |
-| Sufficientism | No^{†} | Yes | No |
-| PLT | Yes | Yes | No |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>Pigou-Dalton</em></th> <th><em>Separability</em></th> <th><em>Continuity</em></th> </tr> </thead> <tbody> <tr> <th>Utilitarianism</th> <td>No</td> <td>Yes</td> <td>Yes</td> </tr> <tr> <th>Prioritarianism</th> <td>Yes</td> <td>Yes</td> <td>Yes</td> </tr> <tr> <th>Generalized-Gini</th> <td>Yes</td> <td>No</td> <td>Yes</td> </tr> <tr> <th>Leximin</th> <td>Yes</td> <td>Yes</td> <td>No</td> </tr> <tr> <th>Sufficientism</th> <td>No<sup>&dagger;</sup></td> <td>Yes</td> <td>No</td> </tr> <tr> <th>PLT</th> <td>Yes</td> <td>Yes</td> <td>No</td> </tr> </tbody> </table>
 
-*Table 1.* ^{†} Pigou-Dalton not satisfied for transfers between above-threshold individuals
+*Table 1.* <sup>†</sup> Pigou-Dalton not satisfied for transfers between above-threshold individuals
 
 Several important points emerge from Table 1. First, Pigou-Dalton is the axiom that differentiates utilitarianism and prioritarianism. Utilitarianism fails Pigou-Dalton: if we reduce a better-off person’s well-being by $\Delta w$, and increase a worse-off person’s well-being by the same amount, the sum total of well-being is unchanged—and thus utilitarianism sees the transfer as a matter of moral indifference. Figure 1 illustrates why prioritarianism *satisfies* Pigou-Dalton: the increase in *concavely transformed* well-being of the worse-off individual (at well-being level $w_L)$ exceeds the loss in concavely transformed well-being of the better-off one (at $w_H)$.
 
@@ -114,10 +108,7 @@ Prioritarianism comes to prominence in the philosophical literature with Derek P
 
 In the lecture, Parfit introduces prioritarianism by discussing a hypothetical case previously described by the philosopher Thomas Nagel (1979, pp. 123-24). In this case, Nagel has to choose between living in the suburb, which is better for one of his children, who is healthy; and living in the city, thereby providing access to treatment for a second child, who has a serious health condition. The gain to the first child from living in the suburb is greater than the gain to the second child from living in the city. Parfit represents the interests of the two children using the numbers displayed in Table 2 (everyone else is unaffected).
 
-|   | *First Child* | *Second Child* |
-| --- | --- | --- |
-| Move to the city | 20 | 10 |
-| Move to the suburb | 25 | 9 |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>First&nbsp;Child</em></th> <th><em>Second&nbsp;Child</em></th> </tr> </thead> <tbody> <tr> <th>Move to the city</th> <td>20</td> <td>10</td> </tr> <tr> <th>Move to the suburb</th> <td>25</td> <td>9</td> </tr> </tbody> </table>
 
 *Table 2.*
 
@@ -193,12 +184,7 @@ The prioritarian betterness ranking satisfies Pigou-Dalton *and* Separability *a
 
 This has come to be known as the “Egyptology” argument for Separability. It also applies in the fixed-population context. In a nutshell, the argument is this. Let $x$ and $y$ differ with respect to the well-being of one or more individuals, the affected individuals. If the betterness ranking violates Separability, it is possible that how $x$ morally compares to $y$ depends upon the well-being levels of unaffected individuals who are temporally remote from all of the affected individuals (e.g., some unaffected individuals lived in ancient Egypt, while the affected individuals were born after 1900), or spatially remote from all of the affected individuals (some unaffected individuals live on Mars, while the affected individuals live on Earth). And this is counterintuitive. See Table 3, showing specifically how generalized-Gini moral betterness (which violates Separability) runs afoul of the Egyptology objection.
 
-|   | *Outcome $x$* | *Outcome $y$* | *Outcome $x^*$* | *Outcome $y^*$* |
-| --- | --- | --- | --- | --- |
-| Able | 50 | 54 | 50 | 54 |
-| Baker | 100 | 90 | 100 | 90 |
-| Rick | 70 | 70 | 10 | 10 |
-| Generalized-Gini outcome score (integer weights) | 390 | 392 | 230 | 228 |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>Outcome $x$</em></th> <th><em>Outcome $y$</em></th> <th><em>Outcome $x^&#42;$</em></th> <th><em>Outcome $y^&#42;$</em></th> </tr> </thead> <tbody> <tr> <th>Able</th> <td>50</td> <td>54</td> <td>50</td> <td>54</td> </tr> <tr> <th>Baker</th> <td>100</td> <td>90</td> <td>100</td> <td>90</td> </tr> <tr> <th>Rick</th> <td>70</td> <td>70</td> <td>10</td> <td>10</td> </tr> <tr> <th>Generalized-Gini <br /> outcome score <br /> (integer weights)</th> <td>390</td> <td>392</td> <td>230</td> <td>228</td> </tr> </tbody> </table>
 
 *Table 3.* *Explanation*: Assume that Rick is remote from Able and Baker. Rick’s well-being is the same in each outcome pair $(x/y)$ and $(x^*/y^*)$, i.e. only Able and Baker are affected in each outcome pair. However, because Rick’s position relative to Able and Baker is different in the two pairs, the generalized-Gini ranking of the first pair is not the same as its ranking of the second, in violation of Separability.
 
@@ -222,11 +208,7 @@ The substantive attractiveness of such non-absolutist extended-prioritarian rank
 
 In decision theory, a standard set-up for representing choice under uncertainty is the *prospect* framework. There is a collection of mutually exclusive “states of nature,” each assigned a fixed probability. A given prospect $P$ associates each state-of-nature with some outcome. See Table 4.
 
-|   | A prospect $P$ |   |   |   |
-| --- | --- | --- | --- | --- |
-| State | $s^*$ | $s^{**}$ | $s^{***}$ | $s^{****}$ |
-| Probability | $\pi(s^*)$ | $\pi(s^{**})$ | $\pi(s^{***})$ | $\pi(s^{****})$ |
-| Outcome | $x$ | $y$ | $z$ | $zz$ |
+<table> <thead> <tr> <th>&nbsp;</th> <th colspan="4">A prospect $P$</th> </tr> </thead> <tbody> <tr> <th>State</th> <td>$s^&#42;$</td> <td>$s^{&#42;&#42;}$</td> <td>$s^{&#42;&#42;&#42;}$</td> <td>$s^{&#42;&#42;&#42;&#42;}$</td> </tr> <tr> <th>Probability</th> <td>$\pi(s^&#42;)$</td> <td>$\pi(s^{&#42;&#42;})$</td> <td>$\pi(s^{&#42;&#42;&#42;})$</td> <td>$\pi(s^{&#42;&#42;&#42;&#42;})$</td> </tr> <tr> <th>Outcome</th> <td>$x$</td> <td>$y$</td> <td>$z$</td> <td>$zz$</td> </tr> </tbody> </table>
 
 *Table 4.* *Explanation*: $\pi(s)$ is the probability of a given state *s.*
 
@@ -276,29 +258,17 @@ A betterness ranking of outcomes has a corresponding prospect-ranking rule that 
 
 Table 5 shows how EPP, EAP, and EEDEP fare with respect to these axioms. As the table shows, none of these three approaches satisfy all of the axioms.
 
-|   | *Expected Utility Decisionmaking* | *State Dominance* | *Ex Ante Pareto* | *Prospect Separability* |
-| --- | --- | --- | --- | --- |
-| EPP | Yes | Yes | No | Yes |
-| EAP | No | No | Yes | Yes |
-| EEDEP | Yes | Yes | No^{†} | No |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>Expected Utility <br /> Decisionmaking</em></th> <th><em>State <br /> Dominance</em></th> <th><em>Ex Ante <br /> Pareto</em></th> <th><em>Prospect <br /> Separability</em></th> </tr> </thead> <tbody> <tr> <th>EPP</th> <td>Yes</td> <td>Yes</td> <td>No</td> <td>Yes</td> </tr> <tr> <th>EAP</th> <td>No</td> <td>No</td> <td>Yes</td> <td>Yes</td> </tr> <tr> <th>EEDEP</th> <td>Yes</td> <td>Yes</td> <td>No<sup>&dagger;</sup></td> <td>No</td> </tr> </tbody> </table>
 
-*Table 5.* ^{†}No, but yes if individuals are identically situated: in each state, all individuals have the same well-being level.
+*Table 5.* <sup>†</sup>No, but yes if individuals are identically situated: in each state, all individuals have the same well-being level.
 
 One striking pattern in Table 5 is that none of these three approaches satisfy both State Dominance and Ex Ante Pareto. EPP and EEDEP satisfy State Dominance, at the expense of Ex Ante Pareto; EAP satisfies Ex Ante Pareto, at the expense of State Dominance. This is not a coincidence. As Table 6 illustrates, no prospect-ranking rule for prioritarianism can satisfy both State Dominance and Ex Ante Pareto.
 
-| Prospect | $P$ |   | $P^+$ |   |   |   |   |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| State | $s$ | $s^*$ | Exp. wb |   | $s$ | $s^*$ | Exp. wb |
-| Carlie | $80$ | $20$ | $50$ |   | $50$ | $50$ | $50$ |
-| Dave | $20$ | $80$ | $50$ |   | $50$ | $50$ | $50$ |
+<table> <thead> <tr> <th>Prospect</th> <th colspan="3">$P$</th> <th>&nbsp;</th> <th colspan="3">$P^+$</th> </tr> <tr> <th>State</th> <th>$s$</th> <th>$s^&#42;$</th> <th>Exp. wb</th> <th>&nbsp;</th> <th>$s$</th> <th>$s^&#42;$</th> <th>Exp. wb</th> </tr> </thead> <tbody> <tr> <th>Carlie</th> <td>$80$</td> <td>$20$</td> <td>$50$</td> <td>&nbsp;</td> <td>$50$</td> <td>$50$</td> <td>$50$</td> </tr> <tr> <th>Dave</th> <td>$20$</td> <td>$80$</td> <td>$50$</td> <td>&nbsp;</td> <td>$50$</td> <td>$50$</td> <td>$50$</td> </tr> </tbody> </table>
 
 (a)
 
-| Prospect | $P'$ |   | $P''$ |   |   |   |   |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| State | $s$ | $s^*$ | Exp. wb |   | $s$ | $s^*$ | Exp. wb |
-| Carlie | $80$ | $20$ | $50$ |   | $50 - \epsilon$ | $50 - \epsilon$ | $50 - \epsilon$ |
-| Dave | $20$ | $80$ | $50$ |   | $50 - \epsilon$ | $50 - \epsilon$ | $50 - \epsilon$ |
+<table> <thead> <tr> <th>Prospect</th> <th colspan="3">$P'$</th> <th>&nbsp;</th> <th colspan="3">$P''$</th> </tr> <tr> <th>State</th> <th>$s$</th> <th>$s^&#42;$</th> <th>Exp.&nbsp;wb</th> <th>&nbsp;</th> <th>$s$</th> <th>$s^&#42;$</th> <th>Exp.&nbsp;wb</th> </tr> </thead> <tbody> <tr> <th>Carlie</th> <td>$80$</td> <td>$20$</td> <td>$50$</td> <td>&nbsp;</td> <td>$50 - \epsilon$</td> <td>$50 - \epsilon$</td> <td>$50 - \epsilon$</td> </tr> <tr> <th>Dave</th> <td>$20$</td> <td>$80$</td> <td>$50$</td> <td>&nbsp;</td> <td>$50 - \epsilon$</td> <td>$50 - \epsilon$</td> <td>$50 - \epsilon$</td> </tr> </tbody> </table>
 
 (b)
 
@@ -352,9 +322,7 @@ We’ll assume, for now, that the Bernoulli premise is adopted: the ranking of p
 
 The axiomatic properties of SU are stated in Table 7. This table (a companion to Table 5) clarifies why SU is the dominant prospect-ranking rule for utilitarianism. It satisfies *all* of the uncertainty axioms mentioned above, while EPP, EAP, and EEDEP each succeed in only satisfying some of them.
 
-|   | *Expected Utility Decisionmaking* | *State Dominance* | *Ex Ante Pareto* | *Prospect Separability* |
-| --- | --- | --- | --- | --- |
-| SU | Yes | Yes | Yes | Yes |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>Expected&nbsp;Utility <br /> Decisionmaking</em></th> <th><em>State <br /> Dominance</em></th> <th><em>Ex&nbsp;Ante <br /> Pareto</em></th> <th><em>Prospect <br /> Separability</em></th> </tr> </thead> <tbody> <tr> <th>SU</th> <td>Yes</td> <td>Yes</td> <td>Yes</td> <td>Yes</td> </tr> </tbody> </table>
 
 *Table 7.*
 
@@ -408,10 +376,7 @@ Note also that the claims-across-outcomes framework (see Section 3.1) aims to ma
 
 A further egalitarian challenge to prioritarianism is due to Michael Otsuka and Alex Voorhoeve (Otsuka and Voorhoeve 2009, 2018; Otsuka 2015)[^otsuka-2015][^otsuka-2009][^otsuka-2018]. More specifically, they raise two objections, namely the prudential justification objection and the competing claims objection. Consider first the prudential justification objection. Suppose Anandi will (equiprobably) develop a slight or a severe impairment and she needs to be treated before we know which. The treatment for the slight impairment is a bit more efficient as regards Anandi’s well-being, where her well-being levels are represented in Table 8.
 
-|   | *Anandi develops severe impairment* | *Anandi develops slight impairment* |
-| --- | --- | --- |
-| A. *Treatment for severe impairment* | 4 | 7 |
-| B. *Treatment for slight impairment* | 2 | 10 |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>Anandi&nbsp;develops <br /> severe&nbsp;impairment</em></th> <th><em>Anandi&nbsp;develops <br /> slight&nbsp;impairment</em></th> </tr> </thead> <tbody> <tr> <th>A. <em>Treatment&nbsp;for <br /> severe&nbsp;impairment</em></th> <td>4</td> <td>7</td> </tr> <tr> <th>B. <em>Treatment&nbsp;for <br /> slight&nbsp;impairment</em></th> <td>2</td> <td>10</td> </tr> </tbody> </table>
 
 *Table 8.*
 
@@ -469,11 +434,7 @@ Another proposal involves tinkering with the functions on which distributive pri
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=prioritarianism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/prioritarianism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=prioritarianism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/prioritarianism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=prioritarianism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/prioritarianism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=prioritarianism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/prioritarianism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -481,7 +442,7 @@ Another proposal involves tinkering with the functions on which distributive pri
 
 ## Related Entries
 
-common good | consequentialism | consequentialism: rule | economics [normative] and economic justice | egalitarianism | equality | justice | luck: justice and bad luck | moral decision-making under uncertainty | rational choice, normative: expected utility | rational choice, normative: rivals to expected utility | redistribution | repugnant conclusion, the
+[common good](../c/common-good.md) | [consequentialism](../c/consequentialism.md) | [consequentialism: rule](../c/consequentialism-rule.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [egalitarianism](../e/egalitarianism.md) | [equality](../e/equality.md) | [justice](../j/justice.md) | [luck: justice and bad luck](../j/justice-bad-luck.md) | [moral decision-making under uncertainty](../m/moral-decision-uncertainty.md) | [rational choice, normative: expected utility](../r/rationality-normative-utility.md) | [rational choice, normative: rivals to expected utility](../r/rationality-normative-nonutility.md) | [redistribution](../r/redistribution.md) | [repugnant conclusion, the](../r/repugnant-conclusion.md)
 
 ## Notes（原文脚注）
 

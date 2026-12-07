@@ -1,4 +1,5 @@
 # Panpsychism
+
 **First published Wed May 23, 2001; substantive revision Fri May 13, 2022**
 
 *Goff, Philip, Seager, William, Allen-Hermanson, Sean*
@@ -43,7 +44,7 @@ The most significant development and defense of a panpsychist philosophy in the 
 
 (Lest it seem that Whitehead is only discussing *life*, he is clear that this depends upon a sort of mental functioning.)[^note-6]
 
-From the 1930s to the end of the twentieth century, there was relatively little interest in panpsychism in Western philosophy. This attitude was arguably caused by two things: the dominance of physicalism in the philosophy of mind, and the general hostility to metaphysics which reigned up until the 1970s. A rare exception to this trend was Timothy Sprigge who, in *A Vindication of Absolute Idealism* (1983), defends an idealism-based form of panpsychism (see the entry on idealism). Sprigge summarized his views and provided some novel defences of them in Sprigge (2007)[^sprigge-2007], which is a response to critics, a number of which explicitly discuss panpsychism (see e.g., Maddell 2007)[^maddell-2007]. An important form of the anti-emergence argument for panpsychism (discussed below) was published by Thomas Nagel in 1979. Later David Griffin, in *Unsnarling the World Knot* (1998), espoused an atomistic panpsychism in the form of an explicit interpretation, extension and defense of Whitehead’s version of the doctrine. We also find sympathy for panpsychism in David Chalmers’ (1996) *The Conscious Mind*, and in articles responding to Chalmers by Piet Hut & Roger Shepard, Gregg Rosenberg, and William Seager, all in Shear 1997 (for more on the history of panpsychism see Clark 2004 and Skrbina 2005)[^clark-2004][^skrbina-2005].
+From the 1930s to the end of the twentieth century, there was relatively little interest in panpsychism in Western philosophy. This attitude was arguably caused by two things: the dominance of physicalism in the philosophy of mind, and the general hostility to metaphysics which reigned up until the 1970s. A rare exception to this trend was Timothy Sprigge who, in *A Vindication of Absolute Idealism* (1983), defends an idealism-based form of panpsychism (see the entry on [idealism](../i/idealism.md)). Sprigge summarized his views and provided some novel defences of them in Sprigge (2007)[^sprigge-2007], which is a response to critics, a number of which explicitly discuss panpsychism (see e.g., Maddell 2007)[^maddell-2007]. An important form of the anti-emergence argument for panpsychism (discussed below) was published by Thomas Nagel in 1979. Later David Griffin, in *Unsnarling the World Knot* (1998), espoused an atomistic panpsychism in the form of an explicit interpretation, extension and defense of Whitehead’s version of the doctrine. We also find sympathy for panpsychism in David Chalmers’ (1996) *The Conscious Mind*, and in articles responding to Chalmers by Piet Hut & Roger Shepard, Gregg Rosenberg, and William Seager, all in Shear 1997 (for more on the history of panpsychism see Clark 2004 and Skrbina 2005)[^clark-2004][^skrbina-2005].
 
 Recent developments have gone some way to reversing the aversion to panpsychism that has dominated Western philosophy in recent times. From the 1970s onwards hostility to metaphysics slowly withdrew, and most philosophers in the analytic tradition now accept the inevitability of metaphysics. And towards the end of the twentieth century and into the twenty-first, the continuing failure of physicalists to come up with a satisfying account of consciousness has led many to look for alternatives. As a result of both of these things, a significant and growing minority of analytic philosophers have begun seriously to explore the potential of panpsychism, both to provide a satisfying account of the emergence of human consciousness and to give a positive account of the intrinsic nature of matter (these motivations should become clearer in the discussion below of the arguments for panpsychism). The following volumes include some of this recent work: Freeman 2006; Skrbina 2009; Blaumauer 2011; Alter & Nagasawa 2015; Brüntrup & Jaskolla 2016; Seager 2020; Goff & Moran 2021.
 
@@ -55,8 +56,8 @@ The word “panpsychism” literally means that everything has a mind. However, 
 
 We can distinguish various forms of panpsychism in terms of *which* aspect of mentality is taken to be fundamental and ubiquitous. Two important characteristics of human minds are *thought* and *consciousness*. In terms of these characteristics we can distinguish the following two possible forms of panpsychism:
 
-- *Panexperientialism*—the view that *conscious experience* is fundamental and ubiquitous
-- *Pancognitivism*—the view that *thought* is fundamental and ubiquitous.
+* *Panexperientialism*—the view that *conscious experience* is fundamental and ubiquitous
+* *Pancognitivism*—the view that *thought* is fundamental and ubiquitous.
 
 According to the definition of consciousness that is dominant in contemporary analytic philosophy, something is conscious just in case there is something that it’s like to be it; that is to say, if it has some kind of experience, no matter how basic.[^note-7] Humans have incredibly rich and complex experience, horses less so, mice less so again. Standardly the panexperientialist holds that this diminishing of the complexity of experience continues down through plants, and through to the basic constituents of reality, perhaps electrons and quarks. If the notion of “having experience” is flexible enough, then the view that an electron has experience—of some extremely basic kind—would seem to be coherent (of course we must distinguish the question of whether it is coherent from the question of whether it is *plausible*; the latter will depend on the strength of the arguments discussed below).
 
@@ -68,20 +69,20 @@ Panpsychists believe that there is much more consciousness in the universe than 
 
 David Chalmers (2015)[^chalmers-2015] distinguishes between constitutive and non-constitutive forms of panpsychism, a distinction I present here in a slightly modified form:
 
-- *Constitutive panpsychism*—Forms of panpsychism according to which facts about human and animal consciousness are not fundamental, but are grounded in more fundamental kinds of consciousness, e.g., facts about micro-level consciousness.
-- *Non-Constitutive panpsychism*—Forms of panpsychism according to which facts about human and animal consciousness are among the fundamental facts.[^note-9]
+* *Constitutive panpsychism*—Forms of panpsychism according to which facts about human and animal consciousness are not fundamental, but are grounded in more fundamental kinds of consciousness, e.g., facts about micro-level consciousness.
+* *Non-Constitutive panpsychism*—Forms of panpsychism according to which facts about human and animal consciousness are among the fundamental facts.[^note-9]
 
 The most common form of constitutive panpsychism is:
 
-- *Constitutive Micropsychism*—The view that all facts are grounded in consciousness-involving facts at the micro-level.
+* *Constitutive Micropsychism*—The view that all facts are grounded in consciousness-involving facts at the micro-level.
 
-Philosophers use the word ‘grounding’ to refer to the kind of non-causal explanatory relationship that holds, for example, between the fact that there is a party at Bill’s house and the fact that Bill and his friends are dancing, drinking etc. The revelling of Bill and his pals do not *cause* a party to come into being, in the way the magical dancing of wizards may cause a spirit to come into existence. The relationship is more intimate than that: the fact that there is a party *wholly consists in* the fact that certain people are dancing, drinking, etc. Likewise, according to constitutive panpsychism, the fact that I am conscious wholly consists in the fact that certain particles in my brain are arranged in, or interacting in, a certain way (see the entry on metaphysical grounding for more discussion of the grounding relation). This is the form of panpsychism that suffers most acutely from the *combination problem*, which we will explore below. However, if it can be made sense of, constitutive micropsychism promises an elegant and parsimonious view of nature, with all the richness of nature accounted for in terms of facts at the micro-level. Luke Roelofs (2019)[^roelofs-2019][^roelofs-2019-2] has developed a particularly detailed form of constitutive micropsychism.
+Philosophers use the word ‘grounding’ to refer to the kind of non-causal explanatory relationship that holds, for example, between the fact that there is a party at Bill’s house and the fact that Bill and his friends are dancing, drinking etc. The revelling of Bill and his pals do not *cause* a party to come into being, in the way the magical dancing of wizards may cause a spirit to come into existence. The relationship is more intimate than that: the fact that there is a party *wholly consists in* the fact that certain people are dancing, drinking, etc. Likewise, according to constitutive panpsychism, the fact that I am conscious wholly consists in the fact that certain particles in my brain are arranged in, or interacting in, a certain way (see the entry on [metaphysical grounding](../g/grounding.md) for more discussion of the grounding relation). This is the form of panpsychism that suffers most acutely from the *combination problem*, which we will explore below. However, if it can be made sense of, constitutive micropsychism promises an elegant and parsimonious view of nature, with all the richness of nature accounted for in terms of facts at the micro-level. Luke Roelofs (2019)[^roelofs-2019][^roelofs-2019-2] has developed a particularly detailed form of constitutive micropsychism.
 
 Turning to non-constitutive forms of panpsychism, we should note that by saying that human and animal consciousness is “fundamental”, we simply mean that it is not *grounded in* micro-level consciousness. However, this is consistent with human/animal consciousness being caused by micro-level consciousness. Indeed, non-constitutive panpsychism typically takes the form of some kind of *emergentism*, according to which the conscious minds of humans and animals arise as a causal product of interactions between micro-level conscious subjects.
 
 Emergentist panpsychism in turn takes two forms. Gregg Rosenberg (2004)[^rosenberg-2004] and Godehard Brüntrup (2016)[^brüntrup-2016][^brüntrup-2016-2] have each defended a form of *layered* emergentism, according to which human minds *co-exist* with the micro-level conscious subjects that give rise to them and sustain them throughout their existence. The resulting picture is structurally similar to the “British emergentism” of the 19ᵗʰ and early 20ᵗʰ century: in both pictures new fundamental entities and forces appear when matter reaches a certain level of complexity.[^note-10] However, panpsychist emergentists are arguably committed to a less radical form of emergence than non-panpsychist emergentists, as the emergent entities are of the same kind as the micro-level entities from which they emerge.
 
-William Seager (2016)[^seager-2016] and Hedda Hassel Mørch (2014, 2018)[^mørch-2014][^mørch-2018] have independently defended a non-layered form of panpsychist emergentism, which we can call “fusionism”. According to fusionism, when micro-level subjects come together to form a human mind they don’t compose it as bricks compose a house, rather they as it were fuse into it, ceasing to exist in the process. On Seager’s view the post-fusion conscious brain entirely lacks parts; it is a “big simple”. On Mørch’s view the post-fusion conscious brain still has parts, but whereas pre-fusion the brain was dependent for its existence on its parts, post-fusion the parts are dependent for their existence upon the brain. Mørch develops her view as a form of the integrated information theory of consciousness, a leading neuroscientific theory of consciousness which arguably has panpsychist implications (for more on the integrated information theory of consciousness, see the entry on the neuroscience of consciousness).
+William Seager (2016)[^seager-2016] and Hedda Hassel Mørch (2014, 2018)[^mørch-2014][^mørch-2018] have independently defended a non-layered form of panpsychist emergentism, which we can call “fusionism”. According to fusionism, when micro-level subjects come together to form a human mind they don’t compose it as bricks compose a house, rather they as it were fuse into it, ceasing to exist in the process. On Seager’s view the post-fusion conscious brain entirely lacks parts; it is a “big simple”. On Mørch’s view the post-fusion conscious brain still has parts, but whereas pre-fusion the brain was dependent for its existence on its parts, post-fusion the parts are dependent for their existence upon the brain. Mørch develops her view as a form of the integrated information theory of consciousness, a leading neuroscientific theory of consciousness which arguably has panpsychist implications (for more on the integrated information theory of consciousness, see the entry on [the neuroscience of consciousness](../c/consciousness-neuroscience.md)).
 
 By taking human and animal consciousness to be fundamental, rather than somehow made up of more basic forms of consciousness, emergentists avoid some forms of the combination problem (discussed below). However, this comes at the cost of having an empirically more risky view. It is natural to think that emergent fundamental features of reality would introduce radically new causal powers, and hence it ought to be possible in principle to observe the difference they make in the world when they come into existence. David Papineau (2001)[^papineau-2001] has argued (i) that neuroscience and cellular biology show no sign of the existence of distinctive causal powers associated with biological consciousness, and (ii) that this counts strongly against emergentism of any kind.
 
@@ -109,7 +110,7 @@ Contemporary philosophers tend to assume that fundamental things exist at the mi
 
 If we combine priority monism with constitutive panpsychism we get:
 
-- *Constitutive cosmopsychism*—The view that all facts are grounded in/realized by/constituted of consciousness-involving facts at the cosmic-level.
+* *Constitutive cosmopsychism*—The view that all facts are grounded in/realized by/constituted of consciousness-involving facts at the cosmic-level.
 
 We can also envisage non-constitutive forms of cosmopsychism. On a standard form of layered emergentism (discussed above), human and animal minds are causally dependent on consciousness-involving micro-level facts whilst being fundamental entities in their own right; on the cosmopsychist analogue, human and animal minds are causally dependent on the conscious cosmos whilst being fundamental entities in their own right.[^note-13] The minimal commitment of cosmopsychism is that the universe is conscious; in principle this is compatible with holding that the universe is a derivative entity, grounded in facts about is parts.
 
@@ -123,8 +124,8 @@ In his 1927 book *The Analysis of Matter*, Bertrand Russell proposed a novel app
 
 Russellian monists are motivated by the need to characterise the intrinsic nature of matter (This issue is discussed in great detail below in the section on the “Intrinsic nature argument”; reading that section will help one get a grip on Russellian monism and its motivation). We can define the view itself in terms of two components, one negative and one positive:
 
-- The information we get from the physical sciences is in some significant sense limited. There are subtle variations on how exactly this is put, but the idea is that the physical sciences only tell us about the *extrinsic*, *relational*, *mathematical*, or *dispositional* nature of matter, and leave us in the dark about its *intrinsic*, *concrete* and *categorical* nature. Physics tells us how an electron behaves, but it doesn’t tell us how it is in and of itself.
-- The intrinsic/concrete/categorical features of matter which physical science remains silent on account for the existence of consciousness. The problem of consciousness, the difficulty seeing how consciousness fits into the physical word, is the result of our not taking into account these “hidden” features of the physical world.
+* The information we get from the physical sciences is in some significant sense limited. There are subtle variations on how exactly this is put, but the idea is that the physical sciences only tell us about the *extrinsic*, *relational*, *mathematical*, or *dispositional* nature of matter, and leave us in the dark about its *intrinsic*, *concrete* and *categorical* nature. Physics tells us how an electron behaves, but it doesn’t tell us how it is in and of itself.
+* The intrinsic/concrete/categorical features of matter which physical science remains silent on account for the existence of consciousness. The problem of consciousness, the difficulty seeing how consciousness fits into the physical word, is the result of our not taking into account these “hidden” features of the physical world.
 
 Some Russellian monists think that the intrinsic nature of fundamental matter is itself consciousness-involving; others that it involves non-phenomenal properties that somehow transparently explain the reality of consciousness. Thus, we get panpsychist and panprotopsychist forms of the view, which we can call “Russellian panpsychism” and “Russellian panprotopsychism” respectively.
 
@@ -138,7 +139,7 @@ For these reasons, Russellian monism is increasingly being seen as one of the mo
 
 The growing prominence of Russellian monism, given that one paradigmatic form of Russellian monism is panpsychist, has resulted in panpsychism once again being considered as a serious option.
 
-For more on Russellian monism, see the entry on Russellian monism. Alter & Nagasawa (2015) is a recent collection of essays on Russellian monism. For further work on Russellian monism and related views see Feigl (1967)[^feigl-1967], Maxwell (1979)[^maxwell-1979], Lockwood (1989)[^lockwood-1989], Strawson (1994, 2003, 2016)[^strawson-1994][^strawson-2003], Chalmers (1996, 2015)[^chalmers-1996][^chalmers-2015], Griffin (1998)[^griffin-1998], Stoljar (2001)[^stoljar-2001], Pereboom (2011, 2015, 2019)[^pereboom-2011][^pereboom-2015][^pereboom-2019] and Goff (2015, 2017, 2019a)[^goff-2015][^goff-2017][^goff-2019a]. For critique, see Howell (2015), Pautz (2015)[^pautz-2015], Cutter (2019)[^cutter-2019]. Alter & Coleman (2021) responds to Howell (2015).
+For more on Russellian monism, see the entry on [Russellian monism](../r/russellian-monism.md). Alter & Nagasawa (2015) is a recent collection of essays on Russellian monism. For further work on Russellian monism and related views see Feigl (1967)[^feigl-1967], Maxwell (1979)[^maxwell-1979], Lockwood (1989)[^lockwood-1989], Strawson (1994, 2003, 2016)[^strawson-1994][^strawson-2003], Chalmers (1996, 2015)[^chalmers-1996][^chalmers-2015], Griffin (1998)[^griffin-1998], Stoljar (2001)[^stoljar-2001], Pereboom (2011, 2015, 2019)[^pereboom-2011][^pereboom-2015][^pereboom-2019] and Goff (2015, 2017, 2019a)[^goff-2015][^goff-2017][^goff-2019a]. For critique, see Howell (2015), Pautz (2015)[^pautz-2015], Cutter (2019)[^cutter-2019]. Alter & Coleman (2021) responds to Howell (2015).
 
 ## 3. Arguments for Panpsychism
 
@@ -253,9 +254,9 @@ Another attempt to demonstrate the impossibility of subject-summing is found in 
 
 Building on this he argues that we can conceive of a “micro-experiential zombie”, defined as a creature that is:
 
-- Physically indiscernible from an actual human being,
-- Such that each of its micro-level parts has conscious experience.
-- Such that no macro-level part of the organism has conscious experience.
+* Physically indiscernible from an actual human being,
+* Such that each of its micro-level parts has conscious experience.
+* Such that no macro-level part of the organism has conscious experience.
 
 If we can infer from the conceivability to the possibility of such creatures, then the falsity of constitutive micropsychism seems to follow. For the constitutive micropsychist holds that the facts about micro-subjects wholly account for the existence of macro-level conscious subjects. But if it is possible for the facts about micro-subjects to obtain in the absence of any macro-level consciousness—which on the face of it seems to be the case in a world of micro-experiential zombies—then it seems that the facts about micro-subjects cannot wholly account for the existence of macro-level consciousness (it’s generally assumed that for fact *X* to ground fact *Y*, it must be the case that *X* necessitates *Y*). In that sense, it’s impossible for subjects to sum.
 
@@ -267,9 +268,9 @@ For further details, see the supplementary document [Possible Solutions to the S
 
 In David Chalmers’ (2016) taxonomy of the combination problem, there are three dimensions of difficulty:
 
-- Difficulties relating to *subject* combination: the core difficulty being the *subject-summing problem*
-- Difficulties relating to *quality* combination: the core difficulty being the *palette problem*
-- Difficulties relating to combination of *structure*: the core difficulties being the *structural mismatch problem* and the *grain problem*.
+* Difficulties relating to *subject* combination: the core difficulty being the *subject-summing problem*
+* Difficulties relating to *quality* combination: the core difficulty being the *palette problem*
+* Difficulties relating to combination of *structure*: the core difficulties being the *structural mismatch problem* and the *grain problem*.
 
 We have already covered the subject-summing problem in some detail. I turn now to a briefer treatment of problems pertaining to quality and structure.
 
@@ -299,22 +300,18 @@ Zach Blaesi (2021)[^blaesi-2021] has constructed a moral parody argument against
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=panpsychism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/panpsychism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=panpsychism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/panpsychism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=panpsychism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/panpsychism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=panpsychism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/panpsychism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bibliography on Panpsychism](http://philpapers.org/browse/panpsychism/), curated by Sam Coleman, at PhilPapers.org.
-- Moore, Thomas, 1911, [Panpsychism](http://newadvent.org/cathen/11446a.htm), *The Catholic Encyclopedia*, Volume XI, New York, Robert Appelton.
-- Skrbina, David, 2001, [Participation, Organization, and Mind: Toward a Participatory Worldview](http://people.bath.ac.uk/mnspwr/doc_theses_links/d_skrbina.html), thesis written as part of the Postgraduate Programme in Action Research Centre for Action Research in Professional Practice, University of Bath
-- Turausky, Keith, [Picturing Panpsychism: New Approaches to the Combination Problem](https://turausky.files.wordpress.com/2017/07/combination-problem_ket-2.pdf), unpublished manuscript.
+* [Bibliography on Panpsychism](http://philpapers.org/browse/panpsychism/), curated by Sam Coleman, at PhilPapers.org.
+* Moore, Thomas, 1911, [Panpsychism](http://newadvent.org/cathen/11446a.htm), *The Catholic Encyclopedia*, Volume XI, New York, Robert Appelton.
+* Skrbina, David, 2001, [Participation, Organization, and Mind: Toward a Participatory Worldview](http://people.bath.ac.uk/mnspwr/doc_theses_links/d_skrbina.html), thesis written as part of the Postgraduate Programme in Action Research Centre for Action Research in Professional Practice, University of Bath
+* Turausky, Keith, [Picturing Panpsychism: New Approaches to the Combination Problem](https://turausky.files.wordpress.com/2017/07/combination-problem_ket-2.pdf), unpublished manuscript.
 
 ## Related Entries
 
-Berkeley, George | consciousness | Descartes, René | dualism | emergent properties | epiphenomenalism | Hartshorne, Charles | James, William | Leibniz, Gottfried Wilhelm | mereology | monism | neutral monism | pantheism | physicalism | qualia | quantum theory: and consciousness | Royce, Josiah | Spinoza, Baruch | Whitehead, Alfred North | Wundt, Wilhelm Maximilian
+[Berkeley, George](../b/berkeley.md) | [consciousness](../c/consciousness.md) | [Descartes, René](../d/descartes.md) | [dualism](../d/dualism.md) | [emergent properties](../p/properties-emergent.md) | [epiphenomenalism](../e/epiphenomenalism.md) | [Hartshorne, Charles](../h/hartshorne.md) | [James, William](../j/james.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [mereology](../m/mereology.md) | [monism](../m/monism.md) | [neutral monism](../n/neutral-monism.md) | [pantheism](../p/pantheism.md) | [physicalism](../p/physicalism.md) | [qualia](../q/qualia.md) | [quantum theory: and consciousness](../q/qt-consciousness.md) | [Royce, Josiah](../r/royce.md) | [Spinoza, Baruch](../s/spinoza.md) | [Whitehead, Alfred North](../w/whitehead.md) | [Wundt, Wilhelm Maximilian](../w/wilhelm-wundt.md)
 
 ### Acknowledgments
 

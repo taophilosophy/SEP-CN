@@ -1,4 +1,5 @@
 # Original Position
+
 **First published Sat Dec 20, 2008; substantive revision Tue Oct 24, 2023**
 
 *Freeman, Samuel*
@@ -233,13 +234,13 @@ Utilitarians often regard Rawls’s emphasis on the publicity of the fundamental
 
 Additional topics concerining the original position are discussed in the following supplementary documents:
 
-- The Argument for the Difference Principle. Explains the Difference Principle and the least advantaged class. Comparison of the difference principle with mixed conceptions, including restricted utility. Arguments from reciprocity, stability and self-respect, and the strains of commitment. Rawls’s reasons why the difference principle supports property owning democracy rather than welfare-state capitalism.
-- The Four Stage Sequence. How principles chosen in OP (first stage) apply to choice of political constitution (second-stage), democratic legislation (third stage), and application of laws to particular circumstances (fourth stage).
-- Ideal Theory, Strict Compliance and the Well-Ordered Society. Why strict compliance is said to be necessary to justification of universal principles. Sen’s, Mills’s, and others’ criticisms of ideal theory. Rawls’s contention that ideal theory is necessary to determine injustice in non-ideal conditions. Role of non-ideal theory.
-- A Liberal Feminist Critique of the Original Position and Justice within the Family. Criticism of “heads of families” assumption in OP and Rawls’s response to criticisms that principles do not secure equal justice for women and children. Rawls’s discussion of justice within the family.
-- The Original Position and the Law of Peoples. Rawls’s extension of OP to decisions on the Law of Peoples governing relations among liberal and decent societies. Human rights, the duty to assist burdened peoples, oulaw societies, and Rawls’s rejection of a global principle of distributive justice.
-- Constructivism, Objectivity, Autonomy, and the Original Position. Kantian Interpretation of the OP and Constructivism. OP as a procedure of construction and objective point of view. Response to Humean argument that social agreements cannot justify. Role of OP in reflective equilibrium.
-- Is the Original Position Necessary or Relevant? Reply to claims that OP is superfluous or irrelevant. Why Rawls thinks rational acceptance of principles in OP and congruence of Right and Good is essential to justice.
+* The Argument for the Difference Principle. Explains the Difference Principle and the least advantaged class. Comparison of the difference principle with mixed conceptions, including restricted utility. Arguments from reciprocity, stability and self-respect, and the strains of commitment. Rawls’s reasons why the difference principle supports property owning democracy rather than welfare-state capitalism.
+* The Four Stage Sequence. How principles chosen in OP (first stage) apply to choice of political constitution (second-stage), democratic legislation (third stage), and application of laws to particular circumstances (fourth stage).
+* Ideal Theory, Strict Compliance and the Well-Ordered Society. Why strict compliance is said to be necessary to justification of universal principles. Sen’s, Mills’s, and others’ criticisms of ideal theory. Rawls’s contention that ideal theory is necessary to determine injustice in non-ideal conditions. Role of non-ideal theory.
+* A Liberal Feminist Critique of the Original Position and Justice within the Family. Criticism of “heads of families” assumption in OP and Rawls’s response to criticisms that principles do not secure equal justice for women and children. Rawls’s discussion of justice within the family.
+* The Original Position and the Law of Peoples. Rawls’s extension of OP to decisions on the Law of Peoples governing relations among liberal and decent societies. Human rights, the duty to assist burdened peoples, oulaw societies, and Rawls’s rejection of a global principle of distributive justice.
+* Constructivism, Objectivity, Autonomy, and the Original Position. Kantian Interpretation of the OP and Constructivism. OP as a procedure of construction and objective point of view. Response to Humean argument that social agreements cannot justify. Role of OP in reflective equilibrium.
+* Is the Original Position Necessary or Relevant? Reply to claims that OP is superfluous or irrelevant. Why Rawls thinks rational acceptance of principles in OP and congruence of Right and Good is essential to justice.
 
 ## References（引用注释）
 
@@ -253,19 +254,15 @@ The following works by John Rawls are cited above.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=original-position). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/original-position/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=original-position&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/original-position/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=original-position" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/original-position/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=original-position&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/original-position/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- D’Agostino, Fred, “Original Position”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/original-position/](https://plato.stanford.edu/archives/fall2008/entries/original-position/)>. [This was the previous entry on the original position in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=original-position).]
+* D’Agostino, Fred, “Original Position”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/original-position/](../o/original-position.md)>. [This was the previous entry on the original position in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=original-position).]
 
 ## Related Entries
 
-ethics: deontological | justice: international distributive | justification, political: public | liberalism | Rawls, John | reflective equilibrium | social contract: contemporary approaches to
+[ethics: deontological](../e/ethics-deontological.md) | [justice: international distributive](../i/international-justice.md) | [justification, political: public](../j/justification-public.md) | [liberalism](../l/liberalism.md) | [Rawls, John](../r/rawls.md) | [reflective equilibrium](../r/reflective-equilibrium.md) | [social contract: contemporary approaches to](../c/contractarianism-contemporary.md)
 
 [^theory-1999]: [TJ] *A Theory of Justice*, Cambridge, MA: Harvard University Press. Revised edition, 1999. The page citations refer first to the 1971 edition first, and the revised edition thereafter, as in (TJ 17/16 rev.).
 

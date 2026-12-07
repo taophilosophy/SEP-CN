@@ -1,4 +1,5 @@
 # Philo of Larissa
+
 **First published Thu Oct 5, 2006; substantive revision Wed Sep 17, 2025**
 
 *Brittain, Charles, Osorio, Peter*
@@ -28,11 +29,11 @@ On the second question, about the epistemological position of the Roman Books, t
 
 Given these two questions and the interpretive constraints on their answers, we arrive at a schema of five accounts of Philo’s epistemological development:
 
-- Radical Skepticism → Mitigated Skepticism
-- Radical Skepticism → Fallibilism
-- Radical Skepticism → Platonism
-- Radical Skepticism → Mitigated Skepticism → Fallibilism
-- Radical Skepticism → Mitigated Skepticism → Platonism
+* Radical Skepticism → Mitigated Skepticism
+* Radical Skepticism → Fallibilism
+* Radical Skepticism → Platonism
+* Radical Skepticism → Mitigated Skepticism → Fallibilism
+* Radical Skepticism → Mitigated Skepticism → Platonism
 
 The resolution of these questions depends primarily on an interpretation of Cicero’s *Academica*, our principal, and only first-hand, philosophical source for Academic skepticism. But this text strongly suggests Philo held three epistemological positions over his career, since Cicero identifies and distinguishes three positions held by different Academics in Philo’s lifetime: a radical skepticism associated with Clitomachus (e.g., in *Ac*. 2.78, 2.108); a form of mitigated skepticism held by a group of Academics who regarded it as incompatible with the Roman Books (*Ac*. 2.148, 2.11–12 & 2.18); and the Roman Book view (*Ac*. 2.18). So it is clear that the Roman Books did represent a third distinct Academic position. It also seems clear that they represented *Philo’s* third epistemological view, because the interpretation of Carneades that generated the second view is explicitly tied to Philo and Metrodorus (*Ac*. 2.78, cf. 2.148), while we know that the Roman Books offered a novel interpretation of Arcesilaus and Carneades that was contested by the proponents of the second view (*Ac*. 2.11–12, 2.18). We can thus safely infer, in response to the first question above, that Philo advocated mitigated skepticism at some point in the 90s BCE, prior to the Roman Books of 88 BCE and after his election to the scholarchate as a Clitomachian radical skeptic in 110/9 BCE. That this is correct is confirmed by the criticisms of mitigated skepticism aimed at Philo by his student Antiochus before the Roman Books (see section 3.4 below), and by the fact that virtually all the generic references to Academic skepticism in later writers assume that it was a form of mitigated skepticism (see, e.g., Gellius *Attic Nights* 11.5.8, Photius *Library* 212.170a, Plutarch *Stoic Contradictions* ch. 10, and Sextus *Outlines of Skepticism* [*PH*] 1.226–31). Since Metrodorus was regarded as unorthodox, the only plausible candidate for the creation of this received view of Academic skepticism is a work by Philo from the 90s BCE.
 
@@ -158,19 +159,15 @@ On this reconstruction of his work, Philo eventually abandoned both radical and 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philo-larissa). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/philo-larissa/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=philo-larissa&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/philo-larissa/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philo-larissa" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/philo-larissa/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=philo-larissa&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/philo-larissa/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Burnyeat, Myles F. “[Carneades was no probabilist](https://drive.google.com/file/d/0B6mvkL_4mq0hMGNmYTRlY2QtZTZlNy00NWZlLWEyMzItZjlkYWE5YjdiYmJl/view?usp=sharing&resourcekey=0--d81Xg1IWs3hJCXI0GHFCg)”, unpublished manuscript. [Note: This is a large (~80MB) file.]
+* Burnyeat, Myles F. “[Carneades was no probabilist](https://drive.google.com/file/d/0B6mvkL_4mq0hMGNmYTRlY2QtZTZlNy00NWZlLWEyMzItZjlkYWE5YjdiYmJl/view?usp=sharing&resourcekey=0--d81Xg1IWs3hJCXI0GHFCg)”, unpublished manuscript. [Note: This is a large (~80MB) file.]
 
 ## Related Entries
 
-Antiochus of Ascalon | Arcesilaus | Carneades | Cicero | skepticism
+[Antiochus of Ascalon](../a/antiochus-ascalon.md) | [Arcesilaus](../a/arcesilaus.md) | [Carneades](../c/carneades.md) | [Cicero](../c/cicero.md) | [skepticism](../s/skepticism.md)
 
 [^brittain-2001]: Brittain, Charles, 2001, *Philo of Larissa: The Last of the Academic Sceptics*, Oxford: Oxford University Press, pp. 345–370. [The evidence on Philo in Greek and Latin, with English translations.]
 
@@ -280,7 +277,7 @@ Antiochus of Ascalon | Arcesilaus | Carneades | Cicero | skepticism
 
 [^allen-1997]: –––, 1997, “Carneadean Argument in Cicero’s Academic Books”, in Inwood and Mansfeld 1997: 217–256. doi:10.1163/9789004321014_009
 
-[^allen-2004]: –––, 2004 [2020], “Carneades”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/carneades/](https://plato.stanford.edu/archives/fall2020/entries/carneades/)>.
+[^allen-2004]: –––, 2004 [2020], “Carneades”, *The Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/carneades/](../c/carneades.md)>.
 
 [^allen-2024]: –––, 2024, “Philo of Larissa: Academic Skeptic and Fallibilist”, *Works of Philosophy and Their Reception*, Peter Adamson, Michael Beaney, Riccardo Chiaradonna, Sally Sedgwick, and Jennifer Smalligan Marušić (eds.), Berlin: De Gruyter Brill.
 
@@ -292,7 +289,7 @@ Antiochus of Ascalon | Arcesilaus | Carneades | Cicero | skepticism
 
 [^brittain-2001c]: Brittain, Charles, 2001c, “Epistemology: Philonian/Metrodorian Scepticism”, in Brittain 2001a: 73–168.
 
-[^brittain-2005]: –––, 2005 [2008], “Arcesilaus”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.) URL = <[https://plato.stanford.edu/archives/fall2008/entries/arcesilaus/](https://plato.stanford.edu/archives/fall2008/entries/arcesilaus/)>.
+[^brittain-2005]: –––, 2005 [2008], “Arcesilaus”, *The Stanford Encyclopedia of Philosophy* (Fall 2008 Edition), Edward N. Zalta (ed.) URL = <[https://plato.stanford.edu/archives/fall2008/entries/arcesilaus/](../a/arcesilaus.md)>.
 
 [^brittain-2006]: –––, 2006, “Introduction”, in *Ac*: viii–liii.
 

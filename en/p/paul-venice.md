@@ -1,4 +1,5 @@
 # Paul of Venice
+
 **First published Wed Aug 22, 2001; substantive revision Tue Apr 30, 2024**
 
 *Conti, Alessandro*
@@ -64,10 +65,10 @@ As a consequence, the chief feature of Paul’s theory of the *complexe signific
 
 Paul defines the propositio as a well formed (*congrua*) and complete (*perfecta*) mental sentence, which signifies the true or the false (*LM*, pars II, *tractatus de propositione*, fol. 101rb–va), and sums up his position on the problem of truth and falsity in four points:
 
-- if the adequate significate of a proposition is true and it is not inconsistent that the proposition, thus adequately signifying, should be true, then the proposition is true;
-- if a proposition, adequately signifying that things are in some way, is true, then its adequate significate is true;
-- if the adequate significate of a proposition is false, then the proposition is false;
-- if a proposition is false, and it is not inconsistent that its adequate significate is false, then its adequate significate is false (*LM*, II, tr. 10, p. 62).
+* if the adequate significate of a proposition is true and it is not inconsistent that the proposition, thus adequately signifying, should be true, then the proposition is true;
+* if a proposition, adequately signifying that things are in some way, is true, then its adequate significate is true;
+* if the adequate significate of a proposition is false, then the proposition is false;
+* if a proposition is false, and it is not inconsistent that its adequate significate is false, then its adequate significate is false (*LM*, II, tr. 10, p. 62).
 
 The obvious consequence of these rules is that, with the sole exception of *insolubilia*, which are called false not because they signify the false, but because they affirm themselves to be false or not to be true, all the other kinds of proposition are true if and only if what they signify is true, and false if and only if what they signify is false (*ibidem*, p. 64).
 
@@ -139,10 +140,10 @@ In the *SN* Paul had spoken of the active intellect in terms of a separated subs
 
 As a consequence, he explicitly polemicizes with Giles of Rome and Thomas Aquinas on the problem of the cognition of individuals. He sums up their position in four theses, accepts the first one, and argues against the last three. The four theses are the following:
 
-- the primary object of our intellect is the *quidditas rei*;
-- the first intelligible species produced in our intellect is universal (that is, it enables us to know a common item) and abstract;
-- singulars are known only after the intellection of the universal;
-- singulars are not directly known by our intellect, but indirectly by reflection (*In De an*., III, t.c. 11, fol. 136vb).
+* the primary object of our intellect is the *quidditas rei*;
+* the first intelligible species produced in our intellect is universal (that is, it enables us to know a common item) and abstract;
+* singulars are known only after the intellection of the universal;
+* singulars are not directly known by our intellect, but indirectly by reflection (*In De an*., III, t.c. 11, fol. 136vb).
 
 As far as the second thesis is concerned, Paul thinks that the first intelligible species present in our mind is about a singular item and enables us to know it, as the first intelligible species is drawn from the phantasm, which is formally and per se the mental representation of an individual item, and therefore singular itself (*phantasma est intentio singularis*). The third and fourth theses are questioned together. Paul raises two main objections against them. The first one runs as follows: if we can know the individual which causes the process of intellection only after the cognition of the universal, then something in the cognition of the universal functions as a medium for this new apprehension. It cannot be the universal itself, as it is not more similar to this individual than to any other; so it must be something singular, distinct from the universal and added to it. But, if so, then this singular is to be known per se and directly (because if per accidens and/or indirectly, then only in virtue of something else, which in turn would become the new medium for the cognition of the individual, and so on) far before the conversion to the phantasm, which is therefore totally superfluous. The second objection is even more articulated. Paul observes that, if our intellect apprehends the singular thing which starts the process of understanding only by means of the conversion to the phantasm, then the phantasm acts upon the intellect, impressing an image (or species) on it. If the image impressed is universal, then the passive intellect cannot apprehend any singular thing by means of it; as a consequence, it can only be particular; but in this case the phantasm performs just the same action as before the conversion to itself, which is therefore redundant. Nor can one say that the phantasm does not act upon the passive intellect, because in this case the conversion to it would be even more unnecessary, if possible, and material items would be known by us in the same way as God and the (angelic) intelligences, which are immaterial (*In De an*., III, t.c. 11, fols. 136vb-137ra).
 
@@ -195,11 +196,7 @@ In this way, Paul of Venice implicitly states two theses concerning individuals:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paul-venice). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/paul-venice/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=paul-venice&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/paul-venice/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paul-venice" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paul-venice/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paul-venice&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/paul-venice/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -207,7 +204,7 @@ In this way, Paul of Venice implicitly states two theses concerning individuals:
 
 ## Related Entries
 
-Albert the Great [= Albertus Magnus] | Aquinas, Thomas | Buridan, John [Jean] | divine: illumination | Duns Scotus, John | Giles of Rome | insolubles [= *insolubilia*] | Marsilius of Inghen | medieval philosophy | Ockham [Occam], William | Wyclif, John
+[Albert the Great \[= Albertus Magnus\]](../a/albert-great.md) | [Aquinas, Thomas](../a/aquinas.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [divine: illumination](../i/illumination.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Giles of Rome](../g/giles.md) | [insolubles \[= *insolubilia*\]](../i/insolubles.md) | [Marsilius of Inghen](../m/marsilius-inghen.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Wyclif, John](../w/wyclif.md)
 
 [^logica-2002]: *Logica Parva: First Critical Edition from the Manuscripts with Introduction and Commentary*, A. R. Perreiah (ed. & trans.), Leiden: Brill, 2002.
 

@@ -2,7 +2,7 @@
 
 > （《panpsychism》词条补充材料，源：plato.stanford.edu/entries/panpsychism/supplement.html）
 
-#### Supplement to Panpsychism
+## Supplement to Panpsychism
 
 ## Possible Solutions to the Subject-Summing Problem
 
@@ -53,7 +53,6 @@ Gregory Miller (2017) has explored whether it is coherent for cosmopsychists to 
 ### Getting Rid of Subjects
 
 Annaka Harris (2021) has argued that we can avoid the subject-summing problem by dropping a commitment to subjects. According to Harris, all that really exists is consciousness and its contents. Philip Goff (2021) responds that the basic problem may still arise if the contents of consciousness at the macro-level cannot be reduced to contents of consciousness at the micro-level. Relatedly, Luke Roelofs (2017) has defended the possibility of this kind of ‘selfless agent’, i.e. a rational agent constituted of a group of agents none of whom can know the group as ‘I’.
-
 
 ## Notes（原文脚注，引自主文）
 

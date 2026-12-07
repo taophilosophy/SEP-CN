@@ -1,4 +1,5 @@
 # Panentheism
+
 **First published Thu Dec 4, 2008; substantive revision Mon Apr 24, 2023**
 
 *Culp, John*
@@ -217,24 +218,20 @@ The varieties of panentheism participate in internal criticism. Clayton (2008a, 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=panentheism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/panentheism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=panentheism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/panentheism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=panentheism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/panentheism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=panentheism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/panentheism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Davis, Andrew M., 2019, “[Ambiguities in Panentheism: Definitions, Distinctions, and Demarcations](https://www.academia.edu/31886078/Ambiguities_in_Panentheism_Definitions_Distinctions_and_Demarcations)”, unpublished manuscript.
-- Olson, Roger, 2012, “[What’s wrong with panentheism](https://www.patheos.com/blogs/rogereolson/2012/08/whats-wrong-with-panentheism/)”, blog post (August 7, 2012), at pantheos.com.
-- –––, 2020, “[Can God Change Without Changing?](https://www.patheos.com/blogs/rogereolson/2020/11/can-god-change-without-changing/?utm_source=Newsletter&utm_medium=email&utm_campaign=Sharing+the+Gospel&utm_content=46)”, blog post (13 November 2020), at pantheos.com.
-- [Paul Davies’s web pages at Arizona State University](http://cosmos.asu.edu/)
-- [Center for Process Studies](https://www.ctr4process.org/)
-- [Emergence](https://www.ctr4process.org/media/page6.shtml#20080501), by Joseph Bracken, with a response from Philip Clayton.
+* Davis, Andrew M., 2019, “[Ambiguities in Panentheism: Definitions, Distinctions, and Demarcations](https://www.academia.edu/31886078/Ambiguities_in_Panentheism_Definitions_Distinctions_and_Demarcations)”, unpublished manuscript.
+* Olson, Roger, 2012, “[What’s wrong with panentheism](https://www.patheos.com/blogs/rogereolson/2012/08/whats-wrong-with-panentheism/)”, blog post (August 7, 2012), at pantheos.com.
+* –––, 2020, “[Can God Change Without Changing?](https://www.patheos.com/blogs/rogereolson/2020/11/can-god-change-without-changing/?utm_source=Newsletter&utm_medium=email&utm_campaign=Sharing+the+Gospel&utm_content=46)”, blog post (13 November 2020), at pantheos.com.
+* [Paul Davies’s web pages at Arizona State University](http://cosmos.asu.edu/)
+* [Center for Process Studies](https://www.ctr4process.org/)
+* [Emergence](https://www.ctr4process.org/media/page6.shtml#20080501), by Joseph Bracken, with a response from Philip Clayton.
 
 ## Related Entries
 
-emergent properties | feminist philosophy, interventions: philosophy of religion | Japanese Philosophy: Kyoto School | monotheism | pantheism | process theism | reduction, scientific | religion: philosophy of | Schopenhauer, Arthur | Spinoza, Baruch | supervenience
+[emergent properties](../p/properties-emergent.md) | [feminist philosophy, interventions: philosophy of religion](../f/feminist-religion.md) | [Japanese Philosophy: Kyoto School](../k/kyoto-school.md) | [monotheism](../m/monotheism.md) | [pantheism](../p/pantheism.md) | [process theism](../p/process-theism.md) | [reduction, scientific](../s/scientific-reduction.md) | [religion: philosophy of](../p/philosophy-religion.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [Spinoza, Baruch](../s/spinoza.md) | [supervenience](../s/supervenience.md)
 
 ### Acknowledgments
 
@@ -364,7 +361,7 @@ R.T. Mullins suggested several sources that increased the coverage of this artic
 
 [^frankenberry-1993]: Frankenberry, Nancy, 1993, “Classical Theism, Panentheism, and Pantheism: On the Relation between God Construction and Gender and Construction”, *Zygon*, 28: 29–46.
 
-[^frankenberry-2011]: –––, 2011, “Feminist Philosophy of Religion”, *The Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/feminist-religion/](https://plato.stanford.edu/archives/win2011/entries/feminist-religion/)>.
+[^frankenberry-2011]: –––, 2011, “Feminist Philosophy of Religion”, *The Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/feminist-religion/](../f/feminist-religion.md)>.
 
 [^gasser-2019]: Gasser, Georg, 2019, “God’s omnipresence in the world: on possible meanings of ‘en’ in panentheism”, *Zygon*, 85: 29–62.
 
@@ -436,7 +433,7 @@ R.T. Mullins suggested several sources that increased the coverage of this artic
 
 [^mcfague-2001]: McFague, Sallie, 2001, *Life Abundant: Rethinking Theology and Economy for a Planet in Peril*, Minneapolis: Fortress Press.
 
-[^mclaughlin-2011]: McLaughlin, Brian and Bennett, Karen, 2011, “Supervenience”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/supervenience/](https://plato.stanford.edu/archives/spr2014/entries/feminist-religion/)>.
+[^mclaughlin-2011]: McLaughlin, Brian and Bennett, Karen, 2011, “Supervenience”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/supervenience/](../f/feminist-religion.md)>.
 
 [^meister-2017]: Meister, C., 2017, “Ancient and contemporary expressions of panentheism:”, *Philosophy Compass*, 12, published 05 September 2017. doi:10.1111/phc3.12436
 

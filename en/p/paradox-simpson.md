@@ -1,4 +1,5 @@
 # Simpson’s Paradox
+
 **First published Wed Mar 24, 2021; substantive revision Sat Jun 6, 2026**
 
 *Sprenger, Jan, Weinberger, Naftali*
@@ -11,11 +12,7 @@ The following article provides a mathematical analysis of the paradox, explains 
 
 We begin with an illustration of the paradox with concrete data. The numbers in Table 1 summarize the effect of a medical treatment for the overall population (N = 52), and separately for men and women:
 
-|   | Full Population, $\bf N=52$ | Men $\bf(\r{M})$, $\bf N=20$ | Women $\bf(\neg \r{M})$, $\bf N=32$ |   |   |   |   |   |   |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|   | Success $\bf(\r{S})$ | Failure $\bf(\neg \r{S})$ | Success Rate | Success | Failure | Success Rate | Success | Failure | Success Rate |
-| Treatment (T) | 20 | 20 | 50% | 8 | 5 | ≈ 61% | 12 | 15 | ≈ 44% |
-| Control (¬T) | 6 | 6 | 50% | 4 | 3 | ≈ 57% | 2 | 3 | ≈ 40% |
+<table> <tbody> <tr> <td>&nbsp;</td> <td class="bold" colspan="3">Full Population, $\bf N=52$</td> <td class="bold" colspan="3">Men $\bf(\r{M})$, $\bf N=20$</td> <td class="bold" colspan="3">Women $\bf(\neg \r{M})$, $\bf N=32$</td> </tr> <tr class="rule-below"> <td>&nbsp;</td> <td class="bold">Success $\bf(\r{S})$</td> <td class="bold">Failure $\bf(\neg \r{S})$</td> <td class="bold">Success Rate</td> <td class="bold">Success</td> <td class="bold">Failure</td> <td class="bold">Success Rate</td> <td class="bold">Success</td> <td class="bold">Failure</td> <td class="bold">Success Rate</td> </tr> <tr> <td class="bold">Treatment (T)</td> <td>20</td> <td>20</td> <td>50%</td> <td>8</td> <td>5</td> <td>&asymp; 61%</td> <td>12</td> <td>15</td> <td>&asymp; 44%</td> </tr> <tr> <td class="bold">Control <br /> (&not;T)</td> <td>6</td> <td>6</td> <td>50%</td> <td>4</td> <td>3</td> <td>&asymp; 57%</td> <td>2</td> <td>3</td> <td>&asymp; 40%</td> </tr> </tbody> </table>
 
 *Table 1:* Simpson’s Paradox: the type of association at the population level (positive, negative, independent) changes at the level of subpopulations. Numbers taken from Simpson’s original example (1951).
 
@@ -61,11 +58,7 @@ $$D = \sum_{i=1}^N D_i = \left(\sum a_i, \sum b_i, \sum c_i, \sum d_i\right)$$
 
 be the aggregate data set over $N$ subpopulations. These data should be read as shown in Table 2.
 
-|   | Population $\bf \i{D} = \i{D}_1+\i{D}_2$ | Subpopulation $\bf \i{D}_1$ | Subpopulation $\bf \i{D}_2$ |   |   |   |
-| --- | --- | --- | --- | --- | --- | --- |
-|   | Success ($\bf \i{S}$) | Failure ($\bf \neg \i{S}$) | Success ($\bf \i{S}$) | Failure ($\bf \neg \i{S}$) | Success ($\bf \i{S}$) | Failure ($\bf \neg \i{S}$) |
-| Treatment ($\bf \i{T}$) | $a_1 + a_2$ | $b_1 + b_2$ | $a_1$ | $b_1$ | $a_2$ | $b_2$ |
-| No Treatment ($\bf\neg \i{T}$) | $c_1 + c_2$ | $d_1 + d_2$ | $c_1$ | $d_1$ | $c_2$ | $d_2$ |
+<table> <tbody> <tr> <td>&nbsp;</td> <td class="bold" colspan="2">Population $\bf \i{D} = \i{D}_1+\i{D}_2$</td> <td class="bold" colspan="2">Subpopulation $\bf \i{D}_1$</td> <td class="bold" colspan="2">Subpopulation $\bf \i{D}_2$</td> </tr> <tr class="rule-below"> <td>&nbsp;</td> <td class="bold">Success ($\bf \i{S}$)</td> <td class="bold">Failure ($\bf \neg \i{S}$)</td> <td class="bold">Success ($\bf \i{S}$)</td> <td class="bold">Failure ($\bf \neg \i{S}$)</td> <td class="bold">Success ($\bf \i{S}$)</td> <td class="bold">Failure ($\bf \neg \i{S}$)</td> </tr> <tr> <td class="bold">Treatment ($\bf \i{T}$)</td> <td>$a_1 + a_2$</td> <td>$b_1 + b_2$</td> <td>$a_1$</td> <td>$b_1$</td> <td>$a_2$</td> <td>$b_2$</td> </tr> <tr> <td class="bold">No Treatment ($\bf\neg \i{T}$)</td> <td>$c_1 + c_2$</td> <td>$d_1 + d_2$</td> <td>$c_1$</td> <td>$d_1$</td> <td>$c_2$</td> <td>$d_2$</td> </tr> </tbody> </table>
 
 *Table 2:* Abstract representation of a $2 \times 2$ contingency table with subpopulations $D_1$ and $D_2$.
 
@@ -128,12 +121,7 @@ $$ a_i + c_i = \lambda (b_i+d_i) \tag{Column Uniformity} $$
 
 Also then $\r{M}$ is independent of $\r{S}$. Column uniformity can occur in case-control studies with various subpopulations (e.g., different hospitals) where one does not match the number of persons with the explanatory attribute, like in an RCT. Instead, for each person with a certain attribute (e.g., a specific form of cancer), one selects a number of persons that does not have this attribute. Column-uniform design avoids AR as well, but among the presented association measures, it suffices to rule out AMP only for $\pi_Y$.
 
-|   | Association Measure |   |   |   |   |   |
-| --- | --- | --- | --- | --- | --- | --- |
-| Avoids AMP? | $\pi_{D}$ | $\pi_{R}$ | $\pi_{O}$ | $\pi_{Y}$ | $\pi_{W}$ | $\pi_{C}$ |
-| Row-uniform design | yes | yes | no | yes | yes | yes |
-| Column-uniform design | no | no | no | yes | no | no |
-| Both | yes | yes | yes | yes | yes | yes |
+<table> <tbody> <tr> <td>&nbsp;</td> <td class="bold" colspan="6">Association Measure</td> </tr> <tr> <td class="bold">Avoids AMP?</td> <td>$\pi_{D}$</td> <td>$\pi_{R}$</td> <td>$\pi_{O}$</td> <td>$\pi_{Y}$</td> <td>$\pi_{W}$</td> <td>$\pi_{C}$</td> </tr> <tr> <td class="bold">Row-uniform design</td> <td>yes</td> <td>yes</td> <td>no</td> <td>yes</td> <td>yes</td> <td>yes</td> </tr> <tr> <td class="bold">Column-uniform design</td> <td>no</td> <td>no</td> <td>no</td> <td>yes</td> <td>no</td> <td>no</td> </tr> <tr> <td class="bold">Both</td> <td>yes</td> <td>yes</td> <td>yes</td> <td>yes</td> <td>yes</td> <td>yes</td> </tr> </tbody> </table>
 
 *Table 3:* An overview of how row- and column-uniform design avoid the amalgamation paradox for various association measures.
 
@@ -181,7 +169,7 @@ Cartwright interprets this case as follows: causes always raise the probability 
 
 While Suppes defends a *reductive* account of probabilistic causality, where the elements of $\b{K}$ are determined without appeal to causal assumptions, Cartwright presents a *non-reductive* account where $\b{K}$ must include all and only the causes of $\r{E}$, excluding $C$ itself and any variables that are causally intermediate between $\r{C}$ and $\r{E}$. The current consensus is that it is impossible to give a probabilistic account of causation without relying and causal concepts, and thus that no non-reductive account is feasible (though see Spohn 2012 for a dissenting view)[^spohn-2012].
 
-Although non-reductive accounts could not be used to explain causation to someone with no prior causal knowledge, they can nevertheless clarify how causal claims are tested, and illuminate the relationship between causation and probability (see also Woodward 2003: 20–22)[^woodward-2003]. Moreover, Cartwright argues that her general criterion for inclusion of background factors in $\b{K}$ avoids the reference class problem for purely statistical accounts of causal explanation, which arises when probabilistic facts arbitrarily depend on the way one partitions a population into subpopulations. Through specifying the relevant populations for evaluating causal claims, she aims to eliminate a threat to the objectivity of causal explanation. More detail is provided in the entry on probabilistic causality.
+Although non-reductive accounts could not be used to explain causation to someone with no prior causal knowledge, they can nevertheless clarify how causal claims are tested, and illuminate the relationship between causation and probability (see also Woodward 2003: 20–22)[^woodward-2003]. Moreover, Cartwright argues that her general criterion for inclusion of background factors in $\b{K}$ avoids the reference class problem for purely statistical accounts of causal explanation, which arises when probabilistic facts arbitrarily depend on the way one partitions a population into subpopulations. Through specifying the relevant populations for evaluating causal claims, she aims to eliminate a threat to the objectivity of causal explanation. More detail is provided in the [entry on probabilistic causality](../c/causation-probabilistic.md).
 
 ### 3.2 Specific Debates: Causal Interaction, Average Effects, Mediators
 
@@ -211,7 +199,7 @@ Distinguishing mediators from common causes is crucial for analyses of Simpson�
 
 In recent years, the formal analysis of causation has been significantly enhanced by the development of graphical methods for representing causal hypotheses and for choosing among candidate hypotheses given one’s evidence, in particular those using **directed acyclic graphs** (=DAGs: Pearl 1988, 2000 [2009]; Spirtes et al. 2000)[^pearl-1988][^pearl-2000][^spirtes-2000]. A DAG contains a set of nodes connected by a set of directed edges or arrows such that there are no cycles (one cannot get from a node back to itself via a set of directed arrows). In the causal context, the nodes in a DAG are random variables and the arrows correspond to direct causal relationships. It is common to assume that the set of variables in a DAG is *causally sufficient*, meaning that it includes all common causes of variables in the set.
 
-DAGs enable one to systematically map the relationship between causal hypotheses and joint probability distributions. They overlap with and build on techniques in the literature on probabilistic causality, but provide significantly stronger tools and results. See the entries on causal models, causation and manipulability and counterfactual theories of causation for detailed introductions to causal inference with DAGs.
+DAGs enable one to systematically map the relationship between causal hypotheses and joint probability distributions. They overlap with and build on techniques in the literature on probabilistic causality, but provide significantly stronger tools and results. See the entries on [causal models](../c/causal-models.md), [causation and manipulability](../c/causation-mani.md) and [counterfactual theories of causation](../c/causation-counterfactual.md) for detailed introductions to causal inference with DAGs.
 
 ![two diagrams: first has three ovals labeled, Gender, Treatment, and Success. The Gender oval has arrows pointing to the other two and the Treatment oval has an arrow pointing to Success. Second is a duplicate of the first except the arrow from Gender to Treatment is dotted and a fourth oval, Intervention, also points to Treatment.](../assets/paradox-simpson/figdag.svg)
 
@@ -332,15 +320,7 @@ Spanos’ argument critically depends on how one determines whether a variable i
 
 ### 5.1 Non-Categorical Data and Linear Regression
 
-| Grade Point Average (GPA) | Distribution of Grades | Verbal SAT scores |   |   |
-| --- | --- | --- | --- | --- |
-| 1992 | 2002 | 1992 | 2002 |   |
-| A+ | 5% | 7% | 619 | 607 |
-| A | 12% | 17% | 575 | 565 |
-| A− | 14% | 17% | 546 | 538 |
-| B | 52% | 47% | 486 | 479 |
-| C | 17% | 11% | 434 | 424 |
-| All grades | 100% | 100% | 501 | 516 |
+<table> <tbody> <tr> <td class="bold" rowspan="2">Grade Point <br /> Average (GPA)</td> <td class="bold" colspan="2">Distribution of Grades</td> <td class="bold" colspan="2">Verbal SAT scores</td> </tr> <tr class="rule-below"> <td class="bold">1992</td> <td class="bold">2002</td> <td class="bold">1992</td> <td class="bold">2002</td> </tr> <tr> <td>A+</td> <td>5%</td> <td>7%</td> <td>619</td> <td>607</td> </tr> <tr> <td>A</td> <td>12%</td> <td>17%</td> <td>575</td> <td>565</td> </tr> <tr> <td>A&minus;</td> <td>14%</td> <td>17%</td> <td>546</td> <td>538</td> </tr> <tr> <td>B</td> <td>52%</td> <td>47%</td> <td>486</td> <td>479</td> </tr> <tr> <td>C</td> <td>17%</td> <td>11%</td> <td>434</td> <td>424</td> </tr> <tr> <td>All grades</td> <td>100%</td> <td>100%</td> <td>501</td> <td>516</td> </tr> </tbody> </table>
 
 *Table 4:* Verbal SAT score data for American high schools, taken from Rinott & Tam (2003).
 
@@ -398,7 +378,7 @@ In response to this challenge, Jeffrey (1982: 720)[^jeffrey-1982] restricts the 
 
 That is, buying the property should not change our rational degree of belief in who wins the election. Pearl (2016)[^pearl-2016] considers this response “overkill” and notes that probabilistic associations are not a good means of expressing causal tendencies. Therefore he proposes a causal sure-thing principle that we have encountered in Section 3.4: If one is considering two acts $f$ and $g$, and *the probability distribution of $\r{B}$ does not change depending on whether one intervenes to choose $f$ or $g$*, then if one prefers $f$ to $g$ whether or not $B$ occurs, one prefers $f$ unconditionally. The italicized condition ensures that the partitioning variable is not an effect of the intervention, and thus rules out Simpson’s reversals (see section 3.4). Note that Pearl’s formulation, but not Jeffrey’s, allows to apply the (causal) sure-thing principle to observational data, where states and acts may be statistically dependent without indicating genuine causation (e.g., because of self-selection effects).
 
-Throughout this entry we have assumed knowledge of the causal facts pertinent to a situation. Scenarios in which an agent lacks such knowledge raise additional complications for decision theory. An agent typically cannot ensure that all confounders have been accounted for, and thus the possibility of repeated reversals raises questions about when one should adopt a promising policy that has not been experimentally tested (Peters, Janzing, & Schölkopf 2017: 174–175)[^peters-2017]. A distinct concern is that an agent may not be sure whether her action counts as an intervention (e.g., in Newcomb scenarios), since it might not be clear whether she can manipulate a variable to render it independent of its prior causes (Stern 2019)[^stern-2019]. Whether Simpson’s Paradox raises novel difficulties in such decision-making contexts has not yet been explored. See the entries on decision theory and causal decision theory for further discussion.
+Throughout this entry we have assumed knowledge of the causal facts pertinent to a situation. Scenarios in which an agent lacks such knowledge raise additional complications for decision theory. An agent typically cannot ensure that all confounders have been accounted for, and thus the possibility of repeated reversals raises questions about when one should adopt a promising policy that has not been experimentally tested (Peters, Janzing, & Schölkopf 2017: 174–175)[^peters-2017]. A distinct concern is that an agent may not be sure whether her action counts as an intervention (e.g., in Newcomb scenarios), since it might not be clear whether she can manipulate a variable to render it independent of its prior causes (Stern 2019)[^stern-2019]. Whether Simpson’s Paradox raises novel difficulties in such decision-making contexts has not yet been explored. See the entries on [decision theory](../d/decision-theory.md) and [causal decision theory](../d/decision-causal.md) for further discussion.
 
 ### 5.4 Philosophy of Biology and Natural Selection
 
@@ -442,19 +422,15 @@ Finally, we would like to highlight connections between Simpson’s Paradox and 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paradox-simpson). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/paradox-simpson/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=paradox-simpson&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/paradox-simpson/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paradox-simpson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paradox-simpson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paradox-simpson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/paradox-simpson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Watt, Rian, 2016, “[Pitchers Won’t Throw Strikes, so Batters Are Getting Better at Hitting Bad Pitches](https://fivethirtyeight.com/features/pitchers-wont-throw-strikes-so-batters-are-getting-better-at-hitting-bad-pitches/)”, *FiveThirtyEight*, 12 December 2016, accessed 3 March 2021.
+* Watt, Rian, 2016, “[Pitchers Won’t Throw Strikes, so Batters Are Getting Better at Hitting Bad Pitches](https://fivethirtyeight.com/features/pitchers-wont-throw-strikes-so-batters-are-getting-better-at-hitting-bad-pitches/)”, *FiveThirtyEight*, 12 December 2016, accessed 3 March 2021.
 
 ## Related Entries
 
-causal models | causation: and manipulability | causation: counterfactual theories of | causation: probabilistic | decision theory | decision theory: causal | statistics, philosophy of
+[causal models](../c/causal-models.md) | [causation: and manipulability](../c/causation-mani.md) | [causation: counterfactual theories of](../c/causation-counterfactual.md) | [causation: probabilistic](../c/causation-probabilistic.md) | [decision theory](../d/decision-theory.md) | [decision theory: causal](../d/decision-causal.md) | [statistics, philosophy of](../s/statistics.md)
 
 ### Acknowledgments
 

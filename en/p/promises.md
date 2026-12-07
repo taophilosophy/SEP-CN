@@ -1,4 +1,5 @@
 # Promises
+
 **First published Fri Oct 10, 2008; substantive revision Fri Jun 17, 2022**
 
 *Habib, Allen*
@@ -373,7 +374,7 @@ Charles Fried’s widely influential book *Contract as Promise* (1981) re-kindle
 
 Fried took on these arguments directly, and the corpus of work that sprang from the book greatly enlarged the debate. In 2012 a special conference and subsequent issue of the Suffolk University Law Review revisited Fried’s work, 30 years on. This new corpus of work provides us with some interesting new explorations. As an example of this, see Brian Bix’s assessment in his essay (2012). Subsequent to this Fried released an updated version of the book in 2015, which in turn has spawned a more recent literature (see Markovits 2020; Saprai 2013; Bix 2017; Encarnacion 2018)[^bix-2017][^encarnacion-2018][^markovits-2020][^saprai-2013]
 
-And the legal academy continues to work on the relation between the concepts and the theoretical foundations of contract law, with scholars like Markovits (2011)[^markovits-2011], Shiffrin (2006, 2012), Pratt (2007, 2014)[^pratt-2007][^pratt-2014] Encarnacion (2018)[^encarnacion-2018], Saprai (2017) and many others contributing. For an excellent overview of the theoretical work see the SEP entry on contract law.
+And the legal academy continues to work on the relation between the concepts and the theoretical foundations of contract law, with scholars like Markovits (2011)[^markovits-2011], Shiffrin (2006, 2012), Pratt (2007, 2014)[^pratt-2007][^pratt-2014] Encarnacion (2018)[^encarnacion-2018], Saprai (2017) and many others contributing. For an excellent overview of the theoretical work see the SEP entry on [contract law](../c/contract-law.md).
 
 ### 6.3 Promises and Consequentialism
 
@@ -419,11 +420,7 @@ And work continues on these issues, see Sinnott-Armstrong (2009)[^sinnott-armstr
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=promises). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/promises/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=promises&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/promises/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=promises" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/promises/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=promises&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/promises/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -431,7 +428,7 @@ And work continues on these issues, see Sinnott-Armstrong (2009)[^sinnott-armstr
 
 ## Related Entries
 
-Aquinas, Thomas: moral, political, and legal philosophy | contractarianism | contract law, philosophy of | contractualism | convention | ethics: natural law tradition | game theory | Hobbes, Thomas: moral and political philosophy | Rawls, John | reasoning: moral | School of Salamanca | Sidgwick, Henry | social contract: contemporary approaches to | speech acts
+[Aquinas, Thomas: moral, political, and legal philosophy](../a/aquinas-moral-political.md) | [contractarianism](../c/contractarianism.md) | [contract law, philosophy of](../c/contract-law.md) | [contractualism](../c/contractualism.md) | [convention](../c/convention.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [game theory](../g/game-theory.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [Rawls, John](../r/rawls.md) | [reasoning: moral](../r/reasoning-moral.md) | [School of Salamanca](../s/school-salamanca.md) | [Sidgwick, Henry](../s/sidgwick.md) | [social contract: contemporary approaches to](../c/contractarianism-contemporary.md) | [speech acts](../s/speech-acts.md)
 
 [^albrecht-2018]: Albrecht, Ingrid V., 2018, “Graveside and Other Asymmetrical Promises”, *Social Theory and Practice*, 44(4): 469–483. doi:10.5840/soctheorpract201891344
 

@@ -1,4 +1,5 @@
 # Perceptual Experience and Concepts in Classical Indian Philosophy
+
 **First published Thu Dec 2, 2010; substantive revision Tue Jan 12, 2021**
 
 *Chadha, Monima*
@@ -19,7 +20,7 @@ Before we start out with the definitions, the following observation may be noted
 
 > In order that discerning persons may have interest in studying the work, Akṣapāda Gautama (c. 2nd century CE) laid down the *sūtra*: ‘Attainment of the highest good comes from right knowledge.’.
 
-It should not then be surprising that one of the most sophisticated classical Indian treatises dealing with perception, Kumārila’s (c. 7th^{ } century CE) *Pratyakṣapariccheda* (a portion of *Ślokavārttika* pertaining to the fourth *sūtra* of *Mīmāṃsā-sūtra*), discusses the nature and validity of perception without any consideration of its role in the ascertainment of religious and moral truth; in fact, the *Mīmāṃsā-sūtra* itself characterizes perception as not being a *means* of knowing righteousness (*Dharma*). It is true that epistemological debates in classical Indian philosophy arose in the religio-philosophical context; however, there is plenty of evidence on record to show that classical Indian philosophers were haunted by the very same epistemological concerns that have troubled the minds of Western philosophers through the ages. The controversial classical Indian epistemology issue—whether perception is conceptualized or not?—continues to be debated in the Western and Indian philosophy journals even today. That said, what makes this historical inquiry significant is that the epistemological issues in classical Indian philosophy are introduced against the backdrop of radically different metaphysical and ethical presuppositions.
+It should not then be surprising that one of the most sophisticated classical Indian treatises dealing with perception, Kumārila’s (c. 7th<sup> </sup> century CE) *Pratyakṣapariccheda* (a portion of *Ślokavārttika* pertaining to the fourth *sūtra* of *Mīmāṃsā-sūtra*), discusses the nature and validity of perception without any consideration of its role in the ascertainment of religious and moral truth; in fact, the *Mīmāṃsā-sūtra* itself characterizes perception as not being a *means* of knowing righteousness (*Dharma*). It is true that epistemological debates in classical Indian philosophy arose in the religio-philosophical context; however, there is plenty of evidence on record to show that classical Indian philosophers were haunted by the very same epistemological concerns that have troubled the minds of Western philosophers through the ages. The controversial classical Indian epistemology issue—whether perception is conceptualized or not?—continues to be debated in the Western and Indian philosophy journals even today. That said, what makes this historical inquiry significant is that the epistemological issues in classical Indian philosophy are introduced against the backdrop of radically different metaphysical and ethical presuppositions.
 
 ## 2. Perspectives on Perception
 
@@ -193,19 +194,15 @@ We close this entry on the note that *Sūtra-s* were primarily composed in the s
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=perception-india). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/perception-india/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=perception-india&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/perception-india/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=perception-india" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/perception-india/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=perception-india&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/perception-india/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Göttingen Register of Electronic Texts in Indian Languages](https://gretil.sub.uni-goettingen.de/gretil.html)
+* [Göttingen Register of Electronic Texts in Indian Languages](https://gretil.sub.uni-goettingen.de/gretil.html)
 
 ## Related Entries
 
-Early Modern India, analytic philosophy in | mental content: nonconceptual | mental representation | mind: in Indian Buddhist Philosophy | Nāgārjuna | perception: epistemological problems of | perception: the contents of
+[Early Modern India, analytic philosophy in](../e/early-modern-india.md) | [mental content: nonconceptual](../c/content-nonconceptual.md) | [mental representation](../m/mental-representation.md) | [mind: in Indian Buddhist Philosophy](../m/mind-indian-buddhism.md) | [Nāgārjuna](../n/nagarjuna.md) | [perception: epistemological problems of](../p/perception-episprob.md) | [perception: the contents of](../p/perception-contents.md)
 
 [^aksapada-1967]: Aksapada Gautama, *Nyāya-Sūtra, with Vatsyayana’s Nyayabhasya, Uddyotakara’s Nyayavartikka, and Udayana’a Parisuddhi*, A. Thakur (ed. and trans.), vol. 1, Mithila, 1967.
 

@@ -2,7 +2,7 @@
 
 > （《platonism-mathematics》词条补充材料，源：plato.stanford.edu/entries/platonism-mathematics/supplement.html）
 
-#### Supplement to Platonism in the Philosophy of Mathematics
+## Supplement to Platonism in the Philosophy of Mathematics
 
 ## Some Definitions of ‘Platonism’
 

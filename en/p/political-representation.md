@@ -1,4 +1,5 @@
 # Political Representation
+
 **First published Mon Jan 2, 2006; substantive revision Fri Jun 5, 2026**
 
 *Dovi, Suzanne, Salkin, Wendy*
@@ -194,7 +195,7 @@ In this section, we discuss three leading debates about what is represented: int
 
 #### 3.3.1 Interests
 
-Hanna Pitkin argues that “representing…means acting in the interest of the represented, in a manner responsive to them” (1967: 209). Pitkin acknowledges that the term *interest* has different senses (1967: 155–167). For instance, interests may be subjective (that is, based on what a person in fact wants) or objective (“things that are good for [people]—quite apart from what they happen to want” (1967: 159)). There is substantial theoretical discussion about how to define *interests* and who gets to decide what is in a group’s interest (see, e.g., Barry 1965; Connolly 1972; Sapiro 1981)[^barry-1965][^connolly-1972][^sapiro-1981]. For instance, Brian Barry (Barry & Rees 1964: 4)[^barry-1964] claims that “a policy, law, or institution is in someone’s interest if it increases his opportunities to get what he wants—whatever that may be”. Others, such as Pollak (2013)[^pollak-2013] and Soma and Vatn (2014), hold that representatives should advance “the common good”. (On the varied meanings of *interest*, see the entry on the common good.) To date, the literature on political representation lacks an agreed-upon understanding of interests, let alone objective interests, that can be operationalized. Such problems have led political scientists to set aside the issue of interests and to focus instead on the expressed preferences of constituents (Achen 1975)[^achen-1975].
+Hanna Pitkin argues that “representing…means acting in the interest of the represented, in a manner responsive to them” (1967: 209). Pitkin acknowledges that the term *interest* has different senses (1967: 155–167). For instance, interests may be subjective (that is, based on what a person in fact wants) or objective (“things that are good for [people]—quite apart from what they happen to want” (1967: 159)). There is substantial theoretical discussion about how to define *interests* and who gets to decide what is in a group’s interest (see, e.g., Barry 1965; Connolly 1972; Sapiro 1981)[^barry-1965][^connolly-1972][^sapiro-1981]. For instance, Brian Barry (Barry & Rees 1964: 4)[^barry-1964] claims that “a policy, law, or institution is in someone’s interest if it increases his opportunities to get what he wants—whatever that may be”. Others, such as Pollak (2013)[^pollak-2013] and Soma and Vatn (2014), hold that representatives should advance “the common good”. (On the varied meanings of *interest*, see the entry on [the common good](../c/common-good.md).) To date, the literature on political representation lacks an agreed-upon understanding of interests, let alone objective interests, that can be operationalized. Such problems have led political scientists to set aside the issue of interests and to focus instead on the expressed preferences of constituents (Achen 1975)[^achen-1975].
 
 #### 3.3.2 Claims
 
@@ -305,22 +306,18 @@ In addition to these lines of inquiry, Salkin (2024: 265–275)[^salkin-2024] id
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=political-representation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/political-representation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=political-representation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/political-representation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=political-representation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/political-representation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=political-representation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/political-representation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Baldonado, Ann Marie, “[Representation](https://scholarblogs.emory.edu/postcolonialstudies/2014/06/21/representation/)”, Fall 1996, at [Postcolonial Studies blog](https://scholarblogs.emory.edu/postcolonialstudies/)
-- [FairVote Program for Representative Government](https://fairvote.org/)
-- [Resources for Proportional Representation](https://www.prvoting.com/) provides readings on proportional representation elections. By Howie Fain.
-- [Participedia: Centre for Democratic Innovation](https://participedia.org/) is “a global community for democratic innovations research and practice”.
+* Baldonado, Ann Marie, “[Representation](https://scholarblogs.emory.edu/postcolonialstudies/2014/06/21/representation/)”, Fall 1996, at [Postcolonial Studies blog](https://scholarblogs.emory.edu/postcolonialstudies/)
+* [FairVote Program for Representative Government](https://fairvote.org/)
+* [Resources for Proportional Representation](https://www.prvoting.com/) provides readings on proportional representation elections. By Howie Fain.
+* [Participedia: Centre for Democratic Innovation](https://participedia.org/) is “a global community for democratic innovations research and practice”.
 
 ## Related Entries
 
-Burke, Edmund | common good | democracy | legitimacy, political
+[Burke, Edmund](../b/burke.md) | [common good](../c/common-good.md) | [democracy](../d/democracy.md) | [legitimacy, political](../l/legitimacy.md)
 
 [^achen-1975]: Achen, Christopher H., 1975, “Mass Political Attitudes and the Survey Response”, *American Political Science Review*, 69(4): 1218–1231. doi:10.2307/1955282
 
@@ -398,7 +395,7 @@ Burke, Edmund | common good | democracy | legitimacy, political
 
 [^hobbes-1651]: Hobbes, Thomas, 1651, *Leviathan*, London: Crooke. Reprinted as *Leviathan: The English and Latin Texts* (The Clarendon Edition of the Works of Thomas Hobbes 4), Noel Malcolm (ed.), Oxford: Oxford University Press, 2012. doi:10.1093/actrade/9780199602643.book.1
 
-[^hussain-2024]: Hussain, Waheed and Margaret Kohn, 2024, “The Common Good”, in *The Stanford Encyclopedia of Philosophy* (Fall 2024), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2024/entries/common-good/](https://plato.stanford.edu/archives/fall2024/entries/common-good/)>.
+[^hussain-2024]: Hussain, Waheed and Margaret Kohn, 2024, “The Common Good”, in *The Stanford Encyclopedia of Philosophy* (Fall 2024), Edward N. Zalta and Uri Nodelman (eds), URL = <[https://plato.stanford.edu/archives/fall2024/entries/common-good/](../c/common-good.md)>.
 
 [^landemore-2020]: Landemore, Hélène, 2020, *Open Democracy: Reinventing Popular Rule for the Twenty-First Century*, Princeton, NJ: Princeton University Press.
 

@@ -1,4 +1,5 @@
 # Port Royal Logic
+
 **First published Tue Jul 22, 2014; substantive revision Thu May 12, 2022**
 
 *Nelson, Alan, Buroker, Jill*
@@ -99,13 +100,13 @@ A second set of related questions is raised by the treatment of logical operatio
 
 Complex propositions are subject to a generalized version of what is now called the Frege-Geach problem. In a conditional proposition, for example, it might seem that one could affirm the conditional without separately affirming its components. But in the *Logic*, the propositions constituting the antecedent and consequent are formed by an act of affirmation (or denial). The proposition, “If the Earth is flat, then astronomy needs revision” should be affirmable without one’s accepting the antecedent as true, i.e., without affirming it.
 
-The authors take no notice of this problem and do not directly address it. When discussing complex propositions, the *Logic* shifts from explicit considerations of comprehension and extension to truth conditions. A conditional is false when the antecedent is true and the consequent false and true when both are true; a conjunction is true when both conjuncts are true and false otherwise, and so on in the familiar way. Regarding conditional propositions, the *Logic* additionally relates them to inferences. To think “If ***P*** then ***Q***” is to think of deducing the consequent from the antecedent (II.9, 100). From the perspective of Kant (for example), these problems stem from supposing that mental propositions are formed by merely combining or “fusing” elements together. If conditionalizing, disjoining, predicating, etc. are taken to be mental operations distinct from affirmation and denial, a closer connection between mental and verbal propositions becomes possible (see Section 1 of Kant’s theory of judgment).
+The authors take no notice of this problem and do not directly address it. When discussing complex propositions, the *Logic* shifts from explicit considerations of comprehension and extension to truth conditions. A conditional is false when the antecedent is true and the consequent false and true when both are true; a conjunction is true when both conjuncts are true and false otherwise, and so on in the familiar way. Regarding conditional propositions, the *Logic* additionally relates them to inferences. To think “If ***P*** then ***Q***” is to think of deducing the consequent from the antecedent (II.9, 100). From the perspective of Kant (for example), these problems stem from supposing that mental propositions are formed by merely combining or “fusing” elements together. If conditionalizing, disjoining, predicating, etc. are taken to be mental operations distinct from affirmation and denial, a closer connection between mental and verbal propositions becomes possible (see Section 1 of [Kant’s theory of judgment](../k/kant-judgment.md)).
 
 A different device comes into play for modal judgments of possibility and necessity (II.8). Verbal propositions including modal terms such as “possible” and “necessary” express mental propositions in which the basic acts of affirmation and denial are modified. The ideas entering into modal propositions are not themselves modified (Van der Scharr 2008: 334–335; Marušić 2014: 277–278)[^marušić-2014][^van-2008]. The authors label such acts “tacit” or “virtual” affirmations (II.7, 93). It seems open to the authors to regard such complex thoughts as conditionals, conjunctions, and disjunctions as similarly involving modified affirmations, but they do not explicitly endorse this strategy.
 
 Negation also raises interesting questions for the theory in the *Logic*. The act of denial extends to the entire judgment; this is expressed by the linguistic “not” attaching to the verb. As Frege points out in his essay “Negation” (1918), this account does not neatly fit with the requirement that a false thought be recognized as false. It seems that propositions must be affirmed (as true) or denied (as a true negation). For example, to recognize that “3 is greater than 5” is false requires having a complete thought, and not merely fragments of a thought. Similarly, there seems to be no room for true thoughts that have false thoughts as their components, such as true conditionals with false antecedents. In addition, the *Logic* seems to have trouble with double negation. If denying separates the thought into its parts, then double negation would function as a sword that magically unites the parts it had sundered (Frege 1918 [1952: 122–129])[^frege-1918]. From a modern perspective, the root problem in treating negation as denial is once again the failure to distinguish the thought or proposition that is grasped from the act of judging it.
 
-Frege’s problems here stem from his requirement that the structure of thought conform perfectly with a notation for expressing the thought. The *Logic* “psychologistically” prioritizes the theory of thought over the theory of symbolization. If the authors had faced Frege’s objections, they could have insisted on inherent limitations in verbal expressions of thought. When one clearly and distinctly perceives that “5 is greater than 3” it is always affirmed. It is psychologically impossible to affirm “3 is greater than 5” unless the ideas are badly confused. If someone were to verbally assert “3 is greater than 5”, it would be a mystery *what* they were thinking unless it was a proposition about the words. Asserting a well-formed verbal expression corresponds to a well-formed thought only insofar as the thought is clear and distinct. Double negations are common in complex verbal propositions, but the *Logic* is not committed to these words signifying iterated “separations” that result in rejoinings. They can simply stand for affirmations. This means that when denial is described as “separating” ideas, that should be understood metaphorically. Denial in the *Logic* is perhaps better described as the recognition that the idea of the predicate is not among those included in the comprehension of the idea of the subject. And as usual, thoughts that are confused need to be sorted out before they can be precisely expressed. The same holds for triple negations and denials. (For a further discussion, see section 2.7.1 of the entry on Frege.)
+Frege’s problems here stem from his requirement that the structure of thought conform perfectly with a notation for expressing the thought. The *Logic* “psychologistically” prioritizes the theory of thought over the theory of symbolization. If the authors had faced Frege’s objections, they could have insisted on inherent limitations in verbal expressions of thought. When one clearly and distinctly perceives that “5 is greater than 3” it is always affirmed. It is psychologically impossible to affirm “3 is greater than 5” unless the ideas are badly confused. If someone were to verbally assert “3 is greater than 5”, it would be a mystery *what* they were thinking unless it was a proposition about the words. Asserting a well-formed verbal expression corresponds to a well-formed thought only insofar as the thought is clear and distinct. Double negations are common in complex verbal propositions, but the *Logic* is not committed to these words signifying iterated “separations” that result in rejoinings. They can simply stand for affirmations. This means that when denial is described as “separating” ideas, that should be understood metaphorically. Denial in the *Logic* is perhaps better described as the recognition that the idea of the predicate is not among those included in the comprehension of the idea of the subject. And as usual, thoughts that are confused need to be sorted out before they can be precisely expressed. The same holds for triple negations and denials. (For a further discussion, see section 2.7.1 of the entry on [Frege](../f/frege.md).)
 
 The *Logic*’s view of proposition formation also suggests a problem for embedded generality (Buroker 1994)[^buroker-1994]. Subordinate clauses must be located in either the subject or the predicate. But some embedded clauses make assertions and some do not. Despite the two verbs in the complex proposition “Men who are pious are charitable”, for example, it is clear that one is not affirming of all men or even some men that they are pious. On the other hand, “God who is invisible created the world which is visible” permits three assertions, “God is invisible”, “The world is visible”, and “God created the world” (II.5, 87). The *Logic* explains the difference between these two kinds of embedding in terms of “determinative” and “explicative” subordinate clauses (or, as they say, relative pronouns, see II.6–8). Determinative subordinate clauses restrict the signification of the antecedent of the relative pronoun (e.g., “men who are pious”) whereas explicative clauses do not (e.g., “God who is invisible”). In fact both determinations and explications can be carried out as well without embedded or subordinate clauses, as in the sentences “Pious men are charitable” and “The invisible God created the visible world.” When working these cases out, as usual in the *Logic*,
 
@@ -143,9 +144,9 @@ Also following the tradition, the *Logic* treats the quantifiers “all” and �
 
 Consider, for example this syllogism.
 
-- Every good prince is loved by his subjects.
-- Every pious king is a good prince.
-- Therefore every pious king is loved by his subjects. (III.2, 137)
+* Every good prince is loved by his subjects.
+* Every pious king is a good prince.
+* Therefore every pious king is loved by his subjects. (III.2, 137)
 
 Here, the term “good prince” is the middle term, because it appears in both premises but not in the conclusion. Traditional logic categorizes forms of syllogisms according to their “mood” and their “figure”. The mood is the arrangement of the three propositions in the A E I O forms. The figure is the arrangement of the major, minor, and middle terms in the three propositions.
 
@@ -155,8 +156,8 @@ With this treatment of classification in hand, the *Logic* proceeds to examine r
 
 Chapter 3 of Part III gives six rules for valid simple categorical syllogisms. These rules conform to standard medieval logic, but they are derived from the Part II rules mentioned above for converting propositions. The first two rules for syllogisms govern the distribution of terms.
 
-- Rule 1: *The middle term cannot be taken particularly twice, but must be taken universally at least once.*
-- Rule 2: *The terms of the conclusion cannot be taken more universally in the conclusion than in the premises*. (III.3, 139–40)
+* Rule 1: *The middle term cannot be taken particularly twice, but must be taken universally at least once.*
+* Rule 2: *The terms of the conclusion cannot be taken more universally in the conclusion than in the premises*. (III.3, 139–40)
 
 The remaining four rules express the standard views that
 
@@ -169,9 +170,9 @@ Chapter 4 begins a series of chapters that develops more specific rules for corr
 
 Chapter 9 moves on to complex syllogisms. These involve a complex conclusion in which the terms “are not always joined in their entirety to the middle term in each of the premises, but only to a part of one of these terms”. This example is provided in which the attribute of the conclusion is split across the attributes of the premises:
 
-- The sun is an insensible thing.
-- The Persians worshipped the sun.
-- Therefore the Persians worshipped an insensible thing. (III.9,158)
+* The sun is an insensible thing.
+* The Persians worshipped the sun.
+* Therefore the Persians worshipped an insensible thing. (III.9,158)
 
 Traditional logic texts (and the first edition of the *Logic*) methodically discuss how to reduce complex syllogisms to simple ones. Later editions of the *Logic* abbreviate this “pedantry” in favor of a general principle for reducing complex syllogisms, or actually, to evaluate them directly without an explicit reduction. The general principle is that *the conclusion must be contained in the premises*. The principle is applied by making a characteristic Cartesian move. One is to come up with a “better known” proposition from which the conclusion follows—the “containing” proposition (III.10,163). Then one needs another proposition that shows that the conclusion is indeed contained in the containing proposition—this is the “applicative” proposition. Recall that the comprehension of a term contains all the attributes constituting it while the extension contains the objects that have those attributes.
 
@@ -223,20 +224,16 @@ The book’s conclusion one again stresses that formal logic and even science ar
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=port-royal-logic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/port-royal-logic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=port-royal-logic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/port-royal-logic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=port-royal-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/port-royal-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=port-royal-logic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/port-royal-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Antoine Arnauld](https://iep.utm.edu/antoine-arnauld/), entry by Eric Stencil, *Internet Encyclopedia of Philosophy*.
-- [The Port Royal Logic](https://iep.utm.edu/portroyl/), entry by John N. Martin, *Internet Encyclopedia of Philosophy.*
+* [Antoine Arnauld](https://iep.utm.edu/antoine-arnauld/), entry by Eric Stencil, *Internet Encyclopedia of Philosophy*.
+* [The Port Royal Logic](https://iep.utm.edu/portroyl/), entry by John N. Martin, *Internet Encyclopedia of Philosophy.*
 
 ## Related Entries
 
-Aristotle, General Topics: logic | Arnauld, Antoine | Augustine of Hippo | definitions | Descartes, René | Frege, Gottlob | Kant, Immanuel: theory of judgment | logic: ancient | syllogism: medieval theories of
+[Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Arnauld, Antoine](../a/arnauld.md) | [Augustine of Hippo](../a/augustine.md) | [definitions](../d/definitions.md) | [Descartes, René](../d/descartes.md) | [Frege, Gottlob](../f/frege.md) | [Kant, Immanuel: theory of judgment](../k/kant-judgment.md) | [logic: ancient](../l/logic-ancient.md) | [syllogism: medieval theories of](../m/medieval-syllogism.md)
 
 [^all-1996]: All quotations and citations to the Port Royal Logic are to the Buroker translation, 1996, listed below.
 

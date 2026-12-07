@@ -2,7 +2,7 @@
 
 > （《prop-attitude-reports》词条补充材料，源：plato.stanford.edu/entries/prop-attitude-reports/ignorance.html）
 
-#### Supplement to Propositional Attitude Reports
+## Supplement to Propositional Attitude Reports
 
 ## Ignorance of identities
 

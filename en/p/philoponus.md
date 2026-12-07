@@ -1,4 +1,5 @@
 # John Philoponus
+
 **First published Tue Mar 11, 2003; substantive revision Sat Jan 31, 2026**
 
 *Wildberg, Christian, De Robertis, Tommaso*
@@ -100,7 +101,7 @@ The greatest challenge for a student of this period of the history of philosophy
 ### Primary Sources
 
 | - | ca.510–15 | *On words with different meanings in virtue of a difference of accent* (*De vocabulis quae diversum significatum exhibent secundum differentiam accentus*), ed. L.W. Daly, *American Philosophical Society Memoirs* 151, Philadelphia: American Philosophical Society, 1983. |
-| --- | --- | --- |
+| - | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | - | ca.510–15 | *Commentary on Aristotle’s ‘On Generation and Corruption’*, ed. H. Vitelli, *Commentaria in Aristotelem Graeca* (henceforward *CAG*) XIV 2, Berlin: Reimer, 1897. (A commentary based on Ammonius’ seminars containing virtually no criticism of Aristotle.) Trans. C.J.F. Williams, *Philoponus: On Aristotle’s On Coming to Be and Perishing* 1.1–5, Ithaca: Cornell 1999; id. *Philoponus: On Aristotle On Coming to Be and Perishing* 1.6–2.4, Bloomsbury 2014; I. Kupreeva, *Philoponus: On Aristotle’s On Coming-to-Be and Perishing* 2.5–11, Ithaca, Cornell University Press, 2005. |
 | - | ca.510–15 | *Commentary on Aristotle’s ‘De Anima’* ed. M. Hayduck, *CAG* XV, Berlin: Reimer, 1897. (This work on Aristotle’s *On the Soul* contains a rather mature commentary; evidence suggests, however, that the work comes early in Philoponus’ career, and it, therefore, seems reasonable to assume that the substance of the ideas expressed in it derives from his teacher Ammonius. In addition, the authenticity of the commentary’s third book is in dispute because a Latin version attributed to Philoponus differs from the text transmitted in Greek: see *Jean Philopon, Commentaire sur le de anima d’Aristote, traduction de Guillaume de Moerbeke*, ed. G. Verbeke, *Corpus Latinum Commentariorum in Aristotelem Graecorum* III, Paris: Editions Béatrice-Nauwelaerts, 1966.) Trans. P.J. van der Eijk, *Philoponus: On Aristotle’s On the Soul* 1.1–2, Cornell University Press, 2006; id. *Philoponus: On Aristotle’s On the Soul* 1.3–5, Cornell University Press 2006; W. Charlton, *Philoponus: On Aristotle’s On the Soul* 2.1–6, Ithaca: Cornell, 2005; id. *Philoponus: On Aristotle On the Soul* 2.7–12, Bloomsbury 2014; id. *Philoponus, On Aristotle on the Intellect* (*de Anima* 3.4–8), London: Duckworth, 1991; id. “*Philoponus*”: *On Aristotle’s On the Soul* 3.1–8, Ithaca: Cornell 2000; id. “*Philoponus*”: On Aristotle’s *On the Soul* 3.9–13 *With Stephanus on Aristotle’s On Interpretation*, Ithaca, 2000. |
 | *In Cat*. | ca.512–17 | *Commentary on Aristotle’s ‘Categories,’* ed. A. Busse, *CAG* XIII 1, Berlin: Reimer, 1898. Trans. R. Sirkel et al., *Philoponus: On Aristotle Categories* 1–5 *with Philoponus: A Treatise Concerning the Whole and the Parts*, Bloomsbury, 2014. |
@@ -121,11 +122,7 @@ The greatest challenge for a student of this period of the history of philosophy
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philoponus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/philoponus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=philoponus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/philoponus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philoponus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/philoponus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=philoponus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/philoponus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -133,7 +130,7 @@ The greatest challenge for a student of this period of the history of philosophy
 
 ## Related Entries
 
-Ammonius | Aristotle | Aristotle, commentators on | Buridan, John [Jean] | Neoplatonism | Simplicius
+[Ammonius](../a/ammonius.md) | [Aristotle](../a/aristotle.md) | [Aristotle, commentators on](../a/aristotle-commentators.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [Neoplatonism](../n/neoplatonism.md) | [Simplicius](../s/simplicius.md)
 
 [^for-1996]: For a more comprehensive list of all extant and lost works of Philoponus see Scholten 1996, pp. 429–35.
 

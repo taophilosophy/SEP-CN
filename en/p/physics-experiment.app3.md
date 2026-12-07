@@ -2,7 +2,7 @@
 
 > （《physics-experiment》词条补充材料，源：plato.stanford.edu/entries/physics-experiment/app3.html）
 
-#### Supplement to Experiment in Physics
+## Supplement to Experiment in Physics
 
 ## Appendix 3: The Discovery of Bose-Einstein Condensation: Confirmation After 70 Years
 
@@ -37,7 +37,6 @@ This result was sufficiently credible that Keith Burnett, an atomic physicist at
 A theoretical prediction had been confirmed after 70 years.
 
 Return to Experiment in Physics
-
 
 ## Notes（原文脚注，引自主文）
 

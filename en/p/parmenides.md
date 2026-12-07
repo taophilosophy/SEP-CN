@@ -1,4 +1,5 @@
 # Parmenides
+
 **First published Fri Feb 8, 2008; substantive revision Tue Mar 4, 2025**
 
 *Palmer, John*
@@ -189,19 +190,15 @@ The principal editions or other presentations of the fragments of Parmenides’ 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=parmenides). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/parmenides/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=parmenides&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/parmenides/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=parmenides" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/parmenides/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=parmenides&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/parmenides/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Palmer, J., 2013. “[Parmenides](https://www.oxfordbibliographies.com/display/document/obo-9780195389661/obo-9780195389661-0156.xml),” in D. Clayman (ed.), *Oxford Bibliographies in Classics*, New York: Oxford University Press, doi:10.1093/OBO/9780195389661-0156
+* Palmer, J., 2013. “[Parmenides](https://www.oxfordbibliographies.com/display/document/obo-9780195389661/obo-9780195389661-0156.xml),” in D. Clayman (ed.), *Oxford Bibliographies in Classics*, New York: Oxford University Press, doi:10.1093/OBO/9780195389661-0156
 
 ## Related Entries
 
-monism | Presocratic Philosophy | Xenophanes | Zeno of Elea
+[monism](../m/monism.md) | [Presocratic Philosophy](../p/presocratics.md) | [Xenophanes](../x/xenophanes.md) | [Zeno of Elea](../z/zeno-elea.md)
 
 [^references-1980]: References to items prior to 1980 are much more selective than those to more recent items. For a nearly exhaustive, annotated listing of Parmenidean scholarship down to 1980, consult L. Paquet, M. Roussel, and Y. Lafrance, *Les Présocratiques: Bibliographie analytique (1879–1980)*, vol. 2, Montreal: Bellarmin/Paris: Les Belles Lettres, 1989, pp. 19–104.
 

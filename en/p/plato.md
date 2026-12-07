@@ -1,4 +1,5 @@
 # Plato
+
 **First published Sat Mar 20, 2004; substantive revision Fri Apr 24, 2026**
 
 *Kraut, Richard*
@@ -123,20 +124,16 @@ The bibliography below is meant as a highly selective and limited guide for read
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plato/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plato&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/plato/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Links to Original texts of Plato’s Dialogues](http://plato-dialogues.org/links.htm) (maintained by Bernard Suzanne)
-- [In Dialogue: the Life and Works of Plato](http://www.historyofphilosophy.net/Plato-life), a short podcast by Peter Adamson (Philosophy, Kings College London).
+* [Links to Original texts of Plato’s Dialogues](http://plato-dialogues.org/links.htm) (maintained by Bernard Suzanne)
+* [In Dialogue: the Life and Works of Plato](http://www.historyofphilosophy.net/Plato-life), a short podcast by Peter Adamson (Philosophy, Kings College London).
 
 ## Related Entries
 
-abstract objects | Aristotle | education, philosophy of | epistemology | metaphysics | Plato: *Cratylus* | Plato: ethics | Plato: ethics and politics in *The Republic* | Plato: method and metaphysics in the *Sophist* and *Statesman* | Plato: middle period metaphysics and epistemology | Plato: on knowledge in the *Theaetetus* | Plato: rhetoric and poetry | Plato: shorter ethical works | Plato: *Timaeus* | religion: and morality in western philosophy | Socrates
+[abstract objects](../a/abstract-objects.md) | [Aristotle](../a/aristotle.md) | [education, philosophy of](../e/education-philosophy.md) | [epistemology](../e/epistemology.md) | [metaphysics](../m/metaphysics.md) | [Plato: *Cratylus*](../p/plato-cratylus.md) | [Plato: ethics](../p/plato-ethics.md) | [Plato: ethics and politics in *The Republic*](../p/plato-ethics-politics.md) | [Plato: method and metaphysics in the *Sophist* and *Statesman*](../p/plato-sophstate.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Plato: on knowledge in the *Theaetetus*](../p/plato-theaetetus.md) | [Plato: rhetoric and poetry](../p/plato-rhetoric.md) | [Plato: shorter ethical works](../p/plato-ethics-shorter.md) | [Plato: *Timaeus*](../p/plato-timaeus.md) | [religion: and morality in western philosophy](../r/religion-morality.md) | [Socrates](../s/socrates.md)
 
 [^cooper-1997]: Cooper, John M. (ed.), 1997, *Plato: Complete Works*, Indianapolis: Hackett. (Contains translations of all the works handed down from antiquity with attribution to Plato, some of which are universally agreed to be spurious, with explanatory footnotes and both a general Introduction to the study of the dialogues and individual Introductory Notes to each work translated.)
 

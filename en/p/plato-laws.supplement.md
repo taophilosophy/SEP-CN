@@ -2,7 +2,7 @@
 
 > （《plato-laws》词条补充材料，源：plato.stanford.edu/entries/plato-laws/supplement.html）
 
-#### Supplement to Plato’s *Laws*
+## Supplement to Plato’s *Laws*
 
 ## Arguments for the Traditional Interpretation of 5.739E–740A
 
@@ -14,7 +14,6 @@
 6. Mitchell Miller (2013: 15–16) has proposed that in Kallipolis “the ancient saying holds as much as possible throughout the entire city” because it applies to the first two classes. Miller appeals to *Rep.* 4.423E6–424A3 to justify this claim. But this evidence depends on a mistranslation of the *Republic* passage.[^note-52] In any case, although Miller’s reading of 5.739E–740A is grammatically possible, it is extremely awkward and unnatural. Also as Laks points out, the scope of the community of women and children is not presented “as a necessary limitation imposed upon a potentially universal principle … but as a consequence of the function of guardianship itself” (Laks 2022: 61). Further, even if we accept Miller’s reading of 5.739E–740A, this does not remove the inconsistency between the traditional interpretation and (a) the claim at 5.739E8–740A2 that in the best city land is held and farmed in common, and (b) the claim that the best city is inhabited by “gods or children of gods” (5.739D).
 
 None of these arguments provides good reason to accept the traditional interpretation.
-
 
 ## Notes（原文脚注，引自主文）
 

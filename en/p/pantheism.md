@@ -1,4 +1,5 @@
 # Pantheism
+
 **First published Mon Oct 1, 2012; substantive revision Thu Aug 17, 2023**
 
 *Mander, William*
@@ -175,21 +176,17 @@ In many traditional religions salvation has been linked to immortality. Against 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pantheism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pantheism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pantheism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/pantheism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pantheism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pantheism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pantheism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pantheism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Levine, Michael, “Pantheism”, *The Stanford Encyclopedia of Philosophy* (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/pantheism/](https://plato.stanford.edu/archives/sum2012/entries/pantheism/)>. [This was the previous entry on pantheism in the *Stanford Encyclopedia of Philosophy*—see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pantheism).]
+* Levine, Michael, “Pantheism”, *The Stanford Encyclopedia of Philosophy* (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/pantheism/](../p/pantheism.md)>. [This was the previous entry on pantheism in the *Stanford Encyclopedia of Philosophy*—see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pantheism).]
 
 [Please contact the author with other suggestions.]
 
 ## Related Entries
 
-afterlife | *a priori* justification and knowledge | Aquinas, Thomas | atheism and agnosticism | Augustine of Hippo | autonomy: personal | Bosanquet, Bernard | Cicero | Clarke, Samuel | cosmological argument | Cusanus, Nicolaus [Nicolas of Cusa] | determinism: causal | Edwards, Jonathan | Emerson, Ralph Waldo | Eriugena, John Scottus | evil: problem of | Fechner, Gustav Theodor | Fichte, Johann Gottlieb | Hegel, Georg Wilhelm Friedrich | idealism | identity | Kant, Immanuel | Leibniz, Gottfried Wilhelm | Malebranche, Nicolas | mereology | Newton, Isaac | occasionalism | omnipresence | omniscience | ontological arguments | panentheism | panpsychism | Parmenides | physicalism | Plotinus | Royce, Josiah | Schelling, Friedrich Wilhelm Joseph von | Schopenhauer, Arthur | Spinoza, Baruch | Stoicism | substance
+[afterlife](../a/afterlife.md) | [*a priori* justification and knowledge](../a/apriori.md) | [Aquinas, Thomas](../a/aquinas.md) | [atheism and agnosticism](../a/atheism-agnosticism.md) | [Augustine of Hippo](../a/augustine.md) | [autonomy: personal](../p/personal-autonomy.md) | [Bosanquet, Bernard](../b/bosanquet.md) | [Cicero](../c/cicero.md) | [Clarke, Samuel](../c/clarke.md) | [cosmological argument](../c/cosmological-argument.md) | [Cusanus, Nicolaus \[Nicolas of Cusa\]](../c/cusanus.md) | [determinism: causal](../d/determinism-causal.md) | [Edwards, Jonathan](../e/edwards.md) | [Emerson, Ralph Waldo](../e/emerson.md) | [Eriugena, John Scottus](../s/scottus-eriugena.md) | [evil: problem of](../e/evil.md) | [Fechner, Gustav Theodor](../f/fechner.md) | [Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [idealism](../i/idealism.md) | [identity](../i/identity.md) | [Kant, Immanuel](../k/kant.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Malebranche, Nicolas](../m/malebranche.md) | [mereology](../m/mereology.md) | [Newton, Isaac](../n/newton.md) | [occasionalism](../o/occasionalism.md) | [omnipresence](../o/omnipresence.md) | [omniscience](../o/omniscience.md) | [ontological arguments](../o/ontological-arguments.md) | [panentheism](../p/panentheism.md) | [panpsychism](../p/panpsychism.md) | [Parmenides](../p/parmenides.md) | [physicalism](../p/physicalism.md) | [Plotinus](../p/plotinus.md) | [Royce, Josiah](../r/royce.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [Spinoza, Baruch](../s/spinoza.md) | [Stoicism](../s/stoicism.md) | [substance](../s/substance.md)
 
 [^aranyosi-2022]: Aranyosi, István, 2022, ‘Logical Pantheism,’ *Philosophy Compass*, 17(7): e12857. doi:10.1111/phc3.12857
 

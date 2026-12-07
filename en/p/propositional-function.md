@@ -1,4 +1,5 @@
 # Propositional Function
+
 **First published Wed Jul 20, 2011; substantive revision Fri Dec 19, 2025**
 
 *Mares, Edwin*
@@ -25,7 +26,7 @@ In the intensional tradition, the reverse holds. The term $AB$ is interpreted as
 
 Although some of the logicians working in term logic have very complicated treatments of negation, we can see the origin of the modern conception in the extensional tradition as well. In Boole and most of his followers, the negation of a term is understood as the set theoretic complement of the class represented by that term. For this reason, the negation of classical propositional logic is often called ‘Boolean negation’.
 
-On the subject of Boole, interestingly, he interprets statements as terms of a sort, as sets of times in which they are true. See the entry on [George Boole](https://plato.stanford.edu/entries/boole/#MathAnalLogi1847) for more about his logic and how he interprets it.
+On the subject of Boole, interestingly, he interprets statements as terms of a sort, as sets of times in which they are true. See the entry on [George Boole](../b/boole.md) for more about his logic and how he interprets it.
 
 ## 2. The Logic of Relatives
 
@@ -37,7 +38,7 @@ In ‘The Critic of Arguments’ (1892), Peirce adopts a notion that is even clo
 
 One especially interesting point about Peirce’s rhema is that he uses the same chemical analogy as Frege does when they discuss the relation between relations and their arguments. They both compare relations (and properties) to ‘atoms or radicals with unsaturated bonds’. What exactly this analogy says of relations or properties, either in Frege or Peirce is somewhat unclear.
 
-See the entry on Peirce’s logic, for a more complete exposition of his work.
+See the entry on [Peirce’s logic](../p/peirce-logic.md), for a more complete exposition of his work.
 
 ## 3. Propositional Functions and the Birth of Mathematical Logic
 
@@ -89,7 +90,7 @@ In addition to concepts and conceptual senses, Frege holds that there are extens
 
 Frege’s strict ontological division of entities into functions and objects leads to some rather interesting problems. Take, for example, his infamous claim that the phrase “the concept horse” does not denote a concept. Concepts are all functions, but “the concept horse” is something that can be used as the subject of a sentence, and hence names an object. Nothing for Frege can be both an object and a function. Thus, “the concept horse” must name something else, an object that represents the concept (see Frege (1892)[^frege-1892] and Parsons (1986)[^parsons-1986]). This view makes for a rather complicated theory of reference and a rather complicated understanding of how Frege’s philosophical metalanguage can accurately describe his own ontology.
 
-For more about Frege’s theory of concepts and its relation to his logic, see the entry on Frege’s theorem and foundations for arithmetic.
+For more about Frege’s theory of concepts and its relation to his logic, see the entry on [Frege’s theorem and foundations for arithmetic](../f/frege-theorem.md).
 
 ## 5. The Emergence of Propositional Functions
 
@@ -175,7 +176,7 @@ The type $\langle t_1 ,\ldots ,t_n\rangle$ is the type of a relation among entit
 
 The type hierarchy corresponds neatly to the hierarchy of domains that we saw in our discussion of Cantor’s theorem. A unary predicate has the type $\langle i\rangle$; its domain is $D$ – the set of individuals. A unary predicate of predicates has the type $\langle \langle i\rangle \rangle$, and this corresponds to the domain of subsets of $D$. And so on.
 
-For more, see the entry on Russell’s paradox.
+For more, see the entry on [Russell’s paradox](../r/russell-paradox.md).
 
 ## 7. Propositional Functions in Ramified Type Theory
 
@@ -268,7 +269,7 @@ Now that we have a whole hierarchy of propositional functions, we should find so
 In order to understand Montague’s method we need to understand *lambda abstraction*. Lambda abstracts are very similar to Russell’s circumfex variable binders for propositional functions. For the formula $A(x)$ we read the expression $\lambda x[A(x)]$ as a predicate expression. Its extension (in a given possible world) is the set of things that satisfy the formula $A(x)$. Lambda abstractors are governed by two rules, known as *α*-conversion and *β*-reduction:
 
 > $(\alpha$-con) $A(a)$ (a formula with $a$ free for $x)$ can be replaced by $\lambda x[A(x)]a$.
-
+>
 > $(\beta$-red) $\lambda x[A(x)]a$ can be replaced by $A(a)$ (where $x$ is free for $a$ in $A(x))$.
 
 Because of the equivalence between a formula $A(x)$ and $\lambda x[A(x)]a$, one might wonder why add lambda abstractors to our language. In Montague semantics, the answer has to do with the very direct way that he translates expressions of natural languages into his logical language. We will discuss that soon, but first let us learn a bit about Montague’s *intensional logic*.
@@ -282,7 +283,7 @@ What is so special about Montague semantics is that it can be used in a very dir
 The meaning of this sentence is understood in Montague semantics as a structure of the meanings of its constituent expressions. Montague represents the meanings of expressions using translation rules. Here we use the following translation rules:
 
 > **Zermela** translates into $\lambda P[(^{\vee}P)z]$
-
+>
 > **barks** translates into $^{\wedge}B$
 
 Now we can construct a formula that gives the meaning of ‘Zermela barks’:
@@ -327,7 +328,7 @@ The version of modus ponens that we use with the backslash is slightly different
 
 This says that ‘a dog barks’ is a sentence.
 
-The logics used to describe grammars in this way are substructural logics.
+The logics used to describe grammars in this way are [substructural logics](../l/logic-substructural.md).
 
 What is of interest to us here is that in categorial grammars determiners such as ‘a’ and verbs are thought of as functions, but they can differ from one another in terms of whether they take arguments on their right or on their left. In the set theoretic concept of function as a set of ordered pairs, functions are thought of just in terms of their correlating arguments with values. A function, as it is understood in categorial grammar has more structure than this. This is an interesting generalization of the notion of a function as it is used in logic. We can see that it also has important links to the concept of a propositional function, especially as it is used in Montague semantics.
 
@@ -361,11 +362,7 @@ This brief history of propositional functions shows that they are useful entitie
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=propositional-function). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/propositional-function/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=propositional-function&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/propositional-function/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=propositional-function" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/propositional-function/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=propositional-function&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/propositional-function/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -373,7 +370,7 @@ This brief history of propositional functions shows that they are useful entitie
 
 ## Related Entries
 
-Frege, Gottlob: theorem and foundations for arithmetic | logic: modal | logic: second-order and higher-order | logic: substructural | Peirce, Charles Sanders: logic | propositional attitude reports | Russell, Bertrand | Russell’s paradox
+[Frege, Gottlob: theorem and foundations for arithmetic](../f/frege-theorem.md) | [logic: modal](../l/logic-modal.md) | [logic: second-order and higher-order](../l/logic-higher-order.md) | [logic: substructural](../l/logic-substructural.md) | [Peirce, Charles Sanders: logic](../p/peirce-logic.md) | [propositional attitude reports](../p/prop-attitude-reports.md) | [Russell, Bertrand](../r/russell.md) | [Russell’s paradox](../r/russell-paradox.md)
 
 ## Notes（原文脚注）
 

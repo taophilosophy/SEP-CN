@@ -2,7 +2,7 @@
 
 > （《possible-worlds》词条补充材料，源：plato.stanford.edu/entries/possible-worlds/problems-combinatorialism.html）
 
-#### Supplement to Possible Worlds
+## Supplement to Possible Worlds
 
 ## Further Problems for Combinatorialism
 
@@ -28,8 +28,7 @@ Now, **W** and **I**, according to Armstrong, are both facts, presumably of the 
 
 To avoid this problem, Armstrong places a “non-ovalapping” condition on the recombination of the relative atoms of a world. Say that universals *overlap* if they share a common constituent and that particulars overlap if they share a common part. Then the proposed definition of a possible world is the following
 
-| **AW3R** |   | **w** is a (combinatorial) possible world =_{*def*} **w** is the conjunction of (i) a recombination of some simple fact **f** such that none of **f**'s constituent objects, and none of its constituent universals, overlap and (ii) the totality state of affairs **T_{w}** for that recombination. |
-| --- | --- | --- |
+<table> <tr valign="baseline"> <td width="50" align="right"><b>AW3R</b></td> <td width="10"></td> <td><b>w</b> is a (combinatorial) possible world =<sub><i>def</i></sub> <b>w</b> is the conjunction of (i) a recombination of some simple fact <b>f</b> such that none of <b>f</b>'s constituent objects, and none of its constituent universals, overlap and (ii) the totality state of affairs <b>T<sub>w</sub></b> for that recombination. </td> </tr> </table>
 
 As simples by definition do not overlap, **AW3R** obviously generalizes **AW3′**. At the same time, because **Water** and **Hydronium** overlap — **Oxygen** and **Hydrogen** are constituents of both — [[**Water**,**t**] & [**Hydronium**,**s**] & **T**] does not represent a genuine possible world.
 

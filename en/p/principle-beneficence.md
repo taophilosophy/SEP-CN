@@ -1,4 +1,5 @@
 # The Principle of Beneficence in Applied Ethics
+
 **First published Wed Jan 2, 2008; substantive revision Mon Feb 11, 2019**
 
 *Beauchamp, Tom*
@@ -87,10 +88,10 @@ Philosophers divide sharply over whether some restricted form of paternalism can
 
 Though no consensus exists over the justification of paternalism, virtually no one thinks that benefit paternalism can be justified unless at least the following conditions are satisfied:
 
-- A person is at risk of a substantial and preventable harm or loss of a benefit.
-- The paternalistic action has a strong likelihood of preventing the harm or obtaining the benefit.
-- The projected benefits of the paternalistic action outweigh its risks.
-- The least autonomy-restrictive alternative that will secure the benefits or reduce the risks is implemented.
+* A person is at risk of a substantial and preventable harm or loss of a benefit.
+* The paternalistic action has a strong likelihood of preventing the harm or obtaining the benefit.
+* The projected benefits of the paternalistic action outweigh its risks.
+* The least autonomy-restrictive alternative that will secure the benefits or reduce the risks is implemented.
 
 Debates about benefit paternalism have also emerged in public policy contexts. Often health policies have the goal of avoiding a harm or providing a benefit in a population in which most affected parties are not consulted. Some percentage of the population will not support the policy because they are given no choice in the matter, whereas others will approve the policy. In effect, the policy is intended to benefit all members of a population without consulting the specific preferences of the individuals affected—all the while foreseeing that many individuals will in fact reject the imposed control that the policy exerts over their lives.
 
@@ -186,11 +187,7 @@ Traditionally salespersons have not viewed their obligations of beneficence in t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=principle-beneficence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/principle-beneficence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=principle-beneficence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/principle-beneficence/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=principle-beneficence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/principle-beneficence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=principle-beneficence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/principle-beneficence/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -198,7 +195,7 @@ Traditionally salespersons have not viewed their obligations of beneficence in t
 
 ## Related Entries
 
-bioethics: and moral reasoning | capability approach | consequentialism | cosmopolitanism | ethics, biomedical: justice and access to health care | ethics: business | Hume, David | justice | justice: global | justice: international distributive | Kant, Immanuel | Mill, John Stuart | paternalism | public health: ethics | Rawls, John | responsibility: collective | well-being
+[bioethics: and moral reasoning](../b/bioethics-moral-reasoning.md) | [capability approach](../c/capability-approach.md) | [consequentialism](../c/consequentialism.md) | [cosmopolitanism](../c/cosmopolitanism.md) | [ethics, biomedical: justice and access to health care](../j/justice-healthcareaccess.md) | [ethics: business](../e/ethics-business.md) | [Hume, David](../h/hume.md) | [justice](../j/justice.md) | [justice: global](../j/justice-global.md) | [justice: international distributive](../i/international-justice.md) | [Kant, Immanuel](../k/kant.md) | [Mill, John Stuart](../m/mill.md) | [paternalism](../p/paternalism.md) | [public health: ethics](../p/publichealth-ethics.md) | [Rawls, John](../r/rawls.md) | [responsibility: collective](../c/collective-responsibility.md) | [well-being](../w/well-being.md)
 
 [^adler-2012]: Adler, Matthew D., 2012, *Well-Being and Fair Distribution: Beyond Cost-Benefit Analysis*, New York: Oxford University Press.
 

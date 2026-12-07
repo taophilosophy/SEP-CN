@@ -1,4 +1,5 @@
 # Protagoras
+
 **First published Tue Sep 8, 2020; substantive revision Tue Sep 10, 2024**
 
 *Bonazzi, Mauro*
@@ -156,11 +157,7 @@ Indeed, presenting democracy, the form of government of the new times, as the he
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=protagoras). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/protagoras/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=protagoras&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/protagoras/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=protagoras" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/protagoras/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=protagoras&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/protagoras/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -168,7 +165,7 @@ Indeed, presenting democracy, the form of government of the new times, as the he
 
 ## Related Entries
 
-Aristotle | atheism and agnosticism | doxography of ancient philosophy | Plato | Plato: Callicles and Thrasymachus | Plato: ethics | political philosophy: ancient | relativism | Sophists, The | Xenophanes
+[Aristotle](../a/aristotle.md) | [atheism and agnosticism](../a/atheism-agnosticism.md) | [doxography of ancient philosophy](../d/doxography-ancient.md) | [Plato](../p/plato.md) | [Plato: Callicles and Thrasymachus](../c/callicles-thrasymachus.md) | [Plato: ethics](../p/plato-ethics.md) | [political philosophy: ancient](../a/ancient-political.md) | [relativism](../r/relativism.md) | [Sophists, The](../s/sophists.md) | [Xenophanes](../x/xenophanes.md)
 
 ## Notes（原文脚注）
 

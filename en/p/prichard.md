@@ -1,4 +1,5 @@
 # Harold Arthur Prichard
+
 **First published Mon Jan 26, 2009; substantive revision Sat May 28, 2022**
 
 *Dancy, Jonathan*
@@ -47,7 +48,7 @@ There is a question what Prichard meant to exclude by his claim about what const
 As it stands, however, all this is compatible with the view that the rightness of an act is (at least capable of being) constituted by this combination:
 
 | 1.\* | the value of the state of affairs originated, and |
-| --- | --- |
+| ---- | ------------------------------------------------- |
 | 2. | a definite relation. |
 
 But in my view this reading of Prichard is wrong; it would involve two mistakes. The first, less subtle but still enticing, is to suppose that the value of the state of affairs originated is at least part of what we would now call the ‘ground’ of the relevant duty – part of what makes the action a duty. The second, more subtle, is to suppose that the phrase ‘state of affairs originated’ refers to the consequences of the action rather than to the nature of the action itself. I will comment on the first of these supposed mistakes immediately, and on the second later.
@@ -162,11 +163,7 @@ In his earliest work Prichard supposes that principles specify distinct obligati
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=prichard). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/prichard/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=prichard&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/prichard/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=prichard" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/prichard/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=prichard&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/prichard/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -174,7 +171,7 @@ In his earliest work Prichard supposes that principles specify distinct obligati
 
 ## Related Entries
 
-action | consequentialism | Kant, Immanuel | metaethics | moral intuitionism | moral motivation | moral particularism | Ross, William David | Sidgwick, Henry | value theory | Wilson, John Cook
+[action](../a/action.md) | [consequentialism](../c/consequentialism.md) | [Kant, Immanuel](../k/kant.md) | [metaethics](../m/metaethics.md) | [moral intuitionism](../i/intuitionism-ethics.md) | [moral motivation](../m/moral-motivation.md) | [moral particularism](../m/moral-particularism.md) | [Ross, William David](../w/william-david-ross.md) | [Sidgwick, Henry](../s/sidgwick.md) | [value theory](../v/value-theory.md) | [Wilson, John Cook](../w/wilson.md)
 
 [^prichard-1906]: 1906, “Appearances and Reality,” *Mind*, 15: 223–9.
 

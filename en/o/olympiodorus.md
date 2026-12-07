@@ -1,4 +1,5 @@
 # Olympiodorus
+
 **First published Tue Jun 12, 2007; substantive revision Fri Aug 9, 2024**
 
 *Wildberg, Christian*
@@ -83,11 +84,7 @@ The work *On the ‘On Activity’ by Zosimus. All That Has Been Said by Hermes 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=olympiodorus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/olympiodorus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=olympiodorus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/olympiodorus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=olympiodorus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/olympiodorus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=olympiodorus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/olympiodorus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -95,7 +92,7 @@ The work *On the ‘On Activity’ by Zosimus. All That Has Been Said by Hermes 
 
 ## Related Entries
 
-Ammonius | David | Elias | Neoplatonism | Philoponus | Simplicius
+[Ammonius](../a/ammonius.md) | [David](../d/david.md) | [Elias](../e/elias.md) | [Neoplatonism](../n/neoplatonism.md) | [Philoponus](../p/philoponus.md) | [Simplicius](../s/simplicius.md)
 
 [^beutler-1949]: Beutler, R. 1949. “Olympiodorus.” In A. F. v. Pauly, and G. Wissowa (eds.), *Real-Encyclopaedie der Classischen Altertumswissenschaft*, 18.1, col. 207–228.
 

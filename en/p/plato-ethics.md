@@ -1,9 +1,10 @@
 # Plato’s Ethics: An Overview
+
 **First published Tue Sep 16, 2003; substantive revision Wed Feb 1, 2023**
 
 *Frede, Dorothea, Lee, Mi-Kyoung*
 
-Like most other ancient philosophers, Plato maintains a virtue-based eudaemonistic conception of ethics. That is to say, happiness or well-being (*eudaimonia*) is the highest aim of moral thought and conduct, and the virtues (*aretê*: ‘excellence’) are the dispositions/skills needed to attain it. If Plato’s conception of happiness is elusive and his support for a morality of happiness seems somewhat subdued, there are several reasons. First, he nowhere defines the concept of happiness nor makes it the direct target of investigation but introduces it in an oblique way in the pursuit of other questions. Second, the treatment of the human good varies in the different dialogues, so that readers find themselves confronted with the problem of what to make of the discrepancies between different works. This touches on a fundamental problem with Plato’s work – namely, whether to follow a ‘unitarian’, ‘revisionist’, or ‘developmentalist’ approach to his writings. Whereas unitarians regard the dialogues as pieces of one mosaic and take the view that Plato, in essence, maintains a unified doctrine from his earliest to his latest works, revisionists maintain that Plato’s thought underwent a fundamental transformation later in his life, while ‘developmentalists’ hold that Plato’s views evolved significantly throughout his career. While revisionism has lost its impact in recent years, developmentalism has gained in influence. Although there is no unanimity, few unitarians nowadays deny that the character of Plato’s early, middle, and late works differs in style, language, scope, and content, as is to be expected in a philosopher who was at work for more than fifty years. Most developmentalists, in turn, agree that it is impossible to line up Plato’s works like pearls on a string and to reconstruct his progress from dialogue to dialogue; where the views expressed in different dialogues seem to disagree, there may be complementation or supplementation at work, rather than divergence. Given that Plato never speaks in his own voice, it is important to take note of who the interlocutors are and what role is assigned to Socrates, if he is the main speaker. Plato’s dialogues should never be treated in isolation when it comes to the reconstruction of his doctrine; but even the comparison and contrasting of ideas presented in different dialogues is not a safe recipe for interpreting this elusive thinker’s views (for a more detailed discussion see the entry on Plato).
+Like most other ancient philosophers, Plato maintains a virtue-based eudaemonistic conception of ethics. That is to say, happiness or well-being (*eudaimonia*) is the highest aim of moral thought and conduct, and the virtues (*aretê*: ‘excellence’) are the dispositions/skills needed to attain it. If Plato’s conception of happiness is elusive and his support for a morality of happiness seems somewhat subdued, there are several reasons. First, he nowhere defines the concept of happiness nor makes it the direct target of investigation but introduces it in an oblique way in the pursuit of other questions. Second, the treatment of the human good varies in the different dialogues, so that readers find themselves confronted with the problem of what to make of the discrepancies between different works. This touches on a fundamental problem with Plato’s work – namely, whether to follow a ‘unitarian’, ‘revisionist’, or ‘developmentalist’ approach to his writings. Whereas unitarians regard the dialogues as pieces of one mosaic and take the view that Plato, in essence, maintains a unified doctrine from his earliest to his latest works, revisionists maintain that Plato’s thought underwent a fundamental transformation later in his life, while ‘developmentalists’ hold that Plato’s views evolved significantly throughout his career. While revisionism has lost its impact in recent years, developmentalism has gained in influence. Although there is no unanimity, few unitarians nowadays deny that the character of Plato’s early, middle, and late works differs in style, language, scope, and content, as is to be expected in a philosopher who was at work for more than fifty years. Most developmentalists, in turn, agree that it is impossible to line up Plato’s works like pearls on a string and to reconstruct his progress from dialogue to dialogue; where the views expressed in different dialogues seem to disagree, there may be complementation or supplementation at work, rather than divergence. Given that Plato never speaks in his own voice, it is important to take note of who the interlocutors are and what role is assigned to Socrates, if he is the main speaker. Plato’s dialogues should never be treated in isolation when it comes to the reconstruction of his doctrine; but even the comparison and contrasting of ideas presented in different dialogues is not a safe recipe for interpreting this elusive thinker’s views (for a more detailed discussion see the entry on [Plato](../p/plato.md)).
 
 Plato’s so-called ‘Socratic’ dialogues share certain characteristics as a group. They are short interrogations by Socrates of the kind indicated in his explanation of his divine mission in the *Apology*. They seem designed, inter alia, to undermine unquestioned traditional views and values rather than to develop positive accounts. The positive accounts contained in the middle, the so-called ‘Platonic’, dialogues – that are grouped around the *Republic* – treat happiness in different ways as a state of perfection in a moral as well as in an intellectual sense. The exact nature of this state of mind is not easy to pinpoint, however, because it is based on metaphysical presuppositions that are, at least prima facie, both hazy and out of the realm of ordinary understanding. There is not, as there is in Aristotle, an explicit determination of happiness as the actualization of one’s best potential in a well-organized community. Instead, at least in some texts, Plato’s moral ideals appear both austere and self-abnegating: The soul is to remain aloof from the pleasures of the body in the pursuit of higher knowledge, while communal life demands the subordination of individual wishes and aims to the common good.
 
@@ -13,7 +14,7 @@ The difficulties of assessing Plato’s ethical thought are compounded by the fa
 
 If ethics is widely regarded as the most accessible branch of philosophy, it is so because many of its presuppositions are, seemingly, self-evident or trivial truths: All human actions, for example, serve some end or purpose; whether they are right or wrong depends on the agent’s overall aims. At least for secularists, the attainment of these overall aims is regarded as a major condition of the good life. What we regard as a life worth living also depends on the notion we have of our own nature and of the conditions of its fulfillment. This, in turn, is determined, at least in part, by the values and standards of the society we live in. Personal ends and purposes depend in each case not only on reason, but also on the individual agents’ dispositions (i.e., their ingrained likes and dislikes, which determine their personal character). The attainment of these ends can also depend at least in part on external factors, such as health, material prosperity, social status, and even on good looks or sheer luck.
 
-Although these presuppositions may seem self-evident, most of the time, human beings are aware of them only implicitly because they lead their lives in accordance with pre-established standards and values that are, under normal circumstances, not objects of reflection. It is only in times of crisis that a society’s traditions and precepts are challenged by someone like Socrates, who sees the need to disturb his fellows’ complacency. The historical Socrates was, of course, not the first to question the Greek way of life. Presocratic philosophers such as Xenophanes, Heraclitus, or Empedocles had been critics of their times, and the sophists had argued provocatively that, contrary to the naïve view, it is custom and convention, rather than nature that set the standards for what is deemed right or wrong, good or bad, in every society. But if other thinkers preceded Socrates with moral and social criticism, he was certainly the first to challenge his fellows on an individual basis on the ground that ‘the unexamined life is not worth living’ (*Ap*. 38a). Whatever position one may take in the controversy concerning the degree to which Plato’s early dialogues are true to the historical Socrates’ discussions, the independent testimony of Xenophon leaves little doubt that Socrates’ cross-examinations (*elenchos*) provoked the kind of enmity against him that led to his conviction and execution. In the eyes of conservative Athenians, Socrates’ questioning undermined the traditional values of their society. As Socrates saw it, the ‘virtues’ – which is to say the social skills, attitudes, and character-traits possessed by most Athenian citizens of his time – were all too often geared towards their possessors’ wealth, power, and capacities for self-indulgence, to the detriment of public morality and the community’s well-being (see the entry on Socrates).
+Although these presuppositions may seem self-evident, most of the time, human beings are aware of them only implicitly because they lead their lives in accordance with pre-established standards and values that are, under normal circumstances, not objects of reflection. It is only in times of crisis that a society’s traditions and precepts are challenged by someone like Socrates, who sees the need to disturb his fellows’ complacency. The historical Socrates was, of course, not the first to question the Greek way of life. Presocratic philosophers such as Xenophanes, Heraclitus, or Empedocles had been critics of their times, and the sophists had argued provocatively that, contrary to the naïve view, it is custom and convention, rather than nature that set the standards for what is deemed right or wrong, good or bad, in every society. But if other thinkers preceded Socrates with moral and social criticism, he was certainly the first to challenge his fellows on an individual basis on the ground that ‘the unexamined life is not worth living’ (*Ap*. 38a). Whatever position one may take in the controversy concerning the degree to which Plato’s early dialogues are true to the historical Socrates’ discussions, the independent testimony of Xenophon leaves little doubt that Socrates’ cross-examinations (*elenchos*) provoked the kind of enmity against him that led to his conviction and execution. In the eyes of conservative Athenians, Socrates’ questioning undermined the traditional values of their society. As Socrates saw it, the ‘virtues’ – which is to say the social skills, attitudes, and character-traits possessed by most Athenian citizens of his time – were all too often geared towards their possessors’ wealth, power, and capacities for self-indulgence, to the detriment of public morality and the community’s well-being (see the entry on [Socrates](../s/socrates.md)).
 
 The Socratic legacy prompted Plato to engage in a thorough examination of the nature of knowledge and reality, an examination that gradually took him far beyond the scope of the historical Socrates’ discussions. Nevertheless, Plato continued to present most of his investigations as dialogues between Socrates and some partner or partners. And Plato preserved the dialogical form even in those of his late works where Socrates is replaced by a stand-in and where the didactic nature of the presentations is hard to reconcile with the pretense of live discussion. But these didactic discourses continue to combine questions of ethical, political, social, or psychological importance with metaphysical, methodological, and epistemological considerations. And it can be hard to assess the extent to which Plato agrees with the pronouncements of his speakers, whether that speaker is Socrates or anyone else. Furthermore, the fact that a certain ethical problem or its solution is not mentioned in a certain dialogue does not mean that Plato was unaware of it. There is, therefore, no certainty concerning the question: “What did Plato see and when did he first see it?” The lack of information about the order in which Plato wrote his works adds to this difficulty. It stands to reason, however, that he started with the short dialogues that question traditional virtues – wisdom, courage, justice, moderation, piety. It also stands to reason that Plato gradually widened the scope of his investigations by reflecting not only on the social and political conditions of morality but also on the logical, epistemological, and metaphysical presuppositions of a successful moral theory. These theoretical reflections often take on a life of their own. Several of Plato’s later works address ethical problems only marginally or not at all. The *Parmenides*, the *Theaetetus*, and the *Sophist* deal primarily or exclusively with epistemological and metaphysical problems of a quite general nature. Nevertheless, as witnessed by the *Philebus*, the *Statesman*, the *Timaeus*, and the *Laws*, Plato never lost interest in the question of the conditions of the good human life.
 
@@ -129,54 +130,54 @@ Are Plato’s views of human nature and the human good more sympathetic to democ
 
 ## Glossary
 
-- account: *logos*
-- appetitive part: *épithumetikon*
-- art: *technê*
-- being: *ousia*
-- cause: *aitia*
-- consonance: *sumphonia*
-- courage: *andreia*
-- difference: *heteron*
-- education: *paideia*
-- enthusiasm: *enthusiasmos*
-- excellence: *aretê*
-- form: *eidos, idea*
-- function: *ergon*
-- habit: *ethos*
-- happiness: *eudaimonia*
-- harmony: *harmonia*
-- kind: *eidos, idea*
-- justice: *dikaiosunê*
-- likening to god: *homoiôsis theô*
-- limit: *peras*
-- look: *idea*
-- love: *erôs*
-- madness, divine: *theia mania*
-- measure: *metron*; *metrion*
-- mixture: *meixis*
-- model: *paradeigma*
-- moderation: *sôphrosunê*
-- need: *endeia*; *chreia*
-- number: *arithmos*
-- order: *kosmos*
-- perplexity: *aporia*
-- quantity: *poson*
-- rational part: *logistikon*
-- reason: *nous*
-- reasoning: *logos*
-- recollection: *anamnêsis*
-- refutation: *elenchos*
-- sameness: *tauton*
-- self-mastery: *egkrateia*
-- self-sufficiency: *autarkeia*
-- soul: *psuchê*
-- sort: *eidos, idea*
-- spirited part: *thumoeides*
-- steadfastness: *sôtêria*
-- unlimited: *apeiron*
-- virtue: *aretê*
-- weakness of the will: *akrasia*
-- wisdom: *sophia*
+* account: *logos*
+* appetitive part: *épithumetikon*
+* art: *technê*
+* being: *ousia*
+* cause: *aitia*
+* consonance: *sumphonia*
+* courage: *andreia*
+* difference: *heteron*
+* education: *paideia*
+* enthusiasm: *enthusiasmos*
+* excellence: *aretê*
+* form: *eidos, idea*
+* function: *ergon*
+* habit: *ethos*
+* happiness: *eudaimonia*
+* harmony: *harmonia*
+* kind: *eidos, idea*
+* justice: *dikaiosunê*
+* likening to god: *homoiôsis theô*
+* limit: *peras*
+* look: *idea*
+* love: *erôs*
+* madness, divine: *theia mania*
+* measure: *metron*; *metrion*
+* mixture: *meixis*
+* model: *paradeigma*
+* moderation: *sôphrosunê*
+* need: *endeia*; *chreia*
+* number: *arithmos*
+* order: *kosmos*
+* perplexity: *aporia*
+* quantity: *poson*
+* rational part: *logistikon*
+* reason: *nous*
+* reasoning: *logos*
+* recollection: *anamnêsis*
+* refutation: *elenchos*
+* sameness: *tauton*
+* self-mastery: *egkrateia*
+* self-sufficiency: *autarkeia*
+* soul: *psuchê*
+* sort: *eidos, idea*
+* spirited part: *thumoeides*
+* steadfastness: *sôtêria*
+* unlimited: *apeiron*
+* virtue: *aretê*
+* weakness of the will: *akrasia*
+* wisdom: *sophia*
 
 ## References（引用注释）
 
@@ -198,11 +199,7 @@ Are Plato’s views of human nature and the human good more sympathetic to democ
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-ethics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plato-ethics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plato-ethics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/plato-ethics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -210,7 +207,7 @@ Are Plato’s views of human nature and the human good more sympathetic to democ
 
 ## Related Entries
 
-Anaxagoras | Archytas | Aristotle | ethics: virtue | hedonism | Hegel, Georg Wilhelm Friedrich: dialectics | metaphysics | Plato | Platonism: in metaphysics | Popper, Karl | Presocratic Philosophy | Pythagoras | Pythagoreanism | self-knowledge | Simplicius | transcendentalism
+[Anaxagoras](../a/anaxagoras.md) | [Archytas](../a/archytas.md) | [Aristotle](../a/aristotle.md) | [ethics: virtue](../e/ethics-virtue.md) | [hedonism](../h/hedonism.md) | [Hegel, Georg Wilhelm Friedrich: dialectics](../h/hegel-dialectics.md) | [metaphysics](../m/metaphysics.md) | [Plato](../p/plato.md) | [Platonism: in metaphysics](../p/platonism.md) | [Popper, Karl](../p/popper.md) | [Presocratic Philosophy](../p/presocratics.md) | [Pythagoras](../p/pythagoras.md) | [Pythagoreanism](../p/pythagoreanism.md) | [self-knowledge](../s/self-knowledge.md) | [Simplicius](../s/simplicius.md) | [transcendentalism](../t/transcendentalism.md)
 
 [^plato-1997]: *Plato: Complete Works*, J.M. Cooper & D.S. Hutchinson (eds.), Indianapolis: Hackett, 1997.
 

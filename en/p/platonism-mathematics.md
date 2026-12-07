@@ -1,4 +1,5 @@
 # Platonism in the Philosophy of Mathematics
+
 **First published Sat Jul 18, 2009; substantive revision Tue Mar 28, 2023**
 
 *Linnebo, Øystein*
@@ -33,15 +34,15 @@ and document that the above definition is fairly standard.
 
 Platonism in general (as opposed to platonism about mathematics specifically) is any view that arises from the above three claims by replacing the adjective ‘mathematical’ by any other adjective.
 
-The first two claims are tolerably clear for present purposes. **Existence** can be formalized as ‘$\exists xMx$’, where ‘$Mx$’ abbreviates the predicate ‘$x$ is a mathematical object’ which is true of all and only the objects studied by pure mathematics, such as numbers, sets, and functions. **Abstractness** says that every mathematical object is abstract, where an object is said to be abstract just in case it is non-spatiotemporal and (therefore) causally inefficacious. (For further discussion, see the entry on abstract objects.)
+The first two claims are tolerably clear for present purposes. **Existence** can be formalized as ‘$\exists xMx$’, where ‘$Mx$’ abbreviates the predicate ‘$x$ is a mathematical object’ which is true of all and only the objects studied by pure mathematics, such as numbers, sets, and functions. **Abstractness** says that every mathematical object is abstract, where an object is said to be abstract just in case it is non-spatiotemporal and (therefore) causally inefficacious. (For further discussion, see the entry on [abstract objects](../a/abstract-objects.md).)
 
 **Independence** is less clear than the other two claims. What does it mean to ascribe this sort of independence to an object? The most obvious gloss is probably the counterfactual conditional that, had there not been any intelligent agents, or had their language, thought, or practices been different, there would still have been mathematical objects. However, it is doubtful that this gloss will do all the work that **Independence** is supposed to do (see Section 4.1). For now, **Independence** will be left somewhat schematic.
 
 ### 1.1 Historical remarks
 
-Platonism must be distinguished from the view of the historical Plato. Few parties to the contemporary debate about platonism make strong exegetical claims about Plato’s view, much less defend it. Although the view that we are calling ‘platonism’ is inspired by Plato’s famous theory of abstract and eternal Forms (see the entry on Plato’s metaphysics and epistemology), platonism is now defined and debated independently of its original historical inspiration.
+Platonism must be distinguished from the view of the historical Plato. Few parties to the contemporary debate about platonism make strong exegetical claims about Plato’s view, much less defend it. Although the view that we are calling ‘platonism’ is inspired by Plato’s famous theory of abstract and eternal Forms (see the entry on [Plato’s metaphysics and epistemology](../p/plato-metaphysics.md)), platonism is now defined and debated independently of its original historical inspiration.
 
-Not only is the platonism under discussion not Plato’s, platonism as characterized above is a purely metaphysical view: it should be distinguished from other views that have substantive epistemological content. Many older characterizations of platonism add strong epistemological claims to the effect that we have some immediate grasp of, or insight into, the realm of abstract objects. (See e.g., Rees 1967.)[^rees-1967] But it is useful (and nowadays fairly standard) to reserve the term ‘platonism’ for the purely metaphysical view described above. Many philosophers who defend platonism in this purely metaphysical sense would reject the additional epistemological claims. Examples include Quine and other philosophers attracted to the so-called *indispensability argument*, which seeks to give a broadly empirical defense of mathematical platonism. (See the entry on indispensability arguments in the philosophy of mathematics.)
+Not only is the platonism under discussion not Plato’s, platonism as characterized above is a purely metaphysical view: it should be distinguished from other views that have substantive epistemological content. Many older characterizations of platonism add strong epistemological claims to the effect that we have some immediate grasp of, or insight into, the realm of abstract objects. (See e.g., Rees 1967.)[^rees-1967] But it is useful (and nowadays fairly standard) to reserve the term ‘platonism’ for the purely metaphysical view described above. Many philosophers who defend platonism in this purely metaphysical sense would reject the additional epistemological claims. Examples include Quine and other philosophers attracted to the so-called *indispensability argument*, which seeks to give a broadly empirical defense of mathematical platonism. (See the entry on [indispensability arguments in the philosophy of mathematics](../m/mathphil-indis.md).)
 
 Finally, the above definition of ‘mathematical platonism’ excludes the claim that all truths of pure mathematics are necessary, although this claim has traditionally been made by most platonists. Again, this exclusion is justified by the fact that some philosophers who are generally regarded as platonists (for instance, Quine and some adherents of the aforementioned indispensability argument) reject this additional modal claim .
 
@@ -53,7 +54,7 @@ Although these philosophical consequences are not unique to *mathematical* plato
 
 ### 1.3 Object realism
 
-Let *object realism* be the view that there exist abstract mathematical objects. Object realism is thus just the conjunction of **Existence** and **Abstractness**.[^note-4] Object realism stands opposed to *nominalism*, which in contemporary philosophy is typically defined as the view that there are no abstract objects. (In more traditional philosophical usage the word ‘nominalism’ refers instead to the view that there are no universals. See Burgess & Rosen 1997, pp. 13–25 and the entry on abstract objects.)[^burgess-1997]
+Let *object realism* be the view that there exist abstract mathematical objects. Object realism is thus just the conjunction of **Existence** and **Abstractness**.[^note-4] Object realism stands opposed to *nominalism*, which in contemporary philosophy is typically defined as the view that there are no abstract objects. (In more traditional philosophical usage the word ‘nominalism’ refers instead to the view that there are no universals. See Burgess & Rosen 1997, pp. 13–25 and the entry on [abstract objects](../a/abstract-objects.md).)
 
 Because object realism leaves out **Independence**, this view is logically weaker than mathematical platonism. The philosophical consequences of object realism are thus not as strong as those of platonism. Many physicalists would accept non-physical objects provided that these are dependent on or reducible to physical objects. They may for instance accept objects such as corporations, laws, and poems, provided that these are suitably dependent or reducible to physical objects. Moreover, there appears to be no mystery about epistemic access to non-physical objects that we have somehow made or ‘constituted’. If corporations, laws, and poems are made or ‘constituted’ by us, presumably we gain knowledge of them in the process of making or ‘constituting’ them.
 
@@ -123,8 +124,8 @@ Consider sentences that are accepted as mathematical theorems and that contain o
 
 **Classical Semantics** enjoys strong *prima facie* plausibility. For the language of mathematics strongly appears to have the same semantic structure as ordinary non-mathematical language. As Burgess (1999)[^burgess-1999] observes, the following two sentences appear to have the same simple semantic structure of a predicate being ascribed to a subject (p. 288):
 
-- Evelyn is prim.
-- Eleven is prime.
+* Evelyn is prim.
+* Eleven is prime.
 
 This appearance is also borne out by the standard semantic analyses proposed by linguists and semanticists.
 
@@ -136,9 +137,9 @@ This appearance is also borne out by the standard semantic analyses proposed by 
 
 One option is to appeal to a standard that is more fundamental than that of mathematics itself. Logicism provides an example. Frege and other logicists first claim that any theorem of pure logic is true. Then they attempt to show that the theorems of certain branches of mathematics can be proved from pure logic and definitions alone.
 
-Another option is to appeal to the standards of empirical science. The Quine-Putnam indispensability argument provides an example. First it is argued that any indispensable part of empirical science is likely to be true and therefore something we are justified in believing. Then it is argued that large amounts of mathematics are indispensable to empirical science. If both claims are correct, it follows that **Truth** is likely to be true and that belief in **Truth** therefore is justified. (See the entry on indispensability arguments in the philosophy of mathematics.)
+Another option is to appeal to the standards of empirical science. The Quine-Putnam indispensability argument provides an example. First it is argued that any indispensable part of empirical science is likely to be true and therefore something we are justified in believing. Then it is argued that large amounts of mathematics are indispensable to empirical science. If both claims are correct, it follows that **Truth** is likely to be true and that belief in **Truth** therefore is justified. (See the entry on [indispensability arguments in the philosophy of mathematics](../m/mathphil-indis.md).)
 
-A third option is to appeal to the standards of mathematics itself. Why should one have to appeal to non-mathematical standards, such as those of logic or empirical science, in order to defend the truth of mathematical theorems? When we defend the truth of the claims of logic and physics, we do not need to appeal to standards outside of respectively logic and physics. Rather we assume that logic and physics provide their own *sui generis* standards of justification. Why should mathematics be any different? This third strategy has received a lot of attention in recent years, often under the heading of ‘naturalism’ or ‘mathematical naturalism’. (See Burgess & Rosen 1997, Maddy 1997, and, for critical discussion, see the entry on naturalism in the philosophy of mathematics.)[^burgess-1997][^maddy-1997]
+A third option is to appeal to the standards of mathematics itself. Why should one have to appeal to non-mathematical standards, such as those of logic or empirical science, in order to defend the truth of mathematical theorems? When we defend the truth of the claims of logic and physics, we do not need to appeal to standards outside of respectively logic and physics. Rather we assume that logic and physics provide their own *sui generis* standards of justification. Why should mathematics be any different? This third strategy has received a lot of attention in recent years, often under the heading of ‘naturalism’ or ‘mathematical naturalism’. (See Burgess & Rosen 1997, Maddy 1997, and, for critical discussion, see the entry on [naturalism in the philosophy of mathematics](../n/naturalism-mathematics.md).)
 
 Here is an example of how a naturalistic strategy can be developed. Call the attitude that mathematicians take to the theorems of mathematics ‘acceptance’. Then the following claims seem plausible:
 
@@ -156,7 +157,7 @@ When a mathematician accepts a mathematical statement $S$, the content of this a
 
 From these three claims it follows that mathematical experts are justified in taking the theorems of mathematics to be literal truths. By extension the rest of us too are justified in believing **Truth**. Note that the experts with whom (2) is concerned need not themselves believe (3) and (4), let alone be justified in any such belief. What matters is that the three claims are true. The task of establishing the truth of (3) and (4) may fall to linguists, psychologists, sociologists, or philosophers, but certainly not to mathematicians themselves.
 
-Admittedly, fictionalists about mathematics will try to resist (3) or (4). See Field (1982)[^field-1982], Yablo (2005)[^yablo-2005], Leng (2010)[^leng-2010], as well as the entry on fictionalism in the philosophy of mathematics.
+Admittedly, fictionalists about mathematics will try to resist (3) or (4). See Field (1982)[^field-1982], Yablo (2005)[^yablo-2005], Leng (2010)[^leng-2010], as well as the entry on [fictionalism in the philosophy of mathematics](../f/fictionalism-mathematics.md).
 
 ### 2.4 The notion of ontological commitment
 
@@ -189,7 +190,7 @@ A variety of objections to mathematical platonism have been developed. Here are 
 The most influential objection is probably the one inspired by Benacerraf (1973)[^benacerraf-1973]. What follows is an improved version of Benacerraf’s objection due to Field (1989)[^field-1989].[^note-12] This version relies on the following three premises.
 
 | Premise 1. | Mathematicians are reliable, in the sense that for almost every mathematical sentence $S$, if mathematicians accept $S$, then $S$ is true. |
-| --- | --- |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | Premise 2. | For belief in mathematics to be justified, it must at least in principle be possible to explain the reliability described in Premise 1. |
 | Premise 3. | If mathematical platonism is true, then this reliability cannot be explained even in principle. |
 
@@ -287,11 +288,7 @@ Second, perhaps mathematical objects are ontologically dependent or derivative i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=platonism-mathematics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/platonism-mathematics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=platonism-mathematics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/platonism-mathematics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=platonism-mathematics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/platonism-mathematics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=platonism-mathematics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/platonism-mathematics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -299,7 +296,7 @@ Second, perhaps mathematical objects are ontologically dependent or derivative i
 
 ## Related Entries
 
-abstract objects | mathematics, philosophy of: formalism | mathematics, philosophy of: indispensability arguments in the | mathematics, philosophy of: naturalism | physicalism | Plato: middle period metaphysics and epistemology
+[abstract objects](../a/abstract-objects.md) | [mathematics, philosophy of: formalism](../f/formalism-mathematics.md) | [mathematics, philosophy of: indispensability arguments in the](../m/mathphil-indis.md) | [mathematics, philosophy of: naturalism](../n/naturalism-mathematics.md) | [physicalism](../p/physicalism.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md)
 
 ### Acknowledgments
 
@@ -307,7 +304,7 @@ Thanks to Philip Ebert, Leon Horsten, James Ladyman, Hannes Leitgeb, David Liggi
 
 ## Notes（原文脚注）
 
-[^note-1]: Does platonism directly *contradict* physicalism? The answer will depend on how physicalism is defined. If physicalism is defined as the view that everything supervenes on the physical, and if all mathematical truths are necessary, then the two views will be formally consistent. For assuming S5, any two worlds are alike with respect to necessary truths. Thus *a fortiori*, any two worlds that are alike with respect to physical truths are also alike with respect to mathematical truths. But this is a standard definition of the claim that mathematical truths supervene on the physical. If on the other hand physicalism is defined as the view that all entities are composed of, or constituted by, fundamental physical entities, then the two views will contradict each other. (See the entry on physicalism.)
+[^note-1]: Does platonism directly *contradict* physicalism? The answer will depend on how physicalism is defined. If physicalism is defined as the view that everything supervenes on the physical, and if all mathematical truths are necessary, then the two views will be formally consistent. For assuming S5, any two worlds are alike with respect to necessary truths. Thus *a fortiori*, any two worlds that are alike with respect to physical truths are also alike with respect to mathematical truths. But this is a standard definition of the claim that mathematical truths supervene on the physical. If on the other hand physicalism is defined as the view that all entities are composed of, or constituted by, fundamental physical entities, then the two views will contradict each other. (See the entry on [physicalism](../p/physicalism.md).)
 
 [^note-2]: For instance, there is wide-spread agreement among mathematicians about the guiding problems of their field and about the kinds of methods that are permissible when attempting to solve these problems. Moreover, using these methods, mathematicians have made, and continue to make, great progress towards solving these guiding problems.
 
@@ -331,8 +328,8 @@ See also Dummett 1981, p. 508. The remark of Kreisel’s to which Dummett is all
 
 [^note-10]: There is a related argument which stands to object-directed intentional acts the way the Fregean argument stands to sentences or propositions. (See Gödel 1964 and Parsons 1980 and 1995.)[^gödel-1964][^gödel-1995][^parsons-1980][^parsons-1995]
 
-- People have intuitions as of mathematical objects.
-- These intuitions are veridical.
+* People have intuitions as of mathematical objects.
+* These intuitions are veridical.
 
 These premises entail **Existence** as well: for an intuition can only be veridical when its intentional object exists. But the entry concentrates on the original Fregean argument as this seems more tractable. For it is easier to assess whether a mathematical sentence is true than whether a mathematical intuition is veridical.
 

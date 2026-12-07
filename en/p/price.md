@@ -1,4 +1,5 @@
 # Henry Habberley Price
+
 **First published Sat Nov 4, 2023**
 
 *Schipper, Arthur, Snowdon, Paul*
@@ -470,21 +471,17 @@ Price was clearly a major figure during his life-time. Although his influence se
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=price). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/price/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=price&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/price/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=price" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/price/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=price&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/price/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Price’s main books are available to borrow online via the Internet Archive ](https://archive.org/search?query=Henry+Habberley+Price)
-- [PhilPapers lists Price’s works ](https://philpapers.org/s/h.%20h.%20price)
-- [PhilPapers list of 20th Century Philosophers](https://philpapers.org/browse/20th-century-philosophy)
+* [Price’s main books are available to borrow online via the Internet Archive ](https://archive.org/search?query=Henry+Habberley+Price)
+* [PhilPapers lists Price’s works ](https://philpapers.org/s/h.%20h.%20price)
+* [PhilPapers list of 20th Century Philosophers](https://philpapers.org/browse/20th-century-philosophy)
 
 ## Related Entries
 
-Austin, John Langshaw | Grice, Paul | Sellars, Wilfrid | sense data | Strawson, Peter Frederick | Wilson, John Cook
+[Austin, John Langshaw](../a/austin-jl.md) | [Grice, Paul](../g/grice.md) | [Sellars, Wilfrid](../s/sellars.md) | [sense data](../s/sense-data.md) | [Strawson, Peter Frederick](../s/strawson.md) | [Wilson, John Cook](../w/wilson.md)
 
 ### Acknowledgments
 
@@ -638,7 +635,7 @@ The original draft of this entry was written by Paul Snowdon. After he passed aw
 
 [^crane-2000]: –––, 2000, “The Origins of Qualia”, in Crane and Patterson 2000: 169–195 (ch. 7).
 
-[^crane-2005]: –––, 2005 [2015], “The Problem of Perception”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/perception-problem/](https://plato.stanford.edu/archives/sum2015/entries/perception-problem/)>.
+[^crane-2005]: –––, 2005 [2015], “The Problem of Perception”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/perception-problem/](../p/perception-problem.md)>.
 
 [^crane-2013]: –––, 2013, “The Given”, in *Mind, Reason and Being-in-the-World: The McDowell-Dreyfus Debate*, Joseph K. Schear (ed.), London: Routledge, pp. 229–249.
 
@@ -816,7 +813,7 @@ The original draft of this entry was written by Paul Snowdon. After he passed aw
 
 [^snowdon-1992]: –––, 1992, “How to Interpret ‘Direct Perception’”, in Crane 1992b: 48–78. doi:10.1017/CBO9780511554582.004
 
-[^snowdon-2009]: –––, 2009 [2017], “Peter Frederick Strawson”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/strawson/](https://plato.stanford.edu/archives/win2017/entries/strawson/)>.
+[^snowdon-2009]: –––, 2009 [2017], “Peter Frederick Strawson”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/strawson/](../s/strawson.md)>.
 
 [^snowdon-2014]: –––, 2014, “Austin on the Philosophy of Perception”, in Garvey 2014: 161–176. doi:10.1057/9781137329998_10
 

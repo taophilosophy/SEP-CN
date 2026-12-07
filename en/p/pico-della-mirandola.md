@@ -1,4 +1,5 @@
 # Giovanni Pico della Mirandola
+
 **First published Tue Jun 3, 2008; substantive revision Wed Aug 21, 2024**
 
 *Copenhaver, Brian*
@@ -243,19 +244,15 @@ For more recent items (and a few less recent) not mentioned in Quaquarelli and Z
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pico-della-mirandola). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pico-della-mirandola/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pico-della-mirandola&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/pico-della-mirandola/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pico-della-mirandola" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pico-della-mirandola/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pico-della-mirandola&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pico-della-mirandola/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [On-line bibliography](https://www.mvdougherty.com/pico.htm) compiled and maintained by Michael Dougherty
+* [On-line bibliography](https://www.mvdougherty.com/pico.htm) compiled and maintained by Michael Dougherty
 
 ## Related Entries
 
-Agrippa von Nettesheim, Heinrich Cornelius | Delmedigo, Elijah | Ficino, Marsilio | Pythagoreanism
+[Agrippa von Nettesheim, Heinrich Cornelius](../a/agrippa-nettesheim.md) | [Delmedigo, Elijah](../d/delmedigo.md) | [Ficino, Marsilio](../f/ficino.md) | [Pythagoreanism](../p/pythagoreanism.md)
 
 [^tatti-1905]: The I Tatti Renaissance Library (*ITRL*), edited by James Hankins for Harvard University Press, has begun filling this gap with the *Oration* (39) in an English translation of a Latin text indebted to Bausi’s Italian edition (27). While Pico lived the speech was never printed. The first translation (7)—into German—waited until 1905. Italian versions [(8), (9)] followed during the Fascist period, and then another one (22) in 1995 under Silvio Berlusconi’s imprint. Modern versions in other languages are (14), (31), and (34). But (11), an *Oration* translated by Elizabeth Forbes, has been Pico’s main vehicle in English. Introduced by Kristeller, this version has been in print for 76 years, a best seller in the North American textbook market after Burckhardt, Cassirer, and Giovanni Gentile had made the prince’s speech famous.
 

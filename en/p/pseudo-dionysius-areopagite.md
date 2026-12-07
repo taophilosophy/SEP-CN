@@ -1,4 +1,5 @@
 # Pseudo-Dionysius the Areopagite
+
 **First published Mon Sep 6, 2004; substantive revision Mon Jun 5, 2023**
 
 *Corrigan, Kevin, Harrington, L. Michael*
@@ -129,7 +130,7 @@ For the long commentary tradition, from John of Scythopolis to Aquinas and Ficin
 ### On the Divine Names
 
 | Chs. 1–3: | methodological introduction: how the divine names do and do not know God (ch. 1); how they are a result of differentiation and unity in God (ch. 2); the necessity of prayer, and the degree of differentiation in Dionysius’ own treatise, compared with the scriptures and the work of his predecessors (ch. 3) |
-| --- | --- |
+| --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Ch. 4: | the name of “good,” with its allied names of “light,” “beauty,” “love,” and “jealousy;” the nature of evil |
 | Chs. 5–7: | the names of the Neoplatonic triad: “being” (ch. 5), “life” (ch. 6), and “intellect” (ch. 7) with its allied name of “word” |
 | Ch. 8: | the name of “power” with its allied names of “righteousness” and “salvation” |
@@ -142,7 +143,7 @@ For the long commentary tradition, from John of Scythopolis to Aquinas and Ficin
 ### Mystical Theology
 
 | Ch. 1: | introduction, and allegory of Moses’ ascent up Mt. Sinai |
-| --- | --- |
+| ------ | -------------------------------------------------------- |
 | Ch. 2: | mystical theology compared to carving a statue |
 | Ch. 3: | explanatory outline of Dionysius’ theological works; comparison of affirmative and negative theology |
 | Chs. 4–5: | negative theology in action, negating first sensible things and their characteristics (ch. 4), then divine names and theological representations (ch. 5) |
@@ -150,7 +151,7 @@ For the long commentary tradition, from John of Scythopolis to Aquinas and Ficin
 ### On the Celestial Hierarchy
 
 | Chs.1–2: | methodological introduction: how we receive divine illumination (ch. 1) and how we use names to describe God and the angels (ch. 2) |
-| --- | --- |
+| -------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | Ch. 3: | general definition of hierarchy |
 | Ch. 4: | description of the celestial hierarchy |
 | Ch. 5: | the meaning of “angel” |
@@ -160,7 +161,7 @@ For the long commentary tradition, from John of Scythopolis to Aquinas and Ficin
 ### On the Ecclesiastical Hierarchy
 
 | Ch. 1: | definition and explanation of hierarchy; how our hierarchy differs from the celestial hierarchy; origin of the ecclesiastical rites |
-| --- | --- |
+| ------ | ----------------------------------------------------------------------------------------------------------------------------------- |
 | Ch. 2: | contemplation of baptism |
 | Ch. 3: | contemplation of communion; systematic description of catechumens, penitents, and possessed |
 | Ch. 4: | contemplation of the rite of the ointment |
@@ -171,7 +172,7 @@ For the long commentary tradition, from John of Scythopolis to Aquinas and Ficin
 ### Letters
 
 | 1–2: | to Gaius, on negative theology: how God is beyond knowledge (letter 1) and beyond “God” and “goodness” (letter 2) |
-| --- | --- |
+| ---- | ----------------------------------------------------------------------------------------------------------------- |
 | 3–4: | to Gaius, on the incarnation of Christ: its “suddenness” (letter 3) and how it manifests a single “theandric” activity of the divine and human natures (letter 4) |
 | 5: | to Dorotheus, on negative theology, with scriptural references |
 | 6: | to Sosipater, against polemics |
@@ -214,20 +215,16 @@ For the long commentary tradition, from John of Scythopolis to Aquinas and Ficin
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pseudo-dionysius-areopagite). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pseudo-dionysius-areopagite/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pseudo-dionysius-areopagite&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/pseudo-dionysius-areopagite/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pseudo-dionysius-areopagite" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pseudo-dionysius-areopagite/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pseudo-dionysius-areopagite&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pseudo-dionysius-areopagite/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Dionysius the Pseudo-Areopagite](http://www.newadvent.org/cathen/05013a.htm), *The Catholic Encyclopedia*
-- [Pseudo-Dionysius the Areopagite](http://www.iep.utm.edu/p/pseudodi.htm), by Mark Lamarre in *The Internet Encyclopedia of Philosophy*
+* [Dionysius the Pseudo-Areopagite](http://www.newadvent.org/cathen/05013a.htm), *The Catholic Encyclopedia*
+* [Pseudo-Dionysius the Areopagite](http://www.iep.utm.edu/p/pseudodi.htm), by Mark Lamarre in *The Internet Encyclopedia of Philosophy*
 
 ## Related Entries
 
-analogy: medieval theories of | Eriugena, John Scottus | mysticism | Plotinus | Proclus
+[analogy: medieval theories of](../a/analogy-medieval.md) | [Eriugena, John Scottus](../s/scottus-eriugena.md) | [mysticism](../m/mysticism.md) | [Plotinus](../p/plotinus.md) | [Proclus](../p/proclus.md)
 
 [^patrologia-1857]: *Patrologia Graeca*, v. 3–4, ed. J. P. Migne, Paris 1857–66.
 

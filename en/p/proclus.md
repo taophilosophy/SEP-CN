@@ -1,4 +1,5 @@
 # Proclus
+
 **First published Wed Mar 16, 2011; substantive revision Fri Oct 2, 2026**
 
 *Helmig, Christoph, Steel, Carlos*
@@ -263,24 +264,20 @@ and
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=proclus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/proclus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=proclus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/proclus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=proclus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/proclus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=proclus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/proclus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Bibliography of Proclus](http://hiw.kuleuven.be/dwmc/ancientphilosophy/proclus/proclusbiblio.html), DWMC, University of Leuven.
-- [Editions and Translations of Proclus](http://hiw.kuleuven.be/dwmc/ancientphilosophy/proclus/proclused.html), DWMC, University of Leuven.
-- [History of Philosophy without any gaps](http://www.historyofphilosophy.net/proclus), by Peter Adamson (LMU Munich).
-- [Répertoire des sources philosophiques antiques](https://rspa.ups2259.vjf.cnrs.fr/00/References/References_P.html#P_544), Centre Jean Pépin, CNRS – Paris.
-- W.J. Hankey, [French Neoplatonism in the 20ᵗʰ Century](http://www2.swgc.mun.ca/animus/Articles/Volume%204/hankey4.pdf), in *Animus* 4 (1999).
-- [Search on Proclus at the Open Library](https://openlibrary.org/search?q=Proclus&mode=everything).
+* [Bibliography of Proclus](http://hiw.kuleuven.be/dwmc/ancientphilosophy/proclus/proclusbiblio.html), DWMC, University of Leuven.
+* [Editions and Translations of Proclus](http://hiw.kuleuven.be/dwmc/ancientphilosophy/proclus/proclused.html), DWMC, University of Leuven.
+* [History of Philosophy without any gaps](http://www.historyofphilosophy.net/proclus), by Peter Adamson (LMU Munich).
+* [Répertoire des sources philosophiques antiques](https://rspa.ups2259.vjf.cnrs.fr/00/References/References_P.html#P_544), Centre Jean Pépin, CNRS – Paris.
+* W.J. Hankey, [French Neoplatonism in the 20ᵗʰ Century](http://www2.swgc.mun.ca/animus/Articles/Volume%204/hankey4.pdf), in *Animus* 4 (1999).
+* [Search on Proclus at the Open Library](https://openlibrary.org/search?q=Proclus&mode=everything).
 
 ## Related Entries
 
-Ammonius | Neoplatonism | Plotinus | Pseudo-Dionysius the Areopagite | Simplicius | Syrianus
+[Ammonius](../a/ammonius.md) | [Neoplatonism](../n/neoplatonism.md) | [Plotinus](../p/plotinus.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md) | [Simplicius](../s/simplicius.md) | [Syrianus](../s/syrianus.md)
 
 ### Acknowledgments
 

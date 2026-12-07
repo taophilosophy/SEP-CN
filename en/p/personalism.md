@@ -1,4 +1,5 @@
 # Personalism
+
 **First published Thu Nov 12, 2009; substantive revision Wed Apr 1, 2026**
 
 *Williams, Thomas D., Bengtsson, Jan Olof*
@@ -197,37 +198,33 @@ For personalists, this “law of the gift” shows that the relation and the soc
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=personalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/personalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=personalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/personalism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=personalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/personalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=personalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/personalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Online books
 
-- Bowne, Borden Parker, [*Personalism*](http://www.archive.org/stream/personalism00bownuoft#page/n1/mode/2up).
-- Buford, Thomas O. and Harold H. Oliver, [*Personalism Revisited: Its Proponents and Critics*](http://books.google.it/books?id=w8C6MsXnmM8C&printsec=frontcover&hl=en&source=gbs_v2_summary_r&cad=0#v=onepage&q=&f=false).
-- Burrow, Rufus Jr., [*Personalism: A Critical Introduction*](http://books.google.com/books?id=QZ26UpzbcrgC&pg=PP1&dq=personalism&ei=I23gSuSmEpK0NoCCyaEC#v=onepage&q=&f=false).
-- Chazarreta Rourke, Rosita A., [*A Theory of Personalism*](http://books.google.com/books?id=KHOsv-sPDQ8C&printsec=frontcover&source=gbs_v2_summary_r&cad=0#v=onepage&q=&f=false).
-- McLean, George F. (ed.), [*Personalist Ethics and Human Subjectivity*](http://books.google.com/books?id=VJg6QsO3KXgC&printsec=frontcover&source=gbs_v2_summary_r&cad=0#v=onepage&q=&f=false).
-- Williams, Thomas D., [*Who Is My Neighbor? Personalism and the Foundations of Human Rights*](http://books.google.it/books?id=ldVpoPNxIEQC&pg=PA105&dq=thomistic+personalism&hl=en&sa=X&ei=03ybUerzIofLOOfxgOAD&ved=0CDEQ6AEwAA#v=onepage&q&f=false).
+* Bowne, Borden Parker, [*Personalism*](http://www.archive.org/stream/personalism00bownuoft#page/n1/mode/2up).
+* Buford, Thomas O. and Harold H. Oliver, [*Personalism Revisited: Its Proponents and Critics*](http://books.google.it/books?id=w8C6MsXnmM8C&printsec=frontcover&hl=en&source=gbs_v2_summary_r&cad=0#v=onepage&q=&f=false).
+* Burrow, Rufus Jr., [*Personalism: A Critical Introduction*](http://books.google.com/books?id=QZ26UpzbcrgC&pg=PP1&dq=personalism&ei=I23gSuSmEpK0NoCCyaEC#v=onepage&q=&f=false).
+* Chazarreta Rourke, Rosita A., [*A Theory of Personalism*](http://books.google.com/books?id=KHOsv-sPDQ8C&printsec=frontcover&source=gbs_v2_summary_r&cad=0#v=onepage&q=&f=false).
+* McLean, George F. (ed.), [*Personalist Ethics and Human Subjectivity*](http://books.google.com/books?id=VJg6QsO3KXgC&printsec=frontcover&source=gbs_v2_summary_r&cad=0#v=onepage&q=&f=false).
+* Williams, Thomas D., [*Who Is My Neighbor? Personalism and the Foundations of Human Rights*](http://books.google.it/books?id=ldVpoPNxIEQC&pg=PA105&dq=thomistic+personalism&hl=en&sa=X&ei=03ybUerzIofLOOfxgOAD&ved=0CDEQ6AEwAA#v=onepage&q&f=false).
 
 ### Online articles
 
-- Berdyaev, N.A., [Personalism and Marxism](https://web.archive.org/web/20221014000501/http://www.berdyaev.com/berdiaev/berd_lib/1935_400.html), manuscript.
-- Buford, Thomas O., [Personalism](http://www.american-philosophy.org/events/documents/Buford_Personalism.pdf), manuscript in PDF.
-- Cole, Graham and Michael Schluter, [From Personalism to Relationism: Commonalities and Distinctives](http://www.jubilee-centre.org/personalism-relationism-commonalities-distinctives-g-cole-m-schluter/), manuscript in PDF.
-- DeMarco, Donald, [The Christian Personalism of Jacques Maritain](http://www.ewtn.com/library/THEOLOGY/FR91201.HTM), manuscript.
-- [Personalism](http://www.britannica.com/EBchecked/topic/452990/personalism), entry in the *Encyclopædia Britannica Online*.
-- [Personalism](http://www.iep.utm.edu/personal/), entry by Thomas Buford, in the *Internet Encyclopedia of Philosophy*.
-- De Tavernier, Johan, [The Historical Roots of Personalism](http://www.ethical-perspectives.be/viewpic.php?LAN=E&TABLE=EP&ID=1208), paper (PDF) in *Ethical Perspectives*, 16(3) (2009): 361–392.
-- Williams, Thomas D., [What Is Thomistic Personalism?](https://pdfs.semanticscholar.org/9ac5/c203acaabbaf9e3f438fa8490a653fbdc54f.pdf?_ga=2.189116331.1222629154.1570032856-1204823184.1570032856), paper (PDF) in *Alpha Omega*, VII/2 (2004): 163–197.
+* Berdyaev, N.A., [Personalism and Marxism](https://web.archive.org/web/20221014000501/http://www.berdyaev.com/berdiaev/berd_lib/1935_400.html), manuscript.
+* Buford, Thomas O., [Personalism](http://www.american-philosophy.org/events/documents/Buford_Personalism.pdf), manuscript in PDF.
+* Cole, Graham and Michael Schluter, [From Personalism to Relationism: Commonalities and Distinctives](http://www.jubilee-centre.org/personalism-relationism-commonalities-distinctives-g-cole-m-schluter/), manuscript in PDF.
+* DeMarco, Donald, [The Christian Personalism of Jacques Maritain](http://www.ewtn.com/library/THEOLOGY/FR91201.HTM), manuscript.
+* [Personalism](http://www.britannica.com/EBchecked/topic/452990/personalism), entry in the *Encyclopædia Britannica Online*.
+* [Personalism](http://www.iep.utm.edu/personal/), entry by Thomas Buford, in the *Internet Encyclopedia of Philosophy*.
+* De Tavernier, Johan, [The Historical Roots of Personalism](http://www.ethical-perspectives.be/viewpic.php?LAN=E&TABLE=EP&ID=1208), paper (PDF) in *Ethical Perspectives*, 16(3) (2009): 361–392.
+* Williams, Thomas D., [What Is Thomistic Personalism?](https://pdfs.semanticscholar.org/9ac5/c203acaabbaf9e3f438fa8490a653fbdc54f.pdf?_ga=2.189116331.1222629154.1570032856-1204823184.1570032856), paper (PDF) in *Alpha Omega*, VII/2 (2004): 163–197.
 
 ## Related Entries
 
-Buber, Martin | communitarianism | determinism: causal | existentialism | Hartshorne, Charles | idealism | individualism, methodological | Ingarden, Roman | James, William | Lotze, Hermann | Marcel, Gabriel (-Honoré) | Maritain, Jacques | Muhammad Iqbal | personal identity | phenomenology | Ricoeur, Paul | Royce, Josiah | self-consciousness | self-consciousness: phenomenological approaches to
+[Buber, Martin](../b/buber.md) | [communitarianism](../c/communitarianism.md) | [determinism: causal](../d/determinism-causal.md) | [existentialism](../e/existentialism.md) | [Hartshorne, Charles](../h/hartshorne.md) | [idealism](../i/idealism.md) | [individualism, methodological](../m/methodological-individualism.md) | [Ingarden, Roman](../i/ingarden.md) | [James, William](../j/james.md) | [Lotze, Hermann](../h/hermann-lotze.md) | [Marcel, Gabriel (-Honoré)](../m/marcel.md) | [Maritain, Jacques](../m/maritain.md) | Muhammad Iqbal | [personal identity](../i/identity-personal.md) | [phenomenology](../p/phenomenology.md) | [Ricoeur, Paul](../r/ricoeur.md) | [Royce, Josiah](../r/royce.md) | [self-consciousness](../s/self-consciousness.md) | [self-consciousness: phenomenological approaches to](../s/self-consciousness-phenomenological.md)
 
 [^bowne-1908]: Bowne, Borden Parker, 1908, *Personalism*, Boston: Houghton Mifflin Company.
 

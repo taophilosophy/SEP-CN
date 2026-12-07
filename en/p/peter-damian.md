@@ -1,4 +1,5 @@
 # Peter Damian
+
 **First published Wed Aug 27, 2003; substantive revision Mon Oct 7, 2024**
 
 *Holopainen, Toivo J.*
@@ -131,21 +132,17 @@ Second, Damian defends himself against the accusation that he said that God is i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peter-damian). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/peter-damian/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=peter-damian&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/peter-damian/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peter-damian" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/peter-damian/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=peter-damian&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/peter-damian/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Peter Damian](http://www.newadvent.org/cathen/11764a.htm), article in the *Catholic Encyclopedia*
-- [Selections from Peter Damian’s *Letter on Divine Omnipotence*](http://www.pvspade.com/Logic/docs/damian.pdf), translated by Paul Vincent Spade.
-- [Virgin Territory: Peter Damian on Changing the Past](http://historyofphilosophy.net/peter-damian), episode in the podcast series *History of Philosophy without any gaps*, by Peter Adamson.
+* [Peter Damian](http://www.newadvent.org/cathen/11764a.htm), article in the *Catholic Encyclopedia*
+* [Selections from Peter Damian’s *Letter on Divine Omnipotence*](http://www.pvspade.com/Logic/docs/damian.pdf), translated by Paul Vincent Spade.
+* [Virgin Territory: Peter Damian on Changing the Past](http://historyofphilosophy.net/peter-damian), episode in the podcast series *History of Philosophy without any gaps*, by Peter Adamson.
 
 ## Related Entries
 
-Anselm of Canterbury [Anselm of Bec] | Augustine of Hippo | Boethius, Anicius Manlius Severinus | eternity, in Christian thought | future contingents: medieval theories of | miracles | modality: medieval theories of | omnipotence | providence, divine
+[Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Augustine of Hippo](../a/augustine.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [eternity, in Christian thought](../e/eternity.md) | [future contingents: medieval theories of](../m/medieval-futcont.md) | [miracles](../m/miracles.md) | [modality: medieval theories of](../m/modality-medieval.md) | [omnipotence](../o/omnipotence.md) | [providence, divine](../p/providence-divine.md)
 
 [^pierre-1972]: Pierre Damien, *Lettre sur la toute-puissance divine*, ed. and tr. A. Cantin (Sources chrétiennes 191), Paris: Cerf, 1972. (The best edition available of *De divina omnipotentia*, with French translation and commentary. Cantin reproduces the column numbers in Migne’s Patrologia Latina, vol. 145.)
 

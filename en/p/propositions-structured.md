@@ -1,4 +1,5 @@
 # Structured Propositions
+
 **First published Mon Sep 22, 1997; substantive revision Tue Dec 10, 2024**
 
 *King, Jeffrey C.*
@@ -17,19 +18,19 @@ Put this way, the view that propositions are structured is purely a metaphysical
 
 Intuitively, given that a sentence expresses a structured proposition, the proposition will have parts or constituents that are the semantic values of words or subsentential complex linguistic expressions occurring in the sentence; and the proposition will have a structure similar to the structure of the sentence. For example, assuming that the semantic value of a name is its bearer and that the semantic value of a transitive verb is a relation, a structured proposition theorist will likely hold that the sentence
 
-- (1) Jason loves Patty
+* (1) Jason loves Patty
 
 expresses a proposition consisting of Jason, the loving relation and Patty, bound together in some way into a unity. Letting ‘*j*’ stand for Jason, ‘*p*’ for Patty and ‘*L*’ for the loving relation, we can represent the proposition in question as follows:
 
-- (1a) [*j*[*L*[*p*]]]
+* (1a) [*j*[*L*[*p*]]]
 
 Thus (1a)’s structure is very close to that of (1); and (1a) has as constituents the semantic values of the words occurring in (1). Indeed, in the case of (1) and (1a), all and only semantic values of words in the sentence are constituents of the proposition. But a given account of structured propositions may not hold that this is the case in general for any one of at least three reasons. First, one might hold that certain words as they occur in phrases in sentences do not contribute their semantic values to the propositions expressed by those sentences because the semantic values of these words instead partially determine the semantic values of the phrases in which they occur, where these latter semantic values are contributed to the proposition. For example, one might hold that in the sentence
 
-- (2) Colin is a tall young man.
+* (2) Colin is a tall young man.
 
 the phrase ‘is a tall young man’ contributes to the proposition expressed by (2) the property of being a tall young man, which is its semantic value. Thus, though the semantic value of the word ‘tall’ partly determines the semantic value of the phrase ‘is a tall young man’, the proposition expressed by (2) contains no constituent that is the semantic value of the word ‘tall’ alone. Second, one might hold that a sentence may express a proposition (in a context), where the proposition has constituents not contributed by any syntactic constituent of the sentence, let alone any word in the sentence. For example, Mark Crimmins [1992] claims that an utterance of the sentence
 
-- (3) It’s raining
+* (3) It’s raining
 
 expresses a proposition to the effect that it is raining at a particular time and place. The present tense manages to somehow contribute the time of utterance to the proposition. But no syntactic constituent of the sentence contributes the place to the proposition, though Crimmins claims it is a constituent of the proposition expressed.[^note-4] Third, one might hold that certain words simply have no semantic values, and so make no contribution to propositions. So-called neoplanastic ‘ne’ in French might be thought to be an example of this.
 
@@ -101,29 +102,29 @@ First, Soames [1985,1987] produced what many take to be a devastating attack on 
 
 Soames and Salmon are direct reference theorists, holding that names (as well as indexicals and demonstratives) have their referents as their semantic values and so contribute them to the propositions expressed by sentences containing them. Further they hold that predicates and intransitive verbs have properties as their semantic values; and that transitive verbs have relations as their semantic values. Thus they hold that sentences such as
 
-- (4) Scott runs.
-- (5) Scott saw Nathan.
+* (4) Scott runs.
+* (5) Scott saw Nathan.
 
 express the propositions
 
-- (4a) < < *o* >, *R* >
-- (5a) < < *o*, *o*′ >, *S* >
+* (4a) < < *o* >, *R* >
+* (5a) < < *o*, *o*′ >, *S* >
 
 where *o* is Scott , *o*′ is Nathan, *R* is the property of running, and *S* is the relation of seeing. The negation of (4) expresses the proposition
 
-- (4b) < NEG, < < *o* >, *R* > >
+* (4b) < NEG, < < *o* >, *R* > >
 
 where NEG is the truth function for negation. And the conjunction of (4) and (5) (in that order) expresses the proposition
 
-- (5b) < CONJ<  < < *o* >, *R* >, < < *o*, *o*′ >, *S* > > >
+* (5b) < CONJ<  < < *o* >, *R* >, < < *o*, *o*′ >, *S* > > >
 
 where CONJ is the truth function for conjunction. Similar remarks apply to sentences formed with other truth functional connectives. Further a sentence such as
 
-- (6) Something runs.
+* (6) Something runs.
 
 expresses the proposition
 
-- (6a) < SOME, *g* >
+* (6a) < SOME, *g* >
 
 where SOME is the property of being a nonempty set and *g* is the function from individuals *o*′ to the proposition < < *o*′ >, *R* >, (where, as before, *R* is the property of running).
 
@@ -145,15 +146,15 @@ Salmon [1986] is largely an extended defense of these two consequences of the Sa
 
 In the formal semantics offered by Salmon and Soames, propositions are ordered *n*-tuples (or concatenations of *n*-tuples), as are (4a), (5a), (5b) etc. above. But since Salmon and Soames say nothing explicitly about the matter, it is unclear whether these *n*-tuples and concatenations merely represent propositions in the formalism, or whether Soames and Salmon take them to be propositions. If the former, then the Salmon and Soames view is incomplete and we need to be told what propositions really are, and more specifically what it is that really holds propositions together (i.e. what the corner brackets in (4a), (5a) etc. stand for). If the latter, then the view at least seems to have trouble accounting for some of the properties possessed by propositions. Propositions have truth conditions: they are true or false, depending on how the world is. So if some ordered *n*-tuples are propositions, some ordered *n*-tuples have truth conditions. But ordered *n*-tuples don’t seem to be the kinds of things that have truth conditions. Indeed, presumably many ordered *n*-tuples have no truth conditions, (e.g. < 1,2,3 >). So how/why did those *n*-tuples that are propositions come to have truth conditions? Similar remarks apply to modal properties. Propositions are necessary, contingent, and possible. These, again, don’t seem to be properties of *n*-tuples. Finally, if propositions are ordered *n*-tuples, that is, set theoretic constructions, it is hard to see why a particular set theoretic construction is the proposition in question (and so has truth conditions, modal properties, etc.) as opposed to some other set theoretic construction that seems equally well suited to the task. For example, we said that the sentence
 
-- (4) Scott runs.
+* (4) Scott runs.
 
 expresses the proposition/set theoretic construction
 
-- (4a) < < *o* >, *R* >
+* (4a) < < *o* >, *R* >
 
 But the following set theoretic construction seems equally suited to be the proposition (4) expresses:
 
-- (4b) < *R*, < *o* > >
+* (4b) < *R*, < *o* > >
 
 So why it is that (4a), instead of (4b), is the proposition (4) expresses, and has modal properties and truth conditions?
 
@@ -231,23 +232,23 @@ Thus Cresswell wishes to associate with a sentence (or more accurately, a ‘tha
 
 Consider the sentence
 
-- (7) Max runs.
+* (7) Max runs.
 
-For Cresswell, the meaning of a predicate like ‘runs’ is essentially its intension: a function from individuals to sets of worlds (it maps an individual to the worlds at which she runs).[^note-32] Let *I*_{*r*} be this intension. The meaning of a name like ‘Max’ (in some cases at least) is simply its referent: *o*. Thus, the fine grained entity associated with (7) is the ordered pair:
+For Cresswell, the meaning of a predicate like ‘runs’ is essentially its intension: a function from individuals to sets of worlds (it maps an individual to the worlds at which she runs).[^note-32] Let *I*<sub>*r*</sub> be this intension. The meaning of a name like ‘Max’ (in some cases at least) is simply its referent: *o*. Thus, the fine grained entity associated with (7) is the ordered pair:
 
-- (7a) < *o*, *I*_{*r*} >
+* (7a) < *o*, *I*<sub>*r*</sub> >
 
 The negation of (7) will be associated with the following:
 
-- (7b) < NOT, < *o*, *I*_{*r*} > >
+* (7b) < NOT, < *o*, *I*<sub>*r*</sub> > >
 
 where NOT is the function from sets of worlds to sets of worlds that maps a set of worlds to its complement. Finally, the sentence:
 
-- (8) Someone runs.
+* (8) Someone runs.
 
 is associated with
 
-- (8a) < Σ, *I*_{*r*} >
+* (8a) < Σ, *I*<sub>*r*</sub> >
 
 where Σ is the function from functions from individuals to sets of worlds to sets of worlds such that Σ(*f*)={*w*: for some *o*, *w* is in *f*(*o*)}.
 
@@ -263,7 +264,7 @@ Advocates of the algebraic approach such as Zalta, like the neo-Russellians and 
 
 > “Necessarily equivalent propositions may be distinct. If the theory of propositions is not fine-grained enough to distinguish necessarily equivalent propositions, the ability to accurately represent belief is lost” (Zalta 1988, p. 57)[^zalta-1988]
 
-To appreciate how Zalta achieves the goal of having a fine-grained theory of propositions, we begin by discussing how he views relations generally, since, as just mentioned, Zalta takes propositions to be zero-place relations (and properties to be one-place relations). Zalta holds that relations are “primitive entities”, by which he means that they are not to be explained or “defined” in terms of other entities/notions. But at least some relations are complex. For example, if we take a two-place relation (between objects) *Rxy* and “plug” one of its argument places with the object *b*, we get the one-place relation (property) *Rxb* (“bearing *R* to *b*”).[^note-34] This one-place relation is complex, having *b* and *R* as parts. Similarly, if we take a three-place relation *Sxyz* and “universalize” the third argument position, we get a two place relation that we might represent thus: (*z*)*Sxyz* (“*x* and *y* (in that order) stand in *S* to everything”). Here again, the two-place relation is complex, having S and (something corresponding to) “universalization” as parts. Zalta’s idea is that properties, relations and individuals can be “harnessed together” to form new, complex relations. In his axiomatized theory of relations, Zalta introduces a comprehension schema for relations (see Zalta [1988] p. 46) that insures that all manner of complex relations will be available. To insure that all instances of the comprehension schema are true in all interpretations of his axiomatized theory, Zalta has these interpretations include the following group of “logical functions”: PLUG_{*i*}, NEG, COND, UNIV_{*i*}, REFL_{*i*, *j*} CONV_{*i*, *j*}, VAC_{*i*}, NEC, WAS and WILL. Roughly (and suppressing reference to worlds and times) PLUG_{*i*} is a function that maps an *n*-place relation *R* and an object *b* to the *n*-1 place relation *R*′ such that < *o*₁, …, *o*_{*i*-1}, *o*_{*i*+1}, …, *o*_{*n*} > stand in *R*′ iff < *o*₁, …, *o*_{*i*-1}, *b*, *o*_{*i*+1}, …, *o*_{*n*} > stand in *R*. NEG is a function that maps an *n*-place relation *R* to an *n*-place relation *R*′ such that *n* things stand in *R*′ iff they don’t stand in *R*.[^note-35] Thus the repeated application of these functions yields appropriate relations to make true the instances of Zalta’s comprehension schema for relations. For example, consider the following two instances of his comprehension schema (where ‘*F*′ is a variable ranging over one-place relations; ‘*b*’ is a name of an individual; and the other predicate letters are constants and so name particular relations):[^note-36]
+To appreciate how Zalta achieves the goal of having a fine-grained theory of propositions, we begin by discussing how he views relations generally, since, as just mentioned, Zalta takes propositions to be zero-place relations (and properties to be one-place relations). Zalta holds that relations are “primitive entities”, by which he means that they are not to be explained or “defined” in terms of other entities/notions. But at least some relations are complex. For example, if we take a two-place relation (between objects) *Rxy* and “plug” one of its argument places with the object *b*, we get the one-place relation (property) *Rxb* (“bearing *R* to *b*”).[^note-34] This one-place relation is complex, having *b* and *R* as parts. Similarly, if we take a three-place relation *Sxyz* and “universalize” the third argument position, we get a two place relation that we might represent thus: (*z*)*Sxyz* (“*x* and *y* (in that order) stand in *S* to everything”). Here again, the two-place relation is complex, having S and (something corresponding to) “universalization” as parts. Zalta’s idea is that properties, relations and individuals can be “harnessed together” to form new, complex relations. In his axiomatized theory of relations, Zalta introduces a comprehension schema for relations (see Zalta [1988] p. 46) that insures that all manner of complex relations will be available. To insure that all instances of the comprehension schema are true in all interpretations of his axiomatized theory, Zalta has these interpretations include the following group of “logical functions”: PLUG<sub>*i*</sub>, NEG, COND, UNIV<sub>*i*</sub>, REFL<sub>*i*, *j*</sub> CONV<sub>*i*, *j*</sub>, VAC<sub>*i*</sub>, NEC, WAS and WILL. Roughly (and suppressing reference to worlds and times) PLUG<sub>*i*</sub> is a function that maps an *n*-place relation *R* and an object *b* to the *n*-1 place relation *R*′ such that < *o*₁, …, *o*<sub>*i*-1</sub>, *o*<sub>*i*+1</sub>, …, *o*<sub>*n*</sub> > stand in *R*′ iff < *o*₁, …, *o*<sub>*i*-1</sub>, *b*, *o*<sub>*i*+1</sub>, …, *o*<sub>*n*</sub> > stand in *R*. NEG is a function that maps an *n*-place relation *R* to an *n*-place relation *R*′ such that *n* things stand in *R*′ iff they don’t stand in *R*.[^note-35] Thus the repeated application of these functions yields appropriate relations to make true the instances of Zalta’s comprehension schema for relations. For example, consider the following two instances of his comprehension schema (where ‘*F*′ is a variable ranging over one-place relations; ‘*b*’ is a name of an individual; and the other predicate letters are constants and so name particular relations):[^note-36]
 
 (∃*F*)(*Fx* iff *Rxb*)
 
@@ -271,7 +272,7 @@ To appreciate how Zalta achieves the goal of having a fine-grained theory of pro
 
 If we apply PLUG₂ to the individual denoted by ‘*b*’ and the (two-place) relation denoted by ‘*R*’, we get a one-place relation that makes the first instance of the schema true; and if we apply NEG to the denotation of ‘*P*’, we get a one-place relation that makes the second instance true.
 
-As we have mentioned, propositions are zero-place relations for Zalta. Thus, PLUG_{*i*} and the rest of the “logical functions” mentioned above can be applied to various entities to yield propositions. Thus the proposition expressed by a sentence like
+As we have mentioned, propositions are zero-place relations for Zalta. Thus, PLUG<sub>*i*</sub> and the rest of the “logical functions” mentioned above can be applied to various entities to yield propositions. Thus the proposition expressed by a sentence like
 
 Ed runs.
 
@@ -285,7 +286,7 @@ Everything runs.
 
 expresses the result of applying UNIV₁ to the property of running. This idea that there is some group of “logical functions” whose repeated application to some other entities yield complex propositions (and relations) is characteristic of what are being called algebraic approaches.
 
-It should be clear that necessarily equivalent sentences may express distinct propositions on Zalta’s view. For example, the sentences ‘All brother are male siblings’ and ‘All bachelors are unmarried’ express propositions that are true in all possible worlds. But the first expresses a proposition that results from applying COND to the properties of being a brother and being a male sibling, and applying REFL_{1,2} and then UNIV₁ to the output of COND. The second does not, but instead results from applying these functions in the same order to the properties of being a bachelor and being unmarried. Further, it should be clear that the semantic values of expressions are recoverable from the propositions expressed by sentences in which they occur. E.g. both Ed and the property of running, which are the semantic values of ‘Ed’ and ‘runs’, are constituents of the proposition that Ed runs, which is expressed by ‘Ed runs’, since this proposition consists of Ed saturating the one argument place in the property of running.
+It should be clear that necessarily equivalent sentences may express distinct propositions on Zalta’s view. For example, the sentences ‘All brother are male siblings’ and ‘All bachelors are unmarried’ express propositions that are true in all possible worlds. But the first expresses a proposition that results from applying COND to the properties of being a brother and being a male sibling, and applying REFL<sub>1,2</sub> and then UNIV₁ to the output of COND. The second does not, but instead results from applying these functions in the same order to the properties of being a bachelor and being unmarried. Further, it should be clear that the semantic values of expressions are recoverable from the propositions expressed by sentences in which they occur. E.g. both Ed and the property of running, which are the semantic values of ‘Ed’ and ‘runs’, are constituents of the proposition that Ed runs, which is expressed by ‘Ed runs’, since this proposition consists of Ed saturating the one argument place in the property of running.
 
 Having sketched Zalta’s view of propositions it is worth mentioning a couple points about it. First, at least in some cases, what binds together the constituents of a proposition is in some sense “built into” one of the constituents of the proposition for Zalta, (as we shall see below, the same is true for Frege and Russell). Consider again the sentence:
 
@@ -379,11 +380,7 @@ However, Russell’s idea that the propositional contribution of the verb binds 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=propositions-structured). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/propositions-structured/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=propositions-structured&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/propositions-structured/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=propositions-structured" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/propositions-structured/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=propositions-structured&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/propositions-structured/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -391,7 +388,7 @@ However, Russell’s idea that the propositional contribution of the verb binds 
 
 ## Related Entries
 
-belief | Frege, Gottlob | meaning, theories of | mereology | possible worlds | propositions | propositions: singular | reference | Russell, Bertrand | set theory
+[belief](../b/belief.md) | [Frege, Gottlob](../f/frege.md) | [meaning, theories of](../m/meaning.md) | [mereology](../m/mereology.md) | [possible worlds](../p/possible-worlds.md) | [propositions](../p/propositions.md) | [propositions: singular](../p/propositions-singular.md) | [reference](../r/reference.md) | [Russell, Bertrand](../r/russell.md) | [set theory](../s/set-theory.md)
 
 ### Acknowledgments
 

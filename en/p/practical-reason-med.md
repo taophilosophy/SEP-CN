@@ -1,4 +1,5 @@
 # Medieval Theories of Practical Reason
+
 **First published Fri Oct 8, 1999; substantive revision Sun Nov 8, 2026**
 
 *Celano, Anthony*
@@ -129,19 +130,15 @@ Despite their insistence upon volitional freedom, which in some aspects anticipa
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=practical-reason-med). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/practical-reason-med/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=practical-reason-med&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/practical-reason-med/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=practical-reason-med" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/practical-reason-med/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=practical-reason-med&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/practical-reason-med/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Toner, C. “[Medieval Theories of Practical Reason](https://iep.utm.edu/prac-med/),” *Internet Encyclopedia of Philosophy*
+* Toner, C. “[Medieval Theories of Practical Reason](https://iep.utm.edu/prac-med/),” *Internet Encyclopedia of Philosophy*
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle, General Topics: ethics | Augustine of Hippo | ethics: natural law tradition | Kant, Immanuel: moral philosophy | Ockham [Occam], William | practical reason | reasoning: moral
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Augustine of Hippo](../a/augustine.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [Ockham \[Occam\], William](../o/ockham.md) | [practical reason](../p/practical-reason.md) | [reasoning: moral](../r/reasoning-moral.md)
 
 [^albertus-1951]: Albertus Magnus, *De bono*, H. Kühle *et al*. (eds.), in *Opera omnia* 28, Münster: Westphalia, 1951.
 

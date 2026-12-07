@@ -1,9 +1,10 @@
 # Peirce’s Deductive Logic
+
 **First published Fri Dec 15, 1995; substantive revision Fri May 20, 2022**
 
 *Shin, Sun-Joo*
 
-Charles Sanders Peirce was a philosopher, but it is not easy to classify him in philosophy because of the breadth of his work. (Please refer to the table of contents of the entry Charles Sanders Peirce.) Logic was one of the main topics on which Peirce wrote. If we focus on logic, however, it becomes apparent that both Peirce’s concept of logic and his work on logic were much broader than his predecessors’, his contemporaries’, and ours. First, Peirce located logic in his large architectonic framework of philosophy, which is why some strongly believe that Peirce’s logic cannot be properly understood without understanding his pragmatism and his semiotics, to mention but two of his other contributions. Even within the traditional boundaries of logic, Peirce made too many contributions to outline in a single article.
+Charles Sanders Peirce was a philosopher, but it is not easy to classify him in philosophy because of the breadth of his work. (Please refer to the table of contents of the entry [Charles Sanders Peirce.](../p/peirce.md)) Logic was one of the main topics on which Peirce wrote. If we focus on logic, however, it becomes apparent that both Peirce’s concept of logic and his work on logic were much broader than his predecessors’, his contemporaries’, and ours. First, Peirce located logic in his large architectonic framework of philosophy, which is why some strongly believe that Peirce’s logic cannot be properly understood without understanding his pragmatism and his semiotics, to mention but two of his other contributions. Even within the traditional boundaries of logic, Peirce made too many contributions to outline in a single article.
 
 Acknowledging the nature of this next-to-impossible task, we single out the common theme of Peirce’s various contributions to modern logic—to extend logic, as characterized by the three different dimensions:
 
@@ -78,7 +79,7 @@ The third section of DNLR, as the title “Application of the Algebraic Signs to
 (DNLR [CP 3.63–64]; the entry adopts our modern terminology instead of Peirce’s.)
 
 | Predicates | Peirce’s terminology | Letters | Examples |
-| --- | --- | --- | --- |
+| ---------- | -------------------- | ------- | -------- |
 | unary | absolute terms | $\unary{a}, \unary{b}, \unary{c},$… (Roman alphabet) | Frenchman $(\unary{f})$, violinist $(\unary{u})$,… |
 | binary | simple relative terms | $\binary{a}, \binary{b}, \binary{c}$,… (italics) | wife $(\binary{w})$), lover $(\binary{l})$, owner $(\binary{o})$,… |
 | ternary | conjugative terms | $\ternary{a}, \ternary{b}, \ternary{c}$… (Kennerly [Kennerley]) | giver to — of — $(\ternary{g})$ |
@@ -131,16 +132,16 @@ Let’s try to understand Peirce’s concept of relative product in terms of mod
 
 Let
 
-- “$\unary{w}$” be a unary predicate, being a woman,
-- “$\unary{u}$” be a unary predicate, being a violinist,
-- “$\binary{l}$” a binary predicate, being a lover of, and
-- “$\binary{s}$” be a binary one, being a servant of.
+* “$\unary{w}$” be a unary predicate, being a woman,
+* “$\unary{u}$” be a unary predicate, being a violinist,
+* “$\binary{l}$” a binary predicate, being a lover of, and
+* “$\binary{s}$” be a binary one, being a servant of.
 
 Then,
 
-- $\unary{w}\bcomma\unary{u} = \{x \mid \textit{woman}(x) \land \textit{violinist}(x)\}$.[^note-12]
-- $\binary{l}\unary{w} = \{ x \mid \exists y (\textit{lover}(x, y) \land \textit{woman}(y))\}$.
-- $\binary{l}\binary{s} = \{ \langle x, z\rangle \mid \exists y (\textit{lover}(x, y) \land \textit{servant}(y, z))\}$.
+* $\unary{w}\bcomma\unary{u} = \{x \mid \textit{woman}(x) \land \textit{violinist}(x)\}$.[^note-12]
+* $\binary{l}\unary{w} = \{ x \mid \exists y (\textit{lover}(x, y) \land \textit{woman}(y))\}$.
+* $\binary{l}\binary{s} = \{ \langle x, z\rangle \mid \exists y (\textit{lover}(x, y) \land \textit{servant}(y, z))\}$.
 
 In this modern translation, the existence of an existential quantifier is noticeable, even though Peirce himself did not mention it at all in DNLR.
 
@@ -153,7 +154,7 @@ That is, $\binary{l}^{\unary{w}} = \{ x \mid \forall y (\textit{woman} (y) \righ
 Before we go into the details of Peirce’s quantifiers, let’s summarize algebraic signs Peirce adopted to handle polyadic predicates:
 
 | Algebraic Signs | Meanings/ Operations | Examples |
-| --- | --- | --- |
+| --------------- | -------------------- | -------- |
 | $\inclusion$ | inclusion | $\unary{w} \inclusion \unary{u}$ $\quad\forall x (\textit{woman} (x) \rightarrow \textit{violinist}(x))$ $\binary{l} \inclusion \binary{s}$ $\quad\forall x \forall y (\textit{lover}(x, y) \rightarrow \textit{servant}(x, y))$ |
 | $\cunion$ | union | $\unary{w} \cunion \binary{u}$ $\quad\{ x\mid \textit{woman}(x) \lor \textit{violinist}(x)\}$ $\binary{l} \cunion \binary{s}$ $\quad\{ \langle x, y \rangle \mid \textit{lover}(x,y) \lor \textit{servant} (x, y)\}$ |
 | $\bcomma$ | intersection | $\unary{w}\bcomma \unary{u}$ $\quad\{ x\mid \textit{woman}(x) \land \textit{violinist}(x)\}$ |
@@ -205,7 +206,7 @@ After the rather complicated presentation of existential statements, focusing on
 Another method Peirce adopts is to utilize the sign $\inclusion$ for inclusion and the sign $\bar{ \ \ }$ for complement. That is,
 
 | All $a$ is $b$. | $a \inclusion b$ |
-| --- | --- |
+| --------------- | ---------------- |
 | No $a$ is $b$. | $a \inclusion \bar{b}$ |
 | Some $a$ is $b$. | $\overline{[a \inclusion \bar{b}]}$ |
 | Some $a$ is not $b$. | $\overline{[a \inclusion b]}$ |
@@ -334,7 +335,7 @@ While many have focused on the development of quantifiers, it is quite noteworth
 
 > The title of creator of the theory of relations was reserved for C. S. Peirce. In several papers published between 1870 and 1882a, he introduced and made precise all the fundamental concepts of the theory of relations and formulated and established its fundamental laws.…In particular, his investigations made it clear that a large part of the theory of relations can be presented as a calculus which is formally much like the calculus of classes developed by G. Boole and W. S. Jevons, but which greatly exceeds it in richness of expression and is therefore incomparably more interesting from the deductive point of view. (Tarski 1941: 73)[^tarski-1941]
 
-This passage not only situates Peirce’s logical achievement in the context of the algebra of logic tradition but also characterizes Peirce’s work as an extension of Boole’s and Jevons’ monadic logic. (For more details about Peirce’s position in Boole’s tradition, see the entry the algebra of logic tradition.)
+This passage not only situates Peirce’s logical achievement in the context of the algebra of logic tradition but also characterizes Peirce’s work as an extension of Boole’s and Jevons’ monadic logic. (For more details about Peirce’s position in Boole’s tradition, see the entry [the algebra of logic tradition](../a/algebra-logic-tradition.md).)
 
 Some Peirce scholars have also claimed that Peirce’s invention of quantifiers is a product of Peirce’s own philosophy of logic, which is different from Frege’s (Brady 1997; Burch 1997; Iliff 1997; Merrill 1997)[^brady-1997][^burch-1997][^iliff-1997][^merrill-1997]. Hintikka’s proposal (1997) to explain the main difference between Frege’s and Peirce’s contributions to modern logic is quite intriguing. Tracing back to Frege’s own distinction between *calculus ratiocinator* versus *a lingua characterica*, van Heijenoort adds a new dimension to these two opposing views of logic beyond what Frege alluded to (van Heijenoort 1967: footnote 1, p. 329).[^note-21] While Frege emphasized a difference between propositional and quantification logic, van Heijenoort located a difference in what is taken as a totality. Boole’s tradition does not make any ontological commitment about a totality, but it “can be changed at will” (1967: 325). On the other hand, Frege’s language is about *the* universe. Borrowing van Heijenoort’s distinction between Boole’s logic as a calculus and Frege’s universality of logic, Hintikka locates Peirce in Boole’s camp, calling it the model-theoretic tradition. Unlike Frege’s view of the universe, the model-theoretic tradition allows us to reinterpret a language and thus assign different universes to quantifiers. According to Hintikka, Peirce’s development of modal logic is a good piece of evidence to show how fruitful Peirce’s way of understanding quantifiers could be (Hintikka 1997)[^hintikka-1997]. In the next section where Peirce’s graphical systems are introduced, we will revisit this issue.
 
@@ -352,7 +353,7 @@ In a slightly different and bigger picture, van Heijenoort’s distinction betwe
 
 > was quite conscious of the idea of *disinterpretaion*, of the idea of using a mathematical system as an algorithm, transforming the signs purely mechanically without any reliance on meanings. (Putnam 1982: 294)[^putnam-1982]
 
-On the other hand, Burris and Legris’s entry shows us how Boole’s algebra of logic tradition has led us to the development of model theory (see the entry on the algebra of logic tradition).
+On the other hand, Burris and Legris’s entry shows us how Boole’s algebra of logic tradition has led us to the development of model theory (see the entry on [the algebra of logic tradition](../a/algebra-logic-tradition.md)).
 
 ### 2.1 Pragmatic maxim applied to the logic of relations
 
@@ -368,7 +369,7 @@ Peirce’s graphical representation first appears in his 1897 paper “The Logic
 
 Two things should be noted. One is that diagrammatic systems are also called “algebra” by Peirce. That is, according to Peirce, algebra is not limited to symbolic systems. The other is that Peirce makes it clear that two different forms of algebra carry out *the* new logic, not new logic*s*.
 
-In thinking about the scope of the logic of relations, the question arises: Why did Pierce feel the need for another form of representation different from the 1885 notation? “I must clearly show what a relation is” (1897a [CP 3.456]). The clear understanding of “relations”, Peirce believes, is a guide for his excursion into different forms of logical systems. Here we would like to draw reader’s attention to Peirce’s well-known paper “How To Make Our Ideas Clear ” (1878), where three sections are devoted to the three grades of meaning (see the entry on Peirce’s theory of signs).
+In thinking about the scope of the logic of relations, the question arises: Why did Pierce feel the need for another form of representation different from the 1885 notation? “I must clearly show what a relation is” (1897a [CP 3.456]). The clear understanding of “relations”, Peirce believes, is a guide for his excursion into different forms of logical systems. Here we would like to draw reader’s attention to Peirce’s well-known paper “How To Make Our Ideas Clear ” (1878), where three sections are devoted to the three grades of meaning (see the entry on [Peirce’s theory of signs](../p/peirce-semiotics.md)).
 
 The first grade of understanding the word “relation” comes from our ordinary experience, and the second grade is to have a more abstract and general definition-like understanding. According to Peirce, that is not enough to achieve a full understanding of the word “relation”. Finally, Peirce’s hallmark of the pragmatic maxim leads us to the third grade of clarity:
 
@@ -476,7 +477,7 @@ The following graph is translated into the following four formulas:
 ![an oval enclosing two other disjoint ovals; one containing the letter R and the other the letter S](../assets/peirce-logic/AlphaT.svg)
 
 | 1. | $\neg(\neg R \land \neg S)$ | Endoporeutic Reading |
-| --- | --- | --- |
+| -- | --------------------------- | -------------------- |
 | 2. | $R \lor S$ | 4(d) of Multiple Readings |
 | 3. | $\neg R \rightarrow S$ | 3 and 4(c) of Multiple Readings |
 | 4. | $\neg\neg R\lor \neg\neg S$ | 3 and 4(b) of Multiple Readings |
@@ -503,13 +504,13 @@ The inference rules for the Alpha system are presented as follows: (1903a [CP 4.
 
 **Code of Permissions**
 
-- Permission No. 1. In each special problem such graphs may be scribed on the sheet of assertion as the conditions of the special problem may warrant.
-- Permission No. 2. Any graph on the sheet of assertion may be erased, except an enclosure with its area entirely blank.
-- Permission No. 3. Whatever graph it is permitted to scribe on the sheet of assertion, it is permitted to scribe on any unoccupied part of the sheet of assertion, regardless of what is already on the sheet of assertion.
-- Permission No. 4. Any graph which is scribed on the inner area of a double cut on the sheet of assertion may be scribed on the sheet of assertion.
-- Permission No. 5. A double cut may be drawn on the sheet of assertion; and any graph that is scribed on the sheet of assertion may be scribed on the inner area of any double cut on the sheet of assertion.
-- Permission No. 6. The reverse of any transformation that would be permissible on the sheet of assertion is permissible on the area of any cut that is upon the sheet of assertion.
-- Permission No. 7. Whenever we are permitted to scribe any graph we like upon the sheet of assertion, we are authorized to declare that the conditions of the special problem are absurd.
+* Permission No. 1. In each special problem such graphs may be scribed on the sheet of assertion as the conditions of the special problem may warrant.
+* Permission No. 2. Any graph on the sheet of assertion may be erased, except an enclosure with its area entirely blank.
+* Permission No. 3. Whatever graph it is permitted to scribe on the sheet of assertion, it is permitted to scribe on any unoccupied part of the sheet of assertion, regardless of what is already on the sheet of assertion.
+* Permission No. 4. Any graph which is scribed on the inner area of a double cut on the sheet of assertion may be scribed on the sheet of assertion.
+* Permission No. 5. A double cut may be drawn on the sheet of assertion; and any graph that is scribed on the sheet of assertion may be scribed on the inner area of any double cut on the sheet of assertion.
+* Permission No. 6. The reverse of any transformation that would be permissible on the sheet of assertion is permissible on the area of any cut that is upon the sheet of assertion.
+* Permission No. 7. Whenever we are permitted to scribe any graph we like upon the sheet of assertion, we are authorized to declare that the conditions of the special problem are absurd.
 
 Emphasizing the symmetry both in erasure versus insertion and in even versus odd number of cuts, Shin rewrote the rules (Shin 2002: 84–85)[^shin-2002]:
 
@@ -598,7 +599,7 @@ Three values, **V**, **L**, and **F**, are introduced, where **V** is true, **L*
 The semantics of a unary operator, which corresponds to negation:
 
 | $x$ | $\bar{x}$ |
-| --- | --- |
+| --- | --------- |
 | **V** | **F** |
 | **L** | **L** |
 | **F** | **V** |
@@ -606,7 +607,7 @@ The semantics of a unary operator, which corresponds to negation:
 The semantics for six binary connectives is presented:
 
 | $x$ | $y$ | $\Phi(x, y)$ | $\Theta(x, y)$ | $\Psi(x, y)$ | $Z(x, y)$ | $\Omega(x, y)$ | $\Gamma(x, y)$ |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | ------------ | -------------- | ------------ | --------- | -------------- | -------------- |
 | **V** | **V** | **V** | **V** | **V** | **V** | **V** | **V** |
 | **L** | **V** | **V** | **V** | **V** | **L** | **L** | **L** |
 | **F** | **V** | **V** | **V** | **F** | **F** | **F** | **V** |
@@ -630,7 +631,7 @@ That is, **V** is the most dominant, **F** next, and **L** is the least.
 Six patterns of hierarchy emerges:
 
 | *Φ* | **V** $>$ **F** $>$ **L** |
-| --- | --- |
+| --- | ------------------------- |
 | *Θ* | **V** $>$ **L** $>$ **F** |
 | *Ψ* | **F** $>$ **V** $>$ **L** |
 | $Z$ | **F** $>$ **L** $>$ **V** |
@@ -674,7 +675,7 @@ Those points on the boundary line are neither black nor non-black. Consider the 
 Let *α* be the value of “Point *O* is black”, which is **L**.
 
 | *α* | $\bar{\alpha}$ | $\Theta(\alpha, \bar{\alpha})$ |
-| --- | --- | --- |
+| --- | -------------- | ------------------------------ |
 | **L** | **L** | **L** |
 
 Note that PEM is applied, but not true, period.
@@ -707,19 +708,15 @@ If we accept Peirce’s suggestion literally, his triadic logic is not a typical
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peirce-logic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/peirce-logic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up this entry topic](https://www.inphoproject.org/entity?sep=peirce-logic&redirect=True) at the [Internet Philosophy Ontology Project](https://www.inphoproject.org/) (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/peirce-logic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peirce-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/peirce-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=peirce-logic&amp;redirect=True" target="other">Look up this entry topic</a> at the <a href="https://www.inphoproject.org/" target="other">Internet Philosophy Ontology Project</a> (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/peirce-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Hammer, Eric, “Peirce’s Logic”, *Stanford Encyclopedia of Philosophy* (Fall 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2010/entries/peirce-logic/](https://plato.stanford.edu/archives/fall2010/entries/peirce-logic/)>. [This was the previous entry on Peirce’s logic in the *Stanford Encyclopedia of Philosophy*—see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peirce-logic).]
+* Hammer, Eric, “Peirce’s Logic”, *Stanford Encyclopedia of Philosophy* (Fall 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2010/entries/peirce-logic/](../p/peirce-logic.md)>. [This was the previous entry on Peirce’s logic in the *Stanford Encyclopedia of Philosophy*—see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peirce-logic).]
 
 ## Related Entries
 
-algebra of logic tradition | Boole, George | diagrams: and diagrammatical reasoning | Frege, Gottlob: logic | Peirce, Benjamin | Peirce, Charles Sanders | Peirce, Charles Sanders: theory of signs | pragmatism | types and tokens
+[algebra of logic tradition](../a/algebra-logic-tradition.md) | [Boole, George](../b/boole.md) | [diagrams: and diagrammatical reasoning](../d/diagrams.md) | [Frege, Gottlob: logic](../f/frege-logic.md) | [Peirce, Benjamin](../p/peirce-benjamin.md) | [Peirce, Charles Sanders](../p/peirce.md) | [Peirce, Charles Sanders: theory of signs](../p/peirce-semiotics.md) | [pragmatism](../p/pragmatism.md) | [types and tokens](../t/types-tokens.md)
 
 ## Notes（原文脚注）
 
@@ -727,7 +724,7 @@ algebra of logic tradition | Boole, George | diagrams: and diagrammatical reason
 
 [^note-2]: According to Peirce’s terminology, there are three kinds of predicates, “absolute terms”, “simple relative terms”, and “conjugative terms” (DNLR [CP 3.63]). These correspond to monadic, dyadic, and ternary predicates, in modern terminology. Also, there is a controversy over “relatives” versus “relations”. Refer to Merrill 1990: 160–163. “I conclude that [Peirce’s] simple relative terms stand for dyadic relations” (1990: 162).
 
-[^note-3]: Benjamin Peirce placed mathematics before logic (see entry on Benjamin Peirce). Charles Peirce gave full credit to his father’s warning against not-so-mathematical philosophical reasoning for steering him away from his early ambition to combine philosophy, logic, and mathematics (CP 1.560 c. 1905).
+[^note-3]: Benjamin Peirce placed mathematics before logic (see entry on [Benjamin Peirce](../p/peirce-benjamin.md)). Charles Peirce gave full credit to his father’s warning against not-so-mathematical philosophical reasoning for steering him away from his early ambition to combine philosophy, logic, and mathematics (CP 1.560 c. 1905).
 
 [^note-4]: This occurs as early as his work, *Formal Logic* (De Morgan 1847).
 
@@ -745,7 +742,7 @@ algebra of logic tradition | Boole, George | diagrams: and diagrammatical reason
 
 (Peirce 1866: 10 and quoted in Merrill 1978: 258)[^merrill-1978]
 
-[^note-9]: George Boole’s work (1847) has been considered as the first systematic and ambitious project to represent logical concepts in terms of algebra. For more details, see section 3 of the entry on George Boole.
+[^note-9]: George Boole’s work (1847) has been considered as the first systematic and ambitious project to represent logical concepts in terms of algebra. For more details, see section 3 of the entry on [George Boole](../b/boole.md).
 
 [^note-10]: Houser correctly observes that “[w]hat is most evident in his work is the importance Peirce attached to his basic analysis of relations” (1997: 14).
 
@@ -777,7 +774,7 @@ This is interesting indeed, as Brady points out: “We see here an interesting f
 
 [^note-22]: Peirce’s letter (1882b) to O.H. Mitchell showed that he had started playing around with the possibility of graphically representing relations. See Roberts 1973: 18.
 
-[^note-23]: Peirce’s theory of signs is complicated. See entry on Peirce’s theory of signs and Short 2007: ch. 8.
+[^note-23]: Peirce’s theory of signs is complicated. See entry on [Peirce’s theory of signs](../p/peirce-semiotics.md) and Short 2007: ch. 8.
 
 [^note-24]: For example, 1885a [CP 3.359–362], and part of 1903d [CP 2.247–249]. Also refer to Dipert 1996.
 
@@ -807,11 +804,11 @@ This is interesting indeed, as Brady points out: “We see here an interesting f
 
 **Transformation Rules**
 
-- [R1] *The rule of erasure*. Any evenly enclosed graph may be erased.
-- [R2] *The rule of insertion*. Any graph may be scribed on any oddly enclosed area.
-- [R3] *The rule of iteration*. If a graph *P* occurs on SA [a sheet of assertion or a sheet of paper] or in a nest of cuts, it may be scribed on any area not part of *P*, which is contained by {*P*}.
-- [R4] *The rule of deiteration*. Any graph whose occurrence could be the result of iteration may be erased.
-- [R5] *The rule of the double cut*. The double cut may be inserted around or removed (where it occurs) from any graph on any area.
+* [R1] *The rule of erasure*. Any evenly enclosed graph may be erased.
+* [R2] *The rule of insertion*. Any graph may be scribed on any oddly enclosed area.
+* [R3] *The rule of iteration*. If a graph *P* occurs on SA [a sheet of assertion or a sheet of paper] or in a nest of cuts, it may be scribed on any area not part of *P*, which is contained by {*P*}.
+* [R4] *The rule of deiteration*. Any graph whose occurrence could be the result of iteration may be erased.
+* [R5] *The rule of the double cut*. The double cut may be inserted around or removed (where it occurs) from any graph on any area.
 
 (see Roberts 1973: 40–45)[^roberts-1973]
 

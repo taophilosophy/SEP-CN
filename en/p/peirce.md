@@ -1,4 +1,5 @@
 # Charles Sanders Peirce
+
 **First published Fri Jun 22, 2001; substantive revision Thu Feb 11, 2021**
 
 *Burch, Robert*
@@ -247,23 +248,19 @@ Clearly, close study of the logical accomplishments of Peirce’s notable studen
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peirce). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/peirce/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=peirce&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/peirce/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peirce" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/peirce/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=peirce&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/peirce/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Peirce Edition Project](http://www.iupui.edu/~peirce/)
-- [The Peirce Organization Website](http://www.peirce.org)
-- [The Peirce Studies Group at the University of Navarra](http://www.unav.es/gep/english/index-en.html)
-- [VINITI: The All-Russian Institute for Scientific and Technical Information](http://www2.viniti.ru)
-- [Virtual Centre for Peirce Studies](http://www.helsinki.fi/science/commens/index.html)
+* [The Peirce Edition Project](http://www.iupui.edu/~peirce/)
+* [The Peirce Organization Website](http://www.peirce.org)
+* [The Peirce Studies Group at the University of Navarra](http://www.unav.es/gep/english/index-en.html)
+* [VINITI: The All-Russian Institute for Scientific and Technical Information](http://www2.viniti.ru)
+* [Virtual Centre for Peirce Studies](http://www.helsinki.fi/science/commens/index.html)
 
 ## Related Entries
 
-Aristotle, General Topics: logic | Hegel, Georg Wilhelm Friedrich | James, William | Kant, Immanuel | logic: classical | panpsychism | Peirce, Benjamin | Peirce, Charles Sanders: logic | Popper, Karl | Russell, Bertrand | universals: the medieval problem of | Whewell, William | Whitehead, Alfred North
+[Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [James, William](../j/james.md) | [Kant, Immanuel](../k/kant.md) | [logic: classical](../l/logic-classical.md) | [panpsychism](../p/panpsychism.md) | [Peirce, Benjamin](../p/peirce-benjamin.md) | [Peirce, Charles Sanders: logic](../p/peirce-logic.md) | [Popper, Karl](../p/popper.md) | [Russell, Bertrand](../r/russell.md) | [universals: the medieval problem of](../u/universals-medieval.md) | [Whewell, William](../w/whewell.md) | [Whitehead, Alfred North](../w/whitehead.md)
 
 [^peirce-1873]: 1873 [1870], “Description of a Notation for the Logic of Relatives, Resulting from an Amplification of the Conceptions of Boole's Calculus of Logic,” *Memoirs of the American Academy of Arts and Sciences* (New Series), 9(2): 317–378. [[Peirce 1873 [1870] available online](https://www.jstor.org/stable/pdf/25058006.pdf)]
 

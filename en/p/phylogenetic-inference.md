@@ -1,4 +1,5 @@
 # Phylogenetic Inference
+
 **First published Wed Dec 8, 2021; substantive revision Thu Jun 30, 2022**
 
 *Haber, Matt, Velasco, Joel*
@@ -135,7 +136,7 @@ Anthony Edwards (1970)[^edwards-1970] was the first to discuss Bayesian methods 
 
 Section 1 served as an introduction to the history and problem of phylogenetic inference. In this section, we will look at how phylogenetics and philosophy are intertwined—in particular, we will examine some foundational debates in phylogenetics that have a distinctly philosophical flavor, and we will point out more traditional philosophical questions that the study of phylogenetics can shed light on.
 
-At its core, phylogenetic inference is about evaluating competing hypotheses. In an important sense, phylogeneticists are faced with what philosophers of science would identify as a problem of underdetermination of theory by evidence . Multiple competing phylogenetic trees can explain the same data, though in conflicting ways; it is the phylogeneticists task to identify which of those hypotheses best explains those data. It will be useful to separate the problem into two parts:
+At its core, phylogenetic inference is about evaluating competing hypotheses. In an important sense, phylogeneticists are faced with what philosophers of science would identify as a problem of [underdetermination of theory by evidence](../s/scientific-underdetermination.md) . Multiple competing phylogenetic trees can explain the same data, though in conflicting ways; it is the phylogeneticists task to identify which of those hypotheses best explains those data. It will be useful to separate the problem into two parts:
 
 1. identifying what the evidence is; and
 2. constructing a phylogeny to explain the evidence we have.
@@ -174,7 +175,7 @@ Setting aside computational and practical problems leaves us with what appears t
 
 Parsimony methods were among the very first adopted by cladists. This is often taken to include Hennig (1966)[^hennig-1966], who laid out a process of phylogenetic inference that is now referred to as “Hennigian reasoning” in his seminal text *Phylogenetic Systematics* (Baum & Smith 2013)[^baum-2013]. Like other forms of parsimony, this method sought to identify the tree that explained the distribution of homologies by appeal to the fewest number of evolutionary events.
 
-Parsimony techniques have grown more sophisticated, and, as larger data sets have been assessed and bigger trees constructed, justifications of parsimony approaches advanced and adapted. Early on, much of this took place in the context of the Systematics Wars (§1.2.1), where a premium was placed on defending approaches as properly scientific. Thus, these debates tended to veer into philosophy of science, with systematists disputing what counted as doing good science in the context of inferring history. This helps explain the influence of Karl Popper’s work . Early proponents of parsimony were attracted to Popper’s falsificationist account of the scientific method, both in the way it provided demarcation criteria for scientific activity, and in the way it was positioned as critical of logical positivist approaches. Falsificationist justifications were employed to criticize numerical taxonomists as verificationists relying on flawed hypothetico-deductive methods.
+Parsimony techniques have grown more sophisticated, and, as larger data sets have been assessed and bigger trees constructed, justifications of parsimony approaches advanced and adapted. Early on, much of this took place in the context of the Systematics Wars (§1.2.1), where a premium was placed on defending approaches as properly scientific. Thus, these debates tended to veer into philosophy of science, with systematists disputing what counted as doing good science in the context of inferring history. This helps explain the influence of [Karl Popper’s](../p/popper.md) work . Early proponents of parsimony were attracted to Popper’s falsificationist account of the scientific method, both in the way it provided demarcation criteria for scientific activity, and in the way it was positioned as critical of [logical positivist](../l/logical-empiricism.md) approaches. Falsificationist justifications were employed to criticize numerical taxonomists as verificationists relying on flawed hypothetico-deductive methods.
 
 Wiley (1975)[^wiley-1975] provides a representative example of a falsificationist defense of parsimony that proved deeply influential, e.g., Eldredge & Cracraft (1980) adopt Wiley’s core justification in their influential textbook, as does Farris (1983)[^farris-1983] in his impactful defense of parsimony. On Wiley’s account, each taxonomic character is treated as an homology, and considered independently of all others. For each homology, a tree hypothesis is generated that requires the fewest number of evolutionary changes to explain the pattern of character distribution across taxa. These are hypotheses of homology and, on the falsificationist account, these hypotheses are mutually testable. That is, the tree hypotheses generated for each character constitutes a test of the trees hypothesized for every other character; falsified hypotheses of homology are treated as ad hoc assumptions of homoplasy. The maximum parsimony tree is that topology which generates the fewest falsified hypotheses of homology, and is regarded as the most corroborated tree. Adding new characters or taxa constitutes further testing of these hypotheses, and generates more potential falsifiers. In this way, parsimony is simultaneously a mode of tree construction and evaluation (Haber 2009)[^haber-2009]; Wiley (1975)[^wiley-1975], Eldredge and Cracraft (1980), and Farris (1983)[^farris-1983] describe this as a logical basis of reasoning about phylogenetic inference, citing the philosophical justification of falsificationism.
 
@@ -296,7 +297,7 @@ In the case of speciation by hybridization, it is clear that entire lineages can
 
 While most occurrences of hybridization do not lead to new species, many often lead to introgression–that is, the introduction of genetic information from one lineage to another. If we model this as one lineage connecting to another, we violate the assumption that a phylogeny is a strictly branching tree diagram. But if we instead do not depict these lineages as directly connected, then we violate another background assumption in phylogenetics, namely, that changes along one branch do not affect any other branches. In either case, we now have a situation where the branching history of some characters is not the same as the history of others or of the history of the species as a whole. In the case of genetic history, this is known as *genealogical discordance*.
 
-While hybridization among sexually reproducing species already provides good counter-examples to our assumptions about the independence of lineages, the bigger challenges have come from microbiology . More specifically, what we find in microbial genomics are high levels of horizontal (or lateral) gene transfer (HGT or LGT). For readers unfamiliar with microbial genomics, this can be thought of as the microbial analogue to hybridization, though there are important qualitative and quantitative differences.
+While hybridization among sexually reproducing species already provides good counter-examples to our assumptions about the independence of lineages, the bigger challenges have come from [microbiology](../m/microbiology.md) . More specifically, what we find in microbial genomics are high levels of horizontal (or lateral) gene transfer (HGT or LGT). For readers unfamiliar with microbial genomics, this can be thought of as the microbial analogue to hybridization, though there are important qualitative and quantitative differences.
 
 Qualitatively, HGT is not a mode of reproduction, though it does involve the transfer of genomic parts between microbes. Unlike in reproduction, the genomic transfer is not (typically) between parent and offspring microbes, but adjacent ones. Roughly, when microbes make contact, they can exchange parts of their genome, which means that the history of these genomic parts may be distinct from the history of the microbial organisms in which we find those genetic units. HGT can be highly advantageous for microbes, and genomic parts can quickly spread through microbial populations, especially if they carry beneficial characteristics. Quantitatively, the rate of HGT in microbes is enormously high and commonplace, especially relative to hybridization in, say, mammalian species.
 
@@ -348,24 +349,20 @@ To be clear, the relation between the metaphysics and epistemology is not direct
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phylogenetic-inference). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/phylogenetic-inference/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=phylogenetic-inference&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/phylogenetic-inference/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phylogenetic-inference" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/phylogenetic-inference/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=phylogenetic-inference&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/phylogenetic-inference/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Haber, Matthew H., 2016b, “[Transformation, Persistence, and Identity](https://www.extinctblog.org/extinct/2016/9/12/transformation-persistence-and-identity)”, *Extinct: The Philosophy of Paleontology Blog*.
-- “[Understanding Evolution](https://evolution.berkeley.edu/evolibrary/article/evo_05)”, University of California/Berkeley.
-- [PhyloCode](http://phylonames.org/code/)
-- [PhyloCode Literature](http://phylonames.org/literature/), foundational literature, critiques, reply to critics, etc.
-- [The Society of Systematic Biologists](https://www.systbio.org/about-ssb.html)
-- “[Bears, Species, and DNA](https://learn.genetics.utah.edu/content/evolution/bears/)”, the University of Utah Genetic Science Learning Center.
+* Haber, Matthew H., 2016b, “[Transformation, Persistence, and Identity](https://www.extinctblog.org/extinct/2016/9/12/transformation-persistence-and-identity)”, *Extinct: The Philosophy of Paleontology Blog*.
+* “[Understanding Evolution](https://evolution.berkeley.edu/evolibrary/article/evo_05)”, University of California/Berkeley.
+* [PhyloCode](http://phylonames.org/code/)
+* [PhyloCode Literature](http://phylonames.org/literature/), foundational literature, critiques, reply to critics, etc.
+* [The Society of Systematic Biologists](https://www.systbio.org/about-ssb.html)
+* “[Bears, Species, and DNA](https://learn.genetics.utah.edu/content/evolution/bears/)”, the University of Utah Genetic Science Learning Center.
 
 ## Related Entries
 
-adaptationism | biology: philosophy of | developmental biology | developmental biology: evolution and development | empiricism: logical | evolution | evolution: cultural | genetics: ecological | genomics and postgenomics | microbiology, philosophy of | molecular biology | Popper, Karl | species | statistics, philosophy of | underdetermination, of scientific theories
+[adaptationism](../a/adaptationism.md) | [biology: philosophy of](../b/biology-philosophy.md) | [developmental biology](../b/biology-developmental.md) | [developmental biology: evolution and development](../e/evolution-development.md) | [empiricism: logical](../l/logical-empiricism.md) | [evolution](../e/evolution.md) | [evolution: cultural](../e/evolution-cultural.md) | [genetics: ecological](../e/ecological-genetics.md) | [genomics and postgenomics](../g/genomics.md) | [microbiology, philosophy of](../m/microbiology.md) | [molecular biology](../m/molecular-biology.md) | [Popper, Karl](../p/popper.md) | [species](../s/species.md) | [statistics, philosophy of](../s/statistics.md) | [underdetermination, of scientific theories](../s/scientific-underdetermination.md)
 
 ## Notes（原文脚注）
 
@@ -687,7 +684,7 @@ adaptationism | biology: philosophy of | developmental biology | developmental b
 
 [^longino-1990]: Longino, Helen E., 1990, *Science as Social Knowledge: Values and Objectivity in Scientific Inquiry*, Princeton, NJ: Princeton University Press.
 
-[^longino-2019]: –––, 2019, “The Social Dimensions of Scientific Knowledge”, in *The Stanford Encyclopedia of Philosophy* (Summer 2019), Edward N. Zalta (ed.). URL= <[https://plato.stanford.edu/archives/sum2019/entries/scientific-knowledge-social/](https://plato.stanford.edu/archives/sum2019/entries/scientific-knowledge-social/)>
+[^longino-2019]: –––, 2019, “The Social Dimensions of Scientific Knowledge”, in *The Stanford Encyclopedia of Philosophy* (Summer 2019), Edward N. Zalta (ed.). URL= <[https://plato.stanford.edu/archives/sum2019/entries/scientific-knowledge-social/](../s/scientific-knowledge-social.md)>
 
 [^love-2014]: Love, Alan C., 2014, “The Erotetic Organization of Developmental Biology”, in *Towards a Theory of Development*, Alessandro Minelli and Thomas Pradeu (eds.), Oxford: Oxford University Press, 33–55. doi:10.1093/acprof:oso/9780199671427.003.0003
 

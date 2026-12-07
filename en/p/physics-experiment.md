@@ -1,4 +1,5 @@
 # Experiment in Physics
+
 **First published Mon Oct 5, 1998; substantive revision Fri Jun 2, 2023**
 
 *Franklin, Allan, Perovic, Slobodan*
@@ -187,7 +188,7 @@ Another difference between Pickering and Franklin on contingency concerns the qu
 
 In the late 1970s there was a disagreement between the results of low-energy experiments on atomic parity violation (the violation of left-right symmetry) performed at the University of Washington and at Oxford University and the result of a high-energy experiment on the scattering of polarized electrons from deuterium (the SLAC E122 experiment). The atomic-parity violation experiments failed to observe the parity-violating effects predicted by the Weinberg- Salam (W-S) unified theory of electroweak interactions, whereas the SLAC experiment observed the predicted effect. These early atomic physics results were quite uncertain in themselves and that uncertainty was increased by positive results obtained in similar experiments at Berkeley and Novosibirsk. At the time the theory had other evidential support, but was not universally accepted. Pickering and Franklin are in agreement that the W-S theory was accepted on the basis of the SLAC E122 result. They differ dramatically in their discussions of the experiments. Their difference on contingency concerns a particular theoretical alternative that was proposed at the time to explain the discrepancy between the experimental results.
 
-Pickering asked why a theorist might not have attempted to find a variant of electroweak gauge theory that might have reconciled the Washington-Oxford atomic parity results with the positive E122 result. (What such a theorist was supposed to do with the supportive atomic parity results later provided by experiments at Berkeley and at Novosibirsk is never mentioned). “But though it is true that E122 analysed their data in a way that displayed the improbability [the probability of the fit to the hybrid model was 6 × 10^{−4}] of a particular class of variant gauge theories, the so-called ‘hybrid models,’ I do not believe that it would have been impossible to devise yet more variants” (Pickering 1991, p. 462)[^pickering-1991]. Pickering notes that open-ended recipes for constructing such variants had been written down as early as 1972 (p. 467). It would have been possible to do so, but one may ask whether or not a scientist might have wished to do so. If the scientist agreed with Franklin’s view that the SLAC E122 experiment provided considerable evidential weight in support of the W-S theory and that a set of conflicting and uncertain results from atomic parity-violation experiments gave an equivocal answer on that support, what reason would they have had to invent an alternative?
+Pickering asked why a theorist might not have attempted to find a variant of electroweak gauge theory that might have reconciled the Washington-Oxford atomic parity results with the positive E122 result. (What such a theorist was supposed to do with the supportive atomic parity results later provided by experiments at Berkeley and at Novosibirsk is never mentioned). “But though it is true that E122 analysed their data in a way that displayed the improbability [the probability of the fit to the hybrid model was 6 × 10<sup>−4</sup>] of a particular class of variant gauge theories, the so-called ‘hybrid models,’ I do not believe that it would have been impossible to devise yet more variants” (Pickering 1991, p. 462)[^pickering-1991]. Pickering notes that open-ended recipes for constructing such variants had been written down as early as 1972 (p. 467). It would have been possible to do so, but one may ask whether or not a scientist might have wished to do so. If the scientist agreed with Franklin’s view that the SLAC E122 experiment provided considerable evidential weight in support of the W-S theory and that a set of conflicting and uncertain results from atomic parity-violation experiments gave an equivocal answer on that support, what reason would they have had to invent an alternative?
 
 This is not to suggest that scientists do not, or should not, engage in speculation, but rather that there was no necessity to do so in this case. Theorists often do propose alternatives to existing, well-confirmed theories.
 
@@ -405,18 +406,7 @@ Kettlewell found that *carbonaria* was twice as likely to survive in soot-darken
 
 Rudge also demonstrates that the strategies used by Kettlewell are those described above in the epistemology of experiment. His examples are given in Table 1. (For more details see Rudge 1998)[^rudge-1998].
 
-|   | **Epistemological strategies** | **Examples from Kettlewell** |
-| --- | --- | --- |
-| 1. | Experimental checks and calibration in which the apparatus reproduces known phenomena. | Use of the scoring experiment to verify that the proposed scoring methods would be feasible and objective. |
-| 2. | Reproducing artifacts that are known in advance to be present. | Analysis of recapture figures for endemic *betularia* populations. |
-| 3. | Elimination of plausible sources of background and alternative explanations of the result. | Use of natural barriers to minimize migration. |
-| 4. | Using the results themselves to argue for their validity. | Filming the birds preying on the moths. |
-| 5. | Using an independently well-corroborated theory of the phenomenon to explain the results. | Use of Ford’s theory of the spread of industrial melanism. |
-| 6. | Using an apparatus based on a well- corroborated theory. | Use of Fisher, Ford, and Shepard techniques. [The mark-release-capture method had been used in several earlier experiments] |
-| 7. | Using statistical arguments. | Use and analysis of large numbers of moths. |
-| 8. | Blind analysis | Not used. |
-| 9. | Intervention, in which the experimenter manipulates the object under observation | Not present |
-| 10. | Independent confirmation using different experiments. | Use of two different types of traps to recapture the moths. |
+<table> <tbody> <tr> <td> </td> <td><strong>Epistemological strategies</strong></td> <td><strong>Examples from Kettlewell</strong></td> </tr> <tr> <td>1.</td> <td>Experimental checks and calibration in which the apparatus reproduces known phenomena.</td> <td>Use of the scoring experiment to verify that the proposed scoring methods would be feasible and objective.</td> </tr> <tr> <td>2.</td> <td>Reproducing artifacts that are known in advance to be present.</td> <td>Analysis of recapture figures for endemic <em>betularia</em> populations.</td> </tr> <tr> <td>3.</td> <td>Elimination of plausible sources of background and alternative explanations of the result.</td> <td>Use of natural barriers to minimize migration.</td> </tr> <tr> <td>4.</td> <td>Using the results themselves to argue for their validity.</td> <td>Filming the birds preying on the moths.</td> </tr> <tr> <td>5.</td> <td>Using an independently well-corroborated theory of the phenomenon to explain the results.</td> <td>Use of Ford&rsquo;s theory of the spread of industrial melanism.</td> </tr> <tr> <td>6.</td> <td>Using an apparatus based on a well- corroborated theory.</td> <td>Use of Fisher, Ford, and Shepard techniques. [The mark-release-capture method had been used in several earlier experiments]</td> </tr> <tr> <td>7.</td> <td>Using statistical arguments.</td> <td>Use and analysis of large numbers of moths.</td> </tr> <tr> <td>8.</td> <td>Blind analysis</td> <td>Not used.</td> </tr> <tr> <td>9.</td> <td>Intervention, in which the experimenter manipulates the object under observation</td> <td>Not present</td> </tr> <tr> <td>10.</td> <td>Independent confirmation using different experiments.</td> <td>Use of two different types of traps to recapture the moths.</td> </tr> </tbody> </table>
 
 Table 1. Examples of epistemological strategies used by experimentalists in evolutionary biology, from H.B.D. Kettlewell’s (1955, 1956, 1958)[^kettlewell-1955][^kettlewell-1956][^kettlewell-1958] investigations of industrial melanism. (See Rudge 1998)[^rudge-1998].
 
@@ -482,11 +472,7 @@ In this entry varying views on the nature of experimental results have been pres
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=physics-experiment). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/physics-experiment/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=physics-experiment&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/physics-experiment/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=physics-experiment" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/physics-experiment/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=physics-experiment&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/physics-experiment/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -494,7 +480,7 @@ In this entry varying views on the nature of experimental results have been pres
 
 ## Related Entries
 
-confirmation | logic: inductive | rationalism vs. empiricism | scientific method | scientific realism
+[confirmation](../c/confirmation.md) | [logic: inductive](../l/logic-inductive.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [scientific method](../s/scientific-method.md) | [scientific realism](../s/scientific-realism.md)
 
 ### Acknowledgments
 

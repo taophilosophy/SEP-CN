@@ -1,4 +1,5 @@
 # William of Ockham
+
 **First published Fri Aug 16, 2002; substantive revision Wed Sep 11, 2024**
 
 *Spade, Paul Vincent, Panaccio, Claude, Pelletier, Jenny*
@@ -39,24 +40,24 @@ Ockham’s writings are conventionally divided into two groups: the so-called �
 
 Among Ockham’s most important writings, listed chronologically, are:
 
-- Academic Writings
-- Theological Works
-- *Commentary on the Sentences of Peter Lombard* (1317–18). Book I survives in an *ordinatio* or *scriptum*—a revised and corrected version, approved by the author himself for distribution. Books II–IV survive only as a *reportatio*—a transcript of the actually delivered lectures, taken down by a “reporter”, without the benefit of later revisions or corrections by the author.
-- *Seven Quodlibets* (based on London disputations held in 1322–24, but revised and edited in Avignon 1324–25).
-- Philosophical Works
-- Logical Works
-- Expositions of Porphyry’s *Isagoge* and of Aristotle’s *Categories*, *On Interpretation*, and *Sophistical Refutations* (1321–24).
-- *Treatise on Predestination and God’s Foreknowledge with Respect to Future Contingents* (1321–24).
-- *Summa of Logic* (c. 1323–25). A large, independent, and systematic treatment of logic and semantics.
-- Works on Natural Philosophy
-- *Exposition of Aristotle’s Physics* (1322–24). A detailed, close commentary. Incomplete.
-- *Questions on Aristotle’s Books of the Physics* (started before 1324). Not strictly a commentary, this work nevertheless discusses a long series of questions arising out of Aristotle’s *Physics.*
-- Political Writings
-- *The Work of Ninety Days* (1332–34).
-- *Letter to the Friars Minor* (1334).
-- *Dialogue* (c. 1334–46). Incomplete.
-- *Eight Questions on the Power of the Pope* (1340–41).
-- *Short Discourse* (1341–42).
+* Academic Writings
+* Theological Works
+* *Commentary on the Sentences of Peter Lombard* (1317–18). Book I survives in an *ordinatio* or *scriptum*—a revised and corrected version, approved by the author himself for distribution. Books II–IV survive only as a *reportatio*—a transcript of the actually delivered lectures, taken down by a “reporter”, without the benefit of later revisions or corrections by the author.
+* *Seven Quodlibets* (based on London disputations held in 1322–24, but revised and edited in Avignon 1324–25).
+* Philosophical Works
+* Logical Works
+* Expositions of Porphyry’s *Isagoge* and of Aristotle’s *Categories*, *On Interpretation*, and *Sophistical Refutations* (1321–24).
+* *Treatise on Predestination and God’s Foreknowledge with Respect to Future Contingents* (1321–24).
+* *Summa of Logic* (c. 1323–25). A large, independent, and systematic treatment of logic and semantics.
+* Works on Natural Philosophy
+* *Exposition of Aristotle’s Physics* (1322–24). A detailed, close commentary. Incomplete.
+* *Questions on Aristotle’s Books of the Physics* (started before 1324). Not strictly a commentary, this work nevertheless discusses a long series of questions arising out of Aristotle’s *Physics.*
+* Political Writings
+* *The Work of Ninety Days* (1332–34).
+* *Letter to the Friars Minor* (1334).
+* *Dialogue* (c. 1334–46). Incomplete.
+* *Eight Questions on the Power of the Pope* (1340–41).
+* *Short Discourse* (1341–42).
 
 ## 3. Logic and Semantics
 
@@ -88,14 +89,14 @@ In the third sense, terms can also be said to signify certain things they are *n
 
 The theory of supposition was the centerpiece of late medieval semantic theory. Supposition is not the same as signification. First of all, terms signify wherever we encounter them, whereas they have supposition only in the context of a proposition. But the differences go beyond that. Whereas signification is a psychological, cognitive relation, the theory of supposition is, at least in part, a theory of reference. For Ockham, there are three main kinds of supposition[^note-12]:
 
-- Personal supposition, in which a term supposits for (refers to) what it signifies in either of the first two senses of signification described above. For example, in ‘Every dog is a mammal’, both ‘dog’ and ‘mammal’ have personal supposition.
-- Simple supposition, in which a term supposits for a concept, which it does not signify. Thus, in ‘Dog is a species’ or ‘Dog is a universal’, the subject ‘dog’ has simple supposition. For Ockham the nominalist, the only real universals are universal concepts in the mind and, derivatively, universal spoken or written terms expressing those concepts.
-- Material supposition, in which a term supposits for a spoken or written expression, which it does not signify. Thus, in ‘Dog has three letters’, the subject ‘dog’ has material supposition.[^note-13]
+* Personal supposition, in which a term supposits for (refers to) what it signifies in either of the first two senses of signification described above. For example, in ‘Every dog is a mammal’, both ‘dog’ and ‘mammal’ have personal supposition.
+* Simple supposition, in which a term supposits for a concept, which it does not signify. Thus, in ‘Dog is a species’ or ‘Dog is a universal’, the subject ‘dog’ has simple supposition. For Ockham the nominalist, the only real universals are universal concepts in the mind and, derivatively, universal spoken or written terms expressing those concepts.
+* Material supposition, in which a term supposits for a spoken or written expression, which it does not signify. Thus, in ‘Dog has three letters’, the subject ‘dog’ has material supposition.[^note-13]
 
 Personal supposition, which was the main focus, was divided into various sub-kinds, distinguished in terms of a theory of “descent to singulars” and “ascent from singulars”. A quick example will give the flavor: In “Every dog is a mammal”, ‘dog’ is said to have “confused and distributive” personal supposition insofar as
 
-- It is possible to “descend to singulars” as follows: “Every dog is a mammal; therefore, Fido is a mammal, and Rover is a mammal, and Bowser is a mammal …”, and so on for all dogs.
-- It is *not* possible to “ascend from any one singular” as follows: “Fido is a mammal; therefore, every dog is a mammal”.
+* It is possible to “descend to singulars” as follows: “Every dog is a mammal; therefore, Fido is a mammal, and Rover is a mammal, and Bowser is a mammal …”, and so on for all dogs.
+* It is *not* possible to “ascend from any one singular” as follows: “Fido is a mammal; therefore, every dog is a mammal”.
 
 Although the mechanics of this part of supposition theory are well understood in Ockham and in other authors, its exact purpose remains an open question.
 
@@ -159,8 +160,8 @@ Ockham’s “physics” or natural philosophy is of a broadly Aristotelian sort
 
 As a nominalist about universals, Ockham had to deal with the Aristotelian claim in the *Posterior Analytics* that science pertains to certain propositions about that which is universal and necessary. He discusses this issue in the Prologue to his *Exposition of the Physics*,[^note-33] and there agrees with Aristotle. But he interprets Aristotle’s *dictum* as saying that knowledge bears upon certain propositions with general (i.e., universal) terms in them. It is only in this sense that science deals with the universal. This of course does not mean that for Ockham our scientific knowledge can never move beyond the level of language to actual things. He distinguishes various senses of ‘to know’ (*scire*, from which we get “*scientia*” and “science”):
 
-- In one sense, “to know” is to know a proposition, or a term in that proposition. It is in this sense that the object of a science is universal, and this is what Aristotle had in mind.
-- In another sense, we can be said “to know” what the proposition is about, what its terms supposit for. What we know in this sense is always metaphysically individual, since for Ockham there is nothing else. This is not the sense in which Aristotle was speaking.
+* In one sense, “to know” is to know a proposition, or a term in that proposition. It is in this sense that the object of a science is universal, and this is what Aristotle had in mind.
+* In another sense, we can be said “to know” what the proposition is about, what its terms supposit for. What we know in this sense is always metaphysically individual, since for Ockham there is nothing else. This is not the sense in which Aristotle was speaking.
 
 As described earlier (§4.3), Ockham holds that we do not need to allow special entities in all ten of Aristotle’s categories. In particular, we do not need them in the category of quantity. For Ockham, there is no need for real mathematical entities such as numbers, points, lines, and surfaces as distinct from singular substances and qualities. Apparent talk about such things can invariably be parsed away via the theory of connotation in favor of talk about substances and qualities. This Ockhamist move is illustrative of, and was influential on, an important development in late medieval physics, namely the application of mathematics to non-mathematical things, culminating in Galileo’s famous statement that the “book of nature” is written in the “language of mathematics”.
 
@@ -216,11 +217,11 @@ For Ockham, acts of willing are morally virtuous either extrinsically, i.e., der
 
 In his early work, *On the Connection of the Virtues*, Ockham distinguishes five stages of moral virtue, which have been the topic of considerable speculation in the secondary literature:[^note-41]
 
-- The first and lowest stage is found when someone wills to act in accordance with “right reason”—i.e., because it is “the right thing to do”.
-- The second stage adds moral “seriousness” to the picture. The agent is willing to act in accordance with right reason even in the face of contrary considerations, and even—if necessary—on pain of death.
-- The third stage adds a certain exclusivity to the motivation; one wills to act in this way *only* because right reason requires it. It is not enough to will to act in accordance with right reason, even heroically, if one does so on the basis of extraneous, non-moral motives.
-- At the fourth stage of moral virtue, one wills to act in this way “precisely for the love of God”. This stage “alone is the true and perfect moral virtue of which the Saints speak”.
-- The fifth and final stage can be built immediately on either the third or the fourth stage. Thus, one can have the fifth without the fourth stage. The fifth stage adds an element of extraordinary moral heroism that goes beyond even the “seriousness” of stage two.
+* The first and lowest stage is found when someone wills to act in accordance with “right reason”—i.e., because it is “the right thing to do”.
+* The second stage adds moral “seriousness” to the picture. The agent is willing to act in accordance with right reason even in the face of contrary considerations, and even—if necessary—on pain of death.
+* The third stage adds a certain exclusivity to the motivation; one wills to act in this way *only* because right reason requires it. It is not enough to will to act in accordance with right reason, even heroically, if one does so on the basis of extraneous, non-moral motives.
+* At the fourth stage of moral virtue, one wills to act in this way “precisely for the love of God”. This stage “alone is the true and perfect moral virtue of which the Saints speak”.
+* The fifth and final stage can be built immediately on either the third or the fourth stage. Thus, one can have the fifth without the fourth stage. The fifth stage adds an element of extraordinary moral heroism that goes beyond even the “seriousness” of stage two.
 
 ### 7.2 Moral Psychology
 
@@ -298,22 +299,18 @@ Ample bibliographies of the secondary literature up to 1990 may be found in:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ockham). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ockham/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ockham&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ockham/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ockham" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ockham/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ockham&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ockham/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Mediaeval Logic and Philosophy*](https://pvspade.com/Logic), maintained by Paul Vincent Spade (Indiana University). Includes links and on-line texts relevant to Ockham such as:
-- [*Thoughts, Words and Things: An Introduction to Late Mediaeval Logic and Semantic Theory*](https://pvspade.com/Logic/docs/thoughts1_1a.pdf), by Paul Vincent Spade (Indiana University) [Version 1.1a, in PDF]. (Contains much on Ockham’s logic and semantics.)
-- Translation of William of Ockham, [*Concerning Virtues and Vices*](https://pvspade.com/Logic/docs/circavirtutes.htm), by Rondo Keele. (This is Keele’s translation of Ockham’s short ethical treatise *Circa virtutes et vitia*.)
-- [*Dialogus*](https://publications.thebritishacademy.ac.uk/pubs/dialogus/ockdial.html), Latin Text and English Translation, John Kilcullen, et al. (ed./trans.), sponsored by the British Academy. (Includes extremely helpful materials such as a detailed summary in English of most of the *Dialogue*.)
+* [*Mediaeval Logic and Philosophy*](https://pvspade.com/Logic), maintained by Paul Vincent Spade (Indiana University). Includes links and on-line texts relevant to Ockham such as:
+* [*Thoughts, Words and Things: An Introduction to Late Mediaeval Logic and Semantic Theory*](https://pvspade.com/Logic/docs/thoughts1_1a.pdf), by Paul Vincent Spade (Indiana University) [Version 1.1a, in PDF]. (Contains much on Ockham’s logic and semantics.)
+* Translation of William of Ockham, [*Concerning Virtues and Vices*](https://pvspade.com/Logic/docs/circavirtutes.htm), by Rondo Keele. (This is Keele’s translation of Ockham’s short ethical treatise *Circa virtutes et vitia*.)
+* [*Dialogus*](https://publications.thebritishacademy.ac.uk/pubs/dialogus/ockdial.html), Latin Text and English Translation, John Kilcullen, et al. (ed./trans.), sponsored by the British Academy. (Includes extremely helpful materials such as a detailed summary in English of most of the *Dialogue*.)
 
 ## Related Entries
 
-Aquinas, Thomas | causation: medieval theories of | Chatton, Walter | Duns Scotus, John | future contingents: medieval theories of | insolubles [= *insolubilia*] | medieval philosophy | medieval philosophy: literary forms of | mereology: medieval | modality: medieval theories of | *obligationes*, medieval theories of | political philosophy: medieval | practical reason: medieval theories of | relations: medieval theories of | terms, properties of: medieval theories of | universals: the medieval problem of
+[Aquinas, Thomas](../a/aquinas.md) | [causation: medieval theories of](../c/causation-medieval.md) | [Chatton, Walter](../w/walter-chatton.md) | [Duns Scotus, John](../d/duns-scotus.md) | [future contingents: medieval theories of](../m/medieval-futcont.md) | [insolubles \[= *insolubilia*\]](../i/insolubles.md) | [medieval philosophy](../m/medieval-philosophy.md) | [medieval philosophy: literary forms of](../m/medieval-literary.md) | [mereology: medieval](../m/mereology-medieval.md) | [modality: medieval theories of](../m/modality-medieval.md) | [*obligationes*, medieval theories of](../o/obligationes.md) | [political philosophy: medieval](../m/medieval-political.md) | [practical reason: medieval theories of](../p/practical-reason-med.md) | [relations: medieval theories of](../r/relations-medieval.md) | [terms, properties of: medieval theories of](../m/medieval-terms.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 ### Acknowledgments
 

@@ -2,7 +2,7 @@
 
 > （《propositions》词条补充材料，源：plato.stanford.edu/entries/propositions/multiple-relations.html）
 
-#### Supplement to Propositions
+## Supplement to Propositions
 
 ## The Multiple Relation Theory
 

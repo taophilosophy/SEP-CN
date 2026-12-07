@@ -1,4 +1,5 @@
 # Ontological Arguments
+
 **First published Thu Feb 8, 1996; substantive revision Mon Jun 3, 2024**
 
 *Oppy, Graham, Rasmussen, Joshua, Schmid, Joseph*
@@ -158,11 +159,11 @@ Before we turn to assessment of ontological arguments, we need to get clear abou
 
 Here are some proposals; no doubt the reader can think of others:
 
-- The targets might be atheists, and the goal might be to turn them into theists.
-- The targets might be agnostics, and the goal might be to turn them into theists.
-- The targets might be theists, and the goal might be to improve the doxastic position of theists.
-- The targets might be professional philosophers, and the goal might be to advance understanding of the consequences of adopting particular logical rules, or treating existence as a real predicate, or allowing definitions to have existential import, or the like.
-- The targets might be undergraduate philosophy students, and the goal might be to give them some sufficiently frustrating examples on which to cut their critical teeth.
+* The targets might be atheists, and the goal might be to turn them into theists.
+* The targets might be agnostics, and the goal might be to turn them into theists.
+* The targets might be theists, and the goal might be to improve the doxastic position of theists.
+* The targets might be professional philosophers, and the goal might be to advance understanding of the consequences of adopting particular logical rules, or treating existence as a real predicate, or allowing definitions to have existential import, or the like.
+* The targets might be undergraduate philosophy students, and the goal might be to give them some sufficiently frustrating examples on which to cut their critical teeth.
 
 In the coming discussion, it will be supposed that the targets are atheists and agnostics, and that the goal is to turn them into theists. Suppose that an advocate presents an ontological argument to a target. What conditions must that argument satisfy if it is fit for its intended purpose? A plausible suggestion is that, minimally, it should make the targets recognise that they have good reason to accept the conclusion of the argument that they did not recognise that they have prior to the presentation of the argument. Adopting this plausible suggestion provides the following criterion: a successful ontological argument is one that should make atheists and agnostics recognise that they have good reason to believe that God exists that they did not recognise that they have prior to the presentation of the argument. Note that this criterion has a normative dimension: it adverts to what atheists and agnostics *should* do when presented with the argument.
 
@@ -186,7 +187,7 @@ Descartes presents what have come to be called ‘Cartesian ontological argument
 2. Independent existence is a perfection.
 3. (So) God exists.
 
-While it is now quite common to claim that Descartes was not advancing any argument in favour of the existence of God in the texts in question—see, for example, the entry on Descartes’ ontological argument—it is clear that, insofar as there is a valid argument for the existence of God that is properly associated with the Cartesian texts, it is something like the argument just given.
+While it is now quite common to claim that Descartes was not advancing any argument in favour of the existence of God in the texts in question—see, for example, the entry on [Descartes’ ontological argument](../d/descartes-ontological.md)—it is clear that, insofar as there is a valid argument for the existence of God that is properly associated with the Cartesian texts, it is something like the argument just given.
 
 A natural objection to this argument is that the conclusion follows trivially from the first premise alone. While the argument is valid—albeit possessed of a redundant premise—it is obvious that it can play no role in persuading informed atheists and agnostics to change their views. After all, informed atheists deny that God has every perfection on the ground that God does not exist, i.e., on the ground that there is no God that has so much as one perfection, let alone all of them. Equally, informed agnostics do not accept that God has every perfection by dint of not accepting that God exists, i.e., by dint of not accepting that there is a God that has so much as one perfection, let alone all of them.
 
@@ -222,7 +223,7 @@ There is a general lesson that we can extract at this point. If we represent our
 
 then we can raise the following question: what could possibly go in for *[Operator]* that would both (a) yield a claim that is acceptable to informed agnostics and atheists, and (b) deliver a valid argument? It is tempting to suggest that, at least setting Meinongian considerations to one side, it is obvious that there isn’t anything that can fit this bill.
 
-There is a very large and complicated literature on Cartesian ontological arguments. Apart from the discussion in the SEP entry on Descartes’ ontological argument, readers might like to consider: Nolan (2018)[^nolan-2018].
+There is a very large and complicated literature on Cartesian ontological arguments. Apart from the discussion in the SEP entry on [Descartes’ ontological argument](../d/descartes-ontological.md), readers might like to consider: Nolan (2018)[^nolan-2018].
 
 ## 6. *Proslogion II*
 
@@ -286,16 +287,16 @@ Moreover, it should be noted that we cannot avoid this conclusion by preferring 
 
 The point that we have just made extends to other ontological arguments. In particular, it extends to Meinongian interpretations of Anselm’s argument. While, as we noted above, it is not entirely clear how to understand talk about ‘the understanding’, etc., it is tempting to interpret it in a Meinongian light. However, if we do that, then the formulation of the argument requires assumptions—rejected by atheists and agnostics—that do not simply fall out of the general Meinongian theoretical framework.
 
-For further discussion of Meinongian ontological arguments, see, for example: Dummett (1983 [1993]); Oppenheimer & Zalta (1991); Oppy (1996)[^oppy-1996]; Priest (2018)[^priest-2018]; and Salmon (1987)[^salmon-1987]. And, for Meinongianism itself, see the entry on non-existent objects and the literature cited therein.
+For further discussion of Meinongian ontological arguments, see, for example: Dummett (1983 [1993]); Oppenheimer & Zalta (1991); Oppy (1996)[^oppy-1996]; Priest (2018)[^priest-2018]; and Salmon (1987)[^salmon-1987]. And, for Meinongianism itself, see the entry on [non-existent objects](../n/nonexistent-objects.md) and the literature cited therein.
 
 ## 8. Modal
 
 The modal ontological argument (MOA) proceeds from God’s *possible* existence to God’s *actual* existence. While different variations of the argument exist (e.g., Malcolm 1960, Hartshorne 1965, Plantinga 1974)[^hartshorne-1965][^malcolm-1960][^plantinga-1974], they typically share four parts:
 
-- The first part is a *characterisation* of the being to be argued for. Some MOAs focus on a *maximally great being*, where a being is maximally great if and only if it exists necessarily and is essentially omnipotent, omniscient, and morally perfect (Plantinga 1974)[^plantinga-1974]. Other MOAs focus on a *perfect being*, where a being is perfect if and only if it essentially possesses every perfection and essentially lacks every imperfection (Bernstein 2014)[^bernstein-2014]. Still other MOAs focus simply on *God* (McIntosh 2021)[^mcintosh-2021]. The precise characterisation at play will influence the justification of the second and third parts.
-- The second part is the *possibility premise*, which asserts that the characterised being is metaphysically possible. (*Metaphysical possibility* is here understood minimally as the broadest kind of objective, non-epistemic possibility.)
-- The third part is the *necessity premise*, which asserts that the characterised being would be a *metaphysically necessary being*—in any possible world in which the being exists, it is necessary that said being exists.
-- The fourth part is a modal logic that (a) accurately captures metaphysical modality and (b) is strong enough to validate an inference from the *possible* necessary existence of $x$ to the *necessary* existence of $x$ (or, minimally, to the *existence* of $x$). Typically used is S5, whose characteristic axiom is $\Diamond p \rightarrow \Box\Diamond p$, which in turn entails $\Diamond\Box p \rightarrow \Box p$ (Rasmussen 2018: 180)[^rasmussen-2018]. But a weaker system like B validates $\Diamond\Box p \rightarrow p$ and could therefore be used instead (Leftow 2005)[^leftow-2005].
+* The first part is a *characterisation* of the being to be argued for. Some MOAs focus on a *maximally great being*, where a being is maximally great if and only if it exists necessarily and is essentially omnipotent, omniscient, and morally perfect (Plantinga 1974)[^plantinga-1974]. Other MOAs focus on a *perfect being*, where a being is perfect if and only if it essentially possesses every perfection and essentially lacks every imperfection (Bernstein 2014)[^bernstein-2014]. Still other MOAs focus simply on *God* (McIntosh 2021)[^mcintosh-2021]. The precise characterisation at play will influence the justification of the second and third parts.
+* The second part is the *possibility premise*, which asserts that the characterised being is metaphysically possible. (*Metaphysical possibility* is here understood minimally as the broadest kind of objective, non-epistemic possibility.)
+* The third part is the *necessity premise*, which asserts that the characterised being would be a *metaphysically necessary being*—in any possible world in which the being exists, it is necessary that said being exists.
+* The fourth part is a modal logic that (a) accurately captures metaphysical modality and (b) is strong enough to validate an inference from the *possible* necessary existence of $x$ to the *necessary* existence of $x$ (or, minimally, to the *existence* of $x$). Typically used is S5, whose characteristic axiom is $\Diamond p \rightarrow \Box\Diamond p$, which in turn entails $\Diamond\Box p \rightarrow \Box p$ (Rasmussen 2018: 180)[^rasmussen-2018]. But a weaker system like B validates $\Diamond\Box p \rightarrow p$ and could therefore be used instead (Leftow 2005)[^leftow-2005].
 
 Thus, with God as our characterised being and S5 as our modal logic, a standard formulation of the MOA runs:
 
@@ -354,11 +355,11 @@ In the context of necessary being theism, it is controversial between theists an
 
 A significant part of the recent literature has tried to motivate particular ways of understanding the notion of a positive property. We might take the relevant axioms to provide a partial definition of positivity; but those axioms provide no guidance when it comes to substantive content. Pruss (2018a)[^pruss-2018a] discusses five candidate substantive proposals:
 
-- *Comparison*. A property $A$ is positive iff for any $x$, it is better for $x$ to have $A$ then for $x$ to lack $A$.
-- *Excellence*. A property $A$ is positive iff for any $x$, having $A$ in no way detracts from the excellence of $x$, but having $\neg A$ does in some way detract from the excellence of $x$.
-- *Anti-Negativity*. A property $A$ is positive iff $\neg A$ is negative.
-- *Leibniz*. A property is positive iff $A$ is entailed by a (possibly trivial) conjunction of simple, absolute properties,
-- *No Limitations*. A property $A$ is positive iff $A$ does not entail being limited and $\neg A$ does entail being limited.
+* *Comparison*. A property $A$ is positive iff for any $x$, it is better for $x$ to have $A$ then for $x$ to lack $A$.
+* *Excellence*. A property $A$ is positive iff for any $x$, having $A$ in no way detracts from the excellence of $x$, but having $\neg A$ does in some way detract from the excellence of $x$.
+* *Anti-Negativity*. A property $A$ is positive iff $\neg A$ is negative.
+* *Leibniz*. A property is positive iff $A$ is entailed by a (possibly trivial) conjunction of simple, absolute properties,
+* *No Limitations*. A property $A$ is positive iff $A$ does not entail being limited and $\neg A$ does entail being limited.
 
 One obvious problem with all of these proposals, in the context of the important point noted above, is that they do not give definitive guidance when it comes to controversial cases in which some hold that a property is necessarily uninstantiated and others do not. Consider necessary omnipotence. If it is impossible for anything to be necessarily omnipotent—and if we are holding onto the assumption that positive properties are non-trivially closed under entailment—then:
 
@@ -475,12 +476,12 @@ Of course, all of the above discussion is directed only to the claim that ontolo
 
 It will be useful to collect together some of the main points that have been made in the preceding discussion:
 
-- There are many different extant kinds of ontological arguments.
-- Some ontological arguments display potential entailments between the possibility of God’s existence (or non-existence) and the necessity of God’s existence (or non-existence). These entailments put a spotlight on an open, general question: under what conditions can one reasonably believe something of the form, ‘it is possible that *F*’ without merely deriving that conclusion from ‘it is actual that *F*’?
-- There are significant challenges to extant ontological arguments, and they may cast doubt on whether any current arguments provide atheists and agnostics with good or compelling reasons to become theists.
-- It remains an open question whether there are hitherto undiscovered ontological arguments that would provide atheists and agnostics with good or compelling reasons to become theists (just as it remains an open question whether there are hitherto undiscovered parodies of ontological arguments that would provide theists with good or compelling reasons to become atheists or agnostics).
-- It may well be that theists have—or can have—good reasons for thinking that there are sound ontological arguments. That is: it may well be that there are valid ontological arguments all of whose premises are such that theists can reasonably deem them intuitive.
-- It remains an open question whether theists can give a plausible account of a way in which arguments can be successful on which it turns out that at least one extant ontological argument is successful. ‘Plausibility’ constrains the account in *at least* the following way: it is not plausible that ‘God exists and $2+2=4$ therefore God exists’ is a successful argument, even though all monotheists accept that it is (classically) sound.
+* There are many different extant kinds of ontological arguments.
+* Some ontological arguments display potential entailments between the possibility of God’s existence (or non-existence) and the necessity of God’s existence (or non-existence). These entailments put a spotlight on an open, general question: under what conditions can one reasonably believe something of the form, ‘it is possible that *F*’ without merely deriving that conclusion from ‘it is actual that *F*’?
+* There are significant challenges to extant ontological arguments, and they may cast doubt on whether any current arguments provide atheists and agnostics with good or compelling reasons to become theists.
+* It remains an open question whether there are hitherto undiscovered ontological arguments that would provide atheists and agnostics with good or compelling reasons to become theists (just as it remains an open question whether there are hitherto undiscovered parodies of ontological arguments that would provide theists with good or compelling reasons to become atheists or agnostics).
+* It may well be that theists have—or can have—good reasons for thinking that there are sound ontological arguments. That is: it may well be that there are valid ontological arguments all of whose premises are such that theists can reasonably deem them intuitive.
+* It remains an open question whether theists can give a plausible account of a way in which arguments can be successful on which it turns out that at least one extant ontological argument is successful. ‘Plausibility’ constrains the account in *at least* the following way: it is not plausible that ‘God exists and $2+2=4$ therefore God exists’ is a successful argument, even though all monotheists accept that it is (classically) sound.
 
 ## References（引用注释）
 
@@ -492,48 +493,44 @@ It will be useful to collect together some of the main points that have been mad
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ontological-arguments). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/ontological-arguments/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=ontological-arguments&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/ontological-arguments/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ontological-arguments" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ontological-arguments/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ontological-arguments&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ontological-arguments/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Websites
 
-- [Medieval Sourcebook: Philosophers’ Criticisms of Anslem’s Ontological Argument for the Being of God](http://www.fordham.edu/halsall/basis/anselm-critics.html) (Paul Halsall, Fordham University)
-- Dericioglu, Umit (ed.), 1998, “ [ Ontological Argument Revisited by Two Ottoman Muslim Scholars](http://www.wakeup.org/anadolu/08/2/ontological.html)”, *Anadolu*, 8(2).
-- Himma, Kenneth, “[Anselm: Ontological Argument for God’s Existence](https://iep.utm.edu/anselm-ontological-argument/)”, *Internet Encyclopedia of Philosophy*
-- Lourdes Borges, Marie de, “[Hegel and Kant on the Ontological Argument](https://www.meta-religion.com/Philosophy/Biography/Immanuel_Kant/hegel_and_kant_on_the_ontologica.htm)”, *Meta religion*.
+* [Medieval Sourcebook: Philosophers’ Criticisms of Anslem’s Ontological Argument for the Being of God](http://www.fordham.edu/halsall/basis/anselm-critics.html) (Paul Halsall, Fordham University)
+* Dericioglu, Umit (ed.), 1998, “ [ Ontological Argument Revisited by Two Ottoman Muslim Scholars](http://www.wakeup.org/anadolu/08/2/ontological.html)”, *Anadolu*, 8(2).
+* Himma, Kenneth, “[Anselm: Ontological Argument for God’s Existence](https://iep.utm.edu/anselm-ontological-argument/)”, *Internet Encyclopedia of Philosophy*
+* Lourdes Borges, Marie de, “[Hegel and Kant on the Ontological Argument](https://www.meta-religion.com/Philosophy/Biography/Immanuel_Kant/hegel_and_kant_on_the_ontologica.htm)”, *Meta religion*.
 
 ### Papers
 
-- Recent paper by Christoph Benzmüller and Bruno Woltzenlogel Paleo on the computational analysis of Gödel’s ontological argument:
-- “[Formalization, Mechanization and Automation of Gödel’s Proof of God’s Existence](https://arxiv.org/abs/1308.4526v5)”, unpublished manuscript.
+* Recent paper by Christoph Benzmüller and Bruno Woltzenlogel Paleo on the computational analysis of Gödel’s ontological argument:
+* “[Formalization, Mechanization and Automation of Gödel’s Proof of God’s Existence](https://arxiv.org/abs/1308.4526v5)”, unpublished manuscript.
 
 ### Videos
 
-- *Majesty of Reason* (Joe Schmid) YouTube channel
-- 10-December-2020, “[Ontological Arguments](https://youtu.be/F0NSTWzlfUA)” (1:43:21), Tyron Goldschmidt inteviewed by Joe Schmid.
-- 3-July-2022, “[11 Ontological Arguments: An Analysis](https://youtu.be/YiK2W9jfpoU)” (1:25:54), presented by Joe Schmid.
-- 17-November-2021, “[A User’s Guide to the Modal Ontological Argument](https://youtu.be/iKgJvGHYqs8)” (1:23:11), Than Christopoulos and Joe Schmid.
-- 19-June-2022, “[Graham Oppy responds to Josh Rasmussen’s Ontological Argument](https://youtu.be/MIhwDlT2Eu8)” (1:43:03).
-- *The Analytic Christian* (Jordan Hampton) YouTube channel
-- 17-March-2020, “[Assessing Various Forms of the Ontological Argument](https://youtu.be/nbrgDIWZeR0)” (1:31:39), Tyron Goldschmidt interviewed by Jordan Hampton.
-- 5-August-2020, “[A Deeper Analysis of Anselm’s Ontological Argument with Dr. Daniel Rubio (#1)](https://youtu.be/BEUsLnDfooI)” (12:24), interview with Daniel Rubio.
-- *Daniel Bonevac* YouTube channel
-- 22-March-2020, “[Anselm’s Ontological Argument](https://youtu.be/CP5Lgj9_oj8)” (24:06).
-- 23-March-2020, “[Gaunilo’s Objection to the Ontological Argument](https://youtu.be/20ZYq8ux0pw)” (22:23).
-- 11-March-2022, “[Gödel’s Ontological Argument](https://youtu.be/LS3S2FNqxV4)” (27:56).
-- 22-April-2021, “[Graham Oppy on the modal ontological argument](https://www.youtube.com/watch?v=umY-7CqN3zM)” (2:08). *Friction* YouTube channel.
-- *Capturing Christianity* (Cameron Bertuzzi) YouTube channel
-- 19-February-2022, “[A New Ontological Argument, Dr. Josh Rasmussen // CCv1 Session 5](https://youtu.be/hQ3ipEeIiRM)” (1:03:03), Josh Rasmussen and Cameron Bertuzzi.
-- 18-July-2018, “[The Ontological Argument—Ben Arbour & Graham Oppy](https://youtu.be/udxfuPgq4TY)” (2:02:02), Ben Arbour, Graham Oppy, and Cameron Bertuzzi.
+* *Majesty of Reason* (Joe Schmid) YouTube channel
+* 10-December-2020, “[Ontological Arguments](https://youtu.be/F0NSTWzlfUA)” (1:43:21), Tyron Goldschmidt inteviewed by Joe Schmid.
+* 3-July-2022, “[11 Ontological Arguments: An Analysis](https://youtu.be/YiK2W9jfpoU)” (1:25:54), presented by Joe Schmid.
+* 17-November-2021, “[A User’s Guide to the Modal Ontological Argument](https://youtu.be/iKgJvGHYqs8)” (1:23:11), Than Christopoulos and Joe Schmid.
+* 19-June-2022, “[Graham Oppy responds to Josh Rasmussen’s Ontological Argument](https://youtu.be/MIhwDlT2Eu8)” (1:43:03).
+* *The Analytic Christian* (Jordan Hampton) YouTube channel
+* 17-March-2020, “[Assessing Various Forms of the Ontological Argument](https://youtu.be/nbrgDIWZeR0)” (1:31:39), Tyron Goldschmidt interviewed by Jordan Hampton.
+* 5-August-2020, “[A Deeper Analysis of Anselm’s Ontological Argument with Dr. Daniel Rubio (#1)](https://youtu.be/BEUsLnDfooI)” (12:24), interview with Daniel Rubio.
+* *Daniel Bonevac* YouTube channel
+* 22-March-2020, “[Anselm’s Ontological Argument](https://youtu.be/CP5Lgj9_oj8)” (24:06).
+* 23-March-2020, “[Gaunilo’s Objection to the Ontological Argument](https://youtu.be/20ZYq8ux0pw)” (22:23).
+* 11-March-2022, “[Gödel’s Ontological Argument](https://youtu.be/LS3S2FNqxV4)” (27:56).
+* 22-April-2021, “[Graham Oppy on the modal ontological argument](https://www.youtube.com/watch?v=umY-7CqN3zM)” (2:08). *Friction* YouTube channel.
+* *Capturing Christianity* (Cameron Bertuzzi) YouTube channel
+* 19-February-2022, “[A New Ontological Argument, Dr. Josh Rasmussen // CCv1 Session 5](https://youtu.be/hQ3ipEeIiRM)” (1:03:03), Josh Rasmussen and Cameron Bertuzzi.
+* 18-July-2018, “[The Ontological Argument—Ben Arbour & Graham Oppy](https://youtu.be/udxfuPgq4TY)” (2:02:02), Ben Arbour, Graham Oppy, and Cameron Bertuzzi.
 
 ## Related Entries
 
-Anselm of Canterbury [Anselm of Bec] | Aquinas, Thomas | argument and argumentation | atheism and agnosticism | Descartes, René | Descartes, René: ontological argument | existence | fallacies | Frege, Gottlob | God: and other ultimates | Hartshorne, Charles | Hegel, Georg Wilhelm Friedrich | Hume, David | Hume, David: on religion | Kant, Immanuel | Kant, Immanuel: philosophy of religion | Leibniz, Gottfried Wilhelm | Leibniz, Gottfried Wilhelm: modal metaphysics | logical consequence | Meinong, Alexius | modality: epistemology of | nonexistent objects | possible objects | possible worlds | process theism | religion: epistemology of | Russell, Bertrand | Spinoza, Baruch | Spinoza, Baruch: modal metaphysics | theology, natural and natural religion
+[Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Aquinas, Thomas](../a/aquinas.md) | [argument and argumentation](../a/argument.md) | [atheism and agnosticism](../a/atheism-agnosticism.md) | [Descartes, René](../d/descartes.md) | [Descartes, René: ontological argument](../d/descartes-ontological.md) | [existence](../e/existence.md) | [fallacies](../f/fallacies.md) | [Frege, Gottlob](../f/frege.md) | [God: and other ultimates](../g/god-ultimates.md) | [Hartshorne, Charles](../h/hartshorne.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Hume, David](../h/hume.md) | [Hume, David: on religion](../h/hume-religion.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: philosophy of religion](../k/kant-religion.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Leibniz, Gottfried Wilhelm: modal metaphysics](../l/leibniz-modal.md) | [logical consequence](../l/logical-consequence.md) | [Meinong, Alexius](../m/meinong.md) | [modality: epistemology of](../m/modality-epistemology.md) | [nonexistent objects](../n/nonexistent-objects.md) | [possible objects](../p/possible-objects.md) | [possible worlds](../p/possible-worlds.md) | [process theism](../p/process-theism.md) | [religion: epistemology of](../r/religion-epistemology.md) | [Russell, Bertrand](../r/russell.md) | [Spinoza, Baruch](../s/spinoza.md) | [Spinoza, Baruch: modal metaphysics](../s/spinoza-modal.md) | [theology, natural and natural religion](../n/natural-theology.md)
 
 [^anselm-nd]: Anselm of Canterbury, *Proslogion*. Translations:
 

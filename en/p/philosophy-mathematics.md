@@ -1,4 +1,5 @@
 # Philosophy of Mathematics
+
 **First published Tue Sep 25, 2007; substantive revision Tue Jan 25, 2022**
 
 *Horsten, Leon*
@@ -371,22 +372,18 @@ For an example, let us briefy return to the subject of computer proofs (see sect
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philosophy-mathematics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/philosophy-mathematics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=philosophy-mathematics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/philosophy-mathematics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philosophy-mathematics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/philosophy-mathematics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=philosophy-mathematics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/philosophy-mathematics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Mathematics, Foundations of](https://www.rep.routledge.com/articles/overview/mathematics-foundations-of/v-1), by Detlefsen, M., Routledge Encyclopedia of Philosophy
-- [Category Archives: Philosophy of Mathematics](http://www.iep.utm.edu/category/s-l-m/math/), *Internet Encyclopedia of Philosophy*
-- [The Infinite](http://www.iep.utm.edu/infinite/), entry by Bradley Dowden, *Internet Encyclopedia of Philosophy*
-- [FOM – Foundations Of Mathematics](https://mathweb.ucsd.edu/~sbuss/FOM/), e-mail discussion forum
+* [Mathematics, Foundations of](https://www.rep.routledge.com/articles/overview/mathematics-foundations-of/v-1), by Detlefsen, M., Routledge Encyclopedia of Philosophy
+* [Category Archives: Philosophy of Mathematics](http://www.iep.utm.edu/category/s-l-m/math/), *Internet Encyclopedia of Philosophy*
+* [The Infinite](http://www.iep.utm.edu/infinite/), entry by Bradley Dowden, *Internet Encyclopedia of Philosophy*
+* [FOM – Foundations Of Mathematics](https://mathweb.ucsd.edu/~sbuss/FOM/), e-mail discussion forum
 
 ## Related Entries
 
-Aristotle, Special Topics: mathematics | Brouwer, Luitzen Egbertus Jan | choice, axiom of | Church-Turing Thesis | Frege, Gottlob: theorem and foundations for arithmetic | Gödel, Kurt | Hilbert, David: program in the foundations of mathematics | infinity | Kant, Immanuel: philosophy of mathematics | logic, history of: intuitionistic logic | logic: intuitionistic | mathematical: explanation | mathematics, philosophy of: fictionalism | mathematics, philosophy of: formalism | mathematics, philosophy of: indispensability arguments in the | mathematics, philosophy of: intuitionism | mathematics, philosophy of: nominalism | mathematics, philosophy of: Platonism | mathematics, philosophy of: structuralism | mathematics: constructive | model theory: first-order | plural quantification | Russell’s paradox | set theory | set theory: continuum hypothesis | set theory: independence and large cardinals | style: in mathematics | Turing, Alan | type theory | Whitehead, Alfred North | Wittgenstein, Ludwig: philosophy of mathematics
+[Aristotle, Special Topics: mathematics](../a/aristotle-mathematics.md) | [Brouwer, Luitzen Egbertus Jan](../b/brouwer.md) | [choice, axiom of](../a/axiom-choice.md) | [Church-Turing Thesis](../c/church-turing.md) | [Frege, Gottlob: theorem and foundations for arithmetic](../f/frege-theorem.md) | [Gödel, Kurt](../g/goedel.md) | [Hilbert, David: program in the foundations of mathematics](../h/hilbert-program.md) | [infinity](../i/infinity.md) | [Kant, Immanuel: philosophy of mathematics](../k/kant-mathematics.md) | [logic, history of: intuitionistic logic](../i/intuitionistic-logic-development.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [mathematical: explanation](../m/mathematics-explanation.md) | [mathematics, philosophy of: fictionalism](../f/fictionalism-mathematics.md) | [mathematics, philosophy of: formalism](../f/formalism-mathematics.md) | [mathematics, philosophy of: indispensability arguments in the](../m/mathphil-indis.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [mathematics, philosophy of: nominalism](../n/nominalism-mathematics.md) | [mathematics, philosophy of: Platonism](../p/platonism-mathematics.md) | [mathematics, philosophy of: structuralism](../s/structuralism-mathematics.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [model theory: first-order](../m/modeltheory-fo.md) | [plural quantification](../p/plural-quant.md) | [Russell’s paradox](../r/russell-paradox.md) | [set theory](../s/set-theory.md) | [set theory: continuum hypothesis](../c/continuum-hypothesis.md) | [set theory: independence and large cardinals](../i/independence-large-cardinals.md) | [style: in mathematics](../m/mathematical-style.md) | [Turing, Alan](../t/turing.md) | [type theory](../t/type-theory.md) | [Whitehead, Alfred North](../w/whitehead.md) | [Wittgenstein, Ludwig: philosophy of mathematics](../w/wittgenstein-mathematics.md)
 
 [^antonutti-2010]: Antonutti Marfori, M., 2010. ‘Informal Rigour and Mathematical Practice’, *Studia Logica*, 102: 567–576.
 

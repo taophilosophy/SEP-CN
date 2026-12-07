@@ -1,4 +1,5 @@
 # Pacifism
+
 **First published Thu Jul 6, 2006; substantive revision Mon May 8, 2023**
 
 *Fiala, Andrew*
@@ -273,31 +274,27 @@ Here we will summarize briefly several objections to pacifism and pacifist repli
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pacifism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/pacifism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=pacifism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/pacifism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pacifism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pacifism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pacifism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pacifism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Concerned Philosophers for Peace](http://www.peacephilosophy.org)
-- [The Acorn: Philosophical Studies in Pacifism and Nonviolence](https://acornjournal.net/)
-- [Oxford Bibliographies: Pacifism](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0298.xml)
-- [Gandhi Collected Works](http://gandhiserve.org/e/cwmg/cwmg.htm)
-- [Gandhi Web site](http://www.mkgandhi.org/) v
-- [Center for Global Nonkilling](http://www.nonkilling.org/)
-- [The King Center](http://www.thekingcenter.org/)
-- Journal of Pacifism and Nonviolence
-- [The Russell-Einstein Manifesto](http://www.pugwash.org/about/manifesto.htm).
+* [Concerned Philosophers for Peace](http://www.peacephilosophy.org)
+* [The Acorn: Philosophical Studies in Pacifism and Nonviolence](https://acornjournal.net/)
+* [Oxford Bibliographies: Pacifism](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0298.xml)
+* [Gandhi Collected Works](http://gandhiserve.org/e/cwmg/cwmg.htm)
+* [Gandhi Web site](http://www.mkgandhi.org/) v
+* [Center for Global Nonkilling](http://www.nonkilling.org/)
+* [The King Center](http://www.thekingcenter.org/)
+* Journal of Pacifism and Nonviolence
+* [The Russell-Einstein Manifesto](http://www.pugwash.org/about/manifesto.htm).
 
 ## Related Entries
 
-Addams, Jane | anarchism | civil disobedience | ethics: in Indian Buddhism | James, William | Russell, Bertrand | war
+[Addams, Jane](../a/addams-jane.md) | [anarchism](../a/anarchism.md) | [civil disobedience](../c/civil-disobedience.md) | [ethics: in Indian Buddhism](../e/ethics-indian-buddhism.md) | [James, William](../j/james.md) | [Russell, Bertrand](../r/russell.md) | [war](../w/war.md)
 
 ## Notes（原文脚注）
 
-[^note-1]: This entry focuses on pacifism, which is dialectically related to the ideas and discussions found in the just war theory. There is no space in the present article to adequately consider the detailed and evolving literature on just war theory. Although this entry mentions some key ideas and issues that arise out of the just war theory, its primary focus is on pacifist responses to and interpretant of these ideas. Several key authors and important texts in the just war tradition are mentioned in this article and are listed in the bibliography. Among these are Ramsey 1968 and 1985; Walzer 1977; Luban 1980; Orend, 2000 and 2016; Rodin 2002; Lucas 2006; Teson 2006; McMahan 2009; Fabre 2012; Fabre and Lazar (eds.) 2014; Frowe 2014; Draper 2015; Chan 2016; Orend 2016; May (ed.) 2018; Miesels 2018; Frowe and Lazar (eds.) 2018. For further discussion of just war theory see entry on war.
+[^note-1]: This entry focuses on pacifism, which is dialectically related to the ideas and discussions found in the just war theory. There is no space in the present article to adequately consider the detailed and evolving literature on just war theory. Although this entry mentions some key ideas and issues that arise out of the just war theory, its primary focus is on pacifist responses to and interpretant of these ideas. Several key authors and important texts in the just war tradition are mentioned in this article and are listed in the bibliography. Among these are Ramsey 1968 and 1985; Walzer 1977; Luban 1980; Orend, 2000 and 2016; Rodin 2002; Lucas 2006; Teson 2006; McMahan 2009; Fabre 2012; Fabre and Lazar (eds.) 2014; Frowe 2014; Draper 2015; Chan 2016; Orend 2016; May (ed.) 2018; Miesels 2018; Frowe and Lazar (eds.) 2018. For further discussion of just war theory see entry on [war](../w/war.md).
 
 [^ackerman-2000]: Ackerman, Peter and Jack Duvall, *A Force More Powerful*, New York: St. Martin’s Press, 2000.
 

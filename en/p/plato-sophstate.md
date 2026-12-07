@@ -1,4 +1,5 @@
 # Method and Metaphysics in Plato’s *Sophist* and *Statesman*
+
 **First published Thu Oct 6, 2005; substantive revision Sun Nov 22, 2026**
 
 *Gill, Mary-Louise*
@@ -153,7 +154,7 @@ But if Plato does use the verb “to be” as a complete predicate, why does he 
 
 Notice that on this view the complete use of “is” in Greek does not correspond to existence in our modern sense: we say that horses exist, whereas imaginary objects, such as Pegasus, do not. On the proposed interpretation, anything describable is (exists). So Pegasus is (exists), since we can describe him as a winged horse. On the other hand, what-is-not is nothing at all—indescribable. It was this notion of not-being—nothing—that was responsible for the earlier puzzles about not-being in the *Sophist*. (For criticisms of Brown’s view, see Malcolm 2006b, and for criticisms of Malcolm and Brown, see Leigh 2008.)[^brown-2008][^leigh-2008][^malcolm-2006b]
 
-Supposing that being is a structural kind that functions in two ways, let us consider its operation with categorial and other structural kinds. Take some kind F-ness. F-ness *is itself by itself* (*auto kath’ hauto*), if being links F-ness to its own nature, to what F-ness is by (or because of) itself. For instance, change is changing by itself, largeness is large by itself, heat is hot by itself, the one is one by itself. The associated statements are self-predications of the sort Plato’s characters mention in earlier dialogues (“largeness is large,” “justice is just;” for self-predications in the *Sophist*, see 258b–c). Scholars disagree about how to understand self-predication in Plato. (For a view quite different from that articulated here, see the entry on Plato: middle period metaphysics and epistemology.) In self-predications the item specified by the subject-expression and the item specified by the predicate are identical, but the relation between them is *participation* (cf. Heinaman 1981)[^heinaman-1981]. F-ness has its own nature by (or because of) itself. One might say that the property F-ness *exhausts* what F-ness is in its own right.
+Supposing that being is a structural kind that functions in two ways, let us consider its operation with categorial and other structural kinds. Take some kind F-ness. F-ness *is itself by itself* (*auto kath’ hauto*), if being links F-ness to its own nature, to what F-ness is by (or because of) itself. For instance, change is changing by itself, largeness is large by itself, heat is hot by itself, the one is one by itself. The associated statements are self-predications of the sort Plato’s characters mention in earlier dialogues (“largeness is large,” “justice is just;” for self-predications in the *Sophist*, see 258b–c). Scholars disagree about how to understand self-predication in Plato. (For a view quite different from that articulated here, see the entry on [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md).) In self-predications the item specified by the subject-expression and the item specified by the predicate are identical, but the relation between them is *participation* (cf. Heinaman 1981)[^heinaman-1981]. F-ness has its own nature by (or because of) itself. One might say that the property F-ness *exhausts* what F-ness is in its own right.
 
 F-ness *is* *in relation to other things*, if being links F-ness to something other than itself. For instance, change *is different* from rest. Here being links change to difference, and difference relates change to something other than change. Or change *is the same* as itself: “When we say change is the same as itself, we speak in this way because of its participation in *the same* in relation to itself [*pros heautên*])” (*Sophist* 256a–b). Being links change to sameness, and sameness relates change to itself.
 
@@ -267,21 +268,17 @@ In addition to categorial kinds such as the sophist and statesman, there are als
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-sophstate). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plato-sophstate/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plato-sophstate&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/plato-sophstate/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-sophstate" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-sophstate/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-sophstate&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-sophstate/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Links to the original texts (Perseus Digital Library, Tufts)
-- [*The Sophist*](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DSoph.%3Asection%3D216a)
-- [*The Statesman*](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DStat.%3Asection%3D257a)
+* Links to the original texts (Perseus Digital Library, Tufts)
+* [*The Sophist*](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DSoph.%3Asection%3D216a)
+* [*The Statesman*](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0172%3Atext%3DStat.%3Asection%3D257a)
 
 ## Related Entries
 
-Plato | Plato: *Cratylus* | Plato: middle period metaphysics and epistemology | Plato: on knowledge in the *Theaetetus* | Plato: *Parmenides* | Plato: *Timaeus*
+[Plato](../p/plato.md) | [Plato: *Cratylus*](../p/plato-cratylus.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Plato: on knowledge in the *Theaetetus*](../p/plato-theaetetus.md) | [Plato: *Parmenides*](../p/plato-parmenides.md) | [Plato: *Timaeus*](../p/plato-timaeus.md)
 
 ## Notes（原文脚注）
 

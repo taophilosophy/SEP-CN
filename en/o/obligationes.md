@@ -1,4 +1,5 @@
 # Medieval Theories of *Obligationes*
+
 **First published Wed Jan 19, 2022**
 
 *Yrjönsuuri, Mikko*
@@ -49,7 +50,7 @@ The core two rules of ‘*positio*’ require the respondent to grant any sequen
 
 The core terminology of obligations centers around ‘has to be granted’ (*est concedendum*) and ‘has to be denied’ (*est negandum*). These expressions were widely used in medieval European academic texts even outside logic, but normally with the implication that things that have to be granted are true, and vice versa, what is true must be granted. In obligations treatises, both the connection and the contrast of these expressions to truth is of special importance. What is true and what has to be granted are often not the same thing, because propositions are granted as following from the false *positio*, or on the basis of some other special obligation. That the terms ‘has to be granted’ and ‘has to be denied’ are used in general academic contexts outside obligations can presumably be attributed to the fact that medieval academia predominantly thought about arguments in a dialectical context. Obligations as such would not always be at issue when such terms are used. But it does seem that at least in the fourteenth century, obligations as a branch of logic was taken to address core aspects of what it means when something has to be granted in an argumentative setting.
 
-The medieval logical genre of sophismata (see the entry on sophismata in this encyclopedia) appears especially relevant to obligations. A typical sophism in this sense consists of a case (*casus*), a sophisma sentence, arguments for and against the sophisma sentence based on the case, and a solution. The case is often imagined rather than real or even genuinely possible. One relatively natural way to think of a sophism would thus be to take the case (*casus*) as a *positio* in the sense of obligational disputations. Indeed, Richard Kilvington’s comments of the obligational rules in his *Sophismata* show him thinking that obligational rules regulate how one ought to evaluate sentences on the basis of the case (*casus*) in a sophisma. (See Kretzmann & Kretzmann 1990a and 1990b.)[^kretzmann-1990a][^kretzmann-1990b]
+The medieval logical genre of sophismata (see the entry on [sophismata](../s/sophismata.md) in this encyclopedia) appears especially relevant to obligations. A typical sophism in this sense consists of a case (*casus*), a sophisma sentence, arguments for and against the sophisma sentence based on the case, and a solution. The case is often imagined rather than real or even genuinely possible. One relatively natural way to think of a sophism would thus be to take the case (*casus*) as a *positio* in the sense of obligational disputations. Indeed, Richard Kilvington’s comments of the obligational rules in his *Sophismata* show him thinking that obligational rules regulate how one ought to evaluate sentences on the basis of the case (*casus*) in a sophisma. (See Kretzmann & Kretzmann 1990a and 1990b.)[^kretzmann-1990a][^kretzmann-1990b]
 
 ## 2. Background in Aristotelian logic
 
@@ -115,7 +116,7 @@ A crucial effect of these rules is that at every step where an irrelevant propos
 Now, consider the following disputation as an example:
 
 | *Positum* | You are in Rome. | Accepted as possible. |
-| --- | --- | --- |
+| --------- | ---------------- | --------------------- |
 | Proposition 1 | You are not in Rome or you are a bishop | Granted, true and irrelevant (rule 4). |
 | Proposition 2 | You are a bishop. | Granted, follows (rule 5). |
 
@@ -140,7 +141,7 @@ This change is visible in obligations treatises. When Burley mentions denying th
 *Counterfactual thinking*. Richard Kilvington comments on obligations in his *Sophismata* (S47; Kretzmann & Kretzmann 1990a; 1990b)[^kretzmann-1990a]. In his view, it should not be possible to force the respondent to grant any falsities whatsoever, and the order in which propositions are put forward ought not to have an effect on their evaluation. As Kilvington sees it, the respondent should grant only those falsities which would be true if the *positum* were true. Kilvington gives the following example (S47, (q); Kretzmann & Kretzmann 1990b, 127–8):
 
 | *Positum* | You are in Rome. | Accepted as possible. |
-| --- | --- | --- |
+| --------- | ---------------- | --------------------- |
 | Proposition 1 | ‘You are in Rome’ and ‘you are a bishop’ are similar in truth value. | Denied, since you are not a bishop. |
 | Proposition 2 | You are a bishop. | Denied, does not follow. |
 
@@ -196,20 +197,16 @@ In his discussion of *obligationes* from the very end of the fourteenth century,
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=obligationes). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/obligationes/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=obligationes&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/obligationes/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=obligationes" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/obligationes/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=obligationes&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/obligationes/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Spade, Paul Vincent and Mikko Yrjönsuuri, “Obligationes”, *Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/obligationes/](https://plato.stanford.edu/archives/win2021/entries/obligationes/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=obligationes).]
-- Spade, Paul Vincent, 1996. “[Three Questions by John of Wesel on *Obligationes* and *Insolubilia*](http://pvspade.com/Logic/docs/wesel.pdf),” online manuscript.
+* Spade, Paul Vincent and Mikko Yrjönsuuri, “Obligationes”, *Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/obligationes/](../o/obligationes.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=obligationes).]
+* Spade, Paul Vincent, 1996. “[Three Questions by John of Wesel on *Obligationes* and *Insolubilia*](http://pvspade.com/Logic/docs/wesel.pdf),” online manuscript.
 
 ## Related Entries
 
-Burley [Burleigh], Walter | consequence, medieval theories of | Heytesbury, William | insolubles [= *insolubilia*] | logic: and games | Marsilius of Inghen | medieval philosophy: literary forms of | modality: medieval theories of | Ockham [Occam], William | Paul of Venice | propositions | Richard the Sophister [*Ricardus Sophista, Magister abstractionum*] | *sophismata* [= sophisms] | William of Sherwood
+[Burley \[Burleigh\], Walter](../b/burley.md) | [consequence, medieval theories of](../c/consequence-medieval.md) | [Heytesbury, William](../h/heytesbury.md) | [insolubles \[= *insolubilia*\]](../i/insolubles.md) | [logic: and games](../l/logic-games.md) | [Marsilius of Inghen](../m/marsilius-inghen.md) | [medieval philosophy: literary forms of](../m/medieval-literary.md) | [modality: medieval theories of](../m/modality-medieval.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Paul of Venice](../p/paul-venice.md) | [propositions](../p/propositions.md) | [Richard the Sophister \[*Ricardus Sophista, Magister abstractionum*\]](../r/richard-sophister.md) | [*sophismata* \[= sophisms\]](../s/sophismata.md) | [William of Sherwood](../w/william-sherwood.md)
 
 ## Notes（原文脚注）
 

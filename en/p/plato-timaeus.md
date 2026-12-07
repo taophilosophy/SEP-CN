@@ -1,4 +1,5 @@
 # Plato’s *Timaeus*
+
 **First published Tue Oct 25, 2005; substantive revision Fri May 13, 2022**
 
 *Zeyl, Donald, Sattler, Barbara*
@@ -124,19 +125,15 @@ In the passage that may fairly be taken as the climax of Timaeus’ discourse (9
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-timaeus). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/plato-timaeus/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=plato-timaeus&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/plato-timaeus/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-timaeus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-timaeus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-timaeus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-timaeus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*The Timaeus*](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0180&query=head%3D%236), Greek text and English translation, Perseus Digital Library, Tufts.
+* [*The Timaeus*](http://www.perseus.tufts.edu/cgi-bin/ptext?doc=Perseus%3Atext%3A1999.01.0180&query=head%3D%236), Greek text and English translation, Perseus Digital Library, Tufts.
 
 ## Related Entries
 
-cosmology: ancient | Plato | Plato: middle period metaphysics and epistemology | Platonism: in metaphysics
+cosmology: ancient | [Plato](../p/plato.md) | [Plato: middle period metaphysics and epistemology](../p/plato-metaphysics.md) | [Platonism: in metaphysics](../p/platonism.md)
 
 ## Notes（原文脚注）
 

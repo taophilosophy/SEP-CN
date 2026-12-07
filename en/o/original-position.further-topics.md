@@ -2,15 +2,15 @@
 
 > （《original-position》词条补充材料，源：plato.stanford.edu/entries/original-position/further-topics.html）
 
-#### Supplement to Original Position
+## Supplement to Original Position
 
 ## Further Topics on the Original Position
 
-- Ideal Theory, Strict Compliance and the Well-Ordered Society
-- A Liberal Feminist Critique of the Original Position and Justice within the Family
-- The Original Position and the Law of Peoples
-- Constructivism, Objectivity, Autonomy, and the Original Position
-- Is the Original Position Necessary or Relevant?
+* Ideal Theory, Strict Compliance and the Well-Ordered Society
+* A Liberal Feminist Critique of the Original Position and Justice within the Family
+* The Original Position and the Law of Peoples
+* Constructivism, Objectivity, Autonomy, and the Original Position
+* Is the Original Position Necessary or Relevant?
 
 ### Ideal Theory, Strict Compliance and the Well-Ordered Society
 

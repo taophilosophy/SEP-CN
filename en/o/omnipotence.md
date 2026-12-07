@@ -1,4 +1,5 @@
 # Omnipotence
+
 **First published Tue May 21, 2002; substantive revision Thu May 21, 2026**
 
 *Hoffman, Joshua, Rosenkrantz, Gary*
@@ -218,11 +219,7 @@ Pike argues that the notion of an omnipotent God whose impeccable actions are mo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=omnipotence). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/omnipotence/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=omnipotence&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/omnipotence/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=omnipotence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/omnipotence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=omnipotence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/omnipotence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -230,7 +227,7 @@ Pike argues that the notion of an omnipotent God whose impeccable actions are mo
 
 ## Related Entries
 
-Crescas, Hasdai | evil: problem of | freedom: divine | God: and other ultimates | omniscience | ontological commitment | perfectionism, in moral and political philosophy
+[Crescas, Hasdai](../c/crescas.md) | [evil: problem of](../e/evil.md) | [freedom: divine](../d/divine-freedom.md) | [God: and other ultimates](../g/god-ultimates.md) | [omniscience](../o/omniscience.md) | [ontological commitment](../o/ontological-commitment.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md)
 
 ## Notes（原文脚注）
 
