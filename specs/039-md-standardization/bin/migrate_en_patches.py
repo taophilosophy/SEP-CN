@@ -20,9 +20,19 @@ import os
 import re
 import sys
 from datetime import datetime, timezone
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 sys.path.insert(0, ROOT)
+
+
+def _write(path, text, newline='\n'):
+    """写入前校验目标在仓库根内（Mimosa 路径穿越判据）。"""
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open('w', encoding='utf-8', newline=newline) as fh:
+        fh.write(text)
 from tools.common import repo_path  # noqa: E402
 
 POOL = repo_path('baseline', 'en-patches.json')
@@ -132,8 +142,7 @@ def write_index(patches):
            'note': '生成物，禁手改；正本为同目录 *.patch（ADR-0063 补丁池目录化）。',
            'count': len(index), 'patches': index}
     path = os.path.join(OUTDIR, 'INDEX.json')
-    with open(path, 'w', encoding='utf-8', newline='\n') as f:
-        f.write(json.dumps(idx, ensure_ascii=False, indent=2) + '\n')
+    _write(path, json.dumps(idx, ensure_ascii=False, indent=2) + '\n')
     return index
 
 
@@ -151,8 +160,7 @@ def main(argv):
             with open(path, encoding='utf-8', newline='') as f:
                 p = parse_patch(f.read())
             body = build_patch(p)
-            with open(path, 'w', encoding='utf-8', newline='\n') as f:
-                f.write(body)
+            _write(path, body)
             out.append((p, body))
         write_index(out)
         print(json.dumps({'refreshed': len(out), 'outdir': OUTDIR}, ensure_ascii=False))
@@ -169,8 +177,7 @@ def main(argv):
     for p in pool.get('patches', []):
         body = build_patch(p)
         path = os.path.join(OUTDIR, '%s.patch' % p['id'])
-        with open(path, 'w', encoding='utf-8', newline='\n') as f:
-            f.write(body)
+        _write(path, body)
         out.append((p, body))
     write_index(out)
     os.remove(POOL)

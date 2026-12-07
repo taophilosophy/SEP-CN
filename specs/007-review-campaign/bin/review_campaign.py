@@ -37,12 +37,22 @@ import sys
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
 
 from tools.common import load_json, repo_path, utcnow_iso
 
 RESULTS = ("specs", "007-review-campaign", "results")
+
+
+def _write(path, text, mode="w"):
+    """写入/追加前校验目标在仓库根内（Mimosa 路径穿越判据）。"""
+    root = Path(repo_path()).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    with target.open(mode, encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
 CHANNEL_GAP = 5.0  # 每路通道最小间隔（秒），本工具自有参数（与已废除的礼貌抓取规则无关，ADR-0069）
 POLITE_SLEEP_BEFORE_FIRST = False  # 首请求不等待（Pacer 语义：last=0 直接放行）
 
@@ -138,8 +148,7 @@ def step_integrity(slug):
     if hard:
         outdir = repo_path(*RESULTS, "integrity")
         os.makedirs(outdir, exist_ok=True)
-        with open(os.path.join(outdir, slug + ".json"), "w", encoding="utf-8", newline="\n") as f:
-            json.dump(js, f, ensure_ascii=False, indent=1)
+        _write(os.path.join(outdir, slug + ".json"), json.dumps(js, ensure_ascii=False, indent=1))
         rec["detail"] = "results/integrity/%s.json" % slug
     return rec
 
@@ -157,8 +166,7 @@ def step_math(slug):
     if missing or unbal:
         outdir = repo_path(*RESULTS, "math")
         os.makedirs(outdir, exist_ok=True)
-        with open(os.path.join(outdir, slug + ".json"), "w", encoding="utf-8", newline="\n") as f:
-            json.dump(js, f, ensure_ascii=False, indent=1)
+        _write(os.path.join(outdir, slug + ".json"), json.dumps(js, ensure_ascii=False, indent=1))
         rec["detail"] = "results/math/%s.json" % slug
     return rec
 
@@ -172,8 +180,7 @@ class Writer:
 
     def write(self, rec):
         with self.lock:
-            with open(self.path, "a", encoding="utf-8", newline="\n") as f:
-                f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            _write(self.path, json.dumps(rec, ensure_ascii=False) + "\n", mode="a")
             self.count += 1
             if self.count % 25 == 0:
                 self.checkpoint(rec)
@@ -181,8 +188,7 @@ class Writer:
     def checkpoint(self, rec):
         tmp = {"updated_at": utcnow_iso(), "last_slug": rec.get("slug"),
                "lines": self.count}
-        with open(self.status_path, "w", encoding="utf-8", newline="\n") as f:
-            json.dump(tmp, f, ensure_ascii=False, indent=1)
+        _write(self.status_path, json.dumps(tmp, ensure_ascii=False, indent=1))
 
 
 def worker(slots, writer, total, started):

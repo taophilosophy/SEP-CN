@@ -12,6 +12,7 @@ import argparse
 import json
 import os
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -20,6 +21,18 @@ if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 from tools.cnki_query import safe_key  # noqa: E402
 from tools.register_lib import norm_key_quote  # noqa: E402
+
+
+def _write(path, text, newline=None):
+    """写入前校验目标在仓库根内（Mimosa 路径穿越判据）。"""
+    root = Path(ROOT).resolve()
+    target = Path(path).resolve()
+    target.relative_to(root)
+    if newline is None:
+        target.write_text(text, encoding='utf-8')
+    else:
+        with target.open('w', encoding='utf-8', newline=newline) as fh:
+            fh.write(text)
 
 QD = os.path.join(ROOT, 'specs', '008-terminology-campaign', 'results',
                   'queries', 'termonline-all')
@@ -80,14 +93,10 @@ def main():
     out = {'batch': '058-batch1', 'date': '2026-11-22',
            'evidence': 'specs/008-terminology-campaign/results/queries/termonline-all/',
            'rows': rows}
-    json.dump(out, open(args.out, 'w', encoding='utf-8'), ensure_ascii=False,
-              indent=1)
-    with open(args.out + '.review.tsv', 'w', encoding='utf-8', newline='\n') as f:
-        f.write('\n'.join(review) + '\n')
+    _write(args.out, json.dumps(out, ensure_ascii=False, indent=1))
+    _write(args.out + '.review.tsv', '\n'.join(review) + '\n', newline='\n')
     if args.misses:
-        with open(args.misses, 'w', encoding='utf-8', newline='\n') as f:
-            for t, why in misses:
-                f.write('%s\t%s\n' % (t, why))
+        _write(args.misses, ''.join('%s\t%s\n' % (t, why) for t, why in misses), newline='\n')
     print('rows=%d misses=%d' % (len(rows), len(misses)))
 
 
