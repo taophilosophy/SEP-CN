@@ -441,6 +441,14 @@ pub enum ConvertCommand {
         #[arg(long)]
         normalize: bool,
     },
+    /// 全库转换（默认 dry-run；--write 单进程串行写 en 与 baseline）
+    All {
+        #[arg(long)]
+        write: bool,
+        /// 启用 ADR-0121 格式归一
+        #[arg(long)]
+        normalize: bool,
+    },
     /// 全库重放：逐件与 en/ 现有镜像比对
     CheckAll,
     /// zh/SUMMARY.md → en/SUMMARY.md 镜像（默认 dry-run）
@@ -1331,6 +1339,7 @@ pub fn run(command: Command, root: &Path) -> Envelope {
             ConvertCommand::Entry { slug, write, normalize } => {
                 yuanwen::entry_slug(root, &slug, write, normalize)
             }
+            ConvertCommand::All { write, normalize } => yuanwen::convert_all(root, write, normalize),
             ConvertCommand::CheckAll => yuanwen::check_all(root),
             ConvertCommand::Summary { write } => yuanwen::write_summary(root, write),
         },

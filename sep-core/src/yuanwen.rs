@@ -849,6 +849,61 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
     }))
 }
 
+/// 全库转换：单进程串行，保证 baseline/entries.json 单写者；
+/// 默认 dry-run，`write=true` 才写 en/ 与 baseline。
+pub fn convert_all(root: &std::path::Path, write: bool, normalize: bool) -> crate::Envelope {
+    let path = root.join("baseline").join("entries.json");
+    let text = match std::fs::read_to_string(&path) {
+        Ok(t) => t,
+        Err(err) => {
+            return crate::Envelope::new("convert.all", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_ALL", format!("读 {} 失败: {err}", path.display()))]);
+        }
+    };
+    let base: Value = match serde_json::from_str(&text) {
+        Ok(v) => v,
+        Err(err) => {
+            return crate::Envelope::new("convert.all", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![crate::Diagnostic::error("E_ALL", format!("解析 baseline 失败: {err}"))]);
+        }
+    };
+    let slugs: Vec<String> = base
+        .get("entries")
+        .and_then(|x| x.as_array())
+        .map(|a| {
+            a.iter()
+                .filter_map(|e| e.get("slug").and_then(|s| s.as_str()).map(str::to_string))
+                .collect()
+        })
+        .unwrap_or_default();
+    let total = slugs.len();
+    let mut ok = 0usize;
+    let mut failed: Vec<Value> = Vec::new();
+    for (i, slug) in slugs.iter().enumerate() {
+        let env = entry_slug(root, slug, write, normalize);
+        if env.is_ok() {
+            ok += 1;
+        } else {
+            failed.push(json!({
+                "slug": slug,
+                "exit_code": env.exit_code,
+                "errors": env.errors,
+            }));
+        }
+        if (i + 1) % 50 == 0 || i + 1 == total {
+            eprintln!("convert.all {}/{} ok={} failed={}", i + 1, total, ok, failed.len());
+        }
+    }
+    let code = if failed.is_empty() { crate::EXIT_OK } else { crate::EXIT_VIOLATION };
+    crate::Envelope::new("convert.all", code).with_data(json!({
+        "total": total,
+        "ok": ok,
+        "failed": failed,
+        "write": write,
+        "normalize": normalize,
+    }))
+}
+
 /// 全库重放：逐件转换并与 `en/` 现有镜像比对（主 md＋补充材料）。
 pub fn check_all(root: &std::path::Path) -> crate::Envelope {
     let tasks = root.join("tasks");
