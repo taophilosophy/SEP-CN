@@ -40,3 +40,17 @@ Mimosa 在提交前门禁中反复报告两组高危“路径穿越”：
 
 本次不改变工具功能语义；`args.new`／`args.merged` 仍是操作者显式给定的文件路径（读取目标文件，
 不是落盘边界）。`NOTICE`／`CHANGELOG` 等历史/法律文本不在此次清理范围。
+
+## 追加：同批门禁点名的其余文件（2026-12-07）
+
+- `tools/rebuild_dir.py`：写入 `rewrite_toc`／`cmd_stubs`／`cmd_rebuild`／`toletters`／`flatten` 的
+  路径统一经 `contained_path(ROOT, …, root=ROOT)`，写盘改 `Path.write_text`。
+- `tools/cnki_query.py`：新增 `_ALLOWED_HOSTS`（`api.termonline.cn`、`www.termonline.cn`、
+  `dict.youdao.com`）与 `_checked_url`；所有请求走 `_PinnedHTTPSConnection`：仅 https、
+  解析后拒绝私网/环回/链路本地/保留地址、连接钉在已校验 IP、SNI 用原主机名、禁止 3xx 重定向。
+  凭证路径经 `contained_path(outdir, safe_key(key)+".json")`，写盘改 `Path.write_text`。
+- `tools/tests/test_six_axis.py`：临时文件写入改 `Path.write_text`。
+- 验证：`py_compile` 三文件通过；`TestSixInstruments` 8 项 OK；`rebuild_dir.py check` 可运行
+  （断链计数为既有状态）；`_checked_url` 接受三主机、拒绝 http 与未知主机；`_public_ip('127.0.0.1')`
+  拒绝；`_PinnedHTTPSConnection` 可构造。
+

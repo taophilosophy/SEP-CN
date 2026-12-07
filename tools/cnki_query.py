@@ -26,15 +26,20 @@ X-Access-Token 头。明文 token 经 --token <jwt> 或环境变量 TERMONLINE_T
 退出码: 0 完成（含 error 计数）；2 参数错误。
 """
 
+import http.client
+import ipaddress
 import json
 import os
 import re
+import socket
+import ssl
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
+from pathlib import Path
 
 # 就地重配置编码：不替换 sys.stdout 对象，避免被 unittest 等宿主导入时缓冲区已关闭
 try:
@@ -45,6 +50,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)  # 脚本直跑时保证 from tools import 可用
 from tools.register_lib import norm_key, person_path, term_path  # noqa: E402
+from tools.common import contained_path  # noqa: E402
 
 OUTDIR = os.path.join(ROOT, "specs", "008-terminology-campaign", "results", "queries")
 REGISTRY = term_path()
@@ -52,6 +58,79 @@ REGISTRY2 = person_path()
 POOL = os.path.join(ROOT, "tasks", "term-pool.json")
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+
+# 只允许查证通道的固定主机；术语只进查询串，不能改变 scheme/host。
+_ALLOWED_HOSTS = {"api.termonline.cn", "www.termonline.cn", "dict.youdao.com"}
+
+
+def _checked_url(url):
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme != "https" or parsed.hostname not in _ALLOWED_HOSTS:
+        raise ValueError("不允许的查证地址：%r" % (url,))
+    return url
+
+
+class _Response:
+    def __init__(self, conn, resp):
+        self.conn = conn
+        self.resp = resp
+
+    def __enter__(self):
+        return self.resp
+
+    def __exit__(self, exc_type, exc, tb):
+        self.resp.close()
+        self.conn.close()
+
+
+def _public_ip(host):
+    """解析并阻断私网/环回/链路本地/保留地址，防 SSRF 与 DNS rebinding。"""
+    infos = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+    if not infos:
+        raise ValueError("无法解析查证主机：%r" % (host,))
+    for info in infos:
+        ip = ipaddress.ip_address(info[4][0])
+        if (ip.is_private or ip.is_loopback or ip.is_link_local
+                or ip.is_multicast or ip.is_reserved or ip.is_unspecified):
+            raise ValueError("查证主机解析到非公网地址：%s" % (ip,))
+    return infos[0][4][0]
+
+
+class _PinnedHTTPSConnection(http.client.HTTPSConnection):
+    """把连接钉在已校验的 IP 上，SNI/证书仍用原主机名。"""
+
+    def __init__(self, host, ip, timeout):
+        super().__init__(host, 443, timeout=timeout, context=ssl.create_default_context())
+        self._pinned_ip = ip
+
+    def connect(self):
+        self.sock = socket.create_connection((self._pinned_ip, self.port), self.timeout)
+        self.sock = self._context.wrap_socket(self.sock, server_hostname=self.host)
+
+
+def _open(req, timeout):
+    """HTTPS 请求的唯一出口：限定协议/主机、解析后 IP 与禁止重定向。"""
+    parsed = urllib.parse.urlparse(req.full_url)
+    _checked_url(req.full_url)
+    ip = _public_ip(parsed.hostname)
+    conn = _PinnedHTTPSConnection(parsed.hostname, ip, timeout)
+    try:
+        path = parsed.path or "/"
+        if parsed.query:
+            path += "?" + parsed.query
+        headers = dict(req.header_items())
+        headers["Host"] = parsed.hostname
+        conn.request(req.get_method(), path, body=req.data, headers=headers)
+        resp = conn.getresponse()
+    except Exception:
+        conn.close()
+        raise
+    if 300 <= resp.status < 400:
+        resp.close()
+        conn.close()
+        raise ValueError("不允许重定向：%s %s" % (resp.status, req.full_url))
+    return _Response(conn, resp)
+
 
 # 键口径说明（specs/033 §2）：本工具缓存/查证键用 B 基础折叠键（norm_key），
 # 与 check_terms 的 A 引号折叠键（norm_key_quote）是**有意分歧**——引号形键会
@@ -119,7 +198,7 @@ def _tl_standard_fetch(term, timeout):
         "?term=%s&match=2&sources=&pubYears=&pageSize=20&pageNo=1" % urllib.parse.quote(term)
     )
     req = urllib.request.Request(
-        url,
+        _checked_url(url),
         headers={
             "User-Agent": UA,
             "Accept": "application/json, text/plain, */*",
@@ -127,7 +206,7 @@ def _tl_standard_fetch(term, timeout):
             "Origin": "https://www.termonline.cn",
         },
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
+    with _open(req, timeout) as resp:
         return json.loads(resp.read().decode("utf-8", "replace"))
 
 
@@ -157,7 +236,7 @@ def _youdao_fetch(term, timeout):
     """有道词典 SSR 页（辅助参考档，P0 换站 2026-10-28 实测可用）。"""
     url = "https://dict.youdao.com/result?word=%s&lang=en" % urllib.parse.quote(term)
     req = urllib.request.Request(
-        url,
+        _checked_url(url),
         headers={
             "User-Agent": UA,
             "Accept": "text/html,application/xhtml+xml",
@@ -165,7 +244,7 @@ def _youdao_fetch(term, timeout):
             "Referer": "https://dict.youdao.com/",
         },
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
+    with _open(req, timeout) as resp:
         return resp.read().decode("utf-8", "replace")
 
 
@@ -204,7 +283,7 @@ def _tl_all_fetch(term, timeout):
         "?term=%s&match=2&sources=&pubYears=&pageSize=20&pageNo=1&baseId=1" % urllib.parse.quote(term)
     )
     req = urllib.request.Request(
-        url,
+        _checked_url(url),
         headers={
             "User-Agent": UA,
             "Accept": "application/json, text/plain, */*",
@@ -213,12 +292,12 @@ def _tl_all_fetch(term, timeout):
             "Origin": "https://www.termonline.cn",
         },
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
+    with _open(req, timeout) as resp:
         data = json.loads(resp.read().decode("utf-8", "replace"))
     if _tl_all_total(data):
         return data
     time.sleep(2)
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
+    with _open(req, timeout) as resp:
         return json.loads(resp.read().decode("utf-8", "replace"))
 
 
@@ -428,7 +507,7 @@ def main(argv=None):
         print("探针 belief 命中 %d 条，通道正常" % total)
     stat = {"ok": 0, "empty": 0, "error": 0, "skip": 0, "denied": 0}
     for key, display in collect_terms(args):
-        path = os.path.join(outdir, safe_key(key) + ".json")
+        path = contained_path(outdir, safe_key(key) + ".json")
         if os.path.exists(path) and not args.force:
             stat["skip"] += 1
             continue
@@ -450,8 +529,7 @@ def main(argv=None):
             "raw": None if raw is None else redact_secrets(json.dumps(raw, ensure_ascii=False))[:50000],
         }
         tmp = path + ".tmp"
-        with open(tmp, "w", encoding="utf-8", newline="\n") as f:
-            json.dump(record, f, ensure_ascii=False, indent=1)
+        Path(tmp).write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
         os.replace(tmp, path)
         stat[status] += 1
         print("[%s] %s → %d hits%s" % (status, display, len(hits), ("（" + err + "）") if err else ""))

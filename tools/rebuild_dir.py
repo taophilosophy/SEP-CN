@@ -18,10 +18,15 @@ import os
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from tools.common import contained_path  # noqa: E402
+
 SNAPSHOT = os.path.join(ROOT, ".github", "sep-baseline", "official-snapshot.json")
 OUT = os.path.join(ROOT, "specs", "001-sep-sync-pipeline", "dir-rebuild")
 CJK = re.compile(r"[\u3000-\u303f\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")
@@ -308,8 +313,7 @@ def rewrite_toc(src, dst, mapper):
         ind, t, p = hit
         out.append("%s* [%s](%s)" % (ind, t, p))
         kept += 1
-    with open(dst, "w", encoding="utf-8", newline="\n") as f:
-        f.write("\n".join(out) + "\n")
+    Path(contained_path(ROOT, dst, root=ROOT)).write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
     return kept
 
 
@@ -320,10 +324,12 @@ def cmd_rebuild():
     n2 = rewrite_toc(os.path.join(ROOT, "mu-lu-s.md"), os.path.join(ROOT, "mu-lu-s.md"), mm)
     print("SUMMARY kept=%d stats=%s" % (n1, json.dumps(sm.stats, ensure_ascii=False)))
     print("mu-lu-s kept=%d stats=%s" % (n2, json.dumps(mm.stats, ensure_ascii=False)))
-    with open(os.path.join(OUT, "rebuild-review.json"), "w", encoding="utf-8") as f:
-        json.dump({"summary": sm.review, "mu-lu-s": mm.review}, f, ensure_ascii=False, indent=1)
-    with open(os.path.join(OUT, "slug-map.json"), "w", encoding="utf-8") as f:
-        json.dump({s: {"line_no": ln} for s, ln in sorted(sm.used.items())}, f, ensure_ascii=False, indent=1)
+    Path(contained_path(OUT, "rebuild-review.json")).write_text(
+        json.dumps({"summary": sm.review, "mu-lu-s": mm.review}, ensure_ascii=False, indent=1),
+        encoding="utf-8", newline="\n")
+    Path(contained_path(OUT, "slug-map.json")).write_text(
+        json.dumps({s: {"line_no": ln} for s, ln in sorted(sm.used.items())}, ensure_ascii=False, indent=1),
+        encoding="utf-8", newline="\n")
     print("review items: %d" % (len(sm.review) + len(mm.review)))
 
 
@@ -339,12 +345,11 @@ def cmd_stubs():
             continue
         d = os.path.join(ROOT, mm.group(1))
         os.makedirs(d, exist_ok=True)
-        p = os.path.join(d, path)
+        p = contained_path(ROOT, mm.group(1), path, root=ROOT)
         if os.path.exists(p):
             skipped += 1
             continue
-        with open(p, "w", encoding="utf-8", newline="\n") as f:
-            f.write("# " + unescape(title) + "\n")
+        Path(p).write_text("# " + unescape(title) + "\n", encoding="utf-8", newline="\n")
         created += 1
     print("chinese stubs created=%d skipped=%d" % (created, skipped))
 
@@ -410,7 +415,7 @@ def cmd_toletters():
 
     # 3) SUMMARY/mu-lu-s：](<slug>.md) → ](<letter>/<slug>.md)
     for name in ("zh/SUMMARY.md", "zh/mu-lu-s.md"):
-        txt = open(os.path.join(ROOT, name), encoding="utf-8").read()
+        txt = Path(contained_path(ROOT, name, root=ROOT)).read_text(encoding="utf-8")
 
         def repl(m):
             path = m.group(1)
@@ -423,7 +428,7 @@ def cmd_toletters():
 
         new, n = re.subn(r"\]\(([^)]+\.md)\)", repl, txt)
         if n:
-            open(os.path.join(ROOT, name), "w", encoding="utf-8", newline="\n").write(new)
+            Path(contained_path(ROOT, name, root=ROOT)).write_text(new, encoding="utf-8", newline="\n")
         print("%s 链接改写 %d 处" % (name, n))
     print("toletters: moved=%d (git mv %d)" % (moved, git_moved))
 
@@ -485,10 +490,10 @@ def cmd_flatten():
 
     # 3) SUMMARY/mu-lu-s：](<slug>/index.md) → ](<slug>.md)
     for name in ("zh/SUMMARY.md", "zh/mu-lu-s.md"):
-        txt = open(os.path.join(ROOT, name), encoding="utf-8").read()
+        txt = Path(contained_path(ROOT, name, root=ROOT)).read_text(encoding="utf-8")
         new, n = re.subn(r"\]\(([^)]+?)/index\.md\)", r"](\1.md)", txt)
         if n:
-            open(os.path.join(ROOT, name), "w", encoding="utf-8", newline="\n").write(new)
+            Path(contained_path(ROOT, name, root=ROOT)).write_text(new, encoding="utf-8", newline="\n")
         print("%s 链接改写 %d 处" % (name, n))
     print("flatten: moved=%d (git mv %d)" % (moved, git_moved))
 

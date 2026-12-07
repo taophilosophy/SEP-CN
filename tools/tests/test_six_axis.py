@@ -5,6 +5,7 @@ import os
 import sys
 import tempfile
 import unittest
+from pathlib import Path
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, REPO)
@@ -58,13 +59,14 @@ class TestSixInstruments(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.path = os.path.join(self.tmp.name, "sample.md")
-        with open(self.path, "w", encoding="utf-8", newline="\n") as f:
-            f.write(
-                "# 样本\n\n"
-                "他说：“凡不可说的，应当沉默。”\n\n"
-                "速度达到 5km，另一处写 5 km。\n\n"
-                '省略号写成了...，引号用了"直引号"。\n'
-            )
+        Path(self.path).write_text(
+            "# 样本\n\n"
+            "他说：“凡不可说的，应当沉默。”\n\n"
+            "速度达到 5km，另一处写 5 km。\n\n"
+            '省略号写成了...，引号用了"直引号"。\n',
+            encoding="utf-8",
+            newline="\n",
+        )
 
     def tearDown(self):
         self.tmp.cleanup()
