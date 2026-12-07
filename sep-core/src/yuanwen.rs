@@ -750,7 +750,7 @@ pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md:
     missing_links.extend(missing_entry_links(&md, root));
     missing_links.sort();
     missing_links.dedup();
-    let leak: Vec<char> = ['\x00', '\x07', '\x14', '\x15', '\x16', '\x17', '\x1b']
+    let leak: Vec<char> = ['\x00', '\x07', '\x14', '\x15', '\x16', '\x17', '\x18', '\x1b']
         .into_iter()
         .filter(|c| md.contains(*c))
         .collect();

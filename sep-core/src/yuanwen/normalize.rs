@@ -15,6 +15,16 @@ static FENCE_OPEN_RE: LazyLock<Regex> =
 static HEADING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^#{1,6}\s").unwrap());
 static ORDERED_TEXT_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^(\s*[*+-]\s+)(\d+)\.(\s+)").unwrap());
+static ORDERED_ITEM_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^(\s*)(\d+)([.)])(\s+)").unwrap());
+static LINK_LABEL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(!?\[)([^\[\]]*)(\]\([^)]*\))").unwrap());
+static LINK_DEST_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\]\([^)]*\)").unwrap());
+static AUTOLINK_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"<https?://[^>]+>").unwrap());
+static BARE_URL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"https?://[^\s<>]+").unwrap());
 static HTML_TAG_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(r"(?i)<\s*/?\s*(?:table|thead|tbody|tfoot|tr|td|th|caption|div)\b").unwrap()
 });
@@ -56,11 +66,98 @@ fn normalize_list_markers(lines: &mut [String], fences: &[bool]) {
         if fences[i] {
             continue;
         }
-        let start = line.len() - line.trim_start().len();
-        let rest = &line[start..];
-        if rest == "-" || rest.starts_with("- ") || rest.starts_with("-\t") {
-            line.replace_range(start..start + 1, "*");
+        // 跳过缩进与块引用前缀（> > ...），列表符可出现在引用块内。
+        let bytes = line.as_bytes();
+        let mut pos = 0usize;
+        loop {
+            while pos < bytes.len() && (bytes[pos] == b' ' || bytes[pos] == b'\t') {
+                pos += 1;
+            }
+            if pos < bytes.len() && bytes[pos] == b'>' {
+                pos += 1;
+                continue;
+            }
+            break;
         }
+        let rest = &line[pos..];
+        if rest == "-" || rest.starts_with("- ") || rest.starts_with("-\t") {
+            line.replace_range(pos..pos + 1, "*");
+        }
+    }
+}
+
+fn normalize_ordered_lists(lines: &mut [String], fences: &[bool]) {
+    for (i, line) in lines.iter_mut().enumerate() {
+        if fences[i] {
+            continue;
+        }
+        let bytes = line.as_bytes();
+        let mut pos = 0usize;
+        loop {
+            while pos < bytes.len() && (bytes[pos] == b' ' || bytes[pos] == b'\t') {
+                pos += 1;
+            }
+            if pos < bytes.len() && bytes[pos] == b'>' {
+                pos += 1;
+                continue;
+            }
+            break;
+        }
+        let rest = &line[pos..];
+        if let Some(c) = ORDERED_ITEM_RE.captures(rest) {
+            let indent = c.get(1).map_or("", |m| m.as_str()).to_string();
+            let punct = c.get(3).map_or(".", |m| m.as_str()).to_string();
+            let ws = c.get(4).map_or(" ", |m| m.as_str()).to_string();
+            let suffix = rest[c.get(0).unwrap().end()..].to_string();
+            line.replace_range(pos.., &format!("{indent}1{punct}{ws}{suffix}"));
+        }
+    }
+}
+
+fn normalize_link_labels(lines: &mut [String], fences: &[bool]) {
+    for (i, line) in lines.iter_mut().enumerate() {
+        if fences[i] {
+            continue;
+        }
+        *line = LINK_LABEL_RE
+            .replace_all(line, |caps: &regex::Captures| {
+                let pre = caps.get(1).map_or("", |m| m.as_str());
+                let text = caps.get(2).map_or("", |m| m.as_str()).trim();
+                let post = caps.get(3).map_or("", |m| m.as_str());
+                format!("{pre}{text}{post}")
+            })
+            .to_string();
+    }
+}
+
+fn normalize_bare_urls(lines: &mut [String], fences: &[bool]) {
+    for (i, line) in lines.iter_mut().enumerate() {
+        if fences[i] {
+            continue;
+        }
+        let mut store: Vec<String> = Vec::new();
+        let mut s = LINK_DEST_RE
+            .replace_all(line, |caps: &regex::Captures| {
+                store.push(caps.get(0).unwrap().as_str().to_string());
+                format!("]\x18{}\x18", store.len() - 1)
+            })
+            .to_string();
+        s = AUTOLINK_RE
+            .replace_all(&s, |caps: &regex::Captures| {
+                store.push(caps.get(0).unwrap().as_str().to_string());
+                format!("\x18{}\x18", store.len() - 1)
+            })
+            .to_string();
+        s = BARE_URL_RE
+            .replace_all(&s, |caps: &regex::Captures| {
+                let url = caps.get(0).unwrap().as_str().trim_end_matches([',', ';', ':']);
+                format!("<{url}>")
+            })
+            .to_string();
+        for (idx, v) in store.iter().enumerate() {
+            s = s.replace(&format!("\x18{idx}\x18"), v);
+        }
+        *line = s;
     }
 }
 
@@ -337,6 +434,9 @@ pub fn normalize_markdown(input: &str) -> String {
     let fences = fence_flags(&lines);
     strip_trailing_spaces(&mut lines, &fences);
     normalize_list_markers(&mut lines, &fences);
+    normalize_ordered_lists(&mut lines, &fences);
+    normalize_link_labels(&mut lines, &fences);
+    normalize_bare_urls(&mut lines, &fences);
     normalize_heading_levels(&mut lines, &fences);
     escape_ordered_text(&mut lines, &fences);
     fenced_code_language(&mut lines);
