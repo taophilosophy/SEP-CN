@@ -1,4 +1,5 @@
 # Moral Particularism and Moral Generalism
+
 **First published Tue Nov 22, 2016; substantive revision Mon May 1, 2023**
 
 *Ridge, Michael, McKeever, Sean*
@@ -193,11 +194,7 @@ A very different practical argument for generalism has roots in the Kantian trad
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-particularism-generalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-particularism-generalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-particularism-generalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/moral-particularism-generalism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-particularism-generalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-particularism-generalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-particularism-generalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-particularism-generalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -205,7 +202,7 @@ A very different practical argument for generalism has roots in the Kantian trad
 
 ## Related Entries
 
-consequentialism | ethics: deontological | ethics: virtue | generic generalizations | moral epistemology | moral intuitionism | moral non-naturalism | moral particularism | naturalism: moral | reasons for action: agent-neutral vs. agent-relative | reasons for action: internal vs. external | reasons for action: justification, motivation, explanation | Ross, William David | thick ethical concepts
+[consequentialism](../c/consequentialism.md) | [ethics: deontological](../e/ethics-deontological.md) | [ethics: virtue](../e/ethics-virtue.md) | [generic generalizations](../g/generics.md) | [moral epistemology](../m/moral-epistemology.md) | [moral intuitionism](../i/intuitionism-ethics.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [moral particularism](../m/moral-particularism.md) | [naturalism: moral](../n/naturalism-moral.md) | [reasons for action: agent-neutral vs. agent-relative](../r/reasons-agent.md) | [reasons for action: internal vs. external](../r/reasons-internal-external.md) | [reasons for action: justification, motivation, explanation](../r/reasons-just-vs-expl.md) | [Ross, William David](../w/william-david-ross.md) | [thick ethical concepts](../t/thick-ethical-concepts.md)
 
 ### Acknowledgments
 
@@ -249,7 +246,7 @@ Section 2 draws on McKeever and Ridge 2006: chapter 1, though this entry departs
 
 [^dancy-1993]: Dancy, Jonathan, 1993, *Moral Reasons*, Oxford: Blackwell.
 
-[^dancy-2013]: –––, 2013, “Moral Particularism”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/moral-particularism/](https://plato.stanford.edu/archives/fall2013/entries/moral-particularism/)>
+[^dancy-2013]: –––, 2013, “Moral Particularism”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/moral-particularism/](../m/moral-particularism.md)>
 
 [^dancy-2004]: –––, 2004, *Ethics Without Principles*, Oxford: Oxford University Press.
 

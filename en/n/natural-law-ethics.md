@@ -1,4 +1,5 @@
 # The Natural Law Tradition in Ethics
+
 **First published Mon Sep 23, 2002; substantive revision Wed Apr 30, 2025**
 
 *Murphy, Mark*
@@ -141,11 +142,7 @@ Natural law theorists who take this route would still be left with the question 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=natural-law-ethics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/natural-law-ethics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=natural-law-ethics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/natural-law-ethics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=natural-law-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/natural-law-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=natural-law-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/natural-law-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -153,7 +150,7 @@ Natural law theorists who take this route would still be left with the question 
 
 ## Related Entries
 
-Aquinas, Thomas | double effect, doctrine of | Duns Scotus, John | Hobbes, Thomas | Hooker, Richard | Locke, John | nature of law: natural law theories | practical reason: medieval theories of | Stoicism | Suárez, Francisco
+[Aquinas, Thomas](../a/aquinas.md) | [double effect, doctrine of](../d/double-effect.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Hobbes, Thomas](../h/hobbes.md) | Hooker, Richard | [Locke, John](../l/locke.md) | [nature of law: natural law theories](../n/natural-law-theories.md) | [practical reason: medieval theories of](../p/practical-reason-med.md) | [Stoicism](../s/stoicism.md) | [Suárez, Francisco](../s/suarez.md)
 
 [^adams-1999]: Adams, Robert Merrihew, 1999, *Finite and Infinite Goods: A Framework for Ethics*, Oxford: Oxford University Press.
 

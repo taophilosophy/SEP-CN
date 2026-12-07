@@ -1,4 +1,5 @@
 # Mary Shepherd
+
 **First published Sun May 28, 2017; substantive revision Mon Mar 13, 2023**
 
 *Bolton, Martha*
@@ -11,7 +12,7 @@ Causality is the center of her metaphysical and epistemic systems. Shepherd cont
 
 The main source of information about Shepherd’s life is a family memoir written by her daughter and published for private use (Brandreath 1886)[^brandreath-1886]. Shepherd was born on an estate near Edinburgh where she lived until she married in 1808. We know she was taught Latin, geography, mathematics, and history by a private tutor who also discussed some philosophy (Brandreath 1886: 26)[^brandreath-1886]. As a student, she choose to write essays on metaphysics often faulting the logic of Hume’s atheistic writings and Priestly’s Unitarianism (Brandreath 1881: 28–9). Her published works were written after her marriage. But in 1802, a controversy in Edinburgh made a lasting impression on her. The incident prompted Thomas Brown to publish the first of several tracts defending Hume against the charge of atheism and advocating a universal constant conjunction account of cause and effect. Shepherd mentions this in her first book as a sign of the public’s susceptibility to the pernicious influence of Hume and a motive for her literary project. ERCE devotes a chapter to objections to Brown’s regularity theory of causes and another to detailed critique of the empirical results regarding the cause of sentience announced by William Lawrence, a physiologist who adopted Hume’s account of causation (on the latter, see Boyle 2021, Paoletti 2011, LoLordo forthcoming)[^boyle-2021][^paoletti-2011].
 
-In the early 1820s, Shepherd accompanied her husband to Cambridge while he studied for a master’s degree awarded in 1823. Although there seems to be no record of the people she conversed with there, it might well be that William Whewell, who held a university fellowship at that time, was among them. The family history records that he used one of her books as a text book. He was deeply interested in devising a workable and productive method of empirical inquiry but it was not until 1860 that he achieved his theory of induction (see the entry on William Whewell; on Shepherd’s interest in shoring up scientific practice, see McRobert 2002). Her daughter reports that he was a frequent guest of the couple who resided in London. The Shepherds corresponded with Charles Babbage, who wrote a treatise on computational mathematical induction (Babbage, 1989)[^babbage-1989]. The couple’s social circle included men and women of science, literary figures, and others of intellectual accomplishment. She was known for her unanswerable logic and passion for abstract metaphysical reasoning.
+In the early 1820s, Shepherd accompanied her husband to Cambridge while he studied for a master’s degree awarded in 1823. Although there seems to be no record of the people she conversed with there, it might well be that William Whewell, who held a university fellowship at that time, was among them. The family history records that he used one of her books as a text book. He was deeply interested in devising a workable and productive method of empirical inquiry but it was not until 1860 that he achieved his theory of induction (see the entry on [William Whewell](../w/whewell.md); on Shepherd’s interest in shoring up scientific practice, see McRobert 2002). Her daughter reports that he was a frequent guest of the couple who resided in London. The Shepherds corresponded with Charles Babbage, who wrote a treatise on computational mathematical induction (Babbage, 1989)[^babbage-1989]. The couple’s social circle included men and women of science, literary figures, and others of intellectual accomplishment. She was known for her unanswerable logic and passion for abstract metaphysical reasoning.
 
 In addition to works mentioned above, Shepherd published three articles: critical remarks on the metaphysics of John Fearn, a retired naval officer (Shepherd 1828a), a very effective reply to Fearn’s counter-critique of her metaphysics (Shepherd 1832), and an article on the single and erect object of vision (Shepherd 1827b). In the present article, we focus on her two main philosophical works.[^note-1]
 
@@ -139,22 +140,18 @@ What happens to an individual mind when its present body dies? The individual mi
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mary-shepherd). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mary-shepherd/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mary-shepherd&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mary-shepherd/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mary-shepherd" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mary-shepherd/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mary-shepherd&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mary-shepherd/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- McRobert, Jennifer, 2002 [2014], “[Mary Shepherd and the Causal Relation](https://philpapers.org/archive/MCRMSA.pdf)”, manuscript on historical background of Shepherd’s work, at philpapers.org
-- –––, 2002, “ [ Mary Shepherd and the University](https://philpapers.org/rec/MCRMSA-2)”
-- –––, 1999, “ [ Mary Shepherd’s Refutation of Idealism](https://philpapers.org/archive/MCRMSR-2.pdf)’
-- Shepherd (1777–1847), [Project Vox](https://projectvox.org/shepherd-1777-1847/).
+* McRobert, Jennifer, 2002 [2014], “[Mary Shepherd and the Causal Relation](https://philpapers.org/archive/MCRMSA.pdf)”, manuscript on historical background of Shepherd’s work, at philpapers.org
+* –––, 2002, “ [ Mary Shepherd and the University](https://philpapers.org/rec/MCRMSA-2)”
+* –––, 1999, “ [ Mary Shepherd’s Refutation of Idealism](https://philpapers.org/archive/MCRMSR-2.pdf)’
+* Shepherd (1777–1847), [Project Vox](https://projectvox.org/shepherd-1777-1847/).
 
 ## Related Entries
 
-Berkeley, George | Hume, David | perception: the contents of | rationalism vs. empiricism | Reid, Thomas | Scottish Philosophy: in the 19th century | Whewell, William
+[Berkeley, George](../b/berkeley.md) | [Hume, David](../h/hume.md) | [perception: the contents of](../p/perception-contents.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [Reid, Thomas](../r/reid.md) | [Scottish Philosophy: in the 19th century](../s/scottish-19th.md) | [Whewell, William](../w/whewell.md)
 
 ### Acknowledgments
 
@@ -200,7 +197,7 @@ The author thanks Jennifer McRobert for sharing some of her research on Shepherd
 
 [^bolton-2019]: –––, 2019, “Lady Mary Shepherd and David Hume on Cause and Effect”, in *Feminist History of Philosophy: The Recovery and Evaluation of Women’s Philosophical Work*, Eileen O’Neill and Marcy Lascano (eds,), Cham: Springer: 129–152.
 
-[^bolton-2017]: –––, 2017, “Mary Shepherd”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/mary-shepherd/](https://plato.stanford.edu/archives/win2017/entries/mary-shepherd/)>.
+[^bolton-2017]: –––, 2017, “Mary Shepherd”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/mary-shepherd/](../m/mary-shepherd.md)>.
 
 [^boyle-2020a]: Boyle, Deborah, 2020a, “Mary Shepherd on Mind, Soul and Self”, *Journal of the History of Philosophy*, 58(1): 93–112.
 
@@ -244,6 +241,6 @@ The author thanks Jennifer McRobert for sharing some of her research on Shepherd
 
 [^reid-1785]: [EIP] Reid, Thomas, 1785 [2002], *Essays on the Intellectual Powers of Man*, Dublin. Reprinted Derek Brookes (ed. and annotation) and Knud Haakonssen (annotation and Introduction), University Park, PA, Pennsylvania State University Press, 2002.
 
-[^snyder-2012]: Snyder, Laura J., 2012 “William Whewell”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/whewell/](https://plato.stanford.edu/archives/win2012/entries/whewell/)>.
+[^snyder-2012]: Snyder, Laura J., 2012 “William Whewell”, *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/whewell/](../w/whewell.md)>.
 
 [^wilson-2022]: Wilson, Jessica, 2022, “On Mary Shepherd’s *Essay upon the Relation of Cause and Effect*”, in *Neglected Classics of Philosophy* (Volume II), Eric Schliesser (ed.), Oxford: Oxford University Press, pp. 141–171.

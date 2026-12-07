@@ -1,4 +1,5 @@
 # Monotheism
+
 **First published Tue Nov 1, 2005; substantive revision Mon Jul 30, 2018**
 
 *Wainwright, William*
@@ -130,14 +131,14 @@ The problem, in short is this. In order to be valid, “sufficient causal condit
 Both defects can be remedied, though. Even theists with robust views of human freedom would presumably endorse
 
 | 1\*. | Necessarily, if any *x* is God, then for every concrete object distinct from *x*, the activity of *x* is a causally necessary condition for its existence, and if there are in fact one or more contingent beings distinct from *x*, then the activity of *x* is causally sufficient (in the strong sense) for the existence of at least one of them. |
-| --- | --- |
+| ---- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 (1\*) is sufficient to yield our conclusion. For if the first god is a causally necessary condition of the existence of every other concrete object, then the second god is not a causally sufficient condition (in the strong sense) of the existence of *any* contingent being. Similarly, if the first god is a causally sufficient condition (in the strong sense) of the existence of at least one contingent being, then the second god is not a necessary condition of the existence of at least one concrete object that is distinct from itself. And, of course, similar conclusions are true of the second god.
 
 Moreover, if God is a necessary being as many theists believe (that is, if God exists and is God in every possible world), then the argument’s first defect can be remedied as well, since the mere *possibility* of the existence of contingent beings will be sufficient to establish God’s necessary unicity. For consider the following argument:
 
 | 1\*. | Necessarily, if any *x* is God, then for every concrete object distinct from *x*, the activity of *x* is a causally necessary condition for its existence, and if there are in fact one or more contingent beings distinct from *x*, then the activity of *x* is causally sufficient (in the strong sense) for the existence of at least one of them. |
-| --- | --- |
+| ---- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 Suppose, then, that
 
@@ -349,11 +350,7 @@ Venkatanatha (1268–1369) offers a different resolution. He does distinguish �
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=monotheism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/monotheism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=monotheism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/monotheism/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=monotheism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/monotheism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=monotheism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/monotheism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -361,7 +358,7 @@ Venkatanatha (1268–1369) offers a different resolution. He does distinguish �
 
 ## Related Entries
 
-al-Ghazali | Aquinas, Thomas | Cambridge Platonists | Duns Scotus, John | God: and other ultimates | Ockham [Occam], William | omnipotence | omniscience | trinity
+[al-Ghazali](../a/al-ghazali.md) | [Aquinas, Thomas](../a/aquinas.md) | [Cambridge Platonists](../c/cambridge-platonists.md) | [Duns Scotus, John](../d/duns-scotus.md) | [God: and other ultimates](../g/god-ultimates.md) | [Ockham \[Occam\], William](../o/ockham.md) | [omnipotence](../o/omnipotence.md) | [omniscience](../o/omniscience.md) | [trinity](../t/trinity.md)
 
 ## Notes（原文脚注）
 

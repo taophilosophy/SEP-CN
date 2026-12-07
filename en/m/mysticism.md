@@ -1,4 +1,5 @@
 # Mysticism
+
 **First published Thu Nov 11, 2004; substantive revision Fri Sep 4, 2026**
 
 *Jones, Richard, Gellman, Jerome*
@@ -277,7 +278,7 @@ Essentialists and others often rely on the alleged uniformity of claims of mysti
 
 Diversity of mystical claims, and especially any genuinely conflicting claims, would impact the Argument from Experience for the epistemic value of mystical experiences. Can belief in any of the conflicting clams be rational? There are experiences of nonpersonal ultimate realities, such as the Brahman of Advaita Vedanta. Brahman cannot be an ultimate reality if God is (Hick 1989, 234–235)[^hick-1989] since it is devoid of all personal features. Furthermore, different theistic faiths claim experience of the one and only God, ostensibly justifying beliefs that are in contradiction with one another (Flew 1966, 126)[^flew-1966]. If theistic mystical experiences lead to such contradictory results, they cannot provide evidence in favor of their validity as experiences of God.
 
-Philosophers and theologians have proposed different ways of dealing with conflicting mystical claims. (See entry on [Religious Diversity](https://plato.stanford.edu/entries/religious-pluralism).) For example, Michael Stoeber ranks theistic experiences occurring after a mystical experience empty of all differentiated content to be higher in importance, calling them “theo-monistic” experiences (Stoeber 1994)[^stoeber-1994]. But Advaitins discount all theistic experiences as experiences in which the mind is not yet clear of illusory content.
+Philosophers and theologians have proposed different ways of dealing with conflicting mystical claims. (See entry on [Religious Diversity](../r/religious-pluralism.md).) For example, Michael Stoeber ranks theistic experiences occurring after a mystical experience empty of all differentiated content to be higher in importance, calling them “theo-monistic” experiences (Stoeber 1994)[^stoeber-1994]. But Advaitins discount all theistic experiences as experiences in which the mind is not yet clear of illusory content.
 
 Even if a philosophical or theological solution succeeds, the body of experiential data is too large to simply scrap on the grounds of contradictory claims. We should endeavor to retain as much of the conflicting data as possible by seeking some means of conciliation. Notice also that even if a philosophical or theological way to reconcile the competing claims is found, the divergence of claims that mystics themselves make still damages the idea that we should accept mystical claims concerning what is experienced in mystical experiences under a “principle of credulity” (Swinburne 2004)[^swinburne-2004] — i.e., experiences should be accepted as cognitive until defeated by rational considerations, and the burden of proof shifts to critics. The problem remains that some of the diverse knowledge claims *contradict* each other on the basic nature of what is allegedly experienced. For example, is what is experienced personal in nature (as with a god) or nonpersonal (as with Brahman)? Is an individual self/soul an independent transcendent entity (as with the Samkhya-Yoga and Jaina *purusha*), or is it in constant contact with a god, or does it not exist at all? And when the specific nature of the reality is added (e.g., the differences in the nature of God in the various Abrahamic and Vedantic theisms), the number of mystics who have the “correct” understanding drops further.
 
@@ -370,20 +371,16 @@ The principal impact of the feminist critique on philosophy of mysticism involve
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mysticism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mysticism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mysticism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mysticism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mysticism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mysticism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mysticism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mysticism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Varieties of Religious Experience*](https://gutenberg.org/ebooks/621), by William James, available at Project Gutenberg.
-- Alston, William, 2005 [*Divine Mystery and Our Knowledge of God*](https://www.youtube.com/playlist?list=PLays6_PnPtMKPObcAAIwqQsbzHTnII-9Z) (The Taylor Lectures), Yale Divinity School. [YouTube]
+* [*Varieties of Religious Experience*](https://gutenberg.org/ebooks/621), by William James, available at Project Gutenberg.
+* Alston, William, 2005 [*Divine Mystery and Our Knowledge of God*](https://www.youtube.com/playlist?list=PLays6_PnPtMKPObcAAIwqQsbzHTnII-9Z) (The Taylor Lectures), Yale Divinity School. [YouTube]
 
 ## Related Entries
 
-al-Ghazali | Arabic and Islamic Philosophy, special topics in: mysticism | Buddha | Chinese Philosophy: Chan Buddhism | consciousness | feminist philosophy | Gorampa [go rams pa] | Ibn ‘Arabī | James, William | Laozi | Madhyamaka | Meister Eckhart | Nāgārjuna | Neo-Daoism | perception: the problem of | Philo of Alexandria | Plotinus | Pseudo-Dionysius the Areopagite | religious diversity | religious experience | Śāntideva | Śaṅkara | Tsongkhapa | Vasubandhu | Zhuangzi
+[al-Ghazali](../a/al-ghazali.md) | [Arabic and Islamic Philosophy, special topics in: mysticism](../a/arabic-islamic-mysticism.md) | [Buddha](../b/buddha.md) | [Chinese Philosophy: Chan Buddhism](../b/buddhism-chan.md) | [consciousness](../c/consciousness.md) | [feminist philosophy](../f/feminist-philosophy.md) | [Gorampa \[go rams pa\]](../g/gorampa.md) | [Ibn ‘Arabī](../i/ibn-arabi.md) | [James, William](../j/james.md) | [Laozi](../l/laozi.md) | [Madhyamaka](../m/madhyamaka.md) | [Meister Eckhart](../m/meister-eckhart.md) | [Nāgārjuna](../n/nagarjuna.md) | [Neo-Daoism](../n/neo-daoism.md) | [perception: the problem of](../p/perception-problem.md) | [Philo of Alexandria](../p/philo.md) | [Plotinus](../p/plotinus.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md) | [religious diversity](../r/religious-pluralism.md) | [religious experience](../r/religious-experience.md) | [Śāntideva](../s/shantideva.md) | [Śaṅkara](../s/shankara.md) | [Tsongkhapa](../t/tsongkhapa.md) | [Vasubandhu](../v/vasubandhu.md) | [Zhuangzi](../z/zhuangzi.md)
 
 [^almond-1982]: Almond, Philip C., 1982. *Mystical Experience and Religious Doctrine*, Berlin: Mouton Press.
 

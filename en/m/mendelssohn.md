@@ -1,4 +1,5 @@
 # Moses Mendelssohn
+
 **First published Tue Dec 3, 2002; substantive revision Mon Nov 20, 2023**
 
 *Dahlstrom, Daniel*
@@ -8,7 +9,7 @@ Moses Mendelssohn (b. 1729, d. 1786) was a creative and eclectic thinker whose w
 ## 1. Life and career
 
 | 1729 | born September 6 in Dessau, Anhalt-Dessau, Germany |
-| --- | --- |
+| ---- | -------------------------------------------------- |
 | 1743 | follows Rabbi Frankel to Berlin and studies with the Maimonides scholar, Israel Samoscz |
 | 1754 | becomes accountant for firm of silk manufacturer, Isaak Bernhard; begins lifelong friendship with Gotthold Ephraim Lessing |
 | 1755 | publishes anonymously “Philosophical Dialogues,” “On Sentiments,” and (with Lessing) *Pope, a Metaphysician!* |
@@ -147,11 +148,7 @@ Still, the difference between the theist and a refined pantheist is by no means 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mendelssohn). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mendelssohn/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mendelssohn&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mendelssohn/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mendelssohn" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mendelssohn/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mendelssohn&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mendelssohn/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -159,7 +156,7 @@ Still, the difference between the theist and a refined pantheist is by no means 
 
 ## Related Entries
 
-aesthetics: German, in the 18th century | German Philosophy: in the 18th century, prior to Kant | Jacobi, Friedrich Heinrich | Kant, Immanuel | Leibniz, Gottfried Wilhelm | Spinoza, Baruch
+[aesthetics: German, in the 18th century](../a/aesthetics-18th-german.md) | [German Philosophy: in the 18th century, prior to Kant](../1/18thGerman-preKant.md) | [Jacobi, Friedrich Heinrich](../f/friedrich-jacobi.md) | [Kant, Immanuel](../k/kant.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 [^altmann-1929]: Altmann, A. *et al*. (eds.), *Gesammelte Schriften Jubiläumsausgabe* (Collected Writings Jubilee edition), 19 volumes, Stuttgart-Bad Cannstatt: Frommann-Holzboog, 1971ff. (Continuation of edition by Fritz Bamberger *et al*. in Berlin, 1929–1938).
 

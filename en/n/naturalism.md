@@ -1,4 +1,5 @@
 # Naturalism
+
 **First published Thu Feb 22, 2007; substantive revision Tue Mar 31, 2020**
 
 *Papineau, David*
@@ -271,11 +272,7 @@ This leaves us with non-naturalist realist accounts of mathematical and modal kn
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=naturalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/naturalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=naturalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/naturalism/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=naturalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/naturalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=naturalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/naturalism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -283,7 +280,7 @@ This leaves us with non-naturalist realist accounts of mathematical and modal kn
 
 ## Related Entries
 
-anomalous monism | fictionalism: modal | intuition | mental causation | moral anti-realism | moral non-naturalism | multiple realizability | naturalism: moral | physicalism
+[anomalous monism](../a/anomalous-monism.md) | [fictionalism: modal](../f/fictionalism-modal.md) | [intuition](../i/intuition.md) | [mental causation](../m/mental-causation.md) | [moral anti-realism](../m/moral-anti-realism.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [multiple realizability](../m/multiple-realizability.md) | [naturalism: moral](../n/naturalism-moral.md) | [physicalism](../p/physicalism.md)
 
 ## Notes（原文脚注）
 
@@ -319,7 +316,7 @@ anomalous monism | fictionalism: modal | intuition | mental causation | moral an
 
 [^note-16]: There might seem to be an obvious difference between the scientific and philosophical thought experiments, indeed one that argues that the latter trade in the analytic structure of concepts. Galileo’s intuition may have been correct, but it was still clearly answerable to direct observational tests which might in principle have falsified it: will a body indeed still fall at the same speed when it is tied to another? But there seems nothing similar in philosophical cases like Gettier thought experiments: we already know what we will judge when we meet any actual true justified believers whose beliefs are true by luck—the thought experiment itself shows us that we will judge that they aren’t knowers. This apparent unfalsifiability of the philosophical intuition might seem to show that it isn’t synthetic but analytic. However this is not conclusive. An alternative diagnosis of the apparent unfalsifiability would be that everyday methods offer no alternative *direct* route to judgements of knowledge save that behind the original intuition; this is consistent with the intuition being synthetic and so subject to independent *theoretical* assessment (see Papineau 2014: section V)[^papineau-2014].
 
-[^alter-2019]: Alter, T. and Pereboom, D., 2019, “Russellian Monism”, *The Stanford Encyclopedia of Philosophy* (Fall 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/russellian-monism/](https://plato.stanford.edu/archives/fall2019/entries/russellian-monism/)>.
+[^alter-2019]: Alter, T. and Pereboom, D., 2019, “Russellian Monism”, *The Stanford Encyclopedia of Philosophy* (Fall 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2019/entries/russellian-monism/](../r/russellian-monism.md)>.
 
 [^armstrong-1968]: Armstrong, D., 1968, *A Materialist Theory of the Mind*, London: Routledge and Kegan Paul.
 
@@ -329,7 +326,7 @@ anomalous monism | fictionalism: modal | intuition | mental causation | moral an
 
 [^bennett-2003]: Bennett, K., 2003, “Why the Exclusion Problem Seems Intractable, and How, Just Maybe, to Tract It”, *Nous*, 37: 471–97.
 
-[^bickle-2013]: Bickle, J., 2013, “Multiple Realizability”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/multiple-realizability/](https://plato.stanford.edu/archives/spr2013/entries/multiple-realizability/)>.
+[^bickle-2013]: Bickle, J., 2013, “Multiple Realizability”, *The Stanford Encyclopedia of Philosophy* (Spring 2013 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/multiple-realizability/](../m/multiple-realizability.md)>.
 
 [^blackburn-1993]: Blackburn, S., 1993, *Essays in Quasi-Realism*, Oxford: Oxford University Press.
 
@@ -409,7 +406,7 @@ anomalous monism | fictionalism: modal | intuition | mental causation | moral an
 
 [^jenkins-2012]: –––, 2012, “A Priori Knowledge: The Conceptual Approach”, in A. Cullison (ed.), *The Continuum Companion to Epistemology*, London: Continuum Press.
 
-[^joyce-2015]: Joyce, R., 2015, “Moral Anti-Realism”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/moral-anti-realism/](https://plato.stanford.edu/archives/sum2015/entries/moral-anti-realism/)>.
+[^joyce-2015]: Joyce, R., 2015, “Moral Anti-Realism”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/moral-anti-realism/](../m/moral-anti-realism.md)>.
 
 [^kalderon-2005]: Kalderon, M., 2005, *Moral Fictionalism*, Oxford: Oxford University Press.
 
@@ -419,7 +416,7 @@ anomalous monism | fictionalism: modal | intuition | mental causation | moral an
 
 [^knobe-2008]: Knobe J. and Nichols, S. (eds.), 2008, *Experimental Philosophy*, New York: Oxford University Press.
 
-[^knobe-2017]: –––,“Experimental Philosophy”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/experimental-philosophy/](https://plato.stanford.edu/archives/win2017/entries/experimental-philosophy/)>.
+[^knobe-2017]: –––,“Experimental Philosophy”, *The Stanford Encyclopedia of Philosophy* (Winter 2017 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/experimental-philosophy/](../e/experimental-philosophy.md)>.
 
 [^kornblith-2002]: Kornblith, H., 2002, *Knowledge and Its Place in Nature*, Oxford: Oxford University Press.
 
@@ -431,7 +428,7 @@ anomalous monism | fictionalism: modal | intuition | mental causation | moral an
 
 [^leng-2016]: Leng, M., 2016, “Taking Morality Mathematically: Enoch’s Indispensability Argument” in U. Leibowitz and N. Sinclair, N. (eds.) *Explanation in Ethics and Mathematics: Debunking and Dispensability*, Oxford: Oxford University Press, 204–15.
 
-[^lenman-2014]: Lenman, J., 2014, “Moral Naturalism”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/naturalism-moral/](https://plato.stanford.edu/archives/spr2014/entries/naturalism-moral/)>.
+[^lenman-2014]: Lenman, J., 2014, “Moral Naturalism”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/naturalism-moral/](../n/naturalism-moral.md)>.
 
 [^lewis-1966]: Lewis, D., 1966, “An Argument for the Identity Theory”, *Journal of Philosophy*, 63: 17–25.
 
@@ -469,7 +466,7 @@ anomalous monism | fictionalism: modal | intuition | mental causation | moral an
 
 [^nagel-2007]: Nagel, J., 2007, “Epistemic Intuitions”, *Philosophy Compass*, 2/6: 792–819.
 
-[^nolan-2011a]: Nolan, D., 2011a, “Modal Fictionalism”, *The Stanford Encyclopedia of Philosophy* (Winter 2011 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/fictionalism-modal/](https://plato.stanford.edu/archives/win2011/entries/fictionalism-modal/)>.
+[^nolan-2011a]: Nolan, D., 2011a, “Modal Fictionalism”, *The Stanford Encyclopedia of Philosophy* (Winter 2011 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/fictionalism-modal/](../f/fictionalism-modal.md)>.
 
 [^nolan-2011b]: –––, 2011b, “Modal Fictionalism and Possible World Semantics” (supplement to “Modal Fictionalism”, Winter 2011 edition), *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/fictionalism-modal/supplement3.html](https://plato.stanford.edu/archives/win2011/entries/fictionalism-modal/supplement3.html)>.
 
@@ -491,13 +488,13 @@ anomalous monism | fictionalism: modal | intuition | mental causation | moral an
 
 [^price-2011]: Price, H., 2011, *Naturalism without Mirrors*, Oxford: Oxford University Press.
 
-[^pust-2014]: Pust, J., 2014, “Intuition”, *Stanford Encyclopedia of Philosophy* (Fall 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/intuition/](https://plato.stanford.edu/archives/fall2014/entries/intuition/)>.
+[^pust-2014]: Pust, J., 2014, “Intuition”, *Stanford Encyclopedia of Philosophy* (Fall 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/intuition/](../i/intuition.md)>.
 
 [^putnam-1971]: Putnam, H., 1971, *Philosophy of Logic*, New York: Harper.
 
-[^ridge-2014]: Ridge, M., 2014, “Moral Non-Naturalism”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/moral-non-naturalism/](https://plato.stanford.edu/archives/fall2014/entries/moral-non-naturalism/)>.
+[^ridge-2014]: Ridge, M., 2014, “Moral Non-Naturalism”, *The Stanford Encyclopedia of Philosophy* (Fall 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/moral-non-naturalism/](../m/moral-non-naturalism.md)>.
 
-[^robb-2014]: Robb, D. and J. Heil, 2014, “Mental Causation”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/mental-causation/](https://plato.stanford.edu/archives/spr2014/entries/mental-causation/)>.
+[^robb-2014]: Robb, D. and J. Heil, 2014, “Mental Causation”, *The Stanford Encyclopedia of Philosophy* (Spring 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/mental-causation/](../m/mental-causation.md)>.
 
 [^rosen-1990]: Rosen, G., 1990, “Modal Fictionalism”, *Mind*, 99: 327–54.
 
@@ -521,7 +518,7 @@ anomalous monism | fictionalism: modal | intuition | mental causation | moral an
 
 [^strevens-2019]: Strevens, M., 2019, *Thinking Off Your Feet*, Cambridge, MA: Harvard University Press.
 
-[^stoljar-2015]: Stoljar, D., 2015, “Physicalism”, *The Stanford Encyclopedia of Philosophy* (Spring 2015 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/physicalism/](https://plato.stanford.edu/archives/spr2015/entries/physicalism/)>.
+[^stoljar-2015]: Stoljar, D., 2015, “Physicalism”, *The Stanford Encyclopedia of Philosophy* (Spring 2015 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/physicalism/](../p/physicalism.md)>.
 
 [^sturgeon-1985]: Sturgeon, N., 1985, “Moral Explanations”, in D. Copp and D. Zimmerman (eds.), *Morality, Reason, and Truth*, Totowa, New Jersey: Rowman and Allanheld, 49–78.
 
@@ -551,4 +548,4 @@ anomalous monism | fictionalism: modal | intuition | mental causation | moral an
 
 [^yablo-1992]: Yablo, S., 1992, “Mental Causation”, *Philosophical Review*, 101: 245–280.
 
-[^yalowitz-2014]: Yalowitz, S., 2014, “Anomalous Monism”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/anomalous-monism/](https://plato.stanford.edu/archives/win2014/entries/anomalous-monism/)>.
+[^yalowitz-2014]: Yalowitz, S., 2014, “Anomalous Monism”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/anomalous-monism/](../a/anomalous-monism.md)>.

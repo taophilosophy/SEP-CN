@@ -1,4 +1,5 @@
 # Newton’s Philosophy
+
 **First published Fri Oct 13, 2006; substantive revision Wed Jul 14, 2021**
 
 *Janiak, Andrew*
@@ -211,20 +212,16 @@ Newton’s influence on the development of philosophy did not end with the close
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=newton-philosophy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/newton-philosophy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=newton-philosophy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/newton-philosophy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=newton-philosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/newton-philosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=newton-philosophy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/newton-philosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Newton Project](http://www.newtonproject.sussex.ac.uk/)
-- [Who Was Isaac Newton?](https://www.newton.ac.uk/about/isaac-newton/), webpage at the Isaac Newton Institute for Mathematical Sciences
+* [The Newton Project](http://www.newtonproject.sussex.ac.uk/)
+* [Who Was Isaac Newton?](https://www.newton.ac.uk/about/isaac-newton/), webpage at the Isaac Newton Institute for Mathematical Sciences
 
 ## Related Entries
 
-Châtelet, Émilie du | Clarke, Samuel | Descartes, René | form vs. matter | Hume, David: Newtonianism and Anti-Newtonianism | Leibniz, Gottfried Wilhelm | Newton, Isaac | Newton, Isaac: *Philosophiae Naturalis Principia Mathematica* | Newton, Isaac: views on space, time, and motion
+[Châtelet, Émilie du](../e/emilie-du-chatelet.md) | [Clarke, Samuel](../c/clarke.md) | [Descartes, René](../d/descartes.md) | [form vs. matter](../f/form-matter.md) | [Hume, David: Newtonianism and Anti-Newtonianism](../h/hume-newton.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Newton, Isaac](../n/newton.md) | [Newton, Isaac: *Philosophiae Naturalis Principia Mathematica*](../n/newton-principia.md) | [Newton, Isaac: views on space, time, and motion](../n/newton-stm.md)
 
 ## Notes（原文脚注）
 
@@ -504,7 +501,7 @@ Châtelet, Émilie du | Clarke, Samuel | Descartes, René | form vs. matter | Hu
 
 [^sabra-1981]: Sabra, A.I., 1981, *Theories of Light from Descartes to Newton*, second edition, Cambridge: Cambridge University Press.
 
-[^schliesser-2007]: Schliesser, Eric, 2007, “Hume’s Newtonianism and anti-Newtonianism”, *The Stanford Encyclopedia of Philosophy* (Winter 2008 Edition), Edward N. Zalta (ed.), URL = >[https://plato.stanford.edu/archives/win2008/entries/hume-newton/](https://plato.stanford.edu/archives/win2008/entries/hume-newton/)<.
+[^schliesser-2007]: Schliesser, Eric, 2007, “Hume’s Newtonianism and anti-Newtonianism”, *The Stanford Encyclopedia of Philosophy* (Winter 2008 Edition), Edward N. Zalta (ed.), URL = >[https://plato.stanford.edu/archives/win2008/entries/hume-newton/](../h/hume-newton.md)<.
 
 [^schliesser-2011]: –––, 2011, “Newton’s substance monism, distant action, and the nature of Newton’s empiricism”, *Studies in History and Philosophy of Science*, 42: 160–66.
 

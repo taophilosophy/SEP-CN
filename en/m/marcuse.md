@@ -1,4 +1,5 @@
 # Herbert Marcuse
+
 **First published Wed Dec 18, 2013; substantive revision Fri Jan 10, 2025**
 
 *Farr, Arnold*
@@ -280,22 +281,18 @@ Feminists such as Jessica Benjamin and Nancy Chodorow have pointed out a particu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marcuse). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/marcuse/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=marcuse&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/marcuse/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marcuse" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/marcuse/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=marcuse&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/marcuse/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Illuminations: The Critical Theory Project](http://pages.gseis.ucla.edu/faculty/kellner/Illumina%20Folder/)
-- [The Herbert Marcuse Internet Archive](http://www.marxists.org/reference/archive/marcuse/)
-- [Herbert Marcuse Official Homepage](http://www.marcuse.org/herbert/)
-- [International Herbert Marcuse Society](http://www.marcusesociety.org)
+* [Illuminations: The Critical Theory Project](http://pages.gseis.ucla.edu/faculty/kellner/Illumina%20Folder/)
+* [The Herbert Marcuse Internet Archive](http://www.marxists.org/reference/archive/marcuse/)
+* [Herbert Marcuse Official Homepage](http://www.marcuse.org/herbert/)
+* [International Herbert Marcuse Society](http://www.marcusesociety.org)
 
 ## Related Entries
 
-Adorno, Theodor W. | Benjamin, Walter | critical theory | frankfurt-school | Freud, Sigmund | Habermas, Jürgen | Hegel, Georg Wilhelm Friedrich | Hegel, Georg Wilhelm Friedrich: dialectics | Heidegger, Martin | Horkheimer, Max | Marx, Karl | Marxism, analytical
+[Adorno, Theodor W.](../a/adorno.md) | [Benjamin, Walter](../b/benjamin.md) | [critical theory](../c/critical-theory.md) | frankfurt-school | Freud, Sigmund | [Habermas, Jürgen](../h/habermas.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Hegel, Georg Wilhelm Friedrich: dialectics](../h/hegel-dialectics.md) | [Heidegger, Martin](../h/heidegger.md) | [Horkheimer, Max](../h/horkheimer.md) | [Marx, Karl](../m/marx.md) | [Marxism, analytical](../m/marxism-analytical.md)
 
 [^marcuse-1922]: 1922, *Der deutsche Künstlerroman*, Dissertation. Freiburg.
 

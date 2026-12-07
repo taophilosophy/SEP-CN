@@ -1,4 +1,5 @@
 # Non-Deductive Methods in Mathematics
+
 **First published Mon Aug 17, 2009; substantive revision Fri Aug 29, 2025**
 
 *Baker, Alan*
@@ -12,9 +13,9 @@ Philosophical views concerning the ontology of mathematics run the gamut from pl
 In the philosophical literature, perhaps the most famous challenge to this received view has come from Imre Lakatos, in his influential (posthumously published) 1976 book, *Proofs and Refutations*:
 
 > Euclidean Methodology has developed a certain obligatory style of presentation. I shall refer to this as ‘deductivist style’. This style starts with a painstakingly stated list of *axioms, lemmas* and/or *definitions*. The axioms and definitions frequently look artificial and mystifyingly complicated. One is never told how these complications arose. The list of axioms and definitions is followed by the carefully worded *theorems*. These are loaded with heavy-going conditions; it seems impossible that anyone should ever have guessed them. The theorem is followed by the *proof*.
-
+>
 > In deductivist style, all propositions are true and all inferences valid. Mathematics is presented as an ever-increasing set of eternal, immutable truths.
-
+>
 > Deductivist style hides the struggle, hides the adventure. The whole story vanishes, the successive tentative formulations of the theorem in the course of the proof-procedure are doomed to oblivion while the end result is exalted into sacred infallibility (Lakatos 1976, 142)[^lakatos-1976].
 
 Before proceeding, it will be worthwhile to make a few distinctions in order to focus the topics of subsequent discussion.
@@ -62,7 +63,7 @@ As mentioned in 1.2 above, one feature of the deductivist style is that paradigm
 Sometimes philosophers writing in the deductivist tradition make it sound as if this is a fairly trivial point; it is just a matter of mathematicians having a ‘translation scheme’ to hand, but not writing out the proof in pure logic to make it more accessible and easier to read. In point of fact, it is often far from obvious how to translate a given proof into formal logic. Furthermore, it is not clear that the notion of ‘translating’ an informal proof into a formal language is necessarily the right way of looking at the situation. Stewart Shapiro presents essentially this view at the beginning of his 1991 book, *Foundations Without Foundationalism*, writing that:
 
 > The languages of full logics are, at least in part, mathematical models of fragments of ordinary natural languages, like English, or perhaps ordinary languages augmented with expressions used in mathematics. The latter may be called ‘natural languages of mathematics’. For emphasis, or to avoid confusion, the language of a full logic is sometimes called a ‘formal language’.
-
+>
 > As a mathematical model, there is always a gap between the language of a logic and its natural language counterpart. The fit between model and modelled can be good or bad, useful or misleading, for whatever purpose at hand. (Shapiro 1991, 3)
 
 An alternative picture is that the formal and informal languages offer different ways of expressing mathematical theorems and proofs. The formal language is not used to ‘translate’, and hence does not need to be measured against what is expressed in an informal proof. Rather it offers its own, arguably superior, resources for expressing the content of mathematical statements in a precise and rigorous setting that has been specifically designed for this purpose. Whichever picture is adopted of the relation between formal and informal presentations of mathematics, two points remain. First, deductive mathematical arguments—arguments that are produced, transmitted, and built upon by mathematicians—can be either formal or informal. Second, the evaluation of such arguments as being deductively valid or invalid is easier to carry out definitively in the context of a formal system of some sort.
@@ -156,7 +157,7 @@ There are a couple of striking features of this example that may point to a more
 In a letter to Euler written in 1742, Christian Goldbach conjectured that all even numbers greater than 2 are expressible as the sum of two primes.[^note-7] Over the following two and a half centuries, mathematicians have been unable to prove Goldbach’s Conjecture. However, it has been verified for many billions of examples, and there appears to be a consensus among mathematicians that the conjecture is most likely true. Below is a partial list showing the order of magnitude up to which all even numbers have been checked and shown to conform to GC.
 
 | Bound | Date | Author |
-| --- | --- | --- |
+| ----- | ---- | ------ |
 | 1 × 10³ | 1742 | Euler |
 | 1 × 10⁴ | 1885 | Desboves |
 | 1 × 10⁵ | 1938 | Pipping |
@@ -191,7 +192,7 @@ Of course, it would be wrong to simply complain that all instances of GC are *fi
 
 > Definition: a positive integer, *n*, is *minute* just in case *n* is within the range of numbers we can write down using ordinary decimal notation, including (non-iterated) exponentiation.
 
-Verified instances of GC to date are not just small, they are minute. And minuteness, though admittedly rather vaguely defined, is known to make a difference. Consider, for example, the logarithmic estimate of prime density (i.e. the proportion of numbers less than a given *n* that are prime) which is known to become an underestimate for large enough *n*. Let *n*^{\*} be the first number for which the logarithmic estimate is too small. If the Riemann Hypothesis is true, then it can be proven that an upper bound for *n*^{\*} (the first Skewes number) is 8 × 10³⁷⁰. Though an impressively large number, it is nonetheless minute according to the above definition. However if the Riemann Hypothesis is false than our best known upper bound for *n*^{\*} (the second Skewes number) is 10↑10↑10↑10↑3.[^note-10] The necessity of inventing an ‘arrow’ notation here to represent this number tells us that it is not minute. The second part of this result, therefore, although admittedly conditional on a result that is considered unlikely (viz. the falsity of RH), implies that there is a property which holds of all minute numbers but does not hold for all numbers. Minuteness can make a difference.
+Verified instances of GC to date are not just small, they are minute. And minuteness, though admittedly rather vaguely defined, is known to make a difference. Consider, for example, the logarithmic estimate of prime density (i.e. the proportion of numbers less than a given *n* that are prime) which is known to become an underestimate for large enough *n*. Let *n*<sup>\*</sup> be the first number for which the logarithmic estimate is too small. If the Riemann Hypothesis is true, then it can be proven that an upper bound for *n*<sup>\*</sup> (the first Skewes number) is 8 × 10³⁷⁰. Though an impressively large number, it is nonetheless minute according to the above definition. However if the Riemann Hypothesis is false than our best known upper bound for *n*<sup>\*</sup> (the second Skewes number) is 10↑10↑10↑10↑3.[^note-10] The necessity of inventing an ‘arrow’ notation here to represent this number tells us that it is not minute. The second part of this result, therefore, although admittedly conditional on a result that is considered unlikely (viz. the falsity of RH), implies that there is a property which holds of all minute numbers but does not hold for all numbers. Minuteness can make a difference.
 
 What about the seeming confidence that number theorists have in the truth of GC? Echeverria (1996)[^echeverria-1996] discusses the important role played by Cantor’s publication, in 1894, of a table of values of the Goldbach partition function, G(*n*), for *n* = 2 to 1,000 (Echeverria 1996,29–30)[^echeverria-1996]. The partition function measures the number of distinct ways in which a given (even) number can be expressed as the sum of two primes. Thus G(4) = 1, G(6) = 1, G(8) = 1, G(10) = 2, etc. This shift of focus onto the partition function coincided with a dramatic increase in mathematicians’ confidence in GC. What became apparent from Cantor’s work is that G(*n*) tends to increase as *n* increases. Note that what GC amounts to in this context is that G(*n*) never takes the value 0 (for any even *n* greater than 2). The overwhelming *impression* made by data on the partition function is that it is highly unlikely for GC to fail for some large *n*. For example, for numbers on the order of 100,000, there is always at least 500 distinct ways to express each even number as the sum of two primes!
 
@@ -247,21 +248,17 @@ A background issue in all of these debates concerns the extent to which each par
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematics-nondeductive). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mathematics-nondeductive/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mathematics-nondeductive&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mathematics-nondeductive/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematics-nondeductive" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mathematics-nondeductive/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mathematics-nondeductive&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mathematics-nondeductive/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Aims and Scope](https://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=uexm20) of the journal *Experimental Mathematics*, founded by David Epstein in 1992.
-- [Philosophy of Mathematics: Sociological Aspects and Mathematical Practice](http://www.lib.uni-bonn.de/PhiMSAMP/), Benedikt Löwe and Thomas Müller (coordination).
-- Corfield, D., 2004, “[Mathematical Kinds, or Being Kind to Mathematics](http://philsci-archive.pitt.edu/archive/00001960/)”, in the *PhilSci Archive*, University of Pittsburgh.
+* [Aims and Scope](https://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=uexm20) of the journal *Experimental Mathematics*, founded by David Epstein in 1992.
+* [Philosophy of Mathematics: Sociological Aspects and Mathematical Practice](http://www.lib.uni-bonn.de/PhiMSAMP/), Benedikt Löwe and Thomas Müller (coordination).
+* Corfield, D., 2004, “[Mathematical Kinds, or Being Kind to Mathematics](http://philsci-archive.pitt.edu/archive/00001960/)”, in the *PhilSci Archive*, University of Pittsburgh.
 
 ## Related Entries
 
-computer science, philosophy of | diagrams: and diagrammatical reasoning | Gödel, Kurt | logic: classical | mathematical: explanation | mathematics, philosophy of | mathematics, philosophy of: naturalism | style: in mathematics
+[computer science, philosophy of](../c/computer-science.md) | [diagrams: and diagrammatical reasoning](../d/diagrams.md) | [Gödel, Kurt](../g/goedel.md) | [logic: classical](../l/logic-classical.md) | [mathematical: explanation](../m/mathematics-explanation.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mathematics, philosophy of: naturalism](../n/naturalism-mathematics.md) | [style: in mathematics](../m/mathematical-style.md)
 
 ## Notes（原文脚注）
 
@@ -415,7 +412,7 @@ computer science, philosophy of | diagrams: and diagrammatical reasoning | Göde
 
 [^schlimm-2013]: Schlimm, D., 2013, “Axioms in Mathematical Practice”, *Philosophia Mathematica*, 21: 37–92.
 
-[^shin-2008]: Shin, S., & O. Lemon, 2008, “Diagrams”, The Stanford Encyclopedia of Philosophy (Winter 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2008/entries/diagrams/](https://plato.stanford.edu/archives/win2008/entries/diagrams/)>.
+[^shin-2008]: Shin, S., & O. Lemon, 2008, “Diagrams”, The Stanford Encyclopedia of Philosophy (Winter 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2008/entries/diagrams/](../d/diagrams.md)>.
 
 [^sorensen-2010]: Sorensen, H.K., 2010, “Exploratory Experimentation in Experimental Mathematics: a Glimpse at the PSLQ Algorithm”, in *Philosophy of Mathematics: Sociological Aspects and Mathematical Practice*, B. Lowe & T. Muller (eds.), London: College Publications, pp. 341–360.
 

@@ -1,4 +1,5 @@
 # Max Stirner
+
 **First published Thu Jun 27, 2002; substantive revision Sun Oct 29, 2023**
 
 *Leopold, David*
@@ -127,19 +128,15 @@ Stirner is unlikely to have regretted these various disputes about the nature an
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=max-stirner). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/max-stirner/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=max-stirner&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/max-stirner/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=max-stirner" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/max-stirner/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=max-stirner&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/max-stirner/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Max Stirner im LSR Projekte](http://www.lsr-projekt.de/ms.html), maintained by Bernd A. Laska.
+* [Max Stirner im LSR Projekte](http://www.lsr-projekt.de/ms.html), maintained by Bernd A. Laska.
 
 ## Related Entries
 
-anarchism | Bauer, Bruno | Feuerbach, Ludwig Andreas | Hegel, Georg Wilhelm Friedrich | Marx, Karl
+[anarchism](../a/anarchism.md) | [Bauer, Bruno](../b/bauer.md) | [Feuerbach, Ludwig Andreas](../l/ludwig-feuerbach.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Marx, Karl](../m/marx.md)
 
 [^der-1972]: *Der Einzige und sein Eigentum*, Stuttgart: Philipp Reclam, 1972. (A modern edition of Stirner’s best-known work.)
 

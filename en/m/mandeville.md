@@ -1,4 +1,5 @@
 # Bernard Mandeville
+
 **First published Mon Jun 3, 2024**
 
 *Tolonen, Mikko, Douglass, Robin*
@@ -189,20 +190,16 @@ Texts cited above and our abbreviations of them are as follows:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mandeville). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mandeville/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mandeville&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mandeville/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mandeville" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mandeville/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mandeville&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mandeville/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- BBC Radio 4’s episode of [In Our Time: On The Fable of the Bees (42 minutes)](https://www.bbc.co.uk/programmes/m0000t3y).
-- [News blog on Mandeville](https://www.bernard-mandeville.nl/recent-news-on-mandeville) by Arne Jansen.
+* BBC Radio 4’s episode of [In Our Time: On The Fable of the Bees (42 minutes)](https://www.bbc.co.uk/programmes/m0000t3y).
+* [News blog on Mandeville](https://www.bernard-mandeville.nl/recent-news-on-mandeville) by Arne Jansen.
 
 ## Related Entries
 
-Bayle, Pierre | Butler, Joseph: moral philosophy | economics: in early modern philosophy | emotion: 17th and 18th century theories of | Hayek, Friedrich | Hobbes, Thomas | Hume, David | Hutcheson, Francis | Rousseau, Jean Jacques | Scottish Philosophy: in the 18th Century | Shaftesbury, Lord [Anthony Ashley Cooper, 3rd Earl of] | Smith, Adam: moral and political philosophy
+[Bayle, Pierre](../b/bayle.md) | [Butler, Joseph: moral philosophy](../b/butler-moral.md) | [economics: in early modern philosophy](../e/economics-early-modern.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Hayek, Friedrich](../f/friedrich-hayek.md) | [Hobbes, Thomas](../h/hobbes.md) | [Hume, David](../h/hume.md) | [Hutcheson, Francis](../h/hutcheson.md) | [Rousseau, Jean Jacques](../r/rousseau.md) | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Shaftesbury, Lord \[Anthony Ashley Cooper, 3rd Earl of\]](../s/shaftesbury.md) | [Smith, Adam: moral and political philosophy](../s/smith-moral-political.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Moral Motivation
+
 **First published Thu Oct 19, 2006; substantive revision Thu Jul 7, 2016**
 
 *Rosati, Connie S.*
@@ -164,11 +165,7 @@ Empirical research on moral motivation is, of course, of great interest in its o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-motivation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-motivation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-motivation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/moral-motivation/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-motivation" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-motivation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-motivation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/moral-motivation/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -176,7 +173,7 @@ Empirical research on moral motivation is, of course, of great interest in its o
 
 ## Related Entries
 
-cognitivism vs. non-cognitivism, moral | moral anti-realism | moral non-naturalism | moral realism | naturalism: moral | practical reason: and the structure of actions | Williams, Bernard
+[cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [moral anti-realism](../m/moral-anti-realism.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [moral realism](../m/moral-realism.md) | [naturalism: moral](../n/naturalism-moral.md) | [practical reason: and the structure of actions](../p/practical-reason-action.md) | [Williams, Bernard](../w/williams-bernard.md)
 
 ### Acknowledgments
 

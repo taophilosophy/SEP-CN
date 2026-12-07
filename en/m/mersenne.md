@@ -1,4 +1,5 @@
 # Marin Mersenne
+
 **First published Fri May 11, 2018; substantive revision Mon Jun 13, 2022**
 
 *Hamou, Philippe*
@@ -233,19 +234,15 @@ In particular music may teach men how, through motions, objects communicate thei
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mersenne). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mersenne/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mersenne&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mersenne/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mersenne" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mersenne/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mersenne&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mersenne/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Mersenne, Marin](http://www.estudiosminimos.eu/minimospedia/MERSENNE,%20Marin.html), at Minimospedia
+* [Mersenne, Marin](http://www.estudiosminimos.eu/minimospedia/MERSENNE,%20Marin.html), at Minimospedia
 
 ## Related Entries
 
-Descartes, René | Descartes, René: epistemology | Descartes, René: modal metaphysics | Galileo Galilei | Gassendi, Pierre | natural philosophy: in the Renaissance | skepticism
+[Descartes, René](../d/descartes.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: modal metaphysics](../d/descartes-modal.md) | [Galileo Galilei](../g/galileo.md) | [Gassendi, Pierre](../g/gassendi.md) | [natural philosophy: in the Renaissance](../n/natphil-ren.md) | [skepticism](../s/skepticism.md)
 
 ### Acknowledgments
 

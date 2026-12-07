@@ -1,4 +1,5 @@
 # Madeleine de Scudéry
+
 **First published Wed May 18, 2011; substantive revision Wed Feb 12, 2025**
 
 *Conley, John*
@@ -290,7 +291,7 @@ In the nineteenth century, the rehabilitation of Scudéry’s intellectual reput
 Citations are to the page numbers of the original French version. Passages from the French quoted in this entry are translated by John Conley.
 
 | [*CN*] | *Conversations nouvelles sur divers sujets*, 2 vols., Paris: C. Barbin, 1684. |
-| --- | --- |
+| ------ | ----------------------------------------------------------------------------- |
 | [*CDS*] | *Conversations sur divers sujets*, 2 vols., Paris: C. Barbin, 1680. [Translated as *Conversations upon Several Subjects. Written in French by Mademoiselle de Scudéry. And done into English by Mr. Ferrand Spence. In Two Tomes*, London: H. Rhodes, 1683.] |
 | [*EM*] | *Entretiens de morale*, 2 vols., Pars: J. Anisson, 1692. |
 | [*FI*] | *Les femmes illustres, ou Les harangues héroïques*, 2 vols., Paris: Quiney et de Sercy, 1644. [New Edition: *Les femmes illustres, 1641*, Claude Maignien (ed.), Paris: Côté-femmes, 1991.] |
@@ -302,20 +303,16 @@ Citations are to the page numbers of the original French version. Passages from 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=madeleine-scudery). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/madeleine-scudery/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=madeleine-scudery&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/madeleine-scudery/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=madeleine-scudery" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/madeleine-scudery/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=madeleine-scudery&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/madeleine-scudery/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Digital versions of Madeleine de Scudéry’s writings in the original French editions can be found by searching at [*Gallica: Bibliothèque numérique*](https://gallica.bnf.fr/), a section of the website of the *Bibliothèque nationale de France*.
-- [Artamène ou le Grand Cyrus](https://artamene.othone.org), complete text of the novel, funded by the Swiss National Foundation.
+* Digital versions of Madeleine de Scudéry’s writings in the original French editions can be found by searching at [*Gallica: Bibliothèque numérique*](https://gallica.bnf.fr/), a section of the website of the *Bibliothèque nationale de France*.
+* [Artamène ou le Grand Cyrus](https://artamene.othone.org), complete text of the novel, funded by the Swiss National Foundation.
 
 ## Related Entries
 
-Descartes, René | ethics: virtue | feminist philosophy | Montaigne, Michel de | skepticism
+[Descartes, René](../d/descartes.md) | [ethics: virtue](../e/ethics-virtue.md) | [feminist philosophy](../f/feminist-philosophy.md) | [Montaigne, Michel de](../m/montaigne.md) | [skepticism](../s/skepticism.md)
 
 ## Notes（原文脚注）
 

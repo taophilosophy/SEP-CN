@@ -1,4 +1,5 @@
 # Nominalism in the Philosophy of Mathematics
+
 **First published Mon Sep 16, 2013**
 
 *Bueno, Otávio*
@@ -13,7 +14,7 @@ Despite the substantial differences between nominalism and platonism, they have 
 
 Discussions about nominalism in the philosophy of mathematics in the 20ᵗʰ century started roughly with the work that W. V. Quine and Nelson Goodman developed toward constructive nominalism (Goodman and Quine 1947)[^goodman-1947]. But, as Quine later pointed out, in the end it was indispensable to quantify over classes (Quine 1960)[^quine-1960]. As will become clear below, responses to this indispensability argument have generated a significant amount of work for nominalists. And it is the focus on the indispensability argument that largely distinguishes more recent nominalist views in the philosophy of mathematics, which I will focus on, from the nominalism developed in the early part of the 20ᵗʰ century by the Polish school of logic (Simons 2010)[^simons-2010].
 
-Mathematical nominalism is a form of anti-realism about abstract objects. This is an independent issue from the traditional problem of nominalism about universals. A universal, according to a widespread use, is something that can be instantiated by different entities. Since abstract objects are neither spatial nor temporal, they cannot be instantiated. Thus, mathematical nominalism and nominalism about universals are independent from one another (see the entry on nominalism in metaphysics). It could be argued that certain sets encapsulate the instantiation model, since a set of concrete objects can be instantiated by such objects. But since the *same* set cannot be so instantiated, given that sets are individuated by their members and as long as their members are different the resulting sets are not the same, it is not clear that even these sets are instantiated. I will focus here on mathematical nominalism.
+Mathematical nominalism is a form of anti-realism about abstract objects. This is an independent issue from the traditional problem of nominalism about universals. A universal, according to a widespread use, is something that can be instantiated by different entities. Since abstract objects are neither spatial nor temporal, they cannot be instantiated. Thus, mathematical nominalism and nominalism about universals are independent from one another (see the entry on [nominalism in metaphysics](../n/nominalism-metaphysics.md)). It could be argued that certain sets encapsulate the instantiation model, since a set of concrete objects can be instantiated by such objects. But since the *same* set cannot be so instantiated, given that sets are individuated by their members and as long as their members are different the resulting sets are not the same, it is not clear that even these sets are instantiated. I will focus here on mathematical nominalism.
 
 ## 2. Five Problems
 
@@ -122,9 +123,9 @@ At two crucial junctures, Field has made use of metalogical results: (a) in his 
 
 Let me start with (a). The mathematical fictionalist has relied on the compactness theorem to formulate the notion of *conservativeness* in an acceptable way, that is, without reference to mathematical entities. As noted above, conservativeness is defined in terms of *consistency*. But this notion is usually formulated either in semantic terms (as the existence of an appropriate model), or in proof-theoretic terms (in terms of suitable proofs). However, as Field acknowledges, these two formulations of consistency are platonist, since they depend on abstract objects (models and proofs), and therefore are not nominalistically acceptable.
 
-The mathematical fictionalist way out is to avoid moving to the metalanguage in order to express the conservativeness of mathematics. The idea is to state, in the object-language, the claim that a given mathematical theory is conservative by introducing a primitive notion of *logical consistency*: ◊*A*. Thus, if *B* is any sentence, *B*\* is the result of restricting *B* to non-mathematical entities, and *M*₁, …, *M*_{*n*} are the axioms of a mathematical theory *M*, the conservativeness of *M* can be expressed by the following schema (Field 1989, p. 120)[^field-1989]:
+The mathematical fictionalist way out is to avoid moving to the metalanguage in order to express the conservativeness of mathematics. The idea is to state, in the object-language, the claim that a given mathematical theory is conservative by introducing a primitive notion of *logical consistency*: ◊*A*. Thus, if *B* is any sentence, *B*\* is the result of restricting *B* to non-mathematical entities, and *M*₁, …, *M*<sub>*n*</sub> are the axioms of a mathematical theory *M*, the conservativeness of *M* can be expressed by the following schema (Field 1989, p. 120)[^field-1989]:
 
-> (C) If ◊*B*, then ◊(*B*\* ∧ *M*₁ ∧ … ∧ *M*_{*n*}).
+> (C) If ◊*B*, then ◊(*B*\* ∧ *M*₁ ∧ … ∧ *M*<sub>*n*</sub>).
 
 In other words, a mathematical theory *M* is conservative if it is consistent with every consistent theory about the physical world *B*\*.
 
@@ -144,11 +145,11 @@ The problem with this reply is that it involves the mathematical fictionalist pr
 
 But perhaps the mathematical fictionalist has a way out. As we saw, Field spells out the notion of conservativeness in terms of a primitive notion of logical consistency: ◊*A*. And he also indicates that this notion is related to the model-theoretic concept of consistency—in particular, to the formulation of this concept in von Neumann-Bernays-Gödel finitely axiomatizable set theory (NBG). This is done via two principles (Field 1989, p. 108)[^field-1989]:
 
-> (MTP^{#}) If ☐(NBG → there is a model for ‘*A*’), then ◊*A*
+> (MTP<sup>#</sup>) If ☐(NBG → there is a model for ‘*A*’), then ◊*A*
 >
-> (ME^{#}) If ☐(NBG → there is no model for ‘*A*’), then ¬◊*A*.
+> (ME<sup>#</sup>) If ☐(NBG → there is no model for ‘*A*’), then ¬◊*A*.
 
-I am following Field's terminology: ‘MTP^{#}’ stands for *model-theoretic possibility*, and ‘ME^{#}’ for *model existence*. The symbol ‘^{#}’ indicates that, according to Field, these principles are nominalistically acceptable. After all, they are modal surrogates for the platonistic principles (Field 1989, pp. 103–109)[^field-1989]:
+I am following Field's terminology: ‘MTP<sup>#</sup>’ stands for *model-theoretic possibility*, and ‘ME<sup>#</sup>’ for *model existence*. The symbol ‘<sup>#</sup>’ indicates that, according to Field, these principles are nominalistically acceptable. After all, they are modal surrogates for the platonistic principles (Field 1989, pp. 103–109)[^field-1989]:
 
 > (MTP) If there is a model for ‘*A*’, then ◊*A*
 >
@@ -156,13 +157,13 @@ I am following Field's terminology: ‘MTP^{#}’ stands for *model-theoretic po
 
 It may be argued that, by using these principles, the mathematical fictionalist will be entitled to use the compactness theorem. First, one should try to state this theorem in a nominalistically acceptable way. Without worrying too much about details, let us grant, for the sake of argument, that the following characterization will do:
 
-> (Compact^{#}) If ¬◊*T*, then ∃_{*f*} *A*₁, …, *A*_{*n*}[¬◊(*A*₁ ∧ … ∧ *A*_{*n*})],
+> (Compact<sup>#</sup>) If ¬◊*T*, then ∃<sub>*f*</sub> *A*₁, …, *A*<sub>*n*</sub>[¬◊(*A*₁ ∧ … ∧ *A*<sub>*n*</sub>)],
 
-where *T* is a theory and each *A*_{*i*}, 1 ≤ *i* ≤ *n*, is a formula (an axiom of *T*). The expression ‘∃_{*f*} *A*₁…*A*_{*n*}’ is to be read as ‘there are *finitely many* formulas *A*₁…*A*_{*n*}’. (This quantifier is not first-order. However, I am not going to press the point that the nominalist seems to need a *non*-first-order quantifier to express a property typical of *first-order* logic. This is only one of the worries we are leaving aside in this formulation.) This version is parasitic on the following platonistic formulation of the compactness theorem:
+where *T* is a theory and each *A*<sub>*i*</sub>, 1 ≤ *i* ≤ *n*, is a formula (an axiom of *T*). The expression ‘∃<sub>*f*</sub> *A*₁…*A*<sub>*n*</sub>’ is to be read as ‘there are *finitely many* formulas *A*₁…*A*<sub>*n*</sub>’. (This quantifier is not first-order. However, I am not going to press the point that the nominalist seems to need a *non*-first-order quantifier to express a property typical of *first-order* logic. This is only one of the worries we are leaving aside in this formulation.) This version is parasitic on the following platonistic formulation of the compactness theorem:
 
-> (Compact) If there is no model for *T*, then ∃_{*f*} *A*₁, …, *A*_{*n*} such that there is no model for (*A*₁ ∧ … ∧ *A*_{*n*}).
+> (Compact) If there is no model for *T*, then ∃<sub>*f*</sub> *A*₁, …, *A*<sub>*n*</sub> such that there is no model for (*A*₁ ∧ … ∧ *A*<sub>*n*</sub>).
 
-In order for mathematical fictionalists to be entitled to use the compactness theorem, they will have to show that the nominalistic formulation (Compact^{#}) follows from the platonistic one (Compact). In this sense, if the latter is adequate, so is the former. More accurately, what has to be shown is that (Compact^{#}) follows from a *modal surrogate* of (Compact). After all, since what is at issue is the legitimacy of the compactness theorem on nominalist grounds, it would be question-begging to assume the full platonistic version from the outset. As we will see, there are two ways to try to establish this result. Unfortunately, none of them works: both are formally inadequate.
+In order for mathematical fictionalists to be entitled to use the compactness theorem, they will have to show that the nominalistic formulation (Compact<sup>#</sup>) follows from the platonistic one (Compact). In this sense, if the latter is adequate, so is the former. More accurately, what has to be shown is that (Compact<sup>#</sup>) follows from a *modal surrogate* of (Compact). After all, since what is at issue is the legitimacy of the compactness theorem on nominalist grounds, it would be question-begging to assume the full platonistic version from the outset. As we will see, there are two ways to try to establish this result. Unfortunately, none of them works: both are formally inadequate.
 
 The two options start in the same way. Suppose that
 
@@ -170,9 +171,9 @@ The two options start in the same way. Suppose that
 
 We have to establish that
 
-> (2) ∃_{*f*} *A*₁…*A*_{*n*} ¬◊(*A*₁∧…∧*A*_{*n*}).
+> (2) ∃<sub>*f*</sub> *A*₁…*A*<sub>*n*</sub> ¬◊(*A*₁∧…∧*A*<sub>*n*</sub>).
 
-It follows from (1) and (MTP^{#}) that
+It follows from (1) and (MTP<sup>#</sup>) that
 
 > (3) ¬☐(NBG → there is a model for ‘*T*’),
 
@@ -182,13 +183,13 @@ and thus
 
 Let us assume the modal surrogate for the compactness theorem:
 
-> (Compactᴹ) ☐(NBG → if there is no model for ‘*T*’, then ∃_{*f*} *A*₁…*A*_{*n*} such that there is no model for (*A*₁∧…∧*A*_{*n*})).
+> (Compactᴹ) ☐(NBG → if there is no model for ‘*T*’, then ∃<sub>*f*</sub> *A*₁…*A*<sub>*n*</sub> such that there is no model for (*A*₁∧…∧*A*<sub>*n*</sub>)).
 
-Note that, since the modal surrogate is formulated in terms of models (rather than in terms of the primitive modal operator), it is still not what mathematical fictionalists need. What they need is (Compact^{#}), but one needs to show that they can get it. At this point, the options begin to diverge.
+Note that, since the modal surrogate is formulated in terms of models (rather than in terms of the primitive modal operator), it is still not what mathematical fictionalists need. What they need is (Compact<sup>#</sup>), but one needs to show that they can get it. At this point, the options begin to diverge.
 
 The first option consists in drawing from (4) and (Compactᴹ) that
 
-> (5) ◊(∃_{*f*} *A*₁…*A*_{*n*} such that there is no model for (*A*₁ ∧…∧ *A*_{*n*})).
+> (5) ◊(∃<sub>*f*</sub> *A*₁…*A*<sub>*n*</sub> such that there is no model for (*A*₁ ∧…∧ *A*<sub>*n*</sub>)).
 
 There are, however, difficulties with this move. First, note that (5) is not equivalent to (2), which is the result to be achieved. Moreover, as opposed to (2), (5) is formulated in model-theoretic terms, since it incorporates a claim about the nonexistence of a certain model. And what is required is a similar statement in terms of the *primitive notion of consistency*. In other words, we need the nominalistic counterpart of (5), rather than (5).
 
@@ -196,11 +197,11 @@ But (5) has a nice feature. It is a modalized formulation of the consequent of (
 
 The second option consists in moving to (5′) instead of (5):
 
-> (5′) ☐(NBG → ∃_{*f*} *A*₁…*A*_{*n*} such that there is no model for (*A*₁ ∧…∧ *A*_{*n*})).
+> (5′) ☐(NBG → ∃<sub>*f*</sub> *A*₁…*A*<sub>*n*</sub> such that there is no model for (*A*₁ ∧…∧ *A*<sub>*n*</sub>)).
 
-Note that if (5′) were established, we would have settled the matter. After all, with a straightforward reworking of (ME^{#}) (namely, If ☐(NBG → ∃_{*f*} *A*₁…*A*_{*n*} such that there is no model for (*A*₁∧…∧*A*_{*n*})), then ¬◊(*A*₁ ∧…∧ *A*_{*n*})), it follows from (5′) and (ME^{#}) that
+Note that if (5′) were established, we would have settled the matter. After all, with a straightforward reworking of (ME<sup>#</sup>) (namely, If ☐(NBG → ∃<sub>*f*</sub> *A*₁…*A*<sub>*n*</sub> such that there is no model for (*A*₁∧…∧*A*<sub>*n*</sub>)), then ¬◊(*A*₁ ∧…∧ *A*<sub>*n*</sub>)), it follows from (5′) and (ME<sup>#</sup>) that
 
-> (2) ∃_{*f*} *A*₁…*A*_{*n*} ¬◊(*A*₁ ∧…∧ *A*_{*n*}),
+> (2) ∃<sub>*f*</sub> *A*₁…*A*<sub>*n*</sub> ¬◊(*A*₁ ∧…∧ *A*<sub>*n*</sub>),
 
 which *is* the conclusion we need. The problem here is that (5′) does *not* follow from (4) and (Compactᴹ). Therefore, we cannot derive it.
 
@@ -284,9 +285,9 @@ With the framework in place, the modal structuralist can then consider the appli
 
 The first is the general form of applied mathematical statements (Hellman 1989, pp. 118–124)[^hellman-1989]. These statements involve three crucial components: the structures that are used in applied mathematics, the non-mathematical objects to which the mathematical structures are applied, and a statement of application that specifies the particular relations between the mathematical structures and the non-mathematical objects. The relevant mathematical structures can be formulated in set theory. Let us call the set theory used in applied contexts *Z*. (This is second-order Zermelo set theory, which is finitely axiomatizable; I'll denote the conjunction of the axioms of *Z* by ∧*Z*.) The non-mathematical objects of interest in the context of application can be expressed in *Z* as *Urelemente*, that is, as objects that are not sets. We will take ‘*U*’ to be the statement that certain non-mathematical objects of interest are included as *Urelemente* in the structures of *Z*. Finally, ‘*A*’ is the statement of application, describing the particular relations between the relevant mathematical structures of *Z* and the non-mathematical objects described in *U*. The particular relations involved depend on the case in question. We can now present the general form of an applied mathematical statement (Hellman 1989, p. 119)[^hellman-1989]:
 
-> ☐∀*X*∀*f* ((∧*Z* & *U*)^{*X*} (∈_{*f*}) → *A*).
+> ☐∀*X*∀*f* ((∧*Z* & *U*)<sup>*X*</sup> (∈<sub>*f*</sub>) → *A*).
 
-In the antecedent ‘(∧*Z* & *U*)^{*X*} (∈_{*f*})’ is an abbreviation for the results from writing out the axioms of Zermelo set theory with all quantifiers relativized to the second order variable *X*, replacing each occurrence of the membership symbol ‘∈’ with the two place relation variable ‘*f*’. According to the applied mathematical statement, if there were structures satisfying the conjunction of the axioms of Zermelo set theory *Z* including some non-mathematical objects referred to in *U*, *A* would hold in such structures. The application statement *A* expresses the relations in questions, such as an isomorphism or a homomorphism between a physical system and certain set theoretic structures. This is the hypothetical component interpreted to express which relations would hold between certain mathematical structures (formulated as structures of ∧Z) and the entities studied in the world (the *Urelemente*).
+In the antecedent ‘(∧*Z* & *U*)<sup>*X*</sup> (∈<sub>*f*</sub>)’ is an abbreviation for the results from writing out the axioms of Zermelo set theory with all quantifiers relativized to the second order variable *X*, replacing each occurrence of the membership symbol ‘∈’ with the two place relation variable ‘*f*’. According to the applied mathematical statement, if there were structures satisfying the conjunction of the axioms of Zermelo set theory *Z* including some non-mathematical objects referred to in *U*, *A* would hold in such structures. The application statement *A* expresses the relations in questions, such as an isomorphism or a homomorphism between a physical system and certain set theoretic structures. This is the hypothetical component interpreted to express which relations would hold between certain mathematical structures (formulated as structures of ∧Z) and the entities studied in the world (the *Urelemente*).
 
 The second consideration examines in more detail the relationships between the physical (or the material) objects studied and the mathematical framework. These are the “synthetic determination” relations (Hellman 1989, pp. 124–135)[^hellman-1989]. More specifically, we have to determine which relations among non-mathematical objects can be taken, in the antecedent of an applied mathematical statement, as the basis for specifying “the actual material situation” (Hellman 1989, p. 129)[^hellman-1989]. The modal structuralist proposal is to consider the models of a comprehensive theory *T*′. This theory embraces and links the vocabulary of the *applied* mathematical theory (*T*) and the synthetic vocabulary (*S*) in question, which intuitively fixes the actual material situation. It is assumed that *T* determines, up to isomorphism, a particular kind of mathematical structure (containing, for example, *Z*), and that *T*′ is an extension of *T*. In that case, a proposed “synthetic basis” will be adequate if the following condition holds:
 
@@ -454,19 +455,15 @@ But are deflationary nominalists really changing the rules of the debate? If Qui
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nominalism-mathematics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/nominalism-mathematics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=nominalism-mathematics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/nominalism-mathematics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nominalism-mathematics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/nominalism-mathematics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=nominalism-mathematics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/nominalism-mathematics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [FOM: Foundations of Mathematics](https://mathweb.ucsd.edu/~sbuss/FOM/) mailing list
+* [FOM: Foundations of Mathematics](https://mathweb.ucsd.edu/~sbuss/FOM/) mailing list
 
 ## Related Entries
 
-abstract objects | mathematics, philosophy of | mathematics, philosophy of: indispensability arguments in the | mathematics, philosophy of: Platonism | nominalism: in metaphysics | ontological commitment | Platonism: in metaphysics | plural quantification | Quine, Willard Van Orman
+[abstract objects](../a/abstract-objects.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mathematics, philosophy of: indispensability arguments in the](../m/mathphil-indis.md) | [mathematics, philosophy of: Platonism](../p/platonism-mathematics.md) | [nominalism: in metaphysics](../n/nominalism-metaphysics.md) | [ontological commitment](../o/ontological-commitment.md) | [Platonism: in metaphysics](../p/platonism.md) | [plural quantification](../p/plural-quant.md) | [Quine, Willard Van Orman](../q/quine.md)
 
 ### Acknowledgments
 

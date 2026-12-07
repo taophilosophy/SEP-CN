@@ -1,4 +1,5 @@
 # Moral Demands and Permissions/Prerogatives
+
 **First published Thu Jun 27, 2024**
 
 *Hurka, Thomas*
@@ -131,11 +132,7 @@ A moral view is demanding if it requires you, as part of acting rightly, to make
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-demands-permissions). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-demands-permissions/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-demands-permissions&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/moral-demands-permissions/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-demands-permissions" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-demands-permissions/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-demands-permissions&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-demands-permissions/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -143,7 +140,7 @@ A moral view is demanding if it requires you, as part of acting rightly, to make
 
 ## Related Entries
 
-consequentialism | doing vs. allowing harm | ethics: deontological | Kant, Immanuel: moral philosophy | obligations: special | reasons for action: agent-neutral vs. agent-relative | supererogation
+[consequentialism](../c/consequentialism.md) | [doing vs. allowing harm](../d/doing-allowing.md) | [ethics: deontological](../e/ethics-deontological.md) | [Kant, Immanuel: moral philosophy](../k/kant-moral.md) | [obligations: special](../s/special-obligations.md) | [reasons for action: agent-neutral vs. agent-relative](../r/reasons-agent.md) | [supererogation](../s/supererogation.md)
 
 ### Acknowledgments
 

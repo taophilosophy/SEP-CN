@@ -1,4 +1,5 @@
 # Molyneux’s Problem
+
 **First published Thu Jun 30, 2005; substantive revision Thu Jan 8, 2026**
 
 *Glenney, Brian, Ferretti, Gabriele, Degenaar, Marjolein*
@@ -91,19 +92,15 @@ The history surrounding Molyneux’s problem belies a complexity that Molyneux h
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=molyneux-problem). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/molyneux-problem/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=molyneux-problem&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/molyneux-problem/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=molyneux-problem" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/molyneux-problem/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=molyneux-problem&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/molyneux-problem/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Molyneux’s Question](http://www.iep.utm.edu/molyneux), entry in the *Internet Encyclopedia of Philosophy*, by Brian Glenney.
+* [Molyneux’s Question](http://www.iep.utm.edu/molyneux), entry in the *Internet Encyclopedia of Philosophy*, by Brian Glenney.
 
 ## Related Entries
 
-Berkeley, George | Condillac, Étienne Bonnot de | Diderot, Denis | Helmholtz, Hermann von | James, William | Leibniz, Gottfried Wilhelm | Locke, John | perception: the problem of | Reid, Thomas | Smith, Adam: moral and political philosophy | thought experiments | Voltaire
+[Berkeley, George](../b/berkeley.md) | [Condillac, Étienne Bonnot de](../c/condillac.md) | [Diderot, Denis](../d/diderot.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | [James, William](../j/james.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Locke, John](../l/locke.md) | [perception: the problem of](../p/perception-problem.md) | [Reid, Thomas](../r/reid.md) | [Smith, Adam: moral and political philosophy](../s/smith-moral-political.md) | [thought experiments](../t/thought-experiment.md) | [Voltaire](../v/voltaire.md)
 
 [^abbott-1904]: Abbott, T. K. 1904, “Fresh Light on Molyneux’s Problem. Dr. Ramsay’s Case”, *Mind*, 13(52): 543–554.
 

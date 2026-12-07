@@ -2,7 +2,7 @@
 
 > （《mohism》词条补充材料，源：plato.stanford.edu/entries/mohism/social.html）
 
-#### Supplement to Mohism
+## Supplement to Mohism
 
 ## Influence of Social Origins on Mohist Thought
 

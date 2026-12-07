@@ -1,4 +1,5 @@
 # Marsilius of Inghen
+
 **First published Thu Aug 16, 2001; substantive revision Wed Jul 9, 2025**
 
 *Hoenen, Maarten*
@@ -27,11 +28,11 @@ Marsilius was a prolific writer. His work was the fruit of his teachings in Pari
 
 **Works on Ethics**
 
-- *Questions on Aristotle’s ‘Nicomachean Ethics’*
+* *Questions on Aristotle’s ‘Nicomachean Ethics’*
 
 **Works on Theology**
 
-- *Questions on the ‘Sentences’ of Peter Lombard*
+* *Questions on the ‘Sentences’ of Peter Lombard*
 
 ## 2. Teachings
 
@@ -145,11 +146,7 @@ There are nine extant manuscripts of Marsilius’s commentary on the *Sentences*
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marsilius-inghen). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/marsilius-inghen/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=marsilius-inghen&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/marsilius-inghen/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marsilius-inghen" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/marsilius-inghen/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=marsilius-inghen&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/marsilius-inghen/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -157,7 +154,7 @@ There are nine extant manuscripts of Marsilius’s commentary on the *Sentences*
 
 ## Related Entries
 
-Buridan, John [Jean] | causation: medieval theories of | Gregory of Rimini | Ockham [Occam], William | singular terms: medieval theories of
+[Buridan, John \[Jean\]](../b/buridan.md) | [causation: medieval theories of](../c/causation-medieval.md) | [Gregory of Rimini](../g/gregory-rimini.md) | [Ockham \[Occam\], William](../o/ockham.md) | [singular terms: medieval theories of](../s/singular-terms-medieval.md)
 
 ## Notes（原文脚注）
 

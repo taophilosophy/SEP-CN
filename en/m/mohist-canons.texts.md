@@ -2,7 +2,7 @@
 
 > （《mohist-canons》词条补充材料，源：plato.stanford.edu/entries/mohist-canons/texts.html）
 
-#### Supplement to Mohist Canons
+## Supplement to Mohist Canons
 
 ## Textual History and Philological Issues
 

@@ -1,4 +1,5 @@
 # The Influence of Islamic Thought on Maimonides
+
 **First published Thu Jun 30, 2005; substantive revision Wed May 28, 2014**
 
 *Pessin, Sarah*
@@ -29,16 +30,16 @@ In this spirit, Kraemer’s study draws strongly on Arabic historical, literary,
 
 One of the most important sources to keep in mind when reading Maimonides and Islamic medieval philosophers is the *Theology of Aristotle*, a text that, while thought by Jewish and Islamic philosophers to have been a work of Aristotle, was in fact an edited summary of parts of books 4-6 of Plotinus’ *Enneads*.[^note-3] Likely dated to the 9th century and edited by al-Kindi (and/or members of his circle), this text—as well as the rest of the *Plotiniana Arabica* and the *Kalâm fî mahd al-khair* (lit. the *Discourse on the Pure Good*, known to some in its later Latin translation as the *Liber de Causis, or Book of Causes*)[^note-4]—should be read in connection with any serious study of Maimonides. In way of summary, we might highlight the following key ideas in the *Theology of Aristotle* that play important roles for later Jewish and Islamic thinkers:
 
-- God is a pure unity who is pure goodness and pure being
-- God is creator, first cause of all beings
-- God emanates forth Intellect, then Soul, then Nature
+* God is a pure unity who is pure goodness and pure being
+* God is creator, first cause of all beings
+* God emanates forth Intellect, then Soul, then Nature
 
 Here, we have a uniquely modified set of Plotinian insights that feature prominently in Maimonidean thought. For Plotinus (following Plato’s own highlighting of a Form of the Good over and above the Form of Being), God is himself a pure One identical to goodness per se, and is as such entirely above and beyond intellect and even entirely above and beyond being. In the *Theology of Aristotle* tradition God is identified with pure unity and goodness, but is as such *also* identified with a pure grade of being. And while the *Theology of Aristotle* itself describes God as the maker of Intellect, as we move into the reception of this tradition into al-Farabi and Avicenna, we find that qua pure being and goodness God is also a pure intellect—a point which adds a decidedly Aristotelian element to the description of God. Thinkers such as Maimonides working within the *Theology of Aristotle* and Aristotle traditions in this way combine Plotinian and Aristotelian insights about God, mutually highlighting the Plotinian sense of God as pure unity and the Aristotelian sense of God as self-knowing intellect. Working within this set of parameters, Maimonides and others are also helped to a sense of God as the ultimate cause of all being (and not simply a picture of God as a cause of motion, as one finds in Aristotle proper).
 
 The *Theology of Aristotle* also introduces two critical insights about creation which one finds too in al-Farabi and Avicenna:
 
-- Creation is emanation
-- God creates/emanates in virtue of His onwmost essential goodness
+* Creation is emanation
+* God creates/emanates in virtue of His onwmost essential goodness
 
 In whatever way one winds up interpreting Maimonides’ own view on creation, it is important to bear in mind that he is writing in a philosophical context in which there is plenty of strong precedent for identifying the language of “creation” (and even “creation *ex nihilo*”) with the idea that God eternally emanates forth in virtue of his ownmost essence as the pure good (a point itself rooted in Plotinus in the idea of an “unjealous” God in Plato’s *Timaeus*). It might be additionally noted that in the *Theology of Aristotle*, this bountiful picture of God—linked in a range of medieval Islamic texts to the idea of God’s generosity—is also overtly linked to the idea that God creates without thought or deliberation. While in and of itself (in another theological context) this might sound like an insulting way to describe God (i.e. “thoughtless”), in the context at hand, it is part of the most honored and exalted way of describing God, emphasizing in particular just how essentially creation flows from God’s bountiful goodness. For God to deliberate about creation in this context would be to make of creation an afterthought when, on the contrary, giving life to the world is here highlighted as part and parcel of who God essentially is. We can find this idea of “thoughtlessness” in a sense in even Avicenna’s more Aristotelian description of God as an Intellect: even qua Intellect, Avicenna’s God creates “in virtue of His very essence,” and not by a process of reasoning as we might understand it in human contexts.
 
@@ -458,26 +459,22 @@ Evidence of shared ideas between Maimonides and Islamic philosophers on these th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=maimonides-islamic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/maimonides-islamic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=maimonides-islamic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/maimonides-islamic/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=maimonides-islamic" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/maimonides-islamic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=maimonides-islamic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/maimonides-islamic/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Maimonides/Rambam](http://www.jewishvirtuallibrary.org/jsource/biography/Maimonides.html), Jewish Virtual Library, The American-Israeli Cooperative Enterprise, article by Joseph Telushkin.
-- [Maimonides: The 13 Principles and the Resurrection of the Dead](http://www.fordham.edu/halsall/source/rambam13.html), Internet Medieval Source Book, maintained by Paul Halsall (Fordham University).
-- [Maimonides' Physician's Oath](http://www.fordham.edu/halsall/source/rambam-oath.asp), Internet Medieval Source Book, Fordham University.
-- [Maimonides Resources](http://www.columbia.edu/cu/lweb/indiv/mideast/cuvlm/maimon.html), Middle East and Jewish Studies, Columbia University Libraries.
-- [*Guide for the Perplexed*](http://www.sacred-texts.com/jud/gfp/), Friedlander's translation at sacred-texts.com.
-- Taylor, Richard C., 2012a. “[>Averroes on Creation](http://academic.mu.edu/taylorr/Research_&_Teaching/Draft__Taylor_Paris_31_May_2012.html),” presentation at *La Sorbonne, Université de Paris*.
-- Taylor, Richard C., 2012b. “[Albert the Great’s Account of Human Knowledge in his *De homine*: A Concoction Formed From the Writings of Avicenna and Averroes](http://academic.mu.edu/taylorr/Research_&_Teaching/Draft__Taylor_Leuven_5_June_2012.html),” presentation at Translation and Transformation conference.
-- Taylor, Richard, 2012c. “[Averroes and the Philosophical Account of Prophecy](http://academic.mu.edu/taylorr/Research_&_Teaching/Draft__Taylor_Cologne_12_June_2012.html),” presentation at Thomas Institut, Cologne.
+* [Maimonides/Rambam](http://www.jewishvirtuallibrary.org/jsource/biography/Maimonides.html), Jewish Virtual Library, The American-Israeli Cooperative Enterprise, article by Joseph Telushkin.
+* [Maimonides: The 13 Principles and the Resurrection of the Dead](http://www.fordham.edu/halsall/source/rambam13.html), Internet Medieval Source Book, maintained by Paul Halsall (Fordham University).
+* [Maimonides' Physician's Oath](http://www.fordham.edu/halsall/source/rambam-oath.asp), Internet Medieval Source Book, Fordham University.
+* [Maimonides Resources](http://www.columbia.edu/cu/lweb/indiv/mideast/cuvlm/maimon.html), Middle East and Jewish Studies, Columbia University Libraries.
+* [*Guide for the Perplexed*](http://www.sacred-texts.com/jud/gfp/), Friedlander's translation at sacred-texts.com.
+* Taylor, Richard C., 2012a. “[>Averroes on Creation](http://academic.mu.edu/taylorr/Research_&_Teaching/Draft__Taylor_Paris_31_May_2012.html),” presentation at *La Sorbonne, Université de Paris*.
+* Taylor, Richard C., 2012b. “[Albert the Great’s Account of Human Knowledge in his *De homine*: A Concoction Formed From the Writings of Avicenna and Averroes](http://academic.mu.edu/taylorr/Research_&_Teaching/Draft__Taylor_Leuven_5_June_2012.html),” presentation at Translation and Transformation conference.
+* Taylor, Richard, 2012c. “[Averroes and the Philosophical Account of Prophecy](http://academic.mu.edu/taylorr/Research_&_Teaching/Draft__Taylor_Cologne_12_June_2012.html),” presentation at Thomas Institut, Cologne.
 
 ## Related Entries
 
-al-Farabi | al-Ghazali | Aristotle | averroes | avicenna | divine: illumination | epistemology | Ibn Bâjja [Avempace] | Latin Averroism | Theology of Aristotle
+[al-Farabi](../a/al-farabi.md) | [al-Ghazali](../a/al-ghazali.md) | [Aristotle](../a/aristotle.md) | averroes | avicenna | [divine: illumination](../i/illumination.md) | [epistemology](../e/epistemology.md) | [Ibn Bâjja \[Avempace\]](../i/ibn-bajja.md) | Latin Averroism | [Theology of Aristotle](../t/theology-aristotle.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Newton’s Views on Space, Time, and Motion
+
 **First published Thu Aug 12, 2004; substantive revision Mon Aug 22, 2011**
 
 *Rynasiewicz, Robert*
@@ -15,10 +16,10 @@ Today, Newton is best known as a physicist whose greatest single contribution wa
 
 A “Scholium” at the beginning of the *Principia*, inserted between the “Definitions” and the “Laws of Motion”, lays out Newton's views on time, space, place, and motion. He begins by saying that, since in common life these quantities are conceived of in terms of their relations to sensible bodies, it is incumbent to distinguish between, on the one hand, the relative, apparent, common conception of them, and, on the other, the absolute, true, mathematical quantities themselves. To paraphrase:
 
-- Absolute, true, and mathematical **time**, from its own nature, passes equably without relation to anything external, and thus without reference to any change or way of measuring of time (e.g., the hour, day, month, or year).
-- Absolute, true, and mathematical **space** remains similar and immovable without relation to anything external. (The specific meaning of this will become clearer below from the way it contrasts with Descartes' concept of space.) Relative spaces are measures of absolute space defined with reference to some system of bodies or another, and thus a relative space may, and likely will, be in motion.
-- The **place** of a body is the space which it occupies, and may be absolute or relative according to whether the space is absolute or relative.
-- Absolute **motion** is the translation of a body from one absolute place to another; relative motion the translation from one relative place to another.
+* Absolute, true, and mathematical **time**, from its own nature, passes equably without relation to anything external, and thus without reference to any change or way of measuring of time (e.g., the hour, day, month, or year).
+* Absolute, true, and mathematical **space** remains similar and immovable without relation to anything external. (The specific meaning of this will become clearer below from the way it contrasts with Descartes' concept of space.) Relative spaces are measures of absolute space defined with reference to some system of bodies or another, and thus a relative space may, and likely will, be in motion.
+* The **place** of a body is the space which it occupies, and may be absolute or relative according to whether the space is absolute or relative.
+* Absolute **motion** is the translation of a body from one absolute place to another; relative motion the translation from one relative place to another.
 
 Newton devotes the bulk of the Scholium to arguing that the distinction between the true quantities and their relative measures is necessary and justified.
 
@@ -58,13 +59,13 @@ Although Aristotle's views dominated medieval scholasticism, there occurred a re
 
 An important representative of the revival of atomism and its concomitant views concerning the void is Walter Charleton's *Physiologia Epicuro-Gassendo-Charltoniana: Or a Fabrick of Science Natural, upon the Hypothesis of Atoms, “Founded by Epicurus, Repaired by Petrus Gassendus, Augmented by Walter Charleton”*, which appeared in English in 1654, twelve years after Newton's birth. It is a text with which Newton became familiar as an undergraduate, and some of the core theses concerning time and space later put forth in the Principia and various unpublished manuscripts in Newton's hand can be found in Charleton. These include:
 
-- that time and space are real entities even though they fit neither of the traditional categories of substance or accident (i.e., property of a substance),
-- that time “flow[s] on eternally in the same calm and equal tenor,” while the motion of all bodies is subject to “acceleration, retardation, or suspension”,
-- that time is distinct from any measure of it, e.g., celestial motion or the solar day,
-- that space is “absolutely immoveable” and incorporeal,
-- that bodies, or “Corporeal Dimensions” are everywhere “Coexistent and Compatient” with the “Dimensions” of the parts of space they occupy,
-- that space distinct from body existed before God created the world and that God's omnipresence is his literal presence everywhere, and
-- that motion is the translation or migration of body from one place, as an immovable part of space, to another.
+* that time and space are real entities even though they fit neither of the traditional categories of substance or accident (i.e., property of a substance),
+* that time “flow[s] on eternally in the same calm and equal tenor,” while the motion of all bodies is subject to “acceleration, retardation, or suspension”,
+* that time is distinct from any measure of it, e.g., celestial motion or the solar day,
+* that space is “absolutely immoveable” and incorporeal,
+* that bodies, or “Corporeal Dimensions” are everywhere “Coexistent and Compatient” with the “Dimensions” of the parts of space they occupy,
+* that space distinct from body existed before God created the world and that God's omnipresence is his literal presence everywhere, and
+* that motion is the translation or migration of body from one place, as an immovable part of space, to another.
 
 Charleton's arguments for his views concerning time have much the same tenor as those given by Newton in the *Principia*. In marked contrast, though, those for empty, immense, and immutable space are quite different. Charleton appeals to the explanation of such phenomena as rarefaction and condensation, the differences in “degrees of Gravity” of bodies, and the numerous ways in which bodies can interpenetrate at the micro-level in terms of solubility, absorption, calefaction, and diverse chemical reactions. However, Charleton does not introduce the terminology of “relative” time, “relative” spaces, or “relative” places, and nowhere raises concerns regarding true (absolute) motion versus merely relative motion. Oddly enough, although Charleton occasionlly mentions and criticizes Descartes with regard to other matters, no note of the fact is made that Descartes, a decade earlier, had proposed explanations, in detail or in outline, for just these sorts phenomena according to a system of nature in which the world is completely filled with matter and in which space distinct from body cannot exist. Descartes, it can be justly said, is the founder of the other main school of the “mechancal philosophy” of the 17th Century, which stood in direct opposition to atomism on the issue of the possibility of a vacuum and which adapted the Aristotelian doctrines on the nature of time, space, and motion to the new world view.
 
@@ -192,9 +193,9 @@ As remarked in Section 5.3 above, the purpose of the arguments from properties, 
 
 (4) Finally, the choice of language in Motte's 1729 translation, which is the basis for the most widely available twentieth century English translation by Cajori, tends to reinforce the presumption that the arguments from properties, causes, and effects seek to identify phenomena that *empirically* distinguish absolute from (merely) apparent motion. In the Cajori version, the conclusions of the first three arguments, the arguments from the properties of motion and rest, read:
 
-- … it follows that absolute rest cannot be determined from the position of bodies in our regions. [Paragraph VIII]
-- …the true and absolute motion of a body cannot be determined by the translation of it from those which only seem to rest; [Paragraph IX]
-- Wherefore, entire and absolute motions can be no otherwise determined than by immovable places; [Paragraph X]
+* … it follows that absolute rest cannot be determined from the position of bodies in our regions. [Paragraph VIII]
+* …the true and absolute motion of a body cannot be determined by the translation of it from those which only seem to rest; [Paragraph IX]
+* Wherefore, entire and absolute motions can be no otherwise determined than by immovable places; [Paragraph X]
 
 Thus, it is tempting to assume that both the argument from causes and the argument from effects are likewise concerned to identify an empirical signature of absolute motion by which it can be distinguished from (merely) apparent motion. (Reading the arguments in this fashion, only the argument from effects, which deals with the centrifugal effects of circular motion, appears to help Newton's cause—a commonly registered complaint.)
 
@@ -252,26 +253,22 @@ Thus, the question whether the revolution in our views about space and time in t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=newton-stm). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/newton-stm/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=newton-stm&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/newton-stm/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=newton-stm" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/newton-stm/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=newton-stm&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/newton-stm/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Newton Project](http://www.newtonproject.sussex.ac.uk/prism.php)
-- [The Newton Project — Canada](http://www.isaacnewton.ca/)
-- [The Isaac Newton Institute for Mathematical Sciences](https://www.newton.ac.uk)
-- [Biographical Sketch of Newton](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/) (School of Mathematics and Statistics, University of St Andrews, Scotland)
-- [Fontenelle's Biographical Sketch of Newton (1728)](http://www.maths.tcd.ie/pub/HistMath/People/Newton/Fontenelle/Fonten.html) (David R. Wilkins, Trinity College, Dublin)
-- [Papers of Isaac Newton](https://www.lib.cam.ac.uk/collections/departments/manuscripts-university-archives/significant-archival-collections/papers-sir) (Cambridge University Library)
-- [Andrew Motte's 1729 translation of the *Principia*](https://web.archive.org/web/20220123023730/https://gravitee.tripod.com/)
-- [Voltaire on Descartes and Newton](http://www.fordham.edu/halsall/mod/1778voltaire-newton.html)
+* [The Newton Project](http://www.newtonproject.sussex.ac.uk/prism.php)
+* [The Newton Project — Canada](http://www.isaacnewton.ca/)
+* [The Isaac Newton Institute for Mathematical Sciences](https://www.newton.ac.uk)
+* [Biographical Sketch of Newton](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/) (School of Mathematics and Statistics, University of St Andrews, Scotland)
+* [Fontenelle's Biographical Sketch of Newton (1728)](http://www.maths.tcd.ie/pub/HistMath/People/Newton/Fontenelle/Fonten.html) (David R. Wilkins, Trinity College, Dublin)
+* [Papers of Isaac Newton](https://www.lib.cam.ac.uk/collections/departments/manuscripts-university-archives/significant-archival-collections/papers-sir) (Cambridge University Library)
+* [Andrew Motte's 1729 translation of the *Principia*](https://web.archive.org/web/20220123023730/https://gravitee.tripod.com/)
+* [Voltaire on Descartes and Newton](http://www.fordham.edu/halsall/mod/1778voltaire-newton.html)
 
 ## Related Entries
 
-Aristotle, Special Topics: natural philosophy | Clarke, Samuel | Descartes, René: life and works | Newton, Isaac | Newton, Isaac: *Philosophiae Naturalis Principia Mathematica* | Newton, Isaac: philosophy | space and time: absolute and relational space and motion, post-Newtonian theories | space and time: the hole argument
+[Aristotle, Special Topics: natural philosophy](../a/aristotle-natphil.md) | [Clarke, Samuel](../c/clarke.md) | [Descartes, René: life and works](../d/descartes-works.md) | [Newton, Isaac](../n/newton.md) | [Newton, Isaac: *Philosophiae Naturalis Principia Mathematica*](../n/newton-principia.md) | [Newton, Isaac: philosophy](../n/newton-philosophy.md) | [space and time: absolute and relational space and motion, post-Newtonian theories](../s/spacetime-theories.md) | [space and time: the hole argument](../s/spacetime-holearg.md)
 
 ### Acknowledgments
 
@@ -281,8 +278,8 @@ I'd like to thank John Norton for observations which led to many improvements.
 
 [^note-1]: In future updates to this entry, I plan to discuss:
 
-- absolute space and time in relation to Newton's theology, and
-- the reactions of Newton's contemporaries to the views set out in the Scholium.
+* absolute space and time in relation to Newton's theology, and
+* the reactions of Newton's contemporaries to the views set out in the Scholium.
 
 For the former, see *De Gravitatione* and the “General Scholium” at the end of the *Principia* appended to the 2nd and 3rd editions. See also, the relevant “Queries” from Newton's *Optiks*. For the latter, see (Rynasiewicz 1995).
 

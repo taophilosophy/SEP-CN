@@ -1,4 +1,5 @@
 # Nicole Oresme
+
 **First published Thu Jul 23, 2009; substantive revision Wed Dec 17, 2025**
 
 *Kirschner, Stefan*
@@ -125,11 +126,7 @@ Oresme’s interest and engagement in economic problems should not be seen as an
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nicole-oresme). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/nicole-oresme/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=nicole-oresme&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/nicole-oresme/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nicole-oresme" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/nicole-oresme/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=nicole-oresme&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/nicole-oresme/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -137,7 +134,7 @@ Oresme’s interest and engagement in economic problems should not be seen as an
 
 ## Related Entries
 
-Bacon, Roger | Bradwardine, Thomas | Bruno, Giordano | Buridan, John [Jean] | Cantor, Georg | Chatton, Walter | Copernicus, Nicolaus | Crathorn, William | Crescas, Hasdai | Descartes, René | Galileo Galilei | Gregory of Rimini | Holkot [Holcot], Robert | Ibn al-Haytham | Newton, Isaac | Ockham [Occam], William | Olivi, Peter John | Patrizi, Francesco | Wodeham, Adam de
+[Bacon, Roger](../r/roger-bacon.md) | Bradwardine, Thomas | [Bruno, Giordano](../b/bruno.md) | [Buridan, John \[Jean\]](../b/buridan.md) | Cantor, Georg | [Chatton, Walter](../w/walter-chatton.md) | [Copernicus, Nicolaus](../c/copernicus.md) | [Crathorn, William](../c/crathorn.md) | [Crescas, Hasdai](../c/crescas.md) | [Descartes, René](../d/descartes.md) | [Galileo Galilei](../g/galileo.md) | [Gregory of Rimini](../g/gregory-rimini.md) | [Holkot \[Holcot\], Robert](../h/holkot.md) | Ibn al-Haytham | [Newton, Isaac](../n/newton.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Olivi, Peter John](../o/olivi.md) | [Patrizi, Francesco](../p/patrizi.md) | [Wodeham, Adam de](../w/wodeham.md)
 
 [^adam-1990]: Adam de Wodeham, *Lectura secunda in librum primum Sententiarum. Prologus et distinctio prima*, R. Wood and G. Gál O.F.M. (eds.), St. Bonaventure, NY: St. Bonaventure University, 1990.
 

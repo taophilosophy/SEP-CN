@@ -1,4 +1,5 @@
 # Measurement in Science
+
 **First published Mon Jun 15, 2015; substantive revision Fri Aug 7, 2020**
 
 *Tal, Eran*
@@ -218,20 +219,16 @@ Paul Teller (2018)[^teller-2018] raises a different objection to the error-based
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=measurement-science). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/measurement-science/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=measurement-science&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/measurement-science/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=measurement-science" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/measurement-science/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=measurement-science&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/measurement-science/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Openly accessible [guides to metrological terms and methods](http://www.bipm.org/en/publications/guides/) by the International Bureau of Weights and Measures (BIPM)
-- Bibliography on [measurement in science](http://philpapers.org/browse/measurement-in-science/) at PhilPapers.
+* Openly accessible [guides to metrological terms and methods](http://www.bipm.org/en/publications/guides/) by the International Bureau of Weights and Measures (BIPM)
+* Bibliography on [measurement in science](http://philpapers.org/browse/measurement-in-science/) at PhilPapers.
 
 ## Related Entries
 
-Duhem, Pierre | economics: philosophy of | empiricism: logical | Helmholtz, Hermann von | Mach, Ernst | models in science | operationalism | physics: experiment in | Poincaré, Henri | quantum theory: philosophical issues in | Reichenbach, Hans | science: theory and observation in | scientific objectivity | Vienna Circle
+[Duhem, Pierre](../d/duhem.md) | [economics: philosophy of](../e/economics.md) | [empiricism: logical](../l/logical-empiricism.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | [Mach, Ernst](../e/ernst-mach.md) | [models in science](../m/models-science.md) | [operationalism](../o/operationalism.md) | [physics: experiment in](../p/physics-experiment.md) | [Poincaré, Henri](../p/poincare.md) | [quantum theory: philosophical issues in](../q/qt-issues.md) | [Reichenbach, Hans](../r/reichenbach.md) | [science: theory and observation in](../s/science-theory-observation.md) | [scientific objectivity](../s/scientific-objectivity.md) | [Vienna Circle](../v/vienna-circle.md)
 
 ### Acknowledgments
 
@@ -379,7 +376,7 @@ The author would like to thank Stephan Hartmann, Wendy Parker, Paul Teller, Ales
 
 [^chang-2007]: –––, 2007, “Scientific Progress: Beyond Foundationalism and Coherentism”, *Royal Institute of Philosophy Supplement*, 61: 1–20.
 
-[^chang-2009]: –––, 2009, “Operationalism”, *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), E.N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/fall2009/entries/operationalism/](https://plato.stanford.edu/archives/fall2009/entries/operationalism/)>
+[^chang-2009]: –––, 2009, “Operationalism”, *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), E.N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/fall2009/entries/operationalism/](../o/operationalism.md)>
 
 [^chang-2008]: Chang, H. and N.L. Cartwright, 2008, “Measurement”, in *The Routledge Companion to Philosophy of Science*, S. Psillos and M. Curd (eds.), New York: Routledge, pp. 367–375.
 

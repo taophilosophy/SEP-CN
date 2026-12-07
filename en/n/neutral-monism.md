@@ -1,4 +1,5 @@
 # Neutral Monism
+
 **First published Thu Feb 3, 2005; substantive revision Tue Jan 31, 2023**
 
 *Stubenberg, Leopold, Wishon, Donovan*
@@ -451,20 +452,16 @@ Until quite recently it seemed that neutral monism (in its traditional form) was
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neutral-monism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/neutral-monism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=neutral-monism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/neutral-monism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neutral-monism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/neutral-monism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=neutral-monism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/neutral-monism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Papers on Neutral Monism](https://philpapers.org/browse/neutral-monism), in philpapers.org.
-- [Papers on Russellian Monism](https://philpapers.org/browse/russellian-monism), in philpapers.org.
+* [Papers on Neutral Monism](https://philpapers.org/browse/neutral-monism), in philpapers.org.
+* [Papers on Russellian Monism](https://philpapers.org/browse/russellian-monism), in philpapers.org.
 
 ## Related Entries
 
-consciousness | dualism | Hume, David | James, William | logical atomism: Russell’s | logical constructions | Mach, Ernst | mind/brain identity theory | monism | monism: Russellian | panpsychism | perception: epistemological problems of | perception: the problem of | physicalism | qualia | Russell, Bertrand | sense data | structural realism
+[consciousness](../c/consciousness.md) | [dualism](../d/dualism.md) | [Hume, David](../h/hume.md) | [James, William](../j/james.md) | [logical atomism: Russell’s](../l/logical-atomism.md) | [logical constructions](../l/logical-construction.md) | [Mach, Ernst](../e/ernst-mach.md) | [mind/brain identity theory](../m/mind-identity.md) | [monism](../m/monism.md) | [monism: Russellian](../r/russellian-monism.md) | [panpsychism](../p/panpsychism.md) | [perception: epistemological problems of](../p/perception-episprob.md) | [perception: the problem of](../p/perception-problem.md) | [physicalism](../p/physicalism.md) | [qualia](../q/qualia.md) | [Russell, Bertrand](../r/russell.md) | [sense data](../s/sense-data.md) | [structural realism](../s/structural-realism.md)
 
 ### Acknowledgments
 
@@ -784,7 +781,7 @@ But as his doubts about the existence of the self and of the acquaintance relati
 
 [^sayre-1976]: Sayre, Kenneth, 1976, *Cybernetics and the Philosophy of Mind*, Atlantic Highlands: Humanities Press.
 
-[^schaffer-2016]: Schaffer, Jonathan, 2016, “Monism”, *The Stanford Encyclopedia of Philosophy (Spring 2016 edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/monism/](https://plato.stanford.edu/archives/spr2016/entries/monism/)>.
+[^schaffer-2016]: Schaffer, Jonathan, 2016, “Monism”, *The Stanford Encyclopedia of Philosophy (Spring 2016 edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/monism/](../m/monism.md)>.
 
 [^schlick-1918]: Schlick, Moritz, 1918, *Allgemeine Erkenntnislehre*, second edition translated by A.E. Blumenberg as *General Theory of Knowledge*, New York: Springer, 2013
 
@@ -842,7 +839,7 @@ But as his doubts about the existence of the self and of the acquaintance relati
 
 [^van-2022]: Van Cleve, James, 2022, “Two Problems in Spinoza’s Theory of Mind”, *Oxford Studies in the Philosophy of Mind* (Volume 2), Uriah Kriegel (ed.), New York: Oxford University Press.
 
-[^van-2014]: Van Gulick, Robert, 2014, “Consciousness”, *The Stanford Encyclopedia of Philosophy (Spring 2014 edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/monism/](https://plato.stanford.edu/archives/spr2014/entries/consciousness/)>.
+[^van-2014]: Van Gulick, Robert, 2014, “Consciousness”, *The Stanford Encyclopedia of Philosophy (Spring 2014 edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2016/entries/monism/](../c/consciousness.md)>.
 
 [^velmans-2008]: Velmans, Max, 2008, “Reflexive Monism”, *Journal of Consciousness Studies*, 15(2): 5–50.
 

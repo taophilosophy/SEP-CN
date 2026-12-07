@@ -2,7 +2,7 @@
 
 > （《mathematics-constructive》词条补充材料，源：plato.stanford.edu/entries/mathematics-constructive/supplement2.html）
 
-#### Supplement to Constructive Mathematics
+## Supplement to Constructive Mathematics
 
 ## Approaches to Constructive Topology
 
@@ -24,12 +24,12 @@ $$\begin{align*} x \ne y &\Rightarrow \neg(x=y), \\ x \ne y &\Rightarrow y \ne x
 
 Note that, in general, this inequality relation will be distinct from the special case of the denial inequality, in which the first implication in the preceding display is replaced by a bi-implication. This distinction gives rise to two types of complement for subsets $S$ of $X$:
 
-- the *logical complement*, $\neg S \equiv \{x \in X : \neg(x \in S)\}$;
-- the *complement*, ${\sim}S \equiv \{x \in X : \forall s \in S (x \ne s)\}$.
+* the *logical complement*, $\neg S \equiv \{x \in X : \neg(x \in S)\}$;
+* the *complement*, ${\sim}S \equiv \{x \in X : \forall s \in S (x \ne s)\}$.
 
 We also equip $X$ with a binary relation $\bowtie$ between points and subsets of $X$. This brings into play a third type of complement:
 
-- the *apartness complement*, ${-}S \equiv \{x \in X : x \bowtie S\}$.
+* the *apartness complement*, ${-}S \equiv \{x \in X : x \bowtie S\}$.
 
 It will follow from the axioms for $\bowtie$ that ${-}S \subset{\sim}S \subset \neg S$.
 
@@ -141,10 +141,10 @@ $$ f(A) \bowtie_Y f(B) \Rightarrow A \bowtie_X B. $$
 
 Every uniformly continuous mapping between metric spaces is strongly continuous. Among other results connecting types of continuity for a mapping $f : X \rightarrow Y$ between metric spaces we have these:
 
-- $f$ is uniformly continuous if and only if the mapping $f \times f : (x, x') \rightsquigarrow (f(x), f(x'))$ is strongly continuous on the product metric space $X \times X$.
-- If $f$ is strongly continuous, then it is uniformly sequentially continuous.
-- If $f$ is strongly continuous and $f(X)$ is totally bounded, then $f$ is uniformly continuous.
-- If $X$ is totally bounded and $f$ is strongly continuous, then $f$ is uniformly continuous.
+* $f$ is uniformly continuous if and only if the mapping $f \times f : (x, x') \rightsquigarrow (f(x), f(x'))$ is strongly continuous on the product metric space $X \times X$.
+* If $f$ is strongly continuous, then it is uniformly sequentially continuous.
+* If $f$ is strongly continuous and $f(X)$ is totally bounded, then $f$ is uniformly continuous.
+* If $X$ is totally bounded and $f$ is strongly continuous, then $f$ is uniformly continuous.
 
 The proofs of the second and fourth of these results are particularly involved, and introduce a proof technique that has other applications, for example in the theory of convergence of sequences of functions between apartness spaces. Note that we cannot pass, in general, from uniform sequential continuity to uniform continuity without using $\BDN$.
 
@@ -162,14 +162,14 @@ We may try to reverse the order of concepts, and take the basic opens, or approx
 
 A *formal topology* is a triple $\langle A, \le, \cov \rangle$ consisting of a set $A$ of basic opens, a transitive and reflexive relation $\le$ on $A$, and a relation cov between elements of $A$ and subsets of $A$. The relation $a \le b$ is understood as (formal) inclusion, whereas $a$ cov $U$ is read $a$ is covered by $U$. These are supposed to satisfy the following natural axioms.
 
-- $\mathbf{ER}$ (extension and reflexity): $a \cov U$, whenever $a \le b$ for some $b \in U$
-- $\mathbf{T}$ (transitivity): $a \cov V$, whenever $a \cov U$, and for each $b \in U$, $b \cov V$
-- $\mathbf{L}$ (localization): If $b \cov U$ and $a \le b$, then $a \cov a \downarrow U$, where $$ a \downarrow U \equiv \{x \in A : x \le a \wedge \exists y \in U (x \le y\}). $$
+* $\mathbf{ER}$ (extension and reflexity): $a \cov U$, whenever $a \le b$ for some $b \in U$
+* $\mathbf{T}$ (transitivity): $a \cov V$, whenever $a \cov U$, and for each $b \in U$, $b \cov V$
+* $\mathbf{L}$ (localization): If $b \cov U$ and $a \le b$, then $a \cov a \downarrow U$, where $$ a \downarrow U \equiv \{x \in A : x \le a \wedge \exists y \in U (x \le y\}). $$
 
 A *point* in this topology is an inhabited subset *α* of basic opens which satisfies these conditions:
 
-- $\mathbf{F}$ (filtering): If $a, b \in \alpha$, then there exists $c \in \alpha$ with $c \le a$ and $c \le b$.
-- $\mathbf{S}$ (splitting): If $a \in \alpha$ and $a \cov U$, then for some $b \in U, b \in \alpha$.
+* $\mathbf{F}$ (filtering): If $a, b \in \alpha$, then there exists $c \in \alpha$ with $c \le a$ and $c \le b$.
+* $\mathbf{S}$ (splitting): If $a \in \alpha$ and $a \cov U$, then for some $b \in U, b \in \alpha$.
 
 We think of a point as a set of approximations. The filtering property insures that any two approximations have a common refinement, whereas the splitting property allows an approximation to be refined in any way the cover relation allows.
 
@@ -199,8 +199,8 @@ Note the use of “finitely enumerable” here. A set $S$ is called *finitely en
 
 To prove HBT, we need to construct the point-free reals. Accordingly, let $\bR \equiv\langle I, \le_I, \cov\rangle$ be the formal topology given by the following data: $I$ is the set of pairs $(p, q)$ where
 
-- $p \lt q$ are rational numbers, and
-- such pairs are ordered by setting $(p', q') \le_I (p, q)$ if and only if $p \le p'$ and $q' \le q$.
+* $p \lt q$ are rational numbers, and
+* such pairs are ordered by setting $(p', q') \le_I (p, q)$ if and only if $p \le p'$ and $q' \le q$.
 
 A pair in $I$ is regarded as specifying an interval with rational end points. The cover relation $\cov$ is the smallest cover relation that satisfies the following axioms:
 

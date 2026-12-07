@@ -1,4 +1,5 @@
 # Otto Neurath
+
 **First published Sun Aug 15, 2010; substantive revision Fri Mar 1, 2024**
 
 *Cat, Jordi*
@@ -297,20 +298,16 @@ Zilsel, Frank and Neurath had learned from Mach the value of history as a creati
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neurath). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/neurath/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=neurath&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/neurath/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neurath" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/neurath/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=neurath&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/neurath/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Institute Vienna Circle](https://philbild.univie.ac.at/en/about-us/departments/institute-vienna-circle/)
-- [Typography and Graphic Communication Collections and Archives](https://www.reading.ac.uk/typography/collections-and-archives), at the University of Reading
+* [Institute Vienna Circle](https://philbild.univie.ac.at/en/about-us/departments/institute-vienna-circle/)
+* [Typography and Graphic Communication Collections and Archives](https://www.reading.ac.uk/typography/collections-and-archives), at the University of Reading
 
 ## Related Entries
 
-Carnap, Rudolf | ecology | economics: philosophy of | film, philosophy of | Marx, Karl | naturalism | physicalism | rationalism vs. empiricism | science: unity of | socialism | Vienna Circle
+[Carnap, Rudolf](../c/carnap.md) | [ecology](../e/ecology.md) | [economics: philosophy of](../e/economics.md) | [film, philosophy of](../f/film.md) | [Marx, Karl](../m/marx.md) | [naturalism](../n/naturalism.md) | [physicalism](../p/physicalism.md) | [rationalism vs. empiricism](../r/rationalism-empiricism.md) | [science: unity of](../s/scientific-unity.md) | [socialism](../s/socialism.md) | [Vienna Circle](../v/vienna-circle.md)
 
 [^neurath-1909a]: 1909a,‘Ernst Schröders Beweis des 12. Theorems: Für die identischen Operationen gilt das ’Kommutationgesetz’’, in Neurath 1981, 1–3.
 

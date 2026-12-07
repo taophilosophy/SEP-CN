@@ -1,4 +1,5 @@
 # Medieval Theories of the Categories
+
 **First published Fri Apr 14, 2006; substantive revision Thu Jul 12, 2012**
 
 *Gracia, Jorge, Newton, Lloyd*
@@ -217,11 +218,7 @@ Even the cursory discussion we have presented here should make a few things clea
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=medieval-categories). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/medieval-categories/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=medieval-categories&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/medieval-categories/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=medieval-categories" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/medieval-categories/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=medieval-categories&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/medieval-categories/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -229,7 +226,7 @@ Even the cursory discussion we have presented here should make a few things clea
 
 ## Related Entries
 
-analogy: medieval theories of | *binarium famosissimum* [= most famous pair] | categories
+[analogy: medieval theories of](../a/analogy-medieval.md) | [*binarium famosissimum* \[= most famous pair\]](../b/binarium.md) | [categories](../c/categories.md)
 
 ### Acknowledgments
 
@@ -393,7 +390,7 @@ We are grateful to Giorgio Pini, Paul Vincent Spade, and Jack Zupko for their us
 
 [^sorabji-1990]: Sorabji, Richard, 1990, “The Ancient Commentators on Aristotle”, in *Aristotle Transformed*, Richard Sorabji (ed.), 1–30, Ithaca, NY: Cornell University Press.
 
-[^spade-2003]: Spade, Paul Vincent, 2003, “*Binarium Famosissimum*”, *The Stanford Encyclopedia of Philosophy* (Fall 2003 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2003/entries/binarium](https://plato.stanford.edu/archives/fall2003/entries/binarium/)>
+[^spade-2003]: Spade, Paul Vincent, 2003, “*Binarium Famosissimum*”, *The Stanford Encyclopedia of Philosophy* (Fall 2003 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2003/entries/binarium](../b/binarium.md)>
 
 [^spade-nd]: –––, *“*Ockham's Nominalist Metaphysics: Some Main Themes”, in *The Cambridge Companion to Ockham*, Paul Vincent Spade (ed.), 100–117, New York: Cambridge University Press.
 

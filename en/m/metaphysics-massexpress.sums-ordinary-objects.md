@@ -2,7 +2,7 @@
 
 > （《metaphysics-massexpress》词条补充材料，源：plato.stanford.edu/entries/metaphysics-massexpress/sums-ordinary-objects.html）
 
-#### Supplement to The Metaphysics of Mass Expressions
+## Supplement to The Metaphysics of Mass Expressions
 
 ## Sums and Ordinary Objects
 
@@ -12,7 +12,7 @@ If one is a realist about both ordinary objects and sums, and takes parsimony ab
 
 There are other reasons to distinguish ‘mere sums’ from the ordinary objects they constitute. Ordinary objects seem to fall under certain count sortals (e.g., *table, cat*) which are associated with certain persistence conditions. Yet stuff kinds and fusions of fundamental particles do not fall under commonsense count kind terms. Some water *per se* is not identical to pools and droplets and cubes, and a proton and electron are not identical to the hydrogen atom they constitute (since their persistence conditions are distinct). The only type of count-terms which will refer to sums (regardless of their arrangement) are cooked up technical terms, such as *quantity*, *fusion*, *parcel*, *portion*, *hunk*, *aggregate*, and so on.
 
-If we allow coincidence, there are many problems (see the entry on material constitution for details.) We will discuss just one objection in any depth—the so called ‘supervenience objection’ or ‘grounding problem’, first pointed out by Burke (1992; see also Rea 1997; Sider 2008 and Zimmerman 1995 for more details on this problem). Consider the putative coincidence of a table and the wood that makes it up. Is the wood table shaped? Yes. Can the wood support objects? Yes. Is the wood made out of all the same material the table is? Yes. The wood is starting to sound a lot like a *table*.
+If we allow coincidence, there are many problems (see the entry on [material constitution](../m/material-constitution.md) for details.) We will discuss just one objection in any depth—the so called ‘supervenience objection’ or ‘grounding problem’, first pointed out by Burke (1992; see also Rea 1997; Sider 2008 and Zimmerman 1995 for more details on this problem). Consider the putative coincidence of a table and the wood that makes it up. Is the wood table shaped? Yes. Can the wood support objects? Yes. Is the wood made out of all the same material the table is? Yes. The wood is starting to sound a lot like a *table*.
 
 The upshot of this is that if a thing’s kind is determined by its intrinsic properties, then the wood and table should be of the same kind. How could they differ in kind? The tempting answer is that they differ in kind because they have different modal properties, that is, they survive or are destroyed under different circumstances. But how do we know that they have different modal properties? Because they are different in kind. The explanation of their difference appears circular (Zimmerman 1995, pp. 87–90).
 

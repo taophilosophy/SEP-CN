@@ -1,4 +1,5 @@
 # Maurice Merleau-Ponty
+
 **First published Wed Sep 14, 2016; substantive revision Thu Sep 28, 2023**
 
 *Toadvine, Ted*
@@ -192,7 +193,7 @@ Recent English-language scholarship on Merleau-Ponty, inspired by the growing av
 Citations of these texts list the French pagination first followed by that of the English translation.
 
 | [AdD] | 1955, *Les aventures de la dialectique*, Paris: Gallimard; *Adventures of the Dialectic*, Joseph Bien (trans.), Evanston: Northwestern University Press, 1973. |
-| --- | --- |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [HT] | 1947, *Humanisme et terreur. Essai sur le problème communiste*, Paris: Gallimard; *Humanism and Terror: An Essay on the Communist Problem*, John O’Neill (trans.), Boston: Beacon Press, 1969. |
 | [IMP] | “Un inédit de Maurice Merleau-Ponty,” in Merleau-Ponty 2000, pp. 36–48; “An Unpublished Text by Maurice Merleau-Ponty,” in Merleau-Ponty 2007, pp. 283–290. |
 | [NP] | 1933, “La Nature de la Perception” published as an appendix to Geraets (1971)[^geraets-1971], pp. 188–199; “The Nature of Perception,” Forrest Williams (trans.) in Merleau-Ponty 1992, pp. 74–84. |
@@ -209,25 +210,21 @@ Citations of these texts list the French pagination first followed by that of th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=merleau-ponty). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/merleau-ponty/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=merleau-ponty&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/merleau-ponty/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=merleau-ponty" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/merleau-ponty/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=merleau-ponty&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/merleau-ponty/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Merleau-Ponty entry (by Jack Reynolds), Internet Encyclopedia of Philosophy](http://www.iep.utm.edu/merleau/)
-- [Merleau-Ponty Bibliography at Philpapers (edited by David Morris)](http://philpapers.org/browse/maurice-merleau-ponty)
-- [*Chiasmi International: Trilingual Studies Concerning the Thought of Merleau-Ponty*](https://www.pdcnet.org/chiasmi)
-- [The International Merleau-Ponty Circle](http://web.uri.edu/impc/)
-- [The Merleau-Ponty Circle of Japan](http://merleau.jp/indexE.html)
-- [*Phenomenology of Perception* around the World: A 75th Anniversary Broadcast Series](https://vimeo.com/phparw)
-- Flynn, Bernard, “Maurice Merleau-Ponty”, *Stanford Encyclopedia of Philosophy* (Summer 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2016/entries/merleau-ponty/](https://plato.stanford.edu/archives/sum2016/entries/merleau-ponty/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=merleau-ponty).]
+* [Merleau-Ponty entry (by Jack Reynolds), Internet Encyclopedia of Philosophy](http://www.iep.utm.edu/merleau/)
+* [Merleau-Ponty Bibliography at Philpapers (edited by David Morris)](http://philpapers.org/browse/maurice-merleau-ponty)
+* [*Chiasmi International: Trilingual Studies Concerning the Thought of Merleau-Ponty*](https://www.pdcnet.org/chiasmi)
+* [The International Merleau-Ponty Circle](http://web.uri.edu/impc/)
+* [The Merleau-Ponty Circle of Japan](http://merleau.jp/indexE.html)
+* [*Phenomenology of Perception* around the World: A 75th Anniversary Broadcast Series](https://vimeo.com/phparw)
+* Flynn, Bernard, “Maurice Merleau-Ponty”, *Stanford Encyclopedia of Philosophy* (Summer 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2016/entries/merleau-ponty/](../m/merleau-ponty.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=merleau-ponty).]
 
 ## Related Entries
 
-aesthetics: existentialist | Beauvoir, Simone de | bodily awareness | cognition: embodied | consciousness: and intentionality | existentialism | feminist philosophy, approaches: continental philosophy | feminist philosophy, topics: perspectives on the body | phenomenology | Sartre, Jean-Paul | self-consciousness: phenomenological approaches to | touch
+[aesthetics: existentialist](../a/aesthetics-existentialist.md) | [Beauvoir, Simone de](../b/beauvoir.md) | [bodily awareness](../b/bodily-awareness.md) | [cognition: embodied](../e/embodied-cognition.md) | [consciousness: and intentionality](../c/consciousness-intentionality.md) | [existentialism](../e/existentialism.md) | [feminist philosophy, approaches: continental philosophy](../f/femapproach-continental.md) | [feminist philosophy, topics: perspectives on the body](../f/feminist-body.md) | [phenomenology](../p/phenomenology.md) | [Sartre, Jean-Paul](../s/sartre.md) | [self-consciousness: phenomenological approaches to](../s/self-consciousness-phenomenological.md) | [touch](../t/touch.md)
 
 ### Acknowledgments
 

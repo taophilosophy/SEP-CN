@@ -1,4 +1,5 @@
 # Madhyamaka
+
 **First published Sat Nov 6, 2010; substantive revision Fri Aug 18, 2023**
 
 *Hayes, Richard*
@@ -71,7 +72,7 @@ In his *Tarkajvālā*, in which Bhāvaviveka is freed from the constraints of fo
 
 ## 5. Candrakīrti
 
-#### 5.1 Life and works
+### 5.1 Life and works
 
 As is usual for the majority of Indian philosophers, very little is known about the life of Candrakīrti. Modern scholars place him at the beginning of the seventh century. His two best-known works are his commentary to MMK entitled *Prasannapadā Madhyamakavṛtti* (Clear-worded Commentary on Centrism), which survives in Sanskrit as well as in Tibetan translation, and an independent treatise called *Madhyamakāvatāra* (Introduction to Centrism) available only in Tibetan translation. *Madhyamakāvatāra* is a verse text to which Candrakīrti provided a prose commentary. It is clearly an earlier work than his commentary to MMK, since in that commentary he refers the reader repeatedly to *Madhyamakāvatāra* for the full arguments for the positions he endorses. Both *Prasannapadā* and *Madhyamakāvatāra* have been studied by modern scholars and a significant number of passages have been translated into modern European languages. In addition to those works, Candrakīrti wrote a number of commentaries to relatively short texts by Nāgārjuna and Āryadeva.
 
@@ -180,19 +181,15 @@ By the time Śāntarakṣita was active, the philosophy of the Yogācāra school
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=madhyamaka). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/madhyamaka/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=madhyamaka&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/madhyamaka/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=madhyamaka" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/madhyamaka/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=madhyamaka&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/madhyamaka/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [GRETIL (Göttingen Register of Electronic Texts in Indian Languages)](https://gretil.sub.uni-goettingen.de/gretil.html) is a constantly growing repository of digital texts, mostly in Sanskrit, on all topics, including a section on [Buddhist philosophy](https://gretil.sub.uni-goettingen.de/gretil.html#BauddhDa).
+* [GRETIL (Göttingen Register of Electronic Texts in Indian Languages)](https://gretil.sub.uni-goettingen.de/gretil.html) is a constantly growing repository of digital texts, mostly in Sanskrit, on all topics, including a section on [Buddhist philosophy](https://gretil.sub.uni-goettingen.de/gretil.html#BauddhDa).
 
 ## Related Entries
 
-Abhidharma | Buddha | Dharmakīrti | mind: in Indian Buddhist Philosophy | Nāgārjuna | Śāntarakṣita | Śrīgupta | two truths in India, theory of | two truths in Tibet, theory of | Vasubandhu | Yogācāra
+[Abhidharma](../a/abhidharma.md) | [Buddha](../b/buddha.md) | [Dharmakīrti](../d/dharmakiirti.md) | [mind: in Indian Buddhist Philosophy](../m/mind-indian-buddhism.md) | [Nāgārjuna](../n/nagarjuna.md) | [Śāntarakṣita](../s/saantarak-sita.md) | [Śrīgupta](../s/srigupta.md) | [two truths in India, theory of](../t/twotruths-india.md) | [two truths in Tibet, theory of](../t/twotruths-tibet.md) | [Vasubandhu](../v/vasubandhu.md) | [Yogācāra](../y/yogacara.md)
 
 [^ames-1993]: Ames, William L., 1993. Bhāvaviveka’s *Prajñāpradīpa* (A translation of chapter one: ‘Examination of causal conditions (*pratyaya*)’). *Journal of Indian Philosophy*, 21 (3): 209–259.
 

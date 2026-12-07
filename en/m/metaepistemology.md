@@ -1,4 +1,5 @@
 # Metaepistemology
+
 **First published Wed Mar 9, 2022; substantive revision Thu Sep 17, 2026**
 
 *Carter, J. Adam, Sosa, Ernest*
@@ -7,7 +8,7 @@ Whereas epistemology is (broadly speaking) the philosophical theory of knowledge
 
 ## 1. Are there epistemic facts? Metaepistemological realism vs. anti-realism
 
-One dividing line in metaepistemology is broadly analogous to a familiar dividing line in metaethics, between (roughly) *realist* and *anti-realist* positions. This section will discuss several prominent realist and anti-realist positions in metaepistemology and, in some cases, we will note connections between these positions and their metaethical counterparts (see also entry on metaethics).
+One dividing line in metaepistemology is broadly analogous to a familiar dividing line in metaethics, between (roughly) *realist* and *anti-realist* positions. This section will discuss several prominent realist and anti-realist positions in metaepistemology and, in some cases, we will note connections between these positions and their metaethical counterparts (see also entry on [metaethics](../m/metaethics.md)).
 
 First, however, it will be useful to clarify how we are using these terms. It is contentious what, for a given subject matter α, realism, *vis-à-vis* α amounts to. One generally accepted idea is that an α-realist takes α-claims to be *validated* by the way things stand in the world (Blackburn 1993)[^blackburn-1993]. In the epistemic case of interest here, realism implies that attributions of, e.g., knowledge, justification, epistemic virtue and epistemic vice are validated by how things stand in the world. Compare here with the *metaethical realist* (e.g., Shafer-Landau 2003)[^shafer-landau-2003] who takes attributions of rightness, goodness, moral virtue and vice to be so validated. Likewise, just as the metaethical anti-realist denies that moral claims have this kind of status, the *metaepistemological anti-realist* will deny the same *vis-à-vis* epistemic claims, in at least one of two ways: either (i) by denying that there are any epistemic facts (metaepistemological non-cognitivists and error-theorists fall into this category of anti-realism). Or, alternatively, metaepistemological anti-realists might (ii) grant that there are epistemic facts while denying that the obtaining of these facts is *independent* of anyone’s beliefs, linguistic practices, conceptual schemes, and so on. Here we may locate metaepistemological idealism, constructivism, subjectivism, and relativism (for discussion, see Miller 2002 [2021]; Cuneo 2007; Carter 2016; Baghramian & Carter 2015 [2021]; McPherson & Plunkett 2025)[^baghramian-2015][^carter-2016][^carter-2016-2][^cuneo-2007][^mcpherson-2025][^miller-2002].
 
@@ -91,7 +92,7 @@ But, according to John MacFarlane and Crispin Wright, once this point is appreci
 
 In a similar vein, MacFarlane takes Boghossian’s characterization of epistemic relativism to be modelled on Gilbert Harman’s (1975)[^harman-1975] moral relativism, which is (by MacFarlane’s lights) best understood as a version of epistemic contextualism (see MacFarlane 2014: 33, fn. 5)[^macfarlane-2014].
 
-According to “new age” relativism (MacFarlane 2005, 2008b, 2011, 2014; Richard 2004)[^macfarlane-2005][^macfarlane-2008b][^macfarlane-2011][^macfarlane-2014][^richard-2004], by contrast, attributions of knowledge and justification are candidates only for *relative* truth values, and this is for the reason that their truth is always relative to a context in which they are being *assessed*, and there are *potentially infinitely* many such contexts, and so there will never be any “once and for all” truth value for any given knowledge ascription. In a bit more detail, for the new age relativist about knowledge ascriptions, when *S* asserts that “*X* knows there is a barn”, the proposition *S* expresses with this assertion gets a truth value on the relativist’s semantics for “knows” only once the epistemic standard of the *assessor* is specified (e.g., only once we supply an epistemic standard for an individual who is assessing *S*’s attribution of knowledge to *X*); if the assessor is enthralled in a sceptical debate or has money invested in whether *X* knows there is a barn, the standard for the assessor might be high, if not, perhaps it won’t. Crucially, *without* the specification of an assessor’s standard for *S*’s knowledge attribution, *S*’s claim that “*X* knows there is a barn” lacks a truth-value in much that same way as, e.g., indexical expressions such as “*X* is here now” do not get a truth-value independent of a specification of contextual facts about the context of *use* (i.e., facts about the time and location in which the utterance is made). Another point for clarification here (see entry on [realism, section on new relativism](https://plato.stanford.edu/entries/relativism/#NewRel) for further details) is that, although the epistemic contextualist *also* takes knowledge attributions to be relative always to a “standards” parameter supplied by context, notice that for the contextualist, the value of this parameter will always be supplied by the *context of use* (which is a standard fixed, for a given attribution, once and for all), whereas the relativist takes the relevant standards parameter to be supplied completely independently of the context of use, always only by the context of assessment.
+According to “new age” relativism (MacFarlane 2005, 2008b, 2011, 2014; Richard 2004)[^macfarlane-2005][^macfarlane-2008b][^macfarlane-2011][^macfarlane-2014][^richard-2004], by contrast, attributions of knowledge and justification are candidates only for *relative* truth values, and this is for the reason that their truth is always relative to a context in which they are being *assessed*, and there are *potentially infinitely* many such contexts, and so there will never be any “once and for all” truth value for any given knowledge ascription. In a bit more detail, for the new age relativist about knowledge ascriptions, when *S* asserts that “*X* knows there is a barn”, the proposition *S* expresses with this assertion gets a truth value on the relativist’s semantics for “knows” only once the epistemic standard of the *assessor* is specified (e.g., only once we supply an epistemic standard for an individual who is assessing *S*’s attribution of knowledge to *X*); if the assessor is enthralled in a sceptical debate or has money invested in whether *X* knows there is a barn, the standard for the assessor might be high, if not, perhaps it won’t. Crucially, *without* the specification of an assessor’s standard for *S*’s knowledge attribution, *S*’s claim that “*X* knows there is a barn” lacks a truth-value in much that same way as, e.g., indexical expressions such as “*X* is here now” do not get a truth-value independent of a specification of contextual facts about the context of *use* (i.e., facts about the time and location in which the utterance is made). Another point for clarification here (see entry on [realism, section on new relativism](../r/relativism.md) for further details) is that, although the epistemic contextualist *also* takes knowledge attributions to be relative always to a “standards” parameter supplied by context, notice that for the contextualist, the value of this parameter will always be supplied by the *context of use* (which is a standard fixed, for a given attribution, once and for all), whereas the relativist takes the relevant standards parameter to be supplied completely independently of the context of use, always only by the context of assessment.
 
 These two positions under the broad description of metaepistemological relativism—the explicitly relational kind of relativism Boghossian attributes to Rorty, and the semantically motivated “new age” relativism about knowledge attributions defended by MacFarlane—are strikingly different. Each appeals to distinctive kinds of considerations and is subject to distinctive kinds of criticisms. The former appeals, e.g., to considerations of tolerance and diversity (e.g., Rorty 1979, 1989)[^rorty-1979][^rorty-1989]. The latter appeals to patterns of our use of “knows” in the service of defending truth conditions for knowledge ascriptions; as such it is a semantic thesis. A point we will take up in §3.2 is the broader epistemological question of how to locate semantic theses about “knows” within epistemological theorizing.
 
@@ -147,14 +148,11 @@ These eliminativist positions are the minority (for discussion see E. Jackson 20
 
 While it might be tempting to think that the “belief-first” versus “credence-first” debate is a proxy for a wider debate about whether the research agenda and questions of mainstream epistemology are more fundamental than those of formal epistemology (e.g., Bayesianism), this inference would be too quick.
 
-For example, as Scott Sturgeon (2020: 2)[^sturgeon-2020] points out, the informal/formal distinction, ostensibly a methodological distinction, does not line up neatly with the belief/credence distinction in granularity. Although there is of course *informal* work in epistemology on *coarse-grained attitudes* (an example here is traditional work on the Gettier problem and the JTB analysis of knowledge; see entry on the analysis of knowledge), there is also informal work in epistemology on fine-grained attitudes—an example Sturgeon notes is Keith Lehrer’s work on comparative confidence. Likewise, some projects in epistemology use formal methods to explore the epistemology of belief (see, e.g., Pollock 1987)[^pollock-1987] as well as, more typically, the epistemology of credence.
+For example, as Scott Sturgeon (2020: 2)[^sturgeon-2020] points out, the informal/formal distinction, ostensibly a methodological distinction, does not line up neatly with the belief/credence distinction in granularity. Although there is of course *informal* work in epistemology on *coarse-grained attitudes* (an example here is traditional work on the Gettier problem and the JTB analysis of knowledge; see entry on [the analysis of knowledge](../k/knowledge-analysis.md)), there is also informal work in epistemology on fine-grained attitudes—an example Sturgeon notes is Keith Lehrer’s work on comparative confidence. Likewise, some projects in epistemology use formal methods to explore the epistemology of belief (see, e.g., Pollock 1987)[^pollock-1987] as well as, more typically, the epistemology of credence.
 
 Putting this together, Sturgeon’s contention is that a granularity/methodology pairing in epistemology is misleading, and that more accurate is a picture that makes room for four broad kinds of project-types in epistemology, which pair combinations of formal and informal methods with combinations of coarse-grained and fine-grained attitudes, as represented in the following 2×2 matrix:
 
-|   | *Coarse-Grained* | *Fine-grained* |
-| --- | --- | --- |
-| *Informal* | Informal work on belief and its revision (A) | Informal work on rational confidence and its revision (B) |
-| *Formal* | Formal work on rational belief and its revision (C) | Formal work on rational confidence and its revision (D) |
+<table> <thead> <tr> <th>&nbsp;</th> <th><em>Coarse-Grained</em></th> <th><em>Fine-grained</em></th> </tr> </thead> <tbody> <tr> <th><em>Informal</em></th> <td>Informal work on belief and its revision (A)</td> <td>Informal work on rational confidence and its revision (B)</td> </tr> <tr> <th><em>Formal</em></th> <td>Formal work on rational belief and its revision (C)</td> <td>Formal work on rational confidence and its revision (D)</td> </tr> </tbody> </table>
 
 *Table 1* (Sturgeon 2020: 2)[^sturgeon-2020]
 
@@ -213,7 +211,7 @@ This brings us to a third kind of analysis, *metaphysical* analysis. As Sosa put
 
 In more recent work, Sosa (2025)[^sosa-2025] develops the metaphysical-analysis project a step further by arguing that the proper target of philosophical analyses of knowledge—and of philosophical analyses generally—is not a mere necessary biconditional (“*S* knows that *p* if and only if …”) but a grounding biconditional in the sense familiar from Plato’s Euthyphro: an explanatory principle on which the analysans is what makes the analysandum present when it is present. So construed, Gettier-style counterexamples succeed not by showing that the analysans can hold in a case where the analysandum is missing, but rather by showing that even where the analysans figures in the example, the analysandum is not thereby present. The corresponding methodological moral, on this view, is that armchair analytic epistemology has, at least implicitly, been pursuing explanatory grounding principles all along, rather than mere necessary biconditionals.
 
-Given that, by ostensibly completing the English schema “*S* knows that *p* if and only if …” one might take herself to be engaged in either semantic, conceptual, or metaphysical analyses, there is an important role for metaepistemology to play here, in untangling potential conflations between projects. A further metaepistemological question is—just as we may ask how semantic analyses should inform metaphysical analyses, we may also ask in what way conceptual analyses inform both semantic analyses and metaphysical analyses. For more comprehensive discussion of the place (and varieties) of analysis in analytic philosophy more generally, see the entry analysis.
+Given that, by ostensibly completing the English schema “*S* knows that *p* if and only if …” one might take herself to be engaged in either semantic, conceptual, or metaphysical analyses, there is an important role for metaepistemology to play here, in untangling potential conflations between projects. A further metaepistemological question is—just as we may ask how semantic analyses should inform metaphysical analyses, we may also ask in what way conceptual analyses inform both semantic analyses and metaphysical analyses. For more comprehensive discussion of the place (and varieties) of analysis in analytic philosophy more generally, see the entry [analysis](../a/analysis.md).
 
 ### 3.3 Experimental epistemology
 
@@ -233,19 +231,15 @@ Experimental results in epistemology raise metaepistemological questions. One su
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=metaepistemology). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/metaepistemology/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=metaepistemology&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/metaepistemology/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=metaepistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/metaepistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=metaepistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/metaepistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- McCain, Kevin, 2014, “[The Problem of the Criterion](https://iep.utm.edu/criterio/)”, in *Internet Encyclopedia of Philosophy*.
+* McCain, Kevin, 2014, “[The Problem of the Criterion](https://iep.utm.edu/criterio/)”, in *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-abilities | analysis | Berkeley, George | Chisholm, Roderick | contextualism, epistemic | Descartes, René: epistemology | epistemology | epistemology: Bayesian | Hume, David | idealism | justification, epistemic: foundationalist theories of | justification, epistemic: internalist vs. externalist conceptions of | knowledge: analysis of | meaning, theories of | metaethics | moral anti-realism | moral realism | perception: the problem of | postmodernism | realism | relativism | Rorty, Richard | understanding
+[abilities](../a/abilities.md) | [analysis](../a/analysis.md) | [Berkeley, George](../b/berkeley.md) | [Chisholm, Roderick](../c/chisholm.md) | [contextualism, epistemic](../c/contextualism-epistemology.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [epistemology](../e/epistemology.md) | [epistemology: Bayesian](../e/epistemology-bayesian.md) | [Hume, David](../h/hume.md) | [idealism](../i/idealism.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [meaning, theories of](../m/meaning.md) | [metaethics](../m/metaethics.md) | [moral anti-realism](../m/moral-anti-realism.md) | [moral realism](../m/moral-realism.md) | [perception: the problem of](../p/perception-problem.md) | [postmodernism](../p/postmodernism.md) | [realism](../r/realism.md) | [relativism](../r/relativism.md) | [Rorty, Richard](../r/rorty.md) | [understanding](../u/understanding.md)
 
 [^ahlstrom-vij-2013]: Ahlstrom-Vij, Kristoffer, 2013, “Moderate Epistemic Expressivism”, *Philosophical Studies*, 163(2): 337–357. doi:10.1007/s11098-011-9818-y
 
@@ -261,7 +255,7 @@ abilities | analysis | Berkeley, George | Chisholm, Roderick | contextualism, ep
 
 [^baehr-2011]: –––, 2011, *The Inquiring Mind: On Intellectual Virtues and Virtue Epistemology*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199604074.001.0001
 
-[^baghramian-2015]: Baghramian, Maria and J. Adam Carter, 2015 [2021], “Relativism”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/relativism/](https://plato.stanford.edu/archives/spr2021/entries/relativism/)>
+[^baghramian-2015]: Baghramian, Maria and J. Adam Carter, 2015 [2021], “Relativism”, in *The Stanford Encyclopedia of Philosophy* (Spring 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2021/entries/relativism/](../r/relativism.md)>
 
 [^balcerak-2013]: Balcerak Jackson, Magdalena, 2013, “Conceptual Analysis and Epistemic Progress”, *Synthese*, 190(15): 3053–3074. doi:10.1007/s11229-012-0120-0
 
@@ -271,7 +265,7 @@ abilities | analysis | Berkeley, George | Chisholm, Roderick | contextualism, ep
 
 [^baumann-2014]: Baumann, Peter, 2014, “No Luck With Knowledge? On a Dogma of Epistemology”, *Philosophy and Phenomenological Research*, 89(3): 523–551. doi:10.1111/j.1933-1592.2012.00622.x
 
-[^beaney-2003]: Beaney, Michael, 2003 [2021], “Analysis”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/analysis/](https://plato.stanford.edu/archives/sum2021/entries/analysis/)>
+[^beaney-2003]: Beaney, Michael, 2003 [2021], “Analysis”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/analysis/](../a/analysis.md)>
 
 [^beebe-2012]: Beebe, James R., 2012, “Experimental Epistemology”, in *The Continuum Companion to Epistemology*, Andrew Cullison (ed.), New York: Continuum, pp. 248–269.
 
@@ -405,7 +399,7 @@ abilities | analysis | Berkeley, George | Chisholm, Roderick | contextualism, ep
 
 [^ichikawa-2024]: –––, 2024, *Epistemic Courage*, Oxford: Oxford University Press. doi:10.1093/oso/9780192889522.001.0001
 
-[^ichikawa-2012]: Ichikawa, Jonathan Jenkins and Matthias Steup, 2012 [2018], “The Analysis of Knowledge”, in *The Stanford Encyclopedia of Philosophy* (Summer 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/knowledge-analysis/](https://plato.stanford.edu/archives/sum2018/entries/knowledge-analysis/)>
+[^ichikawa-2012]: Ichikawa, Jonathan Jenkins and Matthias Steup, 2012 [2018], “The Analysis of Knowledge”, in *The Stanford Encyclopedia of Philosophy* (Summer 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/knowledge-analysis/](../k/knowledge-analysis.md)>
 
 [^inarimori-2026]: Inarimori, Kiichi, Masashi Takeshita, Arata Matsuda, and Kengo Miyazono, 2026, “Philosophical Significance of Artificial Intuitions”, *Erkenntnis*. doi:10.1007/s10670-026-01136-6
 
@@ -429,7 +423,7 @@ abilities | analysis | Berkeley, George | Chisholm, Roderick | contextualism, ep
 
 [^kelp-2021b]: –––, 2021b, “Theory of Inquiry”, *Philosophy and Phenomenological Research*, 103(2): 359–384. doi:10.1111/phpr.12719
 
-[^knobe-2017]: Knobe, Joshua and Shaun Nichols, 2017, “Experimental Philosophy”, in *The Stanford Encyclopedia of Philosophy* (Winter 2017 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/experimental-philosophy/](https://plato.stanford.edu/archives/win2017/entries/experimental-philosophy/)>
+[^knobe-2017]: Knobe, Joshua and Shaun Nichols, 2017, “Experimental Philosophy”, in *The Stanford Encyclopedia of Philosophy* (Winter 2017 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2017/entries/experimental-philosophy/](../e/experimental-philosophy.md)>
 
 [^kölbel-2004]: Kölbel, Max, 2004, “Faultless Disagreement”, *Proceedings of the Aristotelian Society*, 104: 53–73. doi:10.1111/j.0066-7373.2004.00081.x
 
@@ -483,7 +477,7 @@ abilities | analysis | Berkeley, George | Chisholm, Roderick | contextualism, ep
 
 [^mcpherson-2025]: McPherson, Tristram and David Plunkett, 2025, “Conceptual Ethics, Metaepistemology, and Normative Epistemology”, *Inquiry*, 68(7): 1501–1533. doi:10.1080/0020174X.2021.1930147
 
-[^miller-2002]: Miller, Alexander, 2002 [2021], “Realism”, in *The Stanford Encyclopedia of Philosophy* (Winter 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/realism/](https://plato.stanford.edu/archives/win2021/entries/realism/)>
+[^miller-2002]: Miller, Alexander, 2002 [2021], “Realism”, in *The Stanford Encyclopedia of Philosophy* (Winter 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/realism/](../r/realism.md)>
 
 [^mizrahi-2015]: Mizrahi, Moti, 2015, “Three Arguments Against the Expertise Defense”, *Metaphilosophy*, 46(1): 52–64. doi:10.1111/meta.12115
 

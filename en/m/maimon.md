@@ -1,4 +1,5 @@
 # Salomon Maimon
+
 **First published Mon Jan 28, 2002; substantive revision Tue Dec 26, 2023**
 
 *Thielke, Peter, Melamed, Yitzhak Y.*
@@ -165,20 +166,16 @@ Throughout his wanderings Maimon kept manuscripts of several works which he neve
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=maimon). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/maimon/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=maimon&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/maimon/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=maimon" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/maimon/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=maimon&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/maimon/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Berlinische Monatsschrift*](http://www.ub.uni-bielefeld.de/diglib/Berlinische_Monatsschrift/), (U. Bielefeld Library). [Maimon published a number of articles in the *Berlinische Monatsschrift*. You can use the site’s search tools to locate these articles as well as some contemporary responses].
-- [Salomon Maimon website](http://www.salomon-maimon.de/). [An superb site developed by Dr. Florian Ehrensperger].
+* [*Berlinische Monatsschrift*](http://www.ub.uni-bielefeld.de/diglib/Berlinische_Monatsschrift/), (U. Bielefeld Library). [Maimon published a number of articles in the *Berlinische Monatsschrift*. You can use the site’s search tools to locate these articles as well as some contemporary responses].
+* [Salomon Maimon website](http://www.salomon-maimon.de/). [An superb site developed by Dr. Florian Ehrensperger].
 
 ## Related Entries
 
-determinates and determinables | Fichte, Johann Gottlieb | Ibn Ezra, Abraham | Kant, Immanuel | Kant, Immanuel: transcendental idealism | Leibniz, Gottfried Wilhelm | Maimonides | Mendelssohn, Moses | principle of sufficient reason | Reinhold, Karl Leonhard | Spinoza, Baruch
+[determinates and determinables](../d/determinate-determinables.md) | [Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Ibn Ezra, Abraham](../i/ibn-ezra.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: transcendental idealism](../k/kant-transcendental-idealism.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Maimonides](../m/maimonides.md) | [Mendelssohn, Moses](../m/mendelssohn.md) | [principle of sufficient reason](../s/sufficient-reason.md) | [Reinhold, Karl Leonhard](../k/karl-reinhold.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 [^versuch-1790]: *Versuch über die Transcendentalphilosophie* [**VT**], Berlin: Christian Friedrich Voss und Sohn, 1790.
 

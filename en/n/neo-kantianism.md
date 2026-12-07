@@ -1,4 +1,5 @@
 # Neo-Kantianism
+
 **First published Fri May 18, 2018**
 
 *Heis, Jeremy*
@@ -207,26 +208,22 @@ When Rickert insists that concepts of historical individuals are formed through 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neo-kantianism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/neo-kantianism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=neo-kantianism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/neo-kantianism/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neo-kantianism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/neo-kantianism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=neo-kantianism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/neo-kantianism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Critical Idealism:](http://criticalidealism.blogspot.com/) The North American Hermann Cohen Society
-- [Hermann Cohen Gesellschaft](http://www.hermann-cohen-gesellschaft.org/)
-- [Helmut Zenz’s collection: Ernst Cassirer im Internet](https://archive.is/55J3)
-- [Ernst-Cassirer-Nachlassedition](http://anthro.hu-berlin.de/drittmittelprojekte/ernst-cassirer-nachlassedition), Edition of Cassirer’s Nachlass at Humboldt University
-- [The International Ernst Cassirer Society](http://www.ernst-cassirer.org/)
-- [Helmut Zenz’s collection: Heinrich Rickert im Internet](https://archive.fo/75Z2L)
-- [Heinrich Rickert: Sämtliche Werke](https://www.degruyter.com/view/serial/476909), from DeGruyter Press
-- [Vol 6.3 of *Journal for the History of Analytical Philosophy*](https://jhaponline.org/jhap/issue/view/345), dedicated to Neo-Kantianism and Analytic Philosophy
+* [Critical Idealism:](http://criticalidealism.blogspot.com/) The North American Hermann Cohen Society
+* [Hermann Cohen Gesellschaft](http://www.hermann-cohen-gesellschaft.org/)
+* [Helmut Zenz’s collection: Ernst Cassirer im Internet](https://archive.is/55J3)
+* [Ernst-Cassirer-Nachlassedition](http://anthro.hu-berlin.de/drittmittelprojekte/ernst-cassirer-nachlassedition), Edition of Cassirer’s Nachlass at Humboldt University
+* [The International Ernst Cassirer Society](http://www.ernst-cassirer.org/)
+* [Helmut Zenz’s collection: Heinrich Rickert im Internet](https://archive.fo/75Z2L)
+* [Heinrich Rickert: Sämtliche Werke](https://www.degruyter.com/view/serial/476909), from DeGruyter Press
+* [Vol 6.3 of *Journal for the History of Analytical Philosophy*](https://jhaponline.org/jhap/issue/view/345), dedicated to Neo-Kantianism and Analytic Philosophy
 
 ## Related Entries
 
-Cassirer, Ernst | Cohen, Hermann | general relativity: early philosophical interpretations of | idealism | Kant, Immanuel | Kant, Immanuel: transcendental arguments | Lotze, Hermann | Natorp, Paul | psychologism | Rickert, Heinrich
+[Cassirer, Ernst](../c/cassirer.md) | [Cohen, Hermann](../c/cohen.md) | [general relativity: early philosophical interpretations of](../g/genrel-early.md) | [idealism](../i/idealism.md) | [Kant, Immanuel](../k/kant.md) | [Kant, Immanuel: transcendental arguments](../k/kant-transcendental.md) | [Lotze, Hermann](../h/hermann-lotze.md) | [Natorp, Paul](../n/natorp.md) | [psychologism](../p/psychologism.md) | [Rickert, Heinrich](../h/heinrich-rickert.md)
 
 ## Notes（原文脚注）
 

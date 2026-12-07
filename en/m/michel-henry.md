@@ -1,4 +1,5 @@
 # Michel Henry
+
 **First published Fri Oct 7, 2016; substantive revision Mon Aug 19, 2024**
 
 *Seyler, Frédéric*
@@ -157,19 +158,15 @@ Page indications refer to the English translations when available
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=michel-henry). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/michel-henry/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=michel-henry&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/michel-henry/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=michel-henry" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/michel-henry/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=michel-henry&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/michel-henry/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Fonds Michel Henry](https://uclouvain.be/fr/instituts-recherche/isp/alpha/bibliographie.html), Université catholique de Louvain (in French).
+* [Fonds Michel Henry](https://uclouvain.be/fr/instituts-recherche/isp/alpha/bibliographie.html), Université catholique de Louvain (in French).
 
 ## Related Entries
 
-Heidegger, Martin | Husserl, Edmund | intentionality | Levinas, Emmanuel | Meister Eckhart | Merleau-Ponty, Maurice | phenomenology | Sartre, Jean-Paul
+[Heidegger, Martin](../h/heidegger.md) | [Husserl, Edmund](../h/husserl.md) | [intentionality](../i/intentionality.md) | [Levinas, Emmanuel](../l/levinas.md) | [Meister Eckhart](../m/meister-eckhart.md) | [Merleau-Ponty, Maurice](../m/merleau-ponty.md) | [phenomenology](../p/phenomenology.md) | [Sartre, Jean-Paul](../s/sartre.md)
 
 [^le-1943]: *Le bonheur de Spinoza*, mémoire de fin d’étude (1943) reprinted in *Le bonheur de Spinoza suivi de: J.-M. Longneaux, “Étude sur le spinozisme de Michel Henry”*, Paris: Presses Universitaires de France, 2004.
 

@@ -1,4 +1,5 @@
 # Natural Philosophy in the Renaissance
+
 **First published Tue Apr 14, 2015; substantive revision Mon Sep 18, 2023**
 
 *Del Soldato, Eva*
@@ -93,20 +94,16 @@ Nor were these problems confined to Christian learned contexts: they were the su
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=natphil-ren). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/natphil-ren/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=natphil-ren&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/natphil-ren/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=natphil-ren" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/natphil-ren/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=natphil-ren&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/natphil-ren/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Galileo Project](http://galileo.rice.edu/)
-- [Biblioteche dei filosofi](http://picus.unica.it/) (in Italian)
+* [The Galileo Project](http://galileo.rice.edu/)
+* [Biblioteche dei filosofi](http://picus.unica.it/) (in Italian)
 
 ## Related Entries
 
-Agrippa von Nettesheim, Heinrich Cornelius | Aristotelianism: in the Renaissance | Bacon, Francis | Bessarion, Basil [Cardinal] | Campanella, Tommaso | Ficino, Marsilio | Patrizi, Francesco | Pomponazzi, Pietro | Taurellus, Nicolaus | Telesio, Bernardino | Zabarella, Giacomo
+[Agrippa von Nettesheim, Heinrich Cornelius](../a/agrippa-nettesheim.md) | [Aristotelianism: in the Renaissance](../a/aristotelianism-renaissance.md) | [Bacon, Francis](../f/francis-bacon.md) | [Bessarion, Basil \[Cardinal\]](../b/bessarion.md) | [Campanella, Tommaso](../c/campanella.md) | [Ficino, Marsilio](../f/ficino.md) | [Patrizi, Francesco](../p/patrizi.md) | [Pomponazzi, Pietro](../p/pomponazzi.md) | [Taurellus, Nicolaus](../t/taurellus.md) | [Telesio, Bernardino](../t/telesio.md) | [Zabarella, Giacomo](../z/zabarella.md)
 
 [^azzolini-2013]: Azzolini, M., 2013, *The Duke and the Stars*, Cambridge, MA: Harvard University Press.
 

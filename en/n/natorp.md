@@ -1,4 +1,5 @@
 # Paul Natorp
+
 **First published Tue Aug 12, 2003; substantive revision Tue Apr 12, 2016**
 
 *Kim, Alan*
@@ -151,11 +152,7 @@ Fortunately for them, we can betray their *idée fixe* of Plato as the living he
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=natorp). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/natorp/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=natorp&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/natorp/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=natorp" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/natorp/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=natorp&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/natorp/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -163,7 +160,7 @@ Fortunately for them, we can betray their *idée fixe* of Plato as the living he
 
 ## Related Entries
 
-Cassirer, Ernst | Cohen, Hermann | Lotze, Hermann | Rickert, Heinrich | Windelband, Wilhelm
+[Cassirer, Ernst](../c/cassirer.md) | [Cohen, Hermann](../c/cohen.md) | [Lotze, Hermann](../h/hermann-lotze.md) | [Rickert, Heinrich](../h/heinrich-rickert.md) | [Windelband, Wilhelm](../w/wilhelm-windelband.md)
 
 ## Notes（原文脚注）
 

@@ -2,14 +2,14 @@
 
 > （《mohist-canons》词条补充材料，源：plato.stanford.edu/entries/mohist-canons/pronunciation.html）
 
-#### Supplement to Mohist Canons
+## Supplement to Mohist Canons
 
 ## Pronunciation Guide
 
 The following is a very rough guide to the pronunciation of some of the Chinese terms used in the article. A question mark indicates a rising tone, an exclamation point a falling tone. (Caution: Some of the suggested English equivalents approximate the Chinese sounds only vaguely.)
 
 | **Chinese Term** | **Approximate English Pronunciation** |
-| --- | --- |
+| ---------------- | ------------------------------------- |
 | *Bi* (other) | “be” as in the verb “to be” |
 | *Bian* (disputation) | “be-yen!” pronounced as a single syllable |
 | *Ci* (expressions) | “tsuh?” as in “catsup,” dropping the initial ‘ca’ and final ‘p’ |

@@ -1,4 +1,5 @@
 # Nietzsche’s Moral and Political Philosophy
+
 **First published Thu Aug 26, 2004; substantive revision Thu Sep 5, 2024**
 
 *Leiter, Brian*
@@ -111,7 +112,7 @@ Something similar may be said for the claim that Nietzsche objects to MPS becaus
 So Nietzsche objects to the normative agenda of MPS because it is harmful to the highest men. In Nietzsche’s various accounts of what the objectionable agenda of MPS consists, he identifies a variety of normative positions (see, e.g., D 108, 132, 174; GS 116, 294, 328, 338, 345, 352, 377; Z I:4, II:8, III:1, 9, IV:13, 10; BGE 197, 198, 201–202, 225, 257; GM Pref:5, III: 11 ff.; TI II, V, IX:35, 37–38, 48; A: 7, 43; EH III:D-2, IV:4, 7–8; WP 752). We may characterize these simply as “pro” and “con” attitudes, and we may say that a morality is the object of Nietzsche’s critique (i.e., it is an MPS) if it contains one or more of the following normative views (this is a representative, but not exhaustive, list):
 
 | **Pro** | **Con** |
-| --- | --- |
+| ------- | ------- |
 | Happiness | Suffering |
 | Altruism/Selflessness | Self-love or self-interest |
 | Equality | Inequality |
@@ -437,25 +438,21 @@ Nietzsche’s works are cited as follows, unless otherwise noted: roman numerals
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nietzsche-moral-political). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/nietzsche-moral-political/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=nietzsche-moral-political&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/nietzsche-moral-political/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nietzsche-moral-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/nietzsche-moral-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=nietzsche-moral-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/nietzsche-moral-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Nietzsche Source](http://www.nietzschesource.org/) (includes complete German edition of Nietzsche’s writings)
-- [Brian Leiter’s Nietzsche Blog](http://www.brianleiternietzsche.blogspot.com/)
-- [Journal of Nietzsche Studies](http://www.hunter.cuny.edu/philosophy/jns/about_editorial.shtml)
-- [BBC documentary on Nietzsche](https://www.youtube.com/watch?v=aDTrU_nWZdQ)
-- [Interview with Brian Leiter on Nietzsche and free will](https://www.youtube.com/watch?v=rzzxFuyJX5E)
-- [Interview with Brian Leiter on Nietzsche’s critique of morality](https://www.youtube.com/watch?v=uRQJcFYMAr0)
-- [Interview with Christopher Janaway on Nietzsche on morality](https://philosophybites.libsyn.com/christopher_janaway_on_nietzsche_on_morality)
+* [Nietzsche Source](http://www.nietzschesource.org/) (includes complete German edition of Nietzsche’s writings)
+* [Brian Leiter’s Nietzsche Blog](http://www.brianleiternietzsche.blogspot.com/)
+* [Journal of Nietzsche Studies](http://www.hunter.cuny.edu/philosophy/jns/about_editorial.shtml)
+* [BBC documentary on Nietzsche](https://www.youtube.com/watch?v=aDTrU_nWZdQ)
+* [Interview with Brian Leiter on Nietzsche and free will](https://www.youtube.com/watch?v=rzzxFuyJX5E)
+* [Interview with Brian Leiter on Nietzsche’s critique of morality](https://www.youtube.com/watch?v=uRQJcFYMAr0)
+* [Interview with Christopher Janaway on Nietzsche on morality](https://philosophybites.libsyn.com/christopher_janaway_on_nietzsche_on_morality)
 
 ## Related Entries
 
-ethics: virtue | free will | moral anti-realism | moral realism | moral sentimentalism | Nietzsche, Friedrich | Nietzsche, Friedrich: aesthetics | Nietzsche, Friedrich: life and works | Schopenhauer, Arthur | skepticism: about moral responsibility
+[ethics: virtue](../e/ethics-virtue.md) | [free will](../f/freewill.md) | [moral anti-realism](../m/moral-anti-realism.md) | [moral realism](../m/moral-realism.md) | [moral sentimentalism](../m/moral-sentimentalism.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Nietzsche, Friedrich: aesthetics](../n/nietzsche-aesthetics.md) | [Nietzsche, Friedrich: life and works](../n/nietzsche-life-works.md) | [Schopenhauer, Arthur](../s/schopenhauer.md) | [skepticism: about moral responsibility](../s/skepticism-moral-responsibility.md)
 
 [^for-1980]: For untranslated material and emendations to existing translations, I have relied on Friedrich Nietzsche, *Sämtliche Werke: Kritische Studienausgabe in 15 Bänden*, ed. G. Colli & M. Montinari (Berlin: de Gruyter, 1980); this is cited as KSA, followed by the volume number, a colon, and the fragment number(s).
 

@@ -1,4 +1,5 @@
 # George Herbert Mead
+
 **First published Sun Apr 13, 2008; substantive revision Thu Nov 24, 2022**
 
 *Aboulafia, Mitchell, Taylor, Scott*
@@ -142,7 +143,7 @@ Throughout his writings, Mead often referred to the gradual development of a “
 (Abbreviations are noted for cited primary texts.)
 
 | [CP] | “Social Psychology as Counterpart to Physiological Psychology,” *Psychological Bulletin*, 6 (1909): 401–408. Page references are to the reprinted edition in [ESP] below. |
-| --- | --- |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [MSC] | “The Mechanism of Social Consciousness,” *The Journal of Philosophy, Psychology, and Scientific Methods*, IX (1912): 401–406. Page references are to the reprinted edition in [SW] below. |
 | [SS] | “The Social Self,” *The Journal of Philosophy, Psychology, and Scientific Methods*, X (1913): 374–380. Page references are to the reprinted edition in [SW] below. |
 | [SM] | “Scientific Method and the Moral Sciences,” *International Journal of Ethics*, 33 (1923): 229–247. Page references are to the reprinted edition in [SW] below. |
@@ -162,21 +163,17 @@ Throughout his writings, Mead often referred to the gradual development of a “
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mead). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mead/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mead&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mead/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mead" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mead/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mead&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mead/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Mead Project](https://brocku.ca/MeadProject/inventory5.html), Brock University.
-- [George Herbert Mead](https://iep.utm.edu/mead/), *Internet Encyclopedia of Philosophy*
-- [Chronological Bibliography of Mead’s Writings](http://www.pragmatism.org/research/mead.htm), *Pragamatism Cybrary*.
+* [The Mead Project](https://brocku.ca/MeadProject/inventory5.html), Brock University.
+* [George Herbert Mead](https://iep.utm.edu/mead/), *Internet Encyclopedia of Philosophy*
+* [Chronological Bibliography of Mead’s Writings](http://www.pragmatism.org/research/mead.htm), *Pragamatism Cybrary*.
 
 ## Related Entries
 
-Addams, Jane | behaviorism | childhood, the philosophy of | cosmopolitanism | Darwinism | Dewey, John | emergent properties | evolution | free will | functionalism | Habermas, Jürgen | Hegel, Georg Wilhelm Friedrich | innateness: and language | James, William | naturalism | Peirce, Charles Sanders | pragmatism | private language | Royce, Josiah | self-consciousness | social institutions | time | Whitehead, Alfred North | Wittgenstein, Ludwig | Wundt, Wilhelm Maximilian
+[Addams, Jane](../a/addams-jane.md) | [behaviorism](../b/behaviorism.md) | [childhood, the philosophy of](../c/childhood.md) | [cosmopolitanism](../c/cosmopolitanism.md) | [Darwinism](../d/darwinism.md) | [Dewey, John](../d/dewey.md) | [emergent properties](../p/properties-emergent.md) | [evolution](../e/evolution.md) | [free will](../f/freewill.md) | [functionalism](../f/functionalism.md) | [Habermas, Jürgen](../h/habermas.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [innateness: and language](../i/innateness-language.md) | [James, William](../j/james.md) | [naturalism](../n/naturalism.md) | [Peirce, Charles Sanders](../p/peirce.md) | [pragmatism](../p/pragmatism.md) | [private language](../p/private-language.md) | [Royce, Josiah](../r/royce.md) | [self-consciousness](../s/self-consciousness.md) | [social institutions](../s/social-institutions.md) | [time](../t/time.md) | [Whitehead, Alfred North](../w/whitehead.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md) | [Wundt, Wilhelm Maximilian](../w/wilhelm-wundt.md)
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Neo-Daoism
+
 **First published Thu Oct 1, 2009; substantive revision Tue May 28, 2019**
 
 *Chan, Alan*
@@ -291,20 +292,16 @@ Buddhism had entered China long before the Jin period. Given the similarity betw
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neo-daoism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/neo-daoism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=neo-daoism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/neo-daoism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neo-daoism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/neo-daoism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=neo-daoism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/neo-daoism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Early Medieval China Group](http://www.earlymedievalchinagroup.org), maintains a bibliography and publishes the journal, *Early Medieval China*.
-- [Oxford Bibliographies: Chinese Studies](http://www.oxfordbibliographies.com/obo/page/chinese-studies/), contains relevant entries on Daoism and Early Medieval Literature.
+* [Early Medieval China Group](http://www.earlymedievalchinagroup.org), maintains a bibliography and publishes the journal, *Early Medieval China*.
+* [Oxford Bibliographies: Chinese Studies](http://www.oxfordbibliographies.com/obo/page/chinese-studies/), contains relevant entries on Daoism and Early Medieval Literature.
 
 ## Related Entries
 
-Chinese Philosophy: ethics | Confucius | Daoism | Laozi | Zhuangzi
+[Chinese Philosophy: ethics](../e/ethics-chinese.md) | [Confucius](../c/confucius.md) | [Daoism](../d/daoism.md) | [Laozi](../l/laozi.md) | [Zhuangzi](../z/zhuangzi.md)
 
 [^ashmore-2004]: Ashmore, Robert, 2004, “Word and Gesture: On Xuan-School Hermeneutics of the Analects,” *Philosophy East and West*, 54(4): 458–488.
 

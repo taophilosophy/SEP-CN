@@ -1,4 +1,5 @@
 # Margaret Fell
+
 **First published Thu Jan 26, 2012; substantive revision Thu Mar 28, 2024**
 
 *Broad, Jacqueline*
@@ -173,22 +174,18 @@ Margaret Fell is not an advocate of an egalitarian concept of reason or a suppor
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=margaret-fell). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/margaret-fell/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=margaret-fell&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/margaret-fell/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=margaret-fell" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/margaret-fell/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=margaret-fell&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/margaret-fell/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Fell, M., [*Womens Speaking Justified* …](http://www.qhpress.org/texts/fell.html), Quaker Heritage Press Online Texts.
-- Fell, M., “[Letter to the King on Persecution](http://www.qhpress.org/quakerpages/qwhp/mf2king.htm),” Quaker Heritage Press Online Texts.
-- Fell, M., “[Epistles by Margaret Fell](http://www.qhpress.org/texts/oldqwhp/mf-e-toc.htm),” Quaker Heritage Press Online Texts.
-- Gill, C., [Margaret Fell Fox](https://www.oxfordbibliographies.com/display/document/obo-9780195399301/obo-9780195399301-0470.xml), Oxford Bibliographies Online (by subscription).
+* Fell, M., [*Womens Speaking Justified* …](http://www.qhpress.org/texts/fell.html), Quaker Heritage Press Online Texts.
+* Fell, M., “[Letter to the King on Persecution](http://www.qhpress.org/quakerpages/qwhp/mf2king.htm),” Quaker Heritage Press Online Texts.
+* Fell, M., “[Epistles by Margaret Fell](http://www.qhpress.org/texts/oldqwhp/mf-e-toc.htm),” Quaker Heritage Press Online Texts.
+* Gill, C., [Margaret Fell Fox](https://www.oxfordbibliographies.com/display/document/obo-9780195399301/obo-9780195399301-0470.xml), Oxford Bibliographies Online (by subscription).
 
 ## Related Entries
 
-Astell, Mary | equality | feminist philosophy | Locke, John | Masham, Lady Damaris | Spinoza, Baruch | toleration
+[Astell, Mary](../a/astell.md) | [equality](../e/equality.md) | [feminist philosophy](../f/feminist-philosophy.md) | [Locke, John](../l/locke.md) | [Masham, Lady Damaris](../l/lady-masham.md) | [Spinoza, Baruch](../s/spinoza.md) | [toleration](../t/toleration.md)
 
 [^margaret-fell-1655]: 1655, *False Prophets, Anticrists, Deceivers, Which are in the World, which John Prophesied of, which hath been long hid and Covered. But now is unmasked in these last dayes with the Eternal Light which is risen … By M. Fell*, London: Giles Calvert.
 

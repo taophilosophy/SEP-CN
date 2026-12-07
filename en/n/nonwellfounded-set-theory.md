@@ -1,4 +1,5 @@
 # Non-wellfounded Set Theory
+
 **First published Wed Apr 16, 2008; substantive revision Tue Apr 24, 2018**
 
 *Moss, Lawrence S.*
@@ -32,27 +33,24 @@ It is natural to understand the unraveled form as an *infinite sequence*; standa
 One way to define streams is with *systems of equations* for them. For example, here is such a system:
 
 > | (2) | *x* ≈ ⟨0, *y*⟩ |
-> | --- | --- |
-> |   | *y* ≈ ⟨1, *z*⟩ |
-> |   | *z* ≈ ⟨2, *x*⟩ |
+> | --- | -------------- |
+> | | *y* ≈ ⟨1, *z*⟩ |
+> | | *z* ≈ ⟨2, *x*⟩ |
 
-We should comment on the ≈ notation here. We are concerned with modeling various types of ordinary mathematical objects in set theory, and one kind of object that we want to model will be that of a *system of equations*. This is an unusual thing to do. In anticipation of things to come, we use the ≈ sign for *equations we would like to solve*. So in our discussion of *x* = ½*x* + 1 above, we would prefer to write *x* ≈ ½*x* + 1. The point is that ‘*x*’ here is a symbol, but whatever we take symbols to be, it will almost never be the case that the symbol *x* is identical to the expression ‘½*x* + 1’ or to anything related to it. For the solution to an equation or a system of them, we will use a “dagger” to refer to the solution. Thus for this equation, *x*^{†} = 2; the reason that 2 satisfies the equation is that 2 = ½(2)+ 1 (and here we use = rather than ≈).
+We should comment on the ≈ notation here. We are concerned with modeling various types of ordinary mathematical objects in set theory, and one kind of object that we want to model will be that of a *system of equations*. This is an unusual thing to do. In anticipation of things to come, we use the ≈ sign for *equations we would like to solve*. So in our discussion of *x* = ½*x* + 1 above, we would prefer to write *x* ≈ ½*x* + 1. The point is that ‘*x*’ here is a symbol, but whatever we take symbols to be, it will almost never be the case that the symbol *x* is identical to the expression ‘½*x* + 1’ or to anything related to it. For the solution to an equation or a system of them, we will use a “dagger” to refer to the solution. Thus for this equation, *x*<sup>†</sup> = 2; the reason that 2 satisfies the equation is that 2 = ½(2)+ 1 (and here we use = rather than ≈).
 
-Returning to equation (2), we take it to define streams *x*^{†}, *y*^{†}, and *z*^{†}. These satisfy equations:
+Returning to equation (2), we take it to define streams *x*<sup>†</sup>, *y*<sup>†</sup>, and *z*<sup>†</sup>. These satisfy equations:
 
-> |   | *x*^{†} = ⟨0, *y*^{†}⟩ |
-> | --- | --- |
-> |   | *y*^{†} = ⟨1, *z*^{†}⟩ |
-> |   | *z*^{†} = ⟨2, *x*^{†}⟩ |
+> <table> <tr> <td></td> <td> <em>x</em><sup>&dagger;</sup> = &lang;0,&thinsp;<em>y</em><sup>&dagger;</sup>&rang; </td> </tr> <tr> <td></td> <td> <em>y</em><sup>&dagger;</sup> = &lang;1,&thinsp;<em>z</em><sup>&dagger;</sup>&rang; </td> </tr> <tr> <td></td> <td> <em>z</em><sup>&dagger;</sup> = &lang;2,&thinsp;<em>x</em><sup>&dagger;</sup>&rang; </td> </tr> </table>
 
-These streams then have unraveled forms. For example, the unraveled form of *y*^{†} is (1,2,0,1,2,0,…).
+These streams then have unraveled forms. For example, the unraveled form of *y*<sup>†</sup> is (1,2,0,1,2,0,…).
 
 There is a natural operation of “zipping” two streams. Also called “merging”, it is defined by
 
 > | (3) | zip(*s*, *t*) = ⟨ head(s), zip(t, tail(s)) ⟩ |
-> | --- | --- |
+> | --- | -------------------------------------------- |
 
-So to zip two streams *s* and *t* one starts with the head of *s*, and then begins the same process of zipping all over again, but this time with *t* first and the tail of *s* second. For example, if *x*^{†}, *y*^{†}, and *z*^{†} are the solutions to the system in equation (2) above, then we might wish to consider, for example, zip(*x*^{†}, *y*^{†}). In unraveled form, this is
+So to zip two streams *s* and *t* one starts with the head of *s*, and then begins the same process of zipping all over again, but this time with *t* first and the tail of *s* second. For example, if *x*<sup>†</sup>, *y*<sup>†</sup>, and *z*<sup>†</sup> are the solutions to the system in equation (2) above, then we might wish to consider, for example, zip(*x*<sup>†</sup>, *y*<sup>†</sup>). In unraveled form, this is
 
 > (0,1,1,2,2,0,0,1,1,2,2,0,…).
 
@@ -65,18 +63,18 @@ We can even ask about solving systems of equations written in terms of zip. It i
 has no solutions whatsoever. But if we do things right, we can define very interesting streams. For example, consider
 
 > | (4) | *x* | ≈ | ⟨1,  zip(*x*, *y*)⟩ |
-> | --- | --- | --- | --- |
-> |   | *y* | ≈ | ⟨0, zip(*y*, *x*)⟩ |
+> | --- | --- | - | ------------------- |
+> | | *y* | ≈ | ⟨0, zip(*y*, *x*)⟩ |
 
-The system has a unique solution. The unraveled form of *x*^{†} begins as
+The system has a unique solution. The unraveled form of *x*<sup>†</sup> begins as
 
 > (1,1,0,1,0,0,1,1,0,0,1,0,1,1,0,1,0,…)
 
-that of *y*^{†} begins
+that of *y*<sup>†</sup> begins
 
 > (0,0,1,0,1,1,0,0,1,1,0,1,0,0,1,0,1,…).
 
-The first of these is a famous sequence, the *Thue-Morse* sequence *t* (actually *x*^{†} = tail(*t*).)[^note-1]
+The first of these is a famous sequence, the *Thue-Morse* sequence *t* (actually *x*<sup>†</sup> = tail(*t*).)[^note-1]
 
 #### 1.1.1 The reduction of streams to functions
 
@@ -84,28 +82,28 @@ We have been careful to emphasize the difference between streams as we originall
 
 Before we turn to the details, let us consider the parallel matter of *sequences* construed as functions on the natural numbers. Anyone who teaches about (infinite) sequences of some sort, say sequences of integers or real numbers, may at some point need to say what a sequence actually is. Surely this is not done very often in elementary presentations: usually one would give examples instead of a formal definition, or illustrate what sequences are for by using them in some way or other. In any case, it happens that in the usual set-theoretic modeling of mathematics, sequences of real numbers would be taken to *be* functions from the set of natural numbers to the set of real numbers. So we have a *reduction* of one kind of object, sequences, to another, functions. Of course, functions are then reduced to sets of ordered pairs, ordered pairs to sets of a certain form, natural numbers to sets of yet another form, and real numbers in their own way. Concerning this kind of reduction, we should always ask whether it is necessary or silly, and whether it is useful to those using the mathematical objects in the first place. All of this is worth keeping in mind as we turn back to the sequences.
 
-Let *N*^{∞} be the set of streams of natural numbers, and let ^{*N*}*N* be the set of functions from *N* to *N*. The reduction employs two functions
+Let *N*<sup>∞</sup> be the set of streams of natural numbers, and let <sup>*N*</sup>*N* be the set of functions from *N* to *N*. The reduction employs two functions
 
-> | φ | : | *N*^{∞} | → | ^{*N*}*N* |
-> | --- | --- | --- | --- | --- |
-> | ψ | : | ^{*N*}*N* | → | *N*^{∞} |
+> | φ | : | *N*<sup>∞</sup> | → | <sup>*N*</sup>*N* |
+> | - | - | --------------- | - | ----------------- |
+> | ψ | : | <sup>*N*</sup>*N* | → | *N*<sup>∞</sup> |
 
-defined as follows: For φ, we first take a stream *s* to a function *f*_{*s*} : *N* → *N*^{∞}. This time we use recursion:
+defined as follows: For φ, we first take a stream *s* to a function *f*<sub>*s*</sub> : *N* → *N*<sup>∞</sup>. This time we use recursion:
 
-> | *f*_{*s*}(0) | = | *s* |
-> | --- | --- | --- |
-> | *f*_{*s*}(*n*+1) | = | tail(*f*_{*s*}(*n*)) |
+> | *f*<sub>*s*</sub>(0) | = | *s* |
+> | -------------------- | - | --- |
+> | *f*<sub>*s*</sub>(*n*+1) | = | tail(*f*<sub>*s*</sub>(*n*)) |
 
-Then from *f* we get a function φ(*s*) : *N* → *N* by *g*(*n*) = head(*f*_{*s*}(*n*)). This defines φ, the precise definition of what we spoke of earlier by the name *unraveling*. In the other direction, we need *infinite* systems of equations. Given a function *f* : *N* → *N*, consider
+Then from *f* we get a function φ(*s*) : *N* → *N* by *g*(*n*) = head(*f*<sub>*s*</sub>(*n*)). This defines φ, the precise definition of what we spoke of earlier by the name *unraveling*. In the other direction, we need *infinite* systems of equations. Given a function *f* : *N* → *N*, consider
 
 > | (5) | *x*₀ | = | ⟨*f*(0), *x*₁⟩ |
-> | --- | --- | --- | --- |
-> |   | *x*₁ | = | ⟨*f*(1), *x*₂⟩ |
-> |   |   | … |   |
-> |   | *x*_{*n*} | = | ⟨*f*(*n*), *x*_{*n*+1}⟩ |
-> |   |   | … |   |
+> | --- | ---- | - | -------------- |
+> | | *x*₁ | = | ⟨*f*(1), *x*₂⟩ |
+> | | | … | |
+> | | *x*<sub>*n*</sub> | = | ⟨*f*(*n*), *x*<sub>*n*+1</sub>⟩ |
+> | | | … | |
 
-Then this system has a solution, and we take ψ(*f*) = *x*₀^{†}. It is then possible to show that the composition in one direction, ψ ⋅ φ , is the identity on *N*^{∞} and the other composition φ ⋅ ψ is the identity on ^{*N*}*N*. In plainer terms, we can pass from streams to functions on numbers, and we can also go the other way.
+Then this system has a solution, and we take ψ(*f*) = *x*₀<sup>†</sup>. It is then possible to show that the composition in one direction, ψ ⋅ φ , is the identity on *N*<sup>∞</sup> and the other composition φ ⋅ ψ is the identity on <sup>*N*</sup>*N*. In plainer terms, we can pass from streams to functions on numbers, and we can also go the other way.
 
 At this point, we can ask questions about the reduction. The first question that comes to mind concerns the ontological status of the entities:
 
@@ -118,15 +116,15 @@ First, the standard modeling of pairs in set theory[^note-2] would have us belie
 Continuing with questions about the reduction of streams to functions, we can ask whether there is any conceptual difference using streams as opposed to functions. Certainly these represent different points of view, and for this reason it should be useful to have both available. To see the difference, let us return to the matter of zipping streams. Done in terms of functions *f*, *g* : *N* → *N*, the zipped version would be
 
 > | zip(*f*, *g*)(*n*) | = | { | *f*(*n*/2) *g*((*n*−1)/2)) | if *n* is even if *n* is odd |
-> | --- | --- | --- | --- | --- |
+> | ------------------ | - | - | -------------------------- | ---------------------------- |
 
 It would be harder to use this to turn equation (4) into the definition of two sequences by recursion.[^note-3] The upshot is that we can start to see some kind of difference when we use one kind of representation instead of another. And this brings us to our second point on the reduction of streams to functions: conceptual differences worth exploring may be hidden under the surface of such a reduction.
 
 At this point, we are done with our discussion of streams. Of course we shall revisit them in later sections to illustrate various points. We also broadly foreshadow the main points of this entry:
 
-- By changing the usual axioms of set theory, one can model circularly defined streams and other objects in a way which is closer to the intuition that one has about them. In particular, it is possible to work with object-level circularity in a relatively consistent set theory, and there may be reasons why one would want to do so.
-- In the changed theory, we also find different results on collections defined in terms of themselves. We have already seen such a collection, *HF* from (1). The status of circular definitions changes when one alters the set theory, and this leads to a broader examination of several issues.
-- There is also a deeper conceptual issue going far beyond set theory related to *top-down* vs. *bottom-up* treatments of various phenomena.
+* By changing the usual axioms of set theory, one can model circularly defined streams and other objects in a way which is closer to the intuition that one has about them. In particular, it is possible to work with object-level circularity in a relatively consistent set theory, and there may be reasons why one would want to do so.
+* In the changed theory, we also find different results on collections defined in terms of themselves. We have already seen such a collection, *HF* from (1). The status of circular definitions changes when one alters the set theory, and this leads to a broader examination of several issues.
+* There is also a deeper conceptual issue going far beyond set theory related to *top-down* vs. *bottom-up* treatments of various phenomena.
 
 ### 1.2 Infinite trees
 
@@ -141,14 +139,11 @@ Here is a class of objects which we shall call *trees*:[^note-4]
 
 Trees may be specified by *tree systems* (of equations). Here is one such system:
 
-> | (6) |   |   |
-> | --- | --- | --- |
-> | <table> <tr> <td><em>s</em>&nbsp;&nbsp;</td> <td> &asymp; </td> <td valign="middle" align="center"> <table> <tr> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> </tr> <tr> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> </tr> <tr> <td><em>t</em></td> <td></td> <td></td> <td></td> <td><em>u</em></td> </tr> </table> </td> </tr> </table> | <table> <tr> <td><em>t</em>&nbsp;&nbsp;</td> <td> &asymp;&nbsp;&nbsp;&nbsp;&nbsp;</td> <td>&bull;<br />&#124;<br /><em>s</em></td> </tr> </table> | <table> <tr> <td><em>u</em>&nbsp;&nbsp;</td> <td> &asymp; </td> <td valign="middle" align="center"> <table> <tr> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> </tr> <tr> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> </tr> <tr> <td><em>x</em></td> <td></td> <td></td> <td></td> <td><em>y</em></td> </tr> </table> </td> </tr> </table> |
+> <table> <tr> <td>(6)</td></tr> <tr> <td> <table> <tr> <td><em>s</em>&nbsp;&nbsp;</td> <td> &asymp; </td> <td valign="middle" align="center"> <table> <tr> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> </tr> <tr> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> </tr> <tr> <td><em>t</em></td> <td></td> <td></td> <td></td> <td><em>u</em></td> </tr> </table> </td> </tr> </table> </td> <td> <table> <tr> <td><em>t</em>&nbsp;&nbsp;</td> <td> &asymp;&nbsp;&nbsp;&nbsp;&nbsp;</td> <td>&bull;<br />&#124;<br /><em>s</em></td> </tr> </table> </td> <td> <table> <tr> <td><em>u</em>&nbsp;&nbsp;</td> <td> &asymp; </td> <td valign="middle" align="center"> <table> <tr> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> </tr> <tr> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> </tr> <tr> <td><em>x</em></td> <td></td> <td></td> <td></td> <td><em>y</em></td> </tr> </table> </td> </tr> </table> </td> </tr> </table>
 
 Again, we use the ≈ notation in variables for which we want to solve, and we superscript variables with a dagger in the solution. In this case, the one and only solution of this system might be pictured as
 
-> | *s*^{†} | = | <table> <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td>&bull;</td> <td></td> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td>/</td> <td></td> <td></td> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> <td></td> <td><em>x</em></td> <td></td> <td></td> <td></td> <td><em>y</em></td> </tr> <tr> <td></td> <td></td> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td>&bull;</td> <td></td> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td></td> <td>/</td> <td></td> <td></td> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>&hellip;</td> <td></td> <td></td> <td></td> <td><em>x</em></td> <td></td> <td></td> <td></td> <td><em>y</em></td> <td></td> <td></td> <td></td> <td></td> </tr> </table> | <table> <tr> <td><em>t</em><sup>&dagger;</sup>&nbsp;&nbsp;</td> <td> = </td> <td align="center">&bull;<br />&#124;<br /><img src="../assets/nonwellfounded-set-theory/triangle-s-dagger.jpg" alt="triangle" /></td> </tr> </table> | <table> <tr> <td><em>u</em><sup>&dagger;</sup>&nbsp;&nbsp;</td> <td> = </td> <td valign="middle" align="center"> <table> <tr> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> </tr> <tr> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> </tr> <tr> <td><em>x</em></td> <td></td> <td></td> <td></td> <td><em>y</em></td> </tr> </table> </td> </tr> </table> |
-> | --- | --- | --- | --- | --- |
+> <table> <tr> <td valign="middle"><em>s</em><sup>&dagger;</sup>&nbsp;&nbsp;&nbsp;&nbsp;</td> <td valign="middle"> =&nbsp;&nbsp;</td> <td> <table> <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td>&bull;</td> <td></td> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td>/</td> <td></td> <td></td> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> <td></td> <td><em>x</em></td> <td></td> <td></td> <td></td> <td><em>y</em></td> </tr> <tr> <td></td> <td></td> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td>&bull;</td> <td></td> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td></td> <td>/</td> <td></td> <td></td> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>&hellip;</td> <td></td> <td></td> <td></td> <td><em>x</em></td> <td></td> <td></td> <td></td> <td><em>y</em></td> <td></td> <td></td> <td></td> <td></td> </tr> </table> </td> <td> <table> <tr> <td><em>t</em><sup>&dagger;</sup>&nbsp;&nbsp;</td> <td> = </td> <td align="center">&bull;<br />&#124;<br /><img src="../assets/nonwellfounded-set-theory/triangle-s-dagger.jpg" alt="triangle" /></td> </tr> </table> </td> <td> <table> <tr> <td><em>u</em><sup>&dagger;</sup>&nbsp;&nbsp;</td> <td> = </td> <td valign="middle" align="center"> <table> <tr> <td></td> <td></td> <td>&#42;</td> <td></td> <td></td> </tr> <tr> <td></td> <td>/</td> <td></td> <td>\\</td> <td></td> </tr> <tr> <td><em>x</em></td> <td></td> <td></td> <td></td> <td><em>y</em></td> </tr> </table> </td> </tr> </table> </td> </tr> </table>
 
 It will be useful to recast the definition of our trees in terms of pairs and triples:
 
@@ -160,7 +155,7 @@ It will be useful to recast the definition of our trees in terms of pairs and tr
 Then our system above is
 
 > | *s* | ≈ | ⟨\*, *t*, *u*⟩ |
-> | --- | --- | --- |
+> | --- | - | -------------- |
 > | *t* | ≈ | ⟨•, *s*⟩ |
 > | *u* | ≈ | ⟨\*, *x*, *y*⟩ |
 
@@ -182,44 +177,23 @@ Let us turn from streams and trees to sets. Before presenting some analogs to wh
 
 Let us call this set *x*. We want to draw a picture of this set, so we start with a point which we think of as *x* itself. Since *x* has two elements, we draw add two children:
 
-> |   |   | *x* |   |   |
-> | --- | --- | --- | --- | --- |
-> |   | ![southwest arrow](../assets/nonwellfounded-set-theory/swarrow.jpg) |   | ![southeast arrow](../assets/nonwellfounded-set-theory/searrow.jpg) |   |
-> | *y* |   |   |   | *z* |
+> <table> <tr> <td></td> <td></td> <td><em>x</em></td> <td></td> <td></td> </tr> <tr> <td></td> <td><img src="../assets/nonwellfounded-set-theory/swarrow.jpg" alt="southwest arrow" /></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/searrow.jpg" alt="southeast arrow" /></td> <td></td> </tr> <tr> <td><em>y</em></td> <td></td> <td></td> <td></td> <td><em>z</em></td> </tr> </table>
 
 Again, we draw arrows on behalf of the members. We take *y* to be ∅ and *z* to be {{∅}, ∅}. We do not add any children of *y* because it is empty. But we want to add two children to *z*, one for *w* = {∅} and one for ∅. So we have
 
-> |   |   | *x* |   |   |
-> | --- | --- | --- | --- | --- |
-> |   | ![southwest arrow](../assets/nonwellfounded-set-theory/swarrow.jpg) |   | ![southeast arrow](../assets/nonwellfounded-set-theory/searrow.jpg) |   |
-> | *y* |   | ← |   | *z* |
-> |   |   |   |   | ↓ |
-> |   |   |   |   | *w* |
+> <table> <tr> <td></td> <td></td> <td><em>x</em></td> <td></td> <td></td> </tr> <tr> <td></td> <td><img src="../assets/nonwellfounded-set-theory/swarrow.jpg" alt="southwest arrow" /></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/searrow.jpg" alt="southeast arrow" /></td> <td></td> </tr> <tr> <td><em>y</em></td> <td></td> <td>&larr;</td> <td></td> <td><em>z</em></td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td>&darr;</td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td><em>w</em></td> </tr> </table>
 
 We conclude by putting an arrow from *w* to *y*, since ∅ ∈ {∅}.
 
-> |   |   | *x* |   |   |
-> | --- | --- | --- | --- | --- |
-> |   | ![southwest arrow](../assets/nonwellfounded-set-theory/swarrow.jpg) |   | ![southeast arrow](../assets/nonwellfounded-set-theory/searrow.jpg) |   |
-> | *y* |   | ← |   | *z* |
-> |   |   | ![northwest arrow](../assets/nonwellfounded-set-theory/nwarrow.jpg) |   | ↓ |
-> |   |   |   |   | *w* |
+> <table> <tr> <td></td> <td></td> <td><em>x</em></td> <td></td> <td></td> </tr> <tr> <td></td> <td><img src="../assets/nonwellfounded-set-theory/swarrow.jpg" alt="southwest arrow" /></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/searrow.jpg" alt="southeast arrow" /></td> <td></td> </tr> <tr> <td><em>y</em></td> <td></td> <td>&larr;</td> <td></td> <td><em>z</em></td> </tr> <tr> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/nwarrow.jpg" alt="northwest arrow" /></td> <td></td> <td>&darr;</td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td><em>w</em></td> </tr> </table>
 
 Now we want to forget the identity of the nodes. We could either trade in the four sets that we used for numbers (to mention just one way), or else finesse the issue entirely. We would get one of the pictures below:
 
-> | <table> <tr> <td></td> <td></td> <td>1</td> <td></td> <td></td> </tr> <tr> <td></td> <td><img src="../assets/nonwellfounded-set-theory/swarrow.jpg" alt="southwest arrow" /></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/searrow.jpg" alt="southeast arrow" /></td> <td></td> </tr> <tr> <td>2</td> <td></td> <td>&larr;</td> <td></td> <td>3</td> </tr> <tr> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/nwarrow.jpg" alt="northwest arrow" /></td> <td></td> <td>&darr;</td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td>4</td> </tr> </table> | <table> <tr> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> <td></td> <td></td> </tr> <tr> <td></td> <td><img src="../assets/nonwellfounded-set-theory/swarrow.jpg" alt="southwest arrow" /></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/searrow.jpg" alt="southeast arrow" /></td> <td></td> </tr> <tr> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> <td></td> <td>&larr;</td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> </tr> <tr> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/nwarrow.jpg" alt="northwest arrow" /></td> <td></td> <td>&darr;</td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> </tr> </table> |
-> | --- | --- |
+> <table> <tr> <td> <table> <tr> <td></td> <td></td> <td>1</td> <td></td> <td></td> </tr> <tr> <td></td> <td><img src="../assets/nonwellfounded-set-theory/swarrow.jpg" alt="southwest arrow" /></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/searrow.jpg" alt="southeast arrow" /></td> <td></td> </tr> <tr> <td>2</td> <td></td> <td>&larr;</td> <td></td> <td>3</td> </tr> <tr> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/nwarrow.jpg" alt="northwest arrow" /></td> <td></td> <td>&darr;</td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td>4</td> </tr> </table> </td> <td> <table> <tr> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> <td></td> <td></td> </tr> <tr> <td></td> <td><img src="../assets/nonwellfounded-set-theory/swarrow.jpg" alt="southwest arrow" /></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/searrow.jpg" alt="southeast arrow" /></td> <td></td> </tr> <tr> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> <td></td> <td>&larr;</td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> </tr> <tr> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/nwarrow.jpg" alt="northwest arrow" /></td> <td></td> <td>&darr;</td> </tr> <tr> <td></td> <td></td> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> </tr> </table> </td> </tr> </table>
 
 Incidentally, in building this graph, we allowed ourselves to share the node *y* both times we came to ∅. It would be possible to avoid doing this, using different nodes. The end result would be a tree:
 
-> |   |   | ![circ](../assets/nonwellfounded-set-theory/circ.jpg) |   |   |   |   |
-> | --- | --- | --- | --- | --- | --- | --- |
-> |   | ![southwest arrow](../assets/nonwellfounded-set-theory/swarrow.jpg) |   | ![southeast arrow](../assets/nonwellfounded-set-theory/searrow.jpg) |   |   |   |
-> | ![circ](../assets/nonwellfounded-set-theory/circ.jpg) |   |   |   | ![circ](../assets/nonwellfounded-set-theory/circ.jpg) |   |   |
-> |   |   |   | ![southwest arrow](../assets/nonwellfounded-set-theory/swarrow.jpg) |   | ![southeast arrow](../assets/nonwellfounded-set-theory/searrow.jpg) |   |
-> |   |   | ![circ](../assets/nonwellfounded-set-theory/circ.jpg) |   |   |   | ![circ](../assets/nonwellfounded-set-theory/circ.jpg) |
-> |   |   | ↓ |   |   |   |   |
-> |   |   | ![circ](../assets/nonwellfounded-set-theory/circ.jpg) |   |   |   |   |
+> <table> <tr> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td></td> <td><img src="../assets/nonwellfounded-set-theory/swarrow.jpg" alt="southwest arrow" /></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/searrow.jpg" alt="southeast arrow" /></td> <td></td> <td></td> <td></td> </tr> <tr> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> <td></td> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/swarrow.jpg" alt="southwest arrow" /></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/searrow.jpg" alt="southeast arrow" /></td> <td></td> </tr> <tr> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> <td></td> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> </tr> <tr> <td></td> <td></td> <td>&darr;</td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/circ.jpg" alt="circ" /></td> <td></td> <td></td> <td></td> <td></td> </tr> </table>
 
 A *graph* is a pair (*G*,→), where → is a relation on *G* (a set of ordered pairs from *G*). The idea is that we want to think of a graphs as *notations for sets*, just as systems of equations were notation for streams. This is explained by the concept of a *decoration*: A decoration *d* of a graph *G* is a function whose domain is *G* and with the property that
 
@@ -227,21 +201,14 @@ A *graph* is a pair (*G*,→), where → is a relation on *G* (a set of ordered 
 
 For example, let us introduce names for the nodes in the tree-like graph and then find its decoration:
 
-> |   |   | 1 |   |   |   |   |
-> | --- | --- | --- | --- | --- | --- | --- |
-> |   | ![southwest arrow](../assets/nonwellfounded-set-theory/swarrow.jpg) |   | ![southeast arrow](../assets/nonwellfounded-set-theory/searrow.jpg) |   |   |   |
-> | 2 |   |   |   | 3 |   |   |
-> |   |   |   | ![southwest arrow](../assets/nonwellfounded-set-theory/swarrow.jpg) |   | ![southeast arrow](../assets/nonwellfounded-set-theory/searrow.jpg) |   |
-> |   |   | 4 |   |   |   | 5 |
-> |   |   | ↓ |   |   |   |   |
-> |   |   | 6 |   |   |   |   |
+> <table> <tr> <td></td> <td></td> <td>1</td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td></td> <td><img src="../assets/nonwellfounded-set-theory/swarrow.jpg" alt="southwest arrow" /></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/searrow.jpg" alt="southeast arrow" /></td> <td></td> <td></td> <td></td> </tr> <tr> <td>2</td> <td></td> <td></td> <td></td> <td>3</td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/swarrow.jpg" alt="southwest arrow" /></td> <td></td> <td><img src="../assets/nonwellfounded-set-theory/searrow.jpg" alt="southeast arrow" /></td> <td></td> </tr> <tr> <td></td> <td></td> <td>4</td> <td></td> <td></td> <td></td> <td>5</td> </tr> <tr> <td></td> <td></td> <td>&darr;</td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td></td> <td></td> <td>6</td> <td></td> <td></td> <td></td> <td></td> </tr> </table>
 
 Since 6 has no children, *d*(6) must be ∅. Similarly, *d*(5) and *d*(2) are also ∅. *d*(4) = {*d*(6)} = {∅}. *d*(3) = {*d*(4), *d*(5)} = { {∅}, ∅}. And *d*(1) = {*d*(2), *d*(3)} = {∅, { {∅}, ∅} }. Note this is the set *x* with which we started. This is no accident, and you are encouraged to think about why this is true. A related point: for a graph like the one in equation (8), where we use the sets involved as the nodes of the graph, you should check that the identity function is a decoration.
 
 However, things get more interesting with an example like the loop graph
 
 > | ![loop](../assets/nonwellfounded-set-theory/loop.jpg) *x* |
-> | --- |
+> | --------------------------------------------------------- |
 
 Let *d* be a decoration of this graph. Then we would have *d*(*x*) = {*d*(*x*)}. So writing Ω for *d*(*x*), we have Ω = {Ω}. This set Ω is the most conspicuous example of object circularity: a set that is a member of itself. (Indeed, Ω is its own only member.)
 
@@ -252,7 +219,7 @@ Finally, we want to consider an example that harks back to the stream system (2)
 Let us try to understand what a decoration *d* of this graph would be. In order to follow the discussion below, you should remember from set theory that the standard rendering of the first few natural numbers is by
 
 > | 0 = ∅, | 1 = {∅}, | 2 = {0,1} = {∅, {∅}} |
-> | --- | --- | --- |
+> | ------ | -------- | -------------------- |
 
 and also that the standard definition of the ordered pair ⟨*x*, *y*⟩ is as {{*x*},{*x*, *y*}}.
 
@@ -263,26 +230,26 @@ Since *x*₀ has no children, *d*(*x*₀) must be ∅. Then it follows that *d*(
 Furthermore, *d*(*z*₁) = {2}. It follows now that
 
 > | *d*(*x*₁) = {0}, | *d*(*y*₁) = {1}, | *d*(*z*₁) = {2}. |
-> | --- | --- | --- |
+> | ---------------- | ---------------- | ---------------- |
 
 And then
 
 > | *d*(*x*₂) | = | {*d*(*y*₃), *d*(*x*₁)} | = | {{0, *d*(*y*₂)}, {0} } | = | ⟨0, *d*(*y*₂)⟩ |
-> | --- | --- | --- | --- | --- | --- | --- |
+> | --------- | - | ---------------------- | - | ---------------------- | - | -------------- |
 > | *d*(*y*₂) | = | {*d*(*z*₃), *d*(*y*₁)} | = | {{1, *d*(*z*₂)}, {1} } | = | ⟨1, *d*(*z*₂)⟩ |
 > | *d*(*z*₂) | = | {*d*(*x*₃), *d*(*z*₁)} | = | {{2, *d*(*x*₂)}, {2} } | = | ⟨2, *d*(*x*₂)⟩ |
 
 The upshot is that we can go back to our original stream system in equation (2) and then solve it by putting down our big graph and decorating it. The solution would be
 
-> | *x*^{†} = *d*(*x*₂), | *y*^{†} = *d*(*y*₂), | *z*^{†} = *d*(*z*₂). |
-> | --- | --- | --- |
+> | *x*<sup>†</sup> = *d*(*x*₂), | *y*<sup>†</sup> = *d*(*y*₂), | *z*<sup>†</sup> = *d*(*z*₂). |
+> | ---------------------------- | ---------------------------- | ---------------------------- |
 
 A *hyperset* or *non-wellfounded set* is a set that is obtained by decorating an arbitrary graph.
 
 Another way of thinking about hypersets is in terms of *systems of set equations*, as we have done it for streams and trees. By such a system we mean a set *X* which we think of as variables (any set will do), and then a function *e* from *X* to its power set ℘*X*. That is, the value of *e* on each variable is again a set of variables. Set systems and related concepts correspond to ones for graphs in the following way:
 
 > | the graph (*G*,→) | the system of set equations (*X*, *e*) |
-> | --- | --- |
+> | ----------------- | -------------------------------------- |
 > | the nodes of *G* | the set *X* of variables |
 > | the relation → on the nodes | the function *e* : *X* → ℘*X* |
 > | the children of *x* in *G* | the set *e*(*x*) ∈ ℘*X* |
@@ -293,14 +260,14 @@ Every graph corresponds to a system of set equations, and vice-versa. For exampl
 *X* = {*x*₀, *y*₀, *z*₀, *x*₁, *y*₁, *z*₁, *x*₂, *y*₂, *z*₂, *x*₃, *y*₃, *z*₃}
 
 | *e*(*x*₀) = ∅ | *e*(*x*₁) = {*x*₀} | *e*(*x*₂) = {*x*₁, *y*₃} | *e*(*x*₃) = {*z*₀, *x*₂} |
-| --- | --- | --- | --- |
+| ------------- | ------------------ | ------------------------ | ------------------------ |
 | *e*(*y*₀) = {*x*₀} | *e*(*y*₁) = {*y*₀} | *e*(*y*₂) = {*y*₁, *z*₃} | *e*(*y*₃) = {*x*₀, *y*₂} |
 | *e*(*z*₀) = {*x*₀, *y*₀} | *e*(*z*₁) = {*z*₀} | *e*(*z*₂) = {*z*₁, *x*₃} | *e*(*z*₃) = {*y*₀, *z*₂} |
 
 So the way to go from the picture to the function is that each set *e*(*v*) is the set of children of *v*. In terms of the kind of notation we have seen before, we prefer to write this system in a way that elides *e*:
 
 > | *x*₀ ≈ ∅ | *x*₁ ≈ {*x*₀} | *x*₂ ≈ {*x*₁, *y*₃} | *x*₃ ≈ {*z*₀, *x*₂} |
-> | --- | --- | --- | --- |
+> | -------- | ------------- | ------------------- | ------------------- |
 > | *y*₀ ≈ {*x*₀} | *y*₁ ≈ {*y*₀} | *y*₂ ≈ {*y*₁, *z*₃} | *y*₃ ≈ {*x*₀, *y*₂} |
 > | *z*₀ ≈ {*x*₀, *y*₀} | *z*₁ ≈ {*z*₀} | *z*₂ ≈ {*z*₁, *x*₃} | *z*₃ ≈ {*y*₀, *z*₂} |
 
@@ -308,7 +275,7 @@ The study of non-wellfounded sets proposes to treat *every* graph as a picture o
 
 At the same time, there is a reduction of hypersets to ordinary sets. This means that one could regard all talk of hypersets as merely abbreviatory. This reduction is fairly complicated, and we shall present it in due course.
 
-Adopting *AFA* not only helps with circularly defined sets, but it also helps with streams and trees. As we have mentioned, if one uses *FA*, there are no streams or trees according to our definitions. That is, *N*^{∞} is literally the empty set with *FA*, as is *Tr*. But with *AFA* these sets are non-empty. Moreover, one can prove that under *AFA*, *N*^{∞} and *Tr* have the properties that one would want them to have. (For example, one can prove that *N*^{∞} corresponds to the function space ^{*N*}*N* in the way we have discussed.) Finally, working out the resulting theory gives tools that are useful in studying collections of circularly-defined objects such as streams and trees. The point is that this one axiom *AFA* gives us all of this, and more.
+Adopting *AFA* not only helps with circularly defined sets, but it also helps with streams and trees. As we have mentioned, if one uses *FA*, there are no streams or trees according to our definitions. That is, *N*<sup>∞</sup> is literally the empty set with *FA*, as is *Tr*. But with *AFA* these sets are non-empty. Moreover, one can prove that under *AFA*, *N*<sup>∞</sup> and *Tr* have the properties that one would want them to have. (For example, one can prove that *N*<sup>∞</sup> corresponds to the function space <sup>*N*</sup>*N* in the way we have discussed.) Finally, working out the resulting theory gives tools that are useful in studying collections of circularly-defined objects such as streams and trees. The point is that this one axiom *AFA* gives us all of this, and more.
 
 #### 1.3.1 Terminology and history
 
@@ -337,7 +304,7 @@ The set theoretic side of our story is connected to two axioms, the *Foundation 
 
 ### 2.1 Background from set theory
 
-We start with a reminder of a few basic facts of set theory. One can find more in any textbook on the subject, and also the entry on set theory, especially in its supplementary document basic set theory.
+We start with a reminder of a few basic facts of set theory. One can find more in any textbook on the subject, and also the entry on [ set theory](../s/set-theory.md), especially in its supplementary document basic set theory.
 
 **Power sets**. For any set *s*, the power set of *s* is the set of subsets of *s*. We write this set as ℘(*s*) or just as ℘*s*.
 
@@ -352,15 +319,15 @@ We start with a reminder of a few basic facts of set theory. One can find more i
 This set is denoted *tc(a)*. It is the smallest transitive set which includes *a* as a subset.
 
 > **Theorem [Cantor]**. For all sets *s*, and all functions *f*   : *s* → ℘*s*, *f* is not surjective. In fact, {*x* ∈ *s* : x ∉  *f*(*x*)} is not in the image set *f* [*s*]. (Here, the image set *f*[*s*] = {*f*(*x*) : *x* ∈ *s*}.)
-
+>
 > **Proof**. Let *c* = {*x*  ∈  *s*: *x* ∉  *f*(*x*)}. Suppose towards a contradiction that *c* ∈  *f*[*s*]. Fix *a*  ∈  *s* such that *c* = *f*(*a*). Then *a* ∈ *c* iff *a* ∉ *f*(*a*) iff *a* ∉ *c*.
-
+>
 > **Corollary**. For all sets *s*, ℘*s* is not a subset of *s*.
-
+>
 > **Proof**. If ℘*s* ⊆ *s*, we construct a function *f* from *s* onto ℘*s*: let *f*f(*f*) = *a* if *a* ∈ *s*, and otherwise let *f*f(*f*) = ∅. So we cannot have ℘ *s* ⊆ *s*, lest we contradict Cantor’s Theorem.
-
+>
 > **Corollary[Russell’s Paradox].**. There is no set *R* such that every set belongs to *R*.
-
+>
 > **Proof**. Such a set would have ℘*s* ⊆ *R* for all sets *s* In particular ℘ *R* ⊆ *R*, contradicting our last result.
 
 We call the last result *Russell’s Paradox* in view of its content. Neither our statement nor our proof are the most standard ones.
@@ -382,42 +349,42 @@ One usually uses Greek letters such as α and β for ordinal numbers, and one al
 
 An ordinal α is a *successor ordinal* if α = β ∪ {β} for some (other) ordinal β. Ordinals which are neither 0 nor successor ordinals are called *limit ordinals*. The smallest limit ordinal is ω; it is *d*(1) for the well-order we saw above, 0 < 2 < 4 < … 1 < 3 < 5 < …
 
-**The cumulative hierarchy**. There is a unique operation taking ordinals α to sets *V*_{α} such that
+**The cumulative hierarchy**. There is a unique operation taking ordinals α to sets *V*<sub>α</sub> such that
 
 > | *V*₀ | = | ∅ |
-> | --- | --- | --- |
-> | *V*_{α+1} | = | ℘*V*_{α} |
-> | *V*_{λ} | = | ∪_{β<λ} *V*_{β} for λ a limit ordinal |
+> | ---- | - | - |
+> | *V*<sub>α+1</sub> | = | ℘*V*<sub>α</sub> |
+> | *V*<sub>λ</sub> | = | ∪<sub>β<λ</sub> *V*<sub>β</sub> for λ a limit ordinal |
 
-**The *ZFC* axioms**. We are not going to state them here, but see the entry on set theory.
+**The *ZFC* axioms**. We are not going to state them here, but see the entry on [set theory](../s/set-theory.md).
 
-**Classes**. The axioms of set theory are not about sets as much as they are about the *universe of sets*. One of the intuitive principles of the theory is that arbitrary collections of mathematical objects “should be” sets. Due to paradoxes, this intuitive principle is not directly formalized in standard set theories. In a sense, the axioms one does have are intended to give enough sets to constitute a mathematical universe while not having so many as to risk inconsistency. But it is natural in this connection to consider some collections of objects which are demonstrably not sets. These are called *proper classes*. The term *class* informally refers to a collection of mathematical objects. Classes are usually not first-class objects in set theory. (Certainly they are not in the most standard set theory, *ZFC*. However, the SEP entry on Alternative Axiomatic Set Theories does mention quite a few theories which treat classes as first-class objects.) Instead, a statement about classes is regarded as a paraphrase for some other (more complicated and usually less intuitive) statement about sets. This is probably not a good place to discuss the details of the formalization; one useful source is Chapter 1 of Azriel Levy (1979)[^levy-1979].
+**Classes**. The axioms of set theory are not about sets as much as they are about the *universe of sets*. One of the intuitive principles of the theory is that arbitrary collections of mathematical objects “should be” sets. Due to paradoxes, this intuitive principle is not directly formalized in standard set theories. In a sense, the axioms one does have are intended to give enough sets to constitute a mathematical universe while not having so many as to risk inconsistency. But it is natural in this connection to consider some collections of objects which are demonstrably not sets. These are called *proper classes*. The term *class* informally refers to a collection of mathematical objects. Classes are usually not first-class objects in set theory. (Certainly they are not in the most standard set theory, *ZFC*. However, the SEP entry on [Alternative Axiomatic Set Theories](../s/settheory-alternative.md) does mention quite a few theories which treat classes as first-class objects.) Instead, a statement about classes is regarded as a paraphrase for some other (more complicated and usually less intuitive) statement about sets. This is probably not a good place to discuss the details of the formalization; one useful source is Chapter 1 of Azriel Levy (1979)[^levy-1979].
 
 For our purposes, classes may be taken as *definable subcollections of the universe of sets*. For example, if *a* is any set, then the class of all sets which do not contain *a* as an element is {*x* :*a* ∉ *x*}. In specifying a class, one may use the first-order language with the membership symbol and the rest of the syntax from logic, and one may also use particular sets as parameters, as we have just done.
 
-The class *V* of all sets is {*x* : *x* = *x*}. The definability here is in the first-order logic with just a symbol ∈ for membership, and the quantifiers range over sets (not classes). Another class of interest is *WF*, the class of all well-founded sets. This is the same as ∪_{α} *V_{α}*, the sets that belong to *V_{α}* for some ordinal α.
+The class *V* of all sets is {*x* : *x* = *x*}. The definability here is in the first-order logic with just a symbol ∈ for membership, and the quantifiers range over sets (not classes). Another class of interest is *WF*, the class of all well-founded sets. This is the same as ∪<sub>α</sub> *V<sub>α</sub>*, the sets that belong to *V<sub>α</sub>* for some ordinal α.
 
 If *C* is a class, we define the *power class of C*, ℘*C*, by
 
-> ℘*C* = {*x* : for all *y*, if *y* ∈ *x*, then φ_{*C*}(y)},
+> ℘*C* = {*x* : for all *y*, if *y* ∈ *x*, then φ<sub>*C*</sub>(y)},
 
-where φ_{*C*} is the formula that defines the class *C*. It is important that in this definition *x* ranges over *sets* and not classes; the formal language used does not directly talk about classes in the first place. For example, ℘*V* = *V*, and ℘(*WF*) = *WF*. We also define the action of other operations on classes in the same general way. For example, the finite power set ℘_{fin} takes a class *C* to the class of finite subsets of *C*.
+where φ<sub>*C*</sub> is the formula that defines the class *C*. It is important that in this definition *x* ranges over *sets* and not classes; the formal language used does not directly talk about classes in the first place. For example, ℘*V* = *V*, and ℘(*WF*) = *WF*. We also define the action of other operations on classes in the same general way. For example, the finite power set ℘<sub>fin</sub> takes a class *C* to the class of finite subsets of *C*.
 
 ### 2.2 The Foundation Axiom
 
 The Foundation Axiom (*FA*) may be stated in different ways. Here are some formulations; their equivalence in the presence of the other axioms is a standard result of elementary set theory.
 
-1. There are no infinite sequences of sets *x*₀  ∋  *x*₁  ∋  *x*₂  ∋  … *x*_{*n*}  ∋  *x*_{*n+1*}  ∋  … each of whose terms is an element of the previous term.
+1. There are no infinite sequences of sets *x*₀  ∋  *x*₁  ∋  *x*₂  ∋  … *x*<sub>*n*</sub>  ∋  *x*<sub>*n+1*</sub>  ∋  … each of whose terms is an element of the previous term.
 2. For every non-empty set *x*, there is some *y* ∈ *x* such that *y*∩*x* =∅.
 3. Let *a* be any set, and let *f* : ℘*a* → *a*. Let *b* be any transitive set. Then there is a unique function *g* : *b* → *a* so that for all *x* ∈ *b*, *g*(*x*) = *f*(*g*[*x*]).
-4. For every set *x*, there is an ordinal number α such that *x* ∈ *V*_{α}.
+4. For every set *x*, there is an ordinal number α such that *x* ∈ *V*<sub>α</sub>.
 5. *V* = *WF*.
 
 The first of these is probably the easiest to remember and think about. The second is important because it is the one most easily expressed in first-order logic. The third is a recursion principle; we shall consider a closely related principle in Section 4.4.
 
 #### 2.2.1 The iterative conception of set
 
-As we have seen, one formulation of *FA* says that every set belongs to some *V*_{α}. This is a mathematical formulation of the *iterative concept of set*: sets are just what one gets by iterating the power set operation on the well-ordered class of ordinal numbers. We start with nothing, the empty set.[^note-7] This is *V*₀. Then we form *V*₁ = ℘*V*₀. Then *V*₂ = ℘*V*₁. Going on, when we come to the first limit ordinal ω, we take *V*_{ω} to be the union of all the sets *V*_{*n*}. Then we proceed to *V*_{ω+ 1} = ℘ *V*_{ω}. We continue like this absolutely forever, going through “all the ordinal numbers”. The collection so described is the universe *V* of sets.
+As we have seen, one formulation of *FA* says that every set belongs to some *V*<sub>α</sub>. This is a mathematical formulation of the *iterative concept of set*: sets are just what one gets by iterating the power set operation on the well-ordered class of ordinal numbers. We start with nothing, the empty set.[^note-7] This is *V*₀. Then we form *V*₁ = ℘*V*₀. Then *V*₂ = ℘*V*₁. Going on, when we come to the first limit ordinal ω, we take *V*<sub>ω</sub> to be the union of all the sets *V*<sub>*n*</sub>. Then we proceed to *V*<sub>ω+ 1</sub> = ℘ *V*<sub>ω</sub>. We continue like this absolutely forever, going through “all the ordinal numbers”. The collection so described is the universe *V* of sets.
 
 This way of describing the iterative picture suggests that the ordinal numbers were somehow present “before” all the iteration takes place, or at least that they have a life apart from the rest of the sets. There is a different way of understanding the iterative conception, one that emphasizes the harmony between the iteration of the power set operation and the Replacement Axiom: as one iterates the power set axiom, more and more well-ordered sets appear. Replacement allows us to decorate these well-ordered sets, creating new ordinals in the process. Thus the whole picture is one of balance. Indeed, this point about balance can be phrased without reference to any “iteration” at all: there is an equilibrium in the set theoretic universe between the “sideways” push of the Power Set Axiom and the “upward” push of the Replacement Axiom.[^note-8]
 
@@ -427,30 +394,30 @@ This way of describing the iterative picture suggests that the ordinal numbers w
 
 1. Russell’s Paradox shows that there is no set of all sets: the class *V* cannot be a member of itself.
 2. The iterative picture shows why *no* set can be a member of itself.
-3. The iterative picture also suggests *FA* in the form that every set belongs to some *V*_{α}.
+3. The iterative picture also suggests *FA* in the form that every set belongs to some *V*<sub>α</sub>.
 4. Thus *FA* reflects a picture which avoids Russell’s Paradox, hence it is sensible to accept it.
 
 The rejoinder here is that there might be other intuitive pictures or conceptions of sets that also explain, or draw lessons from, the paradoxes. So they would be as sensible as *FA* in this regard.
 
 Since *FA* plays a conceptual role but no mathematical role, it is not surprising that there are widely different views on whether it is an important part of standard set theory *ZFC* or not. For a collection of quotes on the role of *FA*, see Barwise and Moss (1991).
 
-**The Foundation Axiom and object circularity**. We mentioned in connection with streams that according to standard set theory, streams of numbers do not exist. Here is the reasoning. Recall that we defined a stream to be a pair of a number and another stream. Suppose that a stream *s* exists, so that the set *N*^{∞} of streams is non-empty. Recall that we have a function *fₛ* : *N* → *N^{∞}* by recursion:
+**The Foundation Axiom and object circularity**. We mentioned in connection with streams that according to standard set theory, streams of numbers do not exist. Here is the reasoning. Recall that we defined a stream to be a pair of a number and another stream. Suppose that a stream *s* exists, so that the set *N*<sup>∞</sup> of streams is non-empty. Recall that we have a function *fₛ* : *N* → *N<sup>∞</sup>* by recursion:
 
-> | *f*_{*s*}(0) | = | *s* |
-> | --- | --- | --- |
-> | *f*_{*s*}(*n*+1) | = | tail(*f*_{*s*}(*n*)) |
+> | *f*<sub>*s*</sub>(0) | = | *s* |
+> | -------------------- | - | --- |
+> | *f*<sub>*s*</sub>(*n*+1) | = | tail(*f*<sub>*s*</sub>(*n*)) |
 
-To save on some notation at this point, let’s write *hₙ* for head(*f*_{*s*}(*n*)) and *tₙ* for tail(*f*_{*s*}(*n*)). For all *n*,
+To save on some notation at this point, let’s write *hₙ* for head(*f*<sub>*s*</sub>(*n*)) and *tₙ* for tail(*f*<sub>*s*</sub>(*n*)). For all *n*,
 
-> *f*_{*s*}(*n*) = ⟨ *hₙ*, *tₙ* ⟩ = {{*hₙ*}, {{*hₙ*, *tₙ*}}};
+> *f*<sub>*s*</sub>(*n*) = ⟨ *hₙ*, *tₙ* ⟩ = {{*hₙ*}, {{*hₙ*, *tₙ*}}};
 
 this is true of any pair whatsoever. Notice that
 
-> *f*_{*s*}(*n*+1) = *tₙ* ∈ {*hₙ*, *tₙ*} ∈ *f*_{*s*}(*n*).
+> *f*<sub>*s*</sub>(*n*+1) = *tₙ* ∈ {*hₙ*, *tₙ*} ∈ *f*<sub>*s*</sub>(*n*).
 
 So we have
 
-> *f*_{*s*}(*0*) ∋ {*h₀*, *t₀*} ∋ *f*_{*s*}(*1*) ∋ {*h₁*, *t₁*} ∋ *f*_{*s*}(*2*) ∋ …
+> *f*<sub>*s*</sub>(*0*) ∋ {*h₀*, *t₀*} ∋ *f*<sub>*s*</sub>(*1*) ∋ {*h₁*, *t₁*} ∋ *f*<sub>*s*</sub>(*2*) ∋ …
 
 This is a descending sequence in the membership relation, something forbidden by *FA*.
 
@@ -509,17 +476,17 @@ Let’s call this relation *R*. It would take a lot of checking to actually veri
 
 The largest bisimulation on our graph *G* is the relation that relates 1 to itself, all 2-points to all 2-points, and all 3-points to all 3-points. Note that this is an equivalence relation: reflexive, symmetric, and transitive. This is not an accident.
 
-> **Proposition** For any graph *H*, there is a largest bisimulation on *H*. This relation is an equivalence relation denoted ≡_{*b*}, and it is characterized by
+> **Proposition** For any graph *H*, there is a largest bisimulation on *H*. This relation is an equivalence relation denoted ≡<sub>*b*</sub>, and it is characterized by
 >
-> > *x* ≡_{*b*} *y* iff there is a bisimulation on *H* relating *x* to *y*.
+> > *x* ≡<sub>*b*</sub> *y* iff there is a bisimulation on *H* relating *x* to *y*.
 
-This relation ≡_{*b*} is called *bisimilarity*.
+This relation ≡<sub>*b*</sub> is called *bisimilarity*.
 
-We can always form the *quotient graph* using the largest bisimulation. Here is how this works, using *G* from above as an example. In *G*/≡_{*b*}, we would have three nodes, corresponding to the three equivalence classes under the largest bisimulation; let’s call these classes *1*, *2* and *3*. We put an arrow between two of these classes if some (every) element of the first has an arrow to some element of the second. In this way, we construct the quotient. Here is a picture of *G* again, along with its quotient *G*/≡_{*b*} under the largest bisimulation:
+We can always form the *quotient graph* using the largest bisimulation. Here is how this works, using *G* from above as an example. In *G*/≡<sub>*b*</sub>, we would have three nodes, corresponding to the three equivalence classes under the largest bisimulation; let’s call these classes *1*, *2* and *3*. We put an arrow between two of these classes if some (every) element of the first has an arrow to some element of the second. In this way, we construct the quotient. Here is a picture of *G* again, along with its quotient *G*/≡<sub>*b*</sub> under the largest bisimulation:
 
 > ![fig1](../assets/nonwellfounded-set-theory/fig1.png)             ![fig2](../assets/nonwellfounded-set-theory/fig2.png)
 
-The map from *G* to *G*/≡_{*b*} takes the 2-points to the point 2, and the 3-points to the point 3.
+The map from *G* to *G*/≡<sub>*b*</sub> takes the 2-points to the point 2, and the 3-points to the point 3.
 
 Up until now, we have said what bisimulation is, but we did not describe its relation to anything else. To rectify matters, here is the main result.
 
@@ -558,7 +525,7 @@ Our work on bisimulation above can be used to effect a reduction of the of non-w
 
 A *pointed graph* is a triple (*G*,→, *g*) such that → is a relation on *G* and *g* ∈  *G*. A *bisimulation* between pointed graphs (*G*,→, *g*) and (*H*,⇒, *h*) is a bisimulation *R* between (*G*,→) and (*H*,⇒) such that *g   R   h*.
 
-In the remainder of this discussion, we let *p*, *q*, … denote pointed graphs. We write *p* ≡_{*b*} *q* if there is a bisimulation between *p* and *q*. We write *p* ε *q* if there is a pointed graph (*G*,→, *g*) and some *g* → *h* in *G* so that
+In the remainder of this discussion, we let *p*, *q*, … denote pointed graphs. We write *p* ≡<sub>*b*</sub> *q* if there is a bisimulation between *p* and *q*. We write *p* ε *q* if there is a pointed graph (*G*,→, *g*) and some *g* → *h* in *G* so that
 
 > *p* ≡ (*G*,→, *h*)      and   *q* ≡ (*G*,→, *g*).
 
@@ -603,20 +570,16 @@ A *graph extended with set parameters* (or *extended graph* for short) is a set 
 Formally, a decoration of an extended graph is a function *d* defined on *G* so that for all *g* ∈ *G*,
 
 > | *d*(*g*) | = | { | {*d*(*h*) : *g* → *h*} *x* | if *e*(*g*) = ⟨*s*,0⟩ if *e*(*g*) = ⟨*x*,1⟩ |
-> | --- | --- | --- | --- | --- |
+> | -------- | - | - | -------------------------- | ------------------------------------------- |
 
 Here is an example: Let *G* be the extended graph with node set {*w*, *x*, *y*, *z*} and with *e* given by
 
-> | *e*(*w*) = | ⟨{*w*, *x*, *y*}, 0⟩ |   | *e*(*y*) = | ⟨2,1⟩ |
-> | --- | --- | --- | --- | --- |
-> | *e*(*x*) = | ⟨{*z*}, 0⟩ |   | *e*(*z*) = | ⟨∅,0⟩ |
+> <table> <tr> <td><em>e</em>(<em>w</em>) = </td> <td> &lang;{<em>w</em>, <em>x</em>, <em>y</em>}, 0&rang; </td> <td>&nbsp;&nbsp; </td> <td> <em>e</em>(<em>y</em>) = </td> <td> &lang;2,1&rang; </td> </tr> <tr> <td> <em>e</em>(<em>x</em>) = </td> <td> &lang;{<em>z</em>}, 0&rang; </td> <td>&nbsp;&nbsp; </td> <td> <em>e</em>(<em>z</em>) = </td> <td> &lang;&empty;,0&rang; </td> </tr> </table>
 
 Then a decoration *d* of this extended graph would satisfy the following conditions:
 
-> | *d*(*w*) = {*d*(*w*),1,2} |   | *d*(*y*) = 2 |
-> | --- | --- | --- |
-> | *d*(*x*) = {0} = 1 |   | *d*(*z*) = ∅ = 0 |
-
+> <table> <tr> <td> <em>d</em>(<em>w</em>) = {<em>d</em>(<em>w</em>),1,2} </td> <td>&nbsp;&nbsp; </td> <td> <em>d</em>(<em>y</em>) = 2 </td> </tr> <tr> <td> <em>d</em>(<em>x</em>) = {0} = 1 </td> <td>&nbsp;&nbsp; </td> <td> <em>d</em>(<em>z</em>) = &empty; = 0 </td> </tr> </table>
+>
 > **Theorem** Assume *AFA*. Then every extended graph has a unique decoration.
 
 The point we are trying to make is that there is quite a bit of theory around to facilitate working in *ZFA* in order to do modeling of various forms of circular phenomena.
@@ -629,7 +592,7 @@ The fact that *AFA* allows us to solve various kinds of systems of set equations
 
 A similar equation should hold of streams from Section 1.1:
 
-> *N*^{∞}   =   *N* × *N*^{∞} .
+> *N*<sup>∞</sup>   =   *N* × *N*<sup>∞</sup> .
 
 For that matter, the universe *V* of sets should satisfy
 
@@ -637,15 +600,15 @@ For that matter, the universe *V* of sets should satisfy
 
 Assuming the Power Set Axiom and the formulation of ℘ as an operator on classes, the universe *V* does satisfy this equation.
 
-We are free to step back and think of these as equations which we hope to solve. For example, we could take the set *N* as known, regard *N*^{∞} as a variable, and then consider an equation like *X* = *N*×*X*. However, the none of these is the kind of equation that we could hope to solve in a perfectly general way using *AFA*: the right-hand sides are not given in terms of sets of objects on the left. Solving more complicated systems takes special additional work. Here is what is known on this.
+We are free to step back and think of these as equations which we hope to solve. For example, we could take the set *N* as known, regard *N*<sup>∞</sup> as a variable, and then consider an equation like *X* = *N*×*X*. However, the none of these is the kind of equation that we could hope to solve in a perfectly general way using *AFA*: the right-hand sides are not given in terms of sets of objects on the left. Solving more complicated systems takes special additional work. Here is what is known on this.
 
 First, under *FA*, the first two of our three equations each have a unique solution: the empty set. Under *AFA*, they have many solutions. For example, for the stream equation, the set of streams corresponding to functions which are eventually 0 is a solution. However, the *largest* solutions are of special interest. For these, one can prove that the largest solutions are in one-to-one correspondence with what we have called the unraveled forms. And for other reasons which we shall see, there is a good reason to accept the claim that the largest solutions are good mathematical models of the intuitive concepts.
 
-Under *AFA*, things are different. Here is the general picture: An operator on sets *F* is *monotone* if whenever *a* ⊆ *b*, then also *Fa* ⊆ *Fb*. This is a very common feature for operators on sets. The *polynomial operators on sets* are the smallest collection containing the constant operators, and closed under cartesian product, disjoint union, and functions from a fixed set. For example, if *A* and *B* are fixed sets, then *Fs* = (*A* × *s*) + ^{*B*}(*s* + *A*) is a polynomial operator on sets. If one also allows the power set operator to occur, then we get the *power polynomial operators*. Every power polynomial operator is monotone. And now, we have the following results due to Aczel:
+Under *AFA*, things are different. Here is the general picture: An operator on sets *F* is *monotone* if whenever *a* ⊆ *b*, then also *Fa* ⊆ *Fb*. This is a very common feature for operators on sets. The *polynomial operators on sets* are the smallest collection containing the constant operators, and closed under cartesian product, disjoint union, and functions from a fixed set. For example, if *A* and *B* are fixed sets, then *Fs* = (*A* × *s*) + <sup>*B*</sup>(*s* + *A*) is a polynomial operator on sets. If one also allows the power set operator to occur, then we get the *power polynomial operators*. Every power polynomial operator is monotone. And now, we have the following results due to Aczel:
 
-> **Proposition**. Then every monotone operator *F* on sets has a least fixed point *F*_{\*} and a greatest fixed point *F*^{\*}. In particular, every polynomial operator on classes has least and greatest fixed points. On classes, the same is true for the larger collection of power polynomial operators.
+> **Proposition**. Then every monotone operator *F* on sets has a least fixed point *F*<sub>\*</sub> and a greatest fixed point *F*<sup>\*</sup>. In particular, every polynomial operator on classes has least and greatest fixed points. On classes, the same is true for the larger collection of power polynomial operators.
 
-Assuming *FA*, the fixed points are unique; frequently they are the empty set. With *AFA*, the greatest fixed points usually have non-wellfounded members. We shall study this in more detail when we turn to coalgebra. For now, we return to the last of the example equations at the top of this section, *V*   =  ℘*V*. This equation has no solutions in sets due to Cantor’s Theorem. However, in terms of classes, this equation does have solutions, as we know. The universal class *V* is a solution, as we have seen. And the class *WF* of well-founded sets is a solution. This is the smallest solution ℘_{\*}, and *V* is the largest. Under *FA*, ℘^{\*} = *V* = ℘_{\*}. Under *AFA*, ℘_{\*} and ℘^{\*} are different: ℘_{\*} = *WF*, and ℘^{\*} = *V* and thus contains sets such as Ω= {Ω}.
+Assuming *FA*, the fixed points are unique; frequently they are the empty set. With *AFA*, the greatest fixed points usually have non-wellfounded members. We shall study this in more detail when we turn to coalgebra. For now, we return to the last of the example equations at the top of this section, *V*   =  ℘*V*. This equation has no solutions in sets due to Cantor’s Theorem. However, in terms of classes, this equation does have solutions, as we know. The universal class *V* is a solution, as we have seen. And the class *WF* of well-founded sets is a solution. This is the smallest solution ℘<sub>\*</sub>, and *V* is the largest. Under *FA*, ℘<sup>\*</sup> = *V* = ℘<sub>\*</sub>. Under *AFA*, ℘<sub>\*</sub> and ℘<sup>\*</sup> are different: ℘<sub>\*</sub> = *WF*, and ℘<sup>\*</sup> = *V* and thus contains sets such as Ω= {Ω}.
 
 ## 4. Comparing Foundation and Anti-Foundation
 
@@ -663,21 +626,21 @@ In Set, the empty set is an initial object; for every set *y*, the empty functio
 
 As for final objects, every singleton {*x*} is a final object. For every set *y*, the constant function with value *x* is the only function from *y* to *x*. And the singletons are the only final objects in the category.
 
-> **Proposition** Let *C* be a category, and *a* and *b* be initial objects. Then *a* and *b* are *isomorphic* objects: there are morphisms *f* : *a* → *b* and *g* : *b* → *a* and such that *g*⋅*f* = *id*_{*a*} and *f*⋅*g* = *id*_{*b*}.
-
-> **Proof** By initiality, we get (unique) morphisms *f* and *g* as in our statement. Note that *g*⋅*f* is a morphism from *a* to itself. And since *a* is initial and *id*_{*a*} is also such a morphism, we see that *g*⋅*f* = *id*_{*a*}. Similarly for *b*.
+> **Proposition** Let *C* be a category, and *a* and *b* be initial objects. Then *a* and *b* are *isomorphic* objects: there are morphisms *f* : *a* → *b* and *g* : *b* → *a* and such that *g*⋅*f* = *id*<sub>*a*</sub> and *f*⋅*g* = *id*<sub>*b*</sub>.
+>
+> **Proof** By initiality, we get (unique) morphisms *f* and *g* as in our statement. Note that *g*⋅*f* is a morphism from *a* to itself. And since *a* is initial and *id*<sub>*a*</sub> is also such a morphism, we see that *g*⋅*f* = *id*<sub>*a*</sub>. Similarly for *b*.
 
 ### 4.1 The category of sets, the category of classes
 
-We refer the reader to the entry on category theory for the definitions of category and functor.
+We refer the reader to the entry on [category theory](../c/category-theory.md) for the definitions of category and functor.
 
 We need to mention the objects and morphisms in the categories of sets and of classes, and also to spell out the functors of interest on them.
 
-**Set**. The objects are the sets, and the morphisms are triples ⟨*x*, *y*, *f*⟩, where *f* : *x* → *y*. That is, each triple ⟨ *x*, *y*, *f*⟩ is a morphism from *x* to *y*. The identity morphism *id*_{*a*} for a set *a* is ⟨*a*, *a*, *f*⟩ , where *f* is the identity function on *a* and the composition operation of morphisms is given by:
+**Set**. The objects are the sets, and the morphisms are triples ⟨*x*, *y*, *f*⟩, where *f* : *x* → *y*. That is, each triple ⟨ *x*, *y*, *f*⟩ is a morphism from *x* to *y*. The identity morphism *id*<sub>*a*</sub> for a set *a* is ⟨*a*, *a*, *f*⟩ , where *f* is the identity function on *a* and the composition operation of morphisms is given by:
 
 > ⟨*y*, *z*, *g*⟩ ⋅ ⟨*x*, *y*, *f*⟩ = ⟨*x*, *z*, *g* ⋅ *f*⟩
 
-**Functors on Set**. The polynomial operators on sets extend to endofunctors on Set. The way that these operations are defined on morphisms is straightforward and may be found in any book on category theory. Here is a brief summary: For any set *s*, the constant functor with value *s* is a functor on Set. It takes every function to *id*_{*s*}. For any two functors *F* and *G*, we have a functor *F*× *G* defined by (*F*× *G*)(*a*) = *Fa* × *Ga*; here we use the cartesian product on sets. If *f* : *a* → *b*, then
+**Functors on Set**. The polynomial operators on sets extend to endofunctors on Set. The way that these operations are defined on morphisms is straightforward and may be found in any book on category theory. Here is a brief summary: For any set *s*, the constant functor with value *s* is a functor on Set. It takes every function to *id*<sub>*s*</sub>. For any two functors *F* and *G*, we have a functor *F*× *G* defined by (*F*× *G*)(*a*) = *Fa* × *Ga*; here we use the cartesian product on sets. If *f* : *a* → *b*, then
 
 > (*F*× *G*)*f*(*a*, *b*) = (*Ff*(*a*), *Gf*(*b*)).
 
@@ -693,9 +656,9 @@ The power polynomial operators also extend to endofunctors on Set: on morphisms 
 
 > *f*[*a*] = {*f*(*z*) : *z*   ∈   *a*}.
 
-**Class**. Here the objects are formulas in the language of set theory φ(*x*, *y*_{*1*},…, *y*_{*n*}) together with *n* sets *a*_{*1*},…, *a*ₙ. We think of this as
+**Class**. Here the objects are formulas in the language of set theory φ(*x*, *y*<sub>*1*</sub>,…, *y*<sub>*n*</sub>) together with *n* sets *a*<sub>*1*</sub>,…, *a*ₙ. We think of this as
 
-> {*b* : φ[*b*, *a*_{*1*},…, *a*ₙ]}.
+> {*b* : φ[*b*, *a*<sub>*1*</sub>,…, *a*ₙ]}.
 
 The morphisms are then triples consisting of two formulas with parameters defining the domain and codomain, and a third one with two free parameters defining the action of the morphism.
 
@@ -711,8 +674,7 @@ Here is a basic example that illustrates why these are called *algebras*. Let’
 
 For the object *N* of natural numbers, *HN* is thus two copies of *N*×*N*. We’ll use colors to indicate the different copies, with red for the first copy and blue for the second. So we can view *HN* as
 
-> | <table cellpadding="+3"> <tr> <td>(0,0)</td> <td>(0,1)</td> <td>(0,2)</td> <td>&hellip;</td> </tr> <tr> <td>(1,0)</td> <td>(1,1)</td> <td>(1,2)</td> <td>&hellip;</td> </tr> <tr> <td>(2,0)</td> <td>(2,1)</td> <td>(2,2)</td> <td>&hellip;</td> </tr> <tr> <td>&hellip;</td> <td>&hellip;</td> <td>&hellip;</td> <td>&hellip;</td> </tr> </table> | <table cellpadding="+3"> <tr> <td>(0,0)</td> <td>(0,1)</td> <td>(0,2)</td> <td>&hellip;</td> </tr> <tr> <td>(1,0)</td> <td>(1,1)</td> <td>(1,2)</td> <td>&hellip;</td> </tr> <tr> <td>(2,0)</td> <td>(2,1)</td> <td>(2,2)</td> <td>&hellip;</td> </tr> <tr> <td>&hellip;</td> <td>&hellip;</td> <td>&hellip;</td> <td>&hellip;</td> </tr> </table> |
-> | --- | --- |
+> <table> <tr> <td> <table cellpadding="+3"> <tr> <td>(0,0)</td> <td>(0,1)</td> <td>(0,2)</td> <td>&hellip;</td> </tr> <tr> <td>(1,0)</td> <td>(1,1)</td> <td>(1,2)</td> <td>&hellip;</td> </tr> <tr> <td>(2,0)</td> <td>(2,1)</td> <td>(2,2)</td> <td>&hellip;</td> </tr> <tr> <td>&hellip;</td> <td>&hellip;</td> <td>&hellip;</td> <td>&hellip;</td> </tr> </table> </td> <td> <table cellpadding="+3"> <tr> <td>(0,0)</td> <td>(0,1)</td> <td>(0,2)</td> <td>&hellip;</td> </tr> <tr> <td>(1,0)</td> <td>(1,1)</td> <td>(1,2)</td> <td>&hellip;</td> </tr> <tr> <td>(2,0)</td> <td>(2,1)</td> <td>(2,2)</td> <td>&hellip;</td> </tr> <tr> <td>&hellip;</td> <td>&hellip;</td> <td>&hellip;</td> <td>&hellip;</td> </tr> </table> </td> </tr> </table>
 
 One example of an algebra for this functor is (*N*, *α*), where α(*a*, *b*) = *a + b* and α(*a*, *b*) = *a* × *b*. In other words, α operates on the red pairs by adding and on the blue pairs by multiplying.
 
@@ -724,10 +686,7 @@ Up until now, we have merely given examples of algebras for different functors. 
 
 Let (*c*, *f*) and (*d*, *g*) be algebras for the same functor *F* on the category *C*. A *morphism of algebras from* (*c*, *f*) to (*d*, *g*) is a morphism *α* : *c* → *d* so that the diagram below commutes:
 
-> |   | *Fc* | *f* → | *c* |   |
-> | --- | --- | --- | --- | --- |
-> | *F*α | ↓ |   | ↓ | α |
-> |   | *Fd* | → *g* | *d* |   |
+> <table> <tr> <td></td> <td valign="bottom"><em>Fc</em></td> <td align="center"><small><em>f</em></small><br />&rarr;</td> <td valign="bottom"><em>c</em></td> <td></td> </tr> <tr> <td><small><em>F</em>&alpha;</small></td> <td>&darr;</td> <td></td> <td>&darr;</td> <td><small>&alpha;</small></td> </tr> <tr> <td></td> <td valign="top"><em>Fd</em></td> <td align="center">&rarr;<br /><small><em>g</em></small></td> <td valign="top"><em>d</em></td> <td></td> </tr> </table>
 
 (This means that the two compositions, α ⋅ *f* and *g*⋅*F*α, are the same function.)
 
@@ -735,10 +694,7 @@ It now is clear that we have a category of algebras for a given functor. And so 
 
 To see this in detail, we return to the functor *Fx* = *x* + 1 on Set. We saw the algebra (*N*, *s*) above. We claim that this is an initial algebra. What this means is that for any algebra (*A*, *a*), there is a unique algebra morphism *h* :  (*N*, *s*) → (*N*, *s*). That is, the diagram below commutes:
 
-> |   | *N*+1 | *s* → | *N* |   |
-> | --- | --- | --- | --- | --- |
-> | *h*+1 | ↓ |   | ↓ | *h* |
-> |   | *A*+1 | → *a* | *A* |   |
+> <table> <tr> <td></td> <td valign="bottom"><em>N</em>+1</td> <td align="center"><small><em>s</em></small><br />&rarr;</td> <td valign="bottom"><em>N</em></td> <td></td> </tr> <tr> <td><small><em>h</em>+1</small></td> <td>&darr;</td> <td></td> <td>&darr;</td> <td><small><em>h</em></small></td> </tr> <tr> <td></td> <td valign="top"><em>A</em>+1</td> <td align="center">&rarr;<br /><small><em>a</em></small></td> <td valign="top"><em>A</em></td> <td></td> </tr> </table>
 
 Thue function *a* from *A*+1 to *A* may be decomposed into a map *i* : *A* → *A* together with an element *b* ∈ *a*. And to say that the diagram above commutes is the same thing as saying that *h*(0) = *b*, and for all *n* ∈ *N*, *h*(*s*(*n*)) = *a*(*h*(*n*)).
 
@@ -754,21 +710,21 @@ Two general facts: First, the structure map of an initial algebra on Set is alwa
 
 **Initial algebras for polynomial functors on Set**.
 
-Let *F* :  Set → Set be a power polynomial functor. We know that *F* is monotone (it preserves the subset relation on sets), and it is not hard to check a slightly stronger property: *F* preserves inclusion maps between classes: An *inclusion* is a map *i*_{*a*, *b*} : *a* → *b* on classes which “doesn’t do anything”: *a* must be a subset of *b*, and for all *x* ∈ *a*, *i*(*x*) = *x*. We say that *F* is *standard* if it preserves inclusions in the sense that *Fi*_{*a*, *b*} = *i*_{*Fa*, *Fb*}. Once again, every power polynomial endofunctor on Set is standard.
+Let *F* :  Set → Set be a power polynomial functor. We know that *F* is monotone (it preserves the subset relation on sets), and it is not hard to check a slightly stronger property: *F* preserves inclusion maps between classes: An *inclusion* is a map *i*<sub>*a*, *b*</sub> : *a* → *b* on classes which “doesn’t do anything”: *a* must be a subset of *b*, and for all *x* ∈ *a*, *i*(*x*) = *x*. We say that *F* is *standard* if it preserves inclusions in the sense that *Fi*<sub>*a*, *b*</sub> = *i*<sub>*Fa*, *Fb*</sub>. Once again, every power polynomial endofunctor on Set is standard.
 
 The polynomial operations on sets (without power) are also *continuous*: they preserve countable unions of sets.
 
-Let *F* :  Set → Set be a polynomial endofunctor. We sketch the proof that the least fixed point *F*_{\*} carries the structure of an initial algebra, together with the identity on it.
+Let *F* :  Set → Set be a polynomial endofunctor. We sketch the proof that the least fixed point *F*<sub>\*</sub> carries the structure of an initial algebra, together with the identity on it.
 
 One forms the increasing sequence
 
 > 0 ⊆ *F*0 ⊆ *F*(*F*0) ⊆ *F*(*F*(*F*0)) …
 
-We write 0 for ∅. Each of the maps shown is an inclusion, by standardness. Let *F*_{\*} be the union of the increasing sequence *F*^{*n*}0 of sets. Then *F*(*F*_{\*}) = *F*_{\*} by continuity. So (*F*_{\*}, *id*) is an algebra for *F*. To check initiality, let (*A*, *a*) be an algebra for *F*, so *a* : *Fa* → *a*. Define maps *gₙ* : *F*^{*n*}(0) → *A* by recursion, with *g₀* : 0 → *A* the empty function (this is what initiality of ∅ amounts to), and *g*_{*n*+1} = *a* ⋅ *Fg*_{*n*}. Check that we have an increasing sequence of functions
+We write 0 for ∅. Each of the maps shown is an inclusion, by standardness. Let *F*<sub>\*</sub> be the union of the increasing sequence *F*<sup>*n*</sup>0 of sets. Then *F*(*F*<sub>\*</sub>) = *F*<sub>\*</sub> by continuity. So (*F*<sub>\*</sub>, *id*) is an algebra for *F*. To check initiality, let (*A*, *a*) be an algebra for *F*, so *a* : *Fa* → *a*. Define maps *gₙ* : *F*<sup>*n*</sup>(0) → *A* by recursion, with *g₀* : 0 → *A* the empty function (this is what initiality of ∅ amounts to), and *g*<sub>*n*+1</sub> = *a* ⋅ *Fg*<sub>*n*</sub>. Check that we have an increasing sequence of functions
 
 > g₀ ⊆ g₁ ⊆ g₂ ⊆ …
 
-then take the union to get φ  :  *F*_{\*} → *A*. One checks that this φ is a morphism of *F*-algebras, and indeed is the only such.
+then take the union to get φ  :  *F*<sub>\*</sub> → *A*. One checks that this φ is a morphism of *F*-algebras, and indeed is the only such.
 
 ### 4.3 Coalgebras for a functor
 
@@ -778,36 +734,30 @@ For example, every graph is a coalgebra of ℘ on *F* :  Set → Set. That i
 
 Let (*c*, *f*) and (*e*, *g*) be coalgebras for the same functor. A *morphism of coalgebras from (c, f) to (d, g)* is a morphism *α* : *c* → *d* in the category *C* so that the diagram below commutes:
 
-> |   | *c* | *f* → | *Fc* |
-> | --- | --- | --- | --- |
-> | α | ↓ |   | ↓  *F*α |
-> |   | *d* | → *g* | *Fd* |
+> <table> <tr> <td></td> <td valign="bottom"><em>c</em></td> <td align="center"><small><em>f</em></small><br />&rarr;</td> <td valign="bottom"><em>Fc</em></td> </tr> <tr> <td><small>&alpha;</small></td> <td>&darr;</td> <td></td> <td>&darr;&nbsp;&nbsp;<small><em>F</em>&alpha;</small></td> </tr> <tr> <td></td> <td valign="top"><em>d</em></td> <td align="center">&rarr;<br /><small><em>g</em></small></td> <td valign="top"><em>Fd</em></td> </tr> </table>
 
 A coalgebra (*d*, *g*) is a *final* (or *terminal*) coalgebra if for every coalgebra (*c*, *f*), there is a *unique* morphism of coalgebras *α* : (*c,f*) → (*d,g*).
 
 Here is another example as we wind our way back to set theory. These are based on discussions at the beginning of this entry, concerning streams of numbers (Section 1.1). We are dealing with the functor *Fa* = *N*×*a*. Then a system of stream equations is a coalgebra for *F*. To see how this works in a concrete case, we return to equation (2), reiterated below:
 
 > | (2) | *x* ≈ ⟨0, *y*⟩ |
-> | --- | --- |
-> |   | *y* ≈ ⟨1, *z*⟩ |
-> |   | *z* ≈ ⟨2, *x*⟩ |
+> | --- | -------------- |
+> | | *y* ≈ ⟨1, *z*⟩ |
+> | | *z* ≈ ⟨2, *x*⟩ |
 
-We regard this system as a coalgebra (*X*, *e*), where *X* = {*x*, *y*, *z*}, *e*(*x*) = ⟨0,y⟩ , and similarly for *e*(*y*) and *z*(*x*) . So now we have a concrete example of a coalgebra for this *F*. Another coalgebra for *F* uses the set *N*^{∞} of streams as its carrier set. The coalgebra itself is
+We regard this system as a coalgebra (*X*, *e*), where *X* = {*x*, *y*, *z*}, *e*(*x*) = ⟨0,y⟩ , and similarly for *e*(*y*) and *z*(*x*) . So now we have a concrete example of a coalgebra for this *F*. Another coalgebra for *F* uses the set *N*<sup>∞</sup> of streams as its carrier set. The coalgebra itself is
 
-> (*N*^{∞}, ⟨head, tail⟩ ).
+> (*N*<sup>∞</sup>, ⟨head, tail⟩ ).
 
-This coalgebra is final. We shall not verify this here, but instead we apply this point. By finality, there is a unique *e*^{†} : *X* → *N*^{∞} such that the diagram below commutes:
+This coalgebra is final. We shall not verify this here, but instead we apply this point. By finality, there is a unique *e*<sup>†</sup> : *X* → *N*<sup>∞</sup> such that the diagram below commutes:
 
-> |   | *Fc* | *f* → | *c* |
-> | --- | --- | --- | --- |
-> | *F*α | ↓ |   | ↓    α |
-> |   | *N*^{∞} | → ⟨ head, tail ⟩ | *N* × *N*^{∞} |
+> <table> <tr> <td></td> <td valign="bottom"><em>Fc</em></td> <td align="center"><small><em>f</em></small><br />&rarr;</td> <td valign="bottom"><em>c</em></td> </tr> <tr> <td><small><em>F</em>&alpha;</small></td> <td>&darr;</td> <td></td> <td>&darr;&nbsp;&nbsp;&nbsp;&nbsp;<small>&alpha;</small></td> </tr> <tr> <td></td> <td valign="top"><em>N</em><sup>&infin;</sup></td> <td align="center">&rarr;<br />&lang;&thinsp;head, tail&thinsp;&rang;</td> <td valign="top"><em>N</em> &times; <em>N</em><sup>&infin;</sup></td> </tr> </table>
 
 We now follow the elements of *X* around the diagram both ways. For *x*, this tells us that
 
-> ⟨head, tail⟩ (*e*^{†}(*x*)) = ⟨0, *e*^{†}(*y*)⟩
+> ⟨head, tail⟩ (*e*<sup>†</sup>(*x*)) = ⟨0, *e*<sup>†</sup>(*y*)⟩
 
-That is, *e*^{†}(*x*) is a stream whose first component is 0 and whose second component is *e*^{†}(*y*). Similar observations hold for *e*^{†}(*y*) and *e*^{†}(*z*), of course. The upshot is that the three streams *e*^{†}(*x*), *e*^{†}(*y*) and *e*^{†}(*z*) are exactly the ones we are after.
+That is, *e*<sup>†</sup>(*x*) is a stream whose first component is 0 and whose second component is *e*<sup>†</sup>(*y*). Similar observations hold for *e*<sup>†</sup>(*y*) and *e*<sup>†</sup>(*z*), of course. The upshot is that the three streams *e*<sup>†</sup>(*x*), *e*<sup>†</sup>(*y*) and *e*<sup>†</sup>(*z*) are exactly the ones we are after.
 
 Much the same applies to the tree example from Section 1.2.
 
@@ -825,17 +775,11 @@ This *j* takes a set and regards it as a set of sets.
 
 **The Foundation Axiom in Algebraic Form**. Except for not being a set, (*V*, *i*) is an initial algebra for ℘: for all sets *a* and all *f* : ℘ *a* → *a*, there is a unique *s* : *V* → *f* such that *m* = *f* ⋅ ℘ *m*:
 
-> |   | ℘*V* | *i* → | *V* |
-> | --- | --- | --- | --- |
-> | ℘*m* | ↓ |   | ↓  *m* |
-> |   | ℘*a* | → *f* | *a* |
+> <table> <tr> <td></td> <td valign="bottom">&weierp;<em>V</em></td> <td align="center"><small><em>i</em></small><br />&rarr;</td> <td valign="bottom"><em>V</em></td> </tr> <tr> <td><small>&weierp;<em>m</em></small></td> <td>&darr;</td> <td></td> <td>&darr;&nbsp;&nbsp;<small><em>m</em></small></td> </tr> <tr> <td></td> <td valign="top">&weierp;<em>a</em></td> <td align="center">&rarr;<br /><small><em>f</em></small></td> <td valign="top"><em>a</em></td> </tr> </table>
 
 **The Anti-Foundation Axiom in Coalgebraic Form**. Except for not being a set, (*V*, *j*) is a final coalgebra for ℘: for every set *b* and every *e*: *b*→ ℘*b*, there exists a unique *s* : *b* → *V* such that *s* = ℘ *s* ⋅ *e*:
 
-> |   | *b* | *e* → | ℘*b* |
-> | --- | --- | --- | --- |
-> | *s* | ↓ |   | ↓  ℘*s* |
-> |   | *V* | → *i* | ℘*V* |
+> <table> <tr> <td></td> <td valign="bottom"><em>b</em></td> <td align="center"><small><em>e</em></small><br />&rarr;</td> <td valign="bottom">&weierp;<em>b</em></td> </tr> <tr> <td><small><em>s</em></small></td> <td>&darr;</td> <td></td> <td>&darr;&nbsp;&nbsp;<small>&weierp;<em>s</em></small></td> </tr> <tr> <td></td> <td valign="top"><em>V</em></td> <td align="center">&rarr;<br /><small><em>i</em></small></td> <td valign="top">&weierp;<em>V</em></td> </tr> </table>
 
 The map *s* is called the *solution* to the *system* *e*.
 
@@ -852,7 +796,7 @@ A chart just below indicates a kind of conceptual comparison of iterative and co
 For many functors on Set, especially polynomial functors and the finite power set functor, the initial algebra is the least fixed point together with the identity. For the polynomial functors, this least fixed point is itself an algebra of terms.
 
 > | algebra for a functor | coalgebra for a functor |
-> | --- | --- |
+> | --------------------- | ----------------------- |
 > | initial algebra | final coalgebra |
 > | least fixed point | greatest fixed point |
 > | congruence relation | bisimulation equivalence relation |
@@ -866,7 +810,7 @@ For many functors on Set, especially polynomial functors and the finite power se
 
 The connection between greatest fixed points and final coalgebras is the content of the following result.
 
-> **Theorem [Aczel]** For every power polynomial *F* on Class, the greatest fixed point together with the identity on it, (*F*^{\*}, *id*), is a final coalgebra of *F* on Class. Moreover, if *F* is a polynomial functor, then *F*^{\*} is a set, and (*F*^{\*}, *id*) is a final coalgebra of *F* on Set.
+> **Theorem [Aczel]** For every power polynomial *F* on Class, the greatest fixed point together with the identity on it, (*F*<sup>\*</sup>, *id*), is a final coalgebra of *F* on Class. Moreover, if *F* is a polynomial functor, then *F*<sup>\*</sup> is a set, and (*F*<sup>\*</sup>, *id*) is a final coalgebra of *F* on Set.
 
 The original result used much weaker hypotheses on *F*, using notions which we did not define, so our statement is rather weaker than in Aczel’s book. Several papers have gone on to weaken strengthen this Final Coalgebra Theorem.
 
@@ -876,27 +820,24 @@ The original result used much weaker hypotheses on *F*, using notions which we d
 
 There is a growing field of coalgebraic generalizations of modal logic. For a survey of this area, see Kurz (2006)[^kurz-2006].
 
-The final coalgebra of a functor may be regarded as a space of *complete observations*. (As with all our points in this section, this statement is mainly for functors on Set, and the notion of “complete observation” is, of course, merely suggestive.) For example, let *AtProp* be a set whose elements are called *atomic propositions*, and consider the functor *F*(*a*) = ℘_{fin}(*a*) × ℘(*AtProp* ). A coalgebra for this is a set *a* together with one map of *a* into its finite subsets, and another map into the collection of sets of atomic propositions. Putting the two maps together gives a *finitely-branching* Kripke model: each point has finitely many children and some set of atomic propositions. Now modal logic gives us a way of “observing” properties of points in coalgebras (Kripke models). And the record of everything that one could observe from a point is the modal theory of that point. Further, one may take the collection of all theories of all points in all finitely-branching Kripke models and make this collection (it is a set) into the carrier of a final coalgebra for the functor. Indeed, this would be one way to construct a final coalgebra.
+The final coalgebra of a functor may be regarded as a space of *complete observations*. (As with all our points in this section, this statement is mainly for functors on Set, and the notion of “complete observation” is, of course, merely suggestive.) For example, let *AtProp* be a set whose elements are called *atomic propositions*, and consider the functor *F*(*a*) = ℘<sub>fin</sub>(*a*) × ℘(*AtProp* ). A coalgebra for this is a set *a* together with one map of *a* into its finite subsets, and another map into the collection of sets of atomic propositions. Putting the two maps together gives a *finitely-branching* Kripke model: each point has finitely many children and some set of atomic propositions. Now modal logic gives us a way of “observing” properties of points in coalgebras (Kripke models). And the record of everything that one could observe from a point is the modal theory of that point. Further, one may take the collection of all theories of all points in all finitely-branching Kripke models and make this collection (it is a set) into the carrier of a final coalgebra for the functor. Indeed, this would be one way to construct a final coalgebra.
 
 **Corecursion**. Returning now to the chart, we present an example of a corecursive definition. The equation for zip given above shows how the zip function on streams is to work. It should satisfy
 
 > zip(*s*, *t*)   =   ⟨head(*s*), zip(*t*, tail(*s*))⟩
 
-Here is how zip is uniquely defined via a corecursive definition. Write *N*^{∞}× *N*^{∞} as *S* in this discussion. We want a map from *S* to *N*^{∞}. We are dealing with *S* as the final coalgebra of the functor *Fa* = *N* × *a*. And we’ll write the structure on the final coalgebra as ⟨ head, tail&thinsp;⟩, just as we did it in Section 1.1. The idea is to turn *S* into the carrier set of a coalgebra for, say (*S*, *f*). Then zip will be the unique coalgebra morphism from (*S*, *f*) to (*S*, ⟨ head,tail ⟩ ). It remains to define *f*. Let
+Here is how zip is uniquely defined via a corecursive definition. Write *N*<sup>∞</sup>× *N*<sup>∞</sup> as *S* in this discussion. We want a map from *S* to *N*<sup>∞</sup>. We are dealing with *S* as the final coalgebra of the functor *Fa* = *N* × *a*. And we’ll write the structure on the final coalgebra as ⟨ head, tail&thinsp;⟩, just as we did it in Section 1.1. The idea is to turn *S* into the carrier set of a coalgebra for, say (*S*, *f*). Then zip will be the unique coalgebra morphism from (*S*, *f*) to (*S*, ⟨ head,tail ⟩ ). It remains to define *f*. Let
 
 > *f*(*s*, *t*) = ⟨head(*s*), ⟨*t*, tail(*s*)⟩⟩ .
 
-As mentioned, by finality there is a unique zip : *S* → *N*^{∞} so that the diagram below commutes:
+As mentioned, by finality there is a unique zip : *S* → *N*<sup>∞</sup> so that the diagram below commutes:
 
-> |   | *S* | *f* → | *FS* |
-> | --- | --- | --- | --- |
-> | zip | ↓ |   | ↓    *F*zip |
-> |   | *N*^{∞} | → ⟨head,tail⟩ | *FN*^{∞} |
+> <table> <tr> <td></td> <td valign="bottom"><em>S</em></td> <td align="center"><small><em>f</em></small><br />&rarr;</td> <td valign="bottom"><em>FS</em></td> </tr> <tr> <td>zip</td> <td>&darr;</td> <td></td> <td>&darr;&nbsp;&nbsp;&nbsp;&nbsp;<small><em>F</em></small>zip</td> </tr> <tr> <td></td> <td valign="top"><em>N</em><sup>&infin;</sup></td> <td align="center">&rarr;<br /> <small>&lang;</small>head,tail<small>&rang;</small></td> <td valign="top"><em>FN</em><sup>&infin;</sup></td> </tr> </table>
 
-To make sure that this works, we follow an arbitrary pair of streams, say ⟨*s*,*t*⟩ around the square, starting in the upper-left. Going down, we have the stream zip(*s*, *t*). From this, the structure takes this to ⟨head(zip(*s*, *t*)), tail(zip(*s*, *t*))⟩ ∈ *FN*^{∞}. But we could also take our ⟨*s*, *t*⟩ across the top via *f* to get ⟨head(*s*), ⟨*t*, tail(*s*)⟩⟩. Now *F*zip applies to this pair, and this is where the action of *F* as a functor enters. We get ⟨head(*s*), zip(tail(*t*), *s*)⟩. So overall, we have
+To make sure that this works, we follow an arbitrary pair of streams, say ⟨*s*,*t*⟩ around the square, starting in the upper-left. Going down, we have the stream zip(*s*, *t*). From this, the structure takes this to ⟨head(zip(*s*, *t*)), tail(zip(*s*, *t*))⟩ ∈ *FN*<sup>∞</sup>. But we could also take our ⟨*s*, *t*⟩ across the top via *f* to get ⟨head(*s*), ⟨*t*, tail(*s*)⟩⟩. Now *F*zip applies to this pair, and this is where the action of *F* as a functor enters. We get ⟨head(*s*), zip(tail(*t*), *s*)⟩. So overall, we have
 
 > zip(*s*, *t*))   =   head(*s*)
-
+>
 > tail(zip(*s*, *t*))   =   zip(tail(*t*), *s*)
 
 just as desired. It says: to zip two streams, start with the head of the first, and then repeat this very process on the second followed by the tail of the first.
@@ -908,25 +849,25 @@ The main point of this demonstration is that the principle of finality is suffic
 **Examples of final coalgebras and corecursive definitions**. Our conceptual comparison makes the point that algebras embody sets with operations. This point is almost too easy: the reason behind the terminology of “algebras” in category theory is that sets with operations may be modeled as algebras in the categorical sense. For coalgebras, it is harder to make the case that they directly correspond to sets with either “transitions” or “observations”. However, we present a few examples that motivate this point.
 
 | Functor *Fa* | coalgebra | final coalgebra | logic |
-| --- | --- | --- | --- |
+| ------------ | --------- | --------------- | ----- |
 | *S* × *a* | stream system | infinite streams over *S* | *a* : φ for *a* ∈ *S* |
 | (*S* × *a*) + 1 | stream system, allowing ends | finite and infinite streams over *S* | add an “end of stream marker” |
 | ℘*a* | graph = Kripke frame = system of set equations | pointed graphs modulo bisimulation | a fragment of infinitary modal, no atoms |
-| ℘_{fin}*a* × ℘(*AtProp*) | finitely branching Kripke model over the set *AtProp* of atomic propositions | a certain subset of the canonical model | a fragment of modal logic over *AtProp* |
+| ℘<sub>fin</sub>*a* × ℘(*AtProp*) | finitely branching Kripke model over the set *AtProp* of atomic propositions | a certain subset of the canonical model | a fragment of modal logic over *AtProp* |
 
 The table above lists a few functors on Set or Class along with final coalgebras or other data from the conceptual comparison chart.
 
-First, for any set *S*, the functor *Fa* = *S*× *a*. A coalgebra for this *F* is a *stream system of equations* as we saw it in Section 1.1, except that there we made things concrete and took *S* to be the set of natural numbers. The final coalgebra is the set *S*^{∞} = *S* × *S*^{∞} of *streams over S*. The logical language for this functor would be a sentential (propositional) language whose sentences are either true or of the form *s* : φ where *s*∈*S*. The semantics would be the obvious one; for example
+First, for any set *S*, the functor *Fa* = *S*× *a*. A coalgebra for this *F* is a *stream system of equations* as we saw it in Section 1.1, except that there we made things concrete and took *S* to be the set of natural numbers. The final coalgebra is the set *S*<sup>∞</sup> = *S* × *S*<sup>∞</sup> of *streams over S*. The logical language for this functor would be a sentential (propositional) language whose sentences are either true or of the form *s* : φ where *s*∈*S*. The semantics would be the obvious one; for example
 
 > (0, 1, 2, 3, … ) ⊨ 0 : 1 : 2 : true.
 
 One should note that carrier of the final coalgebra may be taken to be certain theories in this language. These may be described extrinsically as the theories of all points in all coalgebra. It is more informative, however, to set down a logical system and then consider the maximal consistent sets in the system. With the right definition, the maximal consistent sets do turn out to be the carrier of a final coalgebra for the functor.
 
-Second, we consider *Fa* = (*S* × *a*) + 1. Here 1 = {0} and + is the disjoint union operation. However, it is more common for people to represent the one and only element of 1 using a symbol like *\**. The coalgebras are like stream systems of equations, except now an equation might ask for a stream to “stop” by having \* on the right-hand side. So an example of a coalgebra would be *x* ≈ ⟨*s*,*y*⟩ , *y* ≈ *\**. Then the solution would take *x*^{†} to be the one-term sequence *s*. The logic for this functor would be the same logic (HML) as before, except that now we add an atomic sentence to detect the ends of finite sequences.
+Second, we consider *Fa* = (*S* × *a*) + 1. Here 1 = {0} and + is the disjoint union operation. However, it is more common for people to represent the one and only element of 1 using a symbol like *\**. The coalgebras are like stream systems of equations, except now an equation might ask for a stream to “stop” by having \* on the right-hand side. So an example of a coalgebra would be *x* ≈ ⟨*s*,*y*⟩ , *y* ≈ *\**. Then the solution would take *x*<sup>†</sup> to be the one-term sequence *s*. The logic for this functor would be the same logic (HML) as before, except that now we add an atomic sentence to detect the ends of finite sequences.
 
 Turning to the last two lines, we already know that *AFA* is equivalent to the assertion that (*V*, *id*) is a final coalgebra of ℘; also, even without *AFA*, we have a final coalgebra whose carrier set is the pointed graphs modulo bisimulation. The logic in this case is infinitary modal logic, actually, it is a fragment of this logic. It turns out that two points in a given coalgebra have the same infinitary modal theory iff they are bisimilar.
 
-The line concerning ℘_{fin}(*a*) × ℘(*AtProp*) is the closest to the Kripke semantics of modal logic. One might hope that the final coalgebra would turn out to be the canonical model of the modal logic *K*, but this is not quite right. One needs to cut down to those maximal consistent sets which are realized by some point in some *finitely branching* model.
+The line concerning ℘<sub>fin</sub>(*a*) × ℘(*AtProp*) is the closest to the Kripke semantics of modal logic. One might hope that the final coalgebra would turn out to be the canonical model of the modal logic *K*, but this is not quite right. One needs to cut down to those maximal consistent sets which are realized by some point in some *finitely branching* model.
 
 As the reader may notice, we are being extremely vague about matters concerning the logics: is there a principled explanation of where they come from? What, if anything, is the relation between the final coalgebras and *canonical models* as we find them in modal logic? The explanations here are too long and too involved for this entry. Once again, one place to start reading about these matters is Kurz (2006)[^kurz-2006].
 
@@ -936,7 +877,7 @@ The lines in at the bottom of the conceptual comparison chart are the most progr
 
 One might think that this move undermines much of the interest in *AFA*. For Paulson, the reduction is important since he wants to use an automatic theorem prover to work with assertions in set theory. It makes sense to work out detailed reductions so as to avoid changing the set theory.
 
-Otthers may not find this conclusive, for two reasons. First, the method doesn’t apply to equations like *x* = {*x*}, or to collections like *x* = ℘_{fin}(*x*). The latter kind of equation is especially useful in applications. But even more, what will be of interest will be the whole assembly of what we might call *coalgebraic concepts*: coinduction, corecursion, and top-down treatments of various phenomena. Someone who is using these concepts and is also worried about modeling in set theory would probably find it convenient to work with *AFA*, even if many of the end applications could be done in standard set theory.
+Otthers may not find this conclusive, for two reasons. First, the method doesn’t apply to equations like *x* = {*x*}, or to collections like *x* = ℘<sub>fin</sub>(*x*). The latter kind of equation is especially useful in applications. But even more, what will be of interest will be the whole assembly of what we might call *coalgebraic concepts*: coinduction, corecursion, and top-down treatments of various phenomena. Someone who is using these concepts and is also worried about modeling in set theory would probably find it convenient to work with *AFA*, even if many of the end applications could be done in standard set theory.
 
 To put things differently, and to ask a question that surely belongs in this entry, why should one work with *AFA* instead of *FA*? Much depends on the purposes one brings to set theoretic modeling in the first place. For most purposes, including most of mathematics, it makes little or no difference. To model some circular phenomena, it turns out to be convenient to work with final coalgebras of various functors. It is especially nice with the structure maps on those final coalgebras may be taken to be the identity function. For example, this would allow us to say that a stream of numbers really and truly is an ordered pair of a number and a stream. In this case, having *AFA* would be nice, but the results above show that in many of the interesting cases, it is not actually needed. On the other hand, if one is content to work with isomorphisms, then having the structure map be the identity is a kind of “optional extra”. Further, the question of which axiom to adopt might appear to be besides the point.
 
@@ -956,20 +897,16 @@ The other thrust had to do with the conceptual points made in Section 4.5. The i
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nonwellfounded-set-theory). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/nonwellfounded-set-theory/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=nonwellfounded-set-theory&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/nonwellfounded-set-theory/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nonwellfounded-set-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/nonwellfounded-set-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=nonwellfounded-set-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/nonwellfounded-set-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Bart Jacobs, [*Introduction to Coalgebra. Towards Mathematics of States and Observations* [PDF]](http://www.cs.ru.nl/B.Jacobs/CLG/JacobsCoalgebraIntro.pdf) (book draft)
-- Freyd, P., 1999, ‘[Real coalgebra](https://www.mta.ca/~cat-dist/catlist/1999/realcoalg)’, web posting on the Categories (mailing) List, 22 December 1999, [available via the mailing list archive](http://www.mta.ca/~cat-dist/).
+* Bart Jacobs, [*Introduction to Coalgebra. Towards Mathematics of States and Observations* [PDF]](http://www.cs.ru.nl/B.Jacobs/CLG/JacobsCoalgebraIntro.pdf) (book draft)
+* Freyd, P., 1999, ‘[Real coalgebra](https://www.mta.ca/~cat-dist/catlist/1999/realcoalg)’, web posting on the Categories (mailing) List, 22 December 1999, [available via the mailing list archive](http://www.mta.ca/~cat-dist/).
 
 ## Related Entries
 
-algebra | category theory | set theory | set theory: alternative axiomatic theories
+[algebra](../a/algebra.md) | [category theory](../c/category-theory.md) | [set theory](../s/set-theory.md) | [set theory: alternative axiomatic theories](../s/settheory-alternative.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Mill’s Moral and Political Philosophy
+
 **First published Tue Oct 9, 2007; substantive revision Sun Oct 4, 2026**
 
 *Brink, David*
@@ -155,13 +156,13 @@ The perfectionist reading offers one reconciliation of Mill’s disparate claims
 
 As Mill’s Proportionality Doctrine makes clear, he endorses the utilitarian idea that duty or right action is to be defined in terms of the promotion of happiness. But exactly how Mill thinks duty is related to happiness is not entirely clear. To understand the different strands in his conception of utilitarianism, we need to distinguish between direct and indirect utilitarianism.
 
-- *Direct Utilitarianism*: Any object of moral assessment (e.g., action, motive, policy, or institution) should be assessed by and in proportion to the value of its consequences for the general happiness.
-- *Indirect Utilitarianism*: Any object of moral assessment should be assessed, not by the value of its consequences for the general happiness, but by its conformity to something else (e.g., norms or motives) that has (have) good or optimal acceptance value.
+* *Direct Utilitarianism*: Any object of moral assessment (e.g., action, motive, policy, or institution) should be assessed by and in proportion to the value of its consequences for the general happiness.
+* *Indirect Utilitarianism*: Any object of moral assessment should be assessed, not by the value of its consequences for the general happiness, but by its conformity to something else (e.g., norms or motives) that has (have) good or optimal acceptance value.
 
 So formulated, direct and indirect utilitarianism are general theories that apply to any object of moral assessment. But our focus here is on right action or duty. Act utilitarianism is the most familiar form of direct utilitarianism applied to action, whereas the most common indirect utilitarian theory of duty is rule utilitarianism.
 
-- *Act Utilitarianism*: An act is right insofar as its consequences for the general happiness are at least as good as any alternative available to the agent.
-- *Rule Utilitarianism*: An act is right insofar as it conforms to a rule whose acceptance value for the general happiness is at least as great as any alternative rule available to the agent.
+* *Act Utilitarianism*: An act is right insofar as its consequences for the general happiness are at least as good as any alternative available to the agent.
+* *Rule Utilitarianism*: An act is right insofar as it conforms to a rule whose acceptance value for the general happiness is at least as great as any alternative rule available to the agent.
 
 This conception of act utilitarianism is both *maximizing*, because it identifies the right action with the best available action, and *scalar*, because it recognizes that rightness can come in degrees, depending on the action’s proximity to the best (contrast Norcross 2008)[^norcross-2008]. The right act is the optimal act, but some suboptimal acts can be more right and less wrong than others. Similarly, this conception of rule utilitarianism assesses rules in both maximizing and scalar fashion.
 
@@ -340,9 +341,9 @@ In an early and famous passage Mill conceives of liberalism in terms of “one v
 
 In this passage, Mill distinguishes paternalistic and moralistic restrictions of liberty from restrictions of liberty based upon the harm principle and claims that the harm prevention is the sole legitimate basis for restricting individual liberties.
 
-- *A*’s restriction of *B*’s liberty is *paternalistic* if it is done for *B*’s own benefit.
-- *A*’s restriction of *B*’s liberty is *moralistic* if it is done to ensure that B acts morally or not immorally.
-- *A*’s restriction of *B*’s liberty is an application of the *harm principle* if it is done to prevent harm to someone other than *B*.
+* *A*’s restriction of *B*’s liberty is *paternalistic* if it is done for *B*’s own benefit.
+* *A*’s restriction of *B*’s liberty is *moralistic* if it is done to ensure that B acts morally or not immorally.
+* *A*’s restriction of *B*’s liberty is an application of the *harm principle* if it is done to prevent harm to someone other than *B*.
 
 Later, Mill distinguishes between genuine harm and *mere offense*. In order to satisfy the harm principle, an action must violate or risk violation of those important interests of others in which they have a right (I 12; III 1; IV 3, 10; IV 12; V 5).
 
@@ -455,8 +456,8 @@ These claims demonstrate that Mill is not committed to a simple version of the s
 
 This suggests that Mill’s position is that causing harm is always *pro tanto* reason—a non-negligible reason—to regulate the action, but nonetheless a reason that might be outweighed by countervailing reasons not to regulate. If the regulation is more harmful than the behavior in question, it may be best not to regulate, despite the *pro tanto* case for regulation. This suggests that we should distinguish stronger and weaker versions of the idea that harm is sufficient to justify regulation.
 
-- *Weak Sufficiency*: Harm to others is a *pro tanto* justification of regulation.
-- *Strong Sufficiency*: Harm to others is a *conclusive* justification of regulation.
+* *Weak Sufficiency*: Harm to others is a *pro tanto* justification of regulation.
+* *Strong Sufficiency*: Harm to others is a *conclusive* justification of regulation.
 
 Once we distinguish these options, there is a pretty compelling case for thinking that Mill rejects strong sufficiency but embraces weak sufficiency.
 
@@ -472,8 +473,8 @@ In discussing enforceable duties to give evidence or Samaritan aid, Mill claims 
 
 Notice that even if my failure to rescue the child does not harm him, he is nonetheless harmed by drowning. After all, he would have been better off had he not fallen into the pond and drowned. This suggests a possible way for Mill to square Good Samaritan laws with the harm principle. Even if restrictions on *A*’s freedom, requiring him to benefit *B*, cannot be justified on grounds of preventing *A* from harming *B*, they may nonetheless be justified on the grounds of preventing harm to *B*. This draws our attention to a significant ambiguity in the harm principle (see Lyons 1979)[^lyons-1979]. Mill talks both about preventing one from harming others and about harm prevention. Indeed, his statement of the one very simple principle mentions both (*OL* I 9). But as the Samaritan example brings out, these two claims are not equivalent. Every time I prevent one person from harming another, I also engage in harm prevention. But some cases of preventing harm may not be cases of preventing one person from harming another. So we really should distinguish two different versions of the harm principle.
 
-- HP1 is an *anti-harming* principle: *A* can restrict *B*’s liberty only in order to prevent *B from harming others.*
-- HP2 is a *harm-prevention* principle: *A* can restrict *B*’s liberty only in order to prevent *harm to others*.
+* HP1 is an *anti-harming* principle: *A* can restrict *B*’s liberty only in order to prevent *B from harming others.*
+* HP2 is a *harm-prevention* principle: *A* can restrict *B*’s liberty only in order to prevent *harm to others*.
 
 Because every case of preventing one person from harming another is a case of harm prevention, but not vice versa, HP1 is narrower than HP2. Indeed, HP1 is a proper part of HP2. Whereas HP1 justifies intervention only when the target herself would be the cause of harm to others, HP2 would justify intervention to prevent harm to others, whether that harm would be caused by the target or in some other way. Clearly, HP2 will justify more intervention than HP1. As we have seen, it is hard to justify Good Samaritan laws if HP is the sole basis for restricting liberty as long as we understand HP as HP1. The fact that Mill thinks Samaritan laws can be squared with the harm principle (I 11) is evidence that he understands the harm principle in terms of harm prevention.
 
@@ -483,10 +484,10 @@ One Millian response is to deny that the harm principle is intended to serve as 
 
 This issue requires us to distinguish two more readings of the harm principle: one in terms of liberty *per se* and one in terms of basic liberties. This distinction cuts across the distinction between anti-harming and harm prevention, giving us four possible interpretations of the necessity claim.
 
-- HP1A: *A* can restrict *B*’s *liberty* only in order to prevent *B from harming others.*
-- HP1B: *A* can restrict *B*’s *basic liberties* only in order to prevent *B from harming others.*
-- HP2A: *A* can restrict *B*’s *liberty* only in order to prevent *harm to others*.
-- HP2B: *A* can restrict *B*’s *basic liberties* only in order to prevent *harm to others*.
+* HP1A: *A* can restrict *B*’s *liberty* only in order to prevent *B from harming others.*
+* HP1B: *A* can restrict *B*’s *basic liberties* only in order to prevent *B from harming others.*
+* HP2A: *A* can restrict *B*’s *liberty* only in order to prevent *harm to others*.
+* HP2B: *A* can restrict *B*’s *basic liberties* only in order to prevent *harm to others*.
 
 Earlier, we suggested that the harm principle would be more robust and better fit with Mill’s views about justified restrictions of liberty if we understood it is a harm prevention principle, essentially, as HP2A, rather than HP1A. Now we have seen how the harm principle would be more robust and better fit Mill’s views about justified restrictions of liberty if we understood it to regulate restrictions on basic liberties, rather than liberty *per se*. This requires us to interpret the harm principle as HP2B. We might call this the *basic liberties harm prevention principle.* But if we interpret the harm principle this way, then Mill is even further from a libertarian view, at least if libertarianism is understood as the idea that the only legitimate limit on individual liberty is to prevent that individual from acting in ways that harm others.
 
@@ -789,11 +790,11 @@ References to Mill’s texts and other historical texts will be by title or shor
 
 Bentham’s writing were originally published as *The Works of Jeremy Bentham*, 11 vols., ed. J. Bowring (Edinburgh: William Tait, 1838–43) and are [available electronically](http://oll.libertyfund.org/titles/bentham-works-of-jeremy-bentham-11-vols). I refer to the following works, employing the associated abbreviations.
 
-- *Introduction to the Principles of Moral and Legislation* [*Principles*] (1789) *Works* vol. I. References by chapter and paragraph number.
-- *Table of the Springs of Action* (1817) *Works* I. References by table number and section.
-- *Plan for Parliamentary Reform* (1817) *Works* III.
-- *Book of Fallacies* (1824) *Works* I. *Works* pagination.
-- *Constitutional Code* (1832) *Works* IX. References by chapter and section number.
+* *Introduction to the Principles of Moral and Legislation* [*Principles*] (1789) *Works* vol. I. References by chapter and paragraph number.
+* *Table of the Springs of Action* (1817) *Works* I. References by table number and section.
+* *Plan for Parliamentary Reform* (1817) *Works* III.
+* *Book of Fallacies* (1824) *Works* I. *Works* pagination.
+* *Constitutional Code* (1832) *Works* IX. References by chapter and section number.
 
 So, for instance, *Principles* I 2 refers to paragraph 2 of chapter I of the *Introduction to the Principles of Morals and Legislation*.
 
@@ -801,20 +802,20 @@ So, for instance, *Principles* I 2 refers to paragraph 2 of chapter I of the *In
 
 There are many editions of Mill’s more popular and influential works, including many of his writings in moral and political philosophy. The definitive edition of Mill’s writings is *Collected Works of John Stuart Mill* [*CW*], 33 volumes, ed. J. Robson (Toronto: University of Toronto Press, 1965–91) and [available online through the Liberty Fund](http://oll.libertyfund.org/titles/mill-collected-works-of-john-stuart-mill-in-33-vols). In order to facilitate common reference among readers using different editions of his most commonly read texts—*Utilitarianism*, *On Liberty*, *A System of Logic*, and *Principles of Political Economy*—I will refer to those works using natural divisions in his texts, such as chapter, section, and/or paragraph. Otherwise, I will refer to Mill’s works using pagination in his *Collected Works*. I refer to the following works, employing the associated abbreviations.
 
-- “Remarks on Bentham’s Philosophy” [“Remarks on Bentham”] (1833) [*CW* X]. *CW* pagination.
-- “Bentham” (1838) [*CW* X]. *CW* pagination.
-- *A System of Logic* [*SL*] (1843) [*CW* VII–VIII]. References by book, chapter, and section number.
-- *Principles of Political Economy* [*PPE*] (1848) [*CW* II–III]. References by book, chapter, and section number.
-- “Chapters on Socialism” (1850) [*CW* V]. *CW* pagination.
-- “Whewell on Moral Philosophy” (1852) [*CW* X]. *CW* pagination.
-- “Thoughts on Parliamentary Reform” (1859) [*CW* XIX]. *CW* pagination.
-- *On Liberty* [*OL*] (1859) [*CW* XVIII]. References by chapter and paragraph number.
-- *Utilitarianism* [*U*] (1861) [*CW* X]. References by chapter and paragraph number.
-- *Considerations on Representative Government* [*CRG*] (1861) [*CW* XIX]. *CW* pagination.
-- “August Comte and Positivism” (1865) [*CW* X]. *CW* pagination.
-- *The Subjection of Women* [*SW*] (1869) [*CW* XXI]. *CW* pagination.
-- Notes to James Mill, *Analysis of the Phenomena of the Human Mind* [Notes], 2 vols., 2d ed., J.S. Mill, London: Longmans, 1869.
-- *Autobiography* (1873) [*CW* I]. *CW* pagination.
+* “Remarks on Bentham’s Philosophy” [“Remarks on Bentham”] (1833) [*CW* X]. *CW* pagination.
+* “Bentham” (1838) [*CW* X]. *CW* pagination.
+* *A System of Logic* [*SL*] (1843) [*CW* VII–VIII]. References by book, chapter, and section number.
+* *Principles of Political Economy* [*PPE*] (1848) [*CW* II–III]. References by book, chapter, and section number.
+* “Chapters on Socialism” (1850) [*CW* V]. *CW* pagination.
+* “Whewell on Moral Philosophy” (1852) [*CW* X]. *CW* pagination.
+* “Thoughts on Parliamentary Reform” (1859) [*CW* XIX]. *CW* pagination.
+* *On Liberty* [*OL*] (1859) [*CW* XVIII]. References by chapter and paragraph number.
+* *Utilitarianism* [*U*] (1861) [*CW* X]. References by chapter and paragraph number.
+* *Considerations on Representative Government* [*CRG*] (1861) [*CW* XIX]. *CW* pagination.
+* “August Comte and Positivism” (1865) [*CW* X]. *CW* pagination.
+* *The Subjection of Women* [*SW*] (1869) [*CW* XXI]. *CW* pagination.
+* Notes to James Mill, *Analysis of the Phenomena of the Human Mind* [Notes], 2 vols., 2d ed., J.S. Mill, London: Longmans, 1869.
+* *Autobiography* (1873) [*CW* I]. *CW* pagination.
 
 So, for instance, *OL* I 11 refers to paragraph 11 of chapter I in *On Liberty* and *SL* VI.xii.6 refers to book VI, chapter xii, section 6 of *A System of Logic*.
 
@@ -826,27 +827,23 @@ This is a very select bibliography of other primary and secondary work relevant 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mill-moral-political). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mill-moral-political/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mill-moral-political&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mill-moral-political/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mill-moral-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mill-moral-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mill-moral-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mill-moral-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Collected Works of John Stuart Mill](http://oll.libertyfund.org/titles/165) (Online Library of Liberty)
-- [John Stuart Mill](http://www.utm.edu/research/iep/m/milljs.htm) (Internet Encyclopedia of Philosophy)
-- [John Stuart Mill, 1806–73 (Mill Resources)](http://www.hetwebsite.net/het/profiles/mill.htm), part of the History of Economic Thought website.
-- [Collected works of Jeremy Bentham](http://oll.libertyfund.org/titles/bentham-works-of-jeremy-bentham-11-vols) (Online Library of Liberty)
-- [The Bentham Project](https://www.ucl.ac.uk/bentham-project/) (at University College London)
-- [Jeremy’s Labyrinth: A Bentham Hypertext](http://www.laits.utexas.edu/poltheory/bentham/) (University of Texas at Austin)
-- [Utilitarianism](https://www.utilitarianism.net)
-- [Utilitarianism Resources](http://www.utilitarianism.com/)
-- [Classical Utilitarianism](http://www.laits.utexas.edu/poltheory/cuws/) (University of Texas at Austin)
+* [Collected Works of John Stuart Mill](http://oll.libertyfund.org/titles/165) (Online Library of Liberty)
+* [John Stuart Mill](http://www.utm.edu/research/iep/m/milljs.htm) (Internet Encyclopedia of Philosophy)
+* [John Stuart Mill, 1806–73 (Mill Resources)](http://www.hetwebsite.net/het/profiles/mill.htm), part of the History of Economic Thought website.
+* [Collected works of Jeremy Bentham](http://oll.libertyfund.org/titles/bentham-works-of-jeremy-bentham-11-vols) (Online Library of Liberty)
+* [The Bentham Project](https://www.ucl.ac.uk/bentham-project/) (at University College London)
+* [Jeremy’s Labyrinth: A Bentham Hypertext](http://www.laits.utexas.edu/poltheory/bentham/) (University of Texas at Austin)
+* [Utilitarianism](https://www.utilitarianism.net)
+* [Utilitarianism Resources](http://www.utilitarianism.com/)
+* [Classical Utilitarianism](http://www.laits.utexas.edu/poltheory/cuws/) (University of Texas at Austin)
 
 ## Related Entries
 
-Austin, John | autonomy: in moral and political philosophy | Bentham, Jeremy | consequentialism | democracy | egalitarianism | freedom: of speech | Green, Thomas Hill | happiness | hedonism | justice: distributive | liberalism | libertarianism | liberty: positive and negative | Mill, Harriet Taylor | Mill, James | Mill, John Stuart | paternalism | perfectionism, in moral and political philosophy | reasoning: moral | rights | value theory | well-being | Whewell, William
+[Austin, John](../a/austin-john.md) | [autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [Bentham, Jeremy](../b/bentham.md) | [consequentialism](../c/consequentialism.md) | [democracy](../d/democracy.md) | [egalitarianism](../e/egalitarianism.md) | [freedom: of speech](../f/freedom-speech.md) | [Green, Thomas Hill](../g/green.md) | [happiness](../h/happiness.md) | [hedonism](../h/hedonism.md) | [justice: distributive](../j/justice-distributive.md) | [liberalism](../l/liberalism.md) | [libertarianism](../l/libertarianism.md) | [liberty: positive and negative](../l/liberty-positive-negative.md) | [Mill, Harriet Taylor](../h/harriet-mill.md) | [Mill, James](../j/james-mill.md) | [Mill, John Stuart](../m/mill.md) | [paternalism](../p/paternalism.md) | [perfectionism, in moral and political philosophy](../p/perfectionism-moral.md) | [reasoning: moral](../r/reasoning-moral.md) | [rights](../r/rights.md) | [value theory](../v/value-theory.md) | [well-being](../w/well-being.md) | [Whewell, William](../w/whewell.md)
 
 ### Acknowledgments
 
@@ -990,7 +987,7 @@ I would like to thank the Academic Senate of the University of California, San D
 
 [^miller-2010]: Miller, D., 2010, *J.S. Mill: Moral, Social, and Political Thought*, Cambridge: Polity Press.
 
-[^miller-2022]: –––, 2022, “Harriet Taylor Mill,” *The Stanford Encyclopedia of Philosophy*, ed. E. Zalta, URL = <[https://plato.stanford.edu/archives/fall2022/entries/harriet-mill/](https://plato.stanford.edu/archives/fall2022/entries/harriet-mill/)>.
+[^miller-2022]: –––, 2022, “Harriet Taylor Mill,” *The Stanford Encyclopedia of Philosophy*, ed. E. Zalta, URL = <[https://plato.stanford.edu/archives/fall2022/entries/harriet-mill/](../h/harriet-mill.md)>.
 
 [^moore-1903]: Moore, G.E., 1903, *Principia Ethica*, Cambridge: Cambridge University Press.
 
@@ -1104,4 +1101,4 @@ I would like to thank the Academic Senate of the University of California, San D
 
 [^wilson-1998]: Wilson, F., 1998, “Mill on Psychology and the Moral Sciences,” in Skorupski 1998b: 203–54.
 
-[^wilson-2012]: –––, 2012, “John Stuart Mill,” *The Stanford Encyclopedia of Philosophy*, (Spring 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2012/entries/mill/](https://plato.stanford.edu/archives/spr2012/entries/mill/)>.
+[^wilson-2012]: –––, 2012, “John Stuart Mill,” *The Stanford Encyclopedia of Philosophy*, (Spring 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2012/entries/mill/](../m/mill.md)>.

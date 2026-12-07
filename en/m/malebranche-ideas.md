@@ -1,4 +1,5 @@
 # Malebranche’s Theory of Ideas and Vision in God
+
 **First published Mon Nov 10, 2003; substantive revision Mon Feb 28, 2022**
 
 *Nolan, Lawrence*
@@ -231,22 +232,18 @@ One attraction of this interpretation is that it also provides a satisfying repl
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=malebranche-ideas). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/malebranche-ideas/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=malebranche-ideas&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/malebranche-ideas/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=malebranche-ideas" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/malebranche-ideas/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=malebranche-ideas&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/malebranche-ideas/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Nicolas Malebranche: Religion](http://www.iep.utm.edu/malebr-r/), entry in the *Internet Encyclopedia of Philosophy*
-- [Nicolas Malebranche](http://www.newadvent.org/cathen/09568a.htm), entry in the *Catholic Encyclopedia*
-- [Nicolas Malebranche](https://en.wikipedia.org/wiki/Nicolas_Malebranche), entry in *Wikipedia*
-- [Malebranche, Nicolas](http://www.philosophypages.com/dy/m.htm#male), one paragraph summary from *Philosophy Pages*, maintained by Garth Kemerling
+* [Nicolas Malebranche: Religion](http://www.iep.utm.edu/malebr-r/), entry in the *Internet Encyclopedia of Philosophy*
+* [Nicolas Malebranche](http://www.newadvent.org/cathen/09568a.htm), entry in the *Catholic Encyclopedia*
+* [Nicolas Malebranche](https://en.wikipedia.org/wiki/Nicolas_Malebranche), entry in *Wikipedia*
+* [Malebranche, Nicolas](http://www.philosophypages.com/dy/m.htm#male), one paragraph summary from *Philosophy Pages*, maintained by Garth Kemerling
 
 ## Related Entries
 
-Descartes, René | Desgabets, Robert | Le Grand, Antoine | Leibniz, Gottfried Wilhelm | Malebranche, Nicolas | Spinoza, Baruch
+[Descartes, René](../d/descartes.md) | [Desgabets, Robert](../d/desgabets.md) | [Le Grand, Antoine](../l/legrand.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Malebranche, Nicolas](../m/malebranche.md) | [Spinoza, Baruch](../s/spinoza.md)
 
 ## Notes（原文脚注）
 

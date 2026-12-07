@@ -1,4 +1,5 @@
 # Natural Deduction Systems in Logic
+
 **First published Fri Oct 29, 2021; substantive revision Tue Feb 24, 2026**
 
 *Pelletier, Francis Jeffry, Hazen, Allen*
@@ -73,17 +74,17 @@ Figure 4: Fitch-Style Negative Elim-Rules: Negative-Int rules are the inverses o
 
 This affects arguments about the semantic significance of natural deduction, and slightly complicates some metatheoretic developments, but Fitch’s negative Int-Elim rules are paired in a way that suffices for analogues of many standard results (as we discuss in §5.3). It might be noted that Gentzen’s presentation tends to be preferred by writers on technical proof theory, but Fitch’s presentation by writers of elementary textbooks. People who have learned one presentation of natural deduction often initially find others opaque, but with experience the “translation” becomes routine. The transformation of a proof in one style of natural deduction into one in another is a simple matter of cutting and pasting (or perhaps, since Gentzen’s tree-form presentation often requires multiple copies of some formulas, cutting, photocopying, and pasting). But however natural deduction systems are presented, they have rules of two types. There are *rules of inference*, by which a formula may be inferred from one or more previous formulas. (Some systems also allow “zero-premise” rules, by which formulas of specified kinds can be written anywhere desired: in effect, logical axiom schemes.) Typically the rules of inference include these:
 
-- $\land$-Introduction: a conjunction may be inferred from its two conjuncts.[^note-9]
-- $\land$-Elimination: a conjunct may be inferred from a conjunction.[^note-10]
-- $\lor$-Introduction: a disjunction may be inferred from either disjunct.[^note-11]
-- $\rightarrow$-Elimination: $B$ may be inferred from the two premises $A$ and $(A\rightarrow B)$
-- $\neg$-Elimination: an arbitrary formula, $B$, may be inferred from a pair of contradictory premises, $A$ and $\neg A$.[^note-12]
+* $\land$-Introduction: a conjunction may be inferred from its two conjuncts.[^note-9]
+* $\land$-Elimination: a conjunct may be inferred from a conjunction.[^note-10]
+* $\lor$-Introduction: a disjunction may be inferred from either disjunct.[^note-11]
+* $\rightarrow$-Elimination: $B$ may be inferred from the two premises $A$ and $(A\rightarrow B)$
+* $\neg$-Elimination: an arbitrary formula, $B$, may be inferred from a pair of contradictory premises, $A$ and $\neg A$.[^note-12]
 
 There are also what Jaśkowski calls *rules of supposition*, in which conclusions are inferred, not from earlier formulas, but from the presence of one or more subproofs of a specified kind. Typically (described in Fitch-style terminology) these include:
 
-- $\rightarrow$-Introduction: $(A\rightarrow B)$ may be asserted after a subproof having $A$ as its hypothesis and and $B$ as a line.
-- $\lor$-Elimination: an arbitrary formula $C$ may be asserted after three items: a disjunction, $(A\lor B)$, a subproof, having $A$ as its hypothesis, with $C$ as a line, and a subproof, having $B$ as its hypothesis, with $C$ as a line.
-- $\neg$-Introduction: a negation, $\neg A$, may be asserted after a subproof, with $A$ as its hypothesis, containing a pair of contradictory formulas, $B$ and $\neg B$, as lines.[^note-13]
+* $\rightarrow$-Introduction: $(A\rightarrow B)$ may be asserted after a subproof having $A$ as its hypothesis and and $B$ as a line.
+* $\lor$-Elimination: an arbitrary formula $C$ may be asserted after three items: a disjunction, $(A\lor B)$, a subproof, having $A$ as its hypothesis, with $C$ as a line, and a subproof, having $B$ as its hypothesis, with $C$ as a line.
+* $\neg$-Introduction: a negation, $\neg A$, may be asserted after a subproof, with $A$ as its hypothesis, containing a pair of contradictory formulas, $B$ and $\neg B$, as lines.[^note-13]
 
 Just as, in axiomatic formulations of logic (“Frege systems” or “Hilbert-style” systems), different choices of axioms are possible for a particular logic, different sets of rules can be chosen in formulating a natural deduction system. In particular, one or more rules of supposition can, in the presence of others, be replaced by inference rules. Thus, for example, it is possible to have $\rightarrow$-I[^note-14]as the only rule of supposition, any others being replaced by inference rules having, among their premises, conditionals summarizing the subproofs of the original rules. (Elementary students may find it easier to learn inference rules than to learn suppositional rules, in which case this sort of system may be a rational choice for elementary textbooks.) Alternatively, $\neg$-I may be taken as the only rule of supposition, $\rightarrow$-I being replaced by a rule allowing $(A\rightarrow B)$ to be inferred from $\neg(A\land\neg B)$. Other choices are also possible. D’Agostino, Gabbay, and Modgil (2020) present a very elegant system for Classical propositional logic in which the only rule of supposition is an “excluded middle” rule: a formula may be asserted if it is derived in each of a pair of subproofs, the hypothesis of one being the negation of the hypothesis of the other.
 
@@ -403,21 +404,17 @@ The literature on Dummett’s version of anti-realism is huge. An early and inci
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=natural-deduction). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/natural-deduction/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=natural-deduction&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/natural-deduction/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=natural-deduction" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/natural-deduction/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=natural-deduction&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/natural-deduction/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [“Natural Deduction”](https://iep.utm.edu/nat-ded/), *The Internet Encyclopedia of Philosophy*, entry by Andrzej Indrzejczak
-- [“Natural Deduction”](https://en.wikipedia.org/w/index.php?title=Natural_deduction&oldid=1048022977), *Wikipedia* entry as of October 2025
-- Roy, Tony, 2006, [“Natural Derivations for Priest, An Introduction to Non-Classical Logic”](https://ojs.victoria.ac.nz/ajl/article/view/1779/1630), *Australasian Journal of Logic* 4:47–192; this article provides Fitch-style natural deduction proof methods for systems of many-valued logic and some relevant logics that are described in Graham Priest’s *An Introduction to Non-Classical Logic* (2001, Cambridge: Cambridge University Press)
+* [“Natural Deduction”](https://iep.utm.edu/nat-ded/), *The Internet Encyclopedia of Philosophy*, entry by Andrzej Indrzejczak
+* [“Natural Deduction”](https://en.wikipedia.org/w/index.php?title=Natural_deduction&oldid=1048022977), *Wikipedia* entry as of October 2025
+* Roy, Tony, 2006, [“Natural Derivations for Priest, An Introduction to Non-Classical Logic”](https://ojs.victoria.ac.nz/ajl/article/view/1779/1630), *Australasian Journal of Logic* 4:47–192; this article provides Fitch-style natural deduction proof methods for systems of many-valued logic and some relevant logics that are described in Graham Priest’s *An Introduction to Non-Classical Logic* (2001, Cambridge: Cambridge University Press)
 
 ## Related Entries
 
-connectives: sentence connectives in formal logic | epsilon calculus | logic: classical | logic: free | logic: intuitionistic | logic: modal | logic: relevance | logic: substructural | proof theory | proof theory: development of
+[connectives: sentence connectives in formal logic](../c/connectives-logic.md) | [epsilon calculus](../e/epsilon-calculus.md) | [logic: classical](../l/logic-classical.md) | [logic: free](../l/logic-free.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: modal](../l/logic-modal.md) | [logic: relevance](../l/logic-relevance.md) | [logic: substructural](../l/logic-substructural.md) | [proof theory](../p/proof-theory.md) | [proof theory: development of](../p/proof-theory-development.md)
 
 ### Acknowledgments
 
@@ -545,7 +542,7 @@ And the alternative formulation where the TONK-I rule gets altered is:
 
 [^anderson-1975]: –––, 1975, *Entailment: The Logic of Relevance and Necessity, Volume 1*, Princeton, NJ: Princeton University Press.
 
-[^avigad-2020]: Avigad, Jeremy and Richard Zach, 2020, “The Epsilon Calculus”, *The Stanford Encyclopedia of Philosophy* (Fall 2020), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/fall2020/entries/epsilon-calculus/](https://plato.stanford.edu/archives/fall2020/entries/epsilon-calculus/)>
+[^avigad-2020]: Avigad, Jeremy and Richard Zach, 2020, “The Epsilon Calculus”, *The Stanford Encyclopedia of Philosophy* (Fall 2020), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/fall2020/entries/epsilon-calculus/](../e/epsilon-calculus.md)>
 
 [^belnap-1962]: Belnap, Nuel D., 1962, “Tonk, Plonk and Plink”, *Analysis*, 22(6): 130–134. doi:10.1093/analys/22.6.130
 
@@ -595,7 +592,7 @@ And the alternative formulation where the TONK-I rule gets altered is:
 
 [^freund-2019]: Freund, Max A., 2019, *The Logic of Sortals: A Conceptualist Approach*, (Synthese Library, 408), Cham: Springer International Publishing. doi:10.1007/978-3-030-18278-6
 
-[^garson-2021]: Garson, James, 2021, “Modal Logic”, *The Stanford Encyclopedia of Philosophy* (Summer 2021), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/sum2021/entries/logic-modal/](https://plato.stanford.edu/archives/sum2021/entries/logic-modal/)
+[^garson-2021]: Garson, James, 2021, “Modal Logic”, *The Stanford Encyclopedia of Philosophy* (Summer 2021), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/sum2021/entries/logic-modal/](../l/logic-modal.md)
 
 [^gentzen-1934]: Gentzen, Gerhard, 1934, “Untersuchungen über das logische Schließen. I & II”, *Mathematische Zeitschrift*, 39: 176–210 and 405–431. doi:10.1007/BF01201353 doi:10.1007/BF01201363. English translation “Investigations into Logical Deduction”, *American Philosophical Quarterly*, 1: 288–306 (1964), and 2: 204–218 (1965).
 
@@ -617,7 +614,7 @@ And the alternative formulation where the TONK-I rule gets altered is:
 
 [^kalish-1964]: Kalish, Donald and Richard Montague, 1964, *Logic: Techniques of Formal Reasoning*, New York: Harcourt, Brace, World.
 
-[^khlentzos-2021]: Khlentzos, Drew, 2021, “Challenges to Metaphysical Realism”, *The Stanford Encyclopedia of Philosophy* (Spring 2021), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/spr2021/entries/realism-sem-challenge/](https://plato.stanford.edu/archives/spr2021/entries/realism-sem-challenge/)>
+[^khlentzos-2021]: Khlentzos, Drew, 2021, “Challenges to Metaphysical Realism”, *The Stanford Encyclopedia of Philosophy* (Spring 2021), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/spr2021/entries/realism-sem-challenge/](../r/realism-sem-challenge.md)>
 
 [^klev-2019]: Klev, Ansten, 2019, “The Harmony of Identity”, *Journal of Philosophical Logic*, 48(5): 867–884. doi:10.1007/s10992-018-09499-0
 
@@ -629,17 +626,17 @@ And the alternative formulation where the TONK-I rule gets altered is:
 
 [^mancosu-2021]: Mancosu, Paolo, Sergio Galvan, and Richard Zach, 2021, *An Introduction to Proof Theory: Normalization, Cut-Elimination, and Consistency Proofs*, Oxford: Oxford University Press.
 
-[^mares-2020]: Mares, Edwin, 2020, “Relevance Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2020), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2020/entries/logic-relevance/](https://plato.stanford.edu/archives/win2020/entries/logic-relevance/)>
+[^mares-2020]: Mares, Edwin, 2020, “Relevance Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2020), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2020/entries/logic-relevance/](../l/logic-relevance.md)>
 
 [^mates-1965]: Mates, Benson, 1965, *Elementary Logic*, New York: Oxford University Press.
 
 [^michael-1999]: Michael, Michaelis, 1999, “Dummett’s Argument against Classical Logic”, *Philosophia*, 27(3–4): 359–382. doi:10.1007/BF02383185
 
-[^moschovakis-2018]: Moschovakis, Joan, 2018, “Intuitionistic Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2018), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2018/entries/logic-intuitionistic/](https://plato.stanford.edu/archives/win2018/entries/logic-intuitionistic/)>
+[^moschovakis-2018]: Moschovakis, Joan, 2018, “Intuitionistic Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2018), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2018/entries/logic-intuitionistic/](../l/logic-intuitionistic.md)>
 
 [^nelson-1949]: Nelson, David, 1949, “Constructible Falsity”, *Journal of Symbolic Logic*, 14(1): 16–26. doi:10.2307/2268973
 
-[^nolt-2020]: Nolt, John, 2020, “Free Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2020), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2020/entries/logic-free/](https://plato.stanford.edu/archives/win2020/entries/logic-free/)>
+[^nolt-2020]: Nolt, John, 2020, “Free Logic”, *The Stanford Encyclopedia of Philosophy* (Winter 2020), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/win2020/entries/logic-free/](../l/logic-free.md)>
 
 [^pelletier-1999]: Pelletier, Francis Jeffry, 1999, “A Brief History of Natural Deduction”, *History and Philosophy of Logic*, 20(1): 1–31. doi:10.1080/014453499298165
 
@@ -673,13 +670,13 @@ And the alternative formulation where the TONK-I rule gets altered is:
 
 [^restall-2000]: Restall, Greg, 2000, *An Introduction to Substructural Logics*, New York/London: Methuen.
 
-[^restall-2018]: –––, 2018, “Substructural Logics”, *The Stanford Encyclopedia of Philosophy* (Spring 2018), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/spr2018/entries/logic-substructural/](https://plato.stanford.edu/archives/spr2018/entries/logic-substructural/)>
+[^restall-2018]: –––, 2018, “Substructural Logics”, *The Stanford Encyclopedia of Philosophy* (Spring 2018), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/spr2018/entries/logic-substructural/](../l/logic-substructural.md)>
 
 [^routley-1973]: Routley, Richard and Robert K. Meyer, 1973, “The Semantics of Entailment (I)”, in *Truth, Syntax and Modality*, Hugues Leblanc (ed.), Amsterdam: North Holland, 194–243.
 
-[^schroeder-heister-2018]: Schroeder-Heister, Peter, 2018, “Proof-Theoretic Semantics”, *The Stanford Encyclopedia of Philosophy* (Spring 2018), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/spr2018/entries/proof-theoretic-semantics/](https://plato.stanford.edu/archives/spr2018/entries/proof-theoretic-semantics/)>
+[^schroeder-heister-2018]: Schroeder-Heister, Peter, 2018, “Proof-Theoretic Semantics”, *The Stanford Encyclopedia of Philosophy* (Spring 2018), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/spr2018/entries/proof-theoretic-semantics/](../p/proof-theoretic-semantics.md)>
 
-[^shapiro-2021]: Shapiro, Stewart and Teresa Kouri Kissel, 2021, “Classical Logic”, *The Stanford Encyclopedia of Philosophy* (Spring 2021), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/spr2021/entries/logic-classical/](https://plato.stanford.edu/archives/spr2021/entries/logic-classical/)>
+[^shapiro-2021]: Shapiro, Stewart and Teresa Kouri Kissel, 2021, “Classical Logic”, *The Stanford Encyclopedia of Philosophy* (Spring 2021), Edward N. Zalta (ed.). URL = <[https://plato.stanford.edu/archives/spr2021/entries/logic-classical/](../l/logic-classical.md)>
 
 [^steinberger-2011]: Steinberger, Florian, 2011, “What Harmony Could and Could Not Be”, *Australasian Journal of Philosophy*, 89(4): 617–639. doi:10.1080/00048402.2010.528781
 

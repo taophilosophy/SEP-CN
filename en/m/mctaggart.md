@@ -1,4 +1,5 @@
 # John M. E. McTaggart
+
 **First published Thu Dec 10, 2009; substantive revision Tue Apr 7, 2020**
 
 *McDaniel, Kris*
@@ -39,7 +40,7 @@ C.D. Broad described McTaggart, who was his director of studies at Cambridge (Re
 
 > Take an eighteenth-century English Whig. Let him be a mystic. Endow him with the logical subtlety of the great schoolmen and their belief in the powers of human reason, with the business capacities of a successful lawyer, and with the lucidity of the best type of French mathematician. Inspire him (Heaven knows how) in early youth with a passion for Hegel. Then subject him to the teaching of Sidgwick and the continual influence of Moore and Russell. Set him to expound Hegel. What will be the result? Hegel himself could not have answered this question *a priori*, but the course of the world history has solved it *ambulando* by producing McTaggart. (C.D. Broad, 1927, pp.312-313, quoted in Keeling 1929.)[^broad-1927][^keeling-1929]
 
-He was on most accounts an unusual fellow, with a big head and a crab-like walk (Rochelle 1991, 97)[^rochelle-1991]. Peter Geach (1971, 10) reports that, “To the end of his days he walked down corridors with a curious shuffle, back to the wall, as if expecting a sudden kick from behind.” Unlike F.H. Bradley, whose feline-directed nocturnal activities were not so benign, McTaggart saluted cats whenever he met them (Dickinson 1931, 68; Rochelle 1991, 97)[^dickinson-1931][^rochelle-1991]. (F.H. Bradley preferred to shoot cats; see the entry on F. H. Bradley.) His preferred method of transportation was a tricycle, a fact which led a Cambridge paper to publish the following poem about him:
+He was on most accounts an unusual fellow, with a big head and a crab-like walk (Rochelle 1991, 97)[^rochelle-1991]. Peter Geach (1971, 10) reports that, “To the end of his days he walked down corridors with a curious shuffle, back to the wall, as if expecting a sudden kick from behind.” Unlike F.H. Bradley, whose feline-directed nocturnal activities were not so benign, McTaggart saluted cats whenever he met them (Dickinson 1931, 68; Rochelle 1991, 97)[^dickinson-1931][^rochelle-1991]. (F.H. Bradley preferred to shoot cats; see the entry on [F. H. Bradley](../b/bradley.md).) His preferred method of transportation was a tricycle, a fact which led a Cambridge paper to publish the following poem about him:
 
 > Philosopher, your head is all askew; your gait is not majestic in the least;
 > you ride three wheels, where other men ride two; Philosopher, you are a funny beast.
@@ -63,7 +64,7 @@ Moreover, McTaggart grants that the data provided by sense-perception are prima 
 Were McTaggart alive today, his (perhaps excessive) apriorism would probably put off many of his analytic colleagues. But all of them would appreciate his strong desire to make his arguments as clear and as rigorous as he could make them.[^note-8] G.E. Moore, who imbibed this philosophical value during his time at Cambridge, had this to say:
 
 > How clear he was, compared to the majority of philosophers. And what immense pains he took to get clear, even if he did not always succeed. … I think it can fairly be said that what McTaggart was mainly engaged with was trying to find a precise meaning for Hegel’s obscure utterances, and he did succeed in finding many things precise enough to be discussed: his own lectures were eminently clear. … But certainly Hegel never meant anything that precise! After these two years in which I was obliged to read Hegel, I never thought it worth while to read him again; but McTaggart’s own published works I thought it worthwhile to study carefully…. (Moore 1942, 18–19)[^moore-1942]
-
+>
 > Whatever may be thought of these and other conclusions of McTaggart’s, and of the validity of his arguments for them, there can, I think, be no question that in respect of ingenuity and subtlety, and above all, perhaps in respect of the clearness of his thought, he was a philosopher of the very first rank. … Nor was it only that McTaggart was naturally clear-headed in a very unusual degree: he spared no pains in trying to get clearer and clearer about all matters which seemed to him to be fundamental. Perhaps the most valuable lesson which his pupils learnt from him was the importance and difficulty of trying to get quite clear as to what you hold, and of distinguishing between the good and bad reasons for holding it. (Moore 1925, 271)[^moore-1925]
 
 ## 3. The Unreality of Time
@@ -220,20 +221,16 @@ The optimistic conclusion of *the Nature of Existence* is that timeless reality 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mctaggart). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mctaggart/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mctaggart&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mctaggart/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mctaggart" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mctaggart/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mctaggart&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mctaggart/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [McTaggart bibliography](http://www.stafforini.com/blog/john-mctaggart-ellis-mctaggart-a-bibliography/), by Pablo Stafforini.
-- Thomas, Emily, “[John McTaggart](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0187.xml),” Oxford Biblographies Online (requires a subscription to see the full bibliography).
+* [McTaggart bibliography](http://www.stafforini.com/blog/john-mctaggart-ellis-mctaggart-a-bibliography/), by Pablo Stafforini.
+* Thomas, Emily, “[John McTaggart](http://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0187.xml),” Oxford Biblographies Online (requires a subscription to see the full bibliography).
 
 ## Related Entries
 
-Bradley, Francis Herbert | Moore, George Edward | Russell, Bertrand | time
+[Bradley, Francis Herbert](../b/bradley.md) | [Moore, George Edward](../m/moore.md) | [Russell, Bertrand](../r/russell.md) | [time](../t/time.md)
 
 ### Acknowledgments
 
@@ -361,7 +358,7 @@ I thank Ben Bradley, Daniel Nolan, David Sanford, Byron Simmons, and an anonymou
 
 [^broad-1933]: –––, 1933/1938. *An Examination of McTaggart’s Philosophy* (two volumes), Cambridge: Cambridge University Press.
 
-[^candlish-2009]: Candlish, Stewart and Pierfrancesco Basile, 2009. “F.H. Bradley”, *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/bradley/](https://plato.stanford.edu/archives/spr2009/entries/bradley/)>.
+[^candlish-2009]: Candlish, Stewart and Pierfrancesco Basile, 2009. “F.H. Bradley”, *The Stanford Encyclopedia of Philosophy* (Spring 2009 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2009/entries/bradley/](../b/bradley.md)>.
 
 [^dickinson-1931]: Dickinson, G. Lowes, 1931. *J. McT. E. McTaggart*, Cambridge: Cambridge University Press.
 

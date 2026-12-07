@@ -2,7 +2,7 @@
 
 > （《nonwellfounded-set-theory》词条补充材料，源：plato.stanford.edu/entries/nonwellfounded-set-theory/self-similar-sets.html）
 
-#### Supplement to Non-wellfounded Set Theory
+## Supplement to Non-wellfounded Set Theory
 
 ## A few points concerning self-similar sets of real numbers
 

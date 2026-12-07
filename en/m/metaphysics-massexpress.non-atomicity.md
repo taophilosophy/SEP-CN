@@ -2,7 +2,7 @@
 
 > （《metaphysics-massexpress》词条补充材料，源：plato.stanford.edu/entries/metaphysics-massexpress/non-atomicity.html）
 
-#### Supplement to The Metaphysics of Mass Expressions
+## Supplement to The Metaphysics of Mass Expressions
 
 ## Non-Atomicity and Its Relevance to the Mass/Count Distinction
 

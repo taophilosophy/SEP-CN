@@ -1,4 +1,5 @@
 # Meritocracy
+
 **First published Thu Aug 3, 2023**
 
 *Mulligan, Thomas*
@@ -219,12 +220,12 @@ Mill’s proposal is simple: Everybody gets a vote (thereby satisfying universal
 
 An immediate challenge facing the plural voting proponent is how to specify voting weights. Mill (1859b: 25–26)[^mill-1859b] gives one potential specification:
 
-- Unskilled laborers: 1 vote
-- Skilled laborers: 2 votes
-- Foremen and “superintendents of labor”: 3 votes
-- Farmers, manufacturers, and traders: 3–4 votes
-- Professionals (e.g., lawyers, doctors, clergymen, “literary men”, artists, “public functionaries”): 5–6 votes
-- University graduates and members of “learned societies”: At least as many votes as professionals.
+* Unskilled laborers: 1 vote
+* Skilled laborers: 2 votes
+* Foremen and “superintendents of labor”: 3 votes
+* Farmers, manufacturers, and traders: 3–4 votes
+* Professionals (e.g., lawyers, doctors, clergymen, “literary men”, artists, “public functionaries”): 5–6 votes
+* University graduates and members of “learned societies”: At least as many votes as professionals.
 
 While this assignment has *prima facie* plausibility, Mill does not provide a rigorous defense of it. It is surely sub-optimal (why 3 votes for foremen? Why not 2? Or 3.5?) And perhaps its *prima facie* plausibility is misleading. Maybe professionals possess biases which laborers do not, thereby making the former less likely than the latter to vote well. (The same may be said of Harwood’s [1998] proposal.)
 
@@ -508,11 +509,7 @@ The meritocracy debate is, to put it mildly, unsettled. This is a reflection of 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=meritocracy). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/meritocracy/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=meritocracy&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/meritocracy/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=meritocracy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/meritocracy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=meritocracy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/meritocracy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -520,7 +517,7 @@ The meritocracy debate is, to put it mildly, unsettled. This is a reflection of 
 
 ## Related Entries
 
-meritocracy | affirmative action | al-Farabi: philosophy of society and religion | Aristotle, General Topics: political theory | Chinese Philosophy: ethics | Chinese Philosophy: legalism in | democracy | desert | egalitarianism | equality: of educational opportunity | equality: of opportunity | justice | justice: distributive | public reason | voting
+meritocracy | [affirmative action](../a/affirmative-action.md) | [al-Farabi: philosophy of society and religion](../a/al-farabi-soc-rel.md) | [Aristotle, General Topics: political theory](../a/aristotle-politics.md) | [Chinese Philosophy: ethics](../e/ethics-chinese.md) | [Chinese Philosophy: legalism in](../c/chinese-legalism.md) | [democracy](../d/democracy.md) | [desert](../d/desert.md) | [egalitarianism](../e/egalitarianism.md) | [equality: of educational opportunity](../e/equal-ed-opportunity.md) | [equality: of opportunity](../e/equal-opportunity.md) | [justice](../j/justice.md) | [justice: distributive](../j/justice-distributive.md) | [public reason](../p/public-reason.md) | [voting](../v/voting.md)
 
 ### Acknowledgments
 
@@ -574,7 +571,7 @@ A number of scholars supported this work by providing comments on drafts or expe
 
 [^arneson-1999]: Arneson, Richard J., 1999, “Against Rawlsian Equality of Opportunity”, *Philosophical Studies*, 93(1): 77–112. doi:10.1023/A:1004270811433
 
-[^arneson-2002]: –––, 2002 [2015], “Equality of Opportunity”, *The Stanford Encyclopedia of Philosophy* (Summer 2015), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/equal-opportunity/](https://plato.stanford.edu/archives/sum2015/entries/equal-opportunity/)>
+[^arneson-2002]: –––, 2002 [2015], “Equality of Opportunity”, *The Stanford Encyclopedia of Philosophy* (Summer 2015), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2015/entries/equal-opportunity/](../e/equal-opportunity.md)>
 
 [^arrow-2000]: Arrow, Kenneth J., Samuel Bowles, and Steven N. Durlauf (eds.), 2000, *Meritocracy and Economic Inequality*, Princeton, NJ: Princeton University Press.
 
@@ -618,7 +615,7 @@ A number of scholars supported this work by providing comments on drafts or expe
 
 [^brighouse-2006]: Brighouse, Harry and Adam Swift, 2006, “Equality, Priority, and Positional Goods”, *Ethics*, 116(3): 471–497. doi:10.1086/500524
 
-[^brown-2003]: Brown, Eric, 2003 [2017], “Plato’s Ethics and Politics in the Republic”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/plato-ethics-politics/](https://plato.stanford.edu/archives/fall2017/entries/plato-ethics-politics/)>
+[^brown-2003]: Brown, Eric, 2003 [2017], “Plato’s Ethics and Politics in the Republic”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/plato-ethics-politics/](../p/plato-ethics-politics.md)>
 
 [^caplan-2007]: Caplan, Bryan Douglas, 2007, *The Myth of the Rational Voter: Why Democracies Choose Bad Policies*, Princeton, NJ: Princeton University Press.
 
@@ -674,7 +671,7 @@ A number of scholars supported this work by providing comments on drafts or expe
 
 [^frohlich-2004]: Frohlich, Norman, Joe Oppenheimer, and Anja Kurki, 2004, “Modeling Other-Regarding Preferences and an Experimental Test”, *Public Choice*, 119(1/2): 91–117. doi:10.1023/B:PUCH.0000024169.08329.eb
 
-[^fullinwider-2002]: Fullinwider, Robert, 2002 [2018], “Affirmative Action”, *The Stanford Encyclopedia of Philosophy* (Summer 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/affirmative-action/](https://plato.stanford.edu/archives/sum2018/entries/affirmative-action/)>
+[^fullinwider-2002]: Fullinwider, Robert, 2002 [2018], “Affirmative Action”, *The Stanford Encyclopedia of Philosophy* (Summer 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/affirmative-action/](../a/affirmative-action.md)>
 
 [^george-1879]: George, Henry, 1879, *Progress and Poverty: An Inquiry into the Cause of Industrial Depressions, and of Increase in Want with Increase of Wealth—the Remedy*, London: Kegan Paul, Trench & Co. [[George 1879 available online](https://www.gutenberg.org/ebooks/55308)]
 
@@ -876,7 +873,7 @@ A number of scholars supported this work by providing comments on drafts or expe
 
 [^schmidtz-2006]: Schmidtz, David, 2006, *Elements of Justice*, Cambridge/New York: Cambridge University Press. doi:10.1017/CBO9780511817519
 
-[^schmidtz-2012]: Schmidtz, David and Peter Boettke, 2012 [2021], “Friedrich Hayek”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/friedrich-hayek/](https://plato.stanford.edu/archives/sum2021/entries/friedrich-hayek/)>
+[^schmidtz-2012]: Schmidtz, David and Peter Boettke, 2012 [2021], “Friedrich Hayek”, *The Stanford Encyclopedia of Philosophy* (Summer 2021 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/friedrich-hayek/](../f/friedrich-hayek.md)>
 
 [^segall-2012]: Segall, Shlomi, 2012, “Should the Best Qualified Be Appointed?”, *Journal of Moral Philosophy*, 9(1): 31–54. doi:10.1163/174552411X592149
 

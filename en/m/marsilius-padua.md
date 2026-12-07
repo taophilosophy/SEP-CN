@@ -1,4 +1,5 @@
 # Marsilius of Padua
+
 **First published Wed Jan 28, 2026**
 
 *Mulieri, Alessandro*
@@ -161,23 +162,19 @@ The spread of Marsilius’ ideas was considerable, especially during the age of 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marsilius-padua). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/marsilius-padua/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=marsilius-padua&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/marsilius-padua/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marsilius-padua" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/marsilius-padua/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=marsilius-padua&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/marsilius-padua/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Entry on Marsilius of Padua, [Catholic Encyclopedia](https://www.newadvent.org/cathen/09719c.htm).
-- Entry on Marsilius of Padua (in French), [Arlima](https://www.arlima.net/mp/marsilio_da_padova.html).
-- Entry on Marsilius of Padua (in Italian), [Treccani](https://www.treccani.it/enciclopedia/marsilio-da-padova_(Il-Contributo-italiano-alla-storia-del-Pensiero:-Filosofia)/).
-- Text of *The Defender of Peace* (in Italian translation, *Il difensore della pace*), [full online text](https://archive.org/details/marsilio-da-padova.-il-difensore-della-pace-1960/mode/2up), trans. Cesare Vasoli (archived on the Internet Archive).
-- Marsilius of Padua, *The Defender of Peace*, vol. I: “Marsilius of Padua and Medieval Political Philosophy”, [full online text of the introductory study by Alan Gewirth](https://ia804507.us.archive.org/27/items/in.ernet.dli.2015.229130/2015.229130.Marsilius-Of_text.pdf) (archived on the Internet Archive).
+* Entry on Marsilius of Padua, [Catholic Encyclopedia](https://www.newadvent.org/cathen/09719c.htm).
+* Entry on Marsilius of Padua (in French), [Arlima](https://www.arlima.net/mp/marsilio_da_padova.html).
+* Entry on Marsilius of Padua (in Italian), [Treccani](https://www.treccani.it/enciclopedia/marsilio-da-padova_(Il-Contributo-italiano-alla-storia-del-Pensiero:-Filosofia)/).
+* Text of *The Defender of Peace* (in Italian translation, *Il difensore della pace*), [full online text](https://archive.org/details/marsilio-da-padova.-il-difensore-della-pace-1960/mode/2up), trans. Cesare Vasoli (archived on the Internet Archive).
+* Marsilius of Padua, *The Defender of Peace*, vol. I: “Marsilius of Padua and Medieval Political Philosophy”, [full online text of the introductory study by Alan Gewirth](https://ia804507.us.archive.org/27/items/in.ernet.dli.2015.229130/2015.229130.Marsilius-Of_text.pdf) (archived on the Internet Archive).
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle | Cicero | Dante Alighieri | Ibn Rushd [Averroes] | John of Salisbury | medieval philosophy | political philosophy: medieval Augustine |
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Cicero](../c/cicero.md) | [Dante Alighieri](../d/dante.md) | [Ibn Rushd \[Averroes\]](../i/ibn-rushd.md) | [John of Salisbury](../j/john-salisbury.md) | [medieval philosophy](../m/medieval-philosophy.md) | [political philosophy: medieval](../m/medieval-political.md) [Augustine](../a/augustine.md) |
 
 [^marsilius-1932]: Marsilius von Padua, 1932–33, *Defensor pacis*, Richard Scholz (ed.), 2 volumes, Hanover: Monumenta Germaniae Historiae, Fontes iuris Germanici antiqui in usum scholarum seperatim editi, 7. Translations include:
 

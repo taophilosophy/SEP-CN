@@ -1,4 +1,5 @@
 # Mally’s Deontic Logic
+
 **First published Fri Apr 5, 2002; substantive revision Fri Jan 30, 2026**
 
 *Lokhorst, Gert-Jan, Centrone, Stefania, Minari, Pierluigi*
@@ -29,16 +30,16 @@ The non-deontic part of Mally’s system had the following vocabulary: the sente
 
 The deontic part of Mally’s vocabulary consisted of the unary connective !, the binary connectives f and ∞, and the sentential constants U and ∩.
 
-- Mally read !A as “A ought to be the case” (*A soll sein*) or as “let A be the case” (*es sei A*).
-- He read A f B as “A requires B” (*A fordert B*).
-- He read A ∞ B as “A and B require each other.”
-- He read U as “the unconditionally obligatory” (*das unbedingt Geforderte*).
-- He read ∩ as “the unconditionally forbidden” (*das unbedingt Verbotene*).
+* Mally read !A as “A ought to be the case” (*A soll sein*) or as “let A be the case” (*es sei A*).
+* He read A f B as “A requires B” (*A fordert B*).
+* He read A ∞ B as “A and B require each other.”
+* He read U as “the unconditionally obligatory” (*das unbedingt Geforderte*).
+* He read ∩ as “the unconditionally forbidden” (*das unbedingt Verbotene*).
 
 Actually, not all these symbols are taken by Mally as primitive. In particular f, ∞ and ∩ are defined by:
 
 | Def. f . | A f B = A → !B (Mally 1926, p. 12)[^mally-1926] |
-| --- | --- |
+| -------- | ----------------------------------------------- |
 | Def. ∞ . | A ∞ B = (A f B) & (B f A) (Mally 1926, p. 22)[^mally-1926] |
 | Def. ∩. | ∩ = ¬U (Mally 1926, pp. 18–19)[^mally-1926] |
 
@@ -51,7 +52,7 @@ Another conspicuous difference is that in modern deontic logic, the notions of p
 Mally adopted five informal deontic principles – or, in his own words, “Basic Laws of Ought” (*Grundgesetze des Sollens*):
 
 | (i) | If A requires B and if B (materially) implies C, then A requires C |
-| --- | --- |
+| --- | ------------------------------------------------------------------ |
 | (ii) | If A requires B and if A requires C, then A requires B and C |
 | (iii) | A requires B if and only if it is obligatory that if A then B |
 | (iv) | The unconditionally obligatory is obligatory |
@@ -59,13 +60,7 @@ Mally adopted five informal deontic principles – or, in his own words, “Basi
 
 and formalised them as follows (Mally 1926, pp. 15–19)[^mally-1926]:
 
-|   | **Deontic axioms / Basic Laws** | (written in terms of the primitive operators) |
-| --- | --- | --- |
-| I. | ((A f B) & (B → C)) → (A f C) | ((A → !B) & (B → C)) → (A → !C) |
-| II. | ((A f B) & (A f C)) → (A f (B & C)) | ((A → !B) & (A → !C)) → (A → !(B & C)) |
-| III. | (A f B) ↔ !(A → B) | (A → !B) ↔ !(A → B) |
-| IV. | ∃U !U | !U (see comments below) |
-| V. | ¬(U f ∩) | ¬(U → !¬U) |
+<table> <tbody> <tr> <td>&nbsp;</td> <td><strong>Deontic axioms / Basic Laws</strong></td> <td>(written in terms of the primitive operators)</td> </tr> <tr> <td>I.</td> <td>((A f B) &amp; (B &rarr; C)) &rarr; (A f C)</td> <td>((A &rarr; !B) &amp; (B &rarr; C)) &rarr; (A &rarr; !C)</td> </tr> <tr> <td>II.</td> <td>((A f B) &amp; (A f C)) &rarr; (A f (B &amp; C))</td> <td>((A &rarr; !B) &amp; (A &rarr; !C)) &rarr; (A &rarr; !(B &amp; C))</td> </tr> <tr> <td>III.</td> <td>(A f B) &harr; !(A &rarr; B)</td> <td>(A &rarr; !B) &harr; !(A &rarr; B)</td> </tr> <tr> <td>IV.</td> <td>&exist;U !U</td> <td>!U (see comments below)</td> </tr> <tr> <td>V.</td> <td>&not;(U f &cap;)</td> <td>&not;(U &rarr; !&not;U)</td> </tr> </tbody> </table>
 
 Before considering the system as a whole and its theorems, it is worth reviewing — and commenting on — the intuitive support that Mally offers for each Law in turn.
 
@@ -119,7 +114,7 @@ In any case, note that if we read “!” as “O” (obligation) and “U” as
 Mally derived the following theorems from his axioms (Mally 1926, pp. 20–34)[^mally-1926].[^note-6]
 
 | (1) | (A f B) → (A f V) |
-| --- | --- |
+| --- | ----------------- |
 | (2) | (A f Λ) ↔ ∀M (A f M) |
 | (3) | ((M f A) ∨ (M f B)) → (M f (A ∨ B)) |
 | (4) | ((M f A) & (N f B)) → ((M & N) f (A & B)) |
@@ -163,24 +158,24 @@ Mally called theorems (1), (2), (7), (22) and (27)–(35) “surprising” (*bef
 Consider, for example, theorem (1). Mally interpreted this theorem as follows: “if A requires B, then A requires everything that is the case” (Mally 1926, p. 20)[^mally-1926]. He regarded this as a surprising claim, and we agree. However, Mally’s interpretation of (1) is not warranted. (1) only says that if A requires B, then A requires the *Verum*. The expression “if A requires B, then A requires everything that is the case” is to be formalized as
 
 | (1′) | (A f B) → (C → (A f C)) |
-| --- | --- |
+| ---- | ----------------------- |
 
 This formula is an immediate consequence of (1) in virtue of Axiom I. In other words, Mally should have reasoned as follows: (1′) is surprising; but (1′) is an immediate consequence of (1) in virtue of Axiom I; Axiom 1 is uncontroversial; so (1) is to be regarded as surprising.
 
 A similar pattern is to be seen in many of Mally’s other remarks about theorems which surprised him. He generally read too much into them and confused them with some of the consequences they had in his system:
 
-- Mally was surprised by (2) because he thought that it says that if A requires B and B is not the case, then A requires every state of affairs whatsoever (Mally 1926, p. 21)[^mally-1926]. But (2) says no such thing. Mally’s paraphrase is a paraphrase of (A f B) → (¬B → (A f C)) (a consequence of (2) in virtue of Axiom I) rather than (2).
-- Mally paraphrased (7) as “if anything is required, then everything that is the case is required” (Mally 1926, p. 28)[^mally-1926], which is indeed surprising. However, Mally’s paraphrase corresponds with !A → (B → !B) (a consequence of (7) in virtue of Axiom I) rather than (7).
-- Mally paraphrased (22) as “the facts ought to be the case” (Mally 1926, p. 24)[^mally-1926]. We grant that this is a surprising claim. But the corresponding formula in Mally’s language is A → !A (a consequence of (22) in virtue of Axiom I), not (22).
-- Mally read (27) as “if something which ought not to be the case is the case, then anything whatsoever ought to be the case” (Mally 1926, pp. 24, 33)[^mally-1926], but this is a paraphrase of !¬A → (A → !B) (a theorem of Mally’s system) rather than (27).
-- Mally paraphrased (33) as “what is not the case is not obligatory” (Mally 1926, p. 25)[^mally-1926] and as “everything that is obligatory is the case” (Mally 1926, p. 34)[^mally-1926]. These assertions are indeed surprising, but Mally’s readings of (33) are not warranted. They are paraphrases of !A → A rather than (33).
-- Mally made the following remark about (34) and (35): The latter sentences, which seem to identify being obligatory with being the case, are surely the most surprising of our “surprising consequences.”[^note-7] However, (34) and (35) do not assert that being obligatory is equivalent with being the case, for the latter statement should be formalized as A ↔ !A. The latter formula is a theorem of Mally’s system, as will be shown in a moment, but it is not to be found in Mally’s book.
+* Mally was surprised by (2) because he thought that it says that if A requires B and B is not the case, then A requires every state of affairs whatsoever (Mally 1926, p. 21)[^mally-1926]. But (2) says no such thing. Mally’s paraphrase is a paraphrase of (A f B) → (¬B → (A f C)) (a consequence of (2) in virtue of Axiom I) rather than (2).
+* Mally paraphrased (7) as “if anything is required, then everything that is the case is required” (Mally 1926, p. 28)[^mally-1926], which is indeed surprising. However, Mally’s paraphrase corresponds with !A → (B → !B) (a consequence of (7) in virtue of Axiom I) rather than (7).
+* Mally paraphrased (22) as “the facts ought to be the case” (Mally 1926, p. 24)[^mally-1926]. We grant that this is a surprising claim. But the corresponding formula in Mally’s language is A → !A (a consequence of (22) in virtue of Axiom I), not (22).
+* Mally read (27) as “if something which ought not to be the case is the case, then anything whatsoever ought to be the case” (Mally 1926, pp. 24, 33)[^mally-1926], but this is a paraphrase of !¬A → (A → !B) (a theorem of Mally’s system) rather than (27).
+* Mally paraphrased (33) as “what is not the case is not obligatory” (Mally 1926, p. 25)[^mally-1926] and as “everything that is obligatory is the case” (Mally 1926, p. 34)[^mally-1926]. These assertions are indeed surprising, but Mally’s readings of (33) are not warranted. They are paraphrases of !A → A rather than (33).
+* Mally made the following remark about (34) and (35): The latter sentences, which seem to identify being obligatory with being the case, are surely the most surprising of our “surprising consequences.”[^note-7] However, (34) and (35) do not assert that being obligatory is equivalent with being the case, for the latter statement should be formalized as A ↔ !A. The latter formula is a theorem of Mally’s system, as will be shown in a moment, but it is not to be found in Mally’s book.
 
 Mally regarded theorems (28)–(32) as surprising because of their relationships with certain other surprising theorems:
 
-- (28)–(30) are instantiations of (27). But this is not sufficient to call these theorems surprising. Mally actually viewed (28) as less surprising than (27): one might use it to justify retaliation and revenge (Mally 1926, p. 24)[^mally-1926].
-- (31) implies (28)–(30) and is therefore at least as surprising as those theorems.
-- Mally viewed (32) as surprising because the surprising theorem (33) is an immediate consequence of (32) and the apparently non-surprising theorem (25).
+* (28)–(30) are instantiations of (27). But this is not sufficient to call these theorems surprising. Mally actually viewed (28) as less surprising than (27): one might use it to justify retaliation and revenge (Mally 1926, p. 24)[^mally-1926].
+* (31) implies (28)–(30) and is therefore at least as surprising as those theorems.
+* Mally viewed (32) as surprising because the surprising theorem (33) is an immediate consequence of (32) and the apparently non-surprising theorem (25).
 
 Mally’s list of surprising theorems seems too short: for example, (24) is equivalent with A → !A in virtue of Def. f. But A → !A may be paraphrased as “the facts ought to be the case,” an assertion which Mally regarded as surprising (Mally 1926, p. 24)[^mally-1926]. So then why didn’t he call (24) surprising? Did it not surprise him after (22)?
 
@@ -203,19 +198,19 @@ Menger’s theorem A ↔ !A may be proven as follows (Menger’s proof was diffe
 First, the left-to-right direction A → !A (DCₗᵣ) of DC is a theorem:
 
 | 1. | A → ((!B → !B) & (B → A)) | [ **PC** ][^note-8] |
-| --- | --- | --- |
+| -- | ------------------------- | ------------------- |
 | 2. | ((!B → !B) & (B → A)) → (!B → !A) | [ I ] |
 | 3. | A → (!B → !A) | [ 1, 2, **PC** ] |
 | 4. | !B → (A → !A) | [ 3, **PC** ] |
 | 5a. | !U | [ IV ] |
 | 5b. | !(!A → A) | [ III(→), **PC** ] |
 | 6. | A → !A | [ 4, either 5a or 5b, **PC** ] |
-|   |   |   |
+| | | |
 
 Second, the right-to-left direction !A → A (DCᵣₗ) is a theorem:
 
 | 1. | ((U → !A) & (A → ∩)) → (U → !∩) | [ I ] |
-| --- | --- | --- |
+| -- | ------------------------------- | ----- |
 | 2. | ¬((U → !A) & (A → ∩)) | [ 1, V, **PC** ] |
 | 3. | ¬((U → !A) & (A → ∩)) → (!A → A) | [ **PC** ][^note-9] |
 | 4. | !A → A | [ 2, 3, **PC** ] |
@@ -224,15 +219,15 @@ Because A → !A and !A → A are theorems, A ↔ !A is a theorem as well.
 
 **Observe that a close inspection of the proof of the DC theorem** A ↔!A **given above shows the following:**
 
-- **the DCₗᵣ implication** A →! A is derivable — indeed, even on the basis of *intuitionistic* propositional calculus (**IPC**) — using only axioms **I + IV**, or alternatively **I + III**;
-- **the DCᵣₗ implication**!A →, in turn, is derivable using only axioms **I + V** — but *not* on the basis of **IPC** in this case (this is proved in Centrone 2013, p. 4111)[^centrone-2013].
+* **the DCₗᵣ implication** A →! A is derivable — indeed, even on the basis of *intuitionistic* propositional calculus (**IPC**) — using only axioms **I + IV**, or alternatively **I + III**;
+* **the DCᵣₗ implication**!A →, in turn, is derivable using only axioms **I + V** — but *not* on the basis of **IPC** in this case (this is proved in Centrone 2013, p. 4111)[^centrone-2013].
 
 **Hence the infamous deontic collapse DC is already derivable in the two subsystems of Mally’s system determined by the three axioms I, IV, V, and I, III, V, respectively. Since axioms IV and V, taken in isolation, are (at least formally) sound, this seems to place the blame, in particular, on axioms I and III.**
 
 Finally, since **axioms I and IV** suffice to derive **DCₗᵣ**, one might wonder whether they also suffice to derive the opposite half, **DCᵣₗ**. And since **axioms I and V** suffice to derive **DCᵣₗ**, one might wonder whether they also suffice to derive the remaining half, **DCₗᵣ**. **The answer is negative in both cases:** even working with classical logic (see Centrone 2013, pp. 4107–4109)[^centrone-2013]:
 
-- !A → A (DCᵣₗ) is *not* derivable from the set {I, II, III, IV} of axioms, and
-- A →!A (DCₗᵣ) is *not* derivable from the set {I, II, V} of axioms.
+* !A → A (DCᵣₗ) is *not* derivable from the set {I, II, III, IV} of axioms, and
+* A →!A (DCₗᵣ) is *not* derivable from the set {I, II, V} of axioms.
 
 ## 7. Where Did Mally Go Wrong?
 
@@ -258,14 +253,14 @@ Third, if Mally’s deontic principles, e.g., Def. f , Axiom I, Axiom III, are s
 
 Mally’s informal postulates (i)–(iii) and (v) are conditionals or negations of conditionals, i.e., of the form “if … then —” or “not: if … then —.” Føllesdal and Hilpinen (1981, pp. 5–6) have suggested that such conditionals should not be formalized in terms of material implication and that some sort of strict implication would be more appropriate. But this suggestion is not altogether satisfactory, for both A →ₛ !A and !A →ₛ A are derivable in the very weak system **S0.9⁰** plus I and III, where →ₛ is the symbol of strict implication.[^note-10]
 
-In systems of strict implication the so-called paradoxes of material implication (such as A → (B → A)) are avoided, but the so-called paradoxes of strict implication (such as (A & ¬A) →ₛ B) remain. What would happen to Mally’s system if *both* kinds of paradoxes were avoided? This question can be answered by adding Mally’s axioms to a system in which none of the so-called “fallacies of relevance” can be derived (see the entry on relevance logic).
+In systems of strict implication the so-called paradoxes of material implication (such as A → (B → A)) are avoided, but the so-called paradoxes of strict implication (such as (A & ¬A) →ₛ B) remain. What would happen to Mally’s system if *both* kinds of paradoxes were avoided? This question can be answered by adding Mally’s axioms to a system in which none of the so-called “fallacies of relevance” can be derived (see the entry on [relevance logic](../l/logic-relevance.md)).
 
 In the following, we will add Mally’s axioms to the prominent relevance logic **R**. The result is better than in the case of strict implication: most of the theorems which Mally regarded as surprising are no longer derivable, and Menger’s theorem A ↔ !A is not derivable either. But many “plausible” theorems can still be derived.
 
 Relevant system **R** with the propositional constant t (“the conjunction of all truths”) has the following axioms and rules (Anderson & Belnap 1975, ch. V; ↔ is defined by A ↔ B = (A → B) & (B → A)):
 
 | Self-implication. | A → A |
-| --- | --- |
+| ----------------- | ----- |
 | Prefixing. | (A → B) → ((C → A) → (C → B)) |
 | Contraction. | (A → (A → B)) → (A → B) |
 | Permutation. | (A → (B → C)) → (B → (A → C)) |
@@ -282,34 +277,34 @@ Relevant system **R** with the propositional constant t (“the conjunction of a
 
 A relevant version **RD** of Mally’s deontic system may be defined as follows:
 
-- The language is the same as the language of **R**, except that we write V instead of t, add the propositional constant U and the unary connective !, and define Λ, ∩, f and ∞ as in Mally’s system.
-- Axiomatization: add Mally’s Axioms I-V to the axioms and rules of **R**.
+* The language is the same as the language of **R**, except that we write V instead of t, add the propositional constant U and the unary connective !, and define Λ, ∩, f and ∞ as in Mally’s system.
+* Axiomatization: add Mally’s Axioms I-V to the axioms and rules of **R**.
 
 **RD** has the following properties.
 
-- Axioms I, II and III may be replaced by the following three simpler axioms:[^note-11]
+* Axioms I, II and III may be replaced by the following three simpler axioms:[^note-11]
 
   | I\*. | (A → B) → (!A → !B) |
   | --- | --- |
   | II\*. | (!A & !B) → !(A & B) |
   | III\*. | !(!A → A) |
-- Formulas I–V, (3), (4), (6), (8)–(11), (14), (16)–(18), (23′) and (30) are theorems of **RD**.[^note-12]
-- Formulas (1), (2), (5), (7), (12), (13), (15), (19)–(23), (24)–(29), (31)–(35), A → !A and !A → A are not derivable.[^note-13]
-- There are 12 mismatches between **RD** and Mally’s expectations: (5), (12)–(13), (15), (19)–(21), (23) and (24)–(26) are not derivable even though Mally did not regard these formulas as surprising, and (30) is a theorem even though Mally viewed it as surprising.
-- Formulas (34) and (35) (the formulas which Mally viewed as the most surprising theorems of his system) are in a sense stranger than Menger’s theorem A ↔ !A because the latter theorem is derivable in **RD** supplemented with (34) or (35) while neither (34) nor (35) is derivable in **RD** supplemented with A ↔ !A.[^note-14]
+* Formulas I–V, (3), (4), (6), (8)–(11), (14), (16)–(18), (23′) and (30) are theorems of **RD**.[^note-12]
+* Formulas (1), (2), (5), (7), (12), (13), (15), (19)–(23), (24)–(29), (31)–(35), A → !A and !A → A are not derivable.[^note-13]
+* There are 12 mismatches between **RD** and Mally’s expectations: (5), (12)–(13), (15), (19)–(21), (23) and (24)–(26) are not derivable even though Mally did not regard these formulas as surprising, and (30) is a theorem even though Mally viewed it as surprising.
+* Formulas (34) and (35) (the formulas which Mally viewed as the most surprising theorems of his system) are in a sense stranger than Menger’s theorem A ↔ !A because the latter theorem is derivable in **RD** supplemented with (34) or (35) while neither (34) nor (35) is derivable in **RD** supplemented with A ↔ !A.[^note-14]
 
 Although most of Mally’s surprising theorems are not derivable in **RD**, this has nothing to do with Mally’s own reasons for regarding these theorems as surprising. They are not derivable in **RD** because they depend on fallacies of relevance. Mally never referred to such fallacies to explain his surprise. His considerations were quite different, as we have already described.
 
 **RD** is closely related to Anderson’s relevant deontic logic **ARD**, which is defined as **R** supplemented with the following two axioms (Anderson 1967, 1968, McArthur 1981; Anderson used the unary connective O instead of !)[^anderson-1967][^anderson-1968][^mcarthur-1981]:
 
 | ARD1. | !A ↔ (¬A → ∩) |
-| --- | --- |
+| ----- | ------------- |
 | ARD2. | !A → ¬!¬A |
 
-- All theorems of **RD** are theorems of **ARD**.[^note-15]
-- ARD1( → ) is not a theorem of **RD**+ARD2.[^note-16] This formula does not occur in Mally’s book. According to Anderson, Bohnert (1945)[^bohnert-1945] was the first one to propose it.[^note-17]
-- ARD2 is not a theorem of **RD**+ARD1.[^note-18] This formula does not occur in Mally’s book, but Mally endorsed the corresponding informal principle: “a person who wills correctly does not will (not even implicitly) the negation of what he wills; correct willing is free of contradictions.”[^note-19]
-- **RD** supplemented with ARD1( → ) and ARD2 has the same theorems as **ARD**.[^note-20]
+* All theorems of **RD** are theorems of **ARD**.[^note-15]
+* ARD1( → ) is not a theorem of **RD**+ARD2.[^note-16] This formula does not occur in Mally’s book. According to Anderson, Bohnert (1945)[^bohnert-1945] was the first one to propose it.[^note-17]
+* ARD2 is not a theorem of **RD**+ARD1.[^note-18] This formula does not occur in Mally’s book, but Mally endorsed the corresponding informal principle: “a person who wills correctly does not will (not even implicitly) the negation of what he wills; correct willing is free of contradictions.”[^note-19]
+* **RD** supplemented with ARD1( → ) and ARD2 has the same theorems as **ARD**.[^note-20]
 
 Anderson’s system has several problematical features (McArthur 1981, Goble 1999, 2001)[^goble-1999][^goble-2001][^mcarthur-1981] and **RD** shares most of these features. But we will not go into this issue here. It is at any rate clear that **RD** is better than Mally’s original system.
 
@@ -317,10 +312,10 @@ Anderson’s system has several problematical features (McArthur 1981, Goble 199
 
 It was recently pointed out that it is also possible to base Mally’s deontic logic on intuitionistic propositional logic **IPC** rather than classical propositional logic (Lokhorst 2013 & 2015; see also Centrone 2013)[^centrone-2013][^lokhorst-2013][^lokhorst-2015].
 
-Heyting’s intuitionistic propositional calculus **IPC** has the following axioms and rules (see Van Dalen 2002 and the entry on intuitionistic logic)[^van-2002]:
+Heyting’s intuitionistic propositional calculus **IPC** has the following axioms and rules (see Van Dalen 2002 and the entry on [intuitionistic logic](../l/logic-intuitionistic.md)):
 
 | A → (B → A) |
-| --- |
+| ----------- |
 | (A → (B → C)) → ((A → B) → (A → C)) |
 | (A & B) → A |
 | (A & B) → B |
@@ -331,7 +326,7 @@ Heyting’s intuitionistic propositional calculus **IPC** has the following axio
 | ⊥ → A |
 | *modus ponens* |
 | *substitution* |
-|   |
+| |
 
 If we add to these axioms and rules the following:
 
@@ -340,9 +335,9 @@ Abbreviations: ¬ A = A → ⊥, A ↔ B = (A → B) & (B → A), T = A → A,
 then we can formulate **ID** (an intuitionistic reformulation of Mally’s deontic logic) as **IPC** plus Mally’s axioms I – V and
 
 | (34) | U ↔ T |
-| --- | --- |
+| ---- | ----- |
 | VI | !(A ∨ ¬ A) |
-|   |   |
+| | |
 
 Axiom VI follows from Mally’s theorem (12d) (see Mally 1926, ch. 2, sec. 5, p. 29 and Morscher 1998, p. 122)[^mally-1926][^morscher-1998].[^note-21]
 
@@ -384,50 +379,50 @@ Mally’s deontic logic and lax logic arose from quite different considerations.
 
 Instead of changing the non-deontic propositional basis of Mally’s system, one might instead modify the specifically deontic axioms. This might of course be done in various ways; here we consider two approaches that work well without straying too far from Mally’s original assumptions.
 
-Preliminarily, we recall that the so-called standard system of deontic logic **KD** – where !, V and Λ are usually written as O, ⊤ and ⊥ (see the entry on deontic logic), but we keep Mally’s symbols for ease of comparison – is the normal modal system that can be defined as **PC** supplemented in one of the two following ways:
+Preliminarily, we recall that the so-called standard system of deontic logic **KD** – where !, V and Λ are usually written as O, ⊤ and ⊥ (see the entry on [deontic logic](../l/logic-deontic.md)), but we keep Mally’s symbols for ease of comparison – is the normal modal system that can be defined as **PC** supplemented in one of the two following ways:
 
 | **KD – version 1** | **KD – version 2** |
-| --- | --- |
+| ------------------ | ------------------ |
 | *Inference rule:* | *Inference rule:* |
 | Rd: B → C / !B → !C | RN: A / !A |
 | *Axioms:* | *Axioms:* |
 | i: (!A & !B) → !(A & B) | K: !(A → B) → (!A → !B) |
 | ii: !V | D ¬!Λ (or: !A → ¬!¬A) |
-| iii: ¬!Λ |   |
+| iii: ¬!Λ | |
 
 The standard system of deontic logic has several problematical features. The fact that each provable statement is obligatory is often regarded as counterintuitive, and there are many other well-known “paradoxes.” The revised versions of Mally’s system we are going to consider share these problematical features. But we will not discuss these issues here. The standard system is at any rate better than Mally’s original proposal.
 
 **10.1.** In the first approach[^note-29], to begin with, the operator f is regarded as primitive and Mally’s definition of f in terms of → and ! (Def. f, the very first specifically deontic postulate in Mally’s book) is replaced by the following definition of ! in terms of V and f :
 
 | Def. !. | !A = V f A |
-| --- | --- |
+| ------- | ---------- |
 
 Second, Axiom I, which may also be written as (B → C) → ((A f B) → (A f C)), is replaced with the following *rule of inference*:
 
 | Rule f. | B → C / (A f B) → (A f C) |
-| --- | --- |
+| ------- | ------------------------- |
 
 All the remaining axioms are stated in their original form.
 
 In the resulting system **MD** one may then derive:
 
 | 1. | B → C / !B → !C | [ Def. !, Rule f ] |
-| --- | --- | --- |
+| -- | --------------- | ------------------ |
 | 2. | (!A & !B) → !(A & B) | [ Def. !, Ax. II ] |
 | 3. | !V | [ 1, Ax. IV, **PC** ] |
 | 4. | ¬!Λ | [ 1, Ax. III(←), Ax. V, **PC** (ex falso) ] |
 
 So the new system **MD** is at least as strong as **KD (**see the above table, version 1**).** It is not difficult to see that it is in fact identical with **KD** supplemented with OU (Mally’s Axiom IV) and the following definition of f :
 
-| (Transl_{f}) | A f B = O(A → B) (in modern deontic logic, the notion of *commitment* is sometimes defined in this way) |
-| --- | --- |
+| (Transl<sub>f</sub>) | A f B = O(A → B) (in modern deontic logic, the notion of *commitment* is sometimes defined in this way) |
+| -------------------- | ------------------------------------------------------------------------------------------------------- |
 
 In this new system, Mally’s theorems have the following status (caution: here I′, II′, III′, IV′, and V′ are Mally’s axioms written in terms of the primitive operators; see the right column of the table in section 3):
 
-- II′, IV′, (1)–(5), (7)–(11), (13)–(15), (17), (20)–(24) and (27)–(32) are derivable.
-- I′, III′, V′, (6), (12), (16), (18)–(19), (25)–(26), (33)–(35), A → !A and !A → A are not derivable.
-- There are 20 mismatches with Mally’s deontic expectations: 10 “plausible” formulas are no longer derivable, namely I′, III′, V′, (6), (12), (16), (18)–(19) and (25)–(26), and 10 “surprising” theorems are still derivable, namely (1), (2), (7), (22) and (27)–(32).
-- Although (34) and (35) are not derivable, adding them would by no means lead to the theoremhood of A ↔ !A.
+* II′, IV′, (1)–(5), (7)–(11), (13)–(15), (17), (20)–(24) and (27)–(32) are derivable.
+* I′, III′, V′, (6), (12), (16), (18)–(19), (25)–(26), (33)–(35), A → !A and !A → A are not derivable.
+* There are 20 mismatches with Mally’s deontic expectations: 10 “plausible” formulas are no longer derivable, namely I′, III′, V′, (6), (12), (16), (18)–(19) and (25)–(26), and 10 “surprising” theorems are still derivable, namely (1), (2), (7), (22) and (27)–(32).
+* Although (34) and (35) are not derivable, adding them would by no means lead to the theoremhood of A ↔ !A.
 
 There were only 12 mismatches in the case of **RD**, so **MD** does less justice to Mally’s deontic expectations than **RD** did. But it agrees better with his general outlook because it is still based on classical propositional logic, a system to which Mally did not object (not that he had much choice in the 1920s).
 
@@ -435,15 +430,15 @@ Many of Mally’s surprising theorems are derivable in **KD**, but they have, as
 
 **10.2.** A different way of amending Mally’s system by modifying the axioms is introduced and examined in Centrone 2013, pp. 4110 ff. The proposed amended system, called **Mm**, has the same language as Mally’s original system **M** and is obtained from the latter as follows, *without changing Mally’s definition of* f:
 
-- Axiom I is replaced with one (at choice) of its associated inference rules:
+* Axiom I is replaced with one (at choice) of its associated inference rules:
 
 | Rule RI | A → !B / (B → C) → (A → !C) |
-| --- | --- |
+| ------- | --------------------------- |
 
 | Rule RI´ | (B → C) / (A → !B) → (A → !C) |
-| --- | --- |
+| -------- | ----------------------------- |
 
-- Axiom III is dropped.
+* Axiom III is dropped.
 
 The language of **Mm** is properly included in that of **KD** (which does not have the sentential constant U) – therefore every **Mm**-formula is a **KD**-formula, but not vice versa. To make the two systems comparable, each **Mm**-formula A is associated with the **KD**-formula A\* obtained from A by replacing U everywhere with ⊤. It can then be proved that **Mm** and **KD** are equivalent modulo the translation \*. More precisely, the following holds:
 
@@ -451,7 +446,7 @@ The language of **Mm** is properly included in that of **KD** (which does not ha
 
 The system **MD** considered in 10.1 seems, at least *prima facie*, closer to Mally’s original system than the system **Mm**, insofar as it retains all of Mally’s axioms except Axiom I, which, as in **Mm**, is turned into an inference rule (but in **MD** the rule is formulated using the operator f, which is taken as primitive).
 
-In particular, **MD** includes Mally’s controversial Axiom III, (A f B) ↔ !(A → B), which is instead dropped in **Mm**. This, however, is possible only at the cost of rejecting another of Mally’s commitments, namely his definition of A f B (in terms of !) as A → !B. Indeed, once translated into **KD** + OU according to the definition (Transl_{f}), Axiom III loses its problematic character and becomes the harmless (A → B) ↔ !(⊤ → (A → B)).
+In particular, **MD** includes Mally’s controversial Axiom III, (A f B) ↔ !(A → B), which is instead dropped in **Mm**. This, however, is possible only at the cost of rejecting another of Mally’s commitments, namely his definition of A f B (in terms of !) as A → !B. Indeed, once translated into **KD** + OU according to the definition (Transl<sub>f</sub>), Axiom III loses its problematic character and becomes the harmless (A → B) ↔ !(⊤ → (A → B)).
 
 ## 11. Conclusion
 
@@ -465,20 +460,16 @@ Some authors have refused to view Mally’s deontic logic as a “real” deonti
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mally-deontic). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mally-deontic/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mally-deontic&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mally-deontic/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mally-deontic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mally-deontic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mally-deontic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mally-deontic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Basic information page on [Ernst Mally](https://mally.stanford.edu/mally.html), by Edward Zalta, Stanford University.
-- [MaGIC 2.2](https://users.cecs.anu.edu.au/~jks/magic.html). MaGIC (Matrix Generator for Implication Connectives) is a program which finds matrices for implication connectives for a wide range of propositional logics. MaGIC was written by John Slaney of the Automated Reasoning Group, The Research School of Information Sciences and Engineering, The Australian National University. MaGIC was written for Unix and can easily be compiled under Linux, FreeBSD, Mac OS X and similar operating systems. There is also a [version for Windows (Cygwin)](http://gjclokhorst.nl/magic.html).
+* Basic information page on [Ernst Mally](https://mally.stanford.edu/mally.html), by Edward Zalta, Stanford University.
+* [MaGIC 2.2](https://users.cecs.anu.edu.au/~jks/magic.html). MaGIC (Matrix Generator for Implication Connectives) is a program which finds matrices for implication connectives for a wide range of propositional logics. MaGIC was written by John Slaney of the Automated Reasoning Group, The Research School of Information Sciences and Engineering, The Australian National University. MaGIC was written for Unix and can easily be compiled under Linux, FreeBSD, Mac OS X and similar operating systems. There is also a [version for Windows (Cygwin)](http://gjclokhorst.nl/magic.html).
 
 ## Related Entries
 
-logic: deontic | logic: intuitionistic | logic: relevance
+[logic: deontic](../l/logic-deontic.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [logic: relevance](../l/logic-relevance.md)
 
 ### Acknowledgments
 
@@ -505,17 +496,17 @@ The author is very grateful to Lou Goble, whose extensive comments on two earlie
 [^note-9]: The formula on this line is a theorem of the classical propositional calculus because
 
 | ¬((U → !A) & (A → ∩)) | ↔ | ¬((U → !A) & (U → ¬A)) |
-| --- | --- | --- |
-|   | ↔ | ¬(U → (!A & ¬A)) |
-|   | ↔ | U & ¬(!A & ¬A) |
-|   | → | !A → A |
+| --------------------- | - | ---------------------- |
+| | ↔ | ¬(U → (!A & ¬A)) |
+| | ↔ | U & ¬(!A & ¬A) |
+| | → | !A → A |
 
 [^note-10]: The proofs that A → !A and A ↔ !A are theorems of **S0.9⁰** enriched with ! and supplemented with I and III are to be found in Lokhorst 2010.
 
 [^note-11]: We only prove that I\* is a theorem of **RD**. The other five cases (II\* and III\* are theorems of **RD** and I–III follow from I\*–III\*) are left to the reader.
 
 | 1. | (!A → !A) & (A → ((A → B) → B)) | [ **R** ] |
-| --- | --- | --- |
+| -- | ------------------------------- | --------- |
 | 2. | !A → !((A → B) → B) | [ 1, Ax. I, Def. f ] |
 | 3. | !A → ((A → B) → !B) | [ 2, Ax. III(←), Def. f ] |
 | 4. | (A → B) → (!A → !B) | [ 3, Permutation ] |
@@ -523,14 +514,14 @@ The author is very grateful to Lou Goble, whose extensive comments on two earlie
 Axiom II\* is actually redundant. The following formulas are theorems:
 
 | (a) | (A → B) → ( ¬!¬ A → ¬!¬ B ) | [ I\* ] |
-| --- | --- | --- |
+| --- | --------------------------- | ------- |
 | (b) | ¬!¬ ! A → A | [ I\*, III\* ] |
 | (c) | A → ! ¬!¬ A | [ I\*, III\* ] |
 
 We therefore have:
 
 | 1. | ¬!¬ ( ! A & ! B) → ¬!¬ ! A | [ &Elimination, (a) ] |
-| --- | --- | --- |
+| -- | -------------------------- | --------------------- |
 | 2. | ¬!¬ ( ! A & ! B) → A | [ 1, (b) ] |
 | 3. | ¬!¬ ( ! A & ! B) → B | [ similar to proof of 2 ] |
 | 4. | ¬!¬ ( ! A & ! B) → (A & B) | [ 2, 3, &Introduction ] |
@@ -542,7 +533,7 @@ We owe this proof to John Slaney.
 [^note-12]: Most cases are obvious but some hints for (16)–(18) and (30) may be helpful. (16) is a consequence of I\* and IV. (17) follows from (16) and (18). (18) may be proven as follows:
 
 | 1. | !(!A → A) & !(!!A → !A) | [ III\* (twice), Adjunction ] |
-| --- | --- | --- |
+| -- | ----------------------- | ----------------------------- |
 | 2. | !((!A → A) & (!!A → !A)) | [ 1, II\* ] |
 | 3. | ((!A → A) & (!!A → !A)) → (!!A → A) | [ **R** ] |
 | 4. | !((!A → A) & (!!A → !A)) → !(!!A → A) | [ 3, I\* ] |
@@ -554,7 +545,7 @@ We owe this proof to John Slaney.
 [^note-13]: In order to prove this claim, we first have to remove an obstacle: (2), (5), (15) and (27) do not belong to the language of **RD** because they contain propositional quantifiers. If such quantifiers were added in the usual way (Anderson, Belnap & Dunn 1992, sec. 32)[^anderson-1992], then we could easily prove that (2), (5), (15) and (27) are deductively equivalent with (2′), (5′), (15′) and (27′), respectively:
 
 | (2′) | (A f Λ) → (A f B) |
-| --- | --- |
+| ---- | ----------------- |
 | (5′) | (!A → (B f A)) & ((V f A) → !A) |
 | (15′) | A f U |
 | (27′) | ∩ f A |
@@ -566,19 +557,19 @@ To avoid needless complications, we will not equip **RD** with quantifiers, but 
 
 Each theorem M of **RD** has the following property: v(M)∈{1, 3, 5} for every assignment v of values to the variables in M such that
 
-- v(A) ∈ {0, 1, 2, 3, 4, 5},
-- v(V) = 1,
-- v(U) = 2,
-- v(¬A), v(A → B) and v(A & B) are as indicated in the tables,
-- v(A ∨ B) = v(¬(¬A & ¬B)), and
-- v(!A) = v(U → A).
+* v(A) ∈ {0, 1, 2, 3, 4, 5},
+* v(V) = 1,
+* v(U) = 2,
+* v(¬A), v(A → B) and v(A & B) are as indicated in the tables,
+* v(A ∨ B) = v(¬(¬A & ¬B)), and
+* v(!A) = v(U → A).
 
 (1), (2), (5), (7), (12), (13), (15), (19)–(23), (24)–(29), (31)–(35), A → !A and !A → A (unquantified versions) lack this property, so these formulas are not theorems of **RD**. (These matrices were discovered by the computer program MaGIC. See the section *Other Internet Resources* for information on this program.)
 
 [^note-14]: Menger’s theorem A ↔ !A is a theorem of both **RD**+(34) and **RD**+(35):
 
 | 1. | A ↔ (V → A) | [ Ax. t ] |
-| --- | --- | --- |
+| -- | ----------- | --------- |
 | 2. | A ↔ (U → A) | [ 1, either (34) or (35) ] |
 | 3. | A → !A | [ 2, (16) ] |
 | 4. | (A → ∩) → ((U → !A) → (U → !∩)) | [ I\*, Prefixing ] |
@@ -591,20 +582,20 @@ Each theorem M of **RD** has the following property: v(M)∈{1, 3, 5} for every 
 However, neither (34) nor (35) is derivable in **RD** supplemented with A ↔ !A. To prove this, we use the following table from Anderson and Belnap 1975, p. 148:
 
 | → | 0 1 2 | ¬ |
-| --- | --- | --- |
+| - | ----- | - |
 | 0 | 2 2 2 | 2 |
 | 1 | 0 1 2 | 1 |
 | 2 | 0 0 2 | 0 |
 
 Each theorem M of **RD**+{A ↔ !A} has the following property: v(M) ∈ {1, 2} for every assignment v of values to the variables in M such that
 
-- v(A) ∈ {0, 1, 2},
-- v(V) = 1,
-- v(U) = 2,
-- v(¬A) and v(A → B) are as indicated in the table,
-- v(A & B) = min{v(A), v(B)},
-- v(A ∨ B) = max{v(A), v(B)}, and
-- v(!A) = v(A).
+* v(A) ∈ {0, 1, 2},
+* v(V) = 1,
+* v(U) = 2,
+* v(¬A) and v(A → B) are as indicated in the table,
+* v(A & B) = min{v(A), v(B)},
+* v(A ∨ B) = max{v(A), v(B)}, and
+* v(!A) = v(A).
 
 But v((34)) = v(U → V) = 0 and v((35)) = v(Λ → ∩) = 0, so (34) and (35) are not theorems of **RD**+{A ↔ !A}.
 
@@ -623,7 +614,7 @@ But v((34)) = v(U → V) = 0 and v((35)) = v(Λ → ∩) = 0, so (34) and (35) a
 [^note-21]: Proof:
 
 | 1 | !¬ (A & ¬ B) ↔ !(¬ A ∨ B) | [ (12d) ] |
-| --- | --- | --- |
+| - | ------------------------- | --------- |
 | 2 | ((!A → !A) & (A → B)) → (!A → !B) | [ Ax. I ] |
 | 3 | (A → B) → (!A → !B) | [ 2 ] |
 | 4 | A → ((!A → A) → A) | [ **IPC** ] |
@@ -637,7 +628,7 @@ But v((34)) = v(U → V) = 0 and v((35)) = v(Λ → ∩) = 0, so (34) and (35) a
 [^note-22]: Proof. First, !A ↔ ¬ ¬ A is a theorem of **ID**:
 
 | 1 | ((!A → !A) & (A → B)) → (!A → !B) | [ Ax. I ] |
-| --- | --- | --- |
+| - | --------------------------------- | --------- |
 | 2 | (A → B) → (!A → !B) | [ 1 ] |
 | 3 | A → (¬ A → ⊥ ) | [ **IPC** ] |
 | 4 | !A → !(¬ A → ⊥ ) | [ 2, 3 ] |
@@ -656,7 +647,7 @@ But v((34)) = v(U → V) = 0 and v((35)) = v(Λ → ∩) = 0, so (34) and (35) a
 Second, the axioms of **ID** can be derived from the following theorems of **IPC** plus !A ↔ ¬ ¬ A and (34):
 
 | 1 | ((A → ¬ ¬ B) & (B → C)) → (A → ¬ ¬ C) |
-| --- | --- |
+| - | ------------------------------------- |
 | 2 | ((A → ¬ ¬ B) & (A → ¬ ¬ C)) → (A → ¬ ¬ (B & C)) |
 | 3 | (A → ¬ ¬ B) ↔ ¬ ¬ (A → B) |
 | 4 | ¬ ¬ T |
@@ -665,7 +656,7 @@ Second, the axioms of **ID** can be derived from the following theorems of **IPC
 [^note-23]: Proof.
 
 | 1 | !A ↔ ¬ ¬ A | [ Fact 1 ] |
-| --- | --- | --- |
+| - | ---------- | ---------- |
 | 2 | A ↔ ¬ ¬ A | [ **CPC** ] |
 | 3 | A ↔ !A | [ 1, 2 ] |
 
@@ -680,7 +671,7 @@ Second, the axioms of **ID** can be derived from the following theorems of **IPC
 [^note-26]: Proof. First, if (13b) is a theorem, then !(A ∨ B) → (!A ∨ !B) is also a theorem:
 
 | 1 | (A ∨ B) → ¬ (¬ A & ¬ B) | [ **IPC** ] |
-| --- | --- | --- |
+| - | ----------------------- | ----------- |
 | 2 | ¬ ¬ (A ∨ B) → ¬ (¬ A & ¬ B) | [ 1 ] |
 | 3 | ¬ (¬ A & ¬ B) → (¬ ¬ A ∨ ¬ ¬ B) | [ (13b), Fact 1 ] |
 | 4 | !(A ∨ B) → (!A ∨ !B) | [ 2, 3, Fact 1 ] |
@@ -688,7 +679,7 @@ Second, the axioms of **ID** can be derived from the following theorems of **IPC
 Second, if !(A ∨ B) → (!A ∨ !B) is a theorem, then (13b) is also a theorem:
 
 | 1 | !(A ∨ B) → (!A ∨ !B) | [ Assumption ] |
-| --- | --- | --- |
+| - | -------------------- | -------------- |
 | 2 | !(A ∨ B) ↔ (!A ∨ !B) | [ 1, Ax. I ] |
 | 3 | ¬ (A & ¬ B) ↔ ¬ ¬ (¬ A ∨ ¬ ¬ B) | [ **IPC** ] |
 | 4 | ¬ ¬ (¬ A ∨ ¬ ¬ B) ↔ (¬ A ∨ ¬ ¬ B) | [ 2, Fact 1 ] |

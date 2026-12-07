@@ -2,7 +2,7 @@
 
 > （《mohist-canons》词条补充材料，源：plato.stanford.edu/entries/mohist-canons/B73.html）
 
-#### Supplement to Mohist Canons
+## Supplement to Mohist Canons
 
 ## Canon B73
 

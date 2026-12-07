@@ -1,4 +1,5 @@
 # Robert Nozick’s Political Philosophy
+
 **First published Sun Jun 22, 2014; substantive revision Wed Jun 3, 2026**
 
 *Mack, Eric*
@@ -223,11 +224,7 @@ In *ASU* Nozick largely supports the adoption *some* set of historical entitleme
 
 Nozick discerns two types of principles concerning justice in holdings other than the historical entitlement type. These are end-state principles and patterned principles. To a considerable extent, Nozick’s argument on behalf of his historical entitlement approach consists in his critiques of end-state and patterned doctrines. End-state principles hold that justice in the distribution of income (or economically valuable goods) is a matter of some arithmetical feature of one of the available distributions. Consider three available distributions of income among three individuals (or among three positions to be occupied by individuals):
 
-|   | *A* | *B* | *C* |
-| --- | --- | --- | --- |
-| **Distribution *D*₁** | 12 | 10 | 9 |
-| **Distribution *D*₂** | 4 | 22 | 13 |
-| **Distribution *D*₃** | 20 | 8 | 8 |
+<table> <tbody> <tr> <td> </td> <td><em>A</em></td> <td><em>B</em></td> <td><em>C</em></td> </tr> <tr> <td><strong>Distribution <em>D</em><sub>1</sub></strong></td> <td>12</td> <td>10</td> <td>9</td> </tr> <tr> <td><strong>Distribution <em>D</em><sub>2</sub></strong></td> <td>4</td> <td>22</td> <td>13</td> </tr> <tr> <td><strong>Distribution <em>D</em><sub>3</sub></strong></td> <td>20</td> <td>8</td> <td>8</td> </tr> </tbody> </table>
 
 A utilitarian (or income maximization) theory will select *D*₂ as the just distribution on the ground that it has the greatest total income. An egalitarian theory will select *D*₁ as the just distribution on the ground that it is the most equal distribution. Rawls’ difference principle will select *D*₁ on the distinct ground that within it the lowest payoff is greater than the lowest payoff within any other available distribution. What makes each of these doctrines an end-state view is their shared conviction that the information provided by this sort of matrix is sufficient for determining which of the available distributions is the just one.
 
@@ -337,21 +334,17 @@ Nevertheless, would such a stance constitute a reversion to Nozick’s previous 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nozick-political). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/nozick-political/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=nozick-political&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/nozick-political/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nozick-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/nozick-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=nozick-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/nozick-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Raico, R., 2002, “[How Nozick Became a Libertarian](http://archive.lewrockwell.com/raico/raico15.html),” February 5, 2002, LewRockwell.com.
-- Sanchez, J., 2001, “[An Interview with Robert Nozick](http://www.juliansanchez.com/an-interview-with-robert-nozick-july-26-2001/),” July 26, 2001.
-- Zlabinger, A., 1997, “[Interview with Robert Nozick](https://www.libertarianism.org/publications/essays/interview-robert-nozick),” at libertarianism.org, December 1997.
+* Raico, R., 2002, “[How Nozick Became a Libertarian](http://archive.lewrockwell.com/raico/raico15.html),” February 5, 2002, LewRockwell.com.
+* Sanchez, J., 2001, “[An Interview with Robert Nozick](http://www.juliansanchez.com/an-interview-with-robert-nozick-july-26-2001/),” July 26, 2001.
+* Zlabinger, A., 1997, “[Interview with Robert Nozick](https://www.libertarianism.org/publications/essays/interview-robert-nozick),” at libertarianism.org, December 1997.
 
 ## Related Entries
 
-anarchism | ethics: deontological | justice: distributive | libertarianism | Rawls, John | redistribution | rights | utilitarianism: history of utopia, utopianism
+[anarchism](../a/anarchism.md) | [ethics: deontological](../e/ethics-deontological.md) | [justice: distributive](../j/justice-distributive.md) | [libertarianism](../l/libertarianism.md) | [Rawls, John](../r/rawls.md) | [redistribution](../r/redistribution.md) | [rights](../r/rights.md) | [utilitarianism: history of](../u/utilitarianism-history.md) utopia, utopianism
 
 ## Notes（原文脚注）
 

@@ -1,4 +1,5 @@
 # Négritude
+
 **First published Mon May 24, 2010; substantive revision Tue Jan 24, 2023**
 
 *Diagne, Souleymane Bachir*
@@ -153,19 +154,15 @@ To dismiss too quickly Négritude as an essentialism of the past, which might ha
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=negritude). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/negritude/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=negritude&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/negritude/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=negritude" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/negritude/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=negritude&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/negritude/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Pan-Africanism and Pedagogy](http://www.blackculturalstudies.org/m_diawara/panafr.html), by Manthia Diawara
+* [Pan-Africanism and Pedagogy](http://www.blackculturalstudies.org/m_diawara/panafr.html), by Manthia Diawara
 
 ## Related Entries
 
-Africana Philosophy | colonialism | essential vs. accidental properties | existentialism | identity | liberation, philosophy of | Marxism, analytical | Pan-Africanism | race | socialism
+[Africana Philosophy](../a/africana.md) | [colonialism](../c/colonialism.md) | [essential vs. accidental properties](../e/essential-accidental.md) | [existentialism](../e/existentialism.md) | [identity](../i/identity.md) | [liberation, philosophy of](../l/liberation.md) | [Marxism, analytical](../m/marxism-analytical.md) | Pan-Africanism | [race](../r/race.md) | [socialism](../s/socialism.md)
 
 ## Notes（原文脚注）
 

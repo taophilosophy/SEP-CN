@@ -1,4 +1,5 @@
 # Empirical Approaches to Moral Character
+
 **First published Wed Aug 3, 2016; substantive revision Fri Jun 16, 2023**
 
 *Miller, Christian B.*
@@ -17,13 +18,13 @@ This entry will not delve into the debate in psychology (see Miller 2014: chapte
 
 Their broad argumentative strategy proceeded in two stages:
 
-- *Stage One*. Draw on studies in psychology to show that people typically do not have what they call global character traits.
-- *Stage Two*. Show that this is a serious problem for Aristotelian virtue ethics, as well as any other view in normative ethics which is committed in some central way to global character traits.
+* *Stage One*. Draw on studies in psychology to show that people typically do not have what they call global character traits.
+* *Stage Two*. Show that this is a serious problem for Aristotelian virtue ethics, as well as any other view in normative ethics which is committed in some central way to global character traits.
 
 First we need to clarify what global character traits are before diving into the details of the two stages. According to Doris, global character traits have two main features:
 
-- *Consistency*. Character traits are reliably manifested in trait-relevant behavior across a diversity of trait-relevant eliciting conditions that may vary widely in their conduciveness to the manifestation of the trait in question.
-- *Stability*. Character traits are reliably manifested in trait-relevant behavior over iterated trials of similar trait-relevant eliciting conditions (Doris 2002: 22. A third feature he mentions, evaluative integration, does not factor much into his discussion.)[^doris-2002].
+* *Consistency*. Character traits are reliably manifested in trait-relevant behavior across a diversity of trait-relevant eliciting conditions that may vary widely in their conduciveness to the manifestation of the trait in question.
+* *Stability*. Character traits are reliably manifested in trait-relevant behavior over iterated trials of similar trait-relevant eliciting conditions (Doris 2002: 22. A third feature he mentions, evaluative integration, does not factor much into his discussion.)[^doris-2002].
 
 An example would help. Consider temperance. A person with this trait is expected to exhibit it over time in the same kind of situation, say when eating at restaurants. But she is also expected to exhibit it across situations which are relevant to the trait, such as drinking, sexual activity, and so forth, as well as eating at home, eating at airports, eating with friends, eating alone, and the like. The same is true for other examples of what we might call “traditional” virtues, such as courage, honesty, and kindness. Vices like cruelty and dishonesty count as global character traits as well.
 
@@ -33,9 +34,9 @@ With this background in place, let us turn to the two stages.
 
 On the basis of certain studies in psychology, Harman and Doris reasoned roughly as follows (this reconstruction is from Miller 2014: 192)[^miller-2014]:
 
-- If there is widespread possession of the traditional virtues and vices understood as global character traits, then systematic empirical observation using appropriate psychology experiments will reveal most people behaving in a certain kind of way.
-- However, systematic empirical observation using appropriate psychology experiments fails to reveal that most people act in this kind of way.
-- Therefore, there is not widespread possession of the traditional virtues and vices understood as global character traits (for more, see Doris 1998: 505–507; Merritt et al. 2010: 357–358)[^doris-1998][^merritt-2010].
+* If there is widespread possession of the traditional virtues and vices understood as global character traits, then systematic empirical observation using appropriate psychology experiments will reveal most people behaving in a certain kind of way.
+* However, systematic empirical observation using appropriate psychology experiments fails to reveal that most people act in this kind of way.
+* Therefore, there is not widespread possession of the traditional virtues and vices understood as global character traits (for more, see Doris 1998: 505–507; Merritt et al. 2010: 357–358)[^doris-1998][^merritt-2010].
 
 The “behaving in a certain kind of way” is behaving virtuously. This could pertain to behaving virtuously over time in the same situations (stability) or behaving virtuously across situations (cross-situational consistency).
 
@@ -47,9 +48,9 @@ The choice of compassion made a great deal of sense given the state of the empir
 
 Focusing on helping and compassion, here are three of the studies which occupied a central place in their discussion:
 
-- *Dime in the Phone Booth*. The psychologists Isen and Levin had an experimental group find a dime in the coin return slot of a phone booth, whereas the control group did not. Individuals in both groups subsequently had a chance to help pick up dropped papers. 88% in the experimental group helped; only 4% in the control group did (Isen and Levin 1972)[^isen-1972]. There were replication problems with this study, but there are many other studies on the effect of mood on helping which found a similar pattern (see Miller 2013: chapter 3)[^miller-2013].
-- *Lady in Distress*. In the 1969 “Lady in Distress” experiment, participants heard a loud crash in the next room together with a woman’s scream. It sounded like a bookshelf had topped down on her, and cries of pain quickly followed. The question was whether participants would do anything to help. Those who were by themselves helped 70% of the time. But shockingly, if a participant was in the same room with a stranger who didn’t do anything to respond, helping happened only 7% of the time (Latané and Rodin 1969: 193–195; Latané and Darley 1970: 60–63)[^latané-1970][^latané-1969].
-- *Obedience to Authority*. Stanley Milgram’s shock experiments are arguably the most famous in the history of psychology. Especially relevant is experiment five, where a participant had to give a test to an innocent person in another room, and turn up a dial with increasingly greater shocks for each wrong answer. At 270 volts, the test taker demanded to be released from the test and was making agonizing screams. At higher levels the pleas became desperate and hysterical. Nevertheless, under pressure from an authority figure, 80% of participants went at least to 270 volts, and 65% went all the way to the 450 volt XXX level, which was a lethal level of shock (so they thought) (Milgram 1974: 60)[^milgram-1974].
+* *Dime in the Phone Booth*. The psychologists Isen and Levin had an experimental group find a dime in the coin return slot of a phone booth, whereas the control group did not. Individuals in both groups subsequently had a chance to help pick up dropped papers. 88% in the experimental group helped; only 4% in the control group did (Isen and Levin 1972)[^isen-1972]. There were replication problems with this study, but there are many other studies on the effect of mood on helping which found a similar pattern (see Miller 2013: chapter 3)[^miller-2013].
+* *Lady in Distress*. In the 1969 “Lady in Distress” experiment, participants heard a loud crash in the next room together with a woman’s scream. It sounded like a bookshelf had topped down on her, and cries of pain quickly followed. The question was whether participants would do anything to help. Those who were by themselves helped 70% of the time. But shockingly, if a participant was in the same room with a stranger who didn’t do anything to respond, helping happened only 7% of the time (Latané and Rodin 1969: 193–195; Latané and Darley 1970: 60–63)[^latané-1970][^latané-1969].
+* *Obedience to Authority*. Stanley Milgram’s shock experiments are arguably the most famous in the history of psychology. Especially relevant is experiment five, where a participant had to give a test to an innocent person in another room, and turn up a dial with increasingly greater shocks for each wrong answer. At 270 volts, the test taker demanded to be released from the test and was making agonizing screams. At higher levels the pleas became desperate and hysterical. Nevertheless, under pressure from an authority figure, 80% of participants went at least to 270 volts, and 65% went all the way to the 450 volt XXX level, which was a lethal level of shock (so they thought) (Milgram 1974: 60)[^milgram-1974].
 
 Other studies include the Princeton Theological Seminary hurry study (Darley and Batson 1973)[^darley-1973] and the Zimbardo prison experiment (Haney et al. 1973)[^haney-1973].
 
@@ -109,18 +110,18 @@ The responses are organized based on whether they address the first or the secon
 
 The following responses address the argument against global character traits.
 
-- *Deficiencies of Particular Experiments for Evaluating Character*. A natural question to ask is whether the experiments cited by Harman and Doris really do show that most people lack the virtue of compassion. Several philosophers have argued that they do not. For instance, Miller (2003)[^miller-2003] raised questions about *Dime in the Phone Booth*. Serious concerns have arisen about the Zimbardo prison experiment, with calls to remove it from psychology textbooks (Blum 2018)[^blum-2018]. Others have not been convinced that the Milgram experiments and the Darley and Batson Princeton Seminary experiment shed much light on the possession of compassion (see Sreenivasan 2002: 60–61; Annas 2003: 14 (see Other Internet Resources); Adams 2006: 147; Snow 2010: 103–107, 111–116. For general discussion of this line of response, see Montmarquet 2003: 365–368; Russell 2009: 279–287). Concerning bystander intervention studies like “Lady in Distress,” it could be objected that they are carried out artificially in a lab. In one of the only naturalistic studies of bystander interventions ever conducted, Philpot and colleagues (2019) analyzed 219 CCTV video recordings of aggressive behavior in public urban areas in the Netherlands, South Africa, and the United Kingdom. They found that, “at least one bystander intervened in 90.9% of the situations, with an average of 3.76 interveners per video,” although on the flip side the mean number of bystanders at any given incident was 16.29 (Philpot et al. 2019)[^philpot-2019]. If a sufficient number of studies are called into question this way, then stage one of the argument would not go through, and hence it would not matter how exactly the second stage of the argument was meant to go (for criticism of this response, see Russell 2009: 279–287)[^russell-2009].
-- *Competing Virtues*. This next response can be seen as a different version of the previous one. It calls into question the first stage of the Harman/Doris argument by suggesting that the results of the relevant studies are best interpreted, not as demonstrating a lack of virtue, but rather as suggesting the contribution of competing virtues. Or a weaker version of this response would say that, at the very least, Harman and Doris have not done enough to rule out this hypothesis. For instance, instead of saying that the standard Milgram experiment is evidence that most participants did not have the virtue of compassion, perhaps a better interpretation is to say that their compassion was being outweighed by the work of another virtue which seemed at the time to have greater priority (perhaps mistakenly). One candidate for this virtue could be obedience. Or take the *Lady in Distress* study. Here again participants might have had their compassion outweighed by another virtue, such as trust, as they followed the example of the other person in the room who did not respond. Additional candidates for competing virtues could likewise be found for the other studies that get mentioned in this debate (for discussion see Solomon 2003: 53, 55–56; Kamtekar 2004: 473; Kristjánsson 2008: 64–65; Snow 2010: 106. For criticism see Harman 2003: 91; Prinz 2009: 123; Russell 2009: 282–283, 286)[^harman-2003][^kamtekar-2004][^kristjánsson-2008][^prinz-2009][^russell-2009][^snow-2010][^solomon-2003].
-- *Mental States are Important Too*. One claim commonly made in the situationist literature in psychology, was that so-called “situational forces”, as opposed to global character traits or even more familiar folk mental states such as beliefs and desires, are part of the best explanation for our behavior (see for instance Ross and Nisbett 1991: 59; Sabini and Silver 2005: 546–554)[^ross-1991][^sabini-2005]. In a paper published in the journal *Ethics* in 2005, the leading psychologists John Sabini and Maury Silver engaged with the work of Harman and Doris by primarily criticizing this claim. Their approach was to reassess the leading studies such as *Lady in Distress*, in order to show that mental states and perhaps even character traits are indeed central to explaining the results. Summarizing their view, they wrote that, People who must act in such circumstances are confused and inhibited by the anticipation of embarrassment, and that we argue is the lesson to be drawn from social psychological research. People are also, we suggest, unaware of how potent fear of embarrassment is as a motivation for behavior (Sabini and Silver 2005: 559)[^sabini-2005]. Thus in contrast to the claim about situational forces, Sabini and Silver held that psychological causes such as fear of embarrassment are ineliminable from the best explanation and prediction of morally relevant behavior. But they did accept that these studies provide support for the influence of, “features of the immediate situation which are not in themselves of moral significance” (2005: 561). So putting the pieces together, they seemed to hold that psychological dispositions do exist and constitute various character traits, but those character traits end up not being virtuous (for a similar line of response, see Kupperman 2001: 245–247; Solomon 2003: 48, 56; Wielenberg 2006: 471–490; for criticism see Russell 2009: 288; Merritt et al. 2010: 367–369)[^kupperman-2001][^merritt-2010][^russell-2009][^solomon-2003][^wielenberg-2006].
-- *CAPS*. Philosophers such as Nancy Snow and Daniel Russell have made use of the “cognitive-affective personality system” or “CAPS” model in psychology, in developing an Aristotelian response to situationism (Miller 2003; Adams 2006: 131–138; Russell 2009: chapters 8–10; Snow 2010: chapter 1)[^adams-2006][^miller-2003][^russell-2009][^snow-2010]. Because the CAPS model will be covered in the next section, discussion of this response is postponed until then.
+* *Deficiencies of Particular Experiments for Evaluating Character*. A natural question to ask is whether the experiments cited by Harman and Doris really do show that most people lack the virtue of compassion. Several philosophers have argued that they do not. For instance, Miller (2003)[^miller-2003] raised questions about *Dime in the Phone Booth*. Serious concerns have arisen about the Zimbardo prison experiment, with calls to remove it from psychology textbooks (Blum 2018)[^blum-2018]. Others have not been convinced that the Milgram experiments and the Darley and Batson Princeton Seminary experiment shed much light on the possession of compassion (see Sreenivasan 2002: 60–61; Annas 2003: 14 (see Other Internet Resources); Adams 2006: 147; Snow 2010: 103–107, 111–116. For general discussion of this line of response, see Montmarquet 2003: 365–368; Russell 2009: 279–287). Concerning bystander intervention studies like “Lady in Distress,” it could be objected that they are carried out artificially in a lab. In one of the only naturalistic studies of bystander interventions ever conducted, Philpot and colleagues (2019) analyzed 219 CCTV video recordings of aggressive behavior in public urban areas in the Netherlands, South Africa, and the United Kingdom. They found that, “at least one bystander intervened in 90.9% of the situations, with an average of 3.76 interveners per video,” although on the flip side the mean number of bystanders at any given incident was 16.29 (Philpot et al. 2019)[^philpot-2019]. If a sufficient number of studies are called into question this way, then stage one of the argument would not go through, and hence it would not matter how exactly the second stage of the argument was meant to go (for criticism of this response, see Russell 2009: 279–287)[^russell-2009].
+* *Competing Virtues*. This next response can be seen as a different version of the previous one. It calls into question the first stage of the Harman/Doris argument by suggesting that the results of the relevant studies are best interpreted, not as demonstrating a lack of virtue, but rather as suggesting the contribution of competing virtues. Or a weaker version of this response would say that, at the very least, Harman and Doris have not done enough to rule out this hypothesis. For instance, instead of saying that the standard Milgram experiment is evidence that most participants did not have the virtue of compassion, perhaps a better interpretation is to say that their compassion was being outweighed by the work of another virtue which seemed at the time to have greater priority (perhaps mistakenly). One candidate for this virtue could be obedience. Or take the *Lady in Distress* study. Here again participants might have had their compassion outweighed by another virtue, such as trust, as they followed the example of the other person in the room who did not respond. Additional candidates for competing virtues could likewise be found for the other studies that get mentioned in this debate (for discussion see Solomon 2003: 53, 55–56; Kamtekar 2004: 473; Kristjánsson 2008: 64–65; Snow 2010: 106. For criticism see Harman 2003: 91; Prinz 2009: 123; Russell 2009: 282–283, 286)[^harman-2003][^kamtekar-2004][^kristjánsson-2008][^prinz-2009][^russell-2009][^snow-2010][^solomon-2003].
+* *Mental States are Important Too*. One claim commonly made in the situationist literature in psychology, was that so-called “situational forces”, as opposed to global character traits or even more familiar folk mental states such as beliefs and desires, are part of the best explanation for our behavior (see for instance Ross and Nisbett 1991: 59; Sabini and Silver 2005: 546–554)[^ross-1991][^sabini-2005]. In a paper published in the journal *Ethics* in 2005, the leading psychologists John Sabini and Maury Silver engaged with the work of Harman and Doris by primarily criticizing this claim. Their approach was to reassess the leading studies such as *Lady in Distress*, in order to show that mental states and perhaps even character traits are indeed central to explaining the results. Summarizing their view, they wrote that, People who must act in such circumstances are confused and inhibited by the anticipation of embarrassment, and that we argue is the lesson to be drawn from social psychological research. People are also, we suggest, unaware of how potent fear of embarrassment is as a motivation for behavior (Sabini and Silver 2005: 559)[^sabini-2005]. Thus in contrast to the claim about situational forces, Sabini and Silver held that psychological causes such as fear of embarrassment are ineliminable from the best explanation and prediction of morally relevant behavior. But they did accept that these studies provide support for the influence of, “features of the immediate situation which are not in themselves of moral significance” (2005: 561). So putting the pieces together, they seemed to hold that psychological dispositions do exist and constitute various character traits, but those character traits end up not being virtuous (for a similar line of response, see Kupperman 2001: 245–247; Solomon 2003: 48, 56; Wielenberg 2006: 471–490; for criticism see Russell 2009: 288; Merritt et al. 2010: 367–369)[^kupperman-2001][^merritt-2010][^russell-2009][^solomon-2003][^wielenberg-2006].
+* *CAPS*. Philosophers such as Nancy Snow and Daniel Russell have made use of the “cognitive-affective personality system” or “CAPS” model in psychology, in developing an Aristotelian response to situationism (Miller 2003; Adams 2006: 131–138; Russell 2009: chapters 8–10; Snow 2010: chapter 1)[^adams-2006][^miller-2003][^russell-2009][^snow-2010]. Because the CAPS model will be covered in the next section, discussion of this response is postponed until then.
 
 #### 1.2.2 Responses that Address Stage Two
 
 The remaining responses address the link from the evidence against global character traits, to the conclusion that Aristotelian virtue ethics is problematic.
 
-- *Rarity*. Perhaps the most widely used response by defenders of Aristotelian virtue ethics, the rarity response just denies that any reasonable form of the view is committed to the empirical claim that most people have the virtues. Instead, virtue ethics could be true as a normative theory while as a matter of contingent fact people in a given society are doing a poor job of acquiring the virtues (for a few references among many, see DePaul 1999: 150–153; Miller 2003; Kamtekar 2004: 466; Wielenberg 2006: 490; Russell 2009: 170; for criticism of the response, see Annas 2003 (see Other Internet Resources), 2011: 173; Russell 2009: 284). This is not an *ad hoc* revision to the view designed to defend it against situationist challenges. Plato and Aristotle long ago thought that virtue is rare, as have most philosophers working on character throughout the intervening years (see DePaul 1999 on Plato and *Nicomachean Ethics* 1099b29–32, 1103b16–31, 1152a30–34, 1179b25–29, 1180a1–5, 15–19)[^depaul-1999]. As Aristotle wrote, the many naturally obey fear, not shame; they avoid what is base because of the penalties, not because it is disgraceful. For since they live by their feelings, they pursue their proper pleasures and the sources of them, and avoid the opposed pains, and have not even a notion of what is fine and truly pleasant, since they have had no taste of it (*Nicomachean Ethics* 1179b11–16).
-- *Wrong Conception of Aristotelian Character*. Some Aristotelians acknowledged that Harman and Doris succeeded in raising problems for the empirical adequacy of a certain picture of character traits, but they complained that this picture is not a sufficiently nuanced and sophisticated Aristotelian one. Hence Rachana Kamtekar wrote, the character traits conceived of as debunked by situationist social psychological studies have very little to do with character as it is conceived of in traditional virtue ethics. Traditional virtue ethics offers a conception of character far superior to the one under attack by situationism (Kamtekar 2004: 460; for similar claims, see DePaul 1999: 149–150; Kupperman 2001: 241–243; Annas 2003: 13 (see Other Internet Resources), 2011: 172–176). Kamtekar noted several differences. One is that, on the Aristotelian picture, virtues are supposed to be, “dispositions to respond appropriately—in judgment, feeling, and action—to one’s situation” (2004: 477). Furthermore, Aristotle was clear that they require practical wisdom, which is a “disposition to deliberate well about what conduces to the good life in general” (2004: 480). And while the virtues do require cross-situational consistency, this needs to be handled carefully, since it is consistency relative to the individual’s own outlook on life, as shaped by her values, goals, plans, and the like. So to outside observers, someone might be acting very inconsistently, but from her own perspective the pattern of behavior makes perfect sense (2004: 485, for criticism of this response, see Adams 2006: 121; Sosa 2009: 280–283; Merritt et al. 2010: 358–360)[^adams-2006][^merritt-2010][^sosa-2009].
-- *Aristotelian Conception of Character is the Wrong Conception*. Other participants in this discussion have shown less interest in defending Aristotelian conceptions of character. Instead they wanted to see what non-Aristotelian accounts have to offer, and whether they can better accommodate studies like those cited above. Three examples of philosophers who have gone in this direction are Maria Merritt, who supported a Humean account, Eric Wielenberg, who supported a Kantian account, and Edward Slingerland, who supported a Confucian account (Merritt 2000; Wielenberg 2006: 466, 469; Slingerland 2011)[^merritt-2000][^slingerland-2011][^wielenberg-2006].
+* *Rarity*. Perhaps the most widely used response by defenders of Aristotelian virtue ethics, the rarity response just denies that any reasonable form of the view is committed to the empirical claim that most people have the virtues. Instead, virtue ethics could be true as a normative theory while as a matter of contingent fact people in a given society are doing a poor job of acquiring the virtues (for a few references among many, see DePaul 1999: 150–153; Miller 2003; Kamtekar 2004: 466; Wielenberg 2006: 490; Russell 2009: 170; for criticism of the response, see Annas 2003 (see Other Internet Resources), 2011: 173; Russell 2009: 284). This is not an *ad hoc* revision to the view designed to defend it against situationist challenges. Plato and Aristotle long ago thought that virtue is rare, as have most philosophers working on character throughout the intervening years (see DePaul 1999 on Plato and *Nicomachean Ethics* 1099b29–32, 1103b16–31, 1152a30–34, 1179b25–29, 1180a1–5, 15–19)[^depaul-1999]. As Aristotle wrote, the many naturally obey fear, not shame; they avoid what is base because of the penalties, not because it is disgraceful. For since they live by their feelings, they pursue their proper pleasures and the sources of them, and avoid the opposed pains, and have not even a notion of what is fine and truly pleasant, since they have had no taste of it (*Nicomachean Ethics* 1179b11–16).
+* *Wrong Conception of Aristotelian Character*. Some Aristotelians acknowledged that Harman and Doris succeeded in raising problems for the empirical adequacy of a certain picture of character traits, but they complained that this picture is not a sufficiently nuanced and sophisticated Aristotelian one. Hence Rachana Kamtekar wrote, the character traits conceived of as debunked by situationist social psychological studies have very little to do with character as it is conceived of in traditional virtue ethics. Traditional virtue ethics offers a conception of character far superior to the one under attack by situationism (Kamtekar 2004: 460; for similar claims, see DePaul 1999: 149–150; Kupperman 2001: 241–243; Annas 2003: 13 (see Other Internet Resources), 2011: 172–176). Kamtekar noted several differences. One is that, on the Aristotelian picture, virtues are supposed to be, “dispositions to respond appropriately—in judgment, feeling, and action—to one’s situation” (2004: 477). Furthermore, Aristotle was clear that they require practical wisdom, which is a “disposition to deliberate well about what conduces to the good life in general” (2004: 480). And while the virtues do require cross-situational consistency, this needs to be handled carefully, since it is consistency relative to the individual’s own outlook on life, as shaped by her values, goals, plans, and the like. So to outside observers, someone might be acting very inconsistently, but from her own perspective the pattern of behavior makes perfect sense (2004: 485, for criticism of this response, see Adams 2006: 121; Sosa 2009: 280–283; Merritt et al. 2010: 358–360)[^adams-2006][^merritt-2010][^sosa-2009].
+* *Aristotelian Conception of Character is the Wrong Conception*. Other participants in this discussion have shown less interest in defending Aristotelian conceptions of character. Instead they wanted to see what non-Aristotelian accounts have to offer, and whether they can better accommodate studies like those cited above. Three examples of philosophers who have gone in this direction are Maria Merritt, who supported a Humean account, Eric Wielenberg, who supported a Kantian account, and Edward Slingerland, who supported a Confucian account (Merritt 2000; Wielenberg 2006: 466, 469; Slingerland 2011)[^merritt-2000][^slingerland-2011][^wielenberg-2006].
 
 #### 1.2.3 Conclusion
 
@@ -130,9 +131,9 @@ Let me conclude this discussion with two points. First, we should briefly consid
 
 Here, then, are a few of the leading options for what a positive story about most people’s actual character might look like:
 
-- Most people have the vices, such as dishonesty and cowardice, which are global character traits as well. Harman and Doris claim that this position is empirically inadequate too, but not everyone agrees (Bates and Kleingeld 2018)[^bates-2018].
-- Most people have local character traits, which are virtues and vices restricted to narrow types of situations such as the courtroom or the bar. Harman seems to be amenable to this position, and Doris explicitly accepts it (Doris 1998: 507–508, 2002: 23, 25, 64)[^doris-1998][^doris-2002].
-- Most people have mixed character traits, which are global traits that are neither good enough to qualify as virtues nor bad enough to qualify as vices. They are constituted by some morally positive and some morally negative dispositions. Miller (2013, 2014)[^miller-2013][^miller-2014] develops this position at length.
+* Most people have the vices, such as dishonesty and cowardice, which are global character traits as well. Harman and Doris claim that this position is empirically inadequate too, but not everyone agrees (Bates and Kleingeld 2018)[^bates-2018].
+* Most people have local character traits, which are virtues and vices restricted to narrow types of situations such as the courtroom or the bar. Harman seems to be amenable to this position, and Doris explicitly accepts it (Doris 1998: 507–508, 2002: 23, 25, 64)[^doris-1998][^doris-2002].
+* Most people have mixed character traits, which are global traits that are neither good enough to qualify as virtues nor bad enough to qualify as vices. They are constituted by some morally positive and some morally negative dispositions. Miller (2013, 2014)[^miller-2013][^miller-2014] develops this position at length.
 
 Clearly much additional work is needed to better understand how our characters are actually put together.
 
@@ -158,11 +159,11 @@ During the subsequent decades, he proceeded to develop what came to be known as 
 
 *Cognitive-affective units* are the basic building blocks of the CAPS model. They are not global character traits, but rather specific mental states and processes. Here is Mischel’s list from the 1973 paper (Mischel 1973: 265, 275; for an updated version, see Mischel and Shoda 1995: 252)[^mischel-1973][^mischel-1995]:
 
-- Behavior-outcome and stimulus-outcome expectancies in particular situations
-- Subjective stimulus values
-- Self-regulatory systems and plans
-- Construction competencies
-- Encoding strategies and personal constructs
+* Behavior-outcome and stimulus-outcome expectancies in particular situations
+* Subjective stimulus values
+* Self-regulatory systems and plans
+* Construction competencies
+* Encoding strategies and personal constructs
 
 Despite this sophisticated terminology, what Mischel is referring to is perfectly familiar. The first item has to do with instrumental beliefs (beliefs about the best means to an end), the second with desires, the third with goals and plans, and the final two with general capacities to process incoming information and perform mental and physical behaviors (for further discussion, see Mischel 1973, 1984: 353, 2004: 4–5, 11, 2009: 284; Shoda 1999: 165–171)[^mischel-1973][^mischel-1984][^mischel-2004][^mischel-2009][^shoda-1999].
 
@@ -248,9 +249,9 @@ But instead of unpacking these issues more, let’s turn to the Big Five directl
 
 Using this idea, Goldberg compiled long lists of trait words found in ordinary language. These are three adjectives from his 1992 list of 100 Unipolar Markers (Goldberg 1992: 41)[^goldberg-1992]:
 
-- Fearful
-- Fretful
-- Generous
+* Fearful
+* Fretful
+* Generous
 
 To pare down his list, Goldberg asked study participants to rate from 1 (extremely inaccurate) to 9 (extremely accurate) how well a particular trait described themselves or others. Then using factor analysis, Goldberg could see which trait adjectives are closely related to each other, thereby making it reasonable to posit a “factor” or “latent variable” which could serve as a more fundamental underlying trait (Goldberg 1990, 1992, 1993 and Saucier and Goldberg 1996a; for an introduction to factor analysis in psychology, see Leary 2004: 187–192)[^goldberg-1990][^goldberg-1992][^goldberg-1993][^leary-2004][^saucier-1996a]. Fearful and fretful, not surprisingly, were highly correlated, and were categorized under the heading of “neuroticism” in the Big Five.
 
@@ -258,19 +259,19 @@ A separate line of research also arrived at the Big Five taxonomy. Here the idea
 
 While there are many personality questionnaire used in Big Five research (such as the NEO-FFI, HEXACO, TDA, BFAS, and BFI), it appears that the NEO-PI-R, developed by the prominent personality psychologists Robert McCrae and Paul Costa, continues to be the most popular choice. Here are three examples of items participants might have to respond to in taking it (NEO-PI-R Item Booklet-Form S: 3):
 
-- I am easily frightened.
-- I don’t get much pleasure from chatting with people.
-- I don’t take civic duties like voting very seriously.
+* I am easily frightened.
+* I don’t get much pleasure from chatting with people.
+* I don’t take civic duties like voting very seriously.
 
 They would be asked to respond on a 1 to 5 scale anchored on *strongly disagree* to *strongly agree*. Factor analysis would then be run on this questionnaire data as well.
 
 Many more analyses have been performed with both adjective and questionnaire data, and using self, friend, spouse, employer, and expert reports (McCrae 1982; McCrae and Costa 1987; Piedmont 1998: 52–56, chapter 5)[^mccrae-1982][^mccrae-1987][^piedmont-1998]. Extensive cross-cultural work has also been done with the items being translated into dozens of languages (McCrae and Costa 1997; Piedmont 1998: 43–46, 73–74; Caprara and Cervone 2000: 73–75)[^caprara-2000][^mccrae-1997][^piedmont-1998]. What often seems to emerge are five basic or core personality traits (for a very helpful review, see John et al. 2008a)[^john-2008a]:
 
-- Extraversion (also labeled Surgency, Energy, Enthusiasm)
-- Agreeableness (also labeled Altruism, Affection)
-- Conscientiousness (also labeled Constraint, Control of Impulse)
-- Neuroticism (also labeled Emotional Instability, Negative Emotionality, Nervousness)
-- Openness (also labeled Intellect, Culture, Originality, Open-Mindedness)
+* Extraversion (also labeled Surgency, Energy, Enthusiasm)
+* Agreeableness (also labeled Altruism, Affection)
+* Conscientiousness (also labeled Constraint, Control of Impulse)
+* Neuroticism (also labeled Emotional Instability, Negative Emotionality, Nervousness)
+* Openness (also labeled Intellect, Culture, Originality, Open-Mindedness)
 
 If it turns out that these five core personality traits are cross-culturally universal, then for any given person, you can capture much (some Big Five researchers would even say all) of her personality by determining her standing on these five dimensions. In a large group of people, you would naturally expect to see differences in their comparative standings, with some individuals being high on agreeableness and others not, for instance.
 
@@ -281,7 +282,7 @@ In cases where you can arrive at Big Five personality ratings for a given person
 The five personality traits in the Big Five taxonomy do not, however, constitute the only personality traits. With respect to each of these traits, researchers have identified various sub-traits or “facets” that are less broad and are said to have the advantage of being more accurate. Unfortunately, when it comes to the facet level of traits, there is a lot more controversy in the literature, including how many facets there are for each of the Big Five traits as well as what to call them (Costa and McCrae 1995: 24–27; McCrae and Costa 2003: 47; Ozer and Benet-Martínez 2006: 403; Crowe et al. 2018)[^costa-1995][^crowe-2018][^mccrae-2003][^ozer-2006]. Here, though, is one widely used version from McCrae and Costa’s work, which appeals to 30 facets (Costa and McCrae 1995: 28)[^costa-1995]:
 
 | Neuroticism | Anxiety, Angry Hostility, Depression, Self-Consciousness, Impulsiveness, Vulnerability |
-| --- | --- |
+| ----------- | -------------------------------------------------------------------------------------- |
 | Extraversion | Warmth, Gregariousness, Assertiveness, Activity, Excitement Seeking, Positive Emotions |
 | Openness to Experience | Fantasy, Aesthetics, Feelings, Actions, Ideas, Values |
 | Agreeableness | Trust, Straightforwardness, Altruism, Compliance, Modesty, Tender-Mindedness |
@@ -301,14 +302,14 @@ To be fair, the psychologists Ashton and Lee have long argued that the Big Five 
 
 Suppose further additions were made to get to a complete taxonomy. The second worry that arises is methodological. Measures of Big Five traits are questionnaire measures. Unfortunately, the items used tend to have questionable relevance to the traditional moral virtues. Consider, for instance, the agreeableness facet of “altruism”, which researchers tend to characterize in a way that makes it sound quite close to the virtue of compassion (Costa and McCrae 1992: 18)[^costa-1992][^mccrae-1992]. Here are the questionnaire items for altruism from McCrae and Costa’s NEO-PI-R (where “R” is for a reversed item) (Costa and McCrae 1992: 72)[^costa-1992][^mccrae-1992]:
 
-- Some people think I’m selfish and egotistical. (R)
-- I try to be courteous to everyone I meet.
-- Some people think of me as cold and calculating. (R)
-- I generally try to be thoughtful and considerate.
-- I’m not known for my generosity. (R)
-- Most people I know like me.
-- I think of myself as a charitable person.
-- I go out of my way to help others if I can.
+* Some people think I’m selfish and egotistical. (R)
+* I try to be courteous to everyone I meet.
+* Some people think of me as cold and calculating. (R)
+* I generally try to be thoughtful and considerate.
+* I’m not known for my generosity. (R)
+* Most people I know like me.
+* I think of myself as a charitable person.
+* I go out of my way to help others if I can.
 
 Four of the items are concerned with the impressions we make on others and how they think of us, rather than how we ourselves are. Arguably two of them are better connected to manners and politeness, and one to social liking, with not one item assessing altruistic motivation. Indeed, only the final item asks directly about helping behavior at all.
 
@@ -320,11 +321,11 @@ In fact, it is going to follow, at least on this particular way of unpacking the
 
 Many moral philosophers are likely going to be concerned about how helpful such an approach will be to their own work on character. For they typically accept the following assumption:
 
-- (A1) A person cannot have the virtue of honesty and the opposing vice of dishonesty as part of her character at the same time.
+* (A1) A person cannot have the virtue of honesty and the opposing vice of dishonesty as part of her character at the same time.
 
 But that assumption is rejected in this research. Furthermore, many philosophers would also accept that:
 
-- (A2)Virtues and vices are threshold concepts.
+* (A2)Virtues and vices are threshold concepts.
 
 What this means is that not everyone’s character automatically qualifies as having a given virtue or vice. There are normative standards that a character trait has to meet to be “good enough” to count as a virtue or “bad enough” to count as a vice. But again this assumption is violated by the Big Five taxonomy, at least as understood above.
 
@@ -372,7 +373,7 @@ Using these criteria, Peterson and Seligman arrived at a classification with 6 �
 Together the virtues and character strengths make up the official VIA classification (2004: 29–30):
 
 | Wisdom | Creativity Curiosity Open-mindedness Love of Learning Perspective |
-| --- | --- |
+| ------ | ----------------------------------------------------------------- |
 | Courage | Bravery Persistence Integrity Vitality |
 | Humanity | Love Kindness Social Intelligence |
 | Justice | Citizenship Fairness Leadership |
@@ -385,9 +386,9 @@ First, Peterson and Seligman are explicit that they do not think this classifica
 
 Research making use of the VIA has been extensive, with many studies in particular looking at correlations between particular character strengths and other variables like health and educational success (for a review, see Niemiec 2013)[^niemiec-2013]. Peterson and Seligman have also developed several assessment tools for character strengths, the main one of which is the VIA-IS. This 240 item measure uses a 5-point Likert scale anchored on “very much like me” and “very much unlike me” (2004: 629). Some example of its items include (2004: 629):
 
-- I am never too busy to help a friend. [kindness]
-- I always keep my promises. [integrity]
-- I have great difficulty accepting love from anyone. [love]
+* I am never too busy to help a friend. [kindness]
+* I always keep my promises. [integrity]
+* I have great difficulty accepting love from anyone. [love]
 
 Anyone can take the survey for free at the VIA Institute for Character website (see the Other Internet Resources) and learn what their “signature strengths” are.
 
@@ -427,21 +428,17 @@ This entry has briefly reviewed and critically evaluated four different approach
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-character-empirical). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-character-empirical/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-character-empirical&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/moral-character-empirical/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-character-empirical" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-character-empirical/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-character-empirical&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-character-empirical/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Annas, Julia, 2003, “[Virtue Ethics and Social Psychology](http://hdl.handle.net/1811/32006)”, talk at Ohio State University Mershon Center.
-- [The Hexaco Personality Inventory](http://hexaco.org/)
-- [VIA Institute on Character](https://www.viacharacter.org/www/)
+* Annas, Julia, 2003, “[Virtue Ethics and Social Psychology](http://hdl.handle.net/1811/32006)”, talk at Ohio State University Mershon Center.
+* [The Hexaco Personality Inventory](http://hexaco.org/)
+* [VIA Institute on Character](https://www.viacharacter.org/www/)
 
 ## Related Entries
 
-character, moral | ethics: ancient | ethics: virtue | experimental moral philosophy | happiness | moral psychology: empirical approaches
+[character, moral](../m/moral-character.md) | [ethics: ancient](../e/ethics-ancient.md) | [ethics: virtue](../e/ethics-virtue.md) | [experimental moral philosophy](../e/experimental-moral.md) | [happiness](../h/happiness.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md)
 
 ### Acknowledgments
 

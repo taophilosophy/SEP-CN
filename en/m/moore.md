@@ -1,4 +1,5 @@
 # George Edward Moore
+
 **First published Fri Mar 26, 2004**
 
 *Baldwin, Tom*
@@ -142,19 +143,15 @@ This case is typical. Moore had an unparalleled ability for identifying philosop
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moore). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moore/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moore&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/moore/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moore" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moore/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moore&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/moore/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [G.E. Moore](http://www.philosophypages.com/ph/moor.htm) (maintained by Garth Kemerling)
+* [G.E. Moore](http://www.philosophypages.com/ph/moor.htm) (maintained by Garth Kemerling)
 
 ## Related Entries
 
-analysis | Ayer, Alfred Jules | Bradley, Francis Herbert | consequentialism | Kant, Immanuel | metaethics | Moore, George Edward: moral philosophy | moral non-naturalism | naturalism: moral | perception: epistemological problems of | perception: the problem of | propositions | reasons for action: justification, motivation, explanation | Reid, Thomas | Russell, Bertrand | sense data | skepticism | supervenience | truth: identity theory of | value: intrinsic vs. extrinsic | Wittgenstein, Ludwig
+[analysis](../a/analysis.md) | [Ayer, Alfred Jules](../a/ayer.md) | [Bradley, Francis Herbert](../b/bradley.md) | [consequentialism](../c/consequentialism.md) | [Kant, Immanuel](../k/kant.md) | [metaethics](../m/metaethics.md) | [Moore, George Edward: moral philosophy](../m/moore-moral.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [naturalism: moral](../n/naturalism-moral.md) | [perception: epistemological problems of](../p/perception-episprob.md) | [perception: the problem of](../p/perception-problem.md) | [propositions](../p/propositions.md) | [reasons for action: justification, motivation, explanation](../r/reasons-just-vs-expl.md) | [Reid, Thomas](../r/reid.md) | [Russell, Bertrand](../r/russell.md) | [sense data](../s/sense-data.md) | [skepticism](../s/skepticism.md) | [supervenience](../s/supervenience.md) | [truth: identity theory of](../t/truth-identity.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md) | [Wittgenstein, Ludwig](../w/wittgenstein.md)
 
 [^nature-1899]: ‘The Nature of Judgment’ *Mind* 8 (1899) 176-93. Reprinted in \**G. E. Moore: Selected Writings*1-19.
 

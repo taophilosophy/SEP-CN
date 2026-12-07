@@ -2,7 +2,7 @@
 
 > （《neuroscience》词条补充材料，源：plato.stanford.edu/entries/neuroscience/figure2.html）
 
-#### Supplement to The Philosophy of Neuroscience
+## Supplement to The Philosophy of Neuroscience
 
 ## Figure 2: Learning characterized as gradient descent in error-synaptic weight space
 

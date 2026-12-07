@@ -1,4 +1,5 @@
 # Nicolai Hartmann
+
 **First published Sun Jul 1, 2012; substantive revision Tue Feb 17, 2026**
 
 *Peterson, Keith, Poli, Roberto*
@@ -168,7 +169,7 @@ The following abbreviations were used:
 > Abbreviations for works in German
 >
 > | A | = | *Der Aufbau der realen Welt* |
-> | --- | --- | --- |
+> | - | - | ---------------------------- |
 > | ELO | = | “Erkenntnis im Lichte der Ontologie” |
 > | ME | = | *Grundzüge einer Metaphysik der Erkenntnis* |
 > | N | = | *Philosophie der Natur* |
@@ -178,7 +179,7 @@ The following abbreviations were used:
 > Abbreviations for works cited in English translation:
 >
 > | AE | = | *Aesthetics* |
-> | --- | --- | --- |
+> | -- | - | ------------ |
 > | ET1 | = | *Ethics* (Volume 1: Moral Phenomena) |
 > | ET2 | = | *Ethics* (Volume 2: Moral Values) |
 > | ET3 | = | *Ethics* (Volume 3: Moral Freedom) |
@@ -200,21 +201,17 @@ For a complete list, see the [Bibliography of Hartmann’s Publications](http://
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nicolai-hartmann). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/nicolai-hartmann/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=nicolai-hartmann&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/nicolai-hartmann/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nicolai-hartmann" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/nicolai-hartmann/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=nicolai-hartmann&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/nicolai-hartmann/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Nicolai Hartmann Society](http://nicolaihartmannsociety.org/)
-- [Bibliography of Books on Hartmann since 2000](http://nicolaihartmannsociety.org/hartmanns-works/books-on-hartmann-since-2000/), at the Nicolai Hartmann Society.
-- [Bibliography of Articles on Hartmann since 2000](http://nicolaihartmannsociety.org/hartmanns-works/papers-on-hartmann-since-2000/), at the Nicolai Hartmann Society.
+* [The Nicolai Hartmann Society](http://nicolaihartmannsociety.org/)
+* [Bibliography of Books on Hartmann since 2000](http://nicolaihartmannsociety.org/hartmanns-works/books-on-hartmann-since-2000/), at the Nicolai Hartmann Society.
+* [Bibliography of Articles on Hartmann since 2000](http://nicolaihartmannsociety.org/hartmanns-works/papers-on-hartmann-since-2000/), at the Nicolai Hartmann Society.
 
 ## Related Entries
 
-categories | epistemology | existence | Kant, Immanuel | modality: varieties of | neo-Kantianism | Rickert, Heinrich | transcendental arguments | value theory
+[categories](../c/categories.md) | [epistemology](../e/epistemology.md) | [existence](../e/existence.md) | [Kant, Immanuel](../k/kant.md) | [modality: varieties of](../m/modality-varieties.md) | [neo-Kantianism](../n/neo-kantianism.md) | [Rickert, Heinrich](../h/heinrich-rickert.md) | [transcendental arguments](../t/transcendental-arguments.md) | [value theory](../v/value-theory.md)
 
 ### Acknowledgments
 

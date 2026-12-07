@@ -1,4 +1,5 @@
 # Model Organisms
+
 **First published Fri Jul 24, 2026**
 
 *Dietrich, Michael, Nemati, Nedah*
@@ -111,31 +112,11 @@ As much as some philosophers may want to separate features included in a reperto
 
 Each model organism has its own unique repertoire, even if they share some commonalities. This allows Ankeny and Leonelli to explain why the mouse repertoire is different from the *Drosophila* repertoire, for instance. Importantly, while repertoires are complex and contingent, not every organism develops or sustains one. Even some of the canonical model organisms, such as *Xenopus*, faltered in the development of its repertoire early on. Other organisms, such as planaria or axolotls, have been widely used in biological research, but, according to Ankeny and Leonelli, do not have all of the features found in the repertoires of the most successful model organisms. For them, this is a valid reason to not consider them as model organisms. Putting aside what gets to be called a model organism for a moment, Ankeny and Leonelli’s repertoire concept offers a way to explain the historical success and distinctiveness of the canonical model organisms. They have identified important features of scientific practice among different organismal systems that explain differences in research output and impact among organismal research communities.
 
-*Table 1a*
+<table> <caption>Table 1a</caption> <thead> <tr> <td colspan="2">Characteristics of the Organism</td> </tr> </thead> <tbody> <tr> <td class="wid40"><em>Natural or Intrinsic</em></td> <td> <ul class="hanging notopmargin dense"> <li>Tractability in the lab</li> <li>Length of life cycle</li> <li>Fertility rates and ease of breeding</li> <li>Size of organism</li> <li>Ease of storage</li> <li>Size of genome</li> <li>Physical accessibility of features of interest</li> </ul> </td> </tr> <tr> <td class="wid40"><em>Induced/uncovered through experimental interaction and transfer to lab</em></td> <td> <ul class="hanging notopmargin dense"> <li>Mutability of specimens</li> <li>Response to lab environment</li> <li>Availability</li> </ul> </td> </tr> <tr> <td class="wid40"><em>Attributed to or projected onto the organism by researchers</em></td> <td> <ul class="hanging notopmargin dense"> <li>Representational scope</li> <li>Representational target</li> <li>Power as genetic tools</li> <li>Ability to serve as the basis for comparisons to other organisms</li> <li>Multi-disciplinary usefulness leading to cross-level integration</li> </ul> </td> </tr> </tbody> </table>
 
-| Characteristics of the Organism |   |
-| --- | --- |
-| *Natural or Intrinsic* | Tractability in the lab Length of life cycle Fertility rates and ease of breeding Size of organism Ease of storage Size of genome Physical accessibility of features of interest |
-| *Induced/uncovered through experimental interaction and transfer to lab* | Mutability of specimens Response to lab environment Availability |
-| *Attributed to or projected onto the organism by researchers* | Representational scope Representational target Power as genetic tools Ability to serve as the basis for comparisons to other organisms Multi-disciplinary usefulness leading to cross-level integration |
+<table> <caption>Table 1b</caption> <thead> <tr> <td colspan="2">Characteristics of the Community</td> </tr> </thead> <tbody> <tr> <td class="wid40"><em>Conceptual commitments</em></td> <td> <ul class="hanging notopmargin dense"> <li>Evolutionary conservation</li> <li>Holistic, inter-level approach to organisms</li> <li>Focus on organisms in isolation from environment</li> </ul> </td> </tr> <tr> <td class="wid40"><em>Available technologies</em></td> <td> <ul class="hanging notopmargin dense"> <li>Well-developed community databases</li> <li>Fit with available instruments and tools</li> </ul> </td> </tr> <tr> <td class="wid40"><em>Shared skills and practices</em></td> <td> <ul class="hanging notopmargin dense"> <li>Commitment to free exchange of materials, data, and knowledge</li> <li>Ability to move across biological subfields</li> <li>Public relations skills in attracting funding and attention from outside the scientific community</li> </ul> </td> </tr> <tr> <td class="wid40"><em>Institutional organization</em></td> <td> <ul class="hanging notopmargin dense"> <li>Charismatic leaders with strong organizational and scientific skills</li> <li>Efficient and accessible stock centers</li> <li>Common communication venues and institutions</li> </ul> </td> </tr> <tr> <td class="wid40"><em>Dependable funding sources</em></td> <td> <ul class="hanging notopmargin dense"> <li>Long-term support from governmental funding</li> <li>Strategies to secure that funding</li> </ul> </td> </tr> </tbody> </table>
 
-*Table 1b*
-
-| Characteristics of the Community |   |
-| --- | --- |
-| *Conceptual commitments* | Evolutionary conservation Holistic, inter-level approach to organisms Focus on organisms in isolation from environment |
-| *Available technologies* | Well-developed community databases Fit with available instruments and tools |
-| *Shared skills and practices* | Commitment to free exchange of materials, data, and knowledge Ability to move across biological subfields Public relations skills in attracting funding and attention from outside the scientific community |
-| *Institutional organization* | Charismatic leaders with strong organizational and scientific skills Efficient and accessible stock centers Common communication venues and institutions |
-| *Dependable funding sources* | Long-term support from governmental funding Strategies to secure that funding |
-
-*Table 1c*
-
-| Characteristics of the Broader Landscape |   |
-| --- | --- |
-| *Fit with political and social goals* | Vision of basic molecular research as grounding innovation in medicine and agriculture |
-| *Intellectual property regime* | Free or otherwise well-regulated exchange of materials, techniques, and data |
-| *Institutional buy-in* | Existence of institutions willing to invest in model organism research |
+<table> <caption>Table 1c</caption> <thead> <tr> <td colspan="2">Characteristics of the Broader Landscape</td> </tr> </thead> <tbody> <tr> <td class="wid40"><em>Fit with political and social goals</em></td> <td> <ul class="hanging notopmargin dense"> <li>Vision of basic molecular research as grounding innovation in medicine and agriculture</li> </ul> </td> </tr> <tr> <td class="wid40"><em>Intellectual property regime</em></td> <td> <ul class="hanging notopmargin dense"> <li>Free or otherwise well-regulated exchange of materials, techniques, and data</li> </ul> </td> </tr> <tr> <td class="wid40"><em>Institutional buy-in</em></td> <td> <ul class="hanging notopmargin dense"> <li>Existence of institutions willing to invest in model organism research</li> </ul> </td> </tr> </tbody> </table>
 
 *Table 1a,b,c.* Components of the Model Organisms Repertoire (After Ankeny and Leonelli 2020, 43–44)[^ankeny-2020].
 
@@ -164,7 +145,7 @@ While cost has been an important factor in the selection of particular model org
 This mix of practical and biological reasons for organism choice is very common (Dietrich et al. 2020)[^dietrich-2020]. However, Rubio-Aliaga also includes important community features that support research on a specific organism. In her words, “the use of a model organism is reinforced by a large scientific community behind it, which promotes the interchange of knowledge and tools, such as mutant or bioinformatic resources” (Rubio-Aliaga 2012, 17)[^rubio-aliaga-2012]. These kinds of features figure prominently in Ankeny and Leonelli’s analysis of model organism success (Ankeny and Leonelli 2020, see section 3.3)[^ankeny-2020]. From scientists’ accounts, Dietrich and his collaborators articulated a list of twenty criteria (Table 2) that may be used in selection of an organism for biological research (Dietrich et al. 2020)[^dietrich-2020]. These criteria were grouped into five clusters: access, tractability, resourcing, economies, and promise. Choice of an organism using these clusters and criteria involves multiple criteria in a heavily contextualized judgement that may weigh criteria against each other and force researchers to refine their understanding of the criteria and the capabilities of the organisms under consideration.
 
 | Cluster | Criteria |
-| --- | --- |
+| ------- | -------- |
 | (A) Access | (1) Ease of Supply (2) Phenomenal Access (3) Ethical Considerations |
 | (B) Tractability | (4) Standardization (5) Viability and Durability (6) Responsiveness (7) Availability of Methods and Techniques (8) Researcher Risks |
 | (C) Resourcing | (9) Previous Use (10) Epistemic Resources (11) Training Requirements (12) Informational Resources |
@@ -223,40 +204,36 @@ The goal of replacing animal models may be admired and even mandated, but the su
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=model-organisms). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/model-organisms/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=model-organisms&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/model-organisms/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=model-organisms" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/model-organisms/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=model-organisms&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/model-organisms/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Cited Resources
 
-- Lauer, Michael, 2016, “[Model Organisms, Part 3: A Look at All RPGs for Six Models](https://web.archive.org/web/20161220025927/https://nexus.od.nih.gov/all/2016/08/24/model-organisms-part-3-a-look-at-all-rpgs-for-six-models/)”, *Open Mike Blog*, August 24, 2016.
-- Lindsey, Jack, Samuel A. Ocko, Surya Ganguli, and Stephane Deny, 2019, “[A Unified Theory of Early Visual Representations from Retina to Cortex through Anatomically Constrained Deep CNNs](https://doi.org/10.48550/arXiv.1901.0094)”, arXiv:1901.00945
-- Millière, Raphaël and Cameron Buckner, 2024, “[A Philosophical Introduction to Language Models – Part II: The Way Forward](https://doi.org/10.48550/arXiv.2405.03207)”, arXiv:2405.03207
-- National Institutes of Health, 2000a, “[Model Organisms for Biomedical Research](https://web.archive.org/web/20000815070936/http://www.nih.gov/science/models/)”, February 1, 2000.
-- National Institutes of Health, 2000b, “[Currently Funded Activities and Resources Responsive to the Non-Mammalian Models Workshop Recommendations, February 1999](https://web.archive.org/web/20000818150329/http://www.nih.gov/science/models/activities/)”, August 18, 2000.
-- National Institutes of Health, 2009, “[Model Organisms for Biomedical Research](https://web.archive.org/web/20000815070936/http://www.nih.gov/science/models/)”, August 30, 2009.
-- Rorot, Wiktor, 2025, “[Looking for Keys in Model Organisms: Interpreting and Keying-up in Basal Cognition](https://philsci-archive.pitt.edu/27054/)”.
+* Lauer, Michael, 2016, “[Model Organisms, Part 3: A Look at All RPGs for Six Models](https://web.archive.org/web/20161220025927/https://nexus.od.nih.gov/all/2016/08/24/model-organisms-part-3-a-look-at-all-rpgs-for-six-models/)”, *Open Mike Blog*, August 24, 2016.
+* Lindsey, Jack, Samuel A. Ocko, Surya Ganguli, and Stephane Deny, 2019, “[A Unified Theory of Early Visual Representations from Retina to Cortex through Anatomically Constrained Deep CNNs](https://doi.org/10.48550/arXiv.1901.0094)”, arXiv:1901.00945
+* Millière, Raphaël and Cameron Buckner, 2024, “[A Philosophical Introduction to Language Models – Part II: The Way Forward](https://doi.org/10.48550/arXiv.2405.03207)”, arXiv:2405.03207
+* National Institutes of Health, 2000a, “[Model Organisms for Biomedical Research](https://web.archive.org/web/20000815070936/http://www.nih.gov/science/models/)”, February 1, 2000.
+* National Institutes of Health, 2000b, “[Currently Funded Activities and Resources Responsive to the Non-Mammalian Models Workshop Recommendations, February 1999](https://web.archive.org/web/20000818150329/http://www.nih.gov/science/models/activities/)”, August 18, 2000.
+* National Institutes of Health, 2009, “[Model Organisms for Biomedical Research](https://web.archive.org/web/20000815070936/http://www.nih.gov/science/models/)”, August 30, 2009.
+* Rorot, Wiktor, 2025, “[Looking for Keys in Model Organisms: Interpreting and Keying-up in Basal Cognition](https://philsci-archive.pitt.edu/27054/)”.
 
 ### Other Resources
 
-- [Model Organisms](https://public.csr.nih.gov/FAQs/ReviewersFAQs/ModelOrganisms), FAQ for Reviewers, Center for Scientific Review (NIH)
-- [Model Organism Sharing Policy](https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/other/model-organism), Policy and Compliance (NIH)
-- [The Natural History of Model Organisms](https://elifesciences.org/collections/8de90445/the-natural-history-of-model-organisms) edited by Ian Baldwin et al. (eLife Collection)
-- [What is a mouse model?](https://www.jax.org/why-the-mouse/model), (The Jackson Laboratory)
-- Organism Databases:
-- [Flybase](https://flybase.org/)
-- [Rat Genome Database](https://rgd.mcw.edu/)
-- [Saccharomyces Genome Database (SGD)](https://www.yeastgenome.org/)
-- [The Arabidopsis Information Resource (TAIR)](https://www.arabidopsis.org/)
-- [Worm Atlas](http://www.wormatlas.org/)
+* [Model Organisms](https://public.csr.nih.gov/FAQs/ReviewersFAQs/ModelOrganisms), FAQ for Reviewers, Center for Scientific Review (NIH)
+* [Model Organism Sharing Policy](https://grants.nih.gov/policy-and-compliance/policy-topics/sharing-policies/other/model-organism), Policy and Compliance (NIH)
+* [The Natural History of Model Organisms](https://elifesciences.org/collections/8de90445/the-natural-history-of-model-organisms) edited by Ian Baldwin et al. (eLife Collection)
+* [What is a mouse model?](https://www.jax.org/why-the-mouse/model), (The Jackson Laboratory)
+* Organism Databases:
+* [Flybase](https://flybase.org/)
+* [Rat Genome Database](https://rgd.mcw.edu/)
+* [Saccharomyces Genome Database (SGD)](https://www.yeastgenome.org/)
+* [The Arabidopsis Information Resource (TAIR)](https://www.arabidopsis.org/)
+* [Worm Atlas](http://www.wormatlas.org/)
 
 ## Related Entries
 
-animals: moral status of | biology: experiment in | genetics: genotype/phenotype distinction | models in science | multiple realizability | scientific representation | systems and synthetic biology, philosophy of
+[animals: moral status of](../m/moral-animal.md) | [biology: experiment in](../b/biology-experiment.md) | [genetics: genotype/phenotype distinction](../g/genotype-phenotype.md) | [models in science](../m/models-science.md) | [multiple realizability](../m/multiple-realizability.md) | [scientific representation](../s/scientific-representation.md) | [systems and synthetic biology, philosophy of](../s/systems-synthetic-biology.md)
 
 [^andrews-2016]: Andrews, R. D. and M. R. Enstipp, 2016, “Diving Physiology of Seabirds and Marine Mammals: Relevance, Challenges and Some Solutions for Field Studies”, *Comparative Biochemistry and Physiology Part A: Molecular & Integrative Physiology*, 202: 38–52.
 

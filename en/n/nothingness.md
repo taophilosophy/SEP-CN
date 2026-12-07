@@ -1,4 +1,5 @@
 # Nothingness
+
 **First published Thu Aug 28, 2003; substantive revision Mon Feb 28, 2022**
 
 *Sorensen, Roy*
@@ -390,22 +391,18 @@ In any case, the question (or pseudo-question) has helped to hone the diagnostic
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nothingness). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/nothingness/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=nothingness&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/nothingness/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nothingness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/nothingness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=nothingness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/nothingness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Albert, David, 2012, “[On the Origin of Everything](http://www.nytimes.com/2012/03/25/books/review/a-universe-from-nothing-by-lawrence-m-krauss.html?_r=0)”, review of L. Krauss, *A Universe from Nothing*, in New York Times, March 23.
-- [Heidegger on Nothingness](http://www.philosophypages.com/hy/7b.htm#nothing/) (from Philosophy Pages by Garth Kemerling, a site which “offers helpful information for students of Western philosophical tradition.”)
-- [John Wilmot’s poem Upon Nothing](https://www.poetryfoundation.org/poems/53720/upon-nothing)
-- [Parmenides of Elea](https://iep.utm.edu/parmenid/), article at *Internet Encyclopedia of Philosophy*
+* Albert, David, 2012, “[On the Origin of Everything](http://www.nytimes.com/2012/03/25/books/review/a-universe-from-nothing-by-lawrence-m-krauss.html?_r=0)”, review of L. Krauss, *A Universe from Nothing*, in New York Times, March 23.
+* [Heidegger on Nothingness](http://www.philosophypages.com/hy/7b.htm#nothing/) (from Philosophy Pages by Garth Kemerling, a site which “offers helpful information for students of Western philosophical tradition.”)
+* [John Wilmot’s poem Upon Nothing](https://www.poetryfoundation.org/poems/53720/upon-nothing)
+* [Parmenides of Elea](https://iep.utm.edu/parmenid/), article at *Internet Encyclopedia of Philosophy*
 
 ## Related Entries
 
-abstract objects | condemnation of 1277 | existence | existentialism | holes | Japanese Philosophy: Kyoto School | nonexistent objects | Parmenides | Zeno of Elea: Zeno’s paradoxes
+[abstract objects](../a/abstract-objects.md) | [condemnation of 1277](../c/condemnation.md) | [existence](../e/existence.md) | [existentialism](../e/existentialism.md) | [holes](../h/holes.md) | [Japanese Philosophy: Kyoto School](../k/kyoto-school.md) | [nonexistent objects](../n/nonexistent-objects.md) | [Parmenides](../p/parmenides.md) | [Zeno of Elea: Zeno’s paradoxes](../p/paradox-zeno.md)
 
 [^armstrong-1989]: Armstrong, David, 1989, *A Combinatorial Theory of Possibility*, Cambridge: Cambridge University Press.
 

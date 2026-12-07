@@ -1,9 +1,10 @@
 # Empirical Approaches to Moral Responsibility
+
 **First published Wed Jun 11, 2025**
 
 *Sripada, Chandra*
 
-What are the conditions under which an agent is morally responsible for some action that they have performed? Put another way, and acknowledging that this rephrasing might be contentious, what are the conditions under which it would be appropriate to praise or blame the agent for something they have done? (Strawson 1962; Wallace 1998; Coates & Tognazzini 2013)[^coates-2013][^strawson-1962][^wallace-1998]. An account of moral responsibility supplies answers to these questions. (See the entry on “Moral Responsibility”).
+What are the conditions under which an agent is morally responsible for some action that they have performed? Put another way, and acknowledging that this rephrasing might be contentious, what are the conditions under which it would be appropriate to praise or blame the agent for something they have done? (Strawson 1962; Wallace 1998; Coates & Tognazzini 2013)[^coates-2013][^strawson-1962][^wallace-1998]. An account of moral responsibility supplies answers to these questions. (See the entry on [“Moral Responsibility”](../m/moral-responsibility.md)).
 
 Most theorists agree that moral responsibility requires satisfying at least two core conditions. The first is a *control* condition; the agent must have the right sort of control over what they do (Dennett 1984; Fischer & Ravizza 1998; Shepherd 2014)[^dennett-1984][^fischer-1998][^shepherd-2014]. Such control would be lacking in cases involving force or coercion. The second is an *epistemic condition*; the agent must know certain things, such as what they are doing and the moral reasons that bear on their actions (Wieland & Robichaud 2017; Zimmerman 1997)[^wieland-2017][^zimmerman-1997]. The epistemic condition would be violated if a person does something out of ignorance, especially if their ignorance is itself non-culpable. See the entry by Fernando Rudy-Hiller on “The Epistemic Condition for Moral Responsibility” in this encyclopedia.
 
@@ -215,21 +216,17 @@ Accounts of moral responsibility have primarily been developed by considering or
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-responsibility-empirical). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-responsibility-empirical/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-responsibility-empirical&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/moral-responsibility-empirical/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-responsibility-empirical" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-responsibility-empirical/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-responsibility-empirical&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-responsibility-empirical/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Kahan, D. M., 2017, [*Misconceptions, misinformation, and the logic of identity-protective cognition*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2973067). SSRN. doi:10.2139/ssrn.2973067
+* Kahan, D. M., 2017, [*Misconceptions, misinformation, and the logic of identity-protective cognition*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2973067). SSRN. doi:10.2139/ssrn.2973067
 
 [Please contact the author with suggestions.]
 
 ## Related Entries
 
-attention | blame | bounded rationality | computing: and moral responsibility | moral psychology: empirical approaches | moral responsibility | moral responsibility: the epistemic condition
+[attention](../a/attention.md) | [blame](../b/blame.md) | [bounded rationality](../b/bounded-rationality.md) | [computing: and moral responsibility](../c/computing-responsibility.md) | [moral psychology: empirical approaches](../m/moral-psych-emp.md) | [moral responsibility](../m/moral-responsibility.md) | [moral responsibility: the epistemic condition](../m/moral-responsibility-epistemic.md)
 
 ## Notes（原文脚注）
 

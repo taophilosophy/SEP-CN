@@ -107,19 +107,15 @@ As regards the reception of Marty’s own philosophical views, this can be found
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marty). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/marty/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=marty&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/marty/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marty" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/marty/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=marty&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/marty/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Forschungsstelle und Dokumentationszentrum für Österreichische Philosophie](https://philosophie-gewi.uni-graz.at/de/forschen/philosophische-gesellschaften/forschungsstelle-und-dokumentationszentrum-fuer-oesterreichische-philosophie/), Austrian philosophy site
+* [Forschungsstelle und Dokumentationszentrum für Österreichische Philosophie](https://philosophie-gewi.uni-graz.at/de/forschen/philosophische-gesellschaften/forschungsstelle-und-dokumentationszentrum-fuer-oesterreichische-philosophie/), Austrian philosophy site
 
 ## Related Entries
 
-Brentano, Franz | Brentano, Franz: theory of judgement | color | Husserl, Edmund | innateness: and language | psychologism | Stumpf, Carl
+[Brentano, Franz](../b/brentano.md) | [Brentano, Franz: theory of judgement](../b/brentano-judgement.md) | [color](../c/color.md) | [Husserl, Edmund](../h/husserl.md) | [innateness: and language](../i/innateness-language.md) | [psychologism](../p/psychologism.md) | [Stumpf, Carl](../s/stumpf.md)
 
 ### Acknowledgments
 

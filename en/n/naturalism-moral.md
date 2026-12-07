@@ -1,4 +1,5 @@
 # Moral Naturalism
+
 **First published Thu Jun 1, 2006; substantive revision Wed Jun 12, 2024**
 
 *Lutz, Matthew*
@@ -207,8 +208,8 @@ The biggest problem for reforming definitions is that reason-giving normativity 
 
 The second way to respond to the Normativity Objection is to say that normativity is itself a natural phenomenon. The most popular strategy for substantiating natural normativity proceeds in two steps. First, show that all normative concepts can be analyzed in terms of one, fundamental normative concept. Second, show that fundamental normative concept picks out a natural property. There are a number of ways that such an account could proceed: here are two recent, influential examples:
 
-- Mark Schroeder (2005; 2007)[^schroeder-2005][^schroeder-2007] accepts the “buck-passing” or “reasons first” account of normativity (Scanlon 1998)[^scanlon-1998], which says that all normative concepts can be analyzed in terms of the concept of a reason. Schroeder also accepts the “Humean” theory of reasons (as a substantive, synthetic truth), which says that, roughly, S has a reason to Φ just in case Φ-ing will promote the satisfaction of one of S’s desires. If the Humean theory is correct, then being a reason is a natural property. And, if all other moral facts are to be analyzed in terms of reasons, then all moral facts are natural facts.
-- Phillipa Foot (2001)[^foot-2001] accepts a “value first” account of normativity, which says that goodness is the fundamental normative concept. She also accepts a neo-Aristotelian account of goodness (see Section 5 below for more on neo-Aristotelianism.) If neo-Aristotelianism is correct, goodness is a natural property. And if all moral facts are to be analyzed in terms of goodness, then all moral facts are natural facts.
+* Mark Schroeder (2005; 2007)[^schroeder-2005][^schroeder-2007] accepts the “buck-passing” or “reasons first” account of normativity (Scanlon 1998)[^scanlon-1998], which says that all normative concepts can be analyzed in terms of the concept of a reason. Schroeder also accepts the “Humean” theory of reasons (as a substantive, synthetic truth), which says that, roughly, S has a reason to Φ just in case Φ-ing will promote the satisfaction of one of S’s desires. If the Humean theory is correct, then being a reason is a natural property. And, if all other moral facts are to be analyzed in terms of reasons, then all moral facts are natural facts.
+* Phillipa Foot (2001)[^foot-2001] accepts a “value first” account of normativity, which says that goodness is the fundamental normative concept. She also accepts a neo-Aristotelian account of goodness (see Section 5 below for more on neo-Aristotelianism.) If neo-Aristotelianism is correct, goodness is a natural property. And if all moral facts are to be analyzed in terms of goodness, then all moral facts are natural facts.
 
 This two-step strategy is popular but controversial. Those moved by the Open Question Argument and the Normativity Objection are skeptical that the second step of the naturalizing strategy could ever be completed. Non-naturalists doubt that it could ever be shown that the fundamental normative concept picks out some natural property because normative properties and natural properties just seem to obviously be different kinds of properties. Wittgenstein claimed to “see clearly, as it were in a flash of light, not only that no description that I can think of would do to describe what I mean by absolute value, but that I would reject every significant description that anybody could possibly suggest, ab initio, on the ground of its significance” (Wittgenstein 1965)[^wittgenstein-1965]. David Enoch (2011)[^enoch-2011] is more pithy, saying simply that natural properties and normative properties are *just too different* for any natural account of a fundamental normative property to be satisfying.
 
@@ -352,19 +353,15 @@ We might also worry that no mature folk morality will ever emerge. If moral disa
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=naturalism-moral). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/naturalism-moral/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=naturalism-moral&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/naturalism-moral/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=naturalism-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/naturalism-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=naturalism-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/naturalism-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Leary, Stephanie, (ms), [What is Moorean non-naturalism?](https://static1.squarespace.com/static/55ce6662e4b02a0f1ae0e0de/t/5d7905fce3ddfe180002ffce/1568212477254/What+is+Moorean+Non-naturalism_19-9-1.pdf)
+* Leary, Stephanie, (ms), [What is Moorean non-naturalism?](https://static1.squarespace.com/static/55ce6662e4b02a0f1ae0e0de/t/5d7905fce3ddfe180002ffce/1568212477254/What+is+Moorean+Non-naturalism_19-9-1.pdf)
 
 ## Related Entries
 
-Aristotle, General Topics: ethics | cognitivism vs. non-cognitivism, moral | constructivism: in political philosophy | functionalism | Hume, David: moral philosophy | Moore, George Edward | moral epistemology | moral non-naturalism | moral realism | moral relativism | moral skepticism | naturalism | naturalism: in legal philosophy | supervenience
+[Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [constructivism: in political philosophy](../c/constructivism-political.md) | [functionalism](../f/functionalism.md) | [Hume, David: moral philosophy](../h/hume-moral.md) | [Moore, George Edward](../m/moore.md) | [moral epistemology](../m/moral-epistemology.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [moral realism](../m/moral-realism.md) | [moral relativism](../m/moral-relativism.md) | [moral skepticism](../s/skepticism-moral.md) | [naturalism](../n/naturalism.md) | [naturalism: in legal philosophy](../l/lawphil-naturalism.md) | [supervenience](../s/supervenience.md)
 
 ### Acknowledgments
 

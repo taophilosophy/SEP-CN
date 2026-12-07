@@ -1,4 +1,5 @@
 # Baron de Montesquieu, Charles-Louis de Secondat
+
 **First published Fri Jul 18, 2003; substantive revision Wed Apr 2, 2014**
 
 *Bok, Hilary*
@@ -127,20 +128,16 @@ If several religions have gained adherents in a country, those religions should 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=montesquieu). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/montesquieu/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=montesquieu&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/montesquieu/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=montesquieu" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/montesquieu/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=montesquieu&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/montesquieu/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Helvetius' Response to *The Spirit of the Laws*](http://www.econlib.org/library/Tracy/ddtMSL28.html#Letters%20of%20Helvetius,%20Addressed%20to%20President%20Montesquieu%20and%20M.%20Saurin), maintained by The Library of Economics and Liberty and Liberty Fund, Inc., a private, educational foundation established to encourage the study of the ideal of a society of free and responsible individuals.
-- [Condorcet's Response to *The Spirit of the Laws*](http://www.econlib.org/library/Tracy/ddtMSL27.html#Observations%20on%20the%20Twenty-Ninth%20Book%20of%20the%20Spirit%20of%20Laws,%20by%20M.%20Condorcet), maintained by The Library of Economics and Liberty and Liberty Fund, Inc., a private, educational foundation established to encourage the study of the ideal of a society of free and responsible individuals.
+* [Helvetius' Response to *The Spirit of the Laws*](http://www.econlib.org/library/Tracy/ddtMSL28.html#Letters%20of%20Helvetius,%20Addressed%20to%20President%20Montesquieu%20and%20M.%20Saurin), maintained by The Library of Economics and Liberty and Liberty Fund, Inc., a private, educational foundation established to encourage the study of the ideal of a society of free and responsible individuals.
+* [Condorcet's Response to *The Spirit of the Laws*](http://www.econlib.org/library/Tracy/ddtMSL27.html#Observations%20on%20the%20Twenty-Ninth%20Book%20of%20the%20Spirit%20of%20Laws,%20by%20M.%20Condorcet), maintained by The Library of Economics and Liberty and Liberty Fund, Inc., a private, educational foundation established to encourage the study of the ideal of a society of free and responsible individuals.
 
 ## Related Entries
 
-republicanism
+[republicanism](../r/republicanism.md)
 
 [^complètes-1949]: *Œuvres Complètes*, 2 volumes, Roger Callois (ed.), Paris: Editions Gallimard, 1949.
 

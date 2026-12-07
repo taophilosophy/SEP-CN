@@ -1,4 +1,5 @@
 # Neoplatonism
+
 **First published Mon Jan 11, 2016**
 
 *Wildberg, Christian*
@@ -99,20 +100,16 @@ For further and more detailed information on the development of Neoplatonism in 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neoplatonism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/neoplatonism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=neoplatonism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/neoplatonism/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neoplatonism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/neoplatonism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=neoplatonism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/neoplatonism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Enneads](http://classics.mit.edu/Plotinus/enneads.html), translated by Stephen Mackenna and B. S. Page.
-- [Porphyry's *Isagoge*](http://www.tertullian.org/fathers/porphyry_isagogue_02_translation.htm), translated by Octavius Freire Owen, hosted at The Tertulian Project.
+* [Enneads](http://classics.mit.edu/Plotinus/enneads.html), translated by Stephen Mackenna and B. S. Page.
+* [Porphyry's *Isagoge*](http://www.tertullian.org/fathers/porphyry_isagogue_02_translation.htm), translated by Octavius Freire Owen, hosted at The Tertulian Project.
 
 ## Related Entries
 
-al-Farabi | al-Kindi | Ammonius | Augustine of Hippo | Damascius | Iamblichus | Ibn Sina [Avicenna] | Maimonides | Neoplatonism: in the Renaissance | Olympiodorus | Origen | Philoponus | Plotinus | Plutarch | Porphyry | Proclus | Pseudo-Dionysius the Areopagite | Simplicius | Stephanus of Alexandria | Syrianus | Theology of Aristotle
+[al-Farabi](../a/al-farabi.md) | [al-Kindi](../a/al-kindi.md) | [Ammonius](../a/ammonius.md) | [Augustine of Hippo](../a/augustine.md) | Damascius | [Iamblichus](../i/iamblichus.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Maimonides](../m/maimonides.md) | Neoplatonism: in the Renaissance | [Olympiodorus](../o/olympiodorus.md) | [Origen](../o/origen.md) | [Philoponus](../p/philoponus.md) | [Plotinus](../p/plotinus.md) | [Plutarch](../p/plutarch.md) | [Porphyry](../p/porphyry.md) | [Proclus](../p/proclus.md) | [Pseudo-Dionysius the Areopagite](../p/pseudo-dionysius-areopagite.md) | [Simplicius](../s/simplicius.md) | Stephanus of Alexandria | [Syrianus](../s/syrianus.md) | [Theology of Aristotle](../t/theology-aristotle.md)
 
 [^plotinus-nd]: Plotinus, *Enneads*
 

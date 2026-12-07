@@ -1,4 +1,5 @@
 # Maimonides
+
 **First published Tue Jan 24, 2006; substantive revision Mon Nov 18, 2024**
 
 *Seeskin, Kenneth*
@@ -90,7 +91,7 @@ Throughout the *Guide*, Maimonides considers four accounts of creation: that of 
 Unfortunately Maimonides’ characterizations of these alternatives are neither precise nor historically accurate (Seeskin 2005)[^seeskin-2005][^seeskin-2005-2]. Suffice it to say that his treatment of them is mainly thematic. Briefly stated, they are:
 
 | Moses: | the world was created *de novo* and entirely *ex nihilo*. |
-| --- | --- |
+| ------ | --------------------------------------------------------- |
 | Plato: | the world was created *de novo* from a preexisting material substrate. |
 | Aristotle: | the world is eternal and its existence is best understood as eternal information of matter. |
 
@@ -202,21 +203,17 @@ Viewed in a sympathetic light, Maimonides’ elitism stems from the recognition 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=maimonides). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/maimonides/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=maimonides&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/maimonides/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=maimonides" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/maimonides/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=maimonides&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/maimonides/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Maimonides/Rambam](http://www.jewishvirtuallibrary.org/jsource/biography/Maimonides.html), article by Joseph Telushkin, in *Jewish Virtual Library*, sponsored by The American-Israeli Cooperative Enterprise
-- [Maimonides: The 13 Principles and the Resurrection of the Dead](http://www.fordham.edu/halsall/source/rambam13.html), in *Internet Medieval Source Book*, maintained by Paul Halsall (Fordham University).
-- [Maimonides Resources](http://www.columbia.edu/cu/lweb/indiv/mideast/cuvlm/maimon.html), maintained by Columbia University Libraries.
+* [Maimonides/Rambam](http://www.jewishvirtuallibrary.org/jsource/biography/Maimonides.html), article by Joseph Telushkin, in *Jewish Virtual Library*, sponsored by The American-Israeli Cooperative Enterprise
+* [Maimonides: The 13 Principles and the Resurrection of the Dead](http://www.fordham.edu/halsall/source/rambam13.html), in *Internet Medieval Source Book*, maintained by Paul Halsall (Fordham University).
+* [Maimonides Resources](http://www.columbia.edu/cu/lweb/indiv/mideast/cuvlm/maimon.html), maintained by Columbia University Libraries.
 
 ## Related Entries
 
-Aristotle, General Topics: psychology | cosmological argument | Maimonides: the influence of Islamic thought on | omnipotence
+[Aristotle, General Topics: psychology](../a/aristotle-psychology.md) | [cosmological argument](../c/cosmological-argument.md) | [Maimonides: the influence of Islamic thought on](../m/maimonides-islamic.md) | [omnipotence](../o/omnipotence.md)
 
 ## Notes（原文脚注）
 

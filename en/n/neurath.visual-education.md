@@ -2,7 +2,7 @@
 
 > （《neurath》词条补充材料，源：plato.stanford.edu/entries/neurath/visual-education.html）
 
-#### Supplement to Otto Neurath
+## Supplement to Otto Neurath
 
 ## Visual Education
 

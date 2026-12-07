@@ -1,4 +1,5 @@
 # Montague Semantics
+
 **First published Mon Nov 7, 2011; substantive revision Wed Feb 5, 2025**
 
 *Janssen, Theo M. V., Zimmermann, Thomas Ede*
@@ -174,7 +175,7 @@ There is no general agreement among formal semanticists about the role and statu
 3. Compositionality is an ideal, but a proposal need not satisfy it.
 4. It is an empirical issue whether compositionality can be achieved. See Dowty 2007 for a discussion.
 
-An extensive discussion of compositionality is given in Janssen 1997, and in the entry on compositionality.
+An extensive discussion of compositionality is given in Janssen 1997, and in the entry on [compositionality](../c/compositionality.md).
 
 ### 3.3 Syntactic Categories and Semantic Types
 
@@ -264,11 +265,7 @@ Note the role of lambda-operators:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=montague-semantics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/montague-semantics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=montague-semantics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/montague-semantics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=montague-semantics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/montague-semantics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=montague-semantics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/montague-semantics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -276,7 +273,7 @@ Note the role of lambda-operators:
 
 ## Related Entries
 
-compositionality | discourse representation theory | Frege, Gottlob | generalized quantifiers | identity: transworld | impossible worlds | intensional transitive verbs | intentionality | logic: intensional | logical form | mass expressions: logic of | possible worlds | presupposition | propositional attitude reports | propositions: structured | questions | reference | rigid designators | semantics: dynamic | type theory | type theory: Church’s type theory
+[compositionality](../c/compositionality.md) | [discourse representation theory](../d/discourse-representation-theory.md) | [Frege, Gottlob](../f/frege.md) | [generalized quantifiers](../g/generalized-quantifiers.md) | [identity: transworld](../i/identity-transworld.md) | [impossible worlds](../i/impossible-worlds.md) | [intensional transitive verbs](../i/intensional-trans-verbs.md) | [intentionality](../i/intentionality.md) | [logic: intensional](../l/logic-intensional.md) | [logical form](../l/logical-form.md) | [mass expressions: logic of](../l/logic-massexpress.md) | [possible worlds](../p/possible-worlds.md) | [presupposition](../p/presupposition.md) | [propositional attitude reports](../p/prop-attitude-reports.md) | [propositions: structured](../p/propositions-structured.md) | [questions](../q/questions.md) | [reference](../r/reference.md) | [rigid designators](../r/rigid-designators.md) | [semantics: dynamic](../d/dynamic-semantics.md) | [type theory](../t/type-theory.md) | [type theory: Church’s type theory](../t/type-theory-church.md)
 
 [^angelelli-1967]: Angelelli, I. (ed.), 1967, *Gottlob Frege. Kleine Schriften*, Hildesheim: Olms.
 

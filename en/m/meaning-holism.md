@@ -1,4 +1,5 @@
 # Meaning Holism
+
 **First published Mon Sep 15, 2014; substantive revision Wed Oct 28, 2026**
 
 *Jackman, Henry*
@@ -27,11 +28,11 @@ Some arguments for meaning holism are “direct” in that they provide a substa
 
 For instance, meaning holism seems to result from radical use-theories[^note-4] that attempt to *identify* meaning with some aspects of our use. Examples of this could be:
 
-- Theories that identify a sentence’s meaning with its method of verification. Verificationism, combined with some plausible assumptions about the holism of confirmation (Duhem 1906; Hempel 1950; Quine 1951)[^duhem-1906][^hempel-1950][^quine-1951], namely, the view that statements are not confirmed or discomfirmed by experience individually, but rather as a corporate body, would seem to lead to meaning holism.
-- Theories that identify a word’s meaning with its inferential role. Which inferences one endorses with a word depends on what one means by one’s other words, and so (when combined with a rejection of the analytic/synthetic distinction—see below) the web quickly spreads to the entire language. (Block 1986, 1995; Brandom 1994; Field 1977; Harman 1973, 1993; Sellars 1954, 1974)[^block-1986][^block-1995][^brandom-1994][^field-1977][^harman-1973][^harman-1993][^sellars-1954][^sellars-1974]
-- Theories that take what a person means by a word to be a functional property of that person, and assume that functional properties are individuated holistically. (Block 1998; Churchland 1979, 1986)[^block-1998][^churchland-1979][^churchland-1986]
-- Theories that identify what a person means by a word with all of the beliefs that they would express using that word. (Bilgrami 1992, 1998)[^bilgrami-1992][^bilgrami-1998]
-- Theories that understand the meaning of an expression in terms of its distributional properties within a linguistic corpus — typically associated with Large Language Models, but increasingly suggested for human language as well. (Grindrod 2023, Grindrod, Porter, & Hansen forthcoming)[^grindrod-2023]
+* Theories that identify a sentence’s meaning with its method of verification. Verificationism, combined with some plausible assumptions about the holism of confirmation (Duhem 1906; Hempel 1950; Quine 1951)[^duhem-1906][^hempel-1950][^quine-1951], namely, the view that statements are not confirmed or discomfirmed by experience individually, but rather as a corporate body, would seem to lead to meaning holism.
+* Theories that identify a word’s meaning with its inferential role. Which inferences one endorses with a word depends on what one means by one’s other words, and so (when combined with a rejection of the analytic/synthetic distinction—see below) the web quickly spreads to the entire language. (Block 1986, 1995; Brandom 1994; Field 1977; Harman 1973, 1993; Sellars 1954, 1974)[^block-1986][^block-1995][^brandom-1994][^field-1977][^harman-1973][^harman-1993][^sellars-1954][^sellars-1974]
+* Theories that take what a person means by a word to be a functional property of that person, and assume that functional properties are individuated holistically. (Block 1998; Churchland 1979, 1986)[^block-1998][^churchland-1979][^churchland-1986]
+* Theories that identify what a person means by a word with all of the beliefs that they would express using that word. (Bilgrami 1992, 1998)[^bilgrami-1992][^bilgrami-1998]
+* Theories that understand the meaning of an expression in terms of its distributional properties within a linguistic corpus — typically associated with Large Language Models, but increasingly suggested for human language as well. (Grindrod 2023, Grindrod, Porter, & Hansen forthcoming)[^grindrod-2023]
 
 Identifying meaning with the beliefs associated with a word or its inferential/functional role leads quickly to a type of meaning holism because of the way that the connections between such beliefs and inferences spread through a language. For instance, a word like “squirrel” might be inferentially connected to, say, “animal” which is in turn connected to “Koala” which is connected to “Australia”, and through similar chains, every word will be related inferentially to (and thus semantically entangled with) every other term in the language (especially when one considers connections like that between, say, “is a squirrel” and “is not a building” or any other thing we take squirrels not to be). Changing the meaning of one word thus changes the content of at least some of the inferences and beliefs that constitute the meaning of other terms in the language, and so a change in the meaning of one term quickly leads to a change in the meaning of the rest.
 
@@ -179,20 +180,16 @@ Meaning holism thus comes with a number of costs (particularly relating to insta
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=meaning-holism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/meaning-holism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=meaning-holism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/meaning-holism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=meaning-holism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/meaning-holism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=meaning-holism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/meaning-holism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Holism Bibliography](http://philpapers.org/s/holism), at philpapers.org
-- Stanley, J., 2006, “[The Use Theory of Meaning](http://leiterreports.typepad.com/blog/2006/03/the_use_theory_.html),” with comment thread, *Leiter Blog*, March 9–20.
+* [Holism Bibliography](http://philpapers.org/s/holism), at philpapers.org
+* Stanley, J., 2006, “[The Use Theory of Meaning](http://leiterreports.typepad.com/blog/2006/03/the_use_theory_.html),” with comment thread, *Leiter Blog*, March 9–20.
 
 ## Related Entries
 
-analytic/synthetic distinction | compositionality | meaning, theories of | meaning: normativity of | mental content: narrow | Quine, Willard Van Orman
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [compositionality](../c/compositionality.md) | [meaning, theories of](../m/meaning.md) | [meaning: normativity of](../m/meaning-normativity.md) | [mental content: narrow](../c/content-narrow.md) | [Quine, Willard Van Orman](../q/quine.md)
 
 ### Acknowledgments
 
@@ -262,7 +259,7 @@ Thanks to Jacob Beck, David Chalmers, Paul Horwich, Muhammad Ali Khalidi, Ernie 
 
 [^note-30]: Unless, of course, one took the person evaluating me and my interlocutor as creating a new context, and relative to *that* context our claims are false. This would, of course, entail a much more widespread relativism than the sort MacFarlane (2014)[^macfarlane-2014] defends. Incidentally, this relativist, rather than contextualist, reading of the locality principle would sit badly with Bilgrami’s claim that, unlike aggregate contents, Local contents have a type of “psychological reality” (Bilgrami 1992: 12)[^bilgrami-1992], and Bilgrami’s stated lack of sympathy with relativism (see Bilgrami 2011)[^bilgrami-2011], so it is unlikely that Bilgrami himself would want to take the position in this direction.
 
-[^adams-2010]: Adams, F. & K. Aizawa, 2010, “Causal Theories of Mental Content”, *The Stanford Encyclopedia of Philosophy (Spring 2010 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2010/entries/content-causal/](https://plato.stanford.edu/archives/spr2010/entries/content-causal/)>.
+[^adams-2010]: Adams, F. & K. Aizawa, 2010, “Causal Theories of Mental Content”, *The Stanford Encyclopedia of Philosophy (Spring 2010 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2010/entries/content-causal/](../c/content-causal.md)>.
 
 [^antony-1993]: Antony, L., 1993, “Conceptual Connection and the Observation/Theory Distinction”, *Grazer Philosophische Studien*, 46: 135–161.
 
@@ -308,7 +305,7 @@ Thanks to Jacob Beck, David Chalmers, Paul Horwich, Muhammad Ali Khalidi, Ernie 
 
 [^brandom-2011]: –––, 2011, *Perspectives on Pragmatism*, Cambridge: Harvard University Press.
 
-[^brown-2011]: Brown, C., 2011, “Narrow Mental Content”, *The Stanford Encyclopedia of Philosophy (Fall 2011 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/content-narrow/](https://plato.stanford.edu/archives/fall2011/entries/content-narrow/)>.
+[^brown-2011]: Brown, C., 2011, “Narrow Mental Content”, *The Stanford Encyclopedia of Philosophy (Fall 2011 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2011/entries/content-narrow/](../c/content-narrow.md)>.
 
 [^burge-1979]: Burge, T., 1979, “Individualism and the Mental”, *Midwest Studies in Philosophy*, 4(Studies in Metaphysics): 73–121.
 
@@ -410,7 +407,7 @@ Thanks to Jacob Beck, David Chalmers, Paul Horwich, Muhammad Ali Khalidi, Ernie 
 
 [^kripke-1982]: –––, 1982, *Wittgenstein on Rules and Private Language*, Cambridge: Harvard University Press.
 
-[^lau-2012]: Lau, J. & M. Deutsch, 2012, “Externalism About Mental Content”, *The Stanford Encyclopedia of Philosophy*, (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/content-externalism/](https://plato.stanford.edu/archives/win2012/entries/content-externalism/)>.
+[^lau-2012]: Lau, J. & M. Deutsch, 2012, “Externalism About Mental Content”, *The Stanford Encyclopedia of Philosophy*, (Winter 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/content-externalism/](../c/content-externalism.md)>.
 
 [^lewis-1983]: Lewis, D., 1983, “New Work for a Theory of Universals”, *Australasian Journal of Philosophy*, 61(4): 343–377.
 
@@ -452,7 +449,7 @@ Thanks to Jacob Beck, David Chalmers, Paul Horwich, Muhammad Ali Khalidi, Ernie 
 
 [^quine-1951]: Quine, W.V., 1951, “Two dogmas of empiricism”, reprinted in W.V. Quine, 1953, *From a logical point of view*, Cambridge: Harvard University Press, pp. 20–46.
 
-[^rey-2008]: Rey, G., 2008, “The Analytic/Synthetic Distinction”, *The Stanford Encyclopedia of Philosophy*, (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/analytic-synthetic/](https://plato.stanford.edu/archives/sum2012/entries/analytic-synthetic/)>.
+[^rey-2008]: Rey, G., 2008, “The Analytic/Synthetic Distinction”, *The Stanford Encyclopedia of Philosophy*, (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/analytic-synthetic/](../a/analytic-synthetic.md)>.
 
 [^rovane-2013]: Rovane, C., 2013, “The Larger Philosophical Significance of Holism”, in E. Lepore and K. Ludwig (eds.), *A Companion to Donald Davidson*, Oxford: Wiley Blackwell, pp. 395–409.
 

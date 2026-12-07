@@ -2,7 +2,7 @@
 
 > （《neuroscience》词条补充材料，源：plato.stanford.edu/entries/neuroscience/figure1.html）
 
-#### Supplement to The Philosophy of Neuroscience
+## Supplement to The Philosophy of Neuroscience
 
 ## Figure 1: Architecture of a cerebellar network
 

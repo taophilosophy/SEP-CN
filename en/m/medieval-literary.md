@@ -1,4 +1,5 @@
 # Literary Forms of Medieval Philosophy
+
 **First published Thu Oct 17, 2002; substantive revision Tue Sep 19, 2023**
 
 *Sweeney, Eileen*
@@ -159,39 +160,35 @@ These are in English translation where available; see individual author entries 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=medieval-literary). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/medieval-literary/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=medieval-literary&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/medieval-literary/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=medieval-literary" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/medieval-literary/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=medieval-literary&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/medieval-literary/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 ### Entries on medieval philosophers elsewhere on the net
 
-- [Alan of Lille](http://www.newadvent.org/cathen/01244e.htm), in [*The Catholic Encyclopedia*](http://www.newadvent.org/cathen/)
-- [Alfonsi, Petrus](http://www.jewishencyclopedia.com/articles/1195-alfonsi-petrus), in [*The Jewish Encyclopedia*](http://www.jewishencyclopedia.com/)
-- [Avicenna](http://www.newadvent.org/cathen/02157a.htm), in [*The Catholic Encyclopedia*](http://www.newadvent.org/cathen/)
-- [Martianus Capella](http://www.newadvent.org/cathen/09723a.htm), in [*The Catholic Encyclopedia*](http://www.newadvent.org/cathen/)
-- [Peter Helias](http://www.blackwellreference.com/public/tocnode?id=g9780631216735_chunk_g9780631216735100), by C. H. Kneepkens, *Blackwell Reference Online*
-- [Peter Lombard](http://www.utm.edu/research/iep/l/lombard.htm) in the *Internet Encyclopedia of Philosophy*
+* [Alan of Lille](http://www.newadvent.org/cathen/01244e.htm), in [*The Catholic Encyclopedia*](http://www.newadvent.org/cathen/)
+* [Alfonsi, Petrus](http://www.jewishencyclopedia.com/articles/1195-alfonsi-petrus), in [*The Jewish Encyclopedia*](http://www.jewishencyclopedia.com/)
+* [Avicenna](http://www.newadvent.org/cathen/02157a.htm), in [*The Catholic Encyclopedia*](http://www.newadvent.org/cathen/)
+* [Martianus Capella](http://www.newadvent.org/cathen/09723a.htm), in [*The Catholic Encyclopedia*](http://www.newadvent.org/cathen/)
+* [Peter Helias](http://www.blackwellreference.com/public/tocnode?id=g9780631216735_chunk_g9780631216735100), by C. H. Kneepkens, *Blackwell Reference Online*
+* [Peter Lombard](http://www.utm.edu/research/iep/l/lombard.htm) in the *Internet Encyclopedia of Philosophy*
 
 ### Texts
 
-- Alan of Lille, [*De Planctu Naturae (Complaint of Nature)*](http://www.fordham.edu/halsall/basis/alain-deplanctu.asp), translated by Douglas M. Moffat. Yale Studies in English, v. 36 (1908), [*Internet Medieval Sourcebook*](http://www.fordham.edu/Halsall/sbook.asp), Fordham University Libraries
-- Augustine, [Selected texts in English translation](http://www.ccel.org/fathers.html), *The Christian Classics Ethereal Library*
-- Bonaventure, [biographies and selected writings](http://www.franciscan-archive.org/bonaventura/), some in English and Latin, some in Latin only
-- Database of Quodlibetal Questions, 1230–1350, [*Quodlibase*](http://quodlibase.ehess.fr/), based on the materials in Glorieux, 1925–35.
-- St. Thomas Aquinas, [*Summa Theologiae*](http://www.newadvent.org/summa/), translated by Fathers of the English Dominican Province; [*Summa Contra Gentiles*](http://www3.nd.edu/Departments/Maritain/etext/gc.htm), translated by Joseph Rickaby, S.J. London: Burns and Oates, 1905
-- William of Ockham, [*Dialogus*](http://www.britac.ac.uk/pubs/dialogus/ockdial.html), translation at the British Academy site
+* Alan of Lille, [*De Planctu Naturae (Complaint of Nature)*](http://www.fordham.edu/halsall/basis/alain-deplanctu.asp), translated by Douglas M. Moffat. Yale Studies in English, v. 36 (1908), [*Internet Medieval Sourcebook*](http://www.fordham.edu/Halsall/sbook.asp), Fordham University Libraries
+* Augustine, [Selected texts in English translation](http://www.ccel.org/fathers.html), *The Christian Classics Ethereal Library*
+* Bonaventure, [biographies and selected writings](http://www.franciscan-archive.org/bonaventura/), some in English and Latin, some in Latin only
+* Database of Quodlibetal Questions, 1230–1350, [*Quodlibase*](http://quodlibase.ehess.fr/), based on the materials in Glorieux, 1925–35.
+* St. Thomas Aquinas, [*Summa Theologiae*](http://www.newadvent.org/summa/), translated by Fathers of the English Dominican Province; [*Summa Contra Gentiles*](http://www3.nd.edu/Departments/Maritain/etext/gc.htm), translated by Joseph Rickaby, S.J. London: Burns and Oates, 1905
+* William of Ockham, [*Dialogus*](http://www.britac.ac.uk/pubs/dialogus/ockdial.html), translation at the British Academy site
 
 ### Online Papers
 
-- [Leo Strauss’s Platonism](http://www2.swgc.mun.ca/animus/articles/volume%204/roberts4.pdf), by Neil Robertson, in *Animus* (online journal), volume 4, 1999
+* [Leo Strauss’s Platonism](http://www2.swgc.mun.ca/animus/articles/volume%204/roberts4.pdf), by Neil Robertson, in *Animus* (online journal), volume 4, 1999
 
 ## Related Entries
 
-Abelard [Abailard], Peter | Anselm of Canterbury [Anselm of Bec] | Aquinas, Thomas | Augustine of Hippo | Boethius, Anicius Manlius Severinus | Bonaventure | Buridan, John [Jean] | Cusanus, Nicolaus [Nicolas of Cusa] | Halevi, Judah | Ibn Gabirol, Solomon [Avicebron] | insolubles [= *insolubilia*] | Kilvington, Richard | Maimonides | Ockham [Occam], William | Peter of Spain [= Petrus Hispanus] | *sophismata* [= sophisms]
+[Abelard \[Abailard\], Peter](../a/abelard.md) | [Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Aquinas, Thomas](../a/aquinas.md) | [Augustine of Hippo](../a/augustine.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [Bonaventure](../b/bonaventure.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [Cusanus, Nicolaus \[Nicolas of Cusa\]](../c/cusanus.md) | [Halevi, Judah](../h/halevi.md) | [Ibn Gabirol, Solomon \[Avicebron\]](../i/ibn-gabirol.md) | [insolubles \[= *insolubilia*\]](../i/insolubles.md) | [Kilvington, Richard](../k/kilvington.md) | [Maimonides](../m/maimonides.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Peter of Spain \[= Petrus Hispanus\]](../p/peter-spain.md) | [*sophismata* \[= sophisms\]](../s/sophismata.md)
 
 [^abelard-2001]: Abelard, *Collationes* (*Dialogue Between a Philosopher, a Jew and a Christian*), John Marenbon and Giovanni Orlandi (eds. and trans.), Oxford: Clarendon Press, 2001.
 

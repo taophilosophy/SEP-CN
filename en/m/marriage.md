@@ -1,4 +1,5 @@
 # Marriage and Domestic Partnership
+
 **First published Sat Jul 11, 2009; substantive revision Wed Jan 21, 2026**
 
 *Brake, Elizabeth*
@@ -221,11 +222,7 @@ The feminist and queer critiques of marriage as essentially sexist, or essential
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marriage). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/marriage/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=marriage&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/marriage/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marriage" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/marriage/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=marriage&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/marriage/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -233,7 +230,7 @@ The feminist and queer critiques of marriage as essentially sexist, or essential
 
 ## Related Entries
 
-[love ](https://plato.stanford.edu/entries/love/) | Aquinas, Thomas: moral, political, and legal philosophy | Aristotle, General Topics: ethics | Augustine of Hippo | Beauvoir, Simone de | civil rights | ethics: natural law tradition | feminist philosophy, interventions: liberal feminism | feminist philosophy, interventions: philosophy of biology | feminist philosophy, interventions: philosophy of law | feminist philosophy, topics: perspectives on reproduction and the family | feminist philosophy, topics: perspectives on trans issues | Hegel, Georg Wilhelm Friedrich: social and political philosophy | homosexuality | Kant, Immanuel: social and political philosophy | Mill, John Stuart: moral and political philosophy | obligations: special | parenthood and procreation | personal relationship goods | Plato: ethics and politics in *The Republic* | Russell, Bertrand: moral philosophy | sex and sexuality | social institutions | Wollstonecraft, Mary
+[love ](../l/love.md) | [Aquinas, Thomas: moral, political, and legal philosophy](../a/aquinas-moral-political.md) | [Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [Augustine of Hippo](../a/augustine.md) | [Beauvoir, Simone de](../b/beauvoir.md) | [civil rights](../c/civil-rights.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [feminist philosophy, interventions: liberal feminism](../f/feminism-liberal.md) | [feminist philosophy, interventions: philosophy of biology](../f/feminist-philosophy-biology.md) | [feminist philosophy, interventions: philosophy of law](../f/feminism-law.md) | [feminist philosophy, topics: perspectives on reproduction and the family](../f/feminism-family.md) | [feminist philosophy, topics: perspectives on trans issues](../f/feminism-trans.md) | [Hegel, Georg Wilhelm Friedrich: social and political philosophy](../h/hegel-social-political.md) | [homosexuality](../h/homosexuality.md) | [Kant, Immanuel: social and political philosophy](../k/kant-social-political.md) | [Mill, John Stuart: moral and political philosophy](../m/mill-moral-political.md) | [obligations: special](../s/special-obligations.md) | [parenthood and procreation](../p/parenthood.md) | [personal relationship goods](../p/personal-relationship-goods.md) | [Plato: ethics and politics in *The Republic*](../p/plato-ethics-politics.md) | [Russell, Bertrand: moral philosophy](../r/russell-moral.md) | [sex and sexuality](../s/sex-sexuality.md) | [social institutions](../s/social-institutions.md) | [Wollstonecraft, Mary](../w/wollstonecraft.md)
 
 ### Acknowledgments
 

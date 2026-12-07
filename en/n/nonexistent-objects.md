@@ -1,4 +1,5 @@
 # Nonexistent Objects
+
 **First published Tue Aug 22, 2006; substantive revision Wed Dec 7, 2022**
 
 *Reicher, Maria*
@@ -31,7 +32,7 @@ The various logics of nonexistent objects cannot be described and discussed here
 
 ## 2. Historical Roots: Alexius Meinong and the Problem of Intentionality
 
-Philosophical writings on nonexistent objects in the 20th and 21st century usually take as their starting point the so-called “theory of objects” of the Austrian philosopher Alexius Meinong (1853–1920). Therefore, it is appropriate to give an outline of the basic principles of and motives behind this theory. (For a detailed presentation see the entry on Meinong.)
+Philosophical writings on nonexistent objects in the 20th and 21st century usually take as their starting point the so-called “theory of objects” of the Austrian philosopher Alexius Meinong (1853–1920). Therefore, it is appropriate to give an outline of the basic principles of and motives behind this theory. (For a detailed presentation see the entry on [Meinong](../m/meinong.md).)
 
 Meinong was concerned about the problem of intentional states which are not directed at anything existent. The starting point of this problem is the so-called “principle of intentionality”, which says that mental phenomena are characterized by an “intentional directedness” towards an object. For instance, to love is always to love something, to imagine is always to imagine something, and so forth. In other words, every intentional act is “about” something. The problem is that sometimes people imagine, desire or fear things that do not exist. Some people fear the devil, although the devil doesn’t exist. Many people hope for peace in the Middle East. But there is no peace in the Middle East. Ponce the Leon searched for the fountain of youth, even though it doesn’t exist. It is easy to imagine a golden mountain, even if no such thing exists.
 
@@ -47,9 +48,9 @@ Very briefly, the problem can be stated as follows: it seems that in order to de
 
 However, this conclusion seems hard to accept. In fact, there are many negative existence statements that we take not only to be sensible but also to be true (or at least not to be necessarily false). Consider, for instance:
 
-- Pegasus does not exist.
-- Yugoslavia does not exist anymore.
-- The perpetual motion machine does not exist and never will exist.
+* Pegasus does not exist.
+* Yugoslavia does not exist anymore.
+* The perpetual motion machine does not exist and never will exist.
 
 From the common sense point of view, negative singular existence statements are ubiquitous, comprehensible and sometimes true. So why is it that many philosophers are so puzzled about them? In particular, why think one has to assume the existence of an individual in order to deny its existence?
 
@@ -64,16 +65,16 @@ Let’s see how these assumptions lead to a problem in light of the negative sin
 
 There are several ways to resolve this problem, i.e., to account for meaningful and true negative singular existence sentences. One solution that became very prominent in the 20th century consists in the strategy of “analyzing away” the proper names and definite descriptions appearing in negative singular existential claims. This strategy consists of two steps:
 
-- Ordinary proper names are interpreted as disguised definite descriptions. For instance, “Pegasus” is to be analyzed as short for “the flying horse from Greek mythology”. This is often called *the description theory of proper names*. Thus to say “Pegasus exists” is simply to say “the flying horse of Greek mythology exists”.
-- Definite descriptions are to be analyzed along the lines of Bertrand Russell’s theory of definite descriptions. On Russell’s theory, to say “the flying horse of Greek mythology exists” is to say “there is exactly one $x$ which is a flying horse of Greek mythology”.
+* Ordinary proper names are interpreted as disguised definite descriptions. For instance, “Pegasus” is to be analyzed as short for “the flying horse from Greek mythology”. This is often called *the description theory of proper names*. Thus to say “Pegasus exists” is simply to say “the flying horse of Greek mythology exists”.
+* Definite descriptions are to be analyzed along the lines of Bertrand Russell’s theory of definite descriptions. On Russell’s theory, to say “the flying horse of Greek mythology exists” is to say “there is exactly one $x$ which is a flying horse of Greek mythology”.
 
 Thus, combining these two steps, it follows that:
 
-- To say “Pegasus doesn’t exist” is to say “it is not the case that there is exactly one $x$ which is a flying horse of Greek mythology”.[^note-5]
+* To say “Pegasus doesn’t exist” is to say “it is not the case that there is exactly one $x$ which is a flying horse of Greek mythology”.[^note-5]
 
 If “Vulcan” is short for “the planet between Mercury and the sun”, then:
 
-- To say “Vulcan doesn’t exist” is to say “it is not the case that there is exactly one $x$ which is such that $x$ is a planet between Mercury and the sun”.
+* To say “Vulcan doesn’t exist” is to say “it is not the case that there is exactly one $x$ which is such that $x$ is a planet between Mercury and the sun”.
 
 The point of these paraphrases is to show that the original sentences can be analyzed in terms of sentences in which the singular terms (“Pegasus”, “Vulcan”, “the flying horse of Greek mythology” and “the planet between Mercury and the sun”) have all disappeared. The paraphrases involve the general terms “flying horse from Greek mythology” and “planet between Mercury and the sun”, along with the existential quantifier (“there is”) and a uniqueness condition (“exactly one”). (Let’s ignore the fact that the singular terms “Mercury” and “Le Verrier” appear within the general terms; of course, this means that the procedure isn’t complete, but, in principle, it can be completed.) The problem of negative singular existentials is thereby resolved because sentences containing names which appear to be about nonexistent objects are paraphrased in terms of sentences involving general terms, quantifiers and uniqueness conditions. These latter sentences are meaningful independently of whether the general terms apply to anything.
 
@@ -468,7 +469,7 @@ A de-ontologization strategy with respect to fictitious characters is also to be
 
 ### 5.2 Fictionalism and Indifferentism
 
-In recent years, something close to the de-ontologization strategy—or rather a bundle of more or less similar strategies—became prominent, known under the heading “fictionalism”. The basic idea of fictionalism is, roughly put, that utterances belonging to a certain region of discourse are not to be taken literally, that speakers producing such utterances have a fictional attitude towards them and are engaged in a sort of pretense or make-believe. (For an overview of the diverse versions of fictionalism as well as a succinct presentation of its most important pros and cons see the entry on fictionalism.)
+In recent years, something close to the de-ontologization strategy—or rather a bundle of more or less similar strategies—became prominent, known under the heading “fictionalism”. The basic idea of fictionalism is, roughly put, that utterances belonging to a certain region of discourse are not to be taken literally, that speakers producing such utterances have a fictional attitude towards them and are engaged in a sort of pretense or make-believe. (For an overview of the diverse versions of fictionalism as well as a succinct presentation of its most important pros and cons see the entry on [fictionalism](../f/fictionalism.md).)
 
 Fictionalism differs from the de-ontologization strategy since fictionalists do not claim that the relevant utterances are literally true; to the contrary, according to fictionalism, certain kinds of discourse consist of utterances that are false (if taken literally), but nevertheless it may be useful in some respects to stick to that sorts of discourse.
 
@@ -494,7 +495,7 @@ It is worth noting that the postulation of existence-entailing properties is an 
 
 Proponents of the other worlds strategy reject the nuclear-extranuclear distinction because they find it “difficult to avoid the feeling that the class [of nuclear predicates] has been gerrymandered simply to avoid problems” (Priest 2005, 83)[^priest-2005].
 
-But Priest’s proposal has difficulties of its own.[^note-25] To mention some of them: First, Priest does not give a principled characterization of which properties are existence-entailing and which are not (which looks quite similar to the problem with the nuclear-extranuclear distinction which Priest points out in the above quotation). Second, it remains unclear which properties nonexistent objects have in the actual world (apart from logical properties like being self-identical and intentional properties like being thought of by Priest).[^note-26] Furthermore, Priest’s noneism raises difficult questions about cross-world identity and the ontological status of non-actual worlds. The ontological status of non-actual worlds is far from obvious: they may be taken to be concrete objects (structured sets of physical objects) or abstract objects (sets of sentences, propositions, or states of affairs). (For an elaborate survey of various conceptions of non-actual worlds see the entry on possible worlds, i.e., Menzel 2014.)[^menzel-2014][^note-27] Apart from this, it is doubtful whether Priest’s theory provides an adequate account of fictitious objects. Among other things, it does not do justice to the widespread intuition that fictitious objects are *created* by the authors of the stories to which they belong.[^note-28]
+But Priest’s proposal has difficulties of its own.[^note-25] To mention some of them: First, Priest does not give a principled characterization of which properties are existence-entailing and which are not (which looks quite similar to the problem with the nuclear-extranuclear distinction which Priest points out in the above quotation). Second, it remains unclear which properties nonexistent objects have in the actual world (apart from logical properties like being self-identical and intentional properties like being thought of by Priest).[^note-26] Furthermore, Priest’s noneism raises difficult questions about cross-world identity and the ontological status of non-actual worlds. The ontological status of non-actual worlds is far from obvious: they may be taken to be concrete objects (structured sets of physical objects) or abstract objects (sets of sentences, propositions, or states of affairs). (For an elaborate survey of various conceptions of non-actual worlds see the entry on [possible worlds](../p/possible-worlds.md), i.e., Menzel 2014.)[^note-27] Apart from this, it is doubtful whether Priest’s theory provides an adequate account of fictitious objects. Among other things, it does not do justice to the widespread intuition that fictitious objects are *created* by the authors of the stories to which they belong.[^note-28]
 
 ### 5.4 Nuclear and Extranuclear Properties
 
@@ -524,12 +525,12 @@ There are several paradoxes for which MOT$^{ne}$ does not supply a solution (eve
 
 According to the dual copula strategy, there are two kinds of relations between properties and individuals.[^note-35] Different advocates of this strategy use different terminologies for it. Here are some of them:
 
-- The golden mountain *is determined by* the property of being golden and by the property of being a mountain. The golden mountain *satisfies* the property of being incompletely determined. (Mally 1912)[^mally-1912]
-- The golden mountain *has* the property of being golden and the property of being a mountain *assigned to it.* The golden mountain *immanently contains* the property of being incompletely determined. (Ingarden 1931 [1973], §20, p. 122)[^ingarden-1931]
-- The golden mountain *is consociated with* the property of being golden and the property of being a mountain. The golden mountain *is consubstantiated with* the property of being incompletely determined. (Castañeda 1972)[^castañeda-1972]
-- The property of being golden and the property of being a mountain *are ascribed to* the golden mountain. The golden mountain *has* the property of being incompletely determined. (van Inwagen 1977)[^inwagen-1977][^note-36]
-- The golden mountain *is constituted by* the properties of being golden and being a mountain. The golden mountain *exemplifies* the property of being incompletely determined. (Rapaport 1978)[^rapaport-1978]
-- The golden mountain *encodes* the property of being golden and the property of being a mountain. The golden mountain *exemplifies* the property of being incompletely determined. (Zalta 1983)[^zalta-1983]
+* The golden mountain *is determined by* the property of being golden and by the property of being a mountain. The golden mountain *satisfies* the property of being incompletely determined. (Mally 1912)[^mally-1912]
+* The golden mountain *has* the property of being golden and the property of being a mountain *assigned to it.* The golden mountain *immanently contains* the property of being incompletely determined. (Ingarden 1931 [1973], §20, p. 122)[^ingarden-1931]
+* The golden mountain *is consociated with* the property of being golden and the property of being a mountain. The golden mountain *is consubstantiated with* the property of being incompletely determined. (Castañeda 1972)[^castañeda-1972]
+* The property of being golden and the property of being a mountain *are ascribed to* the golden mountain. The golden mountain *has* the property of being incompletely determined. (van Inwagen 1977)[^inwagen-1977][^note-36]
+* The golden mountain *is constituted by* the properties of being golden and being a mountain. The golden mountain *exemplifies* the property of being incompletely determined. (Rapaport 1978)[^rapaport-1978]
+* The golden mountain *encodes* the property of being golden and the property of being a mountain. The golden mountain *exemplifies* the property of being incompletely determined. (Zalta 1983)[^zalta-1983]
 
 The various versions of the dual copula strategy share the assumption that the copula “is” is ambiguous. In what follows, we will use the exemplification-encoding terminology. In addition, we will borrow from Zalta the following notational convention: “$Fb$” stands for “$b$ *exemplifies* the property of being $F$”. “$bF$” stands for “$b$ *encodes* the property of being $F$”. Furthermore, we will use MOT$^{dc}$ as an abbreviation for “the revised version of Meinongian object theory which makes use of a dual copula distinction”.
 
@@ -575,20 +576,16 @@ There are several ways in which Meinongian object theory can be developed furthe
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nonexistent-objects). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/nonexistent-objects/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=nonexistent-objects&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/nonexistent-objects/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nonexistent-objects" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/nonexistent-objects/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=nonexistent-objects&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/nonexistent-objects/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Plato and Meinong](https://mally.stanford.edu/plato-meinong.html), web page relating Meinong’s objects and Platonic objects, maintained by Edward N. Zalta (Stanford University).
-- [The Vocabulary of Ontology: Existence](http://www.formalontology.it/existence.htm), web page on the definition of existence, maintained by Raul Corazzon, at the website *Ontology. A Resource Guide for Philosopher*.
+* [Plato and Meinong](https://mally.stanford.edu/plato-meinong.html), web page relating Meinong’s objects and Platonic objects, maintained by Edward N. Zalta (Stanford University).
+* [The Vocabulary of Ontology: Existence](http://www.formalontology.it/existence.htm), web page on the definition of existence, maintained by Raul Corazzon, at the website *Ontology. A Resource Guide for Philosopher*.
 
 ## Related Entries
 
-abstract objects | descriptions | existence | fiction: fictional entities | Frege, Gottlob | intentionality | Kant, Immanuel | logic: free | Mally, Ernst | Meinong, Alexius | possibilism-actualism debate | possible worlds | reference | Russell, Bertrand
+[abstract objects](../a/abstract-objects.md) | [descriptions](../d/descriptions.md) | [existence](../e/existence.md) | [fiction: fictional entities](../f/fictional-entities.md) | [Frege, Gottlob](../f/frege.md) | [intentionality](../i/intentionality.md) | [Kant, Immanuel](../k/kant.md) | [logic: free](../l/logic-free.md) | [Mally, Ernst](../m/mally.md) | [Meinong, Alexius](../m/meinong.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [possible worlds](../p/possible-worlds.md) | [reference](../r/reference.md) | [Russell, Bertrand](../r/russell.md)
 
 ### Acknowledgments
 
@@ -630,7 +627,7 @@ According to the story $S$: Pegasus exists.
 
 These implications, however, are unproblematic, for they do not contradict “There are no flying horses” and “Pegasus does not exist”.
 
-[^note-12]: A defense of a generalized operator strategy is to be found in Brock 2002. Brock’s operator, however, is not a story operator but something one might call a “theory (or belief) operator”. It reads: “according to the realist’s hypothesis” (where “the realist’s hypothesis” is the assumption that there are fictitious objects). This strategy is not susceptible to the above objection, but it is doubtful whether it does justice to the intuitions that govern realism with respect to fictitious objects. The same holds true of the account in Everett 2005, which says that both authors and literary critics engage in some sort of “pretense”. Both Brock’s and Everett’s position are versions of “fictionalism”. (For more on fictionalism see Section 5.1 below and the entry on fictionalism.)
+[^note-12]: A defense of a generalized operator strategy is to be found in Brock 2002. Brock’s operator, however, is not a story operator but something one might call a “theory (or belief) operator”. It reads: “according to the realist’s hypothesis” (where “the realist’s hypothesis” is the assumption that there are fictitious objects). This strategy is not susceptible to the above objection, but it is doubtful whether it does justice to the intuitions that govern realism with respect to fictitious objects. The same holds true of the account in Everett 2005, which says that both authors and literary critics engage in some sort of “pretense”. Both Brock’s and Everett’s position are versions of “fictionalism”. (For more on fictionalism see Section 5.1 below and the entry on [fictionalism](../f/fictionalism.md).)
 
 [^note-13]: Throughout the whole entry, non-annotated premises are what we take to be prima facie truths.
 
@@ -850,7 +847,7 @@ The problem of the underdetermination of nonexistent objects in the actual world
 
 [^meinong-1904]: Meinong, Alexius (ed.), 1904, *Untersuchungen zur Gegenstandstheorie und Psychologie*, Leipzig: Barth.
 
-[^menzel-2014]: Menzel, Christopher, 2014, “Possible Worlds,” *The Stanford Encyclopedia of Philosophy (Fall 2014 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/possible-worlds/](https://plato.stanford.edu/archives/fall2014/entries/possible-worlds/)>.
+[^menzel-2014]: Menzel, Christopher, 2014, “Possible Worlds,” *The Stanford Encyclopedia of Philosophy (Fall 2014 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/possible-worlds/](../p/possible-worlds.md)>.
 
 [^milne-2013]: Milne, Daniel Alexander, 2013, “Everett’s Dilemma: How Fictional Realists Can Cope with Ontic Vagueness,” *Grazer Philosophische Studien*, 88: 33–54.
 

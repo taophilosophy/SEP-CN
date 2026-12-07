@@ -2,7 +2,7 @@
 
 > （《metaphysics-massexpress》词条补充材料，源：plato.stanford.edu/entries/metaphysics-massexpress/challenges-mereological-essentialism.html）
 
-#### Supplement to The Metaphysics of Mass Expressions
+## Supplement to The Metaphysics of Mass Expressions
 
 ## Challenges to Mereological Essentialism for Masses
 

@@ -1,4 +1,5 @@
 # Mathematical Style
+
 **First published Thu Jul 2, 2009; substantive revision Mon Dec 8, 2025**
 
 *Mancosu, Paolo*
@@ -111,16 +112,16 @@ Chevalley’s article is a precious source from a contemporary mathematician on 
 
 In a book entitled “*Introducción al estilo matematico*” (1971) the Spanish philosopher Javier de Lorenzo attempted to write a history of mathematics (admittedly partial) in terms of style. Although by 1971 Granger’s work, to be discussed in section 5, had already appeared, de Lorenzo was not aware of it and the only source on style he uses is Chevalley’s article. Indeed this book is merely an extension of Chevalley’s study to include many more ‘styles’ that have appeared in the history of mathematics. The list of mathematical styles studied by de Lorenzo is the following:
 
-- Geometric style;
-- Poetic style;
-- Cossic style;
-- Cartesian-algebraic style;
-- The style of indivisibles;
-- Operational style;
-- Epsilon style;
-- Synthetic vs analytical styles in geometry;
-- Axiomatic style;
-- Formal style.
+* Geometric style;
+* Poetic style;
+* Cossic style;
+* Cartesian-algebraic style;
+* The style of indivisibles;
+* Operational style;
+* Epsilon style;
+* Synthetic vs analytical styles in geometry;
+* Axiomatic style;
+* Formal style.
 
 The general set up reminds one much of Chevalley’s approach and one would look in vain in de Lorenzo’s book for a satisfactory account of what style is. It is true that there are some interesting observations about the role of language in determining a style but a general philosophical analysis is missing. There is however an important point to be emphasized concerning the treatment given by Chevalley and de Lorenzo, which seems to point to an important feature of the use of ‘style’ in mathematics.
 
@@ -205,11 +206,7 @@ As pointed out at the outset, the topic of mathematical style is not one of the 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematical-style). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mathematical-style/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mathematical-style&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mathematical-style/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematical-style" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mathematical-style/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mathematical-style&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mathematical-style/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -217,7 +214,7 @@ As pointed out at the outset, the topic of mathematical style is not one of the 
 
 ## Related Entries
 
-aesthetics: aesthetic judgment | Brouwer, Luitzen Egbertus Jan | Duhem, Pierre | mathematical: explanation | mathematics, philosophy of | mathematics, philosophy of: intuitionism | mathematics, philosophy of: naturalism | mathematics: constructive | scientific knowledge: social dimensions of
+[aesthetics: aesthetic judgment](../a/aesthetic-judgment.md) | [Brouwer, Luitzen Egbertus Jan](../b/brouwer.md) | [Duhem, Pierre](../d/duhem.md) | [mathematical: explanation](../m/mathematics-explanation.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [mathematics, philosophy of: naturalism](../n/naturalism-mathematics.md) | [mathematics: constructive](../m/mathematics-constructive.md) | [scientific knowledge: social dimensions of](../s/scientific-knowledge-social.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # Molecular Genetics
+
 **First published Wed Mar 7, 2007; substantive revision Thu Mar 26, 2026**
 
 *Waters, Ken, Weber, Marcel*
@@ -25,15 +26,7 @@ To see how the classical theory explains trait transmission, consider a cross of
 
 The first stage accounts for the transmission of genes and goes as follows (Figure 1): each offspring received one copy of chromosome II from each parent. The maternally derived chromosomes must have contained the wild-type allele (since both second-chromosomes of every female parent used in the experiment contained the wild-type allele—this was known on the basis of previous experiments). The paternally derived chromosomes must have contained the purple allele (since both second-chromosomes of every male parent contained the purple allele—this was inferred from the knowledge that purple is recessive to red eye-color). Hence, all offspring were heterozygous (*pr* / *+*). Having explained the genetic makeup of the progeny by tracing the transmission of genes from parents to offspring, we can proceed to the second stage of the explanation: drawing an inference about phenotypic appearances. Since all offspring were heterozygous (*pr* / *+*), and since purple is recessive to wild-type, all offspring had red eye-color (the wild-type character). See Figure 1.
 
-|   | female | male |   |
-| --- | --- | --- | --- |
-| parental phenotypes | red eyes | purple eyes |   |
-| parental genotypes | +/+ | *pr*/*pr* |   |
-|   | $\downarrow$ | $\downarrow$ | meiosis |
-| gamete genotypes | + | *pr* |   |
-|   | $\searrow\ \swarrow$ | fertilization |   |
-| offspring genotype | + / *pr* |   |   |
-| offspring phenotype | red eyes |   |   |
+<table> <thead> <tr> <td></td> <th scope="col">female</th> <th scope="col">male</th> <td></td> </tr> </thead> <tbody> <tr> <th scope="row">parental phenotypes</th> <td>red eyes</td> <td>purple eyes</td> <td></td> </tr> <tr> <th scope="row">parental genotypes</th> <td>+/+</td> <td><em>pr</em>/<em>pr</em></td> <td></td> </tr> <tr> <td></td> <td headers="meiosis">$\downarrow$</td> <td headers="meiosis">$\downarrow$</td> <th id="meiosis" scope="row">meiosis</th> </tr> <tr> <th scope="row">gamete genotypes</th> <td>+</td> <td><em>pr</em></td> <td></td> </tr> <tr> <td></td> <td colspan="2" headers="fertilization">$\searrow\ \swarrow$</td> <th id="fertilization" scope="row">fertilization</th> </tr> <tr> <th>offspring genotype</th> <td colspan="2">+ / <em>pr</em></td> <td></td> </tr> <tr> <th>offspring phenotype</th> <td colspan="2">red eyes</td> <td></td> </tr> </tbody> </table>
 
 *Figure 1.* Cross of true breeding red-eyed females and purple-eyed males
 
@@ -249,11 +242,7 @@ The philosophy of molecular genetics is a lively area of research that reflects 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=molecular-genetics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/molecular-genetics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=molecular-genetics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/molecular-genetics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=molecular-genetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/molecular-genetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=molecular-genetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/molecular-genetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -261,7 +250,7 @@ The philosophy of molecular genetics is a lively area of research that reflects 
 
 ## Related Entries
 
-biological development: theories of | biology: experiment in | biology: philosophy of | cancer | causation: and manipulability | cell biology, philosophy of | developmental biology | evolution | gene | genetics | genetics: ecological | genetics: genotype/phenotype distinction | genetics: population | heritability | human genome project | mechanism in science | multiple realizability | physics: intertheory relations in | reduction, scientific | replication and reproduction | science: unity of | scientific explanation: causal approaches to | scientific theories: structure of | systems and synthetic biology, philosophy of
+[biological development: theories of](../t/theories-biological-development.md) | [biology: experiment in](../b/biology-experiment.md) | [biology: philosophy of](../b/biology-philosophy.md) | [cancer](../c/cancer.md) | [causation: and manipulability](../c/causation-mani.md) | [cell biology, philosophy of](../c/cell-biology.md) | [developmental biology](../b/biology-developmental.md) | [evolution](../e/evolution.md) | [gene](../g/gene.md) | [genetics](../g/genetics.md) | [genetics: ecological](../e/ecological-genetics.md) | [genetics: genotype/phenotype distinction](../g/genotype-phenotype.md) | [genetics: population](../p/population-genetics.md) | [heritability](../h/heritability.md) | [human genome project](../h/human-genome.md) | [mechanism in science](../s/science-mechanisms.md) | [multiple realizability](../m/multiple-realizability.md) | [physics: intertheory relations in](../p/physics-interrelate.md) | [reduction, scientific](../s/scientific-reduction.md) | [replication and reproduction](../r/replication.md) | [science: unity of](../s/scientific-unity.md) | [scientific explanation: causal approaches to](../c/causal-explanation-science.md) | [scientific theories: structure of](../s/structure-scientific-theories.md) | [systems and synthetic biology, philosophy of](../s/systems-synthetic-biology.md)
 
 ### Acknowledgments
 

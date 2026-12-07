@@ -1,4 +1,5 @@
 # Isaac Newton
+
 **First published Wed Dec 19, 2007**
 
 *Smith, George*
@@ -90,7 +91,7 @@ The extraordinary character of the *Principia* gave rise to a still continuing t
 ### Primary Sources
 
 | **[P]** | *Philosophiae Naturalis Principia Mathematica* (“*Mathematical Principles of Natural Philosophy*”), London, 1687; Cambridge, 1713; London, 1726. *Isaac Newton's Philosophiae Naturalis Principia Mathematica, the Third Edition with Variant Readings*, ed. A. Koyré and I. B. Cohen, 2 vols., Cambridge: Harvard University Press and Cambridge: Cambridge University Press, 1972. *The Principia: Mathematical Principles of Natural Philosophy: A New Translation*, tr. I. B. Cohen and Anne Whitman, preceded by “A Guide to Newton's*Principia*” by I. B. Cohen, Berkeley: University of California Press, 1999. |
-| --- | --- |
+| ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **[O]** | *Opticks or A Treatise of the Reflections, Refractions, Inflections & Colors of Light***,** London, 1704 (English)*,* 1706 (Latin), 1717/18 (English). Now available under the same title, but based on the fourth posthumous edition of 1730, New York: Dover Publications, 1952. |
 | **[A]** | *The Chronology of Ancient Kingdoms Amended*, ed. John Conduit, London,1728. |
 | **[S]** | *The System of the World,* London, 1728. The original version of the third book of the *Principia*, retitled by the translator and reissued in reprint form, London: Dawsons of Pall Mall, 1969. |
@@ -107,22 +108,18 @@ The extraordinary character of the *Principia* gave rise to a still continuing t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=newton). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/newton/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=newton&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/newton/) at [PhilPapers](http://philpapers.org), with links to its database. |
+> <table> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=newton" target="other">How to cite this entry</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/newton/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr><td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=newton&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr><td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/newton/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [MacTutor History of Mathematics Archive](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/)
-- [The Newton Project](http://www.newtonproject.sussex.ac.uk)
-- [The Newton Project-Canada](http://www.isaacnewton.ca)
-- [The Chymistry of Isaac Newton](http://webapp1.dlib.indiana.edu/newton/index.jsp), Digital Library at Indiana
+* [MacTutor History of Mathematics Archive](https://mathshistory.st-andrews.ac.uk/Biographies/Newton/)
+* [The Newton Project](http://www.newtonproject.sussex.ac.uk)
+* [The Newton Project-Canada](http://www.isaacnewton.ca)
+* [The Chymistry of Isaac Newton](http://webapp1.dlib.indiana.edu/newton/index.jsp), Digital Library at Indiana
 
 ## Related Entries
 
-Copernicus, Nicolaus | Descartes, René | Kant, Immanuel | Leibniz, Gottfried Wilhelm | Newton, Isaac: *Philosophiae Naturalis Principia Mathematica* | scientific revolutions | trinity | Whewell, William
+[Copernicus, Nicolaus](../c/copernicus.md) | [Descartes, René](../d/descartes.md) | [Kant, Immanuel](../k/kant.md) | [Leibniz, Gottfried Wilhelm](../l/leibniz.md) | [Newton, Isaac: *Philosophiae Naturalis Principia Mathematica*](../n/newton-principia.md) | [scientific revolutions](../s/scientific-revolutions.md) | [trinity](../t/trinity.md) | [Whewell, William](../w/whewell.md)
 
 ## Notes（原文脚注）
 

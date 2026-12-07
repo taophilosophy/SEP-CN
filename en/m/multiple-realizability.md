@@ -1,4 +1,5 @@
 # Multiple Realizability
+
 **First published Mon Nov 23, 1998; substantive revision Mon May 18, 2020**
 
 *Bickle, John*
@@ -162,7 +163,7 @@ Following suggestions by Clifford Hooker (1981)[^hooker-1981] and Berent Enç (1
 
 To accommodate multiple realizability, Hooker (1981: Part III) supplements his general theory of reduction with an account of “token-to-token” reductions. He notes explicitly that this supplement builds the possibility of handling multiple realizability directly into his revised definition of the reduction relation. Let *S* be the predicate, “satisfies functional theory *F*”, *T* be the class of systems to which the token system in question belongs, *S′* be an appropriate predicate in some lower level theory of T-system causal mechanisms, and *T\** be the class of systems to which *S′* applies. Then, according to Hooker,
 
-> systems of type *S* of class *T* are contingently token/token identical with systems of type *S′* in class *T\** =_{*df*} every instance (token) of a type *S* system externally classified as in class *T* is contingently identical with some instance (token) of a type *S′* system externally classified as in class *T\**. (1981: 504)
+> systems of type *S* of class *T* are contingently token/token identical with systems of type *S′* in class *T\** =<sub>*df*</sub> every instance (token) of a type *S* system externally classified as in class *T* is contingently identical with some instance (token) of a type *S′* system externally classified as in class *T\**. (1981: 504)
 
 By “externally classified”, Hooker refers to the sort of cross-classification that holds across different determinable/determinate hierarchies. To address some self-assessed shortcomings of Hooker’s own formulation of his general account of reduction, Bickle (1998)[^bickle-1998] reformulates Hooker’s insights, including his token-token reduction supplement, within a set-theoretically characterized “semantic” account of theory structure and relations. Bickle’s account draws directly on formal work from “structuralist” philosophy of science. More recently Klein (2013)[^klein-2013] advocated for a semantic “sets of models” account of theory structure as a strategy for accommodating multiple realized reduced kinds.
 
@@ -296,20 +297,16 @@ In closing this section, it should be clear that the extension of philosophical 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=multiple-realizability). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/multiple-realizability/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=multiple-realizability&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/multiple-realizability/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=multiple-realizability" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/multiple-realizability/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=multiple-realizability&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/multiple-realizability/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Mind and Multiple Realizability](https://www.iep.utm.edu/m/mult-rea.htm), entry by William Jaworski, *Internet Encyclopedia of Philosophy*.
-- [On Multiple Realization](https://blog.apaonline.org/2017/05/10/on-multiple-realization/), by Thomas W. Polger and Lawrence Shapiro, *OUPblog*, 10 May 2017
+* [Mind and Multiple Realizability](https://www.iep.utm.edu/m/mult-rea.htm), entry by William Jaworski, *Internet Encyclopedia of Philosophy*.
+* [On Multiple Realization](https://blog.apaonline.org/2017/05/10/on-multiple-realization/), by Thomas W. Polger and Lawrence Shapiro, *OUPblog*, 10 May 2017
 
 ## Related Entries
 
-functionalism | neuroscience, philosophy of | physicalism | reduction, scientific
+[functionalism](../f/functionalism.md) | [neuroscience, philosophy of](../n/neuroscience.md) | [physicalism](../p/physicalism.md) | [reduction, scientific](../s/scientific-reduction.md)
 
 ### Acknowledgments
 

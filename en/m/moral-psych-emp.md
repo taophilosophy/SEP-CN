@@ -1,4 +1,5 @@
 # Moral Psychology: Empirical Approaches
+
 **First published Wed Apr 19, 2006; substantive revision Mon Jan 6, 2020**
 
 *Doris, John, Stich, Stephen, Phillips, Jonathan, Walmsley, Lachlan*
@@ -120,10 +121,10 @@ While the majority of evidence may currently be in favor of the view that folk m
 
 To date, empirically informed approaches to moral psychology have been most prominent in discussions of moral character and virtue. The focus is decades of experimentation in “situationist” social psychology: unobtrusive features of situations have repeatedly been shown to impact behavior in seemingly arbitrary, and sometimes alarming, ways. Among the findings that have most interested philosophers:
 
-- *The Phone Booth Study* (Isen & Levin (1972: 387): people who had just found a dime in a payphone’s coin return were 22 times more likely than those who did not find a dime to help a woman who had dropped some papers (88% v. 4%).
-- *The Good Samaritan Study* (Darley & Batson 1973: 105)[^darley-1973]: unhurried passersby were 6 times more likely than hurried passersby to help an unfortunate who appeared to be in significant distress (63% v. 10%).
-- *The Obedience Experiments* (Milgram 1974)[^milgram-1974] subjects repeatedly punished a screaming victim with realistic (but simulated) electric shocks at the polite request of an experimenter.
-- *The Stanford Prison Study* (Zimbardo 2007)[^zimbardo-2007]: college students role-playing as “guards” in a simulated prison subjected student “prisoners” to grotesque verbal and emotional abuse.
+* *The Phone Booth Study* (Isen & Levin (1972: 387): people who had just found a dime in a payphone’s coin return were 22 times more likely than those who did not find a dime to help a woman who had dropped some papers (88% v. 4%).
+* *The Good Samaritan Study* (Darley & Batson 1973: 105)[^darley-1973]: unhurried passersby were 6 times more likely than hurried passersby to help an unfortunate who appeared to be in significant distress (63% v. 10%).
+* *The Obedience Experiments* (Milgram 1974)[^milgram-1974] subjects repeatedly punished a screaming victim with realistic (but simulated) electric shocks at the polite request of an experimenter.
+* *The Stanford Prison Study* (Zimbardo 2007)[^zimbardo-2007]: college students role-playing as “guards” in a simulated prison subjected student “prisoners” to grotesque verbal and emotional abuse.
 
 These experiments are *part of an extensive empirical literature, where* social psychologists have time and again found that disappointing omissions and appalling actions are readily induced by apparently minor situational features.[^note-10] The striking fact is not that people fail standards for good conduct, but that they can be so *easily* induced to do so.
 
@@ -191,7 +192,7 @@ Although the second question will need careful consideration in any comprehensiv
 
 The first question, regarding ultimate desires, requires a fuller exposition; it can be usefully explicated with the help of a familiar account of *practical reasoning*.[^note-20] On this account, practical reasoning is a causal process via which a desire and a belief give rise to or sustain another desire. For example, a desire to drink an espresso and a belief that the best place to get an espresso is at the espresso bar on Main Street may cause a desire to go to the espresso bar on Main Street. This desire can then join forces with another belief to generate a third desire, and so on. Sometimes this process will lead to a desire to perform a relatively simple or “basic” action, and that desire, in turn, will cause the agent to perform the basic action without the intervention of any further desires. Desires produced or sustained by this process of practical reasoning are *instrumental* desires—the agent has them because she thinks that satisfying them will lead to something else that she desires. But not *all* desires can be instrumental desires. If we are to avoid circularity or an infinite regress there must be some desires that are *not* produced because the agent thinks that satisfying them will facilitate satisfying some other desire. These desires that are not produced or sustained by practical reasoning are the agent’s *ultimate* desires, and the objects of ultimate desires, the states of affairs desired, are desired for their own sake. A behavior is *motivated* by a specific ultimate desire when that desire is part of the practical reasoning process that leads to the behavior.
 
-If people do sometimes have ultimate desires for the well-being of others, and these desires motivate behavior, then altruism is the correct view, and egoism is false. However, if *all* ultimate desires are self-interested, then egoism is the correct view, and altruism is false. The effort to establish one or the other of these options has given rise to a vast and enormously sophisticated empirical literature. For an overview of that literature, see the empirical approaches to altruism entry.
+If people do sometimes have ultimate desires for the well-being of others, and these desires motivate behavior, then altruism is the correct view, and egoism is false. However, if *all* ultimate desires are self-interested, then egoism is the correct view, and altruism is false. The effort to establish one or the other of these options has given rise to a vast and enormously sophisticated empirical literature. For an overview of that literature, see the [empirical approaches to altruism entry](../a/altruism-empirical.md).
 
 ## 6. Moral Disagreement
 
@@ -227,9 +228,9 @@ According to Nisbett and Cohen (1996: 5–9), an important factor in the genesis
 
 In the contemporary South, police and other government services are widely available and herding has all but disappeared as a way of life, but certain sorts of violence continue to be more common than they are in the North. Nisbett and Cohen (1996) maintain that patterns of violence in the South, as well as attitudes toward violence, insults, and affronts to honor, are best explained by the hypothesis that a culture of honor persists among contemporary white non-Hispanic southerners. In support of this hypothesis, they offer a compelling array of evidence, including:
 
-- demographic data indicating that (1) among southern whites, homicides rates are higher in regions more suited to herding than agriculture, and (2) white males in the South are much more likely than white males in other regions to be involved in homicides resulting from arguments, although they are *not* more likely to be involved in homicides that occur in the course of a robbery or other felony (Nisbett & Cohen 1996: Ch. 2)[^nisbett-1996]
-- survey data indicating that white southerners are more likely than northerners to believe that violence would be “extremely justified” in response to a variety of affronts, and that if a man failed to respond violently to such affronts, he was “not much of a man” (Nisbett & Cohen 1996: Ch. 3)[^nisbett-1996]
-- legal scholarship indicating that southern states “give citizens more freedom to use violence in defending themselves, their homes, and their property” than do northern states (Nisbett & Cohen 1996: Ch. 5, p. 63)[^nisbett-1996]
+* demographic data indicating that (1) among southern whites, homicides rates are higher in regions more suited to herding than agriculture, and (2) white males in the South are much more likely than white males in other regions to be involved in homicides resulting from arguments, although they are *not* more likely to be involved in homicides that occur in the course of a robbery or other felony (Nisbett & Cohen 1996: Ch. 2)[^nisbett-1996]
+* survey data indicating that white southerners are more likely than northerners to believe that violence would be “extremely justified” in response to a variety of affronts, and that if a man failed to respond violently to such affronts, he was “not much of a man” (Nisbett & Cohen 1996: Ch. 3)[^nisbett-1996]
+* legal scholarship indicating that southern states “give citizens more freedom to use violence in defending themselves, their homes, and their property” than do northern states (Nisbett & Cohen 1996: Ch. 5, p. 63)[^nisbett-1996]
 
 Two experimental studies—one in the field, the other in the laboratory—are especially striking.
 
@@ -281,27 +282,23 @@ Progress in ethical theorizing often requires progress on difficult psychologica
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-psych-emp). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-psych-emp/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-psych-emp&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/moral-psych-emp/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-psych-emp" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-psych-emp/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-psych-emp&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/moral-psych-emp/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Moral Psychology Research Group](http://www.moralpsychology.net/)
-- [Philosophy Experiments](http://www.philosophyexperiments.com/)
-- [Your Morals Blog](http://www.yourmorals.org/blog/)
+* [Moral Psychology Research Group](http://www.moralpsychology.net/)
+* [Philosophy Experiments](http://www.philosophyexperiments.com/)
+* [Your Morals Blog](http://www.yourmorals.org/blog/)
 
 ## Related Entries
 
-altruism: empirical approaches | egoism | ethics: virtue | experimental moral philosophy | moral realism | practical reason | reasoning: moral
+[altruism: empirical approaches](../a/altruism-empirical.md) | [egoism](../e/egoism.md) | [ethics: virtue](../e/ethics-virtue.md) | [experimental moral philosophy](../e/experimental-moral.md) | [moral realism](../m/moral-realism.md) | [practical reason](../p/practical-reason.md) | [reasoning: moral](../r/reasoning-moral.md)
 
 ## Notes（原文脚注）
 
 [^note-1]: For overviews of this literature see Tiberius (2015)[^tiberius-2015] and Alfano (2016)[^alfano-2016]. For useful collections of papers see Sinnott-Armstrong (2008a,b,c, 2014), Doris et al. (2010), Decety & Wheatley (2015), and Voyer & Tarantola (forthcoming).
 
-[^note-2]: For an overview of this work see the SEP entry on experimental moral philosophy. For some recent papers see Sarkissian & Wright 2014.
+[^note-2]: For an overview of this work see the SEP entry on [experimental moral philosophy](../e/experimental-moral.md). For some recent papers see Sarkissian & Wright 2014.
 
 [^note-3]: This scientific analogy is not unique to our exposition. Singer (1974: 517; cf. 493) understands Rawls’ (1971) method of reflective equilibrium as “leading us to think of our particular moral judgments as data against which moral theories are to be tested …” As Singer (1974: 493n3) notes, Rawls (1951)[^rawls-1951] in an early paper made the analogy with scientific theory choice explicit. Though the claim that intuitions are used as evidence in philosophy is widely accepted (Pust 2000; Sosa 2007)[^pust-2000][^sosa-2007], it has recently been challenged, most notably by Cappelen (2012)[^cappelen-2012] and Deutsch (2015)[^deutsch-2015]. For a useful overview of this debate, see Nado (2016)[^nado-2016].
 
@@ -333,7 +330,7 @@ altruism: empirical approaches | egoism | ethics: virtue | experimental moral ph
 
 [^note-17]: For surveys of Batson’s work, see Batson (1991)[^batson-1991] and Batson (2011)[^batson-2011].
 
-[^note-18]: Versions of the standard account have been offered by many authors including Broad (1950)[^broad-1950], Feinberg (1965 [1999]), Sober and Wilson (1998: Chs. 6 & 7), Rachels (2003: Ch. 6), Joyce (2006; Ch. 1), Kitcher (2010, 2011: Ch. 1), May (2011a)[^may-2011a], and many others. For discussion of other accounts of altruism, see the entry on empirical approaches to altruism, sections 2, 3 & 4.
+[^note-18]: Versions of the standard account have been offered by many authors including Broad (1950)[^broad-1950], Feinberg (1965 [1999]), Sober and Wilson (1998: Chs. 6 & 7), Rachels (2003: Ch. 6), Joyce (2006; Ch. 1), Kitcher (2010, 2011: Ch. 1), May (2011a)[^may-2011a], and many others. For discussion of other accounts of altruism, see the [entry on empirical approaches to altruism](../a/altruism-empirical.md), sections 2, 3 & 4.
 
 [^note-19]: For some substantive discussion of the question see Cialdini et al. (1997), Sober and Wilson (1998: ch. 7), Stich et al. (2010), May (2011a, 2011b & 2011c) and Slote (2013)[^slote-2013].
 
@@ -745,7 +742,7 @@ altruism: empirical approaches | egoism | ethics: virtue | experimental moral ph
 
 [^sayre-mccord-1988b]: ––– (ed.), 1988b, *Essays in Moral Realism*, Ithaca and London: Cornell University Press.
 
-[^sayre-mccord-2015]: –––, 2015, “Moral Realism”, *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/moral-realism/](https://plato.stanford.edu/archives/spr2015/entries/moral-realism/)>
+[^sayre-mccord-2015]: –––, 2015, “Moral Realism”, *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2015/entries/moral-realism/](../m/moral-realism.md)>
 
 [^schnall-2008a]: Schnall, Simone, Jonathan Haidt, Gerald L. Clore, and Alexander H. Jordan, 2008a, “Disgust as Embodied Moral Judgment”, *Personality and Social Psychology Bulletin*, 34(8): 1069–1109. doi:10.1177/0146167208317771
 

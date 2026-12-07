@@ -2,7 +2,7 @@
 
 > （《neuroscience》词条补充材料，源：plato.stanford.edu/entries/neuroscience/figure3.html）
 
-#### Supplement to The Philosophy of Neuroscience
+## Supplement to The Philosophy of Neuroscience
 
 ## Figure 3: Representational content (concepts) characterized as partitions in high-dimensional vector state-species
 

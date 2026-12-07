@@ -2,7 +2,7 @@
 
 > （《mathematics-constructive》词条补充材料，源：plato.stanford.edu/entries/mathematics-constructive/supplement1.html）
 
-#### Supplement to Constructive Mathematics
+## Supplement to Constructive Mathematics
 
 ## Ishihara’s principle $\BDN$ and the anti-Specker Property
 

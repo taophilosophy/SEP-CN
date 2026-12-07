@@ -1,4 +1,5 @@
 # Markets
+
 **First published Tue Mar 26, 2013; substantive revision Wed Aug 27, 2025**
 
 *Herzog, Lisa*
@@ -125,20 +126,16 @@ Historically, conceptions of “doing business” have long been accompanied by 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=markets). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/markets/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=markets&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/markets/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=markets" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/markets/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=markets&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/markets/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Library of Economics and Liberty](http://www.econlib.org), a collection of texts from the liberal/libertarian tradition.
-- [Marxists Internet Archive](http://www.marxists.org), collection of texts from the Marxist tradition.
+* [Library of Economics and Liberty](http://www.econlib.org), a collection of texts from the liberal/libertarian tradition.
+* [Marxists Internet Archive](http://www.marxists.org), collection of texts from the Marxist tradition.
 
 ## Related Entries
 
-desert | economics: philosophy of | economics [normative] and economic justice | ethics: business | exploitation | Marx, Karl | money and finance, philosophy of | property and ownership | Smith, Adam: moral and political philosophy | socialism | voting
+[desert](../d/desert.md) | [economics: philosophy of](../e/economics.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [ethics: business](../e/ethics-business.md) | [exploitation](../e/exploitation.md) | [Marx, Karl](../m/marx.md) | [money and finance, philosophy of](../m/money-finance.md) | [property and ownership](../p/property.md) | [Smith, Adam: moral and political philosophy](../s/smith-moral-political.md) | [socialism](../s/socialism.md) | [voting](../v/voting.md)
 
 ### Acknowledgments
 
@@ -208,13 +205,13 @@ The author would like to thank Andrew Walton, Anca Gheaus, Simon Derpmann, Karl 
 
 [^beckert-2002]: Beckert, J., 2002, *Beyond the Market. The Social Foundations of Economic Efficiency*, Princeton: Princeton University Press.
 
-[^bell-2012]: Bell, D., 2012, “Communitarianism”, *The Stanford Encyclopedia of Philosophy* (Spring 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2012/entries/communitarianism/](https://plato.stanford.edu/archives/spr2012/entries/communitarianism/)>.
+[^bell-2012]: Bell, D., 2012, “Communitarianism”, *The Stanford Encyclopedia of Philosophy* (Spring 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2012/entries/communitarianism/](../c/communitarianism.md)>.
 
 [^berkey-2021]: Berkey, B., 2021, “Ethical Consumerism, Democratic Values, and Justice”, *Philosophy and Public Affairs*, 49(3): 237–274.
 
 [^berman-2006]: Berman, S., 2006, *The Primacy of Politics: Social Democracy and the Making of Europe’s Twentieth Century*, Cambridge: Cambridge University Press.
 
-[^blake-2008]: Blake, M., 2008, “International Justice”, *The Stanford Encyclopedia of Philosophy* (Winter 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2008/entries/international-justice/](https://plato.stanford.edu/archives/win2008/entries/international-justice/)>.
+[^blake-2008]: Blake, M., 2008, “International Justice”, *The Stanford Encyclopedia of Philosophy* (Winter 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2008/entries/international-justice/](../i/international-justice.md)>.
 
 [^blaug-1996]: Blaug, M., 1996, *Economic Theory in Retrospect (Fifth Edition)*, Cambridge: Cambridge University Press.
 
@@ -290,7 +287,7 @@ The author would like to thank Andrew Walton, Anca Gheaus, Simon Derpmann, Karl 
 
 [^ferreras-2017]: Ferreras, I., 2017, *Firms as Political Entities. Saving Democracy through Economic Bicameralism*, Cambridge: Cambridge University Press.
 
-[^fleurbaey-2012]: Fleurbaey, M., 2012, “Economics and Economic Justice”, *The Stanford Encyclopedia of Philosophy* (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/economic-justice/](https://plato.stanford.edu/archives/sum2012/entries/economic-justice/)>.
+[^fleurbaey-2012]: Fleurbaey, M., 2012, “Economics and Economic Justice”, *The Stanford Encyclopedia of Philosophy* (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2012/entries/economic-justice/](../e/economic-justice.md)>.
 
 [^fligstein-1996]: Fligstein, N., 1996, “Markets as Politics: A Political-Cultural Approach to Market Institutions”, *American Sociological Review*, 61 (4): 656–673.
 
@@ -336,7 +333,7 @@ The author would like to thank Andrew Walton, Anca Gheaus, Simon Derpmann, Karl 
 
 [^hayek-1978]: –––, 1978, *Law, Legislation and Liberty* (Volume 2: The Mirage of Social Justice), Chicago: University of Chicago Press.
 
-[^hausman-2008]: Hausman, D. M., 2008, “Philosophy of Economics”, *The Stanford Encyclopedia of Philosophy (Fall 2008 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/economics/](https://plato.stanford.edu/archives/fall2008/entries/economics/)>.
+[^hausman-2008]: Hausman, D. M., 2008, “Philosophy of Economics”, *The Stanford Encyclopedia of Philosophy (Fall 2008 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/economics/](../e/economics.md)>.
 
 [^heath-2006]: Heath, J., 2006, “The benefits of cooperation”, *Philosophy and Public Affairs*, 34(4): 313–351.
 
@@ -416,7 +413,7 @@ The author would like to thank Andrew Walton, Anca Gheaus, Simon Derpmann, Karl 
 
 [^mankiw-2010]: Mankiw, N. G., 2010, “Presidential Address: Spreading the Wealth Around: Reflections Inspired by Joe the Plumber”, *Eastern Economic Journal*, 36: 285–298.
 
-[^marcoux-2008]: Marcoux, A., 2008, “Business Ethics”, *The Stanford Encyclopedia of Philosophy (Fall 2008 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/ethics-business/](https://plato.stanford.edu/archives/fall2008/entries/ethics-business/)>.
+[^marcoux-2008]: Marcoux, A., 2008, “Business Ethics”, *The Stanford Encyclopedia of Philosophy (Fall 2008 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/ethics-business/](../e/ethics-business.md)>.
 
 [^marshall-1992]: Marshall, T. H., 1992, *Citizenship and Social Class*, London: Pluto.
 
@@ -490,7 +487,7 @@ The author would like to thank Andrew Walton, Anca Gheaus, Simon Derpmann, Karl 
 
 [^risse-2007]: Risse, M., 2007, “Fairness in Trade I: Obligations from Trading and the Pauper-Labor Argument”, *Philosophy, Politics, and Economics*, 6(3): 355–377.
 
-[^robeyns-2011]: Robeyns, I., 2011, “The Capability Approach”, *The Stanford Encyclopedia of Philosophy (Summer 2011 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2011/entries/capability-approach/](https://plato.stanford.edu/archives/sum2011/entries/capability-approach/)>.
+[^robeyns-2011]: Robeyns, I., 2011, “The Capability Approach”, *The Stanford Encyclopedia of Philosophy (Summer 2011 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2011/entries/capability-approach/](../c/capability-approach.md)>.
 
 [^roemer-2012]: Roemer, J., 2012, “Ideology, Social Ethos, and the Financial Crisis”, *The Journal of Ethics*, 16: 273–303.
 

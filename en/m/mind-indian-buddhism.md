@@ -1,4 +1,5 @@
 # Mind in Indian Buddhist Philosophy
+
 **First published Thu Dec 3, 2009; substantive revision Fri Oct 12, 2012**
 
 *Coseru, Christian*
@@ -45,9 +46,9 @@ The general leitmotif of Buddhist teachings, which is also the first of the four
 
 1\. Unsatisfactoriness (*duḥkha*). As the first mark of conditioned existence, unsatisfactoriness presents both an opportunity and a challenge: as an undesirable condition, unsatisfactoriness itself is a motivator for its own overcoming. But without a proper understanding of its root cause, unsatisfactoriness can become a source of aversion (toward unpleasant states) and of grasping (after pleasant states). The cause of this unsatisfactoriness is ignorance (*avidyā*), understood not simply as lacking knowledge about particular states of affairs, but rather as a basic misunderstanding about how things truly are. The Buddhist Abhidharma traditions break this unsatisfactoriness into three categories:
 
-- unsatisfactoriness proper (*duḥkha-duḥkhatā*), which comprises such common discomforts as aches and pains as well as mental states such as sadness and unhappiness;
-- the unsatisfactoriness of compounded phenomena due to their impermanent nature (*saṃskāra-duḥkhatā*), which explains why even apparently pleasant and desirable states are ultimately a source of discontent on account of their conditioned and impermanent nature;
-- the unsatisfactoriness inherent in change (*vipariṇāma-duḥkhatā*), which captures the sense of distress that follows the realization that pleasant sensations and mental states of delight change as the objects upon which they depend change (see also *Saṃyutta Nikāya*, IV, 259).
+* unsatisfactoriness proper (*duḥkha-duḥkhatā*), which comprises such common discomforts as aches and pains as well as mental states such as sadness and unhappiness;
+* the unsatisfactoriness of compounded phenomena due to their impermanent nature (*saṃskāra-duḥkhatā*), which explains why even apparently pleasant and desirable states are ultimately a source of discontent on account of their conditioned and impermanent nature;
+* the unsatisfactoriness inherent in change (*vipariṇāma-duḥkhatā*), which captures the sense of distress that follows the realization that pleasant sensations and mental states of delight change as the objects upon which they depend change (see also *Saṃyutta Nikāya*, IV, 259).
 
 2\. Impermanence (*anitya*). As the second mark of existence, impermanence pervades all compounded phenomena. It forms an integral part of the theory of momentariness (*kṣaṇikavāda*), which asserts that phenomena do not endure for more than a moment. In the *Shorter Discourse to Saccaka* (*Majjhima Nikāya*, I, 230, 35), the Buddha explains that all formations (feeling, perception, etc.) and in effect all things are to be regarded as impermanent.
 
@@ -94,7 +95,7 @@ The Sanskrit term most commonly associated with sensory activity, *indriya* (‘
 Buddhist authors, unlike their Brahmanical opponents, make a clear distinction between the activity or faculty of sensing (*indriyagocara*) and the medium which implements it, as for instance in distinguishing between the faculty of vision (*cakṣurvijñānadhātu*) and the visual system (*cakṣurdhātu*). Moreover, the senses are conceived as receptacles of experience (*indriyādhiṣṭhāna*) rather than physical organs interacting with empirical objects. Instead of treating the senses as the faculties of an internal agent, the Buddhists regard them as instruments or mediums joining together the external spheres of sensory activity with the internal spheres of perception (see *Abhidharmasamuccayabhāṣya* *ad* I, 4.). In the *Treasury of Higher Knowledge* (AKBh *ad* I, 17), Vasubandhu provides the following list to account for the causal relations that obtain between the sensory systems and their bases or domains of activity (*āyatana*):
 
 | *The manifest* | *The locus of origin* | *The cognitive support* |
-| --- | --- | --- |
+| -------------- | --------------------- | ----------------------- |
 | 1. visual awareness | 1. visual system | 7. visibles (e.g. color and shape) |
 | 2. auditory awareness | 2. auditory system | 8. sound |
 | 3. olfactory consciousness | 3. olfactive system | 9. smell |
@@ -385,7 +386,7 @@ Buddhist authors are divided on the issue of the possibility of reflexive awaren
 Buddhist philosophers who take consciousness to be inherently reflexive are generally classified in the doxographical literature as Sākāravādins. Following Śāntarakṣita's *Ornament of the Middle Way* (*Madhyamakālaṃkāra* 11–92) five epistemological positions may be identified on the nature of consciousness and the subject-object relation (see Kajiyama 1968; 1978, 117–132; Blumenthal 2004, 91 and *passim*)[^blumenthal-2004]:
 
 > | i | Sarvāstivāda | *dharmas*, external objects, and mental representations are real; |
-> | --- | --- | --- |
+> | - | ------------ | ----------------------------------------------------------------- |
 > | ii | Sautrāntika | the external world exists but it is imperceptible; physical objects exist only as a support for cognition, which can only apprehend mental representations; |
 > | iii | Satyākāravāda-Yogācāra | cognition does not apprehend external objects but only perceptual and mental aspects, which are real modifications of the mental stream; cognition is inherently reflexive; |
 > | iv | Alīkākāravāda-Yogācāra | only the reality of reflexive awareness can be ascertained; that of cognitive aspects resulting from modifications in the mental stream cannot; |
@@ -404,9 +405,9 @@ Dignāga's views may be summarised as follows (after his *Collection on Valid Co
 
 The epistemologists who follow Dignāga's account of perception thus agree that cognitive awareness is a self-revealing type of cognition. As such it accompanies (by virtue of arising together with) each perceptual event. And perception, specifically any type of perception lacking conceptual elaboration (*kalpanāpoḍha*), is associated with knowledge of particulars. It is precisely this aspect of Dignāga's theory of perception that is an object of criticism by Mādhyamika philosophers like Candrakīrti (see *Madhyamākavatāra* VI, 72–78), even if only indirectly: Candrakīrti's arguments target primarily the Yogācāra doctrine of three natures. As explained in works such as Vasubandhu's *Trisvabhāvanirdeśa* and *Madhyāntavibhāgabhāṣya*, the three natures or forms of existence are:
 
-- the imagined or the conceptualized (*parikalpita*)—this stands for entities that appear as having physical properties and spatio-temporal extension, but in fact are just the products of imagination.
-- the dependent (*paratantra*)—stands for things just as they are: the causal flow of the ultimate elements of existence and/or experience.
-- the ultimate or the perfected (*pariniṣpanna*)—this is understood relationally as the absence of the first nature in the second nature: that is, as a pure awareness of the causal flow of experience devoid of any conceptual elaborations.
+* the imagined or the conceptualized (*parikalpita*)—this stands for entities that appear as having physical properties and spatio-temporal extension, but in fact are just the products of imagination.
+* the dependent (*paratantra*)—stands for things just as they are: the causal flow of the ultimate elements of existence and/or experience.
+* the ultimate or the perfected (*pariniṣpanna*)—this is understood relationally as the absence of the first nature in the second nature: that is, as a pure awareness of the causal flow of experience devoid of any conceptual elaborations.
 
 For the Yogācāras all phenomena and all aspects of the mental domain can be subsumed under these three natures (cf. Nagao 1991, 62 and *passim*)[^nagao-1991]. Similarly, Dignāga's understanding of direct perception (*nirvikalpa-pratyakṣa*) as lacking any conceptual elaboration captures the sense of the perfected nature.
 
@@ -434,19 +435,15 @@ References in this article use the following abbreviations:
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mind-indian-buddhism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mind-indian-buddhism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mind-indian-buddhism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/mind-indian-buddhism/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mind-indian-buddhism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mind-indian-buddhism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td valign="top"><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mind-indian-buddhism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td valign="top"><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/mind-indian-buddhism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Access to Insight](http://www.accesstoinsight.org/). An extensive collection of textual materials, including complete translations of most of the Buddha's discourses from the Pāli canon.
+* [Access to Insight](http://www.accesstoinsight.org/). An extensive collection of textual materials, including complete translations of most of the Buddha's discourses from the Pāli canon.
 
 ## Related Entries
 
-Abhidharma | Asaṅga | Buddha | consciousness | consciousness: and intentionality | consciousness: representational theories of | consciousness: unity of | Dharmakīrti | Madhyamaka | Nāgārjuna | personal identity | qualia | Śāntarakṣita | self-consciousness: phenomenological approaches to | Śrīgupta | Vasubandhu | Yogācāra
+[Abhidharma](../a/abhidharma.md) | Asaṅga | [Buddha](../b/buddha.md) | [consciousness](../c/consciousness.md) | [consciousness: and intentionality](../c/consciousness-intentionality.md) | [consciousness: representational theories of](../c/consciousness-representational.md) | [consciousness: unity of](../c/consciousness-unity.md) | [Dharmakīrti](../d/dharmakiirti.md) | [Madhyamaka](../m/madhyamaka.md) | [Nāgārjuna](../n/nagarjuna.md) | [personal identity](../i/identity-personal.md) | [qualia](../q/qualia.md) | [Śāntarakṣita](../s/saantarak-sita.md) | [self-consciousness: phenomenological approaches to](../s/self-consciousness-phenomenological.md) | [Śrīgupta](../s/srigupta.md) | [Vasubandhu](../v/vasubandhu.md) | [Yogācāra](../y/yogacara.md)
 
 ## Notes（原文脚注）
 

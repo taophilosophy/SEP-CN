@@ -1,4 +1,5 @@
 # Margaret Lucas Cavendish
+
 **First published Fri Oct 16, 2009; substantive revision Thu Dec 8, 2022**
 
 *Cunning, David*
@@ -260,9 +261,9 @@ Cavendish does not suppose that there are actual winged fairies flying around in
 Another philosophical tenet that bears on Cavendish’s view on the ubiquity of thinking is her view that nature is a plenum. If there were empty space between bodies, then there would be no thinking that takes place between bodies, but Cavendish holds that the notion of empty space is a fiction. In the regions that we call “empty space,” there is air, for example, and in addition there are other bodies that are below the threshold of human perception. She offers a number of reasons for supposing that the universe is a plenum, including that nothingness can have no properties and that God would not create non-being. She writes,
 
 > an incorporeal dimension or extension, seems, in my opinion, a meer contradiction; for I cannot conceive how nothing can have a dimension or extension, having nothing to be extended or measured. (Cavendish 1664, 451–452)
-
+>
 > my sense and reason cannot believe a *Vacuum*, because there cannot be an empty Nothing; but change of motion makes all the alteration of figures, and consequently all that which is called place, magnitude, space, and the like; for matter, motion, figure, place, magnitude, &c. are but one thing. But some men perceiving the alteration, but not the subtil motions, believe that bodies move into each others place…. (Cavendish 1664, 521)
-
+>
 > God being not a Creator of Nothing, nor an annihilator of Nothing, but of Something, he cannot be a creator of Vacuum; for Vacuum is a pure Nothing. (Cavendish 1664, 453–454)
 
 Cavendish will have to be careful about putting any weight on this last argument, if she also holds that we have no idea of God and no ideas of any immaterials more generally, but she does make sure to offer the additional argument that contains no theological premises. Non-being is nothing, she supposes, and in addition nothingness cannot have any properties. The universe is a plenum of contiguous bodies, and these bodies are also perceptive and are in regular communication with the bodies in their local environment. Cavendish is a panpsychist in the sense that she holds that all creatures exhibit mentality, and she holds that there is no space that is not inhabited by a creature. All creatures think, and there is no region of the universe that does not exhibit mentality.[^note-26]
@@ -288,7 +289,7 @@ Cavendish adds that “if it did, the hand would in a short time become weak and
 A given amount of motion is inseparably tied to the body that has it, according to Cavendish, and so motion never transfers from a first body to a second – unless of course the first body loses some of its matter, in which case there is a transfer of motion, but only because there is at the same time a transfer of matter. The motion that is transferred is not transferred from the matter that has it; instead, that matter and motion both transfer together. Cavendish supposes that motion is never transferred on its own, but she also allows that a body can redirect motions that another body already has. That is, a body never transfers any amount of motion to a second body, but a body can (and often does) redirect the motions of a second body. Bodies indeed often dominate other bodies and force their motions to run counter to what they would otherwise be:
 
 > …Nature’s Parts move themselves, and are not moved by any Agent. Secondly, Though Nature’s Parts are Self-moving, and Self-knowing, yet they have not an infinite or uncontroulable Power; for, several Parts, and Parties, oppose, and oft-times obstruct each other; so that many times they are forced to move, and they may not when they would. (Cavendish 1668b, 105)
-
+>
 > there is no particular creature, that hath an absolute power of self-moving; so that Creature which hath the advantage of strength, subtilty, or policy, shape, or figure, and the like, may oppose and over-power another which is inferior to it, in all this; yet this hinderance and opposition doth not take away self-motion. (Cavendish 1664, 96)
 
 A body never loses its motion, and motion is never transferred on its own from one body to another, but a body can redirect the motions that a second body already has, and in a way that might give the appearance that motion has been transferred. Cavendish will allow appearances to tell part of the story of a given body-body interaction, but she also makes sure that any such story is informed by deeper metaphysical considerations like that strictly speaking a body and its motion are inseparable.
@@ -412,9 +413,9 @@ A final interpretive issue that arises for Cavendish is exactly how the sovereig
 Like many of her seventeenth-century contemporaries, Cavendish subscribes to the view that the universe is a plenum of contiguous bodies and that there is no empty space. We might wonder how individual bodies would have any freedom or wiggle room to behave as they please if they are so surrounded and tightly packed in. As we have seen, Cavendish holds that bodies sometimes dominate and over-power the bodies that surround them, but she thereby suggests that bodies are sometimes not dominated. She writes for example that
 
 > Nature is full of variety of motions or actions, so are her parts, or else she could not be said to be self-moving, if she were bound to certain actions, and had not liberty to move as she pleases. (Cavendish 1668a, 158)
-
+>
 > Nature having a free power to move, may move as she will. (Cavendish 1664. 214).
-
+>
 > the spirits work more easie, at least more freely, when they are not taskt, than when they are like Apprentices or Journey-men; and will be many times more active when they take or have liberty to play, or to follow their own Appetites, than when they work (as I said) by constraint… (Cavendish 1671, 590)
 
 Here we have Cavendish indicating that (in at least some circumstanes) the various parts of nature are able to move as they please or as they will. But we do not yet know what it means for her to say that a body moves as it will. Perhaps Cavendish subscribes to a libertarian view of freedom according to which a creature is free when it possesses a two-way contra-causal ability to do otherwise. On such a view, an agent will always act in a certain way at a given moment, but at the time of action it is always possible for the agent to do otherwise. Or perhaps Cavendish subscribes to a compatibilist view of freedom according to which creatures do not possess a two-way ability to do otherwise, but their action is free in the sense that is due to their will alone, and is not encumbered by other causes.
@@ -424,9 +425,9 @@ Bodies are generally speaking free, Cavendish supposes, but it is not yet clear 
 For example, she defines voluntary motion as self-motion, and she describes the freest bodies at those that are able to make their way through the plenum with agility and without constraint. She writes,
 
 > by voluntary actions I understand self-actions; that is, such actions whose principle of motion is within themselves, and doth not proceed from an exterior Agent…. (Cavendish 1668a, “To the Reader”)
-
+>
 > had not the Sensitive Parts incumbrances, they would be, in a degree, as agil, and as free as the Rational. (Cavendish 1668b, 20)
-
+>
 > all the motions are so ordered by Natures wisdom, as not any thing in Nature can be otherwise, unless by a Supernatural Command and Power of God. (Cavendish 1664, 144)
 
 We might want to be more skeptical of this last passage, because Cavendish is making a claim that makes reference to the nature and activity of a being of which she thinks we have no idea, but the claim is still suggestive. Bracketing a miracle, nothing can happen in nature in any other way than it happens in fact, she is saying, but she also supposes that bodies are still generally speaking free. They are free, she indicates in the other two passages, when their activity and behavior is not obstructed or constrained.
@@ -434,7 +435,7 @@ We might want to be more skeptical of this last passage, because Cavendish is ma
 There are numerous passages throughout her corpus in which Cavendish describes bodies as free, but there are just a few in which she fleshes out what it is to which freedom and voluntariness amount. In these, her view is squarely compatibilist. There are also passages in which address the issue of free will from a theological perspective – where she considers whether or not an omniscient God would have preordained all things from eternity or whether God would have left the behavior of creatures more open (for example in Cavendish 1668a, 295–296, “Further Observations Upon Experimental Philosophy”) – but in these she is careful to suspend judgment. Other passages suggest a compatibilist reading of the free behavior of creatures as well:
 
 > But man, and for all that I know, all other things, are governed by outward Objects, they rule, and we obey; for we do not rule and they Obey, but every thing is led like dogs in a string, by a stronger power, but the outward power being invisible, makes us think, we set the rules, and not the outward Causes, so that we are governed by that which is without us, not that which is within us; for man hath no power over himself. (Cavendish 1663, 29)
-
+>
 > As for *Chance*, it is the visible Effects of some hidden Cause; and *Fortune*, a sufficient Cause to produce such Effects: for, the conjunction of sufficient Causes, doth produce such or such Effects; which Effects could not be produced, if any of those Causes were wanting. (Cavendish 1668b, 16)
 
 In a plenum of contiguous bodies, a body will sometimes redirect the motions of a second body in way that that body resists, and in such cases the behavior of the second body is not free. In other cases the behavior of the second body is amenable to the redirection of motion, and in these cases the motions of the second body are “occasioned” and “forced” (Cavendish 1664, 443), yet the body is still moving as it pleases.[^note-39] In yet other cases still, a body moves by way of motions that (of course) are internal to it, but without any outside interference or obstruction. But in such a case a body has the motions that it has in fact, and not any others. Nor will a body ever be the spontaneous source of any new motion; nor does it (ever) acquire any new motion from other bodies. It has the motions that it has, and it acts accordingly. In a plenum of bodies that are always surrounded by further bodies, no individual body will ever be entirely independent, but Cavendish is surely correct that some bodies are able to surround themselves with a buffer that weakens or neutralizes the impact of bodies further out.
@@ -444,15 +445,15 @@ One potential objection to a compatibilist reading of Cavendish on freedom is th
 Here are some of the passages in which Cavendish speaks of irregularities that occur in nature:
 
 > … [S]ome diseases have such sudden alterations, by the sudden changes of motions, that a wise Physician will not, nor cannot venture to apply so many several medicines so suddenly as the alteration requires; and shall therefore Physicians be condemned? And not onely condemned for what cannot be helped by reason of the variety of irregular motions, but what cannot be helped in Nature? (Cavendish 1664, 376)
-
+>
 > … Nature poysing her Actions by Opposites, there must needs be Irregularities, as well as Regularities; which is the cause that seldom any Creature is so exact, but there is some Exception. (Cavendish 1668b, 84)
-
+>
 > GOD, Eternally Perfect: Nature, Eternally Imperfect. GOD, Eternally Inalterable: Nature Eternally Alterable. GOD, without Error: Nature, full of Irregularities. GOD knows exactly, or perfectly, Nature: Nature doth not perfectly know. (Cavendish 1668b, 241)
 
 Cavendish certainly speaks of irregularities and disorder, but there are also passages in which she steps back and says that what she has in mind when she speaks of an irregularity is just an entity or event that appears irregular to us against the background of our expectations and conceptions.[^note-40] She says for example that
 
 > there cannot be confusion amongst those parts of Nature, but there must be a constant union and harmony betwixt them; for cross and opposite actions make no confusion, but onely a variety; and such actions which are different, cross and opposite, not moving always after their usual and accustomed way, I name Irregular, for want of a better expression; but properly there is no such thing as Irregularity in Nature…. (Cavendish 1664, 538–539)
-
+>
 > … Nevertheless, all these motions, whether regular or irregular, are natural; for regularity and irregularity hath but a respect to particulars, and to our conceptions, because those motions which move not after the ordinary, common or usual way or manner, we call Irregular. (Cavendish 1664, 359–360)
 
 There are a couple of different ways to read the passages in which Cavendish speaks of irregularities in nature. One is to count them up and argue that because they outnumber the competing passages – and they do – Cavendish holds that irregularities are real. Another is to argue that she holds that there exist no irregularities at all. On this approach, we would emphasize the passages in which she says that we identify something as an *irregularity* when it runs counter to our expectations. Any such passage would be treated as a kind of meta-text that is instructing us how to read the passages in which irregularities are introduced. In that case, Cavendish could speak of irregularities in a million passages or even more, but if she also tells us that all that she means by the term “irregularity” is something that runs counter to our expectations, then there is no need to count up the passages pro and con. They are all consistent with the view that nature exhibits an exceptionless order.
@@ -480,27 +481,27 @@ We might concede that Cavendish is right that a fictional world can often be a w
 Cavendish indeed speaks in a wide spectrum of texts of the ways in which the seventeenth-century world that surrounds her is not as accommodating to the pursuits and goals of women as it is to the pursuits and goals of men. In some of these texts she says that the climate for women has been so hostile that it is in fact true that women do not have the same capacities as men: women are either denied the relevant training and expertise, or they are not taken seriously and their capacities are not allowed a platform. She writes,
 
 > I here present the sum of my works, not that I think wise School-men, and industrious, laborious students should value my book for any worth, but to receive it without a scorn, for the good incouragement of our sex, lest in time we should grow irrational as idiots, … through the carelesse neglects, and despisements of the masculine sex to the effeminate, thinking it impossible we should have either learning or understanding, wit or judgement, as if we had not rational souls as well as men, and we out of a custom of dejectednesse think so too, which makes us quit all industry towards profitable knowledge being imployed onely in loose, and pettie imployments, which takes away not onely our abilities towards arts, but higher capacities in speculations, so as we are become like worms that onely live in the dull earth of ignorance, winding our selves sometimes out, by the help of some refreshing rain of good educations which seldom is given us; for we are kept like birds in cages to hop up and down in our houses, not sufferd to fly abroad to see the several changes of fortune, and the various humors, ordained and created by nature; thus wanting the experiences of nature, we must needs want the understanding and knowledge and so consequently prudence, and invention of men: thus by an opinion, which I hope is but an erronious one in men, we are shut out of all power, and Authority by reason we are never imployed either in civil nor marshall affaires, our counsels are despised, and laught at, the best of our actions are troden down with scorn, by the over-weaning conceit men have of themselves and through a dispisement of us. (Cavendish 1663, “Two the Two Universities,” unnumbered)
-
+>
 > There will be many Heroick Women in some Ages, in others very Propheticall; in some Ages very pious, and devout: For our Sex is wonderfully addicted to the spirits. But this Age hath produced many effeminate Writers, as well as Preachers, and many effeminate Rulers, as well as Actors. And if it be an Age when the effeminate spirits rule, as most visible they doe in every Kingdome, let us take the advantage, and make the best of our time, for feare their reigne should not last long ; whether it be in the Amazonian Government, or in the Politick Common-wealth, or in flourishing Monarchy, or in Schooles of Divinity, or in Lectures of Philosophy, or in witty Poetry, or any thing that may bring honour to our Sex. (Cavendish 1653, “To all Writing Ladies,” unnumbered)
-
+>
 > since all Heroick Actions, Publick Employments, as well Civil as Military, and Eloquent Pleadings, are deni’d my Sex in this Age, I may be excused for writing so much. (Cavendish 1671, C4)
 
 In this last passage Cavendish is suggesting that one outlet for the energies of an individual who is blocked from pursuing their more outwardly directed aspirations is to write. In *Blazing World*, *Bell in Campo*, and other texts, Cavendish indeed utilizes that outlet to enact roles that are regularly denied to women in the plenum of seventeenth-century England. The plenum does not allow women to take on any number of roles, and it does not advance them the opportunity to acquire the requisite skill and training and know-how. But even if women *did* acquire that training, there is an important sense in which they would still lack the capacities for the roles in question. Consider the following scene that Cavendish constructs in the Introduction to her *Playes*:
 
 > 1\. Gentleman. This Play that I would have you go to, is a new Play.
-
+>
 > 2\. Gentleman. But is there newes in the Play, that is (is there new wit, fancyes, or new Scenes) and not taken out of old storyes, or old Playes newly translated?
-
+>
 > 1\. Gentleman. I know not that, but this Play was writ by a Lady, who on my Conscience hath neither Language, nor Learning, but what is native and naturall.
-
+>
 > 2\. Gentleman. A woman write a Play! Out upon it; out upon it, for it cannot be good, besides you say she is a Lady, which is the likelyer to make the Play worse, a woman and a Lady to write a Play; sigh, sigh.
-
+>
 > 3\. Gentleman. Why may not a Lady write a good Play?
-
+>
 > 2\. Gentleman. No, for a womans wit is too weak and too conceived to write a Play.
-
+>
 > 1\. Gentleman. But if a woman hath wit, or can write a good Play, what will you say then?
-
+>
 > 2\. Gentleman. Why, I will say no body will believe it, for if it be good, they will think she did not write it, or at least say she did not, besides the very being a woman condemnes it, were it never so excellent and care, for men will not allow women to have wit, or we men to have reason, for if we allow them wit, we shall lose our prehemency … .
 
 We might consider alternative cases that are just as easy to envision – a woman who is highly trained as doctor or attorney, but who does not come across as sufficiently authoritative to a patient or jury; an Asian-American who is a seriously talented actor but who cannot get a role in a movie except as a caricature, if that is all that audiences are willing to see; a highly-trained African American carpenter who has trouble getting hired to build a backyard fence or deck if that means leaving him with a key to enter the house during the day; a figure like Mersault in Camus’s *The Stranger*, who would have easily merited acquittal by self-defense if he had not come across as such an outsider. In all of these cases, there are the motions that take place on the side of the agent, and there are the motions that occur in the outside environment. Cavendish is pointing out that our ability to live a life with which we identify is a function of both kinds of motion and that the second kind of motion is much more amenable to some than to others. The judge and jury in all such cases do not necessarily run through a conscious pattern of exclusionary reasoning to single out the agent in question; there might just be a feeling of discomfort, and often it is easiest to take the path of least resistance.
@@ -529,19 +530,15 @@ Cavendish’s philosophical work was not taken very seriously in the seventeenth
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=margaret-cavendish). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/margaret-cavendish/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=margaret-cavendish&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/margaret-cavendish/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=margaret-cavendish" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/margaret-cavendish/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=margaret-cavendish&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/margaret-cavendish/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The International Margaret Cavendish Society](https://www.facebook.com/Margaret-Cavendish-Society-135112673212390/)
+* [The International Margaret Cavendish Society](https://www.facebook.com/Margaret-Cavendish-Society-135112673212390/)
 
 ## Related Entries
 
-God: and other ultimates | Hume, David | naturalism | occasionalism | physicalism | scientific explanation: 20th century theories
+[God: and other ultimates](../g/god-ultimates.md) | [Hume, David](../h/hume.md) | [naturalism](../n/naturalism.md) | [occasionalism](../o/occasionalism.md) | [physicalism](../p/physicalism.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md)
 
 ### Acknowledgments
 
@@ -803,4 +800,4 @@ I am inordinately grateful to Eileen O’Neill for her extensive comments on an 
 
 [^whitaker-2002]: Whitaker, Katie, 2002, *Mad Madge: The Extraordinary Life of Margaret Cavendish, Duchess of Newcastle, the First Woman to Live by Her Pen*, New York: Basic Books.
 
-[^white-2009]: White, Graham, 2009, “Medieval Theories of Causation,” in *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), Edward Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2009/entries/causation-medieval/](https://plato.stanford.edu/archives/fall2009/entries/causation-medieval/)>.
+[^white-2009]: White, Graham, 2009, “Medieval Theories of Causation,” in *The Stanford Encyclopedia of Philosophy* (Fall 2009 Edition), Edward Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2009/entries/causation-medieval/](../c/causation-medieval.md)>.

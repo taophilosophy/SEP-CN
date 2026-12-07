@@ -1,4 +1,5 @@
 # Gabriel (-Honoré) Marcel
+
 **First published Tue Nov 16, 2004; substantive revision Sun Sep 13, 2026**
 
 *Treanor, Brian, Sweetman, Brendan*
@@ -199,21 +200,17 @@ Marcel remains one of the most influential thinkers of the twentieth century, an
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marcel). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/marcel/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=marcel&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/marcel/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marcel" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/marcel/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=marcel&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/marcel/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Gabriel Marcel Society](https://www.rockhurst.edu/gabriel-marcel-society), managed by Brendan Sweetman (Rockhurst University).
-- [Marcel Studies (Journal)](https://www.neumann.edu/marcelstudies/default.asp)
-- [Gabriel Marcel: An Inventory of His Collection](https://research.hrc.utexas.edu/fasearch/pdf/00084.pdf), at the Harry Ransom Humanities Research Center, University of Texas.
+* [Gabriel Marcel Society](https://www.rockhurst.edu/gabriel-marcel-society), managed by Brendan Sweetman (Rockhurst University).
+* [Marcel Studies (Journal)](https://www.neumann.edu/marcelstudies/default.asp)
+* [Gabriel Marcel: An Inventory of His Collection](https://research.hrc.utexas.edu/fasearch/pdf/00084.pdf), at the Harry Ransom Humanities Research Center, University of Texas.
 
 ## Related Entries
 
-Bergson, Henri | Buber, Martin | Christian theology, philosophy and | existentialism | Ricoeur, Paul | Sartre, Jean-Paul
+[Bergson, Henri](../b/bergson.md) | [Buber, Martin](../b/buber.md) | [Christian theology, philosophy and](../c/christiantheology-philosophy.md) | [existentialism](../e/existentialism.md) | [Ricoeur, Paul](../r/ricoeur.md) | [Sartre, Jean-Paul](../s/sartre.md)
 
 ## Notes（原文脚注）
 

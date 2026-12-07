@@ -1,4 +1,5 @@
 # Medieval Theories of the Emotions
+
 **First published Wed May 23, 2018; substantive revision Sat Jun 25, 2022**
 
 *Knuuttila, Simo*
@@ -17,11 +18,7 @@ As distinct from Plato’s control model, Aristotle proposed that education may 
 
 Plato and Aristotle presented some lists of emotions, the most extensive being in Aristotle’s *Rhetoric* II.1–11 (cf. Plato, *Timaeus* 69d; *Laws* I.644c-d; Aristotle, *Nicomachean ethics* II.5, 1005b21–23), but they did not develop any systematic taxonomy of emotions except considering some as the affects of the appetitive part and some of the irascible part. Because of the feeling aspect always being associated with an emotional representation, Aristotle sometimes distinguished emotions on the basis of whether the emotional evaluation was pleasant or unpleasant; see also Aspasius’ commentary on the *Nicomachean Ethics* (41.28–43.32). The first elaborated taxonomy was put forward by the Stoics, who divided emotions into four basic types, depending on whether the object was regarded as a present or future good or a present or future evil:
 
-|   |   | Time |   |
-| --- | --- | --- | --- |
-|   |   | *Present* | *Future* |
-| Value | *Good* | Pleasure | Desire |
-| *Evil* | Distress | Fear |   |
+<table> <tr> <th></th> <th></th> <th style="font-weight:bold" colspan="2">Time</th> </tr> <tr> <th></th> <th></th> <th><em>Present</em></th> <th><em>Future</em></th> </tr> <tr> <th style="font-weight:bold" rowspan="2">Value</th> <th><em>Good</em></th> <td>Pleasure</td> <td>Desire</td> </tr> <tr> <th><em>Evil</em></th> <td>Distress</td> <td>Fear </td> </tr> </table>
 
 The Stoics produced longer lists of particular emotions included in these four types. (See Pseudo-Andronicus of Rhodes, *Peri Pathôn*, ed. Glibert-Thirry, I.1–5; Diogenes Laertius VII.110–14; Stobaeus II.90.7–92.17.) The fourfold classification was quoted in many well-known works, such as Augustine’s *The City of God* (XIV.5–9) and Boethius’ *Consolation of Philosophy* (I.7, 25–28), and it was generally known in medieval times, although the Stoic explanation of emotions as such did not garner followers.
 
@@ -67,11 +64,7 @@ In their affective psychology, Aelred and Hugh regarded affect as pleasantly (or
 
 Early medieval medical theory of the emotions concentrated on the Galenic ideas of the humors and the system of the spirits, the vitalizing spirits in the heart and the psychic spirits in the nerves and the brain. In the *Pantegni* (Theor. VI.110–114), the physical aspects of the emotions were dealt with as slow or quick movements of the vital spirits towards the heart or away from it. (See also the translation by Stephen of Antioch, V.38, p. 69.) This led to a popular medical classification of emotions:
 
-|   |   | Direction |   |
-| --- | --- | --- | --- |
-|   |   | *Centrifugal* | *Centripedal* |
-| Intensity | *Slow* | Joy | Distress |
-| *Quick* | Anger | Fear |   |
+<table> <tr> <th></th> <th></th> <th style="font-weight:bold" colspan="2">Direction</th> </tr> <tr> <th></th> <th></th> <th><em>Centrifugal</em></th> <th><em>Centripedal</em></th> </tr> <tr> <th style="font-weight:bold" rowspan="2">Intensity</th> <th><em>Slow</em></th> <td>Joy</td> <td>Distress</td> </tr> <tr> <th><em>Quick</em></th> <td>Anger</td> <td>Fear</td> </tr> </table>
 
 John of la Rochelle, a Franciscan theologian, referred to this scheme as a commonly known model in his *Summa de anima* (1235 [1995: 262]). It was presented as a table with brackets in the sixteenth-century handbook of Jacob Wecker, *Medicinae utriusque syntaxes* [1576, I.3, p. 181]. For a fourteenth-century formulation, see Maino de Maineri, *Regimen sanitatis* 3.8, Paris 1506, f. 38v. (Cf. Gil-Sotres 1994.)[^gil-sotres-1994]
 
@@ -81,11 +74,7 @@ Twelfth-century taxonomical discussions pertained to the division between concup
 
 William of Conches (d. c. 1154) argued that there were two primary types of emotions, love and hate, which were divided according to whether an object is liked (*placet*) or disliked (*displicet*). Other emotions derived from these: love included joy and desire, and hate included distress, fear, and anger (*Glosae super Platonem* 69, 122). This terminology was later employed in Radulfus Ardens’s *Speculum universale* (c. 1200), an extensive work on virtues and vices, and then in the basic division of concupiscible emotions in John of la Rochelle’s influential *Summa de anima* (1235). Isaac of Stella (d. 1177), a Cistercian theologian, presented an Augustinian classification which combined the Stoic fourfold table with Platonist concepts as follows
 
-|   |   | **Time** |   |
-| --- | --- | --- | --- |
-|   |   | *Present* | *Anticipated* |
-| **Faculty** | *Concupiscible (about what is loved)* | Joy | Desire |
-| *Irascible (about what is contrary to what is loved)* | Distress | Fear |   |
+<table> <tr> <th></th> <th></th> <th colspan="2"><strong>Time</strong></th> </tr> <tr> <th></th> <th></th> <th><em>Present</em></th> <th><em>Anticipated</em></th> </tr> <tr> <th rowspan="2"><strong>Faculty</strong></th> <th><em>Concupiscible (about what is loved)</em></th> <td>Joy</td> <td>Desire</td> </tr> <tr> <th><em>Irascible (about what is contrary to what is loved)</em></th> <td>Distress</td> <td>Fear</td> </tr> </table>
 
 (Isaac of Stella, *Letter on the Soul*, 1878d, trans. in McGinn 1977)[^mcginn-1977]. Isaac’s classification was quoted in the influential twelfth-century pseudo-Augustinian treatise *De spiritu et anima* (782; cf. 814, trans. in McGinn 1977)[^mcginn-1977] and through it in Philip the Chancellor’s *Summa de bono* (748–749). Before Isaac, the Stoic classification of emotions and the Platonic division of the soul were presented together in William of St. Thierry’s *De natura corporis et animae* (trans. in McGinn 1977)[^mcginn-1977], without an explanation of how they are related to each other (2.88–91). Distress is an irascible emotion in Isaac’s classification, as in Avicenna, but Isaac was influenced by the Latin tradition in which concupiscible emotions are directed to good objects and irascible to harmful ones (Knuuttila 2004: 229)[^knuuttila-2004]. William of St. Thierry writes that anger and love are good irascible dispositions of a pious soul and match together because of the fervor of love and the hatred of vices. Bernard of Clairvaux similarly classified joy and anger as irascible passions. (*Opera* V, 358–359). For the Cistercian list of affects, see also Boquet 2005.
 
@@ -93,29 +82,13 @@ These considerations show some uncertainty about how to combine various classifi
 
 A detailed early thirteenth-century classification on the basis of the notion of *arduum* with contrary emotions was developed in John of la Rochelle’s *Summa de anima*. He regarded emotions as the acts of two moving powers, the concupiscible and irascible, both with several types of reaction divided into contrary pairs. The concupiscible pairs are associated with the contrary dispositions of liking (*placentia*) or dislike (*displicentia*) and irascible emotions with strength (*corroboratio*) and weakness (*debilitas*). These correspond to different types of estimative acts which are their causes. The new systematic idea was to use these dispositions of feeling and corresponding behavioral reactions as classificatory principles. The emotions of the concupiscible power are classified as follows:
 
-|   | *Liking* | *Dislike* |   |   |
-| --- | --- | --- | --- | --- |
-| **Self-regarding reactions** | *first orientation* | appetite | distaste |   |
-| *action initiation* | desire | aversion |   |   |
-| *towards results* | joy | pain |   |   |
-| *towards durable results* | delight | distress |   |   |
-| **Other-regarding reactions** | *towards another person who experiences:* | *good* | love | envy |
-| *evil* | hate | pity |   |   |
+<table> <tr> <td colspan="3"></td> <th><em>Liking</em> </th> <th><em>Dislike</em> </th> </tr> <tr> <th style="border-right: 1px solid black" rowspan="4"><strong>Self-regarding reactions</strong> </th> <th colspan="2"><em>first orientation</em></th> <td>appetite </td> <td>distaste </td> </tr> <tr> <th colspan="2"><em>action initiation</em></th> <td>desire </td> <td>aversion </td> </tr> <tr> <th colspan="2"><em>towards results</em></th> <td>joy </td> <td>pain </td> </tr> <tr> <th colspan="2"><em>towards durable results</em></th> <td>delight </td> <td>distress </td> </tr> <tr> <th rowspan="2"><strong>Other-regarding reactions</strong> </th> <th rowspan="2"><em>towards another person who experiences:</em></th> <th style="border-left: none"><em>good</em></th> <td>love</td> <td>envy </td> </tr> <tr> <th><em>evil</em></th> <td>hate </td> <td>pity </td> </tr> </table>
 
 Pity and envy were treated as different forms of other-regarding distress in Nemesius of Emesa (c. 19) and John Damascene (c. 28); for pity, compassion and mercy, see also Aquinas, *Summa theologiae* II-2, 30. Love as liking with respect to another person’s prosperity was also a traditional characterization (cf. Aristotle, *Rhet.* II.4). The somewhat less used idea of hate as liking with respect to another person’s troubles was included in Calcidius’s Latin list of emotions in his fourth-century commentary on the *Timaeus* (ed. Waszink 1975: 216–217). Liking and dislike were also used as principles in Radulfus Ardens’s late twelfth-century classification that otherwise was closer to the approach of Isaac of Stella (*Speculum universale*, book V).
 
 Of La Rochelle’s irascible emotions with the “arduous and difficult objects”, ambition and hope pertain to future honor and prosperity, hope involving the belief that they will be achieved. The opposites of these are poverty of spirit and desperation. Three emotions, pride, lust for power, and contempt, are associated with attempts to strengthen one’s social rank and power. The opposite of pride and lust for power is humility, and the opposite of contempt is reverence. Of the acts directed towards evil things, courage is a desire to meet the enemy with confidence, anger is a desire for revenge, and magnanimity is rising up against evil. Three forms of the flight from evil are somehow opposites of courage: penitence toward past evil things, impatience with present evil things, and fear of future evil things.
 
-| *Strength* | *Weakness* |
-| --- | --- |
-| ambition | poverty of spirit |
-| hope | desperation |
-| pride | humility |
-| lust for power |   |
-| contempt | reverence |
-| courage | fear penitence impatience |
-| anger |   |
-| magnanimity |   |
+<table> <tbody> <tr> <th scope="col"><em>Strength</em> </th> <th scope="col"><em>Weakness</em> </th> </tr> <tr> <td>ambition </td> <td>poverty of spirit </td> </tr> <tr> <td>hope </td> <td>desperation </td> </tr> <tr> <td>pride </td> <td rowspan="2">humility </td> </tr> <tr> <td>lust for power </td> </tr> <tr> <td>contempt </td> <td>reverence </td> </tr> <tr> <td>courage </td> <td>fear penitence impatience </td> </tr> <tr> <td>anger </td> <td></td> </tr> <tr> <td>magnanimity </td> <td></td> </tr> </tbody> </table>
 
 See *Summa de anima*, 256–262; Knuuttila 2004: 230–236; Knuuttila 2016. A more theological discussion of concupiscible and irascible emotions is found in William of Auvergne’s roughly contemporary *De virtutibus*, chs. 16–18. For a twelfth-century treatise on pride and humility, see Bernard of Clairvaux, *On the Degrees of Humility and Pride* (*Opera* III, 13–59).
 
@@ -163,21 +136,17 @@ Medieval theories of emotions were also discussed in many influential sixteenth-
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=medieval-emotions). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/medieval-emotions/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=medieval-emotions&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/medieval-emotions/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=medieval-emotions" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/medieval-emotions/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=medieval-emotions&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/medieval-emotions/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
 [Please contact the author with suggestions.]
 
-- [Les émotions au Moyen Âge, carnet d’Emma](https://emma.hypotheses.org/), in French ([English translation at Google](https://translate.google.com/translate?hl=en&sl=fr&u=https://emma.hypotheses.org/&prev=search)).
+* [Les émotions au Moyen Âge, carnet d’Emma](https://emma.hypotheses.org/), in French ([English translation at Google](https://translate.google.com/translate?hl=en&sl=fr&u=https://emma.hypotheses.org/&prev=search)).
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle | Buridan, John [Jean] | Duns Scotus, John | emotion: 17th and 18th century theories of | emotion: in the Christian tradition | Ockham [Occam], William | Plato | Stoicism
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [Duns Scotus, John](../d/duns-scotus.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [emotion: in the Christian tradition](../e/emotion-Christian-tradition.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Plato](../p/plato.md) | [Stoicism](../s/stoicism.md)
 
 [^adam-1990]: Adam Wodeham (d. 1358), *Lectura secunda in librum primum Sententiarum*, 3 volumes, R. Wood and G. Gál (eds), St. Bonaventure, NY: St. Bonaventure University, 1990.
 

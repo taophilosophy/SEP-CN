@@ -1,4 +1,5 @@
 # Moral Realism
+
 **First published Mon Oct 3, 2005; substantive revision Fri Jul 31, 2026**
 
 *Sayre-McCord, Geoff*
@@ -167,19 +168,15 @@ Perhaps even less clear is whether and why we might reasonably hold that some of
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-realism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-realism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-realism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/moral-realism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-realism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-realism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-realism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-realism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Metaethics Bibliography](https://web.archive.org/web/20190318010252/http://www.lenmanethicsbibliography.group.shef.ac.uk/Bib.htm) (no longer actively maintained), James Lenman, Department of Philosophy, University of Sheffield.
+* [Metaethics Bibliography](https://web.archive.org/web/20190318010252/http://www.lenmanethicsbibliography.group.shef.ac.uk/Bib.htm) (no longer actively maintained), James Lenman, Department of Philosophy, University of Sheffield.
 
 ## Related Entries
 
-cognitivism vs. non-cognitivism, moral | constructivism: in metaethics | metaethics | metaethics, normativity in | moral anti-realism | moral disagreement | moral epistemology | moral epistemology: a priorism in | moral non-naturalism | moral particularism | moral relativism | moral sentimentalism | naturalism: moral | realism
+[cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [constructivism: in metaethics](../c/constructivism-metaethics.md) | [metaethics](../m/metaethics.md) | [metaethics, normativity in](../n/normativity-metaethics.md) | [moral anti-realism](../m/moral-anti-realism.md) | [moral disagreement](../d/disagreement-moral.md) | [moral epistemology](../m/moral-epistemology.md) | [moral epistemology: a priorism in](../m/moral-epistemology-a-priori.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [moral particularism](../m/moral-particularism.md) | [moral relativism](../m/moral-relativism.md) | [moral sentimentalism](../m/moral-sentimentalism.md) | [naturalism: moral](../n/naturalism-moral.md) | [realism](../r/realism.md)
 
 [^ayer-1936]: Ayer, A. J., 1936. “A Critique of Ethics,” in *Language, Truth and Logic*, London: Gollanz, 102–113.
 

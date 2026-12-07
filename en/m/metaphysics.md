@@ -1,4 +1,5 @@
 # Metaphysics
+
 **First published Mon Sep 10, 2007; substantive revision Thu May 4, 2023**
 
 *van Inwagen, Peter, Sullivan, Meghan, Bernstein, Sara*
@@ -7,7 +8,7 @@ It is not easy to say what metaphysics is. Ancient and Medieval philosophers mig
 
 The first three sections of this entry examine a broad selection of problems considered to be metaphysical and discuss ways in which the purview of metaphysics has expanded over time. We shall see that the central problems of metaphysics were significantly more unified in the Ancient and Medieval eras. Which raises a question—is there any common feature that unites the problems of contemporary metaphysics? The final two sections discuss some recent theories of the nature and methodology of metaphysics. We will also consider arguments that metaphysics, however defined, is an impossible enterprise.
 
-For more on metaphysics beyond the European traditions, see the entries on Arabic and Islamic Metaphysics and Chinese Metaphysics.
+For more on metaphysics beyond the European traditions, see the entries on [Arabic and Islamic Metaphysics](../a/arabic-islamic-metaphysics.md) and [Chinese Metaphysics](../c/chinese-metaphysics.md).
 
 ## 1. The Word ‘Metaphysics’ and the Concept of Metaphysics
 
@@ -17,9 +18,9 @@ This is the probable meaning of the title because *Metaphysics* is about things 
 
 Should we assume that ‘metaphysics’ is a name for that “science” which is the subject-matter of Aristotle’s *Metaphysics*? If we assume this, we should be committed to something in the neighborhood of the following theses:
 
-- The subject-matter of metaphysics is “being as such”
-- The subject-matter of metaphysics is the first causes of things
-- The subject-matter of metaphysics is that which does not change
+* The subject-matter of metaphysics is “being as such”
+* The subject-matter of metaphysics is the first causes of things
+* The subject-matter of metaphysics is that which does not change
 
 Any of these three theses might have been regarded as a defensible statement of the subject-matter of what was called ‘metaphysics’ until the seventeenth century. But then, rather suddenly, many topics and problems that Aristotle and the Medievals would have classified as belonging to physics (the relation of mind and body, for example, or the freedom of the will, or personal identity across time) began to be reassigned to metaphysics. One might almost say that in the seventeenth century metaphysics began to be a catch-all category, a repository of philosophical problems that could not be otherwise classified as epistemology, logic, ethics or other branches of philosophy. (It was at about that time that the word ‘ontology’ was invented—to be a name for the science of being as such, an office that the word ‘metaphysics’ could no longer fill.) The academic rationalists of the post-Leibnizian school were aware that the word ‘metaphysics’ had come to be used in a more inclusive sense than it had once been. Christian Wolff attempted to justify this more inclusive sense of the word by this device: while the subject-matter of metaphysics is being, being can be investigated either in general or in relation to objects in particular categories. He distinguished between ‘general metaphysics’ (or ontology), the study of being as such, and the various branches of ‘special metaphysics’, which study the being of objects of various special sorts, such as souls and material bodies. (He does not assign first causes to general metaphysics, however: the study of first causes belongs to natural theology, a branch of special metaphysics.) It is doubtful whether this maneuver is anything more than a verbal ploy. In what sense, for example, is the practitioner of rational psychology (the branch of special metaphysics devoted to the soul) engaged in a study of being? Do souls have a different sort of being from that of other objects?—so that in studying the soul one learns not only about its nature (that is, its properties: rationality, immateriality, immortality, its capacity or lack thereof to affect the body …), but also about its “mode of being”, and hence learns something about being? It is certainly not true that all, or even very many, rational psychologists said anything, *qua* rational psychologists, that could plausibly be construed as a contribution to our understanding of being.
 
@@ -27,7 +28,7 @@ Perhaps the wider application of the word ‘metaphysics’ was due to the fact 
 
 Whatever the reason for the change may have been, it would be flying in the face of current usage (and indeed of the usage of the last three or four hundred years) to stipulate that the subject-matter of metaphysics was to be the subject-matter of Aristotle’s *Metaphysics*. It would, moreover, fly in the face of the fact that there are and have been paradigmatic metaphysicians who deny that there are first causes—this denial is certainly a metaphysical thesis in the current sense—others who insist that everything changes (Heraclitus and any more recent philosopher who is both a materialist and a nominalist), and others still (Parmenides and Zeno) who deny that there is a special class of objects that do not change. In trying to characterize metaphysics as a field, the best starting point is to consider the myriad topics traditionally assigned to it.
 
-*Further reading*: See the entry on Aristotle’s Metaphysics.
+*Further reading*: See the entry on [Aristotle’s Metaphysics](../a/aristotle-metaphysics.md).
 
 ## 2. The Problems of Metaphysics: the “Old” Metaphysics
 
@@ -35,16 +36,16 @@ Whatever the reason for the change may have been, it would be flying in the face
 
 If metaphysics now considers a wider range of problems than those studied in Aristotle’s *Metaphysics*, those original problems continue to belong to its subject-matter. For instance, the topic of “being as such” (and “existence as such”, if existence is something other than being) is one of the matters that belong to metaphysics on any conception of metaphysics. The following theses are all paradigmatically metaphysical:
 
-- “Being is; not-being is not” [Parmenides];
-- “Essence precedes existence” [Avicenna, paraphrased];
-- “Existence in reality is greater than existence in the understanding alone” [St Anselm, paraphrased];
-- “Existence is a perfection” [Descartes, paraphrased];
-- “Being is a logical, not a real predicate” [Kant, paraphrased];
-- “Being is the most barren and abstract of all categories” [Hegel, paraphrased];
-- “Affirmation of existence is in fact nothing but denial of the number zero” [Frege];
-- “Universals do not exist but rather subsist or have being” [Russell, paraphrased];
-- “To be is to be the value of a bound variable” [Quine].
-- “An object’s degree of being is proportionate to the naturalness of its mode of existence” [McDaniel].
+* “Being is; not-being is not” [Parmenides];
+* “Essence precedes existence” [Avicenna, paraphrased];
+* “Existence in reality is greater than existence in the understanding alone” [St Anselm, paraphrased];
+* “Existence is a perfection” [Descartes, paraphrased];
+* “Being is a logical, not a real predicate” [Kant, paraphrased];
+* “Being is the most barren and abstract of all categories” [Hegel, paraphrased];
+* “Affirmation of existence is in fact nothing but denial of the number zero” [Frege];
+* “Universals do not exist but rather subsist or have being” [Russell, paraphrased];
+* “To be is to be the value of a bound variable” [Quine].
+* “An object’s degree of being is proportionate to the naturalness of its mode of existence” [McDaniel].
 
 It seems reasonable, moreover, to say that investigations into non-being belong to the topic “being as such” and thus belong to metaphysics. (This did not seem reasonable to Meinong, who wished to confine the subject-matter of metaphysics to “the actual” and who therefore did not regard his Theory of Objects as a metaphysical theory. According to the conception of metaphysics adopted in this article, however, his thesis [paraphrased] “Predication is independent of being” is paradigmatically metaphysical.)
 
@@ -98,7 +99,7 @@ The two topics “the categories of being” and “the ontological structure of
 
 We turn now to a topic that strictly speaking belongs to “the categories of being”, but which is important enough to be treated separately.
 
-*Further reading*: see the entries on categories, properties, platonism in metaphysics, nominalism in metaphysics, and abstract objects.
+*Further reading*: see the entries on [categories](../c/categories.md), [properties](../p/properties.md), [platonism in metaphysics](../p/platonism.md), [nominalism in metaphysics](../n/nominalism-metaphysics.md), and [abstract objects](../a/abstract-objects.md).
 
 ### 2.3 Substance
 
@@ -110,13 +111,13 @@ The question whether there in fact are substances continues to be one of the cen
 
 It must be emphasized that there is no universally accepted and precise definition of ‘substance’. Depending on how one understood the word (or the concept) one might say either that Hume denied that there were any substances or that he held that the only substances (or the only substances of which we have any knowledge) were impressions and ideas. It would seem, however, that most philosophers who are willing to use the word ‘substance’ at all would deny that any of the following (if they exist) are substances:
 
-- Universals and other abstract objects. (It should be noted that Aristotle criticized Plato for supposing that the *protai ousiai* were *ante res* universals.)
-- Events, processes, or changes. (But some metaphysicians contend that substance/event is a false dichotomy.)
-- Stuffs, such as flesh or iron or butter. (Unfortunately for beginning students of metaphysics, the usual meaning of ‘substance’ outside philosophy is stuff. Aristotle criticized “the natural philosophers” for supposing that the *prote ousia* could be a stuff—water or air or fire or matter.)
+* Universals and other abstract objects. (It should be noted that Aristotle criticized Plato for supposing that the *protai ousiai* were *ante res* universals.)
+* Events, processes, or changes. (But some metaphysicians contend that substance/event is a false dichotomy.)
+* Stuffs, such as flesh or iron or butter. (Unfortunately for beginning students of metaphysics, the usual meaning of ‘substance’ outside philosophy is stuff. Aristotle criticized “the natural philosophers” for supposing that the *prote ousia* could be a stuff—water or air or fire or matter.)
 
 The nature of being, the problem of universals, and the nature of substance have been recognized as topics that belong to “metaphysics” by almost everyone who has used the word. We now turn to topics that belong to metaphysics only in the post-Medieval sense.
 
-*Further reading*: see the entry on substance.
+*Further reading*: see the entry on [substance](../s/substance.md).
 
 ## 3. The Problems of Metaphysics: the “New” Metaphysics
 
@@ -150,7 +151,7 @@ In addition to the obvious stark ontological contrast between the two theories, 
 
 Whatever one may think of these theories when one considers them in their own right (as theories of modality, as theories with various perhaps objectionable ontological commitments), one must concede that they are paradigmatically metaphysical theories. They bear witness to the resurgence of metaphysics in analytical philosophy in the last third of the twentieth century.
 
-*Further reading*: see the entries on possible worlds, varieties of modality, and David Lewis’s metaphysics.
+*Further reading*: see the entries on [possible worlds](../p/possible-worlds.md), [varieties of modality](../m/modality-varieties.md), and [David Lewis’s metaphysics](../l/lewis-metaphysics.md).
 
 ### 3.2 Space and Time
 
@@ -168,7 +169,7 @@ Finally, one can raise questions about whether space and time are real at all—
 
 If these problems about space and time belong to metaphysics only in the post-Medieval sense, they are nevertheless closely related to questions about first causes and universals. First causes are generally thought by those who believe in them to be eternal and non-local. God, for example—both the impersonal God of Aristotle and the personal God of Medieval Christian, Jewish, and Muslim philosophy—is generally said to be eternal, and the personal God is said to be omnipresent. To say that God is eternal is to say either that he is everlasting or that he is somehow outside time. And this raises the metaphysical question of whether it is possible for there to be a being—not a universal or an abstract object of some other sort, but an active substance—that is everlasting or non-temporal. An omnipresent being is a being that does not occupy any region of space (not even the whole of it, as the luminiferous ether of nineteenth-century physics would if it existed), and whose causal influence is nevertheless equally present in every region of space (unlike universals, to which the concept of causality does not apply). The doctrine of divine omnipresence raises the metaphysical question whether it is possible for there to be a being with this feature. *Ante res* universals are said by some of their proponents (precisely those who deny that universals are constituents of particulars) to have no relations to space and time but “vicarious” ones: the *ante res* universal “whiteness” may be said to be present where each white particular is, but only in a way analogous to the way in which the number two is present where each pair of spatial things is. But it is doubtful whether this is a position that is possible for a metaphysician who says that a white thing is a bundle composed of whiteness and various other universals. Those who believe in the existence of *in rebus* universals are fond of saying, or have been in recent years, that these universals (‘immanent universals’ is a currently popular name for them) are “multiply located”—“wholly present” at each place at which the things that fall under them are present. And by this they certainly do not mean that whiteness is present in many different regions of space only vicariously, only as a number might be said to be present wherever there are things in that number, only in virtue of bearing the non-spatial relation “being had by” to a multitude of particulars each of which is present in a single region of space. All theories of universals, therefore, raise questions about how things in various ontological categories are related to space. And all these questions have temporal analogues.
 
-*Further reading*: see the entries on time and Kant’s views on space and time.
+*Further reading*: see the entries on [time](../t/time.md) and [Kant’s views on space and time](../k/kant-spacetime.md).
 
 ### 3.3 Persistence and Constitution
 
@@ -180,7 +181,7 @@ A second puzzle in this family is the “problem of Tib and Tibbles”. Tibbles 
 
 Both these constitution problems turn on questions about the identities of spatially coincident objects—and, indeed, of objects that share all their (proper) parts. (A third famous problem of material constitution—the problem of the Ship of Theseus—raises questions of a different sort.) Some metaphysicians contend that the relation between the lump and the statue, on the one hand, and the relation between Tib and Tibbles, on the other, cannot be fully understood in terms of the concepts of parthood and (non-) identity, but require a further concept, a non-mereological concept, the concept of “constitution”: the pre-existent lump at a certain point in time comes to constitute the statue (or a certain quantity of gold or certain gold atoms that first constituted only the lump come to constitute them both); pre-existent Tib at a certain point in time comes to constitute Tibbles (or certain cat-flesh or certain molecules …). (Baker 2000 is a defense of this thesis.)[^baker-2000] Others contend that all the relations between the objects that figure in both problems can be fully analyzed in terms of parthood and identity. For a more thorough overview of the solutions to these puzzles and different theories of constitution in play, see Rea (ed.) 1997 and Thomson 1998.
 
-*Further reading*: see the entries on temporal parts, material constitution, ordinary objects, and mereology.
+*Further reading*: see the entries on [temporal parts](../t/temporal-parts.md), [material constitution](../m/material-constitution.md), [ordinary objects](../o/ordinary-objects.md), and [mereology](../m/mereology.md).
 
 ### 3.4 Causation, Freedom and Determinism
 
@@ -198,7 +199,7 @@ Debates about causation and laws of nature further give rise to a related set of
 
 Van Inwagen (1998) defends the position that, although the modern problem of free will has its origin in philosophical reflections on the consequences of supposing the physical universe to be governed by deterministic laws, the problem cannot be evaded by embracing a metaphysic (like dualism or idealism) that supposes that agents are immaterial or non-physical. This leads into our next and final sample of topics from the “new” metaphysics.
 
-*Further reading*: see the entries on the metaphysics of causation and causal determinism.
+*Further reading*: see the entries on [the metaphysics of causation](../c/causation-metaphysics.md) and [causal determinism](../d/determinism-causal.md).
 
 ### 3.5 The Mental and Physical
 
@@ -212,7 +213,7 @@ The various dualistic theories of the mind treat the interaction problem in diff
 
 In addition to these dualistic theories, there are monistic theories, theories that dissolve the interaction problem by denying the existence of either the physical or the non-physical: idealism and physicalism. (Present-day philosophers for the most part prefer the term ‘physicalism’ to the older term ‘materialism’ for reasons noted above.) Most current work in the philosophy of mind presupposes physicalism, and it is generally agreed that a physicalistic theory that does not simply deny the reality of the mental (that is not an “eliminativist” theory), raises metaphysical questions. Such a theory must, of course, find a place for the mental in a wholly physical world, and such a place exists only if mental events and states are certain special physical events and states. There are at least three important metaphysical questions raised by these theories. First, granted that all particular mental events or states are identical with particular physical events or states, can it also be that some or all mental universals (‘event-types’ and ‘state-types’ are the usual terms) are identical with physical universals? Secondly, does physicalism imply that mental events and states cannot really be causes (does physicalism imply a kind of epiphenomenalism)? Thirdly, can a physical thing have non-physical properties—might it be that mental properties like “thinking of Vienna” or “perceiving redly” are non-physical properties of physical organisms? This last question, of course, raises a more basic metaphysical question, ‘What is a non-physical property?’ And all forms of the identity theory raise fundamental metaphysical questions, ontological questions, questions like, ‘What is an event?’ and ‘What is a state?’.
 
-*Further reading*: see the entries on mental causation, occasionalism, epiphenomenalism, and physicalism.
+*Further reading*: see the entries on [mental causation](../m/mental-causation.md), [occasionalism](../o/occasionalism.md), [epiphenomenalism](../e/epiphenomenalism.md), and [physicalism](../p/physicalism.md).
 
 ### 3.6 Social Metaphysics
 
@@ -228,7 +229,7 @@ Dembroff (2016)[^dembroff-2016] takes up the puzzle of sexual orientation, argui
 
 There is even a burgeoning meta-metaphysics of the social world, examining whether the central questions of social metaphysics are substantive. Barnes (2017)[^barnes-2017] and Mikkola (2017)[^mikkola-2017] challenge Sider’s (2012)[^sider-2012] conception of a substantive question in metaphysics, on the grounds that it does not accommodate substantive questions in the metaphysics of gender. Richardson (forthcoming) disagrees. And while social metaphysics is often taken to contrast with so-called “fundamental” metaphysics (as in McKitrick (2018)[^mckitrick-2018]), several philosophers have recently pointed out that elements of the social world might be fundamental, including Mason and Ritchie (2020) and Bernstein (2021)[^bernstein-2021]. Social metaphysics can be viewed as a counterexample to the thesis that metaphysics is the study of fundamental reality, as suggested in Bennett (2017)[^bennett-2017]. Passinsky (2021) holds that Finean metaphysics is a good framework for feminist metaphysics. Others such as Hacking (1999)[^hacking-1999] and Díaz-León (2015)[^díaz-león-2015] investigate what it is for something to be socially constructed. See also the Social Ontology entry by Epstein (2021)[^epstein-2021] for a comprehensive overview of social ontology.
 
-*Further reading*: see the entries on social ontology and feminist metaphysics.
+*Further reading*: see the entries on [social ontology](../s/social-ontology.md) and [feminist metaphysics](../f/feminism-metaphysics.md).
 
 ## 4. The Methodology of Metaphysics
 
@@ -254,7 +255,7 @@ Another noteworthy approach (Sider 2012)[^sider-2012] holds that the task of the
 
 It should be emphasized that these ways of delimiting metaphysics do not presuppose that all of the topics we’ve considered as examples of metaphysics are substantive or important to the subject. Consider the debate about modality. Quine (1953)[^quine-1953] and Sider (2012)[^sider-2012] both argue from their respective theories about the nature of metaphysics that aspects of the debate over the correct metaphysical theory of modality are misguided. Others are skeptical of the debates about composition or persistence through time. So theories about the nature of metaphysics might give us new resources for criticizing particular first-order debates that have historically been considered metaphysical, and it is common practice for metaphysicians to regard some debates as substantive while adopting a deflationist attitude about others.
 
-*Further reading*: see the entries on ontological-commitment, fundamentality, metaphysical grounding, and ontological dependence.
+*Further reading*: see the entries on [ontological-commitment](../o/ontological-commitment.md), [fundamentality](../f/fundamentality.md), [metaphysical grounding](../g/grounding.md), and [ontological dependence](../d/dependence-ontological.md).
 
 ## 5. Is Metaphysics Possible?
 
@@ -274,7 +275,7 @@ Current advocates of ‘metaphysical anti-realism’ also advocate a strong form
 
 The weak form of the thesis that metaphysics is impossible is this: there is something about the human mind (perhaps even the minds of all rational agents or all finite rational agents) that unfits it for reaching metaphysical conclusions in any reliable way. This idea is at least as old as Kant, but a version of it that is much more modest than Kant’s (and much easier to understand) has been carefully presented in McGinn 1993. McGinn’s argument for the conclusion that the human mind is (as a matter of evolutionary contingency, and not simply because it is “a mind”) incapable of a satisfactory treatment of a large range of philosophical questions (a range that includes all metaphysical questions), however, depends on speculative factual theses about human cognitive capacities that are in principle subject to empirical refutation and which are at present without significant empirical support. For a different defense of the weak thesis, see Thomasson 2009.
 
-*Further reading*: See the entry on realism and anti-realism about metaphysics.
+*Further reading*: See the entry on [realism and anti-realism about metaphysics](../r/realism-about-metaphysics.md).
 
 ## References（引用注释）
 
@@ -282,21 +283,17 @@ The weak form of the thesis that metaphysics is impossible is this: there is som
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=metaphysics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/metaphysics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=metaphysics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/metaphysics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=metaphysics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/metaphysics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=metaphysics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/metaphysics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Determinism and Freedom Philosophy Website](https://www.homepages.ucl.ac.uk/~uctytho/dfwIntroIndex.htm), edited by Ted Honderich.
+* [The Determinism and Freedom Philosophy Website](https://www.homepages.ucl.ac.uk/~uctytho/dfwIntroIndex.htm), edited by Ted Honderich.
 
 [Please contact the author with other suggestions.]
 
 ## Related Entries
 
-abstract objects | Aristotle | Aristotle, General Topics: metaphysics | categories | causation: the metaphysics of | dependence, ontological | determinism: causal | dualism | epiphenomenalism | existence | feminist philosophy, interventions: metaphysics | free will | fundamentality | grounding, metaphysical | incompatibilism: arguments for | logical positivism | material constitution | mental causation | mereology | metaphysics: realism and anti-realism about | modality: varieties of | nominalism: in metaphysics | occasionalism | ontological commitment | ordinary objects | physicalism | Platonism: in metaphysics | possible worlds | properties | social ontology | substance | temporal parts | time
+[abstract objects](../a/abstract-objects.md) | [Aristotle](../a/aristotle.md) | [Aristotle, General Topics: metaphysics](../a/aristotle-metaphysics.md) | [categories](../c/categories.md) | [causation: the metaphysics of](../c/causation-metaphysics.md) | [dependence, ontological](../d/dependence-ontological.md) | [determinism: causal](../d/determinism-causal.md) | [dualism](../d/dualism.md) | [epiphenomenalism](../e/epiphenomenalism.md) | [existence](../e/existence.md) | [feminist philosophy, interventions: metaphysics](../f/feminism-metaphysics.md) | [free will](../f/freewill.md) | [fundamentality](../f/fundamentality.md) | [grounding, metaphysical](../g/grounding.md) | [incompatibilism: arguments for](../i/incompatibilism-arguments.md) | logical positivism | [material constitution](../m/material-constitution.md) | [mental causation](../m/mental-causation.md) | [mereology](../m/mereology.md) | [metaphysics: realism and anti-realism about](../r/realism-about-metaphysics.md) | [modality: varieties of](../m/modality-varieties.md) | [nominalism: in metaphysics](../n/nominalism-metaphysics.md) | [occasionalism](../o/occasionalism.md) | [ontological commitment](../o/ontological-commitment.md) | [ordinary objects](../o/ordinary-objects.md) | [physicalism](../p/physicalism.md) | [Platonism: in metaphysics](../p/platonism.md) | [possible worlds](../p/possible-worlds.md) | [properties](../p/properties.md) | [social ontology](../s/social-ontology.md) | [substance](../s/substance.md) | [temporal parts](../t/temporal-parts.md) | [time](../t/time.md)
 
 [^andler-2021]: Andler, Matthew, 2021, “The Sexual Orientation/Identity Distinction”, *Hypatia*, 36(2):259–275.
 

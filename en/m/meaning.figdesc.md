@@ -2,7 +2,7 @@
 
 > （《meaning》词条补充材料，源：plato.stanford.edu/entries/meaning/figdesc.html）
 
-#### Supplement to Theories of Meaning
+## Supplement to Theories of Meaning
 
 ## Long descriptions for some figures in Theories of Meaning
 

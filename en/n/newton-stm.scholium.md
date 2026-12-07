@@ -2,7 +2,7 @@
 
 > （《newton-stm》词条补充材料，源：plato.stanford.edu/entries/newton-stm/scholium.html）
 
-#### Supplement to Newton’s Views on Space, Time, and Motion
+## Supplement to Newton’s Views on Space, Time, and Motion
 
 ## Newton's Scholium on Time, Space, Place and Motion
 

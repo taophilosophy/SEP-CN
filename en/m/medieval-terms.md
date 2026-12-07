@@ -1,4 +1,5 @@
 # Medieval Theories: Properties of Terms
+
 **First published Tue Feb 5, 2002; substantive revision Thu Mar 2, 2023**
 
 *Read, Stephen*
@@ -41,21 +42,21 @@ Just as signification corresponds most closely – though not exactly – to con
 
 The major division is between material, simple and personal supposition. Material supposition is when a term stands for a linguistic item as such. Often, of course, this will be a case of autonymy, when it stands for itself. William Sherwood writes: “It is called material when a word itself supposits either [A] for the very utterance itself or [B] for the word itself, composed of the utterance and the signification – as if we were to say [A] ‘man is a monosyllable’ or [B] ‘man is a name’” (tr. Kretzmann, p. 107).[^note-14] Writing in Paris nearly a hundred years later, Thomas Maulfelt put it like this: “Material supposition is a term standing for itself or for another similar to it in sound or writing suppositing in the same way or otherwise which it was not imposed to signify or for some other sound which is not inferior to it, and which it does not signify naturally and properly” (my translation).[^note-15] ‘Noun’ supposits materially for itself when we say ‘Noun has four letters’ – or ‘The term “noun” has four letters’; it doesn’t supposit materially, but personally for itself, when we say ‘A noun is a part of speech’.
 
-Simple and personal supposition are sometimes grouped together as “formal supposition” (in contrast to material). Simple supposition is harder to characterize generally. A common description is to say it occurs when a term supposits for the universal or form which it signifies. However, not everyone believed that terms signified universals. (See the entry on the Medieval Problem of Universals.) So whereas William of Sherwood wrote “It is simple when a word supposits what it signifies for what it signifies” (tr. Kretzmann p. 107),[^note-16] and Walter Burley likewise: “supposition is simple when a common term or an aggregated singular term supposits for what it signifies” (tr. Spade p. 82),[^note-17] William of Ockham appears to characterize simple supposition quite differently: “Simple supposition occurs when a term supposits for an intention of the soul and is not functioning significatively” (tr. Loux p. 190).[^note-18] But in fact, the difference between them is not in their theories of supposition, but rather of signification. As we noted earlier, Ockham believes that a general term like ‘man’ signifies individual men like Plato and Socrates; Burley that it signifies a second substance (the universal), man. Burley appeals to the authority of Aristotle: “‘man’ is the name of a second substance; therefore, the term ‘man’ signifies a second substance. And it does not signify a second substance that is a genus. Therefore, it signifies a species” (*De Puritate*, tr. Spade p. 87).[^note-19] Ockham, as a nominalist, however, dismissed real universals, and (at least in his later theory represented in *Summa Logicae)* believed the only universals were words, including words of the inner mental language, mental acts. So for him, a spoken or written term has simple supposition when it stands non-significatively for the mental act to which it is subordinated by the conventions of signification, that is, the mental act and its natural signification abstracted from those things which the word conventionally signifies.
+Simple and personal supposition are sometimes grouped together as “formal supposition” (in contrast to material). Simple supposition is harder to characterize generally. A common description is to say it occurs when a term supposits for the universal or form which it signifies. However, not everyone believed that terms signified universals. (See the entry on the [Medieval Problem of Universals](../u/universals-medieval.md).) So whereas William of Sherwood wrote “It is simple when a word supposits what it signifies for what it signifies” (tr. Kretzmann p. 107),[^note-16] and Walter Burley likewise: “supposition is simple when a common term or an aggregated singular term supposits for what it signifies” (tr. Spade p. 82),[^note-17] William of Ockham appears to characterize simple supposition quite differently: “Simple supposition occurs when a term supposits for an intention of the soul and is not functioning significatively” (tr. Loux p. 190).[^note-18] But in fact, the difference between them is not in their theories of supposition, but rather of signification. As we noted earlier, Ockham believes that a general term like ‘man’ signifies individual men like Plato and Socrates; Burley that it signifies a second substance (the universal), man. Burley appeals to the authority of Aristotle: “‘man’ is the name of a second substance; therefore, the term ‘man’ signifies a second substance. And it does not signify a second substance that is a genus. Therefore, it signifies a species” (*De Puritate*, tr. Spade p. 87).[^note-19] Ockham, as a nominalist, however, dismissed real universals, and (at least in his later theory represented in *Summa Logicae)* believed the only universals were words, including words of the inner mental language, mental acts. So for him, a spoken or written term has simple supposition when it stands non-significatively for the mental act to which it is subordinated by the conventions of signification, that is, the mental act and its natural signification abstracted from those things which the word conventionally signifies.
 
 John Buridan (*Summulae*, tr. Klima, sec 4.3.2, p. 253) famously eliminated simple supposition altogether, for this very reason, namely, that universals are words of a mental language, so terms suppositing for them are suppositing for a kind of linguistic item, and so such a case should be included under material supposition.
 
 Material and simple supposition are contrasted with personal supposition, what we might call the standard case, where a term stands for ordinary objects – the objects it signifies (for Ockhamists) or what fall under the universal or form that the term signifies, as for example, Lambert (ed. Alessio, p. 209; tr. Maloney, p. 259) or Burley express it: “Supposition is personal when a term supposits for its suppositum or supposita or some singular of which the term is accidentally predicated” (tr. Spade p. 81).[^note-20] The contrast is a useful one, as is shown in the following standard fallacies:
 
 | Homo est dignissima creaturarum | (Man is the worthiest of creatures) |
-| --- | --- |
+| ------------------------------- | ----------------------------------- |
 | Sortes est homo | (Socrates is a man) |
 | Ergo Sortes est dignissima creaturarum | (So Socrates is the worthiest of creatures). |
 
 The premises are true and the conclusion false, so wherein lies the fallacy? It is one of equivocation or “four terms”: ‘homo’ (‘man’) has simple supposition in the first premise and personal supposition in the second, so there is no unambiguous middle term to unite the premises. Again:
 
 | Currens est participium | (Running is a participle) |
-| --- | --- |
+| ----------------------- | ------------------------- |
 | Sortes est currens | (Socrates is running) |
 | Ergo Sortes est participium | (So Socrates is a participle). |
 
@@ -65,7 +66,7 @@ What determines whether a term has material, simple or personal supposition? One
 
 In the fourteenth and fifteenth centuries, it became commonplace to require a *nota materialitatis* (a sign of the material use) for a term in material supposition. Such a sign was to prefix ‘iste terminus’ (‘this term’) or ‘ly’ (taken from the French definite article) to the term. Without such an indication, the term was considered to have personal supposition by default.[^note-23] The use of inverted commas is a much later innovation, though some scribes indicate material supposition (or quotation) by surrounding the term or phrase with a pair of dots (puncta).
 
-Personal supposition is divided by most authors into discrete and common supposition, the first that of singular terms (proper names, demonstrative phrases and so on), the latter that of general terms. Common personal supposition is again divided, namely, into determinate and confused, and the latter into confused and distributive and merely confused supposition. These three modes are well illustrated by the four categorical forms (see the entry on the Traditional Square of Opposition):
+Personal supposition is divided by most authors into discrete and common supposition, the first that of singular terms (proper names, demonstrative phrases and so on), the latter that of general terms. Common personal supposition is again divided, namely, into determinate and confused, and the latter into confused and distributive and merely confused supposition. These three modes are well illustrated by the four categorical forms (see the entry on the [ Traditional Square of Opposition](../s/square.md)):
 
 > (A) All *A* are *B*.
 >
@@ -143,23 +144,19 @@ The medievals did not have a solution to every semantic puzzle with which they w
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=medieval-terms). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/medieval-terms/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=medieval-terms&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/medieval-terms/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=medieval-terms" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/medieval-terms/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=medieval-terms&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/medieval-terms/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Peter King’s Website: Scholarly Resources](http://individual.utoronto.ca/pking/resources.html)
-- [Paul Spade’s Medieval Logic and Philosophy page](http://pvspade.com/Logic)
-- [Annotated Bibliography of the Medieval Theories of Supposition and Mental Language: A–L](http://www.ontology.co/biblio/supposition-biblio-one.htm)
-- [The Logic Museum](http://www.logicmuseum.com/wiki/Main_Page)
-- [Internet TEXT Archive](https://archive.org/details/texts)
+* [Peter King’s Website: Scholarly Resources](http://individual.utoronto.ca/pking/resources.html)
+* [Paul Spade’s Medieval Logic and Philosophy page](http://pvspade.com/Logic)
+* [Annotated Bibliography of the Medieval Theories of Supposition and Mental Language: A–L](http://www.ontology.co/biblio/supposition-biblio-one.htm)
+* [The Logic Museum](http://www.logicmuseum.com/wiki/Main_Page)
+* [Internet TEXT Archive](https://archive.org/details/texts)
 
 ## Related Entries
 
-Abelard [Abailard], Peter | Albert of Saxony | Anselm of Canterbury [Anselm of Bec] | Aristotle, General Topics: logic | Buridan, John [Jean] | Burley [Burleigh], Walter | medieval philosophy | Ockham [Occam], William | Peter of Spain [= Petrus Hispanus] | semiotics: medieval | square of opposition | universals: the medieval problem of
+[Abelard \[Abailard\], Peter](../a/abelard.md) | [Albert of Saxony](../a/albert-saxony.md) | [Anselm of Canterbury \[Anselm of Bec\]](../a/anselm.md) | [Aristotle, General Topics: logic](../a/aristotle-logic.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [Burley \[Burleigh\], Walter](../b/burley.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Ockham \[Occam\], William](../o/ockham.md) | [Peter of Spain \[= Petrus Hispanus\]](../p/peter-spain.md) | [semiotics: medieval](../s/semiotics-medieval.md) | [square of opposition](../s/square.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 ## Notes（原文脚注）
 

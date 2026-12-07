@@ -1,4 +1,5 @@
 # Mencius
+
 **First published Sat Oct 16, 2004; substantive revision Fri Sep 27, 2024**
 
 *Van Norden, Bryan*
@@ -146,24 +147,20 @@ New Confucian and virtue ethics interpreters of the *Mengzi* have both been crit
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mencius). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mencius/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mencius&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mencius/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mencius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mencius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mencius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mencius/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Shun, Kwong Loi, “Mencius”, *Stanford Encyclopedia of Philosophy* (Winter 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2010/entries/mencius/](https://plato.stanford.edu/archives/win2010/entries/mencius/)>. [This was the entry on Mencius by the previous author in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mencius).]
-- [Searchable Chinese text of the *Mengzi* (*Book of Mencius*) along with the English translation of James Legge](http://ctext.org/mengzi)
-- [Chinese text of the *Mengzi* (*Book of Mencius*)](http://sangle.web.wesleyan.edu/etext/pre-qin/mengzi.html) (Wesleyan University)
-- [English translation of the *Mengzi* by James Legge](http://nothingistic.org/library/mencius/)
-- Wang Yinglin (1223–1296), “[*Sanzijing*](http://ctext.org/three-character-classic),” text of the *Three Character Classic* in Chinese with the English translation of Herbert Giles.
-- Zhu Xi (1130–1200), “[*Zhongyong jizhu*](http://ctext.org/si-shu-zhang-ju-ji-zhu/zhong-yong-zhang-ju1),” text of the *Collected Commentaries on the Mean* in Chinese.
+* Shun, Kwong Loi, “Mencius”, *Stanford Encyclopedia of Philosophy* (Winter 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2010/entries/mencius/](../m/mencius.md)>. [This was the entry on Mencius by the previous author in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mencius).]
+* [Searchable Chinese text of the *Mengzi* (*Book of Mencius*) along with the English translation of James Legge](http://ctext.org/mengzi)
+* [Chinese text of the *Mengzi* (*Book of Mencius*)](http://sangle.web.wesleyan.edu/etext/pre-qin/mengzi.html) (Wesleyan University)
+* [English translation of the *Mengzi* by James Legge](http://nothingistic.org/library/mencius/)
+* Wang Yinglin (1223–1296), “[*Sanzijing*](http://ctext.org/three-character-classic),” text of the *Three Character Classic* in Chinese with the English translation of Herbert Giles.
+* Zhu Xi (1130–1200), “[*Zhongyong jizhu*](http://ctext.org/si-shu-zhang-ju-ji-zhu/zhong-yong-zhang-ju1),” text of the *Collected Commentaries on the Mean* in Chinese.
 
 ## Related Entries
 
-Chinese Philosophy: ethics | Chinese Philosophy: Mohism | Confucius | Wang Yangming | Xunzi | Zhuangzi | Zhu Xi
+[Chinese Philosophy: ethics](../e/ethics-chinese.md) | [Chinese Philosophy: Mohism](../m/mohism.md) | [Confucius](../c/confucius.md) | [Wang Yangming](../w/wang-yangming.md) | [Xunzi](../x/xunzi.md) | [Zhuangzi](../z/zhuangzi.md) | [Zhu Xi](../z/zhu-xi.md)
 
 ## Notes（原文脚注）
 
@@ -287,7 +284,7 @@ Chinese Philosophy: ethics | Chinese Philosophy: Mohism | Confucius | Wang Yangm
 
 [^wong-1989]: Wong, David, 1989, “Universalism vs. Love with Distinctions: An Ancient Debate Revived,” *Journal of Chinese Philosophy*, 16(3–4): 251–272.
 
-[^wong-2013]: –––, 2013, “Chinese Ethics,” *The Stanford Encyclopedia of Philosophy* (Spring), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/ethics-chinese/](https://plato.stanford.edu/archives/spr2013/entries/ethics-chinese/)>.
+[^wong-2013]: –––, 2013, “Chinese Ethics,” *The Stanford Encyclopedia of Philosophy* (Spring), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/ethics-chinese/](../e/ethics-chinese.md)>.
 
 [^yearley-1990]: Yearley, Lee H., 1990, *Mencius and Aquinas: Theories of Virtue and Conceptions of Courage*, Albany: State University of New York Press.
 
@@ -299,7 +296,7 @@ Chinese Philosophy: ethics | Chinese Philosophy: Mohism | Confucius | Wang Yangm
 
 [^cline-2014]: Cline, Erin M., 2014, “Religious Thought and Practice in the *Analects,*” in Amy Olberding, ed., *Dao Companion to the* Analects, New York: Springer, pp. 259–91.
 
-[^sousa-2014]: de Sousa, Ronald, 2014, “Emotion” *The Stanford Encyclopedia of Philosophy* (Spring), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/emotion/](https://plato.stanford.edu/archives/spr2014/entries/emotion/)>.
+[^sousa-2014]: de Sousa, Ronald, 2014, “Emotion” *The Stanford Encyclopedia of Philosophy* (Spring), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/emotion/](../e/emotion.md)>.
 
 [^emerson-1996]: Emerson, John J., 1996, “Yang Chu’s Discovery of the Body,” *Philosophy East and West,* 46:4 (October): 533–66.
 
@@ -315,7 +312,7 @@ Chinese Philosophy: ethics | Chinese Philosophy: Mohism | Confucius | Wang Yangm
 
 [^ivanhoe-2005]: Ivanhoe, Philip J. and Bryan W. Van Norden (eds.), 2005, *Readings in Classical Chinese Philosophy*, 2nd edition, Indianapolis: Hackett Publishing.
 
-[^jeske-2014]: Jeske, Diane, 2014, “Special Obligations,” *The Stanford Encyclopedia of Philosophy* (Spring), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/special-obligations/](https://plato.stanford.edu/archives/spr2014/entries/special-obligations/)>.
+[^jeske-2014]: Jeske, Diane, 2014, “Special Obligations,” *The Stanford Encyclopedia of Philosophy* (Spring), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/special-obligations/](../s/special-obligations.md)>.
 
 [^kim-2014]: Kim, Tae Hyun, and Mark Csikszentmihalyi, 2014, “History and Formation of the *Analects,*” in Amy Olberding, ed. *Dao Companion to the* Analects, New York: Springer, pp. 21–36.
 
@@ -329,7 +326,7 @@ Chinese Philosophy: ethics | Chinese Philosophy: Mohism | Confucius | Wang Yangm
 
 [^parfit-1979]: Parfit, Derek, 1979, “Is Common–Sense Morality Self-Defeating?” *Journal of Philosophy,* 76:10 (October): 533–45.
 
-[^ridge-2011]: Ridge, Michael, 2011, “Reasons for Action: Agent-Neutral vs. Agent-Relative,” *The Stanford Encyclopedia of Philosophy* (Winter), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/reasons-agent/](https://plato.stanford.edu/archives/win2011/entries/reasons-agent/)>.
+[^ridge-2011]: Ridge, Michael, 2011, “Reasons for Action: Agent-Neutral vs. Agent-Relative,” *The Stanford Encyclopedia of Philosophy* (Winter), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/reasons-agent/](../r/reasons-agent.md)>.
 
 [^schwartz-1985]: Schwartz, Benjamin, 1985, *The World of Thought in Ancient China*, Cambridge, MA: Belknap Press.
 
@@ -341,7 +338,7 @@ Chinese Philosophy: ethics | Chinese Philosophy: Mohism | Confucius | Wang Yangm
 
 [^van-2007]: Van Norden, Bryan W., 2007, *Virtue Ethics and Consequentialism in Early Chinese Philosophy*, New York: Cambridge University Press.
 
-[^van-2014]: –––, 2014, “Wang Yangming,” *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/wang-yangming/](https://plato.stanford.edu/archives/fall2014/entries/wang-yangming/)>.
+[^van-2014]: –––, 2014, “Wang Yangming,” *The Stanford Encyclopedia of Philosophy* (Fall 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2014/entries/wang-yangming/](../w/wang-yangming.md)>.
 
 [^wang-2003]: Wang, Robin R. (ed.), 2003, *Images of Women in Chinese Thought and Culture: Writings from the Pre–Qin Period through the Song Dynasty*, Indianapolis: Hackett Publishing. (See the translation of the stories about Mencius’s mother on pp. 150–155.)
 

@@ -1,4 +1,5 @@
 # Moral Particularism
+
 **First published Wed Jun 6, 2001; substantive revision Fri Sep 22, 2017**
 
 *Dancy, Jonathan*
@@ -7,7 +8,7 @@ Moral Particularism, at its most trenchant, is the claim that there are no defen
 
 The particularist’s opponent is the generalist. Ethical generalism is the view that the rationality of moral thought and judgement depends on a suitable provision of moral principles.
 
-This entry provides a high-level introduction. For a more detailed presentation, see the entry on the debate between moral particularism and moral generalism.
+This entry provides a high-level introduction. For a more detailed presentation, see the entry on the debate between [moral particularism and moral generalism](../m/moral-particularism-generalism.md).
 
 ## 1. Two Conceptions of Moral Principles
 
@@ -123,15 +124,11 @@ What is really going on here is that we are appealing to principles to rectify a
 
 > 原文参考文献已转为脚注引用：文内“作者-年份”引用组后附 [^key] 标记，完整条目见本文末脚注定义。
 
-The bibliography presented here is a short list of pieces recommended as further reading along with those referred to in the text above. A more comprehensive bibliography is available in the entry on moral particularism and moral generalism.
+The bibliography presented here is a short list of pieces recommended as further reading along with those referred to in the text above. A more comprehensive bibliography is available in the entry on [moral particularism and moral generalism](../m/moral-particularism-generalism.md).
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-particularism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-particularism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-particularism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/moral-particularism/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-particularism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-particularism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-particularism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/moral-particularism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -139,7 +136,7 @@ The bibliography presented here is a short list of pieces recommended as further
 
 ## Related Entries
 
-Mencius | moral epistemology | moral motivation | moral particularism: and moral generalism | moral realism | moral relativism | moral responsibility | practical reason | reasoning: moral | reasons for action: justification, motivation, explanation
+[Mencius](../m/mencius.md) | [moral epistemology](../m/moral-epistemology.md) | [moral motivation](../m/moral-motivation.md) | [moral particularism: and moral generalism](../m/moral-particularism-generalism.md) | [moral realism](../m/moral-realism.md) | [moral relativism](../m/moral-relativism.md) | [moral responsibility](../m/moral-responsibility.md) | [practical reason](../p/practical-reason.md) | [reasoning: moral](../r/reasoning-moral.md) | [reasons for action: justification, motivation, explanation](../r/reasons-just-vs-expl.md)
 
 [^aristotle-2000]: Aristotle, *Nicomachean Ethics*, Roger Crisp (trans.), Cambridge: Cambridge University Press, 2000.
 

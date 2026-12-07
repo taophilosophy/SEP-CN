@@ -1,4 +1,5 @@
 # Mathematical Explanation
+
 **First published Sun Apr 6, 2008; substantive revision Fri Jul 21, 2023**
 
 *Mancosu, Paolo, Poggiolesi, Francesca, Pincock, Christopher*
@@ -265,20 +266,16 @@ Harman and Street have advanced explanatory challenges to moral properties that 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematics-explanation). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mathematics-explanation/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mathematics-explanation&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mathematics-explanation/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematics-explanation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mathematics-explanation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mathematics-explanation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mathematics-explanation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Cariani, F., 2011, [Mathematical Induction and Explanatory Value in Mathematics](http://cariani.org/files/MIEV.cariani.pdf), unpublished typescript.
-- Clifton, R., 1998, “[Scientific Explanation in Quantum Theory](http://philsci-archive.pitt.edu/archive/00000091/),” unpublished typescript, PhilSci Archive.
+* Cariani, F., 2011, [Mathematical Induction and Explanatory Value in Mathematics](http://cariani.org/files/MIEV.cariani.pdf), unpublished typescript.
+* Clifton, R., 1998, “[Scientific Explanation in Quantum Theory](http://philsci-archive.pitt.edu/archive/00000091/),” unpublished typescript, PhilSci Archive.
 
 ## Related Entries
 
-Aristotle, Special Topics: causality | mathematics, philosophy of: indispensability arguments in the | models in science | Newton, Isaac: *Philosophiae Naturalis Principia Mathematica* | science: unity of | scientific explanation: 20th century theories
+[Aristotle, Special Topics: causality](../a/aristotle-causality.md) | [mathematics, philosophy of: indispensability arguments in the](../m/mathphil-indis.md) | [models in science](../m/models-science.md) | [Newton, Isaac: *Philosophiae Naturalis Principia Mathematica*](../n/newton-principia.md) | [science: unity of](../s/scientific-unity.md) | [scientific explanation: 20th century theories](../s/scientific-explanation-20th.md)
 
 [^andersen-2020]: Andersen, H., 2020, “Complements, not competitors: causal and mathematical explanations”, *The British Journal for the Philosophy of Science*, 69: 485–508.
 
@@ -424,7 +421,7 @@ Aristotle, Special Topics: causality | mathematics, philosophy of: indispensabil
 
 [^dutilh-2018]: Dutilh Novaes, C., 2018, “A Dialogical Conception of Explanation in Mathematical Proofs”, in P. Ernest (ed.), *Philosophy of Mathematics Education Today*, Berlin: Springer, pp. 81–98.
 
-[^easwaran-2021]: Easwaran, K., Hájek, A., Mancosu, P. and Oppy, G., 2021, “Infinite Idealizations”, supplement to “Infinity”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/infinity/](https://plato.stanford.edu/archives/win2021/entries/infinity/)>.
+[^easwaran-2021]: Easwaran, K., Hájek, A., Mancosu, P. and Oppy, G., 2021, “Infinite Idealizations”, supplement to “Infinity”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/infinity/](../i/infinity.md)>.
 
 [^enoch-2016]: Enoch, D., 2016, “Indispensability Arguments in Metaethics: Even Better than in Mathematics?”, in Leibowitz, U. D. and Sinclair, N. (eds.), *Explanation in Ethics and Mathematics*, Oxford, UK: Oxford University Press, pp. 236–254.
 

@@ -1,4 +1,5 @@
 # Moore’s Moral Philosophy
+
 **First published Wed Jan 26, 2005; substantive revision Tue Jun 17, 2025**
 
 *Hurka, Thomas*
@@ -97,11 +98,7 @@ Fifty-plus years later the philosophical climate is more favorable to Moore. A n
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moore-moral). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moore-moral/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moore-moral&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/moore-moral/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moore-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moore-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moore-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moore-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -109,7 +106,7 @@ Fifty-plus years later the philosophical climate is more favorable to Moore. A n
 
 ## Related Entries
 
-autonomy: in moral and political philosophy | consequentialism | desert | egoism | hedonism | love | mathematics, philosophy of: intuitionism | Moore, George Edward | moral realism | Sidgwick, Henry | value: intrinsic vs. extrinsic
+[autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [consequentialism](../c/consequentialism.md) | [desert](../d/desert.md) | [egoism](../e/egoism.md) | [hedonism](../h/hedonism.md) | [love](../l/love.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [Moore, George Edward](../m/moore.md) | [moral realism](../m/moral-realism.md) | [Sidgwick, Henry](../s/sidgwick.md) | [value: intrinsic vs. extrinsic](../v/value-intrinsic-extrinsic.md)
 
 [^mr-1903]: “Mr. McTaggart’s Ethics,” *International Journal of Ethics*, 13 (1903): 341–70; reprinted in *The Early Essays*, pp. 201–32
 

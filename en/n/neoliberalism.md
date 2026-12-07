@@ -1,4 +1,5 @@
 # Neoliberalism
+
 **First published Wed Jun 9, 2021; substantive revision Tue Mar 10, 2026**
 
 *Vallier, Kevin*
@@ -345,13 +346,13 @@ A very common criticism of neoliberalism is that it undermines democracy. This m
 
 ### 7.4 Economic Irrationality
 
-Neoliberal regimes rely heavily on market mechanisms, and neoliberals claim that markets are efficient or at least highly economically productive (neoliberals disagree about how to characterize and explain market productivity and efficiency). But behavioral economists (Kahneman 2013; Ariely 2010)[^ariely-2010][^kahneman-2013] have identified various biases in human reasoning that undermine the *homo economicus* model that neoliberals are said to use to model and predict economic development (though as shown above, neoliberals have a subtler relationship with *homo economicus*). See entry on bounded rationality.
+Neoliberal regimes rely heavily on market mechanisms, and neoliberals claim that markets are efficient or at least highly economically productive (neoliberals disagree about how to characterize and explain market productivity and efficiency). But behavioral economists (Kahneman 2013; Ariely 2010)[^ariely-2010][^kahneman-2013] have identified various biases in human reasoning that undermine the *homo economicus* model that neoliberals are said to use to model and predict economic development (though as shown above, neoliberals have a subtler relationship with *homo economicus*). See entry on [bounded rationality](../b/bounded-rationality.md).
 
 ### 7.5 Keynesian Rebuttals
 
 Neoliberalism, as noted, arose in part in response to the dominance of Keynesian macro-economic policy. But Keynesians, most notably Paul Krugman (2012)[^krugman-2012], have struck back by arguing that neoliberal criticisms of Keynesian policy fail. This is especially true because neoliberals often claimed that fiscal policy is ineffective stimulus vis-à-vis monetary stimulus. During the Great Recession, Krugman argued that the Federal Reserve had lowered interest rates so much that further monetary stimulus would fail, and so fiscal policy had to intervene.
 
-Many of the criticisms of neoliberal regimes engaging in “austerity” during the Great Recession are based in an underlying Keynesian model, on which spending cuts in a depression further lower aggregate demand and employment. The burden falls especially hard on the poor. According to neoliberals, shrinking government spending during a recession can avoid these consequences, partly because monetary policy can counteract demand shortfalls. See entry on philosophy of economics.
+Many of the criticisms of neoliberal regimes engaging in “austerity” during the Great Recession are based in an underlying Keynesian model, on which spending cuts in a depression further lower aggregate demand and employment. The burden falls especially hard on the poor. According to neoliberals, shrinking government spending during a recession can avoid these consequences, partly because monetary policy can counteract demand shortfalls. See entry on [philosophy of economics](../e/economics.md).
 
 ### 7.6 Trickle-Down Economics
 
@@ -371,7 +372,7 @@ National conservatives have developed systematic philosophical critiques of neol
 
 ### 7.10 Feminist Criticisms
 
-Some, like Nancy Fraser (2017)[^fraser-2017], worry that neoliberalism has co-opted feminism by making the feminist ideal into one that serves as a kind of false market-based meritocracy, where the aim of feminism is, for instance, that woman who has well-paying career, and at its highest ideal, female entrepreneurship and becoming CEOs of a company. This left feminism unable to attend to the needs and interests of women who neoliberalism has harmed. See entry on feminist perspectives on globalization.
+Some, like Nancy Fraser (2017)[^fraser-2017], worry that neoliberalism has co-opted feminism by making the feminist ideal into one that serves as a kind of false market-based meritocracy, where the aim of feminism is, for instance, that woman who has well-paying career, and at its highest ideal, female entrepreneurship and becoming CEOs of a company. This left feminism unable to attend to the needs and interests of women who neoliberalism has harmed. See entry on [feminist perspectives on globalization](../f/feminism-globalization.md).
 
 ### 7.11 Remaining Criticisms
 
@@ -387,11 +388,7 @@ This entry has sought to illuminate neoliberalism as a coherent philosophical do
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neoliberalism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/neoliberalism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=neoliberalism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/neoliberalism/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neoliberalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/neoliberalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=neoliberalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/neoliberalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -399,7 +396,7 @@ This entry has sought to illuminate neoliberalism as a coherent philosophical do
 
 ## Related Entries
 
-bounded rationality | capitalism | democracy | economics: philosophy of | economics [normative] and economic justice | feminist philosophy, topics: perspectives on globalization | Hayek, Friedrich | liberalism | libertarianism | socialism
+[bounded rationality](../b/bounded-rationality.md) | [capitalism](../c/capitalism.md) | [democracy](../d/democracy.md) | [economics: philosophy of](../e/economics.md) | [economics \[normative\] and economic justice](../e/economic-justice.md) | [feminist philosophy, topics: perspectives on globalization](../f/feminism-globalization.md) | [Hayek, Friedrich](../f/friedrich-hayek.md) | [liberalism](../l/liberalism.md) | [libertarianism](../l/libertarianism.md) | [socialism](../s/socialism.md)
 
 ## Notes（原文脚注）
 

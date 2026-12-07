@@ -1,4 +1,5 @@
 # Georg Friedrich Philipp von Hardenberg [Novalis]
+
 **First published Thu May 21, 2009; substantive revision Tue Oct 20, 2020**
 
 *Gjesdal, Kristin*
@@ -147,11 +148,7 @@ The broader literary reception of Novalis’s fragments and poetical work across
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=novalis). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/novalis/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=novalis&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/novalis/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=novalis" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/novalis/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=novalis&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/novalis/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -159,7 +156,7 @@ The broader literary reception of Novalis’s fragments and poetical work across
 
 ## Related Entries
 
-Fichte, Johann Gottlieb | Herder, Johann Gottfried von | hermeneutics | Kant, Immanuel | Schelling, Friedrich Wilhelm Joseph von | Schiller, Friedrich | Schlegel, August Wilhelm von | Schlegel, Friedrich | Schleiermacher, Friedrich Daniel Ernst
+[Fichte, Johann Gottlieb](../j/johann-fichte.md) | [Herder, Johann Gottfried von](../h/herder.md) | [hermeneutics](../h/hermeneutics.md) | [Kant, Immanuel](../k/kant.md) | [Schelling, Friedrich Wilhelm Joseph von](../s/schelling.md) | [Schiller, Friedrich](../s/schiller.md) | [Schlegel, August Wilhelm von](../s/schlegel-aw.md) | [Schlegel, Friedrich](../s/schlegel.md) | [Schleiermacher, Friedrich Daniel Ernst](../s/schleiermacher.md)
 
 [^novalis-1960]: [**HKA**] *Novalis Schriften. Die Werke Friedrich von Hardenbergs* (*Historische-kritische Ausgabe*), second edition, 6 volumes (vol. 6 in 3 parts), Paul Kluckhohn, Richard Samuel, Gerhard Schulz, and Hans-Joachim Mähl (eds.), Stuttgart: Kohlhammer Verlag, 1960–2006.
 

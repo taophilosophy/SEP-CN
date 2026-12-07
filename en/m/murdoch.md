@@ -1,4 +1,5 @@
 # Iris Murdoch
+
 **First published Wed Mar 23, 2022; substantive revision Tue Apr 19, 2022**
 
 *Blum, Lawrence*
@@ -183,7 +184,7 @@ In particular, Murdoch employs “attention” (not entirely consistently) to ma
 
 ## 9. Simone Weil
 
-Before discussing Murdoch’s notion of attention, some remarks about Weil are in order, because of her profound impact on Murdoch, not only in relation to attention. Simone Weil (1909–1943) was a French philosopher (though never a university professor), political activist, and, in her later (short) life a kind of Christian mystic. Murdoch encountered Weil’s writings in the early 1950s, and reviewed her *Notebooks* in 1956 (“Knowing the Void”). Murdoch mentions her only briefly in her earlier writings; Weil, unlike Sartre, was not a figure at all familiar to British philosophy of those years, and indeed she is still little known to Anglo-American philosophers (see the Stanford Encyclopedia entry on Simone Weil). But as in the quote above, Murdoch always makes her debt to Weil evident. Weil influenced Murdoch’s turn to Platonism, and her particular interpretation of Plato. She certainly bolstered the continuing Christian elements in Murdoch’s thought, as well as Murdoch’s increasing invoking of mysticism as related to morality, especially in *Metaphysics*. She probably influenced Murdoch’s view of psychic energy (understood on a Freudian model) as “mechanical”, something to which we are subjected. And Murdoch made use of Weil’s notion of “void” as part her moral outlook in *Metaphysics*.
+Before discussing Murdoch’s notion of attention, some remarks about Weil are in order, because of her profound impact on Murdoch, not only in relation to attention. Simone Weil (1909–1943) was a French philosopher (though never a university professor), political activist, and, in her later (short) life a kind of Christian mystic. Murdoch encountered Weil’s writings in the early 1950s, and reviewed her *Notebooks* in 1956 (“Knowing the Void”). Murdoch mentions her only briefly in her earlier writings; Weil, unlike Sartre, was not a figure at all familiar to British philosophy of those years, and indeed she is still little known to Anglo-American philosophers (see the Stanford Encyclopedia entry on [Simone Weil](../s/simone-weil.md)). But as in the quote above, Murdoch always makes her debt to Weil evident. Weil influenced Murdoch’s turn to Platonism, and her particular interpretation of Plato. She certainly bolstered the continuing Christian elements in Murdoch’s thought, as well as Murdoch’s increasing invoking of mysticism as related to morality, especially in *Metaphysics*. She probably influenced Murdoch’s view of psychic energy (understood on a Freudian model) as “mechanical”, something to which we are subjected. And Murdoch made use of Weil’s notion of “void” as part her moral outlook in *Metaphysics*.
 
 Weil also developed a quite original critique of Marxism that involved a strong emphasis on the dignity of manual work, an emphasis of Murdoch’s also, in her important political essay, “House of Theory”, from 1958. Murdoch refers to Weil frequently in *Metaphysics*, though only once in any sustained way. In 1976 she cited Weil’s *Attente de Dieu* (*Waiting for God*) as one of only three philosophical works that deeply influenced her. (The others are Plato’s *Symposium* and Kierkegaard’s *Fear and Trembling* [Broackes 2012a: 17, note 42].)[^broackes-2012a]
 
@@ -329,21 +330,17 @@ Only one of her 26 novels is listed: *A Fairly Honorable Defeat*.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=murdoch). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/murdoch/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=murdoch&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/murdoch/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=murdoch" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/murdoch/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=murdoch&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/murdoch/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [*Iris Murdoch Review*](https://irismurdochsociety.org.uk/the-review/).
-- [Iris Murdoch Research Centre](https://www.chi.ac.uk/research/research-areas/humanities/the-iris-murdoch-research-centre/), University of Chichester; publishes the *Iris Murdoch Review* and hosts the Iris Murdoch Society.
-- [Women In Parenthesis](https://www.womeninparenthesis.co.uk/), a study of the collective corpus of Elizabeth Anscombe, Philippa Foot, Mary Midgley and Iris Murdoch.
+* [*Iris Murdoch Review*](https://irismurdochsociety.org.uk/the-review/).
+* [Iris Murdoch Research Centre](https://www.chi.ac.uk/research/research-areas/humanities/the-iris-murdoch-research-centre/), University of Chichester; publishes the *Iris Murdoch Review* and hosts the Iris Murdoch Society.
+* [Women In Parenthesis](https://www.womeninparenthesis.co.uk/), a study of the collective corpus of Elizabeth Anscombe, Philippa Foot, Mary Midgley and Iris Murdoch.
 
 ## Related Entries
 
-attention | cognitivism vs. non-cognitivism, moral | ethics: virtue | existentialism | feminist philosophy, interventions: ethics | Foot, Philippa | Hare, Richard Mervyn | moral particularism | moral realism | Sartre, Jean-Paul | social-epistemology | Weil, Simone
+[attention](../a/attention.md) | [cognitivism vs. non-cognitivism, moral](../m/moral-cognitivism.md) | [ethics: virtue](../e/ethics-virtue.md) | [existentialism](../e/existentialism.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [Foot, Philippa](../p/philippa-foot.md) | [Hare, Richard Mervyn](../h/hare.md) | [moral particularism](../m/moral-particularism.md) | [moral realism](../m/moral-realism.md) | [Sartre, Jean-Paul](../s/sartre.md) | social-epistemology | [Weil, Simone](../s/simone-weil.md)
 
 ### Acknowledgments
 
@@ -477,7 +474,7 @@ The use of “will” solidifies the agentic dimension of the creation of the pe
 
 [^emmet-1996]: –––, 1996, *Philosophers and Friends: Reminiscences of Seventy Years in Philosophy*, London: Macmillan.
 
-[^flynn-2004]: Flynn, Thomas, 2004 [2013], “Jean-Paul Sartre”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/sartre/](https://plato.stanford.edu/archives/fall2013/entries/sartre/)>
+[^flynn-2004]: Flynn, Thomas, 2004 [2013], “Jean-Paul Sartre”, *The Stanford Encyclopedia of Philosophy* (Fall 2013 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2013/entries/sartre/](../s/sartre.md)>
 
 [^forsberg-2017]: Forsberg, Niklas, 2017, “M and D and Me: Iris Murdoch and Stanley Cavell on Perfectionism and Self-Transformation”, *Iride: Journal of Philosophy and Public Debate*, 2017(2): 361–372.
 
@@ -529,7 +526,7 @@ The use of “will” solidifies the agentic dimension of the creation of the pe
 
 [^mylonaki-2019]: Mylonaki, Evgenia, 2019, “*The Individual in Pursuit of the Individual*; A Murdochian Account of Moral Perception”, *The Journal of Value Inquiry*, 53(4): 579–603. doi:10.1007/s10790-018-9675-4
 
-[^norlock-2019]: Norlock, Kathryn, 2019, “Feminist Ethics”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/feminist-ethics/](https://plato.stanford.edu/archives/sum2019/entries/feminism-ethics/)>.
+[^norlock-2019]: Norlock, Kathryn, 2019, “Feminist Ethics”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/feminist-ethics/](../f/feminism-ethics.md)>.
 
 [^nussbaum-1990]: Nussbaum, Martha, 1990, *Love’s Knowledge: Essays on Philosophy and Literature*, New York: Oxford University Press.
 
@@ -543,7 +540,7 @@ The use of “will” solidifies the agentic dimension of the creation of the pe
 
 [^rose-1968]: Rose, W.K., 1968 [2003], “Iris Murdoch, Informally”, interview, *London Magazine*, 8(3): 59–73; reprinted in Murdoch, *From a Tiny Corner in the House of Fiction: Conversations with Iris Murdoch*, G. Dooley (ed.), Columbia, SC: University of South Carolina Press, 2003: 16–29.
 
-[^rozelle-stone-2021]: Rozelle-Stone, A. Rebecca and Benjamin P. Davis, 2021, “Simone Weil”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/simone-weil/](https://plato.stanford.edu/archives/win2021/entries/simone-weil/)>.
+[^rozelle-stone-2021]: Rozelle-Stone, A. Rebecca and Benjamin P. Davis, 2021, “Simone Weil”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/simone-weil/](../s/simone-weil.md)>.
 
 [^ruddick-1989]: Ruddick, Sara, 1989, *Maternal Thinking: Toward a Politics of Peace*, Boston, MA: Beacon Press.
 

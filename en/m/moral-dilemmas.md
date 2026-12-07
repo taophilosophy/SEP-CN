@@ -1,4 +1,5 @@
 # Moral Dilemmas
+
 **First published Mon Apr 15, 2002; substantive revision Mon Jul 25, 2022**
 
 *McConnell, Terrance*
@@ -49,22 +50,12 @@ $$\tag{PD} \Box(A \rightarrow B) \rightarrow(OA \rightarrow OB). $$
 
 Intuitively, PD just says that if doing $A$ brings about $B$, and if $A$ is obligatory (morally required), then $B$ is obligatory (morally required). The *first argument* that generates inconsistency can now be stated. Premises (1), (2), and (3) represent the claim that moral dilemmas exist.
 
-| 1. | $OA$ |   |
-| --- | --- | --- |
-| 2. | $OB$ |   |
-| 3. | $\neg C (A \amp B)$ | [where ‘$\neg C$’ means ‘cannot’] |
-| 4. | $\Box(A \rightarrow B) \rightarrow(OA \rightarrow OB)$ | [where ‘$\Box$’ means physical necessity] |
-| 5. | $\Box \neg(B \amp A)$ | (from 3) |
-| 6. | $\Box(B \rightarrow \neg A)$ | (from 5) |
-| 7. | $\Box(B \rightarrow \neg A) \rightarrow(OB \rightarrow O\neg A)$ | (an instantiation of 4) |
-| 8. | $OB \rightarrow O\neg A$ | (from 6 and 7) |
-| 9. | $O\neg A$ | (from 2 and 8) |
-| 10. | $OA \text{ and } O\neg A$ | (from 1 and 9) |
+<table> <tr> <td>1.</td> <td>$OA$</td> <td></td></tr> <tr> <td>2.</td> <td>$OB$</td> <td></td></tr> <tr> <td>3.</td> <td>$\neg C (A \amp B)$</td> <td>[where &lsquo;$\neg C$&rsquo; means &lsquo;cannot&rsquo;]</td></tr> <tr> <td>4.</td> <td>$\Box(A \rightarrow B) \rightarrow(OA \rightarrow OB)$</td> <td>[where &lsquo;$\Box$&rsquo; means physical necessity]</td></tr> <tr> <td>5.</td> <td>$\Box \neg(B \amp A)$</td> <td>(from 3)</td></tr> <tr> <td>6.</td> <td>$\Box(B \rightarrow \neg A)$</td> <td>(from 5)</td></tr> <tr> <td>7.</td> <td>$\Box(B \rightarrow \neg A) \rightarrow(OB \rightarrow O\neg A)$</td> <td>(an instantiation of 4)</td></tr> <tr> <td>8.</td> <td>$OB \rightarrow O\neg A$</td> <td>(from 6 and 7)</td></tr> <tr> <td>9.</td> <td>$O\neg A$</td> <td>(from 2 and 8)</td></tr> <tr> <td>10.</td> <td>$OA \text{ and } O\neg A$</td> <td>(from 1 and 9)</td></tr> </table>
 
 Line (10) directly conflicts with PC. And from PC and (1), we can conclude:
 
 | 11. | $\neg O\neg A$ |
-| --- | --- |
+| --- | -------------- |
 
 And, of course, (9) and (11) are contradictory. So if we assume PC and PD, then the existence of dilemmas generates an inconsistency of the old-fashioned logical sort. (Note: In standard deontic logic, the ‘$\Box$’ in PD typically designates logical necessity. Here I take it to indicate physical necessity so that the appropriate connection with premise (3) can be made. And I take it that logical necessity is stronger than physical necessity.)
 
@@ -81,24 +72,24 @@ Principles OP and D are basic; they seem to be conceptual truths (Brink 1994, se
 The *second argument* that generates inconsistency, like the first, has as its first three premises a symbolic representation of a moral dilemma.
 
 | 1. | $OA$ |
-| --- | --- |
+| -- | ---- |
 | 2. | $OB$ |
 | 3. | $\neg C (A \amp B)$ |
 
 And like the first, this second argument shows that the existence of dilemmas leads to a contradiction if we assume two other commonly accepted principles. The first of these principles is that ‘ought’ implies ‘can’. Intuitively this says that if an agent is morally required to do an action, it must be within the agent’s power to do it. This principle seems necessary if moral judgments are to be uniquely action-guiding. We may represent this as
 
 | 4. | $OA \rightarrow CA$ | (for all $A$) |
-| --- | --- | --- |
+| -- | ------------------- | ------------- |
 
 The other principle, endorsed by most systems of deontic logic, says that if an agent is required to do each of two actions, she is required to do both. We may represent this as
 
 | 5. | $(OA \amp OB) \rightarrow O(A\amp B)$ | (for all $A$ and all $B$) |
-| --- | --- | --- |
+| -- | ------------------------------------- | ------------------------- |
 
 The argument then proceeds:
 
 | 6. | $O(A \amp B) \rightarrow C(A \amp B)$ | (an instance of 4) |
-| --- | --- | --- |
+| -- | ------------------------------------- | ------------------ |
 | 7. | $OA \amp OB$ | (from 1 and 2) |
 | 8. | $O(A \amp B)$ | (from 5 and 7) |
 | 9. | $\neg O(A \amp B)$ | (from 3 and 6) |
@@ -187,11 +178,7 @@ Debates about moral dilemmas have been extensive during the last six decades. Th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-dilemmas). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-dilemmas/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-dilemmas&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/moral-dilemmas/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-dilemmas" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-dilemmas/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-dilemmas&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-dilemmas/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -199,7 +186,7 @@ Debates about moral dilemmas have been extensive during the last six decades. Th
 
 ## Related Entries
 
-Bradley, Francis Herbert: moral philosophy | dirty hands, the problem of | Kant, Immanuel | logic: deontic | Mill, John Stuart | Plato | Sartre, Jean-Paul
+[Bradley, Francis Herbert: moral philosophy](../b/bradley-moral.md) | [dirty hands, the problem of](../d/dirty-hands.md) | [Kant, Immanuel](../k/kant.md) | [logic: deontic](../l/logic-deontic.md) | [Mill, John Stuart](../m/mill.md) | [Plato](../p/plato.md) | [Sartre, Jean-Paul](../s/sartre.md)
 
 ### Acknowledgments
 

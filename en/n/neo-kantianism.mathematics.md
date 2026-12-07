@@ -2,7 +2,7 @@
 
 > （《neo-kantianism》词条补充材料，源：plato.stanford.edu/entries/neo-kantianism/mathematics.html）
 
-#### Supplement to Neo-Kantianism
+## Supplement to Neo-Kantianism
 
 ## Philosophy of Mathematics in the Marburg School
 

@@ -1,4 +1,5 @@
 # Medieval Theories of Haecceity
+
 **First published Thu Jul 31, 2003; substantive revision Tue Jan 18, 2022**
 
 *Cross, Richard*
@@ -159,11 +160,7 @@ Note, of course, that Scotus’s account of the common nature also entails somet
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=medieval-haecceity). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/medieval-haecceity/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=medieval-haecceity&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/medieval-haecceity/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=medieval-haecceity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/medieval-haecceity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=medieval-haecceity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/medieval-haecceity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -171,7 +168,7 @@ Note, of course, that Scotus’s account of the common nature also entails somet
 
 ## Related Entries
 
-Duns Scotus, John | possibilism-actualism debate | universals: the medieval problem of
+[Duns Scotus, John](../d/duns-scotus.md) | [possibilism-actualism debate](../p/possibilism-actualism.md) | [universals: the medieval problem of](../u/universals-medieval.md)
 
 [^aquinas-1926]: Aquinas [DEE], *De Ente et Essentia*, ed. M.-D. Roland-Gosselin, Bibliothèque Thomiste, 8, Kain, Belgium: Revue des Sciences Philosophiques at Théologiques, 1926.
 

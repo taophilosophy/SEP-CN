@@ -1,4 +1,5 @@
 # Nicolas Malebranche
+
 **First published Fri May 24, 2002; substantive revision Mon Mar 2, 2026**
 
 *Schmaltz, Tad*
@@ -127,20 +128,16 @@ Bardout (2000)[^bardout-2000], 111–62, includes the argument that Malebranche�
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=malebranche). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/malebranche/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=malebranche&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/malebranche/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=malebranche" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/malebranche/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=malebranche&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/malebranche/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Great Voyages](http://www.orst.edu/instruct/phl302/philosophers/malbranche.html)
-- [Catholic Encyclopedia](http://www.newadvent.org/cathen/09568a.htm)
+* [Great Voyages](http://www.orst.edu/instruct/phl302/philosophers/malbranche.html)
+* [Catholic Encyclopedia](http://www.newadvent.org/cathen/09568a.htm)
 
 ## Related Entries
 
-Augustine of Hippo | Descartes, René: epistemology | Descartes, René: ethics | Descartes, René: life and works | Descartes, René: modal metaphysics | Descartes, René: ontological argument | Descartes, René: physics | Desgabets, Robert | emotion: 17th and 18th century theories of | Leibniz, Gottfried Wilhelm: ethics | Leibniz, Gottfried Wilhelm: on causation | Leibniz, Gottfried Wilhelm: on the problem of evil | Leibniz, Gottfried Wilhelm: philosophy of mind | Malebranche, Nicolas: theory of ideas and vision in God | rationalism, early modern | Spinoza, Baruch | Spinoza, Baruch: psychological theory
+[Augustine of Hippo](../a/augustine.md) | [Descartes, René: epistemology](../d/descartes-epistemology.md) | [Descartes, René: ethics](../d/descartes-ethics.md) | [Descartes, René: life and works](../d/descartes-works.md) | [Descartes, René: modal metaphysics](../d/descartes-modal.md) | [Descartes, René: ontological argument](../d/descartes-ontological.md) | [Descartes, René: physics](../d/descartes-physics.md) | [Desgabets, Robert](../d/desgabets.md) | [emotion: 17th and 18th century theories of](../e/emotions-17th18th.md) | [Leibniz, Gottfried Wilhelm: ethics](../l/leibniz-ethics.md) | [Leibniz, Gottfried Wilhelm: on causation](../l/leibniz-causation.md) | [Leibniz, Gottfried Wilhelm: on the problem of evil](../l/leibniz-evil.md) | [Leibniz, Gottfried Wilhelm: philosophy of mind](../l/leibniz-mind.md) | [Malebranche, Nicolas: theory of ideas and vision in God](../m/malebranche-ideas.md) | [rationalism, early modern](../r/rationalism-early-modern.md) | [Spinoza, Baruch](../s/spinoza.md) | [Spinoza, Baruch: psychological theory](../s/spinoza-psychological.md)
 
 [^ètes-1958]: [OC], *Œuvres complètes de Malebranche* (20 volumes), A. Robinet (ed.), Paris: J. Vrin, 1958–84.
 

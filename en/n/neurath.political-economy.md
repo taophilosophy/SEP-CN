@@ -2,7 +2,7 @@
 
 > （《neurath》词条补充材料，源：plato.stanford.edu/entries/neurath/political-economy.html）
 
-#### Supplement to Otto Neurath
+## Supplement to Otto Neurath
 
 ## Political Economy: Theory, Practice, and Philosophical Consequences
 

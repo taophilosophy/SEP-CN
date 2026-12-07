@@ -1,4 +1,5 @@
 # Monism
+
 **First published Mon Mar 19, 2007; substantive revision Mon Dec 10, 2018**
 
 *Schaffer, Jonathan*
@@ -63,11 +64,11 @@ Unless one thinks that identity itself is a relative notion (Geach 1962)[^geach-
 
 Putting this together, here is a list of some of the more interesting examples of monistic doctrines mentioned above:
 
-- *Genus monism*: target: categories; unit: highest type (the doctrine that there is a highest category; e.g., being)
-- *Substance monism*: target: concreta; unit: highest type (the doctrine that all concreta are of a common type; e.g., materialism)
-- *Property monism*: target: properties; unit: highest type (the doctrine that all properties are of a common type; e.g., physical properties)
-- *Existence monism*: target: concreta; unit: tokens (the doctrine that there is exactly one concretum)
-- *Priority monism*: target: concreta; unit: basic tokens (the doctrine that there is exactly one fundamental concretum)
+* *Genus monism*: target: categories; unit: highest type (the doctrine that there is a highest category; e.g., being)
+* *Substance monism*: target: concreta; unit: highest type (the doctrine that all concreta are of a common type; e.g., materialism)
+* *Property monism*: target: properties; unit: highest type (the doctrine that all properties are of a common type; e.g., physical properties)
+* *Existence monism*: target: concreta; unit: tokens (the doctrine that there is exactly one concretum)
+* *Priority monism*: target: concreta; unit: basic tokens (the doctrine that there is exactly one fundamental concretum)
 
 This list is not intended to be exhaustive, but just to indicate a handful of the more interesting monisms, and classify them with respect to their associated target and unit.[^note-7]
 
@@ -83,10 +84,10 @@ Existence monism targets concrete objects and counts by individual token. It hol
 
 Historically, existence monism may have been defended by Parmenides, Melissus, Spinoza, and Bradley, though in each case the claim is controversial.[^note-9] Among contemporary philosophers, Horgan and Potrč are probably the leading, and perhaps the only, existence monists.[^note-10] Thus Horgan and Potrč (2000: 249; c.f. 2008: 8) advance the following ontological and semantical theses:
 
-- There really is just one concrete particular, viz., the whole universe (the *blobject*).
-- The blobject has enormous spatiotemporal structural complexity, and enormous local variability—even though it does not have any genuine parts.
-- Numerous statements employing posits of common sense and science are true, even though nothing in the world answers directly to these posits.
-- Truth, for such statements, is *indirect* language-world correspondence.
+* There really is just one concrete particular, viz., the whole universe (the *blobject*).
+* The blobject has enormous spatiotemporal structural complexity, and enormous local variability—even though it does not have any genuine parts.
+* Numerous statements employing posits of common sense and science are true, even though nothing in the world answers directly to these posits.
+* Truth, for such statements, is *indirect* language-world correspondence.
 
 Note that existence monism should not be confused with the formula: $\exists x\forall y(x=y)$. That is the logician’s formula for expressing the claim that exactly one entity exists. The existence monist is making a much weaker (and slightly more plausible) claim. She can allow that many abstract entities exist, she can allow that many spatiotemporal points exist (assuming that she does not follow the *supersubstantivalist* in identifying objects with regions), and she can allow that many property tokens exist (assuming she does not follow the *bundle theorist* in identifying objects with compresent property tokens), as long as she maintains that only one concrete object token exists.[^note-11]
 
@@ -574,11 +575,7 @@ Obviously there is a great deal more that could be said, but overall it is perha
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=monism). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/monism/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=monism&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/monism/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=monism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/monism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=monism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/monism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -586,7 +583,7 @@ Obviously there is a great deal more that could be said, but overall it is perha
 
 ## Related Entries
 
-abstract objects | Bradley, Francis Herbert | categories | dependence, ontological | dualism | emergent properties | Hegel, Georg Wilhelm Friedrich | mereology | mereology: medieval | neutral monism | physics: holism and nonseparability | Plotinus | quantum theory: quantum field theory | Spinoza, Baruch | substance
+[abstract objects](../a/abstract-objects.md) | [Bradley, Francis Herbert](../b/bradley.md) | [categories](../c/categories.md) | [dependence, ontological](../d/dependence-ontological.md) | [dualism](../d/dualism.md) | [emergent properties](../p/properties-emergent.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [mereology](../m/mereology.md) | [mereology: medieval](../m/mereology-medieval.md) | [neutral monism](../n/neutral-monism.md) | [physics: holism and nonseparability](../p/physics-holism.md) | [Plotinus](../p/plotinus.md) | [quantum theory: quantum field theory](../q/quantum-field-theory.md) | [Spinoza, Baruch](../s/spinoza.md) | [substance](../s/substance.md)
 
 ### Acknowledgments
 
@@ -830,7 +827,7 @@ Though of course the monist need not be an idealist—the point is rather that t
 
 [^campbell-1990]: Campbell, Keith, 1990, *Abstract Particulars*, Oxford: Basil Blackwell.
 
-[^candlish-2013]: Candlish, Stewart and Pierfrancesco Basile, 2013, “Francis Herbert Bradley,” *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2013/entries/bradley/](https://plato.stanford.edu/archives/spr2013/entries/bradley/)>.
+[^candlish-2013]: Candlish, Stewart and Pierfrancesco Basile, 2013, “Francis Herbert Bradley,” *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2013/entries/bradley/](../b/bradley.md)>.
 
 [^casati-1994]: Casati, Roberto and Achille Varzi, 1994, *Holes and Other Superficialities*, Cambridge, MA: MIT Press.
 
@@ -978,7 +975,7 @@ Though of course the monist need not be an idealist—the point is rather that t
 
 [^rea-2001]: Rea, Michael, 2001, “How to be an Eleatic Monist,” *Philosophical Perspectives*, 15: 129–51.
 
-[^robinson-2011]: Robinson, Howard, 2011, “Dualism,” *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/win2012/entries/dualism/](https://plato.stanford.edu/archives/win2012/entries/dualism/)>.
+[^robinson-2011]: Robinson, Howard, 2011, “Dualism,” *The Stanford Encyclopedia of Philosophy* (Winter 2012 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/win2012/entries/dualism/](../d/dualism.md)>.
 
 [^robinson-1968]: Robinson, John Mansley, 1968, *An Introduction to Early Greek Philosophy: The Chief Fragments and Ancient Testimony (with Connecting Commentary)*, Boston, MA: Houghton Mifflin.
 
@@ -1070,7 +1067,7 @@ Though of course the monist need not be an idealist—the point is rather that t
 
 [^taylor-1961]: Taylor, A. E., 1961, *Elements of Metaphysics*, London: Methuen & Co.
 
-[^thomasson-2013]: Thomasson, Amie, 2013, “Categories,” *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.) URL=<[https://plato.stanford.edu/archives/fall2013/entries/categories/](https://plato.stanford.edu/archives/fall2013/entries/categories/)>.
+[^thomasson-2013]: Thomasson, Amie, 2013, “Categories,” *The Stanford Encyclopedia of Philosophy* (Fall 2013 Edition), Edward N. Zalta (ed.) URL=<[https://plato.stanford.edu/archives/fall2013/entries/categories/](../c/categories.md)>.
 
 [^tienson-2002]: Tienson, John, 2002, “Questions for Blobjectivism,” *Facta Philosophica*, 2: 301–10.
 
@@ -1088,7 +1085,7 @@ Though of course the monist need not be an idealist—the point is rather that t
 
 [^varzi-2006]: Varzi, Achille, 2006, “The Universe Among Other Things,” *Ratio*, 19: 107–20.
 
-[^weatherson-2012]: Weatherson, Brian and Dan Marshall, 2012, “Intrinsic vs. Extrinsic Properties,” *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2013/entries/intrinsic-extrinsic/](https://plato.stanford.edu/archives/spr2013/entries/intrinsic-extrinsic/)>.
+[^weatherson-2012]: Weatherson, Brian and Dan Marshall, 2012, “Intrinsic vs. Extrinsic Properties,” *The Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2013/entries/intrinsic-extrinsic/](../i/intrinsic-extrinsic.md)>.
 
 [^williams-1953]: Williams, D. C., 1953, “The Elements of Being,” *Review of Metaphysics*, 7: 3–18; 171–92.
 

@@ -2,7 +2,7 @@
 
 > （《meinong》词条补充材料，源：plato.stanford.edu/entries/meinong/supplement.html）
 
-#### Supplement to Alexius Meinong
+## Supplement to Alexius Meinong
 
 ## Presentation of Objects via Psychological Content
 

@@ -1,4 +1,5 @@
 # The Definition of Morality
+
 **First published Wed Apr 17, 2002; substantive revision Tue Jan 28, 2025**
 
 *Gert, Joshua, Gert, Bernard*
@@ -194,11 +195,7 @@ V4 is perhaps a limiting case of a variation on the basic schema, since it inter
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=morality-definition). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/morality-definition/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=morality-definition&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/morality-definition/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=morality-definition" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/morality-definition/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=morality-definition&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/morality-definition/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -206,7 +203,7 @@ V4 is perhaps a limiting case of a variation on the basic schema, since it inter
 
 ## Related Entries
 
-consequentialism | definitions | ethics: natural law tradition | Hobbes, Thomas: moral and political philosophy | Kant, Immanuel | Mill, John Stuart | moral realism | moral relativism | moral skepticism
+[consequentialism](../c/consequentialism.md) | [definitions](../d/definitions.md) | [ethics: natural law tradition](../n/natural-law-ethics.md) | [Hobbes, Thomas: moral and political philosophy](../h/hobbes-moral.md) | [Kant, Immanuel](../k/kant.md) | [Mill, John Stuart](../m/mill.md) | [moral realism](../m/moral-realism.md) | [moral relativism](../m/moral-relativism.md) | [moral skepticism](../s/skepticism-moral.md)
 
 [^alexander-1987]: Alexander, Richard, 1987, *The Biology of Moral Systems*, New York: Routledge.
 
@@ -294,7 +291,7 @@ consequentialism | definitions | ethics: natural law tradition | Hobbes, Thomas:
 
 [^machery-2010]: Machery, Edouard and Ron Mallon, 2010, “The Evolution of Morality”, in Doris and The Moral Psychology Research Group 2010: 3–46.
 
-[^machery-2022]: Machery, Edouard and Stephen Stich, “The Moral/Conventional Distinction”, *The Stanford Encyclopedia of Philosophy* (Summer 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/moral-conventional/](https://plato.stanford.edu/archives/sum2022/entries/moral-conventional/)>.
+[^machery-2022]: Machery, Edouard and Stephen Stich, “The Moral/Conventional Distinction”, *The Stanford Encyclopedia of Philosophy* (Summer 2022 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2022/entries/moral-conventional/](../m/moral-conventional.md)>.
 
 [^mackie-1977]: Mackie, J. L., 1977. *Morality: Inventing Right and Wrong*, Harmondsworth: Penguin.
 

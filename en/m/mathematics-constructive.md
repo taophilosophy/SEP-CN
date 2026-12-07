@@ -1,4 +1,5 @@
 # Constructive Mathematics
+
 **First published Tue Nov 18, 1997; substantive revision Thu Aug 25, 2022**
 
 *Bridges, Douglas, Palmgren, Erik, Ishihara, Hajime*
@@ -19,7 +20,7 @@ which remains neither proved nor disproved despite the best efforts of many of t
 
 For every statement $P$, either $P$ or $\neg P$ holds.
 
-Classical logic gets round this by widening the interpretation of disjunction: it interprets $P \vee Q$ as $\neg(\neg P\wedge \neg Q)$, or in other words, “it is contradictory that both $P$ and $Q$ be false”. In turn, this leads to the *idealistic* interpretation of existence, in which $\exists xP(x)$ means $\neg \forall x\neg P(x)$ (“it is contradictory that $P(x)$ be false for every $x$”). It is on these interpretations of disjunction and existence that mathematicians have built the grand, and apparently impregnable, edifice of classical mathematics which serves a foundation for the physical, the social, and (increasingly) the biological sciences. However, the wider interpretations come at a cost: for example, when we pass from our initial, natural interpretation of $P \vee Q$ to the unrestricted use of the idealistic one, $\neg(\neg P\wedge \neg Q)$, the resulting mathematics cannot generally be interpreted within computational models such as recursive function theory.
+[Classical logic](../l/logic-classical.md) gets round this by widening the interpretation of disjunction: it interprets $P \vee Q$ as $\neg(\neg P\wedge \neg Q)$, or in other words, “it is contradictory that both $P$ and $Q$ be false”. In turn, this leads to the *idealistic* interpretation of existence, in which $\exists xP(x)$ means $\neg \forall x\neg P(x)$ (“it is contradictory that $P(x)$ be false for every $x$”). It is on these interpretations of disjunction and existence that mathematicians have built the grand, and apparently impregnable, edifice of classical mathematics which serves a foundation for the physical, the social, and (increasingly) the biological sciences. However, the wider interpretations come at a cost: for example, when we pass from our initial, natural interpretation of $P \vee Q$ to the unrestricted use of the idealistic one, $\neg(\neg P\wedge \neg Q)$, the resulting mathematics cannot generally be interpreted within computational models such as recursive function theory.
 
 This point is illustrated by a well-worn example, the proposition:
 
@@ -43,8 +44,8 @@ $$\begin{align*} x &= (0\cdot a_1 a_2 \cdots)_{2} \\ &= 2^{-1}a_1 + 2^{-2}a_2 + 
 
 If (\*) holds under our computational interpretation, then we can decide between the following two alternatives:
 
-- $2^{-1}a_1 + 2^{-2}a_2 + \cdots = 0$, which implies that $a_n = 0$ for every $n$;
-- we can find a positive integer $N$ such that $2^{-1}a_1 + 2^{-2}a_2 + \cdots \gt 2^{-N}$.
+* $2^{-1}a_1 + 2^{-2}a_2 + \cdots = 0$, which implies that $a_n = 0$ for every $n$;
+* we can find a positive integer $N$ such that $2^{-1}a_1 + 2^{-2}a_2 + \cdots \gt 2^{-N}$.
 
 In the latter case, by testing $a_1 ,\ldots ,a_N$, we can find $n \le N$ such that $a_n = 1$. Thus the computational interpretation of (\*) enables us to decide whether there exists $n$ such that $a_n = 1$; in other words, it enables us to decide the status of the Goldbach Conjecture. An example of this type, showing that a constructive proof of some classical result $P$ would enable us to solve the Goldbach conjecture (and, by similar arguments, many other hitherto open problems, such as the Riemann hypothesis), is called a *Brouwerian example* for, or even a *Brouwerian counterexample* to, the statement $P$ (though it is not a counterexample in the normal sense of that word).
 
@@ -63,7 +64,7 @@ is provably false within recursive function theory, even with classical logic (s
 It should, by now, be clear that a full-blooded computational development of mathematics disallows the idealistic interpretations of disjunction and existence upon which most classical mathematics depends. In order to work constructively, we need to return from the classical interpretations to the natural constructive ones:
 
 | $\vee$ (or): | to prove $P \vee Q$ we must either have a proof of $P$ or have a proof of $Q$. |
-| --- | --- |
+| ------------ | ------------------------------------------------------------------------------ |
 | $\wedge$ (and): | to prove $P \wedge Q$ we must have both a proof of $P$ and a proof of $Q$. |
 | $\Rightarrow$ (implies): | a proof of $P \rightarrow Q$ is an algorithm that converts any proof of $P$ into a proof of $Q$. |
 | $\neg$ (not): | to prove $\neg P$ we must show that $P$ implies $0 = 1$. |
@@ -110,8 +111,8 @@ In passing, we mention an alternative development of the constructive theory of 
 
 Each of statements (C) and (D), which are classically equivalent, is a version of the Intermediate Value Theorem. In these statements, a *modulus of continuity* for $f$ is a set $\Omega$ of ordered pairs $(\varepsilon ,\delta)$ of positive real numbers with the following two properties:
 
-- for each $\varepsilon \gt 0$ there exists $\delta \gt 0$ such that $(\varepsilon ,\delta) \in \Omega$
-- for each $(\varepsilon , \delta) \in \Omega$, and for all $x,y \in [0,1]$ with $\abs{x - y} \lt \delta$, we have $\abs{f(x) - f(y)} \lt \varepsilon$.
+* for each $\varepsilon \gt 0$ there exists $\delta \gt 0$ such that $(\varepsilon ,\delta) \in \Omega$
+* for each $(\varepsilon , \delta) \in \Omega$, and for all $x,y \in [0,1]$ with $\abs{x - y} \lt \delta$, we have $\abs{f(x) - f(y)} \lt \varepsilon$.
 
 Statement (C) entails another essentially nonconstructive principle, the *lesser limited principle of omniscience* (**LLPO**):
 
@@ -129,9 +130,9 @@ For each binary sequence $(a_n)$, if it is contradictory that all the terms $a_n
 
 This principle is equivalent to a number of simple classical propositions, including the following:
 
-- For each real number $x$, if it is contradictory that $x$ equal 0, then $x \ne 0$ (in the sense we mentioned earlier).
-- For each real number $x$, if it is contradictory that $x$ equal 0, then there exists $y \in \bR$ such that $xy = 1$.
-- For each one-one continuous mapping $f : [0,1] \rightarrow \bR$, if $x \ne y$, then $f(x) \ne f(y)$.
+* For each real number $x$, if it is contradictory that $x$ equal 0, then $x \ne 0$ (in the sense we mentioned earlier).
+* For each real number $x$, if it is contradictory that $x$ equal 0, then there exists $y \in \bR$ such that $xy = 1$.
+* For each one-one continuous mapping $f : [0,1] \rightarrow \bR$, if $x \ne y$, then $f(x) \ne f(y)$.
 
 Markov’s principle represents an unbounded search: if you have a proof that all terms $a_n$ being 0 leads to a contradiction, then, by testing the terms $a_1,a_2,a_3,\ldots$ in turn, you are guaranteed to come across a term equal to 1; but this guarantee does not extend to an assurance that you will find the desired term before the end of the universe. Most practitioners of constructive mathematics view Markov’s principle with at least suspicion, if not downright disbelief. Such views are reinforced by the observation that there is a Kripke Model showing that **MP** is not constructively derivable (Bridges & Richman [1987], 137–138.)
 
@@ -141,7 +142,7 @@ The desire to retain the possibility of a computational interpretation is one mo
 
 ### 3.1 Intuitionistic Mathematics
 
-In the late nineteenth century, certain individuals—most notably Kronecker and Poincaré—had expressed doubts about, or even disapproval of, the idealistic, nonconstructive methods used by some of their contemporaries; but it is in the polemical writings of L.E.J. Brouwer (1881–1966), beginning with his Amsterdam doctoral thesis, Brouwer [1907], and continuing over the next forty-seven years, that the foundations of a precise, systematic approach to constructive mathematics were laid. In Brouwer’s philosophy, known as intuitionism, mathematics is a free creation of the human mind, and an object exists if and only if it can be (mentally) constructed. If one takes that philosophical stance, then one is inexorably drawn to the foregoing constructive interpretation of the logical connectives and quantifiers: for how could a proof of the impossibility of the non-existence of a certain object $x$ describe a mental construction of $x$?
+In the late nineteenth century, certain individuals—most notably Kronecker and Poincaré—had expressed doubts about, or even disapproval of, the idealistic, nonconstructive methods used by some of their contemporaries; but it is in the polemical writings of [L.E.J. Brouwer](../b/brouwer.md) (1881–1966), beginning with his Amsterdam doctoral thesis, Brouwer [1907], and continuing over the next forty-seven years, that the foundations of a precise, systematic approach to constructive mathematics were laid. In Brouwer’s philosophy, known as [intuitionism](../i/intuitionism.md), mathematics is a free creation of the human mind, and an object exists if and only if it can be (mentally) constructed. If one takes that philosophical stance, then one is inexorably drawn to the foregoing constructive interpretation of the logical connectives and quantifiers: for how could a proof of the impossibility of the non-existence of a certain object $x$ describe a mental construction of $x$?
 
 Brouwer was not the clearest expositor of his ideas, as is shown by the following quotation:
 
@@ -157,7 +158,7 @@ However obscure Brouwer’s writings could be, one thing was always clear: for h
 
 In particular, this misuse of logic led to nonconstructive existence proofs which, in Weyl’s words, “inform the world that a treasure exists without disclosing its location”.
 
-In order to describe the logic used by the intuitionist mathematician, it was necessary first to analyse the mathematical processes of the mind, from which analysis the logic could be extracted. In 1930, Brouwer’s most famous pupil, Arend Heyting, published a set of formal axioms which so clearly characterise the logic used by the intuitionist that they have become universally known as the axioms for intuitionistic logic (Heyting [1930]). These axioms captured the informal BHK-interpretation of the connectives and quantifiers that we gave earlier.
+In order to describe the logic used by the intuitionist mathematician, it was necessary first to analyse the mathematical processes of the mind, from which analysis the logic could be extracted. In 1930, Brouwer’s most famous pupil, Arend Heyting, published a set of formal axioms which so clearly characterise the logic used by the intuitionist that they have become universally known as the axioms for [intuitionistic logic](../l/logic-intuitionistic.md) (Heyting [1930]). These axioms captured the informal BHK-interpretation of the connectives and quantifiers that we gave earlier.
 
 Intuitionistic mathematics, **INT**, diverges from other types of constructive mathematics in its interpretation of the term “sequence”. Normally, a sequence in constructive mathematics is given by a rule which determines, in advance, how to construct each of its terms; such a sequence may be said to be *lawlike* or *predeterminate*. Brouwer generalised this notion of a sequence to include the possibility of constructing the terms one-by-one, the choice of each term being made freely, or subject only to certain restrictions stipulated in advance. Most manipulations of sequences do not require that they be predeterminate, and can be performed on these more general *free choice sequences*.
 
@@ -179,10 +180,10 @@ If $P$ and $f$ are as in CC2, then we say that $f$ is a *choice function* for $P
 
 The omniscience principles LPO and LLPO are demonstrably false under the hypotheses CC1–2; but MP is consistent with it. Among the remarkable consequences of CC1–2 are the following.
 
-- Any function from $\bN^{\bN}$ or $2^{\bN}$ to a metric space is pointwise continuous.
-- Every mapping from a nonempty complete separable metric space to a metric space is pointwise continuous.
-- Every map from the real line $\bR$ to itself is pointwise continuous.
-- Let $X$ be a complete separable normed space, $Y$ a normed space, and $(u_n)$ a sequence of linear mappings from $X$ to $Y$ such that for each unit vector $x$ of $X$, $$ \phi(x) = \sup\{ \Vert u_n(x)\rVert : n \in \bN \} $$ exists. Then there exists $c \gt 0$ such that $\lVert u_n (x)\rVert \le c$ for all $n\in \bN$ and all unit vectors $x$ of $X$ (*Uniform boundedness principle*).
+* Any function from $\bN^{\bN}$ or $2^{\bN}$ to a metric space is pointwise continuous.
+* Every mapping from a nonempty complete separable metric space to a metric space is pointwise continuous.
+* Every map from the real line $\bR$ to itself is pointwise continuous.
+* Let $X$ be a complete separable normed space, $Y$ a normed space, and $(u_n)$ a sequence of linear mappings from $X$ to $Y$ such that for each unit vector $x$ of $X$, $$ \phi(x) = \sup\{ \Vert u_n(x)\rVert : n \in \bN \} $$ exists. Then there exists $c \gt 0$ such that $\lVert u_n (x)\rVert \le c$ for all $n\in \bN$ and all unit vectors $x$ of $X$ (*Uniform boundedness principle*).
 
 Each of these statements appears to contradict known classical theorems. However, the comparison with classical mathematics should not be made superficially: in order to understand that there is no real contradiction here, we must appreciate that the meaning of such terms as “function” and even “real number” in intuitionistic mathematics is quite different from that in the classical setting. (In practice, intuitionistic mathematics cannot be compared, readily and directly, with classical mathematics.)
 
@@ -196,8 +197,8 @@ $$ \forall x\in S (x \in \sigma \vee x \not\in \sigma). $$
 
 A detachable subset *σ* of $\bN^*$ is called a *fan* if
 
-- it is closed under restriction: for each $\alpha \in \bN^*$ and each $n$, if $\bar{\alpha}(n) \in S$, then $\bar{\alpha}(k) \in S$ whenever $0 \le k \le n$; and
-- for each $\alpha \in \sigma$, the set $$ \{ \alpha^* n \in S: n \in \bN \} $$ is finite or empty, where $\alpha^* n$ denotes the finite sequence obtained by adjoining the natural number $n$ to the terms of *α*.
+* it is closed under restriction: for each $\alpha \in \bN^*$ and each $n$, if $\bar{\alpha}(n) \in S$, then $\bar{\alpha}(k) \in S$ whenever $0 \le k \le n$; and
+* for each $\alpha \in \sigma$, the set $$ \{ \alpha^* n \in S: n \in \bN \} $$ is finite or empty, where $\alpha^* n$ denotes the finite sequence obtained by adjoining the natural number $n$ to the terms of *α*.
 
 A *path* in a fan *σ* is a sequence *α*, finite or infinite, such that $\bar{\alpha}(n) \in \sigma$ for each applicable $n$. We say that a path *α* is *blocked* by a subset $B$ if some restriction of *α* is in $B$; if no restriction of *α* is in $B$, we say that *α* *misses* $B$. A subset $B$ of a fan *σ* is called a *bar* for *σ* if each infinite path of *σ* is blocked by $B$; a bar $B$ for *σ* is *uniform* if there exists $n \in \bN$ such that each path of length $n$ is blocked by $B$.
 
@@ -207,19 +208,19 @@ Every detachable bar of a fan is uniform.
 
 In its classical contrapositive form, FT$_D$ is known as *König’s Lemma*: if for every $n$ there exists a path of length $n$ that misses $B$, then there exists an infinite path that misses $B$ (see Dummett 1977 [2000], 49–53)[^dummett-1977]. (Of course, classically the condition of detachability is superfluous.) It is simple to construct a Brouwerian counterexample to König’s Lemma.
 
-Brouwer actually posited the fan theorem without the restriction of detachability of the bar. Attempts to prove that more general fan theorem constructively rely on an analysis of how we could know that a subset is a bar, and led Brouwer to a notion of *bar induction*; this is discussed in Section 3.6 of the entry on intuitionism in the philosophy of mathematics; another good reference for bar induction is van Atten (2004)[^atten-2004]. We shall return to fan theorems in Section 4.
+Brouwer actually posited the fan theorem without the restriction of detachability of the bar. Attempts to prove that more general fan theorem constructively rely on an analysis of how we could know that a subset is a bar, and led Brouwer to a notion of *bar induction*; this is discussed in Section 3.6 of the entry on [intuitionism in the philosophy of mathematics](../i/intuitionism.md); another good reference for bar induction is van Atten (2004)[^atten-2004]. We shall return to fan theorems in Section 4.
 
 Of the many applications of Brouwer’s principles, the most famous is his *uniform continuity theorem* (which follows from the pointwise continuity consequences of CC1-2 together a form of fan theorem more general than FT$_D)$:
 
 > Every mapping from a compact (that is, complete, totally bounded) metric space into a metric space is uniformly continuous.
 
-The reader is warned once again to interpret this carefully within Brouwer’s intuitionistic framework, and not to jump to the erroneous conclusion that intuitionism contradicts classical mathematics. It is more sensible to regard the two types of mathematics as incomparable. For further discussion, see the entry on intuitionistic logic.
+The reader is warned once again to interpret this carefully within Brouwer’s intuitionistic framework, and not to jump to the erroneous conclusion that intuitionism contradicts classical mathematics. It is more sensible to regard the two types of mathematics as incomparable. For further discussion, see the entry on [intuitionistic logic](../l/logic-intuitionistic.md).
 
 Unfortunately — and perhaps inevitably, in the face of opposition from mathematicians of such stature as Hilbert — Brouwer’s intuitionist school of mathematics and philosophy became more and more involved in what, at least to classical mathematicians, appeared to be quasi-mystical speculation about the nature of constructive thought, to the detriment of the practice of constructive mathematics itself. This unfortunate polarisation between the Brouwerians and the Hilbertians culminated in the notorious Grundlagenstreit of the 1920s, details of which can be found in the Brouwer biographies by van Dalen [1999, 2005] and van Stigt [1990].
 
 ### 3.2 Recursive Constructive Mathematics
 
-In the late 1940s, the Russian mathematician A.A. Markov began the development of an alternative form of constructive mathematics, **RUSS**, which is, essentially, recursive function theory with intuitionistic logic (Markov [1954], Kushner [1985]). In this variety the objects are defined by means of Gödel-numberings, and the procedures are all recursive; the main distinction between RUSS and the classical recursive analysis developed after the work of Turing, Church, and others in 1936 clarified the nature of computable processes is that the logic used in RUSS is intuitionistic.
+In the late 1940s, the Russian mathematician A.A. Markov began the development of an alternative form of constructive mathematics, **RUSS**, which is, essentially, [recursive function](../r/recursive-functions.md) theory with intuitionistic logic (Markov [1954], Kushner [1985]). In this variety the objects are defined by means of Gödel-numberings, and the procedures are all recursive; the main distinction between RUSS and the classical recursive analysis developed after the work of Turing, Church, and others in 1936 clarified the nature of computable processes is that the logic used in RUSS is intuitionistic.
 
 One obstacle faced by the mathematician attempting to come to grips with RUSS is that, being expressed in the language of recursion theory, it is not easily readable; indeed, on opening a page of Kushner’s excellent lectures [1985], one might be forgiven for wondering whether this is analysis or logic. (This remark should be tempered with reference to the two relatively readable books on classical recursive analysis by Aberth [1980, 2001].) Fortunately, one can get to the heart of RUSS by an axiomatic approach due to Richman [1983] (see also Chapter 3 of Bridges & Richman [1987]).
 
@@ -238,10 +239,10 @@ It is remarkable what can be deduced cleanly and quickly using this principle. F
 
 Of more interest, however, are results such as the following within RUSS.
 
-- *Specker’s Theorem* (Specker [1949]): There exists a strictly increasing sequence $(r_1 ,r_2,\ldots)$ of rational numbers in the closed interval $[0,1]$ such that for each $x \in \bR$ there exist $N \in \bN$ and $\delta \gt 0$ such that $\abs{x - r_n} \ge \delta$ for all $n \ge N$.
-- For each $\varepsilon \gt 0$, there exists a sequence $(I_1 ,I_2,\ldots)$, of bounded open intervals in $\bR$ such that $\bR \subseteq \bigcup_{n=1}^{\infty} I_n$ and $\sum_{n=1}^N \abs{I_n} \lt \varepsilon$ for each N. (Such a sequence of intervals is called an *ε*-*singular cover* of $\bR$.)
-- There exists a pointwise continuous function $f : [0,1] \rightarrow \bR$ that is not uniformly continuous.
-- There exists a positive-valued uniformly continuous function $f : [0,1] \rightarrow \bR$ whose infimum is 0.
+* *Specker’s Theorem* (Specker [1949]): There exists a strictly increasing sequence $(r_1 ,r_2,\ldots)$ of rational numbers in the closed interval $[0,1]$ such that for each $x \in \bR$ there exist $N \in \bN$ and $\delta \gt 0$ such that $\abs{x - r_n} \ge \delta$ for all $n \ge N$.
+* For each $\varepsilon \gt 0$, there exists a sequence $(I_1 ,I_2,\ldots)$, of bounded open intervals in $\bR$ such that $\bR \subseteq \bigcup_{n=1}^{\infty} I_n$ and $\sum_{n=1}^N \abs{I_n} \lt \varepsilon$ for each N. (Such a sequence of intervals is called an *ε*-*singular cover* of $\bR$.)
+* There exists a pointwise continuous function $f : [0,1] \rightarrow \bR$ that is not uniformly continuous.
+* There exists a positive-valued uniformly continuous function $f : [0,1] \rightarrow \bR$ whose infimum is 0.
 
 From a classical viewpoint, these results fit into place when one realises that words such as “function” and “real number” should be interpreted as “recursive function” and “recursive real number” respectively. Note that the second of the above four recursive theorems is a strong recursive counterexample to the open-cover compactness property of the (recursive) real line; and the fourth is a recursive counterexample to the classical theorem that every uniformly continuous mapping of a compact set into $\bR$ attains its infimum.
 
@@ -259,11 +260,11 @@ This view, more or less, appears to have first been put forward by Richman [1990
 
 Thus one might distinguish between the *ontological constructivism* of Brouwer and others who are led to constructive mathematics through a belief that mathematical objects are mental creations, and the *epistemological constructivism* of Richman and those who see constructive mathematics as characterised by its methodology, based on the use of intuitionistic logic. Of course, the former approach to constructivism inevitably leads to the latter; and the latter is certainly not inconsistent with a Brouwerian ontology.
 
-To do actual mathematics we need more than just intutionistic logic. For Bishop, the building blocks of mathematics were the positive integers (see the quote from Bishop [1967] in Section 3.1 above). Among the early formal systems for BISH were Myhill’s [1975] axiomatic foundation based on primitive notions of number, set, and function; Feferman’s [1975] system for *explicit mathematics*; and Friedman’s [1977] intuitionistic ZF set theory. The two most favoured formal underpinnings of BISH at this stage are constructive Zermelo-Fraenkel set theory (CZF), in Aczel and Rathjen [2010, in Other Internet Resources], and intuitionistic type theory, in Martin-Löf [1975, 1984].
+To do actual mathematics we need more than just intutionistic logic. For Bishop, the building blocks of mathematics were the positive integers (see the quote from Bishop [1967] in Section 3.1 above). Among the early formal systems for BISH were Myhill’s [1975] axiomatic foundation based on primitive notions of number, set, and function; Feferman’s [1975] system for *explicit mathematics*; and Friedman’s [1977] intuitionistic ZF set theory. The two most favoured formal underpinnings of BISH at this stage are [constructive Zermelo-Fraenkel set theory](../s/set-theory-constructive.md) (CZF), in Aczel and Rathjen [2010, in Other Internet Resources], and [intuitionistic type theory](../t/type-theory-intuitionistic.md), in Martin-Löf [1975, 1984].
 
 ### 3.4 Martin-Löf’s Constructive Type Theory
 
-Before ending our tour of varieties of modern constructive mathematics, we visit a fourth variety, **ML**, based on Per Martin-Löf’s intuitionistic type theory. Martin-Löf published his *Notes on Constructive Mathematics* [1968], based on lectures he had given in Europe in 1966–68; so his involvement with constructivism in mathematics goes back at least to the period of Bishop’s writing of *Foundations of Constructive Analysis*. Martin-Löf’s book is in the spirit of RUSS, rather than BISH; indeed, its author did not have access to Bishop’s book until his own manuscript was finished. Martin-Löf later turned his attention to his theory of types as a foundation for Bishop-style constructive mathematics.
+Before ending our tour of varieties of modern constructive mathematics, we visit a fourth variety, **ML**, based on Per Martin-Löf’s [intuitionistic type theory](../t/type-theory-intuitionistic.md). Martin-Löf published his *Notes on Constructive Mathematics* [1968], based on lectures he had given in Europe in 1966–68; so his involvement with constructivism in mathematics goes back at least to the period of Bishop’s writing of *Foundations of Constructive Analysis*. Martin-Löf’s book is in the spirit of RUSS, rather than BISH; indeed, its author did not have access to Bishop’s book until his own manuscript was finished. Martin-Löf later turned his attention to his theory of types as a foundation for Bishop-style constructive mathematics.
 
 Here, in his own words, is an informal explanation of the ideas underlying ML:
 
@@ -327,18 +328,18 @@ The effect of abandoning even countable choice is the exclusion of many theorems
 
 A particular case of interest is the Fundamental Theorem of Algebra: every complex polynomial has at least one root in the complex plane. Richman [2000] has shown that without countable choice, although we can construct only isolated (possibly multiple) roots, we can construct arbitrarily close approximations to the multiset of roots. Such an approach focusses on finding an approximate linear factorization of the polynomial, rather than on finding separate approximations to each of its roots.
 
-For further analysis of the axiom of choice in set theory and type theory see Martin-Löf [2006], and the SEP entries on category theory, type theory, and intuitionistic type theory.
+For further analysis of the axiom of choice in set theory and type theory see Martin-Löf [2006], and the SEP entries on [category theory](../c/category-theory.md), [type theory](../t/type-theory.md), and [intuitionistic type theory](../t/type-theory-intuitionistic.md).
 
 We now recall the *power set axiom* of classical set theory: if $X$ is a set, then so is its *power set* $$ \textrm{sb}(X)≡ \{S: S \subset X\}. $$ Since this definition is impredicative, most constructive mathematicians hesitate to regard $\textrm{sb}(X)$ as a set. What they normally use, and we shall adopt, as the constructive replacement for the power set axiom is the *axiom of exponentiation* : If $A$ and $B$ are sets, then so is the set of all mappings from $A$ into $B$. In particular, the class $2^{\bN}$ of all binary sequences is a set.
 
 In order to discuss the Continuum Hypothesis, we need notions of comparative size for classes $A$ and $B$. We say that
 
-- $A$ is *equinumerous with* $B$ if there exists a bijective mapping of $A$ onto $B$, and that
-- $A$ is *cardinally included in* $B$ if $A$ is equinumerous with a subclass of $B$.
+* $A$ is *equinumerous with* $B$ if there exists a bijective mapping of $A$ onto $B$, and that
+* $A$ is *cardinally included in* $B$ if $A$ is equinumerous with a subclass of $B$.
 
 In the first case we write $A$ ≅ $B$, and in the second, $A ≲ B$.
 
-A consequence of the axiom of replacement in constructive Zermelo–Fraenkel set theory, CZF, is that if $A$ is a set and $B$ is a class that is equinumerous with $A$, then $B$ is also a set. It follows that the class $$ \textrm{dch}(\bN)≡ \{S \subset\bN : \forall x \in \bN (x \in S \vee x \not\in S)\} $$ of detachable subsets of $\bN$, being equivalent to $2^{\bN}$, is a set.
+A consequence of the axiom of replacement in constructive Zermelo–Fraenkel set theory, [CZF](../s/set-theory-constructive.md), is that if $A$ is a set and $B$ is a class that is equinumerous with $A$, then $B$ is also a set. It follows that the class $$ \textrm{dch}(\bN)≡ \{S \subset\bN : \forall x \in \bN (x \in S \vee x \not\in S)\} $$ of detachable subsets of $\bN$, being equivalent to $2^{\bN}$, is a set.
 
 Classically, every subset of $\bN$ is detachable from $\bN$, so $\textrm{dch}(\bN)$ = $\textrm{sb}(\bN)$. But this is not the case constructively: if for each statement $p$ the set $$ \{x \in 1 : p \vee \neg p \} $$ were in $\textrm{dch}(\bN)$, then we could derive the law of excluded middle.
 
@@ -348,7 +349,7 @@ We sketch a proof that $\textrm{CH}$ implies the law of excluded middle. First w
 
 Incidentally, although, in light of the BHK interpretation of '$\vee$', the first of our two constructive statements classically equivalent to the classical Continuum Hypothesis might appear to be stronger than $\textrm{CH}$, since the latter implies the law of excluded middle it is constructively equivalent to the former.
 
-The foregoing work on $\textrm{CH}$ can be formalised in CZF, which is equiconsistent with classical Zermelo–Fraenkel set theory, ZF. If we allow ourselves to invoke the Gödel–Cohen theorem that the Continuum Hypothesis is independent of ZF, then we can draw some interesting conclusions by looking more closely at our proof that $\textrm{CH}$ implies LEM. To do so, take $p=\textrm{CH}$ in our proof, so that $$ X≡ \{S \in \textrm{dch}(\bN) : \textrm {CH} \vee \neg \textrm{CH} \}. $$ If $X=0$, then $\neg (\textrm{CH} \vee \neg \textrm{CH})$, which is absurd; so $\neg(X=0)$. On the other hand, if $X$ is inhabited — that is, contains a point — then $\textrm{CH} \vee \neg \textrm{CH}$, so under the constructive interpretation of '$\vee$', either we have a proof of $\textrm{CH}$ or else we have a proof of $\neg \textrm{CH}$. Since this runs counter to the aforementioned Gödel–Cohen theorem, we may regard $X$ as an explicit example of a set that is not empty but for which it is impossible to construct a member. This, in itself, is not uninteresting; but it also gives a new insight into the constructive status of $\textrm{CH}$. From our proof that $\textrm{CH}$ implies LEM we see that the set $C≡\bN \cup X$ satisfies $$ \bN≲C≲\textrm{dch}(\bN) \wedge \neg(C \cong \bN). $$ Also, $$ \neg(C \cong \textrm{dch}(\bN)) \Rightarrow X=0, $$ which is absurd, so $\neg\neg(C \cong \textrm{dch}(\bN))$. On the other hand, $$ C \cong \textrm{dch}(\bN) \Rightarrow \textrm{CH} \vee \neg \textrm{CH}. $$ Thus, provided $\textrm{CH}$ is independent of CZF (which, in view of equiconsistency of CZF and ZF, it had better be), we see that $C$ is an explicit example of a set that has the property $$ \bN≲C≲\textrm{dch}(\bN) \wedge \neg(C\cong \bN) \wedge \neg \neg (C \cong \textrm{dch}(\bN)) $$ but, within CZF, cannot be proved equinumerous with $\textrm{dch}(\bN)$.
+The foregoing work on $\textrm{CH}$ can be formalised in [CZF](../s/set-theory-constructive.md), which is equiconsistent with classical Zermelo–Fraenkel set theory, [ZF](../z/zermelo-set-theory.md). If we allow ourselves to invoke the Gödel–Cohen theorem that the Continuum Hypothesis is independent of ZF, then we can draw some interesting conclusions by looking more closely at our proof that $\textrm{CH}$ implies LEM. To do so, take $p=\textrm{CH}$ in our proof, so that $$ X≡ \{S \in \textrm{dch}(\bN) : \textrm {CH} \vee \neg \textrm{CH} \}. $$ If $X=0$, then $\neg (\textrm{CH} \vee \neg \textrm{CH})$, which is absurd; so $\neg(X=0)$. On the other hand, if $X$ is inhabited — that is, contains a point — then $\textrm{CH} \vee \neg \textrm{CH}$, so under the constructive interpretation of '$\vee$', either we have a proof of $\textrm{CH}$ or else we have a proof of $\neg \textrm{CH}$. Since this runs counter to the aforementioned Gödel–Cohen theorem, we may regard $X$ as an explicit example of a set that is not empty but for which it is impossible to construct a member. This, in itself, is not uninteresting; but it also gives a new insight into the constructive status of $\textrm{CH}$. From our proof that $\textrm{CH}$ implies LEM we see that the set $C≡\bN \cup X$ satisfies $$ \bN≲C≲\textrm{dch}(\bN) \wedge \neg(C \cong \bN). $$ Also, $$ \neg(C \cong \textrm{dch}(\bN)) \Rightarrow X=0, $$ which is absurd, so $\neg\neg(C \cong \textrm{dch}(\bN))$. On the other hand, $$ C \cong \textrm{dch}(\bN) \Rightarrow \textrm{CH} \vee \neg \textrm{CH}. $$ Thus, provided $\textrm{CH}$ is independent of CZF (which, in view of equiconsistency of CZF and ZF, it had better be), we see that $C$ is an explicit example of a set that has the property $$ \bN≲C≲\textrm{dch}(\bN) \wedge \neg(C\cong \bN) \wedge \neg \neg (C \cong \textrm{dch}(\bN)) $$ but, within CZF, cannot be proved equinumerous with $\textrm{dch}(\bN)$.
 
 ## 5. Constructive Reverse Mathematics
 
@@ -424,13 +425,13 @@ $$\tag{3} \exists t \in T \forall s \in S P(s,t). $$
 
 Our strategy for attacking this problem is two-fold. First, given a set $S$ of the appropriate sort, we construct a ?-subset $N$ of $2^*$ such that
 
-- if (2) holds, then $B$ is a bar, and
-- if $B$ is a uniform bar, then (3) holds.
+* if (2) holds, then $B$ is a bar, and
+* if $B$ is a uniform bar, then (3) holds.
 
 This, though, is only half of the solution. To prove that the implication from (3) to (2) implies FT$_?$, we consider a ?-subset $B$ of $2^*$ and construct a corresponding set $S$ such that
 
-- if $B$ is a bar, then (2) holds, and
-- if (3) holds, then $B$ is a uniform bar.
+* if $B$ is a bar, then (2) holds, and
+* if (3) holds, then $B$ is a uniform bar.
 
 The canonical example of such results is that of Julian and Richman [1984], in which $S$ is the set of values of a given uniformly continuous mapping $f : [0,1] \rightarrow \bR, T$ is the set of positive real numbers, and
 
@@ -448,13 +449,13 @@ The Julian-Richman results are as follows.
 
 **Theorem 1**: Let $f : [0,1] \rightarrow \bR$ be uniformly continuous. Then there exists a detachable subset $B$ of $2^*$ such that
 
-- if $f(x) \gt 0$ for each $x \in [0,1]$, then $B$ is a bar, and
-- if $B$ is a uniform bar, then $\inf f \gt 0$.
+* if $f(x) \gt 0$ for each $x \in [0,1]$, then $B$ is a bar, and
+* if $B$ is a uniform bar, then $\inf f \gt 0$.
 
 **Theorem 2**: Let $B$ be a detachable subset of $2^*$. Then there exists a uniformly continuous $f : [0,1] \rightarrow \bR$ such that
 
-- if $B$ is a bar, then $f(x) \gt 0$ for each $x \in [0,1]$, and
-- if inf $f \gt 0$, then $B$ is a uniform bar.
+* if $B$ is a bar, then $f(x) \gt 0$ for each $x \in [0,1]$, and
+* if inf $f \gt 0$, then $B$ is a uniform bar.
 
 The proofs of these two theorems are subtle and tricky; see Julian & Richman [1984].
 
@@ -476,8 +477,8 @@ Berger and Ishihara [2005] have taken a different, indirect route to establishin
 
 In, for example, the last of these, we say that a map $f$ of a metric space $(X,\varrho)$ into itself
 
-- *has at most one fixed point* if $\varrho(f(x),x) + \varrho(f(y),y) \gt 0$ whenever $\varrho(x,y) \gt 0$;
-- *has approximate fixed points* if for each $\varepsilon \gt 0$ there exists $x \in X$ such that $\varrho(f(x),x) \lt \varepsilon$.
+* *has at most one fixed point* if $\varrho(f(x),x) + \varrho(f(y),y) \gt 0$ whenever $\varrho(x,y) \gt 0$;
+* *has approximate fixed points* if for each $\varepsilon \gt 0$ there exists $x \in X$ such that $\varrho(f(x),x) \lt \varepsilon$.
 
 A major open problem in CRM is that of finding a form of the fan theorem that is equivalent, over BISH, to the *uniform continuity theorem for* $[0,1]$,
 
@@ -531,25 +532,21 @@ For further information about the state of modern constructive mathematics, we r
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematics-constructive). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mathematics-constructive/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mathematics-constructive&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mathematics-constructive/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematics-constructive" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mathematics-constructive/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mathematics-constructive&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mathematics-constructive/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Agda Wiki](http://wiki.portal.chalmers.se/agda/pmwiki.php), a typed functional programming language and proof assistant, Göteborg University and Chalmers University of Technology.
-- [Agda](https://en.wikipedia.org/wiki/Agda_(programming_language)), entry in Wikipedia.
-- [The Coq Proof Assistant](https://coq.inria.fr), Inria, 1984–2017.
-- [Coq](https://en.wikipedia.org/wiki/Coq), entry in Wikipedia.
-- [James Dent’s Diagram](https://docs.zoho.com/file/3rxha57eec879e68f420c810738a9e966f4e9).
-- Bauer, A., 2005, “[Realizability as the connection between computable and constructive mathematics](http://math.andrej.com/2005/08/23/realizability-as-the-connection-between-computable-and-constructive-mathematics/)”.
-- Veldman, W., 2014, “[Brouwer’s Fan Theorem as an Axiom and as a Contrast to Kleene’s Alternative](https://arxiv.org/abs/1106.2738)”, arxiv:1106.2738https://arxiv.org/abs/1106.2738.
+* [The Agda Wiki](http://wiki.portal.chalmers.se/agda/pmwiki.php), a typed functional programming language and proof assistant, Göteborg University and Chalmers University of Technology.
+* [Agda](https://en.wikipedia.org/wiki/Agda_(programming_language)), entry in Wikipedia.
+* [The Coq Proof Assistant](https://coq.inria.fr), Inria, 1984–2017.
+* [Coq](https://en.wikipedia.org/wiki/Coq), entry in Wikipedia.
+* [James Dent’s Diagram](https://docs.zoho.com/file/3rxha57eec879e68f420c810738a9e966f4e9).
+* Bauer, A., 2005, “[Realizability as the connection between computable and constructive mathematics](http://math.andrej.com/2005/08/23/realizability-as-the-connection-between-computable-and-constructive-mathematics/)”.
+* Veldman, W., 2014, “[Brouwer’s Fan Theorem as an Axiom and as a Contrast to Kleene’s Alternative](https://arxiv.org/abs/1106.2738)”, arxiv:1106.2738https://arxiv.org/abs/1106.2738.
 
 ## Related Entries
 
-Brouwer, Luitzen Egbertus Jan | logic, history of: intuitionistic logic | logic: intuitionistic | mathematics, philosophy of | mathematics, philosophy of: intuitionism | set theory: constructive and intuitionistic ZF | type theory: intuitionistic
+[Brouwer, Luitzen Egbertus Jan](../b/brouwer.md) | [logic, history of: intuitionistic logic](../i/intuitionistic-logic-development.md) | [logic: intuitionistic](../l/logic-intuitionistic.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [mathematics, philosophy of: intuitionism](../i/intuitionism.md) | [set theory: constructive and intuitionistic ZF](../s/set-theory-constructive.md) | [type theory: intuitionistic](../t/type-theory-intuitionistic.md)
 
 ### Acknowledgments
 
@@ -615,7 +612,7 @@ Bridges thanks Philip Catton for kindly advising him about an early version of t
 
 [^coquand-2009]: –––, 2009, “Space of valuations”, *Annals of Pure and Applied Logic*, 157: 97–109.
 
-[^coquand-2016]: –––, 2016, “Type Theory”, *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/entries/type-theory/](https://plato.stanford.edu/archives/win2016/entries/type-theory/)>.
+[^coquand-2016]: –––, 2016, “Type Theory”, *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/entries/type-theory/](../t/type-theory.md)>.
 
 [^coquand-2009-2]: Coquand, T., and Spitters, B., 2009, “Integrals and Valuations”, *Journal of Logic and Analysis*, 1(3): 1–22.
 
@@ -697,7 +694,7 @@ Bridges thanks Philip Catton for kindly advising him about an early version of t
 
 [^markov-1954]: Markov, A.A., 1954, *Theory of Algorithms*, Trudy Mat. Istituta imeni V.A. Steklova, 42, Moskva: Izdatel’stvo Akademii Nauk SSSR.
 
-[^marquis-2015]: Marquis, J.-P., “Category Theory”, 2015, *The Stanford Encyclopedia of Philosophy* (Winter 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2015/entries/category-theory/](https://plato.stanford.edu/archives/win2015/entries/category-theory/)>.
+[^marquis-2015]: Marquis, J.-P., “Category Theory”, 2015, *The Stanford Encyclopedia of Philosophy* (Winter 2015 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2015/entries/category-theory/](../c/category-theory.md)>.
 
 [^martin-löf-1968]: Martin-Löf, P., 1968, *Notes on Constructive Analysis*, Stockholm: Almquist & Wiksell.
 

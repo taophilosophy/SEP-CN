@@ -289,21 +289,17 @@ Additional studies of Maritain’s work are available in such journals as [*Étu
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=maritain). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/maritain/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=maritain&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/maritain/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=maritain" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/maritain/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=maritain&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/maritain/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Jacques Maritain Center, University of Notre Dame](https://maritain.nd.edu/) [includes electronic texts of a number of Maritain’s major texts, as well as transcriptions of manuscripts]
-- [The Canadian Jacques Maritain Association](https://sites.google.com/site/cjma4acjm/home)
-- [Cercle d’études Jacques et Raïssa Maritain](https://www.facebook.com/Cercle-d'Etudes-Jacques-et-Raissa-Maritain-997298293699773/)
+* [The Jacques Maritain Center, University of Notre Dame](https://maritain.nd.edu/) [includes electronic texts of a number of Maritain’s major texts, as well as transcriptions of manuscripts]
+* [The Canadian Jacques Maritain Association](https://sites.google.com/site/cjma4acjm/home)
+* [Cercle d’études Jacques et Raïssa Maritain](https://www.facebook.com/Cercle-d'Etudes-Jacques-et-Raissa-Maritain-997298293699773/)
 
 ## Related Entries
 
-Aquinas, Thomas | God: and other ultimates | liberalism | religion: philosophy of
+[Aquinas, Thomas](../a/aquinas.md) | [God: and other ultimates](../g/god-ultimates.md) | [liberalism](../l/liberalism.md) | [religion: philosophy of](../p/philosophy-religion.md)
 
 [^french-language-1986]: A French-language edition of the works of Maritain is available under the title *Oeuvres complètes de Jacques et Raïssa Maritain*, 16 vols., Fribourg (Switzerland): Éditions universitaires, 1986–2000. Volumes 14 and 15 contain the writings of Raïssa Maritain, and Volume 16 includes previously unpublished work. The publication of a 20 volume set, in English, of *The Collected Works of Jacques Maritain* (under the general editorship of Ralph McInerny) is currently underway under auspices of the University of Notre Dame Press. Summaries (in Italian) of Maritain’s major books are found in *Jacques Maritain: Dizionario delle Opere*, by Piero Viotto, Rome: Città Nuova, 2003.
 

@@ -1,4 +1,5 @@
 # Medieval Theories of Modality
+
 **First published Wed Jun 30, 1999; substantive revision Thu Apr 15, 2021**
 
 *Knuuttila, Simo*
@@ -23,7 +24,7 @@ In *De Caelo* I.12 Aristotle supposes, *per impossibile*, that a thing has contr
 
 Aristotle refers to potencies in criticizing some of his contemporaries who claimed that only that which takes place is possible (*Met*. IX.3). The model of possibility as potency *prima facie* allowed him to speak about all kinds of unrealized singular possibilities by referring to passive or active potencies, but taken separately they represent partial possibilities which do not guarantee that their actualization can take place. More is required for a real singular possibility, but when the further requirements are added, such as a contact between the active and passive factor and the absence of an external hindrance, the potency model suggests that the potency can really be actualized only when it is actualized (*Met*. IX.5, *Phys*. VIII.1). It is possible that this led Aristotle to define motion (*kinêsis*) as the actuality of the potentiality (of the end) *qua* potentiality (*Phys*. III.1), but this did not explain the possibility of beginning (Hintikka et al. 1977)[^hintikka-1977].
 
-In discussing future contingent statements in In Chapter 9 of *De interpretatione*, Aristotle says that what is, necessarily is when it is, but he then qualifies this necessity of the present with the remark that it does not follow that what is actual is necessary without qualification. If he meant that the temporal necessity of a present event does not imply that such an event necessarily takes place in circumstances of that type, this is an unsatisfactory ‘statistical’ attempt to avoid the problem that changeability as a criterion of contingency makes all temporally definite singular events necessary (Hintikka 1973)[^hintikka-1973]. Another interpretation is that Aristotle wanted to show that the necessity of an event at a certain time does not imply that it would have been antecedently necessary. Aristotle discusses such singular diachronic modalities in some places (*Met*. VI.3; *EN* III.5, 1114a17–21; *De int*. 19a13–17) in which he seems to assume that the conditions which at *t*_{1} are necessary for *p* to obtain at a later time *t*_{2} are not necessarily sufficient for this, although they might be sufficient for the possibility (at *t*_{1}) that *p* obtains at *t*_{2}. Aristotle did not elaborate these ideas, which might have been his most promising attempt to formulate a theory of unrealized singular possibilities (for example *De int.* 19a12–14. The importance of this model is particularly stressed in Waterlow 1982a; see also von Wright 1984; Weidemann 1986; Gaskin 1995.
+In discussing future contingent statements in In Chapter 9 of *De interpretatione*, Aristotle says that what is, necessarily is when it is, but he then qualifies this necessity of the present with the remark that it does not follow that what is actual is necessary without qualification. If he meant that the temporal necessity of a present event does not imply that such an event necessarily takes place in circumstances of that type, this is an unsatisfactory ‘statistical’ attempt to avoid the problem that changeability as a criterion of contingency makes all temporally definite singular events necessary (Hintikka 1973)[^hintikka-1973]. Another interpretation is that Aristotle wanted to show that the necessity of an event at a certain time does not imply that it would have been antecedently necessary. Aristotle discusses such singular diachronic modalities in some places (*Met*. VI.3; *EN* III.5, 1114a17–21; *De int*. 19a13–17) in which he seems to assume that the conditions which at *t*<sub>1</sub> are necessary for *p* to obtain at a later time *t*<sub>2</sub> are not necessarily sufficient for this, although they might be sufficient for the possibility (at *t*<sub>1</sub>) that *p* obtains at *t*<sub>2</sub>. Aristotle did not elaborate these ideas, which might have been his most promising attempt to formulate a theory of unrealized singular possibilities (for example *De int.* 19a12–14. The importance of this model is particularly stressed in Waterlow 1982a; see also von Wright 1984; Weidemann 1986; Gaskin 1995.
 
 Aristotle’s conceptual difficulties can be seen from his various attempts to characterize the possibilities based on dispositional properties such as heatable, separable, or countable. Analogous discussions were not unusual in later ancient philosophy. In Philo’s definition of possibility (ca. 300 BCE), the existence of a passive potency was regarded as a sufficient ground for speaking about a singular possibility. The Stoics revised this definition by adding the condition of the absence of external hindrance, thinking that otherwise the alleged possibility could not be realized. According to the deterministic world view of the Stoics, fate as a kind of active potency necessitates everything, but they did not accept the Master Argument of Diodorus Cronus for determinism, which was meant to show that there cannot be possibilities which will not be realized. The number of passive potencies with respect to a definite future instant of time is greater than what will be realized. As long as these possibilities are not prevented from being realized by being unactualized, they in some sense represent open possibilities. Alexander of Aphrodisias was influenced by the Stoic ideas of diachronic modalities, but he thought that it was misleading to speak about unrealized diachronic possibilities if everything is determined. He argued for what he took to be Aristotle’s view, namely that there are undetermined prospective alternatives which remain open options until the moment of time to which they refer. (See Sharples 1983; Bobzien 1993, 1998; Hankinson 1998.)[^bobzien-1993][^bobzien-1998][^sharples-1983] Neither Aristotle nor later ancient thinkers had any considered conception of simultaneous alternatives. They thought that what is, necessarily is when it is, and that the alternative possibilities disappear when the future is fixed. Alexander’s Peripatetic theory of alternative prospective possibilities could be characterized as the model of diachronic modalities without simultaneous alternatives: there are transient singular alternative possibilities, but those which will not be realized vanish instead of remaining unrealized.
 
@@ -43,7 +44,7 @@ In dealing with Chapter 9 of Aristotle’s *De interpretatione*, Boethius argues
 
 **(1)**
 
-M(*p*_{*t*} & ¬ *p*_{*t*})
+M(*p*<sub>*t*</sub> & ¬ *p*<sub>*t*</sub>)
 
 **(1′)**
 
@@ -53,7 +54,7 @@ is not acceptable, one should also deny
 
 **(2)**
 
-*p*_{*t*} & M_{*t*} ¬*p*_{*t*}
+*p*<sub>*t*</sub> & M<sub>*t*</sub> ¬*p*<sub>*t*</sub>
 
 **(2′)**
 
@@ -63,7 +64,7 @@ The denial of (2) is equivalent to
 
 **(3)**
 
-*p*_{*t*} →  L_{*t*} *p*_{*t*}
+*p*<sub>*t*</sub> →  L<sub>*t*</sub> *p*<sub>*t*</sub>
 
 **(3′)**
 
@@ -181,11 +182,7 @@ The new modal logic was among the most remarkable achievements of medieval logic
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=modality-medieval). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/modality-medieval/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=modality-medieval&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/modality-medieval/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=modality-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/modality-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=modality-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/modality-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -193,7 +190,7 @@ The new modal logic was among the most remarkable achievements of medieval logic
 
 ## Related Entries
 
-Aquinas, Thomas | Aristotle | Boethius, Anicius Manlius Severinus | Buridan, John [Jean] | Duns Scotus, John | Ibn Sina [Avicenna] | Kilwardby, Robert | Latin Averroism | logic: modal | medieval philosophy | Ockham [Occam], William | possible worlds | Stoicism | terms, properties of: medieval theories of
+[Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Boethius, Anicius Manlius Severinus](../b/boethius.md) | [Buridan, John \[Jean\]](../b/buridan.md) | [Duns Scotus, John](../d/duns-scotus.md) | [Ibn Sina \[Avicenna\]](../i/ibn-sina.md) | [Kilwardby, Robert](../r/robert-kilwardby.md) | Latin Averroism | [logic: modal](../l/logic-modal.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Ockham \[Occam\], William](../o/ockham.md) | [possible worlds](../p/possible-worlds.md) | [Stoicism](../s/stoicism.md) | [terms, properties of: medieval theories of](../m/medieval-terms.md)
 
 [^albert-1890]: Albert the Great, *Commentarium in Librum I Priorum Analyticorum*, in *Opera omnia*, ed. A. Borgnet, vol. I, Paris: Vivès, 1890.
 

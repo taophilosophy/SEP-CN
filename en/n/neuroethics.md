@@ -1,4 +1,5 @@
 # Neuroethics
+
 **First published Wed Feb 10, 2016; substantive revision Tue Sep 2, 2025**
 
 *Roskies, Adina*
@@ -90,12 +91,12 @@ However, it is not structural but functional MRI (fMRI) that has revolutionized 
 
 Before discussing these issues, it is important to remember that neuroimaging is a technology that is subject to a number of significant limitations, and these technical issues limit how precise the inferences can be. For example:
 
-- The correlations between the fMRI signal and neural activity are rough: the signal is delayed in time from the neuronal activity, and spatially smeared, thus limiting the spatial and temporal precision of the information that can be inferred.
-- A number of dynamic factors relate the fMRI signal to activity, and the precise underlying model is not yet well-understood.
-- There is relatively low signal-to-noise, necessitating averaging across trials and often across people.
-- Individual brains differ both in brain structure and in function. Variability makes determining when differences are clinically or scientifically relevant difficult, and leads to noisy data. Due to natural individual variability in structure and function, and brain plasticity (especially during development), even large differences in structure or deviation from the norm may not be indicative of any functional deficiency. Cognitive strategies can also affect variability in the data. These sources of variability can complicate the analysis of data and provide even more leeway for differences to exist without implying dysfunction. However, numerous studies show that despite variability, to some degree, semantic decoding is possible across individuals (Tang and Huth 2025)[^tang-2025].
-- Activity in a brain area does not entail that the region is necessary for performance of the task.
-- fMRI is so sensitive to motion that it would be virtually impossible to get information from a noncompliant subject. This makes the prospect of reading content from an unwilling mind virtually impossible.
+* The correlations between the fMRI signal and neural activity are rough: the signal is delayed in time from the neuronal activity, and spatially smeared, thus limiting the spatial and temporal precision of the information that can be inferred.
+* A number of dynamic factors relate the fMRI signal to activity, and the precise underlying model is not yet well-understood.
+* There is relatively low signal-to-noise, necessitating averaging across trials and often across people.
+* Individual brains differ both in brain structure and in function. Variability makes determining when differences are clinically or scientifically relevant difficult, and leads to noisy data. Due to natural individual variability in structure and function, and brain plasticity (especially during development), even large differences in structure or deviation from the norm may not be indicative of any functional deficiency. Cognitive strategies can also affect variability in the data. These sources of variability can complicate the analysis of data and provide even more leeway for differences to exist without implying dysfunction. However, numerous studies show that despite variability, to some degree, semantic decoding is possible across individuals (Tang and Huth 2025)[^tang-2025].
+* Activity in a brain area does not entail that the region is necessary for performance of the task.
+* fMRI is so sensitive to motion that it would be virtually impossible to get information from a noncompliant subject. This makes the prospect of reading content from an unwilling mind virtually impossible.
 
 Without appreciating these technical issues and the resulting limits to what can legitimately be inferred from fMRI, one is likely to overestimate or mischaracterize the potential threat that it poses. In fact, the threat is often sensationalized and overestimated: much of the fear of mindreading expressed in non-scientific publications stems from a lack of understanding or lack of attention to the limitations of the science (Racine 2015)[^racine-2015]. Ethical considerations should be contextualized in terms of the actual and realistically foreseeable capabilities and limitations of the neurotechnologies. For example, there is no scientific basis to the worry that imaging would enable the reading of mental content without our knowing it. Thus, fears that the government is able to remotely or covertly monitor the thoughts of citizens are unfounded. Different imaging technologies, such as EEG, direct cortical recordings with implanted electrodes (ECOG), or Near Infrared Spectroscopy (NIRS) each have their own set of suitable applications, constraints and limitations.
 
@@ -249,27 +250,23 @@ CRISPR, optogenetics, and other technologies were not even imagined a few decade
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neuroethics). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/neuroethics/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=neuroethics&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/neuroethics/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neuroethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/neuroethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=neuroethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/neuroethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Hastings Center page on Enhancement](https://www.thehastingscenter.org/category/enhancement/)
-- [Center for Cognitive Liberty](http://www.cognitiveliberty.org/)
-- [Center for Neuroscience and Society, University of Pennsylvania](http://neuroethics.upenn.edu/)
-- [International Neuroethics Society](http://www.neuroethicssociety.org/)
-- [The Neuroethics Blog](http://www.theneuroethicsblog.com/), hosted by the Center for Ethics, Neuroethics Program at Emory University
-- [The Ethics of Human Enhancement (Index to all Posts)](http://philosophicaldisquisitions.blogspot.com/2013/07/the-ethics-of-human-enhancement-index.html), Philosophical Disquisitions blog
-- [Presidential Commission for the Study of Bioethics](https://bioethicsarchive.georgetown.edu/pcsbi/node/851.html)
-- [Gray Matters: Integrative Approaches for Neuroscience, Ethics, and Society](https://bioethicsarchive.georgetown.edu/pcsbi/node/3543.html)
-- [Gray Matters: Topics at the Intersection of Neuroscience, Ethics, and Society](https://bioethicsarchive.georgetown.edu/pcsbi/node/851.html)
+* [The Hastings Center page on Enhancement](https://www.thehastingscenter.org/category/enhancement/)
+* [Center for Cognitive Liberty](http://www.cognitiveliberty.org/)
+* [Center for Neuroscience and Society, University of Pennsylvania](http://neuroethics.upenn.edu/)
+* [International Neuroethics Society](http://www.neuroethicssociety.org/)
+* [The Neuroethics Blog](http://www.theneuroethicsblog.com/), hosted by the Center for Ethics, Neuroethics Program at Emory University
+* [The Ethics of Human Enhancement (Index to all Posts)](http://philosophicaldisquisitions.blogspot.com/2013/07/the-ethics-of-human-enhancement-index.html), Philosophical Disquisitions blog
+* [Presidential Commission for the Study of Bioethics](https://bioethicsarchive.georgetown.edu/pcsbi/node/851.html)
+* [Gray Matters: Integrative Approaches for Neuroscience, Ethics, and Society](https://bioethicsarchive.georgetown.edu/pcsbi/node/3543.html)
+* [Gray Matters: Topics at the Intersection of Neuroscience, Ethics, and Society](https://bioethicsarchive.georgetown.edu/pcsbi/node/851.html)
 
 ## Related Entries
 
-autonomy: in moral and political philosophy | autonomy: personal | bias, implicit | decision-making capacity | ethics, biomedical: clinical research | ethics, biomedical: justice, inequality, and health | ethics, biomedical: privacy in health care and research | free will | health | human enhancement | informed consent | moral responsibility | personal identity | personal identity: and ethics
+[autonomy: in moral and political philosophy](../a/autonomy-moral.md) | [autonomy: personal](../p/personal-autonomy.md) | [bias, implicit](../i/implicit-bias.md) | [decision-making capacity](../d/decision-capacity.md) | [ethics, biomedical: clinical research](../c/clinical-research.md) | [ethics, biomedical: justice, inequality, and health](../j/justice-inequality-health.md) | [ethics, biomedical: privacy in health care and research](../p/privacy-health.md) | [free will](../f/freewill.md) | [health](../h/health-disease.md) | [human enhancement](../e/enhancement.md) | [informed consent](../i/informed-consent.md) | [moral responsibility](../m/moral-responsibility.md) | [personal identity](../i/identity-personal.md) | [personal identity: and ethics](../i/identity-ethics.md)
 
 ### Acknowledgments
 

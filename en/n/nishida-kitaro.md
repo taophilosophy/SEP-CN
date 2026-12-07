@@ -1,4 +1,5 @@
 # Nishida Kitarō
+
 **First published Fri Feb 25, 2005; substantive revision Wed Feb 21, 2024**
 
 *Maraldo, John C.*
@@ -202,24 +203,20 @@ Perhaps most promising for both Nishida studies and the philosophy and history o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nishida-kitaro). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/nishida-kitaro/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=nishida-kitaro&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/nishida-kitaro/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nishida-kitaro" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/nishida-kitaro/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=nishida-kitaro&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/nishida-kitaro/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [International Association for Japanese Philosophy](https://iajp.weebly.com/)
-- [European Network of Japanese Philosophy](https://enojp.org/)
-- [Kyoto University Department of the History of Japanese Philosophy](http://www.nihontetsugaku-philosophie-japonaise.jp/?page_id=62)
-- [Ishikawa Nishida Kitaro Museum of Philosophy](https://www.ishikawatravel.jp/en/spots/ishikawa-nishida-kitaro-museum-of-philosophy/)
-- [The Nishida Philosophy Association](http://en.nishida-philosophy.org/wp/)
-- [The Japanese Philosophy Blog](https://japanphilosophy.com/)
+* [International Association for Japanese Philosophy](https://iajp.weebly.com/)
+* [European Network of Japanese Philosophy](https://enojp.org/)
+* [Kyoto University Department of the History of Japanese Philosophy](http://www.nihontetsugaku-philosophie-japonaise.jp/?page_id=62)
+* [Ishikawa Nishida Kitaro Museum of Philosophy](https://www.ishikawatravel.jp/en/spots/ishikawa-nishida-kitaro-museum-of-philosophy/)
+* [The Nishida Philosophy Association](http://en.nishida-philosophy.org/wp/)
+* [The Japanese Philosophy Blog](https://japanphilosophy.com/)
 
 ## Related Entries
 
-Daoism | dialetheism | Hegel, Georg Wilhelm Friedrich | Japanese Philosophy | Japanese Philosophy: Kūkai | Japanese Philosophy: Kyoto School | Japanese Philosophy: Pure Land | Japanese Philosophy: Zen Buddhism | Royce, Josiah | Watsuji Tetsurō
+[Daoism](../d/daoism.md) | [dialetheism](../d/dialetheism.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Japanese Philosophy](../j/japanese-philosophy.md) | [Japanese Philosophy: Kūkai](../k/kukai.md) | [Japanese Philosophy: Kyoto School](../k/kyoto-school.md) | [Japanese Philosophy: Pure Land](../j/japanese-pure-land.md) | [Japanese Philosophy: Zen Buddhism](../j/japanese-zen.md) | [Royce, Josiah](../r/royce.md) | [Watsuji Tetsurō](../w/watsuji-tetsuro.md)
 
 ## Notes（原文脚注）
 

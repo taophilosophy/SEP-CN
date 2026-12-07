@@ -1,4 +1,5 @@
 # Naturalism in Classical Indian Philosophy
+
 **First published Mon Mar 5, 2012; substantive revision Wed Mar 11, 2026**
 
 *Chatterjee, Amita*
@@ -30,9 +31,9 @@ Like Greek atomism, Indian atomism was speculative and local. The roots of India
 
 There are two presuppositions of this argument: (1) A part of a whole is always smaller in size than a whole—a thesis of which no counter-instance is available in our world; and (2) the parts of the smallest visible composite thing are imperceptible. The second step of the argument runs as follows:
 
-- The imperceptible part of the smallest visible thing must possess parts, if it is a composite thing.
-- However, this division of composite things into its parts must come to an end; otherwise there will be a vicious infinite regress (anavasthā).
-- So, there must be partless, indivisible, imperceptible things, things which are defined as atoms.
+* The imperceptible part of the smallest visible thing must possess parts, if it is a composite thing.
+* However, this division of composite things into its parts must come to an end; otherwise there will be a vicious infinite regress (anavasthā).
+* So, there must be partless, indivisible, imperceptible things, things which are defined as atoms.
 
 But why is a process of infinite division inadmissible? Because, reason the Nyāya-Vaiśeṣikas, a mountain and a mustard seed will then be equal in size: both being infinitely divisible, they will have countless parts. One might object that the said division will stop only when there is nothing left to be divided, but that this would imply that the whole world can be created out of nothing; and the idea of creation ex nihilo is not viable. But division is possible only when there is a thing to be divided, something which forms the base (ādhāra) of division. A process of division annulling its base is as absurd a notion as digging a hole in empty space. To avoid these inconsistencies, therefore, indivisible atoms must be admitted.
 
@@ -161,21 +162,17 @@ Nyāya thinkers seek to relate the principle of karma with the atomistic concept
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=naturalism-india). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/naturalism-india/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=naturalism-india&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/naturalism-india/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=naturalism-india" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/naturalism-india/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=naturalism-india&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/naturalism-india/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Indian Materialism](https://www.iep.utm.edu/indmat/), entry by Abigail Turner-Lauck Wernicki (Drew University) in the *Internet Encyclopedia of Philosophy*.
-- [Śāntideva](https://www.iep.utm.edu/santideva/), entry Amod Lele (Stonehill College) in the *Internet Encyclopedia of Philosophy*.
-- [Sāṅkhya](https://www.iep.utm.edu/sankhya/), entry by Ferenc Ruzsa (Eötvös Loránd University) in the *Internet Encyclopedia of Philosophy*.
+* [Indian Materialism](https://www.iep.utm.edu/indmat/), entry by Abigail Turner-Lauck Wernicki (Drew University) in the *Internet Encyclopedia of Philosophy*.
+* [Śāntideva](https://www.iep.utm.edu/santideva/), entry Amod Lele (Stonehill College) in the *Internet Encyclopedia of Philosophy*.
+* [Sāṅkhya](https://www.iep.utm.edu/sankhya/), entry by Ferenc Ruzsa (Eötvös Loránd University) in the *Internet Encyclopedia of Philosophy*.
 
 ## Related Entries
 
-epistemology: naturalism in | mathematics, philosophy of: naturalism | mind: in Indian Buddhist Philosophy | moral non-naturalism | naturalism | naturalism: in legal philosophy | naturalism: moral | religion: and science
+[epistemology: naturalism in](../e/epistemology-naturalized.md) | [mathematics, philosophy of: naturalism](../n/naturalism-mathematics.md) | [mind: in Indian Buddhist Philosophy](../m/mind-indian-buddhism.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [naturalism](../n/naturalism.md) | [naturalism: in legal philosophy](../l/lawphil-naturalism.md) | [naturalism: moral](../n/naturalism-moral.md) | [religion: and science](../r/religion-science.md)
 
 [^banerjee-2008]: Banerjee, S. C, 2008, ‘Puruṣārtha’, in *Philosophical Concepts Relevant to Sciences in Indian Tradition*, Volume III, Part 5, P. K. Sen (ed.), New Delhi: PHISPC.
 
@@ -231,7 +228,7 @@ epistemology: naturalism in | mathematics, philosophy of: naturalism | mind: in 
 
 [^nayak-2008]: Nayak, G. C., 2008, ‘Prakṛti-kāraṇa-vāda’, in *Philosophical Concepts Relevant to Sciences in Indian Tradition* (Volume III, Part 5), P. K. Sen (ed.), New Delhi: PHISPC.
 
-[^papineau-2007]: Papineau, David, 2007, ‘Naturalism’, *The Stanford Encyclopedia of Philosophy (Spring 2007 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2007/entries/naturalism/](https://plato.stanford.edu/archives/spr2007/entries/naturalism/)>.
+[^papineau-2007]: Papineau, David, 2007, ‘Naturalism’, *The Stanford Encyclopedia of Philosophy (Spring 2007 Edition)*, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2007/entries/naturalism/](../n/naturalism.md)>.
 
 [^perrett-1998]: Perrett, R., 1998, *Hindu Ethics: A Philosophical Study*, Honolulu: University of Hawai‘i Press.
 

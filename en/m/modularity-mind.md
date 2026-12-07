@@ -1,4 +1,5 @@
 # Modularity of Mind
+
 **First published Wed Apr 1, 2009; substantive revision Tue Jul 8, 2025**
 
 *Robbins, Philip, Drayson, Zoe*
@@ -266,20 +267,16 @@ Interest in modularity is not confined to cognitive science and the philosophy o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=modularity-mind). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/modularity-mind/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=modularity-mind&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/modularity-mind/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=modularity-mind" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/modularity-mind/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=modularity-mind&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/modularity-mind/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Modularity in Cognitive Science](https://philpapers.org/browse/modularity-in-cognitive-science), bibliography category at philpapers.org.
-- [The Modularity Home Page](http://gral.ip.rm.cnr.it/rcalabretta/modularity.html), maintained by Raffaele Calabretta (Institute of Cognitive Sciences and Technologies, Italian National Research Council).
+* [Modularity in Cognitive Science](https://philpapers.org/browse/modularity-in-cognitive-science), bibliography category at philpapers.org.
+* [The Modularity Home Page](http://gral.ip.rm.cnr.it/rcalabretta/modularity.html), maintained by Raffaele Calabretta (Institute of Cognitive Sciences and Technologies, Italian National Research Council).
 
 ## Related Entries
 
-cognitive science | innateness: and contemporary theories of cognition | mind: computational theory of | neuroscience, philosophy of | perception: experience and justification | psychology: evolutionary
+[cognitive science](../c/cognitive-science.md) | [innateness: and contemporary theories of cognition](../i/innateness-cognition.md) | [mind: computational theory of](../c/computational-mind.md) | [neuroscience, philosophy of](../n/neuroscience.md) | [perception: experience and justification](../p/perception-justification.md) | [psychology: evolutionary](../e/evolutionary-psychology.md)
 
 [^anderson-2010]: Anderson, M. L., 2010. Neural reuse: A fundamental organizational principle of the brain. *Behavioral and Brain Sciences*, 33: 245–313.
 

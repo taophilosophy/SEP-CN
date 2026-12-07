@@ -1,4 +1,5 @@
 # Karl Marx
+
 **First published Tue Aug 26, 2003; substantive revision Thu Mar 27, 2025**
 
 *Wolff, Jonathan, Leopold, David*
@@ -311,11 +312,7 @@ However, Marx’s social and political philosophy is made up of many threads. Th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marx). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/marx/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=marx&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/marx/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marx" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/marx/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=marx&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/marx/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -323,7 +320,7 @@ However, Marx’s social and political philosophy is made up of many threads. Th
 
 ## Related Entries
 
-Adorno, Theodor W. | alienation | Althusser, Louis | critical theory | exploitation | Feuerbach, Ludwig Andreas | Hegel, Georg Wilhelm Friedrich | Lukács, Georg [György] | revolution | socialism
+[Adorno, Theodor W.](../a/adorno.md) | [alienation](../a/alienation.md) | [Althusser, Louis](../a/althusser.md) | [critical theory](../c/critical-theory.md) | [exploitation](../e/exploitation.md) | [Feuerbach, Ludwig Andreas](../l/ludwig-feuerbach.md) | [Hegel, Georg Wilhelm Friedrich](../h/hegel.md) | [Lukács, Georg \[György\]](../l/lukacs.md) | [revolution](../r/revolution.md) | [socialism](../s/socialism.md)
 
 [^feuerbach-1841]: Feuerbach, Ludwig, 1841, *Das Wesen des Christenthums* (*The Essence of Christianity*), Leipzig: Otto Wigand.
 

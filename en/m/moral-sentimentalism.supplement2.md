@@ -2,7 +2,7 @@
 
 > （《moral-sentimentalism》词条补充材料，源：plato.stanford.edu/entries/moral-sentimentalism/supplement2.html）
 
-#### Supplement to Moral Sentimentalism
+## Supplement to Moral Sentimentalism
 
 ## Response-Dependence
 
@@ -18,7 +18,7 @@ These early sentimentalist accounts are somewhat confusing, and can also be read
 
 > these two particulars are to be consider’d as equivalent … *virtue* or the power of producing love or pride, *vice* and the power of producing humility and hatred. (T 575)
 
-Such properties are neither brutely out there nor only in our minds, but arise in the interaction between the subject and the object. Whether they are ‘real’ is not a particularly interesting question – on some disambiguations, the answer is yes, on others no. (For sophisticated efforts, see Pettit 1991 and Wright 1992; see also the entry on moral anti-realism.)
+Such properties are neither brutely out there nor only in our minds, but arise in the interaction between the subject and the object. Whether they are ‘real’ is not a particularly interesting question – on some disambiguations, the answer is yes, on others no. (For sophisticated efforts, see Pettit 1991 and Wright 1992; see also the entry on [moral anti-realism](../m/moral-anti-realism.md).)
 
 It has become common to express the kind of mind-dependence at issue in terms of *response-dependence*. Here is a basic schema for such accounts:
 

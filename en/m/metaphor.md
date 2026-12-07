@@ -1,4 +1,5 @@
 # Metaphor
+
 **First published Fri Aug 19, 2011; substantive revision Fri Aug 12, 2022**
 
 *Hills, David*
@@ -10,10 +11,10 @@ Metaphor is a poetically or rhetorically ambitious use of words, a *figurative* 
 > But soft, what light through yonder window breaks?
 > It is the east and Juliet is the sun!
 > (William Shakespeare, *Romeo and Juliet*, 2. 2. 2–3)
-
+>
 > —History, Stephen said, is a nightmare from which I am trying to awake.
 > (James Joyce, *Ulysses*, chap. 2)
-
+>
 > A work is a death mask of its conception.
 > (Walter Benjamin, *Einbahnstraße*)
 
@@ -26,7 +27,7 @@ Metaphor is but one of many techniques, named and unnamed, for likening one thin
 > One walking a fall meadow finds on all sides
 > The Queen-Anne’s lace lying *like* lilies on water.
 > (Richard Wilbur, “The Beautiful Changes”)
-
+>
 > He looked about *as* inconspicuous *as* a tarantula on a slice of angel food.
 > (Raymond Chandler, *Farewell, My Lovely*, chap. 1)
 
@@ -43,13 +44,13 @@ A sentence metaphor typically likens many things or kinds to many other things o
 Nevertheless, some metaphors are *explicit* in the sense that they liken one or more named things or kinds to one or more other named things or kinds by means of locutions regularly found in overt literal statements of identity, membership, or inclusion:
 
 > I am a moth and you are a flame.
-
+>
 > I, Ahab, am a speeding locomotive.
 
 while other metaphors are *implicit* in that they eschew such simple alignments, mingling primary subject language and secondary subject language almost at random, yet in such a way as to leave listeners able to work out which is which and what’s being likened to what else:
 
 > I shall flutter helplessly closer and closer until you burn me to death at last.
-
+>
 > The path of my fixed purpose is laid with iron rails, whereon my soul is grooved to run. Over unsounded gorges, through the rifled hearts of mountains, under torrents’ beds, unerringly I rush. Naught’s an obstacle, naught’s an angle to the iron way!
 > —Ahab (Melville, *Moby-Dick*, chap. 38)
 
@@ -58,7 +59,7 @@ Within the confines of a given metaphor, we distinguish pretty readily between w
 The portion of a metaphor that undergoes figurative reinterpretation is its *focus* and the rest is its *frame*. The focus of a metaphor may be a single word drawn from almost any part of speech. It may be a multi-word phrase like *the sun* or *death mask*. It may consist of scattered parts of an extended sentence, the remainder of which is to be taken only literally:
 
 > If, baby, I’m the *bottom*, you’re the *top*. (Cole Porter)
-
+>
 > The *path* of my fixed purpose is *laid with iron rails*, where *on* my soul is *grooved* to *run*.
 
 Or it may be an extended phrase, rich in internal syntactic structure:
@@ -83,7 +84,7 @@ Sometimes we resort to metaphor because there’s no established term for the th
 
 Aristotle portrays the understanding of one kind of metaphor as a stimulating exercise in analogical equation solving. Suppose Empedocles employs the term “old age” under circumstances where it looks for all the world as if what is really being discussed is *the course of a single day*. Old age itself lacks any immediate bearing on efforts to understand the course of a single day, so we conjecture that on this special occasion, the term “old age” stands for something with the kind of immediate bearing on efforts to understand *the course of a single day* that *old age* itself has on efforts to understand some *other* subject matter readily called to mind by invoking old age—namely, *the course of a single human life*. Just as old age constitutes the final stage of the course of a single life, what constitutes the final stage of the course of a single day is *evening*. Old age is to a life as *evening* is to a day. We thus infer that on this special occasion, “old age” is being employed to refer to evening, and we interpret the sentence in which it figures accordingly (*Poetics* 10 1457b).
 
-In working this out, we activate and begin to explore a complex and potentially fruitful analogy between the way a person’s physical and intellectual powers wax and wane over the course of a single human life and the way the sun’s powers wax and wane over the course of a single day, between the way individual human lives repeat each other with variations in the course of an extended human lineage and the way individual days do so over the course of a year, and so on. The effort to recover a simple metaphorical meaning (evening) for the term “old age” calls forth a beneficial, pleasurable, complex intellectual effort from us. The sentence we thereby come to understand may say something simple and unambitious that could easily be said without resorting to metaphor, but the effort to recover this meaning has a cognitive value transcending that of the meaning itself. Something happens to the terms on which we access our own thoughts about days and how they run: evening is set before our eyes in the suggestive and instructive guise of an elderly human being. For discussion see Ricoeur (1997, 9–43), Lloyd (1996)[^lloyd-1996], Moran (1996)[^moran-1996], Halliwell (2003, 189–191). On ancient rhetoric and poetics more generally, see the entries Aristotle’s Rhetoric and Plato on Rhetoric and Poetry in this encyclopedia.
+In working this out, we activate and begin to explore a complex and potentially fruitful analogy between the way a person’s physical and intellectual powers wax and wane over the course of a single human life and the way the sun’s powers wax and wane over the course of a single day, between the way individual human lives repeat each other with variations in the course of an extended human lineage and the way individual days do so over the course of a year, and so on. The effort to recover a simple metaphorical meaning (evening) for the term “old age” calls forth a beneficial, pleasurable, complex intellectual effort from us. The sentence we thereby come to understand may say something simple and unambitious that could easily be said without resorting to metaphor, but the effort to recover this meaning has a cognitive value transcending that of the meaning itself. Something happens to the terms on which we access our own thoughts about days and how they run: evening is set before our eyes in the suggestive and instructive guise of an elderly human being. For discussion see Ricoeur (1997, 9–43), Lloyd (1996)[^lloyd-1996], Moran (1996)[^moran-1996], Halliwell (2003, 189–191). On ancient rhetoric and poetics more generally, see the entries [Aristotle’s Rhetoric](../a/aristotle-rhetoric.md) and [Plato on Rhetoric and Poetry](../p/plato-rhetoric.md) in this encyclopedia.
 
 As modern poetics developed out of ancient rhetoric, metaphors came to be seen as meaning, communicating, or at least suggesting something inherently complex, open-ended, and resistant to compact literal statement.
 
@@ -124,15 +125,15 @@ An especially lucid and careful version was offered later on by the literary sch
 Figuration occurs only when:
 
 > (a) The speaker’s utterance proves gratuitously “confusing” as long as we attempt to interpret it in accord with established vernacular rules assigning speech act potentials to sentence forms and meanings to words or phrases.
-
+>
 > (b) Speaker and listener alike are well acquainted with a shared stock of methods for equipping sentence forms with temporary non-vernacular speech act potentials (schemes) and words and phrases with temporary non-vernacular meanings (tropes). Schemes and tropes provide ways of being conventionally unconventional in our employment of language.
 
 Many schemes and tropes are such that the innovations they license at a given point depend on what’s mutually understood to be the case for present communicative purposes, what’s implicitly taken to be true or at least *truistic*, at the point where the innovation occurs. Any such assumption is what Skulsky calls a *talk postulate*. Something may be a talk postulate because it’s so widely and firmly believed as to be obvious (and obviously obvious), because we’re assuming it for the time being for purposes of argument, or simply because it’s something we routinely pretend to believe in particular conversational settings. The crucial points are three:
 
 > (a) Talk postulates needn’t be believed, either by people in general or by the parties to the particular conversation at hand.
-
+>
 > (b) It is talk postulates, not the actual or presumed beliefs of the participants, that determine what can and can’t be intelligibly asserted, ordered, asked, etc. in a given conversational setting.
-
+>
 > (c) Talk postulates are and need to be community property, with the consequence that the broader the community is in which they are to function, the harder it becomes to modify them by means of individual conversational moves.
 
 The conventional vernacular use of a declarative form like “You laughed” is to assert and thereby inform you that you just now did just that—laugh. But asserting this to you or informing you of it is out of the question if you’ve just burst out laughing at a funeral; under the circumstances, your laughter can’t conceivably come as news to you. A *scheme*, call it the scheme of *rebuke*, enables me to use this sentence form in a conventionally unconventional manner to *blame* you for your laughter or *scold* you for your laughter when (and because) *informing* you of it is manifestly out of the question.
@@ -155,7 +156,7 @@ The thought that metaphor concerns what *speakers* mean as opposed to what *thei
 
 The first concerted attempt to build a philosophical account of metaphor around these familiar ideas was Grice’s account of conversational implicature in the second of his 1967 William James Lectures, which appeared with various supplementations and afterthoughts as Grice (1989)[^grice-1989].
 
-The following exposition lightly modernizes Grice’s own at certain points. For fuller discussions of Grice’s work as a whole see the entries concerning Paul Grice, implicature, and pragmatics. Detailed elaborations of Grice’s account of metaphor were offered by Searle (1979a)[^searle-1979a] and Martinich (1984)[^martinich-1984].
+The following exposition lightly modernizes Grice’s own at certain points. For fuller discussions of Grice’s work as a whole see the entries concerning [Paul Grice](../g/grice.md), [implicature](../i/implicature.md), and [pragmatics](../p/pragmatics.md). Detailed elaborations of Grice’s account of metaphor were offered by Searle (1979a)[^searle-1979a] and Martinich (1984)[^martinich-1984].
 
 A *conversation* is a loosely collaborative exchange of information having one or more mutually understood aims. Participants presume they share certain pertinent information already, but each is presumed to need further information the others might be in a position to provide. In conversations we can and regularly do hold the other participants responsible for the truth of both more and less—in some ways more, in other ways less—than they explicitly put into words. For once a conversation is under way, each of us is entitled to interpret the words of the others in light of the supposition that they are cooperative, rational, and unconfused about the current state of conversational play, *even if there is good reason to doubt or disbelieve this supposition*, e.g. even if they exhibit troubling signs of recklessness or deceitfulness. This is an application to speech of a much more general principle: *in improvised voluntary collaborations of any sort, the responsibilities a given party shoulders are those he willingly lets himself seem ready to shoulder, no more and no less*.
 
@@ -166,11 +167,11 @@ This tells us what implicature is but not how it happens. For that we need four 
 So: if she is cooperative, rational, and unconfused, a speaker does her best to endow her *contribution*—the content she is out to vouch for, the part of that content she is out to get across, and the verbal form she employs for these purposes—with certain features that are manifestly desirable from her listener’s point of view. She does her best to comply with certain familiar *conversational maxims:*
 
 > *Quality: Be truthful:* vouch only for what you believe and is well supported by your evidence.
-
+>
 > *Quantity:* Make what you are out to get across *informative but not overinformative*, appropriate in scope and shape to what a listener can readily absorb in a single conversational turn.
-
+>
 > *Relation:* Make what you are out to get across *relevant* to the listener’s presumed informational needs.
-
+>
 > *Manner:* Manage the relation between what you are out to get across and the words by means of which you endeavor to get it across so as to render your utterance *clear, unambiguous, efficient*, and *orderly*. (26–7)
 
 (The maxims concern characteristics that are matters of degree, so the best way to read them is a matter of some controversy. On the interpretation adopted here, I obey Relation if and only if what I am out to get across is both (a) adequately relevant and (b) about as relevant as I can readily make it without sacrificing anything of comparable importance. Similarly for the other maxims. On this interpretation, Gricean maxims don’t call on us to maximize anything.)
@@ -232,11 +233,11 @@ Determinacy worries help motivate one influential and sweeping reworking of Gric
 When a listener *L* provisionally decides that utterance *U* is worth processing, he goes into the deductive inference business in the following highly specific manner:
 
 > (a) *L* starts with *U* alone as his premise set ***P***, but he gradually adds auxiliary assumptions to ***P***, starting with what’s most salient (in the present context) and most firmly taken for granted (for present conversational purposes), but proceeding eventually to add assumptions that are progressively less and less salient, less and less firmly taken for granted.
-
+>
 > (b) *L* proceeds to derive consequences from his slowly expanding premise set ***P***, starting with the most immediate and easily derived ones, but proceeding eventually to derive others that are more and more remote, more and more difficult to derive.
-
+>
 > (c) As he does so, *L* retains any derived consequences he judges to be sufficiently novel, sufficiently credible, and sufficiently worthy of his attention, given an understanding of his needs and interests and responsibilities as a consumer of information that’s presumptively shared by himself and the speaker, accumulating these consequences in a set ***C***.
-
+>
 > (d) *L* continues until he finally harvests a set of consequences ***C*** he regards as adequately compensating him for the effort it took to obtain it—or he despairs of reaching such a point and casts about for some other stimulus to process instead.
 
 In the former case, where *L* does eventually feel adequately compensated for his processing of *U*, he stops processing *U* at this break-even point and takes *U* to properly convey the consequence set ***C***. In the latter case, *L* doesn’t treat *U* as properly conveying anything at all.
@@ -250,7 +251,7 @@ But why should we believe that this *is* how listeners always process inferences
 First, it is a general principle of human cognition (and one whose truth we all implicitly recognize) that our attention always goes to whatever stimulus in our environment (if any) looks to be most worth processing then and there, whatever looks then and there to be “optimally relevant” (if anything does). A stimulus counts as just plain relevant if it’s worth processing at all, and how relevant or worth processing a stimulus actually is depends jointly on two things about it:
 
 > (a) how much novel and pertinent information one could extract by processing the stimulus, and
-
+>
 > (b) how little processing effort it would cost us to extract this information.
 
 The processing of any stimulus takes the form of extracting more and more remote consequences from the conjunction of it with less and less antecedently salient, less and less antecedently taken-for-granted, auxiliary assumptions. Such is the *Cognitive Principle of Relevance*.
@@ -260,12 +261,12 @@ Second, in claiming the attention of a listener at all, a speaker implicitly ass
 From these principles, Sperber and Wilson deduce two key corollaries:
 
 > (I) When I provisionally deem a stimulus optimally relevant, I undertake to keep processing it until one of two things happens: (a) I reap a consequence set that strikes me as worth the effort I’ve so far invested, or (b) I change my mind about whether the stimulus is indeed optimally relevant. Whether it would seem worth my while to process this stimulus any further once I reached the break-even point would depend on further information available to me if and when I actually reach that point.
-
+>
 > (II) In claiming the attention of a listener for her utterance, and thus implicitly vouching for its optimal relevance, the speaker is implicitly vouching for the truth of all the propositions she can expect the listener to collect into his consequence set by processing that utterance to the extent implicitly encouraged by deeming the utterance optimally relevant.
 
 If we grant both (I) and (II), then we have at once a story about why listeners process utterances as relevance theory claims and a story about why speakers implicitly vouch for the results of such processing, insofar as these results are foreseeable. In claiming the attention of *L* for my utterance *U*, I’m implicitly vouching for the truth of whatever I can expect *L* to come up with if he processes *U* the way he’d process any promising stimulus and continues to do so until it yields a result that adequately repays his investment of effort to date. But this is all I implicitly vouch for in speaking as I do. After that, the listener is on his own.
 
-The trickiest part of this is the argument for (II). Suppose some significant part of the consequence set ***C*** that *L* can be expected to extract from *U* is either (undetectably) false or (undetectably) undeserving of *L*’s attention. This would detract in a very substantial way from the relevance of *U*: falsity of the part detracts very substantially from overall truth, and lack of pertinence in the part detracts very substantially from overall pertinence. *So* substantially, in fact, that *S* will almost always have available to her some other utterance *U*^{\*} the processing of which would have yielded *L* more in the way of overall pertinent truth than *U* does—even if we make allowances for motives *S* may have to conceal part of what she knows from *L*. If this is the case, then *U* will scarcely be *optimally* relevant, the most relevant stimulus within reach, since *U*^{\*} is *more* relevant and it’s definitely within reach as well.
+The trickiest part of this is the argument for (II). Suppose some significant part of the consequence set ***C*** that *L* can be expected to extract from *U* is either (undetectably) false or (undetectably) undeserving of *L*’s attention. This would detract in a very substantial way from the relevance of *U*: falsity of the part detracts very substantially from overall truth, and lack of pertinence in the part detracts very substantially from overall pertinence. *So* substantially, in fact, that *S* will almost always have available to her some other utterance *U*<sup>\*</sup> the processing of which would have yielded *L* more in the way of overall pertinent truth than *U* does—even if we make allowances for motives *S* may have to conceal part of what she knows from *L*. If this is the case, then *U* will scarcely be *optimally* relevant, the most relevant stimulus within reach, since *U*<sup>\*</sup> is *more* relevant and it’s definitely within reach as well.
 
 It’s possible to suspect that this argument equivocates in its final stages. Until then, “*U* is optimally relevant” appears to mean:
 
@@ -341,7 +342,7 @@ This account of how similes differ from more routine literal comparisons predict
 As with comparisons generally, our interest in a simile usually isn’t an interest in the bare fact of likeness; it’s an interest in the specific features of (an) *A* in virtue of which it’s figuratively like (a) *B*. So: ordinarily a listener is expected to infer for himself or notice for himself what it is about (an) *A* that’s supposed to make it count as like (a) *B* by these newly prevailing, adjusted standards:
 
 > what it is about *A* that in fact makes it enough like (a) *B* by these standards (in the case of figurative truth);
-
+>
 > what it is about *A* that we are supposed to think makes it enough like (a) *B* by these standards (in the case of figurative falsity).
 
 To do this is to *paraphrase* the simile in question. In the case of (2), we might come up with something along the lines of
@@ -357,7 +358,7 @@ If we can understand
 as somehow short for (2), we’ll see how (3) is in order as a paraphrase of (4) as well. We’ll have a ready explanation of the fact that there is all the difference in the world between saying in a spirit of metaphor that *money* is *blood* (a stuff which invigorates by circulating and facilitating vital exchanges) and saying in a spirit of metaphor that *blood* is *money* (in that parting with it, letting it be shed, is a powerful but drastic way of obtaining precious things). As for the fact that metaphors often invite more subtle and ambitious readings than the corresponding similes would in their place, ellipsis itself has powerful effects on how words are best interpreted in context. Imagine trying to find precise, conversationally natural, non-elliptical equivalents for such cleverly crafted ellipses as these:
 
 > Garbage in, garbage out.
-
+>
 > From each according to his ability, to each according to his need.
 
 ### 4.4 Brute Force Accounts
@@ -430,7 +431,7 @@ Joke-telling and metaphor-making certainly involve coordination with an audience
 >
 > (2) all it would take to achieve *G* under the circumstances is some such addition to some such conversational score or record.
 
-And the goals built into joke-telling and metaphor-making don’t meet this condition. No collaborative adjustment in what is taken for granted for present conversational purposes suffices by itself to make it the case that we relish the ridiculousness of a situation together, explore the ramifications of a comparison together, or what have you. So metaphors and jokes are instances of non-communicative verbal coordination: however much communication bringing off a metaphor or joke may often require, bringing off a metaphor or a joke is not in itself a communicative accomplishment. (The point has an interesting consequence for theories of speech acts. Sometimes speakers collaborate with audiences on the production of a perlocutionary effect without collaborating with them on the production of any enabling illocutionary effect. Such brute perlocutionary acts include the bringing off of metaphors and jokes. When we tell a joke or propound a metaphor, we do something *by* speaking as we do without doing anything *in* speaking as we do.)
+And the goals built into joke-telling and metaphor-making don’t meet this condition. No collaborative adjustment in what is taken for granted for present conversational purposes suffices by itself to make it the case that we relish the ridiculousness of a situation together, explore the ramifications of a comparison together, or what have you. So metaphors and jokes are instances of non-communicative verbal coordination: however much communication bringing off a metaphor or joke may often require, bringing off a metaphor or a joke is not in itself a communicative accomplishment. (The point has an interesting consequence for theories of [speech acts](../s/speech-acts.md). Sometimes speakers collaborate with audiences on the production of a perlocutionary effect without collaborating with them on the production of any enabling illocutionary effect. Such brute perlocutionary acts include the bringing off of metaphors and jokes. When we tell a joke or propound a metaphor, we do something *by* speaking as we do without doing anything *in* speaking as we do.)
 
 Important details of Davidson’s own views about metaphor are provided in Davidson (1986)[^davidson-1986] and (2005). For detailed critical commentary see Reimer (1996, 2001, 2004)[^reimer-1996][^reimer-2001][^reimer-2004], Reimer and Camp (2008), and Camp (2013)[^camp-2013]. For much more on metaphors, jokes, and human intimacy see Cohen (1978, 2008)[^cohen-1978][^cohen-2008].
 
@@ -537,7 +538,7 @@ When employed within the scope of modal and counterfactual constructions, a meta
 
 This makes the content of “mthat [Φ]” a function of a special purpose situating parameter, *the set of active I-presuppositions*, even in cases where Φ *itself* has the same content in every context.
 
-On the other hand, there are efforts to rehabilitate the classical Gricean implicature account of metaphor by challenging the specific diagnostics for ‘what is said’ insisted upon by contemporary contextualists. Neo-Gricean literalists undertake to argue that what is meant *can* differ from what is said even when speakers speak with every outward show of candor and directness, and that this is precisely what happens when speakers resort to metaphor. The arguments they employ against their contextualist opponents bear a striking resemblance to those Kripke employed against Donnellan’s *content*-based treatment of the distinction between referential and attributive *uses* of definite descriptions. See Donnellan (1966)[^donnellan-1966], Kripke (1977)[^kripke-1977], and the entry on descriptions.
+On the other hand, there are efforts to rehabilitate the classical Gricean implicature account of metaphor by challenging the specific diagnostics for ‘what is said’ insisted upon by contemporary contextualists. Neo-Gricean literalists undertake to argue that what is meant *can* differ from what is said even when speakers speak with every outward show of candor and directness, and that this is precisely what happens when speakers resort to metaphor. The arguments they employ against their contextualist opponents bear a striking resemblance to those Kripke employed against Donnellan’s *content*-based treatment of the distinction between referential and attributive *uses* of definite descriptions. See Donnellan (1966)[^donnellan-1966], Kripke (1977)[^kripke-1977], and the entry on [descriptions](../d/descriptions.md).
 
 An especially detailed effort along these lines comes from Elisabeth Camp (2006)[^camp-2006][^camp-2006-2]; only one of her arguments can be reviewed here. Some time back the linguist Larry Horn drew attention to “the phenomenon of metalinguistic negation—a device for objecting to a previous utterance on any grounds whatever, including the conventional or conversational implicata it potentially induces, its morphology, its style or register, or its phonetic realization” (Horn, 1988, 381)[^horn-1988]. Consider “It wasn’t *warm*, it was *sweltering*,” where of course, if it *was* sweltering, it follows that it was warm as well. In many circumstances, a form of words the contextualist regards as reserved for denying what is said can in fact be pressed into service to deny one or another associated, unexpressed proposition. Camp contends that this renders direct denial diagnostics for what is said systematically unreliable. If she’s right about this, direct affirmation diagnostics and direct questioning diagnostics will be in trouble for the same sort of reason.
 
@@ -579,27 +580,23 @@ Elaborations on Walton’s account are offered in Hills (1997, 2008)[^hills-1997
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=metaphor). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/metaphor/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=metaphor&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/metaphor/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=metaphor" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/metaphor/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=metaphor&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/metaphor/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [A history of metaphor](http://www.bbc.co.uk/programmes/b00w227c), BBC Radio 4 program produced by Thomas Morris.
-- [Conceptual Metaphor Home Page](http://web.archive.org/web/20110716110429/http://cogsci.berkeley.edu/lakoff/), archived copy of a webpage that was maintained by George Lakoff (U. California/Berkeley).
-- [Mapping the Brain’s Metaphor Circuitry: Metaphorical Thought in Everyday Reason,](https://www.frontiersin.org/articles/10.3389/fnhum.2014.00958/full) A review article by George Lakoff for *Frontiers in Human Neuroscience,* Dec 16 2014.
-- [The Art of the Metaphor,](https://www.youtube.com/watch?v=A0edKgL9EgM) a TED-Ed Lesson by Jane Hirschfeld.
-- [Metaphorically Speaking,](https://www.youtube.com/watch?v=2cU56SWXHFw) a TED Talk by James Geary.
-- [Liz Camp on Metaphor,](https://www.youtube.com/watch?v=i5EmZh_Obi8) a Phil 101 Episode.
-- [Psychological Perspectives on Metaphor](https://www.oxfordbibliographies.com/view/document/obo-9780199828340/obo-9780199828340-0244.xml?rskey=5q4cvp&result=1&q=metaphor#firstMatch), an Oxford Bibliography by Brian Bowdle.
-- [Metaphor,](https://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0362.xml?rskey=5q4cvp&result=2&q=metaphor#firstMatch) an Oxford Bibliography by David Hills.
-- [Metaphor,](https://www.oxfordbibliographies.com/view/document/obo-9780199772810/obo-9780199772810-0167.xml?rskey=5q4cvp&result=3&q=metaphor#firstMatch) an Oxford Bibliography by Mark Johnson.
+* [A history of metaphor](http://www.bbc.co.uk/programmes/b00w227c), BBC Radio 4 program produced by Thomas Morris.
+* [Conceptual Metaphor Home Page](http://web.archive.org/web/20110716110429/http://cogsci.berkeley.edu/lakoff/), archived copy of a webpage that was maintained by George Lakoff (U. California/Berkeley).
+* [Mapping the Brain’s Metaphor Circuitry: Metaphorical Thought in Everyday Reason,](https://www.frontiersin.org/articles/10.3389/fnhum.2014.00958/full) A review article by George Lakoff for *Frontiers in Human Neuroscience,* Dec 16 2014.
+* [The Art of the Metaphor,](https://www.youtube.com/watch?v=A0edKgL9EgM) a TED-Ed Lesson by Jane Hirschfeld.
+* [Metaphorically Speaking,](https://www.youtube.com/watch?v=2cU56SWXHFw) a TED Talk by James Geary.
+* [Liz Camp on Metaphor,](https://www.youtube.com/watch?v=i5EmZh_Obi8) a Phil 101 Episode.
+* [Psychological Perspectives on Metaphor](https://www.oxfordbibliographies.com/view/document/obo-9780199828340/obo-9780199828340-0244.xml?rskey=5q4cvp&result=1&q=metaphor#firstMatch), an Oxford Bibliography by Brian Bowdle.
+* [Metaphor,](https://www.oxfordbibliographies.com/view/document/obo-9780195396577/obo-9780195396577-0362.xml?rskey=5q4cvp&result=2&q=metaphor#firstMatch) an Oxford Bibliography by David Hills.
+* [Metaphor,](https://www.oxfordbibliographies.com/view/document/obo-9780199772810/obo-9780199772810-0167.xml?rskey=5q4cvp&result=3&q=metaphor#firstMatch) an Oxford Bibliography by Mark Johnson.
 
 ## Related Entries
 
-Aristotle, General Topics: rhetoric | cognition: embodied | Davidson, Donald | descriptions | fictionalism | Grice, Paul | Hamann, Johann Georg | implicature | Kuhn, Thomas | Plato: rhetoric and poetry | pragmatics | Ricoeur, Paul | speech acts
+[Aristotle, General Topics: rhetoric](../a/aristotle-rhetoric.md) | [cognition: embodied](../e/embodied-cognition.md) | [Davidson, Donald](../d/davidson.md) | [descriptions](../d/descriptions.md) | [fictionalism](../f/fictionalism.md) | [Grice, Paul](../g/grice.md) | [Hamann, Johann Georg](../h/hamann.md) | [implicature](../i/implicature.md) | [Kuhn, Thomas](../t/thomas-kuhn.md) | [Plato: rhetoric and poetry](../p/plato-rhetoric.md) | [pragmatics](../p/pragmatics.md) | [Ricoeur, Paul](../r/ricoeur.md) | [speech acts](../s/speech-acts.md)
 
 [^aristotle-1987]: Aristotle, 1987, *Rhetoric: A Theory of Civic Discourse*, George A. Kennedy (trans.), Oxford: Oxford University Press, 1987.
 

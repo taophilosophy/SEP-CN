@@ -2,18 +2,18 @@
 
 > （《mohism》词条补充材料，源：plato.stanford.edu/entries/mohism/texts.html）
 
-#### Supplement to Mohism
+## Supplement to Mohism
 
 ## Texts and Authorship
 
 Like most classical Chinese texts, the *Mozi*, our main source for Mohist thought, originally consisted of a collection of bamboo-strip scrolls called *pian*, or “books,” each of which was itself a distinct text or series of short texts ranging in length from several hundred to several thousand graphs. Hence the *Mozi* is not a single composition or work, in the modern sense, but an anthology of diverse writings probably composed at different times by different writers or editors. No part of the anthology purports to be from the hand of Mo Di himself.
 
-- Organization of the *Mozi*
-- The Ten Triads
-- [Supplement: Significance and Chronology of the Triads](mohism.triads.md)
-- Authorship
-- Composition of Individual Books
-- The Role of Oral Transmission
+* Organization of the *Mozi*
+* The Ten Triads
+* [Supplement: Significance and Chronology of the Triads](mohism.triads.md)
+* Authorship
+* Composition of Individual Books
+* The Role of Oral Transmission
 
 ### Organization of the *Mozi*
 

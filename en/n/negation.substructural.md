@@ -2,7 +2,7 @@
 
 > （《negation》词条补充材料，源：plato.stanford.edu/entries/negation/substructural.html）
 
-#### Supplement to Negation
+## Supplement to Negation
 
 ## Substructural negations: negation as a modal operator in display calculi
 
@@ -38,15 +38,15 @@ $A \vdash \rhd B \, / \, B \vdash \lhd A,$ $A \vdash B \, / \, \rhd B \vdash \rh
 
 The following list of sequents are valid on a *Bi*N-frame just in case the first-order condition given above it is satisfied (the corresponding structural sequent rule is given on the right):
 
-- $\forall x \forall y (x \frown y \Rightarrow y \frown x)$ $A \vdash \rhd \rhd A \qquad X \vdash \sharp Y \, / \, Y \vdash \sharp X$
-- $\forall x \forall y (x\frown y \Rightarrow \exists z ( x \leq z \amp z \leq y \amp x \frown z))$: $(A \rightarrow B) \vdash (\rhd B \rightarrow \rhd A) \qquad X \vdash \sharp (Y ;Z) \, / \, X \vdash Y > \sharp Z$
-- $\forall x \, x\frown x$ $(A \wedge \rhd A) \vdash B \qquad X \vdash \sharp Y \, / \, X \vdash Y > \mathbf{I}$
-- $\forall x \exists y \, x \frown y$ $\rhd \top \vdash \bot \qquad X \vdash \sharp \mathbf{I} \, /\, X \vdash \mathbf{I}$
-- $\forall x \forall y (x \frown y \Rightarrow y \leq x)$ $B \vdash A \vee \rhd A \qquad (X; Y) \vdash Z \, / \, X \vdash (\sharp Y ; Z)$
-- $\forall x \forall y \forall z ((x \frown y \amp x \frown z) \Rightarrow \exists w (y \leq w \amp z \leq w \amp x \frown w))$ $\rhd (A \wedge B) \vdash (\rhd A \vee \rhd B) \qquad X \vdash \sharp (Y;Z) \, / \, X \vdash (\sharp Y ; \sharp Z)$
-- $\forall x \exists y (x \frown y \amp \forall z (y \frown z \Rightarrow z \leq x))$ $\rhd \rhd A \vdash A$
+* $\forall x \forall y (x \frown y \Rightarrow y \frown x)$ $A \vdash \rhd \rhd A \qquad X \vdash \sharp Y \, / \, Y \vdash \sharp X$
+* $\forall x \forall y (x\frown y \Rightarrow \exists z ( x \leq z \amp z \leq y \amp x \frown z))$: $(A \rightarrow B) \vdash (\rhd B \rightarrow \rhd A) \qquad X \vdash \sharp (Y ;Z) \, / \, X \vdash Y > \sharp Z$
+* $\forall x \, x\frown x$ $(A \wedge \rhd A) \vdash B \qquad X \vdash \sharp Y \, / \, X \vdash Y > \mathbf{I}$
+* $\forall x \exists y \, x \frown y$ $\rhd \top \vdash \bot \qquad X \vdash \sharp \mathbf{I} \, /\, X \vdash \mathbf{I}$
+* $\forall x \forall y (x \frown y \Rightarrow y \leq x)$ $B \vdash A \vee \rhd A \qquad (X; Y) \vdash Z \, / \, X \vdash (\sharp Y ; Z)$
+* $\forall x \forall y \forall z ((x \frown y \amp x \frown z) \Rightarrow \exists w (y \leq w \amp z \leq w \amp x \frown w))$ $\rhd (A \wedge B) \vdash (\rhd A \vee \rhd B) \qquad X \vdash \sharp (Y;Z) \, / \, X \vdash (\sharp Y ; \sharp Z)$
+* $\forall x \exists y (x \frown y \amp \forall z (y \frown z \Rightarrow z \leq x))$ $\rhd \rhd A \vdash A$
 
-Whereas the first six of the above sequents correspond with the listed purely structural sequent rules, for double negation elimination it is not clear whether there exists a corresponding structural rule. From the point of view of proof-theoretic semantics (see the entry on proof-theoretic semantics) these correspondences are appealing for it may be held that the above introduction rules of the four negations once and for all fix their meaning, so that variations of meaning can be spelled out in purely structural terms. The emerging kite of negations as impossibility is shown in Figure 5.
+Whereas the first six of the above sequents correspond with the listed purely structural sequent rules, for double negation elimination it is not clear whether there exists a corresponding structural rule. From the point of view of proof-theoretic semantics (see the entry on [proof-theoretic semantics](../p/proof-theoretic-semantics.md)) these correspondences are appealing for it may be held that the above introduction rules of the four negations once and for all fix their meaning, so that variations of meaning can be spelled out in purely structural terms. The emerging kite of negations as impossibility is shown in Figure 5.
 
 ![[A kite diagram, upper vertex is 'classical'; lines down to 'De Morgan' on the left and 'intuitionistic' on the right; from 'De Morgan', line straight down to 'Ockham'; then to bottom vertex 'preminimal'; from 'intuitionistic', line straight down to 'minimal', then 'quasi-minimal', and finally to the bottom vertex 'preminimal'.]](../assets/negation/figure5.png)
 

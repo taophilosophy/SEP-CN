@@ -1,4 +1,5 @@
 # Moral Arguments for the Existence of God
+
 **First published Thu Jun 12, 2014; substantive revision Tue Oct 4, 2022**
 
 *Evans, C. Stephen, Baggett, David*
@@ -178,20 +179,16 @@ It seems clear that no version of the moral argument constitutes a “proof” o
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-arguments-god). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-arguments-god/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-arguments-god&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/moral-arguments-god/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-arguments-god" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-arguments-god/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-arguments-god&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-arguments-god/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Byrne, Peter, “Moral Arguments for the Existence of God”, *Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/moral-arguments-god/](https://plato.stanford.edu/archives/spr2013/entries/moral-arguments-god/)>. [This was the previous entry on moral arguments for the existence of God in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-arguments-god).]
-- [Divine Command Theory](http://www.iep.utm.edu/divine-c/), entry by Michael Austin, in the Internet Encyclopedia of Philosophy.
+* Byrne, Peter, “Moral Arguments for the Existence of God”, *Stanford Encyclopedia of Philosophy* (Spring 2013 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/moral-arguments-god/](../m/moral-arguments-god.md)>. [This was the previous entry on moral arguments for the existence of God in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-arguments-god).]
+* [Divine Command Theory](http://www.iep.utm.edu/divine-c/), entry by Michael Austin, in the Internet Encyclopedia of Philosophy.
 
 ## Related Entries
 
-Aquinas, Thomas | Darwinism | Kant, Immanuel: and Hume on morality | Kant, Immanuel: philosophy of religion | Mackie, John Leslie | metaethics | Mill, John Stuart | moral anti-realism | moral epistemology | moral non-naturalism | moral realism | naturalism: moral | Nietzsche, Friedrich | Platonism: in metaphysics | pragmatic arguments and belief in God | religious experience | Sidgwick, Henry | voluntarism, theological
+[Aquinas, Thomas](../a/aquinas.md) | [Darwinism](../d/darwinism.md) | [Kant, Immanuel: and Hume on morality](../k/kant-hume-morality.md) | [Kant, Immanuel: philosophy of religion](../k/kant-religion.md) | Mackie, John Leslie | [metaethics](../m/metaethics.md) | [Mill, John Stuart](../m/mill.md) | [moral anti-realism](../m/moral-anti-realism.md) | [moral epistemology](../m/moral-epistemology.md) | [moral non-naturalism](../m/moral-non-naturalism.md) | [moral realism](../m/moral-realism.md) | [naturalism: moral](../n/naturalism-moral.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [Platonism: in metaphysics](../p/platonism.md) | [pragmatic arguments and belief in God](../p/pragmatic-belief-god.md) | [religious experience](../r/religious-experience.md) | [Sidgwick, Henry](../s/sidgwick.md) | [voluntarism, theological](../v/voluntarism-theological.md)
 
 ### Acknowledgments
 
@@ -211,7 +208,7 @@ The authors wish to thank Trent Dougherty and Mark Linville for reading a draft 
 
 [^balfour-1915]: Balfour, A., 1915, *Theism and Humanism*, London: Hodder and Stoughton.
 
-[^byrne-2013]: Byrne, P., 2013, “Moral Arguments for the Existence of God,” *The Stanford Encyclopedia of Philosophy*, Spring 2013 Edition, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/moral-arguments-god/](https://plato.stanford.edu/archives/spr2013/entries/moral-arguments-god/)>.
+[^byrne-2013]: Byrne, P., 2013, “Moral Arguments for the Existence of God,” *The Stanford Encyclopedia of Philosophy*, Spring 2013 Edition, Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2013/entries/moral-arguments-god/](../m/moral-arguments-god.md)>.
 
 [^byrne-1998]: –––, 1998, *The Moral Interpretation of Religion*, Edinburgh: Edinburgh University Press.
 

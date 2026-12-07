@@ -1,4 +1,5 @@
 # Moral Luck
+
 **First published Mon Jan 26, 2004; substantive revision Mon Jan 20, 2025**
 
 *Nelkin, Dana K.*
@@ -91,7 +92,7 @@ Given the conflict between the Control Principle and apparent instances of moral
 
 Most of those who deny that one or more types of moral luck exist are those who seek to preserve the centrality of morality in our lives. One of their main tasks is to explain away the appearance of moral luck (see 3.1). A second main task is to paint a plausible and coherent picture of morality that avoids luck (see 3.2). A third kind of resource is to offer additional arguments for the rejection of moral luck (see 3.3). In 3.4, we turn to a radically different skeptical approach, suggested by Williams in the “Postscript” to his “Moral Luck” (1993), according to which the Control Principle is preserved, but at the cost of seeing morality as less central to our lives than we might have initially thought.
 
-#### 3.1 Explaining Away the Appearance of Moral Luck
+### 3.1 Explaining Away the Appearance of Moral Luck
 
 An important tool for those who wish to explain away the appearance of moral luck is what Latus (2000)[^latus-2000] calls the “epistemic argument” (see Richards, Rescher, Rosebury, and Thomson). To see how it goes, let us begin by focusing on resultant luck. Why do we feel differently about the successful and unsuccessful murderers? Because, according to the epistemic argument, we rarely know exactly what a person’s intentions are or the strength of her commitment to a course of action. One (admittedly fallible) indicator is whether she succeeds or not. In particular, if someone succeeds, that is some evidence that the person was seriously committed to carrying out a fully formed plan. The same evidence is not usually available when the plan is not carried out. Thus, rather than indicating our commitment to cases of resultant moral luck, our differential treatment of successful and unsuccessful murderers indicates our different epistemic situations with respect to each. If we were in the unrealistic situation of knowing that both agents had exactly the same intentions, the same strength of commitment to their plans, and so on, then we would no longer be inclined to treat them differently.
 
@@ -227,19 +228,15 @@ The problem of moral luck is deeply unsettling. Naturally, there is a wide varie
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-luck). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-luck/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-luck&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/moral-luck/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-luck" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-luck/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-luck&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-luck/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Latus, Andrew, 2001, “[Moral Luck](https://iep.utm.edu/moralluc/),” *The Internet Encyclopedia of Philosophy*, J. Feiser (ed.).
+* Latus, Andrew, 2001, “[Moral Luck](https://iep.utm.edu/moralluc/),” *The Internet Encyclopedia of Philosophy*, J. Feiser (ed.).
 
 ## Related Entries
 
-Aristotle, General Topics: ethics | causation: in the law | character, moral | compatibilism | determinism: causal | egalitarianism | free will | incompatibilism: (nondeterministic) theories of free will | moral responsibility | punishment, legal
+[Aristotle, General Topics: ethics](../a/aristotle-ethics.md) | [causation: in the law](../c/causation-law.md) | [character, moral](../m/moral-character.md) | [compatibilism](../c/compatibilism.md) | [determinism: causal](../d/determinism-causal.md) | [egalitarianism](../e/egalitarianism.md) | [free will](../f/freewill.md) | [incompatibilism: (nondeterministic) theories of free will](../i/incompatibilism-theories.md) | [moral responsibility](../m/moral-responsibility.md) | [punishment, legal](../l/legal-punishment.md)
 
 ### Acknowledgments
 
@@ -359,7 +356,7 @@ I am very grateful to David Brink, Nina Davis, Derk Pereboom, and Sam Rickless f
 
 [^lewis-1989]: Lewis, David, 1989, “The Punishment That Leaves Something to Chance”, *Philosophy and Public Affairs*, 96: 227–242.
 
-[^lippert-rasmussen-2023]: Lippert-Rasmussen, Kasper, “Justice and Bad Luck”, *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/justice-bad-luck/](https://plato.stanford.edu/archives/spr2023/entries/justice-bad-luck/)>.
+[^lippert-rasmussen-2023]: Lippert-Rasmussen, Kasper, “Justice and Bad Luck”, *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/justice-bad-luck/](../j/justice-bad-luck.md)>.
 
 [^mele-1999]: Mele, Al, 1999, “Ultimate Responsibility and Dumb Luck”, *Social Philosophy and Policy*, 16: 274–293.
 

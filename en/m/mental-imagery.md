@@ -1,4 +1,5 @@
 # Mental Imagery
+
 **First published Wed Dec 8, 2021; substantive revision Mon Jan 12, 2026**
 
 *Nanay, Bence*
@@ -247,21 +248,17 @@ Not all works of conceptual art evokes mental imagery this way. One exception wo
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mental-imagery). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mental-imagery/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mental-imagery&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mental-imagery/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mental-imagery" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mental-imagery/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mental-imagery&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mental-imagery/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Thomas, Nigel, “Mental Imagery”, *Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/mental-imagery/](https://plato.stanford.edu/archives/fall2021/entries/mental-imagery/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mental-imagery).]
-- [Bibliography on Mental Imagery](https://philpapers.org/browse/mental-imagery/), PhilPapers.org
-- [Vividness of Visual Imagery Questionnaire](https://aphantasia.com/vviq/) (VVIQ), Aphantasia Network.
+* Thomas, Nigel, “Mental Imagery”, *Stanford Encyclopedia of Philosophy* (Fall 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2021/entries/mental-imagery/](../m/mental-imagery.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mental-imagery).]
+* [Bibliography on Mental Imagery](https://philpapers.org/browse/mental-imagery/), PhilPapers.org
+* [Vividness of Visual Imagery Questionnaire](https://aphantasia.com/vviq/) (VVIQ), Aphantasia Network.
 
 ## Related Entries
 
-desire | emotion | imagination | memory | mental representation | music: philosophy of | perception: the contents of spatial perception
+[desire](../d/desire.md) | [emotion](../e/emotion.md) | [imagination](../i/imagination.md) | [memory](../m/memory.md) | [mental representation](../m/mental-representation.md) | [music: philosophy of](../m/music.md) | [perception: the contents of](../p/perception-contents.md) spatial perception
 
 [^amsel-2017]: Amsel, B. D., M. Kutas and S. Coulson, 2017, “Projectors, Associators, Visual Imagery and the Time Course of Visual Processing in Grapheme-color Synesthesia,” *Cognitive Neuroscience*, 8 (4): 206–223. doi:10.1080/17588928.2017.1353492
 

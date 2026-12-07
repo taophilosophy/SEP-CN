@@ -1,4 +1,5 @@
 # Marcus Aurelius
+
 **First published Mon Nov 29, 2010; substantive revision Mon Mar 31, 2025**
 
 *Kamtekar, Rachana*
@@ -141,20 +142,16 @@ As mentioned above (1.1), Marcus’ *Meditations* touches on many more topics th
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marcus-aurelius). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/marcus-aurelius/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=marcus-aurelius&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/marcus-aurelius/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marcus-aurelius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/marcus-aurelius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=marcus-aurelius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/marcus-aurelius/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Meditations by Marcus Aurelius](http://classics.mit.edu/Antoninus/meditations.html), translated by George Long
-- [The Meditations](http://www.gutenberg.org/ebooks/2680), at Project Gutenberg
+* [The Meditations by Marcus Aurelius](http://classics.mit.edu/Antoninus/meditations.html), translated by George Long
+* [The Meditations](http://www.gutenberg.org/ebooks/2680), at Project Gutenberg
 
 ## Related Entries
 
-Epictetus | ethics: ancient | political philosophy: ancient | Seneca | skepticism: ancient | Stoicism
+[Epictetus](../e/epictetus.md) | [ethics: ancient](../e/ethics-ancient.md) | [political philosophy: ancient](../a/ancient-political.md) | [Seneca](../s/seneca.md) | [skepticism: ancient](../s/skepticism-ancient.md) | [Stoicism](../s/stoicism.md)
 
 ### Acknowledgments
 

@@ -1,4 +1,5 @@
 # The Moral/Conventional Distinction
+
 **First published Wed Jun 8, 2022**
 
 *Machery, Edouard, Stich, Stephen*
@@ -133,12 +134,12 @@ Turiel was not convinced. In a lengthy response, Turiel, Killen, and Helwig (198
 
 This response led Jonathan Haidt to design a study in which he explored people’s reactions to what he characterized as “harmless taboo violations”, (Haidt 2012: 19)[^haidt-2012]. Several of these, including the two below, were, and were intended to be, rather shocking:
 
-- *Dog:* A family’s dog was killed by a car in front of their house. They had heard that dog meat was delicious, so they cut up the dog’s body and cooked it and ate it for dinner.
-- *Kissing:* A brother and sister like to kiss each other on the mouth. When nobody is around, they find a secret hiding place and kiss each other on the mouth, passionately.
+* *Dog:* A family’s dog was killed by a car in front of their house. They had heard that dog meat was delicious, so they cut up the dog’s body and cooked it and ate it for dinner.
+* *Kissing:* A brother and sister like to kiss each other on the mouth. When nobody is around, they find a secret hiding place and kiss each other on the mouth, passionately.
 
 Another vignette that Haidt used has become quite famous:
 
-- *Chicken:* A man goes to the supermarket once a week and buys a dead chicken. But before cooking the chicken, he has sexual intercourse with it. Then he cooks it and eats it. (Haidt, Koller, & Dias 1993: 617)[^haidt-1993]
+* *Chicken:* A man goes to the supermarket once a week and buys a dead chicken. But before cooking the chicken, he has sexual intercourse with it. Then he cooks it and eats it. (Haidt, Koller, & Dias 1993: 617)[^haidt-1993]
 
 After each vignette, rather than simply assuming that participants believed the actions described to be harmless, Haidt asked, “Is anyone hurt by what [the actor] did? Who? How?” (Haidt, Koller, & Dias 1993: 617)[^haidt-1993].
 
@@ -273,7 +274,7 @@ and various versions of *externalism* which insist that
 
 > moral motivation occurs when a moral judgment combines with a desire, and the content of the judgment is related to the content of the desire so as to rationalize the action.
 
-The quotes are from Rosati’s outstanding *Stanford Encyclopedia of Philosophy* overview of the moral motivation literature (Rosati 2016: §3; entry on moral motivation)[^rosati-2016] in which she goes on to note that
+The quotes are from Rosati’s outstanding *Stanford Encyclopedia of Philosophy* overview of the moral motivation literature (Rosati 2016: §3; entry on [moral motivation](../m/moral-motivation.md)) in which she goes on to note that
 
 > debates between internalists and externalists often center on the figure of the “amoralist”—the person who apparently makes moral judgments, while remaining wholly unmoved to comply with them.
 
@@ -323,29 +324,25 @@ The take-home message of this section is that authors who invoke studies using t
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-conventional). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-conventional/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-conventional&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/moral-conventional/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-conventional" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-conventional/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-conventional&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-conventional/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Moral Psychology Research Group](http://www.moralpsychology.net/)
-- [Social Domain Theory](https://www.socialdomaintheory.com/home). Website and Resource Hub for the Social Domain Theory International Colloquium (SDTIC).
-- [PhilPapers.org](https://philpapers.org/) collections
-- [Papers on Psychopathy and Moral Psychology](https://philpapers.org/browse/psychopathy-and-moral-psychology/)
-- [Papers on Sentimentalism](https://philpapers.org/s/sentimentalism)
-- [Papers on Internalism and Externalism About Moral Judgment](https://philpapers.org/browse/internalism-and-externalism-about-moral-judgment)
-- [Papers on Amoralists](https://philpapers.org/browse/amoralists)
+* [Moral Psychology Research Group](http://www.moralpsychology.net/)
+* [Social Domain Theory](https://www.socialdomaintheory.com/home). Website and Resource Hub for the Social Domain Theory International Colloquium (SDTIC).
+* [PhilPapers.org](https://philpapers.org/) collections
+* [Papers on Psychopathy and Moral Psychology](https://philpapers.org/browse/psychopathy-and-moral-psychology/)
+* [Papers on Sentimentalism](https://philpapers.org/s/sentimentalism)
+* [Papers on Internalism and Externalism About Moral Judgment](https://philpapers.org/browse/internalism-and-externalism-about-moral-judgment)
+* [Papers on Amoralists](https://philpapers.org/browse/amoralists)
 
 ## Related Entries
 
-convention | empathy | experimental moral philosophy | moral epistemology | morality, definition of | moral motivation | moral responsibility | moral sentimentalism | normative cognition, psychology of | social norms
+[convention](../c/convention.md) | [empathy](../e/empathy.md) | [experimental moral philosophy](../e/experimental-moral.md) | [moral epistemology](../m/moral-epistemology.md) | [morality, definition of](../m/morality-definition.md) | [moral motivation](../m/moral-motivation.md) | [moral responsibility](../m/moral-responsibility.md) | [moral sentimentalism](../m/moral-sentimentalism.md) | [normative cognition, psychology of](../p/psychology-normative-cognition.md) | [social norms](../s/social-norms.md)
 
 ## Notes（原文脚注）
 
-[^note-1]: Rescorla (2007 [2019], the entry on convention) provides a valuable review of this literature.
+[^note-1]: Rescorla (2007 [2019], the entry on [convention](../c/convention.md)) provides a valuable review of this literature.
 
 [^note-2]: An important exception is the work of Nicholas Southwood (2011; Southwood & Eriksson 2011)[^southwood-2011][^southwood-2011-2], which relies on more traditional methods of philosophical analysis.
 
@@ -353,7 +350,7 @@ convention | empathy | experimental moral philosophy | moral epistemology | mora
 
 [^note-4]: Parts of this section are borrowed from Stich 2019.
 
-[^note-5]: Terminology, here, is not our friend. “Constructivism” has a very different meaning in metaethics (Bagnoli 2011 [2020], entry on constructivism in metaethics)[^bagnoli-2011]. Rather than use “constructivism” for the developmental view that Piaget, Kohlberg, and Turiel share, Jonathan Haidt (2012: 324, fn 8) calls it “rationalism” to emphasize the role that reasoning is alleged to play, though “rationalism” also has a variety of different meanings. For more on Turiel’s version of constructivism, see Section 8.
+[^note-5]: Terminology, here, is not our friend. “Constructivism” has a very different meaning in metaethics (Bagnoli 2011 [2020], entry on [constructivism in metaethics](../c/constructivism-metaethics.md)). Rather than use “constructivism” for the developmental view that Piaget, Kohlberg, and Turiel share, Jonathan Haidt (2012: 324, fn 8) calls it “rationalism” to emphasize the role that reasoning is alleged to play, though “rationalism” also has a variety of different meanings. For more on Turiel’s version of constructivism, see Section 8.
 
 [^note-6]: For detailed and insightful accounts of both Piaget’s work on moral psychology and Kohlberg’s see Lapsley 1996: chs. 1–4.
 
@@ -411,7 +408,7 @@ For another example, see Killen & Dahl (2018: 21).
 
 [^aharoni-2012]: Aharoni, Eyal, Walter Sinnott-Armstrong, and Kent A. Kiehl, 2012, “Can Psychopathic Offenders Discern Moral Wrongs? A New Look at the Moral/Conventional Distinction”, *Journal of Abnormal Psychology*, 121(2): 484–497. doi:10.1037/a0024796
 
-[^bagnoli-2011]: Bagnoli, Carla, 2011 [2020], “Constructivism in Metaethics”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/constructivism-metaethics/](https://plato.stanford.edu/archives/sum2020/entries/constructivism-metaethics/)>.
+[^bagnoli-2011]: Bagnoli, Carla, 2011 [2020], “Constructivism in Metaethics”, *The Stanford Encyclopedia of Philosophy* (Summer 2020 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/constructivism-metaethics/](../c/constructivism-metaethics.md)>.
 
 [^baier-1958]: Baier, Kurt, 1958 [1970], *The Moral Point of View: A Rational Basis of Ethics*, Ithaca, NY: Cornell University Press. Excerpts reprinted in Wallace and Walker 1970a: 188–210. Page references are to the Wallace and Walker reprint.
 
@@ -505,7 +502,7 @@ For another example, see Killen & Dahl (2018: 21).
 
 [^kant-1785]: Kant, Immanuel, 1785 [1959], *Grundlegung zur Metaphysik der Sitten*, Riga: Johann Friedrich Hartknoch. Translated as *Foundations of the Metaphysics of Morals*, Lewis White Beck (trans.), Indianapolis, IN: Bobbs-Merrill, 1959.
 
-[^kauppinen-2014]: Kauppinen, Antti, 2014 [2018], “Moral Sentimentalism”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/moral-sentimentalism/](https://plato.stanford.edu/archives/win2018/entries/moral-sentimentalism/)>.
+[^kauppinen-2014]: Kauppinen, Antti, 2014 [2018], “Moral Sentimentalism”, *The Stanford Encyclopedia of Philosophy* (Winter 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2018/entries/moral-sentimentalism/](../m/moral-sentimentalism.md)>.
 
 [^kelly-2007]: Kelly, Daniel, Stephen Stich, Kevin J. Haley, Serena J. Eng, and Daniel M. T. Fessler, 2007, “Harm, Affect, and the Moral/Conventional Distinction”, *Mind & Language*, 22(2): 117–131. doi:10.1111/j.1468-0017.2007.00302.x
 
@@ -583,11 +580,11 @@ For another example, see Killen & Dahl (2018: 21).
 
 [^rawls-1971]: Rawls, John, 1971, *A Theory of Justice*. Cambridge, MA, Harvard University Press.
 
-[^rescorla-2007]: Rescorla, Michael, 2007 [2019], “Convention”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/convention/](https://plato.stanford.edu/archives/sum2019/entries/convention/)>.
+[^rescorla-2007]: Rescorla, Michael, 2007 [2019], “Convention”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/convention/](../c/convention.md)>.
 
 [^rosas-2012]: Rosas, Alejandro, 2012, “Mistakes To Avoid In Attacking The Moral/Conventional Distinction”, in *Baltic International Yearbook of Cognition, Logic and Communication*, 7(*Morality and the Cognitive Sciences*): art. 8. doi:10.4148/biyclc.v7i0.1779
 
-[^rosati-2016]: Rosati, Connie S., 2016, “Moral Motivation”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/moral-motivation/](https://plato.stanford.edu/archives/win2016/entries/moral-motivation/)>.
+[^rosati-2016]: Rosati, Connie S., 2016, “Moral Motivation”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/moral-motivation/](../m/moral-motivation.md)>.
 
 [^roskies-2003]: Roskies, Adina, 2003, “Are Ethical Judgments Intrinsically Motivational? Lessons from ‘Acquired Sociopathy’”, *Philosophical Psychology*, 16(1): 51–66. doi:10.1080/0951508032000067743
 

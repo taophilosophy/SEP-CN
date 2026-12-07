@@ -1,4 +1,5 @@
 # Epistemological Problems of Memory
+
 **First published Mon Mar 27, 2023**
 
 *Frise, Matthew*
@@ -13,7 +14,7 @@ The epistemology of memory has been the epistemology of human memory. It’s the
 
 ### 1.1 Human Memory
 
-Human memory is not one but several things or systems (Michaelian 2011c). The systems play different roles, most of which we might call “remembering”, even though the remembering may vary notably from one system to the next. Some memory systems also help us imagine possibilities or think about the future, however. As the entry on memory already taxonomizes human memory systems in detail, this entry will not. It will, however, briefly overview some of them. Psychologists and philosophers often distinguish declarative from non-declarative memory, which may roughly differentiate memory for accessible information from memory for everything else. Declarative memory includes episodic and semantic memory (Tulving 1972). How best to divide episodic and semantic memory turns out to be delicate and controversial. But they at least superficially differ in many ways, including in their characteristic content. To simplify: the content of semantic memory is propositional, while the content of episodic memory is (a representation of) an event from the rememberer’s past. Your friend might remember *that* a strange event took place recently, because you told her so. But despite your telling, she is in no position to remember *the event*. Here, she is the rememberer, and the event was in your personal past, not hers.
+Human memory is not one but several things or systems (Michaelian 2011c). The systems play different roles, most of which we might call “remembering”, even though the remembering may vary notably from one system to the next. Some memory systems also help us imagine possibilities or think about the future, however. As the entry on [memory](../m/memory.md) already taxonomizes human memory systems in detail, this entry will not. It will, however, briefly overview some of them. Psychologists and philosophers often distinguish declarative from non-declarative memory, which may roughly differentiate memory for accessible information from memory for everything else. Declarative memory includes episodic and semantic memory (Tulving 1972). How best to divide episodic and semantic memory turns out to be delicate and controversial. But they at least superficially differ in many ways, including in their characteristic content. To simplify: the content of semantic memory is propositional, while the content of episodic memory is (a representation of) an event from the rememberer’s past. Your friend might remember *that* a strange event took place recently, because you told her so. But despite your telling, she is in no position to remember *the event*. Here, she is the rememberer, and the event was in your personal past, not hers.
 
 The epistemology of memory has focused on declarative memory, perhaps to no one’s surprise. Epistemology is the philosophical study of knowledge and of what makes believing reasonable. The epistemology of memory examines memory’s role in this. Epistemology covers most often the kinds of knowledge and reasonable believing that pertain to accessible information. Declarative memory seems more relevant here than non-declarative. Moreover, since epistemology covers most often the kinds of knowledge and reasonable believing that have propositional content, semantic memory seems more relevant here than episodic. The line from remembering that *p* to knowing that *p* makes fewer corkscrews than the line from remembering some event concerning *p* to knowing that *p*. Consequently, semantic memory has dominated the epistemology of memory. But in the last few decades, episodic memory has stolen the show in the broader philosophy of memory. It’s safe to bet that a renaissance in the epistemology of episodic memory is not far off.
 
@@ -23,7 +24,7 @@ This may seem to suggest that memory’s role in our knowing and reasonably beli
 
 ### 1.2 Theories of memory
 
-A theory of memory is roughly a theory of how memory works or of what remembering consists in. Almost no theories of memory are essentially epistemological. Almost none require any discussion of epistemology. For that reason, this entry will say little about theories of memory (but see entry on memory). One unique theory of memory, however, merits coverage here: the epistemic theory of memory. Why? For one, it is essentially epistemological. And for another, it stands apart from what most of this entry will focus on. Section 2 covers theories that, in a way, use memory to illuminate epistemology, and epistemology to illuminate memory’s *epistemic power*. The theories comment on the conditions in which memory provides or cannot provide some epistemic good, and why. The epistemic theory of memory, however, uses epistemology to illuminate the memory’s *nature*. Rather than explain knowing in terms of remembering, the epistemic theory explains remembering in terms of knowing.
+A theory of memory is roughly a theory of how memory works or of what remembering consists in. Almost no theories of memory are essentially epistemological. Almost none require any discussion of epistemology. For that reason, this entry will say little about theories of memory (but see entry on [memory](../m/memory.md)). One unique theory of memory, however, merits coverage here: the epistemic theory of memory. Why? For one, it is essentially epistemological. And for another, it stands apart from what most of this entry will focus on. Section 2 covers theories that, in a way, use memory to illuminate epistemology, and epistemology to illuminate memory’s *epistemic power*. The theories comment on the conditions in which memory provides or cannot provide some epistemic good, and why. The epistemic theory of memory, however, uses epistemology to illuminate the memory’s *nature*. Rather than explain knowing in terms of remembering, the epistemic theory explains remembering in terms of knowing.
 
 The epistemic theory places an epistemic necessary condition on remembering. More specifically, propositional remembering requires knowing (Anscombe 1981; Ayer 1956; Audi 2002; Locke 1971; Malcolm 1963; Moon 2013; Owens 2000; Pappas 1980; Williamson 2000). Any subject who remembers that *p* knows that *p*. This theory can lift a lantern to the nature of remembering, as it implies that every necessary condition for knowing is also one for remembering. If knowing requires believing, remembering requires it too. If knowing requires truth, so does remembering. And so on.
 
@@ -47,21 +48,21 @@ We seem to have epistemic justification for much of what we believe. And memory 
 
 One way to illuminate memory’s justificatory role is to turn the spotlight to the structure of justification. Some of what we justifiedly believe helps us justifiedly believe other things. But, according to foundationalism, not all that justifies stands in need of justification itself. There are foundations for our justification, places where we need look for no further support. If there is foundational justification, memory might provide some of it. Perhaps memory is not relevantly different from perception, which is a good candidate for being a basic source of justification. Visual perception provides justification for believing how spatially distant things are. Memory simply provides justification for believing how temporally distant things are (Taylor 1956).
 
-Or memory might not provide foundational support. Instead all support it gives might come from other justifiers; it does not sit at the bottom of the structure. Most contemporary epistemology accepts foundationalism (see entry on foundationalist theories of justification). So, several sections below help locate memory in the foundationalist structure. But there are alternatives to foundationalism.
+Or memory might not provide foundational support. Instead all support it gives might come from other justifiers; it does not sit at the bottom of the structure. Most contemporary epistemology accepts foundationalism (see entry on [foundationalist theories of justification](../j/justep-foundational.md)). So, several sections below help locate memory in the foundationalist structure. But there are alternatives to foundationalism.
 
-One alternative is coherentism, according to which, roughly, a belief is justified if and only if it coheres with other beliefs (see entry on coherentist theories of justification). Beliefs that fit together well are mutually supporting, or supporting as a set. Coherentism is not as popular as it once was, but still has some advocates (Poston 2014). But even if coherentism is false, coherence relations may still matter for justification. Coherence might not create justification, but it may increase any already present (Lewis 1946). Thanks to memory you might have several beliefs that all fit together. If these beliefs are already justified, their fitting together could boost their justification. And even if coherence does not help, incoherence may hurt (Audi 1995; Olsson 2017). A poor fit among recollections might eliminate justification that memory would otherwise help provide.
+One alternative is coherentism, according to which, roughly, a belief is justified if and only if it coheres with other beliefs (see entry on [coherentist theories of justification](../j/justep-coherence.md)). Beliefs that fit together well are mutually supporting, or supporting as a set. Coherentism is not as popular as it once was, but still has some advocates (Poston 2014). But even if coherentism is false, coherence relations may still matter for justification. Coherence might not create justification, but it may increase any already present (Lewis 1946). Thanks to memory you might have several beliefs that all fit together. If these beliefs are already justified, their fitting together could boost their justification. And even if coherence does not help, incoherence may hurt (Audi 1995; Olsson 2017). A poor fit among recollections might eliminate justification that memory would otherwise help provide.
 
 ### 2.2 Internalism and Externalism
 
 Learning can be understood as gaining evidence. And we seem to keep some evidence over time. Presumably it is memory that does this keeping. A natural way of understanding how memory helps us have justification centers on the evidence we have thanks to memory. This fits well with internalism about epistemic justification. Internalism says a subject’s justification is settled by her mental life. Mentally identical subjects will be equally justified in having the same doxastic attitudes toward the same propositions. Memory is part of the mental life. We needn’t look beyond the evidence memory provides to see how it helps us have justification.
 
-Contrast internalism with externalism about epistemic justification, which says non-mental factors can result in differences in justification, even among mentally identical subjects (see entry on internalist vs. externalist conceptions of epistemic justification). According to externalism, something contingent that makes no difference to a subject’s mental life can make a difference to her justification. Her memory may tend to err, for example. This tendency has to do with facts external to the mind—facts about how for instance the past was. Perhaps if memory is to provide justification, it will tend to get these facts right.
+Contrast internalism with externalism about epistemic justification, which says non-mental factors can result in differences in justification, even among mentally identical subjects (see entry on [internalist vs. externalist conceptions of epistemic justification](../j/justep-intext.md)). According to externalism, something contingent that makes no difference to a subject’s mental life can make a difference to her justification. Her memory may tend to err, for example. This tendency has to do with facts external to the mind—facts about how for instance the past was. Perhaps if memory is to provide justification, it will tend to get these facts right.
 
 #### 2.2.1 The Problem of Forgotten Evidence
 
 A few apparent epistemological problems of memory may favor externalism over internalism. One of these is the problem of forgotten evidence (Goldman 1999; Harman 1986; Owens 1999; Pappas 1980; see also Frise 2015 [Other Internet Resources]; Huemer 1999; Madison 2017; McCain 2015). We tend to use evidence when forming justified beliefs. But we also tend to forget this evidence, even while continuing to believe. Pappas (1983: 266 n.1) thinks “one typically loses one’s original justification”. When the originally justified belief is kept but the original evidence for it is not, its justification might be replaced by other justification, or lost and not replaced, or not lost at all. In many cases it is intuitive that the kept belief is still justified one way or another. The problem of forgotten evidence is that of explaining how this could be.
 
-Some externalist theories seem to have an explanation readily available. One such theory is process reliabilism (see entry on reliabilist epistemology). Very roughly, it says a belief’s justification depends on the reliability of the process that forms or keeps the belief. Memory seems relevantly reliable. Even if a subject forgets her original evidence for a belief that was originally justified and that she keeps, she may keep the belief due to a reliable memory process. Reliabilism appears able to explain how the belief is still justified—it’s because of the memory process’s reliability.
+Some externalist theories seem to have an explanation readily available. One such theory is process reliabilism (see entry on [reliabilist epistemology](../r/reliabilism.md)). Very roughly, it says a belief’s justification depends on the reliability of the process that forms or keeps the belief. Memory seems relevantly reliable. Even if a subject forgets her original evidence for a belief that was originally justified and that she keeps, she may keep the belief due to a reliable memory process. Reliabilism appears able to explain how the belief is still justified—it’s because of the memory process’s reliability.
 
 But internalist theories have other resources. A subject may have forgotten her original evidence, but memory could still provide her with something that justifies a belief she has kept and that was originally justified: seeming recollection. A subject who seems to recollect that *p* has prima facie justification for believing that *p* (Pollock 1986). (Prima facie justification is an epistemic good that suffices for overall justification, as long as the subject has no reason to doubt the belief or its justification). If that’s right, seeming recollection could provide justification even in a case of forgotten evidence. This recollection is a part of the mental life, so internalism can appeal to it in solving the problem of forgotten evidence.
 
@@ -79,7 +80,7 @@ Seeming recollection apparently does not solve the problem of stored beliefs. Bu
 
 It is controversial whether recollective dispositions justify. McGrath (2007) argues they do not, for if they do, it follows there is justification in some cases of forgetting where intuitively there is no justification. Kelly (2016) argues that what matters for justification is not a recollective disposition, but instead remembering, and not all remembering involves a recollective disposition. Frise (2017a) argues that it is insufficiently clear just when a subject has a recollective disposition, and also that in some cases in which a subject is disposed to recall that *p*, the justified attitude for her toward *p* is nonetheless suspending judgment rather than believing. McGrath (2016) and Senor (1993) press a more basic question: exactly why is a disposition to recollect justifying evidence?
 
-Not all attempts to solve the problem of stored beliefs appeal to recollective dispositions or even to the reliability of the processes that keep stored beliefs. One potential way out is neutral between internalism and externalism. It denies there are stored beliefs at all, so there is no justification of stored beliefs to account for. Frise (2018a) argues that if representationalism—a leading theory on the nature of belief—is true, then we have no stored beliefs. This is because human memory turns out not to function in the ways required for storing beliefs. According to representationalism, believing that *p* requires bearing a special relation to a mental representation that *p* (see entry on belief). Frise argues human memory does not store many representations, and that our relation to stored representations is generally underdetermined. Representationalism may be false. But if true, the problem of stored beliefs is illusory.
+Not all attempts to solve the problem of stored beliefs appeal to recollective dispositions or even to the reliability of the processes that keep stored beliefs. One potential way out is neutral between internalism and externalism. It denies there are stored beliefs at all, so there is no justification of stored beliefs to account for. Frise (2018a) argues that if representationalism—a leading theory on the nature of belief—is true, then we have no stored beliefs. This is because human memory turns out not to function in the ways required for storing beliefs. According to representationalism, believing that *p* requires bearing a special relation to a mental representation that *p* (see entry on [belief](../b/belief.md)). Frise argues human memory does not store many representations, and that our relation to stored representations is generally underdetermined. Representationalism may be false. But if true, the problem of stored beliefs is illusory.
 
 #### 2.2.3 The Problem of Forgotten Defeat
 
@@ -181,13 +182,13 @@ This section continues to explore memory’s relationship to justification and o
 
 ### 3.1 Testimony and Memory
 
-Memory may have a special connection to testimony (see entry on epistemological problems of testimony). There is debate about whether the two have similar epistemic functions (Burge 1993; Lackey 2005; Malmgren 2006). Supposing they do, it is a further question what those functions are. Perhaps neither generates knowledge or certain other epistemic goods (Audi 1997). It could be that a speaker’s testimony can pass on knowledge to a hearer, but cannot create knowledge for the hearer when the speaker lacks it. In a way, testimony is not a foundational source of knowledge or justification. If preservationism (as anti-generativism) is true, memory is not a source either. Or, perhaps both can generate knowledge. Or, perhaps memory and testimony simply have distinct epistemic functions.
+Memory may have a special connection to testimony (see entry on [epistemological problems of testimony](../t/testimony-episprob.md)). There is debate about whether the two have similar epistemic functions (Burge 1993; Lackey 2005; Malmgren 2006). Supposing they do, it is a further question what those functions are. Perhaps neither generates knowledge or certain other epistemic goods (Audi 1997). It could be that a speaker’s testimony can pass on knowledge to a hearer, but cannot create knowledge for the hearer when the speaker lacks it. In a way, testimony is not a foundational source of knowledge or justification. If preservationism (as anti-generativism) is true, memory is not a source either. Or, perhaps both can generate knowledge. Or, perhaps memory and testimony simply have distinct epistemic functions.
 
 Another possible connection: memory is a kind of testimony. Specifically, memory may merely be testimony to your current self from your past self. Remembering is like reading your own diary. Your justification for believing what you seem to remember depends on your background justification for trusting your prior judgments and trusting memory to indicate these judgments. This parallels a simple view about justification from testimony. Your justification for believing someone’s testimony depends on your background justification for trusting what the testifier believes and trusting this person’s testimony to indicate her beliefs.
 
 The diary view of memory may be wrong. It fits poorly with cases in which a subject recalls two beliefs that originally were unequal in justification but does not recall her original reasons for these beliefs. The diary view of memory here counts the beliefs as equally justified. So it must contend that the reasons for the beliefs have changed, even when it is stipulated that the subject has neither learned nor forgotten anything relevant. The diary view incorrectly treats some testimony from your former self equally (Barnett 2015). Here’s another reason to doubt that memory is a kind of testimony. When memory reports *p*, this is evidence that *p*, rather than evidence about what memory reports (Weatherson 2015). But when a testifier reports *p*, this isn’t evidence that *p*, but rather evidence about what the testifier reports.
 
-It could be that memory has a special connection to testimony, but one that is problematic. Sometimes a subject experiences an event, and afterwards hears misleading testimony about the event. The subject may later incorporate the content of that testimony when constructively recollecting the event, and for that reason form a false belief about the event. This is the much-discussed “misinformation effect” (Loftus 1979 [1996]). Less discussed is the “information effect”. Here, the subject hears accurate testimony about an event she has witnessed, and that testimony shapes how she later reconstructively recollects the event, leading to a true belief. Although the belief is accurate, it’s accuracy may be due to a kind of luck that prevents knowledge; at best this is a “Gettier case” (see entry on the analysis of knowledge). Michaelian (2013) argues that when the information effect occurs, not only does memory’s reliability increase, but knowledge is also still possible. The information effect does not involve *problematic* luck. According to Shanton (2011), constructive recollection in general is unreliable and leads to false belief in a nearby possible world. But she suggests it is more plausible that this recollection can still yield knowledge, than that knowledge requires either reliability or no false belief in close worlds.
+It could be that memory has a special connection to testimony, but one that is problematic. Sometimes a subject experiences an event, and afterwards hears misleading testimony about the event. The subject may later incorporate the content of that testimony when constructively recollecting the event, and for that reason form a false belief about the event. This is the much-discussed “misinformation effect” (Loftus 1979 [1996]). Less discussed is the “information effect”. Here, the subject hears accurate testimony about an event she has witnessed, and that testimony shapes how she later reconstructively recollects the event, leading to a true belief. Although the belief is accurate, it’s accuracy may be due to a kind of luck that prevents knowledge; at best this is a “Gettier case” (see entry on [the analysis of knowledge](../k/knowledge-analysis.md)). Michaelian (2013) argues that when the information effect occurs, not only does memory’s reliability increase, but knowledge is also still possible. The information effect does not involve *problematic* luck. According to Shanton (2011), constructive recollection in general is unreliable and leads to false belief in a nearby possible world. But she suggests it is more plausible that this recollection can still yield knowledge, than that knowledge requires either reliability or no false belief in close worlds.
 
 ### 3.2 Extended Mind
 
@@ -201,7 +202,7 @@ Michaelian (2012b) argues that the metacognitive endorsement mechanism is reliab
 
 ### 3.4 Knowledge-How
 
-This entry has discussed memory and knowledge, but only one type of knowledge. The type is knowledge-that, or propositional knowledge. What is known here is, or has the form of, a proposition. Maria knows that the 49ers should have won Super Bowl LIV, and this is propositional knowledge, or knowledge-that. Another type of knowledge is knowledge-how (see entry on knowledge how). Maria knows how to throw a football. This is knowledge-how.
+This entry has discussed memory and knowledge, but only one type of knowledge. The type is knowledge-that, or propositional knowledge. What is known here is, or has the form of, a proposition. Maria knows that the 49ers should have won Super Bowl LIV, and this is propositional knowledge, or knowledge-that. Another type of knowledge is knowledge-how (see entry on [knowledge how](../k/knowledge-how.md)). Maria knows how to throw a football. This is knowledge-how.
 
 There is much discussion of how these two types of knowledge relate. A standard view is that they are importantly distinct types. A controversial view, however, is that knowledge-how consists in or requires knowledge-that. This view is *intellectualism*. The philosophy and psychology of memory might shed light on how the two types of knowledge relate. There is evidence that the two types rely on distinct memory systems (Michaelian 2011c). Not all knowledge-how involves knowledge-that. Thus, intellectualism appears false. Additionally, memory for how to execute physical actions, or *remembering-how*, appears closely related to knowledge-how. Remembering-how can endure longer than related propositional knowledge, allowing individuals with dementia to retain certain skills (Sutton & Williamson 2014). If remembering-how suffices for knowledge-how, this may be further evidence against intellectualism. The subject has lost the knowledge-that while keeping the relevant knowledge-how.
 
@@ -227,7 +228,7 @@ Inference to the best explanation may also support memory’s conditional reliab
 
 However, even if memory is trustworthy in all ways that matter, the typical person may have an importantly flawed view of how some memory systems work, such that the typical person fails to know via those memory systems (Frise 2022). For instance, our folk understanding of episodic memory fails to appreciate its constructive nature. Leaning on this folk understanding may imperil knowledge of past events from episodic memory, as it is plausible that a subject cannot know that *p* if her justification for believing that *p* essentially depends on a falsehood.
 
-Instead of focusing on memory’s trustworthiness, we might focus on whether a given belief about the past is correct. Russell (1921) points out that all or nearly all our beliefs about the past could be false. We might seem to remember various events and facts about what has occurred. But we might have come to exist just five minutes ago. The apparent past is misleading. Russell’s skeptical hypothesis is similar to skeptical hypotheses concerning other alleged sources of knowledge and justification, such as perception. It is no surprise, then, that many responses to Russell’s skeptical hypothesis parallel responses to skepticism of other sorts (see entry on skepticism).
+Instead of focusing on memory’s trustworthiness, we might focus on whether a given belief about the past is correct. Russell (1921) points out that all or nearly all our beliefs about the past could be false. We might seem to remember various events and facts about what has occurred. But we might have come to exist just five minutes ago. The apparent past is misleading. Russell’s skeptical hypothesis is similar to skeptical hypotheses concerning other alleged sources of knowledge and justification, such as perception. It is no surprise, then, that many responses to Russell’s skeptical hypothesis parallel responses to skepticism of other sorts (see entry on [skepticism](../s/skepticism.md)).
 
 ## References（引用注释）
 
@@ -235,144 +236,140 @@ Instead of focusing on memory’s trustworthiness, we might focus on whether a g
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=memory-episprob). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/memory-episprob/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=memory-episprob&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/memory-episprob/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=memory-episprob" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/memory-episprob/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=memory-episprob&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/memory-episprob/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
-- Adams, Fred, 2011, “Husker Du?”, *Philosophical Studies*, 153(1): 81–94. doi:10.1007/s11098-010-9663-4
-- Annis, David B., 1980, “Memory and Justification”, *Philosophy and Phenomenological Research*, 40(3): 324–333. doi:10.2307/2106396
-- Anscombe, G. E. M., 1981, *Collected Philosophical Papers, Vol. 2: Metaphysics and the Philosophy of Mind*, Minneapolis, MN: University of Minnesota Press.
-- Arango-Muñoz, Santiago, 2013, “Scaffolded Memory and Metacognitive Feelings”, *Review of Philosophy and Psychology*, 4(1): 135–152. doi:10.1007/s13164-012-0124-1
-- –––, 2014, “The Nature of Epistemic Feelings”, *Philosophical Psychology*, 27(2): 193–211. doi:10.1080/09515089.2012.732002
-- Arango-Muñoz, Santiago and Kourken Michaelian, 2014, “Epistemic Feelings, Epistemic Emotions: Review and Introduction to the Focus Section”, *Philosophical Inquiries*, 2(1): 97–122. doi:10.4454/philinq.v2i1.79
-- Audi, Robert, 1995, “Memorial Justification”:, *Philosophical Topics*, 23(1): 31–45. doi:10.5840/philtopics199523123
-- –––, 1997, “The Place of Testimony in the Fabric of Knowledge and Justification”, *American Philosophical Quarterly*, 34(4): 405–422.
-- –––, 2002, “The Sources of Knowledge”, in *The Oxford Handbook of Epistemology*, Paul K. Moser (ed.), Oxford: Oxford University Press, 71–94. doi:10.1093/oxfordhb/9780195301700.003.0003
-- Ayer, A.J., 1956, *The Problem of Knowledge*, London: Macmillan.
-- Barnett, David James, 2015, “Is Memory Merely Testimony from One’s Former Self?”, *The Philosophical Review*, 124(3): 353–392. doi:10.1215/00318108-2895337
-- Bernecker, Sven, 2008, *The Metaphysics of Memory*, Dordrecht: Springer Netherlands. doi:10.1007/978-1-4020-8220-7
-- –––, 2010, *Memory: A Philosophical Study*, Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780199577569.001.0001
-- –––, 2018, “On the Blameworthiness of Forgetting”, in Michaelian, Debus, and Perrin 2018: 241–258 (ch. 12).
-- Bernecker, Sven and Thomas Grundmann, 2019, “Knowledge From Forgetting”, *Philosophy and Phenomenological Research*, 98(3): 525–540. doi:10.1111/phpr.12469
-- Bernecker, Sven and Kourken Michaelian (eds.), 2017, *The Routledge Handbook of Philosophy of Memory*, Abingdon: Routledge. doi:10.4324/9781315687315
-- BonJour, Laurence, 1980, “Externalist Theories of Empirical Knowledge”, *Midwest Studies in Philosophy*, 5: 53–73. doi:10.1111/j.1475-4975.1980.tb00396.x
-- –––, 2016, “Goldman against Internalism”, in McLaughlin and Kornblith 2016: 22–42 (ch. 2). doi:10.1002/9781118609378.ch2
-- Bortolotti, Lisa and Ema Sullivan-Bissett, 2018, “The Epistemic Innocence of Clinical Memory Distortions”, *Mind & Language*, 33(3): 263–279. doi:10.1111/mila.12175
-- Brogaard, Berit, 2017, “Foundationalism”, in Bernecker and Michaelian 2017: 296–309 (ch. 23).
-- Burge, Tyler, 1993, “Content Preservation”, *The Philosophical Review*, 102(4): 457–488. doi:10.2307/2185680
-- –––, 1997, “Interlocution, Perception, and Memory”, *Philosophical Studies*, 86(1): 21–47. doi:10.1023/A:1004261628340
-- –––, 2003, “Memory and Persons”, *The Philosophical Review*, 112(3): 289–337. doi:10.1215/00318108-112-3-289
-- Carter, J. Adam, 2018, “Virtue Epistemology and Extended Cognition”, in *The Routledge Handbook of Virtue Epistemology*, Heather Battaly (ed.), New York: Routledge, 420–432 (ch. 34).
-- Carter, J. Adam and Jesper Kallestrup, 2016, “Extended Cognition and Propositional Memory”, *Philosophy and Phenomenological Research*, 92(3): 691–714. doi:10.1111/phpr.12157
-- Clark, Andy and David Chalmers, 1998, “The Extended Mind”, *Analysis*, 58(1): 7–19. doi:10.1093/analys/58.1.7
-- Cohen, Stewart, 1984, “Justification and Truth”, *Philosophical Studies*, 46(3): 279–295. doi:10.1007/BF00372907
-- Conee, Earl and Richard Feldman, 1998, “The Generality Problem for Reliabilism”, *Philosophical Studies* 89: 1–29.
-- –––, 2011, “Replies”, in Dougherty 2011: 283–323 (ch. 17). doi:10.1093/acprof:oso/9780199563500.003.0018
-- De Brigard, Felipe, 2014, “Is Memory for Remembering? Recollection as a Form of Episodic Hypothetical Thinking”, *Synthese*, 191(2): 155–185. doi:10.1007/s11229-013-0247-7
-- Dogramaci, Sinan, 2015, “Forget and Forgive: A Practical Approach to Forgotten Evidence”, *Ergo, an Open Access Journal of Philosophy*, 2(26): 645–677. doi:10.3998/ergo.12405314.0002.026
-- Dougherty, Trent (ed.), 2011, *Evidentialism and Its Discontents*, Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780199563500.001.0001
-- Feldman, Richard, 1988, “Having Evidence”, in *Philosophical Analysis: A Defense by Example*, David F. Austin (ed.), Dordrecht/Boston: Kluwer, 83–104. doi:10.1007/978-94-009-2909-8_6
-- –––, 2005, “Justification is Internal”, in Steup and Sosa 2005: 270–284.
-- Feldman, Richard and Earl Conee, 2001, “Internalism Defended”, *American Philosophical Quarterly*, 38(1): 1–18.
-- Fernández, Jordi, 2016, “Epistemic Generation in Memory”, *Philosophy and Phenomenological Research*, 92(3): 620–644. doi:10.1111/phpr.12189
-- Frise, Matthew, 2017a, “Internalism and the Problem of Stored Beliefs”, *Erkenntnis*, 82(2): 285–304. doi:10.1007/s10670-016-9817-7
-- –––, 2017b, “Preservationism in the Epistemology of Memory”, *The Philosophical Quarterly*, 67(268): 486–507. doi:10.1093/pq/pqw074
-- –––, 2018a, “Eliminating the Problem of Stored Beliefs”, *American Philosophical Quarterly*, 55(1): 63–79. doi:10.2307/45128599
-- –––, 2018b, “Forgetting”, in Michaelian, Debus, and Perrin 2018: 223–240 (ch. 11).
-- –––, 2018c, “Metacognition As Evidence for Evidentialism”, in *Believing in Accordance with the Evidence: New Essays on Evidentialism*, Kevin McCain (ed.), (Synthese Library 398), Cham: Springer International Publishing, 91–107. doi:10.1007/978-3-319-95993-1_7
-- –––, 2018d, “The Reliability Problem for Reliabilism”, *Philosophical Studies*, 175(4): 923–945. doi:10.1007/s11098-017-0899-0
-- –––, 2021, “Reliabilism’s Memory Loss”, *The Philosophical Quarterly*, 71(3): 565–585. doi:10.1093/pq/pqaa057
-- –––, 2022, “You Don’t Know What Happened”, in *Current Controversies in Philosophy of Memory*, André Sant’Anna, Christopher Jude McCarroll and Kourken Michaelian (eds.), New York: Routledge, 244–259 (ch. 12).
-- Frise, Matthew and Kevin McCain, 2021, “Forgetting Memory Skepticism”, *Philosophy and Phenomenological Research*, 103(2): 253–263. doi:10.1111/phpr.12715
-- Ginet, Carl, 1975, *Knowledge, Perception, and Memory*, Dordrecht/Boston: D. Reidel.
-- Goldman, Alvin I., 1979, “What is Justified Belief?” in *Justification and Knowledge: New Studies in Epistemology*, George S. Pappas (ed.), Boston: D. Reidel, pp. 1–25.
-- –––, 1999, “Internalism Exposed”, *Journal of Philosophy*, 96(6): 271–293. doi:10.2307/2564679
-- –––, 2009, “Internalism, Externalism, and the Architecture of Justification”, *Journal of Philosophy*, 106(6): 309–338.
-- –––, 2011, “Toward a Synthesis of Reliabilism and Evidentialism? Or: Evidentialism’s Troubles, Reliabilism’s Rescue Package”, in Dougherty 2011: 254–280 (ch. 16). doi:10.1093/acprof:oso/9780199563500.003.0017
-- –––, 2016, “Reply to Kelly”, in McLaughlin and Kornblith 2016: 66–68.
-- Greco, John, 2005, “Justification is Not Internal”, in Steup and Sosa 2005: 257–269.
-- Harman, Gilbert, 1986, *Change in View: Principles of Reasoning*, Cambridge, MA: MIT Press.
-- Hasan, Ali, 2021, “The Reliability of Memory: An Argument from the Armchair”, *Episteme*, 18(2): 142–159. doi:10.1017/epi.2019.8
-- Heersmink, Richard and J. Adam Carter, 2020, “The Philosophy of Memory Technologies: Metaphysics, Knowledge, and Values”, *Memory Studies*, 13(4): 416–433. doi:10.1177/1750698017703810
-- Huemer, Michael, 1999, “The Problem of Memory Knowledge”, *Pacific Philosophical Quarterly*, 80(4): 346–357. doi:10.1111/1468-0114.00088
-- Jackson, Alexander, 2011, “Appearances, Rationality, and Justified Belief”, *Philosophy and Phenomenological Research*, 82(3): 564–593. doi:10.1111/j.1933-1592.2011.00493.x
-- James, Steven, 2017, “Epistemic and Non-Epistemic Theories of Remembering”, *Pacific Philosophical Quarterly*, 98(S1): 109–127. doi:10.1111/papq.12157
-- Kelly, Thomas, 2016, “Historical Versus Current Time Slice Theories in Epistemology”, in McLaughlin and Kornblith 2016: 43–65 (ch. 3). doi:10.1002/9781118609378.ch3
-- Lackey, Jennifer, 2005, “Memory as a Generative Epistemic Source”, *Philosophy and Phenomenological Research*, 70(3): 636–658. doi:10.1111/j.1933-1592.2005.tb00418.x
-- –––, 2007, “Why Memory Really *Is* a Generative Epistemic Source: A Reply to Senor”, *Philosophy and Phenomenological Research*, 74(1): 209–219. doi:10.1111/j.1933-1592.2007.00010.x
-- Lai, Changsheng, 2022, “Memory, Knowledge, and Epistemic Luck”, *The Philosophical Quarterly*, 72(4): 896–917. doi:10.1093/pq/pqab064
-- Lewis, C. I., 1946, *An Analysis of Knowledge and Valuation*, La Salle, IL: Open Court.
-- Locke, Don, 1971, *Memory*, (Problems of Philosophy), London: Macmillan. doi:10.1007/978-1-349-00702-8
-- Loftus, Elizabeth F., 1979 [1996], *Eyewitness Testimony*, Cambridge, MA: Harvard University Press. Second edition 1996.
-- Madison, Brent J. C., 2014, “Epistemic Internalism, Justification, and Memory”, *Logos & Episteme*, 5(1): 33–62. doi:10.5840/logos-episteme20145122
-- –––, 2017, “Internalism and Externalism”, in Bernecker and Michaelian 2017: 283–295 (ch. 22).
-- Malcolm, Norman, 1963, *Knowledge and Certainty: Essays and Lectures*, Englewood Cliffs, NJ: Prentice-Hall.
-- Malmgren, Anna-Sara, 2006, “Is There A Priori Knowledge by Testimony?”, *Philosophical Review*, 115(2): 199–241. doi:10.1215/00318108-115-2-199
-- Martin, Michael G. F., 2001, “Out of the Past: Episodic Recall as Retained Acquaintance”, in *Time and Memory: Issues in Philosophy and Psychology*, Christoph Hoerl and Teresa McCormack (eds.), Oxford: Clarendon Press, 257–284 (ch. 10).
-- McCain, Kevin, 2008, “The Virtues of Epistemic Conservatism”, *Synthese*, 164(2): 185–200. doi:10.1007/s11229-007-9222-5
-- –––, 2014, *Evidentialism and Epistemic Justification*, New York: Routledge. doi:10.4324/9781315882390
-- –––, 2015, “Is Forgotten Evidence a Problem for Evidentialism?”, *The Southern Journal of Philosophy*, 53(4): 471–480. doi:10.1111/sjp.12152
-- –––, 2019, “Epistemic Conservatism and the Basing Relation”, in *Well-Founded Belief: New Essays on the Epistemic Basing Relation*, J. Adam Carter and Patrick Bondy (eds.), New York: Routledge, pp. 210–214 (ch. 11).
-- McGrath, Matthew, 2007, “Memory and Epistemic Conservatism”, *Synthese*, 157(1): 1–24. doi:10.1007/s11229-006-0011-3
-- –––, 2016, “The Justification of Memory Beliefs: Evidentialism, Reliabilism, Conservatism”, in McLaughlin and Kornblith 2016: 69–87 (ch. 4). doi:10.1002/9781118609378.ch4
-- McLaughlin, Brian P. and Hilary Kornblith (eds.), 2016, *Goldman and His Critics*, (Philosophers and Their Critics), Malden, MA: Wiley Blackwell. doi:10.1002/9781118609378
-- Michaelian, Kourken, 2011a, “The Epistemology of Forgetting”, *Erkenntnis*, 74(3): 399–424. doi:10.1007/s10670-010-9232-4
-- –––, 2011b, “Generative Memory”, *Philosophical Psychology*, 24(3): 323–342. doi:10.1080/09515089.2011.559623
-- –––, 2011c, “Is Memory a Natural Kind?”, *Memory Studies*, 4(2): 170–189. doi:10.1177/1750698010374287
-- –––, 2012a, “Is External Memory Memory? Biological Memory and Extended Mind”, *Consciousness and Cognition*, 21(3): 1154–1165. doi:10.1016/j.concog.2012.04.008
-- –––, 2012b, “Metacognition and Endorsement”, *Mind & Language*, 27(3): 284–307. doi:10.1111/j.1468-0017.2012.01445.x
-- –––, 2012c, “(Social) Metacognition and (Self-) Trust”, *Review of Philosophy and Psychology* 3(4): 481–514.
-- –––, 2013, “The Information Effect: Constructive Memory, Testimony, and Epistemic Luck”, *Synthese*, 190(12): 2429–2456. doi:10.1007/s11229-011-9992-7
-- –––, 2016, *Mental Time Travel: Episodic Memory and Our Knowledge of the Personal Past*, (Life and Mind : Philosophical Issues in Biology and Psychology), Cambridge, MA: The MIT Press. doi:10.7551/mitpress/10591.001.0001
-- Michaelian, Kourken, Dorothea Debus, and Denis Perrin (eds.), 2018, *New Directions in the Philosophy of Memory*, (Routledge Studies in Contemporary Philosophy), New York: Routledge. doi:10.4324/9781315159591
-- Moon, Andrew, 2012a, “Knowing Without Evidence”, *Mind*, 121(482): 309–331. doi:10.1093/mind/fzs048
-- –––, 2012b, “Three Forms of Internalism and the New Evil Demon Problem”, *Episteme*, 9(4): 345–360. doi:10.1017/epi.2012.26
-- –––, 2013, “Remembering Entails Knowing”, *Synthese*, 190(14): 2717–2729. doi:10.1007/s11229-012-0065-3
-- –––, 2017, “Skepticism and Memory”, in Bernecker and Michaelian 2017: 335–347 (ch. 26).
-- Moss, Sarah, 2015, “Time–Slice Epistemology and Action under Indeterminacy”, in *Oxford Studies in Epistemology Volume 5*, Tamar Szabó Gendler and John Hawthorne (eds.), Oxford: Oxford University Press, 172–194. doi:10.1093/acprof:oso/9780198722762.003.0006
-- Naylor, Andrew, 2012, “Belief from the Past”, *European Journal of Philosophy*, 20(4): 598–620. doi:10.1111/j.1468-0378.2010.00423.x
-- –––, 2015, “Justification and Forgetting”, *Pacific Philosophical Quarterly*, 96(3): 372–391. doi:10.1111/papq.12076
-- Olsson, Erik J., 2017, “Coherentism”, in Bernecker and Michaelian 2017: 310–322 (ch. 24).
-- Owens, David, 1996, “A Lockean Theory of Memory Experience”, *Philosophy and Phenomenological Research*, 56(2): 319–332. doi:10.2307/2108522
-- –––, 1999, “The Authority of Memory”, *European Journal of Philosophy*, 7(3): 312–329. doi:10.1111/1468-0378.00091
-- –––, 2000, *Reason without Freedom: The Problem of Epistemic Normativity*, (International Library of Philosophy), London/New York: Routledge. doi:10.4324/9780203464601
-- Pappas, George S., 1980, “Lost Justification”, *Midwest Studies in Philosophy*, 5: 127–134. doi:10.1111/j.1475-4975.1980.tb00400.x
-- –––, 1983, “Ongoing Knowledge”, *Synthese*, 55(2): 253–267. doi:10.1007/BF00485071
-- –––, 1987, “Suddenly He Knows”, in *The Possibility of Knowledge: Nozick and His Critics*, Steven Luper (ed.), Totowa, NJ: Rowman & Littlefield.
-- Piazza, Tommaso, 2009, “Evidentialism and the Problem of Stored Beliefs”, *Philosophical Studies*, 145(2): 311–324. doi:10.1007/s11098-008-9233-1
-- Pollock, John, 1986, *Contemporary Theories of Knowledge*, Totowa, NJ: Rowman & Littlefield.
-- Poston, Ted, 2014, *Reason and Explanation: A Defense of Explanatory Coherentism*, London: Palgrave Macmillan UK. doi:10.1057/9781137012265
-- Proust, Joëlle, 2013, *The Philosophy of Metacognition: Mental Agency and Self-Awareness*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199602162.001.0001
-- Puddifoot, Katherine and Lisa Bortolotti, 2019, “Epistemic Innocence and the Production of False Memory Beliefs”, *Philosophical Studies*, 176(3): 755–780. doi:10.1007/s11098-018-1038-2
-- Russell, Bertrand, 1921, *The Analysis of Mind*, London: George Allen & Unwin.
-- Sakuragi, Shin, 2013, “Propositional Memory and Knowledge”, *Logos & Episteme*, 4(1): 69–83. doi:10.5840/logos-episteme20134140
-- Salvaggio, Mary, 2018, “The Justification of Reconstructive and Reproductive Memory Beliefs”, *Philosophical Studies*, 175(3): 649–663. doi:10.1007/s11098-017-0886-5
-- Schacter, Daniel L., 1996, *Searching for Memory: The Brain, the Mind, and the Past*, New York: Basic Books.
-- –––, 2001, *The Seven Sins of Memory: How the Mind Forgets and Remembers*, Boston: Houghton Mifflin Harcourt.
-- Schroer, Robert, 2008, “Memory Foundationalism and the Problem of Unforgotten Carelessness”, *Pacific Philosophical Quarterly*, 89(1): 74–85. doi:10.1111/j.1468-0114.2008.00310.x
-- Senor, Thomas D., 1993, “Internalistic Foundationalism and the Justification of Memory Belief”, *Synthese*, 94(3): 453–476. doi:10.1007/BF01064489
-- –––, 2007, “Preserving Preservationism: A Reply to Lackey”, *Philosophy and Phenomenological Research*, 74(1): 199–208. doi:10.1111/j.1933-1592.2007.00009.x
-- –––, 2010, “Memory”, in *A Companion to Epistemology*, second edition, Jonathan Dancy, Ernest Sosa, and Matthias Steup (eds.), Malden, MA: Wiley-Blackwell, 520–524.
-- –––, 2017, “Preservation and Generation”, in Bernecker and Michaelian 2017: 323–334 (ch. 25).
-- Shanton, Karen, 2011, “Memory, Knowledge and Epistemic Competence”, *Review of Philosophy and Psychology*, 2(1): 89–104. doi:10.1007/s13164-010-0038-8
-- Shoemaker, Sydney, 1967, “Memory”, in *The Encyclopedia of Philosophy* (Vol. 5), Paul Edwards (ed.), New York: Macmillan.
-- Steup, Matthias and Ernest Sosa (eds.), 2005, *Contemporary Debates in Epistemology*, (Contemporary Debates in Philosophy 3), Malden, MA: Blackwell.
-- Sutton, John and Kellie Williamson, 2014, “Embodied Remembering”, in *The Routledge Handbook of Embodied Cognition*, Lawrence Shapiro (ed.), Abingdon: Routledge, 315–325.
-- Taylor, Richard, 1956, “The ‘Justification’ of Memories and the Analogy of Vision”, *The Philosophical Review*, 65(2): 192–205. doi:10.2307/2182831
-- Teroni, Fabrice, 2014, “The Epistemological Disunity of Memory”, in *Mind, Values, and Metaphysics: Philosophical Essays in Honor of Kevin Mulligan, Volume 2*, Anne Reboul (ed.), Cham: Springer International Publishing, 183–202. doi:10.1007/978-3-319-05146-8_12
-- –––, 2018, “On Seeming to Remember”, in Michaelian, Debus, and Perrin 2018: 329–345 (ch. 17).
-- Tulving, Endel, 1972, “Episodic and Semantic Memory”, in *Organization of Memory*, Endel Tulving and Wayne Donaldson (eds.), New York: Academic Press, pp. 381–403.
-- Weatherson, Brian, 2015, “Memory, Belief and Time”, *Canadian Journal of Philosophy*, 45(5–6): 692–715. doi:10.1080/00455091.2015.1125250
-- Williamson, Timothy, 2000, *Knowledge and Its Limits*, Oxford/New York: Oxford University Press. doi:10.1093/019925656X.001.0001
+* Adams, Fred, 2011, “Husker Du?”, *Philosophical Studies*, 153(1): 81–94. doi:10.1007/s11098-010-9663-4
+* Annis, David B., 1980, “Memory and Justification”, *Philosophy and Phenomenological Research*, 40(3): 324–333. doi:10.2307/2106396
+* Anscombe, G. E. M., 1981, *Collected Philosophical Papers, Vol. 2: Metaphysics and the Philosophy of Mind*, Minneapolis, MN: University of Minnesota Press.
+* Arango-Muñoz, Santiago, 2013, “Scaffolded Memory and Metacognitive Feelings”, *Review of Philosophy and Psychology*, 4(1): 135–152. doi:10.1007/s13164-012-0124-1
+* –––, 2014, “The Nature of Epistemic Feelings”, *Philosophical Psychology*, 27(2): 193–211. doi:10.1080/09515089.2012.732002
+* Arango-Muñoz, Santiago and Kourken Michaelian, 2014, “Epistemic Feelings, Epistemic Emotions: Review and Introduction to the Focus Section”, *Philosophical Inquiries*, 2(1): 97–122. doi:10.4454/philinq.v2i1.79
+* Audi, Robert, 1995, “Memorial Justification”:, *Philosophical Topics*, 23(1): 31–45. doi:10.5840/philtopics199523123
+* –––, 1997, “The Place of Testimony in the Fabric of Knowledge and Justification”, *American Philosophical Quarterly*, 34(4): 405–422.
+* –––, 2002, “The Sources of Knowledge”, in *The Oxford Handbook of Epistemology*, Paul K. Moser (ed.), Oxford: Oxford University Press, 71–94. doi:10.1093/oxfordhb/9780195301700.003.0003
+* Ayer, A.J., 1956, *The Problem of Knowledge*, London: Macmillan.
+* Barnett, David James, 2015, “Is Memory Merely Testimony from One’s Former Self?”, *The Philosophical Review*, 124(3): 353–392. doi:10.1215/00318108-2895337
+* Bernecker, Sven, 2008, *The Metaphysics of Memory*, Dordrecht: Springer Netherlands. doi:10.1007/978-1-4020-8220-7
+* –––, 2010, *Memory: A Philosophical Study*, Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780199577569.001.0001
+* –––, 2018, “On the Blameworthiness of Forgetting”, in Michaelian, Debus, and Perrin 2018: 241–258 (ch. 12).
+* Bernecker, Sven and Thomas Grundmann, 2019, “Knowledge From Forgetting”, *Philosophy and Phenomenological Research*, 98(3): 525–540. doi:10.1111/phpr.12469
+* Bernecker, Sven and Kourken Michaelian (eds.), 2017, *The Routledge Handbook of Philosophy of Memory*, Abingdon: Routledge. doi:10.4324/9781315687315
+* BonJour, Laurence, 1980, “Externalist Theories of Empirical Knowledge”, *Midwest Studies in Philosophy*, 5: 53–73. doi:10.1111/j.1475-4975.1980.tb00396.x
+* –––, 2016, “Goldman against Internalism”, in McLaughlin and Kornblith 2016: 22–42 (ch. 2). doi:10.1002/9781118609378.ch2
+* Bortolotti, Lisa and Ema Sullivan-Bissett, 2018, “The Epistemic Innocence of Clinical Memory Distortions”, *Mind & Language*, 33(3): 263–279. doi:10.1111/mila.12175
+* Brogaard, Berit, 2017, “Foundationalism”, in Bernecker and Michaelian 2017: 296–309 (ch. 23).
+* Burge, Tyler, 1993, “Content Preservation”, *The Philosophical Review*, 102(4): 457–488. doi:10.2307/2185680
+* –––, 1997, “Interlocution, Perception, and Memory”, *Philosophical Studies*, 86(1): 21–47. doi:10.1023/A:1004261628340
+* –––, 2003, “Memory and Persons”, *The Philosophical Review*, 112(3): 289–337. doi:10.1215/00318108-112-3-289
+* Carter, J. Adam, 2018, “Virtue Epistemology and Extended Cognition”, in *The Routledge Handbook of Virtue Epistemology*, Heather Battaly (ed.), New York: Routledge, 420–432 (ch. 34).
+* Carter, J. Adam and Jesper Kallestrup, 2016, “Extended Cognition and Propositional Memory”, *Philosophy and Phenomenological Research*, 92(3): 691–714. doi:10.1111/phpr.12157
+* Clark, Andy and David Chalmers, 1998, “The Extended Mind”, *Analysis*, 58(1): 7–19. doi:10.1093/analys/58.1.7
+* Cohen, Stewart, 1984, “Justification and Truth”, *Philosophical Studies*, 46(3): 279–295. doi:10.1007/BF00372907
+* Conee, Earl and Richard Feldman, 1998, “The Generality Problem for Reliabilism”, *Philosophical Studies* 89: 1–29.
+* –––, 2011, “Replies”, in Dougherty 2011: 283–323 (ch. 17). doi:10.1093/acprof:oso/9780199563500.003.0018
+* De Brigard, Felipe, 2014, “Is Memory for Remembering? Recollection as a Form of Episodic Hypothetical Thinking”, *Synthese*, 191(2): 155–185. doi:10.1007/s11229-013-0247-7
+* Dogramaci, Sinan, 2015, “Forget and Forgive: A Practical Approach to Forgotten Evidence”, *Ergo, an Open Access Journal of Philosophy*, 2(26): 645–677. doi:10.3998/ergo.12405314.0002.026
+* Dougherty, Trent (ed.), 2011, *Evidentialism and Its Discontents*, Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780199563500.001.0001
+* Feldman, Richard, 1988, “Having Evidence”, in *Philosophical Analysis: A Defense by Example*, David F. Austin (ed.), Dordrecht/Boston: Kluwer, 83–104. doi:10.1007/978-94-009-2909-8_6
+* –––, 2005, “Justification is Internal”, in Steup and Sosa 2005: 270–284.
+* Feldman, Richard and Earl Conee, 2001, “Internalism Defended”, *American Philosophical Quarterly*, 38(1): 1–18.
+* Fernández, Jordi, 2016, “Epistemic Generation in Memory”, *Philosophy and Phenomenological Research*, 92(3): 620–644. doi:10.1111/phpr.12189
+* Frise, Matthew, 2017a, “Internalism and the Problem of Stored Beliefs”, *Erkenntnis*, 82(2): 285–304. doi:10.1007/s10670-016-9817-7
+* –––, 2017b, “Preservationism in the Epistemology of Memory”, *The Philosophical Quarterly*, 67(268): 486–507. doi:10.1093/pq/pqw074
+* –––, 2018a, “Eliminating the Problem of Stored Beliefs”, *American Philosophical Quarterly*, 55(1): 63–79. doi:10.2307/45128599
+* –––, 2018b, “Forgetting”, in Michaelian, Debus, and Perrin 2018: 223–240 (ch. 11).
+* –––, 2018c, “Metacognition As Evidence for Evidentialism”, in *Believing in Accordance with the Evidence: New Essays on Evidentialism*, Kevin McCain (ed.), (Synthese Library 398), Cham: Springer International Publishing, 91–107. doi:10.1007/978-3-319-95993-1_7
+* –––, 2018d, “The Reliability Problem for Reliabilism”, *Philosophical Studies*, 175(4): 923–945. doi:10.1007/s11098-017-0899-0
+* –––, 2021, “Reliabilism’s Memory Loss”, *The Philosophical Quarterly*, 71(3): 565–585. doi:10.1093/pq/pqaa057
+* –––, 2022, “You Don’t Know What Happened”, in *Current Controversies in Philosophy of Memory*, André Sant’Anna, Christopher Jude McCarroll and Kourken Michaelian (eds.), New York: Routledge, 244–259 (ch. 12).
+* Frise, Matthew and Kevin McCain, 2021, “Forgetting Memory Skepticism”, *Philosophy and Phenomenological Research*, 103(2): 253–263. doi:10.1111/phpr.12715
+* Ginet, Carl, 1975, *Knowledge, Perception, and Memory*, Dordrecht/Boston: D. Reidel.
+* Goldman, Alvin I., 1979, “What is Justified Belief?” in *Justification and Knowledge: New Studies in Epistemology*, George S. Pappas (ed.), Boston: D. Reidel, pp. 1–25.
+* –––, 1999, “Internalism Exposed”, *Journal of Philosophy*, 96(6): 271–293. doi:10.2307/2564679
+* –––, 2009, “Internalism, Externalism, and the Architecture of Justification”, *Journal of Philosophy*, 106(6): 309–338.
+* –––, 2011, “Toward a Synthesis of Reliabilism and Evidentialism? Or: Evidentialism’s Troubles, Reliabilism’s Rescue Package”, in Dougherty 2011: 254–280 (ch. 16). doi:10.1093/acprof:oso/9780199563500.003.0017
+* –––, 2016, “Reply to Kelly”, in McLaughlin and Kornblith 2016: 66–68.
+* Greco, John, 2005, “Justification is Not Internal”, in Steup and Sosa 2005: 257–269.
+* Harman, Gilbert, 1986, *Change in View: Principles of Reasoning*, Cambridge, MA: MIT Press.
+* Hasan, Ali, 2021, “The Reliability of Memory: An Argument from the Armchair”, *Episteme*, 18(2): 142–159. doi:10.1017/epi.2019.8
+* Heersmink, Richard and J. Adam Carter, 2020, “The Philosophy of Memory Technologies: Metaphysics, Knowledge, and Values”, *Memory Studies*, 13(4): 416–433. doi:10.1177/1750698017703810
+* Huemer, Michael, 1999, “The Problem of Memory Knowledge”, *Pacific Philosophical Quarterly*, 80(4): 346–357. doi:10.1111/1468-0114.00088
+* Jackson, Alexander, 2011, “Appearances, Rationality, and Justified Belief”, *Philosophy and Phenomenological Research*, 82(3): 564–593. doi:10.1111/j.1933-1592.2011.00493.x
+* James, Steven, 2017, “Epistemic and Non-Epistemic Theories of Remembering”, *Pacific Philosophical Quarterly*, 98(S1): 109–127. doi:10.1111/papq.12157
+* Kelly, Thomas, 2016, “Historical Versus Current Time Slice Theories in Epistemology”, in McLaughlin and Kornblith 2016: 43–65 (ch. 3). doi:10.1002/9781118609378.ch3
+* Lackey, Jennifer, 2005, “Memory as a Generative Epistemic Source”, *Philosophy and Phenomenological Research*, 70(3): 636–658. doi:10.1111/j.1933-1592.2005.tb00418.x
+* –––, 2007, “Why Memory Really *Is* a Generative Epistemic Source: A Reply to Senor”, *Philosophy and Phenomenological Research*, 74(1): 209–219. doi:10.1111/j.1933-1592.2007.00010.x
+* Lai, Changsheng, 2022, “Memory, Knowledge, and Epistemic Luck”, *The Philosophical Quarterly*, 72(4): 896–917. doi:10.1093/pq/pqab064
+* Lewis, C. I., 1946, *An Analysis of Knowledge and Valuation*, La Salle, IL: Open Court.
+* Locke, Don, 1971, *Memory*, (Problems of Philosophy), London: Macmillan. doi:10.1007/978-1-349-00702-8
+* Loftus, Elizabeth F., 1979 [1996], *Eyewitness Testimony*, Cambridge, MA: Harvard University Press. Second edition 1996.
+* Madison, Brent J. C., 2014, “Epistemic Internalism, Justification, and Memory”, *Logos & Episteme*, 5(1): 33–62. doi:10.5840/logos-episteme20145122
+* –––, 2017, “Internalism and Externalism”, in Bernecker and Michaelian 2017: 283–295 (ch. 22).
+* Malcolm, Norman, 1963, *Knowledge and Certainty: Essays and Lectures*, Englewood Cliffs, NJ: Prentice-Hall.
+* Malmgren, Anna-Sara, 2006, “Is There A Priori Knowledge by Testimony?”, *Philosophical Review*, 115(2): 199–241. doi:10.1215/00318108-115-2-199
+* Martin, Michael G. F., 2001, “Out of the Past: Episodic Recall as Retained Acquaintance”, in *Time and Memory: Issues in Philosophy and Psychology*, Christoph Hoerl and Teresa McCormack (eds.), Oxford: Clarendon Press, 257–284 (ch. 10).
+* McCain, Kevin, 2008, “The Virtues of Epistemic Conservatism”, *Synthese*, 164(2): 185–200. doi:10.1007/s11229-007-9222-5
+* –––, 2014, *Evidentialism and Epistemic Justification*, New York: Routledge. doi:10.4324/9781315882390
+* –––, 2015, “Is Forgotten Evidence a Problem for Evidentialism?”, *The Southern Journal of Philosophy*, 53(4): 471–480. doi:10.1111/sjp.12152
+* –––, 2019, “Epistemic Conservatism and the Basing Relation”, in *Well-Founded Belief: New Essays on the Epistemic Basing Relation*, J. Adam Carter and Patrick Bondy (eds.), New York: Routledge, pp. 210–214 (ch. 11).
+* McGrath, Matthew, 2007, “Memory and Epistemic Conservatism”, *Synthese*, 157(1): 1–24. doi:10.1007/s11229-006-0011-3
+* –––, 2016, “The Justification of Memory Beliefs: Evidentialism, Reliabilism, Conservatism”, in McLaughlin and Kornblith 2016: 69–87 (ch. 4). doi:10.1002/9781118609378.ch4
+* McLaughlin, Brian P. and Hilary Kornblith (eds.), 2016, *Goldman and His Critics*, (Philosophers and Their Critics), Malden, MA: Wiley Blackwell. doi:10.1002/9781118609378
+* Michaelian, Kourken, 2011a, “The Epistemology of Forgetting”, *Erkenntnis*, 74(3): 399–424. doi:10.1007/s10670-010-9232-4
+* –––, 2011b, “Generative Memory”, *Philosophical Psychology*, 24(3): 323–342. doi:10.1080/09515089.2011.559623
+* –––, 2011c, “Is Memory a Natural Kind?”, *Memory Studies*, 4(2): 170–189. doi:10.1177/1750698010374287
+* –––, 2012a, “Is External Memory Memory? Biological Memory and Extended Mind”, *Consciousness and Cognition*, 21(3): 1154–1165. doi:10.1016/j.concog.2012.04.008
+* –––, 2012b, “Metacognition and Endorsement”, *Mind & Language*, 27(3): 284–307. doi:10.1111/j.1468-0017.2012.01445.x
+* –––, 2012c, “(Social) Metacognition and (Self-) Trust”, *Review of Philosophy and Psychology* 3(4): 481–514.
+* –––, 2013, “The Information Effect: Constructive Memory, Testimony, and Epistemic Luck”, *Synthese*, 190(12): 2429–2456. doi:10.1007/s11229-011-9992-7
+* –––, 2016, *Mental Time Travel: Episodic Memory and Our Knowledge of the Personal Past*, (Life and Mind : Philosophical Issues in Biology and Psychology), Cambridge, MA: The MIT Press. doi:10.7551/mitpress/10591.001.0001
+* Michaelian, Kourken, Dorothea Debus, and Denis Perrin (eds.), 2018, *New Directions in the Philosophy of Memory*, (Routledge Studies in Contemporary Philosophy), New York: Routledge. doi:10.4324/9781315159591
+* Moon, Andrew, 2012a, “Knowing Without Evidence”, *Mind*, 121(482): 309–331. doi:10.1093/mind/fzs048
+* –––, 2012b, “Three Forms of Internalism and the New Evil Demon Problem”, *Episteme*, 9(4): 345–360. doi:10.1017/epi.2012.26
+* –––, 2013, “Remembering Entails Knowing”, *Synthese*, 190(14): 2717–2729. doi:10.1007/s11229-012-0065-3
+* –––, 2017, “Skepticism and Memory”, in Bernecker and Michaelian 2017: 335–347 (ch. 26).
+* Moss, Sarah, 2015, “Time–Slice Epistemology and Action under Indeterminacy”, in *Oxford Studies in Epistemology Volume 5*, Tamar Szabó Gendler and John Hawthorne (eds.), Oxford: Oxford University Press, 172–194. doi:10.1093/acprof:oso/9780198722762.003.0006
+* Naylor, Andrew, 2012, “Belief from the Past”, *European Journal of Philosophy*, 20(4): 598–620. doi:10.1111/j.1468-0378.2010.00423.x
+* –––, 2015, “Justification and Forgetting”, *Pacific Philosophical Quarterly*, 96(3): 372–391. doi:10.1111/papq.12076
+* Olsson, Erik J., 2017, “Coherentism”, in Bernecker and Michaelian 2017: 310–322 (ch. 24).
+* Owens, David, 1996, “A Lockean Theory of Memory Experience”, *Philosophy and Phenomenological Research*, 56(2): 319–332. doi:10.2307/2108522
+* –––, 1999, “The Authority of Memory”, *European Journal of Philosophy*, 7(3): 312–329. doi:10.1111/1468-0378.00091
+* –––, 2000, *Reason without Freedom: The Problem of Epistemic Normativity*, (International Library of Philosophy), London/New York: Routledge. doi:10.4324/9780203464601
+* Pappas, George S., 1980, “Lost Justification”, *Midwest Studies in Philosophy*, 5: 127–134. doi:10.1111/j.1475-4975.1980.tb00400.x
+* –––, 1983, “Ongoing Knowledge”, *Synthese*, 55(2): 253–267. doi:10.1007/BF00485071
+* –––, 1987, “Suddenly He Knows”, in *The Possibility of Knowledge: Nozick and His Critics*, Steven Luper (ed.), Totowa, NJ: Rowman & Littlefield.
+* Piazza, Tommaso, 2009, “Evidentialism and the Problem of Stored Beliefs”, *Philosophical Studies*, 145(2): 311–324. doi:10.1007/s11098-008-9233-1
+* Pollock, John, 1986, *Contemporary Theories of Knowledge*, Totowa, NJ: Rowman & Littlefield.
+* Poston, Ted, 2014, *Reason and Explanation: A Defense of Explanatory Coherentism*, London: Palgrave Macmillan UK. doi:10.1057/9781137012265
+* Proust, Joëlle, 2013, *The Philosophy of Metacognition: Mental Agency and Self-Awareness*, Oxford: Oxford University Press. doi:10.1093/acprof:oso/9780199602162.001.0001
+* Puddifoot, Katherine and Lisa Bortolotti, 2019, “Epistemic Innocence and the Production of False Memory Beliefs”, *Philosophical Studies*, 176(3): 755–780. doi:10.1007/s11098-018-1038-2
+* Russell, Bertrand, 1921, *The Analysis of Mind*, London: George Allen & Unwin.
+* Sakuragi, Shin, 2013, “Propositional Memory and Knowledge”, *Logos & Episteme*, 4(1): 69–83. doi:10.5840/logos-episteme20134140
+* Salvaggio, Mary, 2018, “The Justification of Reconstructive and Reproductive Memory Beliefs”, *Philosophical Studies*, 175(3): 649–663. doi:10.1007/s11098-017-0886-5
+* Schacter, Daniel L., 1996, *Searching for Memory: The Brain, the Mind, and the Past*, New York: Basic Books.
+* –––, 2001, *The Seven Sins of Memory: How the Mind Forgets and Remembers*, Boston: Houghton Mifflin Harcourt.
+* Schroer, Robert, 2008, “Memory Foundationalism and the Problem of Unforgotten Carelessness”, *Pacific Philosophical Quarterly*, 89(1): 74–85. doi:10.1111/j.1468-0114.2008.00310.x
+* Senor, Thomas D., 1993, “Internalistic Foundationalism and the Justification of Memory Belief”, *Synthese*, 94(3): 453–476. doi:10.1007/BF01064489
+* –––, 2007, “Preserving Preservationism: A Reply to Lackey”, *Philosophy and Phenomenological Research*, 74(1): 199–208. doi:10.1111/j.1933-1592.2007.00009.x
+* –––, 2010, “Memory”, in *A Companion to Epistemology*, second edition, Jonathan Dancy, Ernest Sosa, and Matthias Steup (eds.), Malden, MA: Wiley-Blackwell, 520–524.
+* –––, 2017, “Preservation and Generation”, in Bernecker and Michaelian 2017: 323–334 (ch. 25).
+* Shanton, Karen, 2011, “Memory, Knowledge and Epistemic Competence”, *Review of Philosophy and Psychology*, 2(1): 89–104. doi:10.1007/s13164-010-0038-8
+* Shoemaker, Sydney, 1967, “Memory”, in *The Encyclopedia of Philosophy* (Vol. 5), Paul Edwards (ed.), New York: Macmillan.
+* Steup, Matthias and Ernest Sosa (eds.), 2005, *Contemporary Debates in Epistemology*, (Contemporary Debates in Philosophy 3), Malden, MA: Blackwell.
+* Sutton, John and Kellie Williamson, 2014, “Embodied Remembering”, in *The Routledge Handbook of Embodied Cognition*, Lawrence Shapiro (ed.), Abingdon: Routledge, 315–325.
+* Taylor, Richard, 1956, “The ‘Justification’ of Memories and the Analogy of Vision”, *The Philosophical Review*, 65(2): 192–205. doi:10.2307/2182831
+* Teroni, Fabrice, 2014, “The Epistemological Disunity of Memory”, in *Mind, Values, and Metaphysics: Philosophical Essays in Honor of Kevin Mulligan, Volume 2*, Anne Reboul (ed.), Cham: Springer International Publishing, 183–202. doi:10.1007/978-3-319-05146-8_12
+* –––, 2018, “On Seeming to Remember”, in Michaelian, Debus, and Perrin 2018: 329–345 (ch. 17).
+* Tulving, Endel, 1972, “Episodic and Semantic Memory”, in *Organization of Memory*, Endel Tulving and Wayne Donaldson (eds.), New York: Academic Press, pp. 381–403.
+* Weatherson, Brian, 2015, “Memory, Belief and Time”, *Canadian Journal of Philosophy*, 45(5–6): 692–715. doi:10.1080/00455091.2015.1125250
+* Williamson, Timothy, 2000, *Knowledge and Its Limits*, Oxford/New York: Oxford University Press. doi:10.1093/019925656X.001.0001
 
 ## Other Internet Resources
 
-- Frise, Matthew J., 2015, [Epistemology of Memory](https://iep.utm.edu/epis-mem/), in J. Fieser & B. Dowden (eds.), *Internet Encyclopedia of Philosophy*.
-- [The “Epistemology of Memory” category on PhilPapers.](https://philpapers.org/browse/epistemology-of-memory) Matthew Frise.
-- Senor, Thomas D., “Epistemological Problems of Memory”, *Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/memory-episprob/](https://plato.stanford.edu/archives/spr2023/entries/memory-episprob/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=memory-episprob).]
+* Frise, Matthew J., 2015, [Epistemology of Memory](https://iep.utm.edu/epis-mem/), in J. Fieser & B. Dowden (eds.), *Internet Encyclopedia of Philosophy*.
+* [The “Epistemology of Memory” category on PhilPapers.](https://philpapers.org/browse/epistemology-of-memory) Matthew Frise.
+* Senor, Thomas D., “Epistemological Problems of Memory”, *Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/memory-episprob/](../m/memory-episprob.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=memory-episprob).]
 
 ## Related Entries
 
-belief | justification, epistemic: coherentist theories of | justification, epistemic: foundationalist theories of | justification, epistemic: internalist vs. externalist conceptions of | knowledge: analysis of | knowledge how | memory | reliabilist epistemology | skepticism | testimony: epistemological problems of
+[belief](../b/belief.md) | [justification, epistemic: coherentist theories of](../j/justep-coherence.md) | [justification, epistemic: foundationalist theories of](../j/justep-foundational.md) | [justification, epistemic: internalist vs. externalist conceptions of](../j/justep-intext.md) | [knowledge: analysis of](../k/knowledge-analysis.md) | [knowledge how](../k/knowledge-how.md) | [memory](../m/memory.md) | [reliabilist epistemology](../r/reliabilism.md) | [skepticism](../s/skepticism.md) | [testimony: epistemological problems of](../t/testimony-episprob.md)

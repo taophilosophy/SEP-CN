@@ -2,17 +2,17 @@
 
 > （《negation》词条补充材料，源：plato.stanford.edu/entries/negation/unary-connective.html）
 
-#### Supplement to Negation
+## Supplement to Negation
 
 ## Additional Conceptions of Negation as a Unary Connective
 
-- 1. Negation as the Routley star
-- 2. Negation as inconsistency
-- 3. Negation as contradictoriness
-- 4. Negation as falsity
-- 5. Negation as cancellation
-- 6. Negation by iteration
-- 7. Perfect negation
+* 1\. Negation as the Routley star
+* 2\. Negation as inconsistency
+* 3\. Negation as contradictoriness
+* 4\. Negation as falsity
+* 5\. Negation as cancellation
+* 6\. Negation by iteration
+* 7\. Perfect negation
 
 ### 1. Negation as the Routley star
 
@@ -40,7 +40,7 @@ Intuitionistic negation is a paradigm case of a negation as inconsistency. The c
 
 ### 3. Negation as contradictoriness
 
-It is often held that syntactically a contradictory pair of formulas is a pair $\{A , \neg A\}$ consisting of a formula $A$ and its negation $\neg A$ (see the entry on contradiction). However, one may also reverse this perspective and try to characterize negation in terms of contradictoriness. This could be a non-trivial task because according to Grimm (2005, 55), on a most conservative account there are “some 240 senses of contradiction.” Moreover, there is the methodological view, emphasized by Humberstone (2019), that it is preferable not to ask what makes $\{A , \neg A\}$a contradictory pair, but to ask what in general makes two formulas $A$ and $B$ contradictories, thereby purifying conditions of contradictoriness of any explicit reference to a unary (negation) connective. Two formulas $A$ and $B$ (or the propositions expressed by them) are then subcontraries with respect to a multiple-conclusion consequence relation, $\Vdash$, if $\varnothing \Vdash \{A, B\}$, and they are contraries if $ \{A, B\} \Vdash \varnothing $. Accordingly, unary connectives *σ* and *κ* are subcontrary-forming, respectively contrary-forming with respect to $\Vdash$ if for any formula $A$, we have $\varnothing \Vdash \{A, \sigma (A) \}$, respectively $ \{A, \kappa(A)\} \Vdash \varnothing $, and a unary connective is contradictory-forming if it is both subcontrary-forming and contrary-forming.
+It is often held that syntactically a contradictory pair of formulas is a pair $\{A , \neg A\}$ consisting of a formula $A$ and its negation $\neg A$ (see the entry on [contradiction](../c/contradiction.md)). However, one may also reverse this perspective and try to characterize negation in terms of contradictoriness. This could be a non-trivial task because according to Grimm (2005, 55), on a most conservative account there are “some 240 senses of contradiction.” Moreover, there is the methodological view, emphasized by Humberstone (2019), that it is preferable not to ask what makes $\{A , \neg A\}$a contradictory pair, but to ask what in general makes two formulas $A$ and $B$ contradictories, thereby purifying conditions of contradictoriness of any explicit reference to a unary (negation) connective. Two formulas $A$ and $B$ (or the propositions expressed by them) are then subcontraries with respect to a multiple-conclusion consequence relation, $\Vdash$, if $\varnothing \Vdash \{A, B\}$, and they are contraries if $ \{A, B\} \Vdash \varnothing $. Accordingly, unary connectives *σ* and *κ* are subcontrary-forming, respectively contrary-forming with respect to $\Vdash$ if for any formula $A$, we have $\varnothing \Vdash \{A, \sigma (A) \}$, respectively $ \{A, \kappa(A)\} \Vdash \varnothing $, and a unary connective is contradictory-forming if it is both subcontrary-forming and contrary-forming.
 
 Nevertheless, one may ask whether there are different conceptions of contradictoriness depending on how conditions of subcontrariety and contrariety are expressed in the object language by means of a negation connective $\neg$ and maybe additional vocabulary.
 
@@ -56,21 +56,7 @@ The subsequent table (notation adjusted) is taken from Wansing 2006 and lists se
 
 In Lenzen 1996 a certain non-derivability condition is suggested as a necessary property of any “real” negation $\neg$, namely that there exists a formula $A$ with $A \not \vdash \neg A$. This condition may be seen as a meta-level counterpart of a classically invalid principle characteristic of connexive logic, viz. Aristotle’s Thesis $\neg (A \rightarrow \neg A)$. A systematic study of negation in the context of multiple-conclusion consequence relations that takes into account non-derivability rules is Marcos 2005, where Lenzen’s condition is supplemented by also requiring that there exists a formula $A$ with $\neg A \not \vdash A$.
 
-|   | $\mathit \{ A, \neg A\}$ *is contradictory iff* | **CPL** | **IPL** | **N3** | **N4** | **MIN** |
-| --- | --- | --- | --- | --- | --- | --- |
-| [1] | $\vdash \neg (A \wedge \neg A )$, $\vdash A \vee \neg A $ | ✓ | – | – | – | – |
-|   | $\vdash \neg (A \wedge \neg A )$, $\vdash \neg A \vee \neg \neg A $ | ✓ | – | – | – | – |
-|   | $\vdash \neg (A \wedge \neg A )$, $\neg \neg A \vdash A $ | ✓ | – | – | – | – |
-|   | $A \vdash \neg \neg A$, $\vdash A \vee \neg A $ | ✓ | – | – | – | – |
-|   | $A \vdash \neg \neg A$, $\vdash \neg A \vee \neg \neg A $ | ✓ | – | – | – | – |
-| [2] | $A \vdash \neg \neg A$, $\vdash \neg (\neg A \wedge \neg \neg A)$ | ✓ | ✓ | – | – | – |
-|   | $A \vdash \neg \neg A$, $\neg \neg A \vdash A$ | ✓ | – | ✓ | ✓ | – |
-|   | $\vdash \neg (\neg A \wedge \neg \neg A)$, $\vdash A \vee \neg A$ | ✓ | – | – | – | – |
-|   | $\vdash \neg (\neg A \wedge \neg \neg A )$, $\vdash \neg A \vee \neg \neg A $ | ✓ | – | – | – | – |
-|   | $\vdash \neg (\neg A \wedge \neg \neg A )$, $\neg \neg A \vdash A$ | ✓ | – | – | – | – |
-|   | $\neg \neg A \vdash A$, $\vdash A \vee \neg A$ | ✓ | – | – | – | – |
-|   | $\neg \neg A \vdash A $, $\vdash \neg A \vee \neg \neg A $ | ✓ | – | – | – | – |
-|   | $\neg \neg A \vdash A$, $\vdash \neg (\neg A \wedge \neg \neg A )$ | ✓ | – | – | – | – |
+<table> <tbody> <tr> <td>&nbsp;</td> <td>$\mathit \{ A, \neg A\}$ <em>is contradictory iff</em></td> <td><strong>CPL</strong></td> <td><strong>IPL</strong></td> <td><strong>N3</strong></td> <td><strong>N4</strong></td> <td><strong>MIN</strong></td> </tr> <tr> <td>[1]</td> <td>$\vdash \neg (A \wedge \neg A )$, $\vdash A \vee \neg A $</td> <td>&#10003;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> </tr> <tr> <td>&nbsp;</td> <td>$\vdash \neg (A \wedge \neg A )$, $\vdash \neg A \vee \neg \neg A $</td> <td>&#10003;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> </tr> <tr> <td>&nbsp;</td> <td>$\vdash \neg (A \wedge \neg A )$, $\neg \neg A \vdash A $</td> <td>&#10003;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> </tr> <tr> <td>&nbsp;</td> <td>$A \vdash \neg \neg A$, $\vdash A \vee \neg A $</td> <td>&#10003;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> </tr> <tr> <td>&nbsp;</td> <td>$A \vdash \neg \neg A$, $\vdash \neg A \vee \neg \neg A $</td> <td>&#10003;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> </tr> <tr> <td>[2]</td> <td>$A \vdash \neg \neg A$, $\vdash \neg (\neg A \wedge \neg \neg A)$</td> <td>&#10003;</td> <td>&#10003;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> </tr> <tr> <td>&nbsp;</td> <td>$A \vdash \neg \neg A$, $\neg \neg A \vdash A$</td> <td>&#10003;</td> <td>&ndash;</td> <td>&#10003;</td> <td>&#10003;</td> <td>&ndash;</td> </tr> <tr> <td>&nbsp;</td> <td>$\vdash \neg (\neg A \wedge \neg \neg A)$, $\vdash A \vee \neg A$</td> <td>&#10003;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> </tr> <tr> <td>&nbsp;</td> <td>$\vdash \neg (\neg A \wedge \neg \neg A )$, $\vdash \neg A \vee \neg \neg A $</td> <td>&#10003;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> </tr> <tr> <td>&nbsp;</td> <td>$\vdash \neg (\neg A \wedge \neg \neg A )$, $\neg \neg A \vdash A$</td> <td>&#10003;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> </tr> <tr> <td>&nbsp;</td> <td>$\neg \neg A \vdash A$, $\vdash A \vee \neg A$</td> <td>&#10003;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> </tr> <tr> <td>&nbsp;</td> <td>$\neg \neg A \vdash A $, $\vdash \neg A \vee \neg \neg A $</td> <td>&#10003;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> </tr> <tr> <td>&nbsp;</td> <td>$\neg \neg A \vdash A$, $\vdash \neg (\neg A \wedge \neg \neg A )$</td> <td>&#10003;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> <td>&ndash;</td> </tr> </tbody> </table>
 
 *Table 1*
 
@@ -92,9 +78,9 @@ If the idea of cancellation in acts of contradictions is applied to obtain an un
 
 > $\osim A$ deletes, neutralizes, erases, cancels $A$ (and similarly, since the relation is symmetrical, $A$ erases $\osim A$), so that $\osim A$ together with $A$ leaves nothing, no content. The conjunction of $A$ and $\osim A$ says nothing, so nothing more specific follows. In particular, $A \wedge \osim A$ does not entail $A$ and does not entail $\osim A$.
 
-According to the Routleys, principles characteristic of connexive logic then emerge as plausible, such as the so-called **Aristotle’s theses**, $\osim (A \rightarrow \osim A)$ and $\osim (\osim A \rightarrow A)$, cf. the entry on connexive logic. If entailment is understood as content inclusion, it might seem that $A$ does not entail $\osim A$, and that $\osim A$ does not entail $A$ because the content of $A$ does not include the content of its own neutralizer, $\osim A$, and the content of $\osim A$ does not include the content of its own neutralizer, $A$. For the Routleys, negation as cancellation also renders the so-called **Boethius’ theses**, $(A \rightarrow B) \rightarrow \osim (A \rightarrow \osim B)$ and $(A \rightarrow \osim B) \rightarrow \osim (A \rightarrow B)$, plausible. If $A$ entails $B$, and thus the content of $B$ is contained in the content of $A$, then $A$ does not contain the content of the neutralizer of $B$, and similarly for the second thesis of Boethius.
+According to the Routleys, principles characteristic of connexive logic then emerge as plausible, such as the so-called **Aristotle’s theses**, $\osim (A \rightarrow \osim A)$ and $\osim (\osim A \rightarrow A)$, cf. the entry on [connexive logic](../l/logic-connexive.md). If entailment is understood as content inclusion, it might seem that $A$ does not entail $\osim A$, and that $\osim A$ does not entail $A$ because the content of $A$ does not include the content of its own neutralizer, $\osim A$, and the content of $\osim A$ does not include the content of its own neutralizer, $A$. For the Routleys, negation as cancellation also renders the so-called **Boethius’ theses**, $(A \rightarrow B) \rightarrow \osim (A \rightarrow \osim B)$ and $(A \rightarrow \osim B) \rightarrow \osim (A \rightarrow B)$, plausible. If $A$ entails $B$, and thus the content of $B$ is contained in the content of $A$, then $A$ does not contain the content of the neutralizer of $B$, and similarly for the second thesis of Boethius.
 
-Priest (1999) takes up the idea of negation as cancellation and develops from it a simple formal system that satisfies some principles of connexive logic. The first thesis of Boethius is not valid in classical logic, but it is true in a classical model if the antecedent $A$ is true in the model. Accordingly, Priest uses an evaluation clause for implication in possible worlds models ensuring that $(A \rightarrow B)$ is true only if $A$ is satisfiable (true at some possible world): ${\cal M}, w \models (A \rightarrow B)$ iff (i) there is a world $w'$ with ${\cal M}, w' \models A$, and (ii) for every world $u$, ${\cal M}, u \models A$ implies ${\cal M}, u \models B$. If, in addition, it is required that $B$ fails to be true at some world, contraposition is enforced (see Priest 1999 and the entry on connexive logic).
+Priest (1999) takes up the idea of negation as cancellation and develops from it a simple formal system that satisfies some principles of connexive logic. The first thesis of Boethius is not valid in classical logic, but it is true in a classical model if the antecedent $A$ is true in the model. Accordingly, Priest uses an evaluation clause for implication in possible worlds models ensuring that $(A \rightarrow B)$ is true only if $A$ is satisfiable (true at some possible world): ${\cal M}, w \models (A \rightarrow B)$ iff (i) there is a world $w'$ with ${\cal M}, w' \models A$, and (ii) for every world $u$, ${\cal M}, u \models A$ implies ${\cal M}, u \models B$. If, in addition, it is required that $B$ fails to be true at some world, contraposition is enforced (see Priest 1999 and the entry on [connexive logic](../l/logic-connexive.md)).
 
 A critical discussion of negation as cancellation and especially its supposed relation to connexive logic can be found in Wansing and Skurt 2018.
 
@@ -118,12 +104,11 @@ If $\vdash $ is a single-conclusion consequence relation in a language containin
 
 In addition to a syntactic notion of perfectness, Avron also introduces a number of semantical notions of normality, including a notion of strong normality. Among the logics considered by Avron (1999, 2002) only Boolean negation in classical logic turns out to be perfect from both the syntactical and the semantical point of view.
 
-
 ## Notes（原文脚注，引自主文）
 
-[^note-s1]: 1\. It has often been noted that bivalence must be distinguished from the validity of the Law of Excluded Middle (see e.g. entry on contradiction). The LEM is valid, for instance, in Priest’s (1979) logic of paradox **LP**, although **LP** is a three-valued logic, see entries on many-valued logic and paraconsistent logic. Moreover, it can be shown that every Tarskian consequence relation has a bivalent, although not necessarily compositional semantics, cf. Malinowski 1993, Shramko and Wansing 2011, Chapter 9.
+[^note-s1]: 1\. It has often been noted that bivalence must be distinguished from the validity of the Law of Excluded Middle (see e.g. entry on [contradiction](../c/contradiction.md)). The LEM is valid, for instance, in Priest’s (1979) logic of paradox **LP**, although **LP** is a three-valued logic, see entries on [many-valued logic](../l/logic-manyvalued.md) and [paraconsistent logic](../l/logic-paraconsistent.md). Moreover, it can be shown that every Tarskian consequence relation has a bivalent, although not necessarily compositional semantics, cf. Malinowski 1993, Shramko and Wansing 2011, Chapter 9.
 
-[^note-s2]: 2\. The basic systems of Nelson’s constructive logics with strong negation, **N4** and **N4**$^{\bot}$, have a four-valued possible worlds semantics. The underlying four-valued first-degree entailment logic is closely related to early Buddhist logic, cf. Dunn 2000, Priest 2010, and the entry on contradiction.
+[^note-s2]: 2\. The basic systems of Nelson’s constructive logics with strong negation, **N4** and **N4**$^{\bot}$, have a four-valued possible worlds semantics. The underlying four-valued first-degree entailment logic is closely related to early Buddhist logic, cf. Dunn 2000, Priest 2010, and the entry on [contradiction](../c/contradiction.md).
 
 [^note-s3]: 3\. Routley and Routley (1985) also discuss Wittgenstein’s remarks about contradictions and negation, and note that Wittgenstein “runs together, in a way that is ultimately incoherent, exclusion and cancellation models of negation.”
 

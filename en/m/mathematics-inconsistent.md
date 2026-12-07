@@ -1,4 +1,5 @@
 # Inconsistent Mathematics
+
 **First published Tue Jul 2, 1996; substantive revision Wed Nov 30, 2022**
 
 *Mortensen, Chris*
@@ -39,7 +40,7 @@ On closed set logic and boundaries as a natural setting for contradictory theori
 
 Category theory throws light on many mathematical structures. It has certainly been proposed as an alternative foundation for mathematics. Such generality inevitably runs into problems similar to those of comprehension in set theory; see, e.g., Hatcher 1982 (pp. 255–260). Hence there is the same possible application of inconsistent solutions. There is also an important collection of categorial structures, the toposes, which support open set logic in exact parallel to the way sets support Boolean logic. This has been taken by many to be a vindication of the foundational point of view of mathematical intuitionism. However, it can be proved that that toposes support closed set logic as readily as they support open set logic, to date the only category-theoretic semantics for a paraconsistent logic. This should not be viewed as an objection to intuitionism, however, so much as an argument that inconsistent theories are equally reasonable as items of mathematical study. See Mortensen (1995 Chap 11, co-author Lavers). This position has now been taken up, extended and ably defended by Estrada-González (2010, 2015a, 2015b)[^estrada-gonzález-2010][^estrada-gonzález-2015a][^estrada-gonzález-2015b]. The same author (2016) undertakes to provide a category-theoretic description of trivial theories, with the aim of showing that triviality is not such an uninteresting feature for mathematical theories to have. The present author remains unconvinced, since a trivial theory is surely useless for mathematical calculation; but the ingenuity of the arguments must be conceded.
 
-Duality between incompleteness/intuitionism and inconsistency/paraconsistency has at least two aspects. First there is the above topological (open/closed) duality. Second there is Routley \* duality. The Routley Star \* of a set of sentences *S*, is defined as *S*\* =_{*df*} {*A*: ~*A* is not in *S*}. Discovered by the Routleys (1972) as a semantical tool for relevant logics, the \* operation dualises between inconsistent and incomplete theories of the large natural class of de Morgan logics. For example, starring Peano arithmetic gives a deductively-closed inconsistent complete non-trivial classical arithmetical theory containing all of PA, which presents an interesting challenge for the Godel incompleteness results, see Mortensen (2013)[^mortensen-2013]. Both kinds of duality interact as well, where the \* gives distinctive duality and invariance theorems for open set and closed set arithmetical theories. On the basis of these results, it is fair to argue that both kinds of mathematics, intuitionist and paraconsistent, are equally reasonable.
+Duality between incompleteness/intuitionism and inconsistency/paraconsistency has at least two aspects. First there is the above topological (open/closed) duality. Second there is Routley \* duality. The Routley Star \* of a set of sentences *S*, is defined as *S*\* =<sub>*df*</sub> {*A*: ~*A* is not in *S*}. Discovered by the Routleys (1972) as a semantical tool for relevant logics, the \* operation dualises between inconsistent and incomplete theories of the large natural class of de Morgan logics. For example, starring Peano arithmetic gives a deductively-closed inconsistent complete non-trivial classical arithmetical theory containing all of PA, which presents an interesting challenge for the Godel incompleteness results, see Mortensen (2013)[^mortensen-2013]. Both kinds of duality interact as well, where the \* gives distinctive duality and invariance theorems for open set and closed set arithmetical theories. On the basis of these results, it is fair to argue that both kinds of mathematics, intuitionist and paraconsistent, are equally reasonable.
 
 ## 4. Geometrical Inconsistency
 
@@ -75,11 +76,7 @@ For what it is worth, the present writer thinks that some version of mathematica
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematics-inconsistent). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/mathematics-inconsistent/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=mathematics-inconsistent&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/mathematics-inconsistent/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematics-inconsistent" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mathematics-inconsistent/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mathematics-inconsistent&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mathematics-inconsistent/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -87,7 +84,7 @@ For what it is worth, the present writer thinks that some version of mathematica
 
 ## Related Entries
 
-contradiction | logic: paraconsistent | mathematics, philosophy of | self-reference
+[contradiction](../c/contradiction.md) | [logic: paraconsistent](../l/logic-paraconsistent.md) | [mathematics, philosophy of](../p/philosophy-mathematics.md) | [self-reference](../s/self-reference.md)
 
 [^beall-2006]: Beall, J.C. and G. Restall, 2006, *Logical Pluralism*, Oxford: The Clarendon Press.
 

@@ -1,4 +1,5 @@
 # The Moral Status of Animals
+
 **First published Tue Jul 1, 2003; substantive revision Mon Aug 12, 2024**
 
 *Gruen, Lori, Monsó, Susana*
@@ -109,7 +110,7 @@ Knowing that an animal has moral status only tells us that she is owed some mora
 
 ### 2.1 What Interests Do Animals Have?
 
-In order to know how we ought to treat an animal, we need to know what would make her life go better or worse. In other words, we need to know what her interests are. The word ‘interests’ is not meant to refer exclusively to the animal’s subjective (‘felt’) preferences, but rather to everything in which she has a stake, which may include objective as well as subjective goods. Different value theories give different accounts of what these goods are. Within animal ethics, there are three main approaches: (1) hedonism, (2) preference-satisfaction theories, and (3) objective list theories. (See also the SEP entry on well-being).
+In order to know how we ought to treat an animal, we need to know what would make her life go better or worse. In other words, we need to know what her interests are. The word ‘interests’ is not meant to refer exclusively to the animal’s subjective (‘felt’) preferences, but rather to everything in which she has a stake, which may include objective as well as subjective goods. Different value theories give different accounts of what these goods are. Within animal ethics, there are three main approaches: (1) hedonism, (2) preference-satisfaction theories, and (3) objective list theories. (See also the SEP entry on [well-being](../w/well-being.md)).
 
 Hedonistic theories consider that there is only one thing that is good – pleasure (broadly understood to encompass all positive affective states), and only one thing that is bad – pain (broadly understood to encompass all negative affective states). It simply seems intuitive that pleasure is good and that pain is bad for all beings who can experience pleasure and pain. Its simplistic character has made hedonism a popular value theory in much contemporary animal ethics.
 
@@ -195,25 +196,21 @@ Even though it is challenging to understand what it is like to be another, and e
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-animal). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/moral-animal/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=moral-animal&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/moral-animal/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-animal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-animal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-animal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-animal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [The Moral Status of Animals](https://web.archive.org/web/20160216081457/http://ethics.sandiego.edu/Applied/Animals/), webpage at *Ethics Updates* (Larry Hinman, University of San Diego), now only available at the Internet Archive.
-- Bentham, J., [An Introduction to the Principles of Morals and Legislation](http://www.econlib.org/library/Bentham/bnthPML.html), at the Library of Economics and Liberty.
-- [Nonhuman Rights Project: Hercules and Leo case](https://www.nonhumanrights.org/hercules-leo/)
-- [petition](https://www.nonhumanrights.org/content/uploads/Suffolk-Verified-Petition-of-E.Stein-and-S.Wise_.pdf)
-- [Affidavit by Mary Lee Jensvold](https://www.nonhumanrights.org/content/uploads/Suffolk-Ex.-7-Jensvold-Affidavit-to-VP.pdf)
-- [Affidavit by James King](https://www.nonhumanrights.org/content/uploads/Suffolk-Ex.-8-K-ing-Affidavit-to-VP-1.pdf)
-- [Affidavit by Mathias Osvath](https://www.nonhumanrights.org/content/uploads/Suffolk-Ex.-11-Osvath-Affidavit-to-VP.pdf)
+* [The Moral Status of Animals](https://web.archive.org/web/20160216081457/http://ethics.sandiego.edu/Applied/Animals/), webpage at *Ethics Updates* (Larry Hinman, University of San Diego), now only available at the Internet Archive.
+* Bentham, J., [An Introduction to the Principles of Morals and Legislation](http://www.econlib.org/library/Bentham/bnthPML.html), at the Library of Economics and Liberty.
+* [Nonhuman Rights Project: Hercules and Leo case](https://www.nonhumanrights.org/hercules-leo/)
+* [petition](https://www.nonhumanrights.org/content/uploads/Suffolk-Verified-Petition-of-E.Stein-and-S.Wise_.pdf)
+* [Affidavit by Mary Lee Jensvold](https://www.nonhumanrights.org/content/uploads/Suffolk-Ex.-7-Jensvold-Affidavit-to-VP.pdf)
+* [Affidavit by James King](https://www.nonhumanrights.org/content/uploads/Suffolk-Ex.-8-K-ing-Affidavit-to-VP-1.pdf)
+* [Affidavit by Mathias Osvath](https://www.nonhumanrights.org/content/uploads/Suffolk-Ex.-11-Osvath-Affidavit-to-VP.pdf)
 
 ## Related Entries
 
-animal: cognition | animal: consciousness | Bentham, Jeremy | consequentialism | emotion | feminist philosophy, interventions: ethics | feminist philosophy, interventions: political philosophy | Kant, Immanuel | rights
+[animal: cognition](../c/cognition-animal.md) | [animal: consciousness](../c/consciousness-animal.md) | [Bentham, Jeremy](../b/bentham.md) | [consequentialism](../c/consequentialism.md) | [emotion](../e/emotion.md) | [feminist philosophy, interventions: ethics](../f/feminism-ethics.md) | [feminist philosophy, interventions: political philosophy](../f/feminism-political.md) | [Kant, Immanuel](../k/kant.md) | [rights](../r/rights.md)
 
 ## Notes（原文脚注）
 

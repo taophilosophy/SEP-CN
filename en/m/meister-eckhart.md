@@ -1,4 +1,5 @@
 # Meister Eckhart
+
 **First published Mon May 1, 2023**
 
 *Griffioen, Amber L.*
@@ -345,20 +346,16 @@ Below are the most commonly cited Eckhart translations with their abbreviations.
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=meister-eckhart). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/meister-eckhart/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=meister-eckhart&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/meister-eckhart/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=meister-eckhart" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/meister-eckhart/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=meister-eckhart&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/meister-eckhart/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- [Meister Eckhart website](http://www.eckhart.de/) (in German).
-- Mojsisch, Burkhard and Orrin F. Summerell, “Meister Eckhart”, *Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/meister-eckhart/](https://plato.stanford.edu/archives/spr2023/entries/meister-eckhart/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=meister-eckhart).]
+* [Meister Eckhart website](http://www.eckhart.de/) (in German).
+* Mojsisch, Burkhard and Orrin F. Summerell, “Meister Eckhart”, *Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/meister-eckhart/](../m/meister-eckhart.md)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* – see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=meister-eckhart).]
 
 ## Related Entries
 
-Albert the Great [= Albertus Magnus] | analogy: medieval theories of | Aquinas, Thomas | Aristotle | Augustine of Hippo | hermeneutics | Maimonides | medieval philosophy | Neoplatonism
+[Albert the Great \[= Albertus Magnus\]](../a/albert-great.md) | [analogy: medieval theories of](../a/analogy-medieval.md) | [Aquinas, Thomas](../a/aquinas.md) | [Aristotle](../a/aristotle.md) | [Augustine of Hippo](../a/augustine.md) | [hermeneutics](../h/hermeneutics.md) | [Maimonides](../m/maimonides.md) | [medieval philosophy](../m/medieval-philosophy.md) | [Neoplatonism](../n/neoplatonism.md)
 
 [^for-2013]: For a complete list of Eckhart’s works with helpful cross-references across editions, see the extremely detailed (if somewhat outdated) [webpage at the Meister Eckhart website](http://www.eckhart.de/index.htm?werk.htm) (in German). See also Hackett (2013) for English-language overviews of Eckhart’s *Latin Works* (by Alessandra Beccarisi, pp. 85–123) and *German Works* (by Dagmar Gottschall, pp. 137–183), as well as a full list of the contents of LW I–VI and DW I–V (p.725).
 
@@ -380,7 +377,7 @@ Albert the Great [= Albertus Magnus] | analogy: medieval theories of | Aquinas, 
 
 [^meister-1986]: *Meister Eckhart: Teacher and Preacher*, edited by Bernard McGinn with the collaboration of Frank Tobin and Elvira Borgstadt, New York: Paulist Press, 1986.
 
-[^ashworth-2021]: Ashworth, E. Jennifer, and Domenic D’Ettore, 2021, “Medieval Theories of Analogy”, in *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/analogy-medieval/](https://plato.stanford.edu/archives/win2021/entries/analogy-medieval/)>.
+[^ashworth-2021]: Ashworth, E. Jennifer, and Domenic D’Ettore, 2021, “Medieval Theories of Analogy”, in *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/analogy-medieval/](../a/analogy-medieval.md)>.
 
 [^beccarisi-2013]: Beccarisi, Alessandra, 2013, “Eckhart’s Latin Works”, in Hackett 2013: 85–123. doi:10.1163/9789004236929_004
 

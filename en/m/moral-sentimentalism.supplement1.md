@@ -2,7 +2,7 @@
 
 > （《moral-sentimentalism》词条补充材料，源：plato.stanford.edu/entries/moral-sentimentalism/supplement1.html）
 
-#### Supplement to Moral Sentimentalism
+## Supplement to Moral Sentimentalism
 
 ## Anti-Rationalist Arguments
 
@@ -90,7 +90,7 @@ Sentimentalists think it is no accident that reason is impotent in this respect.
 
 > Reason gives us our representation of the salient features of the situation we are in, and it gives us the ability to make further deductions and inferences about that situation. Reason’s office is to represent the world to us as it is. But then, how we react to that situation, and that includes how we react to it ethically, is another matter. (Blackburn 1998: 240)
 
-On Blackburn’s view, while we may call a knave who lies and deceives when he can get away with it vicious or odious, “it does not add anything except rhetoric also to call him irrational” (Blackburn 1998: 223). A similar point is also made by Bernard Williams. According to Williams (1979), what people have (normative) reason to do is determined by what conclusions could be reached by procedurally sound practical deliberation from their actual set of motives. There are only such *internal* practical reasons, since putative external reasons could not rationally engage the agent’s motivation and therefore contribute to the right kind of explanation of action. For Williams, it is thus contingent on what people’s actual goals are whether they have reason to comply with morality’s demands. If so, moral rationalism is false. (See the entry on reasons for action: internal vs. external for a detailed discussion.)
+On Blackburn’s view, while we may call a knave who lies and deceives when he can get away with it vicious or odious, “it does not add anything except rhetoric also to call him irrational” (Blackburn 1998: 223). A similar point is also made by Bernard Williams. According to Williams (1979), what people have (normative) reason to do is determined by what conclusions could be reached by procedurally sound practical deliberation from their actual set of motives. There are only such *internal* practical reasons, since putative external reasons could not rationally engage the agent’s motivation and therefore contribute to the right kind of explanation of action. For Williams, it is thus contingent on what people’s actual goals are whether they have reason to comply with morality’s demands. If so, moral rationalism is false. (See the entry on [reasons for action: internal vs. external](../r/reasons-internal-external.md) for a detailed discussion.)
 
 Some contemporary sentimentalists also reaffirm *motivational scepticism* in the face of Kantian accounts. It is a familiar complaint that being irrational, especially in the Kantian sense, need not be something that terribly bothers an agent. As Prinz puts it,
 

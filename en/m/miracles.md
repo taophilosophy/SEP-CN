@@ -1,4 +1,5 @@
 # Miracles
+
 **First published Mon Oct 11, 2010; substantive revision Tue May 7, 2024**
 
 *McGrew, Timothy, Larmer, Robert*
@@ -410,22 +411,18 @@ For the evidence for a miracle claim, being public and empirical, is never stric
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=miracles). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/miracles/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=miracles&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/miracles/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=miracles" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/miracles/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=miracles&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/miracles/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Levine, Michael, “Miracles,” *Stanford Encyclopedia of Philosophy* (Fall 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2010/entries/miracles/](https://plato.stanford.edu/archives/fall2010/entries/miracles/)>. [This was the previous entry on miracles in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=miracles).]
-- Millican, Peter, 2003, “[Hume, Miracles, and Probabilities: Meeting Earman’s Challenge](https://davidhume.org/scholarship/papers/millican/2003%20Hume%20Miracles%20Probabilities.pdf),” manuscript available online
-- [Miracles](http://www.iep.utm.edu/miracles/), by David Corner, *Internet Encyclopedia of Philosophy*.
-- [Bibliography on Miracles](http://www.biblicalstudies.org.uk/pdf/jma/miracles_7_arlandson.pdf) (in PDF), by James Arlandson.
+* Levine, Michael, “Miracles,” *Stanford Encyclopedia of Philosophy* (Fall 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2010/entries/miracles/](../m/miracles.md)>. [This was the previous entry on miracles in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=miracles).]
+* Millican, Peter, 2003, “[Hume, Miracles, and Probabilities: Meeting Earman’s Challenge](https://davidhume.org/scholarship/papers/millican/2003%20Hume%20Miracles%20Probabilities.pdf),” manuscript available online
+* [Miracles](http://www.iep.utm.edu/miracles/), by David Corner, *Internet Encyclopedia of Philosophy*.
+* [Bibliography on Miracles](http://www.biblicalstudies.org.uk/pdf/jma/miracles_7_arlandson.pdf) (in PDF), by James Arlandson.
 
 ## Related Entries
 
-abduction | analogy and analogical reasoning | Bayes’ Theorem | Butler, Joseph: moral philosophy | Hume, David | Hume, David: on religion | laws of nature | Mackie, John Leslie | Scottish Philosophy: in the 18th Century | Voltaire
+[abduction](../a/abduction.md) | [analogy and analogical reasoning](../r/reasoning-analogy.md) | [Bayes’ Theorem](../b/bayes-theorem.md) | [Butler, Joseph: moral philosophy](../b/butler-moral.md) | [Hume, David](../h/hume.md) | [Hume, David: on religion](../h/hume-religion.md) | [laws of nature](../l/laws-of-nature.md) | Mackie, John Leslie | [Scottish Philosophy: in the 18th Century](../s/scottish-18th.md) | [Voltaire](../v/voltaire.md)
 
 [^ahmed-2015]: Ahmed, Arif, 2015, “Hume and the Independent Witnesses,” *Mind*, 124: 1013–1044.
 
@@ -625,7 +622,7 @@ abduction | analogy and analogical reasoning | Bayes’ Theorem | Butler, Joseph
 
 [^price-1777]: Price, Richard, 1777, *Four Dissertations*, 4th ed., London: T. Cadell.
 
-[^russell-2008]: Russell, Paul, 2008, “Hume on Religion,” *Stanford Encyclopedia of Philosophy* (Winter 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2008/entries/hume-religion/](https://plato.stanford.edu/archives/win2008/entries/hume-religion/)>.
+[^russell-2008]: Russell, Paul, 2008, “Hume on Religion,” *Stanford Encyclopedia of Philosophy* (Winter 2008 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2008/entries/hume-religion/](../h/hume-religion.md)>.
 
 [^sanders-1993]: Sanders, E. P., 1993, *The Historical Figure of Jesus*, London: The Penguin Press.
 

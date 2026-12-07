@@ -1,4 +1,5 @@
 # Names
+
 **First published Wed Sep 17, 2008; substantive revision Mon Oct 16, 2023**
 
 *Cumming, Sam*
@@ -75,11 +76,11 @@ The Abbot’s condition is not met unless Miranda returns to the monastery each 
 
 Relatedly, coreferring names cannot always be substituted *salva veritate* in the context of a propositional attitude report (Frege 1892)[^frege-1892]. If Daphnis doesn’t know that Hesperus is Phosphorus, then it could be true that
 
-- (1) Daphnis believes that Hesperus appears in the evening.
+* (1) Daphnis believes that Hesperus appears in the evening.
 
 While being false that
 
-- (2) Daphnis believes that Phosphorus appears in the evening.
+* (2) Daphnis believes that Phosphorus appears in the evening.
 
 These observations are connected with the main question of this section—do names have meanings? For names with the same reference could yet differ in meaning, and this might explain their differing cognitive significance. In particular, if a name’s meaning is (part of) what it contributes to the truth condition of an utterance, then a difference in meaning, in spite of an equivalence in reference, could lead to a different truth-value for the sentence.
 
@@ -135,8 +136,8 @@ A different test using modal sentences relies on the assumption that synonymous 
 
 As it turns out, “Socrates” and “the teacher of Plato and Xenophon” cannot be substituted *salva veritate* in modal contexts (compare Kripke 1980: 40–42)[^kripke-1980]:
 
-- (3) The teacher of Plato and Xenophon might not have been human.
-- (4) Socrates might not have been human.
+* (3) The teacher of Plato and Xenophon might not have been human.
+* (4) Socrates might not have been human.
 
 If we consider that Plato and Xenophon could have been raised by wolves, (3) sounds true, while (4) remains false. Thus, if we agree that synonyms should substitute in this context, “Socrates” cannot mean *the teacher of Plato and Xenophon*.
 
@@ -204,7 +205,7 @@ We will now look, in a general way, at how the reference of a name could be dete
 
 To refer is to use an expression to identify some individual, usually in order to talk about them. Attribution of a name, by contrast, requires the attributee to be identified (at least partially) independently of the deployment of the name. To attribute a name to someone is just to treat someone—thus extrinsically identified—as belonging to its extension; to assert or presuppose that the name applies to them. A straightforward example, where the attributee is identified by a gesture (or her proximity), would be:
 
-- (5) This is Miranda.
+* (5) This is Miranda.
 
 Others include vocative address (“Hello, Miranda!”), where the name is attributed to the addressee, and stipulation (“Let this one be Zappa”). Constructions with appellative verbs like “call” are tailor-made for name attribution (“Call me Ishmael”), but attribution may also be discerned in the background of a more casual kind of utterance. Even “Homer was a master of narrative” could be seen to presuppose an attribution of “Homer” to the author of certain narrative works (Evans 1982: 394–395)[^evans-1982].
 
@@ -250,15 +251,15 @@ Intuitions aside, negative existentials pose a serious challenge to the view tha
 
 Generally speaking, the point of a singular negative existential cannot be to make a (false) claim about a certain individual, referred to by the singular term in the subject position, to the effect that that individual does not exist. In this way, singular negative existentials differ from run-of-the-mill utterances, such as:
 
-- (6)Socrates drank hemlock.
+* (6)Socrates drank hemlock.
 
 Let *C*(“Socrates”) stand for the (putative) cluster condition that determines the referent of “Socrates”. We are able to state the condition under which (6) is true as:
 
-- (7) $ \exists x. C( \textrm{‘Socrates’})(x) \wedge \textsf{drank.hemlock}(x) $
+* (7) $ \exists x. C( \textrm{‘Socrates’})(x) \wedge \textsf{drank.hemlock}(x) $
 
 While (7) is an accurate statement of the truth condition of (6), it may not be the truth condition we get when we put together the semantic contributions of the parts. (Once again, following Kripke, Burge and others, we must maintain a distinction between the semantic contribution—or semantic value—of an uttered expression, and that expression’s linguistic meaning.) In particular, if we think that “Socrates” contributes its referent (and only its referent) to the compositional truth condition of a sentence, then we will prefer the following statement (where *s* is an individual constant denoting Socrates):
 
-- (8) $\textsf{drank.hemlock}(s)$
+* (8) $\textsf{drank.hemlock}(s)$
 
 If a name does not refer (take a name such as Urbain Le Verrier’s “Vulcan” or Algernon’s “Bunbury”—from Wilde’s play, *The Importance of Being Earnest*), then we obviously lack the option of expressing a truth condition that cites its referent. If a claim involving an empty name has a truth condition at all, it would have to be a condition that, like (7), incorporates the condition that determines reference, rather than one that, like (8), incorporates the referent itself.
 
@@ -282,11 +283,11 @@ Either premise (i)–(ii) in this argument could be challenged. So, one could di
 
 A different approach would replace *C*(“Moses”)—which is just shorthand for a cluster condition—with a truly metalinguistic condition, one that includes the reference relation itself. Note that (10) entails (9b), given that *C*(“Moses”) is the condition that determines the referent of “Moses”.
 
-- (10) $\neg\exists x.\textsf{refers}(\textrm{“Moses”})(x) \wedge \textsf{past}(\textsf{alive}(x)) $
+* (10) $\neg\exists x.\textsf{refers}(\textrm{“Moses”})(x) \wedge \textsf{past}(\textsf{alive}(x)) $
 
 Metalinguistic analyses of nonexistence statements face certain objections. One is that “Moses did not exist” and its translation into French have different semantic values, since they say of different words that they don’t refer to someone who once lived. This particular problem could be addressed if there was a common *sense*—associated with at most one referent—expressed by English speakers uttering “Moses” and French speakers uttering its translation “Moïse” (see Cumming 2013 for a proposal)[^cumming-2013]. The truth condition could then replace parochial reference to language with reference to sense. If we let *δ* denote the sense expressed by “Moses”, then the truth condition would be:
 
-- (11) $ \neg\exists x.\textsf{refers}(\delta)(x) \wedge \textsf{past}(\textsf{alive}(x)) $
+* (11) $ \neg\exists x.\textsf{refers}(\delta)(x) \wedge \textsf{past}(\textsf{alive}(x)) $
 
 A further advantage of (11) is that we can give a compositional semantics on which “Moses” contributes its sense, *δ*, while the predicate contributes the existential quantification over the variable *x* as well as the relation connecting the sense of an expression to its referent (glossed simply as refers in (11)). Musan (1997)[^musan-1997] and others have given empirical arguments that a large class of predicates (those that are not “existence independent” in her terminology) have such an existential component to their meaning. It is eminently reasonable to place “exists” in their company.
 
@@ -304,7 +305,7 @@ This compositional theory of a name’s import is corroborated by several pieces
 
 Second, when a proper nominal occurs with other kinds of overt determiner, it often takes on a metalinguistic meaning (Sloat 1969; Burge 1973)[^burge-1973][^sloat-1969]:
 
-- (12) There are two Alices in my son’s class.
+* (12) There are two Alices in my son’s class.
 
 The (proper) nominal “Alice” in (12) has a meaning one might parse as *being called “Alice”*; or, even more specifically, since (12) is a written sentence, as *having a name spelled A-l-i-c-e* (Gray 2015)[^gray-2015].
 
@@ -368,20 +369,16 @@ A natural explanation of these differences is that a compositional semantics on 
 
 ## Academic Tools
 
-> |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=names). |
-> | --- | --- |
-> |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/names/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
-> |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=names&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
-> |   | [Enhanced bibliography for this entry](https://philpapers.org/sep/names/) at [PhilPapers](https://philpapers.org/), with links to its database. |
+> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=names" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/names/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=names&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/names/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
-- Nichols, Paul, 2018, “[Referential Generality](https://www.academia.edu/9542823/Referential_Generality)”, manuscript, UCLA.
-- [Wikipedia entry on IAU definition of planet](https://en.wikipedia.org/w/index.php?title=IAU_definition_of_planet&oldid=899048871), accessed 25 June 2019.
+* Nichols, Paul, 2018, “[Referential Generality](https://www.academia.edu/9542823/Referential_Generality)”, manuscript, UCLA.
+* [Wikipedia entry on IAU definition of planet](https://en.wikipedia.org/w/index.php?title=IAU_definition_of_planet&oldid=899048871), accessed 25 June 2019.
 
 ## Related Entries
 
-analytic/synthetic distinction | *a priori* justification and knowledge | externalism about the mind | meaning: of words | propositional attitude reports | reference | semantics: two-dimensional
+[analytic/synthetic distinction](../a/analytic-synthetic.md) | [*a priori* justification and knowledge](../a/apriori.md) | [externalism about the mind](../c/content-externalism.md) | [meaning: of words](../w/word-meaning.md) | [propositional attitude reports](../p/prop-attitude-reports.md) | [reference](../r/reference.md) | [semantics: two-dimensional](../t/two-dimensional-semantics.md)
 
 [^abbott-2002]: Abbott, Barbara, 2002, “Definiteness and Proper Names: Some Bad News for the Description Theory”, *Journal of Semantics*, 19(2): 191–201. doi:10.1093/jos/19.2.191
 
